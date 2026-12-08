@@ -52,6 +52,16 @@ def lessons_dir(store: Path) -> Path:
     return store / "lessons"
 
 
+def ensure_gitignore(store: Path) -> None:
+    """Giữ output lỗi tạm thời ngoài git (có thể chứa đường dẫn riêng, token)."""
+    if not store.is_dir():
+        return
+    gi = store / ".gitignore"
+    lines = gi.read_text(encoding="utf-8").splitlines() if gi.exists() else []
+    if "last-error.txt" not in lines:
+        gi.write_text("\n".join(lines + ["last-error.txt"]) + "\n", encoding="utf-8")
+
+
 def today() -> str:
     return os.environ.get("FIX_LEARN_TODAY") or _dt.date.today().isoformat()
 
@@ -470,7 +480,9 @@ def main(argv: list[str] | None = None) -> int:
     sp.set_defaults(fn=cmd_list)
 
     args = p.parse_args(argv)
-    return args.fn(args)
+    rc = args.fn(args)
+    ensure_gitignore(store_dir(args.store))
+    return rc
 
 
 if __name__ == "__main__":

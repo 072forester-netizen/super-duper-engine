@@ -5,7 +5,7 @@ description: Sửa lỗi code, build và test rồi học từ mỗi lỗi để
 
 # Fix and Learn
 
-**Phiên bản skill:** 0.1.0-rc1
+**Phiên bản skill:** 0.1.0-rc2
 
 Sửa lỗi code/build/test, và sau mỗi lần sửa thì ghi lại bài học để:
 lần sau gặp lại lỗi đó thì sửa ngay, và tốt hơn nữa là không gặp lại.
@@ -28,14 +28,16 @@ Nếu có `.fix-and-learn/rules.md`, đọc và làm theo các quy tắc liên q
 Đây là những lỗi đã gặp ít nhất 3 lần; làm trước vài bước rẻ hơn nhiều so với sửa lại.
 
 ### 1. Tái hiện và lưu output lỗi
-Chạy đúng lệnh bị lỗi (build/test/type-check), lưu toàn bộ output vào file tạm, ví dụ
-`npm test 2>&1 | tee /tmp/err.txt` hoặc `pytest 2>&1 | tee /tmp/err.txt`.
+Chạy đúng lệnh bị lỗi (build/test/type-check), lưu toàn bộ output vào `.fix-and-learn/last-error.txt`
+của dự án, ví dụ `mkdir -p .fix-and-learn && npm test 2>&1 | tee .fix-and-learn/last-error.txt`.
+Dùng file trong dự án chứ không dùng `/tmp/err.txt`: nhiều phiên chạy song song sẽ ghi đè lên nhau,
+và bài học sẽ nhận nhầm thông báo lỗi của dự án khác. Script tự thêm file này vào `.gitignore` của kho.
 Cần output thật để so khớp và để biết khi nào đã sửa xong. Chưa tìm được lệnh test thì xem
 `package.json`, `pyproject.toml`, `Makefile`, cấu hình CI.
 
 ### 2. Tra kho bài học
 ```bash
-$L find --file /tmp/err.txt
+$L find --file .fix-and-learn/last-error.txt
 ```
 - **Khớp ≥ 0.8 và tin cậy ≥ 0.6**: đọc bài học, kiểm tra phần "Chẩn đoán nhanh" có đúng với tình huống
   hiện tại không, rồi áp dụng "Cách sửa". Bỏ qua các hướng trong "Đã thử nhưng không hiệu quả".
@@ -81,7 +83,7 @@ rồi tạo bài học mới cho nguyên nhân thật.
 **Lỗi mới:**
 ```bash
 $L new --id <ten-ngan-mo-ta-loi> --category <build|test|dependency|type|runtime|config|env|tool|logic> \
-  --error-file /tmp/err.txt \
+  --error-file .fix-and-learn/last-error.txt \
   --symptom "triệu chứng người dùng thấy" \
   --cause "nguyên nhân gốc" \
   --fix "cách sửa, đủ cụ thể để làm lại được" \

@@ -134,6 +134,13 @@ class TestStoreCommands(unittest.TestCase):
         run("--store", self.store, "promote")
         self.assertFalse((Path(self.store) / "rules.md").exists())
 
+    def test_gitignore_keeps_last_error_out_of_git(self):
+        self.new()
+        run("--store", self.store, "list")
+        run("--store", self.store, "list")
+        gi = (Path(self.store) / ".gitignore").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(gi.count("last-error.txt"), 1)
+
     def test_duplicate_id_rejected(self):
         self.new()
         rc, _ = self.new()
