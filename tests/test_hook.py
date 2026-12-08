@@ -95,6 +95,26 @@ class TestHook(unittest.TestCase):
         self.assertEqual(rec["matched"], ["missing-dep"])
         self.assertEqual(rec["tool"], "python")
 
+    def test_stop_asks_for_unresolved_lesson_after_repeated_failures(self):
+        self.hook(self.fail())
+        self.assertIsNone(self.hook({"session_id": "s1"}, "stop"))  # một lần lỗi: chưa nhắc
+        self.hook(self.fail())
+        out = self.hook({"session_id": "s1"}, "stop")
+        self.assertEqual(out["decision"], "block")
+        self.assertIn("--unresolved", out["reason"])
+        self.assertIn("2 lần", out["reason"])
+        self.assertIsNone(self.hook({"session_id": "s1"}, "stop"))  # chỉ một lần
+
+    def test_unresolved_lesson_is_labelled(self):
+        subprocess.run([sys.executable, str(LESSONS), "--store", str(self.store), "new", "--id", "open-one",
+                        "--category", "dependency", "--unresolved",
+                        "--error", "ModuleNotFoundError: No module named 'requests'", "--tried", "pip install requests"],
+                       env=self.env, check=True, capture_output=True)
+        ctx = self.hook(self.fail())["hookSpecificOutput"]["additionalContext"]
+        self.assertIn("CHƯA GIẢI QUYẾT", ctx)
+        self.assertIn("pip install requests", ctx)
+        self.assertIn("resolve", ctx)
+
     def test_non_build_command_is_silent(self):
         self.assertIsNone(self.hook(self.fail(cmd="ls missing-dir")))
         self.assertFalse(self.store.exists())

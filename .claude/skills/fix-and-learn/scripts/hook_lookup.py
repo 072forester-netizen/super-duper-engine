@@ -5,8 +5,9 @@
                         Lệnh build/test lỗi → lưu output vào .fix-and-learn/last-error.txt,
                         tra bài học khớp và đưa cho Claude qua additionalContext.
                         Lệnh build/test chạy lại thành công sau lỗi → đánh dấu "đã sửa".
-  hook_lookup.py stop   Stop. Nếu lỗi đã được sửa mà chưa ghi bài học nào → nhắc
-                        Claude ghi một lần (không lặp lại).
+  hook_lookup.py stop   Stop. Lỗi đã được sửa mà chưa ghi bài học → nhắc ghi. Lỗi chưa
+                        sửa được sau ≥ 2 lần chạy → nhắc lưu bài học "chưa giải quyết"
+                        (đã thử gì, loại trừ gì, cần gì). Mỗi lỗi nhắc một lần.
 
 Đọc JSON của hook từ stdin. Mọi lỗi nội bộ đều bị nuốt: hook không bao giờ được làm
 hỏng phiên làm việc. Không có gì để nói → thoát im lặng với mã 0.
@@ -26,6 +27,7 @@ HOOK_THRESHOLD = 0.5  # cao hơn `find` thủ công để tránh gợi ý nhiễ
 MAX_LESSONS = 3
 MAX_CONTEXT = 4000
 MAX_SAVED = 200_000
+MIN_ATTEMPTS = 2  # lỗi chưa sửa được: nhắc lưu bài học chưa giải quyết khi đã chạy lỗi ≥ 2 lần
 
 BUILD_TEST = re.compile(
     r"(^|[\s;&|(])("
@@ -130,8 +132,19 @@ def on_tool(data: dict) -> None:
     store.mkdir(parents=True, exist_ok=True)
     L.ensure_gitignore(store)
     (store / "last-error.txt").write_text(output[-MAX_SAVED:], encoding="utf-8")
+    prev = {}
+    if pend.exists():
+        try:
+            prev = json.loads(pend.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            prev = {}
+    same = prev.get("session_id") == data.get("session_id") and not prev.get("fixed")
+    attempts = int(prev.get("attempts") or 1) + 1 if same else 1
+    sigs = (list(prev.get("signatures") or []) if same else []) + [sig]
     pend.write_text(json.dumps({"session_id": data.get("session_id"), "signature": sig, "command": cmd[:300],
-                                "time": time.time(), "fixed": False}, ensure_ascii=False), encoding="utf-8")
+                                "time": float(prev.get("time")) if same and prev.get("time") else time.time(),
+                                "attempts": attempts, "signatures": sigs[-10:], "fixed": False},
+                               ensure_ascii=False), encoding="utf-8")
 
     matches = L.find_matches(store, output, HOOK_THRESHOLD)[:MAX_LESSONS]
     L.log_event(store, {"event": "fail", "signature": sig, "tool": _tool_of(cmd),
@@ -147,8 +160,13 @@ def on_tool(data: dict) -> None:
     parts = [head + "Bài học đã có khớp với lỗi này (tin cậy ≥ 0.6 thì áp dụng, thấp hơn thì coi là giả thuyết; "
              "sau đó ghi kết quả bằng `lessons.py record`):"]
     for s, l in matches:
-        parts.append(f"\n== {l['id']} (khớp {s:.2f}, tin cậy {float(l.get('confidence') or 0):.2f}, "
-                     f"gặp {l.get('seen', 0)}, sửa được {l.get('fixed_ok', 0)})\n" + l["_body"].strip()[:1200])
+        if L.is_unresolved(l):
+            label = ("CHƯA GIẢI QUYẾT: lần trước chưa sửa được. Đừng thử lại các cách bên dưới; bắt đầu từ "
+                     "\"Cần thêm\". Sửa được thì chạy `lessons.py resolve`, vẫn chưa được thì `record --result "
+                     "failure --note` kèm điều mới loại trừ")
+        else:
+            label = f"tin cậy {float(l.get('confidence') or 0):.2f}, gặp {l.get('seen', 0)}, sửa được {l.get('fixed_ok', 0)}"
+        parts.append(f"\n== {l['id']} (khớp {s:.2f}; {label})\n" + l["_body"].strip()[:1200])
     _emit(event, "\n".join(parts))
 
 
@@ -164,21 +182,32 @@ def on_stop(data: dict) -> None:
     except (OSError, ValueError):
         pend.unlink(missing_ok=True)
         return
-    if p.get("session_id") != data.get("session_id") or not p.get("fixed"):
+    if p.get("session_id") != data.get("session_id"):
+        return
+    fixed = bool(p.get("fixed"))
+    # Chưa sửa xong: chỉ nhắc khi đã thật sự thử (lỗi lặp ≥ MIN_ATTEMPTS lần), tránh làm phiền với lỗi chạy một lần.
+    if not fixed and int(p.get("attempts") or 1) < MIN_ATTEMPTS:
         return
     pend.unlink(missing_ok=True)  # chỉ nhắc một lần
     since = float(p.get("time") or 0)
     ld = L.lessons_dir(store)
     if ld.is_dir() and any(f.stat().st_mtime >= since for f in ld.glob("*.md")):
         return  # đã ghi/cập nhật bài học sau lỗi
-    L.log_event(store, {"event": "remind", "signature": p.get("signature", "")})
-    print(json.dumps({
-        "decision": "block",
-        "reason": ("[fix-and-learn] Lỗi build/test lúc nãy đã được sửa nhưng chưa ghi bài học "
-                   f"(signature: {p.get('signature', '')}). Ghi lại ngắn gọn bằng `lessons.py record` "
-                   "nếu đã có bài học khớp, hoặc `lessons.py new --error-file .fix-and-learn/last-error.txt ...` "
-                   "nếu là lỗi mới, rồi `lessons.py promote`. Nếu lỗi quá tầm thường (gõ nhầm) thì bỏ qua và dừng."),
-    }, ensure_ascii=False))
+    sig = p.get("signature", "")
+    L.log_event(store, {"event": "remind", "signature": sig, "fixed": fixed})
+    if fixed:
+        reason = ("[fix-and-learn] Lỗi build/test lúc nãy đã được sửa nhưng chưa ghi bài học "
+                  f"(signature: {sig}). Ghi lại ngắn gọn: `lessons.py record` nếu đã có bài học khớp, "
+                  "`lessons.py resolve` nếu đó là bài học chưa giải quyết, hoặc "
+                  "`lessons.py new --error-file .fix-and-learn/last-error.txt ...` nếu là lỗi mới; rồi "
+                  "`lessons.py promote`. Nếu lỗi quá tầm thường (gõ nhầm) thì bỏ qua và dừng.")
+    else:
+        reason = (f"[fix-and-learn] Lỗi build/test vẫn chưa qua sau {p.get('attempts')} lần chạy "
+                  f"(signature: {sig}). Trước khi dừng, lưu những gì đã học để lần sau không làm lại từ đầu: "
+                  "`lessons.py new --unresolved --id ... --category ... --error-file .fix-and-learn/last-error.txt "
+                  "--tried \"...\" --ruled-out \"... (bằng chứng)\" --need \"...\"` (hoặc `record --result failure "
+                  "--note` nếu đã có bài học khớp). Nếu chỉ tạm dừng để hỏi người dùng rồi sửa tiếp ngay thì bỏ qua và dừng.")
+    print(json.dumps({"decision": "block", "reason": reason}, ensure_ascii=False))
 
 
 def main(argv: list[str]) -> int:

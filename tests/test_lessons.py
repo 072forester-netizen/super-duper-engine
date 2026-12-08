@@ -191,6 +191,56 @@ class TestStoreCommands(unittest.TestCase):
         gi = (Path(self.store) / ".gitignore").read_text(encoding="utf-8").splitlines()
         self.assertIn("log.jsonl", gi)
 
+    def unresolved(self, lid="flaky-port"):
+        return run("--store", self.store, "new", "--id", lid, "--category", "test", "--unresolved",
+                   "--error", "OSError: [Errno 98] Address already in use",
+                   "--tried", "tăng timeout", "--tried", "chạy lại tuần tự",
+                   "--ruled-out", "không phải do firewall: curl localhost vẫn được",
+                   "--need", "log của CI runner")
+
+    def test_unresolved_lesson_cycle(self):
+        rc, out = self.unresolved()
+        self.assertEqual(rc, 0, out)
+        l = lessons.read_lesson(Path(self.store) / "lessons/flaky-port.md")
+        self.assertEqual((l["status"], l["seen"], l["fixed_ok"]), ("unresolved", 1, 0))
+        self.assertIn("tăng timeout; chạy lại tuần tự", l["_body"])
+        self.assertIn("log của CI runner", l["_body"])
+        # vẫn tìm thấy khi gặp lại lỗi
+        rc, out = run("--store", self.store, "find", "--text", "OSError: [Errno 98] Address already in use")
+        self.assertIn("flaky-port", out)
+        # không được nâng thành quy tắc, không được ghi "success" bằng record
+        rc, out = run("--store", self.store, "record", "--id", "flaky-port", "--result", "success")
+        self.assertEqual(rc, 1)
+        self.assertIn("resolve", out)
+        rc, out = run("--store", self.store, "promote", "--dry-run")
+        self.assertNotIn("flaky-port", out)
+        rc, out = run("--store", self.store, "list")
+        self.assertIn("CHƯA GIẢI QUYẾT", out)
+        # giải quyết: giữ lại những gì đã thử, thành bài học bình thường
+        rc, out = run("--store", self.store, "resolve", "--id", "flaky-port", "--cause", "test không đóng server",
+                      "--fix", "dùng fixture đóng server", "--prevent", "dùng cổng 0 trong test")
+        self.assertEqual(rc, 0, out)
+        l = lessons.read_lesson(Path(self.store) / "lessons/flaky-port.md")
+        self.assertEqual((l["status"], l["seen"], l["fixed_ok"], l["prevention_status"]), ("active", 2, 1, "proposed"))
+        self.assertIn("**Cách sửa:** dùng fixture đóng server", l["_body"])
+        self.assertIn("không phải do firewall", l["_body"])
+        self.assertIn("tăng timeout", l["_body"])
+        self.assertIn("(resolved)", l["_body"])
+        self.assertEqual(run("--store", self.store, "resolve", "--id", "flaky-port", "--cause", "c",
+                             "--fix", "f", "--prevent", "p")[0], 1)
+        rc, out = run("--store", self.store, "stats")
+        self.assertIn("sau đó giải quyết được: 1", out)
+
+    def test_unresolved_requires_what_was_tried(self):
+        rc, out = run("--store", self.store, "new", "--id", "x", "--category", "test", "--unresolved", "--error", "E: x")
+        self.assertEqual(rc, 2)
+        self.assertIn("--tried", out)
+
+    def test_resolved_new_requires_cause_fix_prevent(self):
+        rc, out = run("--store", self.store, "new", "--id", "x", "--category", "test", "--error", "E: x")
+        self.assertEqual(rc, 2)
+        self.assertIn("--unresolved", out)
+
     def test_stats_empty(self):
         rc, out = run("--store", self.store, "stats")
         self.assertEqual(rc, 0)

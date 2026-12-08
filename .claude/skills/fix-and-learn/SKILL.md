@@ -5,7 +5,7 @@ description: 'Use when the user wants a concrete error in their project fixed, a
 
 # Fix and Learn
 
-**Phiên bản skill:** 0.1.1
+**Phiên bản skill:** 0.1.2-rc1
 
 Sửa lỗi code/build/test, rồi ghi bài học để lần sau sửa ngay, hoặc không gặp lại.
 Dữ liệu nằm trong dự án: `.fix-and-learn/lessons/<id>.md` (mỗi file một mẫu lỗi) và
@@ -28,6 +28,8 @@ Chưa biết lệnh test thì xem `package.json`, `pyproject.toml`, `Makefile`, 
 - Khớp ≥ 0.8 và tin cậy ≥ 0.6: kiểm tra "Chẩn đoán nhanh" có đúng tình huống không, rồi áp dụng
   "Cách sửa"; tránh các hướng trong "Đã thử nhưng không hiệu quả".
 - Thấp hơn: coi là giả thuyết đầu tiên cho bước 3. Không khớp: lỗi mới.
+- Bài học **CHƯA GIẢI QUYẾT**: lần trước chưa sửa được. Không thử lại các cách trong "Đã thử"/"Giả thuyết đã
+  loại trừ"; bắt đầu từ "Cần thêm".
 Bài học chỉ là giả thuyết mạnh: cùng thông báo có thể khác nguyên nhân, luôn kiểm chứng ở bước 4.
 
 **3. Gỡ lỗi.** Khoanh vùng (`git diff`, `git log -5`, môi trường hay code), kiểm tra từng giả thuyết bằng
@@ -35,12 +37,15 @@ bằng chứng, tìm **nguyên nhân gốc**, sửa bằng thay đổi nhỏ nh�
 
 **4. Chạy lại và tự tối ưu.** Chạy lại đúng lệnh ở bước 1, rồi toàn bộ test liên quan. Còn lỗi thì lặp
 tối đa **5 vòng**: đọc output mới (lỗi khác là tiến triển, tra lại kho), ghi cách vừa thử và vì sao hỏng,
-đổi giả thuyết. Sau 5 vòng: dừng, hoàn tác thay đổi vô ích, báo người dùng điều đã loại trừ và cần gì thêm.
+đổi giả thuyết. Sau 5 vòng: dừng, hoàn tác thay đổi vô ích, **lưu bài học chưa giải quyết**
+(`$L new --unresolved ... --tried ... --ruled-out ... --need ...`), rồi báo người dùng điều đã loại trừ và cần gì thêm.
+Lần sau gặp lại, việc gỡ lỗi bắt đầu từ chỗ đã dừng thay vì làm lại từ đầu.
 
 **Không gian lận test**: không xóa/skip/comment test, không nới assertion, không nuốt lỗi, không sửa file
 test trừ khi chính test sai (khi đó nói rõ vì sao). Thêm test mới thì được. Test qua mà lỗi còn thì bài học sai.
 
 **5. Ghi bài học** (luôn ghi, kể cả lỗi nhỏ). Đã dùng bài học có sẵn: `$L record --id <id> --result success|failure --note "..."`.
+Sửa được một lỗi đang "chưa giải quyết": `$L resolve --id <id> --cause ... --fix ... --prevent ...`.
 Lỗi mới: `$L new --id ... --category ... --error-file .fix-and-learn/last-error.txt --cause ... --fix ... --prevent ...`.
 Tham số đầy đủ và cách viết bài học tốt: `references/ghi-bai-hoc.md`.
 

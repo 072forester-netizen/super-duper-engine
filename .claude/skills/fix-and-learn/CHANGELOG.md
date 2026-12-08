@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.1.2] — chưa phát hành
+
+- rc1: lưu lỗi chưa sửa được. `lessons.py new --unresolved --tried ... --ruled-out ... --need ...` tạo bài học "chưa giải quyết" (đã thử gì, loại trừ gì kèm bằng chứng, còn thiếu gì). Lần sau gặp lại, hook đánh dấu nó CHƯA GIẢI QUYẾT để Claude không thử lại cách cũ mà bắt đầu từ "Cần thêm".
+- rc1: lệnh `resolve` chuyển bài học chưa giải quyết thành bài học bình thường, giữ lại những gì đã thử. Bài học chưa giải quyết không được nâng thành quy tắc; `record --result success` với nó bị từ chối.
+- rc1: hook Stop nhắc lưu bài học chưa giải quyết khi lỗi vẫn còn sau ≥ 2 lần chạy (lỗi chạy một lần thì không nhắc); mỗi lỗi nhắc một lần. `stats` đếm lỗi chưa giải quyết và số đã giải quyết sau đó.
+- rc1: `new` cho lỗi đã sửa vẫn bắt buộc `--cause/--fix/--prevent` (kiểm tay, báo gợi ý `--unresolved`); `--tried` lặp lại được.
+
 ## [v0.1.1] — 2026-12-08
 
 - Duyệt bởi người dùng sau 1 vòng rc (Cổng B).

@@ -48,7 +48,8 @@ Gồm: số lỗi build/test, bao nhiêu % có bài học khớp, tỉ lệ bài
 1. Trước khi build/test: làm theo quy tắc phòng ngừa trong `.fix-and-learn/rules.md` (nếu có).
 2. Gặp lỗi: tra kho bài học `.fix-and-learn/lessons/` bằng thông báo lỗi đã chuẩn hóa.
 3. Sửa (theo bài học cũ, hoặc gỡ lỗi từ đầu nếu là lỗi mới), chạy lại test, tự lặp tối đa 5 vòng.
-4. Test qua: ghi bài học mới hoặc cập nhật độ tin cậy của bài học cũ.
+4. Test qua: ghi bài học mới hoặc cập nhật độ tin cậy của bài học cũ. Sau 5 vòng vẫn lỗi: lưu bài học
+   "chưa giải quyết" (đã thử gì, loại trừ gì, cần gì) để lần sau tiếp tục từ chỗ đã dừng.
 5. Bài học gặp ≥ 3 lần và tin cậy ≥ 0.8: tự thành quy tắc phòng ngừa.
 
 Nên commit thư mục `.fix-and-learn/` của mỗi dự án để cả nhóm dùng chung bài học.

@@ -199,6 +199,9 @@ Lộ trình cho bản sau (v0.2.0):
 **v0.1.1 đã phát hành ngày 2026-12-08** (gói `releases/fix-and-learn-v0.1.1.zip`): sửa signature lấy nhầm dòng tóm tắt (lỗi thật, phát hiện khi chạy hook), hook nhận lỗi qua ống dẫn,
 `install.py`, log + `stats`. Kiểm bằng 43 unit test, không chạy model.
 
+**v0.1.2 (rc1, chưa phát hành):** lưu lỗi chưa sửa được thành bài học "chưa giải quyết" (`new --unresolved`, `resolve`),
+hook Stop nhắc lưu khi lỗi còn sau ≥ 2 lần chạy. 48 unit test.
+
 | Giai đoạn | Thời gian | Nội dung | Tiêu chí hoàn thành |
 |-----------|-----------|----------|----------------------|
 | **0. Chuẩn bị eval** ✅ | 0.5 ngày | Nhiệm vụ đã chốt (sửa lỗi). Viết 5 tình huống eval theo định dạng skill-studio: 3 lỗi lặp lại (đo có nhận ra và sửa nhanh không), 1 lỗi mới (đo quy trình /debug), 1 tình huống có thể phòng ngừa (đo có chặn trước không) | Có `evals/` |

@@ -7,6 +7,7 @@ Chỉ dùng thư viện chuẩn của Python. Các lệnh:
   find        Tìm bài học khớp với một thông báo lỗi.
   new         Tạo file bài học mới từ mẫu.
   record      Ghi kết quả áp dụng một bài học (thành công / thất bại).
+  resolve     Chuyển bài học "chưa giải quyết" (new --unresolved) thành đã giải quyết.
   promote     Nâng bài học đủ ngưỡng thành quy tắc phòng ngừa trong rules.md.
   list        Liệt kê bài học.
   stats       Đo hiệu quả (tỉ lệ khớp, lỗi lặp lại chưa có bài học) từ log.jsonl.
@@ -383,6 +384,47 @@ prevention_status: proposed
 """
 
 
+UNRESOLVED_TEMPLATE = """---
+id: {id}
+category: {category}
+signature: {signature}
+symptoms: {symptoms}
+status: unresolved
+confidence: {confidence}
+seen: 1
+fixed_ok: 0
+last_seen: {today}
+source_runs: [{run}]
+---
+**Trạng thái:** CHƯA GIẢI QUYẾT. Đừng lặp lại các cách dưới đây; bắt đầu từ "Cần thêm".
+**Giả thuyết đã loại trừ:** {ruled_out}
+**Đã thử nhưng không hiệu quả:** {tried}
+**Cần thêm:** {need}
+
+**Lịch sử:**
+"""
+
+_SECTION = re.compile(r"^\*\*(?P<k>[^*]+):\*\*\s*(?P<v>.*)$", re.M)
+
+
+def _sections(body: str) -> dict:
+    return {m.group("k").strip(): m.group("v").strip() for m in _SECTION.finditer(body)}
+
+
+def _history(body: str) -> str:
+    i = body.find("**Lịch sử:**")
+    return body[i + len("**Lịch sử:**"):].lstrip("\n") if i >= 0 else ""
+
+
+def _join(items) -> str:
+    items = [x.strip() for x in (items or []) if x and x.strip()]
+    return "; ".join(items)
+
+
+def is_unresolved(lesson: dict) -> bool:
+    return str(lesson.get("status") or "") == "unresolved"
+
+
 def slugify(s: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
     return s[:60] or "loi"
@@ -403,6 +445,28 @@ def cmd_new(args) -> int:
     sig = args.signature
     if sig is None and (args.error_file or args.error):
         sig = signature(Path(args.error_file).read_text(encoding="utf-8", errors="replace") if args.error_file else args.error)
+    if args.unresolved:
+        if not (args.tried or args.ruled_out):
+            print("Bài học chưa giải quyết cần ít nhất --tried hoặc --ruled-out "
+                  "(nó tồn tại để lần sau khỏi thử lại).", file=sys.stderr)
+            return 2
+        path.write_text(
+            UNRESOLVED_TEMPLATE.format(
+                id=lid, category=args.category, signature=fmt_value(sig or ""),
+                symptoms=fmt_value(args.symptom or []), confidence=f"{confidence(1, 0):.2f}",
+                today=today(), run=fmt_value(args.run or today()),
+                ruled_out=_join(args.ruled_out) or "(chưa có)", tried=_join(args.tried) or "(chưa có)",
+                need=args.need or "(chưa rõ)",
+            ),
+            encoding="utf-8",
+        )
+        log_event(store, {"event": "new", "id": lid, "signature": sig or "", "unresolved": True})
+        print(path)
+        return 0
+    missing = [f"--{k}" for k in ("cause", "fix", "prevent") if not getattr(args, k)]
+    if missing:
+        print(f"Thiếu {', '.join(missing)} (hoặc dùng --unresolved nếu chưa sửa được).", file=sys.stderr)
+        return 2
     path.write_text(
         TEMPLATE.format(
             id=lid,
@@ -416,7 +480,7 @@ def cmd_new(args) -> int:
             fix=args.fix,
             diagnose=args.diagnose or "(chưa có)",
             prevent=args.prevent,
-            tried=args.tried or "(không có)",
+            tried=_join(args.tried) or "(không có)",
         ),
         encoding="utf-8",
     )
@@ -435,6 +499,10 @@ def find_by_id(store: Path, lid: str) -> dict:
 def cmd_record(args) -> int:
     store = store_dir(args.store)
     l = find_by_id(store, args.id)
+    if is_unresolved(l) and args.result == "success":
+        print(f"{args.id} đang là bài học chưa giải quyết. Đã sửa được thì dùng `resolve` "
+              "(ghi nguyên nhân, cách sửa, phòng ngừa).", file=sys.stderr)
+        return 1
     seen = int(l.get("seen") or 0) + 1
     ok = int(l.get("fixed_ok") or 0) + (1 if args.result == "success" else 0)
     runs = list(l.get("source_runs") or [])
@@ -456,6 +524,37 @@ def cmd_record(args) -> int:
     return 0
 
 
+def cmd_resolve(args) -> int:
+    """Bài học chưa giải quyết → đã giải quyết: điền nguyên nhân/cách sửa, giữ những gì đã thử."""
+    store = store_dir(args.store)
+    l = find_by_id(store, args.id)
+    if not is_unresolved(l):
+        print(f"{args.id} không ở trạng thái chưa giải quyết. Dùng `record` để ghi kết quả.", file=sys.stderr)
+        return 1
+    sec = _sections(l["_body"])
+    old = [sec.get("Giả thuyết đã loại trừ", ""), sec.get("Đã thử nhưng không hiệu quả", "")]
+    tried = _join([x for x in old + list(args.tried or []) if x and not x.startswith("(")]) or "(không có)"
+    seen = int(l.get("seen") or 0) + 1
+    ok = int(l.get("fixed_ok") or 0) + 1
+    history = _history(l["_body"])
+    history += f"- {today()} (resolved): {args.note or 'đã tìm ra nguyên nhân và sửa được'}\n"
+    body = (f"**Nguyên nhân gốc:** {args.cause}\n**Cách sửa:** {args.fix}\n"
+            f"**Chẩn đoán nhanh:** {args.diagnose or '(chưa có)'}\n**Phòng ngừa:** {args.prevent}\n"
+            f"**Đã thử nhưng không hiệu quả:** {tried}\n\n**Lịch sử:**\n{history}")
+    text = l["_path"].read_text(encoding="utf-8")
+    m = FM.match(text)
+    l["_path"].write_text(text[: m.end()] + body, encoding="utf-8")
+    runs = list(l.get("source_runs") or [])
+    run = args.run or today()
+    if run not in runs:
+        runs.append(run)
+    set_fields(l["_path"], {"status": "active", "seen": seen, "fixed_ok": ok, "confidence": confidence(seen, ok),
+                            "last_seen": today(), "source_runs": runs, "prevention_status": "proposed"})
+    log_event(store, {"event": "resolve", "id": args.id})
+    print(f"{args.id}: đã giải quyết (gặp {seen}, sửa được {ok}, tin cậy {confidence(seen, ok):.2f})")
+    return 0
+
+
 def cmd_promote(args) -> int:
     store = store_dir(args.store)
     rules = store / "rules.md"
@@ -463,7 +562,8 @@ def cmd_promote(args) -> int:
     for l in all_lessons(store):
         seen = int(l.get("seen") or 0)
         conf = float(l.get("confidence") or 0)
-        if l.get("prevention_status") == "applied" or seen < PROMOTE_MIN_SEEN or conf < PROMOTE_MIN_CONFIDENCE:
+        if is_unresolved(l) or l.get("prevention_status") == "applied" \
+                or seen < PROMOTE_MIN_SEEN or conf < PROMOTE_MIN_CONFIDENCE:
             continue
         m = re.search(r"\*\*Phòng ngừa:\*\*\s*(.+)", l["_body"])
         prevent = m.group(1).strip() if m else ""
@@ -497,8 +597,9 @@ def cmd_list(args) -> int:
         print(f"Kho trống: {lessons_dir(store)}")
         return 0
     for l in sorted(ls, key=lambda x: -float(x.get("confidence") or 0)):
+        tail = "CHƯA GIẢI QUYẾT" if is_unresolved(l) else f"phòng ngừa: {l.get('prevention_status', '')}"
         print(f"{l['id']:40} {str(l.get('category', '')):10} tin cậy {float(l.get('confidence') or 0):.2f}  "
-              f"gặp {l.get('seen', 0):>2}  phòng ngừa: {l.get('prevention_status', '')}")
+              f"gặp {l.get('seen', 0):>2}  {tail}")
     return 0
 
 
@@ -519,6 +620,9 @@ def cmd_stats(args) -> int:
     print(f"Lỗi build/test hook bắt được: {len(fails)}; có bài học khớp: {len(matched)} ({pct(len(matched), len(fails))})")
     print(f"Lỗi được sửa xanh trong cùng phiên: {ev['fixed']}; hook nhắc ghi bài học: {ev['remind']}")
     print(f"Bài học mới: {ev['new']}; dùng lại: {len(recs)} (đúng {ok}, sai {len(recs) - ok}; tỉ lệ đúng {pct(ok, len(recs))})")
+    open_ = [l["id"] for l in all_lessons(store) if is_unresolved(l)]
+    print(f"Lỗi chưa giải quyết đã lưu: {len(open_)}; sau đó giải quyết được: {ev['resolve']}"
+          + (f" (đang mở: {', '.join(open_[:5])})" if open_ else ""))
 
     known = {str(l.get("signature") or "") for l in all_lessons(store)}
     unmatched = Counter(r.get("signature") or "" for r in fails if not r.get("matched"))
@@ -561,13 +665,28 @@ def main(argv: list[str] | None = None) -> int:
     sp.add_argument("--error", help="thông báo lỗi gốc")
     sp.add_argument("--error-file", help="file chứa output lỗi gốc")
     sp.add_argument("--symptom", action="append", help="triệu chứng (lặp lại được)")
+    sp.add_argument("--cause")
+    sp.add_argument("--fix")
+    sp.add_argument("--diagnose")
+    sp.add_argument("--prevent")
+    sp.add_argument("--tried", action="append", help="cách đã thử không được (lặp lại được)")
+    sp.add_argument("--unresolved", action="store_true",
+                    help="chưa sửa được: lưu những gì đã thử/loại trừ để lần sau không làm lại")
+    sp.add_argument("--ruled-out", action="append", help="giả thuyết đã loại trừ, kèm bằng chứng (lặp lại được)")
+    sp.add_argument("--need", help="thông tin/quyền còn thiếu để sửa tiếp")
+    sp.add_argument("--run")
+    sp.set_defaults(fn=cmd_new)
+
+    sp = sub.add_parser("resolve", help="chuyển bài học chưa giải quyết thành đã giải quyết")
+    sp.add_argument("--id", required=True)
     sp.add_argument("--cause", required=True)
     sp.add_argument("--fix", required=True)
     sp.add_argument("--diagnose")
     sp.add_argument("--prevent", required=True)
-    sp.add_argument("--tried")
+    sp.add_argument("--tried", action="append", help="thêm cách đã thử không được (lặp lại được)")
+    sp.add_argument("--note")
     sp.add_argument("--run")
-    sp.set_defaults(fn=cmd_new)
+    sp.set_defaults(fn=cmd_resolve)
 
     sp = sub.add_parser("record", help="ghi kết quả áp dụng một bài học")
     sp.add_argument("--id", required=True)

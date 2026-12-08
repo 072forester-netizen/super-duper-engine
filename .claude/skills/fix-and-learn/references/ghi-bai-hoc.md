@@ -28,6 +28,22 @@ $L new --id <ten-ngan-mo-ta-loi> --category <build|test|dependency|type|runtime|
 - Lỗi logic mà thêm được test hồi quy ngay thì thêm: đó là phòng ngừa mạnh nhất.
 - Không ghi token, mật khẩu, khóa API. Output lỗi hay chứa chúng: xóa trước khi ghi.
 
+## Lỗi chưa sửa được (sau 5 vòng, hoặc phải dừng để chờ người dùng)
+Lưu lại để lần sau không làm lại từ đầu:
+```bash
+$L new --id <ten-ngan> --category <...> --unresolved \
+  --error-file .fix-and-learn/last-error.txt \
+  --tried "cách đã thử và vì sao không được" --tried "..." \
+  --ruled-out "giả thuyết đã loại trừ + bằng chứng" \
+  --need "thông tin/quyền còn thiếu (log CI, phiên bản, quyền truy cập...)"
+```
+- Cần ít nhất một `--tried` hoặc `--ruled-out`; không cần `--cause/--fix/--prevent`.
+- Ghi bằng chứng cho mỗi giả thuyết loại trừ ("không phải firewall: curl localhost vẫn được"), để lần sau tin được.
+- Bài học chưa giải quyết không bao giờ thành quy tắc, và `record --result success` bị từ chối với nó.
+- Lần sau vẫn chưa sửa được: `$L record --id <id> --result failure --note "loại trừ thêm: ..."`.
+- Sửa được: `$L resolve --id <id> --cause ... --fix ... --prevent ... [--diagnose ...]`. Những gì đã thử và đã
+  loại trừ được giữ lại trong "Đã thử nhưng không hiệu quả".
+
 ## Nâng thành quy tắc
 ```bash
 $L promote
