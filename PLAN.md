@@ -199,7 +199,7 @@ Lộ trình cho bản sau (v0.2.0):
 **v0.1.1 đã phát hành ngày 2026-12-08** (gói `releases/fix-and-learn-v0.1.1.zip`): sửa signature lấy nhầm dòng tóm tắt (lỗi thật, phát hiện khi chạy hook), hook nhận lỗi qua ống dẫn,
 `install.py`, log + `stats`. Kiểm bằng 43 unit test, không chạy model.
 
-**v0.1.2 (rc2, chưa phát hành):** lưu lỗi chưa sửa được thành bài học "chưa giải quyết" (`new --unresolved`, `resolve`;
+**v0.1.2 đã phát hành ngày 2026-12-08** (gói `releases/fix-and-learn-v0.1.2.zip`): lưu lỗi chưa sửa được thành bài học "chưa giải quyết" (`new --unresolved`, `resolve`;
 chỉ trên máy, không commit), hook Stop nhắc khi lỗi còn sau ≥ 3 lần chạy, tự đính kèm git diff (che bí mật),
 kho chung `~/.fix-and-learn/` cho lỗi môi trường. 58 unit test.
 

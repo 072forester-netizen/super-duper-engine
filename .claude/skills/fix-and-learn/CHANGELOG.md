@@ -1,6 +1,8 @@
 # Changelog
 
-## [v0.1.2] — chưa phát hành
+## [v0.1.2] — 2026-12-08
+
+- Duyệt bởi người dùng sau 2 vòng rc (Cổng B).
 
 - rc2 (theo góp ý ở Cổng B): `new`/`resolve` tự đính kèm bản sửa từ git diff (stat + diff rút gọn ≤ 2500 ký tự; bỏ `.fix-and-learn/`, file khóa phụ thuộc, `.env*`, khóa, file nhị phân; che chuỗi giống token/mật khẩu/URL có mật khẩu). `--no-diff`, `--diff-ref`.
 - rc2: kho chung `~/.fix-and-learn/` cho lỗi máy/môi trường/công cụ (`new --global`; `FIX_LEARN_GLOBAL` để đổi, `off` để tắt). `find`, `record`, `resolve`, `promote`, `list`, `stats` và hook tra cả hai kho; trùng id thì kho dự án thắng; mỗi kho có `rules.md` riêng.
