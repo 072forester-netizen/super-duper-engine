@@ -52,7 +52,9 @@ Gồm: số lỗi build/test, bao nhiêu % có bài học khớp, tỉ lệ bài
    "chưa giải quyết" (đã thử gì, loại trừ gì, cần gì) để lần sau tiếp tục từ chỗ đã dừng.
 5. Bài học gặp ≥ 3 lần và tin cậy ≥ 0.8: tự thành quy tắc phòng ngừa.
 
-Nên commit thư mục `.fix-and-learn/` của mỗi dự án để cả nhóm dùng chung bài học.
+Nên commit thư mục `.fix-and-learn/` của mỗi dự án để cả nhóm dùng chung bài học (lỗi chưa giải quyết
+ở `unresolved/` và các file tạm tự được đưa vào `.gitignore`). Lỗi do máy/môi trường được lưu ở kho chung
+`~/.fix-and-learn/`, dùng cho mọi dự án. Mỗi bài học tự kèm bản sửa từ git diff (đã che bí mật).
 
 ## Phát triển
 

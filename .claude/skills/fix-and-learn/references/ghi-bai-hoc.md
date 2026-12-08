@@ -28,8 +28,22 @@ $L new --id <ten-ngan-mo-ta-loi> --category <build|test|dependency|type|runtime|
 - Lỗi logic mà thêm được test hồi quy ngay thì thêm: đó là phòng ngừa mạnh nhất.
 - Không ghi token, mật khẩu, khóa API. Output lỗi hay chứa chúng: xóa trước khi ghi.
 
+### Bản sửa (git diff) tự đính kèm
+`new` và `resolve` tự thêm mục **Bản sửa**: `git diff --stat` và diff rút gọn (≤ 2500 ký tự) so với `HEAD`.
+- Đã commit bản sửa: `--diff-ref HEAD~1` (hoặc commit trước bản sửa). Không muốn đính kèm: `--no-diff`.
+- Tự bỏ qua: thư mục `.fix-and-learn/`, file khóa phụ thuộc (package-lock, yarn.lock, poetry.lock, Cargo.lock,
+  go.sum…), `.env*`, khóa/chứng chỉ, file nhị phân. Chuỗi giống token/mật khẩu được thay bằng `<đã-che>`.
+- Diff chỉ là minh họa: "Cách sửa" vẫn phải viết bằng lời, tổng quát hóa được.
+
+### Kho dự án hay kho chung?
+- Lỗi do code/cấu hình của dự án → kho dự án (mặc định).
+- Lỗi do máy, môi trường, công cụ, dùng lại được ở dự án khác (sai bản Node/Python/JDK, chứng chỉ SSL, proxy,
+  thiếu công cụ hệ thống, quyền thư mục) → `--global`, lưu ở `~/.fix-and-learn/` (đổi bằng `FIX_LEARN_GLOBAL`,
+  `off` để tắt). `find`, `record`, `promote`, `list` và hook tra cả hai kho; trùng id thì kho dự án được ưu tiên.
+
 ## Lỗi chưa sửa được (sau 5 vòng, hoặc phải dừng để chờ người dùng)
-Lưu lại để lần sau không làm lại từ đầu:
+Lưu lại để lần sau không làm lại từ đầu. File nằm ở `.fix-and-learn/unresolved/` (không commit, chỉ trên máy
+này); `resolve` chuyển nó sang `lessons/` để commit:
 ```bash
 $L new --id <ten-ngan> --category <...> --unresolved \
   --error-file .fix-and-learn/last-error.txt \

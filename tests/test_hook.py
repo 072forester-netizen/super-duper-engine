@@ -22,7 +22,7 @@ class TestHook(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.store = Path(self.tmp.name) / ".fix-and-learn"
-        self.env = {**os.environ, "FIX_LEARN_STORE": str(self.store)}
+        self.env = {**os.environ, "FIX_LEARN_STORE": str(self.store), "FIX_LEARN_GLOBAL": "off"}
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -97,12 +97,13 @@ class TestHook(unittest.TestCase):
 
     def test_stop_asks_for_unresolved_lesson_after_repeated_failures(self):
         self.hook(self.fail())
-        self.assertIsNone(self.hook({"session_id": "s1"}, "stop"))  # một lần lỗi: chưa nhắc
+        self.hook(self.fail())
+        self.assertIsNone(self.hook({"session_id": "s1"}, "stop"))  # 2 lần lỗi: chưa nhắc
         self.hook(self.fail())
         out = self.hook({"session_id": "s1"}, "stop")
         self.assertEqual(out["decision"], "block")
         self.assertIn("--unresolved", out["reason"])
-        self.assertIn("2 lần", out["reason"])
+        self.assertIn("3 lần", out["reason"])
         self.assertIsNone(self.hook({"session_id": "s1"}, "stop"))  # chỉ một lần
 
     def test_unresolved_lesson_is_labelled(self):
@@ -114,6 +115,17 @@ class TestHook(unittest.TestCase):
         self.assertIn("CHƯA GIẢI QUYẾT", ctx)
         self.assertIn("pip install requests", ctx)
         self.assertIn("resolve", ctx)
+
+    def test_global_lesson_found_and_labelled(self):
+        glob = Path(self.tmp.name) / "global"
+        self.env["FIX_LEARN_GLOBAL"] = str(glob)
+        subprocess.run([sys.executable, str(LESSONS), "--store", str(self.store), "new", "--global", "--id", "py-env",
+                        "--category", "env", "--error", "ModuleNotFoundError: No module named 'requests'",
+                        "--cause", "sai venv", "--fix", "source .venv/bin/activate", "--prevent", "p", "--no-diff"],
+                       env=self.env, check=True, capture_output=True)
+        ctx = self.hook(self.fail())["hookSpecificOutput"]["additionalContext"]
+        self.assertIn("py-env", ctx)
+        self.assertIn("kho chung", ctx)
 
     def test_non_build_command_is_silent(self):
         self.assertIsNone(self.hook(self.fail(cmd="ls missing-dir")))

@@ -2,6 +2,11 @@
 
 ## [v0.1.2] — chưa phát hành
 
+- rc2 (theo góp ý ở Cổng B): `new`/`resolve` tự đính kèm bản sửa từ git diff (stat + diff rút gọn ≤ 2500 ký tự; bỏ `.fix-and-learn/`, file khóa phụ thuộc, `.env*`, khóa, file nhị phân; che chuỗi giống token/mật khẩu/URL có mật khẩu). `--no-diff`, `--diff-ref`.
+- rc2: kho chung `~/.fix-and-learn/` cho lỗi máy/môi trường/công cụ (`new --global`; `FIX_LEARN_GLOBAL` để đổi, `off` để tắt). `find`, `record`, `resolve`, `promote`, `list`, `stats` và hook tra cả hai kho; trùng id thì kho dự án thắng; mỗi kho có `rules.md` riêng.
+- rc2: lỗi chưa giải quyết lưu ở `.fix-and-learn/unresolved/` (gitignore, không commit); `resolve` chuyển sang `lessons/`.
+- rc2: hook Stop chỉ nhắc lưu lỗi chưa giải quyết khi lỗi lặp ≥ 3 lần (trước là 2).
+- rc2: signature bỏ qua dòng tiêu đề từng test của unittest (`ERROR: test_x (mod.Class)`), phát hiện khi hook bắt lỗi thật trong lúc phát triển.
 - rc1: lưu lỗi chưa sửa được. `lessons.py new --unresolved --tried ... --ruled-out ... --need ...` tạo bài học "chưa giải quyết" (đã thử gì, loại trừ gì kèm bằng chứng, còn thiếu gì). Lần sau gặp lại, hook đánh dấu nó CHƯA GIẢI QUYẾT để Claude không thử lại cách cũ mà bắt đầu từ "Cần thêm".
 - rc1: lệnh `resolve` chuyển bài học chưa giải quyết thành bài học bình thường, giữ lại những gì đã thử. Bài học chưa giải quyết không được nâng thành quy tắc; `record --result success` với nó bị từ chối.
 - rc1: hook Stop nhắc lưu bài học chưa giải quyết khi lỗi vẫn còn sau ≥ 2 lần chạy (lỗi chạy một lần thì không nhắc); mỗi lỗi nhắc một lần. `stats` đếm lỗi chưa giải quyết và số đã giải quyết sau đó.

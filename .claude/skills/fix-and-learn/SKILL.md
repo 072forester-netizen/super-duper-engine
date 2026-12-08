@@ -5,11 +5,12 @@ description: 'Use when the user wants a concrete error in their project fixed, a
 
 # Fix and Learn
 
-**Phiên bản skill:** 0.1.2-rc1
+**Phiên bản skill:** 0.1.2-rc2
 
 Sửa lỗi code/build/test, rồi ghi bài học để lần sau sửa ngay, hoặc không gặp lại.
-Dữ liệu nằm trong dự án: `.fix-and-learn/lessons/<id>.md` (mỗi file một mẫu lỗi) và
-`.fix-and-learn/rules.md` (quy tắc phòng ngừa, tự sinh). Mọi thao tác qua `$L` =
+Dữ liệu nằm trong dự án: `.fix-and-learn/lessons/<id>.md` (mỗi file một mẫu lỗi, commit được),
+`.fix-and-learn/unresolved/` (lỗi chưa sửa được, chỉ trên máy này) và `.fix-and-learn/rules.md` (quy tắc
+phòng ngừa, tự sinh). Lỗi do máy/môi trường/công cụ thì lưu ở kho chung `~/.fix-and-learn/` cho mọi dự án. Mọi thao tác qua `$L` =
 `python3 <thư mục skill này>/scripts/lessons.py` (Python 3, không cần cài gì).
 
 Hook bật bằng `python3 <thư mục skill>/scripts/install.py` (chạy trong dự án). Khi đã bật, lệnh build/test lỗi thì hook tự lưu output vào
@@ -18,7 +19,8 @@ dùng luôn kết quả đó thay cho bước 1–2.
 
 ## Quy trình
 
-**0. Phòng ngừa.** Có `.fix-and-learn/rules.md` thì đọc và làm theo quy tắc liên quan trước khi build/test.
+**0. Phòng ngừa.** Đọc `.fix-and-learn/rules.md` và `~/.fix-and-learn/rules.md` (nếu có), làm theo quy tắc liên quan
+trước khi build/test.
 
 **1. Tái hiện.** Chạy đúng lệnh lỗi, lưu output vào file trong dự án (không dùng `/tmp`, phiên song song
 ghi đè nhau): `mkdir -p .fix-and-learn && <lệnh> 2>&1 | tee .fix-and-learn/last-error.txt`.
@@ -46,6 +48,8 @@ test trừ khi chính test sai (khi đó nói rõ vì sao). Thêm test mới th�
 
 **5. Ghi bài học** (luôn ghi, kể cả lỗi nhỏ). Đã dùng bài học có sẵn: `$L record --id <id> --result success|failure --note "..."`.
 Sửa được một lỗi đang "chưa giải quyết": `$L resolve --id <id> --cause ... --fix ... --prevent ...`.
+Bản sửa (git diff, đã che bí mật) tự được đính kèm; đã commit bản sửa thì thêm `--diff-ref HEAD~1`.
+Lỗi do máy chứ không do code dự án (sai bản Node/Python, SSL, proxy, thiếu công cụ): thêm `--global`.
 Lỗi mới: `$L new --id ... --category ... --error-file .fix-and-learn/last-error.txt --cause ... --fix ... --prevent ...`.
 Tham số đầy đủ và cách viết bài học tốt: `references/ghi-bai-hoc.md`.
 

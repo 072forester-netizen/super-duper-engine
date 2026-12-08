@@ -6,7 +6,7 @@
                         tra bài học khớp và đưa cho Claude qua additionalContext.
                         Lệnh build/test chạy lại thành công sau lỗi → đánh dấu "đã sửa".
   hook_lookup.py stop   Stop. Lỗi đã được sửa mà chưa ghi bài học → nhắc ghi. Lỗi chưa
-                        sửa được sau ≥ 2 lần chạy → nhắc lưu bài học "chưa giải quyết"
+                        sửa được sau ≥ 3 lần chạy → nhắc lưu bài học "chưa giải quyết"
                         (đã thử gì, loại trừ gì, cần gì). Mỗi lỗi nhắc một lần.
 
 Đọc JSON của hook từ stdin. Mọi lỗi nội bộ đều bị nuốt: hook không bao giờ được làm
@@ -27,7 +27,7 @@ HOOK_THRESHOLD = 0.5  # cao hơn `find` thủ công để tránh gợi ý nhiễ
 MAX_LESSONS = 3
 MAX_CONTEXT = 4000
 MAX_SAVED = 200_000
-MIN_ATTEMPTS = 2  # lỗi chưa sửa được: nhắc lưu bài học chưa giải quyết khi đã chạy lỗi ≥ 2 lần
+MIN_ATTEMPTS = 3  # lỗi chưa sửa được: nhắc lưu bài học chưa giải quyết khi đã chạy lỗi ≥ 3 lần
 
 BUILD_TEST = re.compile(
     r"(^|[\s;&|(])("
@@ -166,6 +166,8 @@ def on_tool(data: dict) -> None:
                      "failure --note` kèm điều mới loại trừ")
         else:
             label = f"tin cậy {float(l.get('confidence') or 0):.2f}, gặp {l.get('seen', 0)}, sửa được {l.get('fixed_ok', 0)}"
+        if l.get("_scope") == "global":
+            label += "; kho chung ~/.fix-and-learn (lỗi máy/môi trường)"
         parts.append(f"\n== {l['id']} (khớp {s:.2f}; {label})\n" + l["_body"].strip()[:1200])
     _emit(event, "\n".join(parts))
 
@@ -190,9 +192,9 @@ def on_stop(data: dict) -> None:
         return
     pend.unlink(missing_ok=True)  # chỉ nhắc một lần
     since = float(p.get("time") or 0)
-    ld = L.lessons_dir(store)
-    if ld.is_dir() and any(f.stat().st_mtime >= since for f in ld.glob("*.md")):
-        return  # đã ghi/cập nhật bài học sau lỗi
+    files = [f for st, _ in L.stores(store) for f in L.lesson_files(st)]
+    if any(f.stat().st_mtime >= since for f in files):
+        return  # đã ghi/cập nhật bài học (dự án hoặc kho chung) sau lỗi
     sig = p.get("signature", "")
     L.log_event(store, {"event": "remind", "signature": sig, "fixed": fixed})
     if fixed:

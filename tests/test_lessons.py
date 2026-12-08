@@ -3,6 +3,7 @@
 Chạy: python3 -m unittest discover -s tests
 """
 import contextlib
+import subprocess
 import importlib.util
 import io
 import os
@@ -88,9 +89,23 @@ class TestSignature(unittest.TestCase):
                 "src/x.ts(1,8): error TS2307: Cannot find module './y'.\n")
         self.assertIn("TS2307", lessons.signature(text))
 
+    def test_unittest_test_header_skipped(self):
+        text = "ERROR: test_a (tests.test_x.T.test_a)\nKeyError: 'port'\n"
+        self.assertEqual(lessons.signature(text), "KeyError: 'port'")
+
     def test_make_summary_skipped(self):
         text = "gcc -c a.c\na.c:3:5: error: unknown type name 'foo'\nmake: *** [Makefile:4: a.o] Error 1\n"
         self.assertEqual(lessons.signature(text), "a.c:<n>: error: unknown type name 'foo'")
+
+
+class TestRedact(unittest.TestCase):
+    def test_secrets_masked(self):
+        text = ('API_KEY = "abcd1234secret"\npassword: hunter22\nurl = "https://bob:pa55word@db.local/x"\n'
+                "tok ghp_" + "a" * 36 + "\nkeep = 42\n")
+        out = lessons.redact(text)
+        for secret in ("abcd1234secret", "hunter22", "pa55word", "ghp_" + "a" * 36):
+            self.assertNotIn(secret, out)
+        self.assertIn("keep = 42", out)
 
 
 class TestConfidence(unittest.TestCase):
@@ -106,10 +121,12 @@ class TestStoreCommands(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.store = self.tmp.name
         os.environ["FIX_LEARN_TODAY"] = "2026-12-08"
+        os.environ["FIX_LEARN_GLOBAL"] = "off"  # không đụng tới kho chung thật
 
     def tearDown(self):
         self.tmp.cleanup()
         os.environ.pop("FIX_LEARN_TODAY", None)
+        os.environ.pop("FIX_LEARN_GLOBAL", None)
 
     def new(self, lid="missing-dep", **kw):
         args = ["--store", self.store, "new", "--id", lid, "--category", kw.get("category", "dependency"),
@@ -201,8 +218,10 @@ class TestStoreCommands(unittest.TestCase):
     def test_unresolved_lesson_cycle(self):
         rc, out = self.unresolved()
         self.assertEqual(rc, 0, out)
-        l = lessons.read_lesson(Path(self.store) / "lessons/flaky-port.md")
+        l = lessons.read_lesson(Path(self.store) / "unresolved/flaky-port.md")
         self.assertEqual((l["status"], l["seen"], l["fixed_ok"]), ("unresolved", 1, 0))
+        self.assertFalse((Path(self.store) / "lessons/flaky-port.md").exists())
+        self.assertIn("unresolved/", (Path(self.store) / ".gitignore").read_text(encoding="utf-8").splitlines())
         self.assertIn("tăng timeout; chạy lại tuần tự", l["_body"])
         self.assertIn("log của CI runner", l["_body"])
         # vẫn tìm thấy khi gặp lại lỗi
@@ -223,6 +242,7 @@ class TestStoreCommands(unittest.TestCase):
         l = lessons.read_lesson(Path(self.store) / "lessons/flaky-port.md")
         self.assertEqual((l["status"], l["seen"], l["fixed_ok"], l["prevention_status"]), ("active", 2, 1, "proposed"))
         self.assertIn("**Cách sửa:** dùng fixture đóng server", l["_body"])
+        self.assertFalse((Path(self.store) / "unresolved/flaky-port.md").exists())  # đã chuyển sang lessons/
         self.assertIn("không phải do firewall", l["_body"])
         self.assertIn("tăng timeout", l["_body"])
         self.assertIn("(resolved)", l["_body"])
@@ -259,6 +279,110 @@ class TestStoreCommands(unittest.TestCase):
         self.new(error='Error: Cannot find module "x": see #12, [a]')
         meta = lessons.read_lesson(Path(self.store) / "lessons" / "missing-dep.md")
         self.assertEqual(meta["signature"], lessons.signature('Error: Cannot find module "x": see #12, [a]'))
+
+
+class TestGlobalStore(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.store = str(Path(self.tmp.name) / "proj")
+        self.glob = Path(self.tmp.name) / "global"
+        os.environ["FIX_LEARN_TODAY"] = "2026-12-08"
+        os.environ["FIX_LEARN_GLOBAL"] = str(self.glob)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+        os.environ.pop("FIX_LEARN_TODAY", None)
+        os.environ.pop("FIX_LEARN_GLOBAL", None)
+
+    def new_global(self):
+        return run("--store", self.store, "new", "--global", "--id", "node-too-old", "--category", "env",
+                   "--error", "SyntaxError: Unexpected token '?'", "--cause", "Node 12", "--fix", "nvm use 20",
+                   "--prevent", "thêm .nvmrc", "--no-diff")
+
+    def test_global_lesson_shared_across_projects(self):
+        rc, out = self.new_global()
+        self.assertEqual(rc, 0, out)
+        self.assertTrue((self.glob / "lessons/node-too-old.md").exists())
+        self.assertFalse((Path(self.store) / "lessons/node-too-old.md").exists())
+        other = str(Path(self.tmp.name) / "other-proj")
+        rc, out = run("--store", other, "find", "--text", "SyntaxError: Unexpected token '?'")
+        self.assertEqual(rc, 0, out)
+        self.assertIn("node-too-old", out)
+        self.assertIn("[kho chung]", out)
+        rc, out = run("--store", other, "list")
+        self.assertIn("[chung]", out)
+        for _ in range(3):
+            run("--store", other, "record", "--id", "node-too-old", "--result", "success")
+        run("--store", other, "promote")
+        self.assertIn("thêm .nvmrc", (self.glob / "rules.md").read_text(encoding="utf-8"))
+        self.assertFalse((Path(other) / "rules.md").exists())
+
+    def test_project_lesson_wins_same_id(self):
+        self.new_global()
+        run("--store", self.store, "new", "--id", "node-too-old", "--category", "env", "--error", "x: y",
+            "--cause", "c", "--fix", "f", "--prevent", "p", "--no-diff")
+        self.assertEqual(lessons.find_by_id(Path(self.store), "node-too-old")["_scope"], "project")
+
+    def test_global_off(self):
+        os.environ["FIX_LEARN_GLOBAL"] = "off"
+        rc, out = self.new_global()
+        self.assertEqual(rc, 2)
+        self.assertIn("tắt", out)
+
+
+class TestDiffCapture(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = Path(self.tmp.name)
+        self.store = str(self.repo / ".fix-and-learn")
+        os.environ["FIX_LEARN_GLOBAL"] = "off"
+        g = ["git", "-C", str(self.repo), "-c", "user.email=t@t", "-c", "user.name=t"]
+        subprocess.run(g + ["init", "-q"], check=True)
+        (self.repo / "app.py").write_text("PORT = 80\n")
+        (self.repo / "package-lock.json").write_text("{}\n")
+        subprocess.run(g + ["add", "."], check=True)
+        subprocess.run(g + ["commit", "-qm", "init"], check=True)
+        # bản sửa: app.py đổi (kèm một bí mật), lockfile đổi, một file mới, và kho bài học
+        (self.repo / "app.py").write_text('PORT = 8080\nAPI_KEY = "abcd1234secret"\n')
+        (self.repo / "package-lock.json").write_text('{"x": 1}\n')
+        (self.repo / "new_helper.py").write_text("pass\n")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+        os.environ.pop("FIX_LEARN_GLOBAL", None)
+
+    def new(self, *extra):
+        return run("--store", self.store, "new", "--id", "port", "--category", "config", "--error", "E: port",
+                   "--cause", "c", "--fix", "f", "--prevent", "p", *extra)
+
+    def test_diff_attached_filtered_and_redacted(self):
+        rc, out = self.new()
+        self.assertEqual(rc, 0, out)
+        body = (Path(self.store) / "lessons/port.md").read_text(encoding="utf-8")
+        self.assertIn("**Bản sửa (git diff so với HEAD):**", body)
+        self.assertIn("+PORT = 8080", body)
+        self.assertNotIn("abcd1234secret", body)
+        self.assertIn("<đã-che>", body)
+        self.assertIn("bỏ qua nội dung: package-lock.json", body)
+        self.assertIn("new_helper.py", body)
+        self.assertNotIn(".fix-and-learn/", body)
+        self.assertLess(body.index("Bản sửa"), body.index("**Lịch sử:**"))
+
+    def test_no_diff_flag(self):
+        self.new("--no-diff")
+        self.assertNotIn("Bản sửa", (Path(self.store) / "lessons/port.md").read_text(encoding="utf-8"))
+
+    def test_not_a_repo_is_silent(self):
+        self.assertEqual(lessons.capture_diff(Path(self.tmp.name) / "nope"), "")
+
+    def test_resolve_attaches_diff(self):
+        run("--store", self.store, "new", "--id", "port", "--category", "config", "--unresolved",
+            "--error", "E: port", "--tried", "đổi cổng")
+        rc, out = run("--store", self.store, "resolve", "--id", "port", "--cause", "c", "--fix", "f", "--prevent", "p")
+        self.assertEqual(rc, 0, out)
+        body = (Path(self.store) / "lessons/port.md").read_text(encoding="utf-8")
+        self.assertIn("+PORT = 8080", body)
+        self.assertIn("đổi cổng", body)
 
 
 if __name__ == "__main__":

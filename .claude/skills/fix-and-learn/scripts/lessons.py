@@ -14,6 +14,8 @@ Chỉ dùng thư viện chuẩn của Python. Các lệnh:
 
 Kho mặc định: <gốc git của thư mục hiện tại>/.fix-and-learn/
 Đổi bằng --store hoặc biến môi trường FIX_LEARN_STORE.
+Kho chung cho mọi dự án: ~/.fix-and-learn/ (đổi bằng FIX_LEARN_GLOBAL, "off" để tắt).
+`find`, `record`, `promote`, `list` dùng cả hai kho; `new --global` ghi vào kho chung.
 """
 from __future__ import annotations
 
@@ -55,8 +57,30 @@ def lessons_dir(store: Path) -> Path:
     return store / "lessons"
 
 
+def unresolved_dir(store: Path) -> Path:
+    """Bài học chưa giải quyết: chỉ trên máy này (gitignore), chuyển sang lessons/ khi `resolve`."""
+    return store / "unresolved"
+
+
+def global_store() -> Path | None:
+    """Kho chung cho mọi dự án (lỗi môi trường/công cụ). FIX_LEARN_GLOBAL=off để tắt."""
+    env = os.environ.get("FIX_LEARN_GLOBAL")
+    if env is not None:
+        return None if env.strip().lower() in ("", "off", "0", "none", "false") else Path(env)
+    return Path.home() / ".fix-and-learn"
+
+
+def stores(store: Path) -> list[tuple[Path, str]]:
+    """Các kho cần tra: kho dự án trước, rồi kho chung (nếu khác kho dự án)."""
+    out = [(store, "project")]
+    g = global_store()
+    if g is not None and g.resolve() != store.resolve():
+        out.append((g, "global"))
+    return out
+
+
 # Tệp tạm, không commit: output lỗi gần nhất và dấu "có lỗi chưa ghi bài học" của hook.
-IGNORED = ("last-error.txt", ".pending.json", "log.jsonl")
+IGNORED = ("last-error.txt", ".pending.json", "log.jsonl", "unresolved/")
 LOG_MAX_BYTES = 512_000
 LOG_KEEP_LINES = 2000
 
@@ -122,6 +146,7 @@ _NOISE_LINE = re.compile(r"^\s*(at |File \"|Traceback \(most recent|\^+$|-+$|=+$
 _SUMMARY = re.compile(
     r"^\s*("
     r"(FAILED|ERROR|OK)\s*\((errors|failures|skipped)=|Ran \d+ tests?\b"            # unittest
+    r"|(ERROR|FAIL): \w+ \([\w.]+\)"                                                 # unittest: tiêu đề từng test
     r"|Tests?:\s.*\b(failed|passed)\b|Test (Suites|Files):|Snapshots:|Time:"         # jest / vitest
     r"|=+ .*\b(failed|errors?|passed)\b.* =+$|short test summary"                     # pytest
     r"|Exit code \d+|Process finished with exit code|(Error: )?Process completed with exit code"
@@ -284,11 +309,26 @@ def set_fields(path: Path, updates: dict) -> None:
     path.write_text("---\n" + "\n".join(lines) + "\n---\n" + text[m.end():], encoding="utf-8")
 
 
-def all_lessons(store: Path) -> list[dict]:
-    d = lessons_dir(store)
-    if not d.is_dir():
-        return []
-    return [read_lesson(p) for p in sorted(d.glob("*.md")) if not p.name.startswith("_")]
+def lesson_files(store: Path) -> list[Path]:
+    files = []
+    for d in (lessons_dir(store), unresolved_dir(store)):
+        if d.is_dir():
+            files += [p for p in sorted(d.glob("*.md")) if not p.name.startswith("_")]
+    return files
+
+
+def all_lessons(store: Path, scope: str = "project") -> list[dict]:
+    out = []
+    for p in lesson_files(store):
+        l = read_lesson(p)
+        l["_store"], l["_scope"] = store, scope
+        out.append(l)
+    return out
+
+
+def every_lesson(store: Path) -> list[dict]:
+    """Bài học của dự án và của kho chung."""
+    return [l for st, scope in stores(store) for l in all_lessons(st, scope)]
 
 
 def confidence(seen: int, fixed_ok: int) -> float:
@@ -334,7 +374,7 @@ def cmd_normalize(args) -> int:
 def find_matches(store: Path, text: str, threshold: float = MATCH_THRESHOLD) -> list[tuple[float, dict]]:
     """Bài học khớp với lỗi, xếp theo độ khớp rồi độ tin cậy."""
     results = []
-    for l in all_lessons(store):
+    for l in every_lesson(store):
         if l.get("status") == "archived":
             continue
         s = score(text, l)
@@ -357,7 +397,8 @@ def cmd_find(args) -> int:
             f"\n== {l['id']}  (khớp {s:.2f}, tin cậy {float(l.get('confidence') or 0):.2f}, "
             f"gặp {l.get('seen', 0)} lần, sửa được {l.get('fixed_ok', 0)} lần)"
         )
-        print(f"   file: {l['_path']}")
+        print(f"   file: {l['_path']}" + ("  [kho chung]" if l.get("_scope") == "global" else "")
+              + ("  [CHƯA GIẢI QUYẾT]" if is_unresolved(l) else ""))
         print("   " + l["_body"].strip().replace("\n", "\n   "))
     return 0
 
@@ -425,6 +466,77 @@ def is_unresolved(lesson: dict) -> bool:
     return str(lesson.get("status") or "") == "unresolved"
 
 
+DIFF_MAX_CHARS = 2500
+_DIFF_SKIP = re.compile(r"(^|/)(package-lock\.json|npm-shrinkwrap\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|"
+                        r"poetry\.lock|Pipfile\.lock|uv\.lock|Cargo\.lock|go\.sum|composer\.lock|Gemfile\.lock|"
+                        r"\.env(\..*)?|.*\.(pem|key|p12|pfx|min\.js|map|svg|png|jpe?g|gif|ico|pdf|zip))$")
+_SECRET = [
+    (re.compile(r"(?i)((?:api[_-]?key|secret|token|passw(?:or)?d|pwd|auth)[\w-]*[\"']?\s*[:=]\s*)[\"']?[^\s\"',;]{4,}"),
+     r"\1<đã-che>"),
+    (re.compile(r"\b(AKIA[0-9A-Z]{16}|gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9_-]{20,}|xox[abpr]-[A-Za-z0-9-]{10,}|"
+                r"eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{5,})\b"), "<đã-che>"),
+    (re.compile(r"(://[^/\s:@]+:)[^@\s/]+@"), r"\1<đã-che>@"),
+]
+
+
+def redact(text: str) -> str:
+    for pat, rep_ in _SECRET:
+        text = pat.sub(rep_, text)
+    return text
+
+
+def _git(repo: Path, *args: str) -> str | None:
+    try:
+        return subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True, check=True,
+                              timeout=20).stdout
+    except (subprocess.CalledProcessError, FileNotFoundError, subprocess.TimeoutExpired, NotADirectoryError):
+        return None
+
+
+def capture_diff(repo: Path, ref: str | None = None) -> str:
+    """Tóm tắt bản sửa từ git (so với `ref`, mặc định HEAD) để đưa vào bài học.
+
+    Bỏ thư mục .fix-and-learn, file khóa phụ thuộc, .env, file nhị phân; che chuỗi giống bí mật; cắt ngắn.
+    Không phải repo git hoặc không có thay đổi → chuỗi rỗng.
+    """
+    ref = ref or "HEAD"
+    spec = ["--", ".", ":(exclude).fix-and-learn"]
+    stat = _git(repo, "diff", "--no-color", "--stat=100", ref, *spec)
+    full = _git(repo, "diff", "--no-color", "--no-ext-diff", "-U2", ref, *spec)
+    untracked = _git(repo, "ls-files", "--others", "--exclude-standard", *spec) or ""
+    if stat is None or full is None or (not stat.strip() and not untracked.strip()):
+        return ""
+    kept, skipped = [], []
+    for chunk in re.split(r"(?m)^(?=diff --git )", full):
+        m = re.match(r"diff --git a/(\S+) b/(\S+)", chunk)
+        if not m:
+            continue
+        (skipped if _DIFF_SKIP.search(m.group(2)) else kept).append(chunk.rstrip("\n"))
+    body = redact("\n".join(kept))
+    if len(body) > DIFF_MAX_CHARS:
+        body = body[:DIFF_MAX_CHARS].rsplit("\n", 1)[0] + "\n… (cắt bớt; xem đầy đủ bằng git)"
+    notes = []
+    if skipped:
+        notes.append("bỏ qua nội dung: " + ", ".join(re.match(r"diff --git a/\S+ b/(\S+)", c).group(1) for c in skipped))
+    new_files = [f for f in untracked.splitlines() if f.strip()]
+    if new_files:
+        notes.append("tệp mới chưa track (không có trong diff): " + ", ".join(new_files[:10]))
+    head = f"**Bản sửa (git diff so với {ref}):**"
+    out = head + "\n```\n" + stat.strip() + "\n```"
+    if body.strip():
+        out += "\n```diff\n" + body + "\n```"
+    if notes:
+        out += "\n_" + "; ".join(notes) + "_"
+    return out + "\n"
+
+
+def insert_before_history(path: Path, block: str) -> None:
+    text = path.read_text(encoding="utf-8")
+    i = text.find("**Lịch sử:**")
+    text = text[:i] + block + "\n" + text[i:] if i >= 0 else text.rstrip("\n") + "\n\n" + block
+    path.write_text(text, encoding="utf-8")
+
+
 def slugify(s: str) -> str:
     s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
     return s[:60] or "loi"
@@ -432,13 +544,22 @@ def slugify(s: str) -> str:
 
 def cmd_new(args) -> int:
     store = store_dir(args.store)
-    d = lessons_dir(store)
-    d.mkdir(parents=True, exist_ok=True)
+    target = store
+    if args.global_:
+        target = global_store()
+        if target is None:
+            print("Kho chung đang tắt (FIX_LEARN_GLOBAL=off).", file=sys.stderr)
+            return 2
     lid = slugify(args.id)
+    for d in (lessons_dir(target), unresolved_dir(target)):
+        if (d / f"{lid}.md").exists():
+            print(f"Đã có bài học {lid} tại {d / (lid + '.md')}. Dùng `record` để cập nhật, hoặc đặt id khác.",
+                  file=sys.stderr)
+            return 1
+    d = unresolved_dir(target) if args.unresolved else lessons_dir(target)
+    d.mkdir(parents=True, exist_ok=True)
+    ensure_gitignore(target)
     path = d / f"{lid}.md"
-    if path.exists():
-        print(f"Đã có bài học {lid} tại {path}. Dùng `record` để cập nhật, hoặc đặt id khác.", file=sys.stderr)
-        return 1
     if args.category not in CATEGORIES:
         print(f"category phải là một trong: {', '.join(CATEGORIES)}", file=sys.stderr)
         return 2
@@ -460,7 +581,8 @@ def cmd_new(args) -> int:
             ),
             encoding="utf-8",
         )
-        log_event(store, {"event": "new", "id": lid, "signature": sig or "", "unresolved": True})
+        log_event(store, {"event": "new", "id": lid, "signature": sig or "", "unresolved": True,
+                          "global": bool(args.global_)})
         print(path)
         return 0
     missing = [f"--{k}" for k in ("cause", "fix", "prevent") if not getattr(args, k)]
@@ -484,16 +606,25 @@ def cmd_new(args) -> int:
         ),
         encoding="utf-8",
     )
-    log_event(store, {"event": "new", "id": lid, "signature": sig or ""})
+    diff = "" if args.no_diff else capture_diff(store.parent, args.diff_ref)
+    if diff:
+        insert_before_history(path, diff)
+    log_event(store, {"event": "new", "id": lid, "signature": sig or "", "global": bool(args.global_),
+                      "diff": bool(diff)})
     print(path)
     return 0
 
 
 def find_by_id(store: Path, lid: str) -> dict:
-    p = lessons_dir(store) / f"{lid}.md"
-    if not p.exists():
-        raise SystemExit(f"Không tìm thấy bài học {lid} trong {lessons_dir(store)}")
-    return read_lesson(p)
+    """Tìm theo id: kho dự án trước, rồi kho chung; cả bài học đã và chưa giải quyết."""
+    for st, scope in stores(store):
+        for d in (lessons_dir(st), unresolved_dir(st)):
+            p = d / f"{lid}.md"
+            if p.exists():
+                l = read_lesson(p)
+                l["_store"], l["_scope"] = st, scope
+                return l
+    raise SystemExit(f"Không tìm thấy bài học {lid} trong {lessons_dir(store)} (và kho chung)")
 
 
 def cmd_record(args) -> int:
@@ -543,7 +674,18 @@ def cmd_resolve(args) -> int:
             f"**Đã thử nhưng không hiệu quả:** {tried}\n\n**Lịch sử:**\n{history}")
     text = l["_path"].read_text(encoding="utf-8")
     m = FM.match(text)
-    l["_path"].write_text(text[: m.end()] + body, encoding="utf-8")
+    dest = lessons_dir(l["_store"]) / l["_path"].name
+    if dest != l["_path"] and dest.exists():
+        print(f"Đã có {dest}; đổi id của một trong hai bài học trước.", file=sys.stderr)
+        return 1
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(text[: m.end()] + body, encoding="utf-8")
+    if dest != l["_path"]:
+        l["_path"].unlink()  # rời unresolved/ (không commit) sang lessons/ (commit được)
+    l["_path"] = dest
+    diff = "" if args.no_diff else capture_diff(store.parent, args.diff_ref)
+    if diff:
+        insert_before_history(dest, diff)
     runs = list(l.get("source_runs") or [])
     run = args.run or today()
     if run not in runs:
@@ -557,9 +699,9 @@ def cmd_resolve(args) -> int:
 
 def cmd_promote(args) -> int:
     store = store_dir(args.store)
-    rules = store / "rules.md"
     promoted = 0
-    for l in all_lessons(store):
+    for l in every_lesson(store):
+        rules = l["_store"] / "rules.md"
         seen = int(l.get("seen") or 0)
         conf = float(l.get("confidence") or 0)
         if is_unresolved(l) or l.get("prevention_status") == "applied" \
@@ -592,12 +734,14 @@ def cmd_promote(args) -> int:
 
 def cmd_list(args) -> int:
     store = store_dir(args.store)
-    ls = all_lessons(store)
+    ls = every_lesson(store)
     if not ls:
         print(f"Kho trống: {lessons_dir(store)}")
         return 0
     for l in sorted(ls, key=lambda x: -float(x.get("confidence") or 0)):
         tail = "CHƯA GIẢI QUYẾT" if is_unresolved(l) else f"phòng ngừa: {l.get('prevention_status', '')}"
+        if l["_scope"] == "global":
+            tail += "  [chung]"
         print(f"{l['id']:40} {str(l.get('category', '')):10} tin cậy {float(l.get('confidence') or 0):.2f}  "
               f"gặp {l.get('seen', 0):>2}  {tail}")
     return 0
@@ -620,11 +764,11 @@ def cmd_stats(args) -> int:
     print(f"Lỗi build/test hook bắt được: {len(fails)}; có bài học khớp: {len(matched)} ({pct(len(matched), len(fails))})")
     print(f"Lỗi được sửa xanh trong cùng phiên: {ev['fixed']}; hook nhắc ghi bài học: {ev['remind']}")
     print(f"Bài học mới: {ev['new']}; dùng lại: {len(recs)} (đúng {ok}, sai {len(recs) - ok}; tỉ lệ đúng {pct(ok, len(recs))})")
-    open_ = [l["id"] for l in all_lessons(store) if is_unresolved(l)]
+    open_ = [l["id"] for l in every_lesson(store) if is_unresolved(l)]
     print(f"Lỗi chưa giải quyết đã lưu: {len(open_)}; sau đó giải quyết được: {ev['resolve']}"
           + (f" (đang mở: {', '.join(open_[:5])})" if open_ else ""))
 
-    known = {str(l.get("signature") or "") for l in all_lessons(store)}
+    known = {str(l.get("signature") or "") for l in every_lesson(store)}
     unmatched = Counter(r.get("signature") or "" for r in fails if not r.get("matched"))
     repeat = [(n, sig) for sig, n in unmatched.most_common() if n >= 2 and sig and sig not in known]
     if repeat:
@@ -643,6 +787,10 @@ def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--store", help="thư mục kho (mặc định .fix-and-learn ở gốc git)")
     sub = p.add_subparsers(dest="cmd", required=True)
+
+    def add_diff(sp):
+        sp.add_argument("--no-diff", action="store_true", help="không đính kèm git diff của bản sửa")
+        sp.add_argument("--diff-ref", help="so diff với ref này (mặc định HEAD; vd HEAD~1 nếu đã commit bản sửa)")
 
     def add_input(sp):
         sp.add_argument("--file", help="file chứa output lỗi")
@@ -674,6 +822,9 @@ def main(argv: list[str] | None = None) -> int:
                     help="chưa sửa được: lưu những gì đã thử/loại trừ để lần sau không làm lại")
     sp.add_argument("--ruled-out", action="append", help="giả thuyết đã loại trừ, kèm bằng chứng (lặp lại được)")
     sp.add_argument("--need", help="thông tin/quyền còn thiếu để sửa tiếp")
+    sp.add_argument("--global", dest="global_", action="store_true",
+                    help="lưu vào kho chung ~/.fix-and-learn (lỗi do máy/môi trường/công cụ, không do code dự án)")
+    add_diff(sp)
     sp.add_argument("--run")
     sp.set_defaults(fn=cmd_new)
 
@@ -685,6 +836,7 @@ def main(argv: list[str] | None = None) -> int:
     sp.add_argument("--prevent", required=True)
     sp.add_argument("--tried", action="append", help="thêm cách đã thử không được (lặp lại được)")
     sp.add_argument("--note")
+    add_diff(sp)
     sp.add_argument("--run")
     sp.set_defaults(fn=cmd_resolve)
 
