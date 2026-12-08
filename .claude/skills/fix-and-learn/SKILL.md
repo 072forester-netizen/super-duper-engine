@@ -5,7 +5,7 @@ description: 'Use when the user wants a concrete error in their project fixed, a
 
 # Fix and Learn
 
-**Phiên bản skill:** 0.1.0-rc3
+**Phiên bản skill:** 0.1.0
 
 Sửa lỗi code/build/test, rồi ghi bài học để lần sau sửa ngay, hoặc không gặp lại.
 Dữ liệu nằm trong dự án: `.fix-and-learn/lessons/<id>.md` (mỗi file một mẫu lỗi) và

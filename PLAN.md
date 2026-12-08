@@ -186,7 +186,15 @@ Kiểm thử Cổng A (skill-studio) cho v0.1.0: chi tiết ở [docs/eval-repor
 Có skill 95% so với 54% không skill; nhưng skill ít tự bật (1/10). **Đã dừng chạy thử tự động theo yêu cầu
 (tốn token)**; khi cần dùng thì gọi `/fix-and-learn`. Chạy lại kiểm thử chỉ khi người dùng yêu cầu.
 
-rc3 bù cho việc ít tự bật bằng hook (`scripts/hook_lookup.py`, cấu hình trong `.claude/settings.json`): lệnh build/test lỗi → tự tra bài học; sửa xong chưa ghi → hook Stop nhắc một lần. Chỉ kiểm bằng unit test. Bước tiếp theo: người dùng thử trên dự án thật (Cổng B).
+rc3 bù cho việc ít tự bật bằng hook (`scripts/hook_lookup.py`, cấu hình trong `.claude/settings.json`): lệnh build/test lỗi → tự tra bài học; sửa xong chưa ghi → hook Stop nhắc một lần. Chỉ kiểm bằng unit test.
+
+**v0.1.0 đã phát hành ngày 2026-12-08** (người dùng duyệt ở Cổng B sau 3 vòng rc). Gói cài: `releases/fix-and-learn-v0.1.0.zip`.
+
+Lộ trình cho bản sau (v0.2.0):
+- Ghi log từng lần chạy (lệnh, số vòng, bài học dùng) để đo chỉ số ở mục 9.
+- Gộp bài học trùng và giảm dần độ tin cậy của bài học lâu không gặp (decay).
+- Đo lại tỷ lệ tự bật trên tập kiểm tra, chỉ khi người dùng yêu cầu (tốn token).
+- Đưa đoạn cấu hình hook vào gói cài để không phải chép tay.
 
 | Giai đoạn | Thời gian | Nội dung | Tiêu chí hoàn thành |
 |-----------|-----------|----------|----------------------|

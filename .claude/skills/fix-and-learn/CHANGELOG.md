@@ -1,6 +1,8 @@
 # Changelog
 
-## [v0.1.0] — chưa phát hành
+## [v0.1.0] — 2026-12-08
+
+- Duyệt bởi người dùng sau 3 vòng rc (Cổng B). Cổng A chưa đạt hết: tỷ lệ tự bật 1/10, bù bằng hook từ rc3.
 
 - Bản đầu tiên (rc1): quy trình phòng ngừa → tra bài học → gỡ lỗi → chạy lại test, tự lặp tối đa 5 vòng → ghi bài học → nâng thành quy tắc.
 - `scripts/lessons.py`: normalize, find, new, record, promote, list.
