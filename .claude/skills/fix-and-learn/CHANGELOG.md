@@ -1,6 +1,8 @@
 # Changelog
 
-## [v0.1.1] — chưa phát hành
+## [v0.1.1] — 2026-12-08
+
+- Duyệt bởi người dùng sau 1 vòng rc (Cổng B).
 
 - rc1: signature bỏ qua dòng tóm tắt của test runner/build tool (`FAILED (errors=1)`, `Tests: 1 failed`, `Exit code 1`, `npm ERR! code`, `make: *** ... Error 1`, `Process completed with exit code`…) và đọc được dòng `E   XxxError:` của pytest. Trước đây một bài học có thể lấy dòng tóm tắt làm signature và khớp với mọi lỗi cùng công cụ (phát hiện khi chạy hook thật).
 - rc1: hook nhận ra lỗi cả khi lệnh có ống dẫn làm mất mã thoát (`pytest | tail` trả 0) nhờ dấu hiệu lỗi rõ ràng trong output; output có chữ "error" nhưng test qua thì không báo nhầm.

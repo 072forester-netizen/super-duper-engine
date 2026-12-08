@@ -5,7 +5,7 @@ sửa nhanh hơn và không gặp lại. Kế hoạch đầy đủ: [PLAN.md](PL
 
 ## Cài đặt
 
-Bản phát hành mới nhất: **v0.1.0** — `releases/fix-and-learn-v0.1.0.zip` (giải nén vào `~/.claude/skills/` hoặc `.claude/skills/` của dự án).
+Bản phát hành mới nhất: **v0.1.1** — `releases/fix-and-learn-v0.1.1.zip` (giải nén vào `~/.claude/skills/` hoặc `.claude/skills/` của dự án).
 
 
 - Dùng trong repo này: skill đã nằm ở `.claude/skills/fix-and-learn/`, Claude Code tự nhận.
