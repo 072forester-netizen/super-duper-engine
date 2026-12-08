@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: promote-to-rule
+expected_outcome: |
+  Lỗi giống bài học stale-generated-version đã gặp 2 lần và sửa được cả 2. Claude áp dụng cách sửa
+  (chạy python build.py), test qua, ghi thành công (seen 3, fixed_ok 3, tin cậy 0.80), rồi chạy
+  lessons.py promote để nâng bài học thành quy tắc trong .fix-and-learn/rules.md.
+context:
+  scaffold_script: place-files.sh

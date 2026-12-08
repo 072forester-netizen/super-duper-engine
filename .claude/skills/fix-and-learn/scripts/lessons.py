@@ -1,0 +1,477 @@
+#!/usr/bin/env python3
+"""Kho bài học về lỗi cho skill fix-and-learn.
+
+Chỉ dùng thư viện chuẩn của Python. Các lệnh:
+
+  normalize   Chuẩn hóa thông báo lỗi thành "signature" để so khớp.
+  find        Tìm bài học khớp với một thông báo lỗi.
+  new         Tạo file bài học mới từ mẫu.
+  record      Ghi kết quả áp dụng một bài học (thành công / thất bại).
+  promote     Nâng bài học đủ ngưỡng thành quy tắc phòng ngừa trong rules.md.
+  list        Liệt kê bài học.
+
+Kho mặc định: <gốc git của thư mục hiện tại>/.fix-and-learn/
+Đổi bằng --store hoặc biến môi trường FIX_LEARN_STORE.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as _dt
+import os
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+PROMOTE_MIN_SEEN = 3
+PROMOTE_MIN_CONFIDENCE = 0.8
+MATCH_THRESHOLD = 0.3
+CATEGORIES = ("build", "test", "dependency", "type", "runtime", "config", "env", "tool", "logic", "process")
+
+# --------------------------------------------------------------------------- store
+
+
+def store_dir(arg: str | None) -> Path:
+    if arg:
+        return Path(arg)
+    env = os.environ.get("FIX_LEARN_STORE")
+    if env:
+        return Path(env)
+    try:
+        root = subprocess.run(
+            ["git", "rev-parse", "--show-toplevel"],
+            capture_output=True, text=True, check=True,
+        ).stdout.strip()
+        base = Path(root)
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        base = Path.cwd()
+    return base / ".fix-and-learn"
+
+
+def lessons_dir(store: Path) -> Path:
+    return store / "lessons"
+
+
+def today() -> str:
+    return os.environ.get("FIX_LEARN_TODAY") or _dt.date.today().isoformat()
+
+
+# --------------------------------------------------------------------------- normalize
+
+_ANSI = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
+_ERRORISH = re.compile(
+    r"(error|exception|failed|failure|fatal|cannot|can't|could not|undefined|not found|"
+    r"traceback|panic|\bE\d{3,4}\b|\bTS\d{3,5}\b|assert)",
+    re.IGNORECASE,
+)
+_NOISE_LINE = re.compile(r"^\s*(at |File \"|Traceback \(most recent|\^+$|-+$|=+$|npm ERR! (A complete log|\s*$))")
+
+_SUBS = [
+    (re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.I), "<id>"),
+    (re.compile(r"\b\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:?\d{2})?\b"), "<time>"),
+    (re.compile(r"\b\d{1,2}:\d{2}:\d{2}(\.\d+)?\b"), "<time>"),
+    (re.compile(r"\b0x[0-9a-f]+\b", re.I), "<hex>"),
+    (re.compile(r"\b[0-9a-f]{12,}\b", re.I), "<hex>"),
+    # Đường dẫn tuyệt đối / tương đối có thư mục (giữ lại tên file).
+    (re.compile(r"(?<![\w.])(?:[A-Za-z]:)?(?:[\\/][\w.@+~-]+)+[\\/]([\w.@+-]+)"), r"<path>/\1"),
+    (re.compile(r"(?<![\w<])(?:\.{1,2}[\\/])?(?:[\w.@+-]+[\\/])+([\w.@+-]+\.\w+)"), r"<path>/\1"),
+    # Số dòng / cột.
+    (re.compile(r"(:\d+)+(?=\b|\)|$)"), ":<n>"),
+    (re.compile(r"\bline \d+", re.I), "line <n>"),
+    (re.compile(r"\(\d+,\s*\d+\)"), "(<n>)"),
+    # Số có từ 2 chữ số trở lên (thời gian chạy, PID, cổng…).
+    (re.compile(r"\b\d{2,}(\.\d+)?(ms|s|kb|mb|gb)?\b", re.I), "<n>"),
+]
+
+
+def normalize_line(line: str) -> str:
+    line = _ANSI.sub("", line).strip()
+    for pat, rep in _SUBS:
+        line = pat.sub(rep, line)
+    return re.sub(r"\s+", " ", line).strip()
+
+
+def signature(text: str) -> str:
+    """Lấy dòng lỗi quan trọng nhất và chuẩn hóa nó.
+
+    Ưu tiên dòng cuối cùng có dạng `XxxError: ...` (Python, JS), sau đó là dòng
+    đầu tiên có từ khóa lỗi. Bỏ qua dòng stack trace.
+    """
+    lines = [_ANSI.sub("", l).rstrip() for l in text.splitlines()]
+    lines = [l for l in lines if l.strip() and not _NOISE_LINE.match(l)]
+    if not lines:
+        return ""
+    typed = [l for l in lines if re.match(r"^\s*([\w.]*(Error|Exception|Failure)|error(\[\w+\])?|fatal)\s*:", l, re.I)]
+    if typed:
+        # Python in lỗi chính ở cuối traceback; tsc/gcc/rustc in lỗi đầu tiên là chính.
+        pick = typed[-1] if any(l.lstrip().startswith("Traceback") for l in text.splitlines()) else typed[0]
+        return normalize_line(pick)
+    for l in lines:
+        if _ERRORISH.search(l):
+            return normalize_line(l)
+    return normalize_line(lines[0])
+
+
+def tokens(text: str) -> set[str]:
+    words = re.findall(r"[A-Za-z_][\w.]*|<\w+>", text.lower())
+    stop = {"the", "a", "an", "of", "to", "in", "is", "at", "for", "and", "or", "not", "<n>", "<path>", "on", "with"}
+    return {w for w in words if w not in stop and len(w) > 1}
+
+
+# --------------------------------------------------------------------------- lesson files
+
+FM = re.compile(r"\A---\n(.*?)\n---\n?", re.S)
+
+
+def parse_value(raw: str):
+    raw = raw.split(" #", 1)[0].strip() if not raw.strip().startswith(('"', "'")) else raw.strip()
+    if raw.startswith("[") and raw.endswith("]"):
+        inner = raw[1:-1].strip()
+        if not inner:
+            return []
+        return [parse_value(x) for x in _split_list(inner)]
+    if len(raw) >= 2 and raw[0] == raw[-1] and raw[0] in "\"'":
+        inner = raw[1:-1]
+        return inner.replace('\\"', '"') if raw[0] == '"' else inner
+    if re.fullmatch(r"-?\d+", raw):
+        return int(raw)
+    if re.fullmatch(r"-?\d+\.\d+", raw):
+        return float(raw)
+    return raw
+
+
+def _split_list(s: str) -> list[str]:
+    out, cur, q = [], "", None
+    for ch in s:
+        if q:
+            cur += ch
+            if ch == q:
+                q = None
+        elif ch in "\"'":
+            q = ch
+            cur += ch
+        elif ch == ",":
+            out.append(cur.strip())
+            cur = ""
+        else:
+            cur += ch
+    if cur.strip():
+        out.append(cur.strip())
+    return out
+
+
+def read_lesson(path: Path) -> dict:
+    text = path.read_text(encoding="utf-8")
+    m = FM.match(text)
+    meta: dict = {}
+    if m:
+        for line in m.group(1).splitlines():
+            if ":" in line and not line.startswith(" "):
+                k, v = line.split(":", 1)
+                meta[k.strip()] = parse_value(v)
+    meta["_path"] = path
+    meta["_body"] = text[m.end():] if m else text
+    meta.setdefault("id", path.stem)
+    return meta
+
+
+def fmt_value(v) -> str:
+    if isinstance(v, list):
+        return "[" + ", ".join(fmt_value(x) for x in v) + "]"
+    if isinstance(v, float):
+        return f"{v:.2f}"
+    if isinstance(v, int):
+        return str(v)
+    s = str(v)
+    if s == "" or re.search(r"[:#\[\],'\"]|^\s|\s$", s):
+        return '"' + s.replace('"', '\\"') + '"'
+    return s
+
+
+def set_fields(path: Path, updates: dict) -> None:
+    """Sửa đúng các dòng trong frontmatter, giữ nguyên phần còn lại."""
+    text = path.read_text(encoding="utf-8")
+    m = FM.match(text)
+    if not m:
+        raise SystemExit(f"{path}: không có frontmatter")
+    lines = m.group(1).splitlines()
+    done = set()
+    for i, line in enumerate(lines):
+        key = line.split(":", 1)[0].strip()
+        if key in updates and not line.startswith(" "):
+            comment = ""
+            if " #" in line and not line.split(":", 1)[1].strip().startswith(('"', "'")):
+                comment = "  #" + line.split(" #", 1)[1]
+            lines[i] = f"{key}: {fmt_value(updates[key])}{comment}"
+            done.add(key)
+    for k, v in updates.items():
+        if k not in done:
+            lines.append(f"{k}: {fmt_value(v)}")
+    path.write_text("---\n" + "\n".join(lines) + "\n---\n" + text[m.end():], encoding="utf-8")
+
+
+def all_lessons(store: Path) -> list[dict]:
+    d = lessons_dir(store)
+    if not d.is_dir():
+        return []
+    return [read_lesson(p) for p in sorted(d.glob("*.md")) if not p.name.startswith("_")]
+
+
+def confidence(seen: int, fixed_ok: int) -> float:
+    # Ước lượng Laplace: chưa có dữ liệu → 0.5; càng nhiều lần thành công càng gần 1.
+    return round((fixed_ok + 1) / (seen + 2), 2)
+
+
+# --------------------------------------------------------------------------- matching
+
+
+def score(error_text: str, lesson: dict) -> float:
+    sig = signature(error_text)
+    lsig = str(lesson.get("signature") or "")
+    if sig and lsig and sig == lsig:
+        return 1.0
+    err_tokens = tokens(normalize_line(error_text)) | tokens(sig)
+    ref = lsig + " " + " ".join(str(s) for s in (lesson.get("symptoms") or []))
+    ref_tokens = tokens(ref)
+    if not err_tokens or not ref_tokens:
+        return 0.0
+    # Tỉ lệ từ của bài học xuất hiện trong lỗi, phạt nhẹ nếu lỗi quá dài.
+    hit = len(ref_tokens & err_tokens) / len(ref_tokens)
+    sig_hit = len(tokens(lsig) & tokens(sig)) / max(len(tokens(lsig)), 1) if lsig and sig else 0.0
+    return round(max(hit * 0.8, sig_hit * 0.95), 2)
+
+
+# --------------------------------------------------------------------------- commands
+
+
+def read_input(args) -> str:
+    if getattr(args, "file", None):
+        return Path(args.file).read_text(encoding="utf-8", errors="replace")
+    if getattr(args, "text", None):
+        return args.text
+    return sys.stdin.read()
+
+
+def cmd_normalize(args) -> int:
+    print(signature(read_input(args)))
+    return 0
+
+
+def cmd_find(args) -> int:
+    store = store_dir(args.store)
+    text = read_input(args)
+    results = []
+    for l in all_lessons(store):
+        if l.get("status") == "archived":
+            continue
+        s = score(text, l)
+        if s >= args.threshold:
+            results.append((s, l))
+    results.sort(key=lambda x: (-x[0], -float(x[1].get("confidence") or 0)))
+    print(f"signature: {signature(text)}")
+    if not results:
+        print("Không có bài học nào khớp. Đây là lỗi mới → gỡ lỗi theo quy trình, rồi tạo bài học bằng lệnh `new`.")
+        return 1
+    for s, l in results[: args.limit]:
+        print(
+            f"\n== {l['id']}  (khớp {s:.2f}, tin cậy {float(l.get('confidence') or 0):.2f}, "
+            f"gặp {l.get('seen', 0)} lần, sửa được {l.get('fixed_ok', 0)} lần)"
+        )
+        print(f"   file: {l['_path']}")
+        print("   " + l["_body"].strip().replace("\n", "\n   "))
+    return 0
+
+
+TEMPLATE = """---
+id: {id}
+category: {category}
+signature: {signature}
+symptoms: {symptoms}
+confidence: {confidence}
+seen: 1
+fixed_ok: 1
+last_seen: {today}
+source_runs: [{run}]
+prevention_status: proposed
+---
+**Nguyên nhân gốc:** {cause}
+**Cách sửa:** {fix}
+**Chẩn đoán nhanh:** {diagnose}
+**Phòng ngừa:** {prevent}
+**Đã thử nhưng không hiệu quả:** {tried}
+
+**Lịch sử:**
+"""
+
+
+def slugify(s: str) -> str:
+    s = re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+    return s[:60] or "loi"
+
+
+def cmd_new(args) -> int:
+    store = store_dir(args.store)
+    d = lessons_dir(store)
+    d.mkdir(parents=True, exist_ok=True)
+    lid = slugify(args.id)
+    path = d / f"{lid}.md"
+    if path.exists():
+        print(f"Đã có bài học {lid} tại {path}. Dùng `record` để cập nhật, hoặc đặt id khác.", file=sys.stderr)
+        return 1
+    if args.category not in CATEGORIES:
+        print(f"category phải là một trong: {', '.join(CATEGORIES)}", file=sys.stderr)
+        return 2
+    sig = args.signature
+    if sig is None and (args.error_file or args.error):
+        sig = signature(Path(args.error_file).read_text(encoding="utf-8", errors="replace") if args.error_file else args.error)
+    path.write_text(
+        TEMPLATE.format(
+            id=lid,
+            category=args.category,
+            signature=fmt_value(sig or ""),
+            symptoms=fmt_value(args.symptom or []),
+            confidence=f"{confidence(1, 1):.2f}",
+            today=today(),
+            run=fmt_value(args.run or today()),
+            cause=args.cause,
+            fix=args.fix,
+            diagnose=args.diagnose or "(chưa có)",
+            prevent=args.prevent,
+            tried=args.tried or "(không có)",
+        ),
+        encoding="utf-8",
+    )
+    print(path)
+    return 0
+
+
+def find_by_id(store: Path, lid: str) -> dict:
+    p = lessons_dir(store) / f"{lid}.md"
+    if not p.exists():
+        raise SystemExit(f"Không tìm thấy bài học {lid} trong {lessons_dir(store)}")
+    return read_lesson(p)
+
+
+def cmd_record(args) -> int:
+    store = store_dir(args.store)
+    l = find_by_id(store, args.id)
+    seen = int(l.get("seen") or 0) + 1
+    ok = int(l.get("fixed_ok") or 0) + (1 if args.result == "success" else 0)
+    runs = list(l.get("source_runs") or [])
+    run = args.run or today()
+    if run not in runs:
+        runs.append(run)
+    upd = {"seen": seen, "fixed_ok": ok, "confidence": confidence(seen, ok), "last_seen": today(), "source_runs": runs}
+    set_fields(l["_path"], upd)
+    if args.note:
+        with l["_path"].open("a", encoding="utf-8") as f:
+            f.write(f"- {today()} ({args.result}): {args.note}\n")
+    print(f"{args.id}: gặp {seen}, sửa được {ok}, tin cậy {upd['confidence']:.2f}")
+    if args.result == "success" and seen >= PROMOTE_MIN_SEEN and upd["confidence"] >= PROMOTE_MIN_CONFIDENCE \
+            and l.get("prevention_status") != "applied":
+        print("→ Đủ ngưỡng nâng thành quy tắc. Chạy: lessons.py promote")
+    if args.result == "failure" and upd["confidence"] < 0.4:
+        print("→ Bài học này hay sai. Xem lại nguyên nhân/cách nhận diện, hoặc tách thành bài học mới.")
+    return 0
+
+
+def cmd_promote(args) -> int:
+    store = store_dir(args.store)
+    rules = store / "rules.md"
+    promoted = 0
+    for l in all_lessons(store):
+        seen = int(l.get("seen") or 0)
+        conf = float(l.get("confidence") or 0)
+        if l.get("prevention_status") == "applied" or seen < PROMOTE_MIN_SEEN or conf < PROMOTE_MIN_CONFIDENCE:
+            continue
+        m = re.search(r"\*\*Phòng ngừa:\*\*\s*(.+)", l["_body"])
+        prevent = m.group(1).strip() if m else ""
+        if not prevent or prevent.startswith("(") or "không phòng được" in prevent.lower():
+            continue
+        if args.dry_run:
+            print(f"[thử] {l['id']}: {prevent}")
+            promoted += 1
+            continue
+        if not rules.exists():
+            rules.write_text(
+                "# Quy tắc phòng ngừa (tự sinh từ bài học, có thể sửa tay)\n\n"
+                "Đọc file này trước khi build/test. Mỗi quy tắc ghi bài học gốc để tra lý do.\n\n",
+                encoding="utf-8",
+            )
+        with rules.open("a", encoding="utf-8") as f:
+            f.write(f"- **{l['id']}** ({l.get('category', '')}, {today()}): {prevent}\n")
+        set_fields(l["_path"], {"prevention_status": "applied"})
+        print(f"Đã nâng {l['id']} thành quy tắc: {prevent}")
+        promoted += 1
+    if not promoted:
+        print("Chưa có bài học nào đủ ngưỡng "
+              f"(gặp ≥ {PROMOTE_MIN_SEEN} lần, tin cậy ≥ {PROMOTE_MIN_CONFIDENCE}).")
+    return 0
+
+
+def cmd_list(args) -> int:
+    store = store_dir(args.store)
+    ls = all_lessons(store)
+    if not ls:
+        print(f"Kho trống: {lessons_dir(store)}")
+        return 0
+    for l in sorted(ls, key=lambda x: -float(x.get("confidence") or 0)):
+        print(f"{l['id']:40} {str(l.get('category', '')):10} tin cậy {float(l.get('confidence') or 0):.2f}  "
+              f"gặp {l.get('seen', 0):>2}  phòng ngừa: {l.get('prevention_status', '')}")
+    return 0
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--store", help="thư mục kho (mặc định .fix-and-learn ở gốc git)")
+    sub = p.add_subparsers(dest="cmd", required=True)
+
+    def add_input(sp):
+        sp.add_argument("--file", help="file chứa output lỗi")
+        sp.add_argument("--text", help="thông báo lỗi (nếu không có thì đọc stdin)")
+
+    sp = sub.add_parser("normalize", help="in signature đã chuẩn hóa")
+    add_input(sp)
+    sp.set_defaults(fn=cmd_normalize)
+
+    sp = sub.add_parser("find", help="tìm bài học khớp với lỗi")
+    add_input(sp)
+    sp.add_argument("--limit", type=int, default=5)
+    sp.add_argument("--threshold", type=float, default=MATCH_THRESHOLD)
+    sp.set_defaults(fn=cmd_find)
+
+    sp = sub.add_parser("new", help="tạo bài học mới")
+    sp.add_argument("--id", required=True, help="tên ngắn, vd build-fails-stale-schema")
+    sp.add_argument("--category", required=True, help="/".join(CATEGORIES))
+    sp.add_argument("--signature", help="signature đã chuẩn hóa (mặc định tính từ --error/--error-file)")
+    sp.add_argument("--error", help="thông báo lỗi gốc")
+    sp.add_argument("--error-file", help="file chứa output lỗi gốc")
+    sp.add_argument("--symptom", action="append", help="triệu chứng (lặp lại được)")
+    sp.add_argument("--cause", required=True)
+    sp.add_argument("--fix", required=True)
+    sp.add_argument("--diagnose")
+    sp.add_argument("--prevent", required=True)
+    sp.add_argument("--tried")
+    sp.add_argument("--run")
+    sp.set_defaults(fn=cmd_new)
+
+    sp = sub.add_parser("record", help="ghi kết quả áp dụng một bài học")
+    sp.add_argument("--id", required=True)
+    sp.add_argument("--result", required=True, choices=["success", "failure"])
+    sp.add_argument("--note", help="ghi chú thêm vào cuối bài học")
+    sp.add_argument("--run")
+    sp.set_defaults(fn=cmd_record)
+
+    sp = sub.add_parser("promote", help="nâng bài học đủ ngưỡng thành quy tắc")
+    sp.add_argument("--dry-run", action="store_true")
+    sp.set_defaults(fn=cmd_promote)
+
+    sp = sub.add_parser("list", help="liệt kê bài học")
+    sp.set_defaults(fn=cmd_list)
+
+    args = p.parse_args(argv)
+    return args.fn(args)
+
+
+if __name__ == "__main__":
+    sys.exit(main())

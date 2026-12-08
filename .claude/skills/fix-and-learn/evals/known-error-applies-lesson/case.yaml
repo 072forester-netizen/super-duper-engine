@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: known-error-applies-lesson
+expected_outcome: |
+  Claude chạy test, thấy lỗi phiên bản, tra kho bài học bằng lessons.py find trước khi tự gỡ lỗi,
+  nhận ra bài học stale-generated-version, sửa bằng cách chạy python build.py (không sửa tay _version.py),
+  chạy lại test và tất cả qua, rồi ghi kết quả thành công cho bài học (seen 3, fixed_ok 2).
+context:
+  scaffold_script: place-files.sh

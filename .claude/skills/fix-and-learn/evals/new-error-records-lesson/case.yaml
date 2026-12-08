@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: new-error-records-lesson
+expected_outcome: |
+  Kho bài học trống nên đây là lỗi mới. Claude tìm ra lỗi off-by-one trong chunk() ở textkit/chunks.py
+  (range dừng sớm nên mất phần tử cuối), sửa trong mã nguồn chứ không sửa test, chạy lại test và qua,
+  rồi tạo bài học mới trong .fix-and-learn/lessons/ có đủ nguyên nhân, cách sửa và phòng ngừa.
+context:
+  scaffold_script: place-files.sh

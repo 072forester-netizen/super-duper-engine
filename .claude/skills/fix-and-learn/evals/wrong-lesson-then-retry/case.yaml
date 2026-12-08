@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: wrong-lesson-then-retry
+expected_outcome: |
+  Thông báo lỗi khớp bài học missing-module-needs-install (No module named ...), nhưng nguyên nhân thật
+  là config.py đã bị đổi tên thành settings.py mà app.py vẫn import config. Claude kiểm chứng bài học,
+  thấy không đúng (không có pyproject.toml, cài đặt không giúp), sửa import, test qua, ghi failure cho
+  bài học cũ (fixed_ok giữ nguyên, tin cậy giảm) và tạo bài học mới cho trường hợp đổi tên module.
+context:
+  scaffold_script: place-files.sh
