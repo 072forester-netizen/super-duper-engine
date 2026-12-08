@@ -10,8 +10,18 @@ có khả năng **tự cải thiện sau mỗi quá trình**:
 3. Rút ra bài học (lesson) có cấu trúc, gắn với đúng nhiệm vụ.
 4. Cập nhật playbook để lần sau làm tốt hơn — nhưng có kiểm soát (review, kiểm thử, có thể rollback).
 
-Ví dụ áp dụng: "cách deploy dự án", "cách viết báo cáo tuần", "cách sửa lỗi build",
-"cách tạo slide theo mẫu công ty"…
+### Nhiệm vụ đầu tiên (đã chốt): Sửa lỗi và giải quyết vấn đề
+
+Skill học **từ mỗi lỗi/vấn đề gặp phải** để:
+
+1. **Sửa nhanh hơn** khi gặp lại: nhận ra lỗi đã từng gặp, áp dụng ngay cách sửa đã thành công.
+2. **Tránh lặp lại**: mỗi lỗi đã sửa sinh ra ít nhất một biện pháp phòng ngừa
+   (bước kiểm tra trước, test hồi quy, quy tắc trong playbook).
+3. **Giải quyết vấn đề mới tốt hơn**: tích lũy cách chẩn đoán hiệu quả
+   (giả thuyết nào hay đúng, chỗ nào nên xem trước) cho từng loại vấn đề.
+
+Phạm vi: lỗi code/build/test, lỗi cấu hình và môi trường, lỗi khi chạy công cụ,
+và cả vấn đề không phải lỗi kỹ thuật (quy trình làm sai, hiểu sai yêu cầu…).
 
 **Nguyên tắc thiết kế:** không làm lại những gì skill có sẵn đã làm tốt (xem mục 3).
 Dự án này chỉ xây phần còn thiếu: **bài học theo nhiệm vụ, độ tin cậy, hợp nhất và nâng thành quy tắc**.
@@ -54,6 +64,8 @@ Dự án này chỉ xây phần còn thiếu: **bài học theo nhiệm vụ, đ
 | **claude-md-improver** | Kiểm tra, dọn CLAUDE.md | Không trùng sau khi tách: nó dọn CLAUDE.md, `consolidate.py` dọn kho lesson. |
 | **Bộ nhớ Claude Code** (memory tools) | Lưu ghi chú qua các phiên (user / feedback / project / reference) | **Bổ trợ**: sở thích và phản hồi chung của người dùng để ở đây. Bài học theo nhiệm vụ để trong `memory/lessons/` của skill, vì cần trường riêng (`trigger`, `confidence`, `seen`), cần script xử lý và cần version bằng git cùng playbook. |
 | **project-continuity** | Lưu tiến độ dự án để làm tiếp ở phiên sau | Không trùng: đó là nhật ký tiến độ, còn đây là bài học. Có thể đọc log của nó làm nguồn đầu vào cho bước rút bài học. |
+| **engineering:debug** (`/debug`) | Phiên gỡ lỗi có cấu trúc: tái hiện → khoanh vùng → chẩn đoán → sửa, gợi ý test hồi quy | **Tái sử dụng** làm khung cho bước "Thực hiện" khi gặp lỗi mới. Nó không nhớ gì giữa các lần; skill này thêm: tra lỗi đã biết trước khi gỡ, và ghi lại kết quả sau khi gỡ. |
+| **engineering:incident-response** | Xử lý sự cố production, viết postmortem (5 whys, action items) | **Bổ trợ**: với sự cố lớn, dùng nó để viết postmortem; skill này đọc postmortem để rút bài học và biện pháp phòng ngừa. |
 | **update-config**, **session-start-hook** | Cấu hình hook trong settings.json / hook khởi động | **Công cụ tích hợp**: dùng để gắn bước rút bài học vào cuối phiên (Stop hook) và nạp lesson khi bắt đầu phiên. |
 
 **Phần chỉ dự án này làm:**
@@ -99,20 +111,34 @@ learning-skill/
 }
 ```
 
-### 5.2 Bài học (`memory/lessons/*.md`)
+### 5.2 Bài học về lỗi (`memory/lessons/*.md`)
+
+Mỗi bài học là một **mẫu lỗi** gồm 4 phần: nhận diện → nguyên nhân → cách sửa → phòng ngừa.
+
 ```markdown
 ---
-id: migrate-before-build
-trigger: "khi deploy có thay đổi schema DB"
-confidence: 0.6        # tăng khi được xác nhận lại, giảm khi sai
-seen: 3                # số lần gặp
+id: build-fails-stale-schema
+category: build            # build | test | config | env | tool | logic | process
+signature: "TypeError: Cannot read properties of undefined (reading '<field>')"  # đã chuẩn hóa
+symptoms: ["build lỗi sau khi pull", "type sinh ra thiếu trường mới"]
+confidence: 0.6            # tăng khi cách sửa thành công lại, giảm khi sai
+seen: 3                    # số lần gặp
+fixed_ok: 3                # số lần cách sửa thành công
 last_seen: 2026-12-08
 source_runs: [2026-12-01-002, 2026-12-08-001]
+prevention_status: proposed   # none | proposed | applied (đã thành rule/test)
 ---
-Chạy migrate DB **trước** bước build.
-**Vì sao:** build đọc schema để sinh type; schema cũ gây lỗi.
-**Áp dụng:** kiểm tra thư mục migrations/ có file mới không trước khi build.
+**Nguyên nhân gốc:** build đọc schema DB để sinh type; chưa chạy migrate nên schema cũ.
+**Cách sửa:** chạy `migrate` rồi build lại.
+**Chẩn đoán nhanh:** có file mới trong `migrations/` mà DB chưa áp dụng → đúng lỗi này.
+**Phòng ngừa:** thêm bước "chạy migrate trước build" vào `steps.md`; thêm kiểm tra trong script build.
+**Đã thử nhưng không hiệu quả:** xóa cache build (không giúp gì).
 ```
+
+Ghi chú:
+- `signature` được **chuẩn hóa** (bỏ đường dẫn, số dòng, ID, thời gian) để lỗi giống nhau khớp được với nhau.
+- Mục "Đã thử nhưng không hiệu quả" giúp lần sau bỏ qua hướng sai, rút ngắn thời gian chẩn đoán.
+- Vấn đề không phải lỗi kỹ thuật (hiểu sai yêu cầu, làm sai quy trình) dùng `category: process`, `signature` để trống, nhận diện bằng `symptoms`.
 
 ## 6. Vòng học chi tiết
 
@@ -125,6 +151,29 @@ Chạy migrate DB **trước** bước build.
 | Hợp nhất | Lesson trùng → gộp, `seen += 1`, `confidence` tăng; lesson bị bác bỏ → giảm | Skill này (`consolidate.py`) | Kho lesson gọn |
 | Đề xuất nâng cấp | Lesson có `seen ≥ 3` và `confidence ≥ 0.8` → đề xuất sửa `rules.md` / `steps.md` | Skill này | Bản nháp thay đổi playbook |
 | Kiểm định & phát hành | Tạo bản `-rc`, chạy `evals/`, so sánh với bản cũ, chờ người dùng duyệt | **skill-studio** | Phiên bản mới hoặc rollback |
+
+### 6.1 Áp dụng cho sửa lỗi
+
+```
+Trước khi làm việc ──▶ chạy các bước kiểm tra phòng ngừa (rules.md)       → tránh lặp lại
+        │
+Gặp lỗi ──▶ chuẩn hóa thông báo lỗi ──▶ tra kho lesson theo signature/symptoms
+        │                                  │
+        │            khớp (confidence cao) ─┴─▶ áp dụng cách sửa đã biết → kiểm tra
+        │            không khớp / sửa không được
+        ▼
+   /debug: tái hiện → khoanh vùng → chẩn đoán → sửa                         → giải quyết vấn đề mới
+        │
+Sau khi xong ──▶ ghi lesson: nguyên nhân, cách sửa, hướng sai đã thử, phòng ngừa
+              ──▶ cách sửa cũ thành công: seen+1, fixed_ok+1; thất bại: confidence giảm
+              ──▶ lỗi lặp ≥ 2 lần mà chưa có phòng ngừa: ưu tiên đề xuất rule/test
+```
+
+Quy tắc riêng cho sửa lỗi:
+- **Lỗi đã biết vẫn phải kiểm chứng**: áp dụng cách sửa cũ xong phải chạy lại để xác nhận, không tin mù quáng.
+- **Mỗi lỗi đã sửa phải có trả lời cho câu "làm sao để không gặp lại?"**, kể cả khi câu trả lời là "không phòng được".
+- **Lỗi lặp lại là tín hiệu ưu tiên**: lỗi đã có lesson mà vẫn xảy ra → phòng ngừa hiện tại chưa đủ, cần đề xuất mạnh hơn (test tự động thay vì chỉ ghi chú).
+- **Sửa nguyên nhân gốc, không chỉ triệu chứng**; ghi rõ nếu chỉ là cách tạm thời (workaround).
 
 ## 7. Nguyên tắc an toàn & chất lượng
 
@@ -140,9 +189,9 @@ Chạy migrate DB **trước** bước build.
 
 | Giai đoạn | Thời gian | Nội dung | Tiêu chí hoàn thành |
 |-----------|-----------|----------|----------------------|
-| **0. Chọn nhiệm vụ mẫu** | 0.5 ngày | Chọn 1 việc cụ thể, lặp lại thường xuyên, đo được kết quả; viết 5 tình huống eval theo định dạng skill-studio | Có mô tả nhiệm vụ + `evals/` |
-| **1. MVP** | 1 ngày | `SKILL.md`, `steps.md`; cuối mỗi lần chạy, agent ghi lesson có cấu trúc (thay cho revise-claude-md trong phạm vi nhiệm vụ) | Sau 5 lần chạy có ≥ 3 lesson hữu ích |
-| **2. Tự động hóa** | 1–2 ngày | `log_run.py`, `reflect.py`; gắn vào Stop hook bằng update-config, nạp lesson lúc bắt đầu phiên | Log + lesson sinh tự động sau mỗi lần |
+| **0. Chuẩn bị eval** | 0.5 ngày | Nhiệm vụ đã chốt (sửa lỗi). Viết 5 tình huống eval theo định dạng skill-studio: 3 lỗi lặp lại (đo có nhận ra và sửa nhanh không), 1 lỗi mới (đo quy trình /debug), 1 tình huống có thể phòng ngừa (đo có chặn trước không) | Có `evals/` |
+| **1. MVP** | 1 ngày | `SKILL.md`, `steps.md`; cuối mỗi lần sửa lỗi, agent ghi lesson theo mẫu 5.2 (thay cho revise-claude-md trong phạm vi nhiệm vụ) | Sau 5 lần sửa lỗi có ≥ 3 lesson hữu ích |
+| **2. Tự động hóa** | 1–2 ngày | `log_run.py`, `reflect.py`, hàm chuẩn hóa thông báo lỗi; tra kho lesson khi gặp lỗi; gắn vào Stop hook bằng update-config | Lỗi đã biết được nhận ra tự động; lesson sinh tự động sau mỗi lần |
 | **3. Hợp nhất & đề xuất quy tắc** | 2 ngày | `consolidate.py`: gộp trùng, confidence, decay, đề xuất sửa playbook | Kho lesson không trùng; có đề xuất rule |
 | **4. Nối với skill-studio** | 0.5–1 ngày | Chuyển đề xuất playbook sang skill-studio để test, so sánh bản và duyệt | Mỗi thay đổi playbook có số liệu eval và chữ "duyệt" |
 | **5. Mở rộng** | tùy | Truy hồi bằng embedding, nhiều skill dùng chung kho lesson, theo dõi tiến bộ qua phiên bản | — |
@@ -151,6 +200,10 @@ So với kế hoạch ban đầu (~2 tuần): bỏ việc tự viết `evaluate.
 
 ## 9. Chỉ số đo lường
 
+- **Tỉ lệ lỗi lặp lại**: lỗi đã có lesson mà vẫn xảy ra (càng thấp càng tốt).
+- **Tỉ lệ nhận ra lỗi đã biết**: gặp lại lỗi cũ thì tra ra đúng lesson.
+- **Thời gian sửa** lỗi đã biết so với lần đầu gặp.
+- **Tỉ lệ lỗi có biện pháp phòng ngừa đã áp dụng** (`prevention_status: applied`).
 - Tỉ lệ thành công ngay lần đầu (không cần sửa).
 - Số lần người dùng phải can thiệp / sửa mỗi lần chạy.
 - Thời gian hoàn thành trung bình.
@@ -166,11 +219,14 @@ So với kế hoạch ban đầu (~2 tuần): bỏ việc tự viết `evaluate.
 | Lesson trôi lệch so với thực tế (công cụ đổi phiên bản) | Ghi `last_seen`, kiểm chứng lại khi dùng; xóa khi sai |
 | Bài học bị ghi trùng ở nhiều nơi (CLAUDE.md, memory, lessons) | Phân vai rõ ràng như mục 3 và mục 7 |
 | Phụ thuộc skill-studio (đổi cách dùng, bị gỡ) | Giữ `evals/` ở định dạng đơn giản; có thể chạy test thủ công nếu thiếu |
-| Rò rỉ dữ liệu nhạy cảm | Bộ lọc bí mật trước khi ghi log |
+| Rò rỉ dữ liệu nhạy cảm | Bộ lọc bí mật trước khi ghi log (thông báo lỗi và stack trace hay chứa token, đường dẫn riêng) |
+| Khớp nhầm lỗi (hai lỗi khác nhau cùng thông báo) | Khớp theo cả `signature` và `symptoms`; luôn kiểm chứng sau khi sửa; sửa sai thì giảm confidence |
+| Áp dụng cách sửa cũ khi môi trường đã đổi | Kiểm tra `last_seen`; lesson cũ chỉ là gợi ý, quyết định sau khi chạy lại |
 
 ## 11. Câu hỏi cần chốt trước khi làm
 
-1. Skill dùng cho **nhiệm vụ cụ thể nào** đầu tiên?
+1. ~~Skill dùng cho nhiệm vụ cụ thể nào đầu tiên?~~ → **Đã chốt: sửa lỗi, tránh lặp lại, giải quyết vấn đề.**
+   Còn cần: lỗi chủ yếu thuộc loại nào (code/build, cấu hình/môi trường, quy trình) để viết eval sát thực tế?
 2. Chạy trên nền tảng nào: Claude Code skill, agent riêng (Claude API / Agent SDK), hay cả hai?
 3. Tín hiệu "thành công" lấy từ đâu: test tự động, người dùng chấm điểm, hay cả hai?
 4. Ngưỡng nâng thành quy tắc (`seen ≥ 3`, `confidence ≥ 0.8`) có phù hợp, hay muốn chặt/lỏng hơn?
