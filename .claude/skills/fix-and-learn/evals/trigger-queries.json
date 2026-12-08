@@ -1,0 +1,22 @@
+[
+{"query": "npm run build bị lỗi TS2322 Type 'string' is not assignable to type 'number' ở src/components/PriceTag.tsx, sửa giúp mình", "should_trigger": true},
+{"query": "chay pytest thi 3 test fail, AssertionError o test_invoice.py, fix giup minh voi", "should_trigger": true},
+{"query": "CI trên GitHub Actions đỏ lòm từ sáng, log báo ModuleNotFoundError: No module named 'app.settings'. Xem rồi sửa giúp nhé", "should_trigger": true},
+{"query": "lại lỗi này nữa: Error: Cannot find module 'dotenv' khi chạy npm test. Lần trước sửa rồi mà giờ lại bị", "should_trigger": true},
+{"query": "the build is broken after I merged main, cargo build says error[E0308]: mismatched types in src/parser.rs. can you fix it?", "should_trigger": true},
+{"query": "Mình vừa đổi tên vài file trong thư mục utils, giờ go test ./... fail hết. Sửa cho chạy lại được", "should_trigger": true},
+{"query": "gradle build fails with 'Could not resolve com.squareup.okhttp3:okhttp:4.12.0' on my machine but works for my teammate, help", "should_trigger": true},
+{"query": "tsc báo 14 lỗi sau khi nâng React lên 19, mình muốn build qua lại trước khi review", "should_trigger": true},
+{"query": "make báo 'fatal error: openssl/ssl.h: No such file or directory', dự án C của mình không build được nữa", "should_trigger": true},
+{"query": "jest: TypeError: Cannot read properties of undefined (reading 'map') in OrderList.test.tsx — tests are failing, please fix", "should_trigger": true},
+{"query": "Giải thích giúp mình sự khác nhau giữa unit test và integration test, khi nào nên dùng cái nào", "should_trigger": false},
+{"query": "Viết thêm test cho hàm calculate_tax trong tax.py, hiện tại chưa có test nào", "should_trigger": false},
+{"query": "Review giúp mình PR này xem có lỗi bảo mật hay N+1 query không, chưa chạy gì cả", "should_trigger": false},
+{"query": "Thiết lập GitHub Actions để chạy pytest mỗi khi push lên nhánh main", "should_trigger": false},
+{"query": "refactor hàm process_orders cho dễ đọc hơn, nó dài 200 dòng, test vẫn đang xanh", "should_trigger": false},
+{"query": "production đang sập, khách không đăng nhập được, cần phân loại mức độ sự cố và soạn thông báo cho khách hàng", "should_trigger": false},
+{"query": "lập kế hoạch kiểm thử cho tính năng thanh toán mới, gồm những loại test nào và ưu tiên ra sao", "should_trigger": false},
+{"query": "Câu này tiếng Anh viết sai ngữ pháp chỗ nào: 'He don't know the error'", "should_trigger": false},
+{"query": "Tối ưu câu SQL này chạy mất 12 giây trên bảng orders 5 triệu dòng", "should_trigger": false},
+{"query": "Tạo file Dockerfile cho app Node.js của mình, dùng node 22 alpine", "should_trigger": false}
+]

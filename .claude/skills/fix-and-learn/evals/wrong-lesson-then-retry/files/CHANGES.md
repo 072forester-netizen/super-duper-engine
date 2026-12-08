@@ -1,0 +1,1 @@
+- Dọn code: đổi tên config.py thành settings.py cho rõ nghĩa.
