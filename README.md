@@ -10,6 +10,20 @@ sửa nhanh hơn và không gặp lại. Kế hoạch đầy đủ: [PLAN.md](PL
 
 Cần Python 3.9 trở lên, không cần cài thêm gì.
 
+### Hook tự tra bài học (nên bật)
+
+Skill không phải lúc nào cũng tự bật. Hook bù cho việc đó mà không tốn token model:
+
+- Lệnh Bash build/test lỗi (npm/pnpm/yarn test|build, tsc, pytest, unittest, jest, vitest, cargo,
+  go test/build, gradle, mvn, make, …) → hook lưu output vào `.fix-and-learn/last-error.txt` và
+  đưa bài học khớp cho Claude xem ngay.
+- Lỗi đó đã được sửa (lệnh build/test chạy lại xanh) mà chưa ghi bài học → khi Claude định dừng,
+  hook nhắc ghi bài học, chỉ một lần.
+
+Repo này đã bật sẵn trong `.claude/settings.json`. Để dùng cho dự án khác, chép khối `hooks` trong
+file đó vào `.claude/settings.json` của dự án; nếu skill nằm ở `~/.claude/skills/` thì đổi đường dẫn
+thành `$HOME/.claude/skills/fix-and-learn/scripts/hook_lookup.py`. Xem hoặc tắt bằng `/hooks`.
+
 ## Cách hoạt động
 
 1. Trước khi build/test: làm theo quy tắc phòng ngừa trong `.fix-and-learn/rules.md` (nếu có).
@@ -23,7 +37,7 @@ Nên commit thư mục `.fix-and-learn/` của mỗi dự án để cả nhóm d
 ## Phát triển
 
 ```bash
-python3 -m unittest discover -s tests          # unit test cho scripts/lessons.py
+python3 -m unittest discover -s tests          # unit test cho lessons.py và hook_lookup.py
 ```
 
 Bộ kiểm thử hành vi của skill nằm ở `.claude/skills/fix-and-learn/evals/` (5 tình huống, định dạng

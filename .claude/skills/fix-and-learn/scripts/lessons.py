@@ -31,7 +31,7 @@ CATEGORIES = ("build", "test", "dependency", "type", "runtime", "config", "env",
 # --------------------------------------------------------------------------- store
 
 
-def store_dir(arg: str | None) -> Path:
+def store_dir(arg: str | None, cwd: str | None = None) -> Path:
     if arg:
         return Path(arg)
     env = os.environ.get("FIX_LEARN_STORE")
@@ -40,16 +40,20 @@ def store_dir(arg: str | None) -> Path:
     try:
         root = subprocess.run(
             ["git", "rev-parse", "--show-toplevel"],
-            capture_output=True, text=True, check=True,
+            capture_output=True, text=True, check=True, cwd=cwd or None,
         ).stdout.strip()
         base = Path(root)
-    except (subprocess.CalledProcessError, FileNotFoundError):
-        base = Path.cwd()
+    except (subprocess.CalledProcessError, FileNotFoundError, NotADirectoryError):
+        base = Path(cwd) if cwd else Path.cwd()
     return base / ".fix-and-learn"
 
 
 def lessons_dir(store: Path) -> Path:
     return store / "lessons"
+
+
+# Tệp tạm, không commit: output lỗi gần nhất và dấu "có lỗi chưa ghi bài học" của hook.
+IGNORED = ("last-error.txt", ".pending.json")
 
 
 def ensure_gitignore(store: Path) -> None:
@@ -58,8 +62,9 @@ def ensure_gitignore(store: Path) -> None:
         return
     gi = store / ".gitignore"
     lines = gi.read_text(encoding="utf-8").splitlines() if gi.exists() else []
-    if "last-error.txt" not in lines:
-        gi.write_text("\n".join(lines + ["last-error.txt"]) + "\n", encoding="utf-8")
+    missing = [x for x in IGNORED if x not in lines]
+    if missing:
+        gi.write_text("\n".join(lines + missing) + "\n", encoding="utf-8")
 
 
 def today() -> str:
@@ -267,17 +272,23 @@ def cmd_normalize(args) -> int:
     return 0
 
 
-def cmd_find(args) -> int:
-    store = store_dir(args.store)
-    text = read_input(args)
+def find_matches(store: Path, text: str, threshold: float = MATCH_THRESHOLD) -> list[tuple[float, dict]]:
+    """Bài học khớp với lỗi, xếp theo độ khớp rồi độ tin cậy."""
     results = []
     for l in all_lessons(store):
         if l.get("status") == "archived":
             continue
         s = score(text, l)
-        if s >= args.threshold:
+        if s >= threshold:
             results.append((s, l))
     results.sort(key=lambda x: (-x[0], -float(x[1].get("confidence") or 0)))
+    return results
+
+
+def cmd_find(args) -> int:
+    store = store_dir(args.store)
+    text = read_input(args)
+    results = find_matches(store, text, args.threshold)
     print(f"signature: {signature(text)}")
     if not results:
         print("Không có bài học nào khớp. Đây là lỗi mới → gỡ lỗi theo quy trình, rồi tạo bài học bằng lệnh `new`.")

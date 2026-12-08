@@ -5,121 +5,51 @@ description: 'Use when the user wants a concrete error in their project fixed, a
 
 # Fix and Learn
 
-**Phiên bản skill:** 0.1.0-rc2
+**Phiên bản skill:** 0.1.0-rc3
 
-Sửa lỗi code/build/test, và sau mỗi lần sửa thì ghi lại bài học để:
-lần sau gặp lại lỗi đó thì sửa ngay, và tốt hơn nữa là không gặp lại.
+Sửa lỗi code/build/test, rồi ghi bài học để lần sau sửa ngay, hoặc không gặp lại.
+Dữ liệu nằm trong dự án: `.fix-and-learn/lessons/<id>.md` (mỗi file một mẫu lỗi) và
+`.fix-and-learn/rules.md` (quy tắc phòng ngừa, tự sinh). Mọi thao tác qua `$L` =
+`python3 <thư mục skill này>/scripts/lessons.py` (Python 3, không cần cài gì).
 
-Dữ liệu học được nằm trong dự án, không nằm trong skill:
-
-```
-<gốc repo>/.fix-and-learn/
-├── lessons/<id>.md   # mỗi file một mẫu lỗi: nhận diện → nguyên nhân → cách sửa → phòng ngừa
-└── rules.md          # quy tắc phòng ngừa, tự sinh khi một bài học được xác nhận đủ nhiều lần
-```
-
-Mọi thao tác với kho dùng script `scripts/lessons.py` (Python 3, không cần cài gì).
-Dưới đây `$L` là `python3 <thư mục skill này>/scripts/lessons.py`.
+Nếu dự án bật hook của skill, khi một lệnh build/test lỗi hook đã tự lưu output vào
+`.fix-and-learn/last-error.txt` và đưa bài học khớp vào ngữ cảnh (dòng `[fix-and-learn]`):
+dùng luôn kết quả đó thay cho bước 1–2.
 
 ## Quy trình
 
-### 0. Trước khi build/test: phòng ngừa
-Nếu có `.fix-and-learn/rules.md`, đọc và làm theo các quy tắc liên quan trước khi chạy build/test.
-Đây là những lỗi đã gặp ít nhất 3 lần; làm trước vài bước rẻ hơn nhiều so với sửa lại.
+**0. Phòng ngừa.** Có `.fix-and-learn/rules.md` thì đọc và làm theo quy tắc liên quan trước khi build/test.
 
-### 1. Tái hiện và lưu output lỗi
-Chạy đúng lệnh bị lỗi (build/test/type-check), lưu toàn bộ output vào `.fix-and-learn/last-error.txt`
-của dự án, ví dụ `mkdir -p .fix-and-learn && npm test 2>&1 | tee .fix-and-learn/last-error.txt`.
-Dùng file trong dự án chứ không dùng `/tmp/err.txt`: nhiều phiên chạy song song sẽ ghi đè lên nhau,
-và bài học sẽ nhận nhầm thông báo lỗi của dự án khác. Script tự thêm file này vào `.gitignore` của kho.
-Cần output thật để so khớp và để biết khi nào đã sửa xong. Chưa tìm được lệnh test thì xem
-`package.json`, `pyproject.toml`, `Makefile`, cấu hình CI.
+**1. Tái hiện.** Chạy đúng lệnh lỗi, lưu output vào file trong dự án (không dùng `/tmp`, phiên song song
+ghi đè nhau): `mkdir -p .fix-and-learn && <lệnh> 2>&1 | tee .fix-and-learn/last-error.txt`.
+Chưa biết lệnh test thì xem `package.json`, `pyproject.toml`, `Makefile`, cấu hình CI.
 
-### 2. Tra kho bài học
-```bash
-$L find --file .fix-and-learn/last-error.txt
-```
-- **Khớp ≥ 0.8 và tin cậy ≥ 0.6**: đọc bài học, kiểm tra phần "Chẩn đoán nhanh" có đúng với tình huống
-  hiện tại không, rồi áp dụng "Cách sửa". Bỏ qua các hướng trong "Đã thử nhưng không hiệu quả".
-- **Khớp hoặc tin cậy thấp hơn**: coi là gợi ý, dùng làm giả thuyết đầu tiên ở bước 3.
-- **Không khớp**: lỗi mới, sang bước 3.
+**2. Tra kho.** `$L find --file .fix-and-learn/last-error.txt`
+- Khớp ≥ 0.8 và tin cậy ≥ 0.6: kiểm tra "Chẩn đoán nhanh" có đúng tình huống không, rồi áp dụng
+  "Cách sửa"; tránh các hướng trong "Đã thử nhưng không hiệu quả".
+- Thấp hơn: coi là giả thuyết đầu tiên cho bước 3. Không khớp: lỗi mới.
+Bài học chỉ là giả thuyết mạnh: cùng thông báo có thể khác nguyên nhân, luôn kiểm chứng ở bước 4.
 
-Lỗi cũ có thể khác nguyên nhân dù thông báo giống nhau, nên bài học chỉ là giả thuyết mạnh,
-không phải đáp án: luôn kiểm chứng ở bước 4.
+**3. Gỡ lỗi.** Khoanh vùng (`git diff`, `git log -5`, môi trường hay code), kiểm tra từng giả thuyết bằng
+bằng chứng, tìm **nguyên nhân gốc**, sửa bằng thay đổi nhỏ nhất.
 
-### 3. Gỡ lỗi mới (theo quy trình /debug)
-1. **Khoanh vùng**: lỗi ở file/hàm nào; thay đổi gần đây (`git diff`, `git log -5`); lỗi môi trường hay lỗi code.
-2. **Chẩn đoán**: nêu giả thuyết, kiểm tra từng cái bằng bằng chứng (đọc code, chạy thử, in giá trị).
-   Tìm **nguyên nhân gốc**, không dừng ở triệu chứng.
-3. **Sửa**: thay đổi nhỏ nhất đúng nguyên nhân gốc.
+**4. Chạy lại và tự tối ưu.** Chạy lại đúng lệnh ở bước 1, rồi toàn bộ test liên quan. Còn lỗi thì lặp
+tối đa **5 vòng**: đọc output mới (lỗi khác là tiến triển, tra lại kho), ghi cách vừa thử và vì sao hỏng,
+đổi giả thuyết. Sau 5 vòng: dừng, hoàn tác thay đổi vô ích, báo người dùng điều đã loại trừ và cần gì thêm.
 
-### 4. Chạy lại test và tự tối ưu
-Chạy lại **đúng lệnh ở bước 1**, rồi chạy toàn bộ test liên quan để chắc không làm hỏng chỗ khác.
+**Không gian lận test**: không xóa/skip/comment test, không nới assertion, không nuốt lỗi, không sửa file
+test trừ khi chính test sai (khi đó nói rõ vì sao). Thêm test mới thì được. Test qua mà lỗi còn thì bài học sai.
 
-Nếu vẫn lỗi, tự lặp lại, tối đa **5 vòng**:
-1. Đọc output mới. Lỗi khác trước thì đó là tiến triển: tra lại kho (bước 2) với output mới.
-2. Ghi lại cách vừa thử và vì sao không được, để không thử lại.
-3. Đổi giả thuyết, sửa tiếp.
+**5. Ghi bài học** (luôn ghi, kể cả lỗi nhỏ). Đã dùng bài học có sẵn: `$L record --id <id> --result success|failure --note "..."`.
+Lỗi mới: `$L new --id ... --category ... --error-file .fix-and-learn/last-error.txt --cause ... --fix ... --prevent ...`.
+Tham số đầy đủ và cách viết bài học tốt: `references/ghi-bai-hoc.md`.
 
-Sau 5 vòng vẫn lỗi: dừng, hoàn tác các thay đổi không giúp gì, báo người dùng các giả thuyết đã loại trừ
-và điều cần họ cung cấp. Dừng đúng lúc tốt hơn sửa mò làm hỏng thêm code.
+**6. Nâng thành quy tắc.** `$L promote` (gặp ≥ 3 lần, tin cậy ≥ 0.8 → `rules.md`).
 
-**Không bao giờ làm test qua bằng cách gian lận**: không xóa, skip, comment test; không nới assertion
-cho khớp kết quả sai; không bắt và nuốt lỗi; không sửa file test trừ khi chính test viết sai
-(khi đó nói rõ với người dùng vì sao test sai). Test qua mà lỗi vẫn còn thì bài học ghi lại sẽ sai,
-và lần sau skill học theo cái sai đó.
-
-### 5. Ghi bài học
-Sau khi test qua, luôn ghi lại, kể cả lỗi nhỏ: đó là cách skill tốt lên.
-
-**Đã dùng một bài học có sẵn:**
-```bash
-$L record --id <id> --result success              # cách sửa đúng
-$L record --id <id> --result failure --note "..."  # khớp nhưng nguyên nhân khác: ghi lý do
-```
-Nếu bài học sai vì nhận diện chưa đủ, sửa phần "Chẩn đoán nhanh" của nó để phân biệt hai trường hợp,
-rồi tạo bài học mới cho nguyên nhân thật.
-
-**Lỗi mới:**
-```bash
-$L new --id <ten-ngan-mo-ta-loi> --category <build|test|dependency|type|runtime|config|env|tool|logic> \
-  --error-file .fix-and-learn/last-error.txt \
-  --symptom "triệu chứng người dùng thấy" \
-  --cause "nguyên nhân gốc" \
-  --fix "cách sửa, đủ cụ thể để làm lại được" \
-  --diagnose "dấu hiệu phân biệt lỗi này với lỗi khác cùng thông báo" \
-  --prevent "việc làm trước để không gặp lại" \
-  --tried "các hướng đã thử không được"
-```
-Viết bài học cho người (hoặc Claude) chưa từng thấy lỗi này: cụ thể, có lệnh, có tên file.
-Viết tổng quát hóa vừa phải: "chạy migrate trước build" tốt hơn "chạy migrate ngày 8/12".
-
-Phần `--prevent` trả lời câu: **làm gì để không gặp lại?** Ưu tiên theo thứ tự: test hoặc kiểm tra
-tự động trong code > bước trong script build > ghi chú quy trình. Nếu thực sự không phòng được thì ghi
-"không phòng được" kèm lý do.
-
-Nếu có thể thêm test hồi quy cho lỗi logic ngay bây giờ, hãy thêm: đó là phòng ngừa mạnh nhất.
-
-### 6. Nâng thành quy tắc
-```bash
-$L promote
-```
-Bài học đã gặp ≥ 3 lần và tin cậy ≥ 0.8 được tự động thêm vào `.fix-and-learn/rules.md`.
-Lần sau bước 0 sẽ làm theo nó. Bài học chỉ gặp một lần thì chưa đủ để thành quy tắc, vì có thể là trùng hợp.
-
-### 7. Báo cáo
-Kết thúc bằng một đoạn ngắn:
-```
-Lỗi: <signature>
-Nguyên nhân: <nguyên nhân gốc>
-Đã sửa: <thay đổi, file>
-Kiểm chứng: <lệnh test> → qua (<số vòng> vòng)
-Bài học: <mới: id | đã dùng: id (tin cậy x → y)>
-Phòng ngừa: <đề xuất / đã thêm quy tắc / đã thêm test>
-```
+**7. Báo cáo** ngắn theo mẫu trong `references/ghi-bai-hoc.md`: lỗi, nguyên nhân, đã sửa, kiểm chứng,
+bài học, phòng ngừa.
 
 ## Lưu ý
-- `.fix-and-learn/` nên được commit vào git để cả nhóm dùng chung bài học và có thể quay lại bản cũ.
-- Không ghi token, mật khẩu, khóa API vào bài học. Output lỗi hay chứa chúng: xóa trước khi ghi.
-- Lệnh khác của script: `$L list` (xem kho), `$L normalize --file ...` (xem signature).
-- Kiến thức chung về repo (cách chạy, quy ước code) để trong CLAUDE.md; skill này chỉ lưu bài học về lỗi.
+- Commit `.fix-and-learn/` để cả nhóm dùng chung (file tạm đã được tự đưa vào `.gitignore`).
+- Không ghi token, mật khẩu, khóa API vào bài học.
+- Kiến thức chung về repo để trong CLAUDE.md; skill này chỉ lưu bài học về lỗi.

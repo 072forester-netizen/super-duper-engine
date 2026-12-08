@@ -186,11 +186,13 @@ Kiểm thử Cổng A (skill-studio) cho v0.1.0: chi tiết ở [docs/eval-repor
 Có skill 95% so với 54% không skill; nhưng skill ít tự bật (1/10). **Đã dừng chạy thử tự động theo yêu cầu
 (tốn token)**; khi cần dùng thì gọi `/fix-and-learn`. Chạy lại kiểm thử chỉ khi người dùng yêu cầu.
 
+rc3 bù cho việc ít tự bật bằng hook (`scripts/hook_lookup.py`, cấu hình trong `.claude/settings.json`): lệnh build/test lỗi → tự tra bài học; sửa xong chưa ghi → hook Stop nhắc một lần. Chỉ kiểm bằng unit test. Bước tiếp theo: người dùng thử trên dự án thật (Cổng B).
+
 | Giai đoạn | Thời gian | Nội dung | Tiêu chí hoàn thành |
 |-----------|-----------|----------|----------------------|
 | **0. Chuẩn bị eval** ✅ | 0.5 ngày | Nhiệm vụ đã chốt (sửa lỗi). Viết 5 tình huống eval theo định dạng skill-studio: 3 lỗi lặp lại (đo có nhận ra và sửa nhanh không), 1 lỗi mới (đo quy trình /debug), 1 tình huống có thể phòng ngừa (đo có chặn trước không) | Có `evals/` |
 | **1. MVP** ✅ (chờ chạy thật) | 1 ngày | `SKILL.md`; cuối mỗi lần sửa lỗi, agent ghi lesson theo mẫu 5.2 (thay cho revise-claude-md trong phạm vi nhiệm vụ) | Sau 5 lần sửa lỗi có ≥ 3 lesson hữu ích |
-| **2. Tự động hóa** 🟡 | 1–2 ngày | ✅ chuẩn hóa lỗi, tra kho (`lessons.py find`). Còn: log từng lần chạy, nhắc ghi bài học tự động; gắn vào Stop hook bằng update-config | Lỗi đã biết được nhận ra tự động; lesson sinh tự động sau mỗi lần |
+| **2. Tự động hóa** 🟡 | 1–2 ngày | ✅ chuẩn hóa lỗi, tra kho (`lessons.py find`), hook tự tra khi build/test lỗi, hook Stop nhắc ghi bài học. Còn: log từng lần chạy | Lỗi đã biết được nhận ra tự động; lesson sinh tự động sau mỗi lần |
 | **3. Hợp nhất & đề xuất quy tắc** 🟡 | 2 ngày | ✅ confidence, `promote` sinh rules.md. Còn: gộp bài học trùng, decay | Kho lesson không trùng; có đề xuất rule |
 | **4. Nối với skill-studio** | 0.5–1 ngày | Chuyển đề xuất playbook sang skill-studio để test, so sánh bản và duyệt | Mỗi thay đổi playbook có số liệu eval và chữ "duyệt" |
 | **5. Mở rộng** | tùy | Truy hồi bằng embedding, nhiều skill dùng chung kho lesson, theo dõi tiến bộ qua phiên bản | — |
