@@ -58,6 +58,40 @@ class TestSignature(unittest.TestCase):
     def test_empty(self):
         self.assertEqual(lessons.signature("\n\n"), "")
 
+    # Dòng tóm tắt không được làm signature: nếu không, một bài học khớp mọi lỗi cùng công cụ.
+    def test_unittest_summary_skipped(self):
+        text = ("ERROR: test_load (tests.test_cfg.T)\n" + "-" * 20 + "\nTraceback (most recent call last):\n"
+                '  File "/p/tests/test_cfg.py", line 4, in test_load\n'
+                "KeyError: 'port'\n\nRan 3 tests in 0.002s\n\nFAILED (errors=1)\n")
+        self.assertEqual(lessons.signature(text), "KeyError: 'port'")
+
+    def test_harness_exit_code_prefix_skipped(self):
+        self.assertEqual(lessons.signature("Exit code 1\n\nFAILED (errors=1)"), "FAILED (errors=1)")
+        self.assertEqual(lessons.signature("Exit code 2\nsrc/a.ts(3,1): error TS2304: Cannot find name 'x'."),
+                         "<path>/a.ts(<n>): error TS2304: Cannot find name 'x'.")
+
+    def test_pytest_e_line(self):
+        text = ("=================================== FAILURES ===================================\n"
+                "    def test_total():\n>       assert total([1, 2]) == 4\n"
+                "E       AssertionError: assert 3 == 4\n"
+                "========================= 1 failed, 2 passed in 0.05s =========================\n")
+        self.assertEqual(lessons.signature(text), "AssertionError: assert 3 == 4")
+
+    def test_jest_summary_skipped(self):
+        text = ("FAIL src/sum.test.js\n  ● sum adds\n    TypeError: sum is not a function\n"
+                "Test Suites: 1 failed, 1 total\nTests:       1 failed, 1 total\n")
+        self.assertEqual(lessons.signature(text), "TypeError: sum is not a function")
+
+    def test_npm_and_ci_noise_skipped(self):
+        text = ("npm ERR! code ELIFECYCLE\nnpm ERR! errno 1\n"
+                "Error: Process completed with exit code 1.\n"
+                "src/x.ts(1,8): error TS2307: Cannot find module './y'.\n")
+        self.assertIn("TS2307", lessons.signature(text))
+
+    def test_make_summary_skipped(self):
+        text = "gcc -c a.c\na.c:3:5: error: unknown type name 'foo'\nmake: *** [Makefile:4: a.o] Error 1\n"
+        self.assertEqual(lessons.signature(text), "a.c:<n>: error: unknown type name 'foo'")
+
 
 class TestConfidence(unittest.TestCase):
     def test_laplace(self):
@@ -140,6 +174,27 @@ class TestStoreCommands(unittest.TestCase):
         run("--store", self.store, "list")
         gi = (Path(self.store) / ".gitignore").read_text(encoding="utf-8").splitlines()
         self.assertEqual(gi.count("last-error.txt"), 1)
+
+    def test_stats_from_log(self):
+        self.new()
+        rc, out = run("--store", self.store, "stats")
+        self.assertEqual(rc, 0)
+        self.assertIn("Bài học mới: 1", out)
+        for _ in range(2):
+            lessons.log_event(Path(self.store), {"event": "fail", "signature": "Boom: x", "matched": []})
+        lessons.log_event(Path(self.store), {"event": "fail", "signature": "s", "matched": ["missing-dep"]})
+        run("--store", self.store, "record", "--id", "missing-dep", "--result", "success")
+        rc, out = run("--store", self.store, "stats")
+        self.assertIn("hook bắt được: 3; có bài học khớp: 1 (33%)", out)
+        self.assertIn("2×  Boom: x", out)
+        self.assertIn("đúng 1, sai 0", out)
+        gi = (Path(self.store) / ".gitignore").read_text(encoding="utf-8").splitlines()
+        self.assertIn("log.jsonl", gi)
+
+    def test_stats_empty(self):
+        rc, out = run("--store", self.store, "stats")
+        self.assertEqual(rc, 0)
+        self.assertIn("Chưa có dữ liệu", out)
 
     def test_duplicate_id_rejected(self):
         self.new()

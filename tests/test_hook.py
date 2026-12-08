@@ -70,6 +70,31 @@ class TestHook(unittest.TestCase):
         self.assertEqual(out["hookSpecificOutput"]["hookEventName"], "PostToolUse")
         self.assertIn("missing-dep", out["hookSpecificOutput"]["additionalContext"])
 
+    def test_pipe_hides_exit_code_but_failure_detected(self):
+        self.add_lesson()
+        payload = {"hook_event_name": "PostToolUse", "session_id": "s1", "tool_name": "Bash",
+                   "tool_input": {"command": "pytest -q 2>&1 | tail -20"},
+                   "tool_response": {"stdout": ERR + "1 failed in 0.1s", "stderr": ""}}
+        out = self.hook(payload)
+        self.assertIn("missing-dep", out["hookSpecificOutput"]["additionalContext"])
+
+    def test_passing_output_with_word_error_is_silent(self):
+        payload = {"hook_event_name": "PostToolUse", "session_id": "s1", "tool_name": "Bash",
+                   "tool_input": {"command": "npm test"},
+                   "tool_response": {"stdout": "✓ handles error case\n12 passed", "stderr": ""}}
+        self.assertIsNone(self.hook(payload))
+
+    def test_log_records_fail_fixed_remind(self):
+        self.add_lesson()
+        self.hook(self.fail())
+        self.hook(self.ok())
+        self.hook({"session_id": "s1"}, "stop")  # bài học có trước lỗi → vẫn nhắc
+        events = [json.loads(l)["event"] for l in (self.store / "log.jsonl").read_text(encoding="utf-8").splitlines()]
+        self.assertEqual(events, ["new", "fail", "fixed", "remind"])
+        rec = json.loads((self.store / "log.jsonl").read_text(encoding="utf-8").splitlines()[1])
+        self.assertEqual(rec["matched"], ["missing-dep"])
+        self.assertEqual(rec["tool"], "python")
+
     def test_non_build_command_is_silent(self):
         self.assertIsNone(self.hook(self.fail(cmd="ls missing-dir")))
         self.assertFalse(self.store.exists())

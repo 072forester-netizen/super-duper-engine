@@ -5,14 +5,14 @@ description: 'Use when the user wants a concrete error in their project fixed, a
 
 # Fix and Learn
 
-**Phiên bản skill:** 0.1.0
+**Phiên bản skill:** 0.1.1-rc1
 
 Sửa lỗi code/build/test, rồi ghi bài học để lần sau sửa ngay, hoặc không gặp lại.
 Dữ liệu nằm trong dự án: `.fix-and-learn/lessons/<id>.md` (mỗi file một mẫu lỗi) và
 `.fix-and-learn/rules.md` (quy tắc phòng ngừa, tự sinh). Mọi thao tác qua `$L` =
 `python3 <thư mục skill này>/scripts/lessons.py` (Python 3, không cần cài gì).
 
-Nếu dự án bật hook của skill, khi một lệnh build/test lỗi hook đã tự lưu output vào
+Hook bật bằng `python3 <thư mục skill>/scripts/install.py` (chạy trong dự án). Khi đã bật, lệnh build/test lỗi thì hook tự lưu output vào
 `.fix-and-learn/last-error.txt` và đưa bài học khớp vào ngữ cảnh (dòng `[fix-and-learn]`):
 dùng luôn kết quả đó thay cho bước 1–2.
 
@@ -52,4 +52,5 @@ bài học, phòng ngừa.
 ## Lưu ý
 - Commit `.fix-and-learn/` để cả nhóm dùng chung (file tạm đã được tự đưa vào `.gitignore`).
 - Không ghi token, mật khẩu, khóa API vào bài học.
+- Người dùng hỏi skill có hiệu quả không: `$L stats` (tỉ lệ khớp, lỗi lặp lại chưa có bài học).
 - Kiến thức chung về repo để trong CLAUDE.md; skill này chỉ lưu bài học về lỗi.

@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.1.1] — chưa phát hành
+
+- rc1: signature bỏ qua dòng tóm tắt của test runner/build tool (`FAILED (errors=1)`, `Tests: 1 failed`, `Exit code 1`, `npm ERR! code`, `make: *** ... Error 1`, `Process completed with exit code`…) và đọc được dòng `E   XxxError:` của pytest. Trước đây một bài học có thể lấy dòng tóm tắt làm signature và khớp với mọi lỗi cùng công cụ (phát hiện khi chạy hook thật).
+- rc1: hook nhận ra lỗi cả khi lệnh có ống dẫn làm mất mã thoát (`pytest | tail` trả 0) nhờ dấu hiệu lỗi rõ ràng trong output; output có chữ "error" nhưng test qua thì không báo nhầm.
+- rc1: `scripts/install.py` bật/gỡ hook cho một dự án bằng một lệnh (`--local`, `--uninstall`, `--dry-run`), giữ nguyên cấu hình khác, chạy lại nhiều lần không sao. Gói ZIP nay tự cài được hook.
+- rc1: ghi log `.fix-and-learn/log.jsonl` (lỗi hook bắt, có khớp không, đã sửa, đã nhắc, bài học mới/dùng lại; không commit) và lệnh `lessons.py stats` để đo hiệu quả.
+
 ## [v0.1.0] — 2026-12-08
 
 - Duyệt bởi người dùng sau 3 vòng rc (Cổng B). Cổng A chưa đạt hết: tỷ lệ tự bật 1/10, bù bằng hook từ rc3.

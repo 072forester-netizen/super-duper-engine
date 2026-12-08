@@ -36,7 +36,8 @@ Bài học gặp ≥ 3 lần và tin cậy ≥ 0.8 được thêm vào `.fix-and
 Gặp một lần chưa đủ: có thể là trùng hợp.
 
 ## Lệnh khác
-`$L list` (xem kho), `$L normalize --file ...` (xem signature).
+`$L list` (xem kho), `$L normalize --file ...` (xem signature), `$L stats` (đo hiệu quả từ `log.jsonl`:
+tỉ lệ lỗi có bài học khớp, tỉ lệ bài học đúng, lỗi lặp lại chưa có bài học → nên ghi ngay).
 
 ## Mẫu báo cáo cuối
 ```

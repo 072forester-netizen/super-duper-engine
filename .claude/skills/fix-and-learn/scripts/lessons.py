@@ -9,6 +9,7 @@ Chỉ dùng thư viện chuẩn của Python. Các lệnh:
   record      Ghi kết quả áp dụng một bài học (thành công / thất bại).
   promote     Nâng bài học đủ ngưỡng thành quy tắc phòng ngừa trong rules.md.
   list        Liệt kê bài học.
+  stats       Đo hiệu quả (tỉ lệ khớp, lỗi lặp lại chưa có bài học) từ log.jsonl.
 
 Kho mặc định: <gốc git của thư mục hiện tại>/.fix-and-learn/
 Đổi bằng --store hoặc biến môi trường FIX_LEARN_STORE.
@@ -17,6 +18,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as _dt
+import json
 import os
 import re
 import subprocess
@@ -53,7 +55,40 @@ def lessons_dir(store: Path) -> Path:
 
 
 # Tệp tạm, không commit: output lỗi gần nhất và dấu "có lỗi chưa ghi bài học" của hook.
-IGNORED = ("last-error.txt", ".pending.json")
+IGNORED = ("last-error.txt", ".pending.json", "log.jsonl")
+LOG_MAX_BYTES = 512_000
+LOG_KEEP_LINES = 2000
+
+
+def log_event(store: Path, event: dict) -> None:
+    """Ghi một dòng vào log.jsonl (để đo hiệu quả bằng `stats`). Không bao giờ làm hỏng lệnh chính."""
+    try:
+        if not store.is_dir():
+            return
+        log = store / "log.jsonl"
+        rec = {"ts": _dt.datetime.now().isoformat(timespec="seconds"), **event}
+        with log.open("a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+        if log.stat().st_size > LOG_MAX_BYTES:
+            keep = log.read_text(encoding="utf-8").splitlines()[-LOG_KEEP_LINES:]
+            log.write_text("\n".join(keep) + "\n", encoding="utf-8")
+    except OSError:
+        pass
+
+
+def read_log(store: Path) -> list[dict]:
+    log = store / "log.jsonl"
+    if not log.exists():
+        return []
+    out = []
+    for line in log.read_text(encoding="utf-8", errors="replace").splitlines():
+        try:
+            rec = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(rec, dict):
+            out.append(rec)
+    return out
 
 
 def ensure_gitignore(store: Path) -> None:
@@ -80,6 +115,27 @@ _ERRORISH = re.compile(
     re.IGNORECASE,
 )
 _NOISE_LINE = re.compile(r"^\s*(at |File \"|Traceback \(most recent|\^+$|-+$|=+$|npm ERR! (A complete log|\s*$))")
+
+# Dòng tóm tắt của test runner / build tool: báo "có lỗi" nhưng không nói lỗi gì.
+# Lấy chúng làm signature thì một bài học sẽ khớp với mọi lỗi cùng công cụ.
+_SUMMARY = re.compile(
+    r"^\s*("
+    r"(FAILED|ERROR|OK)\s*\((errors|failures|skipped)=|Ran \d+ tests?\b"            # unittest
+    r"|Tests?:\s.*\b(failed|passed)\b|Test (Suites|Files):|Snapshots:|Time:"         # jest / vitest
+    r"|=+ .*\b(failed|errors?|passed)\b.* =+$|short test summary"                     # pytest
+    r"|Exit code \d+|Process finished with exit code|(Error: )?Process completed with exit code"
+    r"|(Error: )?Command failed|error Command failed with exit code|.*\bELIFECYCLE\b"
+    r"|npm (ERR!|error) (code|errno|path|command|syscall|signal|Lifecycle|Failed at|This is probably|A complete log)"
+    r"|error: script \S+ exited with code|error: Recipe .* failed"
+    r"|make(\[\d+\])?: \*\*\*.*Error \d+"
+    r"|BUILD FAILED|FAILURE: Build failed|\[ERROR\] (BUILD FAILURE|Failed to execute goal|-> \[Help)"
+    r"|Found \d+ errors?\b|\d+ errors? generated|error: could not compile|error: aborting due to"
+    r"|FAIL(\s+\S+\s+[\d.]+s)?\s*$|ok\s+\S+\s+[\d.]+s"                              # go test
+    r"|(error|ERROR):?\s*$"
+    r")",
+    re.IGNORECASE,
+)
+_TYPED = re.compile(r"^\s*(E\s+)?([\w.]*(Error|Exception|Failure)|error(\[\w+\])?|fatal)\s*:", re.I)
 
 _SUBS = [
     (re.compile(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b", re.I), "<id>"),
@@ -116,11 +172,13 @@ def signature(text: str) -> str:
     lines = [l for l in lines if l.strip() and not _NOISE_LINE.match(l)]
     if not lines:
         return ""
-    typed = [l for l in lines if re.match(r"^\s*([\w.]*(Error|Exception|Failure)|error(\[\w+\])?|fatal)\s*:", l, re.I)]
+    # Bỏ dòng tóm tắt; nếu chỉ còn dòng tóm tắt thì đành dùng chúng.
+    lines = [l for l in lines if not _SUMMARY.match(l)] or lines
+    typed = [l for l in lines if _TYPED.match(l)]
     if typed:
-        # Python in lỗi chính ở cuối traceback; tsc/gcc/rustc in lỗi đầu tiên là chính.
+        # Python in lỗi chính ở cuối traceback; tsc/gcc/rustc/pytest in lỗi đầu tiên là chính.
         pick = typed[-1] if any(l.lstrip().startswith("Traceback") for l in text.splitlines()) else typed[0]
-        return normalize_line(pick)
+        return normalize_line(re.sub(r"^\s*E\s+", "", pick))
     for l in lines:
         if _ERRORISH.search(l):
             return normalize_line(l)
@@ -362,6 +420,7 @@ def cmd_new(args) -> int:
         ),
         encoding="utf-8",
     )
+    log_event(store, {"event": "new", "id": lid, "signature": sig or ""})
     print(path)
     return 0
 
@@ -387,6 +446,7 @@ def cmd_record(args) -> int:
     if args.note:
         with l["_path"].open("a", encoding="utf-8") as f:
             f.write(f"- {today()} ({args.result}): {args.note}\n")
+    log_event(store, {"event": "record", "id": args.id, "result": args.result})
     print(f"{args.id}: gặp {seen}, sửa được {ok}, tin cậy {upd['confidence']:.2f}")
     if args.result == "success" and seen >= PROMOTE_MIN_SEEN and upd["confidence"] >= PROMOTE_MIN_CONFIDENCE \
             and l.get("prevention_status") != "applied":
@@ -442,6 +502,39 @@ def cmd_list(args) -> int:
     return 0
 
 
+def cmd_stats(args) -> int:
+    from collections import Counter
+    store = store_dir(args.store)
+    log = read_log(store)
+    if not log:
+        print(f"Chưa có dữ liệu: {store / 'log.jsonl'} (hook ghi log khi lệnh build/test lỗi).")
+        return 0
+    ev = Counter(r.get("event") for r in log)
+    fails = [r for r in log if r.get("event") == "fail"]
+    matched = [r for r in fails if r.get("matched")]
+    recs = [r for r in log if r.get("event") == "record"]
+    ok = sum(1 for r in recs if r.get("result") == "success")
+    pct = lambda a, b: f"{100 * a / b:.0f}%" if b else "-"
+    print(f"Khoảng thời gian: {log[0].get('ts', '?')} → {log[-1].get('ts', '?')}")
+    print(f"Lỗi build/test hook bắt được: {len(fails)}; có bài học khớp: {len(matched)} ({pct(len(matched), len(fails))})")
+    print(f"Lỗi được sửa xanh trong cùng phiên: {ev['fixed']}; hook nhắc ghi bài học: {ev['remind']}")
+    print(f"Bài học mới: {ev['new']}; dùng lại: {len(recs)} (đúng {ok}, sai {len(recs) - ok}; tỉ lệ đúng {pct(ok, len(recs))})")
+
+    known = {str(l.get("signature") or "") for l in all_lessons(store)}
+    unmatched = Counter(r.get("signature") or "" for r in fails if not r.get("matched"))
+    repeat = [(n, sig) for sig, n in unmatched.most_common() if n >= 2 and sig and sig not in known]
+    if repeat:
+        print("\nLỗi lặp lại mà chưa có bài học (nên ghi):")
+        for n, sig in repeat[: args.top]:
+            print(f"  {n:>3}×  {sig}")
+    used = Counter(i for r in fails for i in (r.get("matched") or []))
+    if used:
+        print("\nBài học được gợi ý nhiều nhất:")
+        for i, n in used.most_common(args.top):
+            print(f"  {n:>3}×  {i}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--store", help="thư mục kho (mặc định .fix-and-learn ở gốc git)")
@@ -489,6 +582,10 @@ def main(argv: list[str] | None = None) -> int:
 
     sp = sub.add_parser("list", help="liệt kê bài học")
     sp.set_defaults(fn=cmd_list)
+
+    sp = sub.add_parser("stats", help="đo hiệu quả từ log.jsonl")
+    sp.add_argument("--top", type=int, default=5)
+    sp.set_defaults(fn=cmd_stats)
 
     args = p.parse_args(argv)
     rc = args.fn(args)

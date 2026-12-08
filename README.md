@@ -23,9 +23,25 @@ Skill không phải lúc nào cũng tự bật. Hook bù cho việc đó mà kh�
 - Lỗi đó đã được sửa (lệnh build/test chạy lại xanh) mà chưa ghi bài học → khi Claude định dừng,
   hook nhắc ghi bài học, chỉ một lần.
 
-Repo này đã bật sẵn trong `.claude/settings.json`. Để dùng cho dự án khác, chép khối `hooks` trong
-file đó vào `.claude/settings.json` của dự án; nếu skill nằm ở `~/.claude/skills/` thì đổi đường dẫn
-thành `$HOME/.claude/skills/fix-and-learn/scripts/hook_lookup.py`. Xem hoặc tắt bằng `/hooks`.
+Repo này đã bật sẵn trong `.claude/settings.json`. Bật cho dự án khác (chạy trong thư mục dự án):
+
+```bash
+python3 ~/.claude/skills/fix-and-learn/scripts/install.py            # ghi .claude/settings.json (commit được)
+python3 ~/.claude/skills/fix-and-learn/scripts/install.py --local    # chỉ máy này
+python3 ~/.claude/skills/fix-and-learn/scripts/install.py --uninstall
+```
+
+Script giữ nguyên các cấu hình khác và chạy lại nhiều lần cũng không sao. Xem hoặc tắt hook bằng `/hooks`.
+
+### Đo hiệu quả
+
+Hook ghi log vào `.fix-and-learn/log.jsonl` (không commit). Xem tổng hợp:
+
+```bash
+python3 ~/.claude/skills/fix-and-learn/scripts/lessons.py stats
+```
+
+Gồm: số lỗi build/test, bao nhiêu % có bài học khớp, tỉ lệ bài học đúng, và các lỗi lặp lại mà chưa có bài học.
 
 ## Cách hoạt động
 
@@ -40,7 +56,7 @@ Nên commit thư mục `.fix-and-learn/` của mỗi dự án để cả nhóm d
 ## Phát triển
 
 ```bash
-python3 -m unittest discover -s tests          # unit test cho lessons.py và hook_lookup.py
+python3 -m unittest discover -s tests          # unit test cho lessons.py, hook_lookup.py, install.py
 ```
 
 Bộ kiểm thử hành vi của skill nằm ở `.claude/skills/fix-and-learn/evals/` (5 tình huống, định dạng

@@ -191,10 +191,13 @@ rc3 bù cho việc ít tự bật bằng hook (`scripts/hook_lookup.py`, cấu h
 **v0.1.0 đã phát hành ngày 2026-12-08** (người dùng duyệt ở Cổng B sau 3 vòng rc). Gói cài: `releases/fix-and-learn-v0.1.0.zip`.
 
 Lộ trình cho bản sau (v0.2.0):
-- Ghi log từng lần chạy (lệnh, số vòng, bài học dùng) để đo chỉ số ở mục 9.
-- Gộp bài học trùng và giảm dần độ tin cậy của bài học lâu không gặp (decay).
+- ~~Ghi log từng lần chạy để đo chỉ số ở mục 9~~ → làm ở v0.1.1 (`log.jsonl`, `lessons.py stats`).
+- ~~Đưa cấu hình hook vào gói cài~~ → làm ở v0.1.1 (`scripts/install.py`).
+- Gộp bài học trùng và giảm dần độ tin cậy của bài học lâu không gặp (decay): làm khi kho có ≥ 20 bài học thật.
 - Đo lại tỷ lệ tự bật trên tập kiểm tra, chỉ khi người dùng yêu cầu (tốn token).
-- Đưa đoạn cấu hình hook vào gói cài để không phải chép tay.
+
+**v0.1.1 (rc1, chưa phát hành):** sửa signature lấy nhầm dòng tóm tắt (lỗi thật, phát hiện khi chạy hook), hook nhận lỗi qua ống dẫn,
+`install.py`, log + `stats`. Kiểm bằng 43 unit test, không chạy model.
 
 | Giai đoạn | Thời gian | Nội dung | Tiêu chí hoàn thành |
 |-----------|-----------|----------|----------------------|

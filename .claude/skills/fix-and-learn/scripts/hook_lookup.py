@@ -43,6 +43,15 @@ BUILD_TEST = re.compile(
 )
 
 
+FAIL_MARK = re.compile(
+    r"^\s*(E\s+)?([\w.]*(Error|Exception)|error(\[\w+\])?|fatal)\s*:"   # dòng lỗi có kiểu
+    r"|^\s*(FAILED|FAIL)\b|\b\d+ (failed|failing)\b|\(failures?=\d+|\(errors=\d+"
+    r"|\berror TS\d+|BUILD FAILED|BUILD FAILURE|\bELIFECYCLE\b|^Traceback \(most recent"
+    r"|Found [1-9]\d* errors?|could not compile|\*\*\*.*Error \d+",
+    re.M,
+)
+
+
 def _text(v) -> str:
     if v is None:
         return ""
@@ -73,8 +82,13 @@ def failed(data: dict, output: str) -> bool:
     code = _exit_code(resp)
     if code is not None:
         return code != 0
-    # Không biết mã thoát: coi là lỗi khi output có dòng lỗi rõ ràng.
-    return bool(re.search(r"^\s*([\w.]*(Error|Exception)|error(\[\w+\])?|FAILED|FAIL|fatal)\b[:\s]", output, re.M))
+    # Không biết mã thoát (vd. `npm test | tail` luôn trả 0): coi là lỗi khi output có dấu hiệu lỗi rõ ràng.
+    return bool(FAIL_MARK.search(output))
+
+
+def _tool_of(cmd: str) -> str:
+    m = BUILD_TEST.search(cmd)
+    return m.group(2).split()[0] if m else ""
 
 
 def _pending(store: Path) -> Path:
@@ -105,6 +119,7 @@ def on_tool(data: dict) -> None:
                 if p.get("session_id") == data.get("session_id") and not p.get("fixed"):
                     p["fixed"] = True
                     pend.write_text(json.dumps(p, ensure_ascii=False), encoding="utf-8")
+                    L.log_event(store, {"event": "fixed", "signature": p.get("signature", "")})
             except (OSError, ValueError):
                 pass
         return
@@ -119,6 +134,8 @@ def on_tool(data: dict) -> None:
                                 "time": time.time(), "fixed": False}, ensure_ascii=False), encoding="utf-8")
 
     matches = L.find_matches(store, output, HOOK_THRESHOLD)[:MAX_LESSONS]
+    L.log_event(store, {"event": "fail", "signature": sig, "tool": _tool_of(cmd),
+                        "matched": [l["id"] for _, l in matches], "top": matches[0][0] if matches else 0})
     head = (f"[fix-and-learn] Lệnh build/test vừa lỗi. Output đã lưu ở {store / 'last-error.txt'}.\n"
             f"signature: {sig}\n")
     if not matches:
@@ -154,6 +171,7 @@ def on_stop(data: dict) -> None:
     ld = L.lessons_dir(store)
     if ld.is_dir() and any(f.stat().st_mtime >= since for f in ld.glob("*.md")):
         return  # đã ghi/cập nhật bài học sau lỗi
+    L.log_event(store, {"event": "remind", "signature": p.get("signature", "")})
     print(json.dumps({
         "decision": "block",
         "reason": ("[fix-and-learn] Lỗi build/test lúc nãy đã được sửa nhưng chưa ghi bài học "
