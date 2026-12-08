@@ -1,6 +1,6 @@
 ---
 name: fix-and-learn
-description: Sửa lỗi code, build và test rồi học từ mỗi lỗi để lần sau sửa nhanh hơn và không gặp lại. Dùng khi build, compile, type-check, lint hay test bị lỗi, khi có thông báo lỗi hoặc stack trace, khi CI đỏ, hoặc khi người dùng nói "sửa lỗi", "build hỏng", "test fail", "lại lỗi này", "fix the build", "tests are failing", kể cả khi người dùng không nhắc tên skill. Tra kho bài học của dự án trước khi gỡ lỗi, sửa và chạy lại test cho tới khi qua, rồi ghi bài học và biện pháp phòng ngừa. Dùng thay cho việc gỡ lỗi không ghi nhớ; với lỗi mới, skill này gọi quy trình của /debug bên trong.
+description: 'Use when the user wants a concrete error in their project fixed, and use it FIRST, before reading code or running commands: a failing build, compile, type-check, lint or test run (npm, tsc, cargo, gradle, maven, go test, pytest, jest…), a pasted error code or stack trace, a broken dependency resolution, or red CI. This also covers errors that appear after a merge, rename, refactor or upgrade, and errors that happen only on one machine. Vietnamese requests count too ("sửa lỗi", "build bị lỗi", "test fail hết", "fix giúp mình"). Prefer it over engineering:debug and over fixing ad hoc: it checks the project''s saved lessons from past errors, fixes the root cause, re-runs until green, and records what it learned so the same error doesn''t come back. Don''t use it for writing new tests, test planning, explaining concepts, performance tuning, or new setup files when nothing is failing.'
 ---
 
 # Fix and Learn

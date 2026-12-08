@@ -182,6 +182,10 @@ Quy tắc riêng cho sửa lỗi:
 
 Trạng thái ngày 2026-12-08: **xong giai đoạn 0, 1** và phần chính của 2, 3 (tra cứu, ghi kết quả, nâng thành quy tắc).
 
+Kiểm thử Cổng A (skill-studio) cho v0.1.0: chi tiết ở [docs/eval-report.md](docs/eval-report.md).
+Có skill 95% so với 54% không skill; nhưng skill ít tự bật (1/10). **Đã dừng chạy thử tự động theo yêu cầu
+(tốn token)**; khi cần dùng thì gọi `/fix-and-learn`. Chạy lại kiểm thử chỉ khi người dùng yêu cầu.
+
 | Giai đoạn | Thời gian | Nội dung | Tiêu chí hoàn thành |
 |-----------|-----------|----------|----------------------|
 | **0. Chuẩn bị eval** ✅ | 0.5 ngày | Nhiệm vụ đã chốt (sửa lỗi). Viết 5 tình huống eval theo định dạng skill-studio: 3 lỗi lặp lại (đo có nhận ra và sửa nhanh không), 1 lỗi mới (đo quy trình /debug), 1 tình huống có thể phòng ngừa (đo có chặn trước không) | Có `evals/` |
