@@ -1,0 +1,457 @@
+{
+  "version": 1,
+  "updated": "2026-12-11",
+  "note_vi": "Giải thích ngắn cho mọi điểm ngữ pháp trong tracker.json. g14–g25 là phần ngữ pháp cấp 3 thêm ngày 11/12.",
+  "points": [
+    {
+      "id": "g01",
+      "title_vi": "的: định ngữ, cấu trúc 最…的是",
+      "pattern": "Định ngữ + 的 + danh từ · 最 + tính từ/động từ + 的 + 是…",
+      "explain_vi": "Cụm đứng trước để bổ nghĩa cho danh từ phải nối bằng 的 (ngược thứ tự tiếng Việt). Khi muốn nói 'cái … nhất là…' thì dùng 最…的是, không bỏ 的.",
+      "examples": [
+        {
+          "zh": "這是媽媽做的菜。",
+          "pinyin": "Zhè shì māma zuò de cài.",
+          "vi": "Đây là món mẹ nấu."
+        },
+        {
+          "zh": "我最喜歡的季節是秋天。",
+          "pinyin": "Wǒ zuì xǐhuān de jìjié shì qiūtiān.",
+          "vi": "Mùa tôi thích nhất là mùa thu."
+        }
+      ]
+    },
+    {
+      "id": "g02",
+      "title_vi": "Dấu 、 khi liệt kê",
+      "pattern": "A、B和C",
+      "explain_vi": "Dấu 、 nối các mục cùng loại trong một danh sách. Dấu ， dùng để ngắt các vế câu. Mục cuối thường nối bằng 和.",
+      "examples": [
+        {
+          "zh": "我買了蘋果、香蕉和葡萄。",
+          "pinyin": "Wǒ mǎi le píngguǒ, xiāngjiāo hàn pútáo.",
+          "vi": "Tôi mua táo, chuối và nho."
+        },
+        {
+          "zh": "他會說中文、英文和越南話。",
+          "pinyin": "Tā huì shuō Zhōngwén, Yīngwén hàn Yuènánhuà.",
+          "vi": "Anh ấy biết nói tiếng Trung, tiếng Anh và tiếng Việt."
+        }
+      ]
+    },
+    {
+      "id": "g03",
+      "title_vi": "了: dùng thừa và dùng sai",
+      "pattern": "V + 了 + (số lượng) + tân ngữ · Câu + 了 (thay đổi)",
+      "explain_vi": "了 sau động từ: hành động đã xong, thường có tân ngữ cụ thể. 了 cuối câu: tình hình đã thay đổi. Không dùng 了 cho thói quen trong quá khứ, sau 沒, hay với 是, 在, 喜歡.",
+      "examples": [
+        {
+          "zh": "我昨天買了一本書。",
+          "pinyin": "Wǒ zuótiān mǎi le yì běn shū.",
+          "vi": "Hôm qua tôi đã mua một quyển sách."
+        },
+        {
+          "zh": "我以前常常去那裡。",
+          "pinyin": "Wǒ yǐqián chángcháng qù nàlǐ.",
+          "vi": "Trước đây tôi thường đến đó (không dùng 了)."
+        }
+      ]
+    },
+    {
+      "id": "g04",
+      "title_vi": "二 hay 兩",
+      "pattern": "兩 + lượng từ · 二 khi đếm số, số thứ tự",
+      "explain_vi": "Trước lượng từ dùng 兩 (兩個, 兩本). Khi đếm số, đọc số điện thoại, số thứ tự, tháng ngày và số lớn hơn 10 thì dùng 二 (十二, 第二, 二月).",
+      "examples": [
+        {
+          "zh": "我有兩個哥哥。",
+          "pinyin": "Wǒ yǒu liǎng ge gēge.",
+          "vi": "Tôi có hai anh trai."
+        },
+        {
+          "zh": "今天是二月十二號。",
+          "pinyin": "Jīntiān shì èryuè shí'èr hào.",
+          "vi": "Hôm nay là ngày 12 tháng 2."
+        }
+      ]
+    },
+    {
+      "id": "g05",
+      "title_vi": "為了: trật tự câu chỉ mục đích",
+      "pattern": "為了 + mục đích，(chủ ngữ) + hành động",
+      "explain_vi": "Vế 為了 (để…) đặt ở đầu câu, hành động đứng sau. Không đặt 為了 ở cuối câu như tiếng Việt.",
+      "examples": [
+        {
+          "zh": "為了考TOCFL，我每天學兩個小時。",
+          "pinyin": "Wèile kǎo TOCFL, wǒ měitiān xué liǎng ge xiǎoshí.",
+          "vi": "Để thi TOCFL, mỗi ngày tôi học hai tiếng."
+        },
+        {
+          "zh": "為了省錢，他每天自己做飯。",
+          "pinyin": "Wèile shěng qián, tā měitiān zìjǐ zuò fàn.",
+          "vi": "Để tiết kiệm tiền, ngày nào anh ấy cũng tự nấu ăn."
+        }
+      ]
+    },
+    {
+      "id": "g06",
+      "title_vi": "Câu chữ 把",
+      "pattern": "S + 把 + tân ngữ + V + thành phần khác",
+      "explain_vi": "Dùng 把 khi muốn nói mình làm gì với một vật cụ thể và kết quả ra sao. Sau động từ phải có thêm 了, bổ ngữ kết quả hoặc hướng, không để động từ đứng một mình.",
+      "examples": [
+        {
+          "zh": "請把門關上。",
+          "pinyin": "Qǐng bǎ mén guān shàng.",
+          "vi": "Làm ơn đóng cửa lại."
+        },
+        {
+          "zh": "我把功課寫完了。",
+          "pinyin": "Wǒ bǎ gōngkè xiě wán le.",
+          "vi": "Tôi đã làm xong bài tập."
+        }
+      ]
+    },
+    {
+      "id": "g07",
+      "title_vi": "So sánh: 比, 更, 一點",
+      "pattern": "A 比 B + tính từ (+ 一點/多了) · A 比 B 更 + tính từ",
+      "explain_vi": "Sau 比 không dùng 很 hay 非常. Muốn nói hơn một chút thì thêm 一點 sau tính từ, hơn nhiều thì thêm 多了. 更 nghĩa là 'còn … hơn'.",
+      "examples": [
+        {
+          "zh": "今天比昨天冷一點。",
+          "pinyin": "Jīntiān bǐ zuótiān lěng yìdiǎn.",
+          "vi": "Hôm nay lạnh hơn hôm qua một chút."
+        },
+        {
+          "zh": "他比我高多了。",
+          "pinyin": "Tā bǐ wǒ gāo duō le.",
+          "vi": "Anh ấy cao hơn tôi nhiều."
+        }
+      ]
+    },
+    {
+      "id": "g08",
+      "title_vi": "Trật tự: thời gian, nơi chốn đứng trước động từ",
+      "pattern": "S + thời gian + nơi chốn + V + O",
+      "explain_vi": "Thời gian và nơi chốn đứng trước động từ. Thời gian đi từ lớn đến nhỏ: năm, tháng, ngày, buổi, giờ (今天早上七點).",
+      "examples": [
+        {
+          "zh": "我今天早上七點在學校上課。",
+          "pinyin": "Wǒ jīntiān zǎoshàng qī diǎn zài xuéxiào shàng kè.",
+          "vi": "Sáng nay 7 giờ tôi học ở trường."
+        },
+        {
+          "zh": "他每天晚上在圖書館看書。",
+          "pinyin": "Tā měitiān wǎnshàng zài túshūguǎn kàn shū.",
+          "vi": "Tối nào anh ấy cũng đọc sách ở thư viện."
+        }
+      ]
+    },
+    {
+      "id": "g09",
+      "title_vi": "Bổ ngữ trình độ 得",
+      "pattern": "V + 得 + (很) + tính từ · (V) + O + V + 得 + tính từ",
+      "explain_vi": "Nhận xét một hành động làm thế nào. Nếu có tân ngữ thì lặp lại động từ: 說中文說得很好, hoặc bỏ động từ đầu: 中文說得很好.",
+      "examples": [
+        {
+          "zh": "他跑得很快。",
+          "pinyin": "Tā pǎo de hěn kuài.",
+          "vi": "Anh ấy chạy rất nhanh."
+        },
+        {
+          "zh": "她中文說得很流利。",
+          "pinyin": "Tā Zhōngwén shuō de hěn liúlì.",
+          "vi": "Cô ấy nói tiếng Trung rất lưu loát."
+        }
+      ]
+    },
+    {
+      "id": "g10",
+      "title_vi": "才 và 就",
+      "pattern": "Thời gian + 就 + V (了) · Thời gian + 才 + V",
+      "explain_vi": "就: sớm, nhanh, dễ hơn mong đợi (thường có 了). 才: muộn, chậm, khó hơn mong đợi (không dùng 了).",
+      "examples": [
+        {
+          "zh": "他八點就來了。",
+          "pinyin": "Tā bā diǎn jiù lái le.",
+          "vi": "Mới 8 giờ anh ấy đã đến rồi."
+        },
+        {
+          "zh": "他十點才來。",
+          "pinyin": "Tā shí diǎn cái lái.",
+          "vi": "10 giờ anh ấy mới đến."
+        }
+      ]
+    },
+    {
+      "id": "g11",
+      "title_vi": "再, 又, 還",
+      "pattern": "再 + V (sẽ lặp lại) · 又 + V + 了 (đã lặp lại) · 還 (vẫn, còn)",
+      "explain_vi": "再: làm lại trong tương lai. 又: lại xảy ra rồi (thường không hài lòng). 還: vẫn còn, hoặc còn muốn làm thêm.",
+      "examples": [
+        {
+          "zh": "今天太晚了，明天再來吧。",
+          "pinyin": "Jīntiān tài wǎn le, míngtiān zài lái ba.",
+          "vi": "Hôm nay muộn quá, mai lại đến nhé."
+        },
+        {
+          "zh": "他昨天又遲到了。",
+          "pinyin": "Tā zuótiān yòu chídào le.",
+          "vi": "Hôm qua anh ấy lại đến muộn."
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "title_vi": "Cấu trúc 是…的",
+      "pattern": "S + 是 + thời gian/cách thức/nơi chốn + V + 的",
+      "explain_vi": "Nhấn mạnh khi nào, bằng cách nào, ở đâu của một việc đã xảy ra. Người nghe đã biết việc đó xảy ra rồi.",
+      "examples": [
+        {
+          "zh": "我是去年來台灣的。",
+          "pinyin": "Wǒ shì qùnián lái Táiwān de.",
+          "vi": "Tôi sang Đài Loan năm ngoái."
+        },
+        {
+          "zh": "你是怎麼來的？我是坐捷運來的。",
+          "pinyin": "Nǐ shì zěnme lái de? Wǒ shì zuò jiéyùn lái de.",
+          "vi": "Bạn đến bằng gì? Tôi đi tàu điện ngầm."
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "title_vi": "Lượng từ: 條, 張, 件, 隻, 塊",
+      "pattern": "Số + lượng từ + danh từ",
+      "explain_vi": "條: vật dài (cá, đường, quần, khăn). 張: vật phẳng (giấy, vé, bàn, giường). 件: áo, việc. 隻: con vật nhỏ, một chiếc trong đôi. 塊: miếng, cục, và đồng tiền (khẩu ngữ).",
+      "examples": [
+        {
+          "zh": "我晚上吃了一條炸魚。",
+          "pinyin": "Wǒ wǎnshàng chī le yì tiáo zhá yú.",
+          "vi": "Tối tôi ăn một con cá chiên."
+        },
+        {
+          "zh": "我想買兩張電影票。",
+          "pinyin": "Wǒ xiǎng mǎi liǎng zhāng diànyǐng piào.",
+          "vi": "Tôi muốn mua hai vé xem phim."
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "title_vi": "雖然…但是/可是",
+      "pattern": "雖然 A，但是/可是 B",
+      "explain_vi": "Tuy A nhưng B. Có 雖然 thì vế sau dùng 但是 hoặc 可是 (có thể thêm 還是). Không ghép 雖然 với 所以.",
+      "examples": [
+        {
+          "zh": "雖然下雨，但是我們還是去爬山了。",
+          "pinyin": "Suīrán xià yǔ, dànshì wǒmen háishì qù pá shān le.",
+          "vi": "Tuy trời mưa nhưng chúng tôi vẫn đi leo núi."
+        },
+        {
+          "zh": "這家餐廳雖然不大，可是菜很好吃。",
+          "pinyin": "Zhè jiā cāntīng suīrán bú dà, kěshì cài hěn hǎochī.",
+          "vi": "Nhà hàng này tuy không lớn nhưng đồ ăn rất ngon."
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "title_vi": "不但…而且/還",
+      "pattern": "S + 不但 A，而且/還 B",
+      "explain_vi": "Không những A mà còn B. Nếu hai vế cùng chủ ngữ thì chủ ngữ đứng trước 不但.",
+      "examples": [
+        {
+          "zh": "他不但會說中文，而且說得很流利。",
+          "pinyin": "Tā búdàn huì shuō Zhōngwén, érqiě shuō de hěn liúlì.",
+          "vi": "Anh ấy không những biết nói tiếng Trung mà còn nói rất lưu loát."
+        },
+        {
+          "zh": "這件衣服不但便宜，而且很好看。",
+          "pinyin": "Zhè jiàn yīfú búdàn piányí, érqiě hěn hǎokàn.",
+          "vi": "Cái áo này không những rẻ mà còn đẹp."
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "title_vi": "一…就",
+      "pattern": "(S) + 一 + V1，(S) + 就 + V2",
+      "explain_vi": "Vừa… là…, hễ… là…. 一 và 就 đều đứng ngay trước động từ.",
+      "examples": [
+        {
+          "zh": "我一到家就洗澡。",
+          "pinyin": "Wǒ yí dào jiā jiù xǐ zǎo.",
+          "vi": "Tôi vừa về đến nhà là đi tắm."
+        },
+        {
+          "zh": "他一喝酒，臉就紅。",
+          "pinyin": "Tā yì hē jiǔ, liǎn jiù hóng.",
+          "vi": "Hễ anh ấy uống rượu là mặt đỏ lên."
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "title_vi": "越來越 / 越…越",
+      "pattern": "S + 越來越 + tính từ · 越 A 越 B",
+      "explain_vi": "越來越: ngày càng. 越 A 越 B: càng A càng B. Sau 越來越 không thêm 很 hay 非常.",
+      "examples": [
+        {
+          "zh": "天氣越來越冷了。",
+          "pinyin": "Tiānqì yuè lái yuè lěng le.",
+          "vi": "Trời ngày càng lạnh."
+        },
+        {
+          "zh": "中文越學越有意思。",
+          "pinyin": "Zhōngwén yuè xué yuè yǒu yìsi.",
+          "vi": "Tiếng Trung càng học càng thú vị."
+        }
+      ]
+    },
+    {
+      "id": "g18",
+      "title_vi": "除了…以外",
+      "pattern": "除了 A 以外，都… (trừ A) · 除了 A 以外，還/也… (ngoài A ra)",
+      "explain_vi": "Đi với 都: trừ A ra, tất cả đều…. Đi với 還 hoặc 也: ngoài A ra còn có thêm….",
+      "examples": [
+        {
+          "zh": "除了星期天以外，我每天都要上課。",
+          "pinyin": "Chúle xīngqítiān yǐwài, wǒ měitiān dōu yào shàng kè.",
+          "vi": "Trừ Chủ nhật, ngày nào tôi cũng phải đi học."
+        },
+        {
+          "zh": "除了中文以外，我還會說英文。",
+          "pinyin": "Chúle Zhōngwén yǐwài, wǒ hái huì shuō Yīngwén.",
+          "vi": "Ngoài tiếng Trung ra, tôi còn biết nói tiếng Anh."
+        }
+      ]
+    },
+    {
+      "id": "g19",
+      "title_vi": "連…都/也",
+      "pattern": "連 + từ cần nhấn mạnh + 都/也 + V",
+      "explain_vi": "Đến cả… cũng…. Dùng để nhấn mạnh một trường hợp bất ngờ. 都 hoặc 也 bắt buộc phải có.",
+      "examples": [
+        {
+          "zh": "他忙得連飯都沒時間吃。",
+          "pinyin": "Tā máng de lián fàn dōu méi shíjiān chī.",
+          "vi": "Anh ấy bận đến mức cơm cũng không có thời gian ăn."
+        },
+        {
+          "zh": "這個字連老師也不認識。",
+          "pinyin": "Zhè ge zì lián lǎoshī yě bú rènshì.",
+          "vi": "Chữ này đến thầy giáo cũng không biết."
+        }
+      ]
+    },
+    {
+      "id": "g20",
+      "title_vi": "Câu bị động 被",
+      "pattern": "Vật/người + 被 + (người làm) + V + thành phần khác",
+      "explain_vi": "Thường dùng cho chuyện không may. Sau động từ phải có thêm 了, bổ ngữ kết quả hoặc hướng, không để động từ đứng trơ.",
+      "examples": [
+        {
+          "zh": "我的腳踏車被偷了。",
+          "pinyin": "Wǒ de jiǎotàchē bèi tōu le.",
+          "vi": "Xe đạp của tôi bị trộm rồi."
+        },
+        {
+          "zh": "蛋糕被弟弟吃完了。",
+          "pinyin": "Dàngāo bèi dìdi chī wán le.",
+          "vi": "Bánh kem bị em trai ăn hết rồi."
+        }
+      ]
+    },
+    {
+      "id": "g21",
+      "title_vi": "Bổ ngữ kết quả 完, 到, 好, 懂",
+      "pattern": "V + 完/到/好/懂 (+ 了) · 沒 + V + 完/到",
+      "explain_vi": "完: xong. 到: đạt được, tìm thấy. 好: làm xong và ổn thỏa. 懂: hiểu. Phủ định dùng 沒, và khi đã có 沒 thì bỏ 了.",
+      "examples": [
+        {
+          "zh": "我看完這本書了。",
+          "pinyin": "Wǒ kàn wán zhè běn shū le.",
+          "vi": "Tôi đọc xong quyển sách này rồi."
+        },
+        {
+          "zh": "你找到鑰匙了嗎？",
+          "pinyin": "Nǐ zhǎo dào yàoshi le ma?",
+          "vi": "Bạn tìm thấy chìa khóa chưa?"
+        }
+      ]
+    },
+    {
+      "id": "g22",
+      "title_vi": "Bổ ngữ khả năng V得/V不",
+      "pattern": "V + 得/不 + 完/懂/到/動/清楚…",
+      "explain_vi": "Nói có làm được hay không: 聽得懂 (nghe hiểu được), 聽不懂 (nghe không hiểu). Không nói 不能聽懂.",
+      "examples": [
+        {
+          "zh": "黑板上的字太小，我看不清楚。",
+          "pinyin": "Hēibǎn shàng de zì tài xiǎo, wǒ kàn bù qīngchǔ.",
+          "vi": "Chữ trên bảng nhỏ quá, tôi nhìn không rõ."
+        },
+        {
+          "zh": "這麼多菜，你吃得完嗎？",
+          "pinyin": "Zhème duō cài, nǐ chī de wán ma?",
+          "vi": "Nhiều món thế này, bạn ăn hết được không?"
+        }
+      ]
+    },
+    {
+      "id": "g23",
+      "title_vi": "只要…就 / 只有…才",
+      "pattern": "只要 A，就 B · 只有 A，才 B",
+      "explain_vi": "只要…就: chỉ cần A là B (điều kiện đủ, dễ). 只有…才: chỉ có A thì mới B (điều kiện bắt buộc). Không ghép chéo 只要 với 才.",
+      "examples": [
+        {
+          "zh": "只要每天練習，你就會進步。",
+          "pinyin": "Zhǐyào měitiān liànxí, nǐ jiù huì jìnbù.",
+          "vi": "Chỉ cần luyện tập mỗi ngày là bạn sẽ tiến bộ."
+        },
+        {
+          "zh": "只有多聽多說，才能學好中文。",
+          "pinyin": "Zhǐyǒu duō tīng duō shuō, cái néng xué hǎo Zhōngwén.",
+          "vi": "Chỉ có nghe nhiều nói nhiều mới học giỏi tiếng Trung."
+        }
+      ]
+    },
+    {
+      "id": "g24",
+      "title_vi": "著: trạng thái kéo dài",
+      "pattern": "V + 著 (+ O) · V1 + 著 + V2 · Nơi chốn + V + 著 + vật",
+      "explain_vi": "著 chỉ trạng thái đang tiếp diễn (門開著), cách làm việc khác (站著吃), hoặc vật đang ở đâu (牆上掛著…). 著 đứng ngay sau động từ.",
+      "examples": [
+        {
+          "zh": "門開著，外面很吵。",
+          "pinyin": "Mén kāi zhe, wàimiàn hěn chǎo.",
+          "vi": "Cửa đang mở, bên ngoài ồn lắm."
+        },
+        {
+          "zh": "他笑著說：「沒關係。」",
+          "pinyin": "Tā xiào zhe shuō: \"Méi guānxi.\"",
+          "vi": "Anh ấy cười nói: \"Không sao.\""
+        }
+      ]
+    },
+    {
+      "id": "g25",
+      "title_vi": "過: kinh nghiệm",
+      "pattern": "V + 過 (+ O) · 沒(有) + V + 過",
+      "explain_vi": "Đã từng làm gì. Phủ định là 沒(有) + V + 過, không thêm 了.",
+      "examples": [
+        {
+          "zh": "我去過日本兩次。",
+          "pinyin": "Wǒ qù guò Rìběn liǎng cì.",
+          "vi": "Tôi đã từng đi Nhật hai lần."
+        },
+        {
+          "zh": "你吃過臭豆腐嗎？",
+          "pinyin": "Nǐ chī guò chòudòufu ma?",
+          "vi": "Bạn ăn đậu phụ thối bao giờ chưa?"
+        }
+      ]
+    }
+  ]
+}

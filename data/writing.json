@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "types": {
     "fill": "Điền vào chỗ trống ___",
     "fix": "Sửa câu sai",
@@ -484,6 +484,541 @@
           "answer": "我是二〇二四年來台灣的。",
           "answer_pinyin": "Wǒ shì èr líng èr sì nián lái Táiwān de.",
           "explain_vi": "Nhấn mạnh thời gian của việc đã xảy ra → 是 + thời gian + động từ + 的."
+        }
+      ]
+    },
+    {
+      "id": "w13",
+      "grammar_id": "g14",
+      "title_vi": "雖然…但是/可是",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w13-1",
+          "type": "fill",
+          "prompt": "雖然很累，___我還是去上晚自習。",
+          "answer": "但是",
+          "answer_pinyin": "Suīrán hěn lèi, dànshì wǒ háishì qù shàng wǎnzìxí.",
+          "explain_vi": "雖然 đi với 但是 hoặc 可是.",
+          "alt": [
+            "可是"
+          ]
+        },
+        {
+          "id": "w13-2",
+          "type": "fill",
+          "prompt": "___他是台灣人，但是他不太會說台語。",
+          "answer": "雖然",
+          "answer_pinyin": "Suīrán tā shì Táiwān rén, dànshì tā bú tài huì shuō Táiyǔ.",
+          "explain_vi": "Vế sau có 但是 nên vế trước dùng 雖然."
+        },
+        {
+          "id": "w13-3",
+          "type": "fix",
+          "prompt": "雖然天氣很冷，所以我穿了很多衣服。",
+          "answer": "因為天氣很冷，所以我穿了很多衣服。",
+          "answer_pinyin": "Yīnwèi tiānqì hěn lěng, suǒyǐ wǒ chuān le hěn duō yīfú.",
+          "explain_vi": "Đây là quan hệ nguyên nhân, kết quả: 因為…所以. 雖然 không đi với 所以."
+        },
+        {
+          "id": "w13-4",
+          "type": "translate",
+          "prompt": "Tuy tiếng Trung khó nhưng tôi rất thích học.",
+          "answer": "雖然中文很難，但是我很喜歡學。",
+          "answer_pinyin": "Suīrán Zhōngwén hěn nán, dànshì wǒ hěn xǐhuān xué.",
+          "explain_vi": "雖然 A，但是 B. Có thể thay 但是 bằng 可是.",
+          "alt": [
+            "雖然中文很難，可是我很喜歡學。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w14",
+      "grammar_id": "g15",
+      "title_vi": "不但…而且/還",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w14-1",
+          "type": "fill",
+          "prompt": "捷運不但快，___很方便。",
+          "answer": "而且",
+          "answer_pinyin": "Jiéyùn búdàn kuài, érqiě hěn fāngbiàn.",
+          "explain_vi": "不但 A，而且 B.",
+          "alt": [
+            "還"
+          ]
+        },
+        {
+          "id": "w14-2",
+          "type": "fill",
+          "prompt": "她___會彈鋼琴，而且還會唱歌。",
+          "answer": "不但",
+          "answer_pinyin": "Tā búdàn huì tán gāngqín, érqiě hái huì chàng gē.",
+          "explain_vi": "Vế sau có 而且 nên vế trước dùng 不但."
+        },
+        {
+          "id": "w14-3",
+          "type": "fix",
+          "prompt": "不但他會做飯，而且會洗衣服。",
+          "answer": "他不但會做飯，而且會洗衣服。",
+          "answer_pinyin": "Tā búdàn huì zuò fàn, érqiě huì xǐ yīfú.",
+          "explain_vi": "Hai vế cùng một chủ ngữ thì chủ ngữ phải đứng trước 不但."
+        },
+        {
+          "id": "w14-4",
+          "type": "translate",
+          "prompt": "Căn phòng này không những rộng mà còn rẻ.",
+          "answer": "這個房間不但很大，而且很便宜。",
+          "answer_pinyin": "Zhè ge fángjiān búdàn hěn dà, érqiě hěn piányí.",
+          "explain_vi": "'Rộng' của phòng thường nói là 大.",
+          "alt": [
+            "這間房間不但很大，而且很便宜。",
+            "這個房間不但大，而且便宜。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w15",
+      "grammar_id": "g16",
+      "title_vi": "一…就",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w15-1",
+          "type": "fill",
+          "prompt": "我一下課___去打工。",
+          "answer": "就",
+          "answer_pinyin": "Wǒ yí xià kè jiù qù dǎgōng.",
+          "explain_vi": "一 V1 就 V2: vừa tan học là đi làm thêm."
+        },
+        {
+          "id": "w15-2",
+          "type": "fill",
+          "prompt": "老師___說，我就懂了。",
+          "answer": "一",
+          "answer_pinyin": "Lǎoshī yì shuō, wǒ jiù dǒng le.",
+          "explain_vi": "Vế sau có 就 nên vế trước dùng 一 + động từ."
+        },
+        {
+          "id": "w15-3",
+          "type": "fix",
+          "prompt": "我就一到家打電話給你。",
+          "answer": "我一到家就打電話給你。",
+          "answer_pinyin": "Wǒ yí dào jiā jiù dǎ diànhuà gěi nǐ.",
+          "explain_vi": "一 đứng trước động từ thứ nhất, 就 đứng trước động từ thứ hai."
+        },
+        {
+          "id": "w15-4",
+          "type": "translate",
+          "prompt": "Hễ trời lạnh là tôi bị cảm.",
+          "answer": "天氣一冷，我就感冒。",
+          "answer_pinyin": "Tiānqì yì lěng, wǒ jiù gǎnmào.",
+          "explain_vi": "一 cũng đứng được trước tính từ: 天氣一冷.",
+          "alt": [
+            "天氣一冷我就感冒。",
+            "一冷我就感冒。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w16",
+      "grammar_id": "g17",
+      "title_vi": "越來越 / 越…越",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w16-1",
+          "type": "fill",
+          "prompt": "你的中文___來越好了。",
+          "answer": "越",
+          "answer_pinyin": "Nǐ de Zhōngwén yuè lái yuè hǎo le.",
+          "explain_vi": "越來越 + tính từ: ngày càng tốt."
+        },
+        {
+          "id": "w16-2",
+          "type": "fill",
+          "prompt": "雨越下___大。",
+          "answer": "越",
+          "answer_pinyin": "Yǔ yuè xià yuè dà.",
+          "explain_vi": "越 A 越 B: mưa càng lúc càng to."
+        },
+        {
+          "id": "w16-3",
+          "type": "fix",
+          "prompt": "他越來越很胖。",
+          "answer": "他越來越胖。",
+          "answer_pinyin": "Tā yuè lái yuè pàng.",
+          "explain_vi": "Sau 越來越 không thêm 很."
+        },
+        {
+          "id": "w16-4",
+          "type": "translate",
+          "prompt": "Càng nghe càng hiểu.",
+          "answer": "越聽越懂。",
+          "answer_pinyin": "Yuè tīng yuè dǒng.",
+          "explain_vi": "越 + V1 + 越 + V2.",
+          "alt": [
+            "我越聽越懂。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w17",
+      "grammar_id": "g18",
+      "title_vi": "除了…以外",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w17-1",
+          "type": "fill",
+          "prompt": "除了咖啡以外，我___喜歡喝茶。",
+          "answer": "還",
+          "answer_pinyin": "Chúle kāfēi yǐwài, wǒ hái xǐhuān hē chá.",
+          "explain_vi": "Ngoài cà phê ra còn thích trà: dùng 還 hoặc 也.",
+          "alt": [
+            "也"
+          ]
+        },
+        {
+          "id": "w17-2",
+          "type": "fill",
+          "prompt": "___小王以外，大家都去了。",
+          "answer": "除了",
+          "answer_pinyin": "Chúle Xiǎo Wáng yǐwài, dàjiā dōu qù le.",
+          "explain_vi": "除了…以外，都…: trừ Tiểu Vương ra, ai cũng đi."
+        },
+        {
+          "id": "w17-3",
+          "type": "fix",
+          "prompt": "除了他以外，大家也來了。",
+          "answer": "除了他以外，大家都來了。",
+          "answer_pinyin": "Chúle tā yǐwài, dàjiā dōu lái le.",
+          "explain_vi": "Ý 'trừ anh ấy ra, mọi người đều đến' phải dùng 都."
+        },
+        {
+          "id": "w17-4",
+          "type": "translate",
+          "prompt": "Ngoài tiếng Việt ra, tôi còn biết nói tiếng Trung.",
+          "answer": "除了越南話以外，我還會說中文。",
+          "answer_pinyin": "Chúle Yuènánhuà yǐwài, wǒ hái huì shuō Zhōngwén.",
+          "explain_vi": "Ngoài… ra còn…: 除了…以外，還….",
+          "alt": [
+            "除了越南語以外，我還會說中文。",
+            "除了越南文以外，我還會說中文。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w18",
+      "grammar_id": "g19",
+      "title_vi": "連…都/也",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w18-1",
+          "type": "fill",
+          "prompt": "我太累了，連話___不想說。",
+          "answer": "都",
+          "answer_pinyin": "Wǒ tài lèi le, lián huà dōu bù xiǎng shuō.",
+          "explain_vi": "連…都/也 + phủ định.",
+          "alt": [
+            "也"
+          ]
+        },
+        {
+          "id": "w18-2",
+          "type": "fill",
+          "prompt": "___小孩子都知道這件事。",
+          "answer": "連",
+          "answer_pinyin": "Lián xiǎo háizi dōu zhīdào zhè jiàn shì.",
+          "explain_vi": "Đến cả trẻ con cũng biết: 連…都."
+        },
+        {
+          "id": "w18-3",
+          "type": "fix",
+          "prompt": "他連一句中文不會說。",
+          "answer": "他連一句中文都不會說。",
+          "answer_pinyin": "Tā lián yí jù Zhōngwén dōu bú huì shuō.",
+          "explain_vi": "Có 連 thì phải có 都 hoặc 也."
+        },
+        {
+          "id": "w18-4",
+          "type": "translate",
+          "prompt": "Đến cả tên của cô ấy tôi cũng quên rồi.",
+          "answer": "我連她的名字都忘了。",
+          "answer_pinyin": "Wǒ lián tā de míngzi dōu wàng le.",
+          "explain_vi": "連 + tân ngữ được nhấn mạnh + 都 + V.",
+          "alt": [
+            "我連她的名字也忘了。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w19",
+      "grammar_id": "g20",
+      "title_vi": "Câu bị động 被",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w19-1",
+          "type": "fill",
+          "prompt": "我的手機___媽媽拿走了。",
+          "answer": "被",
+          "answer_pinyin": "Wǒ de shǒujī bèi māma ná zǒu le.",
+          "explain_vi": "Điện thoại bị mẹ lấy đi: 被 + người làm + V."
+        },
+        {
+          "id": "w19-2",
+          "type": "fill",
+          "prompt": "那本書被他借___了。",
+          "answer": "走",
+          "answer_pinyin": "Nà běn shū bèi tā jiè zǒu le.",
+          "explain_vi": "Sau động từ cần bổ ngữ: 借走 (mượn đi mất)."
+        },
+        {
+          "id": "w19-3",
+          "type": "fix",
+          "prompt": "我的錢包被偷。",
+          "answer": "我的錢包被偷了。",
+          "answer_pinyin": "Wǒ de qiánbāo bèi tōu le.",
+          "explain_vi": "Câu 被 không để động từ đứng trơ, cần thêm 了 hoặc bổ ngữ."
+        },
+        {
+          "id": "w19-4",
+          "type": "translate",
+          "prompt": "Áo của tôi bị mưa làm ướt rồi.",
+          "answer": "我的衣服被雨淋濕了。",
+          "answer_pinyin": "Wǒ de yīfú bèi yǔ lín shī le.",
+          "explain_vi": "淋濕: dầm mưa ướt. Người làm ở đây là 雨.",
+          "alt": [
+            "我的衣服被雨弄濕了。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w20",
+      "grammar_id": "g21",
+      "title_vi": "Bổ ngữ kết quả 完, 到, 好, 懂",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w20-1",
+          "type": "fill",
+          "prompt": "老師說的話你聽___了嗎？",
+          "answer": "懂",
+          "answer_pinyin": "Lǎoshī shuō de huà nǐ tīng dǒng le ma?",
+          "explain_vi": "聽懂: nghe hiểu."
+        },
+        {
+          "id": "w20-2",
+          "type": "fill",
+          "prompt": "準備___了嗎？我們走吧。",
+          "answer": "好",
+          "answer_pinyin": "Zhǔnbèi hǎo le ma? Wǒmen zǒu ba.",
+          "explain_vi": "準備好: chuẩn bị xong xuôi."
+        },
+        {
+          "id": "w20-3",
+          "type": "fix",
+          "prompt": "我沒找到了我的鑰匙。",
+          "answer": "我沒找到我的鑰匙。",
+          "answer_pinyin": "Wǒ méi zhǎo dào wǒ de yàoshi.",
+          "explain_vi": "Đã có 沒 thì bỏ 了."
+        },
+        {
+          "id": "w20-4",
+          "type": "translate",
+          "prompt": "Tôi đã làm xong bài tập rồi.",
+          "answer": "我做完功課了。",
+          "answer_pinyin": "Wǒ zuò wán gōngkè le.",
+          "explain_vi": "Ở Đài Loan bài tập về nhà thường gọi là 功課.",
+          "alt": [
+            "我寫完功課了。",
+            "我做完作業了。",
+            "我寫完作業了。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w21",
+      "grammar_id": "g22",
+      "title_vi": "Bổ ngữ khả năng V得/V不",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w21-1",
+          "type": "fill",
+          "prompt": "他說得太快，我聽___懂。",
+          "answer": "不",
+          "answer_pinyin": "Tā shuō de tài kuài, wǒ tīng bù dǒng.",
+          "explain_vi": "聽不懂: nghe không hiểu được."
+        },
+        {
+          "id": "w21-2",
+          "type": "fill",
+          "prompt": "這個箱子不重，我拿___動。",
+          "answer": "得",
+          "answer_pinyin": "Zhè ge xiāngzi bú zhòng, wǒ ná de dòng.",
+          "explain_vi": "拿得動: cầm nổi."
+        },
+        {
+          "id": "w21-3",
+          "type": "fix",
+          "prompt": "我不能聽懂他的話。",
+          "answer": "我聽不懂他的話。",
+          "answer_pinyin": "Wǒ tīng bù dǒng tā de huà.",
+          "explain_vi": "Không làm được do khả năng thì dùng V不 + kết quả, không dùng 不能."
+        },
+        {
+          "id": "w21-4",
+          "type": "translate",
+          "prompt": "Nhiều việc như vậy, hôm nay làm không xong.",
+          "answer": "這麼多工作，今天做不完。",
+          "answer_pinyin": "Zhème duō gōngzuò, jīntiān zuò bù wán.",
+          "explain_vi": "做不完: làm không xong.",
+          "alt": [
+            "這麼多事，今天做不完。",
+            "這麼多工作，今天做不完了。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w22",
+      "grammar_id": "g23",
+      "title_vi": "只要…就 / 只有…才",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w22-1",
+          "type": "fill",
+          "prompt": "只要你有空，___來找我。",
+          "answer": "就",
+          "answer_pinyin": "Zhǐyào nǐ yǒu kòng, jiù lái zhǎo wǒ.",
+          "explain_vi": "只要…就."
+        },
+        {
+          "id": "w22-2",
+          "type": "fill",
+          "prompt": "只有多聽多說，___能學好中文。",
+          "answer": "才",
+          "answer_pinyin": "Zhǐyǒu duō tīng duō shuō, cái néng xué hǎo Zhōngwén.",
+          "explain_vi": "只有…才."
+        },
+        {
+          "id": "w22-3",
+          "type": "fix",
+          "prompt": "只要你去，我才去。",
+          "answer": "只要你去，我就去。",
+          "answer_pinyin": "Zhǐyào nǐ qù, wǒ jiù qù.",
+          "explain_vi": "只要 đi với 就. Nếu muốn nói 'chỉ khi bạn đi tôi mới đi' thì dùng 只有你去，我才去."
+        },
+        {
+          "id": "w22-4",
+          "type": "translate",
+          "prompt": "Chỉ cần không mưa là chúng ta đi leo núi.",
+          "answer": "只要不下雨，我們就去爬山。",
+          "answer_pinyin": "Zhǐyào bú xià yǔ, wǒmen jiù qù pá shān.",
+          "explain_vi": "只要 A，就 B.",
+          "alt": [
+            "只要不下雨，我們就去爬山吧。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w23",
+      "grammar_id": "g24",
+      "title_vi": "著: trạng thái kéo dài",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w23-1",
+          "type": "fill",
+          "prompt": "外面下___大雨，別出去了。",
+          "answer": "著",
+          "answer_pinyin": "Wàimiàn xià zhe dà yǔ, bié chūqù le.",
+          "explain_vi": "下著: đang mưa (trạng thái kéo dài)."
+        },
+        {
+          "id": "w23-2",
+          "type": "fill",
+          "prompt": "他喜歡聽___音樂寫功課。",
+          "answer": "著",
+          "answer_pinyin": "Tā xǐhuān tīng zhe yīnyuè xiě gōngkè.",
+          "explain_vi": "V1 著 V2: vừa nghe nhạc vừa làm bài."
+        },
+        {
+          "id": "w23-3",
+          "type": "fix",
+          "prompt": "牆上掛一張地圖著。",
+          "answer": "牆上掛著一張地圖。",
+          "answer_pinyin": "Qiáng shàng guà zhe yì zhāng dìtú.",
+          "explain_vi": "著 đứng ngay sau động từ, trước tân ngữ."
+        },
+        {
+          "id": "w23-4",
+          "type": "translate",
+          "prompt": "Anh ấy đứng nói chuyện điện thoại.",
+          "answer": "他站著打電話。",
+          "answer_pinyin": "Tā zhàn zhe dǎ diànhuà.",
+          "explain_vi": "站著 + V: đứng làm gì.",
+          "alt": [
+            "他站著講電話。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w24",
+      "grammar_id": "g25",
+      "title_vi": "過: kinh nghiệm",
+      "why_vi": "Ngữ pháp cấp 3 (Band B) thường gặp trong đề TOCFL.",
+      "items": [
+        {
+          "id": "w24-1",
+          "type": "fill",
+          "prompt": "我沒去___花蓮。",
+          "answer": "過",
+          "answer_pinyin": "Wǒ méi qù guò Huālián.",
+          "explain_vi": "沒 + V + 過: chưa từng."
+        },
+        {
+          "id": "w24-2",
+          "type": "fill",
+          "prompt": "這部電影我看___三次了。",
+          "answer": "過",
+          "answer_pinyin": "Zhè bù diànyǐng wǒ kàn guò sān cì le.",
+          "explain_vi": "V + 過 + số lần."
+        },
+        {
+          "id": "w24-3",
+          "type": "fix",
+          "prompt": "我沒有去過了台南。",
+          "answer": "我沒有去過台南。",
+          "answer_pinyin": "Wǒ méiyǒu qù guò Táinán.",
+          "explain_vi": "沒有 + V + 過, không thêm 了."
+        },
+        {
+          "id": "w24-4",
+          "type": "translate",
+          "prompt": "Bạn đã từng uống trà sữa trân châu chưa?",
+          "answer": "你喝過珍珠奶茶嗎？",
+          "answer_pinyin": "Nǐ hē guò zhēnzhū nǎichá ma?",
+          "explain_vi": "V + 過 + O + 嗎?",
+          "alt": [
+            "你喝過珍奶嗎？",
+            "你有沒有喝過珍珠奶茶？"
+          ]
         }
       ]
     }

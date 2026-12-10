@@ -46,7 +46,7 @@
 
   async function init() {
     try {
-      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words'];
+      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log'];
       let res;
       try {
         res = await Promise.all(names.map(loadJSON));
@@ -69,8 +69,11 @@
     DATA.writing.sets.forEach((s) => { DATA.setById[s.id] = s; });
     DATA.scriptById = {};
     DATA.listening.scripts.forEach((s) => { DATA.scriptById[s.id] = s; });
+    DATA.gpById = {};
+    DATA.grammar.points.forEach((g) => { DATA.gpById[g.id] = g; });
 
     loadState();
+    applyChatLog();
     applySettings();
     $('#btn-pinyin').addEventListener('click', () => { S.settings.pinyin = !S.settings.pinyin; save(); applySettings(); });
     $('#btn-theme').addEventListener('click', () => {
@@ -105,7 +108,45 @@
     S.writing = S.writing || {};
     S.listening = S.listening || {};
     S.custom = S.custom || {};
+    S.chatApplied = S.chatApplied || {};
     save();
+  }
+
+  /* Claude ghi lỗi sửa trong chat vào data/chat_log.json; mỗi mục gộp vào sổ đúng một lần. */
+  function applyChatLog() {
+    const entries = (DATA.chat_log && DATA.chat_log.entries) || [];
+    let added = 0;
+    entries.forEach((e) => {
+      if (!e.id || S.chatApplied[e.id]) return;
+      const id = e.target_id || (e.kind === 'grammar' ? 'cg-' + (e.label || e.id) : 'c-' + e.hanzi);
+      if (e.kind !== 'grammar' && e.hanzi && !DATA.wordById[id] && !DATA.extra_words.words[id]) {
+        S.custom[id] = { hanzi: e.hanzi, pinyin: e.pinyin || '', meaning_vi: e.meaning_vi || '', example_zh: e.example_zh || '' };
+      }
+      const it = S.items[id] || (S.items[id] = {
+        id, kind: e.kind === 'grammar' ? 'grammar' : 'vocab', label: e.kind === 'grammar' ? e.label : e.hanzi,
+        status: 'chua_hoc', source: 'chat', first_seen: null, last_seen: null, times_seen: 0,
+        wrong_count: 0, correct_streak: 0, srs_stage: 0, next_review: null, notes: []
+      });
+      const d = e.date || today();
+      if (!it.first_seen) it.first_seen = d;
+      it.last_seen = d;
+      it.times_seen = (it.times_seen || 0) + 1;
+      if (e.result === 'new') {
+        if (it.status === 'chua_hoc') it.status = 'moi';
+      } else {
+        it.status = 'chua_vung';
+        it.wrong_count = (it.wrong_count || 0) + 1;
+        it.correct_streak = 0;
+        it.srs_stage = 0;
+      }
+      const due = addDays(d, 1);
+      if (!it.next_review || it.next_review > due) it.next_review = due;
+      it.notes = it.notes || [];
+      if (e.issue_vi) it.notes.push({ date: d, source: 'chat', issue_vi: e.issue_vi });
+      S.chatApplied[e.id] = true;
+      added++;
+    });
+    if (added) { save(); setTimeout(() => toast('Đã thêm ' + added + ' mục từ tin nhắn với Claude'), 600); }
   }
 
   function save() { store.set(STORE_KEY, JSON.stringify(S)); }
@@ -204,12 +245,29 @@
     const th = fixed ? fixed.vocab_theme_id : tid(n);
     return {
       type: 'study', date: dateStr, phase, theme: th,
-      set: fixed ? fixed.writing_set_id : 'w' + th.slice(1),
+      set: fixed ? fixed.writing_set_id : 'w' + pad((n % 24) + 1),
       listen: fixed ? fixed.listening_id : 'l' + th.slice(1)
     };
   }
 
-  function tasksFor(plan) {
+  const LITE_REVIEW = 10;
+  const LITE_WORDS = 5;
+  function liteTasks(plan) {
+    const out = [{ key: 'review', title_vi: 'Ôn ' + LITE_REVIEW + ' thẻ', detail_vi: 'Chỉ những thẻ cần nhất, phần còn lại để mai.', minutes: 2, href: '#/review' }];
+    if (plan.type === 'study') {
+      const th = DATA.themeById[plan.theme];
+      const set = DATA.setById[plan.set];
+      out.push({ key: 'new_vocab', title_vi: LITE_WORDS + ' từ mới', extra: th ? th.title_zh + ' · ' + th.title_vi : '', detail_vi: 'Lật thẻ, đọc to mỗi từ một lần.', minutes: 2, href: '#/vocab/' + plan.theme + '?cards=1&n=' + LITE_WORDS });
+      out.push({ key: 'writing', title_vi: '1 câu ngữ pháp', extra: set ? set.title_vi : '', detail_vi: 'Làm câu đầu tiên của bộ bài hôm nay.', minutes: 1, href: '#/write/' + plan.set + '?n=1' });
+    } else if (plan.type === 'mock') {
+      out.push({ key: 'mock_vocab', title_vi: 'Kiểm tra 10 từ của tuần', detail_vi: 'Trắc nghiệm nhìn chữ chọn nghĩa.', minutes: 3, href: '#/quiz/' + plan.themes.join(',') + '?n=10' });
+    }
+    return out;
+  }
+  const isLite = (d) => !!(S.days[d] && S.days[d].lite);
+
+  function tasksFor(plan, lite) {
+    if (lite === undefined ? isLite(plan.date) : lite) return liteTasks(plan);
     const tpl = DATA.schedule.weekly_template;
     if (plan.type === 'pre') {
       return [{ key: 'review', title_vi: 'Ôn thẻ đến hạn', detail_vi: plan.note, minutes: 20, href: '#/review' }];
@@ -333,6 +391,10 @@
       </div>
       ${weak ? `<a class="card row" href="#/progress" style="text-decoration:none;color:inherit;border-color:var(--bad)">
         <span class="badge chua_vung">Chưa vững</span><span class="grow">${weak} mục cần chú ý. Xem ghi chú lỗi</span><span class="go">›</span></a>` : ''}
+      <div class="card row space">
+        <span class="grow"><b>${rec.lite ? 'Đang ở chế độ 5 phút' : 'Hôm nay mệt hay bận?'}</b><br><span class="note">${rec.lite ? 'Chỉ 3 việc nhỏ. Làm xong vẫn tính là học.' : 'Chế độ 5 phút: ôn ' + LITE_REVIEW + ' thẻ, học ' + LITE_WORDS + ' từ, làm 1 câu.'}</span></span>
+        <button class="btn small ${rec.lite ? '' : 'primary'}" id="b-lite">${rec.lite ? 'Học đủ 2 giờ' : 'Bật 5 phút'}</button>
+      </div>
       <h2>Việc hôm nay · ${done}/${tasks.length}</h2>
       <div class="progress-line"><i style="width:${tasks.length ? (done / tasks.length) * 100 : 0}%"></i></div>
       ${tasks.map((x) => `
@@ -348,6 +410,7 @@
         </div>`).join('')}
       ${plan.phase ? `<h2>Mục tiêu giai đoạn</h2><div class="card"><ul class="notes">${plan.phase.goals_vi.map((g) => '<li>' + esc(g) + '</li>').join('')}</ul></div>` : ''}
     `;
+    $('#b-lite').addEventListener('click', () => { rec.lite = !rec.lite; save(); viewHome(); });
     $$('.check', app).forEach((b) => b.addEventListener('click', () => {
       const k = b.dataset.key;
       markTask(k, !rec.tasks[k]);
@@ -360,10 +423,12 @@
     if (it.kind === 'grammar') {
       const set = it.writing_set_id && DATA.setById[it.writing_set_id];
       const last = (it.notes || []).slice(-3);
+      const gp = DATA.gpById[it.id];
       return {
         front: `<div class="glabel">${esc(it.label)}</div><div class="hint">Nhớ lại quy tắc, tự đặt 1 câu đúng rồi chạm để xem ghi chú</div>`,
         back: `<div class="glabel">${esc(it.label)}</div>
-          ${set ? `<p class="note">${esc(set.why_vi || '')}</p>` : ''}
+          ${gp ? `<p class="zh" style="font-size:17px;margin:10px 0 4px">${esc(gp.pattern)}</p><p class="note" style="text-align:left">${esc(gp.explain_vi)}</p>
+            <div class="ex"><div class="zh">${esc(gp.examples[0].zh)}</div><div class="py-line">${esc(gp.examples[0].pinyin)}</div><div class="note">${esc(gp.examples[0].vi)}</div></div>` : ''}
           ${last.length ? `<ul class="notes" style="text-align:left">${last.map((n) => `<li>${esc(n.date)}: ${esc(n.issue_vi)}</li>`).join('')}</ul>` : ''}
           ${set ? `<p><a href="#/write/${set.id}">Làm bộ bài viết ${esc(set.id)} ›</a></p>` : ''}`
       };
@@ -380,12 +445,35 @@
     };
   }
 
+  /* Trắc nghiệm đọc chữ: nhìn chữ Hán, chọn nghĩa hoặc pinyin đúng trong 4 đáp án */
+  function allWordInfos() {
+    const out = DATA.vocab.words.map((w) => ({ hanzi: w.hanzi, pinyin: w.pinyin, meaning: w.meaning_vi }));
+    Object.values(DATA.extra_words.words).concat(Object.values(S.custom)).forEach((x) => {
+      if (x.meaning_vi) out.push({ hanzi: x.hanzi, pinyin: x.pinyin, meaning: x.meaning_vi });
+    });
+    return out;
+  }
+  const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  function makeQuestion(it, idx) {
+    const w = wordInfo(it.id);
+    if (!w.meaning) return null;
+    const askPinyin = S.settings.pinyin && !!w.pinyin && idx % 2 === 1;
+    const field = askPinyin ? 'pinyin' : 'meaning';
+    const pool = shuffle(allWordInfos().filter((x) => x.hanzi !== w.hanzi && x[field] && x[field] !== w[field]));
+    const wrong = [];
+    pool.forEach((x) => { if (wrong.length < 3 && !wrong.includes(x[field])) wrong.push(x[field]); });
+    const options = shuffle(wrong.concat([w[field]]));
+    return { field, options, answer: options.indexOf(w[field]) };
+  }
+
   /* mode: 'review' (chấm SRS), 'learn' (học mới), 'quiz' (kiểm tra Chủ nhật) */
   function runDeck(title, sub, ids, mode, onFinish) {
     let i = 0;
     let flipped = false;
     let right = 0;
     const wrongList = [];
+    let qz = null;      // câu trắc nghiệm của thẻ hiện tại
+    let picked = null;  // đáp án đã chọn
     function draw() {
       if (i >= ids.length) {
         app.innerHTML = `<h1>${esc(title)}</h1>
@@ -397,6 +485,10 @@
       }
       const it = S.items[ids[i]];
       const face = cardFace(it);
+      if (mode !== 'learn' && it.kind === 'vocab' && S.settings.quiz !== false) {
+        if (!qz) qz = makeQuestion(it, i);
+        if (qz) return drawQuiz(it, face);
+      }
       app.innerHTML = `
         <div class="row space"><h1>${esc(title)}</h1><span class="badge ${esc(it.status)}">${esc(stLabel(it.status))}</span></div>
         <p class="sub">${esc(sub)} · thẻ ${i + 1}/${ids.length}</p>
@@ -423,7 +515,42 @@
         save(); next();
       });
     }
-    function next() { i++; flipped = false; draw(); }
+    function drawQuiz(it, face) {
+      const w = wordInfo(it.id);
+      const done = picked !== null;
+      app.innerHTML = `
+        <div class="row space"><h1>${esc(title)}</h1><span class="badge ${esc(it.status)}">${esc(stLabel(it.status))}</span></div>
+        <p class="sub">${esc(sub)} · thẻ ${i + 1}/${ids.length}</p>
+        <div class="progress-line"><i style="width:${(i / ids.length) * 100}%"></i></div>
+        <div class="flash" id="flash" style="min-height:0;cursor:default">${done ? face.back : `<div class="big">${esc(w.hanzi)}</div><div class="hint">${qz.field === 'pinyin' ? 'Chữ này đọc là gì?' : 'Chữ này nghĩa là gì?'}</div>`}</div>
+        <div class="opts">${qz.options.map((o, oi) => {
+          let cls = '';
+          if (done) cls = oi === qz.answer ? 'right' : oi === picked ? 'wrong' : '';
+          return `<button class="opt" data-o="${oi}" ${done ? 'disabled' : ''} style="font-family:var(--ui);font-size:17px" ${cls ? `data-c="${cls}"` : ''}>${esc(o)}</button>`;
+        }).join('')}</div>
+        ${done ? `<div class="btns"><button class="btn primary" id="b-next">${picked === qz.answer ? '✓ Đúng' : '✗ Sai'} · Thẻ tiếp ›</button></div>` : '<div class="btns"><button class="btn small" id="b-skip">Không biết</button></div>'}`;
+      $$('.opt[data-c]', app).forEach((b) => b.classList.add(b.dataset.c));
+      $('#flash').addEventListener('click', (e) => {
+        const say = e.target.closest('[data-say]');
+        if (say) speak([{ text: say.dataset.say }]);
+      });
+      const choose = (oi) => {
+        picked = oi;
+        firstLearn(it);
+        if (oi === qz.answer) { gradeCorrect(it); right++; } else {
+          gradeWrong(it, mode === 'quiz' ? 'test' : 'lesson', (oi < 0 ? 'Không nhận ra chữ' : 'Chọn nhầm "' + qz.options[oi] + '"') + (qz.field === 'pinyin' ? ' (pinyin)' : ' (nghĩa)'));
+          wrongList.push(w.hanzi);
+        }
+        save(); draw();
+      };
+      if (!done) {
+        $$('.opt', app).forEach((b) => b.addEventListener('click', () => choose(Number(b.dataset.o))));
+        $('#b-skip').addEventListener('click', () => { choose(-1); });
+      } else {
+        $('#b-next').addEventListener('click', next);
+      }
+    }
+    function next() { i++; flipped = false; qz = null; picked = null; draw(); }
     draw();
   }
 
@@ -437,14 +564,18 @@
       if (dayRec(today()).tasks.review !== true && Object.values(S.items).some((x) => x.last_seen === today())) markTask('review');
       return;
     }
-    runDeck('Ôn tập', 'Mục "chưa vững" lên trước', due.map((x) => x.id), 'review', () => markTask('review'));
+    const lite = isLite(today());
+    const list = lite ? due.slice(0, LITE_REVIEW) : due;
+    runDeck('Ôn tập', lite ? 'Chế độ 5 phút · ' + list.length + '/' + due.length + ' thẻ' : 'Mục "chưa vững" lên trước', list.map((x) => x.id), 'review', () => markTask('review'));
   }
 
-  function viewQuiz(parts) {
+  function viewQuiz(parts, q) {
     const themes = (parts[0] || '').split(',').filter((t) => DATA.themeById[t]);
-    const ids = [];
+    let ids = [];
     themes.forEach((t) => DATA.themeById[t].word_ids.forEach((id) => ids.push(id)));
     if (!ids.length) { viewReview(); return; }
+    const n = Number(q.get('n')) || 0;
+    if (n) ids = shuffle(ids).slice(0, n);
     runDeck('Kiểm tra từ của tuần', ids.length + ' từ', ids, 'quiz', () => markTask('mock_vocab'));
   }
 
@@ -476,7 +607,13 @@
 
   function viewTheme(t, q) {
     if (q.get('cards') === '1') {
-      runDeck(t.title_zh, t.title_vi, t.word_ids, 'learn', () => {
+      const n = Number(q.get('n')) || 0;
+      let ids = t.word_ids;
+      if (n) {
+        const fresh = ids.filter((id) => S.items[id] && S.items[id].status === 'chua_hoc');
+        ids = (fresh.length ? fresh : ids).slice(0, n);
+      }
+      runDeck(t.title_zh, t.title_vi, ids, 'learn', () => {
         if (planFor(today()).theme === t.id) markTask('new_vocab');
       });
       return;
@@ -504,30 +641,50 @@
   /* ---------- Viết ---------- */
   const norm = (s) => String(s || '').replace(/[\s，。、！？,.!?；;：:「」『』“”"'（）()…—\-]/g, '');
 
-  function viewWrite(parts) {
-    if (parts[0] && DATA.setById[parts[0]]) return viewSet(DATA.setById[parts[0]]);
+  function viewWrite(parts, q) {
+    if (parts[0] && DATA.setById[parts[0]]) {
+      const full = DATA.setById[parts[0]];
+      const n = Number(q.get('n')) || 0;
+      return viewSet(n ? Object.assign({}, full, { items: full.items.slice(0, n) }) : full);
+    }
     const plan = planFor(today());
+    const setOf = {};
+    DATA.writing.sets.forEach((x) => { setOf[x.grammar_id] = x; });
+    const open = q.get('g');
     app.innerHTML = `
-      <h1>Luyện viết</h1>
-      <p class="sub">12 bộ, mỗi bộ 4 câu: ${Object.values(DATA.writing.types).map(esc).join(' · ')}</p>
-      <div class="list">${DATA.writing.sets.map((s) => {
-        const r = S.writing[s.id];
-        const g = S.items[s.grammar_id];
-        return `<a class="card" href="#/write/${s.id}">
-          <div class="row space"><b>${esc(s.id)}</b>${plan.set === s.id ? '<span class="badge moi">Hôm nay</span>' : g ? `<span class="badge ${esc(g.status)}">${esc(stLabel(g.status))}</span>` : ''}</div>
-          <div>${esc(s.title_vi)}</div>
-          ${r ? `<div class="note">Lần gần nhất ${esc(r.date)}: đúng ${r.correct}/${r.total}</div>` : ''}
-        </a>`;
+      <h1>Ngữ pháp</h1>
+      <p class="sub">${DATA.grammar.points.length} điểm ngữ pháp, mỗi điểm có công thức, giải thích, ví dụ và bộ bài tập 4 câu (${Object.values(DATA.writing.types).map(esc).join(' · ')}).</p>
+      <div class="list">${DATA.grammar.points.map((g) => {
+        const it = S.items[g.id];
+        const set = setOf[g.id];
+        const r = set && S.writing[set.id];
+        const today_ = set && plan.set === set.id;
+        return `<details class="card" ${open === g.id || today_ ? 'open' : ''}>
+          <summary style="cursor:pointer;list-style:none">
+            <div class="row space"><b>${esc(g.id)}</b>
+              <span>${today_ ? '<span class="badge moi">Hôm nay</span> ' : ''}${it ? `<span class="badge ${esc(it.status)}">${esc(stLabel(it.status))}</span>` : ''}</span></div>
+            <div>${esc(g.title_vi)}</div>
+          </summary>
+          <p class="zh" style="font-size:18px;margin:10px 0 4px">${esc(g.pattern)}</p>
+          <p style="margin:4px 0">${esc(g.explain_vi)}</p>
+          ${g.examples.map((e) => `<div style="margin-top:8px">
+            <div class="zh" style="font-size:18px">${esc(e.zh)} <button class="btn small" data-say="${esc(e.zh)}" aria-label="Nghe">🔊</button></div>
+            <div class="py-line">${esc(e.pinyin)}</div><div class="note">${esc(e.vi)}</div></div>`).join('')}
+          ${it && (it.notes || []).length ? `<p class="note" style="margin-bottom:0"><b>Lỗi của bạn:</b></p><ul class="notes">${it.notes.slice(-3).map((n) => `<li>${esc(n.date)}: ${esc(n.issue_vi)}</li>`).join('')}</ul>` : ''}
+          ${set ? `<div class="btns"><a class="btn primary" href="#/write/${set.id}">Làm bài tập ${esc(set.id)}</a></div>${r ? `<p class="note">Lần gần nhất ${esc(r.date)}: đúng ${r.correct}/${r.total}</p>` : ''}` : ''}
+        </details>`;
       }).join('')}</div>`;
+    $$('[data-say]', app).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); speak([{ text: b.dataset.say }]); }));
   }
 
   function viewSet(set) {
     const state = set.items.map(() => ({ checked: false, ok: false }));
     let graded = false;
     app.innerHTML = `
-      <p><a href="#/write">‹ Luyện viết</a></p>
+      <p><a href="#/write">‹ Ngữ pháp</a></p>
       <h1>${esc(set.id)} · ${esc(set.title_vi)}</h1>
       <p class="sub">${esc(set.why_vi)}</p>
+      ${DATA.gpById[set.grammar_id] ? `<div class="card"><div class="zh" style="font-size:17px">${esc(DATA.gpById[set.grammar_id].pattern)}</div><div class="note">${esc(DATA.gpById[set.grammar_id].explain_vi)}</div></div>` : ''}
       ${set.items.map((it, i) => `
         <div class="card" data-i="${i}">
           <div class="note">Câu ${i + 1} · ${esc(DATA.writing.types[it.type] || it.type)}</div>
@@ -582,7 +739,7 @@
       $('.b-check', card).addEventListener('click', () => {
         const v = $('textarea', card).value;
         if (!norm(v)) { toast('Bạn viết câu trả lời trước nhé'); return; }
-        show(card, i, norm(v) === norm(it.answer), false);
+        show(card, i, [it.answer].concat(it.alt || []).some((a) => norm(a) === norm(v)), false);
       });
       $('.b-show', card).addEventListener('click', () => show(card, i, false, true));
     });

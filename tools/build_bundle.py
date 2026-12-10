@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-NAMES = ["vocab", "writing", "listening", "schedule", "tracker", "extra_words"]
+NAMES = ["vocab", "writing", "listening", "schedule", "tracker", "extra_words", "grammar", "chat_log"]
 
 bundle = {n: json.loads((ROOT / "data" / f"{n}.json").read_text(encoding="utf-8")) for n in NAMES}
 out = ROOT / "data" / "bundle.js"

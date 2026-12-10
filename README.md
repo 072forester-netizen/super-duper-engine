@@ -6,10 +6,10 @@ Trang web tĩnh, dùng chính trên điện thoại, để học lên TOCFL cấ
 
 | Mục | Làm gì |
 |---|---|
-| **Hôm nay** | Việc của ngày theo `schedule.json` (2 giờ, T2–T7 học, Chủ nhật thi thử), số thẻ cần ôn, chuỗi ngày học, số ngày tới kỳ thi |
-| **Ôn tập** | Thẻ lật cho mọi từ và điểm ngữ pháp đến hạn; mục "chưa vững" lên trước. Bấm Nhớ/Quên để dời lịch ôn (1, 3, 7, 14, 30, 60 ngày) |
+| **Hôm nay** | Việc của ngày theo `schedule.json` (2 giờ, T2–T7 học, Chủ nhật thi thử), số thẻ cần ôn, chuỗi ngày học, số ngày tới kỳ thi. Nút **Chế độ 5 phút** cho ngày mệt: ôn 10 thẻ, học 5 từ, làm 1 câu |
+| **Ôn tập** | Từ vựng: trắc nghiệm nhìn chữ Hán chọn nghĩa hoặc pinyin (4 đáp án), web tự chấm. Ngữ pháp: thẻ lật có công thức và ví dụ. Mục "chưa vững" lên trước; lịch ôn 1, 3, 7, 14, 30, 60 ngày |
 | **Từ vựng** | 12 chủ đề × 10 từ: danh sách đầy đủ hoặc học bằng thẻ lật, nghe đọc từ và câu ví dụ |
-| **Viết** | 12 bộ × 4 câu (điền trống, sửa câu, dịch), tự chấm và giải thích; sai thì điểm ngữ pháp thành "chưa vững" |
+| **Ngữ pháp** | 25 điểm ngữ pháp (`data/grammar.json`): công thức, giải thích, ví dụ có nghe, lỗi bạn từng mắc, và 24 bộ bài tập × 4 câu (điền trống, sửa câu, dịch) có chấm và giải thích; chấp nhận nhiều đáp án đúng |
 | **Nghe** | 12 bài, đọc bằng giọng zh-TW của máy, 3 chế độ (chỉ nghe → chữ Hán → đầy đủ), 3 tốc độ, câu hỏi trắc nghiệm |
 | **Tiến độ** | Lịch các ngày đã học, trình độ ước lượng, sổ theo dõi, danh sách "chưa vững" kèm ghi chú lỗi, ô ghi lỗi từ tin nhắn với Claude, sao lưu / nhập |
 
@@ -18,6 +18,7 @@ Nút **拼音** trên cùng bật/tắt mọi pinyin. Nút **◐** đổi giao d
 ## Dữ liệu
 
 - Nội dung nằm trong `data/*.json` (xem `data/README.md`). `data/extra_words.json` bổ sung pinyin, nghĩa cho các từ ngày 1, từ phải tra trong bài test và từ học qua chat.
+- `data/chat_log.json`: Claude ghi các từ và lỗi đã sửa trong chat. Web tự gộp mỗi mục vào sổ theo dõi đúng một lần (nhớ theo `id`). Mỗi mục: `id`, `date`, `kind` (`vocab`/`grammar`), `hanzi`/`pinyin`/`meaning_vi` hoặc `target_id` (vd. `g16`), `issue_vi`, và `result: "new"` nếu chỉ là từ mới chứ không phải lỗi.
 - Tiến độ lưu trong `localStorage` của trình duyệt (khóa `tocfl.v1`). Đổi máy hoặc xóa dữ liệu trình duyệt sẽ mất, nên thỉnh thoảng bấm **Tải bản sao lưu** ở mục Tiến độ.
 - Sau khi sửa file JSON, chạy `python tools/build_bundle.py` để cập nhật `data/bundle.js` (bản gộp dùng khi mở thẳng file `index.html` không qua máy chủ).
 
