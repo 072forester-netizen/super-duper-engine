@@ -33,3 +33,7 @@ Rồi mở http://localhost:8000. Thử một ngày khác: thêm `#/?date=2026-1
 ## Đưa lên điện thoại
 
 Bật GitHub Pages cho nhánh `main` (Settings → Pages → Deploy from a branch). Mở địa chỉ Pages trên điện thoại, chọn "Thêm vào màn hình chính" để dùng như ứng dụng.
+
+## Kho từ TBCL (v1.3)
+
+`data/tbcl.json` có 2.709 từ cấp 1–4 trong danh sách chính thức **TBCL華語文詞表2026修訂版** của 國家教育研究院 (https://coct.naer.edu.tw/page.jsp?ID=41). Trang `#/bank` cho đánh dấu từ đã biết hoặc đưa từ vào ôn tập. Mỗi từ trong `vocab.json` có `tbcl_level`. Tạo lại bằng `python tools/build_tbcl.py <file.xlsx>` (cần `openpyxl`).

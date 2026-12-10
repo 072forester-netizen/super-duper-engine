@@ -450,7 +450,8 @@
         "zh": "這次考試的成績比上次好多了。",
         "pinyin": "Zhè cì kǎoshì de chéngjī bǐ shàng cì hǎo duō le.",
         "vi": "Điểm thi lần này tốt hơn lần trước nhiều."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v002",
@@ -464,7 +465,8 @@
         "zh": "考試前一個禮拜，我每天晚上都在複習。",
         "pinyin": "Kǎoshì qián yí ge lǐbài, wǒ měitiān wǎnshàng dōu zài fùxí.",
         "vi": "Một tuần trước kỳ thi, tối nào tôi cũng ôn bài."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v003",
@@ -478,7 +480,8 @@
         "zh": "老師要我們下星期交一份報告。",
         "pinyin": "Lǎoshī yào wǒmen xià xīngqí jiāo yí fèn bàogào.",
         "vi": "Thầy yêu cầu tuần sau chúng tôi nộp một bài báo cáo."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v004",
@@ -492,7 +495,8 @@
         "zh": "手機放在旁邊，我就沒辦法專心念書。",
         "pinyin": "Shǒujī fàng zài pángbiān, wǒ jiù méi bànfǎ zhuānxīn niànshū.",
         "vi": "Để điện thoại bên cạnh là tôi không tập trung học được."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v005",
@@ -506,7 +510,8 @@
         "zh": "你的中文進步得很快。",
         "pinyin": "Nǐ de Zhōngwén jìnbù de hěn kuài.",
         "vi": "Tiếng Trung của bạn tiến bộ rất nhanh."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v006",
@@ -520,7 +525,8 @@
         "zh": "我明年六月高中畢業。",
         "pinyin": "Wǒ míngnián liùyuè gāozhōng bìyè.",
         "vi": "Tháng 6 năm sau tôi tốt nghiệp cấp ba."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v007",
@@ -534,7 +540,8 @@
         "zh": "他想申請台灣的大學。",
         "pinyin": "Tā xiǎng shēnqǐng Táiwān de dàxué.",
         "vi": "Anh ấy muốn nộp đơn vào đại học ở Đài Loan."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v008",
@@ -548,7 +555,8 @@
         "zh": "成績好的學生可以拿到獎學金。",
         "pinyin": "Chéngjī hǎo de xuéshēng kěyǐ nádào jiǎngxuéjīn.",
         "vi": "Học sinh có điểm tốt có thể nhận được học bổng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v009",
@@ -562,7 +570,8 @@
         "zh": "我想多了解台灣的文化。",
         "pinyin": "Wǒ xiǎng duō liǎojiě Táiwān de wénhuà.",
         "vi": "Tôi muốn tìm hiểu thêm về văn hóa Đài Loan."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v010",
@@ -576,7 +585,8 @@
         "zh": "打工可以讓你得到很多工作經驗。",
         "pinyin": "Dǎgōng kěyǐ ràng nǐ dédào hěn duō gōngzuò jīngyàn.",
         "vi": "Làm thêm giúp bạn có được nhiều kinh nghiệm làm việc."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v011",
@@ -590,7 +600,8 @@
         "zh": "明天下午我有一個面試，好緊張。",
         "pinyin": "Míngtiān xiàwǔ wǒ yǒu yí ge miànshì, hǎo jǐnzhāng.",
         "vi": "Chiều mai tôi có một buổi phỏng vấn, hồi hộp quá."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v012",
@@ -604,7 +615,8 @@
         "zh": "我想應徵這家餐廳的服務生。",
         "pinyin": "Wǒ xiǎng yìngzhēng zhè jiā cāntīng de fúwùshēng.",
         "vi": "Tôi muốn ứng tuyển làm phục vụ ở nhà hàng này."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v013",
@@ -618,7 +630,8 @@
         "zh": "這份工作的薪水不高，可是很輕鬆。",
         "pinyin": "Zhè fèn gōngzuò de xīnshuǐ bù gāo, kěshì hěn qīngsōng.",
         "vi": "Công việc này lương không cao nhưng rất nhẹ nhàng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v014",
@@ -632,7 +645,8 @@
         "zh": "年底很忙，我們常常要加班。",
         "pinyin": "Niándǐ hěn máng, wǒmen chángcháng yào jiābān.",
         "vi": "Cuối năm rất bận, chúng tôi thường phải tăng ca."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v015",
@@ -646,7 +660,8 @@
         "zh": "我的同事都很照顧我。",
         "pinyin": "Wǒ de tóngshì dōu hěn zhàogù wǒ.",
         "vi": "Đồng nghiệp đều rất quan tâm tôi."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v016",
@@ -660,7 +675,8 @@
         "zh": "這件事由王經理負責。",
         "pinyin": "Zhè jiàn shì yóu Wáng jīnglǐ fùzé.",
         "vi": "Việc này do giám đốc Vương phụ trách."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v017",
@@ -674,7 +690,8 @@
         "zh": "他因為壓力太大，所以辭職了。",
         "pinyin": "Tā yīnwèi yālì tài dà, suǒyǐ cízhí le.",
         "vi": "Vì áp lực quá lớn nên anh ấy đã nghỉ việc."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v018",
@@ -688,7 +705,8 @@
         "zh": "快考試了，大家的壓力都很大。",
         "pinyin": "Kuài kǎoshì le, dàjiā de yālì dōu hěn dà.",
         "vi": "Sắp thi rồi, ai cũng chịu áp lực lớn."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v019",
@@ -702,7 +720,8 @@
         "zh": "老闆說這個月大家都有獎金。",
         "pinyin": "Lǎobǎn shuō zhège yuè dàjiā dōu yǒu jiǎngjīn.",
         "vi": "Ông chủ nói tháng này mọi người đều có thưởng."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v020",
@@ -716,7 +735,8 @@
         "zh": "請把你的履歷用電子郵件寄給我們。",
         "pinyin": "Qǐng bǎ nǐ de lǚlì yòng diànzǐ yóujiàn jì gěi wǒmen.",
         "vi": "Vui lòng gửi CV của bạn cho chúng tôi qua email."
-      }
+      },
+      "tbcl_level": 7
     },
     {
       "id": "v021",
@@ -730,7 +750,8 @@
         "zh": "這件外套打八折，只要八百塊。",
         "pinyin": "Zhè jiàn wàitào dǎ bā zhé, zhǐ yào bābǎi kuài.",
         "vi": "Áo khoác này giảm 20%, chỉ còn 800 đồng."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v022",
@@ -744,7 +765,8 @@
         "zh": "買一送一，真划算！",
         "pinyin": "Mǎi yī sòng yī, zhēn huásuàn!",
         "vi": "Mua một tặng một, hời thật!"
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v023",
@@ -758,7 +780,8 @@
         "zh": "如果不滿意，七天內可以退貨。",
         "pinyin": "Rúguǒ bù mǎnyì, qī tiān nèi kěyǐ tuìhuò.",
         "vi": "Nếu không hài lòng, có thể trả hàng trong 7 ngày."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v024",
@@ -772,7 +795,8 @@
         "zh": "在台灣買東西，記得拿發票，還可以對獎。",
         "pinyin": "Zài Táiwān mǎi dōngxī, jìde ná fāpiào, hái kěyǐ duìjiǎng.",
         "vi": "Mua đồ ở Đài Loan nhớ lấy hóa đơn, còn dò thưởng được nữa."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v025",
@@ -786,7 +810,8 @@
         "zh": "這家小吃店只收現金。",
         "pinyin": "Zhè jiā xiǎochī diàn zhǐ shōu xiànjīn.",
         "vi": "Quán ăn vặt này chỉ nhận tiền mặt."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v026",
@@ -800,7 +825,8 @@
         "zh": "不好意思，我可以刷卡嗎？",
         "pinyin": "Bù hǎoyìsi, wǒ kěyǐ shuākǎ ma?",
         "vi": "Xin lỗi, tôi quẹt thẻ được không?"
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v027",
@@ -814,7 +840,8 @@
         "zh": "這家的東西雖然貴，但是品質很好。",
         "pinyin": "Zhè jiā de dōngxī suīrán guì, dànshì pǐnzhí hěn hǎo.",
         "vi": "Đồ ở tiệm này tuy đắt nhưng chất lượng rất tốt."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v028",
@@ -828,7 +855,8 @@
         "zh": "買手機以前，最好先比較一下價錢。",
         "pinyin": "Mǎi shǒujī yǐqián, zuìhǎo xiān bǐjiào yíxià jiàqián.",
         "vi": "Trước khi mua điện thoại, tốt nhất nên so sánh giá trước."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v029",
@@ -842,7 +870,8 @@
         "zh": "你可以推薦我一家好吃的餐廳嗎？",
         "pinyin": "Nǐ kěyǐ tuījiàn wǒ yì jiā hǎochī de cāntīng ma?",
         "vi": "Bạn có thể giới thiệu cho tôi một nhà hàng ngon không?"
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v030",
@@ -856,7 +885,8 @@
         "zh": "這家店的人很多，要排隊半個小時。",
         "pinyin": "Zhè jiā diàn de rén hěn duō, yào páiduì bàn ge xiǎoshí.",
         "vi": "Quán này rất đông, phải xếp hàng nửa tiếng."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v031",
@@ -870,7 +900,8 @@
         "zh": "我昨天晚上發燒到三十九度。",
         "pinyin": "Wǒ zuótiān wǎnshàng fāshāo dào sānshíjiǔ dù.",
         "vi": "Tối qua tôi sốt tới 39 độ."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v032",
@@ -884,7 +915,8 @@
         "zh": "他咳嗽咳了一個禮拜了。",
         "pinyin": "Tā késòu ké le yí ge lǐbài le.",
         "vi": "Anh ấy ho cả tuần nay rồi."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v033",
@@ -898,7 +930,8 @@
         "zh": "我對海鮮過敏，不能吃蝦子。",
         "pinyin": "Wǒ duì hǎixiān guòmǐn, bù néng chī xiāzi.",
         "vi": "Tôi dị ứng hải sản, không ăn tôm được."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v034",
@@ -912,7 +945,8 @@
         "zh": "在台灣看醫生要先掛號。",
         "pinyin": "Zài Táiwān kàn yīshēng yào xiān guàhào.",
         "vi": "Ở Đài Loan đi khám phải đăng ký lấy số trước."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v035",
@@ -926,7 +960,8 @@
         "zh": "去診所看病，別忘了帶健保卡。",
         "pinyin": "Qù zhěnsuǒ kànbìng, bié wàng le dài jiànbǎokǎ.",
         "vi": "Đi phòng khám nhớ đừng quên mang thẻ bảo hiểm y tế."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v036",
@@ -940,7 +975,8 @@
         "zh": "醫生問我有什麼症狀。",
         "pinyin": "Yīshēng wèn wǒ yǒu shénme zhèngzhuàng.",
         "vi": "Bác sĩ hỏi tôi có triệu chứng gì."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v037",
@@ -954,7 +990,8 @@
         "zh": "多休息，身體才會恢復得快。",
         "pinyin": "Duō xiūxí, shēntǐ cái huì huīfù de kuài.",
         "vi": "Nghỉ ngơi nhiều thì cơ thể mới mau hồi phục."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v038",
@@ -968,7 +1005,8 @@
         "zh": "他打籃球的時候受傷了。",
         "pinyin": "Tā dǎ lánqiú de shíhòu shòushāng le.",
         "vi": "Anh ấy bị thương khi chơi bóng rổ."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v039",
@@ -982,7 +1020,8 @@
         "zh": "早餐要吃得有營養一點。",
         "pinyin": "Zǎocān yào chī de yǒu yíngyǎng yìdiǎn.",
         "vi": "Bữa sáng nên ăn đủ dinh dưỡng một chút."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v040",
@@ -996,7 +1035,8 @@
         "zh": "常常熬夜對身體不好。",
         "pinyin": "Chángcháng áoyè duì shēntǐ bù hǎo.",
         "vi": "Thường xuyên thức khuya không tốt cho sức khỏe."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v041",
@@ -1010,7 +1050,8 @@
         "zh": "過年的時候，車站裡有很多旅客。",
         "pinyin": "Guònián de shíhòu, chēzhàn lǐ yǒu hěn duō lǚkè.",
         "vi": "Dịp Tết, trong nhà ga có rất nhiều hành khách."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v042",
@@ -1024,7 +1065,8 @@
         "zh": "坐捷運去台北車站只要十分鐘。",
         "pinyin": "Zuò jiéyùn qù Táiběi chēzhàn zhǐ yào shí fēnzhōng.",
         "vi": "Đi MRT đến ga Đài Bắc chỉ mất 10 phút."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v043",
@@ -1038,7 +1080,8 @@
         "zh": "去動物園要在哪一站轉車？",
         "pinyin": "Qù dòngwùyuán yào zài nǎ yí zhàn zhuǎnchē?",
         "vi": "Đi sở thú phải đổi tuyến ở ga nào?"
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v044",
@@ -1052,7 +1095,8 @@
         "zh": "下班時間常常塞車，坐捷運比較快。",
         "pinyin": "Xiàbān shíjiān chángcháng sāichē, zuò jiéyùn bǐjiào kuài.",
         "vi": "Giờ tan tầm hay kẹt xe, đi MRT nhanh hơn."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v045",
@@ -1066,7 +1110,8 @@
         "zh": "坐公車、捷運都可以用悠遊卡。",
         "pinyin": "Zuò gōngchē, jiéyùn dōu kěyǐ yòng yōuyóukǎ.",
         "vi": "Đi xe buýt hay MRT đều dùng được thẻ EasyCard."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v046",
@@ -1080,7 +1125,8 @@
         "zh": "我已經在網路上訂好飯店了。",
         "pinyin": "Wǒ yǐjīng zài wǎnglù shàng dìng hǎo fàndiàn le.",
         "vi": "Tôi đã đặt khách sạn trên mạng xong rồi."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v047",
@@ -1094,7 +1140,8 @@
         "zh": "你的行李太重了，要多付錢。",
         "pinyin": "Nǐ de xínglǐ tài zhòng le, yào duō fù qián.",
         "vi": "Hành lý của bạn nặng quá, phải trả thêm tiền."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v048",
@@ -1108,7 +1155,8 @@
         "zh": "導遊帶我們參觀了很多有名的地方。",
         "pinyin": "Dǎoyóu dài wǒmen cānguān le hěn duō yǒumíng de dìfāng.",
         "vi": "Hướng dẫn viên dẫn chúng tôi tham quan nhiều nơi nổi tiếng."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v049",
@@ -1122,7 +1170,8 @@
         "zh": "阿里山的風景美極了。",
         "pinyin": "Ālǐshān de fēngjǐng měi jí le.",
         "vi": "Phong cảnh núi A Lý đẹp tuyệt vời."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v050",
@@ -1136,7 +1185,8 @@
         "zh": "出國以前要檢查護照有沒有過期。",
         "pinyin": "Chūguó yǐqián yào jiǎnchá hùzhào yǒu méi yǒu guòqí.",
         "vi": "Trước khi ra nước ngoài phải kiểm tra hộ chiếu có hết hạn chưa."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v051",
@@ -1150,7 +1200,8 @@
         "zh": "台北的房租越來越貴了。",
         "pinyin": "Táiběi de fángzū yuè lái yuè guì le.",
         "vi": "Tiền thuê nhà ở Đài Bắc ngày càng đắt."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v052",
@@ -1164,7 +1215,8 @@
         "zh": "冷氣壞了，我得打電話給房東。",
         "pinyin": "Lěngqì huài le, wǒ děi dǎ diànhuà gěi fángdōng.",
         "vi": "Máy lạnh hỏng rồi, tôi phải gọi cho chủ nhà."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v053",
@@ -1178,7 +1230,8 @@
         "zh": "租房子通常要付兩個月的押金。",
         "pinyin": "Zū fángzi tōngcháng yào fù liǎng ge yuè de yājīn.",
         "vi": "Thuê nhà thường phải đặt cọc hai tháng tiền nhà."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v054",
@@ -1192,7 +1245,8 @@
         "zh": "我下個月要搬家，你可以來幫忙嗎？",
         "pinyin": "Wǒ xià ge yuè yào bānjiā, nǐ kěyǐ lái bāngmáng ma?",
         "vi": "Tháng sau tôi chuyển nhà, bạn đến giúp được không?"
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v055",
@@ -1206,7 +1260,8 @@
         "zh": "我的室友是日本人，我們常常一起做飯。",
         "pinyin": "Wǒ de shìyǒu shì Rìběnrén, wǒmen chángcháng yìqǐ zuòfàn.",
         "vi": "Bạn cùng phòng tôi là người Nhật, chúng tôi hay nấu ăn cùng nhau."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v056",
@@ -1220,7 +1275,8 @@
         "zh": "週末我都會把房間打掃乾淨。",
         "pinyin": "Zhōumò wǒ dōu huì bǎ fángjiān dǎsǎo gānjìng.",
         "vi": "Cuối tuần tôi đều dọn phòng sạch sẽ."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v057",
@@ -1234,7 +1290,8 @@
         "zh": "在台灣，倒垃圾要等垃圾車來。",
         "pinyin": "Zài Táiwān, dào lèsè yào děng lèsèchē lái.",
         "vi": "Ở Đài Loan, đổ rác phải đợi xe rác tới."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v058",
@@ -1248,7 +1305,8 @@
         "zh": "隔壁太吵了，我睡不著。",
         "pinyin": "Gébì tài chǎo le, wǒ shuì bù zháo.",
         "vi": "Nhà bên ồn quá, tôi ngủ không được."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v059",
@@ -1262,7 +1320,8 @@
         "zh": "我的鄰居很熱心，常常幫我收包裹。",
         "pinyin": "Wǒ de línjū hěn rèxīn, chángcháng bāng wǒ shōu bāoguǒ.",
         "vi": "Hàng xóm tôi rất nhiệt tình, hay nhận bưu kiện giúp tôi."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v060",
@@ -1276,7 +1335,8 @@
         "zh": "洗衣機壞了，房東說明天會找人來修理。",
         "pinyin": "Xǐyījī huài le, fángdōng shuō míngtiān huì zhǎo rén lái xiūlǐ.",
         "vi": "Máy giặt hỏng, chủ nhà nói mai sẽ gọi người tới sửa."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v061",
@@ -1290,7 +1350,8 @@
         "zh": "我沒考過，爸媽一定很失望。",
         "pinyin": "Wǒ méi kǎo guò, bàmā yídìng hěn shīwàng.",
         "vi": "Tôi thi trượt, bố mẹ chắc chắn rất thất vọng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v062",
@@ -1304,7 +1365,8 @@
         "zh": "這部電影讓我很感動。",
         "pinyin": "Zhè bù diànyǐng ràng wǒ hěn gǎndòng.",
         "vi": "Bộ phim này làm tôi rất cảm động."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v063",
@@ -1318,7 +1380,8 @@
         "zh": "我很後悔以前沒有好好學中文。",
         "pinyin": "Wǒ hěn hòuhuǐ yǐqián méiyǒu hǎohǎo xué Zhōngwén.",
         "vi": "Tôi rất hối hận trước đây không chăm học tiếng Trung."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v064",
@@ -1332,7 +1395,8 @@
         "zh": "我很羨慕你說中文說得那麼流利。",
         "pinyin": "Wǒ hěn xiànmù nǐ shuō Zhōngwén shuō de nàme liúlì.",
         "vi": "Tôi rất ngưỡng mộ bạn nói tiếng Trung lưu loát như vậy."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v065",
@@ -1346,7 +1410,8 @@
         "zh": "下雨天不能出去，好無聊喔。",
         "pinyin": "Xiàyǔ tiān bù néng chūqù, hǎo wúliáo o.",
         "vi": "Trời mưa không ra ngoài được, chán quá."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v066",
@@ -1360,7 +1425,8 @@
         "zh": "你才學一年就考過了，真厲害！",
         "pinyin": "Nǐ cái xué yì nián jiù kǎo guò le, zhēn lìhài!",
         "vi": "Bạn mới học một năm đã thi đậu, giỏi thật!"
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v067",
@@ -1374,7 +1440,8 @@
         "zh": "她很害羞，不敢在大家面前說話。",
         "pinyin": "Tā hěn hàixiū, bù gǎn zài dàjiā miànqián shuōhuà.",
         "vi": "Cô ấy rất nhút nhát, không dám nói trước mọi người."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v068",
@@ -1388,7 +1455,8 @@
         "zh": "我們老闆脾氣很好，從來不生氣。",
         "pinyin": "Wǒmen lǎobǎn píqì hěn hǎo, cónglái bù shēngqì.",
         "vi": "Ông chủ chúng tôi tính tình rất tốt, chưa bao giờ nổi giận."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v069",
@@ -1402,7 +1470,8 @@
         "zh": "你放心，我會準時到的。",
         "pinyin": "Nǐ fàngxīn, wǒ huì zhǔnshí dào de.",
         "vi": "Bạn yên tâm, tôi sẽ đến đúng giờ."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v070",
@@ -1416,7 +1485,8 @@
         "zh": "她說中文說得很自然，像台灣人一樣。",
         "pinyin": "Tā shuō Zhōngwén shuō de hěn zìrán, xiàng Táiwānrén yíyàng.",
         "vi": "Cô ấy nói tiếng Trung rất tự nhiên, như người Đài Loan."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v071",
@@ -1430,7 +1500,8 @@
         "zh": "謝謝你邀請我參加你的生日派對。",
         "pinyin": "Xièxie nǐ yāoqǐng wǒ cānjiā nǐ de shēngrì pàiduì.",
         "vi": "Cảm ơn bạn đã mời tôi dự tiệc sinh nhật."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v072",
@@ -1444,7 +1515,8 @@
         "zh": "收到訊息以後，請盡快回覆。",
         "pinyin": "Shōudào xùnxí yǐhòu, qǐng jǐnkuài huífù.",
         "vi": "Sau khi nhận tin nhắn, vui lòng trả lời sớm."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v073",
@@ -1458,7 +1530,8 @@
         "zh": "今天我沒空，我們改天再約吧。",
         "pinyin": "Jīntiān wǒ méi kòng, wǒmen gǎitiān zài yuē ba.",
         "vi": "Hôm nay tôi không rảnh, hôm khác mình hẹn nhé."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v074",
@@ -1472,7 +1545,8 @@
         "zh": "快一點，要不然會趕不上公車。",
         "pinyin": "Kuài yìdiǎn, yàobùrán huì gǎn bú shàng gōngchē.",
         "vi": "Nhanh lên, nếu không sẽ trễ xe buýt."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v075",
@@ -1486,7 +1560,8 @@
         "zh": "我跟朋友約好星期六去爬山。",
         "pinyin": "Wǒ gēn péngyǒu yuē hǎo xīngqíliù qù páshān.",
         "vi": "Tôi đã hẹn bạn thứ Bảy đi leo núi."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v076",
@@ -1500,7 +1575,8 @@
         "zh": "他請我幫忙，我不好意思拒絕。",
         "pinyin": "Tā qǐng wǒ bāngmáng, wǒ bù hǎoyìsi jùjué.",
         "vi": "Anh ấy nhờ tôi giúp, tôi ngại không nỡ từ chối."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v077",
@@ -1514,7 +1590,8 @@
         "zh": "媽媽答應我，考完試可以買新手機。",
         "pinyin": "Māma dāyìng wǒ, kǎo wán shì kěyǐ mǎi xīn shǒujī.",
         "vi": "Mẹ hứa thi xong cho tôi mua điện thoại mới."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v078",
@@ -1528,7 +1605,8 @@
         "zh": "麻煩你幫我拿一下這個箱子。",
         "pinyin": "Máfán nǐ bāng wǒ ná yíxià zhège xiāngzi.",
         "vi": "Phiền bạn cầm giúp tôi cái thùng này."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v079",
@@ -1542,7 +1620,8 @@
         "zh": "我遲到了，所以跟老師道歉。",
         "pinyin": "Wǒ chídào le, suǒyǐ gēn lǎoshī dàoqiàn.",
         "vi": "Tôi đến trễ nên đã xin lỗi thầy."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v080",
@@ -1556,7 +1635,8 @@
         "zh": "你誤會了，我不是那個意思。",
         "pinyin": "Nǐ wùhuì le, wǒ bú shì nàge yìsi.",
         "vi": "Bạn hiểu lầm rồi, tôi không có ý đó."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v081",
@@ -1570,7 +1650,8 @@
         "zh": "這家的牛肉麵口味有點重。",
         "pinyin": "Zhè jiā de niúròumiàn kǒuwèi yǒudiǎn zhòng.",
         "vi": "Mì bò quán này vị hơi đậm."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v082",
@@ -1584,7 +1665,8 @@
         "zh": "生病的時候最好吃清淡一點。",
         "pinyin": "Shēngbìng de shíhòu zuìhǎo chī qīngdàn yìdiǎn.",
         "vi": "Khi bị bệnh tốt nhất nên ăn thanh đạm một chút."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v083",
@@ -1598,7 +1680,8 @@
         "zh": "內用還是外帶？——外帶，謝謝。",
         "pinyin": "Nèiyòng háishì wàidài? — Wàidài, xièxie.",
         "vi": "Ăn tại đây hay mang về? — Mang về, cảm ơn."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v084",
@@ -1612,7 +1695,8 @@
         "zh": "人到齊了，我們可以點菜了。",
         "pinyin": "Rén dào qí le, wǒmen kěyǐ diǎncài le.",
         "vi": "Mọi người đến đủ rồi, mình gọi món được rồi."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v085",
@@ -1626,7 +1710,8 @@
         "zh": "珍珠奶茶，甜度要半糖。",
         "pinyin": "Zhēnzhū nǎichá, tiándù yào bàn táng.",
         "vi": "Trà sữa trân châu, độ ngọt 50%."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v086",
@@ -1640,7 +1725,8 @@
         "zh": "天氣冷，飲料不要加冰塊。",
         "pinyin": "Tiānqì lěng, yǐnliào búyào jiā bīngkuài.",
         "vi": "Trời lạnh, đồ uống đừng cho đá."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v087",
@@ -1654,7 +1740,8 @@
         "zh": "我朋友吃素食，所以我們去素食餐廳。",
         "pinyin": "Wǒ péngyǒu chī sùshí, suǒyǐ wǒmen qù sùshí cāntīng.",
         "vi": "Bạn tôi ăn chay nên chúng tôi đi nhà hàng chay."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v088",
@@ -1668,7 +1755,8 @@
         "zh": "這家店營業到晚上十點。",
         "pinyin": "Zhè jiā diàn yíngyè dào wǎnshàng shí diǎn.",
         "vi": "Tiệm này mở cửa đến 10 giờ tối."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v089",
@@ -1682,7 +1770,8 @@
         "zh": "週末人很多，最好先預約。",
         "pinyin": "Zhōumò rén hěn duō, zuìhǎo xiān yùyuē.",
         "vi": "Cuối tuần đông, tốt nhất nên đặt trước."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v090",
@@ -1696,7 +1785,8 @@
         "zh": "夜市裡有很多台灣小吃。",
         "pinyin": "Yèshì lǐ yǒu hěn duō Táiwān xiǎochī.",
         "vi": "Trong chợ đêm có rất nhiều món ăn vặt Đài Loan."
-      }
+      },
+      "tbcl_level": 1
     },
     {
       "id": "v091",
@@ -1710,7 +1800,8 @@
         "zh": "颱風來了，學校明天停課。",
         "pinyin": "Táifēng lái le, xuéxiào míngtiān tíngkè.",
         "vi": "Bão tới rồi, mai trường cho nghỉ học."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v092",
@@ -1724,7 +1815,8 @@
         "zh": "今天的氣溫只有十二度。",
         "pinyin": "Jīntiān de qìwēn zhǐ yǒu shí'èr dù.",
         "vi": "Nhiệt độ hôm nay chỉ có 12 độ."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v093",
@@ -1738,7 +1830,8 @@
         "zh": "台灣的冬天又冷又潮濕。",
         "pinyin": "Táiwān de dōngtiān yòu lěng yòu cháoshī.",
         "vi": "Mùa đông Đài Loan vừa lạnh vừa ẩm."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v094",
@@ -1752,7 +1845,8 @@
         "zh": "七月的台北非常悶熱。",
         "pinyin": "Qīyuè de Táiběi fēicháng mēnrè.",
         "vi": "Đài Bắc tháng 7 rất oi bức."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v095",
@@ -1766,7 +1860,8 @@
         "zh": "天氣預報說明天會下大雨。",
         "pinyin": "Tiānqì yùbào shuō míngtiān huì xià dàyǔ.",
         "vi": "Dự báo thời tiết nói mai sẽ mưa to."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v096",
@@ -1780,7 +1875,8 @@
         "zh": "我們應該保護環境。",
         "pinyin": "Wǒmen yīnggāi bǎohù huánjìng.",
         "vi": "Chúng ta nên bảo vệ môi trường."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v097",
@@ -1794,7 +1890,8 @@
         "zh": "這條河以前污染很嚴重。",
         "pinyin": "Zhè tiáo hé yǐqián wūrǎn hěn yánzhòng.",
         "vi": "Con sông này trước đây ô nhiễm rất nặng."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v098",
@@ -1808,7 +1905,8 @@
         "zh": "寶特瓶要拿去回收。",
         "pinyin": "Bǎotèpíng yào ná qù huíshōu.",
         "vi": "Chai nhựa phải đem đi tái chế."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v099",
@@ -1822,7 +1920,8 @@
         "zh": "離開教室的時候關燈，可以節省電。",
         "pinyin": "Líkāi jiàoshì de shíhòu guān dēng, kěyǐ jiéshěng diàn.",
         "vi": "Tắt đèn khi rời lớp có thể tiết kiệm điện."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v100",
@@ -1836,7 +1935,8 @@
         "zh": "昨天晚上的地震，你有感覺到嗎？",
         "pinyin": "Zuótiān wǎnshàng de dìzhèn, nǐ yǒu gǎnjué dào ma?",
         "vi": "Trận động đất tối qua, bạn có cảm thấy không?"
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v101",
@@ -1850,7 +1950,8 @@
         "zh": "新聞報導說，今年的外國旅客增加了。",
         "pinyin": "Xīnwén bàodǎo shuō, jīnnián de wàiguó lǚkè zēngjiā le.",
         "vi": "Bản tin nói năm nay khách du lịch nước ngoài tăng lên."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v102",
@@ -1864,7 +1965,8 @@
         "zh": "現在的社會，大家都離不開手機。",
         "pinyin": "Xiànzài de shèhuì, dàjiā dōu lí bù kāi shǒujī.",
         "vi": "Xã hội ngày nay, ai cũng không rời được điện thoại."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v103",
@@ -1878,7 +1980,8 @@
         "zh": "政府打算幫助更多外國學生。",
         "pinyin": "Zhèngfǔ dǎsuàn bāngzhù gèng duō wàiguó xuéshēng.",
         "vi": "Chính phủ dự định giúp đỡ nhiều du học sinh hơn."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v104",
@@ -1892,7 +1995,8 @@
         "zh": "昨天這裡發生了一場車禍。",
         "pinyin": "Zuótiān zhèlǐ fāshēng le yì chǎng chēhuò.",
         "vi": "Hôm qua ở đây xảy ra một vụ tai nạn xe."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v105",
@@ -1906,7 +2010,8 @@
         "zh": "這次颱風造成很多地方停電。",
         "pinyin": "Zhè cì táifēng zàochéng hěn duō dìfāng tíngdiàn.",
         "vi": "Cơn bão lần này làm nhiều nơi bị mất điện."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v106",
@@ -1920,7 +2025,8 @@
         "zh": "睡不好會影響第二天的精神。",
         "pinyin": "Shuì bù hǎo huì yǐngxiǎng dì-èr tiān de jīngshén.",
         "vi": "Ngủ không ngon sẽ ảnh hưởng tinh thần ngày hôm sau."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v107",
@@ -1934,7 +2040,8 @@
         "zh": "來台灣念書的越南學生一直在增加。",
         "pinyin": "Lái Táiwān niànshū de Yuènán xuéshēng yìzhí zài zēngjiā.",
         "vi": "Số sinh viên Việt Nam sang Đài Loan học không ngừng tăng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v108",
@@ -1948,7 +2055,8 @@
         "zh": "根據調查，年輕人每天上網五個小時。",
         "pinyin": "Gēnjù diàochá, niánqīngrén měitiān shàngwǎng wǔ ge xiǎoshí.",
         "vi": "Theo khảo sát, người trẻ mỗi ngày lên mạng 5 tiếng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v109",
@@ -1962,7 +2070,8 @@
         "zh": "學校規定上課不能用手機。",
         "pinyin": "Xuéxiào guīdìng shàngkè bù néng yòng shǒujī.",
         "vi": "Trường quy định trong giờ học không được dùng điện thoại."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v110",
@@ -1976,7 +2085,8 @@
         "zh": "台灣的人口大約兩千三百萬。",
         "pinyin": "Táiwān de rénkǒu dàyuē liǎngqiān sānbǎi wàn.",
         "vi": "Dân số Đài Loan khoảng 23 triệu."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v111",
@@ -1990,7 +2100,8 @@
         "zh": "明天早上九點有一個重要的會議。",
         "pinyin": "Míngtiān zǎoshàng jiǔ diǎn yǒu yí ge zhòngyào de huìyì.",
         "vi": "9 giờ sáng mai có một cuộc họp quan trọng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v112",
@@ -2004,7 +2115,8 @@
         "zh": "因為颱風，考試延後一個禮拜。",
         "pinyin": "Yīnwèi táifēng, kǎoshì yánhòu yí ge lǐbài.",
         "vi": "Vì bão, kỳ thi bị hoãn một tuần."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v113",
@@ -2018,7 +2130,8 @@
         "zh": "請你說明一下為什麼遲到。",
         "pinyin": "Qǐng nǐ shuōmíng yíxià wèishénme chídào.",
         "vi": "Bạn giải thích một chút tại sao đến trễ."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v114",
@@ -2032,7 +2145,8 @@
         "zh": "我們提前半個小時出發吧。",
         "pinyin": "Wǒmen tíqián bàn ge xiǎoshí chūfā ba.",
         "vi": "Chúng ta xuất phát sớm hơn nửa tiếng đi."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v115",
@@ -2046,7 +2160,8 @@
         "zh": "你寒假有什麼計畫？",
         "pinyin": "Nǐ hánjià yǒu shénme jìhuà?",
         "vi": "Kỳ nghỉ đông bạn có kế hoạch gì?"
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v116",
@@ -2060,7 +2175,8 @@
         "zh": "台灣的火車通常都很準時。",
         "pinyin": "Táiwān de huǒchē tōngcháng dōu hěn zhǔnshí.",
         "vi": "Tàu hỏa ở Đài Loan thường rất đúng giờ."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v117",
@@ -2074,7 +2190,8 @@
         "zh": "現在才出門，一定來不及了。",
         "pinyin": "Xiànzài cái chūmén, yídìng láibùjí le.",
         "vi": "Giờ mới ra khỏi nhà thì chắc chắn không kịp rồi."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v118",
@@ -2088,7 +2205,8 @@
         "zh": "老闆把我的上班時間安排在晚上。",
         "pinyin": "Lǎobǎn bǎ wǒ de shàngbān shíjiān ānpái zài wǎnshàng.",
         "vi": "Ông chủ xếp giờ làm của tôi vào buổi tối."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v119",
@@ -2102,7 +2220,8 @@
         "zh": "你確定明天有空嗎？",
         "pinyin": "Nǐ quèdìng míngtiān yǒu kòng ma?",
         "vi": "Bạn chắc chắn mai rảnh chứ?"
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v120",
@@ -2116,7 +2235,8 @@
         "zh": "下雨了，今天的活動取消了。",
         "pinyin": "Xiàyǔ le, jīntiān de huódòng qǔxiāo le.",
         "vi": "Trời mưa rồi, hoạt động hôm nay bị hủy."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v121",
@@ -2130,7 +2250,8 @@
         "zh": "我每個月存五千塊。",
         "pinyin": "Wǒ měi ge yuè cún wǔqiān kuài.",
         "vi": "Mỗi tháng tôi để dành 5.000 Đài tệ."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v122",
@@ -2144,7 +2265,8 @@
         "zh": "我要去銀行領錢。",
         "pinyin": "Wǒ yào qù yínháng lǐng qián.",
         "vi": "Tôi phải ra ngân hàng rút tiền."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v123",
@@ -2158,7 +2280,8 @@
         "zh": "我每個月都匯款給家人。",
         "pinyin": "Wǒ měi ge yuè dōu huìkuǎn gěi jiārén.",
         "vi": "Tháng nào tôi cũng chuyển tiền cho gia đình."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v124",
@@ -2172,7 +2295,8 @@
         "zh": "你要先開一個帳戶。",
         "pinyin": "Nǐ yào xiān kāi yí ge zhànghù.",
         "vi": "Bạn phải mở một tài khoản trước."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v125",
@@ -2186,7 +2310,8 @@
         "zh": "現在銀行的利息很低。",
         "pinyin": "Xiànzài yínháng de lìxí hěn dī.",
         "vi": "Bây giờ lãi suất ngân hàng rất thấp."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v126",
@@ -2200,7 +2325,8 @@
         "zh": "我想寄一個包裹到越南。",
         "pinyin": "Wǒ xiǎng jì yí ge bāoguǒ dào Yuènán.",
         "vi": "Tôi muốn gửi một bưu kiện về Việt Nam."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v127",
@@ -2214,7 +2340,8 @@
         "zh": "這封信寄到台中要幾天？",
         "pinyin": "Zhè fēng xìn jì dào Táizhōng yào jǐ tiān?",
         "vi": "Lá thư này gửi đến Đài Trung mất mấy ngày?"
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v128",
@@ -2228,7 +2355,8 @@
         "zh": "請先填這張表。",
         "pinyin": "Qǐng xiān tián zhè zhāng biǎo.",
         "vi": "Xin điền tờ đơn này trước."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v129",
@@ -2242,7 +2370,8 @@
         "zh": "跨行轉帳要付手續費。",
         "pinyin": "Kuà háng zhuǎnzhàng yào fù shǒuxùfèi.",
         "vi": "Chuyển khoản khác ngân hàng phải trả phí."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v130",
@@ -2256,7 +2385,8 @@
         "zh": "請在這裡簽名。",
         "pinyin": "Qǐng zài zhèlǐ qiānmíng.",
         "vi": "Xin ký tên ở đây."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v131",
@@ -2270,7 +2400,8 @@
         "zh": "明天的籃球比賽幾點開始？",
         "pinyin": "Míngtiān de lánqiú bǐsài jǐ diǎn kāishǐ?",
         "vi": "Trận bóng rổ ngày mai mấy giờ bắt đầu?"
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v132",
@@ -2284,7 +2415,8 @@
         "zh": "我們昨天輸了兩分。",
         "pinyin": "Wǒmen zuótiān shū le liǎng fēn.",
         "vi": "Hôm qua chúng tôi thua hai điểm."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v133",
@@ -2298,7 +2430,8 @@
         "zh": "這次一定要贏！",
         "pinyin": "Zhè cì yídìng yào yíng!",
         "vi": "Lần này nhất định phải thắng!"
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v134",
@@ -2312,7 +2445,8 @@
         "zh": "我下班以後常去健身房。",
         "pinyin": "Wǒ xià bān yǐhòu cháng qù jiànshēnfáng.",
         "vi": "Tan làm tôi hay đi phòng gym."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v135",
@@ -2326,7 +2460,8 @@
         "zh": "跑完步流了很多汗。",
         "pinyin": "Pǎo wán bù liú le hěn duō hàn.",
         "vi": "Chạy xong ra rất nhiều mồ hôi."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v136",
@@ -2340,7 +2475,8 @@
         "zh": "你有什麼興趣？",
         "pinyin": "Nǐ yǒu shénme xìngqù?",
         "vi": "Bạn có sở thích gì?"
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v137",
@@ -2354,7 +2490,8 @@
         "zh": "週末我喜歡去海邊放鬆一下。",
         "pinyin": "Zhōumò wǒ xǐhuān qù hǎibiān fàngsōng yíxià.",
         "vi": "Cuối tuần tôi thích ra biển thư giãn một chút."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v138",
@@ -2368,7 +2505,8 @@
         "zh": "你要不要參加我們的社團？",
         "pinyin": "Nǐ yào bú yào cānjiā wǒmen de shètuán?",
         "vi": "Bạn có muốn tham gia câu lạc bộ của chúng tôi không?"
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v139",
@@ -2382,7 +2520,8 @@
         "zh": "天氣好的時候，我們常去爬山。",
         "pinyin": "Tiānqì hǎo de shíhòu, wǒmen cháng qù pá shān.",
         "vi": "Lúc trời đẹp, chúng tôi hay đi leo núi."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v140",
@@ -2396,7 +2535,8 @@
         "zh": "他是學校籃球隊的隊長。",
         "pinyin": "Tā shì xuéxiào lánqiú duì de duìzhǎng.",
         "vi": "Anh ấy là đội trưởng đội bóng rổ của trường."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v141",
@@ -2410,7 +2550,8 @@
         "zh": "過年的時候，親戚都會來我家。",
         "pinyin": "Guònián de shíhòu, qīnqī dōu huì lái wǒ jiā.",
         "vi": "Tết đến, họ hàng đều đến nhà tôi."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v142",
@@ -2424,7 +2565,8 @@
         "zh": "我姐姐明年要結婚了。",
         "pinyin": "Wǒ jiějie míngnián yào jiéhūn le.",
         "vi": "Năm sau chị tôi sẽ cưới."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v143",
@@ -2438,7 +2580,8 @@
         "zh": "她每天下班都要照顧奶奶。",
         "pinyin": "Tā měitiān xià bān dōu yào zhàogù nǎinai.",
         "vi": "Ngày nào tan làm cô ấy cũng phải chăm sóc bà."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v144",
@@ -2452,7 +2595,8 @@
         "zh": "他們昨天吵架了，現在都不說話。",
         "pinyin": "Tāmen zuótiān chǎojià le, xiànzài dōu bù shuō huà.",
         "vi": "Hôm qua họ cãi nhau, giờ không ai nói chuyện."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v145",
@@ -2466,7 +2610,8 @@
         "zh": "謝謝你這麼關心我。",
         "pinyin": "Xièxie nǐ zhème guānxīn wǒ.",
         "vi": "Cảm ơn bạn đã quan tâm tôi như vậy."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v146",
@@ -2480,7 +2625,8 @@
         "zh": "我們應該尊重別人的想法。",
         "pinyin": "Wǒmen yīnggāi zūnzhòng biérén de xiǎngfǎ.",
         "vi": "Chúng ta nên tôn trọng suy nghĩ của người khác."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v147",
@@ -2494,7 +2640,8 @@
         "zh": "我是在河內長大的。",
         "pinyin": "Wǒ shì zài Hénèi zhǎngdà de.",
         "vi": "Tôi lớn lên ở Hà Nội."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v148",
@@ -2508,7 +2655,8 @@
         "zh": "我很想念家鄉的菜。",
         "pinyin": "Wǒ hěn xiǎngniàn jiāxiāng de cài.",
         "vi": "Tôi rất nhớ món ăn quê nhà."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v149",
@@ -2522,7 +2670,8 @@
         "zh": "畢業以後我們還常常聯絡。",
         "pinyin": "Bìyè yǐhòu wǒmen hái chángcháng liánluò.",
         "vi": "Tốt nghiệp rồi chúng tôi vẫn thường liên lạc."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v150",
@@ -2536,7 +2685,8 @@
         "zh": "他們交往三年，上個月分手了。",
         "pinyin": "Tāmen jiāowǎng sān nián, shàng ge yuè fēnshǒu le.",
         "vi": "Họ quen nhau ba năm, tháng trước đã chia tay."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v151",
@@ -2550,7 +2700,8 @@
         "zh": "這家咖啡廳可以免費上網。",
         "pinyin": "Zhè jiā kāfēitīng kěyǐ miǎnfèi shàng wǎng.",
         "vi": "Quán cà phê này được dùng mạng miễn phí."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v152",
@@ -2564,7 +2715,8 @@
         "zh": "你可以先下載這個App。",
         "pinyin": "Nǐ kěyǐ xiān xiàzài zhè ge App.",
         "vi": "Bạn có thể tải app này về trước."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v153",
@@ -2578,7 +2730,8 @@
         "zh": "我忘了信箱的密碼。",
         "pinyin": "Wǒ wàng le xìnxiāng de mìmǎ.",
         "vi": "Tôi quên mật khẩu hộp thư."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v154",
@@ -2592,7 +2745,8 @@
         "zh": "我傳了一個訊息給你，你看到了嗎？",
         "pinyin": "Wǒ chuán le yí ge xùnxí gěi nǐ, nǐ kàn dào le ma?",
         "vi": "Tôi gửi bạn một tin nhắn, bạn thấy chưa?"
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v155",
@@ -2606,7 +2760,8 @@
         "zh": "我的手機沒電了，要充電。",
         "pinyin": "Wǒ de shǒujī méi diàn le, yào chōngdiàn.",
         "vi": "Điện thoại tôi hết pin, phải sạc."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v156",
@@ -2620,7 +2775,8 @@
         "zh": "報名要在學校的網站上填資料。",
         "pinyin": "Bàomíng yào zài xuéxiào de wǎngzhàn shàng tián zīliào.",
         "vi": "Đăng ký phải điền thông tin trên trang web của trường."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v157",
@@ -2634,7 +2790,8 @@
         "zh": "我在網路上找了很多資料。",
         "pinyin": "Wǒ zài wǎnglù shàng zhǎo le hěn duō zīliào.",
         "vi": "Tôi tìm được nhiều tài liệu trên mạng."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v158",
@@ -2648,7 +2805,8 @@
         "zh": "我的電腦壞了，得拿去修。",
         "pinyin": "Wǒ de diànnǎo huài le, děi ná qù xiū.",
         "vi": "Máy tính tôi hỏng rồi, phải mang đi sửa."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v159",
@@ -2662,7 +2820,8 @@
         "zh": "這裡的Wi-Fi連不上。",
         "pinyin": "Zhèlǐ de Wi-Fi lián bú shàng.",
         "vi": "Wi-Fi ở đây không kết nối được."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v160",
@@ -2676,7 +2835,8 @@
         "zh": "博物館裡面不可以拍照。",
         "pinyin": "Bówùguǎn lǐmiàn bù kěyǐ pāizhào.",
         "vi": "Trong bảo tàng không được chụp ảnh."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v161",
@@ -2690,7 +2850,8 @@
         "zh": "過年的時候，大家都回家團圓。",
         "pinyin": "Guònián de shíhòu, dàjiā dōu huí jiā tuányuán.",
         "vi": "Tết đến, mọi người đều về nhà đoàn tụ."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v162",
@@ -2704,7 +2865,8 @@
         "zh": "小孩子最喜歡拿紅包。",
         "pinyin": "Xiǎo háizi zuì xǐhuān ná hóngbāo.",
         "vi": "Trẻ con thích nhất là nhận lì xì."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v163",
@@ -2718,7 +2880,8 @@
         "zh": "我們去餐廳慶祝她的生日吧。",
         "pinyin": "Wǒmen qù cāntīng qìngzhù tā de shēngrì ba.",
         "vi": "Chúng ta đi nhà hàng mừng sinh nhật cô ấy nhé."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v164",
@@ -2732,7 +2895,8 @@
         "zh": "中秋節吃月餅是一個傳統。",
         "pinyin": "Zhōngqiūjié chī yuèbǐng shì yí ge chuántǒng.",
         "vi": "Ăn bánh trung thu vào Tết Trung thu là một truyền thống."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v165",
@@ -2746,7 +2910,8 @@
         "zh": "我還不習慣台灣的天氣。",
         "pinyin": "Wǒ hái bù xíguàn Táiwān de tiānqì.",
         "vi": "Tôi vẫn chưa quen thời tiết Đài Loan."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v166",
@@ -2760,7 +2925,8 @@
         "zh": "這是我送你的生日禮物。",
         "pinyin": "Zhè shì wǒ sòng nǐ de shēngrì lǐwù.",
         "vi": "Đây là quà sinh nhật tôi tặng bạn."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v167",
@@ -2774,7 +2940,8 @@
         "zh": "中秋節放假三天。",
         "pinyin": "Zhōngqiūjié fàngjià sān tiān.",
         "vi": "Tết Trung thu được nghỉ ba ngày."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v168",
@@ -2788,7 +2955,8 @@
         "zh": "夜市晚上很熱鬧。",
         "pinyin": "Yèshì wǎnshàng hěn rènào.",
         "vi": "Chợ đêm buổi tối rất náo nhiệt."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v169",
@@ -2802,7 +2970,8 @@
         "zh": "初一我們要去廟裡拜拜。",
         "pinyin": "Chūyī wǒmen yào qù miào lǐ bàibai.",
         "vi": "Mùng một chúng tôi đi chùa lễ."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v170",
@@ -2816,7 +2985,8 @@
         "zh": "我想多了解台灣的文化。",
         "pinyin": "Wǒ xiǎng duō liǎojiě Táiwān de wénhuà.",
         "vi": "Tôi muốn hiểu thêm về văn hóa Đài Loan."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v171",
@@ -2830,7 +3000,8 @@
         "zh": "你對這件事有什麼意見？",
         "pinyin": "Nǐ duì zhè jiàn shì yǒu shénme yìjiàn?",
         "vi": "Bạn có ý kiến gì về việc này?"
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v172",
@@ -2844,7 +3015,8 @@
         "zh": "我不同意你的看法。",
         "pinyin": "Wǒ bù tóngyì nǐ de kànfǎ.",
         "vi": "Tôi không đồng ý với quan điểm của bạn."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v173",
@@ -2858,7 +3030,8 @@
         "zh": "爸媽反對我一個人去旅行。",
         "pinyin": "Bàmā fǎnduì wǒ yí ge rén qù lǚxíng.",
         "vi": "Bố mẹ phản đối tôi đi du lịch một mình."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v174",
@@ -2872,7 +3045,8 @@
         "zh": "每個人的看法都不一樣。",
         "pinyin": "Měi ge rén de kànfǎ dōu bù yíyàng.",
         "vi": "Quan điểm của mỗi người đều khác nhau."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v175",
@@ -2886,7 +3060,8 @@
         "zh": "我們下課以後再討論吧。",
         "pinyin": "Wǒmen xià kè yǐhòu zài tǎolùn ba.",
         "vi": "Tan học rồi chúng ta thảo luận tiếp nhé."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v176",
@@ -2900,7 +3075,8 @@
         "zh": "我決定明年考TOCFL四級。",
         "pinyin": "Wǒ juédìng míngnián kǎo TOCFL sì jí.",
         "vi": "Tôi quyết định năm sau thi TOCFL cấp 4."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v177",
@@ -2914,7 +3090,8 @@
         "zh": "你有什麼理由不來上課？",
         "pinyin": "Nǐ yǒu shénme lǐyóu bù lái shàng kè?",
         "vi": "Bạn có lý do gì mà không đến lớp?"
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v178",
@@ -2928,7 +3105,8 @@
         "zh": "其實我也不太清楚。",
         "pinyin": "Qíshí wǒ yě bú tài qīngchǔ.",
         "vi": "Thật ra tôi cũng không rõ lắm."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v179",
@@ -2942,7 +3120,8 @@
         "zh": "我喜歡吃台灣小吃，例如臭豆腐和滷肉飯。",
         "pinyin": "Wǒ xǐhuān chī Táiwān xiǎochī, lìrú chòudòufu hàn lǔròufàn.",
         "vi": "Tôi thích đồ ăn vặt Đài Loan, ví dụ đậu phụ thối và cơm thịt kho."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v180",
@@ -2956,7 +3135,8 @@
         "zh": "我相信你一定考得過。",
         "pinyin": "Wǒ xiāngxìn nǐ yídìng kǎo de guò.",
         "vi": "Tôi tin bạn nhất định thi đỗ."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v181",
@@ -2970,7 +3150,8 @@
         "zh": "這家店的服務很好。",
         "pinyin": "Zhè jiā diàn de fúwù hěn hǎo.",
         "vi": "Dịch vụ của tiệm này rất tốt."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v182",
@@ -2984,7 +3165,8 @@
         "zh": "他常常抱怨工作太多。",
         "pinyin": "Tā chángcháng bàoyuàn gōngzuò tài duō.",
         "vi": "Anh ấy hay phàn nàn việc nhiều quá."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v183",
@@ -2998,7 +3180,8 @@
         "zh": "有問題可以打電話給客服。",
         "pinyin": "Yǒu wèntí kěyǐ dǎ diànhuà gěi kèfú.",
         "vi": "Có vấn đề thì gọi cho bộ phận chăm sóc khách hàng."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v184",
@@ -3012,7 +3195,8 @@
         "zh": "可以換大一點的嗎？",
         "pinyin": "Kěyǐ huàn dà yìdiǎn de ma?",
         "vi": "Có thể đổi cái lớn hơn một chút không?"
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v185",
@@ -3026,7 +3210,8 @@
         "zh": "這台手機有一年保固。",
         "pinyin": "Zhè tái shǒujī yǒu yì nián bǎogù.",
         "vi": "Chiếc điện thoại này bảo hành một năm."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v186",
@@ -3040,7 +3225,8 @@
         "zh": "東西壞了，店家要賠給你。",
         "pinyin": "Dōngxi huài le, diànjiā yào péi gěi nǐ.",
         "vi": "Đồ bị hỏng thì cửa hàng phải đền cho bạn."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v187",
@@ -3054,7 +3240,8 @@
         "zh": "退貨的時候要帶收據。",
         "pinyin": "Tuìhuò de shíhòu yào dài shōujù.",
         "vi": "Khi trả hàng phải mang theo biên lai."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v188",
@@ -3068,7 +3255,8 @@
         "zh": "那個店員的態度很不好。",
         "pinyin": "Nà ge diànyuán de tàidù hěn bù hǎo.",
         "vi": "Thái độ của nhân viên đó rất tệ."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v189",
@@ -3082,7 +3270,8 @@
         "zh": "這個問題我們會馬上解決。",
         "pinyin": "Zhè ge wèntí wǒmen huì mǎshàng jiějué.",
         "vi": "Vấn đề này chúng tôi sẽ giải quyết ngay."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v190",
@@ -3096,7 +3285,8 @@
         "zh": "你對這次的服務滿意嗎？",
         "pinyin": "Nǐ duì zhè cì de fúwù mǎnyì ma?",
         "vi": "Bạn có hài lòng với dịch vụ lần này không?"
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v191",
@@ -3110,7 +3300,8 @@
         "zh": "住宿的錢已經付了。",
         "pinyin": "Zhùsù de qián yǐjīng fù le.",
         "vi": "Tiền phòng đã trả rồi."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v192",
@@ -3124,7 +3315,8 @@
         "zh": "我們在墾丁住民宿。",
         "pinyin": "Wǒmen zài Kěndīng zhù mínsù.",
         "vi": "Ở Khẩn Đinh chúng tôi ở homestay."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v193",
@@ -3138,7 +3330,8 @@
         "zh": "去日本要辦簽證嗎？",
         "pinyin": "Qù Rìběn yào bàn qiānzhèng ma?",
         "vi": "Đi Nhật có phải làm visa không?"
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v194",
@@ -3152,7 +3345,8 @@
         "zh": "花蓮有很多有名的景點。",
         "pinyin": "Huālián yǒu hěn duō yǒumíng de jǐngdiǎn.",
         "vi": "Hoa Liên có nhiều điểm tham quan nổi tiếng."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v195",
@@ -3166,7 +3360,8 @@
         "zh": "我們下午去參觀故宮博物院。",
         "pinyin": "Wǒmen xiàwǔ qù cānguān Gùgōng Bówùyuàn.",
         "vi": "Chiều nay chúng tôi đi tham quan Bảo tàng Cố Cung."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v196",
@@ -3180,7 +3375,8 @@
         "zh": "從這裡到機場要一個小時。",
         "pinyin": "Cóng zhèlǐ dào jīchǎng yào yí ge xiǎoshí.",
         "vi": "Từ đây ra sân bay mất một tiếng."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v197",
@@ -3194,7 +3390,8 @@
         "zh": "我們明天早上六點出發。",
         "pinyin": "Wǒmen míngtiān zǎoshàng liù diǎn chūfā.",
         "vi": "Sáng mai 6 giờ chúng ta xuất phát."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v198",
@@ -3208,7 +3405,8 @@
         "zh": "我看不懂這張地圖。",
         "pinyin": "Wǒ kàn bù dǒng zhè zhāng dìtú.",
         "vi": "Tôi không hiểu tấm bản đồ này."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v199",
@@ -3222,7 +3420,8 @@
         "zh": "我想買一些紀念品給朋友。",
         "pinyin": "Wǒ xiǎng mǎi yìxiē jìniànpǐn gěi péngyǒu.",
         "vi": "Tôi muốn mua ít quà lưu niệm cho bạn bè."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v200",
@@ -3236,7 +3435,8 @@
         "zh": "我第一次去台北的時候迷路了。",
         "pinyin": "Wǒ dì yī cì qù Táiběi de shíhòu mílù le.",
         "vi": "Lần đầu đến Đài Bắc tôi bị lạc đường."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v201",
@@ -3250,7 +3450,8 @@
         "zh": "這個電視節目很好笑。",
         "pinyin": "Zhè ge diànshì jiémù hěn hǎoxiào.",
         "vi": "Chương trình TV này rất buồn cười."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v202",
@@ -3264,7 +3465,8 @@
         "zh": "她是一位很有名的演員。",
         "pinyin": "Tā shì yí wèi hěn yǒumíng de yǎnyuán.",
         "vi": "Cô ấy là một diễn viên rất nổi tiếng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v203",
@@ -3278,7 +3480,8 @@
         "zh": "我最喜歡的歌手下個月要來台北。",
         "pinyin": "Wǒ zuì xǐhuān de gēshǒu xià ge yuè yào lái Táiběi.",
         "vi": "Ca sĩ tôi thích nhất tháng sau sẽ đến Đài Bắc."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v204",
@@ -3292,7 +3495,8 @@
         "zh": "演唱會的票一下子就賣完了。",
         "pinyin": "Yǎnchànghuì de piào yíxiàzi jiù mài wán le.",
         "vi": "Vé concert loáng cái đã bán hết."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v205",
@@ -3306,7 +3510,8 @@
         "zh": "我每天早上看新聞。",
         "pinyin": "Wǒ měitiān zǎoshàng kàn xīnwén.",
         "vi": "Sáng nào tôi cũng xem thời sự."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v206",
@@ -3320,7 +3525,8 @@
         "zh": "看影片的時候常常有廣告。",
         "pinyin": "Kàn yǐngpiàn de shíhòu chángcháng yǒu guǎnggào.",
         "vi": "Lúc xem video hay có quảng cáo."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v207",
@@ -3334,7 +3540,8 @@
         "zh": "這本小說很有趣。",
         "pinyin": "Zhè běn xiǎoshuō hěn yǒuqù.",
         "vi": "Cuốn tiểu thuyết này rất thú vị."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v208",
@@ -3348,7 +3555,8 @@
         "zh": "昨天的比賽很精彩。",
         "pinyin": "Zuótiān de bǐsài hěn jīngcǎi.",
         "vi": "Trận đấu hôm qua rất hay."
-      }
+      },
+      "tbcl_level": 5
     },
     {
       "id": "v209",
@@ -3362,7 +3570,8 @@
         "zh": "這首歌現在很流行。",
         "pinyin": "Zhè shǒu gē xiànzài hěn liúxíng.",
         "vi": "Bài hát này bây giờ rất thịnh hành."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v210",
@@ -3376,7 +3585,8 @@
         "zh": "他在網路上看了很多學中文的影片。",
         "pinyin": "Tā zài wǎnglù shàng kàn le hěn duō xué Zhōngwén de yǐngpiàn.",
         "vi": "Anh ấy xem rất nhiều video học tiếng Trung trên mạng."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v211",
@@ -3390,7 +3600,8 @@
         "zh": "我每天練習聽力半個小時。",
         "pinyin": "Wǒ měitiān liànxí tīnglì bàn ge xiǎoshí.",
         "vi": "Mỗi ngày tôi luyện nghe nửa tiếng."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v212",
@@ -3404,7 +3615,8 @@
         "zh": "你準備好考試了嗎？",
         "pinyin": "Nǐ zhǔnbèi hǎo kǎoshì le ma?",
         "vi": "Bạn chuẩn bị thi xong chưa?"
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v213",
@@ -3418,7 +3630,8 @@
         "zh": "TOCFL要在五月報名。",
         "pinyin": "TOCFL yào zài wǔyuè bàomíng.",
         "vi": "TOCFL phải đăng ký vào tháng Năm."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v214",
@@ -3432,7 +3645,8 @@
         "zh": "這次考試我及格了。",
         "pinyin": "Zhè cì kǎoshì wǒ jígé le.",
         "vi": "Kỳ thi lần này tôi đạt rồi."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v215",
@@ -3446,7 +3660,8 @@
         "zh": "這些生詞我記不住。",
         "pinyin": "Zhèxiē shēngcí wǒ jì bú zhù.",
         "vi": "Những từ mới này tôi không nhớ nổi."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v216",
@@ -3460,7 +3675,8 @@
         "zh": "老師幫我改了很多錯誤。",
         "pinyin": "Lǎoshī bāng wǒ gǎi le hěn duō cuòwù.",
         "vi": "Thầy giáo sửa giúp tôi rất nhiều lỗi."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v217",
@@ -3474,7 +3690,8 @@
         "zh": "你的發音越來越標準了。",
         "pinyin": "Nǐ de fāyīn yuè lái yuè biāozhǔn le.",
         "vi": "Phát âm của bạn ngày càng chuẩn."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v218",
@@ -3488,7 +3705,8 @@
         "zh": "我的中文程度還不夠高。",
         "pinyin": "Wǒ de Zhōngwén chéngdù hái bú gòu gāo.",
         "vi": "Trình độ tiếng Trung của tôi vẫn chưa đủ cao."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v219",
@@ -3502,7 +3720,8 @@
         "zh": "這一課的生詞很多。",
         "pinyin": "Zhè yí kè de shēngcí hěn duō.",
         "vi": "Bài này nhiều từ mới."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v220",
@@ -3516,7 +3735,8 @@
         "zh": "我每天背十個生詞。",
         "pinyin": "Wǒ měitiān bèi shí ge shēngcí.",
         "vi": "Mỗi ngày tôi học thuộc mười từ mới."
-      }
+      },
+      "tbcl_level": null
     },
     {
       "id": "v221",
@@ -3530,7 +3750,8 @@
         "zh": "我已經吃過飯了。",
         "pinyin": "Wǒ yǐjīng chī guò fàn le.",
         "vi": "Tôi ăn cơm rồi."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v222",
@@ -3544,7 +3765,8 @@
         "zh": "等了一個小時，公車終於來了。",
         "pinyin": "Děng le yí ge xiǎoshí, gōngchē zhōngyú lái le.",
         "vi": "Đợi một tiếng, cuối cùng xe buýt cũng đến."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v223",
@@ -3558,7 +3780,8 @@
         "zh": "外面突然下起大雨來。",
         "pinyin": "Wàimiàn túrán xià qǐ dà yǔ lái.",
         "vi": "Bên ngoài đột nhiên đổ mưa to."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v224",
@@ -3572,7 +3795,8 @@
         "zh": "他一直在看手機。",
         "pinyin": "Tā yìzhí zài kàn shǒujī.",
         "vi": "Anh ấy cứ nhìn điện thoại suốt."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v225",
@@ -3586,7 +3810,8 @@
         "zh": "功課我差不多寫完了。",
         "pinyin": "Gōngkè wǒ chàbùduō xiě wán le.",
         "vi": "Bài tập tôi gần làm xong rồi."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v226",
@@ -3600,7 +3825,8 @@
         "zh": "他幾乎每天都遲到。",
         "pinyin": "Tā jīhū měitiān dōu chídào.",
         "vi": "Anh ấy hầu như ngày nào cũng đến muộn."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v227",
@@ -3614,7 +3840,8 @@
         "zh": "我本來想去，可是後來太累了。",
         "pinyin": "Wǒ běnlái xiǎng qù, kěshì hòulái tài lèi le.",
         "vi": "Ban đầu tôi định đi, nhưng sau đó mệt quá."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v228",
@@ -3628,7 +3855,8 @@
         "zh": "我剛到家。",
         "pinyin": "Wǒ gāng dào jiā.",
         "vi": "Tôi vừa về đến nhà."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v229",
@@ -3642,7 +3870,8 @@
         "zh": "對不起，我不是故意的。",
         "pinyin": "Duìbùqǐ, wǒ bú shì gùyì de.",
         "vi": "Xin lỗi, tôi không cố ý."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v230",
@@ -3656,7 +3885,8 @@
         "zh": "你千萬別忘了帶護照。",
         "pinyin": "Nǐ qiānwàn bié wàng le dài hùzhào.",
         "vi": "Bạn tuyệt đối đừng quên mang hộ chiếu."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v231",
@@ -3670,7 +3900,8 @@
         "zh": "這裡交通方便，而且房租不貴。",
         "pinyin": "Zhèlǐ jiāotōng fāngbiàn, érqiě fángzū bú guì.",
         "vi": "Ở đây đi lại tiện, hơn nữa tiền nhà không đắt."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v232",
@@ -3684,7 +3915,8 @@
         "zh": "我先洗澡，然後吃晚飯。",
         "pinyin": "Wǒ xiān xǐ zǎo, ránhòu chī wǎnfàn.",
         "vi": "Tôi tắm trước, sau đó ăn tối."
-      }
+      },
+      "tbcl_level": 1
     },
     {
       "id": "v233",
@@ -3698,7 +3930,8 @@
         "zh": "我沒帶傘，結果全身都濕了。",
         "pinyin": "Wǒ méi dài sǎn, jiéguǒ quánshēn dōu shī le.",
         "vi": "Tôi không mang ô, kết quả ướt hết người."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v234",
@@ -3712,7 +3945,8 @@
         "zh": "如果明天下雨，我們就不去了。",
         "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
         "vi": "Nếu mai mưa thì chúng ta không đi nữa."
-      }
+      },
+      "tbcl_level": 2
     },
     {
       "id": "v235",
@@ -3726,7 +3960,8 @@
         "zh": "不管多忙，他每天都運動。",
         "pinyin": "Bùguǎn duō máng, tā měitiān dōu yùndòng.",
         "vi": "Dù bận thế nào, ngày nào anh ấy cũng tập thể dục."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v236",
@@ -3740,7 +3975,8 @@
         "zh": "他很努力，因此進步得很快。",
         "pinyin": "Tā hěn nǔlì, yīncǐ jìnbù de hěn kuài.",
         "vi": "Anh ấy rất chăm, vì vậy tiến bộ rất nhanh."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v237",
@@ -3754,7 +3990,8 @@
         "zh": "快一點，否則會遲到。",
         "pinyin": "Kuài yìdiǎn, fǒuzé huì chídào.",
         "vi": "Nhanh lên, không thì sẽ muộn."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v238",
@@ -3768,7 +4005,8 @@
         "zh": "另外，請大家明天帶課本來。",
         "pinyin": "Lìngwài, qǐng dàjiā míngtiān dài kèběn lái.",
         "vi": "Ngoài ra, mai mọi người nhớ mang sách."
-      }
+      },
+      "tbcl_level": 3
     },
     {
       "id": "v239",
@@ -3782,7 +4020,8 @@
         "zh": "他忙得甚至沒時間吃飯。",
         "pinyin": "Tā máng de shènzhì méi shíjiān chī fàn.",
         "vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn."
-      }
+      },
+      "tbcl_level": 4
     },
     {
       "id": "v240",
@@ -3796,7 +4035,8 @@
         "zh": "既然你不舒服，就早點回家休息吧。",
         "pinyin": "Jìrán nǐ bù shūfú, jiù zǎo diǎn huí jiā xiūxí ba.",
         "vi": "Bạn đã không khỏe thì về nhà nghỉ sớm đi."
-      }
+      },
+      "tbcl_level": 4
     }
   ]
 }

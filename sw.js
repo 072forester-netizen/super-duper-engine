@@ -1,9 +1,9 @@
 /* Cho web chạy khi mất mạng: lấy bản mới từ mạng nếu được, không thì dùng bản đã lưu. */
-const CACHE = 'tocfl-v1.2';
+const CACHE = 'tocfl-v1.3';
 const FILES = [
   './', 'index.html', 'css/style.css', 'js/app.js', 'manifest.webmanifest', 'icon.svg', 'data/bundle.js',
   'data/vocab.json', 'data/writing.json', 'data/listening.json', 'data/schedule.json', 'data/tracker.json',
-  'data/extra_words.json', 'data/grammar.json', 'data/chat_log.json'
+  'data/extra_words.json', 'data/grammar.json', 'data/chat_log.json', 'data/tbcl.json'
 ];
 
 self.addEventListener('install', (e) => {

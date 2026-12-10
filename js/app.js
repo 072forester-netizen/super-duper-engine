@@ -46,7 +46,7 @@
 
   async function init() {
     try {
-      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log'];
+      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log', 'tbcl'];
       let res;
       try {
         res = await Promise.all(names.map(loadJSON));
@@ -109,6 +109,7 @@
     S.listening = S.listening || {};
     S.custom = S.custom || {};
     S.chatApplied = S.chatApplied || {};
+    S.bank = S.bank || {};
     save();
   }
 
@@ -361,8 +362,8 @@
     const tab = parts[0] || 'home';
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
-    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === (tab === 'quiz' ? 'review' : tab)));
-    const views = { home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
+    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab' }[tab] || tab)));
+    const views = { bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
   }
@@ -440,7 +441,7 @@
       front: `<div class="big">${esc(w.hanzi)}</div><div class="hint">Đoán pinyin và nghĩa, rồi chạm để lật</div>`,
       back: `<div class="big">${esc(w.hanzi)}</div>
         <div class="py">${esc(w.pinyin)}</div>
-        <div class="mean">${esc(w.meaning)}</div>
+        ${w.meaning ? `<div class="mean">${esc(w.meaning)}</div>` : `<p><a href="https://translate.google.com/?sl=zh-TW&tl=vi&text=${encodeURIComponent(w.hanzi)}" target="_blank" rel="noopener">Tra nghĩa ›</a></p>`}
         ${w.hanviet ? `<div class="hv">Hán Việt: ${esc(w.hanviet)}${w.pos ? ' · ' + esc(w.pos) : ''}</div>` : ''}
         ${w.ex && w.ex.zh ? `<div class="ex"><div class="zh">${esc(w.ex.zh)}</div>${w.ex.pinyin ? `<div class="py-line">${esc(w.ex.pinyin)}</div>` : ''}${w.ex.vi ? `<div class="note">${esc(w.ex.vi)}</div>` : ''}</div>` : ''}
         <div class="row" style="justify-content:center;margin-top:12px"><button class="btn small" data-say="${esc(w.hanzi)}">🔊 Nghe</button>${w.ex && w.ex.zh ? `<button class="btn small" data-say="${esc(w.ex.zh)}">🔊 Câu ví dụ</button>` : ''}</div>`
@@ -589,6 +590,8 @@
     app.innerHTML = `
       <h1>Từ vựng</h1>
       <p class="sub">${DATA.vocab.words.length} từ theo ${DATA.vocab.themes.length} chủ đề · ${esc(DATA.vocab.script)}. ${esc(DATA.vocab.pinyin_note)}</p>
+      <a class="card row" href="#/bank" style="text-decoration:none;color:inherit;border-color:var(--accent)">
+        <span class="grow"><b>Kho từ chính thức TBCL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–4 · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">›</span></a>
       <div class="list">
         ${DATA.vocab.themes.map((t) => {
           const its = t.word_ids.map((id) => S.items[id]).filter(Boolean);
@@ -631,13 +634,93 @@
         return `<div class="card">
           <div class="row space"><span><span class="zh" style="font-size:26px">${esc(w.hanzi)}</span> <span class="py">${esc(w.pinyin)}</span></span>
           <span class="badge ${esc(it.status)}">${esc(stLabel(it.status))}</span></div>
-          <div>${esc(w.meaning_vi)} <span class="note">· ${esc(w.hanviet)} · ${esc(w.pos)}</span></div>
+          <div>${esc(w.meaning_vi)} <span class="note">· ${esc(w.hanviet)} · ${esc(w.pos)} · ${w.tbcl_level ? 'TBCL cấp ' + w.tbcl_level : 'ngoài TBCL'}</span></div>
           <div class="zh" style="margin-top:6px">${esc(w.example.zh)} <button class="btn small" data-say="${esc(w.example.zh)}" aria-label="Nghe">🔊</button></div>
           <div class="py-line">${esc(w.example.pinyin)}</div>
           <div class="note">${esc(w.example.vi)}</div>
         </div>`;
       }).join('')}`;
     $$('[data-say]', app).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
+  }
+
+  /* ---------- Kho từ TBCL ---------- */
+  // S.bank[hanzi] = 'k' (đã biết). Từ thêm vào ôn tập là mục 'b-<hanzi>' trong S.items.
+  function knownHanzi() {
+    const set = new Set();
+    Object.values(S.items).forEach((it) => {
+      if (it.kind === 'vocab' && it.status !== 'chua_hoc') set.add(wordInfo(it.id).hanzi);
+    });
+    Object.keys(S.bank).forEach((h) => { if (S.bank[h] === 'k') set.add(h); });
+    return set;
+  }
+  const bankForms = (hz) => hz.split(/[／\/]/).map((x) => x.trim());
+  function bankStats() {
+    const known = knownHanzi();
+    const by = { 1: [0, 0], 2: [0, 0], 3: [0, 0], 4: [0, 0] };
+    let k = 0;
+    DATA.tbcl.words.forEach((r) => {
+      const ok = bankForms(r[1]).some((f) => known.has(f));
+      by[r[3]][1]++;
+      if (ok) { by[r[3]][0]++; k++; }
+    });
+    return { known: k, by };
+  }
+  function viewBank(parts, q) {
+    const lv = Number(q.get('lv')) || 3;
+    const only = q.get('f') || 'todo';
+    const st = bankStats();
+    const known = knownHanzi();
+    const inReview = (hz) => S.items['b-' + hz] || Object.values(DATA.wordById).some((w) => w.hanzi === hz && S.items[w.id] && S.items[w.id].status !== 'chua_hoc');
+    const ownTheme = {};
+    DATA.vocab.words.forEach((w) => { ownTheme[w.hanzi] = w.theme; });
+    let rows = DATA.tbcl.words.filter((r) => r[3] === lv);
+    if (only === 'todo') rows = rows.filter((r) => !bankForms(r[1]).some((f) => known.has(f)));
+    const lvBtn = (n) => `<button class="${n === lv ? 'on' : ''}" data-lv="${n}">Cấp ${n}<br><small>${st.by[n][0]}/${st.by[n][1]}</small></button>`;
+    app.innerHTML = `
+      <p><a href="#/vocab">‹ Từ vựng</a></p>
+      <h1>Kho từ TBCL</h1>
+      <p class="sub">Danh sách chính thức của Bộ Giáo dục Đài Loan (TBCL 2026). Thi TOCFL cấp 3 cần nắm khoảng cấp 1–4. Bạn đã biết <b>${st.known}/${DATA.tbcl.words.length}</b> từ.</p>
+      <div class="seg" style="width:100%;display:flex">${[1, 2, 3, 4].map(lvBtn).join('')}</div>
+      <div class="row space" style="margin:12px 0">
+        <div class="seg"><button class="${only === 'todo' ? 'on' : ''}" data-f="todo">Chưa biết</button><button class="${only === 'all' ? 'on' : ''}" data-f="all">Tất cả</button></div>
+        <input type="text" id="bank-q" placeholder="Tìm chữ hoặc pinyin" style="max-width:48%">
+      </div>
+      <p class="note">Chạm <b>Biết</b> cho từ bạn đã biết chắc. Chạm <b>+ Ôn</b> để đưa từ vào thẻ ôn tập (ngày mai đến hạn). Từ có dấu * là từ hay dùng khi nói.</p>
+      <div class="card" id="bank-list">${rows.length ? rows.map((r) => {
+        const hz = r[1], main = bankForms(hz)[0];
+        const k = bankForms(hz).some((f) => known.has(f));
+        const rv = inReview(main);
+        return `<div class="row space bank-row" data-s="${esc(hz + ' ' + r[2])}" style="padding:7px 0;border-bottom:1px solid var(--line);gap:6px">
+          <span class="grow"><span class="zh" style="font-size:21px">${esc(hz)}</span>${r[4] ? '<sup class="note">*</sup>' : ''} <span class="py">${esc(r[2])}</span>
+            ${ownTheme[main] ? ` <a class="note" href="#/vocab/${ownTheme[main]}">${ownTheme[main]}</a>` : ''}</span>
+          <button class="btn small" data-say="${esc(main)}" aria-label="Nghe">🔊</button>
+          ${k ? '<span class="badge da_vung">Đã biết</span>' : `<button class="btn small" data-k="${esc(main)}">Biết</button>${rv ? '<span class="badge moi">Đang ôn</span>' : ownTheme[main] ? '' : `<button class="btn small primary" data-add="${esc(main)}" data-py="${esc(String(r[2]).split(' / ')[0])}">+ Ôn</button>`}`}
+        </div>`;
+      }).join('') : '<p class="note">Bạn đã biết hết từ ở cấp này 🎉</p>'}</div>`;
+    const go = (o) => { location.hash = '#/bank?lv=' + (o.lv || lv) + '&f=' + (o.f || only); };
+    $$('[data-lv]', app).forEach((b) => b.addEventListener('click', () => go({ lv: b.dataset.lv })));
+    $$('[data-f]', app).forEach((b) => b.addEventListener('click', () => go({ f: b.dataset.f })));
+    $('#bank-q').addEventListener('input', (e) => {
+      const t = e.target.value.trim().toLowerCase();
+      $$('.bank-row', app).forEach((r) => { r.style.display = !t || r.dataset.s.toLowerCase().includes(t) ? '' : 'none'; });
+    });
+    $('#bank-list').addEventListener('click', (e) => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      if (b.dataset.say) { speak([{ text: b.dataset.say }]); return; }
+      const y = window.scrollY;
+      if (b.dataset.k) { S.bank[b.dataset.k] = 'k'; save(); toast('Đã đánh dấu: ' + b.dataset.k); }
+      if (b.dataset.add) {
+        const hz = b.dataset.add, id = 'b-' + hz;
+        S.custom[id] = { hanzi: hz, pinyin: b.dataset.py, meaning_vi: '', example_zh: '' };
+        const it = S.items[id] = {
+          id, kind: 'vocab', label: hz, status: 'chua_hoc', source: 'tbcl', first_seen: null, last_seen: null, times_seen: 0,
+          wrong_count: 0, correct_streak: 0, srs_stage: 0, next_review: null, notes: []
+        };
+        firstLearn(it); save(); toast('Đã thêm ' + hz + ' vào ôn tập');
+      }
+      viewBank(parts, q); window.scrollTo(0, y);
+    });
   }
 
   /* ---------- Viết ---------- */
