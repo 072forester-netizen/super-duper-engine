@@ -1,0 +1,10 @@
+{
+  "name": "TOCFL Band B — học mỗi ngày",
+  "short_name": "TOCFL B",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#b8432f",
+  "lang": "vi",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

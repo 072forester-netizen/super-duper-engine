@@ -1,0 +1,125 @@
+{
+  "note_vi": "Thông tin cho các từ trong tracker.json không nằm trong vocab.json (từ ngày 1, từ phải tra trong bài test, từ học qua chat).",
+  "words": {
+    "d1-機會": {
+      "hanzi": "機會",
+      "pinyin": "jīhuì",
+      "meaning_vi": "cơ hội",
+      "example_zh": "這是很難得的機會，你要好好把握。"
+    },
+    "d1-減少": {
+      "hanzi": "減少",
+      "pinyin": "jiǎnshǎo",
+      "meaning_vi": "giảm bớt",
+      "example_zh": "為了減少垃圾，我每天都自己帶水壺。"
+    },
+    "d1-提供": {
+      "hanzi": "提供",
+      "pinyin": "tígōng",
+      "meaning_vi": "cung cấp",
+      "example_zh": "這家飯店提供免費的早餐。"
+    },
+    "d1-免費": {
+      "hanzi": "免費",
+      "pinyin": "miǎnfèi",
+      "meaning_vi": "miễn phí",
+      "example_zh": "在學校圖書館上網是免費的。"
+    },
+    "d1-表示": {
+      "hanzi": "表示",
+      "pinyin": "biǎoshì",
+      "meaning_vi": "cho biết, bày tỏ",
+      "example_zh": "老師表示，下星期的考試會比較難。"
+    },
+    "d1-建議": {
+      "hanzi": "建議",
+      "pinyin": "jiànyì",
+      "meaning_vi": "khuyên, đề nghị",
+      "example_zh": "醫生建議我多喝水、早點睡覺。"
+    },
+    "d1-原因": {
+      "hanzi": "原因",
+      "pinyin": "yuányīn",
+      "meaning_vi": "lý do, nguyên nhân",
+      "example_zh": "你知道他遲到的原因嗎？"
+    },
+    "d1-緊張": {
+      "hanzi": "緊張",
+      "pinyin": "jǐnzhāng",
+      "meaning_vi": "hồi hộp, căng thẳng (khác 'khẩn trương' = vội)",
+      "example_zh": "第一次上台報告，我緊張得說不出話來。"
+    },
+    "d1-可惜": {
+      "hanzi": "可惜",
+      "pinyin": "kěxí",
+      "meaning_vi": "đáng tiếc",
+      "example_zh": "這麼好吃的菜，丟掉太可惜了。"
+    },
+    "d1-難怪": {
+      "hanzi": "難怪",
+      "pinyin": "nánguài",
+      "meaning_vi": "thảo nào",
+      "example_zh": "外面下大雨，難怪路上這麼塞。"
+    },
+    "x-餐廳": {
+      "hanzi": "餐廳",
+      "pinyin": "cāntīng",
+      "meaning_vi": "nhà hàng",
+      "example_zh": ""
+    },
+    "x-週末": {
+      "hanzi": "週末",
+      "pinyin": "zhōumò",
+      "meaning_vi": "cuối tuần",
+      "example_zh": ""
+    },
+    "x-生活": {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "meaning_vi": "cuộc sống, sinh hoạt",
+      "example_zh": ""
+    },
+    "x-恐怕": {
+      "hanzi": "恐怕",
+      "pinyin": "kǒngpà",
+      "meaning_vi": "e rằng, có lẽ (điều không mong muốn)",
+      "example_zh": ""
+    },
+    "c-洋蔥": {
+      "hanzi": "洋蔥",
+      "pinyin": "yángcōng",
+      "meaning_vi": "hành tây",
+      "example_zh": "我晚上吃了洋蔥炒火腿。"
+    },
+    "c-火腿": {
+      "hanzi": "火腿",
+      "pinyin": "huǒtuǐ",
+      "meaning_vi": "giăm bông, thịt nguội",
+      "example_zh": "我晚上吃了洋蔥炒火腿。"
+    },
+    "c-炒": {
+      "hanzi": "炒",
+      "pinyin": "chǎo",
+      "meaning_vi": "xào",
+      "example_zh": "洋蔥炒火腿很好吃。"
+    },
+    "c-條": {
+      "hanzi": "條",
+      "pinyin": "tiáo",
+      "meaning_vi": "lượng từ cho vật dài: cá, đường, quần",
+      "example_zh": "我晚上吃了一條炸魚。"
+    },
+    "c-青菜": {
+      "hanzi": "青菜",
+      "pinyin": "qīngcài",
+      "meaning_vi": "rau xanh",
+      "example_zh": "我晚上吃了一碗飯和青菜。"
+    },
+    "c-晚自習": {
+      "hanzi": "晚自習",
+      "pinyin": "wǎnzìxí",
+      "meaning_vi": "buổi tự học tối",
+      "example_zh": "晚上八點還要去教室上晚自習。"
+    }
+  }
+}

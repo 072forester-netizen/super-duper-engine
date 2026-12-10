@@ -1,0 +1,260 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "minutes_per_day": 120,
+  "weekly_template": {
+    "mon_sat": [
+      {
+        "order": 1,
+        "minutes": 20,
+        "key": "review",
+        "title_vi": "Ôn thẻ từ đến hạn",
+        "detail_vi": "Mở sổ theo dõi, ôn mọi từ + điểm ngữ pháp có next_review ≤ hôm nay. Nhìn chữ Hán trước, ẩn pinyin, đoán rồi mới lật."
+      },
+      {
+        "order": 2,
+        "minutes": 20,
+        "key": "new_vocab",
+        "title_vi": "10 từ mới theo chủ đề",
+        "detail_vi": "Đọc từ + Hán Việt, đọc to câu ví dụ 3 lần, tự đặt 1 câu mới với mỗi từ."
+      },
+      {
+        "order": 3,
+        "minutes": 30,
+        "key": "reading",
+        "title_vi": "Đọc hiểu",
+        "detail_vi": "Đọc lại kịch bản bài nghe hôm nay (ẩn pinyin) + 1 bài đọc ngắn bên ngoài (tin tức dễ, bảng thông báo). Gạch chân từ phải tra."
+      },
+      {
+        "order": 4,
+        "minutes": 30,
+        "key": "listening",
+        "title_vi": "Nghe",
+        "detail_vi": "Bài nghe hôm nay theo 3 lần (xem listening.json). Quy tắc 10 giây mỗi câu hỏi."
+      },
+      {
+        "order": 5,
+        "minutes": 20,
+        "key": "writing",
+        "title_vi": "Ngữ pháp + viết",
+        "detail_vi": "Làm 4 câu của bộ bài tập hôm nay, rồi nhắn cho Claude 3–5 câu tiếng Trung tự viết để được sửa và ghi vào sổ theo dõi."
+      }
+    ],
+    "sun": [
+      {
+        "order": 1,
+        "minutes": 40,
+        "key": "mock_listening",
+        "title_vi": "Thi thử nghe",
+        "detail_vi": "Nghe lại 6 bài của tuần, không xem chữ, 18 câu, 10 giây/câu. Ghi điểm."
+      },
+      {
+        "order": 2,
+        "minutes": 40,
+        "key": "mock_reading",
+        "title_vi": "Thi thử đọc",
+        "detail_vi": "Đề mẫu chính thức trên tocfl.edu.tw (phần đọc) hoặc 6 kịch bản của tuần ẩn pinyin + câu hỏi. Bấm giờ."
+      },
+      {
+        "order": 3,
+        "minutes": 20,
+        "key": "mock_vocab",
+        "title_vi": "Kiểm tra 60 từ của tuần",
+        "detail_vi": "Nhìn chữ Hán → nói pinyin + nghĩa. Từ sai → đánh dấu 'chưa vững' trong sổ theo dõi."
+      },
+      {
+        "order": 4,
+        "minutes": 20,
+        "key": "mock_writing",
+        "title_vi": "Viết đoạn văn",
+        "detail_vi": "Viết 100–150 chữ theo đề của tuần, gửi Claude sửa."
+      }
+    ]
+  },
+  "first_two_weeks": [
+    {
+      "date": "2026-12-14",
+      "weekday": "T2",
+      "type": "study",
+      "vocab_theme_id": "t01",
+      "writing_set_id": "w01",
+      "listening_id": "l01"
+    },
+    {
+      "date": "2026-12-15",
+      "weekday": "T3",
+      "type": "study",
+      "vocab_theme_id": "t02",
+      "writing_set_id": "w02",
+      "listening_id": "l02"
+    },
+    {
+      "date": "2026-12-16",
+      "weekday": "T4",
+      "type": "study",
+      "vocab_theme_id": "t03",
+      "writing_set_id": "w03",
+      "listening_id": "l03"
+    },
+    {
+      "date": "2026-12-17",
+      "weekday": "T5",
+      "type": "study",
+      "vocab_theme_id": "t04",
+      "writing_set_id": "w04",
+      "listening_id": "l04"
+    },
+    {
+      "date": "2026-12-18",
+      "weekday": "T6",
+      "type": "study",
+      "vocab_theme_id": "t05",
+      "writing_set_id": "w05",
+      "listening_id": "l05"
+    },
+    {
+      "date": "2026-12-19",
+      "weekday": "T7",
+      "type": "study",
+      "vocab_theme_id": "t06",
+      "writing_set_id": "w06",
+      "listening_id": "l06"
+    },
+    {
+      "date": "2026-12-20",
+      "weekday": "CN",
+      "type": "mock",
+      "week": 1,
+      "listening_ids": [
+        "l01",
+        "l02",
+        "l03",
+        "l04",
+        "l05",
+        "l06"
+      ],
+      "vocab_theme_ids": [
+        "t01",
+        "t02",
+        "t03",
+        "t04",
+        "t05",
+        "t06"
+      ],
+      "writing_prompt_vi": "Giới thiệu trường học hoặc công việc làm thêm của bạn (100–150 chữ). Dùng ít nhất 5 từ của tuần."
+    },
+    {
+      "date": "2026-12-21",
+      "weekday": "T2",
+      "type": "study",
+      "vocab_theme_id": "t07",
+      "writing_set_id": "w07",
+      "listening_id": "l07"
+    },
+    {
+      "date": "2026-12-22",
+      "weekday": "T3",
+      "type": "study",
+      "vocab_theme_id": "t08",
+      "writing_set_id": "w08",
+      "listening_id": "l08"
+    },
+    {
+      "date": "2026-12-23",
+      "weekday": "T4",
+      "type": "study",
+      "vocab_theme_id": "t09",
+      "writing_set_id": "w09",
+      "listening_id": "l09"
+    },
+    {
+      "date": "2026-12-24",
+      "weekday": "T5",
+      "type": "study",
+      "vocab_theme_id": "t10",
+      "writing_set_id": "w10",
+      "listening_id": "l10"
+    },
+    {
+      "date": "2026-12-25",
+      "weekday": "T6",
+      "type": "study",
+      "vocab_theme_id": "t11",
+      "writing_set_id": "w11",
+      "listening_id": "l11"
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "T7",
+      "type": "study",
+      "vocab_theme_id": "t12",
+      "writing_set_id": "w12",
+      "listening_id": "l12"
+    },
+    {
+      "date": "2026-12-27",
+      "weekday": "CN",
+      "type": "mock",
+      "week": 2,
+      "listening_ids": [
+        "l07",
+        "l08",
+        "l09",
+        "l10",
+        "l11",
+        "l12"
+      ],
+      "vocab_theme_ids": [
+        "t07",
+        "t08",
+        "t09",
+        "t10",
+        "t11",
+        "t12"
+      ],
+      "writing_prompt_vi": "Viết tin nhắn từ chối lời mời của bạn và hẹn hôm khác, kể lý do (100–150 chữ)."
+    }
+  ],
+  "phases": [
+    {
+      "from": "2026-12-14",
+      "to": "2027-01-31",
+      "name_vi": "Nền tảng",
+      "goals_vi": [
+        "10 từ/ngày, bật pinyin khi học mới, tắt pinyin khi ôn",
+        "Sửa dứt điểm 12 lỗi ngữ pháp trong writing.json",
+        "Nghe bài ngắn 1–1,5 phút"
+      ]
+    },
+    {
+      "from": "2027-02-01",
+      "to": "2027-04-17",
+      "name_vi": "Tăng tốc",
+      "goals_vi": [
+        "Mặc định tắt pinyin",
+        "Đọc đoạn 200–300 chữ",
+        "Nghe tốc độ thật",
+        "Thi thử chính thức 預試 ngày 2027-04-17 (đăng ký 03-08 → 03-19)"
+      ]
+    },
+    {
+      "from": "2027-04-18",
+      "to": "2027-06-25",
+      "name_vi": "Luyện đề",
+      "goals_vi": [
+        "Đăng ký thi 2027-05-17 → 05-28",
+        "Mỗi Chủ nhật 1 đề đầy đủ bấm giờ kiểu CAT",
+        "Chỉ ôn sổ 'chưa vững' + từ mới cấp 4"
+      ]
+    },
+    {
+      "from": "2027-06-26",
+      "to": "2027-06-27",
+      "name_vi": "Thi TOCFL cấp 3 (Band B)",
+      "goals_vi": [
+        "Ngày thi đề xuất, cần xác nhận lịch chính thức"
+      ]
+    }
+  ],
+  "note_vi": "Ngày 11–13/12 (trước khi bắt đầu): ôn 10 từ ngày 1 và làm lại bài test xếp lớp phần nghe nếu được."
+}

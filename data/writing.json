@@ -1,0 +1,491 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "types": {
+    "fill": "Điền vào chỗ trống ___",
+    "fix": "Sửa câu sai",
+    "translate": "Dịch Việt → Trung"
+  },
+  "sets": [
+    {
+      "id": "w01",
+      "grammar_id": "g01",
+      "title_vi": "的: thiếu 的 trước danh từ, cấu trúc 最…的是",
+      "why_vi": "Lỗi bạn từng mắc: viết 最方便是 thay vì 最方便的是.",
+      "items": [
+        {
+          "id": "w01-1",
+          "type": "fill",
+          "prompt": "台北最方便___是捷運。",
+          "answer": "的",
+          "answer_pinyin": "Táiběi zuì fāngbiàn de shì jiéyùn.",
+          "explain_vi": "最方便的 = 'cái tiện nhất'. Muốn biến cụm tính từ thành chủ ngữ thì phải có 的."
+        },
+        {
+          "id": "w01-2",
+          "type": "fill",
+          "prompt": "這是我昨天買___外套。",
+          "answer": "的",
+          "answer_pinyin": "Zhè shì wǒ zuótiān mǎi de wàitào.",
+          "explain_vi": "Cụm 'tôi mua hôm qua' bổ nghĩa cho 外套 nên phải nối bằng 的 (khác tiếng Việt: áo khoác tôi mua hôm qua)."
+        },
+        {
+          "id": "w01-3",
+          "type": "fix",
+          "prompt": "我最喜歡台灣小吃是臭豆腐。",
+          "answer": "我最喜歡的台灣小吃是臭豆腐。",
+          "answer_pinyin": "Wǒ zuì xǐhuān de Táiwān xiǎochī shì chòudòufu.",
+          "explain_vi": "最喜歡 bổ nghĩa cho 台灣小吃 nên cần 的: 最喜歡的 + danh từ."
+        },
+        {
+          "id": "w01-4",
+          "type": "translate",
+          "prompt": "Điều tôi lo nhất là kỳ thi tháng sau.",
+          "answer": "我最擔心的是下個月的考試。",
+          "answer_pinyin": "Wǒ zuì dānxīn de shì xià ge yuè de kǎoshì.",
+          "explain_vi": "'Điều tôi lo nhất' = 我最擔心的 (không cần dịch chữ 'điều')."
+        }
+      ]
+    },
+    {
+      "id": "w02",
+      "grammar_id": "g02",
+      "title_vi": "Dấu 、 khi liệt kê",
+      "why_vi": "Lỗi bạn từng mắc: dùng dấu phẩy ， để liệt kê danh từ.",
+      "items": [
+        {
+          "id": "w02-1",
+          "type": "fix",
+          "prompt": "我喜歡吃牛肉麵，小籠包，滷肉飯。",
+          "answer": "我喜歡吃牛肉麵、小籠包和滷肉飯。",
+          "answer_pinyin": "Wǒ xǐhuān chī niúròumiàn, xiǎolóngbāo hàn lǔròufàn.",
+          "explain_vi": "Liệt kê các danh từ ngang hàng dùng dấu 、 (dấu chấm ngắt). Mục cuối nối bằng 和. Dấu ， dùng để ngắt vế câu."
+        },
+        {
+          "id": "w02-2",
+          "type": "fill",
+          "prompt": "我會說越南語___中文和英文___可是日文說得不好。",
+          "answer": "、 / ，",
+          "answer_pinyin": "Wǒ huì shuō Yuènányǔ, Zhōngwén hàn Yīngwén, kěshì Rìwén shuō de bù hǎo.",
+          "explain_vi": "Giữa các danh từ liệt kê dùng 、; trước vế mới (可是…) dùng ，."
+        },
+        {
+          "id": "w02-3",
+          "type": "fix",
+          "prompt": "他買了蘋果，香蕉，和西瓜。",
+          "answer": "他買了蘋果、香蕉和西瓜。",
+          "answer_pinyin": "Tā mǎi le píngguǒ, xiāngjiāo hàn xīguā.",
+          "explain_vi": "Không đặt dấu câu trước 和. Chỉ dùng 、 giữa các mục trước."
+        },
+        {
+          "id": "w02-4",
+          "type": "translate",
+          "prompt": "Thuê nhà phải trả tiền nhà, tiền cọc và tiền điện.",
+          "answer": "租房子要付房租、押金和電費。",
+          "answer_pinyin": "Zū fángzi yào fù fángzū, yājīn hàn diànfèi.",
+          "explain_vi": "Ba danh từ liệt kê: 房租、押金和電費. Đài Loan thường đọc 和 là hàn."
+        }
+      ]
+    },
+    {
+      "id": "w03",
+      "grammar_id": "g03",
+      "title_vi": "了: dùng thừa và dùng sai",
+      "why_vi": "Lỗi bạn từng mắc: thêm 了 vào mọi câu quá khứ.",
+      "items": [
+        {
+          "id": "w03-1",
+          "type": "fix",
+          "prompt": "我昨天去了超市買了東西了。",
+          "answer": "我昨天去超市買了東西。",
+          "answer_pinyin": "Wǒ zuótiān qù chāoshì mǎi le dōngxī.",
+          "explain_vi": "Một hành động chỉ cần một 了. Ở chuỗi 去超市買東西, đặt 了 sau động từ chính (買) hoặc cuối câu: 我昨天去超市買東西了。"
+        },
+        {
+          "id": "w03-2",
+          "type": "fix",
+          "prompt": "我以前常常去了夜市。",
+          "answer": "我以前常常去夜市。",
+          "answer_pinyin": "Wǒ yǐqián chángcháng qù yèshì.",
+          "explain_vi": "Thói quen trong quá khứ (以前常常…) không dùng 了. Tiếng Trung không có 'thì quá khứ', 了 chỉ báo hành động hoàn thành hoặc sự thay đổi."
+        },
+        {
+          "id": "w03-3",
+          "type": "fill",
+          "prompt": "天氣冷___，多穿一點衣服吧。",
+          "answer": "了",
+          "answer_pinyin": "Tiānqì lěng le, duō chuān yìdiǎn yīfú ba.",
+          "explain_vi": "了 cuối câu chỉ sự thay đổi trạng thái: trời đã (trở nên) lạnh rồi."
+        },
+        {
+          "id": "w03-4",
+          "type": "translate",
+          "prompt": "Tôi học tiếng Trung được hai năm rồi (bây giờ vẫn đang học).",
+          "answer": "我學中文學了兩年了。",
+          "answer_pinyin": "Wǒ xué Zhōngwén xué le liǎng nián le.",
+          "explain_vi": "Hai chữ 了 (V了 + thời lượng + 了) = việc vẫn đang tiếp diễn đến hiện tại. Chỉ một 了 (我學了兩年中文) thì có thể hiểu là đã dừng."
+        }
+      ]
+    },
+    {
+      "id": "w04",
+      "grammar_id": "g04",
+      "title_vi": "二 hay 兩",
+      "why_vi": "Lỗi bạn từng mắc: 二 và 兩 dùng lẫn lộn.",
+      "items": [
+        {
+          "id": "w04-1",
+          "type": "fill",
+          "prompt": "我在台灣住了___年多了。",
+          "answer": "兩",
+          "answer_pinyin": "Wǒ zài Táiwān zhù le liǎng nián duō le.",
+          "explain_vi": "Trước lượng từ / đơn vị (年, 個, 本, 杯…) dùng 兩."
+        },
+        {
+          "id": "w04-2",
+          "type": "fill",
+          "prompt": "今天是十二月___十號。",
+          "answer": "二",
+          "answer_pinyin": "Jīntiān shì shí'èr yuè èrshí hào.",
+          "explain_vi": "Trong số đếm nhiều chữ số (二十, 十二) và ngày tháng dùng 二."
+        },
+        {
+          "id": "w04-3",
+          "type": "fix",
+          "prompt": "我買了二本書。",
+          "answer": "我買了兩本書。",
+          "answer_pinyin": "Wǒ mǎi le liǎng běn shū.",
+          "explain_vi": "Trước lượng từ 本 phải dùng 兩."
+        },
+        {
+          "id": "w04-4",
+          "type": "fill",
+          "prompt": "我的房間在___樓。(tầng 2)",
+          "answer": "二",
+          "answer_pinyin": "Wǒ de fángjiān zài èr lóu.",
+          "explain_vi": "Số thứ tự (tầng 2, bài 2, 第二) dùng 二."
+        }
+      ]
+    },
+    {
+      "id": "w05",
+      "grammar_id": "g05",
+      "title_vi": "為了: trật tự câu chỉ mục đích",
+      "why_vi": "Lỗi bạn từng mắc: 為了自己中文能力提高.",
+      "items": [
+        {
+          "id": "w05-1",
+          "type": "fix",
+          "prompt": "為了自己中文能力提高，我每天練習。",
+          "answer": "為了提高自己的中文能力，我每天練習。",
+          "answer_pinyin": "Wèile tígāo zìjǐ de Zhōngwén nénglì, wǒ měitiān liànxí.",
+          "explain_vi": "為了 + Động từ + Tân ngữ: 提高 (nâng cao) phải đứng trước 中文能力. Thêm 的: 自己的中文能力."
+        },
+        {
+          "id": "w05-2",
+          "type": "fix",
+          "prompt": "我來台灣為了念書。",
+          "answer": "我來台灣是為了念書。",
+          "answer_pinyin": "Wǒ lái Táiwān shì wèile niànshū.",
+          "explain_vi": "Khi mục đích đứng sau, dùng 是為了: 'tôi đến Đài Loan là để học'."
+        },
+        {
+          "id": "w05-3",
+          "type": "translate",
+          "prompt": "Để tiết kiệm tiền, tôi ít khi ăn ở ngoài.",
+          "answer": "為了省錢，我很少在外面吃飯。",
+          "answer_pinyin": "Wèile shěng qián, wǒ hěn shǎo zài wàimiàn chīfàn.",
+          "explain_vi": "為了 + mục đích đặt đầu câu. 'Ít khi' = 很少, đặt trước động từ."
+        },
+        {
+          "id": "w05-4",
+          "type": "fill",
+          "prompt": "___準時到，我提前半個小時出門。",
+          "answer": "為了",
+          "answer_pinyin": "Wèile zhǔnshí dào, wǒ tíqián bàn ge xiǎoshí chūmén.",
+          "explain_vi": "Vế đầu là mục đích (để đến đúng giờ) nên dùng 為了."
+        }
+      ]
+    },
+    {
+      "id": "w06",
+      "grammar_id": "g06",
+      "title_vi": "Câu chữ 把",
+      "why_vi": "Lỗi bạn từng mắc: 把本… (tân ngữ không xác định).",
+      "items": [
+        {
+          "id": "w06-1",
+          "type": "fix",
+          "prompt": "我把本書放在桌子上。",
+          "answer": "我把這本書放在桌子上。",
+          "answer_pinyin": "Wǒ bǎ zhè běn shū fàng zài zhuōzi shàng.",
+          "explain_vi": "Tân ngữ sau 把 phải là vật cụ thể, đã biết: 這本書 / 那本書 / 書. Không dùng '本書' trơn."
+        },
+        {
+          "id": "w06-2",
+          "type": "fix",
+          "prompt": "我把功課寫。",
+          "answer": "我把功課寫完了。",
+          "answer_pinyin": "Wǒ bǎ gōngkè xiě wán le.",
+          "explain_vi": "Động từ sau 把 không đứng một mình, phải có kết quả/bổ ngữ: 寫完, 放在…, 打掃乾淨."
+        },
+        {
+          "id": "w06-3",
+          "type": "fill",
+          "prompt": "請你___垃圾拿出去。",
+          "answer": "把",
+          "answer_pinyin": "Qǐng nǐ bǎ lèsè ná chūqù.",
+          "explain_vi": "Cấu trúc: 把 + vật + động từ + bổ ngữ hướng (拿出去)."
+        },
+        {
+          "id": "w06-4",
+          "type": "translate",
+          "prompt": "Tôi đã gửi CV cho công ty rồi.",
+          "answer": "我把履歷寄給公司了。",
+          "answer_pinyin": "Wǒ bǎ lǚlì jì gěi gōngsī le.",
+          "explain_vi": "把 + 履歷 + 寄給 + người nhận + 了."
+        }
+      ]
+    },
+    {
+      "id": "w07",
+      "grammar_id": "g07",
+      "title_vi": "So sánh: 比, 更, 一點",
+      "why_vi": "Lỗi bạn từng mắc: 再更便宜 thay vì 再便宜一點.",
+      "items": [
+        {
+          "id": "w07-1",
+          "type": "fill",
+          "prompt": "這件太貴了，可以便宜___嗎？",
+          "answer": "一點",
+          "answer_pinyin": "Zhè jiàn tài guì le, kěyǐ piányí yìdiǎn ma?",
+          "explain_vi": "Xin bớt giá: Tính từ + 一點. Cũng nói 可以再便宜一點嗎？ Không nói 更便宜 trong câu xin giá."
+        },
+        {
+          "id": "w07-2",
+          "type": "fix",
+          "prompt": "他比我很高。",
+          "answer": "他比我高很多。",
+          "answer_pinyin": "Tā bǐ wǒ gāo hěn duō.",
+          "explain_vi": "Trong câu 比 không dùng 很/非常 trước tính từ. Muốn nói 'hơn nhiều' thì đặt 很多/多了 sau tính từ."
+        },
+        {
+          "id": "w07-3",
+          "type": "fix",
+          "prompt": "我一點累。",
+          "answer": "我有一點累。",
+          "answer_pinyin": "Wǒ yǒu yìdiǎn lèi.",
+          "explain_vi": "'Hơi (mệt)' = 有一點 + tính từ (thường nghĩa tiêu cực). Còn tính từ + 一點 = 'hơn một chút' (便宜一點)."
+        },
+        {
+          "id": "w07-4",
+          "type": "translate",
+          "prompt": "Đi MRT nhanh hơn đi xe buýt nhiều.",
+          "answer": "坐捷運比坐公車快多了。",
+          "answer_pinyin": "Zuò jiéyùn bǐ zuò gōngchē kuài duō le.",
+          "explain_vi": "A 比 B + tính từ + 多了."
+        }
+      ]
+    },
+    {
+      "id": "w08",
+      "grammar_id": "g08",
+      "title_vi": "Trật tự: thời gian, nơi chốn đứng trước động từ",
+      "why_vi": "Lỗi kiểu dịch thẳng từ tiếng Việt.",
+      "items": [
+        {
+          "id": "w08-1",
+          "type": "fix",
+          "prompt": "我吃早餐在家。",
+          "answer": "我在家吃早餐。",
+          "answer_pinyin": "Wǒ zài jiā chī zǎocān.",
+          "explain_vi": "在 + nơi chốn đứng TRƯỚC động từ (ngược tiếng Việt: ăn sáng ở nhà)."
+        },
+        {
+          "id": "w08-2",
+          "type": "fix",
+          "prompt": "我去了台北上個月。",
+          "answer": "我上個月去了台北。",
+          "answer_pinyin": "Wǒ shàng ge yuè qù le Táiběi.",
+          "explain_vi": "Thời gian đứng trước động từ (đầu câu hoặc sau chủ ngữ)."
+        },
+        {
+          "id": "w08-3",
+          "type": "fix",
+          "prompt": "我念書每天兩個小時。",
+          "answer": "我每天念兩個小時的書。",
+          "answer_pinyin": "Wǒ měitiān niàn liǎng ge xiǎoshí de shū.",
+          "explain_vi": "每天 đứng trước động từ. Thời lượng (兩個小時) đứng sau động từ, trước tân ngữ: 念兩個小時的書."
+        },
+        {
+          "id": "w08-4",
+          "type": "translate",
+          "prompt": "Tối nay tôi học bài với bạn ở thư viện.",
+          "answer": "我今天晚上跟朋友在圖書館念書。",
+          "answer_pinyin": "Wǒ jīntiān wǎnshàng gēn péngyǒu zài túshūguǎn niànshū.",
+          "explain_vi": "Thứ tự: Chủ ngữ + thời gian + 跟 ai + 在 đâu + động từ."
+        }
+      ]
+    },
+    {
+      "id": "w09",
+      "grammar_id": "g09",
+      "title_vi": "Bổ ngữ trình độ 得",
+      "why_vi": "Lỗi hay gặp ở trình độ A2–B1.",
+      "items": [
+        {
+          "id": "w09-1",
+          "type": "fill",
+          "prompt": "他中文說___很流利。",
+          "answer": "得",
+          "answer_pinyin": "Tā Zhōngwén shuō de hěn liúlì.",
+          "explain_vi": "Động từ + 得 + đánh giá (很流利, 很快)."
+        },
+        {
+          "id": "w09-2",
+          "type": "fix",
+          "prompt": "他跑很快。",
+          "answer": "他跑得很快。",
+          "answer_pinyin": "Tā pǎo de hěn kuài.",
+          "explain_vi": "Nhận xét về cách làm một việc phải có 得 sau động từ."
+        },
+        {
+          "id": "w09-3",
+          "type": "fix",
+          "prompt": "她寫字寫很漂亮。",
+          "answer": "她寫字寫得很漂亮。",
+          "answer_pinyin": "Tā xiě zì xiě de hěn piàoliàng.",
+          "explain_vi": "Có tân ngữ thì lặp động từ: 寫字 + 寫得 + đánh giá."
+        },
+        {
+          "id": "w09-4",
+          "type": "translate",
+          "prompt": "Tiếng Trung của bạn tiến bộ rất nhanh.",
+          "answer": "你的中文進步得很快。",
+          "answer_pinyin": "Nǐ de Zhōngwén jìnbù de hěn kuài.",
+          "explain_vi": "進步得很快 = tiến bộ (một cách) rất nhanh."
+        }
+      ]
+    },
+    {
+      "id": "w10",
+      "grammar_id": "g10",
+      "title_vi": "才 và 就",
+      "why_vi": "Hai chữ này người Việt hay đảo ngược nghĩa.",
+      "items": [
+        {
+          "id": "w10-1",
+          "type": "fill",
+          "prompt": "他八點___起床，所以遲到了。",
+          "answer": "才",
+          "answer_pinyin": "Tā bā diǎn cái qǐchuáng, suǒyǐ chídào le.",
+          "explain_vi": "才 = muộn hơn mong đợi ('mãi 8 giờ mới dậy')."
+        },
+        {
+          "id": "w10-2",
+          "type": "fill",
+          "prompt": "我六點___起床了。",
+          "answer": "就",
+          "answer_pinyin": "Wǒ liù diǎn jiù qǐchuáng le.",
+          "explain_vi": "就 = sớm hơn mong đợi ('6 giờ đã dậy rồi'), thường đi với 了."
+        },
+        {
+          "id": "w10-3",
+          "type": "fill",
+          "prompt": "你要多休息，身體___會恢復。",
+          "answer": "才",
+          "answer_pinyin": "Nǐ yào duō xiūxí, shēntǐ cái huì huīfù.",
+          "explain_vi": "才 = 'thì mới' (điều kiện bắt buộc)."
+        },
+        {
+          "id": "w10-4",
+          "type": "translate",
+          "prompt": "Tôi mới học một năm đã thi đậu A2.",
+          "answer": "我才學一年就考過A2了。",
+          "answer_pinyin": "Wǒ cái xué yì nián jiù kǎo guò A2 le.",
+          "explain_vi": "才 + thời gian ngắn ('mới…') + 就 ('đã…')."
+        }
+      ]
+    },
+    {
+      "id": "w11",
+      "grammar_id": "g11",
+      "title_vi": "再, 又, 還",
+      "why_vi": "Ba chữ đều dịch là 'lại / nữa'.",
+      "items": [
+        {
+          "id": "w11-1",
+          "type": "fill",
+          "prompt": "今天沒空，我們改天___約吧。",
+          "answer": "再",
+          "answer_pinyin": "Jīntiān méi kòng, wǒmen gǎitiān zài yuē ba.",
+          "explain_vi": "再 = lại, cho việc trong TƯƠNG LAI."
+        },
+        {
+          "id": "w11-2",
+          "type": "fill",
+          "prompt": "他昨天遲到，今天___遲到了。",
+          "answer": "又",
+          "answer_pinyin": "Tā zuótiān chídào, jīntiān yòu chídào le.",
+          "explain_vi": "又 = lại, cho việc ĐÃ xảy ra."
+        },
+        {
+          "id": "w11-3",
+          "type": "fill",
+          "prompt": "我吃了一碗，___想再吃一碗。",
+          "answer": "還",
+          "answer_pinyin": "Wǒ chī le yì wǎn, hái xiǎng zài chī yì wǎn.",
+          "explain_vi": "還 = còn, vẫn còn (muốn thêm)."
+        },
+        {
+          "id": "w11-4",
+          "type": "fix",
+          "prompt": "他明天又會來嗎？",
+          "answer": "他明天還會再來嗎？",
+          "answer_pinyin": "Tā míngtiān hái huì zài lái ma?",
+          "explain_vi": "Việc tương lai không dùng 又; dùng 還會再… hoặc 會再…"
+        }
+      ]
+    },
+    {
+      "id": "w12",
+      "grammar_id": "g12",
+      "title_vi": "Cấu trúc 是…的 (nhấn mạnh thời gian, cách thức, nơi chốn)",
+      "why_vi": "Hay bị thay bằng 了.",
+      "items": [
+        {
+          "id": "w12-1",
+          "type": "fill",
+          "prompt": "你___什麼時候來台灣___？",
+          "answer": "是 / 的",
+          "answer_pinyin": "Nǐ shì shénme shíhòu lái Táiwān de?",
+          "explain_vi": "Hỏi chi tiết của việc đã xảy ra (khi nào, ở đâu, bằng gì) dùng 是…的."
+        },
+        {
+          "id": "w12-2",
+          "type": "fix",
+          "prompt": "我是坐捷運來了。",
+          "answer": "我是坐捷運來的。",
+          "answer_pinyin": "Wǒ shì zuò jiéyùn lái de.",
+          "explain_vi": "Trong 是…的 không dùng 了; kết thúc bằng 的."
+        },
+        {
+          "id": "w12-3",
+          "type": "fill",
+          "prompt": "這件外套是在夜市買___。",
+          "answer": "的",
+          "answer_pinyin": "Zhè jiàn wàitào shì zài yèshì mǎi de.",
+          "explain_vi": "Nhấn mạnh nơi mua (ở chợ đêm) → 是…的."
+        },
+        {
+          "id": "w12-4",
+          "type": "translate",
+          "prompt": "Tôi đến Đài Loan vào năm 2024.",
+          "answer": "我是二〇二四年來台灣的。",
+          "answer_pinyin": "Wǒ shì èr líng èr sì nián lái Táiwān de.",
+          "explain_vi": "Nhấn mạnh thời gian của việc đã xảy ra → 是 + thời gian + động từ + 的."
+        }
+      ]
+    }
+  ]
+}

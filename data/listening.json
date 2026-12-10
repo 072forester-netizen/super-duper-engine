@@ -1,0 +1,901 @@
+{
+  "version": 1,
+  "updated": "2026-12-10",
+  "how_to_use_vi": "Lần 1: chỉ nghe (TTS đọc 'zh'), không xem chữ, trả lời trong 10 giây/câu như thi CAT. Lần 2: hiện chữ Hán (ẩn pinyin). Lần 3: hiện pinyin + nghĩa để kiểm tra.",
+  "scripts": [
+    {
+      "id": "l01",
+      "theme": "t01",
+      "title_vi": "Hai bạn hẹn ôn thi",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "你的報告寫完了嗎？星期五要交喔。",
+          "pinyin": "Nǐ de bàogào xiě wán le ma? Xīngqíwǔ yào jiāo o.",
+          "vi": "Báo cáo của cậu viết xong chưa? Thứ Sáu phải nộp đó."
+        },
+        {
+          "speaker": "男",
+          "zh": "還沒，我這幾天都在複習，下星期一要考試。",
+          "pinyin": "Hái méi, wǒ zhè jǐ tiān dōu zài fùxí, xià xīngqíyī yào kǎoshì.",
+          "vi": "Chưa, mấy hôm nay tớ toàn ôn bài, thứ Hai tuần sau thi."
+        },
+        {
+          "speaker": "女",
+          "zh": "我上次成績不太好，這次一定要進步。",
+          "pinyin": "Wǒ shàng cì chéngjī bú tài hǎo, zhè cì yídìng yào jìnbù.",
+          "vi": "Lần trước điểm tớ không tốt lắm, lần này nhất định phải tiến bộ."
+        },
+        {
+          "speaker": "男",
+          "zh": "我們一起去圖書館吧，在家我沒辦法專心。",
+          "pinyin": "Wǒmen yìqǐ qù túshūguǎn ba, zài jiā wǒ méi bànfǎ zhuānxīn.",
+          "vi": "Mình cùng đi thư viện đi, ở nhà tớ không tập trung được."
+        },
+        {
+          "speaker": "女",
+          "zh": "好啊，我下午三點以後有空。",
+          "pinyin": "Hǎo a, wǒ xiàwǔ sān diǎn yǐhòu yǒu kòng.",
+          "vi": "Được, sau 3 giờ chiều tớ rảnh."
+        },
+        {
+          "speaker": "男",
+          "zh": "那三點半圖書館門口見。",
+          "pinyin": "Nà sān diǎn bàn túshūguǎn ménkǒu jiàn.",
+          "vi": "Vậy 3 rưỡi gặp ở cửa thư viện."
+        }
+      ],
+      "questions": [
+        {
+          "q": "報告什麼時候要交？",
+          "q_pinyin": "Bàogào shénme shíhòu yào jiāo?",
+          "options": [
+            "星期一",
+            "星期五",
+            "下午三點"
+          ],
+          "answer": 1,
+          "explain_vi": "Câu đầu: 星期五要交."
+        },
+        {
+          "q": "男生為什麼想去圖書館？",
+          "q_pinyin": "Nánshēng wèishénme xiǎng qù túshūguǎn?",
+          "options": [
+            "要借書",
+            "在家沒辦法專心",
+            "女生要他去"
+          ],
+          "answer": 1,
+          "explain_vi": "在家我沒辦法專心."
+        },
+        {
+          "q": "他們幾點見面？",
+          "q_pinyin": "Tāmen jǐ diǎn jiànmiàn?",
+          "options": [
+            "三點",
+            "三點半",
+            "下星期一"
+          ],
+          "answer": 1,
+          "explain_vi": "Bẫy: 三點 là lúc cô ấy bắt đầu rảnh; hẹn là 三點半."
+        }
+      ]
+    },
+    {
+      "id": "l02",
+      "theme": "t02",
+      "title_vi": "Gọi điện xin việc",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "喂，你好，這裡是好味道餐廳。",
+          "pinyin": "Wéi, nǐ hǎo, zhèlǐ shì Hǎowèidào cāntīng.",
+          "vi": "Alo, xin chào, đây là nhà hàng Hảo Vị Đạo."
+        },
+        {
+          "speaker": "男",
+          "zh": "你好，我看到你們在網路上找服務生，我想應徵。",
+          "pinyin": "Nǐ hǎo, wǒ kàndào nǐmen zài wǎnglù shàng zhǎo fúwùshēng, wǒ xiǎng yìngzhēng.",
+          "vi": "Chào chị, em thấy bên mình tuyển phục vụ trên mạng, em muốn ứng tuyển."
+        },
+        {
+          "speaker": "女",
+          "zh": "請問你以前有工作經驗嗎？",
+          "pinyin": "Qǐngwèn nǐ yǐqián yǒu gōngzuò jīngyàn ma?",
+          "vi": "Trước đây em có kinh nghiệm làm việc không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "有，我在便利商店打工過一年。",
+          "pinyin": "Yǒu, wǒ zài biànlì shāngdiàn dǎgōng guò yì nián.",
+          "vi": "Có ạ, em từng làm thêm ở cửa hàng tiện lợi một năm."
+        },
+        {
+          "speaker": "女",
+          "zh": "那請你先把履歷寄給我們，星期四下午兩點來面試。",
+          "pinyin": "Nà qǐng nǐ xiān bǎ lǚlì jì gěi wǒmen, xīngqísì xiàwǔ liǎng diǎn lái miànshì.",
+          "vi": "Vậy em gửi CV trước cho chị, 2 giờ chiều thứ Năm đến phỏng vấn."
+        },
+        {
+          "speaker": "男",
+          "zh": "好，請問薪水大概多少？",
+          "pinyin": "Hǎo, qǐngwèn xīnshuǐ dàgài duōshǎo?",
+          "vi": "Dạ, cho em hỏi lương khoảng bao nhiêu ạ?"
+        },
+        {
+          "speaker": "女",
+          "zh": "一個小時兩百塊，週末多二十塊。",
+          "pinyin": "Yí ge xiǎoshí liǎngbǎi kuài, zhōumò duō èrshí kuài.",
+          "vi": "Một giờ 200 đồng, cuối tuần thêm 20 đồng."
+        }
+      ],
+      "questions": [
+        {
+          "q": "男生要應徵什麼工作？",
+          "q_pinyin": "Nánshēng yào yìngzhēng shénme gōngzuò?",
+          "options": [
+            "便利商店店員",
+            "餐廳服務生",
+            "廚師"
+          ],
+          "answer": 1,
+          "explain_vi": "Bẫy: 便利商店 là nơi làm cũ."
+        },
+        {
+          "q": "面試以前男生要先做什麼？",
+          "q_pinyin": "Miànshì yǐqián nánshēng yào xiān zuò shénme?",
+          "options": [
+            "寄履歷",
+            "打電話",
+            "去餐廳吃飯"
+          ],
+          "answer": 0,
+          "explain_vi": "先把履歷寄給我們."
+        },
+        {
+          "q": "週末一個小時的薪水是多少？",
+          "q_pinyin": "Zhōumò yí ge xiǎoshí de xīnshuǐ shì duōshǎo?",
+          "options": [
+            "兩百塊",
+            "二十塊",
+            "兩百二十塊"
+          ],
+          "answer": 2,
+          "explain_vi": "200 + 20 = 220. TOCFL hay bắt cộng trừ nhỏ."
+        }
+      ]
+    },
+    {
+      "id": "l03",
+      "theme": "t03",
+      "title_vi": "Mua áo khoác",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "老闆，這件外套多少錢？",
+          "pinyin": "Lǎobǎn, zhè jiàn wàitào duōshǎo qián?",
+          "vi": "Anh chủ ơi, áo khoác này bao nhiêu?"
+        },
+        {
+          "speaker": "男",
+          "zh": "原價一千二，今天打八折。",
+          "pinyin": "Yuánjià yìqiān èr, jīntiān dǎ bā zhé.",
+          "vi": "Giá gốc 1200, hôm nay giảm 20%."
+        },
+        {
+          "speaker": "女",
+          "zh": "打八折是九百六？還是有點貴。可以再便宜一點嗎？",
+          "pinyin": "Dǎ bā zhé shì jiǔbǎi liù? Háishì yǒudiǎn guì. Kěyǐ zài piányí yìdiǎn ma?",
+          "vi": "Giảm 20% là 960? Vẫn hơi đắt. Bớt thêm chút được không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "不好意思，已經打折了。不過買兩件的話，第二件半價。",
+          "pinyin": "Bù hǎoyìsi, yǐjīng dǎzhé le. Búguò mǎi liǎng jiàn dehuà, dì-èr jiàn bànjià.",
+          "vi": "Xin lỗi, đã giảm rồi. Nhưng mua hai cái thì cái thứ hai nửa giá."
+        },
+        {
+          "speaker": "女",
+          "zh": "嗯，我可以刷卡嗎？",
+          "pinyin": "Ńg, wǒ kěyǐ shuākǎ ma?",
+          "vi": "Ừm, tôi quẹt thẻ được không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "可以。這是發票，不滿意的話七天內可以退貨。",
+          "pinyin": "Kěyǐ. Zhè shì fāpiào, bù mǎnyì dehuà qī tiān nèi kěyǐ tuìhuò.",
+          "vi": "Được. Đây là hóa đơn, không hài lòng thì trong 7 ngày có thể trả hàng."
+        }
+      ],
+      "questions": [
+        {
+          "q": "外套打折以後多少錢？",
+          "q_pinyin": "Wàitào dǎzhé yǐhòu duōshǎo qián?",
+          "options": [
+            "一千二",
+            "九百六",
+            "六百"
+          ],
+          "answer": 1,
+          "explain_vi": "八折 = trả 80%: 1200 × 0.8 = 960."
+        },
+        {
+          "q": "怎麼買比較划算？",
+          "q_pinyin": "Zěnme mǎi bǐjiào huásuàn?",
+          "options": [
+            "付現金",
+            "買兩件",
+            "七天後再來"
+          ],
+          "answer": 1,
+          "explain_vi": "買兩件，第二件半價."
+        },
+        {
+          "q": "關於這家店，哪一個是對的？",
+          "q_pinyin": "Guānyú zhè jiā diàn, nǎ yí ge shì duì de?",
+          "options": [
+            "只收現金",
+            "不能退貨",
+            "可以刷卡"
+          ],
+          "answer": 2,
+          "explain_vi": "Ông chủ trả lời 可以 khi hỏi quẹt thẻ."
+        }
+      ]
+    },
+    {
+      "id": "l04",
+      "theme": "t04",
+      "title_vi": "Đi khám vì sốt",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "醫生，我發燒兩天了，晚上一直咳嗽。",
+          "pinyin": "Yīshēng, wǒ fāshāo liǎng tiān le, wǎnshàng yìzhí késòu.",
+          "vi": "Bác sĩ, tôi sốt hai ngày rồi, buổi tối ho liên tục."
+        },
+        {
+          "speaker": "女",
+          "zh": "你對什麼藥過敏嗎？",
+          "pinyin": "Nǐ duì shénme yào guòmǐn ma?",
+          "vi": "Anh có dị ứng thuốc gì không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "沒有。",
+          "pinyin": "Méiyǒu.",
+          "vi": "Không ạ."
+        },
+        {
+          "speaker": "女",
+          "zh": "最近是不是常常熬夜？",
+          "pinyin": "Zuìjìn shì bú shì chángcháng áoyè?",
+          "vi": "Gần đây có hay thức khuya không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "對，快考試了，每天都念到兩三點。",
+          "pinyin": "Duì, kuài kǎoshì le, měitiān dōu niàn dào liǎng sān diǎn.",
+          "vi": "Dạ, sắp thi nên ngày nào cũng học tới 2–3 giờ sáng."
+        },
+        {
+          "speaker": "女",
+          "zh": "這是感冒。藥一天吃三次，飯後吃。多喝水、早點睡，身體才會恢復。",
+          "pinyin": "Zhè shì gǎnmào. Yào yì tiān chī sān cì, fàn hòu chī. Duō hē shuǐ, zǎo diǎn shuì, shēntǐ cái huì huīfù.",
+          "vi": "Đây là cảm. Thuốc uống ngày 3 lần, sau ăn. Uống nhiều nước, ngủ sớm thì mới khỏe lại được."
+        }
+      ],
+      "questions": [
+        {
+          "q": "男生有什麼症狀？",
+          "q_pinyin": "Nánshēng yǒu shénme zhèngzhuàng?",
+          "options": [
+            "發燒、咳嗽",
+            "過敏",
+            "受傷"
+          ],
+          "answer": 0,
+          "explain_vi": "發燒兩天，一直咳嗽."
+        },
+        {
+          "q": "男生為什麼常常熬夜？",
+          "q_pinyin": "Nánshēng wèishénme chángcháng áoyè?",
+          "options": [
+            "打工",
+            "準備考試",
+            "玩手機"
+          ],
+          "answer": 1,
+          "explain_vi": "快考試了."
+        },
+        {
+          "q": "藥要什麼時候吃？",
+          "q_pinyin": "Yào yào shénme shíhòu chī?",
+          "options": [
+            "飯前",
+            "飯後",
+            "睡前"
+          ],
+          "answer": 1,
+          "explain_vi": "飯後吃."
+        }
+      ]
+    },
+    {
+      "id": "l05",
+      "theme": "t05",
+      "title_vi": "Thông báo ở nhà ga",
+      "type": "announcement",
+      "lines": [
+        {
+          "speaker": "廣播",
+          "zh": "各位旅客您好，往高雄的自強號，因為颱風的關係，將延後二十分鐘出發。",
+          "pinyin": "Gèwèi lǚkè nín hǎo, wǎng Gāoxióng de Zìqiánghào, yīnwèi táifēng de guānxì, jiāng yánhòu èrshí fēnzhōng chūfā.",
+          "vi": "Kính chào quý hành khách, tàu Tự Cường đi Cao Hùng do ảnh hưởng của bão sẽ khởi hành trễ 20 phút."
+        },
+        {
+          "speaker": "廣播",
+          "zh": "往台中的旅客，請到第三月台轉車。",
+          "pinyin": "Wǎng Táizhōng de lǚkè, qǐng dào dì-sān yuètái zhuǎnchē.",
+          "vi": "Hành khách đi Đài Trung vui lòng ra sân ga số 3 để đổi tàu."
+        },
+        {
+          "speaker": "廣播",
+          "zh": "造成您的不便，非常抱歉。",
+          "pinyin": "Zàochéng nín de búbiàn, fēicháng bàoqiàn.",
+          "vi": "Rất xin lỗi vì sự bất tiện này."
+        }
+      ],
+      "questions": [
+        {
+          "q": "往高雄的火車怎麼了？",
+          "q_pinyin": "Wǎng Gāoxióng de huǒchē zěnme le?",
+          "options": [
+            "取消了",
+            "晚二十分鐘出發",
+            "提前出發"
+          ],
+          "answer": 1,
+          "explain_vi": "延後二十分鐘 = trễ 20 phút."
+        },
+        {
+          "q": "為什麼會這樣？",
+          "q_pinyin": "Wèishénme huì zhèyàng?",
+          "options": [
+            "塞車",
+            "颱風",
+            "地震"
+          ],
+          "answer": 1,
+          "explain_vi": "因為颱風的關係."
+        },
+        {
+          "q": "要去台中的人應該做什麼？",
+          "q_pinyin": "Yào qù Táizhōng de rén yīnggāi zuò shénme?",
+          "options": [
+            "到第三月台轉車",
+            "坐捷運",
+            "退票"
+          ],
+          "answer": 0,
+          "explain_vi": "請到第三月台轉車."
+        }
+      ]
+    },
+    {
+      "id": "l06",
+      "theme": "t06",
+      "title_vi": "Tiền nhà tăng",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "房東剛剛打電話來，說下個月房租要漲五百塊。",
+          "pinyin": "Fángdōng gānggāng dǎ diànhuà lái, shuō xià ge yuè fángzū yào zhǎng wǔbǎi kuài.",
+          "vi": "Chủ nhà vừa gọi, nói tháng sau tiền nhà tăng 500."
+        },
+        {
+          "speaker": "男",
+          "zh": "又要漲？去年才漲過。",
+          "pinyin": "Yòu yào zhǎng? Qùnián cái zhǎng guò.",
+          "vi": "Lại tăng à? Năm ngoái mới tăng mà."
+        },
+        {
+          "speaker": "女",
+          "zh": "他說附近的房子都漲了。我們要不要搬家？",
+          "pinyin": "Tā shuō fùjìn de fángzi dōu zhǎng le. Wǒmen yào bú yào bānjiā?",
+          "vi": "Ông ấy nói nhà quanh đây đều tăng. Mình có nên chuyển nhà không?"
+        },
+        {
+          "speaker": "男",
+          "zh": "搬家很麻煩，而且要再付兩個月的押金。",
+          "pinyin": "Bānjiā hěn máfán, érqiě yào zài fù liǎng ge yuè de yājīn.",
+          "vi": "Chuyển nhà phiền lắm, lại phải trả thêm hai tháng tiền cọc."
+        },
+        {
+          "speaker": "女",
+          "zh": "可是這裡的鄰居晚上很吵，我常常睡不著。",
+          "pinyin": "Kěshì zhèlǐ de línjū wǎnshàng hěn chǎo, wǒ chángcháng shuì bù zháo.",
+          "vi": "Nhưng hàng xóm ở đây buổi tối ồn lắm, tớ hay mất ngủ."
+        },
+        {
+          "speaker": "男",
+          "zh": "好吧，那我們這個週末先去看看別的房子。",
+          "pinyin": "Hǎo ba, nà wǒmen zhège zhōumò xiān qù kànkàn bié de fángzi.",
+          "vi": "Thôi được, vậy cuối tuần này mình đi xem nhà khác trước."
+        }
+      ],
+      "questions": [
+        {
+          "q": "房東打電話來說什麼？",
+          "q_pinyin": "Fángdōng dǎ diànhuà lái shuō shénme?",
+          "options": [
+            "要修理冷氣",
+            "房租要漲",
+            "要他們搬家"
+          ],
+          "answer": 1,
+          "explain_vi": "房租要漲五百塊."
+        },
+        {
+          "q": "男生為什麼不想搬家？",
+          "q_pinyin": "Nánshēng wèishénme bù xiǎng bānjiā?",
+          "options": [
+            "很麻煩，還要付押金",
+            "鄰居很好",
+            "房租很便宜"
+          ],
+          "answer": 0,
+          "explain_vi": "搬家很麻煩，而且要再付押金."
+        },
+        {
+          "q": "他們最後決定怎麼做？",
+          "q_pinyin": "Tāmen zuìhòu juédìng zěnme zuò?",
+          "options": [
+            "不搬家",
+            "週末去看房子",
+            "跟鄰居說"
+          ],
+          "answer": 1,
+          "explain_vi": "這個週末先去看看別的房子."
+        }
+      ]
+    },
+    {
+      "id": "l07",
+      "theme": "t07",
+      "title_vi": "An ủi bạn thi trượt",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "你怎麼了？看起來不太高興。",
+          "pinyin": "Nǐ zěnme le? Kàn qǐlái bú tài gāoxìng.",
+          "vi": "Cậu sao thế? Trông không vui lắm."
+        },
+        {
+          "speaker": "女",
+          "zh": "我華語考試沒考過，差三分。我好失望。",
+          "pinyin": "Wǒ Huáyǔ kǎoshì méi kǎo guò, chà sān fēn. Wǒ hǎo shīwàng.",
+          "vi": "Tớ thi tiếng Hoa không đậu, thiếu 3 điểm. Thất vọng quá."
+        },
+        {
+          "speaker": "男",
+          "zh": "差三分而已，已經很厲害了！你才學一年多。",
+          "pinyin": "Chà sān fēn éryǐ, yǐjīng hěn lìhài le! Nǐ cái xué yì nián duō.",
+          "vi": "Chỉ thiếu 3 điểm thôi, giỏi lắm rồi! Cậu mới học hơn một năm."
+        },
+        {
+          "speaker": "女",
+          "zh": "我很後悔考前沒有多做練習。",
+          "pinyin": "Wǒ hěn hòuhuǐ kǎo qián méiyǒu duō zuò liànxí.",
+          "vi": "Tớ rất hối hận trước khi thi không luyện đề nhiều hơn."
+        },
+        {
+          "speaker": "男",
+          "zh": "你放心，下次一定可以。我陪你一起練習聽力。",
+          "pinyin": "Nǐ fàngxīn, xià cì yídìng kěyǐ. Wǒ péi nǐ yìqǐ liànxí tīnglì.",
+          "vi": "Yên tâm, lần sau chắc chắn được. Tớ luyện nghe cùng cậu."
+        },
+        {
+          "speaker": "女",
+          "zh": "謝謝你，聽你這麼說，我好感動。",
+          "pinyin": "Xièxie nǐ, tīng nǐ zhème shuō, wǒ hǎo gǎndòng.",
+          "vi": "Cảm ơn cậu, nghe cậu nói vậy tớ cảm động lắm."
+        }
+      ],
+      "questions": [
+        {
+          "q": "女生為什麼不高興？",
+          "q_pinyin": "Nǚshēng wèishénme bù gāoxìng?",
+          "options": [
+            "考試沒過",
+            "跟朋友吵架",
+            "生病了"
+          ],
+          "answer": 0,
+          "explain_vi": "沒考過，差三分."
+        },
+        {
+          "q": "女生後悔什麼？",
+          "q_pinyin": "Nǚshēng hòuhuǐ shénme?",
+          "options": [
+            "學中文",
+            "考前沒多練習",
+            "來台灣"
+          ],
+          "answer": 1,
+          "explain_vi": "後悔考前沒有多做練習."
+        },
+        {
+          "q": "男生要怎麼幫她？",
+          "q_pinyin": "Nánshēng yào zěnme bāng tā?",
+          "options": [
+            "借她書",
+            "陪她練習聽力",
+            "幫她報名"
+          ],
+          "answer": 1,
+          "explain_vi": "我陪你一起練習聽力."
+        }
+      ]
+    },
+    {
+      "id": "l08",
+      "theme": "t08",
+      "title_vi": "Lời mời sinh nhật",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "女",
+          "zh": "星期六晚上是我的生日，我想邀請你來我家吃飯。",
+          "pinyin": "Xīngqíliù wǎnshàng shì wǒ de shēngrì, wǒ xiǎng yāoqǐng nǐ lái wǒ jiā chīfàn.",
+          "vi": "Tối thứ Bảy là sinh nhật tớ, tớ muốn mời cậu đến nhà ăn cơm."
+        },
+        {
+          "speaker": "男",
+          "zh": "謝謝！可是星期六我要打工，到九點才下班。",
+          "pinyin": "Xièxie! Kěshì xīngqíliù wǒ yào dǎgōng, dào jiǔ diǎn cái xiàbān.",
+          "vi": "Cảm ơn! Nhưng thứ Bảy tớ đi làm thêm, 9 giờ mới tan."
+        },
+        {
+          "speaker": "女",
+          "zh": "那太可惜了。要不然你下班以後再來？我們會玩到很晚。",
+          "pinyin": "Nà tài kěxí le. Yàobùrán nǐ xiàbān yǐhòu zài lái? Wǒmen huì wán dào hěn wǎn.",
+          "vi": "Tiếc quá. Hay là tan làm cậu đến? Bọn tớ chơi đến khuya."
+        },
+        {
+          "speaker": "男",
+          "zh": "好啊，我一下班就過去。要帶什麼嗎？",
+          "pinyin": "Hǎo a, wǒ yí xiàbān jiù guòqù. Yào dài shénme ma?",
+          "vi": "Được, tan làm là tớ qua liền. Có cần mang gì không?"
+        },
+        {
+          "speaker": "女",
+          "zh": "不用，人來就好。收到我的地址，記得回覆我喔。",
+          "pinyin": "Búyòng, rén lái jiù hǎo. Shōudào wǒ de dìzhǐ, jìde huífù wǒ o.",
+          "vi": "Không cần, đến là được. Nhận được địa chỉ thì nhớ trả lời tớ nhé."
+        }
+      ],
+      "questions": [
+        {
+          "q": "女生邀請男生做什麼？",
+          "q_pinyin": "Nǚshēng yāoqǐng nánshēng zuò shénme?",
+          "options": [
+            "去打工",
+            "去她家吃飯",
+            "看電影"
+          ],
+          "answer": 1,
+          "explain_vi": "邀請你來我家吃飯."
+        },
+        {
+          "q": "男生什麼時候能到？",
+          "q_pinyin": "Nánshēng shénme shíhòu néng dào?",
+          "options": [
+            "九點以後",
+            "九點以前",
+            "不能去"
+          ],
+          "answer": 0,
+          "explain_vi": "到九點才下班 → sau 9 giờ."
+        },
+        {
+          "q": "女生要男生做什麼？",
+          "q_pinyin": "Nǚshēng yào nánshēng zuò shénme?",
+          "options": [
+            "帶蛋糕",
+            "回覆訊息",
+            "早一點來"
+          ],
+          "answer": 1,
+          "explain_vi": "記得回覆我."
+        }
+      ]
+    },
+    {
+      "id": "l09",
+      "theme": "t09",
+      "title_vi": "Gọi trà sữa",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "店員",
+          "zh": "歡迎光臨，請問要喝什麼？",
+          "pinyin": "Huānyíng guānglín, qǐngwèn yào hē shénme?",
+          "vi": "Xin chào, bạn muốn uống gì?"
+        },
+        {
+          "speaker": "女",
+          "zh": "一杯珍珠奶茶，大杯的。",
+          "pinyin": "Yì bēi zhēnzhū nǎichá, dà bēi de.",
+          "vi": "Một ly trà sữa trân châu, ly lớn."
+        },
+        {
+          "speaker": "店員",
+          "zh": "甜度、冰塊呢？",
+          "pinyin": "Tiándù, bīngkuài ne?",
+          "vi": "Độ ngọt, đá thế nào?"
+        },
+        {
+          "speaker": "女",
+          "zh": "半糖，少冰。",
+          "pinyin": "Bàn táng, shǎo bīng.",
+          "vi": "50% đường, ít đá."
+        },
+        {
+          "speaker": "店員",
+          "zh": "內用還是外帶？",
+          "pinyin": "Nèiyòng háishì wàidài?",
+          "vi": "Uống tại đây hay mang về?"
+        },
+        {
+          "speaker": "女",
+          "zh": "外帶。對了，你們營業到幾點？",
+          "pinyin": "Wàidài. Duìle, nǐmen yíngyè dào jǐ diǎn?",
+          "vi": "Mang về. À, quán mở đến mấy giờ?"
+        },
+        {
+          "speaker": "店員",
+          "zh": "到晚上十一點。一共六十五元。",
+          "pinyin": "Dào wǎnshàng shíyī diǎn. Yígòng liùshíwǔ yuán.",
+          "vi": "Đến 11 giờ tối. Tổng cộng 65 đồng."
+        }
+      ],
+      "questions": [
+        {
+          "q": "女生的飲料甜度是什麼？",
+          "q_pinyin": "Nǚshēng de yǐnliào tiándù shì shénme?",
+          "options": [
+            "全糖",
+            "半糖",
+            "無糖"
+          ],
+          "answer": 1,
+          "explain_vi": "半糖."
+        },
+        {
+          "q": "女生要在哪裡喝？",
+          "q_pinyin": "Nǚshēng yào zài nǎlǐ hē?",
+          "options": [
+            "在店裡喝",
+            "帶走",
+            "送到家"
+          ],
+          "answer": 1,
+          "explain_vi": "外帶 = mang đi."
+        },
+        {
+          "q": "這家店幾點關門？",
+          "q_pinyin": "Zhè jiā diàn jǐ diǎn guānmén?",
+          "options": [
+            "十點",
+            "十一點",
+            "十二點"
+          ],
+          "answer": 1,
+          "explain_vi": "營業到晚上十一點."
+        }
+      ]
+    },
+    {
+      "id": "l10",
+      "theme": "t10",
+      "title_vi": "Bản tin thời tiết",
+      "type": "monologue",
+      "lines": [
+        {
+          "speaker": "主播",
+          "zh": "各位觀眾晚安。從今天晚上開始，北部氣溫會下降到十度左右，而且會下雨，又冷又潮濕。",
+          "pinyin": "Gèwèi guānzhòng wǎn'ān. Cóng jīntiān wǎnshàng kāishǐ, běibù qìwēn huì xiàjiàng dào shí dù zuǒyòu, érqiě huì xiàyǔ, yòu lěng yòu cháoshī.",
+          "vi": "Chào buổi tối quý khán giả. Từ tối nay, nhiệt độ miền Bắc sẽ giảm xuống khoảng 10 độ, có mưa, vừa lạnh vừa ẩm."
+        },
+        {
+          "speaker": "主播",
+          "zh": "請大家出門記得多穿一點衣服、帶雨傘。",
+          "pinyin": "Qǐng dàjiā chūmén jìde duō chuān yìdiǎn yīfú, dài yǔsǎn.",
+          "vi": "Mọi người ra ngoài nhớ mặc thêm áo, mang ô."
+        },
+        {
+          "speaker": "主播",
+          "zh": "南部白天比較溫暖，大約二十三度。週末以後，天氣會慢慢變好。",
+          "pinyin": "Nánbù báitiān bǐjiào wēnnuǎn, dàyuē èrshísān dù. Zhōumò yǐhòu, tiānqì huì mànmàn biàn hǎo.",
+          "vi": "Miền Nam ban ngày ấm hơn, khoảng 23 độ. Sau cuối tuần thời tiết sẽ dần tốt lên."
+        }
+      ],
+      "questions": [
+        {
+          "q": "北部今天晚上的氣溫大約幾度？",
+          "q_pinyin": "Běibù jīntiān wǎnshàng de qìwēn dàyuē jǐ dù?",
+          "options": [
+            "十度",
+            "二十三度",
+            "三十度"
+          ],
+          "answer": 0,
+          "explain_vi": "Bẫy: 23 độ là miền Nam."
+        },
+        {
+          "q": "北部的天氣怎麼樣？",
+          "q_pinyin": "Běibù de tiānqì zěnmeyàng?",
+          "options": [
+            "很悶熱",
+            "又冷又濕",
+            "出太陽"
+          ],
+          "answer": 1,
+          "explain_vi": "又冷又潮濕."
+        },
+        {
+          "q": "天氣什麼時候會變好？",
+          "q_pinyin": "Tiānqì shénme shíhòu huì biàn hǎo?",
+          "options": [
+            "今天晚上",
+            "明天早上",
+            "週末以後"
+          ],
+          "answer": 2,
+          "explain_vi": "週末以後."
+        }
+      ]
+    },
+    {
+      "id": "l11",
+      "theme": "t11",
+      "title_vi": "Bản tin du học sinh (nội dung hư cấu để luyện nghe)",
+      "type": "monologue",
+      "lines": [
+        {
+          "speaker": "主播",
+          "zh": "根據政府最新的調查，來台灣念書的外國學生今年又增加了，其中越南學生最多。",
+          "pinyin": "Gēnjù zhèngfǔ zuì xīn de diàochá, lái Táiwān niànshū de wàiguó xuéshēng jīnnián yòu zēngjiā le, qízhōng Yuènán xuéshēng zuì duō.",
+          "vi": "Theo khảo sát mới nhất của chính phủ, số sinh viên nước ngoài sang Đài Loan học năm nay lại tăng, trong đó sinh viên Việt Nam đông nhất."
+        },
+        {
+          "speaker": "主播",
+          "zh": "調查也發現，很多學生一邊念書一邊打工。",
+          "pinyin": "Diàochá yě fāxiàn, hěn duō xuéshēng yìbiān niànshū yìbiān dǎgōng.",
+          "vi": "Khảo sát cũng cho thấy nhiều bạn vừa học vừa làm thêm."
+        },
+        {
+          "speaker": "主播",
+          "zh": "不過政府規定，外國學生上課期間每個禮拜打工不能超過二十個小時，以免影響學習。",
+          "pinyin": "Búguò zhèngfǔ guīdìng, wàiguó xuéshēng shàngkè qíjiān měi ge lǐbài dǎgōng bù néng chāoguò èrshí ge xiǎoshí, yǐmiǎn yǐngxiǎng xuéxí.",
+          "vi": "Tuy nhiên chính phủ quy định, trong học kỳ sinh viên nước ngoài làm thêm không quá 20 giờ/tuần, để tránh ảnh hưởng việc học."
+        }
+      ],
+      "questions": [
+        {
+          "q": "哪個國家的學生最多？",
+          "q_pinyin": "Nǎ ge guójiā de xuéshēng zuì duō?",
+          "options": [
+            "日本",
+            "越南",
+            "韓國"
+          ],
+          "answer": 1,
+          "explain_vi": "其中越南學生最多."
+        },
+        {
+          "q": "上課期間，外國學生每個禮拜最多可以打工幾個小時？",
+          "q_pinyin": "Shàngkè qíjiān, wàiguó xuéshēng měi ge lǐbài zuì duō kěyǐ dǎgōng jǐ ge xiǎoshí?",
+          "options": [
+            "十個",
+            "二十個",
+            "三十個"
+          ],
+          "answer": 1,
+          "explain_vi": "不能超過二十個小時."
+        },
+        {
+          "q": "政府為什麼這樣規定？",
+          "q_pinyin": "Zhèngfǔ wèishénme zhèyàng guīdìng?",
+          "options": [
+            "怕影響學習",
+            "工作太少",
+            "薪水太低"
+          ],
+          "answer": 0,
+          "explain_vi": "以免影響學習 = để tránh ảnh hưởng việc học."
+        }
+      ]
+    },
+    {
+      "id": "l12",
+      "theme": "t12",
+      "title_vi": "Dời cuộc họp",
+      "type": "dialogue",
+      "lines": [
+        {
+          "speaker": "男",
+          "zh": "小陳，明天早上的會議延後了，改到下午兩點。",
+          "pinyin": "Xiǎo Chén, míngtiān zǎoshàng de huìyì yánhòu le, gǎi dào xiàwǔ liǎng diǎn.",
+          "vi": "Tiểu Trần, cuộc họp sáng mai dời rồi, đổi sang 2 giờ chiều."
+        },
+        {
+          "speaker": "女",
+          "zh": "下午兩點？我三點要去機場接客戶，恐怕來不及。",
+          "pinyin": "Xiàwǔ liǎng diǎn? Wǒ sān diǎn yào qù jīchǎng jiē kèhù, kǒngpà láibùjí.",
+          "vi": "2 giờ chiều à? 3 giờ em phải ra sân bay đón khách, sợ không kịp."
+        },
+        {
+          "speaker": "男",
+          "zh": "會議大概一個小時，你可以提前走。",
+          "pinyin": "Huìyì dàgài yí ge xiǎoshí, nǐ kěyǐ tíqián zǒu.",
+          "vi": "Họp khoảng một tiếng, em có thể về sớm."
+        },
+        {
+          "speaker": "女",
+          "zh": "好，那我先把報告準備好。會議地點有改嗎？",
+          "pinyin": "Hǎo, nà wǒ xiān bǎ bàogào zhǔnbèi hǎo. Huìyì dìdiǎn yǒu gǎi ma?",
+          "vi": "Vâng, vậy em chuẩn bị báo cáo trước. Địa điểm họp có đổi không ạ?"
+        },
+        {
+          "speaker": "男",
+          "zh": "沒有，還是在三樓會議室。",
+          "pinyin": "Méiyǒu, háishì zài sān lóu huìyìshì.",
+          "vi": "Không, vẫn ở phòng họp tầng 3."
+        }
+      ],
+      "questions": [
+        {
+          "q": "會議改到什麼時候？",
+          "q_pinyin": "Huìyì gǎi dào shénme shíhòu?",
+          "options": [
+            "明天早上",
+            "明天下午兩點",
+            "明天下午三點"
+          ],
+          "answer": 1,
+          "explain_vi": "改到下午兩點. Bẫy: 三點 là giờ đi sân bay."
+        },
+        {
+          "q": "女生三點要做什麼？",
+          "q_pinyin": "Nǚshēng sān diǎn yào zuò shénme?",
+          "options": [
+            "開會",
+            "去機場接客戶",
+            "寫報告"
+          ],
+          "answer": 1,
+          "explain_vi": "三點要去機場接客戶."
+        },
+        {
+          "q": "會議在哪裡開？",
+          "q_pinyin": "Huìyì zài nǎlǐ kāi?",
+          "options": [
+            "三樓會議室",
+            "機場",
+            "還不確定"
+          ],
+          "answer": 0,
+          "explain_vi": "還是在三樓會議室."
+        }
+      ]
+    }
+  ]
+}
