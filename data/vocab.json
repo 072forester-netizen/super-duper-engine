@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "script": "繁體 (Phồn thể)",
   "pinyin_note": "Pinyin theo cách đọc Đài Loan (vd. 垃圾 lèsè, 星期 xīngqí, 和 hàn).",
   "themes": [
@@ -218,6 +218,222 @@
         "v118",
         "v119",
         "v120"
+      ]
+    },
+    {
+      "id": "t13",
+      "title_zh": "銀行與郵局",
+      "title_pinyin": "Yínháng yǔ yóujú",
+      "title_vi": "Ngân hàng & bưu điện",
+      "word_ids": [
+        "v121",
+        "v122",
+        "v123",
+        "v124",
+        "v125",
+        "v126",
+        "v127",
+        "v128",
+        "v129",
+        "v130"
+      ]
+    },
+    {
+      "id": "t14",
+      "title_zh": "運動與休閒",
+      "title_pinyin": "Yùndòng yǔ xiūxián",
+      "title_vi": "Thể thao & giải trí",
+      "word_ids": [
+        "v131",
+        "v132",
+        "v133",
+        "v134",
+        "v135",
+        "v136",
+        "v137",
+        "v138",
+        "v139",
+        "v140"
+      ]
+    },
+    {
+      "id": "t15",
+      "title_zh": "家庭與人際關係",
+      "title_pinyin": "Jiātíng yǔ rénjì guānxì",
+      "title_vi": "Gia đình & các mối quan hệ",
+      "word_ids": [
+        "v141",
+        "v142",
+        "v143",
+        "v144",
+        "v145",
+        "v146",
+        "v147",
+        "v148",
+        "v149",
+        "v150"
+      ]
+    },
+    {
+      "id": "t16",
+      "title_zh": "手機與網路",
+      "title_pinyin": "Shǒujī yǔ wǎnglù",
+      "title_vi": "Điện thoại & Internet",
+      "word_ids": [
+        "v151",
+        "v152",
+        "v153",
+        "v154",
+        "v155",
+        "v156",
+        "v157",
+        "v158",
+        "v159",
+        "v160"
+      ]
+    },
+    {
+      "id": "t17",
+      "title_zh": "節日與文化",
+      "title_pinyin": "Jiérì yǔ wénhuà",
+      "title_vi": "Lễ tết & văn hóa",
+      "word_ids": [
+        "v161",
+        "v162",
+        "v163",
+        "v164",
+        "v165",
+        "v166",
+        "v167",
+        "v168",
+        "v169",
+        "v170"
+      ]
+    },
+    {
+      "id": "t18",
+      "title_zh": "意見與討論",
+      "title_pinyin": "Yìjiàn yǔ tǎolùn",
+      "title_vi": "Nêu ý kiến & thảo luận",
+      "word_ids": [
+        "v171",
+        "v172",
+        "v173",
+        "v174",
+        "v175",
+        "v176",
+        "v177",
+        "v178",
+        "v179",
+        "v180"
+      ]
+    },
+    {
+      "id": "t19",
+      "title_zh": "服務與抱怨",
+      "title_pinyin": "Fúwù yǔ bàoyuàn",
+      "title_vi": "Dịch vụ & phàn nàn",
+      "word_ids": [
+        "v181",
+        "v182",
+        "v183",
+        "v184",
+        "v185",
+        "v186",
+        "v187",
+        "v188",
+        "v189",
+        "v190"
+      ]
+    },
+    {
+      "id": "t20",
+      "title_zh": "旅行與住宿",
+      "title_pinyin": "Lǚxíng yǔ zhùsù",
+      "title_vi": "Du lịch & chỗ ở",
+      "word_ids": [
+        "v191",
+        "v192",
+        "v193",
+        "v194",
+        "v195",
+        "v196",
+        "v197",
+        "v198",
+        "v199",
+        "v200"
+      ]
+    },
+    {
+      "id": "t21",
+      "title_zh": "媒體與娛樂",
+      "title_pinyin": "Méitǐ yǔ yúlè",
+      "title_vi": "Truyền thông & giải trí",
+      "word_ids": [
+        "v201",
+        "v202",
+        "v203",
+        "v204",
+        "v205",
+        "v206",
+        "v207",
+        "v208",
+        "v209",
+        "v210"
+      ]
+    },
+    {
+      "id": "t22",
+      "title_zh": "學習與考試",
+      "title_pinyin": "Xuéxí yǔ kǎoshì",
+      "title_vi": "Cách học & thi cử",
+      "word_ids": [
+        "v211",
+        "v212",
+        "v213",
+        "v214",
+        "v215",
+        "v216",
+        "v217",
+        "v218",
+        "v219",
+        "v220"
+      ]
+    },
+    {
+      "id": "t23",
+      "title_zh": "常用副詞",
+      "title_pinyin": "Chángyòng fùcí",
+      "title_vi": "Phó từ thường gặp",
+      "word_ids": [
+        "v221",
+        "v222",
+        "v223",
+        "v224",
+        "v225",
+        "v226",
+        "v227",
+        "v228",
+        "v229",
+        "v230"
+      ]
+    },
+    {
+      "id": "t24",
+      "title_zh": "常用連詞",
+      "title_pinyin": "Chángyòng liáncí",
+      "title_vi": "Liên từ & cách nối câu",
+      "word_ids": [
+        "v231",
+        "v232",
+        "v233",
+        "v234",
+        "v235",
+        "v236",
+        "v237",
+        "v238",
+        "v239",
+        "v240"
       ]
     }
   ],
@@ -1900,6 +2116,1686 @@
         "zh": "下雨了，今天的活動取消了。",
         "pinyin": "Xiàyǔ le, jīntiān de huódòng qǔxiāo le.",
         "vi": "Trời mưa rồi, hoạt động hôm nay bị hủy."
+      }
+    },
+    {
+      "id": "v121",
+      "theme": "t13",
+      "hanzi": "存",
+      "pinyin": "cún",
+      "hanviet": "tồn",
+      "pos": "V",
+      "meaning_vi": "gửi (tiền), để dành",
+      "example": {
+        "zh": "我每個月存五千塊。",
+        "pinyin": "Wǒ měi ge yuè cún wǔqiān kuài.",
+        "vi": "Mỗi tháng tôi để dành 5.000 Đài tệ."
+      }
+    },
+    {
+      "id": "v122",
+      "theme": "t13",
+      "hanzi": "領",
+      "pinyin": "lǐng",
+      "hanviet": "lĩnh",
+      "pos": "V",
+      "meaning_vi": "rút (tiền), nhận",
+      "example": {
+        "zh": "我要去銀行領錢。",
+        "pinyin": "Wǒ yào qù yínháng lǐng qián.",
+        "vi": "Tôi phải ra ngân hàng rút tiền."
+      }
+    },
+    {
+      "id": "v123",
+      "theme": "t13",
+      "hanzi": "匯款",
+      "pinyin": "huìkuǎn",
+      "hanviet": "hối khoản",
+      "pos": "V-sep",
+      "meaning_vi": "chuyển tiền",
+      "example": {
+        "zh": "我每個月都匯款給家人。",
+        "pinyin": "Wǒ měi ge yuè dōu huìkuǎn gěi jiārén.",
+        "vi": "Tháng nào tôi cũng chuyển tiền cho gia đình."
+      }
+    },
+    {
+      "id": "v124",
+      "theme": "t13",
+      "hanzi": "帳戶",
+      "pinyin": "zhànghù",
+      "hanviet": "trướng hộ",
+      "pos": "N",
+      "meaning_vi": "tài khoản",
+      "example": {
+        "zh": "你要先開一個帳戶。",
+        "pinyin": "Nǐ yào xiān kāi yí ge zhànghù.",
+        "vi": "Bạn phải mở một tài khoản trước."
+      }
+    },
+    {
+      "id": "v125",
+      "theme": "t13",
+      "hanzi": "利息",
+      "pinyin": "lìxí",
+      "hanviet": "lợi tức",
+      "pos": "N",
+      "meaning_vi": "tiền lãi",
+      "example": {
+        "zh": "現在銀行的利息很低。",
+        "pinyin": "Xiànzài yínháng de lìxí hěn dī.",
+        "vi": "Bây giờ lãi suất ngân hàng rất thấp."
+      }
+    },
+    {
+      "id": "v126",
+      "theme": "t13",
+      "hanzi": "包裹",
+      "pinyin": "bāoguǒ",
+      "hanviet": "bao khỏa",
+      "pos": "N",
+      "meaning_vi": "bưu kiện",
+      "example": {
+        "zh": "我想寄一個包裹到越南。",
+        "pinyin": "Wǒ xiǎng jì yí ge bāoguǒ dào Yuènán.",
+        "vi": "Tôi muốn gửi một bưu kiện về Việt Nam."
+      }
+    },
+    {
+      "id": "v127",
+      "theme": "t13",
+      "hanzi": "寄",
+      "pinyin": "jì",
+      "hanviet": "ký",
+      "pos": "V",
+      "meaning_vi": "gửi (thư, hàng)",
+      "example": {
+        "zh": "這封信寄到台中要幾天？",
+        "pinyin": "Zhè fēng xìn jì dào Táizhōng yào jǐ tiān?",
+        "vi": "Lá thư này gửi đến Đài Trung mất mấy ngày?"
+      }
+    },
+    {
+      "id": "v128",
+      "theme": "t13",
+      "hanzi": "填",
+      "pinyin": "tián",
+      "hanviet": "điền",
+      "pos": "V",
+      "meaning_vi": "điền (mẫu đơn)",
+      "example": {
+        "zh": "請先填這張表。",
+        "pinyin": "Qǐng xiān tián zhè zhāng biǎo.",
+        "vi": "Xin điền tờ đơn này trước."
+      }
+    },
+    {
+      "id": "v129",
+      "theme": "t13",
+      "hanzi": "手續費",
+      "pinyin": "shǒuxùfèi",
+      "hanviet": "thủ tục phí",
+      "pos": "N",
+      "meaning_vi": "phí dịch vụ, phí giao dịch",
+      "example": {
+        "zh": "跨行轉帳要付手續費。",
+        "pinyin": "Kuà háng zhuǎnzhàng yào fù shǒuxùfèi.",
+        "vi": "Chuyển khoản khác ngân hàng phải trả phí."
+      }
+    },
+    {
+      "id": "v130",
+      "theme": "t13",
+      "hanzi": "簽名",
+      "pinyin": "qiānmíng",
+      "hanviet": "thiêm danh",
+      "pos": "V-sep",
+      "meaning_vi": "ký tên",
+      "example": {
+        "zh": "請在這裡簽名。",
+        "pinyin": "Qǐng zài zhèlǐ qiānmíng.",
+        "vi": "Xin ký tên ở đây."
+      }
+    },
+    {
+      "id": "v131",
+      "theme": "t14",
+      "hanzi": "比賽",
+      "pinyin": "bǐsài",
+      "hanviet": "tỉ tái",
+      "pos": "N/V",
+      "meaning_vi": "trận đấu, thi đấu",
+      "example": {
+        "zh": "明天的籃球比賽幾點開始？",
+        "pinyin": "Míngtiān de lánqiú bǐsài jǐ diǎn kāishǐ?",
+        "vi": "Trận bóng rổ ngày mai mấy giờ bắt đầu?"
+      }
+    },
+    {
+      "id": "v132",
+      "theme": "t14",
+      "hanzi": "輸",
+      "pinyin": "shū",
+      "hanviet": "thâu",
+      "pos": "V",
+      "meaning_vi": "thua",
+      "example": {
+        "zh": "我們昨天輸了兩分。",
+        "pinyin": "Wǒmen zuótiān shū le liǎng fēn.",
+        "vi": "Hôm qua chúng tôi thua hai điểm."
+      }
+    },
+    {
+      "id": "v133",
+      "theme": "t14",
+      "hanzi": "贏",
+      "pinyin": "yíng",
+      "hanviet": "doanh",
+      "pos": "V",
+      "meaning_vi": "thắng",
+      "example": {
+        "zh": "這次一定要贏！",
+        "pinyin": "Zhè cì yídìng yào yíng!",
+        "vi": "Lần này nhất định phải thắng!"
+      }
+    },
+    {
+      "id": "v134",
+      "theme": "t14",
+      "hanzi": "健身房",
+      "pinyin": "jiànshēnfáng",
+      "hanviet": "kiện thân phòng",
+      "pos": "N",
+      "meaning_vi": "phòng tập gym",
+      "example": {
+        "zh": "我下班以後常去健身房。",
+        "pinyin": "Wǒ xià bān yǐhòu cháng qù jiànshēnfáng.",
+        "vi": "Tan làm tôi hay đi phòng gym."
+      }
+    },
+    {
+      "id": "v135",
+      "theme": "t14",
+      "hanzi": "流汗",
+      "pinyin": "liú hàn",
+      "hanviet": "lưu hãn",
+      "pos": "V-sep",
+      "meaning_vi": "đổ mồ hôi",
+      "example": {
+        "zh": "跑完步流了很多汗。",
+        "pinyin": "Pǎo wán bù liú le hěn duō hàn.",
+        "vi": "Chạy xong ra rất nhiều mồ hôi."
+      }
+    },
+    {
+      "id": "v136",
+      "theme": "t14",
+      "hanzi": "興趣",
+      "pinyin": "xìngqù",
+      "hanviet": "hứng thú",
+      "pos": "N",
+      "meaning_vi": "sở thích",
+      "example": {
+        "zh": "你有什麼興趣？",
+        "pinyin": "Nǐ yǒu shénme xìngqù?",
+        "vi": "Bạn có sở thích gì?"
+      }
+    },
+    {
+      "id": "v137",
+      "theme": "t14",
+      "hanzi": "放鬆",
+      "pinyin": "fàngsōng",
+      "hanviet": "phóng tùng",
+      "pos": "V",
+      "meaning_vi": "thư giãn",
+      "example": {
+        "zh": "週末我喜歡去海邊放鬆一下。",
+        "pinyin": "Zhōumò wǒ xǐhuān qù hǎibiān fàngsōng yíxià.",
+        "vi": "Cuối tuần tôi thích ra biển thư giãn một chút."
+      }
+    },
+    {
+      "id": "v138",
+      "theme": "t14",
+      "hanzi": "參加",
+      "pinyin": "cānjiā",
+      "hanviet": "tham gia",
+      "pos": "V",
+      "meaning_vi": "tham gia",
+      "example": {
+        "zh": "你要不要參加我們的社團？",
+        "pinyin": "Nǐ yào bú yào cānjiā wǒmen de shètuán?",
+        "vi": "Bạn có muốn tham gia câu lạc bộ của chúng tôi không?"
+      }
+    },
+    {
+      "id": "v139",
+      "theme": "t14",
+      "hanzi": "爬山",
+      "pinyin": "pá shān",
+      "hanviet": "ba sơn",
+      "pos": "V-sep",
+      "meaning_vi": "leo núi",
+      "example": {
+        "zh": "天氣好的時候，我們常去爬山。",
+        "pinyin": "Tiānqì hǎo de shíhòu, wǒmen cháng qù pá shān.",
+        "vi": "Lúc trời đẹp, chúng tôi hay đi leo núi."
+      }
+    },
+    {
+      "id": "v140",
+      "theme": "t14",
+      "hanzi": "球隊",
+      "pinyin": "qiúduì",
+      "hanviet": "cầu đội",
+      "pos": "N",
+      "meaning_vi": "đội bóng",
+      "example": {
+        "zh": "他是學校籃球隊的隊長。",
+        "pinyin": "Tā shì xuéxiào lánqiú duì de duìzhǎng.",
+        "vi": "Anh ấy là đội trưởng đội bóng rổ của trường."
+      }
+    },
+    {
+      "id": "v141",
+      "theme": "t15",
+      "hanzi": "親戚",
+      "pinyin": "qīnqī",
+      "hanviet": "thân thích",
+      "pos": "N",
+      "meaning_vi": "họ hàng",
+      "example": {
+        "zh": "過年的時候，親戚都會來我家。",
+        "pinyin": "Guònián de shíhòu, qīnqī dōu huì lái wǒ jiā.",
+        "vi": "Tết đến, họ hàng đều đến nhà tôi."
+      }
+    },
+    {
+      "id": "v142",
+      "theme": "t15",
+      "hanzi": "結婚",
+      "pinyin": "jiéhūn",
+      "hanviet": "kết hôn",
+      "pos": "V-sep",
+      "meaning_vi": "kết hôn",
+      "example": {
+        "zh": "我姐姐明年要結婚了。",
+        "pinyin": "Wǒ jiějie míngnián yào jiéhūn le.",
+        "vi": "Năm sau chị tôi sẽ cưới."
+      }
+    },
+    {
+      "id": "v143",
+      "theme": "t15",
+      "hanzi": "照顧",
+      "pinyin": "zhàogù",
+      "hanviet": "chiếu cố",
+      "pos": "V",
+      "meaning_vi": "chăm sóc",
+      "example": {
+        "zh": "她每天下班都要照顧奶奶。",
+        "pinyin": "Tā měitiān xià bān dōu yào zhàogù nǎinai.",
+        "vi": "Ngày nào tan làm cô ấy cũng phải chăm sóc bà."
+      }
+    },
+    {
+      "id": "v144",
+      "theme": "t15",
+      "hanzi": "吵架",
+      "pinyin": "chǎojià",
+      "hanviet": "sảo giá",
+      "pos": "V-sep",
+      "meaning_vi": "cãi nhau",
+      "example": {
+        "zh": "他們昨天吵架了，現在都不說話。",
+        "pinyin": "Tāmen zuótiān chǎojià le, xiànzài dōu bù shuō huà.",
+        "vi": "Hôm qua họ cãi nhau, giờ không ai nói chuyện."
+      }
+    },
+    {
+      "id": "v145",
+      "theme": "t15",
+      "hanzi": "關心",
+      "pinyin": "guānxīn",
+      "hanviet": "quan tâm",
+      "pos": "V",
+      "meaning_vi": "quan tâm",
+      "example": {
+        "zh": "謝謝你這麼關心我。",
+        "pinyin": "Xièxie nǐ zhème guānxīn wǒ.",
+        "vi": "Cảm ơn bạn đã quan tâm tôi như vậy."
+      }
+    },
+    {
+      "id": "v146",
+      "theme": "t15",
+      "hanzi": "尊重",
+      "pinyin": "zūnzhòng",
+      "hanviet": "tôn trọng",
+      "pos": "V",
+      "meaning_vi": "tôn trọng",
+      "example": {
+        "zh": "我們應該尊重別人的想法。",
+        "pinyin": "Wǒmen yīnggāi zūnzhòng biérén de xiǎngfǎ.",
+        "vi": "Chúng ta nên tôn trọng suy nghĩ của người khác."
+      }
+    },
+    {
+      "id": "v147",
+      "theme": "t15",
+      "hanzi": "長大",
+      "pinyin": "zhǎngdà",
+      "hanviet": "trưởng đại",
+      "pos": "V",
+      "meaning_vi": "lớn lên",
+      "example": {
+        "zh": "我是在河內長大的。",
+        "pinyin": "Wǒ shì zài Hénèi zhǎngdà de.",
+        "vi": "Tôi lớn lên ở Hà Nội."
+      }
+    },
+    {
+      "id": "v148",
+      "theme": "t15",
+      "hanzi": "想念",
+      "pinyin": "xiǎngniàn",
+      "hanviet": "tưởng niệm",
+      "pos": "V",
+      "meaning_vi": "nhớ (người, nơi chốn)",
+      "example": {
+        "zh": "我很想念家鄉的菜。",
+        "pinyin": "Wǒ hěn xiǎngniàn jiāxiāng de cài.",
+        "vi": "Tôi rất nhớ món ăn quê nhà."
+      }
+    },
+    {
+      "id": "v149",
+      "theme": "t15",
+      "hanzi": "聯絡",
+      "pinyin": "liánluò",
+      "hanviet": "liên lạc",
+      "pos": "V",
+      "meaning_vi": "liên lạc",
+      "example": {
+        "zh": "畢業以後我們還常常聯絡。",
+        "pinyin": "Bìyè yǐhòu wǒmen hái chángcháng liánluò.",
+        "vi": "Tốt nghiệp rồi chúng tôi vẫn thường liên lạc."
+      }
+    },
+    {
+      "id": "v150",
+      "theme": "t15",
+      "hanzi": "分手",
+      "pinyin": "fēnshǒu",
+      "hanviet": "phân thủ",
+      "pos": "V-sep",
+      "meaning_vi": "chia tay",
+      "example": {
+        "zh": "他們交往三年，上個月分手了。",
+        "pinyin": "Tāmen jiāowǎng sān nián, shàng ge yuè fēnshǒu le.",
+        "vi": "Họ quen nhau ba năm, tháng trước đã chia tay."
+      }
+    },
+    {
+      "id": "v151",
+      "theme": "t16",
+      "hanzi": "上網",
+      "pinyin": "shàng wǎng",
+      "hanviet": "thượng võng",
+      "pos": "V-sep",
+      "meaning_vi": "lên mạng",
+      "example": {
+        "zh": "這家咖啡廳可以免費上網。",
+        "pinyin": "Zhè jiā kāfēitīng kěyǐ miǎnfèi shàng wǎng.",
+        "vi": "Quán cà phê này được dùng mạng miễn phí."
+      }
+    },
+    {
+      "id": "v152",
+      "theme": "t16",
+      "hanzi": "下載",
+      "pinyin": "xiàzài",
+      "hanviet": "hạ tải",
+      "pos": "V",
+      "meaning_vi": "tải về",
+      "example": {
+        "zh": "你可以先下載這個App。",
+        "pinyin": "Nǐ kěyǐ xiān xiàzài zhè ge App.",
+        "vi": "Bạn có thể tải app này về trước."
+      }
+    },
+    {
+      "id": "v153",
+      "theme": "t16",
+      "hanzi": "密碼",
+      "pinyin": "mìmǎ",
+      "hanviet": "mật mã",
+      "pos": "N",
+      "meaning_vi": "mật khẩu",
+      "example": {
+        "zh": "我忘了信箱的密碼。",
+        "pinyin": "Wǒ wàng le xìnxiāng de mìmǎ.",
+        "vi": "Tôi quên mật khẩu hộp thư."
+      }
+    },
+    {
+      "id": "v154",
+      "theme": "t16",
+      "hanzi": "訊息",
+      "pinyin": "xùnxí",
+      "hanviet": "tấn tức",
+      "pos": "N",
+      "meaning_vi": "tin nhắn",
+      "example": {
+        "zh": "我傳了一個訊息給你，你看到了嗎？",
+        "pinyin": "Wǒ chuán le yí ge xùnxí gěi nǐ, nǐ kàn dào le ma?",
+        "vi": "Tôi gửi bạn một tin nhắn, bạn thấy chưa?"
+      }
+    },
+    {
+      "id": "v155",
+      "theme": "t16",
+      "hanzi": "充電",
+      "pinyin": "chōngdiàn",
+      "hanviet": "sung điện",
+      "pos": "V-sep",
+      "meaning_vi": "sạc pin",
+      "example": {
+        "zh": "我的手機沒電了，要充電。",
+        "pinyin": "Wǒ de shǒujī méi diàn le, yào chōngdiàn.",
+        "vi": "Điện thoại tôi hết pin, phải sạc."
+      }
+    },
+    {
+      "id": "v156",
+      "theme": "t16",
+      "hanzi": "網站",
+      "pinyin": "wǎngzhàn",
+      "hanviet": "võng trạm",
+      "pos": "N",
+      "meaning_vi": "trang web",
+      "example": {
+        "zh": "報名要在學校的網站上填資料。",
+        "pinyin": "Bàomíng yào zài xuéxiào de wǎngzhàn shàng tián zīliào.",
+        "vi": "Đăng ký phải điền thông tin trên trang web của trường."
+      }
+    },
+    {
+      "id": "v157",
+      "theme": "t16",
+      "hanzi": "資料",
+      "pinyin": "zīliào",
+      "hanviet": "tư liệu",
+      "pos": "N",
+      "meaning_vi": "tài liệu, thông tin",
+      "example": {
+        "zh": "我在網路上找了很多資料。",
+        "pinyin": "Wǒ zài wǎnglù shàng zhǎo le hěn duō zīliào.",
+        "vi": "Tôi tìm được nhiều tài liệu trên mạng."
+      }
+    },
+    {
+      "id": "v158",
+      "theme": "t16",
+      "hanzi": "壞",
+      "pinyin": "huài",
+      "hanviet": "hoại",
+      "pos": "Vs",
+      "meaning_vi": "hỏng",
+      "example": {
+        "zh": "我的電腦壞了，得拿去修。",
+        "pinyin": "Wǒ de diànnǎo huài le, děi ná qù xiū.",
+        "vi": "Máy tính tôi hỏng rồi, phải mang đi sửa."
+      }
+    },
+    {
+      "id": "v159",
+      "theme": "t16",
+      "hanzi": "連",
+      "pinyin": "lián",
+      "hanviet": "liên",
+      "pos": "V",
+      "meaning_vi": "kết nối (mạng)",
+      "example": {
+        "zh": "這裡的Wi-Fi連不上。",
+        "pinyin": "Zhèlǐ de Wi-Fi lián bú shàng.",
+        "vi": "Wi-Fi ở đây không kết nối được."
+      }
+    },
+    {
+      "id": "v160",
+      "theme": "t16",
+      "hanzi": "拍照",
+      "pinyin": "pāizhào",
+      "hanviet": "phách chiếu",
+      "pos": "V-sep",
+      "meaning_vi": "chụp ảnh",
+      "example": {
+        "zh": "博物館裡面不可以拍照。",
+        "pinyin": "Bówùguǎn lǐmiàn bù kěyǐ pāizhào.",
+        "vi": "Trong bảo tàng không được chụp ảnh."
+      }
+    },
+    {
+      "id": "v161",
+      "theme": "t17",
+      "hanzi": "過年",
+      "pinyin": "guònián",
+      "hanviet": "quá niên",
+      "pos": "V-sep",
+      "meaning_vi": "ăn Tết",
+      "example": {
+        "zh": "過年的時候，大家都回家團圓。",
+        "pinyin": "Guònián de shíhòu, dàjiā dōu huí jiā tuányuán.",
+        "vi": "Tết đến, mọi người đều về nhà đoàn tụ."
+      }
+    },
+    {
+      "id": "v162",
+      "theme": "t17",
+      "hanzi": "紅包",
+      "pinyin": "hóngbāo",
+      "hanviet": "hồng bao",
+      "pos": "N",
+      "meaning_vi": "bao lì xì",
+      "example": {
+        "zh": "小孩子最喜歡拿紅包。",
+        "pinyin": "Xiǎo háizi zuì xǐhuān ná hóngbāo.",
+        "vi": "Trẻ con thích nhất là nhận lì xì."
+      }
+    },
+    {
+      "id": "v163",
+      "theme": "t17",
+      "hanzi": "慶祝",
+      "pinyin": "qìngzhù",
+      "hanviet": "khánh chúc",
+      "pos": "V",
+      "meaning_vi": "ăn mừng",
+      "example": {
+        "zh": "我們去餐廳慶祝她的生日吧。",
+        "pinyin": "Wǒmen qù cāntīng qìngzhù tā de shēngrì ba.",
+        "vi": "Chúng ta đi nhà hàng mừng sinh nhật cô ấy nhé."
+      }
+    },
+    {
+      "id": "v164",
+      "theme": "t17",
+      "hanzi": "傳統",
+      "pinyin": "chuántǒng",
+      "hanviet": "truyền thống",
+      "pos": "N/Vs",
+      "meaning_vi": "truyền thống",
+      "example": {
+        "zh": "中秋節吃月餅是一個傳統。",
+        "pinyin": "Zhōngqiūjié chī yuèbǐng shì yí ge chuántǒng.",
+        "vi": "Ăn bánh trung thu vào Tết Trung thu là một truyền thống."
+      }
+    },
+    {
+      "id": "v165",
+      "theme": "t17",
+      "hanzi": "習慣",
+      "pinyin": "xíguàn",
+      "hanviet": "tập quán",
+      "pos": "N/V",
+      "meaning_vi": "thói quen; quen với",
+      "example": {
+        "zh": "我還不習慣台灣的天氣。",
+        "pinyin": "Wǒ hái bù xíguàn Táiwān de tiānqì.",
+        "vi": "Tôi vẫn chưa quen thời tiết Đài Loan."
+      }
+    },
+    {
+      "id": "v166",
+      "theme": "t17",
+      "hanzi": "禮物",
+      "pinyin": "lǐwù",
+      "hanviet": "lễ vật",
+      "pos": "N",
+      "meaning_vi": "quà",
+      "example": {
+        "zh": "這是我送你的生日禮物。",
+        "pinyin": "Zhè shì wǒ sòng nǐ de shēngrì lǐwù.",
+        "vi": "Đây là quà sinh nhật tôi tặng bạn."
+      }
+    },
+    {
+      "id": "v167",
+      "theme": "t17",
+      "hanzi": "放假",
+      "pinyin": "fàngjià",
+      "hanviet": "phóng giả",
+      "pos": "V-sep",
+      "meaning_vi": "được nghỉ (lễ)",
+      "example": {
+        "zh": "中秋節放假三天。",
+        "pinyin": "Zhōngqiūjié fàngjià sān tiān.",
+        "vi": "Tết Trung thu được nghỉ ba ngày."
+      }
+    },
+    {
+      "id": "v168",
+      "theme": "t17",
+      "hanzi": "熱鬧",
+      "pinyin": "rènào",
+      "hanviet": "nhiệt náo",
+      "pos": "Vs",
+      "meaning_vi": "náo nhiệt",
+      "example": {
+        "zh": "夜市晚上很熱鬧。",
+        "pinyin": "Yèshì wǎnshàng hěn rènào.",
+        "vi": "Chợ đêm buổi tối rất náo nhiệt."
+      }
+    },
+    {
+      "id": "v169",
+      "theme": "t17",
+      "hanzi": "拜拜",
+      "pinyin": "bàibai",
+      "hanviet": "bái bái",
+      "pos": "V",
+      "meaning_vi": "cúng bái, đi lễ (Đài Loan)",
+      "example": {
+        "zh": "初一我們要去廟裡拜拜。",
+        "pinyin": "Chūyī wǒmen yào qù miào lǐ bàibai.",
+        "vi": "Mùng một chúng tôi đi chùa lễ."
+      }
+    },
+    {
+      "id": "v170",
+      "theme": "t17",
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "hanviet": "văn hóa",
+      "pos": "N",
+      "meaning_vi": "văn hóa",
+      "example": {
+        "zh": "我想多了解台灣的文化。",
+        "pinyin": "Wǒ xiǎng duō liǎojiě Táiwān de wénhuà.",
+        "vi": "Tôi muốn hiểu thêm về văn hóa Đài Loan."
+      }
+    },
+    {
+      "id": "v171",
+      "theme": "t18",
+      "hanzi": "意見",
+      "pinyin": "yìjiàn",
+      "hanviet": "ý kiến",
+      "pos": "N",
+      "meaning_vi": "ý kiến",
+      "example": {
+        "zh": "你對這件事有什麼意見？",
+        "pinyin": "Nǐ duì zhè jiàn shì yǒu shénme yìjiàn?",
+        "vi": "Bạn có ý kiến gì về việc này?"
+      }
+    },
+    {
+      "id": "v172",
+      "theme": "t18",
+      "hanzi": "同意",
+      "pinyin": "tóngyì",
+      "hanviet": "đồng ý",
+      "pos": "V",
+      "meaning_vi": "đồng ý",
+      "example": {
+        "zh": "我不同意你的看法。",
+        "pinyin": "Wǒ bù tóngyì nǐ de kànfǎ.",
+        "vi": "Tôi không đồng ý với quan điểm của bạn."
+      }
+    },
+    {
+      "id": "v173",
+      "theme": "t18",
+      "hanzi": "反對",
+      "pinyin": "fǎnduì",
+      "hanviet": "phản đối",
+      "pos": "V",
+      "meaning_vi": "phản đối",
+      "example": {
+        "zh": "爸媽反對我一個人去旅行。",
+        "pinyin": "Bàmā fǎnduì wǒ yí ge rén qù lǚxíng.",
+        "vi": "Bố mẹ phản đối tôi đi du lịch một mình."
+      }
+    },
+    {
+      "id": "v174",
+      "theme": "t18",
+      "hanzi": "看法",
+      "pinyin": "kànfǎ",
+      "hanviet": "khán pháp",
+      "pos": "N",
+      "meaning_vi": "quan điểm, cách nhìn",
+      "example": {
+        "zh": "每個人的看法都不一樣。",
+        "pinyin": "Měi ge rén de kànfǎ dōu bù yíyàng.",
+        "vi": "Quan điểm của mỗi người đều khác nhau."
+      }
+    },
+    {
+      "id": "v175",
+      "theme": "t18",
+      "hanzi": "討論",
+      "pinyin": "tǎolùn",
+      "hanviet": "thảo luận",
+      "pos": "V",
+      "meaning_vi": "thảo luận",
+      "example": {
+        "zh": "我們下課以後再討論吧。",
+        "pinyin": "Wǒmen xià kè yǐhòu zài tǎolùn ba.",
+        "vi": "Tan học rồi chúng ta thảo luận tiếp nhé."
+      }
+    },
+    {
+      "id": "v176",
+      "theme": "t18",
+      "hanzi": "決定",
+      "pinyin": "juédìng",
+      "hanviet": "quyết định",
+      "pos": "V/N",
+      "meaning_vi": "quyết định",
+      "example": {
+        "zh": "我決定明年考TOCFL四級。",
+        "pinyin": "Wǒ juédìng míngnián kǎo TOCFL sì jí.",
+        "vi": "Tôi quyết định năm sau thi TOCFL cấp 4."
+      }
+    },
+    {
+      "id": "v177",
+      "theme": "t18",
+      "hanzi": "理由",
+      "pinyin": "lǐyóu",
+      "hanviet": "lý do",
+      "pos": "N",
+      "meaning_vi": "lý do",
+      "example": {
+        "zh": "你有什麼理由不來上課？",
+        "pinyin": "Nǐ yǒu shénme lǐyóu bù lái shàng kè?",
+        "vi": "Bạn có lý do gì mà không đến lớp?"
+      }
+    },
+    {
+      "id": "v178",
+      "theme": "t18",
+      "hanzi": "其實",
+      "pinyin": "qíshí",
+      "hanviet": "kỳ thực",
+      "pos": "Adv",
+      "meaning_vi": "thật ra",
+      "example": {
+        "zh": "其實我也不太清楚。",
+        "pinyin": "Qíshí wǒ yě bú tài qīngchǔ.",
+        "vi": "Thật ra tôi cũng không rõ lắm."
+      }
+    },
+    {
+      "id": "v179",
+      "theme": "t18",
+      "hanzi": "例如",
+      "pinyin": "lìrú",
+      "hanviet": "lệ như",
+      "pos": "Conj",
+      "meaning_vi": "ví dụ như",
+      "example": {
+        "zh": "我喜歡吃台灣小吃，例如臭豆腐和滷肉飯。",
+        "pinyin": "Wǒ xǐhuān chī Táiwān xiǎochī, lìrú chòudòufu hàn lǔròufàn.",
+        "vi": "Tôi thích đồ ăn vặt Đài Loan, ví dụ đậu phụ thối và cơm thịt kho."
+      }
+    },
+    {
+      "id": "v180",
+      "theme": "t18",
+      "hanzi": "相信",
+      "pinyin": "xiāngxìn",
+      "hanviet": "tương tín",
+      "pos": "V",
+      "meaning_vi": "tin, tin tưởng",
+      "example": {
+        "zh": "我相信你一定考得過。",
+        "pinyin": "Wǒ xiāngxìn nǐ yídìng kǎo de guò.",
+        "vi": "Tôi tin bạn nhất định thi đỗ."
+      }
+    },
+    {
+      "id": "v181",
+      "theme": "t19",
+      "hanzi": "服務",
+      "pinyin": "fúwù",
+      "hanviet": "phục vụ",
+      "pos": "N/V",
+      "meaning_vi": "dịch vụ, phục vụ",
+      "example": {
+        "zh": "這家店的服務很好。",
+        "pinyin": "Zhè jiā diàn de fúwù hěn hǎo.",
+        "vi": "Dịch vụ của tiệm này rất tốt."
+      }
+    },
+    {
+      "id": "v182",
+      "theme": "t19",
+      "hanzi": "抱怨",
+      "pinyin": "bàoyuàn",
+      "hanviet": "bão oán",
+      "pos": "V",
+      "meaning_vi": "phàn nàn",
+      "example": {
+        "zh": "他常常抱怨工作太多。",
+        "pinyin": "Tā chángcháng bàoyuàn gōngzuò tài duō.",
+        "vi": "Anh ấy hay phàn nàn việc nhiều quá."
+      }
+    },
+    {
+      "id": "v183",
+      "theme": "t19",
+      "hanzi": "客服",
+      "pinyin": "kèfú",
+      "hanviet": "khách phục",
+      "pos": "N",
+      "meaning_vi": "chăm sóc khách hàng",
+      "example": {
+        "zh": "有問題可以打電話給客服。",
+        "pinyin": "Yǒu wèntí kěyǐ dǎ diànhuà gěi kèfú.",
+        "vi": "Có vấn đề thì gọi cho bộ phận chăm sóc khách hàng."
+      }
+    },
+    {
+      "id": "v184",
+      "theme": "t19",
+      "hanzi": "換",
+      "pinyin": "huàn",
+      "hanviet": "hoán",
+      "pos": "V",
+      "meaning_vi": "đổi",
+      "example": {
+        "zh": "可以換大一點的嗎？",
+        "pinyin": "Kěyǐ huàn dà yìdiǎn de ma?",
+        "vi": "Có thể đổi cái lớn hơn một chút không?"
+      }
+    },
+    {
+      "id": "v185",
+      "theme": "t19",
+      "hanzi": "保固",
+      "pinyin": "bǎogù",
+      "hanviet": "bảo cố",
+      "pos": "N",
+      "meaning_vi": "bảo hành",
+      "example": {
+        "zh": "這台手機有一年保固。",
+        "pinyin": "Zhè tái shǒujī yǒu yì nián bǎogù.",
+        "vi": "Chiếc điện thoại này bảo hành một năm."
+      }
+    },
+    {
+      "id": "v186",
+      "theme": "t19",
+      "hanzi": "賠",
+      "pinyin": "péi",
+      "hanviet": "bồi",
+      "pos": "V",
+      "meaning_vi": "đền, bồi thường",
+      "example": {
+        "zh": "東西壞了，店家要賠給你。",
+        "pinyin": "Dōngxi huài le, diànjiā yào péi gěi nǐ.",
+        "vi": "Đồ bị hỏng thì cửa hàng phải đền cho bạn."
+      }
+    },
+    {
+      "id": "v187",
+      "theme": "t19",
+      "hanzi": "收據",
+      "pinyin": "shōujù",
+      "hanviet": "thu cứ",
+      "pos": "N",
+      "meaning_vi": "biên lai",
+      "example": {
+        "zh": "退貨的時候要帶收據。",
+        "pinyin": "Tuìhuò de shíhòu yào dài shōujù.",
+        "vi": "Khi trả hàng phải mang theo biên lai."
+      }
+    },
+    {
+      "id": "v188",
+      "theme": "t19",
+      "hanzi": "態度",
+      "pinyin": "tàidù",
+      "hanviet": "thái độ",
+      "pos": "N",
+      "meaning_vi": "thái độ",
+      "example": {
+        "zh": "那個店員的態度很不好。",
+        "pinyin": "Nà ge diànyuán de tàidù hěn bù hǎo.",
+        "vi": "Thái độ của nhân viên đó rất tệ."
+      }
+    },
+    {
+      "id": "v189",
+      "theme": "t19",
+      "hanzi": "解決",
+      "pinyin": "jiějué",
+      "hanviet": "giải quyết",
+      "pos": "V",
+      "meaning_vi": "giải quyết",
+      "example": {
+        "zh": "這個問題我們會馬上解決。",
+        "pinyin": "Zhè ge wèntí wǒmen huì mǎshàng jiějué.",
+        "vi": "Vấn đề này chúng tôi sẽ giải quyết ngay."
+      }
+    },
+    {
+      "id": "v190",
+      "theme": "t19",
+      "hanzi": "滿意",
+      "pinyin": "mǎnyì",
+      "hanviet": "mãn ý",
+      "pos": "Vs",
+      "meaning_vi": "hài lòng",
+      "example": {
+        "zh": "你對這次的服務滿意嗎？",
+        "pinyin": "Nǐ duì zhè cì de fúwù mǎnyì ma?",
+        "vi": "Bạn có hài lòng với dịch vụ lần này không?"
+      }
+    },
+    {
+      "id": "v191",
+      "theme": "t20",
+      "hanzi": "住宿",
+      "pinyin": "zhùsù",
+      "hanviet": "trú túc",
+      "pos": "N/V",
+      "meaning_vi": "chỗ ở; ở trọ",
+      "example": {
+        "zh": "住宿的錢已經付了。",
+        "pinyin": "Zhùsù de qián yǐjīng fù le.",
+        "vi": "Tiền phòng đã trả rồi."
+      }
+    },
+    {
+      "id": "v192",
+      "theme": "t20",
+      "hanzi": "民宿",
+      "pinyin": "mínsù",
+      "hanviet": "dân túc",
+      "pos": "N",
+      "meaning_vi": "nhà nghỉ kiểu homestay",
+      "example": {
+        "zh": "我們在墾丁住民宿。",
+        "pinyin": "Wǒmen zài Kěndīng zhù mínsù.",
+        "vi": "Ở Khẩn Đinh chúng tôi ở homestay."
+      }
+    },
+    {
+      "id": "v193",
+      "theme": "t20",
+      "hanzi": "簽證",
+      "pinyin": "qiānzhèng",
+      "hanviet": "thiêm chứng",
+      "pos": "N",
+      "meaning_vi": "thị thực, visa",
+      "example": {
+        "zh": "去日本要辦簽證嗎？",
+        "pinyin": "Qù Rìběn yào bàn qiānzhèng ma?",
+        "vi": "Đi Nhật có phải làm visa không?"
+      }
+    },
+    {
+      "id": "v194",
+      "theme": "t20",
+      "hanzi": "景點",
+      "pinyin": "jǐngdiǎn",
+      "hanviet": "cảnh điểm",
+      "pos": "N",
+      "meaning_vi": "điểm tham quan",
+      "example": {
+        "zh": "花蓮有很多有名的景點。",
+        "pinyin": "Huālián yǒu hěn duō yǒumíng de jǐngdiǎn.",
+        "vi": "Hoa Liên có nhiều điểm tham quan nổi tiếng."
+      }
+    },
+    {
+      "id": "v195",
+      "theme": "t20",
+      "hanzi": "參觀",
+      "pinyin": "cānguān",
+      "hanviet": "tham quan",
+      "pos": "V",
+      "meaning_vi": "tham quan",
+      "example": {
+        "zh": "我們下午去參觀故宮博物院。",
+        "pinyin": "Wǒmen xiàwǔ qù cānguān Gùgōng Bówùyuàn.",
+        "vi": "Chiều nay chúng tôi đi tham quan Bảo tàng Cố Cung."
+      }
+    },
+    {
+      "id": "v196",
+      "theme": "t20",
+      "hanzi": "機場",
+      "pinyin": "jīchǎng",
+      "hanviet": "cơ trường",
+      "pos": "N",
+      "meaning_vi": "sân bay",
+      "example": {
+        "zh": "從這裡到機場要一個小時。",
+        "pinyin": "Cóng zhèlǐ dào jīchǎng yào yí ge xiǎoshí.",
+        "vi": "Từ đây ra sân bay mất một tiếng."
+      }
+    },
+    {
+      "id": "v197",
+      "theme": "t20",
+      "hanzi": "出發",
+      "pinyin": "chūfā",
+      "hanviet": "xuất phát",
+      "pos": "V",
+      "meaning_vi": "xuất phát",
+      "example": {
+        "zh": "我們明天早上六點出發。",
+        "pinyin": "Wǒmen míngtiān zǎoshàng liù diǎn chūfā.",
+        "vi": "Sáng mai 6 giờ chúng ta xuất phát."
+      }
+    },
+    {
+      "id": "v198",
+      "theme": "t20",
+      "hanzi": "地圖",
+      "pinyin": "dìtú",
+      "hanviet": "địa đồ",
+      "pos": "N",
+      "meaning_vi": "bản đồ",
+      "example": {
+        "zh": "我看不懂這張地圖。",
+        "pinyin": "Wǒ kàn bù dǒng zhè zhāng dìtú.",
+        "vi": "Tôi không hiểu tấm bản đồ này."
+      }
+    },
+    {
+      "id": "v199",
+      "theme": "t20",
+      "hanzi": "紀念品",
+      "pinyin": "jìniànpǐn",
+      "hanviet": "kỷ niệm phẩm",
+      "pos": "N",
+      "meaning_vi": "quà lưu niệm",
+      "example": {
+        "zh": "我想買一些紀念品給朋友。",
+        "pinyin": "Wǒ xiǎng mǎi yìxiē jìniànpǐn gěi péngyǒu.",
+        "vi": "Tôi muốn mua ít quà lưu niệm cho bạn bè."
+      }
+    },
+    {
+      "id": "v200",
+      "theme": "t20",
+      "hanzi": "迷路",
+      "pinyin": "mílù",
+      "hanviet": "mê lộ",
+      "pos": "V-sep",
+      "meaning_vi": "lạc đường",
+      "example": {
+        "zh": "我第一次去台北的時候迷路了。",
+        "pinyin": "Wǒ dì yī cì qù Táiběi de shíhòu mílù le.",
+        "vi": "Lần đầu đến Đài Bắc tôi bị lạc đường."
+      }
+    },
+    {
+      "id": "v201",
+      "theme": "t21",
+      "hanzi": "節目",
+      "pinyin": "jiémù",
+      "hanviet": "tiết mục",
+      "pos": "N",
+      "meaning_vi": "chương trình",
+      "example": {
+        "zh": "這個電視節目很好笑。",
+        "pinyin": "Zhè ge diànshì jiémù hěn hǎoxiào.",
+        "vi": "Chương trình TV này rất buồn cười."
+      }
+    },
+    {
+      "id": "v202",
+      "theme": "t21",
+      "hanzi": "演員",
+      "pinyin": "yǎnyuán",
+      "hanviet": "diễn viên",
+      "pos": "N",
+      "meaning_vi": "diễn viên",
+      "example": {
+        "zh": "她是一位很有名的演員。",
+        "pinyin": "Tā shì yí wèi hěn yǒumíng de yǎnyuán.",
+        "vi": "Cô ấy là một diễn viên rất nổi tiếng."
+      }
+    },
+    {
+      "id": "v203",
+      "theme": "t21",
+      "hanzi": "歌手",
+      "pinyin": "gēshǒu",
+      "hanviet": "ca thủ",
+      "pos": "N",
+      "meaning_vi": "ca sĩ",
+      "example": {
+        "zh": "我最喜歡的歌手下個月要來台北。",
+        "pinyin": "Wǒ zuì xǐhuān de gēshǒu xià ge yuè yào lái Táiběi.",
+        "vi": "Ca sĩ tôi thích nhất tháng sau sẽ đến Đài Bắc."
+      }
+    },
+    {
+      "id": "v204",
+      "theme": "t21",
+      "hanzi": "演唱會",
+      "pinyin": "yǎnchànghuì",
+      "hanviet": "diễn xướng hội",
+      "pos": "N",
+      "meaning_vi": "buổi hòa nhạc, concert",
+      "example": {
+        "zh": "演唱會的票一下子就賣完了。",
+        "pinyin": "Yǎnchànghuì de piào yíxiàzi jiù mài wán le.",
+        "vi": "Vé concert loáng cái đã bán hết."
+      }
+    },
+    {
+      "id": "v205",
+      "theme": "t21",
+      "hanzi": "新聞",
+      "pinyin": "xīnwén",
+      "hanviet": "tân văn",
+      "pos": "N",
+      "meaning_vi": "tin tức, thời sự",
+      "example": {
+        "zh": "我每天早上看新聞。",
+        "pinyin": "Wǒ měitiān zǎoshàng kàn xīnwén.",
+        "vi": "Sáng nào tôi cũng xem thời sự."
+      }
+    },
+    {
+      "id": "v206",
+      "theme": "t21",
+      "hanzi": "廣告",
+      "pinyin": "guǎnggào",
+      "hanviet": "quảng cáo",
+      "pos": "N",
+      "meaning_vi": "quảng cáo",
+      "example": {
+        "zh": "看影片的時候常常有廣告。",
+        "pinyin": "Kàn yǐngpiàn de shíhòu chángcháng yǒu guǎnggào.",
+        "vi": "Lúc xem video hay có quảng cáo."
+      }
+    },
+    {
+      "id": "v207",
+      "theme": "t21",
+      "hanzi": "有趣",
+      "pinyin": "yǒuqù",
+      "hanviet": "hữu thú",
+      "pos": "Vs",
+      "meaning_vi": "thú vị",
+      "example": {
+        "zh": "這本小說很有趣。",
+        "pinyin": "Zhè běn xiǎoshuō hěn yǒuqù.",
+        "vi": "Cuốn tiểu thuyết này rất thú vị."
+      }
+    },
+    {
+      "id": "v208",
+      "theme": "t21",
+      "hanzi": "精彩",
+      "pinyin": "jīngcǎi",
+      "hanviet": "tinh thải",
+      "pos": "Vs",
+      "meaning_vi": "đặc sắc, hay",
+      "example": {
+        "zh": "昨天的比賽很精彩。",
+        "pinyin": "Zuótiān de bǐsài hěn jīngcǎi.",
+        "vi": "Trận đấu hôm qua rất hay."
+      }
+    },
+    {
+      "id": "v209",
+      "theme": "t21",
+      "hanzi": "流行",
+      "pinyin": "liúxíng",
+      "hanviet": "lưu hành",
+      "pos": "Vs/V",
+      "meaning_vi": "thịnh hành, đang hot",
+      "example": {
+        "zh": "這首歌現在很流行。",
+        "pinyin": "Zhè shǒu gē xiànzài hěn liúxíng.",
+        "vi": "Bài hát này bây giờ rất thịnh hành."
+      }
+    },
+    {
+      "id": "v210",
+      "theme": "t21",
+      "hanzi": "影片",
+      "pinyin": "yǐngpiàn",
+      "hanviet": "ảnh phiến",
+      "pos": "N",
+      "meaning_vi": "video, phim",
+      "example": {
+        "zh": "他在網路上看了很多學中文的影片。",
+        "pinyin": "Tā zài wǎnglù shàng kàn le hěn duō xué Zhōngwén de yǐngpiàn.",
+        "vi": "Anh ấy xem rất nhiều video học tiếng Trung trên mạng."
+      }
+    },
+    {
+      "id": "v211",
+      "theme": "t22",
+      "hanzi": "練習",
+      "pinyin": "liànxí",
+      "hanviet": "luyện tập",
+      "pos": "V/N",
+      "meaning_vi": "luyện tập",
+      "example": {
+        "zh": "我每天練習聽力半個小時。",
+        "pinyin": "Wǒ měitiān liànxí tīnglì bàn ge xiǎoshí.",
+        "vi": "Mỗi ngày tôi luyện nghe nửa tiếng."
+      }
+    },
+    {
+      "id": "v212",
+      "theme": "t22",
+      "hanzi": "準備",
+      "pinyin": "zhǔnbèi",
+      "hanviet": "chuẩn bị",
+      "pos": "V",
+      "meaning_vi": "chuẩn bị",
+      "example": {
+        "zh": "你準備好考試了嗎？",
+        "pinyin": "Nǐ zhǔnbèi hǎo kǎoshì le ma?",
+        "vi": "Bạn chuẩn bị thi xong chưa?"
+      }
+    },
+    {
+      "id": "v213",
+      "theme": "t22",
+      "hanzi": "報名",
+      "pinyin": "bàomíng",
+      "hanviet": "báo danh",
+      "pos": "V-sep",
+      "meaning_vi": "đăng ký (thi, khóa học)",
+      "example": {
+        "zh": "TOCFL要在五月報名。",
+        "pinyin": "TOCFL yào zài wǔyuè bàomíng.",
+        "vi": "TOCFL phải đăng ký vào tháng Năm."
+      }
+    },
+    {
+      "id": "v214",
+      "theme": "t22",
+      "hanzi": "及格",
+      "pinyin": "jígé",
+      "hanviet": "cập cách",
+      "pos": "V-sep",
+      "meaning_vi": "đạt, qua (điểm chuẩn)",
+      "example": {
+        "zh": "這次考試我及格了。",
+        "pinyin": "Zhè cì kǎoshì wǒ jígé le.",
+        "vi": "Kỳ thi lần này tôi đạt rồi."
+      }
+    },
+    {
+      "id": "v215",
+      "theme": "t22",
+      "hanzi": "記",
+      "pinyin": "jì",
+      "hanviet": "ký",
+      "pos": "V",
+      "meaning_vi": "nhớ, ghi nhớ",
+      "example": {
+        "zh": "這些生詞我記不住。",
+        "pinyin": "Zhèxiē shēngcí wǒ jì bú zhù.",
+        "vi": "Những từ mới này tôi không nhớ nổi."
+      }
+    },
+    {
+      "id": "v216",
+      "theme": "t22",
+      "hanzi": "錯誤",
+      "pinyin": "cuòwù",
+      "hanviet": "thác ngộ",
+      "pos": "N",
+      "meaning_vi": "lỗi sai",
+      "example": {
+        "zh": "老師幫我改了很多錯誤。",
+        "pinyin": "Lǎoshī bāng wǒ gǎi le hěn duō cuòwù.",
+        "vi": "Thầy giáo sửa giúp tôi rất nhiều lỗi."
+      }
+    },
+    {
+      "id": "v217",
+      "theme": "t22",
+      "hanzi": "發音",
+      "pinyin": "fāyīn",
+      "hanviet": "phát âm",
+      "pos": "N/V",
+      "meaning_vi": "phát âm",
+      "example": {
+        "zh": "你的發音越來越標準了。",
+        "pinyin": "Nǐ de fāyīn yuè lái yuè biāozhǔn le.",
+        "vi": "Phát âm của bạn ngày càng chuẩn."
+      }
+    },
+    {
+      "id": "v218",
+      "theme": "t22",
+      "hanzi": "程度",
+      "pinyin": "chéngdù",
+      "hanviet": "trình độ",
+      "pos": "N",
+      "meaning_vi": "trình độ",
+      "example": {
+        "zh": "我的中文程度還不夠高。",
+        "pinyin": "Wǒ de Zhōngwén chéngdù hái bú gòu gāo.",
+        "vi": "Trình độ tiếng Trung của tôi vẫn chưa đủ cao."
+      }
+    },
+    {
+      "id": "v219",
+      "theme": "t22",
+      "hanzi": "生詞",
+      "pinyin": "shēngcí",
+      "hanviet": "sinh từ",
+      "pos": "N",
+      "meaning_vi": "từ mới",
+      "example": {
+        "zh": "這一課的生詞很多。",
+        "pinyin": "Zhè yí kè de shēngcí hěn duō.",
+        "vi": "Bài này nhiều từ mới."
+      }
+    },
+    {
+      "id": "v220",
+      "theme": "t22",
+      "hanzi": "背",
+      "pinyin": "bèi",
+      "hanviet": "bối",
+      "pos": "V",
+      "meaning_vi": "học thuộc",
+      "example": {
+        "zh": "我每天背十個生詞。",
+        "pinyin": "Wǒ měitiān bèi shí ge shēngcí.",
+        "vi": "Mỗi ngày tôi học thuộc mười từ mới."
+      }
+    },
+    {
+      "id": "v221",
+      "theme": "t23",
+      "hanzi": "已經",
+      "pinyin": "yǐjīng",
+      "hanviet": "dĩ kinh",
+      "pos": "Adv",
+      "meaning_vi": "đã",
+      "example": {
+        "zh": "我已經吃過飯了。",
+        "pinyin": "Wǒ yǐjīng chī guò fàn le.",
+        "vi": "Tôi ăn cơm rồi."
+      }
+    },
+    {
+      "id": "v222",
+      "theme": "t23",
+      "hanzi": "終於",
+      "pinyin": "zhōngyú",
+      "hanviet": "chung ư",
+      "pos": "Adv",
+      "meaning_vi": "cuối cùng thì",
+      "example": {
+        "zh": "等了一個小時，公車終於來了。",
+        "pinyin": "Děng le yí ge xiǎoshí, gōngchē zhōngyú lái le.",
+        "vi": "Đợi một tiếng, cuối cùng xe buýt cũng đến."
+      }
+    },
+    {
+      "id": "v223",
+      "theme": "t23",
+      "hanzi": "突然",
+      "pinyin": "túrán",
+      "hanviet": "đột nhiên",
+      "pos": "Adv",
+      "meaning_vi": "đột nhiên",
+      "example": {
+        "zh": "外面突然下起大雨來。",
+        "pinyin": "Wàimiàn túrán xià qǐ dà yǔ lái.",
+        "vi": "Bên ngoài đột nhiên đổ mưa to."
+      }
+    },
+    {
+      "id": "v224",
+      "theme": "t23",
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "hanviet": "nhất trực",
+      "pos": "Adv",
+      "meaning_vi": "liên tục, suốt",
+      "example": {
+        "zh": "他一直在看手機。",
+        "pinyin": "Tā yìzhí zài kàn shǒujī.",
+        "vi": "Anh ấy cứ nhìn điện thoại suốt."
+      }
+    },
+    {
+      "id": "v225",
+      "theme": "t23",
+      "hanzi": "差不多",
+      "pinyin": "chàbùduō",
+      "hanviet": "sai bất đa",
+      "pos": "Adv/Vs",
+      "meaning_vi": "gần như, xấp xỉ",
+      "example": {
+        "zh": "功課我差不多寫完了。",
+        "pinyin": "Gōngkè wǒ chàbùduō xiě wán le.",
+        "vi": "Bài tập tôi gần làm xong rồi."
+      }
+    },
+    {
+      "id": "v226",
+      "theme": "t23",
+      "hanzi": "幾乎",
+      "pinyin": "jīhū",
+      "hanviet": "cơ hồ",
+      "pos": "Adv",
+      "meaning_vi": "hầu như",
+      "example": {
+        "zh": "他幾乎每天都遲到。",
+        "pinyin": "Tā jīhū měitiān dōu chídào.",
+        "vi": "Anh ấy hầu như ngày nào cũng đến muộn."
+      }
+    },
+    {
+      "id": "v227",
+      "theme": "t23",
+      "hanzi": "本來",
+      "pinyin": "běnlái",
+      "hanviet": "bản lai",
+      "pos": "Adv",
+      "meaning_vi": "vốn dĩ, ban đầu",
+      "example": {
+        "zh": "我本來想去，可是後來太累了。",
+        "pinyin": "Wǒ běnlái xiǎng qù, kěshì hòulái tài lèi le.",
+        "vi": "Ban đầu tôi định đi, nhưng sau đó mệt quá."
+      }
+    },
+    {
+      "id": "v228",
+      "theme": "t23",
+      "hanzi": "剛",
+      "pinyin": "gāng",
+      "hanviet": "cương",
+      "pos": "Adv",
+      "meaning_vi": "vừa mới",
+      "example": {
+        "zh": "我剛到家。",
+        "pinyin": "Wǒ gāng dào jiā.",
+        "vi": "Tôi vừa về đến nhà."
+      }
+    },
+    {
+      "id": "v229",
+      "theme": "t23",
+      "hanzi": "故意",
+      "pinyin": "gùyì",
+      "hanviet": "cố ý",
+      "pos": "Adv",
+      "meaning_vi": "cố ý",
+      "example": {
+        "zh": "對不起，我不是故意的。",
+        "pinyin": "Duìbùqǐ, wǒ bú shì gùyì de.",
+        "vi": "Xin lỗi, tôi không cố ý."
+      }
+    },
+    {
+      "id": "v230",
+      "theme": "t23",
+      "hanzi": "千萬",
+      "pinyin": "qiānwàn",
+      "hanviet": "thiên vạn",
+      "pos": "Adv",
+      "meaning_vi": "nhất định, tuyệt đối (thường đi với 別/不要)",
+      "example": {
+        "zh": "你千萬別忘了帶護照。",
+        "pinyin": "Nǐ qiānwàn bié wàng le dài hùzhào.",
+        "vi": "Bạn tuyệt đối đừng quên mang hộ chiếu."
+      }
+    },
+    {
+      "id": "v231",
+      "theme": "t24",
+      "hanzi": "而且",
+      "pinyin": "érqiě",
+      "hanviet": "nhi thả",
+      "pos": "Conj",
+      "meaning_vi": "hơn nữa, mà còn",
+      "example": {
+        "zh": "這裡交通方便，而且房租不貴。",
+        "pinyin": "Zhèlǐ jiāotōng fāngbiàn, érqiě fángzū bú guì.",
+        "vi": "Ở đây đi lại tiện, hơn nữa tiền nhà không đắt."
+      }
+    },
+    {
+      "id": "v232",
+      "theme": "t24",
+      "hanzi": "然後",
+      "pinyin": "ránhòu",
+      "hanviet": "nhiên hậu",
+      "pos": "Conj",
+      "meaning_vi": "sau đó",
+      "example": {
+        "zh": "我先洗澡，然後吃晚飯。",
+        "pinyin": "Wǒ xiān xǐ zǎo, ránhòu chī wǎnfàn.",
+        "vi": "Tôi tắm trước, sau đó ăn tối."
+      }
+    },
+    {
+      "id": "v233",
+      "theme": "t24",
+      "hanzi": "結果",
+      "pinyin": "jiéguǒ",
+      "hanviet": "kết quả",
+      "pos": "Conj/N",
+      "meaning_vi": "kết quả là, rốt cuộc",
+      "example": {
+        "zh": "我沒帶傘，結果全身都濕了。",
+        "pinyin": "Wǒ méi dài sǎn, jiéguǒ quánshēn dōu shī le.",
+        "vi": "Tôi không mang ô, kết quả ướt hết người."
+      }
+    },
+    {
+      "id": "v234",
+      "theme": "t24",
+      "hanzi": "如果",
+      "pinyin": "rúguǒ",
+      "hanviet": "như quả",
+      "pos": "Conj",
+      "meaning_vi": "nếu",
+      "example": {
+        "zh": "如果明天下雨，我們就不去了。",
+        "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
+        "vi": "Nếu mai mưa thì chúng ta không đi nữa."
+      }
+    },
+    {
+      "id": "v235",
+      "theme": "t24",
+      "hanzi": "不管",
+      "pinyin": "bùguǎn",
+      "hanviet": "bất quản",
+      "pos": "Conj",
+      "meaning_vi": "bất kể",
+      "example": {
+        "zh": "不管多忙，他每天都運動。",
+        "pinyin": "Bùguǎn duō máng, tā měitiān dōu yùndòng.",
+        "vi": "Dù bận thế nào, ngày nào anh ấy cũng tập thể dục."
+      }
+    },
+    {
+      "id": "v236",
+      "theme": "t24",
+      "hanzi": "因此",
+      "pinyin": "yīncǐ",
+      "hanviet": "nhân thử",
+      "pos": "Conj",
+      "meaning_vi": "vì vậy",
+      "example": {
+        "zh": "他很努力，因此進步得很快。",
+        "pinyin": "Tā hěn nǔlì, yīncǐ jìnbù de hěn kuài.",
+        "vi": "Anh ấy rất chăm, vì vậy tiến bộ rất nhanh."
+      }
+    },
+    {
+      "id": "v237",
+      "theme": "t24",
+      "hanzi": "否則",
+      "pinyin": "fǒuzé",
+      "hanviet": "phủ tắc",
+      "pos": "Conj",
+      "meaning_vi": "nếu không thì",
+      "example": {
+        "zh": "快一點，否則會遲到。",
+        "pinyin": "Kuài yìdiǎn, fǒuzé huì chídào.",
+        "vi": "Nhanh lên, không thì sẽ muộn."
+      }
+    },
+    {
+      "id": "v238",
+      "theme": "t24",
+      "hanzi": "另外",
+      "pinyin": "lìngwài",
+      "hanviet": "lánh ngoại",
+      "pos": "Conj",
+      "meaning_vi": "ngoài ra",
+      "example": {
+        "zh": "另外，請大家明天帶課本來。",
+        "pinyin": "Lìngwài, qǐng dàjiā míngtiān dài kèběn lái.",
+        "vi": "Ngoài ra, mai mọi người nhớ mang sách."
+      }
+    },
+    {
+      "id": "v239",
+      "theme": "t24",
+      "hanzi": "甚至",
+      "pinyin": "shènzhì",
+      "hanviet": "thậm chí",
+      "pos": "Adv/Conj",
+      "meaning_vi": "thậm chí",
+      "example": {
+        "zh": "他忙得甚至沒時間吃飯。",
+        "pinyin": "Tā máng de shènzhì méi shíjiān chī fàn.",
+        "vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn."
+      }
+    },
+    {
+      "id": "v240",
+      "theme": "t24",
+      "hanzi": "既然",
+      "pinyin": "jìrán",
+      "hanviet": "ký nhiên",
+      "pos": "Conj",
+      "meaning_vi": "đã… thì",
+      "example": {
+        "zh": "既然你不舒服，就早點回家休息吧。",
+        "pinyin": "Jìrán nǐ bù shūfú, jiù zǎo diǎn huí jiā xiūxí ba.",
+        "vi": "Bạn đã không khỏe thì về nhà nghỉ sớm đi."
       }
     }
   ]

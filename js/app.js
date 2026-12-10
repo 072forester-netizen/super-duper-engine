@@ -223,7 +223,8 @@
     for (let d = START_DATE; d <= dateStr; d = addDays(d, 1)) if (parseYmd(d).getDay() !== 0) n++;
     return n;
   }
-  const tid = (n) => 't' + pad((n % 12) + 1);
+  const tid = (n) => 't' + pad((n % DATA.vocab.themes.length) + 1);
+  const lid = (n) => 'l' + pad((n % DATA.listening.scripts.length) + 1);
 
   function planFor(dateStr) {
     const sch = DATA.schedule;
@@ -234,10 +235,11 @@
     if (isSun) {
       const last = studyIndex(addDays(dateStr, -1));
       const themes = [];
-      for (let i = Math.max(0, last - 5); i <= last; i++) themes.push(tid(i));
+      const listens = [];
+      for (let i = Math.max(0, last - 5); i <= last; i++) { themes.push(tid(i)); listens.push(lid(i)); }
       return {
         type: 'mock', date: dateStr, phase,
-        themes, listens: themes.map((t) => 'l' + t.slice(1)),
+        themes, listens,
         prompt: (fixed && fixed.writing_prompt_vi) || 'Viết 100–150 chữ về một việc trong tuần của bạn. Dùng ít nhất 5 từ của tuần.'
       };
     }
@@ -246,7 +248,7 @@
     return {
       type: 'study', date: dateStr, phase, theme: th,
       set: fixed ? fixed.writing_set_id : 'w' + pad((n % 24) + 1),
-      listen: fixed ? fixed.listening_id : 'l' + th.slice(1)
+      listen: fixed ? fixed.listening_id : lid(n)
     };
   }
 
@@ -586,7 +588,7 @@
     const special = Object.values(S.items).filter((x) => x.kind === 'vocab' && !DATA.wordById[x.id]);
     app.innerHTML = `
       <h1>Từ vựng</h1>
-      <p class="sub">${DATA.vocab.words.length} từ theo 12 chủ đề · ${esc(DATA.vocab.script)}. ${esc(DATA.vocab.pinyin_note)}</p>
+      <p class="sub">${DATA.vocab.words.length} từ theo ${DATA.vocab.themes.length} chủ đề · ${esc(DATA.vocab.script)}. ${esc(DATA.vocab.pinyin_note)}</p>
       <div class="list">
         ${DATA.vocab.themes.map((t) => {
           const its = t.word_ids.map((id) => S.items[id]).filter(Boolean);
@@ -914,6 +916,10 @@
           <label class="btn" for="f-import">⬆ Nhập bản sao lưu</label>
         </div>
         <input type="file" id="f-import" accept="application/json,.json" hidden>
+        <p class="note">Hoặc dùng <b>mã sao lưu</b>: chép mã, dán vào ghi chú hay gửi cho chính mình, rồi dán lại ở máy khác.</p>
+        <div class="btns"><button class="btn" id="b-copycode">📋 Chép mã sao lưu</button></div>
+        <textarea class="answer" id="f-code" rows="2" placeholder="Dán mã sao lưu vào đây" style="font-family:var(--ui);font-size:14px"></textarea>
+        <div class="btns"><button class="btn" id="b-loadcode">Khôi phục từ mã</button></div>
         <div class="btns"><button class="btn small" id="b-reset" style="color:var(--bad)">Xóa toàn bộ tiến độ</button></div>
       </div>`;
 
@@ -955,11 +961,35 @@
         loadState(); applySettings(); toast('Đã nhập bản sao lưu'); viewProgress();
       } catch (err) { toast('File không đúng định dạng'); }
     });
+    // bỏ các mục chưa học (khi khôi phục sẽ lấy lại từ tracker.json) để mã ngắn hơn
+    const toCode = (obj) => {
+      const items = {};
+      Object.values(obj.items).forEach((x) => { if (x.status !== 'chua_hoc' || x.times_seen) items[x.id] = x; });
+      return btoa(unescape(encodeURIComponent(JSON.stringify(Object.assign({}, obj, { items })))));
+    };
+    const fromCode = (code) => JSON.parse(decodeURIComponent(escape(atob(code.replace(/\s+/g, '')))));
+    $('#b-copycode').addEventListener('click', async () => {
+      const code = toCode(S);
+      try { await navigator.clipboard.writeText(code); toast('Đã chép mã sao lưu (' + Math.round(code.length / 1024) + ' KB)'); }
+      catch (e) { $('#f-code').value = code; $('#f-code').select(); toast('Không chép tự động được, hãy chép mã trong ô bên dưới'); }
+    });
+    $('#b-loadcode').addEventListener('click', () => {
+      let data;
+      try { data = fromCode($('#f-code').value.trim()); if (!data.items) throw new Error('bad'); }
+      catch (e) { toast('Mã không đúng, hãy chép lại đầy đủ'); return; }
+      if (!confirm('Thay tiến độ hiện tại bằng dữ liệu trong mã này?')) return;
+      store.set(STORE_KEY, JSON.stringify(data));
+      loadState(); applySettings(); toast('Đã khôi phục tiến độ'); viewProgress();
+    });
     $('#b-reset').addEventListener('click', () => {
       if (!confirm('Xóa toàn bộ tiến độ trên máy này? Nên tải bản sao lưu trước.')) return;
       store.del(STORE_KEY);
       loadState(); applySettings(); toast('Đã xóa'); viewProgress();
     });
+  }
+
+  if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });
   }
 
   init().catch((e) => {

@@ -8,12 +8,12 @@ Trang web tĩnh, dùng chính trên điện thoại, để học lên TOCFL cấ
 |---|---|
 | **Hôm nay** | Việc của ngày theo `schedule.json` (2 giờ, T2–T7 học, Chủ nhật thi thử), số thẻ cần ôn, chuỗi ngày học, số ngày tới kỳ thi. Nút **Chế độ 5 phút** cho ngày mệt: ôn 10 thẻ, học 5 từ, làm 1 câu |
 | **Ôn tập** | Từ vựng: trắc nghiệm nhìn chữ Hán chọn nghĩa hoặc pinyin (4 đáp án), web tự chấm. Ngữ pháp: thẻ lật có công thức và ví dụ. Mục "chưa vững" lên trước; lịch ôn 1, 3, 7, 14, 30, 60 ngày |
-| **Từ vựng** | 12 chủ đề × 10 từ: danh sách đầy đủ hoặc học bằng thẻ lật, nghe đọc từ và câu ví dụ |
+| **Từ vựng** | 24 chủ đề × 10 từ (240 từ): danh sách đầy đủ hoặc học bằng thẻ lật, nghe đọc từ và câu ví dụ. Lịch học xoay vòng 24 chủ đề, 12 bài nghe |
 | **Ngữ pháp** | 25 điểm ngữ pháp (`data/grammar.json`): công thức, giải thích, ví dụ có nghe, lỗi bạn từng mắc, và 24 bộ bài tập × 4 câu (điền trống, sửa câu, dịch) có chấm và giải thích; chấp nhận nhiều đáp án đúng |
 | **Nghe** | 12 bài, đọc bằng giọng zh-TW của máy, 3 chế độ (chỉ nghe → chữ Hán → đầy đủ), 3 tốc độ, câu hỏi trắc nghiệm |
-| **Tiến độ** | Lịch các ngày đã học, trình độ ước lượng, sổ theo dõi, danh sách "chưa vững" kèm ghi chú lỗi, ô ghi lỗi từ tin nhắn với Claude, sao lưu / nhập |
+| **Tiến độ** | Lịch các ngày đã học, trình độ ước lượng, sổ theo dõi, danh sách "chưa vững" kèm ghi chú lỗi, ô ghi lỗi từ tin nhắn với Claude, sao lưu bằng file hoặc **mã sao lưu** (chép/dán sang máy khác) |
 
-Nút **拼音** trên cùng bật/tắt mọi pinyin. Nút **◐** đổi giao diện: theo máy → sáng → tối.
+Web dùng được khi mất mạng sau lần mở đầu tiên (`sw.js`). Nút **拼音** trên cùng bật/tắt mọi pinyin. Nút **◐** đổi giao diện: theo máy → sáng → tối.
 
 ## Dữ liệu
 
