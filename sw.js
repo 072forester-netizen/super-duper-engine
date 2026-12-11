@@ -1,5 +1,5 @@
 /* Cho web chạy khi mất mạng: lấy bản mới từ mạng nếu được, không thì dùng bản đã lưu. */
-const CACHE = 'tocfl-v1.4';
+const CACHE = 'tocfl-v1.5';
 const FILES = [
   './', 'index.html', 'css/style.css', 'js/app.js', 'manifest.webmanifest', 'icon.svg', 'data/bundle.js',
   'data/vocab.json', 'data/writing.json', 'data/listening.json', 'data/schedule.json', 'data/tracker.json',

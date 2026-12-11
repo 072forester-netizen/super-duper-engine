@@ -112,6 +112,8 @@
     S.custom = S.custom || {};
     S.chatApplied = S.chatApplied || {};
     S.bank = S.bank || {};
+    S.levels = S.levels || {};
+    S.levelLog = S.levelLog || [];
     save();
   }
 
@@ -368,6 +370,7 @@
     const views = { conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
+    checkLevelUp();
   }
 
   /* ---------- Hôm nay ---------- */
@@ -394,6 +397,7 @@
         <div class="stat"><b>${streak()}</b><span>ngày liên tiếp</span></div>
         <div class="stat"><b>${toExam > 0 ? toExam : '—'}</b><span>ngày tới kỳ thi</span></div>
       </div>
+      <a class="card row" href="#/progress" style="text-decoration:none;color:inherit"><span class="grow">Trình độ: <b>${esc(LV_NAME[computeLevels().overall])}</b> <span class="note">· mục tiêu B1</span></span><span class="go">›</span></a>
       ${weak ? `<a class="card row" href="#/progress" style="text-decoration:none;color:inherit;border-color:var(--bad)">
         <span class="badge chua_vung">Chưa vững</span><span class="grow">${weak} mục cần chú ý. Xem ghi chú lỗi</span><span class="go">›</span></a>` : ''}
       <div class="card row space">
@@ -1102,6 +1106,96 @@
     draw();
   }
 
+  /* ---------- Trình độ tự tính ---------- */
+  // Bậc: A1 (TOCFL 1) → A2 (TOCFL 2) → B1 (TOCFL 3, mục tiêu) → B2 (TOCFL 4).
+  // Mốc A2 là sàn vì người dùng đã qua bài test A2. Mỗi kỹ năng có điều kiện riêng, tính lại sau mỗi lần học.
+  const LV = ['A1', 'A2', 'B1', 'B2'];
+  const LV_NAME = { A1: 'A1 · TOCFL 1', A2: 'A2 · TOCFL 2', B1: 'B1 · TOCFL 3', B2: 'B2 · TOCFL 4' };
+  const SKILL_NAME = { vocab: 'Từ vựng', grammar: 'Ngữ pháp & liên từ', listening: 'Nghe', writing: 'Viết câu' };
+  const isGood = (it) => it && it.status !== 'chua_hoc' && it.status !== 'chua_vung';
+  function computeLevels() {
+    const out = {};
+    // Từ vựng: biết ≥ 60% số từ TBCL từ cấp 1 đến cấp n
+    const known = knownHanzi();
+    const cum = [0, 0, 0, 0], tot = [0, 0, 0, 0];
+    DATA.tbcl.words.forEach((r) => {
+      const ok = bankForms(r[1]).some((f) => known.has(f));
+      for (let n = r[3]; n <= 4; n++) { tot[n - 1]++; if (ok) cum[n - 1]++; }
+    });
+    const vocabCrit = LV.map((l, i) => ({ ratio: cum[i] / tot[i], need: 0.6,
+      text: 'Biết ' + cum[i] + '/' + Math.ceil(tot[i] * 0.6) + ' từ TBCL cấp 1–' + (i + 1) }));
+    out.vocab = vocabCrit;
+    // Ngữ pháp: ≥ 70% liên từ cấp đó trở xuống luyện ổn; từ B1 cần thêm ≥ 60% điểm ngữ pháp g01–g25 ổn
+    const gps = DATA.grammar.points.map((g) => S.items[g.id]);
+    const gpOk = gps.filter(isGood).length;
+    out.grammar = LV.map((l, i) => {
+      const its = DATA.conjunctions.pairs.filter((c) => LV.indexOf(c.level) <= i).map((c) => S.items[c.item_id]);
+      const uniq = [...new Set(its)];
+      const good = uniq.filter(isGood).length;
+      let ratio = good / uniq.length / 0.7;
+      let text = 'Luyện ổn ' + good + '/' + Math.ceil(uniq.length * 0.7) + ' liên từ A1–' + l;
+      if (i >= 2) {
+        const need = i === 2 ? 0.6 : 0.85;
+        ratio = Math.min(ratio, gpOk / gps.length / need);
+        text += ' và ' + gpOk + '/' + Math.ceil(gps.length * need) + ' điểm ngữ pháp';
+      }
+      return { ratio, need: 1, text };
+    });
+    // Nghe: số bài nghe đã làm và điểm trung bình
+    const ls = Object.values(S.listening).filter((r) => r && r.total);
+    const lAvg = ls.length ? ls.reduce((a, r) => a + r.score / r.total, 0) / ls.length : 0;
+    const lCrit = [[0, 0], [0, 0], [4, 0.75], [12, 0.9]];
+    out.listening = lCrit.map(([n, avg], i) => ({ ratio: n ? Math.min(ls.length / n, lAvg / avg) : 1, need: 1,
+      text: n ? 'Làm ' + Math.min(ls.length, n) + '/' + n + ' bài nghe, điểm TB ' + Math.round(lAvg * 100) + '% (cần ' + avg * 100 + '%)' : '' }));
+    // Viết: số bộ bài viết đã làm và tỉ lệ đúng
+    const ws = Object.values(S.writing).filter((r) => r && r.total);
+    const wAvg = ws.length ? ws.reduce((a, r) => a + r.correct / r.total, 0) / ws.length : 0;
+    const wCrit = [[0, 0], [0, 0], [8, 0.75], [20, 0.9]];
+    out.writing = wCrit.map(([n, avg], i) => ({ ratio: n ? Math.min(ws.length / n, wAvg / avg) : 1, need: 1,
+      text: n ? 'Làm ' + Math.min(ws.length, n) + '/' + n + ' bộ bài viết, đúng TB ' + Math.round(wAvg * 100) + '% (cần ' + avg * 100 + '%)' : '' }));
+    const res = {};
+    Object.keys(out).forEach((k) => {
+      let lvl = 1; // sàn A2
+      for (let i = 2; i < 4; i++) { if (out[k][i].ratio >= out[k][i].need && lvl === i - 1) lvl = i; }
+      const next = lvl < 3 ? out[k][lvl + 1] : null;
+      res[k] = { level: LV[lvl], next: next ? { level: LV[lvl + 1], pct: Math.min(99, Math.round(next.ratio / next.need * 100)), text: next.text } : null };
+    });
+    // Tổng (đọc + nghe của đề TOCFL): thấp nhất trong từ vựng, ngữ pháp, nghe
+    res.overall = LV[Math.min(...['vocab', 'grammar', 'listening'].map((k) => LV.indexOf(res[k].level)))];
+    return res;
+  }
+  function checkLevelUp() {
+    if (!DATA.tbcl) return;
+    const r = computeLevels();
+    const ups = [];
+    Object.keys(SKILL_NAME).concat(['overall']).forEach((k) => {
+      const prev = S.levels[k];
+      if (!prev) { S.levels[k] = r[k].level || r[k]; return; }
+      const now = typeof r[k] === 'string' ? r[k] : r[k].level;
+      if (LV.indexOf(now) > LV.indexOf(prev)) {
+        S.levels[k] = now;
+        S.levelLog.push({ skill: k, level: now, date: today() });
+        ups.push((k === 'overall' ? 'Tổng' : SKILL_NAME[k]) + ' ' + now);
+      }
+    });
+    save();
+    if (ups.length) setTimeout(() => toast('🎉 Lên cấp! ' + ups.join(' · ')), 400);
+  }
+  function levelCard() {
+    const r = computeLevels();
+    const bar = (pct) => `<div class="progress-line" style="margin:4px 0 0"><i style="width:${pct}%"></i></div>`;
+    const badges = S.levelLog.slice(-6).reverse();
+    return `<div class="card">
+      <div class="row space"><span>Tổng (đọc + nghe)</span><b style="font-size:20px">${esc(LV_NAME[r.overall])}</b></div>
+      <p class="note" style="margin:2px 0 10px">Mục tiêu: B1 · TOCFL 3. Tự tính lại sau mỗi lần học, không cần Claude.</p>
+      ${Object.keys(SKILL_NAME).map((k) => `<div style="padding:8px 0;border-top:1px solid var(--line)">
+        <div class="row space"><span>${esc(SKILL_NAME[k])}</span><span class="badge ${LV.indexOf(r[k].level) >= 2 ? 'da_vung' : 'moi'}">${esc(r[k].level)}</span></div>
+        ${r[k].next ? `<div class="note">Lên ${esc(r[k].next.level)}: ${esc(r[k].next.text)}</div>${bar(r[k].next.pct)}` : '<div class="note">Đã đạt bậc cao nhất trên web 🎉</div>'}
+      </div>`).join('')}
+      ${badges.length ? `<p class="note" style="margin:10px 0 4px"><b>Huy hiệu:</b></p><div class="row" style="flex-wrap:wrap;gap:6px">${badges.map((b) => `<span class="badge da_vung">🏅 ${esc(b.skill === 'overall' ? 'Tổng' : SKILL_NAME[b.skill])} ${esc(b.level)} · ${esc(b.date.slice(5))}</span>`).join('')}</div>` : ''}
+    </div>`;
+  }
+
   /* ---------- Tiến độ ---------- */
   function viewProgress() {
     const items = Object.values(S.items);
@@ -1123,12 +1217,12 @@
         ${days.map((d) => `<div class="d${d <= t ? dayLevel(d) : 0} ${d === t ? 'today' : ''}">${parseYmd(d).getDate()}</div>`).join('')}</div>
         <p class="note" style="margin:8px 0 0">Xanh: xong cả ngày · Vàng: làm một phần</p></div>
 
-      <h2>Trình độ ước lượng <span class="note">(${esc(lv.updated)})</span></h2>
-      <div class="card">
+      <h2>Trình độ (tự tính)</h2>
+      ${levelCard()}
+      <details class="card"><summary class="note" style="cursor:pointer">Đánh giá của Claude (${esc(lv.updated)})</summary>
         <div>Ngữ pháp: <b>${esc(lv.grammar)}</b> · Đọc chữ Hán: <b>${esc(lv.reading_characters)}</b></div>
         <div>Viết: <b>${esc(lv.writing)}</b> · Nghe: <b>${esc(lv.listening)}</b></div>
-        <p class="note">${esc(lv.next_check_vi)}</p>
-      </div>
+      </details>
 
       <h2>Sổ theo dõi</h2>
       <div class="card">
