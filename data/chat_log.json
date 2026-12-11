@@ -1,5 +1,87 @@
 {
   "version": 1,
   "note_vi": "Claude thêm vào đây các từ và lỗi ngữ pháp sửa trong chat. Web tự gộp vào sổ theo dõi mỗi mục đúng một lần.",
-  "entries": []
+  "entries": [
+    {
+      "id": "chat-20261211-01",
+      "date": "2026-12-11",
+      "kind": "grammar",
+      "target_id": "cj05",
+      "label": "Liên từ 既然…就",
+      "issue_vi": "Viết 就我要…; 就 phải đứng sau chủ ngữ, trước động từ: 既然明天不用上課，我就要多睡一點。"
+    },
+    {
+      "id": "chat-20261211-02",
+      "date": "2026-12-11",
+      "kind": "grammar",
+      "label": "多＋động từ＋一點",
+      "issue_vi": "Viết 多點睡覺; đúng là 多睡一點 (多＋V＋一點, vd. 多吃一點, 多休息一點)."
+    },
+    {
+      "id": "chat-20261211-03",
+      "date": "2026-12-11",
+      "kind": "grammar",
+      "target_id": "g03",
+      "issue_vi": "了 đặt ngay sau động từ: 連續上了五天課."
+    },
+    {
+      "id": "chat-20261211-04",
+      "date": "2026-12-11",
+      "kind": "grammar",
+      "label": "打算 / 計畫 dùng lặp",
+      "issue_vi": "Dùng 打算 và 計畫 cùng lúc bị lặp nghĩa; chỉ cần một từ (我打算… hoặc 我的計畫是…)."
+    },
+    {
+      "id": "chat-20261211-05",
+      "date": "2026-12-11",
+      "kind": "grammar",
+      "label": "對身體不好",
+      "issue_vi": "Nói \"có hại cho sức khỏe\" tự nhiên là 對身體不好, thay vì 不健康."
+    },
+    {
+      "id": "chat-20261211-06",
+      "date": "2026-12-11",
+      "kind": "grammar",
+      "label": "晚點/早點＋động từ",
+      "issue_vi": "Viết 晚起床; tự nhiên hơn là 晚點起床 (早點睡, 晚點到)."
+    },
+    {
+      "id": "chat-20261211-07",
+      "date": "2026-12-11",
+      "kind": "vocab",
+      "hanzi": "隨時",
+      "pinyin": "suíshí",
+      "meaning_vi": "bất cứ lúc nào",
+      "example_zh": "有問題隨時問我。",
+      "result": "new"
+    },
+    {
+      "id": "chat-20261211-08",
+      "date": "2026-12-11",
+      "kind": "vocab",
+      "hanzi": "連續",
+      "pinyin": "liánxù",
+      "meaning_vi": "liên tục, liền",
+      "example_zh": "我連續上了五天課。",
+      "result": "new"
+    },
+    {
+      "id": "chat-20261211-09",
+      "date": "2026-12-11",
+      "kind": "vocab",
+      "target_id": "v137",
+      "hanzi": "放鬆",
+      "result": "new"
+    },
+    {
+      "id": "chat-20261211-10",
+      "date": "2026-12-11",
+      "kind": "vocab",
+      "hanzi": "睡覺",
+      "pinyin": "shuìjiào",
+      "meaning_vi": "ngủ",
+      "example_zh": "我想早點睡覺。",
+      "result": "new"
+    }
+  ]
 }
