@@ -46,7 +46,7 @@
 
   async function init() {
     try {
-      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log', 'tbcl'];
+      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log', 'tbcl', 'conjunctions'];
       let res;
       try {
         res = await Promise.all(names.map(loadJSON));
@@ -71,6 +71,8 @@
     DATA.listening.scripts.forEach((s) => { DATA.scriptById[s.id] = s; });
     DATA.gpById = {};
     DATA.grammar.points.forEach((g) => { DATA.gpById[g.id] = g; });
+    DATA.cjById = {}; DATA.cjByItem = {};
+    DATA.conjunctions.pairs.forEach((c) => { DATA.cjById[c.id] = c; (DATA.cjByItem[c.item_id] = DATA.cjByItem[c.item_id] || []).push(c); });
 
     loadState();
     applyChatLog();
@@ -362,8 +364,8 @@
     const tab = parts[0] || 'home';
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
-    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab' }[tab] || tab)));
-    const views = { bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
+    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write' }[tab] || tab)));
+    const views = { conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
   }
@@ -411,6 +413,8 @@
           <span class="mins">${x.minutes}′</span>
           ${x.href ? `<a class="go" href="${x.href}" aria-label="Mở">›</a>` : ''}
         </div>`).join('')}
+      <a class="card row" href="#/conj/mix?n=5" style="text-decoration:none;color:inherit">
+        <span class="grow"><b>Thêm 5 câu liên từ</b> <span class="note">· khoảng 3 phút</span></span><span class="go">›</span></a>
       ${plan.phase ? `<h2>Mục tiêu giai đoạn</h2><div class="card"><ul class="notes">${plan.phase.goals_vi.map((g) => '<li>' + esc(g) + '</li>').join('')}</ul></div>` : ''}
     `;
     $('#b-lite').addEventListener('click', () => { rec.lite = !rec.lite; save(); viewHome(); });
@@ -427,6 +431,16 @@
       const set = it.writing_set_id && DATA.setById[it.writing_set_id];
       const last = (it.notes || []).slice(-3);
       const gp = DATA.gpById[it.id];
+      const cjs = !gp && DATA.cjByItem[it.id];
+      if (cjs) {
+        return {
+          front: `<div class="glabel">${esc(it.label)}</div><div class="hint">Tự đặt 1 câu với cặp liên từ này rồi chạm để xem ghi chú</div>`,
+          back: `<div class="glabel">${esc(it.label)}</div>${cjs.map((c) => `<p class="zh" style="font-size:18px;margin:10px 0 4px">${esc(c.pair)}</p><p class="note" style="text-align:left">${esc(c.explain_vi)}</p>
+            <div class="ex"><div class="zh">${esc(c.example.zh)}</div><div class="note">${esc(c.example.vi)}</div></div>`).join('')}
+            ${last.length ? `<ul class="notes" style="text-align:left">${last.map((n) => `<li>${esc(n.date)}: ${esc(n.issue_vi)}</li>`).join('')}</ul>` : ''}
+            <p><a href="#/conj/${cjs[0].id}">Luyện cặp này ›</a></p>`
+        };
+      }
       return {
         front: `<div class="glabel">${esc(it.label)}</div><div class="hint">Nhớ lại quy tắc, tự đặt 1 câu đúng rồi chạm để xem ghi chú</div>`,
         back: `<div class="glabel">${esc(it.label)}</div>
@@ -643,6 +657,160 @@
     $$('[data-say]', app).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
   }
 
+  /* ---------- Liên từ ---------- */
+  const cjParts = (pair) => pair.split('…');
+  function cjQuestions(pairs, n) {
+    const all = DATA.conjunctions.pairs;
+    const qs = [];
+    pairs.forEach((c) => {
+      c.fill.forEach((f) => {
+        // câu một chỗ trống: đáp án nhiễu là liên từ đơn; câu hai chỗ trống: cặp liên từ khác
+        const single = !c.pair.includes('…');
+        let opts;
+        if (c.options) opts = c.options.slice();
+        else opts = [c.pair].concat(shuffle(all.filter((x) => x.id !== c.id && !x.options && x.pair.includes('…') !== single).map((x) => x.pair)).slice(0, 3));
+        qs.push({ type: 'fill', c, zh: f.zh, vi: f.vi, answer: f.answer, options: shuffle(opts) });
+      });
+      c.match.forEach((m) => {
+        const others = shuffle(all.filter((x) => x.id !== c.id).flatMap((x) => x.match.map((y) => y.b))).slice(0, 3);
+        qs.push({ type: 'match', c, a: m.a, answer: m.b, options: shuffle(others.concat([m.b])) });
+      });
+    });
+    const out = shuffle(qs);
+    return n ? out.slice(0, n) : out;
+  }
+  function cjFilled(q) {
+    if (q.type === 'match') return q.a + q.answer;
+    const parts = q.answer.includes('…') ? cjParts(q.answer) : [q.answer];
+    let k = 0;
+    return q.zh.replace(/___/g, () => parts[Math.min(k++, parts.length - 1)].split('/')[0].trim()).replace(/\s+/g, '');
+  }
+  // Cấp độ: A1–B1 mở sẵn (người dùng đã qua A2, đang học cấp B1 = TOCFL 3). Cấp sau mở khi mọi cặp của cấp trước đã luyện
+  // và ít nhất 70% không ở trạng thái "chưa vững". Có thể mở sớm bằng tay (S.conjOpen).
+  const CJ_LV = ['A1', 'A2', 'B1', 'B2'];
+  const cjOfLevel = (lv) => DATA.conjunctions.pairs.filter((c) => c.level === lv);
+  function cjLevelStat(lv) {
+    const its = cjOfLevel(lv).map((c) => S.items[c.item_id]).filter(Boolean);
+    const done = its.filter((x) => x.status !== 'chua_hoc').length;
+    const good = its.filter((x) => x.status !== 'chua_hoc' && x.status !== 'chua_vung').length;
+    return { total: its.length, done, good };
+  }
+  function cjUnlocked(lv) {
+    const i = CJ_LV.indexOf(lv);
+    if (i <= 2 || (S.conjOpen || {})[lv]) return true;
+    const prev = CJ_LV[i - 1];
+    if (!cjUnlocked(prev)) return false;
+    const st = cjLevelStat(prev);
+    return st.done === st.total && st.good >= Math.ceil(st.total * 0.7);
+  }
+  function viewConj(parts, q) {
+    const id = parts[0];
+    if (id === 'mix' || DATA.cjById[id]) {
+      const lv = q.get('lv');
+      let pairs = id === 'mix' ? DATA.conjunctions.pairs.filter((c) => cjUnlocked(c.level) && (!lv || c.level === lv)) : [DATA.cjById[id]];
+      // trộn: ưu tiên cấp cao nhất đã mở (2/3 số câu), còn lại ôn cấp dưới
+      let qs;
+      const n = Number(q.get('n')) || (id === 'mix' ? 10 : 0);
+      if (id === 'mix' && !lv) {
+        const top = CJ_LV.filter(cjUnlocked).pop();
+        const hi = cjQuestions(pairs.filter((c) => c.level === top), Math.ceil(n * 2 / 3));
+        qs = shuffle(hi.concat(cjQuestions(pairs.filter((c) => c.level !== top), n - hi.length)));
+      } else qs = cjQuestions(pairs, n);
+      return runConj(id === 'mix' ? 'Liên từ trộn' + (lv ? ' ' + lv : '') : DATA.cjById[id].pair, qs, id === 'mix' ? 'mix?n=' + n + (lv ? '&lv=' + lv : '') : id);
+    }
+    const lvSection = (lv) => {
+      const open = cjUnlocked(lv);
+      const st = cjLevelStat(lv);
+      const head = `<h2 class="row space"><span>${esc(DATA.conjunctions.levels[lv])} ${open ? '' : '🔒'}</span><span class="note">đã luyện ${st.done}/${st.total}</span></h2>`;
+      if (!open) {
+        const prev = CJ_LV[CJ_LV.indexOf(lv) - 1];
+        return head + `<div class="card"><p class="note">Mở khi đã luyện hết ${prev} và ít nhất 70% không còn "chưa vững". Các cặp: <span class="zh">${cjOfLevel(lv).map((c) => esc(c.pair)).join('、')}</span></p>
+          <div class="btns"><button class="btn small" data-open="${lv}">Mở sớm</button></div></div>`;
+      }
+      return head + `<div class="btns"><a class="btn small" href="#/conj/mix?n=10&lv=${lv}">Luyện 10 câu ${lv}</a></div>` + cjOfLevel(lv).map(pairCard).join('');
+    };
+    app.innerHTML = `
+      <p><a href="#/write">‹ Ngữ pháp</a></p>
+      <h1>Luyện liên từ</h1>
+      <p class="sub">${esc(DATA.conjunctions.note_vi)} Câu sai được ghi vào sổ và đưa vào ôn tập ngày mai.</p>
+      <div class="btns"><a class="btn primary" href="#/conj/mix?n=10">Luyện 10 câu trộn</a><a class="btn" href="#/conj/mix?n=20">20 câu</a></div>
+      ${CJ_LV.map(lvSection).join('')}`;
+    $$('[data-say]', app).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); speak([{ text: b.dataset.say }]); }));
+    $$('[data-open]', app).forEach((b) => b.addEventListener('click', () => {
+      S.conjOpen = S.conjOpen || {}; S.conjOpen[b.dataset.open] = true; save(); viewConj([], q);
+    }));
+  }
+  function pairCard(c) {
+        const it = S.items[c.item_id];
+        return `<details class="card">
+          <summary style="cursor:pointer;list-style:none"><div class="row space"><span><span class="zh" style="font-size:20px">${esc(c.pair)}</span> <span class="py">${esc(c.pinyin)}</span></span>
+            ${it ? `<span class="badge ${esc(it.status)}">${esc(stLabel(it.status))}</span>` : ''}</div>
+            <div class="note">${esc(c.group_vi)}</div></summary>
+          <p style="margin:8px 0 4px">${esc(c.explain_vi)}</p>
+          <div class="zh" style="font-size:18px">${esc(c.example.zh)} <button class="btn small" data-say="${esc(c.example.zh)}" aria-label="Nghe">🔊</button></div>
+          <div class="note">${esc(c.example.vi)}</div>
+          ${it && (it.notes || []).length ? `<p class="note" style="margin-bottom:0"><b>Lỗi của bạn:</b></p><ul class="notes">${it.notes.slice(-3).map((n) => `<li>${esc(n.date)}: ${esc(n.issue_vi)}</li>`).join('')}</ul>` : ''}
+          <div class="btns"><a class="btn primary" href="#/conj/${c.id}">Luyện ${c.fill.length + c.match.length} câu</a></div>
+        </details>`;
+  }
+  function runConj(title, qs, back) {
+    let i = 0, picked = null, right = 0;
+    const res = {}; // item_id -> { wrong: [...], ok: n }
+    function draw() {
+      if (i >= qs.length) {
+        const wrongs = [];
+        Object.keys(res).forEach((iid) => {
+          const it = S.items[iid];
+          if (!it) return;
+          firstLearn(it);
+          if (res[iid].wrong.length) { gradeWrong(it, 'lesson', res[iid].wrong[0]); wrongs.push(it.label.replace('Liên từ ', '')); }
+          else gradeCorrect(it);
+        });
+        save();
+        app.innerHTML = `<h1>${esc(title)}</h1>
+          <div class="empty"><div class="big">${right === qs.length ? '🎉' : '💪'}</div><p>Đúng ${right}/${qs.length} câu.</p>
+          ${wrongs.length ? `<p class="note">Đã ghi vào sổ, ôn lại ngày mai: <span class="zh">${wrongs.map(esc).join('、')}</span></p>` : ''}
+          <div class="btns"><a class="btn primary" href="#/conj/${back}">Làm lại</a><a class="btn" href="#/conj">Danh sách liên từ</a></div></div>`;
+        return;
+      }
+      const qq = qs[i];
+      const done = picked !== null;
+      const ok = done && qq.options[picked] === qq.answer;
+      const stem = qq.type === 'fill'
+        ? esc(qq.zh).replace(/___/g, '<span style="display:inline-block;min-width:2.2em;border-bottom:2px solid var(--accent)">&nbsp;</span>')
+        : esc(qq.a) + ' <span class="note">…</span>';
+      app.innerHTML = `
+        <p><a href="#/conj">‹ Liên từ</a></p>
+        <h1>${esc(title)}</h1>
+        <p class="sub">${qq.type === 'fill' ? 'Chọn liên từ đúng cho chỗ trống' : 'Chọn vế sau đúng'} · câu ${i + 1}/${qs.length}</p>
+        <div class="progress-line"><i style="width:${(i / qs.length) * 100}%"></i></div>
+        <div class="flash" style="min-height:0;cursor:default"><div class="zh" style="font-size:21px;line-height:1.7">${done ? esc(cjFilled(qq)) : stem}</div>
+          ${done ? `<div class="note" style="margin-top:6px">${esc(qq.vi || '')}</div><div class="row" style="justify-content:center;margin-top:8px"><button class="btn small" id="b-say">🔊 Nghe câu</button></div>
+            <p class="note" style="text-align:left;margin-top:10px"><b>${esc(qq.c.pair)}:</b> ${esc(qq.c.explain_vi)}</p>` : ''}</div>
+        <div class="opts">${qq.options.map((o, oi) => {
+          let cls = '';
+          if (done) cls = o === qq.answer ? 'right' : oi === picked ? 'wrong' : '';
+          return `<button class="opt ${cls}" data-o="${oi}" ${done ? 'disabled' : ''}>${esc(o)}</button>`;
+        }).join('')}</div>
+        ${done ? `<div class="btns"><button class="btn primary" id="b-next">${ok ? '✓ Đúng' : '✗ Sai'} · Câu tiếp ›</button></div>` : ''}`;
+      if (!done) {
+        $$('.opt', app).forEach((b) => b.addEventListener('click', () => {
+          picked = Number(b.dataset.o);
+          const r = res[qq.c.item_id] = res[qq.c.item_id] || { wrong: [] };
+          if (qq.options[picked] === qq.answer) right++;
+          else r.wrong.push(qq.type === 'fill'
+            ? 'Liên từ: chọn ' + qq.options[picked] + ' thay vì ' + qq.answer + ' (' + cjFilled(qq) + ')'
+            : 'Liên từ ' + qq.c.pair + ': ghép sai vế sau cho "' + qq.a + '"');
+          draw();
+        }));
+      } else {
+        $('#b-say').addEventListener('click', () => speak([{ text: cjFilled(qq) }]));
+        $('#b-next').addEventListener('click', () => { i++; picked = null; draw(); });
+      }
+    }
+    draw();
+  }
+
   /* ---------- Kho từ TBCL ---------- */
   // S.bank[hanzi] = 'k' (đã biết). Từ thêm vào ôn tập là mục 'b-<hanzi>' trong S.items.
   function knownHanzi() {
@@ -739,6 +907,8 @@
     app.innerHTML = `
       <h1>Ngữ pháp</h1>
       <p class="sub">${DATA.grammar.points.length} điểm ngữ pháp, mỗi điểm có công thức, giải thích, ví dụ và bộ bài tập 4 câu (${Object.values(DATA.writing.types).map(esc).join(' · ')}).</p>
+      <a class="card row" href="#/conj" style="text-decoration:none;color:inherit;border-color:var(--accent)">
+        <span class="grow"><b>Luyện liên từ</b><br><span class="note">${DATA.conjunctions.pairs.length} liên từ từ A1 đến B2, mở dần theo trình độ. Bài điền và ghép vế câu</span></span><span class="go">›</span></a>
       <div class="list">${DATA.grammar.points.map((g) => {
         const it = S.items[g.id];
         const set = setOf[g.id];

@@ -1,0 +1,1177 @@
+{
+  "version": 1,
+  "note_vi": "Liên từ từ A1 đến B2. Cấp mới tự mở khi bạn đã luyện hết cấp trước và phần lớn không còn \"chưa vững\". Bài điền: chọn liên từ đúng cho chỗ trống. Bài ghép: chọn vế sau đúng.",
+  "pairs": [
+    {
+      "id": "cj15",
+      "item_id": "cj09",
+      "pair": "或者 / 還是",
+      "pinyin": "huòzhě / háishì",
+      "group_vi": "Lựa chọn",
+      "explain_vi": "Cả hai đều là \"hoặc\". 還是 dùng trong câu hỏi lựa chọn (A 還是 B？). 或者 dùng trong câu kể (A 或者 B 都可以).",
+      "example": {
+        "zh": "你要喝茶還是咖啡？",
+        "vi": "Bạn muốn uống trà hay cà phê?"
+      },
+      "fill": [
+        {
+          "zh": "你想今天去 ___ 明天去？",
+          "vi": "Bạn muốn đi hôm nay hay ngày mai?",
+          "answer": "還是"
+        },
+        {
+          "zh": "今天 ___ 明天去都可以。",
+          "vi": "Hôm nay hoặc mai đi đều được.",
+          "answer": "或者"
+        },
+        {
+          "zh": "你要刷卡 ___ 付現金？",
+          "vi": "Bạn muốn quẹt thẻ hay trả tiền mặt?",
+          "answer": "還是"
+        },
+        {
+          "zh": "你可以坐捷運 ___ 公車去。",
+          "vi": "Bạn có thể đi tàu điện hoặc xe buýt.",
+          "answer": "或者"
+        }
+      ],
+      "match": [],
+      "level": "A1",
+      "options": [
+        "或者",
+        "還是"
+      ]
+    },
+    {
+      "id": "cj16",
+      "item_id": "cj16",
+      "level": "A1",
+      "pair": "和",
+      "pinyin": "hàn",
+      "group_vi": "Nối danh từ",
+      "explain_vi": "和/跟 chỉ nối danh từ hoặc đại từ (tôi và bạn). Không dùng 和 để nối hai câu hay hai động từ như chữ \"và\" tiếng Việt.",
+      "example": {
+        "zh": "我和朋友一起去夜市。",
+        "vi": "Tôi và bạn cùng đi chợ đêm."
+      },
+      "fill": [
+        {
+          "zh": "我 ___ 室友住在台北。",
+          "vi": "Tôi và bạn cùng phòng sống ở Đài Bắc.",
+          "answer": "和"
+        },
+        {
+          "zh": "桌上有一本書 ___ 一枝筆。",
+          "vi": "Trên bàn có một quyển sách và một cây bút.",
+          "answer": "和"
+        },
+        {
+          "zh": "爸爸 ___ 媽媽都是老師。",
+          "vi": "Bố và mẹ đều là giáo viên.",
+          "answer": "和"
+        },
+        {
+          "zh": "我想買蘋果 ___ 香蕉。",
+          "vi": "Tôi muốn mua táo và chuối.",
+          "answer": "和"
+        }
+      ],
+      "match": [
+        {
+          "a": "我常常和同學",
+          "b": "一起去圖書館。"
+        },
+        {
+          "a": "他跟我",
+          "b": "都喜歡打籃球。"
+        }
+      ]
+    },
+    {
+      "id": "cj17",
+      "item_id": "cj17",
+      "level": "A1",
+      "pair": "可是",
+      "pinyin": "kěshì",
+      "group_vi": "Đối lập",
+      "explain_vi": "可是/但是 = nhưng, đứng đầu vế sau. Vế trước có thể thêm 雖然 (xem cặp 雖然…但是).",
+      "example": {
+        "zh": "這件衣服很好看，可是太貴了。",
+        "vi": "Cái áo này đẹp nhưng đắt quá."
+      },
+      "fill": [
+        {
+          "zh": "我想去，___ 我沒有時間。",
+          "vi": "Tôi muốn đi nhưng không có thời gian.",
+          "answer": "可是"
+        },
+        {
+          "zh": "中文很難，___ 很有意思。",
+          "vi": "Tiếng Trung khó nhưng rất thú vị.",
+          "answer": "可是"
+        },
+        {
+          "zh": "他很高，___ 不會打籃球。",
+          "vi": "Anh ấy cao nhưng không biết chơi bóng rổ.",
+          "answer": "可是"
+        },
+        {
+          "zh": "這家店很近，___ 東西不好吃。",
+          "vi": "Tiệm này gần nhưng đồ ăn không ngon.",
+          "answer": "可是"
+        }
+      ],
+      "match": [
+        {
+          "a": "我昨天打電話給你，",
+          "b": "可是你沒接。"
+        },
+        {
+          "a": "台灣的夏天很熱，",
+          "b": "但是冬天不太冷。"
+        }
+      ]
+    },
+    {
+      "id": "cj18",
+      "item_id": "cj18",
+      "level": "A1",
+      "pair": "然後",
+      "pinyin": "ránhòu",
+      "group_vi": "Trình tự",
+      "explain_vi": "然後 = sau đó, nối hai việc theo thứ tự. Câu đầu thường có 先 (xem 先…然後).",
+      "example": {
+        "zh": "我們去吃飯，然後去看電影。",
+        "vi": "Chúng ta đi ăn rồi sau đó đi xem phim."
+      },
+      "fill": [
+        {
+          "zh": "我下課以後去超市，___ 回家做飯。",
+          "vi": "Tan học tôi đi siêu thị, sau đó về nhà nấu cơm.",
+          "answer": "然後"
+        },
+        {
+          "zh": "你往前走，___ 在第二個路口右轉。",
+          "vi": "Bạn đi thẳng, sau đó rẽ phải ở ngã tư thứ hai.",
+          "answer": "然後"
+        },
+        {
+          "zh": "他洗了澡，___ 就睡覺了。",
+          "vi": "Anh ấy tắm xong rồi đi ngủ.",
+          "answer": "然後"
+        },
+        {
+          "zh": "我們先坐捷運，___ 走路十分鐘。",
+          "vi": "Chúng ta đi tàu điện trước, sau đó đi bộ mười phút.",
+          "answer": "然後"
+        }
+      ],
+      "match": [
+        {
+          "a": "我早上先喝咖啡，",
+          "b": "然後開始工作。"
+        },
+        {
+          "a": "你先填這張表，",
+          "b": "然後交給櫃台。"
+        }
+      ]
+    },
+    {
+      "id": "cj01",
+      "item_id": "cj01",
+      "pair": "因為…所以",
+      "pinyin": "yīnwèi… suǒyǐ",
+      "group_vi": "Nguyên nhân – kết quả",
+      "explain_vi": "因為 nêu lý do, 所以 nêu kết quả. Có thể bỏ một trong hai từ, nhưng không đảo thành 所以…因為.",
+      "example": {
+        "zh": "因為今天下大雨，所以比賽取消了。",
+        "vi": "Vì hôm nay mưa to nên trận đấu bị hủy."
+      },
+      "fill": [
+        {
+          "zh": "___ 我昨天熬夜，___ 今天上課一直想睡覺。",
+          "vi": "Vì hôm qua thức khuya nên hôm nay đi học cứ buồn ngủ.",
+          "answer": "因為…所以"
+        },
+        {
+          "zh": "___ 捷運比較快，___ 我每天坐捷運上班。",
+          "vi": "Vì tàu điện nhanh hơn nên ngày nào tôi cũng đi tàu điện đi làm.",
+          "answer": "因為…所以"
+        },
+        {
+          "zh": "___ 房租太貴了，___ 他決定搬家。",
+          "vi": "Vì tiền nhà đắt quá nên anh ấy quyết định chuyển nhà.",
+          "answer": "因為…所以"
+        },
+        {
+          "zh": "___ 我感冒了，___ 沒辦法去你的生日派對。",
+          "vi": "Vì tôi bị cảm nên không thể đến tiệc sinh nhật của bạn.",
+          "answer": "因為…所以"
+        }
+      ],
+      "match": [
+        {
+          "a": "因為路上塞車，",
+          "b": "所以我遲到了二十分鐘。"
+        },
+        {
+          "a": "因為他每天練習口說，",
+          "b": "所以進步得很快。"
+        }
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "cj02",
+      "item_id": "g14",
+      "pair": "雖然…但是",
+      "pinyin": "suīrán… dànshì",
+      "group_vi": "Nhượng bộ",
+      "explain_vi": "雖然 A，但是/可是 B: tuy A nhưng B. Tiếng Trung thường dùng cả hai vế, khác tiếng Việt có thể bỏ \"tuy\".",
+      "example": {
+        "zh": "雖然中文很難，但是我很喜歡學。",
+        "vi": "Tuy tiếng Trung khó nhưng tôi rất thích học."
+      },
+      "fill": [
+        {
+          "zh": "___ 這家店有點遠，___ 東西很便宜。",
+          "vi": "Tuy tiệm này hơi xa nhưng đồ rất rẻ.",
+          "answer": "雖然…但是"
+        },
+        {
+          "zh": "___ 他工作很忙，___ 每個週末都陪家人。",
+          "vi": "Tuy anh ấy bận nhưng cuối tuần nào cũng ở bên gia đình.",
+          "answer": "雖然…但是"
+        },
+        {
+          "zh": "___ 我只學了半年中文，___ 已經能跟台灣朋友聊天了。",
+          "vi": "Tuy tôi mới học tiếng Trung nửa năm nhưng đã nói chuyện được với bạn Đài Loan.",
+          "answer": "雖然…但是"
+        },
+        {
+          "zh": "___ 外面很冷，___ 他還是去跑步了。",
+          "vi": "Tuy bên ngoài lạnh nhưng anh ấy vẫn đi chạy bộ.",
+          "answer": "雖然…但是"
+        }
+      ],
+      "match": [
+        {
+          "a": "雖然這次考試沒及格，",
+          "b": "但是我不會放棄。"
+        },
+        {
+          "a": "雖然台北的夏天很熱，",
+          "b": "可是我還是很喜歡這裡。"
+        }
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "cj04",
+      "item_id": "cj02",
+      "pair": "如果…就",
+      "pinyin": "rúguǒ… jiù",
+      "group_vi": "Giả thiết",
+      "explain_vi": "如果/要是 A，(主語) 就 B: nếu A thì B. 就 đứng sau chủ ngữ của vế sau, trước động từ.",
+      "example": {
+        "zh": "如果明天下雨，我們就不去爬山了。",
+        "vi": "Nếu mai mưa thì chúng ta không đi leo núi nữa."
+      },
+      "fill": [
+        {
+          "zh": "___ 你有問題，___ 打電話給我。",
+          "vi": "Nếu bạn có vấn đề thì gọi cho tôi.",
+          "answer": "如果…就"
+        },
+        {
+          "zh": "___ 你不舒服，我們 ___ 早點回家吧。",
+          "vi": "Nếu bạn không khỏe thì chúng ta về sớm nhé.",
+          "answer": "如果…就"
+        },
+        {
+          "zh": "___ 我有錢，我 ___ 要去日本旅行。",
+          "vi": "Nếu tôi có tiền thì tôi sẽ đi Nhật du lịch.",
+          "answer": "如果…就"
+        },
+        {
+          "zh": "___ 來不及，你 ___ 先走吧。",
+          "vi": "Nếu không kịp thì bạn cứ đi trước đi.",
+          "answer": "如果…就"
+        }
+      ],
+      "match": [
+        {
+          "a": "如果你找不到路，",
+          "b": "就用手機看地圖。"
+        },
+        {
+          "a": "要是明天放假，",
+          "b": "我們就去海邊玩。"
+        }
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "cj12",
+      "item_id": "cj06",
+      "pair": "一邊…一邊",
+      "pinyin": "yìbiān… yìbiān",
+      "group_vi": "Đồng thời",
+      "explain_vi": "(S) 一邊 V1，一邊 V2: vừa V1 vừa V2, hai hành động cùng lúc của một người.",
+      "example": {
+        "zh": "他一邊吃飯，一邊看新聞。",
+        "vi": "Anh ấy vừa ăn cơm vừa xem thời sự."
+      },
+      "fill": [
+        {
+          "zh": "我喜歡 ___ 聽音樂，___ 寫功課。",
+          "vi": "Tôi thích vừa nghe nhạc vừa làm bài tập.",
+          "answer": "一邊…一邊"
+        },
+        {
+          "zh": "她 ___ 走路，___ 打電話。",
+          "vi": "Cô ấy vừa đi bộ vừa gọi điện.",
+          "answer": "一邊…一邊"
+        },
+        {
+          "zh": "我們 ___ 喝咖啡，___ 討論報告。",
+          "vi": "Chúng tôi vừa uống cà phê vừa thảo luận báo cáo.",
+          "answer": "一邊…一邊"
+        },
+        {
+          "zh": "別 ___ 開車 ___ 看手機，很危險。",
+          "vi": "Đừng vừa lái xe vừa xem điện thoại, nguy hiểm lắm.",
+          "answer": "一邊…一邊"
+        }
+      ],
+      "match": [
+        {
+          "a": "老師一邊說明，",
+          "b": "一邊在黑板上寫字。"
+        },
+        {
+          "a": "他一邊打工，",
+          "b": "一邊準備考試。"
+        }
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "cj13",
+      "item_id": "cj07",
+      "pair": "先…然後/再",
+      "pinyin": "xiān… ránhòu / zài",
+      "group_vi": "Trình tự",
+      "explain_vi": "先 A，然後/再 B: trước A, sau đó B. 再 dùng cho việc chưa làm (kế hoạch, lời khuyên).",
+      "example": {
+        "zh": "我們先吃飯，然後去看電影。",
+        "vi": "Chúng ta ăn cơm trước, sau đó đi xem phim."
+      },
+      "fill": [
+        {
+          "zh": "請你 ___ 填表，___ 去那邊排隊。",
+          "vi": "Mời bạn điền đơn trước, sau đó sang bên kia xếp hàng.",
+          "answer": "先…然後/再"
+        },
+        {
+          "zh": "我每天早上 ___ 運動，___ 吃早餐。",
+          "vi": "Sáng nào tôi cũng tập thể dục trước, sau đó ăn sáng.",
+          "answer": "先…然後/再"
+        },
+        {
+          "zh": "你 ___ 想清楚，___ 決定吧。",
+          "vi": "Bạn nghĩ kỹ trước rồi hẵng quyết định.",
+          "answer": "先…然後/再"
+        },
+        {
+          "zh": "我們 ___ 坐捷運到台北車站，___ 轉公車。",
+          "vi": "Chúng ta đi tàu điện đến ga Đài Bắc trước, sau đó chuyển xe buýt.",
+          "answer": "先…然後/再"
+        }
+      ],
+      "match": [
+        {
+          "a": "你先把功課寫完，",
+          "b": "再出去玩。"
+        },
+        {
+          "a": "他先在台北學了一年中文，",
+          "b": "然後去台中工作。"
+        }
+      ],
+      "level": "A2"
+    },
+    {
+      "id": "cj03",
+      "item_id": "g15",
+      "pair": "不但…而且",
+      "pinyin": "búdàn… érqiě",
+      "group_vi": "Tăng tiến",
+      "explain_vi": "不但 A，而且/還 B: không những A mà còn B. Nếu hai vế cùng chủ ngữ, chủ ngữ đứng trước 不但.",
+      "example": {
+        "zh": "他不但會說中文，而且會說日文。",
+        "vi": "Anh ấy không những biết nói tiếng Trung mà còn biết tiếng Nhật."
+      },
+      "fill": [
+        {
+          "zh": "這家餐廳 ___ 好吃，___ 服務也很好。",
+          "vi": "Nhà hàng này không những ngon mà phục vụ cũng tốt.",
+          "answer": "不但…而且"
+        },
+        {
+          "zh": "她 ___ 漂亮，___ 很聰明。",
+          "vi": "Cô ấy không những xinh mà còn thông minh.",
+          "answer": "不但…而且"
+        },
+        {
+          "zh": "坐捷運 ___ 方便，___ 很便宜。",
+          "vi": "Đi tàu điện không những tiện mà còn rẻ.",
+          "answer": "不但…而且"
+        },
+        {
+          "zh": "我室友 ___ 不打掃，___ 常常很晚回來吵我。",
+          "vi": "Bạn cùng phòng tôi không những không dọn dẹp mà còn hay về khuya làm ồn tôi.",
+          "answer": "不但…而且"
+        }
+      ],
+      "match": [
+        {
+          "a": "這支手機不但很輕，",
+          "b": "而且電池可以用兩天。"
+        },
+        {
+          "a": "他不但幫我搬家，",
+          "b": "還請我吃晚飯。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj05",
+      "item_id": "g16",
+      "pair": "一…就",
+      "pinyin": "yī… jiù",
+      "group_vi": "Liền nhau",
+      "explain_vi": "一 V1，就 V2: vừa V1 là V2 ngay. Hai việc xảy ra liền nhau hoặc lần nào cũng vậy.",
+      "example": {
+        "zh": "我一到家就洗澡。",
+        "vi": "Tôi vừa về đến nhà là đi tắm ngay."
+      },
+      "fill": [
+        {
+          "zh": "他 ___ 喝酒 ___ 臉紅。",
+          "vi": "Anh ấy hễ uống rượu là đỏ mặt.",
+          "answer": "一…就"
+        },
+        {
+          "zh": "我 ___ 下課 ___ 去打工。",
+          "vi": "Tôi vừa tan học là đi làm thêm.",
+          "answer": "一…就"
+        },
+        {
+          "zh": "她 ___ 看到老闆 ___ 緊張。",
+          "vi": "Cô ấy hễ thấy sếp là căng thẳng.",
+          "answer": "一…就"
+        },
+        {
+          "zh": "這個問題很簡單，我 ___ 看 ___ 懂了。",
+          "vi": "Câu này đơn giản, tôi nhìn là hiểu ngay.",
+          "answer": "一…就"
+        }
+      ],
+      "match": [
+        {
+          "a": "我一聽到這首歌，",
+          "b": "就想起我的家鄉。"
+        },
+        {
+          "a": "天氣一變冷，",
+          "b": "我就容易感冒。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj06",
+      "item_id": "g18",
+      "pair": "除了…以外",
+      "pinyin": "chúle… yǐwài",
+      "group_vi": "Loại trừ / bổ sung",
+      "explain_vi": "除了 A 以外，都…: trừ A ra (A không nằm trong). 除了 A 以外，還/也…: ngoài A ra còn (A có nằm trong).",
+      "example": {
+        "zh": "除了中文以外，我還會說英文。",
+        "vi": "Ngoài tiếng Trung ra tôi còn biết nói tiếng Anh."
+      },
+      "fill": [
+        {
+          "zh": "___ 星期天 ___，我每天都要上班。",
+          "vi": "Trừ Chủ nhật ra, ngày nào tôi cũng phải đi làm.",
+          "answer": "除了…以外"
+        },
+        {
+          "zh": "___ 夜市 ___，我也想去九份看看。",
+          "vi": "Ngoài chợ đêm ra, tôi cũng muốn đi Cửu Phần xem.",
+          "answer": "除了…以外"
+        },
+        {
+          "zh": "___ 他 ___，大家都到了。",
+          "vi": "Trừ anh ấy ra, mọi người đều đến rồi.",
+          "answer": "除了…以外"
+        },
+        {
+          "zh": "___ 上課 ___，我還得去打工。",
+          "vi": "Ngoài đi học ra, tôi còn phải đi làm thêm.",
+          "answer": "除了…以外"
+        }
+      ],
+      "match": [
+        {
+          "a": "除了臭豆腐以外，",
+          "b": "我什麼台灣小吃都敢吃。"
+        },
+        {
+          "a": "除了聽力以外，",
+          "b": "閱讀也要多練習。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj07",
+      "item_id": "g23",
+      "pair": "只要…就",
+      "pinyin": "zhǐyào… jiù",
+      "group_vi": "Điều kiện đủ",
+      "explain_vi": "只要 A，就 B: chỉ cần A là B. (Khác 只有 A，才 B: chỉ khi A thì mới B – điều kiện bắt buộc.)",
+      "example": {
+        "zh": "只要每天練習，就一定會進步。",
+        "vi": "Chỉ cần luyện mỗi ngày là nhất định sẽ tiến bộ."
+      },
+      "fill": [
+        {
+          "zh": "___ 你有空，___ 可以來找我。",
+          "vi": "Chỉ cần bạn rảnh là có thể đến tìm tôi.",
+          "answer": "只要…就"
+        },
+        {
+          "zh": "___ 帶護照，___ 可以辦帳戶。",
+          "vi": "Chỉ cần mang hộ chiếu là mở được tài khoản.",
+          "answer": "只要…就"
+        },
+        {
+          "zh": "___ 天氣好，我們 ___ 去爬山。",
+          "vi": "Chỉ cần trời đẹp là chúng ta đi leo núi.",
+          "answer": "只要…就"
+        },
+        {
+          "zh": "___ 有悠遊卡，坐捷運 ___ 很方便。",
+          "vi": "Chỉ cần có thẻ Easy Card là đi tàu điện rất tiện.",
+          "answer": "只要…就"
+        }
+      ],
+      "match": [
+        {
+          "a": "只要你努力，",
+          "b": "就一定考得過。"
+        },
+        {
+          "a": "只要按這個按鈕，",
+          "b": "機器就會開始運作。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj08",
+      "item_id": "g23",
+      "pair": "只有…才",
+      "pinyin": "zhǐyǒu… cái",
+      "group_vi": "Điều kiện bắt buộc",
+      "explain_vi": "只有 A，才 B: chỉ khi A thì mới B; thiếu A thì không được B. Đi với 才, không đi với 就.",
+      "example": {
+        "zh": "只有多說，才能說得流利。",
+        "vi": "Chỉ có nói nhiều thì mới nói lưu loát được."
+      },
+      "fill": [
+        {
+          "zh": "___ 會員 ___ 能打折。",
+          "vi": "Chỉ hội viên mới được giảm giá.",
+          "answer": "只有…才"
+        },
+        {
+          "zh": "___ 考過TOCFL，___ 可以申請這個獎學金。",
+          "vi": "Chỉ khi thi đỗ TOCFL mới được xin học bổng này.",
+          "answer": "只有…才"
+        },
+        {
+          "zh": "___ 週末，我 ___ 有時間看電影。",
+          "vi": "Chỉ cuối tuần tôi mới có thời gian xem phim.",
+          "answer": "只有…才"
+        },
+        {
+          "zh": "___ 填好這張表，你 ___ 能拿到收據。",
+          "vi": "Chỉ khi điền xong tờ đơn này bạn mới nhận được biên lai.",
+          "answer": "只有…才"
+        }
+      ],
+      "match": [
+        {
+          "a": "只有你自己去試試，",
+          "b": "才知道合不合適。"
+        },
+        {
+          "a": "只有多聽多說，",
+          "b": "才能真的學好中文。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj09",
+      "item_id": "cj03",
+      "pair": "即使…也",
+      "pinyin": "jíshǐ… yě",
+      "group_vi": "Giả thiết nhượng bộ",
+      "explain_vi": "即使/就算 A，也 B: cho dù A thì cũng B. Khác 雖然: 雖然 nói chuyện có thật, 即使 nói chuyện giả định.",
+      "example": {
+        "zh": "即使明天下雨，我也要去。",
+        "vi": "Cho dù mai mưa tôi cũng phải đi."
+      },
+      "fill": [
+        {
+          "zh": "___ 很累，他 ___ 每天運動。",
+          "vi": "Cho dù mệt, ngày nào anh ấy cũng tập thể dục.",
+          "answer": "即使…也"
+        },
+        {
+          "zh": "___ 你不同意，我 ___ 要試試看。",
+          "vi": "Cho dù bạn không đồng ý, tôi cũng muốn thử.",
+          "answer": "即使…也"
+        },
+        {
+          "zh": "___ 打折，這件衣服 ___ 太貴了。",
+          "vi": "Cho dù giảm giá thì cái áo này vẫn quá đắt.",
+          "answer": "即使…也"
+        },
+        {
+          "zh": "___ 考不過，我 ___ 不會後悔。",
+          "vi": "Cho dù thi trượt, tôi cũng không hối hận.",
+          "answer": "即使…也"
+        }
+      ],
+      "match": [
+        {
+          "a": "即使工作再忙，",
+          "b": "她也會打電話給媽媽。"
+        },
+        {
+          "a": "就算沒有人幫忙，",
+          "b": "我也能自己做完。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj10",
+      "item_id": "cj04",
+      "pair": "不管…都",
+      "pinyin": "bùguǎn… dōu",
+      "group_vi": "Bất kể",
+      "explain_vi": "不管/無論 + câu hỏi (誰, 什麼, 多…, A不A, A還是B)，都 B: bất kể… đều B. Vế sau 不管 phải có dạng câu hỏi.",
+      "example": {
+        "zh": "不管多晚，他都會等我。",
+        "vi": "Bất kể muộn thế nào anh ấy cũng đợi tôi."
+      },
+      "fill": [
+        {
+          "zh": "___ 誰打電話來，你 ___ 說我不在。",
+          "vi": "Bất kể ai gọi đến, bạn cứ nói tôi không có nhà.",
+          "answer": "不管…都"
+        },
+        {
+          "zh": "___ 天氣好不好，我們 ___ 要出發。",
+          "vi": "Bất kể trời đẹp hay không, chúng ta đều phải xuất phát.",
+          "answer": "不管…都"
+        },
+        {
+          "zh": "___ 你吃什麼，我 ___ 請客。",
+          "vi": "Bạn ăn gì cũng được, tôi mời.",
+          "answer": "不管…都"
+        },
+        {
+          "zh": "___ 多難，我 ___ 要考過TOCFL。",
+          "vi": "Dù khó thế nào tôi cũng phải thi đỗ TOCFL.",
+          "answer": "不管…都"
+        }
+      ],
+      "match": [
+        {
+          "a": "不管你去哪裡，",
+          "b": "都要記得帶護照。"
+        },
+        {
+          "a": "無論工作多累，",
+          "b": "他都不抱怨。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj11",
+      "item_id": "cj05",
+      "pair": "既然…就",
+      "pinyin": "jìrán… jiù",
+      "group_vi": "Đã… thì",
+      "explain_vi": "既然 A，就 B: đã A (sự thật đã biết) thì B (đề nghị, kết luận).",
+      "example": {
+        "zh": "既然你累了，就早點休息吧。",
+        "vi": "Bạn đã mệt thì nghỉ sớm đi."
+      },
+      "fill": [
+        {
+          "zh": "___ 你已經決定了，我 ___ 不說什麼了。",
+          "vi": "Bạn đã quyết định rồi thì tôi không nói gì nữa.",
+          "answer": "既然…就"
+        },
+        {
+          "zh": "___ 來了台灣，___ 應該去夜市看看。",
+          "vi": "Đã đến Đài Loan thì nên đi chợ đêm xem.",
+          "answer": "既然…就"
+        },
+        {
+          "zh": "___ 你不喜歡這份工作，___ 換一個吧。",
+          "vi": "Bạn đã không thích công việc này thì đổi việc khác đi.",
+          "answer": "既然…就"
+        },
+        {
+          "zh": "___ 下雨了，我們 ___ 在家看電影吧。",
+          "vi": "Trời đã mưa thì chúng ta ở nhà xem phim nhé.",
+          "answer": "既然…就"
+        }
+      ],
+      "match": [
+        {
+          "a": "既然大家都同意，",
+          "b": "我們就這樣決定吧。"
+        },
+        {
+          "a": "既然你明天要考試，",
+          "b": "今天就別熬夜了。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj14",
+      "item_id": "cj08",
+      "pair": "不是…而是",
+      "pinyin": "búshì… érshì",
+      "group_vi": "Phủ định – khẳng định",
+      "explain_vi": "不是 A，而是 B: không phải A mà là B. Dùng để sửa lại một ý hiểu sai.",
+      "example": {
+        "zh": "我不是不想去，而是沒有時間。",
+        "vi": "Không phải tôi không muốn đi mà là không có thời gian."
+      },
+      "fill": [
+        {
+          "zh": "他 ___ 日本人，___ 韓國人。",
+          "vi": "Anh ấy không phải người Nhật mà là người Hàn.",
+          "answer": "不是…而是"
+        },
+        {
+          "zh": "問題 ___ 錢，___ 時間。",
+          "vi": "Vấn đề không phải tiền mà là thời gian.",
+          "answer": "不是…而是"
+        },
+        {
+          "zh": "我學中文 ___ 為了考試，___ 為了跟朋友聊天。",
+          "vi": "Tôi học tiếng Trung không phải để thi mà để nói chuyện với bạn bè.",
+          "answer": "不是…而是"
+        },
+        {
+          "zh": "她 ___ 生氣，___ 太累了。",
+          "vi": "Cô ấy không phải giận mà là mệt quá.",
+          "answer": "不是…而是"
+        }
+      ],
+      "match": [
+        {
+          "a": "成功不是靠運氣，",
+          "b": "而是靠努力。"
+        },
+        {
+          "a": "我打電話不是要抱怨，",
+          "b": "而是想問一個問題。"
+        }
+      ],
+      "level": "B1"
+    },
+    {
+      "id": "cj19",
+      "item_id": "cj19",
+      "level": "B2",
+      "pair": "由於…因此",
+      "pinyin": "yóuyú… yīncǐ",
+      "group_vi": "Nguyên nhân (trang trọng)",
+      "explain_vi": "由於 A，因此 B: do A nên B. Dùng trong văn viết, tin tức, thông báo; trang trọng hơn 因為…所以.",
+      "example": {
+        "zh": "由於天氣不好，因此班機延後起飛。",
+        "vi": "Do thời tiết xấu nên chuyến bay cất cánh muộn."
+      },
+      "fill": [
+        {
+          "zh": "___ 參加的人太少，___ 活動取消了。",
+          "vi": "Do người tham gia quá ít nên hoạt động bị hủy.",
+          "answer": "由於…因此"
+        },
+        {
+          "zh": "___ 颱風快來了，___ 學校明天停課。",
+          "vi": "Do bão sắp đến nên mai trường nghỉ học.",
+          "answer": "由於…因此"
+        },
+        {
+          "zh": "___ 油價上漲，___ 很多東西都變貴了。",
+          "vi": "Do giá xăng tăng nên nhiều thứ đều đắt lên.",
+          "answer": "由於…因此"
+        },
+        {
+          "zh": "___ 他表現很好，___ 公司給他加薪。",
+          "vi": "Do anh ấy làm tốt nên công ty tăng lương cho anh ấy.",
+          "answer": "由於…因此"
+        }
+      ],
+      "match": [
+        {
+          "a": "由於系統正在維修，",
+          "b": "因此網站暫時無法使用。"
+        },
+        {
+          "a": "由於人口越來越少，",
+          "b": "因此政府鼓勵大家生孩子。"
+        }
+      ]
+    },
+    {
+      "id": "cj20",
+      "item_id": "cj20",
+      "level": "B2",
+      "pair": "與其…不如",
+      "pinyin": "yǔqí… bùrú",
+      "group_vi": "So sánh lựa chọn",
+      "explain_vi": "與其 A，不如 B: thay vì A thì thà B còn hơn. Người nói chọn B.",
+      "example": {
+        "zh": "與其在家睡覺，不如出去走走。",
+        "vi": "Thay vì ở nhà ngủ, chi bằng ra ngoài đi dạo."
+      },
+      "fill": [
+        {
+          "zh": "___ 等公車，___ 走路去，比較快。",
+          "vi": "Thay vì chờ xe buýt, đi bộ còn nhanh hơn.",
+          "answer": "與其…不如"
+        },
+        {
+          "zh": "___ 一直抱怨，___ 想辦法解決問題。",
+          "vi": "Thay vì cứ phàn nàn, chi bằng nghĩ cách giải quyết.",
+          "answer": "與其…不如"
+        },
+        {
+          "zh": "___ 花錢買新的，___ 把舊的修好。",
+          "vi": "Thay vì tiêu tiền mua cái mới, chi bằng sửa cái cũ.",
+          "answer": "與其…不如"
+        },
+        {
+          "zh": "___ 看別人的評論，___ 自己去試試。",
+          "vi": "Thay vì đọc đánh giá của người khác, chi bằng tự mình thử.",
+          "answer": "與其…不如"
+        }
+      ],
+      "match": [
+        {
+          "a": "與其擔心考試，",
+          "b": "不如現在多做幾題練習。"
+        },
+        {
+          "a": "與其一個人煩惱，",
+          "b": "不如找朋友聊聊。"
+        }
+      ]
+    },
+    {
+      "id": "cj21",
+      "item_id": "cj21",
+      "level": "B2",
+      "pair": "寧可…也不",
+      "pinyin": "nìngkě… yě bù",
+      "group_vi": "Thà… chứ không",
+      "explain_vi": "寧可 A，也不 B: thà A chứ không B. Nhấn mạnh quyết tâm không làm B.",
+      "example": {
+        "zh": "我寧可走路，也不要坐他的車。",
+        "vi": "Tôi thà đi bộ chứ không đi xe anh ta."
+      },
+      "fill": [
+        {
+          "zh": "他 ___ 餓肚子，___ 吃不健康的東西。",
+          "vi": "Anh ấy thà nhịn đói chứ không ăn đồ không lành mạnh.",
+          "answer": "寧可…也不"
+        },
+        {
+          "zh": "我 ___ 多花一點錢，___ 想住太吵的地方。",
+          "vi": "Tôi thà tốn thêm tiền chứ không muốn ở chỗ quá ồn.",
+          "answer": "寧可…也不"
+        },
+        {
+          "zh": "她 ___ 自己做，___ 麻煩別人。",
+          "vi": "Cô ấy thà tự làm chứ không làm phiền người khác.",
+          "answer": "寧可…也不"
+        },
+        {
+          "zh": "我 ___ 晚一點到，___ 開快車。",
+          "vi": "Tôi thà đến muộn chứ không lái xe nhanh.",
+          "answer": "寧可…也不"
+        }
+      ],
+      "match": [
+        {
+          "a": "我寧可加班把工作做完，",
+          "b": "也不想明天再做。"
+        },
+        {
+          "a": "他寧可一個人住，",
+          "b": "也不跟不認識的人當室友。"
+        }
+      ]
+    },
+    {
+      "id": "cj22",
+      "item_id": "cj22",
+      "level": "B2",
+      "pair": "儘管…還是",
+      "pinyin": "jǐnguǎn… háishì",
+      "group_vi": "Nhượng bộ (mạnh)",
+      "explain_vi": "儘管 A，還是/仍然 B: mặc dù A vẫn B. Giống 雖然 nhưng nhấn mạnh hơn, hay đi với 還是, 仍然.",
+      "example": {
+        "zh": "儘管工作很累，她還是每天學中文。",
+        "vi": "Mặc dù công việc mệt, cô ấy vẫn học tiếng Trung mỗi ngày."
+      },
+      "fill": [
+        {
+          "zh": "___ 醫生說要休息，他 ___ 去上班了。",
+          "vi": "Mặc dù bác sĩ bảo nghỉ, anh ấy vẫn đi làm.",
+          "answer": "儘管…還是"
+        },
+        {
+          "zh": "___ 失敗了很多次，她 ___ 沒有放棄。",
+          "vi": "Mặc dù thất bại nhiều lần, cô ấy vẫn không bỏ cuộc.",
+          "answer": "儘管…還是"
+        },
+        {
+          "zh": "___ 價錢有點貴，買的人 ___ 很多。",
+          "vi": "Mặc dù giá hơi đắt, người mua vẫn rất đông.",
+          "answer": "儘管…還是"
+        },
+        {
+          "zh": "___ 下著大雨，比賽 ___ 照常舉行。",
+          "vi": "Mặc dù đang mưa to, trận đấu vẫn diễn ra bình thường.",
+          "answer": "儘管…還是"
+        }
+      ],
+      "match": [
+        {
+          "a": "儘管大家都反對，",
+          "b": "他還是決定辭職。"
+        },
+        {
+          "a": "儘管已經住了三年，",
+          "b": "我還是常常迷路。"
+        }
+      ]
+    },
+    {
+      "id": "cj23",
+      "item_id": "cj23",
+      "level": "B2",
+      "pair": "一方面…另一方面",
+      "pinyin": "yì fāngmiàn… lìng yì fāngmiàn",
+      "group_vi": "Hai mặt",
+      "explain_vi": "一方面 A，另一方面 B: một mặt A, mặt khác B. Hay dùng khi trình bày lý do, viết luận.",
+      "example": {
+        "zh": "我來台灣一方面是為了讀書，另一方面是想了解台灣文化。",
+        "vi": "Tôi đến Đài Loan một mặt để học, mặt khác muốn hiểu văn hóa Đài Loan."
+      },
+      "fill": [
+        {
+          "zh": "打工 ___ 可以賺錢，___ 也可以練習中文。",
+          "vi": "Đi làm thêm một mặt kiếm được tiền, mặt khác luyện được tiếng Trung.",
+          "answer": "一方面…另一方面"
+        },
+        {
+          "zh": "住在市中心 ___ 很方便，___ 房租太貴。",
+          "vi": "Ở trung tâm một mặt rất tiện, mặt khác tiền nhà quá đắt.",
+          "answer": "一方面…另一方面"
+        },
+        {
+          "zh": "運動 ___ 對身體好，___ 也能讓心情放鬆。",
+          "vi": "Tập thể dục một mặt tốt cho cơ thể, mặt khác giúp tinh thần thư giãn.",
+          "answer": "一方面…另一方面"
+        },
+        {
+          "zh": "網路 ___ 讓生活更方便，___ 也帶來很多問題。",
+          "vi": "Internet một mặt khiến cuộc sống tiện hơn, mặt khác cũng mang lại nhiều vấn đề.",
+          "answer": "一方面…另一方面"
+        }
+      ],
+      "match": [
+        {
+          "a": "我選這份工作，一方面是因為薪水不錯，",
+          "b": "另一方面是因為離家很近。"
+        },
+        {
+          "a": "政府一方面要發展經濟，",
+          "b": "另一方面也要保護環境。"
+        }
+      ]
+    },
+    {
+      "id": "cj24",
+      "item_id": "cj24",
+      "level": "B2",
+      "pair": "否則",
+      "pinyin": "fǒuzé",
+      "group_vi": "Điều kiện ngược",
+      "explain_vi": "否則/不然 = nếu không thì. Vế trước là việc nên làm, vế sau là hậu quả.",
+      "example": {
+        "zh": "快一點，否則會趕不上車。",
+        "vi": "Nhanh lên, không thì sẽ lỡ xe."
+      },
+      "fill": [
+        {
+          "zh": "你最好先預約，___ 可能沒有位子。",
+          "vi": "Bạn nên đặt trước, không thì có thể hết chỗ.",
+          "answer": "否則"
+        },
+        {
+          "zh": "出門要帶傘，___ 會淋濕。",
+          "vi": "Ra ngoài phải mang ô, không thì sẽ ướt.",
+          "answer": "否則"
+        },
+        {
+          "zh": "要按時吃藥，___ 病不會好。",
+          "vi": "Phải uống thuốc đúng giờ, không thì bệnh không khỏi.",
+          "answer": "否則"
+        },
+        {
+          "zh": "你得早點睡，___ 明天起不來。",
+          "vi": "Bạn phải ngủ sớm, không thì mai không dậy nổi.",
+          "answer": "否則"
+        }
+      ],
+      "match": [
+        {
+          "a": "記得把密碼記下來，",
+          "b": "否則忘了就麻煩了。"
+        },
+        {
+          "a": "我們得早點出發，",
+          "b": "不然會遇到塞車。"
+        }
+      ]
+    },
+    {
+      "id": "cj25",
+      "item_id": "cj25",
+      "level": "B2",
+      "pair": "以免",
+      "pinyin": "yǐmiǎn",
+      "group_vi": "Mục đích phòng tránh",
+      "explain_vi": "A，以免 B: làm A để tránh B. Vế sau là điều không muốn xảy ra.",
+      "example": {
+        "zh": "出門前檢查一下門窗，以免小偷進來。",
+        "vi": "Trước khi ra ngoài kiểm tra cửa để tránh trộm vào."
+      },
+      "fill": [
+        {
+          "zh": "請把護照放好，___ 弄丟。",
+          "vi": "Hãy cất hộ chiếu cẩn thận để tránh làm mất.",
+          "answer": "以免"
+        },
+        {
+          "zh": "開車要小心，___ 發生意外。",
+          "vi": "Lái xe phải cẩn thận để tránh xảy ra tai nạn.",
+          "answer": "以免"
+        },
+        {
+          "zh": "我把會議的時間寫下來，___ 忘記。",
+          "vi": "Tôi ghi lại giờ họp để khỏi quên.",
+          "answer": "以免"
+        },
+        {
+          "zh": "多喝水，___ 中暑。",
+          "vi": "Uống nhiều nước để tránh bị say nắng.",
+          "answer": "以免"
+        }
+      ],
+      "match": [
+        {
+          "a": "重要的資料要備份，",
+          "b": "以免電腦壞了全部不見。"
+        },
+        {
+          "a": "說話要清楚一點，",
+          "b": "以免別人誤會。"
+        }
+      ]
+    },
+    {
+      "id": "cj26",
+      "item_id": "cj26",
+      "level": "B2",
+      "pair": "甚至",
+      "pinyin": "shènzhì",
+      "group_vi": "Tăng tiến (mạnh)",
+      "explain_vi": "甚至 = thậm chí, đưa ra ví dụ mạnh nhất, hay đi sau 不但… hoặc trước 連…都.",
+      "example": {
+        "zh": "他忙得甚至沒時間吃飯。",
+        "vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn."
+      },
+      "fill": [
+        {
+          "zh": "這首歌很紅，___ 小孩子都會唱。",
+          "vi": "Bài hát này rất nổi, thậm chí trẻ con cũng biết hát.",
+          "answer": "甚至"
+        },
+        {
+          "zh": "她緊張得 ___ 說不出話來。",
+          "vi": "Cô ấy căng thẳng đến mức thậm chí không nói nên lời.",
+          "answer": "甚至"
+        },
+        {
+          "zh": "他不但會說中文，___ 會說台語。",
+          "vi": "Anh ấy không những biết tiếng Trung, thậm chí còn biết tiếng Đài.",
+          "answer": "甚至"
+        },
+        {
+          "zh": "那裡很冷，___ 夏天也要穿外套。",
+          "vi": "Chỗ đó rất lạnh, thậm chí mùa hè cũng phải mặc áo khoác.",
+          "answer": "甚至"
+        }
+      ],
+      "match": [
+        {
+          "a": "這家店很有名，",
+          "b": "甚至有外國人專程來吃。"
+        },
+        {
+          "a": "我太累了，",
+          "b": "甚至連手機都不想看。"
+        }
+      ]
+    }
+  ],
+  "levels": {
+    "A1": "Cấp 1 · A1",
+    "A2": "Cấp 2 · A2",
+    "B1": "Cấp 3 · B1",
+    "B2": "Cấp 4 · B2"
+  }
+}

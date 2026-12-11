@@ -37,3 +37,7 @@ Bật GitHub Pages cho nhánh `main` (Settings → Pages → Deploy from a branc
 ## Kho từ TBCL (v1.3)
 
 `data/tbcl.json` có 2.709 từ cấp 1–4 trong danh sách chính thức **TBCL華語文詞表2026修訂版** của 國家教育研究院 (https://coct.naer.edu.tw/page.jsp?ID=41). Trang `#/bank` cho đánh dấu từ đã biết hoặc đưa từ vào ôn tập. Mỗi từ trong `vocab.json` có `tbcl_level`. Tạo lại bằng `python tools/build_tbcl.py <file.xlsx>` (cần `openpyxl`).
+
+## Luyện liên từ (v1.4)
+
+`data/conjunctions.json`: 26 liên từ chia cấp A1–B2, mỗi liên từ có giải thích, ví dụ, 4 câu điền và 2 câu ghép vế. Trang `#/conj` (vào từ Ngữ pháp). A1–B1 mở sẵn, B2 mở khi đã luyện hết B1 và ≥70% không "chưa vững" (hoặc bấm Mở sớm). Câu sai ghi vào mục ngữ pháp tương ứng (`item_id`: g14, g15, g16, g18, g23 hoặc cj..) và vào ôn tập ngày mai.
