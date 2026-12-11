@@ -203,6 +203,16 @@
     if (it.srs_stage >= 4 && it.correct_streak >= 3) it.status = 'da_vung';
   }
 
+  /* Làm đúng hết (chưa từng sai, hoặc đúng trọn một bộ/lượt luyện) → ghi "đã vững" ngay.
+     Vẫn hẹn ôn thưa (14 ngày trở lên) để không quên; sai lần sau sẽ về "chưa vững". */
+  function markMastered(it) {
+    touch(it);
+    it.status = 'da_vung';
+    it.srs_stage = Math.max(it.srs_stage || 0, 3);
+    it.correct_streak = Math.max((it.correct_streak || 0) + 1, 3);
+    it.next_review = addDays(today(), INTERVALS()[it.srs_stage]);
+  }
+
   function gradeWrong(it, source, issue) {
     touch(it);
     it.srs_stage = 0;
@@ -558,7 +568,7 @@
       const choose = (oi) => {
         picked = oi;
         firstLearn(it);
-        if (oi === qz.answer) { gradeCorrect(it); right++; } else {
+        if (oi === qz.answer) { if (!(it.wrong_count > 0)) markMastered(it); else gradeCorrect(it); right++; } else {
           gradeWrong(it, mode === 'quiz' ? 'test' : 'lesson', (oi < 0 ? 'Không nhận ra chữ' : 'Chọn nhầm "' + qz.options[oi] + '"') + (qz.field === 'pinyin' ? ' (pinyin)' : ' (nghĩa)'));
           wrongList.push(w.hanzi);
         }
@@ -768,7 +778,7 @@
           if (!it) return;
           firstLearn(it);
           if (res[iid].wrong.length) { gradeWrong(it, 'lesson', res[iid].wrong[0]); wrongs.push(it.label.replace('Liên từ ', '')); }
-          else gradeCorrect(it);
+          else if ((res[iid].ok || 0) >= 3) markMastered(it); else gradeCorrect(it);
         });
         save();
         app.innerHTML = `<h1>${esc(title)}</h1>
@@ -801,7 +811,7 @@
         $$('.opt', app).forEach((b) => b.addEventListener('click', () => {
           picked = Number(b.dataset.o);
           const r = res[qq.c.item_id] = res[qq.c.item_id] || { wrong: [] };
-          if (qq.options[picked] === qq.answer) right++;
+          if (qq.options[picked] === qq.answer) { right++; r.ok = (r.ok || 0) + 1; }
           else r.wrong.push(qq.type === 'fill'
             ? 'Liên từ: chọn ' + qq.options[picked] + ' thay vì ' + qq.answer + ' (' + cjFilled(qq) + ')'
             : 'Liên từ ' + qq.c.pair + ': ghép sai vế sau cho "' + qq.a + '"');
@@ -962,7 +972,7 @@
       const firstTime = !graded;
       graded = true;
       if (g && firstTime) {
-        if (correct === state.length) gradeCorrect(g);
+        if (correct === state.length) { if (state.length >= 3) markMastered(g); else gradeCorrect(g); }
         else gradeWrong(g, 'lesson', 'Bộ ' + set.id + ': sai ' + set.items.filter((_, i) => !state[i].ok).map((x) => x.prompt).join(' | '));
       }
       if (planFor(today()).set === set.id) markTask('writing');
