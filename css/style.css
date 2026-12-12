@@ -322,3 +322,6 @@ html.lookup #app .tc:hover { background: var(--accent-soft); }
   .range-row input[type="range"] { grid-column: 1 / -1; grid-row: 2; }
   html[data-bg="photo"] .credit { display: none; }
 }
+.bank-vi { font-size: 14px; color: var(--muted, #667); }
+#sp-own { width: 100%; box-sizing: border-box; }
+button.card.row { font: inherit; color: inherit; cursor: pointer; }

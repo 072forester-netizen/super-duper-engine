@@ -103,6 +103,7 @@
       meaning: cur.meaning || info.meaning || '',
       hanviet: cur.hanviet || info.hanviet || '',
       level: cur.level || info.level || null,
+      mSrc: cur.meaning ? cur.mSrc : (info.meaning ? info.mSrc || 'web' : null),
       id: cur.id || info.id || null
     };
     D.maxLen = Math.max(D.maxLen, Array.from(hz).length);
@@ -120,9 +121,10 @@
     Object.entries(DATA.extra_words.words || {}).forEach(([id, w]) => addWord(w.hanzi, { pinyin: w.pinyin, meaning: w.meaning_vi, id }));
     Object.entries(custom || {}).forEach(([id, w]) => addWord(w.hanzi, { pinyin: w.pinyin, meaning: w.meaning_vi, id }));
     (DATA.tbcl.words || []).forEach((r) => {
-      const forms = String(r[1]).split(/[／\/]/).map((x) => x.trim());
-      const pys = String(r[2]).split(/\s*\/\s*/);
-      forms.forEach((f, i) => addWord(f, { pinyin: pys[i] || pys[0], level: r[3] }));
+      const forms = String(r[1]).split(/[／\/]/).map((x) => x.trim().replace(/\d+$/, ''));
+      const pys = String(r[2]).replace(/\s*\(變\)[^\/]*/g, '').split(/\s*\/\s*/);
+      const vi = (DATA.tbcl_vi && DATA.tbcl_vi.meanings[r[0]]) || '';
+      forms.forEach((f, i) => addWord(f, { pinyin: pys[i] || pys[0], level: r[3], meaning: vi, mSrc: 'claude' }));
     });
     DATA.listening.scripts.forEach((s) => {
       s.lines.forEach((l) => learnPair(l.zh, l.pinyin));

@@ -1,0 +1,1602 @@
+{
+ "version": 1,
+ "updated": "2026-12-12",
+ "note_vi": "Bài đọc, bài nghe ngắn và câu luyện nói do Claude soạn theo dạng đề TOCFL. Độ khó 1–5: 1≈A2, 3≈cấp 3 (B1), 5≈cấp 4 (B2). Không phải đề chính thức.",
+ "passages": [
+  {
+   "id": "r01",
+   "level": 1,
+   "type": "notice",
+   "title_vi": "Biển báo ở thư viện",
+   "zh": "圖書館公告：\n本館星期一休息。星期二到星期五早上九點開到晚上九點，週末只開到下午五點。館內不可以吃東西。",
+   "vi": "Thông báo thư viện: Thứ Hai nghỉ. Thứ Ba đến thứ Sáu mở 9 giờ sáng đến 9 giờ tối, cuối tuần chỉ mở đến 5 giờ chiều. Không được ăn trong thư viện.",
+   "questions": [
+    {
+     "q": "星期六晚上七點可以去圖書館嗎？",
+     "options": [
+      "可以",
+      "不可以，週末只開到五點",
+      "不可以，星期六休息",
+      "只能吃東西"
+     ],
+     "answer": 1,
+     "explain_vi": "週末只開到下午五點 → 7 giờ tối thứ Bảy đã đóng cửa."
+    },
+    {
+     "q": "哪一天圖書館不開？",
+     "options": [
+      "星期一",
+      "星期二",
+      "星期五",
+      "星期天"
+     ],
+     "answer": 0,
+     "explain_vi": "本館星期一休息."
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "level": 1,
+   "type": "message",
+   "title_vi": "Tin nhắn hẹn bạn",
+   "zh": "小美：\n我今天下班以後要去看醫生，不能跟你去吃晚飯了。真不好意思！我們改天再約，好嗎？\n安娜",
+   "vi": "Tiểu Mỹ: Hôm nay tan làm mình phải đi khám bệnh, không đi ăn tối với bạn được. Thật ngại quá! Hôm khác mình hẹn lại nhé? — Anna",
+   "questions": [
+    {
+     "q": "安娜為什麼不能去吃晚飯？",
+     "options": [
+      "她要加班",
+      "她要去看醫生",
+      "她不喜歡那家餐廳",
+      "她要去上課"
+     ],
+     "answer": 1,
+     "explain_vi": "我今天下班以後要去看醫生."
+    },
+    {
+     "q": "安娜想怎麼做？",
+     "options": [
+      "明天一起吃早餐",
+      "叫小美自己去",
+      "以後再跟小美約時間",
+      "請小美去醫院"
+     ],
+     "answer": 2,
+     "explain_vi": "改天再約 = hẹn lại hôm khác."
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "level": 1,
+   "type": "ad",
+   "title_vi": "Quảng cáo quán trà sữa",
+   "zh": "新開幕！\n珍珠奶茶一杯四十五元，買兩杯送一杯。\n活動時間：十二月一日到十二月十五日。\n每天上午十一點營業。",
+   "vi": "Khai trương! Trà sữa trân châu 45 đồng một ly, mua 2 tặng 1. Thời gian: 1/12 đến 15/12. Mở cửa mỗi ngày từ 11 giờ sáng.",
+   "questions": [
+    {
+     "q": "買兩杯奶茶要多少錢？可以拿幾杯？",
+     "options": [
+      "九十元，兩杯",
+      "九十元，三杯",
+      "四十五元，三杯",
+      "一百三十五元，三杯"
+     ],
+     "answer": 1,
+     "explain_vi": "Hai ly = 90 đồng, 買兩杯送一杯 → được 3 ly."
+    },
+    {
+     "q": "十二月二十日還有這個活動嗎？",
+     "options": [
+      "有",
+      "沒有",
+      "只有上午有",
+      "只有週末有"
+     ],
+     "answer": 1,
+     "explain_vi": "活動到十二月十五日 thôi."
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "level": 1,
+   "type": "schedule",
+   "title_vi": "Thời khóa biểu của Minh",
+   "zh": "明明這學期的課：\n星期一：中文、數學\n星期三：英文、電腦\n星期五：中文、體育\n星期二和星期四下午他在便利商店打工。",
+   "vi": "Các môn học kỳ này của Minh Minh: thứ Hai Trung văn, Toán; thứ Tư Tiếng Anh, Tin học; thứ Sáu Trung văn, Thể dục. Chiều thứ Ba và thứ Năm cậu ấy làm thêm ở cửa hàng tiện lợi.",
+   "questions": [
+    {
+     "q": "明明一個星期有幾天上中文課？",
+     "options": [
+      "一天",
+      "兩天",
+      "三天",
+      "四天"
+     ],
+     "answer": 1,
+     "explain_vi": "星期一 và 星期五 → 2 ngày."
+    },
+    {
+     "q": "星期四下午明明在做什麼？",
+     "options": [
+      "上電腦課",
+      "上體育課",
+      "在便利商店工作",
+      "在家休息"
+     ],
+     "answer": 2,
+     "explain_vi": "星期二和星期四下午他在便利商店打工."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "level": 1,
+   "type": "notice",
+   "title_vi": "Thông báo mất điện",
+   "zh": "各位住戶：\n因為要修理電線，本大樓十二月八日早上八點到中午十二點停電。電梯也不能用，請大家走樓梯。\n管理室",
+   "vi": "Gửi các hộ gia đình: Vì sửa đường dây điện, tòa nhà mất điện từ 8 giờ sáng đến 12 giờ trưa ngày 8/12. Thang máy cũng không dùng được, mọi người vui lòng đi cầu thang bộ. — Ban quản lý",
+   "questions": [
+    {
+     "q": "為什麼會停電？",
+     "options": [
+      "颱風來了",
+      "要修理電線",
+      "電費沒付",
+      "大樓要搬家"
+     ],
+     "answer": 1,
+     "explain_vi": "因為要修理電線."
+    },
+    {
+     "q": "停電的時候應該怎麼做？",
+     "options": [
+      "坐電梯",
+      "走樓梯",
+      "去管理室",
+      "打電話給房東"
+     ],
+     "answer": 1,
+     "explain_vi": "電梯也不能用，請大家走樓梯."
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "level": 1,
+   "type": "message",
+   "title_vi": "Tin nhắn của mẹ",
+   "zh": "兒子，媽媽今天晚上要開會，會晚一點回家。冰箱裡有菜，你自己熱一下就可以吃。不要玩手機玩到太晚，早點睡！",
+   "vi": "Con trai, tối nay mẹ họp, sẽ về muộn một chút. Trong tủ lạnh có đồ ăn, con tự hâm nóng là ăn được. Đừng chơi điện thoại muộn quá, ngủ sớm nhé!",
+   "questions": [
+    {
+     "q": "媽媽要兒子晚上做什麼？",
+     "options": [
+      "去餐廳吃飯",
+      "自己熱菜吃",
+      "等她回家一起吃",
+      "買菜"
+     ],
+     "answer": 1,
+     "explain_vi": "冰箱裡有菜，你自己熱一下就可以吃."
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "level": 2,
+   "type": "notice",
+   "title_vi": "Thông báo của trường",
+   "zh": "同學們注意：\n下週三下午學校要舉行運動會，所以下午的課都取消。早上的課照常上。請大家穿運動服，一點半以前到操場集合。下雨的話，運動會改到下週五。",
+   "vi": "Các bạn chú ý: Chiều thứ Tư tuần sau trường tổ chức hội thao nên các tiết chiều đều hủy. Buổi sáng học bình thường. Mọi người mặc đồ thể thao, tập trung ở sân trước 1 giờ rưỡi. Nếu mưa, hội thao dời sang thứ Sáu tuần sau.",
+   "questions": [
+    {
+     "q": "下週三早上要上課嗎？",
+     "options": [
+      "要",
+      "不要",
+      "只有一點半以後要",
+      "要看天氣"
+     ],
+     "answer": 0,
+     "explain_vi": "早上的課照常上 = học bình thường."
+    },
+    {
+     "q": "如果下週三下雨，會怎麼樣？",
+     "options": [
+      "運動會取消",
+      "運動會在教室舉行",
+      "運動會改到星期五",
+      "大家在家休息一天"
+     ],
+     "answer": 2,
+     "explain_vi": "下雨的話，運動會改到下週五."
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "level": 2,
+   "type": "ad",
+   "title_vi": "Tuyển nhân viên làm thêm",
+   "zh": "徵工讀生\n工作地點：火車站旁邊的早餐店\n時間：週末早上六點到十點\n薪水：一小時一百九十元\n會說台語的人優先。有興趣請打電話給王先生：0912-345-678",
+   "vi": "Tuyển sinh viên làm thêm. Nơi làm: quán ăn sáng cạnh ga tàu. Thời gian: sáng cuối tuần 6–10 giờ. Lương: 190 đồng/giờ. Ưu tiên người nói được tiếng Đài. Ai quan tâm gọi cho anh Vương.",
+   "questions": [
+    {
+     "q": "這個工作一天可以賺多少錢？",
+     "options": [
+      "一百九十元",
+      "三百八十元",
+      "七百六十元",
+      "一千九百元"
+     ],
+     "answer": 2,
+     "explain_vi": "6 giờ → 10 giờ = 4 tiếng × 190 = 760 đồng."
+    },
+    {
+     "q": "什麼樣的人比較容易得到這個工作？",
+     "options": [
+      "住在火車站旁邊的人",
+      "會說台語的人",
+      "早上喜歡運動的人",
+      "會做早餐的人"
+     ],
+     "answer": 1,
+     "explain_vi": "會說台語的人優先 (ưu tiên)."
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "level": 2,
+   "type": "article",
+   "title_vi": "Đi chợ đêm",
+   "zh": "很多外國人來台灣，一定會去逛夜市。夜市裡有很多小吃，像臭豆腐、雞排、蚵仔煎，價錢都不貴。不過，週末的夜市人特別多，走路很擠。如果你不喜歡人多，最好平日晚上去。",
+   "vi": "Nhiều người nước ngoài đến Đài Loan nhất định sẽ đi dạo chợ đêm. Chợ đêm có nhiều món ăn vặt như đậu phụ thối, gà rán, trứng chiên hàu, giá đều không đắt. Nhưng cuối tuần chợ đêm đặc biệt đông, đi lại rất chen chúc. Nếu bạn không thích đông người, tốt nhất đi vào tối ngày thường.",
+   "questions": [
+    {
+     "q": "作者建議不喜歡人多的人怎麼做？",
+     "options": [
+      "不要去夜市",
+      "週末去夜市",
+      "平日晚上去夜市",
+      "早上去夜市"
+     ],
+     "answer": 2,
+     "explain_vi": "最好平日晚上去."
+    },
+    {
+     "q": "關於夜市的小吃，下面哪一個是對的？",
+     "options": [
+      "很貴",
+      "種類很少",
+      "價錢不貴",
+      "只有外國人吃"
+     ],
+     "answer": 2,
+     "explain_vi": "價錢都不貴."
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "level": 2,
+   "type": "message",
+   "title_vi": "Email xin nghỉ học",
+   "zh": "陳老師您好：\n我是一年二班的阮明。我昨天晚上開始發燒，今天早上去看醫生，醫生說我要在家休息兩天。所以今天和明天我不能去上課，很抱歉。我會請同學幫我拿上課的資料。\n阮明 敬上",
+   "vi": "Kính gửi cô Trần: Em là Nguyễn Minh lớp 1-2. Tối qua em bắt đầu sốt, sáng nay đi khám, bác sĩ nói em phải nghỉ ở nhà 2 ngày. Vì vậy hôm nay và ngày mai em không đi học được, em rất xin lỗi. Em sẽ nhờ bạn lấy tài liệu buổi học giúp.",
+   "questions": [
+    {
+     "q": "阮明為什麼寫這封信？",
+     "options": [
+      "想換班",
+      "要請病假",
+      "要問考試的事",
+      "要請同學吃飯"
+     ],
+     "answer": 1,
+     "explain_vi": "Bị sốt, bác sĩ bảo nghỉ 2 ngày → xin nghỉ ốm (請病假)."
+    },
+    {
+     "q": "阮明打算怎麼拿上課的資料？",
+     "options": [
+      "自己去學校拿",
+      "請老師寄給他",
+      "請同學幫忙",
+      "上網找"
+     ],
+     "answer": 2,
+     "explain_vi": "我會請同學幫我拿上課的資料."
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "level": 2,
+   "type": "schedule",
+   "title_vi": "Lịch tàu",
+   "zh": "台北→台中 自強號\n車次 112：08:10 出發，10:05 到\n車次 116：09:30 出發，11:40 到\n車次 120：10:00 出發，11:50 到\n※ 車次 116 每站都停。",
+   "vi": "Tàu Tự Cường Đài Bắc → Đài Trung. Chuyến 112: đi 8:10, đến 10:05. Chuyến 116: đi 9:30, đến 11:40. Chuyến 120: đi 10:00, đến 11:50. ※ Chuyến 116 dừng mọi ga.",
+   "questions": [
+    {
+     "q": "小林要在十二點以前到台中，而且想晚一點出發。他應該坐哪一班？",
+     "options": [
+      "112",
+      "116",
+      "120",
+      "都不行"
+     ],
+     "answer": 2,
+     "explain_vi": "120 đi muộn nhất (10:00) mà vẫn đến trước 12 giờ (11:50)."
+    },
+    {
+     "q": "為什麼 116 次比 120 次慢？",
+     "options": [
+      "因為它是普通車",
+      "因為它每站都停",
+      "因為它出發比較早",
+      "因為它的人比較多"
+     ],
+     "answer": 1,
+     "explain_vi": "車次 116 每站都停."
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "level": 2,
+   "type": "article",
+   "title_vi": "Bạn cùng phòng",
+   "zh": "我的室友是日本人，她非常愛乾淨，每天都打掃房間。我以前比較懶，東西常常亂放。跟她住了半年以後，我也習慣把房間整理好了。現在朋友來我們家，都說我們的房間很舒服。",
+   "vi": "Bạn cùng phòng của tôi là người Nhật, cô ấy rất sạch sẽ, ngày nào cũng dọn phòng. Trước đây tôi khá lười, đồ đạc hay để lung tung. Sống với cô ấy nửa năm, tôi cũng quen dọn phòng gọn gàng. Giờ bạn bè đến nhà đều nói phòng chúng tôi rất dễ chịu.",
+   "questions": [
+    {
+     "q": "作者有什麼改變？",
+     "options": [
+      "變得愛乾淨了",
+      "開始學日文了",
+      "搬家了",
+      "常常請朋友來"
+     ],
+     "answer": 0,
+     "explain_vi": "Trước lười, giờ 也習慣把房間整理好了."
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "level": 3,
+   "type": "article",
+   "title_vi": "Xe đạp công cộng",
+   "zh": "這幾年，城市裡騎公共自行車的人越來越多。只要有悠遊卡，就可以在路邊的站借車，前三十分鐘只要五元。很多上班族騎車到捷運站，再坐捷運去公司，不但省錢，也可以運動。不過，下班時間有些站常常沒有車可以借，這是大家最希望改善的地方。",
+   "vi": "Mấy năm nay, người đi xe đạp công cộng trong thành phố ngày càng nhiều. Chỉ cần có thẻ EasyCard là mượn xe ở trạm ven đường, 30 phút đầu chỉ 5 đồng. Nhiều người đi làm đạp xe đến ga MRT rồi đi MRT đến công ty, vừa tiết kiệm vừa vận động. Tuy nhiên, giờ tan làm một số trạm thường không còn xe để mượn, đây là điều mọi người mong được cải thiện nhất.",
+   "questions": [
+    {
+     "q": "根據文章，上班族為什麼喜歡騎公共自行車？",
+     "options": [
+      "因為公司很近",
+      "因為可以省錢又運動",
+      "因為捷運太擠",
+      "因為不用悠遊卡"
+     ],
+     "answer": 1,
+     "explain_vi": "不但省錢，也可以運動."
+    },
+    {
+     "q": "公共自行車現在最大的問題是什麼？",
+     "options": [
+      "太貴了",
+      "車子太舊",
+      "下班時間常借不到車",
+      "站太少，離捷運站太遠"
+     ],
+     "answer": 2,
+     "explain_vi": "下班時間有些站常常沒有車可以借."
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "level": 3,
+   "type": "notice",
+   "title_vi": "Quy định phòng gym",
+   "zh": "健身房使用規定\n一、第一次使用的人，請先到櫃臺填資料，並參加十五分鐘的說明。\n二、請穿運動鞋，不可以穿拖鞋。\n三、每台機器最多使用三十分鐘，有人在等的時候，請讓給別人。\n四、用完機器以後，請用毛巾擦乾淨。",
+   "vi": "Quy định phòng tập: 1. Người dùng lần đầu điền thông tin ở quầy và tham gia buổi hướng dẫn 15 phút. 2. Mang giày thể thao, không đi dép lê. 3. Mỗi máy dùng tối đa 30 phút, khi có người chờ hãy nhường. 4. Dùng xong hãy lau sạch máy bằng khăn.",
+   "questions": [
+    {
+     "q": "第一次去這家健身房，要先做什麼？",
+     "options": [
+      "付一個月的錢",
+      "買運動鞋",
+      "填資料並聽說明",
+      "擦機器"
+     ],
+     "answer": 2,
+     "explain_vi": "Điều 1: 先到櫃臺填資料，並參加十五分鐘的說明."
+    },
+    {
+     "q": "下面哪一個行為是不可以的？",
+     "options": [
+      "用完機器擦乾淨",
+      "穿拖鞋運動",
+      "用一台機器二十分鐘",
+      "有人等的時候讓給別人"
+     ],
+     "answer": 1,
+     "explain_vi": "不可以穿拖鞋."
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "level": 3,
+   "type": "article",
+   "title_vi": "Thói quen ngủ muộn",
+   "zh": "調查發現，台灣的高中生平均每天只睡六個半小時，比醫生建議的八小時少很多。很多學生白天上課，晚上還要補習，回家以後又想玩手機，所以常常熬夜。睡不夠不只會影響上課的精神，時間久了，身體也容易出問題。醫生建議，睡覺前一個小時最好不要看手機。",
+   "vi": "Khảo sát cho thấy học sinh cấp 3 ở Đài Loan trung bình mỗi ngày chỉ ngủ 6 tiếng rưỡi, ít hơn nhiều so với 8 tiếng bác sĩ khuyên. Nhiều học sinh ban ngày đi học, tối còn học thêm, về nhà lại muốn chơi điện thoại nên hay thức khuya. Ngủ không đủ không chỉ ảnh hưởng tinh thần lúc học mà lâu dần cơ thể cũng dễ có vấn đề. Bác sĩ khuyên một tiếng trước khi ngủ tốt nhất đừng xem điện thoại.",
+   "questions": [
+    {
+     "q": "高中生平均比醫生建議的少睡多久？",
+     "options": [
+      "半小時",
+      "一個小時",
+      "一個半小時",
+      "兩個小時"
+     ],
+     "answer": 2,
+     "explain_vi": "8 − 6,5 = 1,5 tiếng."
+    },
+    {
+     "q": "下面哪一個不是學生熬夜的原因？",
+     "options": [
+      "晚上要補習",
+      "想玩手機",
+      "白天要上課",
+      "喜歡早上運動"
+     ],
+     "answer": 3,
+     "explain_vi": "Bài không nhắc đến 早上運動."
+    },
+    {
+     "q": "醫生的建議是什麼？",
+     "options": [
+      "每天睡六個小時",
+      "睡前一小時不看手機",
+      "不要去補習",
+      "白天多喝咖啡"
+     ],
+     "answer": 1,
+     "explain_vi": "睡覺前一個小時最好不要看手機."
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "level": 3,
+   "type": "message",
+   "title_vi": "Thư xin lỗi khách",
+   "zh": "王小姐您好：\n您上週在我們網站訂的外套，因為倉庫的問題，寄送時間要延後五天，非常抱歉。如果您不想等，可以取消訂單，我們會在三天內把錢退回您的信用卡。如果您願意等，我們會送您一張一百元的折價券。\n快樂購客服中心",
+   "vi": "Chào chị Vương: Chiếc áo khoác chị đặt trên trang web tuần trước, do vấn đề kho, thời gian gửi phải lùi 5 ngày, rất xin lỗi. Nếu chị không muốn chờ có thể hủy đơn, chúng tôi sẽ hoàn tiền vào thẻ tín dụng trong 3 ngày. Nếu chị đồng ý chờ, chúng tôi tặng một phiếu giảm giá 100 đồng.",
+   "questions": [
+    {
+     "q": "這封信的主要目的是什麼？",
+     "options": [
+      "介紹新的外套",
+      "說明東西會晚到",
+      "請王小姐付錢",
+      "邀請王小姐參加活動"
+     ],
+     "answer": 1,
+     "explain_vi": "寄送時間要延後五天 → báo hàng đến muộn."
+    },
+    {
+     "q": "如果王小姐願意等，她會得到什麼？",
+     "options": [
+      "一件新外套",
+      "退錢",
+      "一張折價券",
+      "免費寄送"
+     ],
+     "answer": 2,
+     "explain_vi": "我們會送您一張一百元的折價券."
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "level": 3,
+   "type": "article",
+   "title_vi": "Rác và tái chế",
+   "zh": "在台灣，垃圾車每天晚上會在固定的時間到每條街，大家要自己拿垃圾下樓倒。垃圾一定要分類：一般垃圾、廚餘和資源回收要分開。剛來台灣的外國人常常覺得很麻煩，可是習慣以後，就會發現這樣做可以減少很多污染。",
+   "vi": "Ở Đài Loan, xe rác mỗi tối đến từng con phố vào giờ cố định, mọi người phải tự mang rác xuống đổ. Rác nhất định phải phân loại: rác thường, rác thức ăn và đồ tái chế phải tách riêng. Người nước ngoài mới đến thường thấy phiền, nhưng quen rồi sẽ thấy làm vậy giảm được nhiều ô nhiễm.",
+   "questions": [
+    {
+     "q": "在台灣，怎麼倒垃圾？",
+     "options": [
+      "把垃圾放在門口",
+      "等垃圾車來，自己拿下去倒",
+      "打電話請人來拿",
+      "每個週末拿到公園"
+     ],
+     "answer": 1,
+     "explain_vi": "垃圾車…到每條街，大家要自己拿垃圾下樓倒."
+    },
+    {
+     "q": "作者對垃圾分類的看法是什麼？",
+     "options": [
+      "太麻煩，不應該做",
+      "只有外國人要做",
+      "一開始麻煩，但對環境好",
+      "只有廚餘要分開"
+     ],
+     "answer": 2,
+     "explain_vi": "習慣以後…可以減少很多污染."
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "level": 3,
+   "type": "dialogue",
+   "title_vi": "Đặt bàn nhà hàng",
+   "zh": "客人：你好，我想訂這個星期六晚上的位子，四個人。\n店員：星期六晚上七點以後都滿了，六點可以嗎？\n客人：六點太早了，我朋友下班來不及。星期天呢？\n店員：星期天七點還有位子。\n客人：好，那就星期天七點。",
+   "vi": "Khách: Chào bạn, tôi muốn đặt chỗ tối thứ Bảy này, 4 người. NV: Tối thứ Bảy sau 7 giờ đều kín rồi, 6 giờ được không? Khách: 6 giờ sớm quá, bạn tôi tan làm không kịp. Chủ nhật thì sao? NV: Chủ nhật 7 giờ còn chỗ. Khách: Được, vậy Chủ nhật 7 giờ.",
+   "questions": [
+    {
+     "q": "客人最後訂了什麼時候？",
+     "options": [
+      "星期六六點",
+      "星期六七點",
+      "星期天六點",
+      "星期天七點"
+     ],
+     "answer": 3,
+     "explain_vi": "那就星期天七點."
+    },
+    {
+     "q": "客人為什麼不要星期六六點？",
+     "options": [
+      "餐廳沒有位子",
+      "朋友下班來不及",
+      "太晚了",
+      "人太多"
+     ],
+     "answer": 1,
+     "explain_vi": "我朋友下班來不及."
+    }
+   ]
+  },
+  {
+   "id": "r19",
+   "level": 3,
+   "type": "article",
+   "title_vi": "Học tiếng Trung qua phim",
+   "zh": "我學中文的時候，除了上課以外，最喜歡看台灣的電視劇。一開始我一定要看中文字幕，後來慢慢地只看字幕不看翻譯，現在有時候連字幕都不用看了。我覺得看電視劇最大的好處是可以學到很多課本裡沒有的說法，例如「傻眼」、「超扯」這種年輕人常說的話。",
+   "vi": "Khi học tiếng Trung, ngoài lên lớp, tôi thích nhất là xem phim truyền hình Đài Loan. Lúc đầu nhất định phải xem phụ đề tiếng Trung, sau dần chỉ xem phụ đề không xem bản dịch, giờ có lúc không cần xem cả phụ đề. Tôi thấy lợi ích lớn nhất của xem phim là học được nhiều cách nói không có trong sách, ví dụ những câu giới trẻ hay nói như 傻眼 (sững sờ), 超扯 (vô lý hết sức).",
+   "questions": [
+    {
+     "q": "作者看電視劇的方法有什麼變化？",
+     "options": [
+      "從看翻譯到不看字幕",
+      "從不看字幕到看翻譯",
+      "一直都看英文字幕",
+      "只看沒有字幕的"
+     ],
+     "answer": 0,
+     "explain_vi": "Từ phải xem phụ đề → chỉ xem phụ đề không dịch → có lúc không cần phụ đề."
+    },
+    {
+     "q": "作者認為看電視劇最大的好處是什麼？",
+     "options": [
+      "可以休息",
+      "可以學到課本裡沒有的說法",
+      "可以認識朋友",
+      "可以準備考試"
+     ],
+     "answer": 1,
+     "explain_vi": "最大的好處是可以學到很多課本裡沒有的說法."
+    }
+   ]
+  },
+  {
+   "id": "r20",
+   "level": 4,
+   "type": "article",
+   "title_vi": "Cửa hàng tiện lợi",
+   "zh": "台灣的便利商店密度是全世界最高的地區之一，平均不到兩千人就有一家。便利商店除了賣東西以外，還可以繳費、寄包裹、買高鐵票、影印，甚至可以領網購的商品。對很多上班族來說，便利商店已經不只是商店，而是生活中不能缺少的一部分。不過也有人擔心，便利商店太多，傳統的小雜貨店就越來越難生存了。",
+   "vi": "Mật độ cửa hàng tiện lợi ở Đài Loan thuộc hàng cao nhất thế giới, trung bình chưa đến 2.000 người đã có một cửa hàng. Ngoài bán hàng còn có thể nộp phí, gửi bưu kiện, mua vé tàu cao tốc, photo, thậm chí nhận hàng mua online. Với nhiều người đi làm, cửa hàng tiện lợi không chỉ là cửa hàng mà là một phần không thể thiếu của cuộc sống. Nhưng cũng có người lo cửa hàng tiện lợi quá nhiều thì các tiệm tạp hóa truyền thống ngày càng khó tồn tại.",
+   "questions": [
+    {
+     "q": "根據文章，下面哪一件事不能在便利商店做？",
+     "options": [
+      "繳費",
+      "寄包裹",
+      "看醫生",
+      "領網購的東西"
+     ],
+     "answer": 2,
+     "explain_vi": "Bài không nhắc đến khám bệnh."
+    },
+    {
+     "q": "有些人擔心什麼？",
+     "options": [
+      "便利商店東西太貴",
+      "傳統小店越來越難生存",
+      "上班族沒有時間",
+      "高鐵票買不到"
+     ],
+     "answer": 1,
+     "explain_vi": "傳統的小雜貨店就越來越難生存了."
+    },
+    {
+     "q": "「不能缺少」的意思最接近哪一個？",
+     "options": [
+      "很少用",
+      "一定需要",
+      "不太重要",
+      "常常不夠"
+     ],
+     "answer": 1,
+     "explain_vi": "不能缺少 = không thể thiếu = 一定需要."
+    }
+   ]
+  },
+  {
+   "id": "r21",
+   "level": 4,
+   "type": "article",
+   "title_vi": "Làm việc từ xa",
+   "zh": "疫情以後，越來越多公司讓員工在家工作。贊成的人認為，在家工作可以省下通勤的時間，也比較有彈性；反對的人則覺得，同事之間的溝通變少了，而且工作和生活很難分開。一份調查顯示，大部分的員工希望一個星期在家工作兩到三天，其他時間進公司，這樣兩種好處都能得到。",
+   "vi": "Sau dịch, ngày càng nhiều công ty cho nhân viên làm việc ở nhà. Người ủng hộ cho rằng làm ở nhà tiết kiệm thời gian đi lại, linh hoạt hơn; người phản đối lại thấy giao tiếp giữa đồng nghiệp ít đi, công việc và cuộc sống khó tách bạch. Một khảo sát cho thấy phần lớn nhân viên muốn mỗi tuần làm ở nhà 2–3 ngày, thời gian còn lại lên công ty, như vậy có được cả hai lợi ích.",
+   "questions": [
+    {
+     "q": "反對在家工作的人有什麼看法？",
+     "options": [
+      "通勤時間太長",
+      "跟同事溝通變少",
+      "薪水變少",
+      "比較有彈性"
+     ],
+     "answer": 1,
+     "explain_vi": "同事之間的溝通變少了."
+    },
+    {
+     "q": "大部分的員工希望怎麼樣？",
+     "options": [
+      "每天在家工作",
+      "每天進公司",
+      "一部分時間在家，一部分時間進公司",
+      "換一家公司"
+     ],
+     "answer": 2,
+     "explain_vi": "一個星期在家工作兩到三天，其他時間進公司."
+    }
+   ]
+  },
+  {
+   "id": "r22",
+   "level": 4,
+   "type": "notice",
+   "title_vi": "Thông báo học bổng",
+   "zh": "外籍生獎學金申請說明\n申請資格：在本校就讀滿一學期、上學期平均成績八十分以上、沒有在校外工作者。\n申請方式：請於三月三十一日前將申請表、成績單及一封中文自我介紹（五百字以內）交到國際事務處。\n名額：十名，每人每月新台幣五千元，共六個月。",
+   "vi": "Hướng dẫn xin học bổng cho sinh viên nước ngoài. Điều kiện: đã học tại trường đủ một học kỳ, điểm trung bình học kỳ trước từ 80 trở lên, không làm việc ngoài trường. Cách nộp: trước 31/3 nộp đơn, bảng điểm và một bài tự giới thiệu bằng tiếng Trung (trong 500 chữ) đến Phòng Quốc tế. Số suất: 10, mỗi người 5.000 Đài tệ/tháng, trong 6 tháng.",
+   "questions": [
+    {
+     "q": "下面哪一位同學可以申請？",
+     "options": [
+      "剛入學一個月的小李",
+      "上學期平均七十五分的小王",
+      "在學校讀了一年、平均八十五分、沒打工的小陳",
+      "每天晚上在餐廳打工的小林"
+     ],
+     "answer": 2,
+     "explain_vi": "Phải đủ 1 học kỳ, ≥80 điểm, không làm ngoài trường → chỉ 小陳."
+    },
+    {
+     "q": "得到獎學金的人一共可以拿多少錢？",
+     "options": [
+      "五千元",
+      "三萬元",
+      "五萬元",
+      "六萬元"
+     ],
+     "answer": 1,
+     "explain_vi": "5.000 × 6 tháng = 30.000."
+    },
+    {
+     "q": "申請的時候不需要交什麼？",
+     "options": [
+      "申請表",
+      "成績單",
+      "自我介紹",
+      "推薦信"
+     ],
+     "answer": 3,
+     "explain_vi": "Không yêu cầu thư giới thiệu (推薦信)."
+    }
+   ]
+  },
+  {
+   "id": "r23",
+   "level": 4,
+   "type": "article",
+   "title_vi": "Người cao tuổi",
+   "zh": "台灣已經進入高齡社會，六十五歲以上的人口超過總人口的百分之十七。政府鼓勵老人多參加社區活動，例如唱歌、跳舞、上電腦課，讓他們不但身體健康，也不會覺得孤單。有些社區還請年輕人當志工，教老人用手機跟家人視訊，結果老人和年輕人都覺得收穫很多。",
+   "vi": "Đài Loan đã bước vào xã hội già, dân số trên 65 tuổi vượt 17% tổng dân số. Chính phủ khuyến khích người già tham gia hoạt động cộng đồng như hát, nhảy, học máy tính, để họ không chỉ khỏe mạnh mà còn không thấy cô đơn. Một số cộng đồng còn mời người trẻ làm tình nguyện viên dạy người già dùng điện thoại gọi video với gia đình, kết quả cả người già và người trẻ đều thấy thu được nhiều.",
+   "questions": [
+    {
+     "q": "政府為什麼鼓勵老人參加社區活動？",
+     "options": [
+      "讓老人賺錢",
+      "讓老人健康又不孤單",
+      "讓年輕人有工作",
+      "讓老人學外語"
+     ],
+     "answer": 1,
+     "explain_vi": "不但身體健康，也不會覺得孤單."
+    },
+    {
+     "q": "年輕志工教老人做什麼？",
+     "options": [
+      "唱歌",
+      "用手機視訊",
+      "做飯",
+      "跳舞"
+     ],
+     "answer": 1,
+     "explain_vi": "教老人用手機跟家人視訊."
+    }
+   ]
+  },
+  {
+   "id": "r24",
+   "level": 4,
+   "type": "dialogue",
+   "title_vi": "Thảo luận đi du lịch",
+   "zh": "男：連假我們去花蓮好不好？聽說那裡風景很漂亮。\n女：好是好，可是連假火車票一定很難買，開車又會塞車。\n男：那我們提早一天出發，星期四晚上就走。\n女：我星期五要上班，請假恐怕不行。要不然我們等連假結束以後再去，人比較少。\n男：也對，那就下下個週末吧。",
+   "vi": "Nam: Kỳ nghỉ dài mình đi Hoa Liên được không? Nghe nói phong cảnh đẹp lắm. Nữ: Hay thì hay, nhưng nghỉ dài vé tàu chắc khó mua, lái xe lại kẹt. Nam: Vậy mình đi sớm một ngày, tối thứ Năm đi luôn. Nữ: Thứ Sáu em phải làm, xin nghỉ e là không được. Hay là đợi hết kỳ nghỉ rồi đi, ít người hơn. Nam: Cũng đúng, vậy cuối tuần sau nữa nhé.",
+   "questions": [
+    {
+     "q": "女的為什麼不能星期四晚上出發？",
+     "options": [
+      "火車票買不到",
+      "星期五要上班",
+      "她不想去花蓮",
+      "她要開車"
+     ],
+     "answer": 1,
+     "explain_vi": "我星期五要上班，請假恐怕不行."
+    },
+    {
+     "q": "他們最後決定怎麼做？",
+     "options": [
+      "連假去花蓮",
+      "星期四晚上出發",
+      "連假以後再去",
+      "不去了"
+     ],
+     "answer": 2,
+     "explain_vi": "等連假結束以後再去 → 下下個週末."
+    }
+   ]
+  },
+  {
+   "id": "r25",
+   "level": 5,
+   "type": "article",
+   "title_vi": "Lối sống tối giản",
+   "zh": "近年來，「極簡生活」在年輕人之間越來越流行。所謂極簡，並不是什麼都不買，而是只留下真正需要和喜愛的東西。支持者認為，東西少了，打掃的時間跟著減少，心情也比較輕鬆，還能把錢花在旅行或學習上。然而，也有人批評，極簡生活常常被商人拿來當作賣「設計感商品」的理由，反而讓人買得更多。由此可見，重要的不是形式，而是能不能想清楚自己真正需要什麼。",
+   "vi": "Những năm gần đây, \"sống tối giản\" ngày càng phổ biến trong giới trẻ. Tối giản không phải là không mua gì, mà là chỉ giữ lại những thứ thật sự cần và yêu thích. Người ủng hộ cho rằng đồ ít đi thì thời gian dọn dẹp giảm theo, tâm trạng cũng nhẹ nhõm hơn, còn có thể dùng tiền cho du lịch hay học tập. Tuy nhiên cũng có người phê phán rằng lối sống tối giản thường bị thương nhân lấy làm lý do bán \"sản phẩm có thiết kế\", ngược lại khiến người ta mua nhiều hơn. Từ đó có thể thấy, quan trọng không phải là hình thức mà là có nghĩ rõ được mình thật sự cần gì hay không.",
+   "questions": [
+    {
+     "q": "根據文章，「極簡生活」是什麼意思？",
+     "options": [
+      "什麼東西都不買",
+      "只買便宜的東西",
+      "只留下需要和喜愛的東西",
+      "只買有設計感的東西"
+     ],
+     "answer": 2,
+     "explain_vi": "只留下真正需要和喜愛的東西."
+    },
+    {
+     "q": "批評的人認為極簡生活有什麼問題？",
+     "options": [
+      "讓人太節省",
+      "被商人利用，讓人買得更多",
+      "打掃時間變長",
+      "不能去旅行"
+     ],
+     "answer": 1,
+     "explain_vi": "被商人拿來當作…理由，反而讓人買得更多."
+    },
+    {
+     "q": "作者最後的看法是什麼？",
+     "options": [
+      "極簡生活不好",
+      "形式最重要",
+      "要想清楚自己真正需要什麼",
+      "應該多買設計商品"
+     ],
+     "answer": 2,
+     "explain_vi": "重要的不是形式，而是能不能想清楚自己真正需要什麼."
+    }
+   ]
+  },
+  {
+   "id": "r26",
+   "level": 5,
+   "type": "article",
+   "title_vi": "Lao động nước ngoài",
+   "zh": "目前在台灣工作的外籍移工已經超過七十萬人，主要來自印尼、越南、菲律賓和泰國。他們多半在工廠、建築工地或家庭中照顧老人，可以說是台灣經濟和社會不可缺少的力量。雖然近年來政府提高了對移工的保護，但是語言不通、工作時間過長等問題仍然存在。專家指出，如果雇主願意多一點溝通與尊重，許多誤會其實都可以避免。",
+   "vi": "Hiện số lao động di cư nước ngoài làm việc tại Đài Loan đã vượt 700.000 người, chủ yếu đến từ Indonesia, Việt Nam, Philippines và Thái Lan. Họ phần lớn làm ở nhà máy, công trường hoặc chăm sóc người già trong gia đình, có thể nói là lực lượng không thể thiếu của kinh tế và xã hội Đài Loan. Dù những năm gần đây chính phủ đã tăng cường bảo vệ, các vấn đề như bất đồng ngôn ngữ, giờ làm quá dài vẫn còn. Chuyên gia chỉ ra rằng nếu chủ thuê chịu giao tiếp và tôn trọng hơn, nhiều hiểu lầm thật ra có thể tránh được.",
+   "questions": [
+    {
+     "q": "根據文章，移工大多做什麼工作？",
+     "options": [
+      "在學校教書",
+      "在工廠、工地或照顧老人",
+      "在銀行工作",
+      "開計程車"
+     ],
+     "answer": 1,
+     "explain_vi": "多半在工廠、建築工地或家庭中照顧老人."
+    },
+    {
+     "q": "專家認為怎麼樣可以避免誤會？",
+     "options": [
+      "移工多加班",
+      "政府不要管",
+      "雇主多溝通和尊重",
+      "移工回國"
+     ],
+     "answer": 2,
+     "explain_vi": "如果雇主願意多一點溝通與尊重."
+    },
+    {
+     "q": "「仍然存在」的意思是什麼？",
+     "options": [
+      "已經沒有了",
+      "還是有",
+      "越來越少",
+      "剛剛開始"
+     ],
+     "answer": 1,
+     "explain_vi": "仍然 = vẫn; 存在 = tồn tại → vẫn còn."
+    }
+   ]
+  },
+  {
+   "id": "r27",
+   "level": 5,
+   "type": "article",
+   "title_vi": "Thức ăn và khí hậu",
+   "zh": "有研究指出，全球大約四分之一的溫室氣體來自食物的生產。其中，牛肉造成的影響特別大，生產一公斤牛肉所排放的氣體，大約是生產一公斤豆類的三十倍。因此，有些學校開始推動「週一無肉日」，希望學生一個星期至少有一天吃素。不過，研究人員也提醒，減少浪費食物同樣重要，因為被丟掉的食物，生產時所用的能源也都白費了。",
+   "vi": "Có nghiên cứu chỉ ra khoảng 1/4 khí nhà kính toàn cầu đến từ sản xuất thực phẩm. Trong đó thịt bò ảnh hưởng đặc biệt lớn: khí thải để sản xuất 1 kg thịt bò gấp khoảng 30 lần 1 kg đậu. Vì vậy một số trường bắt đầu thúc đẩy \"Thứ Hai không thịt\", mong học sinh mỗi tuần ít nhất một ngày ăn chay. Tuy nhiên các nhà nghiên cứu cũng nhắc rằng giảm lãng phí thực phẩm cũng quan trọng như vậy, vì thức ăn bị vứt đi thì năng lượng dùng để sản xuất cũng phí hoài.",
+   "questions": [
+    {
+     "q": "「週一無肉日」的目的是什麼？",
+     "options": [
+      "讓學生多吃牛肉",
+      "減少溫室氣體",
+      "讓學校省錢",
+      "讓學生減肥"
+     ],
+     "answer": 1,
+     "explain_vi": "Ăn chay giảm khí nhà kính do sản xuất thịt."
+    },
+    {
+     "q": "研究人員還提醒大家什麼？",
+     "options": [
+      "多吃豆類",
+      "不要浪費食物",
+      "少用能源做飯",
+      "週末也要吃素"
+     ],
+     "answer": 1,
+     "explain_vi": "減少浪費食物同樣重要."
+    }
+   ]
+  },
+  {
+   "id": "r28",
+   "level": 5,
+   "type": "article",
+   "title_vi": "Thư bạn đọc",
+   "zh": "編輯先生您好：\n我住的巷子最近開了一家二十四小時的娛樂場所，每天半夜都有客人在門口大聲聊天、抽菸，機車的聲音更是吵得讓人睡不著。我已經跟店家反映過好幾次，對方雖然每次都說會改善，情況卻一點也沒有好轉。我希望相關單位能出面處理，讓附近的居民能過正常的生活。\n一位失眠的讀者",
+   "vi": "Thưa ban biên tập: Con hẻm tôi ở gần đây mở một cơ sở giải trí 24 giờ, đêm nào cũng có khách đứng trước cửa nói chuyện to, hút thuốc, tiếng xe máy lại càng ồn đến mức không ngủ được. Tôi đã phản ánh với chủ quán nhiều lần, họ dù lần nào cũng nói sẽ cải thiện nhưng tình hình chẳng khá hơn chút nào. Tôi mong cơ quan liên quan ra mặt xử lý, để cư dân gần đó được sống bình thường. — Một độc giả mất ngủ",
+   "questions": [
+    {
+     "q": "寫信的人為什麼不高興？",
+     "options": [
+      "店裡的東西太貴",
+      "晚上太吵，睡不著",
+      "店家不讓他進去",
+      "巷子太髒"
+     ],
+     "answer": 1,
+     "explain_vi": "吵得讓人睡不著."
+    },
+    {
+     "q": "店家對他的反映有什麼反應？",
+     "options": [
+      "完全不理他",
+      "說會改善，但沒有改變",
+      "馬上搬走了",
+      "請他喝咖啡"
+     ],
+     "answer": 1,
+     "explain_vi": "雖然每次都說會改善，情況卻一點也沒有好轉."
+    },
+    {
+     "q": "寫信的人希望誰來處理？",
+     "options": [
+      "他的鄰居",
+      "店裡的客人",
+      "相關單位",
+      "報社的編輯"
+     ],
+     "answer": 2,
+     "explain_vi": "我希望相關單位能出面處理."
+    }
+   ]
+  }
+ ],
+ "listen_items": [
+  {
+   "id": "k01",
+   "level": 1,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "請問，洗手間在哪裡？"
+    },
+    {
+     "speaker": "男",
+     "zh": "在二樓，電梯旁邊。"
+    }
+   ],
+   "q": "洗手間在哪裡？",
+   "options": [
+    "一樓",
+    "二樓電梯旁邊",
+    "電梯裡面"
+   ],
+   "answer": 1,
+   "explain_vi": "在二樓，電梯旁邊.",
+   "vi": "Nữ: Xin hỏi nhà vệ sinh ở đâu? Nam: Ở tầng 2, cạnh thang máy."
+  },
+  {
+   "id": "k02",
+   "level": 1,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "這件衣服多少錢？"
+    },
+    {
+     "speaker": "女",
+     "zh": "三百五十元，兩件六百元。"
+    }
+   ],
+   "q": "買兩件要多少錢？",
+   "options": [
+    "三百五十元",
+    "六百元",
+    "七百元"
+   ],
+   "answer": 1,
+   "explain_vi": "兩件六百元.",
+   "vi": "Nam: Cái áo này bao nhiêu? Nữ: 350 đồng, hai cái 600."
+  },
+  {
+   "id": "k03",
+   "level": 1,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "你明天幾點來？"
+    },
+    {
+     "speaker": "男",
+     "zh": "我九點有課，下課以後十一點左右到。"
+    }
+   ],
+   "q": "男的大概幾點到？",
+   "options": [
+    "九點",
+    "十點",
+    "十一點"
+   ],
+   "answer": 2,
+   "explain_vi": "下課以後十一點左右到.",
+   "vi": "Nữ: Mai mấy giờ bạn đến? Nam: 9 giờ tôi có tiết, tan học khoảng 11 giờ đến."
+  },
+  {
+   "id": "k04",
+   "level": 1,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "你要喝咖啡還是茶？"
+    },
+    {
+     "speaker": "女",
+     "zh": "我晚上喝咖啡會睡不著，給我一杯熱水就好。"
+    }
+   ],
+   "q": "女的要喝什麼？",
+   "options": [
+    "咖啡",
+    "茶",
+    "熱水"
+   ],
+   "answer": 2,
+   "explain_vi": "給我一杯熱水就好.",
+   "vi": "Nam: Bạn uống cà phê hay trà? Nữ: Buổi tối uống cà phê tôi sẽ mất ngủ, cho tôi cốc nước nóng là được."
+  },
+  {
+   "id": "k05",
+   "level": 2,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "我們搭計程車去吧。"
+    },
+    {
+     "speaker": "男",
+     "zh": "現在下班時間，一定塞車。坐捷運比較快。"
+    },
+    {
+     "speaker": "女",
+     "zh": "好吧，聽你的。"
+    }
+   ],
+   "q": "他們最後怎麼去？",
+   "options": [
+    "坐計程車",
+    "坐捷運",
+    "走路"
+   ],
+   "answer": 1,
+   "explain_vi": "Nữ đồng ý 聽你的 → đi MRT.",
+   "vi": "Nữ: Mình đi taxi đi. Nam: Giờ tan tầm chắc chắn kẹt xe, đi MRT nhanh hơn. Nữ: Được, nghe anh."
+  },
+  {
+   "id": "k06",
+   "level": 2,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "你怎麼了？臉色不太好。"
+    },
+    {
+     "speaker": "女",
+     "zh": "昨天晚上一直咳嗽，沒睡好。"
+    },
+    {
+     "speaker": "男",
+     "zh": "要不要先回家休息？"
+    }
+   ],
+   "q": "女的怎麼了？",
+   "options": [
+    "肚子痛",
+    "咳嗽沒睡好",
+    "太忙了"
+   ],
+   "answer": 1,
+   "explain_vi": "一直咳嗽，沒睡好.",
+   "vi": "Nam: Bạn sao vậy? Sắc mặt không tốt lắm. Nữ: Tối qua ho suốt, ngủ không ngon. Nam: Có muốn về nhà nghỉ trước không?"
+  },
+  {
+   "id": "k07",
+   "level": 2,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "這個週末要不要去爬山？"
+    },
+    {
+     "speaker": "男",
+     "zh": "天氣預報說週末會下大雨。"
+    },
+    {
+     "speaker": "女",
+     "zh": "那我們去看電影好了。"
+    }
+   ],
+   "q": "他們週末可能做什麼？",
+   "options": [
+    "爬山",
+    "看電影",
+    "在家睡覺"
+   ],
+   "answer": 1,
+   "explain_vi": "那我們去看電影好了.",
+   "vi": "Nữ: Cuối tuần đi leo núi không? Nam: Dự báo nói cuối tuần mưa to. Nữ: Vậy mình đi xem phim vậy."
+  },
+  {
+   "id": "k08",
+   "level": 2,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "老闆，這個手機殼可以便宜一點嗎？"
+    },
+    {
+     "speaker": "女",
+     "zh": "已經打八折了，不能再便宜了。不過我可以送你一張保護貼。"
+    }
+   ],
+   "q": "女的最後怎麼做？",
+   "options": [
+    "再打折",
+    "送東西",
+    "不賣了"
+   ],
+   "answer": 1,
+   "explain_vi": "送你一張保護貼.",
+   "vi": "Nam: Ông chủ, ốp điện thoại này bớt chút được không? Nữ: Đã giảm 20% rồi, không bớt nữa được. Nhưng tôi có thể tặng bạn một miếng dán màn hình."
+  },
+  {
+   "id": "k09",
+   "level": 3,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "你不是說今天要搬家嗎？怎麼還在這裡？"
+    },
+    {
+     "speaker": "男",
+     "zh": "房東說房子還沒打掃好，要我下星期再搬。"
+    }
+   ],
+   "q": "男的為什麼今天沒搬家？",
+   "options": [
+    "他不想搬",
+    "房子還沒打掃好",
+    "他找不到車"
+   ],
+   "answer": 1,
+   "explain_vi": "房子還沒打掃好.",
+   "vi": "Nữ: Không phải anh nói hôm nay chuyển nhà sao? Sao còn ở đây? Nam: Chủ nhà nói nhà chưa dọn xong, bảo tuần sau hãy chuyển."
+  },
+  {
+   "id": "k10",
+   "level": 3,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "聽說你應徵上那家公司了，恭喜！"
+    },
+    {
+     "speaker": "女",
+     "zh": "謝謝。不過薪水沒有我想的高，而且常常要加班，我還在考慮。"
+    }
+   ],
+   "q": "女的現在的想法是什麼？",
+   "options": [
+    "馬上去上班",
+    "還沒決定",
+    "已經拒絕了"
+   ],
+   "answer": 1,
+   "explain_vi": "我還在考慮 = vẫn đang cân nhắc.",
+   "vi": "Nam: Nghe nói bạn trúng tuyển công ty đó rồi, chúc mừng! Nữ: Cảm ơn. Nhưng lương không cao như tôi nghĩ, lại hay phải tăng ca, tôi vẫn đang cân nhắc."
+  },
+  {
+   "id": "k11",
+   "level": 3,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "各位旅客請注意，開往高雄的自強號因為前面的路段發生事故，將延後二十分鐘出發，造成不便，敬請見諒。"
+    }
+   ],
+   "q": "這班火車怎麼了？",
+   "options": [
+    "取消了",
+    "晚二十分鐘出發",
+    "提早出發"
+   ],
+   "answer": 1,
+   "explain_vi": "將延後二十分鐘出發.",
+   "vi": "Thông báo: Tàu Tự Cường đi Cao Hùng do đoạn đường phía trước xảy ra sự cố sẽ khởi hành muộn 20 phút, mong quý khách thông cảm."
+  },
+  {
+   "id": "k12",
+   "level": 3,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "我上個月在你們店買的吹風機壞了，可以換一台嗎？"
+    },
+    {
+     "speaker": "女",
+     "zh": "請問您有帶發票嗎？"
+    },
+    {
+     "speaker": "男",
+     "zh": "有，在這裡。"
+    },
+    {
+     "speaker": "女",
+     "zh": "好的，保固一年，我們免費幫您換新的。"
+    }
+   ],
+   "q": "男的最後可以怎麼樣？",
+   "options": [
+    "退錢",
+    "免費換新的",
+    "付錢修理"
+   ],
+   "answer": 1,
+   "explain_vi": "保固一年，我們免費幫您換新的.",
+   "vi": "Nam: Máy sấy tóc tôi mua ở cửa hàng tháng trước bị hỏng, đổi cái khác được không? Nữ: Anh có mang hóa đơn không? Nam: Có, đây. Nữ: Vâng, bảo hành một năm, chúng tôi đổi mới miễn phí cho anh."
+  },
+  {
+   "id": "k13",
+   "level": 3,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "你覺得這次考試難不難？"
+    },
+    {
+     "speaker": "男",
+     "zh": "聽力還好，閱讀的時間不夠，最後五題我都是用猜的。"
+    }
+   ],
+   "q": "男的覺得考試哪裡有問題？",
+   "options": [
+    "聽力太難",
+    "閱讀時間不夠",
+    "題目太少"
+   ],
+   "answer": 1,
+   "explain_vi": "閱讀的時間不夠.",
+   "vi": "Nữ: Bạn thấy kỳ thi lần này khó không? Nam: Nghe thì ổn, đọc không đủ thời gian, 5 câu cuối tôi toàn đoán."
+  },
+  {
+   "id": "k14",
+   "level": 4,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "明天的會議改到下午兩點，你那邊方便嗎？"
+    },
+    {
+     "speaker": "女",
+     "zh": "我兩點要去見客戶，恐怕來不及。可以改成三點半嗎？"
+    },
+    {
+     "speaker": "男",
+     "zh": "我問問經理再回覆你。"
+    }
+   ],
+   "q": "會議的時間現在確定了嗎？",
+   "options": [
+    "確定兩點",
+    "確定三點半",
+    "還沒確定"
+   ],
+   "answer": 2,
+   "explain_vi": "我問問經理再回覆你 → chưa chốt.",
+   "vi": "Nam: Cuộc họp mai đổi sang 2 giờ chiều, bên bạn tiện không? Nữ: 2 giờ tôi phải gặp khách, e là không kịp. Đổi thành 3 rưỡi được không? Nam: Tôi hỏi giám đốc rồi trả lời bạn."
+  },
+  {
+   "id": "k15",
+   "level": 4,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "你最近怎麼都不跟小王說話？"
+    },
+    {
+     "speaker": "男",
+     "zh": "上次他說我壞話，被我聽到了。"
+    },
+    {
+     "speaker": "女",
+     "zh": "會不會是誤會？他那天其實是在說另外一個人。"
+    }
+   ],
+   "q": "女的認為怎麼樣？",
+   "options": [
+    "小王真的說了壞話",
+    "可能是誤會",
+    "男的應該道歉"
+   ],
+   "answer": 1,
+   "explain_vi": "會不會是誤會？",
+   "vi": "Nữ: Dạo này sao anh không nói chuyện với Tiểu Vương? Nam: Lần trước cậu ấy nói xấu tôi, bị tôi nghe thấy. Nữ: Có khi nào là hiểu lầm? Hôm đó thật ra cậu ấy nói về người khác."
+  },
+  {
+   "id": "k16",
+   "level": 4,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "根據氣象局的資料，今年夏天的平均氣溫比去年高了零點八度，用電量也創下新高。專家建議民眾冷氣溫度設定在二十六度到二十八度之間，既舒服又省電。"
+    }
+   ],
+   "q": "專家建議冷氣開幾度？",
+   "options": [
+    "二十度以下",
+    "二十六到二十八度",
+    "三十度以上"
+   ],
+   "answer": 1,
+   "explain_vi": "二十六度到二十八度之間.",
+   "vi": "Theo số liệu Cục Khí tượng, nhiệt độ trung bình mùa hè năm nay cao hơn năm ngoái 0,8 độ, lượng điện dùng cũng lập kỷ lục. Chuyên gia khuyên người dân để điều hòa ở 26–28 độ, vừa dễ chịu vừa tiết kiệm điện."
+  },
+  {
+   "id": "k17",
+   "level": 4,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "我想報名游泳課，可是我怕水。"
+    },
+    {
+     "speaker": "男",
+     "zh": "我們的初級班就是給完全不會的人上的，第一堂課只是在淺水區練習呼吸，你不用擔心。"
+    }
+   ],
+   "q": "男的意思是什麼？",
+   "options": [
+    "女的不能報名",
+    "怕水的人也可以上初級班",
+    "第一堂課要去深水區"
+   ],
+   "answer": 1,
+   "explain_vi": "初級班就是給完全不會的人上的.",
+   "vi": "Nữ: Tôi muốn đăng ký học bơi nhưng tôi sợ nước. Nam: Lớp sơ cấp của chúng tôi dành cho người hoàn toàn không biết bơi, buổi đầu chỉ tập thở ở khu nước nông, bạn đừng lo."
+  },
+  {
+   "id": "k18",
+   "level": 5,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "你們公司今年的年終獎金發了嗎？"
+    },
+    {
+     "speaker": "女",
+     "zh": "別提了，老闆說今年景氣不好，只發一個月。"
+    },
+    {
+     "speaker": "男",
+     "zh": "一個月已經不錯了，我們公司連一毛都沒有。"
+    }
+   ],
+   "q": "男的公司的年終獎金怎麼樣？",
+   "options": [
+    "發了一個月",
+    "發了兩個月",
+    "完全沒有發"
+   ],
+   "answer": 2,
+   "explain_vi": "連一毛都沒有 = không có một xu.",
+   "vi": "Nam: Công ty bạn năm nay phát thưởng cuối năm chưa? Nữ: Đừng nhắc nữa, sếp nói năm nay kinh tế xấu, chỉ phát một tháng. Nam: Một tháng là khá rồi, công ty tôi đến một xu cũng không có."
+  },
+  {
+   "id": "k19",
+   "level": 5,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "要不是你提醒我，我差一點就忘了今天是繳房租的最後一天。"
+    },
+    {
+     "speaker": "男",
+     "zh": "你每個月都忘，乾脆設定自動轉帳算了。"
+    }
+   ],
+   "q": "男的建議女的做什麼？",
+   "options": [
+    "找新房子",
+    "設定自動轉帳",
+    "跟房東道歉"
+   ],
+   "answer": 1,
+   "explain_vi": "乾脆設定自動轉帳算了.",
+   "vi": "Nữ: Nếu không nhờ anh nhắc, tôi suýt quên hôm nay là hạn cuối nộp tiền nhà. Nam: Tháng nào bạn cũng quên, dứt khoát cài chuyển khoản tự động cho xong."
+  },
+  {
+   "id": "k20",
+   "level": 5,
+   "lines": [
+    {
+     "speaker": "男",
+     "zh": "這次的活動雖然來的人不如預期，但是參加者的回饋都相當正面。我認為下次只要提早宣傳，效果應該會更好。"
+    }
+   ],
+   "q": "說話的人認為這次活動怎麼樣？",
+   "options": [
+    "人很多，也很成功",
+    "人比想的少，但大家很滿意",
+    "完全失敗了"
+   ],
+   "answer": 1,
+   "explain_vi": "來的人不如預期，但是…回饋都相當正面.",
+   "vi": "Hoạt động lần này tuy số người đến không như dự kiến nhưng phản hồi của người tham gia đều khá tích cực. Tôi cho rằng lần sau chỉ cần quảng bá sớm hơn, hiệu quả sẽ tốt hơn."
+  },
+  {
+   "id": "k21",
+   "level": 5,
+   "lines": [
+    {
+     "speaker": "女",
+     "zh": "我原本打算畢業後直接工作，可是教授建議我先念研究所。"
+    },
+    {
+     "speaker": "男",
+     "zh": "那你自己的想法呢？"
+    },
+    {
+     "speaker": "女",
+     "zh": "說實話，我比較想先累積一點經驗，等確定自己的興趣再回學校。"
+    }
+   ],
+   "q": "女的自己比較想怎麼做？",
+   "options": [
+    "馬上念研究所",
+    "先工作累積經驗",
+    "出國留學"
+   ],
+   "answer": 1,
+   "explain_vi": "比較想先累積一點經驗.",
+   "vi": "Nữ: Ban đầu tôi định tốt nghiệp xong đi làm luôn, nhưng giáo sư khuyên tôi học cao học trước. Nam: Vậy ý bạn thì sao? Nữ: Nói thật, tôi muốn tích lũy chút kinh nghiệm trước, khi xác định được sở thích rồi mới quay lại trường."
+  }
+ ],
+ "speaking": [
+  {
+   "id": "s01",
+   "level": 1,
+   "zh": "你好，我叫阮明，我是越南人。",
+   "vi": "Xin chào, tôi tên Nguyễn Minh, tôi là người Việt Nam."
+  },
+  {
+   "id": "s02",
+   "level": 1,
+   "zh": "請問，這個多少錢？",
+   "vi": "Xin hỏi, cái này bao nhiêu tiền?"
+  },
+  {
+   "id": "s03",
+   "level": 1,
+   "zh": "我在台灣住了兩年多了。",
+   "vi": "Tôi đã sống ở Đài Loan hơn hai năm rồi."
+  },
+  {
+   "id": "s04",
+   "level": 1,
+   "zh": "不好意思，可以說慢一點嗎？",
+   "vi": "Xin lỗi, có thể nói chậm một chút không?"
+  },
+  {
+   "id": "s05",
+   "level": 1,
+   "zh": "我想要一杯微糖少冰的綠茶。",
+   "vi": "Tôi muốn một ly trà xanh ít đường ít đá."
+  },
+  {
+   "id": "s06",
+   "level": 2,
+   "zh": "我每天早上七點起床，七點半出門上學。",
+   "vi": "Mỗi sáng tôi dậy lúc 7 giờ, 7 rưỡi ra khỏi nhà đi học."
+  },
+  {
+   "id": "s07",
+   "level": 2,
+   "zh": "週末我常常跟朋友去夜市吃小吃。",
+   "vi": "Cuối tuần tôi hay cùng bạn đi chợ đêm ăn vặt."
+  },
+  {
+   "id": "s08",
+   "level": 2,
+   "zh": "這家餐廳的菜又便宜又好吃。",
+   "vi": "Món ở nhà hàng này vừa rẻ vừa ngon."
+  },
+  {
+   "id": "s09",
+   "level": 2,
+   "zh": "我昨天發燒了，所以沒去上課。",
+   "vi": "Hôm qua tôi bị sốt nên không đi học."
+  },
+  {
+   "id": "s10",
+   "level": 2,
+   "zh": "坐捷運比坐公車快一點。",
+   "vi": "Đi MRT nhanh hơn đi xe buýt một chút."
+  },
+  {
+   "id": "s11",
+   "level": 3,
+   "zh": "為了提高中文能力，我每天都練習聽力。",
+   "vi": "Để nâng cao năng lực tiếng Trung, ngày nào tôi cũng luyện nghe."
+  },
+  {
+   "id": "s12",
+   "level": 3,
+   "zh": "如果明天不下雨的話，我們就去爬山。",
+   "vi": "Nếu ngày mai không mưa thì chúng ta đi leo núi."
+  },
+  {
+   "id": "s13",
+   "level": 3,
+   "zh": "我把作業寫完了才去打工。",
+   "vi": "Tôi làm xong bài tập rồi mới đi làm thêm."
+  },
+  {
+   "id": "s14",
+   "level": 3,
+   "zh": "雖然工作很累，但是同事都很照顧我。",
+   "vi": "Tuy công việc rất mệt nhưng đồng nghiệp đều rất quan tâm tôi."
+  },
+  {
+   "id": "s15",
+   "level": 3,
+   "zh": "這次考試的成績比上次進步了很多。",
+   "vi": "Điểm thi lần này tiến bộ hơn lần trước rất nhiều."
+  },
+  {
+   "id": "s16",
+   "level": 4,
+   "zh": "恐怕不行，我那天已經有別的安排了。",
+   "vi": "E là không được, hôm đó tôi đã có kế hoạch khác rồi."
+  },
+  {
+   "id": "s17",
+   "level": 4,
+   "zh": "要不是你提醒我，我差一點就忘了。",
+   "vi": "Nếu không nhờ bạn nhắc, tôi suýt nữa thì quên."
+  },
+  {
+   "id": "s18",
+   "level": 4,
+   "zh": "不管多忙，我都會抽時間複習生詞。",
+   "vi": "Dù bận đến đâu tôi cũng dành thời gian ôn từ mới."
+  },
+  {
+   "id": "s19",
+   "level": 4,
+   "zh": "他不但會說中文，而且還會說台語。",
+   "vi": "Anh ấy không những nói được tiếng Trung mà còn nói được tiếng Đài."
+  },
+  {
+   "id": "s20",
+   "level": 4,
+   "zh": "我是去年九月來台灣念書的。",
+   "vi": "Tôi đến Đài Loan học vào tháng 9 năm ngoái."
+  },
+  {
+   "id": "s21",
+   "level": 5,
+   "zh": "我認為學語言最重要的是每天持續練習。",
+   "vi": "Tôi cho rằng học ngôn ngữ quan trọng nhất là luyện tập liên tục mỗi ngày."
+  },
+  {
+   "id": "s22",
+   "level": 5,
+   "zh": "與其抱怨環境，不如想辦法改變自己。",
+   "vi": "Thay vì phàn nàn môi trường, chi bằng tìm cách thay đổi bản thân."
+  },
+  {
+   "id": "s23",
+   "level": 5,
+   "zh": "隨著科技的發展，人們的生活越來越方便。",
+   "vi": "Cùng với sự phát triển của công nghệ, cuộc sống con người ngày càng tiện lợi."
+  },
+  {
+   "id": "s24",
+   "level": 5,
+   "zh": "由於颱風的關係，明天的活動取消了。",
+   "vi": "Do ảnh hưởng của bão, hoạt động ngày mai bị hủy."
+  }
+ ]
+}

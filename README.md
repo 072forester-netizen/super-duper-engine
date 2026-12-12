@@ -75,3 +75,9 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - Thanh điều hướng luôn nằm ở dưới. Trên máy tính, thanh này là một dải nổi ở giữa màn hình.
 - Thêm tab **設 Cài đặt** (`#/settings`), gom mọi thiết lập về một chỗ: sáng/tối, phông cảnh (núi vẽ / ảnh thật / tắt), bật/tắt pinyin, màu thanh điệu, tra từ, 4 thanh kéo (độ đục ô, độ mờ phông, cỡ nội dung, bề rộng), đồng bộ Gist, sao lưu và **Kiểm tra bản mới**. Mục Tiến độ chỉ còn số liệu học.
 - Điện thoại cũng có phông cảnh và ô trong suốt. Phông được vẽ bằng một lớp cố định (`body::before`), nên chạy được trên iPhone.
+
+## v1.12 (2026-12-12)
+- **Nghĩa tiếng Việt cho kho từ TOCFL**: `data/tbcl_vi.json` (khóa = `seq` trong `tbcl.json`) do Claude soạn cho 2.503 từ cấp 1–4 chưa có nghĩa. Hiện trong Kho từ (tìm được theo nghĩa), ô tra từ (ghi "nghĩa do Claude soạn") và thẻ ôn của từ thêm từ kho. Số phân nghĩa ("本1") và ghi chú "(變)" trong pinyin được bỏ khi hiển thị/tra.
+- **Đọc hiểu kiểu TOCFL** (`#/read`): `data/reading.json` → `passages` (28 bài, 60 câu, mức 1–5).
+- **Thi thử thích ứng** (`#/mock`): nghe (`listen_items`, phát 1 lần, 10 giây/câu) rồi đọc (giới hạn ~100 giây/câu). Chọn câu theo năng lực ước lượng (EAP, mô hình Rasch có đoán mò), điểm mỗi phần = 47 + 15θ (0–100). Kết quả lưu `S.mocks`, đồng bộ qua Gist.
+- **Luyện nói theo** (`#/speak`): 24 câu mẫu (`speaking`) hoặc câu tự nhập; nhận dạng giọng `zh-TW` (Web Speech API), so từng chữ (đúng chữ / cùng âm khác chữ / thiếu); ghi âm và nghe lại bằng MediaRecorder. Không chấm thanh điệu.
