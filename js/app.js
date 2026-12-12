@@ -46,7 +46,7 @@
 
   async function init() {
     try {
-      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log', 'tbcl', 'conjunctions', 'tbcl_vi', 'reading'];
+      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log', 'tbcl', 'conjunctions', 'tbcl_vi', 'reading', 'textbook'];
       let res;
       try {
         res = await Promise.all(names.map(loadJSON));
@@ -419,6 +419,7 @@
     closeSheet();
     if (examTimer) { clearInterval(examTimer); examTimer = null; }
     if (practiceCleanup) { practiceCleanup(); practiceCleanup = null; }
+    { const ap = document.getElementById('aud-pl'); if (ap) ap.pause(); }
     const h = location.hash.replace(/^#/, '') || '/';
     const [path, qs] = h.split('?');
     const q = new URLSearchParams(qs || '');
@@ -426,8 +427,8 @@
     const tab = parts[0] || 'home';
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
-    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen' }[tab] || tab)));
-    const views = { read: viewRead, mock: viewMock, speak: viewSpeak, settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
+    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen', book: 'vocab' }[tab] || tab)));
+    const views = { book: viewBook, read: viewRead, mock: viewMock, speak: viewSpeak, settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
     checkLevelUp();
@@ -670,6 +671,8 @@
       <p class="sub">${DATA.vocab.words.length} từ theo ${DATA.vocab.themes.length} chủ đề · ${esc(DATA.vocab.script)}. ${esc(DATA.vocab.pinyin_note)}</p>
       <a class="card row" href="#/bank" style="text-decoration:none;color:inherit;border-color:var(--accent)">
         <span class="grow"><b>Kho từ chính thức TOCFL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–4 · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">›</span></a>
+      <a class="card row" href="#/book" style="text-decoration:none;color:inherit;border-color:var(--accent)">
+        <span class="grow"><b>Giáo trình 當代中文課程</b><br><span class="note">Từ mới theo từng bài của quyển 2 và 3, có nghĩa tiếng Việt, học bằng thẻ, nghe file của sách</span></span><span class="go">›</span></a>
       <a class="card row" href="#/lookup" style="text-decoration:none;color:inherit">
         <span class="grow"><b>Tra từ · phân tích câu</b><br><span class="note">Dán câu bất kỳ để tách từ, xem pinyin, Hán Việt, nghĩa, cấp TOCFL. Hoặc bật nút 查 rồi chạm vào chữ ở bất cứ trang nào</span></span><span class="go">›</span></a>
       <div class="list">
@@ -1097,6 +1100,144 @@
 
   let examTimer = null;
   const EXAM_SECONDS = 10;
+  /* ---------- v1.13: Giáo trình 當代中文課程 ---------- */
+  const AudioDB = (() => {
+    let dbp = null;
+    const open = () => dbp || (dbp = new Promise((ok, bad) => {
+      const r = indexedDB.open('tocfl-audio', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('files');
+      r.onsuccess = () => ok(r.result); r.onerror = () => bad(r.error);
+    }));
+    const tx = async (mode, fn) => { const db = await open(); return new Promise((ok, bad) => { const t = db.transaction('files', mode); const st = t.objectStore('files'); const res = fn(st); t.oncomplete = () => ok(res && res.result !== undefined ? res.result : res); t.onerror = () => bad(t.error); }); };
+    return {
+      put: (k, blob) => tx('readwrite', (st) => st.put(blob, k)),
+      get: (k) => tx('readonly', (st) => st.get(k)),
+      keys: () => tx('readonly', (st) => st.getAllKeys()),
+      clear: (prefix) => open().then((db) => new Promise((ok) => { const t = db.transaction('files', 'readwrite'); const st = t.objectStore('files'); st.openCursor().onsuccess = (e) => { const c = e.target.result; if (!c) return; if (String(c.key).startsWith(prefix)) c.delete(); c.continue(); }; t.oncomplete = ok; }))
+    };
+  })();
+  let audioURL = null;
+  function tbId(hz) {
+    const own = DATA.vocab.words.find((w) => w.hanzi === hz);
+    return own ? own.id : 'b-' + hz;
+  }
+  function tbEnsure(w) {
+    const id = tbId(w.hz);
+    if (!S.items[id]) {
+      S.custom[id] = S.custom[id] || { hanzi: w.hz, pinyin: w.py, meaning_vi: w.vi, example_zh: '' };
+      S.items[id] = { id, kind: 'vocab', label: w.hz, status: 'chua_hoc', source: 'textbook', first_seen: null, last_seen: null, times_seen: 0,
+        wrong_count: 0, correct_streak: 0, srs_stage: 0, next_review: null, notes: [] };
+    } else if (S.custom[id] && !S.custom[id].meaning_vi) S.custom[id].meaning_vi = w.vi;
+    return id;
+  }
+  const tbStat = (ws) => ws.filter((w) => { const it = S.items[tbId(w.hz)]; return it && it.status !== 'chua_hoc'; }).length;
+  async function audioKeys(book) {
+    try { return (await AudioDB.keys()).filter((k) => String(k).startsWith(book + '/')).sort(); } catch (e) { return []; }
+  }
+  function viewBook(parts, q) {
+    const TB = DATA.textbook;
+    const bk = TB.books.find((b) => String(b.book) === parts[0]);
+    const ls = bk && bk.lessons.find((l) => String(l.n) === parts[1]);
+    if (ls) return viewLesson(bk, ls, q);
+    if (!bk) {
+      app.innerHTML = `<p><a href="#/vocab">‹ Từ vựng</a></p><h1>Giáo trình 當代中文課程</h1>
+        <p class="sub">${esc(TB.note_vi)}</p>
+        <div class="list">${TB.books.map((b) => {
+          const all = b.lessons.flatMap((l) => l.words);
+          return `<a class="card row" href="#/book/${b.book}" style="text-decoration:none;color:inherit"><span class="grow"><b class="zh">${esc(b.title)}</b><br><span class="note">${b.lessons.length} bài · ${all.length} từ · đã học ${tbStat(all)}</span></span><span class="go">›</span></a>`;
+        }).join('')}</div>
+        <p class="note">Quyển 1, 4, 5, 6 sẽ thêm sau.</p>`;
+      return;
+    }
+    app.innerHTML = `<p><a href="#/book">‹ Giáo trình</a></p><h1 class="zh">${esc(bk.title)}</h1>
+      <div class="list">${bk.lessons.map((l) => {
+        const n = tbStat(l.words);
+        return `<a class="card row" href="#/book/${bk.book}/${l.n}" style="text-decoration:none;color:inherit"><span class="grow"><b>Bài ${l.n} · <span class="zh">${esc(l.title_zh)}</span></b><br><span class="note">${esc(l.title_vi)} · ${l.words.length} từ</span></span>${n ? `<span class="badge ${n === l.words.length ? 'da_vung' : 'moi'}">${n}/${l.words.length}</span>` : '<span class="go">›</span>'}</a>`;
+      }).join('')}</div>
+      <h2>File nghe quyển ${bk.book}</h2>
+      <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>`;
+    drawAudioBox(bk.book);
+  }
+  async function drawAudioBox(book) {
+    const box = $('#aud-box');
+    if (!box) return;
+    const keys = await audioKeys(book);
+    box.innerHTML = `<p>${keys.length ? `Đã lưu <b>${keys.length}</b> file nghe trên máy này.` : 'Chưa có file nghe trên máy này.'}</p>
+      <p class="note">Chọn các file mp3 của quyển ${book} (ví dụ 01-01.mp3 … 12-09.mp3, giải nén file zip trước). File chỉ lưu trong trình duyệt của máy này, không tải lên mạng. Mỗi máy (điện thoại, máy tính) cần chọn một lần.</p>
+      <label class="btn">📂 Chọn file nghe<input type="file" id="aud-in" accept="audio/*,.mp3" multiple style="display:none"></label>
+      ${keys.length ? '<button class="btn small" id="aud-clear">Xóa file nghe đã lưu</button>' : ''}
+      <p class="note" id="aud-msg"></p>`;
+    $('#aud-in').addEventListener('change', async (e) => {
+      const fs = Array.from(e.target.files || []);
+      let ok = 0;
+      for (const f of fs) {
+        const m = f.name.match(/(\d{1,2})-(\d{1,2})\.mp3$/i);
+        if (!m) continue;
+        $('#aud-msg').textContent = 'Đang lưu ' + f.name + '…';
+        try { await AudioDB.put(book + '/' + m[1].padStart(2, '0') + '-' + m[2].padStart(2, '0'), f); ok++; } catch (err) { toast('Máy hết chỗ lưu hoặc trình duyệt chặn: ' + err.message); break; }
+      }
+      toast(ok ? 'Đã lưu ' + ok + ' file nghe' : 'Không thấy file dạng 01-01.mp3');
+      drawAudioBox(book);
+    });
+    const c = $('#aud-clear');
+    if (c) c.addEventListener('click', async () => { await AudioDB.clear(book + '/'); toast('Đã xóa'); drawAudioBox(book); });
+  }
+  function viewLesson(bk, ls, q) {
+    const ids = () => ls.words.map(tbEnsure);
+    if (q.get('cards')) {
+      const all = ids(); save();
+      const fresh = all.filter((id) => S.items[id].status === 'chua_hoc');
+      const n = Number(q.get('n')) || 0;
+      let deck = q.get('cards') === 'new' ? fresh : all;
+      if (n) deck = deck.slice(0, n);
+      if (!deck.length) { toast('Bài này bạn đã học hết từ mới rồi'); location.hash = '#/book/' + bk.book + '/' + ls.n; return; }
+      runDeck('Bài ' + ls.n + ' · ' + ls.title_zh, bk.title, deck, q.get('cards') === 'quiz' ? 'quiz' : 'learn', () => { if (q.get('cards') === 'new') markTask('new_vocab'); });
+      return;
+    }
+    const learned = tbStat(ls.words);
+    const dlg = [1, 2].map((d) => ls.words.filter((w) => w.d === d));
+    app.innerHTML = `<p><a href="#/book/${bk.book}">‹ ${esc(bk.title)}</a></p>
+      <h1>Bài ${ls.n} · <span class="zh">${esc(ls.title_zh)}</span></h1>
+      <p class="sub">${esc(ls.title_vi)} · ${ls.words.length} từ · đã học ${learned}</p>
+      <div class="btns">
+        <a class="btn primary" href="#/book/${bk.book}/${ls.n}?cards=new&n=10">Học 10 từ mới</a>
+        <a class="btn" href="#/book/${bk.book}/${ls.n}?cards=new">Học cả bài</a>
+        <a class="btn" href="#/book/${bk.book}/${ls.n}?cards=quiz">Kiểm tra cả bài</a>
+      </div>
+      <div class="card" id="aud-lesson"><p class="note">Đang tìm file nghe…</p></div>
+      ${dlg.map((ws, i) => ws.length ? `<h2>Hội thoại ${i + 1} · ${ws.length} từ</h2><div class="card">${ws.map((w) => {
+        const it = S.items[tbId(w.hz)];
+        const hv = Hanzi.guessHV(w.hz);
+        return `<div class="row space" style="padding:6px 0;border-bottom:1px solid var(--line);gap:6px;align-items:flex-start">
+          <span class="grow"><span class="note">${w.n}.</span> <span class="zh" style="font-size:22px">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span><br>
+          <span>${esc(w.vi)}</span>${hv ? ` <span class="note">· ${esc(hv)}</span>` : ''}</span>
+          ${it && it.status !== 'chua_hoc' ? `<span class="badge ${esc(it.status)}">${esc(stLabel(it.status))}</span>` : ''}
+          <button class="btn small" data-say="${esc(w.hz)}" aria-label="Nghe">🔊</button></div>`;
+      }).join('')}</div>` : '').join('')}
+      <p class="note">Nghĩa tiếng Việt do Claude viết theo nghĩa thường dùng; nếu sách dùng nghĩa khác, theo nghĩa trong sách.</p>`;
+    $$('[data-say]', app).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
+    (async () => {
+      const box = $('#aud-lesson');
+      const pre = bk.book + '/' + String(ls.n).padStart(2, '0') + '-';
+      const keys = (await audioKeys(bk.book)).filter((k) => k.startsWith(pre));
+      if (!box) return;
+      if (!keys.length) { box.innerHTML = `<p class="note">Chưa có file nghe của bài này trên máy. <a href="#/book/${bk.book}">Chọn file nghe quyển ${bk.book}</a></p>`; return; }
+      box.innerHTML = `<b>File nghe của sách</b><div class="btns">${keys.map((k) => `<button class="btn small" data-trk="${esc(k)}">▶ ${esc(k.split('/')[1])}</button>`).join('')}</div>
+        <audio id="aud-pl" controls style="width:100%;margin-top:6px;display:none"></audio>
+        <div class="row" style="gap:6px;flex-wrap:wrap"><span class="note">Tốc độ:</span>${[0.75, 0.9, 1].map((r) => `<button class="btn small" data-rate="${r}">${r}×</button>`).join('')}</div>`;
+      const pl = $('#aud-pl');
+      $$('[data-trk]', box).forEach((b) => b.addEventListener('click', async () => {
+        const blob = await AudioDB.get(b.dataset.trk);
+        if (!blob) return;
+        if (audioURL) URL.revokeObjectURL(audioURL);
+        audioURL = URL.createObjectURL(blob);
+        pl.src = audioURL; pl.style.display = ''; pl.play();
+        $$('[data-trk]', box).forEach((x) => x.classList.toggle('primary', x === b));
+      }));
+      $$('[data-rate]', box).forEach((b) => b.addEventListener('click', () => { pl.playbackRate = Number(b.dataset.rate); }));
+    })();
+  }
+
   /* ---------- v1.12: Đọc hiểu · Thi thử thích ứng · Luyện nói ---------- */
   const R_LV = { 1: 'A2', 2: 'A2+', 3: 'B1 · cấp 3', 4: 'B1+', 5: 'B2 · cấp 4' };
   const R_TYPE = { notice: 'Thông báo', message: 'Tin nhắn / thư', ad: 'Quảng cáo', schedule: 'Lịch / bảng', article: 'Bài viết', dialogue: 'Hội thoại' };
@@ -1770,7 +1911,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v1.12';
+  const APP_VERSION = 'v1.13';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

@@ -81,3 +81,8 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - **Đọc hiểu kiểu TOCFL** (`#/read`): `data/reading.json` → `passages` (28 bài, 60 câu, mức 1–5).
 - **Thi thử thích ứng** (`#/mock`): nghe (`listen_items`, phát 1 lần, 10 giây/câu) rồi đọc (giới hạn ~100 giây/câu). Chọn câu theo năng lực ước lượng (EAP, mô hình Rasch có đoán mò), điểm mỗi phần = 47 + 15θ (0–100). Kết quả lưu `S.mocks`, đồng bộ qua Gist.
 - **Luyện nói theo** (`#/speak`): 24 câu mẫu (`speaking`) hoặc câu tự nhập; nhận dạng giọng `zh-TW` (Web Speech API), so từng chữ (đúng chữ / cùng âm khác chữ / thiếu); ghi âm và nghe lại bằng MediaRecorder. Không chấm thanh điệu.
+
+## v1.13 (2026-12-13)
+- **Giáo trình 當代中文課程** (`#/book`): `data/textbook.json` = từ mới theo bài của quyển 2 (15 bài, 659 từ) và quyển 3 (12 bài, 850 từ), lấy từ bảng 生詞索引 cuối sách (chữ, pinyin, số bài-hội thoại-thứ tự). Nghĩa tiếng Việt do Claude viết. Không chép bài khóa.
+- Học theo bài bằng thẻ (`?cards=new|all|quiz`), từ được ghi vào sổ ôn với id `b-<chữ>` (chung với Kho từ) hoặc id của từ vựng web nếu trùng.
+- File nghe của sách: người học chọn file mp3 (dạng `02-01.mp3`) trên máy, lưu vào IndexedDB `tocfl-audio` (khóa `<quyển>/<bài>-<track>`), phát trong trang bài học, chỉnh tốc độ 0.75–1×. Không tải lên mạng.

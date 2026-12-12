@@ -126,6 +126,7 @@
       const vi = (DATA.tbcl_vi && DATA.tbcl_vi.meanings[r[0]]) || '';
       forms.forEach((f, i) => addWord(f, { pinyin: pys[i] || pys[0], level: r[3], meaning: vi, mSrc: 'claude' }));
     });
+    ((DATA.textbook && DATA.textbook.books) || []).forEach((b) => b.lessons.forEach((l) => l.words.forEach((w) => addWord(w.hz, { pinyin: w.py, meaning: w.vi, mSrc: 'claude' }))));
     DATA.listening.scripts.forEach((s) => {
       s.lines.forEach((l) => learnPair(l.zh, l.pinyin));
       s.questions.forEach((q) => learnPair(q.q, q.q_pinyin));
