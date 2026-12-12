@@ -56,3 +56,10 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - **Phím tắt trên máy tính:** 1–4 (hoặc A–D) chọn đáp án, Enter để kiểm tra hoặc sang câu tiếp (trong ô viết cũng dùng được, Shift+Enter để xuống dòng), Space lật thẻ, ← Quên, → Nhớ.
 - **Đồng bộ qua GitHub Gist:** vào Tiến độ, mục "Đồng bộ điện thoại và máy tính", dán token GitHub chỉ có quyền `gist`. Tiến độ được lưu vào một gist riêng tư (file `tocfl-progress.json`) và tự gộp giữa các máy: mỗi mục trong sổ lấy bản mới hơn, còn các ngày học được cộng dồn. Cài đặt giao diện (sáng/tối, phông, pinyin) giữ riêng trên từng máy. Token chỉ lưu trong `localStorage` (khóa `tocfl.sync`), không nằm trong bản sao lưu hay trên gist.
 - **Tải nhẹ hơn:** `data/bundle.js` chỉ được tải khi mở thẳng file `index.html` mà không có máy chủ, nên lần mở đầu nhẹ hơn khoảng 340 KB.
+
+## Màu thanh điệu và tra từ (v1.9)
+
+- **Màu theo thanh điệu** (nút **聲**, bật sẵn): mỗi chữ Hán và âm tiết pinyin có màu theo thanh: 1 xanh dương, 2 xanh lá, 3 cam, 4 đỏ, thanh nhẹ xám. Thanh lấy từ chính dòng pinyin đi kèm (cách đọc Đài Loan). Câu không có pinyin thì web tách từ theo từ điển (từ vựng + TBCL) để chọn đúng âm của chữ đa âm. Chữ ngoài dữ liệu dùng bảng dự phòng 5.401 chữ phồn thể thường dùng.
+- **Tra từ** (nút **查**): khi bật, chạm vào chữ Hán ở bất cứ trang nào sẽ mở thẻ của từ đó, gồm pinyin, Hán Việt, nghĩa, cấp TBCL, nút nghe, nút thêm vào ôn tập và nút "Phân tích cả câu".
+- **Trang `#/lookup`** (vào từ mục Từ vựng): dán một câu, web tách thành từng từ như ứng dụng từ điển.
+- Mã nằm trong `js/hanzi.js`. Bảng dự phòng pinyin và âm Hán Việt theo từng chữ lấy từ Unicode Unihan (`kMandarin`, `kVietnamese`, các chữ Big5 cấp 1; © Unicode, Inc., Unicode License v3). Bảng này chỉ để tham khảo, nên khi ghép theo từng chữ web có ghi chú "tham khảo".

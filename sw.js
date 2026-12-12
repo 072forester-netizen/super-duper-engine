@@ -1,7 +1,7 @@
 /* Cho web chạy khi mất mạng: lấy bản mới từ mạng nếu được, không thì dùng bản đã lưu. */
-const CACHE = 'tocfl-v1.8';
+const CACHE = 'tocfl-v1.9';
 const FILES = [
-  './', 'index.html', 'css/style.css', 'img/bg-day.svg', 'img/bg-night.svg', 'js/app.js', 'manifest.webmanifest', 'icon.svg',
+  './', 'index.html', 'css/style.css', 'img/bg-day.svg', 'img/bg-night.svg', 'js/hanzi.js', 'js/app.js', 'manifest.webmanifest', 'icon.svg',
   'data/vocab.json', 'data/writing.json', 'data/listening.json', 'data/schedule.json', 'data/tracker.json',
   'data/extra_words.json', 'data/grammar.json', 'data/chat_log.json', 'data/tbcl.json', 'data/conjunctions.json'
 ];

@@ -269,3 +269,32 @@ label.f { display: block; font-size: 13px; color: var(--muted); margin: 8px 0 4p
   .toast { bottom: 28px; left: calc(50% + 46px); }
 }
 @media (min-width: 1400px) { main { max-width: 980px; } }
+
+/* ---------- Màu thanh điệu (v1.9): 1 xanh dương · 2 xanh lá · 3 cam · 4 đỏ · nhẹ xám ---------- */
+:root { --t1: #1f6fd1; --t2: #23924a; --t3: #d97400; --t4: #d0312d; --t5: #8c8a85; }
+html[data-theme="dark"] { --t1: #74b3ff; --t2: #6fd28e; --t3: #ffad4d; --t4: #ff7b72; --t5: #a3a09a; }
+html.tones .t1, .legend .t1, #btn-tone .t1 { color: var(--t1); }
+html.tones .t2, .legend .t2 { color: var(--t2); }
+html.tones .t3, .legend .t3 { color: var(--t3); }
+html.tones .t4, .legend .t4 { color: var(--t4); }
+html.tones .t5, .legend .t5 { color: var(--t5); }
+#btn-tone[aria-pressed="true"] .t1 { color: #fff; }
+/* đáp án đúng/sai và nút chính vẫn giữ màu dễ đọc */
+html.tones .btn.primary .tc, html.tones .btn.ok .tc, html.tones .btn.bad .tc, html.tones .chip[aria-pressed="true"] .tc { color: inherit; }
+#btn-tone, #btn-look { font-family: var(--zh); }
+html.lookup #app .tc { cursor: help; border-radius: 3px; }
+html.lookup #app .tc:hover { background: var(--accent-soft); }
+#sheet { position: fixed; inset: 0; z-index: 20; }
+.sheet-bg { position: absolute; inset: 0; background: rgba(0, 0, 0, .35); }
+.sheet {
+  position: absolute; left: 0; right: 0; bottom: 0; margin: 0; max-height: 80vh; overflow: auto;
+  border-radius: 20px 20px 0 0; padding: 20px 18px calc(18px + env(safe-area-inset-bottom));
+  box-shadow: 0 -10px 40px rgba(0, 0, 0, .25); animation: sheet-up .18s ease-out;
+}
+.sheet #sheet-body { padding-right: 34px; }
+.sheet-x { position: absolute; right: 10px; top: 8px; border: 0; background: none; font-size: 20px; cursor: pointer; color: var(--muted); padding: 6px 10px; }
+@keyframes sheet-up { from { transform: translateY(30px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (min-width: 960px) {
+  .sheet { left: 50%; right: auto; bottom: auto; top: 50%; width: 460px; transform: translate(-50%, -50%); border-radius: 20px; animation: none; }
+}
+@media (prefers-reduced-motion: reduce) { .sheet { animation: none; } }

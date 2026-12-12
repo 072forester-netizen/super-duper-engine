@@ -85,6 +85,15 @@
       toast(S.settings.pinyin ? 'Đang hiện pinyin' : 'Ẩn pinyin: chạm vào dòng mờ để xem');
     });
     initPeek();
+    initTones();
+    $('#btn-tone').addEventListener('click', () => {
+      S.settings.tones = !S.settings.tones; save(); applySettings();
+      toast(S.settings.tones ? 'Tô màu theo thanh điệu: 1 xanh dương · 2 xanh lá · 3 cam · 4 đỏ · nhẹ xám' : 'Tắt màu thanh điệu');
+    });
+    $('#btn-look').addEventListener('click', () => {
+      S.settings.lookup = !S.settings.lookup; save(); applySettings();
+      toast(S.settings.lookup ? 'Tra từ: chạm vào chữ Hán bất kỳ để xem từ đó' : 'Tắt tra từ');
+    });
     initKeys();
     $('#btn-theme').addEventListener('click', () => {
       const order = ['auto', 'light', 'dark'];
@@ -121,7 +130,7 @@
     DATA.tracker.vocab.concat(DATA.tracker.grammar).forEach((it) => {
       if (!S.items[it.id]) S.items[it.id] = JSON.parse(JSON.stringify(it));
     });
-    S.settings = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85, bg: 'draw' }, S.settings || {});
+    S.settings = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85, bg: 'draw', tones: true, lookup: false }, S.settings || {});
     S.days = S.days || {};
     S.writing = S.writing || {};
     S.listening = S.listening || {};
@@ -179,6 +188,10 @@
     document.documentElement.classList.toggle('no-pinyin', !S.settings.pinyin);
     $('#btn-pinyin').setAttribute('aria-pressed', String(S.settings.pinyin));
     document.documentElement.dataset.bg = S.settings.bg;
+    document.documentElement.classList.toggle('tones', !!S.settings.tones);
+    document.documentElement.classList.toggle('lookup', !!S.settings.lookup);
+    $('#btn-tone').setAttribute('aria-pressed', String(!!S.settings.tones));
+    $('#btn-look').setAttribute('aria-pressed', String(!!S.settings.lookup));
     $('#btn-bg').title = 'Phông cảnh: ' + BG_LABEL[S.settings.bg] + ' (bấm để đổi)';
   }
   const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', off: 'tắt' };
@@ -390,6 +403,7 @@
   /* ---------- định tuyến ---------- */
   function route() {
     stopSpeak();
+    closeSheet();
     if (examTimer) { clearInterval(examTimer); examTimer = null; }
     const h = location.hash.replace(/^#/, '') || '/';
     const [path, qs] = h.split('?');
@@ -398,8 +412,8 @@
     const tab = parts[0] || 'home';
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
-    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write' }[tab] || tab)));
-    const views = { conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
+    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab' }[tab] || tab)));
+    const views = { lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
     checkLevelUp();
@@ -642,6 +656,8 @@
       <p class="sub">${DATA.vocab.words.length} từ theo ${DATA.vocab.themes.length} chủ đề · ${esc(DATA.vocab.script)}. ${esc(DATA.vocab.pinyin_note)}</p>
       <a class="card row" href="#/bank" style="text-decoration:none;color:inherit;border-color:var(--accent)">
         <span class="grow"><b>Kho từ chính thức TBCL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–4 · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">›</span></a>
+      <a class="card row" href="#/lookup" style="text-decoration:none;color:inherit">
+        <span class="grow"><b>Tra từ · phân tích câu</b><br><span class="note">Dán câu bất kỳ để tách từ, xem pinyin, Hán Việt, nghĩa, cấp TBCL. Hoặc bật nút 查 rồi chạm vào chữ ở bất cứ trang nào</span></span><span class="go">›</span></a>
       <div class="list">
         ${DATA.vocab.themes.map((t) => {
           const its = t.word_ids.map((id) => S.items[id]).filter(Boolean);
@@ -1434,6 +1450,109 @@
       store.del(STORE_KEY);
       loadState(); applySettings(); toast('Đã xóa'); viewProgress();
     });
+  }
+
+  /* ---------- Màu thanh điệu và tra từ (v1.9) ---------- */
+  let toneObs = null, tonePending = 0;
+  function initTones() {
+    Hanzi.build(DATA, S.custom);
+    const run = () => {
+      tonePending = 0;
+      toneObs.disconnect();
+      try { Hanzi.colorize(app); } catch (e) { console.error(e); }
+      toneObs.observe(app, { childList: true, subtree: true });
+    };
+    toneObs = new MutationObserver(() => { if (!tonePending) tonePending = requestAnimationFrame(run); });
+    toneObs.observe(app, { childList: true, subtree: true });
+    // chế độ tra từ: chạm vào chữ để xem từ đó
+    window.addEventListener('click', (e) => {
+      if (!S.settings.lookup) return;
+      const ch = e.target.closest && e.target.closest('#app .tc');
+      if (!ch || ch.closest('#sheet')) return;
+      e.preventDefault(); e.stopPropagation();
+      const block = ch.closest('.zh, .line-zh, .big, .prompt, .ans, .opt, .flash, p, li, .card') || ch.parentElement;
+      const spans = $$('.tc', block);
+      const idx = spans.indexOf(ch);
+      const text = spans.map((s) => s.textContent).join('');
+      let pos = 0, hit = null;
+      Hanzi.segment(text).forEach((sg) => { const n = Array.from(sg.text).length; if (!hit && idx < pos + n) hit = sg; pos += n; });
+      showWord(hit ? hit.text : ch.textContent, block.textContent);
+    }, true);
+  }
+  function wordCard(hz) {
+    const w = Hanzi.dict.word[hz];
+    const info = w && w.id ? wordInfo(w.id) : null;
+    const hv = (info && info.hanviet) || (w && w.hanviet) || Hanzi.guessHV(hz);
+    const meaning = (info && info.meaning) || (w && w.meaning) || '';
+    const py = (w && w.pinyin) || Hanzi.guessPinyin(hz);
+    const guessed = !(w && w.pinyin) && !!py;
+    const it = w && w.id && S.items[w.id] ? S.items[w.id] : S.items['b-' + hz];
+    return { hz, py, guessed, hv, meaning, level: w && w.level, it, w };
+  }
+  function addToReview(hz) {
+    const c = wordCard(hz);
+    if (c.it && c.it.status !== 'chua_hoc') { toast(hz + ' đã có trong ôn tập'); return; }
+    let it = c.it;
+    if (!it) {
+      const id = 'b-' + hz;
+      S.custom[id] = { hanzi: hz, pinyin: c.py, meaning_vi: c.meaning, example_zh: '' };
+      it = S.items[id] = { id, kind: 'vocab', label: hz, status: 'chua_hoc', source: 'lookup', first_seen: null, last_seen: null, times_seen: 0,
+        wrong_count: 0, correct_streak: 0, srs_stage: 0, next_review: null, notes: [] };
+    }
+    firstLearn(it); save(); toast('Đã thêm ' + hz + ' vào ôn tập, ôn từ ngày mai');
+  }
+  function wordHTML(c, big) {
+    return `<div class="row space" style="align-items:flex-start">
+        <div><div class="zh" style="font-size:${big ? 44 : 30}px;line-height:1.2">${esc(c.hz)}</div>
+          ${c.py ? `<div class="py">${esc(c.py)}</div>${c.guessed ? '<div class="note">pinyin ghép theo từng chữ, có thể khác khi đọc cả từ</div>' : ''}` : ''}</div>
+        <div style="text-align:right">${c.level ? `<span class="badge">TBCL ${esc(c.level)}</span>` : '<span class="badge">ngoài TBCL 1–4</span>'}
+          ${c.it && c.it.status !== 'chua_hoc' ? `<br><span class="badge ${esc(c.it.status)}" style="margin-top:4px">${esc(stLabel(c.it.status))}</span>` : ''}</div>
+      </div>
+      ${c.hv ? `<div class="note" style="margin-top:4px">Hán Việt: <b>${esc(c.hv)}</b>${c.w && c.w.hanviet ? '' : ' <span class="note">(ghép theo từng chữ, tham khảo)</span>'}</div>` : ''}
+      <div style="margin-top:4px">${c.meaning ? esc(c.meaning) : '<span class="note">Chưa có nghĩa trong dữ liệu của web. Hỏi Claude nếu cần.</span>'}</div>
+      <div class="btns"><button class="btn small" data-say="${esc(c.hz)}">🔊 Nghe</button>
+        ${c.it && c.it.status !== 'chua_hoc' ? '' : `<button class="btn small" data-addrev="${esc(c.hz)}">＋ Thêm vào ôn tập</button>`}</div>`;
+  }
+  function bindWordBtns(root) {
+    $$('[data-say]', root).forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); speak([{ text: b.dataset.say }]); }));
+    $$('[data-addrev]', root).forEach((b) => b.addEventListener('click', (e) => { e.stopPropagation(); addToReview(b.dataset.addrev); b.remove(); }));
+  }
+  function closeSheet() { const s = $('#sheet'); if (s) s.remove(); }
+  function showWord(hz, sentence) {
+    closeSheet();
+    const c = wordCard(hz);
+    const sent = (sentence || '').replace(/\s+/g, '').trim();
+    const el = document.createElement('div');
+    el.id = 'sheet';
+    el.innerHTML = `<div class="sheet-bg"></div><div class="sheet card" role="dialog" aria-label="Tra từ">
+      <button class="sheet-x" aria-label="Đóng">✕</button>
+      <div id="sheet-body">${wordHTML(c, true)}</div>
+      ${Hanzi.hanOf(sent).length > Array.from(hz).length ? `<div class="btns"><a class="btn" href="#/lookup?q=${encodeURIComponent(sent)}">Phân tích cả câu ›</a></div>` : ''}
+    </div>`;
+    document.body.appendChild(el);
+    Hanzi.colorize($('#sheet-body', el));
+    bindWordBtns(el);
+    $('.sheet-bg', el).addEventListener('click', closeSheet);
+    $('.sheet-x', el).addEventListener('click', closeSheet);
+    $$('a', el).forEach((a) => a.addEventListener('click', closeSheet));
+  }
+  function viewLookup(parts, q) {
+    const text = q.get('q') || '';
+    const segs = text ? Hanzi.segment(text).filter((s) => s.han) : [];
+    const seen = new Set();
+    app.innerHTML = `
+      <p><a href="#/vocab">‹ Từ vựng</a></p>
+      <h1>Tra từ · phân tích câu</h1>
+      <p class="sub">Dán một câu tiếng Trung, web tách thành từng từ với pinyin, Hán Việt, nghĩa và cấp TBCL. <span class="legend">Màu chữ theo thanh: <span class="t1">一</span> thanh 1 · <span class="t2">二</span> thanh 2 · <span class="t3">三</span> thanh 3 · <span class="t4">四</span> thanh 4 · <span class="t5">輕</span> thanh nhẹ.</span></p>
+      <textarea class="answer" id="lk-in" rows="2" placeholder="Dán câu vào đây, vd. 誠信是一家企業的核心">${esc(text)}</textarea>
+      <div class="btns"><button class="btn primary" id="lk-go">Phân tích</button>${text ? '<button class="btn" id="lk-say">🔊 Nghe cả câu</button>' : ''}</div>
+      ${text ? `<div class="card"><div class="zh" style="font-size:26px;line-height:1.6">${esc(text)}</div></div>
+        <h2>Từng từ (${segs.length})</h2>
+        ${segs.map((s) => { if (seen.has(s.text)) return ''; seen.add(s.text); return `<div class="card">${wordHTML(wordCard(s.text))}</div>`; }).join('')}
+        <p class="note">Tách từ theo từ điển của web (240 từ vựng + 2.709 từ TBCL), nên tên riêng hoặc từ hiếm có thể bị tách thành từng chữ.</p>` : ''}`;
+    $('#lk-go').addEventListener('click', () => { location.hash = '#/lookup?q=' + encodeURIComponent($('#lk-in').value.trim()); });
+    const sy = $('#lk-say'); if (sy) sy.addEventListener('click', () => speak([{ text }]));
+    bindWordBtns(app);
   }
 
   /* ---------- Ẩn pinyin: chạm vào dòng mờ để xem, ghi lại chữ phải xem ---------- */
