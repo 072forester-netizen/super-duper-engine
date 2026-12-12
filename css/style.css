@@ -252,15 +252,31 @@ label.f { display: block; font-size: 13px; color: var(--muted); margin: 8px 0 4p
   .tabbar a.active { background: var(--accent-soft); }
   .tabbar .ic { font-size: 24px; }
 
+  /* Nội dung đặt thẳng lên phông, không có khung riêng (v1.10). Độ trong suốt, độ mờ và cỡ chữ chỉnh ở mục Tiến độ. */
   main {
-    max-width: 900px; margin: 32px auto 48px; padding: 28px 40px 36px;
-    min-height: calc(100vh - 140px);
-    background: color-mix(in srgb, var(--bg) 84%, transparent);
-    backdrop-filter: blur(18px) saturate(1.15); -webkit-backdrop-filter: blur(18px) saturate(1.15);
-    border: 1px solid color-mix(in srgb, var(--line) 55%, transparent);
-    border-radius: 26px; box-shadow: 0 24px 70px rgba(10, 12, 30, .28);
+    max-width: var(--ui-width, 1180px); margin: 0 auto; padding: 28px 48px 48px;
+    zoom: var(--ui-zoom, 1.15);
   }
-  html[data-bg="off"] main { box-shadow: none; }
+  html:not([data-bg="off"]) .card, html:not([data-bg="off"]) .stat, html:not([data-bg="off"]) .flash,
+  html:not([data-bg="off"]) .opt, html:not([data-bg="off"]) .seg button:not(.on),
+  html:not([data-bg="off"]) .btn:not(.primary):not(.ok):not(.bad) {
+    background: color-mix(in srgb, var(--surface) var(--ui-alpha, 72%), transparent);
+    backdrop-filter: blur(var(--ui-blur, 10px)) saturate(1.15); -webkit-backdrop-filter: blur(var(--ui-blur, 10px)) saturate(1.15);
+    border-color: color-mix(in srgb, var(--line) 70%, transparent);
+    box-shadow: 0 6px 22px rgba(10, 12, 30, .10);
+  }
+  html:not([data-bg="off"]) .opt { box-shadow: none; }
+  html:not([data-bg="off"]) .opt.sel { background: color-mix(in srgb, var(--accent-soft) 88%, transparent); }
+  html:not([data-bg="off"]) .opt.right { background: color-mix(in srgb, var(--ok-soft) 92%, transparent); }
+  html:not([data-bg="off"]) .opt.wrong { background: color-mix(in srgb, var(--bad-soft) 92%, transparent); }
+  /* chữ nằm thẳng trên phông: thêm bóng nhẹ cho dễ đọc */
+  html:not([data-bg="off"]) main > h1, html:not([data-bg="off"]) main > h2, html:not([data-bg="off"]) main > p,
+  html:not([data-bg="off"]) main > .sub, html:not([data-bg="off"]) main > div > h2 {
+    text-shadow: 0 0 10px var(--halo), 0 0 18px var(--halo);
+  }
+  html[data-theme="light"] { --halo: rgba(255, 255, 255, .75); }
+  html[data-theme="dark"] { --halo: rgba(0, 0, 0, .75); }
+  html:not([data-bg="off"]) .tabbar { background: color-mix(in srgb, var(--surface) calc(var(--ui-alpha, 72%) - 10%), transparent); }
   h1 { font-size: 26px; }
   .card { transition: border-color .15s, transform .15s; }
   a.card:hover { border-color: var(--accent); transform: translateY(-1px); }
@@ -268,7 +284,6 @@ label.f { display: block; font-size: 13px; color: var(--muted); margin: 8px 0 4p
   .flash { min-height: 360px; }
   .toast { bottom: 28px; left: calc(50% + 46px); }
 }
-@media (min-width: 1400px) { main { max-width: 980px; } }
 
 /* ---------- Màu thanh điệu (v1.9): 1 xanh dương · 2 xanh lá · 3 cam · 4 đỏ · nhẹ xám ---------- */
 :root { --t1: #1f6fd1; --t2: #23924a; --t3: #d97400; --t4: #d0312d; --t5: #8c8a85; }
@@ -298,3 +313,10 @@ html.lookup #app .tc:hover { background: var(--accent-soft); }
   .sheet { left: 50%; right: auto; bottom: auto; top: 50%; width: 460px; transform: translate(-50%, -50%); border-radius: 20px; animation: none; }
 }
 @media (prefers-reduced-motion: reduce) { .sheet { animation: none; } }
+
+/* Bảng chỉnh giao diện (chỉ hiện trên máy tính) */
+.desk-only { display: none; }
+@media (min-width: 960px) { .desk-only { display: block; } }
+.range-row { display: grid; grid-template-columns: 190px 1fr 64px; align-items: center; gap: 12px; margin: 10px 0; }
+.range-row input[type="range"] { width: 100%; accent-color: var(--accent); }
+.range-row output { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }

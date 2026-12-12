@@ -130,7 +130,7 @@
     DATA.tracker.vocab.concat(DATA.tracker.grammar).forEach((it) => {
       if (!S.items[it.id]) S.items[it.id] = JSON.parse(JSON.stringify(it));
     });
-    S.settings = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85, bg: 'draw', tones: true, lookup: false }, S.settings || {});
+    S.settings = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85, bg: 'draw', tones: true, lookup: false, ui: {} }, S.settings || {});
     S.days = S.days || {};
     S.writing = S.writing || {};
     S.listening = S.listening || {};
@@ -188,12 +188,19 @@
     document.documentElement.classList.toggle('no-pinyin', !S.settings.pinyin);
     $('#btn-pinyin').setAttribute('aria-pressed', String(S.settings.pinyin));
     document.documentElement.dataset.bg = S.settings.bg;
+    const ui = Object.assign({}, UI_DEF, S.settings.ui || {}), rs = document.documentElement.style;
+    rs.setProperty('--ui-alpha', ui.alpha + '%');
+    rs.setProperty('--ui-blur', ui.blur + 'px');
+    rs.setProperty('--ui-zoom', ui.zoom / 100);
+    rs.setProperty('--ui-width', ui.width + 'px');
     document.documentElement.classList.toggle('tones', !!S.settings.tones);
     document.documentElement.classList.toggle('lookup', !!S.settings.lookup);
     $('#btn-tone').setAttribute('aria-pressed', String(!!S.settings.tones));
     $('#btn-look').setAttribute('aria-pressed', String(!!S.settings.lookup));
     $('#btn-bg').title = 'Phông cảnh: ' + BG_LABEL[S.settings.bg] + ' (bấm để đổi)';
   }
+  // Giao diện máy tính: độ đục của ô (%), độ mờ phông sau ô (px), cỡ nội dung (%), bề rộng (px)
+  const UI_DEF = { alpha: 72, blur: 10, zoom: 115, width: 1180 };
   const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', off: 'tắt' };
 
   const stLabel = (st) => String(DATA.tracker.status_values[st] || st).split(' (')[0];
@@ -655,9 +662,9 @@
       <h1>Từ vựng</h1>
       <p class="sub">${DATA.vocab.words.length} từ theo ${DATA.vocab.themes.length} chủ đề · ${esc(DATA.vocab.script)}. ${esc(DATA.vocab.pinyin_note)}</p>
       <a class="card row" href="#/bank" style="text-decoration:none;color:inherit;border-color:var(--accent)">
-        <span class="grow"><b>Kho từ chính thức TBCL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–4 · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">›</span></a>
+        <span class="grow"><b>Kho từ chính thức TOCFL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–4 · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">›</span></a>
       <a class="card row" href="#/lookup" style="text-decoration:none;color:inherit">
-        <span class="grow"><b>Tra từ · phân tích câu</b><br><span class="note">Dán câu bất kỳ để tách từ, xem pinyin, Hán Việt, nghĩa, cấp TBCL. Hoặc bật nút 查 rồi chạm vào chữ ở bất cứ trang nào</span></span><span class="go">›</span></a>
+        <span class="grow"><b>Tra từ · phân tích câu</b><br><span class="note">Dán câu bất kỳ để tách từ, xem pinyin, Hán Việt, nghĩa, cấp TOCFL. Hoặc bật nút 查 rồi chạm vào chữ ở bất cứ trang nào</span></span><span class="go">›</span></a>
       <div class="list">
         ${DATA.vocab.themes.map((t) => {
           const its = t.word_ids.map((id) => S.items[id]).filter(Boolean);
@@ -700,7 +707,7 @@
         return `<div class="card">
           <div class="row space"><span><span class="zh" style="font-size:26px">${esc(w.hanzi)}</span> <span class="py">${esc(w.pinyin)}</span></span>
           <span class="badge ${esc(it.status)}">${esc(stLabel(it.status))}</span></div>
-          <div>${esc(w.meaning_vi)} <span class="note">· ${esc(w.hanviet)} · ${esc(w.pos)} · ${w.tbcl_level ? 'TBCL cấp ' + w.tbcl_level : 'ngoài TBCL'}</span></div>
+          <div>${esc(w.meaning_vi)} <span class="note">· ${esc(w.hanviet)} · ${esc(w.pos)} · ${w.tbcl_level ? 'TOCFL cấp ' + w.tbcl_level : 'ngoài TOCFL 1–4'}</span></div>
           <div class="zh" style="margin-top:6px">${esc(w.example.zh)} <button class="btn small" data-say="${esc(w.example.zh)}" aria-label="Nghe">🔊</button></div>
           <div class="py-line">${esc(w.example.pinyin)}</div>
           <div class="note">${esc(w.example.vi)}</div>
@@ -898,8 +905,8 @@
     const lvBtn = (n) => `<button class="${n === lv ? 'on' : ''}" data-lv="${n}">Cấp ${n}<br><small>${st.by[n][0]}/${st.by[n][1]}</small></button>`;
     app.innerHTML = `
       <p><a href="#/vocab">‹ Từ vựng</a></p>
-      <h1>Kho từ TBCL</h1>
-      <p class="sub">Danh sách chính thức của Bộ Giáo dục Đài Loan (TBCL 2026). Thi TOCFL cấp 3 cần nắm khoảng cấp 1–4. Bạn đã biết <b>${st.known}/${DATA.tbcl.words.length}</b> từ.</p>
+      <h1>Kho từ TOCFL</h1>
+      <p class="sub">Danh sách từ vựng chính thức dùng cho TOCFL (華語文詞表 2026, Bộ Giáo dục Đài Loan). Thi TOCFL cấp 3 cần nắm khoảng cấp 1–4. Bạn đã biết <b>${st.known}/${DATA.tbcl.words.length}</b> từ.</p>
       <div class="seg" style="width:100%;display:flex">${[1, 2, 3, 4].map(lvBtn).join('')}</div>
       <div class="row space" style="margin:12px 0">
         <div class="seg"><button class="${only === 'todo' ? 'on' : ''}" data-f="todo">Chưa biết</button><button class="${only === 'all' ? 'on' : ''}" data-f="all">Tất cả</button></div>
@@ -1230,7 +1237,7 @@
       for (let n = r[3]; n <= 4; n++) { tot[n - 1]++; if (ok) cum[n - 1]++; }
     });
     const vocabCrit = LV.map((l, i) => ({ ratio: cum[i] / tot[i], need: 0.6,
-      text: 'Biết ' + cum[i] + '/' + Math.ceil(tot[i] * 0.6) + ' từ TBCL cấp 1–' + (i + 1) }));
+      text: 'Biết ' + cum[i] + '/' + Math.ceil(tot[i] * 0.6) + ' từ TOCFL cấp 1–' + (i + 1) }));
     out.vocab = vocabCrit;
     // Ngữ pháp: ≥ 70% liên từ cấp đó trở xuống luyện ổn; từ B1 cần thêm ≥ 60% điểm ngữ pháp g01–g25 ổn
     const gps = DATA.grammar.points.map((g) => S.items[g.id]);
@@ -1370,6 +1377,16 @@
       })()}
       ${syncCard()}
 
+      <div class="desk-only">
+        <h2>Giao diện trên máy tính</h2>
+        <div class="card" id="ui-card">
+          ${[['alpha', 'Độ đục của ô', 20, 100, 1, '%'], ['blur', 'Làm mờ phông sau ô', 0, 24, 1, 'px'], ['zoom', 'Cỡ nội dung', 90, 140, 5, '%'], ['width', 'Bề rộng nội dung', 800, 1600, 20, 'px']]
+            .map(([k, lb, mn, mx, st, u]) => `<label class="range-row"><span>${lb}</span><input type="range" data-ui="${k}" min="${mn}" max="${mx}" step="${st}" value="${Object.assign({}, UI_DEF, S.settings.ui)[k]}"><output data-out="${k}">${Object.assign({}, UI_DEF, S.settings.ui)[k]}${u}</output></label>`).join('')}
+          <p class="note">Kéo để xem ngay. Độ đục thấp thì thấy phông rõ hơn, cao thì chữ dễ đọc hơn. Nút ⛰ trên cùng đổi phông núi vẽ / ảnh thật / tắt.</p>
+          <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>
+        </div>
+      </div>
+
       <h2>Cài đặt & sao lưu</h2>
       <div class="card">
         <p class="note" style="margin-top:0">${Sync.on ? 'Đồng bộ đang bật. Bản sao lưu bằng file vẫn nên tải thỉnh thoảng.' : 'Tiến độ chỉ lưu trên trình duyệt của máy này. Thỉnh thoảng hãy tải bản sao lưu.'}</p>
@@ -1387,6 +1404,12 @@
       </div>`;
 
     bindSyncCard();
+    $$('[data-ui]', app).forEach((r) => r.addEventListener('input', () => {
+      S.settings.ui = Object.assign({}, S.settings.ui, { [r.dataset.ui]: Number(r.value) });
+      const o = $('[data-out="' + r.dataset.ui + '"]', app); o.textContent = r.value + (r.dataset.ui === 'blur' || r.dataset.ui === 'width' ? 'px' : '%');
+      applySettings(); save();
+    }));
+    const ur = $('#ui-reset'); if (ur) ur.addEventListener('click', () => { S.settings.ui = {}; applySettings(); save(); viewProgress(); });
     $('#f-add').addEventListener('click', () => {
       const hz = $('#f-hz').value.trim();
       if (!hz) { toast('Nhập chữ Hán hoặc tên lỗi'); return; }
@@ -1505,7 +1528,7 @@
     return `<div class="row space" style="align-items:flex-start">
         <div><div class="zh" style="font-size:${big ? 44 : 30}px;line-height:1.2">${esc(c.hz)}</div>
           ${c.py ? `<div class="py">${esc(c.py)}</div>${c.guessed ? '<div class="note">pinyin ghép theo từng chữ, có thể khác khi đọc cả từ</div>' : ''}` : ''}</div>
-        <div style="text-align:right">${c.level ? `<span class="badge">TBCL ${esc(c.level)}</span>` : '<span class="badge">ngoài TBCL 1–4</span>'}
+        <div style="text-align:right">${c.level ? `<span class="badge">TOCFL ${esc(c.level)}</span>` : '<span class="badge">ngoài TOCFL 1–4</span>'}
           ${c.it && c.it.status !== 'chua_hoc' ? `<br><span class="badge ${esc(c.it.status)}" style="margin-top:4px">${esc(stLabel(c.it.status))}</span>` : ''}</div>
       </div>
       ${c.hv ? `<div class="note" style="margin-top:4px">Hán Việt: <b>${esc(c.hv)}</b>${c.w && c.w.hanviet ? '' : ' <span class="note">(ghép theo từng chữ, tham khảo)</span>'}</div>` : ''}
@@ -1543,13 +1566,13 @@
     app.innerHTML = `
       <p><a href="#/vocab">‹ Từ vựng</a></p>
       <h1>Tra từ · phân tích câu</h1>
-      <p class="sub">Dán một câu tiếng Trung, web tách thành từng từ với pinyin, Hán Việt, nghĩa và cấp TBCL. <span class="legend">Màu chữ theo thanh: <span class="t1">一</span> thanh 1 · <span class="t2">二</span> thanh 2 · <span class="t3">三</span> thanh 3 · <span class="t4">四</span> thanh 4 · <span class="t5">輕</span> thanh nhẹ.</span></p>
+      <p class="sub">Dán một câu tiếng Trung, web tách thành từng từ với pinyin, Hán Việt, nghĩa và cấp TOCFL. <span class="legend">Màu chữ theo thanh: <span class="t1">一</span> thanh 1 · <span class="t2">二</span> thanh 2 · <span class="t3">三</span> thanh 3 · <span class="t4">四</span> thanh 4 · <span class="t5">輕</span> thanh nhẹ.</span></p>
       <textarea class="answer" id="lk-in" rows="2" placeholder="Dán câu vào đây, vd. 誠信是一家企業的核心">${esc(text)}</textarea>
       <div class="btns"><button class="btn primary" id="lk-go">Phân tích</button>${text ? '<button class="btn" id="lk-say">🔊 Nghe cả câu</button>' : ''}</div>
       ${text ? `<div class="card"><div class="zh" style="font-size:26px;line-height:1.6">${esc(text)}</div></div>
         <h2>Từng từ (${segs.length})</h2>
         ${segs.map((s) => { if (seen.has(s.text)) return ''; seen.add(s.text); return `<div class="card">${wordHTML(wordCard(s.text))}</div>`; }).join('')}
-        <p class="note">Tách từ theo từ điển của web (240 từ vựng + 2.709 từ TBCL), nên tên riêng hoặc từ hiếm có thể bị tách thành từng chữ.</p>` : ''}`;
+        <p class="note">Tách từ theo từ điển của web (240 từ vựng + 2.709 từ TOCFL), nên tên riêng hoặc từ hiếm có thể bị tách thành từng chữ.</p>` : ''}`;
     $('#lk-go').addEventListener('click', () => { location.hash = '#/lookup?q=' + encodeURIComponent($('#lk-in').value.trim()); });
     const sy = $('#lk-say'); if (sy) sy.addEventListener('click', () => speak([{ text }]));
     bindWordBtns(app);

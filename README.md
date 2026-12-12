@@ -63,3 +63,9 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - **Tra từ** (nút **查**): khi bật, chạm vào chữ Hán ở bất cứ trang nào sẽ mở thẻ của từ đó, gồm pinyin, Hán Việt, nghĩa, cấp TBCL, nút nghe, nút thêm vào ôn tập và nút "Phân tích cả câu".
 - **Trang `#/lookup`** (vào từ mục Từ vựng): dán một câu, web tách thành từng từ như ứng dụng từ điển.
 - Mã nằm trong `js/hanzi.js`. Bảng dự phòng pinyin và âm Hán Việt theo từng chữ lấy từ Unicode Unihan (`kMandarin`, `kVietnamese`, các chữ Big5 cấp 1; © Unicode, Inc., Unicode License v3). Bảng này chỉ để tham khảo, nên khi ghép theo từng chữ web có ghi chú "tham khảo".
+
+## Giao diện máy tính mới (v1.10)
+
+- Nội dung không còn nằm trong khung riêng mà đặt thẳng lên phông. Mặc định nội dung rộng hơn và chữ to hơn (115%).
+- Mục **Tiến độ → Giao diện trên máy tính** có 4 thanh kéo: độ đục của ô, độ mờ phông phía sau ô, cỡ nội dung và bề rộng nội dung. Kéo là thấy thay đổi ngay. Các chỉnh này lưu riêng trên từng máy và không đồng bộ.
+- Trên giao diện, tên danh sách từ hiện là **TOCFL** (dữ liệu vẫn là danh sách TBCL dùng cho kỳ thi TOCFL).
