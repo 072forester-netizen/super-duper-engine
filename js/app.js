@@ -102,7 +102,7 @@
       toast('Giao diện: ' + ({ auto: 'theo máy', light: 'sáng', dark: 'tối' })[S.settings.theme]);
     });
     // Phông cảnh (chỉ hiện trên màn hình máy tính): núi vẽ → ảnh thật → tắt
-    $('#btn-bg').addEventListener('click', () => {
+    if ($('#btn-bg')) $('#btn-bg').addEventListener('click', () => {
       const order = ['draw', 'photo', 'off'];
       S.settings.bg = order[(order.indexOf(S.settings.bg) + 1) % 3];
       save(); applySettings();
@@ -197,10 +197,10 @@
     document.documentElement.classList.toggle('lookup', !!S.settings.lookup);
     $('#btn-tone').setAttribute('aria-pressed', String(!!S.settings.tones));
     $('#btn-look').setAttribute('aria-pressed', String(!!S.settings.lookup));
-    $('#btn-bg').title = 'Phông cảnh: ' + BG_LABEL[S.settings.bg] + ' (bấm để đổi)';
+    if ($('#btn-bg')) $('#btn-bg').title = 'Phông cảnh: ' + BG_LABEL[S.settings.bg] + ' (bấm để đổi)';
   }
   // Giao diện máy tính: độ đục của ô (%), độ mờ phông sau ô (px), cỡ nội dung (%), bề rộng (px)
-  const UI_DEF = { alpha: 72, blur: 10, zoom: 115, width: 1180 };
+  const UI_DEF = { alpha: 72, blur: 10, zoom: window.matchMedia('(min-width: 960px)').matches ? 115 : 100, width: 1180 };
   const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', off: 'tắt' };
 
   const stLabel = (st) => String(DATA.tracker.status_values[st] || st).split(' (')[0];
@@ -420,7 +420,7 @@
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
     $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab' }[tab] || tab)));
-    const views = { lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
+    const views = { settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
     checkLevelUp();
@@ -1375,41 +1375,8 @@
           ${pk.map((x) => `<div class="row space" style="padding:4px 0"><span class="zh" style="font-size:${x.key.length > 6 ? 16 : 20}px">${esc(x.key)}</span><span class="note">${x.n} lần${x.item ? ' · ' + esc(stLabel(x.item.status)) : ''}</span></div>`).join('')}
           <p class="note">Ghi khi bạn ẩn pinyin rồi chạm để xem. Chữ có nhiều lần xem là chữ cần ôn thêm.</p></div>` : '';
       })()}
-      ${syncCard()}
+      <a class="card row" href="#/settings" style="text-decoration:none;color:inherit"><span class="grow"><b>Cài đặt</b><br><span class="note">Giao diện, đồng bộ, sao lưu, cập nhật</span></span><span class="go">›</span></a>`;
 
-      <div class="desk-only">
-        <h2>Giao diện trên máy tính</h2>
-        <div class="card" id="ui-card">
-          ${[['alpha', 'Độ đục của ô', 20, 100, 1, '%'], ['blur', 'Làm mờ phông sau ô', 0, 24, 1, 'px'], ['zoom', 'Cỡ nội dung', 90, 140, 5, '%'], ['width', 'Bề rộng nội dung', 800, 1600, 20, 'px']]
-            .map(([k, lb, mn, mx, st, u]) => `<label class="range-row"><span>${lb}</span><input type="range" data-ui="${k}" min="${mn}" max="${mx}" step="${st}" value="${Object.assign({}, UI_DEF, S.settings.ui)[k]}"><output data-out="${k}">${Object.assign({}, UI_DEF, S.settings.ui)[k]}${u}</output></label>`).join('')}
-          <p class="note">Kéo để xem ngay. Độ đục thấp thì thấy phông rõ hơn, cao thì chữ dễ đọc hơn. Nút ⛰ trên cùng đổi phông núi vẽ / ảnh thật / tắt.</p>
-          <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>
-        </div>
-      </div>
-
-      <h2>Cài đặt & sao lưu</h2>
-      <div class="card">
-        <p class="note" style="margin-top:0">${Sync.on ? 'Đồng bộ đang bật. Bản sao lưu bằng file vẫn nên tải thỉnh thoảng.' : 'Tiến độ chỉ lưu trên trình duyệt của máy này. Thỉnh thoảng hãy tải bản sao lưu.'}</p>
-        <p class="note">Phím tắt trên máy tính: <b>1–4</b> chọn đáp án, <b>Enter</b> kiểm tra hoặc sang câu tiếp, <b>Space</b> lật thẻ, <b>←</b> Quên, <b>→</b> Nhớ.</p>
-        <div class="btns">
-          <button class="btn" id="b-export">⬇ Tải bản sao lưu</button>
-          <label class="btn" for="f-import">⬆ Nhập bản sao lưu</label>
-        </div>
-        <input type="file" id="f-import" accept="application/json,.json" hidden>
-        <p class="note">Hoặc dùng <b>mã sao lưu</b>: chép mã, dán vào ghi chú hay gửi cho chính mình, rồi dán lại ở máy khác.</p>
-        <div class="btns"><button class="btn" id="b-copycode">📋 Chép mã sao lưu</button></div>
-        <textarea class="answer" id="f-code" rows="2" placeholder="Dán mã sao lưu vào đây" style="font-family:var(--ui);font-size:14px"></textarea>
-        <div class="btns"><button class="btn" id="b-loadcode">Khôi phục từ mã</button></div>
-        <div class="btns"><button class="btn small" id="b-reset" style="color:var(--bad)">Xóa toàn bộ tiến độ</button></div>
-      </div>`;
-
-    bindSyncCard();
-    $$('[data-ui]', app).forEach((r) => r.addEventListener('input', () => {
-      S.settings.ui = Object.assign({}, S.settings.ui, { [r.dataset.ui]: Number(r.value) });
-      const o = $('[data-out="' + r.dataset.ui + '"]', app); o.textContent = r.value + (r.dataset.ui === 'blur' || r.dataset.ui === 'width' ? 'px' : '%');
-      applySettings(); save();
-    }));
-    const ur = $('#ui-reset'); if (ur) ur.addEventListener('click', () => { S.settings.ui = {}; applySettings(); save(); viewProgress(); });
     $('#f-add').addEventListener('click', () => {
       const hz = $('#f-hz').value.trim();
       if (!hz) { toast('Nhập chữ Hán hoặc tên lỗi'); return; }
@@ -1429,6 +1396,81 @@
       toast('Đã thêm, sẽ nhắc ôn ngày mai');
       viewProgress();
     });
+  }
+
+  /* ---------- Cài đặt (v1.11) ---------- */
+  const APP_VERSION = 'v1.11';
+  function viewSettings() {
+    const ui = Object.assign({}, UI_DEF, S.settings.ui);
+    const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
+    const sw = (key, lb, note) => `<label class="row space sw-row"><span><b>${lb}</b><br><span class="note">${note}</span></span><input type="checkbox" class="sw" data-sw="${key}" ${S.settings[key] ? 'checked' : ''}></label>`;
+    app.innerHTML = `
+      <h1>Cài đặt</h1>
+      <p class="sub">Giao diện, đồng bộ, sao lưu và cập nhật. Phần giao diện lưu riêng trên từng máy.</p>
+
+      <h2>Giao diện</h2>
+      <div class="card">
+        <div class="row space set-row"><b>Sáng / tối</b>${seg('theme', [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']])}</div>
+        <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Ảnh thật'], ['off', 'Tắt']])}</div>
+        ${S.settings.bg === 'photo' ? `<p class="note" style="margin:0 0 6px">${$('.credit') ? $('.credit').innerHTML : ''}</p>` : ''}
+        ${sw('pinyin', '拼音 Hiện pinyin', 'Tắt thì pinyin mờ đi, chạm vào dòng nào mới hiện dòng đó')}
+        ${sw('tones', '聲 Màu theo thanh điệu', 'Thanh 1 xanh dương · 2 xanh lá · 3 cam · 4 đỏ · nhẹ xám')}
+        ${sw('lookup', '查 Chạm chữ để tra từ', 'Chạm vào chữ Hán bất kỳ để xem pinyin, Hán Việt, nghĩa')}
+      </div>
+      <div class="card" id="ui-card">
+        ${[['alpha', 'Độ đục của ô', 20, 100, 1, '%'], ['blur', 'Làm mờ phông sau ô', 0, 24, 1, 'px'], ['zoom', 'Cỡ nội dung', 80, 140, 5, '%'], ['width', 'Bề rộng (máy tính)', 800, 1600, 20, 'px']]
+          .map(([k, lb, mn, mx, st, u]) => `<label class="range-row ${k === 'width' ? 'desk-only-grid' : ''}"><span>${lb}</span><input type="range" data-ui="${k}" data-u="${u}" min="${mn}" max="${mx}" step="${st}" value="${ui[k]}"><output data-out="${k}">${ui[k]}${u}</output></label>`).join('')}
+        <p class="note">Kéo để xem ngay. Ô càng trong thì thấy phông càng rõ, ô càng đục thì chữ càng dễ đọc.</p>
+        <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>
+      </div>
+
+      ${syncCard()}
+
+      <h2>Sao lưu</h2>
+      <div class="card">
+        <p class="note" style="margin-top:0">${Sync.on ? 'Đồng bộ đang bật. Bản sao lưu bằng file vẫn nên tải thỉnh thoảng.' : 'Tiến độ chỉ lưu trên trình duyệt của máy này. Thỉnh thoảng hãy tải bản sao lưu.'}</p>
+        <div class="btns">
+          <button class="btn" id="b-export">⬇ Tải bản sao lưu</button>
+          <label class="btn" for="f-import">⬆ Nhập bản sao lưu</label>
+        </div>
+        <input type="file" id="f-import" accept="application/json,.json" hidden>
+        <p class="note">Hoặc dùng <b>mã sao lưu</b>: chép mã, dán vào ghi chú hay gửi cho chính mình, rồi dán lại ở máy khác.</p>
+        <div class="btns"><button class="btn" id="b-copycode">📋 Chép mã sao lưu</button></div>
+        <textarea class="answer" id="f-code" rows="2" placeholder="Dán mã sao lưu vào đây" style="font-family:var(--ui);font-size:14px"></textarea>
+        <div class="btns"><button class="btn" id="b-loadcode">Khôi phục từ mã</button></div>
+        <div class="btns"><button class="btn small" id="b-reset" style="color:var(--bad)">Xóa toàn bộ tiến độ</button></div>
+      </div>
+
+      <h2>Cập nhật</h2>
+      <div class="card">
+        <div class="row space"><span><b>Phiên bản ${APP_VERSION}</b><br><span class="note" id="upd-note">Web tự lấy bản mới khi có mạng. Bấm kiểm tra nếu vẫn thấy bản cũ.</span></span></div>
+        <div class="btns"><button class="btn" id="b-update">↻ Kiểm tra bản mới</button></div>
+      </div>
+
+      <h2>Phím tắt (máy tính)</h2>
+      <div class="card"><p class="note" style="margin:0"><b>1–4</b> chọn đáp án · <b>Enter</b> kiểm tra hoặc sang câu tiếp · <b>Space</b> lật thẻ · <b>←</b> Quên · <b>→</b> Nhớ</p></div>`;
+
+    $$('[data-set]', app).forEach((b) => b.addEventListener('click', () => { S.settings[b.dataset.set] = b.dataset.val; save(); applySettings(); viewSettings(); }));
+    $$('[data-sw]', app).forEach((c) => c.addEventListener('change', () => { S.settings[c.dataset.sw] = c.checked; save(); applySettings(); }));
+    $$('[data-ui]', app).forEach((r) => r.addEventListener('input', () => {
+      S.settings.ui = Object.assign({}, S.settings.ui, { [r.dataset.ui]: Number(r.value) });
+      $('[data-out="' + r.dataset.ui + '"]', app).textContent = r.value + r.dataset.u;
+      applySettings(); save();
+    }));
+    $('#ui-reset').addEventListener('click', () => { S.settings.ui = {}; applySettings(); save(); viewSettings(); });
+    $('#b-update').addEventListener('click', async () => {
+      const note = $('#upd-note');
+      note.textContent = 'Đang kiểm tra…';
+      try {
+        const reg = navigator.serviceWorker && await navigator.serviceWorker.getRegistration();
+        if (reg) await reg.update();
+        const r = await fetch('js/app.js', { cache: 'no-store' });
+        const m = (await r.text()).match(/APP_VERSION = '([^']+)'/);
+        if (m && m[1] !== APP_VERSION) { note.textContent = 'Có bản ' + m[1] + ', đang tải lại…'; setTimeout(() => location.reload(), 600); }
+        else note.textContent = 'Bạn đang dùng bản mới nhất (' + APP_VERSION + ').';
+      } catch (e) { note.textContent = 'Không kiểm tra được (máy đang offline?).'; }
+    });
+    bindSyncCard();
     $('#b-export').addEventListener('click', () => {
       const blob = new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
@@ -1445,7 +1487,7 @@
         if (!data.items) throw new Error('bad');
         if (!confirm('Thay tiến độ hiện tại bằng bản sao lưu này?')) return;
         store.set(STORE_KEY, JSON.stringify(data));
-        loadState(); applySettings(); toast('Đã nhập bản sao lưu'); viewProgress();
+        loadState(); applySettings(); toast('Đã nhập bản sao lưu'); viewSettings();
       } catch (err) { toast('File không đúng định dạng'); }
     });
     // bỏ các mục chưa học (khi khôi phục sẽ lấy lại từ tracker.json) để mã ngắn hơn
@@ -1466,12 +1508,12 @@
       catch (e) { toast('Mã không đúng, hãy chép lại đầy đủ'); return; }
       if (!confirm('Thay tiến độ hiện tại bằng dữ liệu trong mã này?')) return;
       store.set(STORE_KEY, JSON.stringify(data));
-      loadState(); applySettings(); toast('Đã khôi phục tiến độ'); viewProgress();
+      loadState(); applySettings(); toast('Đã khôi phục tiến độ'); viewSettings();
     });
     $('#b-reset').addEventListener('click', () => {
       if (!confirm('Xóa toàn bộ tiến độ trên máy này? Nên tải bản sao lưu trước.')) return;
       store.del(STORE_KEY);
-      loadState(); applySettings(); toast('Đã xóa'); viewProgress();
+      loadState(); applySettings(); toast('Đã xóa'); viewSettings();
     });
   }
 
@@ -1794,16 +1836,16 @@
       on.disabled = true; on.textContent = 'Đang kết nối…';
       try { const c = await Sync.connect(v); toast(c ? 'Đã kết nối và gộp tiến độ từ máy khác' : 'Đã kết nối đồng bộ'); }
       catch (e) { toast(e.message); }
-      viewProgress();
+      viewSettings();
     });
     const nw = $('#b-sync-now');
     if (nw) nw.addEventListener('click', async () => {
       nw.disabled = true;
       try { const c = await Sync.now(); toast(c ? 'Đã gộp tiến độ từ máy khác' : 'Đã đồng bộ'); } catch (e) { toast(e.message); }
-      viewProgress();
+      viewSettings();
     });
     const off = $('#b-sync-off');
-    if (off) off.addEventListener('click', () => { if (confirm('Tắt đồng bộ trên máy này? Tiến độ trên máy vẫn giữ nguyên.')) { Sync.disconnect(); viewProgress(); } });
+    if (off) off.addEventListener('click', () => { if (confirm('Tắt đồng bộ trên máy này? Tiến độ trên máy vẫn giữ nguyên.')) { Sync.disconnect(); viewSettings(); } });
   }
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {

@@ -69,3 +69,9 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - Nội dung không còn nằm trong khung riêng mà đặt thẳng lên phông. Mặc định nội dung rộng hơn và chữ to hơn (115%).
 - Mục **Tiến độ → Giao diện trên máy tính** có 4 thanh kéo: độ đục của ô, độ mờ phông phía sau ô, cỡ nội dung và bề rộng nội dung. Kéo là thấy thay đổi ngay. Các chỉnh này lưu riêng trên từng máy và không đồng bộ.
 - Trên giao diện, tên danh sách từ hiện là **TOCFL** (dữ liệu vẫn là danh sách TBCL dùng cho kỳ thi TOCFL).
+
+## Mục Cài đặt và giao diện điện thoại (v1.11)
+
+- Thanh điều hướng luôn nằm ở dưới. Trên máy tính, thanh này là một dải nổi ở giữa màn hình.
+- Thêm tab **設 Cài đặt** (`#/settings`), gom mọi thiết lập về một chỗ: sáng/tối, phông cảnh (núi vẽ / ảnh thật / tắt), bật/tắt pinyin, màu thanh điệu, tra từ, 4 thanh kéo (độ đục ô, độ mờ phông, cỡ nội dung, bề rộng), đồng bộ Gist, sao lưu và **Kiểm tra bản mới**. Mục Tiến độ chỉ còn số liệu học.
+- Điện thoại cũng có phông cảnh và ô trong suốt. Phông được vẽ bằng một lớp cố định (`body::before`), nên chạy được trên iPhone.
