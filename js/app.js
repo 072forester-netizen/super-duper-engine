@@ -84,6 +84,13 @@
       save(); applySettings();
       toast('Giao diện: ' + ({ auto: 'theo máy', light: 'sáng', dark: 'tối' })[S.settings.theme]);
     });
+    // Phông cảnh (chỉ hiện trên màn hình máy tính): núi vẽ → ảnh thật → tắt
+    $('#btn-bg').addEventListener('click', () => {
+      const order = ['draw', 'photo', 'off'];
+      S.settings.bg = order[(order.indexOf(S.settings.bg) + 1) % 3];
+      save(); applySettings();
+      toast('Phông cảnh: ' + BG_LABEL[S.settings.bg]);
+    });
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applySettings);
     window.addEventListener('hashchange', route);
     route();
@@ -105,7 +112,7 @@
     DATA.tracker.vocab.concat(DATA.tracker.grammar).forEach((it) => {
       if (!S.items[it.id]) S.items[it.id] = JSON.parse(JSON.stringify(it));
     });
-    S.settings = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85 }, S.settings || {});
+    S.settings = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85, bg: 'draw' }, S.settings || {});
     S.days = S.days || {};
     S.writing = S.writing || {};
     S.listening = S.listening || {};
@@ -161,7 +168,10 @@
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     document.documentElement.classList.toggle('no-pinyin', !S.settings.pinyin);
     $('#btn-pinyin').setAttribute('aria-pressed', String(S.settings.pinyin));
+    document.documentElement.dataset.bg = S.settings.bg;
+    $('#btn-bg').title = 'Phông cảnh: ' + BG_LABEL[S.settings.bg] + ' (bấm để đổi)';
   }
+  const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', off: 'tắt' };
 
   const stLabel = (st) => String(DATA.tracker.status_values[st] || st).split(' (')[0];
 

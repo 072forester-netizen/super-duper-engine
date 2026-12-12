@@ -41,3 +41,10 @@ Bật GitHub Pages cho nhánh `main` (Settings → Pages → Deploy from a branc
 ## Luyện liên từ (v1.4)
 
 `data/conjunctions.json`: 26 liên từ chia cấp A1–B2, mỗi liên từ có giải thích, ví dụ, 4 câu điền và 2 câu ghép vế. Trang `#/conj` (vào từ Ngữ pháp). A1–B1 mở sẵn, B2 mở khi đã luyện hết B1 và ≥70% không "chưa vững" (hoặc bấm Mở sớm). Câu sai ghi vào mục ngữ pháp tương ứng (`item_id`: g14, g15, g16, g18, g23 hoặc cj..) và vào ôn tập ngày mai.
+
+## Bản máy tính có phông cảnh (v1.7)
+
+Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục riêng. Thanh điều hướng nằm bên trái, nội dung nằm trong khung kính mờ đặt trên phông núi non. Điện thoại giữ nguyên giao diện cũ. Nút **⛰** trên cùng (chỉ hiện trên máy tính) đổi phông: **núi vẽ** → **ảnh thật** → **tắt**. Phông tự đổi theo nút ◐:
+
+- Núi vẽ (`img/bg-day.svg`, `img/bg-night.svg`): bình minh và biển mây khi giao diện sáng, đêm trăng sao khi giao diện tối. Biển mây trôi chậm, và đứng yên nếu máy bật chế độ giảm chuyển động. Tạo bằng code, chạy được khi mất mạng.
+- Ảnh thật (`img/photo-day.jpg`, `img/photo-night.jpg`) lấy từ Wikimedia Commons, giấy phép CC BY-SA 4.0. Tên tác giả hiện ở góc phải dưới màn hình: [Biển mây núi Tuyết – Orioncity](https://commons.wikimedia.org/wiki/File:Cloud_Ocean_Taiwan_Big_Snow_Mountain.JPG), [Hoàng hôn trên Ngọc Sơn – 邱文強](https://commons.wikimedia.org/wiki/File:DSC09157_%E5%BE%9E%E7%8E%89%E5%B1%B1%E8%B3%9E%E5%A4%95%E9%99%BD%E9%9B%B2%E6%B9%A7.WDPA_ID_9030.jpg).
