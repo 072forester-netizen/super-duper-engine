@@ -52,6 +52,9 @@
         res = await Promise.all(names.map(loadJSON));
       } catch (fetchErr) {
         // mở thẳng file (file://): dùng bản gộp data/bundle.js
+        if (!window.TOCFL_DATA) {
+          await new Promise((ok, bad) => { const sc = document.createElement('script'); sc.src = 'data/bundle.js'; sc.onload = ok; sc.onerror = () => bad(fetchErr); document.head.appendChild(sc); });
+        }
         if (!window.TOCFL_DATA) throw fetchErr;
         res = names.map((n) => window.TOCFL_DATA[n]);
       }
@@ -77,7 +80,12 @@
     loadState();
     applyChatLog();
     applySettings();
-    $('#btn-pinyin').addEventListener('click', () => { S.settings.pinyin = !S.settings.pinyin; save(); applySettings(); });
+    $('#btn-pinyin').addEventListener('click', () => {
+      S.settings.pinyin = !S.settings.pinyin; save(); applySettings();
+      toast(S.settings.pinyin ? 'Đang hiện pinyin' : 'Ẩn pinyin: chạm vào dòng mờ để xem');
+    });
+    initPeek();
+    initKeys();
     $('#btn-theme').addEventListener('click', () => {
       const order = ['auto', 'light', 'dark'];
       S.settings.theme = order[(order.indexOf(S.settings.theme) + 1) % 3];
@@ -94,6 +102,7 @@
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applySettings);
     window.addEventListener('hashchange', route);
     route();
+    Sync.start();
   }
 
   /* ---------- trạng thái ---------- */
@@ -121,6 +130,7 @@
     S.bank = S.bank || {};
     S.levels = S.levels || {};
     S.levelLog = S.levelLog || [];
+    S.peeks = S.peeks || {};
     save();
   }
 
@@ -161,7 +171,7 @@
     if (added) { save(); setTimeout(() => toast('Đã thêm ' + added + ' mục từ tin nhắn với Claude'), 600); }
   }
 
-  function save() { store.set(STORE_KEY, JSON.stringify(S)); }
+  function save() { store.set(STORE_KEY, JSON.stringify(S)); if (typeof Sync !== 'undefined') Sync.later(); }
 
   function applySettings() {
     const dark = S.settings.theme === 'dark' || (S.settings.theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
@@ -193,6 +203,7 @@
     if (!it.first_seen) it.first_seen = t;
     it.last_seen = t;
     it.times_seen = (it.times_seen || 0) + 1;
+    it.mt = Date.now(); // dùng khi gộp tiến độ giữa các máy
   }
 
   function firstLearn(it) {
@@ -379,6 +390,7 @@
   /* ---------- định tuyến ---------- */
   function route() {
     stopSpeak();
+    if (examTimer) { clearInterval(examTimer); examTimer = null; }
     const h = location.hash.replace(/^#/, '') || '/';
     const [path, qs] = h.split('?');
     const q = new URLSearchParams(qs || '');
@@ -1048,13 +1060,87 @@
     if (b) b.addEventListener('click', () => { markTask(mode === '2' ? 'mock_reading' : 'mock_listening'); toast('Đã ghi vào Hôm nay'); });
   }
 
+  let examTimer = null;
+  const EXAM_SECONDS = 10;
   function viewScript(sc, q) {
     let mode = q.get('mode') || '1';
     const answers = sc.questions.map(() => null);
     let submitted = false;
     let playing = -1;
+    // Thi thật (giống CAT): nghe bài một lần, rồi từng câu hỏi hiện ra với 10 giây, không quay lại được.
+    let exam = null; // { phase: 'listen' | 'answer', qi, left }
+    let examUsed = false;
+
+    function doSubmit() {
+      submitted = true;
+      stopSpeak();
+      const score = answers.filter((a, i) => a === sc.questions[i].answer).length;
+      S.listening[sc.id] = { date: today(), score, total: sc.questions.length, exam: examUsed || undefined };
+      const plan = planFor(today());
+      if (plan.listen === sc.id) markTask(mode === '1' ? 'listening' : 'reading');
+      save();
+      draw();
+    }
+    function startExam() {
+      answers.fill(null); submitted = false; examUsed = true;
+      exam = { phase: 'listen', qi: 0, left: EXAM_SECONDS };
+      draw();
+      if (!window.speechSynthesis) { startQ(); return; }
+      speak(sc.lines.map((l) => ({ text: l.zh, speaker: l.speaker })), (i) => { if (i === -1 && exam && exam.phase === 'listen') startQ(); });
+    }
+    function startQ() {
+      exam.phase = 'answer'; exam.left = EXAM_SECONDS;
+      draw();
+      if (examTimer) clearInterval(examTimer);
+      const t0 = Date.now();
+      examTimer = setInterval(() => {
+        if (!exam) { clearInterval(examTimer); examTimer = null; return; }
+        exam.left = Math.max(0, EXAM_SECONDS - (Date.now() - t0) / 1000);
+        const cd = $('#cd'), bar = $('#cdbar');
+        if (cd) cd.textContent = Math.ceil(exam.left);
+        if (bar) { bar.style.width = (exam.left / EXAM_SECONDS * 100) + '%'; bar.style.background = exam.left < 3.5 ? 'var(--bad)' : ''; }
+        if (exam.left <= 0) nextQ();
+      }, 100);
+    }
+    function nextQ() {
+      clearInterval(examTimer); examTimer = null;
+      exam.qi++;
+      if (exam.qi >= sc.questions.length) { exam = null; doSubmit(); return; }
+      startQ();
+    }
+
+    function qCard(qq, qi) {
+      return `
+          <div class="card" data-q="${qi}">
+            <div class="row space"><div class="line-zh grow">${qi + 1}. ${esc(qq.q)}</div>${exam ? '' : `<button class="btn small" data-sayq="${qi}" aria-label="Nghe câu hỏi">🔊</button>`}</div>
+            <div class="py-line">${esc(qq.q_pinyin)}</div>
+            <div class="opts">${qq.options.map((o, oi) => {
+              let cls = '';
+              if (submitted) cls = oi === qq.answer ? 'right' : answers[qi] === oi ? 'wrong' : '';
+              else if (answers[qi] === oi) cls = 'sel';
+              return `<button class="opt ${cls}" data-o="${oi}">${'ABC'[oi]}. ${esc(o)}</button>`;
+            }).join('')}</div>
+            ${submitted ? `${answers[qi] === null ? '<p class="note" style="color:var(--bad)">⏱ Hết giờ, chưa chọn đáp án.</p>' : ''}<p class="note">${esc(qq.explain_vi)}</p>` : ''}
+          </div>`;
+    }
 
     function draw() {
+      if (exam) {
+        const qq = sc.questions[exam.qi];
+        app.innerHTML = `
+          <p><a href="#/listen/${esc(sc.id)}">‹ Thoát chế độ thi</a></p>
+          <h1>${esc(sc.id)} · Thi thật</h1>
+          ${exam.phase === 'listen'
+            ? `<div class="empty"><div class="big">🎧</div><p>Đang phát bài nghe (chỉ một lần)…</p><p class="note">Câu hỏi sẽ hiện ra khi bài nghe kết thúc, mỗi câu ${EXAM_SECONDS} giây.</p>
+               <div class="btns" style="justify-content:center"><button class="btn small" id="b-skipaudio">Bỏ qua, vào câu hỏi</button></div></div>`
+            : `<div class="card exam-bar"><div class="row space"><b>Câu ${exam.qi + 1}/${sc.questions.length}</b><span class="cd" id="cd">${Math.ceil(exam.left)}</span></div>
+               <div class="progress-line"><i id="cdbar" style="width:${exam.left / EXAM_SECONDS * 100}%"></i></div></div>
+               ${qCard(qq, exam.qi)}`}`;
+        const sk = $('#b-skipaudio');
+        if (sk) sk.addEventListener('click', () => { stopSpeak(); startQ(); });
+        $$('.opt', app).forEach((o) => o.addEventListener('click', () => { answers[exam.qi] = Number(o.dataset.o); nextQ(); }));
+        return;
+      }
       app.innerHTML = `
         <p><a href="#/listen">‹ Luyện nghe</a></p>
         <h1>${esc(sc.id)} · ${esc(sc.title_vi)}</h1>
@@ -1069,34 +1155,25 @@
           </div>
         </div>
         <div class="btns"><button class="btn primary" id="b-play">▶ Nghe cả bài</button><button class="btn" id="b-stop">■ Dừng</button></div>
+        ${mode === '1' ? `<div class="btns"><button class="btn" id="b-exam">⏱ Thi thật: nghe 1 lần, ${EXAM_SECONDS} giây mỗi câu</button></div>` : ''}
         ${voices.length && !pickVoice() ? '<p class="note" style="color:var(--bad)">Máy chưa có giọng đọc tiếng Trung. Vào Cài đặt → Chuyển văn bản thành giọng nói, tải giọng Tiếng Trung (Đài Loan).</p>' : ''}
-        ${mode === '1' ? '<p class="note">Lần 1: chỉ nghe, không xem chữ. Trả lời mỗi câu trong 10 giây.</p>' : `
+        ${mode === '1' ? '<p class="note">Lần 1: chỉ nghe, không xem chữ. Bấm "Thi thật" để luyện đúng áp lực thi: hết giờ là mất câu.</p>' : `
         <div class="card">${sc.lines.map((ln, i) => `
           <div style="padding:6px 0;${i ? 'border-top:1px solid var(--line)' : ''};${playing === i ? 'background:var(--accent-soft)' : ''}" data-line="${i}">
             <div class="line-zh">${ln.speaker ? `<span class="spk">${esc(ln.speaker)}</span>` : ''}${esc(ln.zh)}</div>
             ${mode === '3' ? `<div class="py-line">${esc(ln.pinyin)}</div><div class="note">${esc(ln.vi)}</div>` : ''}
           </div>`).join('')}</div>`}
         <h2>Câu hỏi</h2>
-        ${sc.questions.map((qq, qi) => `
-          <div class="card" data-q="${qi}">
-            <div class="row space"><div class="line-zh grow">${qi + 1}. ${esc(qq.q)}</div><button class="btn small" data-sayq="${qi}" aria-label="Nghe câu hỏi">🔊</button></div>
-            <div class="py-line">${esc(qq.q_pinyin)}</div>
-            <div class="opts">${qq.options.map((o, oi) => {
-              let cls = '';
-              if (submitted) cls = oi === qq.answer ? 'right' : answers[qi] === oi ? 'wrong' : '';
-              else if (answers[qi] === oi) cls = 'sel';
-              return `<button class="opt ${cls}" data-o="${oi}">${'ABC'[oi]}. ${esc(o)}</button>`;
-            }).join('')}</div>
-            ${submitted ? `<p class="note">${esc(qq.explain_vi)}</p>` : ''}
-          </div>`).join('')}
+        ${sc.questions.map(qCard).join('')}
         ${submitted
-          ? `<div class="card"><b>Đúng ${answers.filter((a, i) => a === sc.questions[i].answer).length}/${sc.questions.length}</b><p class="note">Nghe lại ở chế độ 2 rồi 3 để bắt từ bị lỡ.</p><div class="btns"><button class="btn" id="b-again">Làm lại</button><a class="btn" href="#/">Về Hôm nay</a></div></div>`
+          ? `<div class="card"><b>Đúng ${answers.filter((a, i) => a === sc.questions[i].answer).length}/${sc.questions.length}</b>${examUsed ? ` <span class="badge">Thi thật</span>${answers.some((a) => a === null) ? ` <span class="note">· hết giờ ${answers.filter((a) => a === null).length} câu</span>` : ''}` : ''}<p class="note">Nghe lại ở chế độ 2 rồi 3 để bắt từ bị lỡ.</p><div class="btns"><button class="btn" id="b-again">Làm lại</button><a class="btn" href="#/">Về Hôm nay</a></div></div>`
           : '<div class="btns"><button class="btn primary" id="b-submit">Nộp bài</button></div>'}`;
 
       $$('[data-m]', app).forEach((b) => b.addEventListener('click', () => { mode = b.dataset.m; draw(); }));
       $$('[data-r]', app).forEach((b) => b.addEventListener('click', () => { S.settings.rate = Number(b.dataset.r); save(); draw(); }));
       $('#b-play').addEventListener('click', () => speak(sc.lines.map((l) => ({ text: l.zh, speaker: l.speaker })), (i) => { playing = i; highlight(); }));
       $('#b-stop').addEventListener('click', () => { stopSpeak(); playing = -1; highlight(); });
+      const be = $('#b-exam'); if (be) be.addEventListener('click', startExam);
       $$('[data-line]', app).forEach((el) => el.addEventListener('click', () => { const l = sc.lines[Number(el.dataset.line)]; speak([{ text: l.zh, speaker: l.speaker }]); }));
       $$('[data-sayq]', app).forEach((b) => b.addEventListener('click', () => {
         const qq = sc.questions[Number(b.dataset.sayq)];
@@ -1108,17 +1185,11 @@
       const sb = $('#b-submit');
       if (sb) sb.addEventListener('click', () => {
         if (answers.some((a) => a === null)) { toast('Bạn chọn đáp án cho mọi câu nhé'); return; }
-        submitted = true;
-        stopSpeak();
-        const score = answers.filter((a, i) => a === sc.questions[i].answer).length;
-        S.listening[sc.id] = { date: today(), score, total: sc.questions.length };
-        const plan = planFor(today());
-        if (plan.listen === sc.id) markTask(mode === '1' ? 'listening' : 'reading');
-        save();
-        draw();
+        examUsed = false;
+        doSubmit();
       });
       const ag = $('#b-again');
-      if (ag) ag.addEventListener('click', () => { submitted = false; answers.fill(null); draw(); });
+      if (ag) ag.addEventListener('click', () => { submitted = false; examUsed = false; answers.fill(null); draw(); });
     }
     function highlight() {
       $$('[data-line]', app).forEach((el) => { el.style.background = Number(el.dataset.line) === playing ? 'var(--accent-soft)' : ''; });
@@ -1275,9 +1346,18 @@
         <div class="btns"><button class="btn primary" id="f-add">Thêm vào sổ</button></div>
       </div>
 
+      ${(() => {
+        const pk = peekList().slice(0, 15);
+        return pk.length ? `<h2>Chữ bạn hay phải xem pinyin</h2><div class="card">
+          ${pk.map((x) => `<div class="row space" style="padding:4px 0"><span class="zh" style="font-size:${x.key.length > 6 ? 16 : 20}px">${esc(x.key)}</span><span class="note">${x.n} lần${x.item ? ' · ' + esc(stLabel(x.item.status)) : ''}</span></div>`).join('')}
+          <p class="note">Ghi khi bạn ẩn pinyin rồi chạm để xem. Chữ có nhiều lần xem là chữ cần ôn thêm.</p></div>` : '';
+      })()}
+      ${syncCard()}
+
       <h2>Cài đặt & sao lưu</h2>
       <div class="card">
-        <p class="note" style="margin-top:0">Tiến độ chỉ lưu trên trình duyệt của máy này. Thỉnh thoảng hãy tải bản sao lưu.</p>
+        <p class="note" style="margin-top:0">${Sync.on ? 'Đồng bộ đang bật. Bản sao lưu bằng file vẫn nên tải thỉnh thoảng.' : 'Tiến độ chỉ lưu trên trình duyệt của máy này. Thỉnh thoảng hãy tải bản sao lưu.'}</p>
+        <p class="note">Phím tắt trên máy tính: <b>1–4</b> chọn đáp án, <b>Enter</b> kiểm tra hoặc sang câu tiếp, <b>Space</b> lật thẻ, <b>←</b> Quên, <b>→</b> Nhớ.</p>
         <div class="btns">
           <button class="btn" id="b-export">⬇ Tải bản sao lưu</button>
           <label class="btn" for="f-import">⬆ Nhập bản sao lưu</label>
@@ -1290,6 +1370,7 @@
         <div class="btns"><button class="btn small" id="b-reset" style="color:var(--bad)">Xóa toàn bộ tiến độ</button></div>
       </div>`;
 
+    bindSyncCard();
     $('#f-add').addEventListener('click', () => {
       const hz = $('#f-hz').value.trim();
       if (!hz) { toast('Nhập chữ Hán hoặc tên lỗi'); return; }
@@ -1353,6 +1434,234 @@
       store.del(STORE_KEY);
       loadState(); applySettings(); toast('Đã xóa'); viewProgress();
     });
+  }
+
+  /* ---------- Ẩn pinyin: chạm vào dòng mờ để xem, ghi lại chữ phải xem ---------- */
+  function peekKey(el) {
+    // tìm chữ Hán đứng ngay trước dòng pinyin (cùng cha), nếu không có thì lấy chữ Hán trong khối cha
+    let n = el.previousElementSibling;
+    while (n) {
+      if (n.matches('.zh, .big, .line-zh, .prompt, .ans')) return n.textContent;
+      const inner = n.querySelector && n.querySelector('.zh, .big, .line-zh');
+      if (inner) return inner.textContent;
+      n = n.previousElementSibling;
+    }
+    const box = el.parentElement && el.parentElement.closest('.card, .flash, div');
+    const z = box && box.querySelector('.zh, .big, .line-zh');
+    return z ? z.textContent : '';
+  }
+  function initPeek() {
+    window.addEventListener('click', (e) => {
+      if (S.settings.pinyin) return;
+      const el = e.target.closest && e.target.closest('.py, .py-line');
+      if (!el || el.classList.contains('peek')) return;
+      e.preventDefault(); e.stopPropagation();
+      el.classList.add('peek');
+      const key = peekKey(el).replace(/[^\u3000-\u303f\u3400-\u9fff\uf900-\ufaff\uff00-\uffef]/g, '').slice(0, 40);
+      if (!key) return;
+      const p = S.peeks[key] = S.peeks[key] || { n: 0 };
+      p.n++; p.last = today();
+      save();
+    }, true);
+  }
+  // từ vựng có trong sổ mà bạn đã phải xem pinyin
+  function peekList() {
+    const byHz = {};
+    Object.values(S.items).forEach((it) => { if (it.kind === 'vocab') { const w = wordInfo(it.id); if (w && w.hanzi) byHz[w.hanzi] = it; } });
+    return Object.entries(S.peeks).map(([k, v]) => ({ key: k, n: v.n, last: v.last, item: byHz[k] }))
+      .sort((a, b) => b.n - a.n || (b.last || '').localeCompare(a.last || ''));
+  }
+
+  /* ---------- Phím tắt (máy tính) ---------- */
+  // 1–4 hoặc A–D: chọn đáp án · Enter: kiểm tra / câu tiếp · Space: lật thẻ · ← Quên · → Nhớ
+  function initKeys() {
+    document.addEventListener('keydown', (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target;
+      const typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
+      const click = (el) => { if (el && !el.disabled && el.offsetParent !== null) { e.preventDefault(); el.click(); return true; } return false; };
+      if (typing) {
+        if (e.key === 'Enter' && !e.shiftKey && t.matches('textarea.answer')) {
+          const card = t.closest('.card');
+          click(card && $('.b-check', card));
+        }
+        return;
+      }
+      const k = e.key.toLowerCase();
+      const idx = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
+      if (idx >= 0 && k.length === 1) {
+        const group = $$('.opts', app).find((g) => !$('.opt.sel, .opt.right, .opt.wrong', g) && $$('.opt', g).some((b) => !b.disabled));
+        if (group) { click($$('.opt', group)[idx]); return; }
+        if (k === '1' && click($('#b-wrong'))) return;
+        if (k === '2' && click($('#b-right'))) return;
+        return;
+      }
+      if (e.key === ' ' || e.key === 'Spacebar') { click($('#b-flip')); return; }
+      if (e.key === 'ArrowLeft') { click($('#b-wrong')); return; }
+      if (e.key === 'ArrowRight') { click($('#b-right')) || click($('#b-next')); return; }
+      if (e.key === 'Enter') {
+        if (t && t.closest && t.closest('a, button')) return; // để Enter bấm nút đang chọn
+        click($('#b-next')) || click($('#b-flip')) || click($('#b-submit'));
+      }
+    });
+  }
+
+  /* ---------- Đồng bộ qua GitHub Gist ---------- */
+  // Mã token chỉ lưu trên máy (khóa tocfl.sync), không nằm trong bản sao lưu hay trên gist.
+  const Sync = (() => {
+    const KEY = 'tocfl.sync', FILE = 'tocfl-progress.json', DESC = 'TOCFL B — tiến độ học (đồng bộ tự động)';
+    const API = 'https://api.github.com';
+    let cfg = null, timer = null, busy = null, lastHash = '';
+    try { cfg = JSON.parse(store.get(KEY)); } catch (e) { cfg = null; }
+    const saveCfg = () => (cfg ? store.set(KEY, JSON.stringify(cfg)) : store.del(KEY));
+    async function gh(path, opt) {
+      const r = await fetch(API + path, Object.assign({}, opt, {
+        headers: { Authorization: 'Bearer ' + cfg.token, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' }
+      }));
+      if (r.status === 401) throw new Error('Mã token sai hoặc đã hết hạn');
+      if (r.status === 403 || r.status === 404) throw new Error('Token không có quyền gist (' + r.status + ')');
+      if (!r.ok) throw new Error('GitHub lỗi ' + r.status);
+      return r.json();
+    }
+    function payload() {
+      const items = {};
+      Object.values(S.items).forEach((x) => { if (x.status !== 'chua_hoc' || x.times_seen) items[x.id] = x; });
+      return JSON.stringify(Object.assign({}, S, { items, settings: undefined, syncedAt: Date.now() }));
+    }
+    const stamp = (x) => [x.mt || 0, x.last_seen || '', x.times_seen || 0];
+    function newer(a, b) { // b mới hơn a?
+      const A = stamp(a), B = stamp(b);
+      for (let i = 0; i < 3; i++) { if (B[i] > A[i]) return true; if (B[i] < A[i]) return false; }
+      return false;
+    }
+    function merge(L, R) {
+      let changed = false;
+      Object.entries(R.items || {}).forEach(([id, rb]) => {
+        const la = L.items[id];
+        if (!la || newer(la, rb)) { L.items[id] = rb; changed = true; }
+      });
+      Object.entries(R.days || {}).forEach(([d, rd]) => {
+        const ld = L.days[d] || { tasks: {} };
+        const tasks = Object.assign({}, rd.tasks || {}, ld.tasks || {});
+        Object.keys(rd.tasks || {}).forEach((k) => { if (rd.tasks[k] && !ld.tasks[k]) { tasks[k] = rd.tasks[k]; changed = true; } });
+        L.days[d] = Object.assign({}, rd, ld, { tasks });
+      });
+      ['writing', 'listening'].forEach((k) => Object.entries(R[k] || {}).forEach(([id, r]) => {
+        const l = L[k][id];
+        if (!l || (r.date || '') > (l.date || '')) { L[k][id] = r; changed = true; }
+      }));
+      ['custom', 'chatApplied', 'bank', 'levels', 'conjOpen'].forEach((k) => {
+        if (!R[k]) return;
+        L[k] = L[k] || {};
+        Object.keys(R[k]).forEach((id) => { if (!(id in L[k])) { L[k][id] = R[k][id]; changed = true; } });
+      });
+      Object.entries(R.peeks || {}).forEach(([k, v]) => {
+        const l = L.peeks[k];
+        if (!l || v.n > l.n) { L.peeks[k] = v; changed = true; }
+      });
+      const seen = new Set((L.levelLog || []).map((x) => x.skill + x.level + x.date));
+      (R.levelLog || []).forEach((x) => { if (!seen.has(x.skill + x.level + x.date)) { L.levelLog.push(x); changed = true; } });
+      return changed;
+    }
+    async function findOrCreate() {
+      for (let page = 1; page <= 3; page++) {
+        const list = await gh('/gists?per_page=100&page=' + page);
+        const g = list.find((x) => x.files && x.files[FILE]);
+        if (g) return g.id;
+        if (list.length < 100) break;
+      }
+      const g = await gh('/gists', { method: 'POST', body: JSON.stringify({ description: DESC, public: false, files: { [FILE]: { content: payload() } } }) });
+      return g.id;
+    }
+    async function run() {
+      if (!cfg || !cfg.token) return false;
+      if (!cfg.gistId) { cfg.gistId = await findOrCreate(); saveCfg(); }
+      const g = await gh('/gists/' + cfg.gistId);
+      const f = g.files && g.files[FILE];
+      let changed = false;
+      if (f) {
+        let txt = f.content;
+        if (f.truncated) txt = await (await fetch(f.raw_url)).text();
+        try { changed = merge(S, JSON.parse(txt)); } catch (e) { /* gist hỏng: ghi đè bằng bản trên máy */ }
+        if (changed) store.set(STORE_KEY, JSON.stringify(S));
+      }
+      const body = payload();
+      const h = body.replace(/"syncedAt":\d+/, '');
+      if (h !== lastHash) {
+        await gh('/gists/' + cfg.gistId, { method: 'PATCH', body: JSON.stringify({ files: { [FILE]: { content: body } } }) });
+        lastHash = h;
+      }
+      cfg.last = Date.now(); cfg.error = null; saveCfg();
+      return changed;
+    }
+    function now() {
+      if (busy) return busy;
+      busy = run().catch((e) => { if (cfg) { cfg.error = e.message; saveCfg(); } throw e; }).finally(() => { busy = null; });
+      return busy;
+    }
+    return {
+      get on() { return !!(cfg && cfg.token); },
+      get info() { return cfg; },
+      now,
+      later() { if (!cfg || !cfg.token) return; clearTimeout(timer); timer = setTimeout(() => now().catch(() => {}), 8000); },
+      async connect(token) { cfg = { token: token.trim() }; saveCfg(); try { return await now(); } catch (e) { cfg = null; saveCfg(); throw e; } },
+      disconnect() { cfg = null; saveCfg(); },
+      start() {
+        if (!this.on) return;
+        const refresh = (changed) => { if (changed && /^#?\/?(progress|review)?$/.test(location.hash.replace(/\?.*/, ''))) route(); };
+        now().then((c) => { if (c) { toast('Đã gộp tiến độ từ máy khác'); refresh(c); } }).catch(() => {});
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState === 'hidden') { clearTimeout(timer); now().catch(() => {}); }
+          else if (!cfg || Date.now() - (cfg.last || 0) > 60000) now().then(refresh).catch(() => {});
+        });
+      }
+    };
+  })();
+
+  function syncCard() {
+    const i = Sync.info;
+    if (!Sync.on) return `
+      <h2>Đồng bộ điện thoại và máy tính</h2>
+      <div class="card">
+        <p class="note" style="margin-top:0">Lưu tiến độ vào một gist riêng tư trên GitHub của bạn, các máy tự gộp với nhau. Làm một lần trên mỗi máy:</p>
+        <ol class="notes" style="margin-bottom:8px">
+          <li>Mở <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=TOCFL%20B%20sync" target="_blank" rel="noopener">trang tạo token</a> (đã chọn sẵn quyền <b>gist</b>). Chọn thời hạn, ví dụ 1 năm, rồi bấm <b>Generate token</b>.</li>
+          <li>Chép mã bắt đầu bằng <code>ghp_</code> và dán vào ô dưới.</li>
+          <li>Trên máy thứ hai, dán đúng mã đó.</li>
+        </ol>
+        <input type="password" id="f-token" placeholder="ghp_…" autocomplete="off" spellcheck="false">
+        <div class="btns"><button class="btn primary" id="b-sync-on">Kết nối</button></div>
+        <p class="note">Mã token chỉ lưu trên trình duyệt của máy này. Nó chỉ có quyền đọc và ghi gist, không đụng tới kho mã của bạn.</p>
+      </div>`;
+    const t = i.last ? new Date(i.last) : null;
+    return `
+      <h2>Đồng bộ điện thoại và máy tính</h2>
+      <div class="card">
+        <div class="row space"><span><b>✓ Đã bật đồng bộ</b><br><span class="note">${t ? 'Lần cuối: ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : 'Chưa đồng bộ lần nào'}</span></span>
+        ${i.gistId ? `<a class="note" href="https://gist.github.com/${esc(i.gistId)}" target="_blank" rel="noopener">Xem gist</a>` : ''}</div>
+        ${i.error ? `<p class="note" style="color:var(--bad)">Lỗi lần trước: ${esc(i.error)}</p>` : ''}
+        <p class="note">Tự đồng bộ sau mỗi lần học và khi bạn rời trang.</p>
+        <div class="btns"><button class="btn" id="b-sync-now">↻ Đồng bộ ngay</button><button class="btn small" id="b-sync-off">Tắt đồng bộ</button></div>
+      </div>`;
+  }
+  function bindSyncCard() {
+    const on = $('#b-sync-on');
+    if (on) on.addEventListener('click', async () => {
+      const v = $('#f-token').value.trim();
+      if (!v) { toast('Dán mã token trước nhé'); return; }
+      on.disabled = true; on.textContent = 'Đang kết nối…';
+      try { const c = await Sync.connect(v); toast(c ? 'Đã kết nối và gộp tiến độ từ máy khác' : 'Đã kết nối đồng bộ'); }
+      catch (e) { toast(e.message); }
+      viewProgress();
+    });
+    const nw = $('#b-sync-now');
+    if (nw) nw.addEventListener('click', async () => {
+      nw.disabled = true;
+      try { const c = await Sync.now(); toast(c ? 'Đã gộp tiến độ từ máy khác' : 'Đã đồng bộ'); } catch (e) { toast(e.message); }
+      viewProgress();
+    });
+    const off = $('#b-sync-off');
+    if (off) off.addEventListener('click', () => { if (confirm('Tắt đồng bộ trên máy này? Tiến độ trên máy vẫn giữ nguyên.')) { Sync.disconnect(); viewProgress(); } });
   }
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {

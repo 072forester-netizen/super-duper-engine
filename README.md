@@ -48,3 +48,11 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 
 - Núi vẽ (`img/bg-day.svg`, `img/bg-night.svg`): bình minh và biển mây khi giao diện sáng, đêm trăng sao khi giao diện tối. Biển mây trôi chậm, và đứng yên nếu máy bật chế độ giảm chuyển động. Tạo bằng code, chạy được khi mất mạng.
 - Ảnh thật (`img/photo-day.jpg`, `img/photo-night.jpg`) lấy từ Wikimedia Commons, giấy phép CC BY-SA 4.0. Tên tác giả hiện ở góc phải dưới màn hình: [Biển mây núi Tuyết – Orioncity](https://commons.wikimedia.org/wiki/File:Cloud_Ocean_Taiwan_Big_Snow_Mountain.JPG), [Hoàng hôn trên Ngọc Sơn – 邱文強](https://commons.wikimedia.org/wiki/File:DSC09157_%E5%BE%9E%E7%8E%89%E5%B1%B1%E8%B3%9E%E5%A4%95%E9%99%BD%E9%9B%B2%E6%B9%A7.WDPA_ID_9030.jpg).
+
+## Tối ưu học và đồng bộ (v1.8)
+
+- **Ẩn pinyin kiểu "chạm để xem":** khi tắt **拼音**, pinyin hiện mờ, chạm vào dòng nào thì dòng đó mới hiện. Web đếm số lần bạn phải xem cho mỗi chữ hoặc câu (`S.peeks`). Mục Tiến độ có danh sách "Chữ bạn hay phải xem pinyin".
+- **Thi thật khi nghe:** ở chế độ 1 có nút **⏱ Thi thật**. Bài nghe phát một lần, sau đó từng câu hỏi hiện ra với 10 giây, không quay lại được. Hết giờ thì câu đó tính sai.
+- **Phím tắt trên máy tính:** 1–4 (hoặc A–D) chọn đáp án, Enter để kiểm tra hoặc sang câu tiếp (trong ô viết cũng dùng được, Shift+Enter để xuống dòng), Space lật thẻ, ← Quên, → Nhớ.
+- **Đồng bộ qua GitHub Gist:** vào Tiến độ, mục "Đồng bộ điện thoại và máy tính", dán token GitHub chỉ có quyền `gist`. Tiến độ được lưu vào một gist riêng tư (file `tocfl-progress.json`) và tự gộp giữa các máy: mỗi mục trong sổ lấy bản mới hơn, còn các ngày học được cộng dồn. Cài đặt giao diện (sáng/tối, phông, pinyin) giữ riêng trên từng máy. Token chỉ lưu trong `localStorage` (khóa `tocfl.sync`), không nằm trong bản sao lưu hay trên gist.
+- **Tải nhẹ hơn:** `data/bundle.js` chỉ được tải khi mở thẳng file `index.html` mà không có máy chủ, nên lần mở đầu nhẹ hơn khoảng 340 KB.

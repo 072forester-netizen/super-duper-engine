@@ -153,7 +153,19 @@ h2 { font-size: 17px; margin: 22px 0 8px; }
 .progress-line i { display: block; height: 100%; background: var(--accent); }
 
 .py-line { color: var(--muted); font-size: 14px; }
-html.no-pinyin .py, html.no-pinyin .py-line { display: none !important; }
+/* Ẩn pinyin: chữ mờ, chạm để xem (ghi lại số lần xem) */
+html.no-pinyin .py:not(.peek), html.no-pinyin .py-line:not(.peek) {
+  filter: blur(5px); opacity: .45; cursor: pointer; user-select: none; -webkit-user-select: none;
+  transition: filter .15s, opacity .15s;
+}
+html.no-pinyin .py:not(.peek):hover, html.no-pinyin .py-line:not(.peek):hover { opacity: .7; }
+/* Thi thật: đồng hồ đếm ngược */
+.exam-bar { position: sticky; top: 64px; z-index: 3; }
+.cd { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
+.exam-bar .progress-line { margin-top: 8px; }
+.exam-bar .progress-line i { transition: width .1s linear; }
+ol.notes li { margin: 4px 0; }
+code { font-size: 13px; background: var(--surface-2); padding: 1px 5px; border-radius: 5px; }
 
 /* Writing */
 .prompt { font-family: var(--zh); font-size: 20px; margin: 6px 0 10px; }
