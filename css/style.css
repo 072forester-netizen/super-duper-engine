@@ -325,3 +325,6 @@ html.lookup #app .tc:hover { background: var(--accent-soft); }
 .bank-vi { font-size: 14px; color: var(--muted, #667); }
 #sp-own { width: 100%; box-sizing: border-box; }
 button.card.row { font: inherit; color: inherit; cursor: pointer; }
+
+.pk-ans { width: 100%; box-sizing: border-box; margin: 4px 0; font-size: 18px; }
+.pk-line .py { margin-top: 2px; }

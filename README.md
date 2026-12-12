@@ -86,3 +86,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - **Giáo trình 當代中文課程** (`#/book`): `data/textbook.json` = từ mới theo bài của quyển 2 (15 bài, 659 từ) và quyển 3 (12 bài, 850 từ), lấy từ bảng 生詞索引 cuối sách (chữ, pinyin, số bài-hội thoại-thứ tự). Nghĩa tiếng Việt do Claude viết. Không chép bài khóa.
 - Học theo bài bằng thẻ (`?cards=new|all|quiz`), từ được ghi vào sổ ôn với id `b-<chữ>` (chung với Kho từ) hoặc id của từ vựng web nếu trùng.
 - File nghe của sách: người học chọn file mp3 (dạng `02-01.mp3`) trên máy, lưu vào IndexedDB `tocfl-audio` (khóa `<quyển>/<bài>-<track>`), phát trong trang bài học, chỉnh tốc độ 0.75–1×. Không tải lên mạng.
+
+## v1.14 (2026-12-13)
+- Trang quyển sách có nút **Nạp file gói** (`goi-giao-trinh.json`): gói riêng chứa bài khóa, bản dịch tiếng Việt, ngữ pháp và bài tập. Gói chỉ lưu trong IndexedDB của máy, **không có trong repo này** (nội dung sách có bản quyền).
+- Trang bài hiện bài khóa (pinyin, nghe từng câu, ẩn/hiện tiếng Việt, nút phát file sách), ngữ pháp có ví dụ, câu chọn đáp án và bài tập tự viết có gợi ý.

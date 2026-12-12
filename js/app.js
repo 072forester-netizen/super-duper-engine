@@ -1155,8 +1155,9 @@
         return `<a class="card row" href="#/book/${bk.book}/${l.n}" style="text-decoration:none;color:inherit"><span class="grow"><b>Bài ${l.n} · <span class="zh">${esc(l.title_zh)}</span></b><br><span class="note">${esc(l.title_vi)} · ${l.words.length} từ</span></span>${n ? `<span class="badge ${n === l.words.length ? 'da_vung' : 'moi'}">${n}/${l.words.length}</span>` : '<span class="go">›</span>'}</a>`;
       }).join('')}</div>
       <h2>File nghe quyển ${bk.book}</h2>
-      <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>`;
+      <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>${packBox()}`;
     drawAudioBox(bk.book);
+    bindPackBox();
   }
   async function drawAudioBox(book) {
     const box = $('#aud-box');
@@ -1182,6 +1183,115 @@
     const c = $('#aud-clear');
     if (c) c.addEventListener('click', async () => { await AudioDB.clear(book + '/'); toast('Đã xóa'); drawAudioBox(book); });
   }
+  /* ---------- v1.14: gói nội dung sách riêng (chỉ lưu trên máy, không có trên web công khai) ---------- */
+  let packCache;
+  async function loadPack() {
+    if (packCache !== undefined) return packCache;
+    try { const v = await AudioDB.get('pack'); packCache = v && v.type === 'tocfl-pack' ? v : null; } catch (e) { packCache = null; }
+    return packCache;
+  }
+  async function importPack(file) {
+    const d = JSON.parse(await file.text());
+    if (!d || d.type !== 'tocfl-pack' || !d.books) throw new Error('Không phải file gói nội dung');
+    const cur = (await loadPack()) || { type: 'tocfl-pack', version: d.version, books: {} };
+    let n = 0;
+    for (const [b, bk] of Object.entries(d.books)) {
+      cur.books[b] = cur.books[b] || { lessons: {} };
+      for (const [l, ls] of Object.entries(bk.lessons || {})) { cur.books[b].lessons[l] = ls; n++; }
+    }
+    cur.made = d.made;
+    await AudioDB.put('pack', cur);
+    packCache = cur;
+    return n;
+  }
+  function packBox() {
+    return `<h2>Gói bài khóa riêng</h2><div class="card" id="pack-box">
+      <p class="note">Bài khóa, bản dịch, ngữ pháp và bài tập của sách nằm trong một file gói riêng (goi-giao-trinh.json), chỉ lưu trong trình duyệt của máy này. Mỗi máy cần nạp một lần; khi có gói mới thì nạp lại.</p>
+      <label class="btn">📦 Nạp file gói<input type="file" id="pack-in" accept=".json,application/json" style="display:none"></label>
+      <p class="note" id="pack-msg"></p></div>`;
+  }
+  async function bindPackBox() {
+    const inp = $('#pack-in'), msg = $('#pack-msg');
+    if (!inp) return;
+    const show = async () => {
+      const p = await loadPack();
+      if (!msg) return;
+      const ls = p ? Object.entries(p.books).flatMap(([b, bk]) => Object.keys(bk.lessons).map((l) => 'Q' + b + ' bài ' + l)) : [];
+      msg.textContent = ls.length ? 'Đã có trên máy: ' + ls.join(', ') : 'Chưa nạp gói nào trên máy này.';
+    };
+    show();
+    inp.addEventListener('change', async (e) => {
+      const f = e.target.files && e.target.files[0];
+      if (!f) return;
+      try { const n = await importPack(f); toast('Đã nạp ' + n + ' bài'); } catch (err) { toast('Không nạp được: ' + err.message); }
+      show();
+      if (location.hash.startsWith('#/book')) route();
+    });
+  }
+  function packLessonHTML(L, book) {
+    const dl = (L.dialogues || []).map((d, di) => `<h2>${esc(d.title)}</h2>
+      <div class="card">
+        <div class="btns">${d.track ? `<button class="btn small" data-trk2="${esc(book + '/' + d.track)}">▶ File sách ${esc(d.track)}</button>` : ''}
+        <button class="btn small" data-sayall="${di}">🔊 Máy đọc cả bài</button>
+        <button class="btn small" data-vi="${di}">Hiện / ẩn tiếng Việt</button></div>
+        ${d.lines.map((ln, i) => `<div class="pk-line" style="padding:8px 0;border-bottom:1px solid var(--line)">
+          <div class="row" style="gap:6px;align-items:flex-start"><span class="grow">${ln.sp ? `<b class="zh">${esc(ln.sp)}：</b>` : ''}<span class="zh" style="font-size:20px">${esc(ln.zh)}</span></span>
+          <button class="btn small" data-sayln="${di}-${i}" aria-label="Nghe">🔊</button></div>
+          <div class="py note">${esc(sentencePy(ln.zh))}</div>
+          <div class="pk-vi pk-vi-${di}" style="display:none">${esc(ln.vi)}</div></div>`).join('')}
+      </div>`).join('');
+    const gr = (L.grammar || []).length ? `<h2>Ngữ pháp · ${L.grammar.length} điểm</h2>` + L.grammar.map((g, gi) => `<details class="card">
+      <summary><b class="zh">${gi + 1}. ${esc(g.title)}</b> · ${esc(g.title_vi)}</summary>
+      ${g.track ? `<div class="btns"><button class="btn small" data-trk2="${esc(book + '/' + g.track)}">▶ File sách ${esc(g.track)}</button></div>` : ''}
+      <p>${esc(g.explain_vi)}</p>
+      ${g.tip_vi ? `<p class="note">💡 ${esc(g.tip_vi)}</p>` : ''}
+      <h3>Ví dụ</h3>${g.examples.map((x) => `<p><span class="zh" style="font-size:18px">${esc(x.zh)}</span> <button class="btn small" data-say="${esc(x.zh)}" aria-label="Nghe">🔊</button><br><span class="note">${esc(x.vi)}</span></p>`).join('')}
+      ${(g.quiz || []).length ? `<h3>Chọn đáp án</h3>${g.quiz.map((z) => `<div class="pk-q" data-ans="${z.answer}" style="margin:8px 0">
+        <p class="zh" style="font-size:18px">${esc(z.q)}</p>
+        <div class="btns">${z.options.map((o, oi) => `<button class="btn small" data-opt="${oi}">${esc(o)}</button>`).join('')}</div>
+        <p class="note pk-exp" style="display:none">${esc(z.explain_vi)}</p></div>`).join('')}` : ''}
+      ${g.book_ex ? `<h3>Bài tập trong sách</h3><p class="note">${esc(g.book_ex.prompt_vi)} Viết câu trả lời rồi bấm "Xem gợi ý".</p>${g.book_ex.items.map((it) => `<div style="margin:8px 0">
+        <p class="zh">${esc(it.q)}</p><textarea class="pk-ans zh" rows="2"></textarea>
+        <button class="btn small pk-show">Xem gợi ý</button><p class="zh pk-sample" style="display:none">B：${esc(it.sample)}</p></div>`).join('')}` : ''}
+    </details>`).join('') : '';
+    return dl + gr;
+  }
+  function bindPackLesson(L, root) {
+    $$('[data-say]', root).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
+    $$('[data-sayln]', root).forEach((b) => b.addEventListener('click', () => {
+      const [di, i] = b.dataset.sayln.split('-').map(Number);
+      const ln = L.dialogues[di].lines[i];
+      speak([{ text: ln.zh }]);
+    }));
+    $$('[data-sayall]', root).forEach((b) => b.addEventListener('click', () => {
+      const d = L.dialogues[Number(b.dataset.sayall)];
+      const sps = [...new Set(d.lines.map((l) => l.sp).filter(Boolean))];
+      speak(d.lines.map((l) => ({ text: l.zh, speaker: sps.length > 1 ? (sps.indexOf(l.sp) % 2 ? '女' : '男') : '' })));
+    }));
+    $$('[data-vi]', root).forEach((b) => b.addEventListener('click', () => {
+      $$('.pk-vi-' + b.dataset.vi, root).forEach((x) => { x.style.display = x.style.display === 'none' ? '' : 'none'; });
+    }));
+    $$('[data-trk2]', root).forEach((b) => b.addEventListener('click', async () => {
+      let blob = null;
+      try { blob = await AudioDB.get(b.dataset.trk2); if (!(blob instanceof Blob)) blob = null; } catch (e) { /* không có */ }
+      if (!blob) { toast('Chưa có file nghe này trên máy'); return; }
+      const pl = $('#aud-pl') || (() => { const a = document.createElement('audio'); a.id = 'aud-pl'; a.controls = true; a.style.width = '100%'; b.parentNode.after(a); return a; })();
+      if (audioURL) URL.revokeObjectURL(audioURL);
+      audioURL = URL.createObjectURL(blob);
+      pl.src = audioURL; pl.style.display = ''; pl.play();
+    }));
+    $$('.pk-q', root).forEach((q) => $$('[data-opt]', q).forEach((b) => b.addEventListener('click', () => {
+      const ok = Number(b.dataset.opt) === Number(q.dataset.ans);
+      $$('[data-opt]', q).forEach((x) => { x.classList.toggle('primary', Number(x.dataset.opt) === Number(q.dataset.ans)); x.disabled = true; });
+      if (!ok) b.style.borderColor = 'var(--bad)';
+      $('.pk-exp', q).style.display = '';
+      toast(ok ? 'Đúng rồi!' : 'Chưa đúng');
+    })));
+    $$('.pk-show', root).forEach((b) => b.addEventListener('click', () => {
+      const s = b.nextElementSibling;
+      s.style.display = s.style.display === 'none' ? '' : 'none';
+    }));
+  }
   function viewLesson(bk, ls, q) {
     const ids = () => ls.words.map(tbEnsure);
     if (q.get('cards')) {
@@ -1205,6 +1315,8 @@
         <a class="btn" href="#/book/${bk.book}/${ls.n}?cards=quiz">Kiểm tra cả bài</a>
       </div>
       <div class="card" id="aud-lesson"><p class="note">Đang tìm file nghe…</p></div>
+      <div id="pk-area"></div>
+      <h2>Từ mới</h2>
       ${dlg.map((ws, i) => ws.length ? `<h2>Hội thoại ${i + 1} · ${ws.length} từ</h2><div class="card">${ws.map((w) => {
         const it = S.items[tbId(w.hz)];
         const hv = Hanzi.guessHV(w.hz);
@@ -1216,6 +1328,14 @@
       }).join('')}</div>` : '').join('')}
       <p class="note">Nghĩa tiếng Việt do Claude viết theo nghĩa thường dùng; nếu sách dùng nghĩa khác, theo nghĩa trong sách.</p>`;
     $$('[data-say]', app).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
+    loadPack().then((p) => {
+      const area = $('#pk-area');
+      if (!area) return;
+      const L = p && p.books[String(bk.book)] && p.books[String(bk.book)].lessons[String(ls.n)];
+      if (!L) { area.innerHTML = `<p class="note">Bài khóa và ngữ pháp của bài này: ${p ? 'gói trên máy chưa có bài này.' : 'chưa nạp gói riêng.'} <a href="#/book/${bk.book}">Nạp file gói</a></p>`; return; }
+      area.innerHTML = packLessonHTML(L, bk.book);
+      bindPackLesson(L, area);
+    });
     (async () => {
       const box = $('#aud-lesson');
       const pre = bk.book + '/' + String(ls.n).padStart(2, '0') + '-';
@@ -1911,7 +2031,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v1.13';
+  const APP_VERSION = 'v1.14';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
