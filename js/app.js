@@ -1108,7 +1108,7 @@
       r.onupgradeneeded = () => r.result.createObjectStore('files');
       r.onsuccess = () => ok(r.result); r.onerror = () => bad(r.error);
     }));
-    const tx = async (mode, fn) => { const db = await open(); return new Promise((ok, bad) => { const t = db.transaction('files', mode); const st = t.objectStore('files'); const res = fn(st); t.oncomplete = () => ok(res && res.result !== undefined ? res.result : res); t.onerror = () => bad(t.error); }); };
+    const tx = async (mode, fn) => { const db = await open(); return new Promise((ok, bad) => { const t = db.transaction('files', mode); const st = t.objectStore('files'); const res = fn(st); t.oncomplete = () => ok(res instanceof IDBRequest ? res.result : res); t.onerror = () => bad(t.error); }); };
     return {
       put: (k, blob) => tx('readwrite', (st) => st.put(blob, k)),
       get: (k) => tx('readonly', (st) => st.get(k)),
@@ -1154,31 +1154,96 @@
         const n = tbStat(l.words);
         return `<a class="card row" href="#/book/${bk.book}/${l.n}" style="text-decoration:none;color:inherit"><span class="grow"><b>Bài ${l.n} · <span class="zh">${esc(l.title_zh)}</span></b><br><span class="note">${esc(l.title_vi)} · ${l.words.length} từ</span></span>${n ? `<span class="badge ${n === l.words.length ? 'da_vung' : 'moi'}">${n}/${l.words.length}</span>` : '<span class="go">›</span>'}</a>`;
       }).join('')}</div>
-      <h2>File nghe quyển ${bk.book}</h2>
-      <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>${packBox()}`;
+      <h2>Nạp file của quyển ${bk.book}</h2>
+      <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>`;
     drawAudioBox(bk.book);
-    bindPackBox();
+  }
+  /* Đọc file zip ngay trong trình duyệt, từng mục một (không nạp cả file vào bộ nhớ). */
+  async function zipEntries(file) {
+    const tail = Math.min(file.size, 65557);
+    const tb = new DataView(await file.slice(file.size - tail).arrayBuffer());
+    let e = -1;
+    for (let i = tail - 22; i >= 0; i--) if (tb.getUint32(i, true) === 0x06054b50) { e = i; break; }
+    if (e < 0) throw new Error('File zip bị hỏng hoặc chưa tải xong');
+    const count = tb.getUint16(e + 10, true), cdSize = tb.getUint32(e + 12, true), cdOff = tb.getUint32(e + 16, true);
+    const cd = new DataView(await file.slice(cdOff, cdOff + cdSize).arrayBuffer());
+    const dec = new TextDecoder();
+    const out = [];
+    for (let k = 0, o = 0; k < count && o < cd.byteLength; k++) {
+      if (cd.getUint32(o, true) !== 0x02014b50) break;
+      const method = cd.getUint16(o + 10, true), csize = cd.getUint32(o + 20, true);
+      const nl = cd.getUint16(o + 28, true), xl = cd.getUint16(o + 30, true), cl = cd.getUint16(o + 32, true);
+      const lho = cd.getUint32(o + 42, true);
+      const name = dec.decode(new Uint8Array(cd.buffer, o + 46, nl));
+      out.push({ name, method, csize, lho });
+      o += 46 + nl + xl + cl;
+    }
+    return out;
+  }
+  async function zipRead(file, en) {
+    const lh = new DataView(await file.slice(en.lho, en.lho + 30).arrayBuffer());
+    const start = en.lho + 30 + lh.getUint16(26, true) + lh.getUint16(28, true);
+    const raw = new Blob([await file.slice(start, start + en.csize).arrayBuffer()]);
+    if (en.method === 0) return raw;
+    if (en.method !== 8) throw new Error('Kiểu nén không hỗ trợ');
+    if (typeof DecompressionStream === 'undefined') throw new Error('Trình duyệt quá cũ để giải nén, hãy cập nhật trình duyệt');
+    return new Response(raw.stream().pipeThrough(new DecompressionStream('deflate-raw'))).blob();
+  }
+  const trackKey = (book, name) => {
+    const m = name.match(/(?:^|[^\d])(\d{1,2})-(\d{1,2})\.mp3$/i);
+    return m ? book + '/' + m[1].padStart(2, '0') + '-' + m[2].padStart(2, '0') : null;
+  };
+  async function importBookFiles(book, files, say) {
+    let au = 0, ls = 0;
+    const putAudio = async (k, blob) => { await AudioDB.put(k, new Blob([await blob.arrayBuffer()], { type: 'audio/mpeg' })); au++; };
+    for (const f of files) {
+      const nm = f.name.toLowerCase();
+      if (nm.endsWith('.zip')) {
+        const ens = await zipEntries(f);
+        const mp3 = ens.filter((x) => trackKey(book, x.name));
+        for (const en of ens) {
+          if (en.name.toLowerCase().endsWith('.json')) {
+            say('Đang nạp nội dung bài học…');
+            ls += await importPack(new File([await zipRead(f, en)], 'pack.json'));
+          }
+        }
+        for (const en of mp3) {
+          say('Đang lưu file nghe ' + (au + 1) + '/' + mp3.length + '…');
+          await putAudio(trackKey(book, en.name), await zipRead(f, en));
+        }
+      } else if (nm.endsWith('.json') || f.type.includes('json')) {
+        say('Đang nạp nội dung bài học…');
+        ls += await importPack(f);
+      } else if (trackKey(book, nm)) {
+        say('Đang lưu ' + f.name + '…');
+        await putAudio(trackKey(book, nm), f);
+      }
+    }
+    return { au, ls };
   }
   async function drawAudioBox(book) {
     const box = $('#aud-box');
     if (!box) return;
     const keys = await audioKeys(book);
-    box.innerHTML = `<p>${keys.length ? `Đã lưu <b>${keys.length}</b> file nghe trên máy này.` : 'Chưa có file nghe trên máy này.'}</p>
-      <p class="note">Chọn các file mp3 của quyển ${book} (ví dụ 01-01.mp3 … 12-09.mp3, giải nén file zip trước). File chỉ lưu trong trình duyệt của máy này, không tải lên mạng. Mỗi máy (điện thoại, máy tính) cần chọn một lần.</p>
-      <label class="btn">📂 Chọn file nghe<input type="file" id="aud-in" accept="audio/*,.mp3" multiple style="display:none"></label>
+    const p = await loadPack();
+    const pl = p && p.books[String(book)] ? Object.keys(p.books[String(book)].lessons).sort((a, b) => a - b) : [];
+    box.innerHTML = `<p>File nghe: ${keys.length ? `<b>${keys.length}</b> file` : 'chưa có'} · Bài khóa và ngữ pháp: ${pl.length ? `<b>${pl.length}</b> bài (${pl.join(', ')})` : 'chưa có'}</p>
+      <p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén): file nghe gốc của sách, hoặc file gói Claude gửi (có cả file nghe lẫn bài khóa). Cũng chọn được file .json hay các file .mp3 lẻ. Mọi thứ chỉ lưu trong trình duyệt của máy này, không tải lên mạng; mỗi máy nạp một lần. File lớn có thể mất vài phút, đừng tắt trang.</p>
+      <label class="btn primary">📂 Chọn file<input type="file" id="aud-in" multiple style="display:none"></label>
       ${keys.length ? '<button class="btn small" id="aud-clear">Xóa file nghe đã lưu</button>' : ''}
       <p class="note" id="aud-msg"></p>`;
     $('#aud-in').addEventListener('change', async (e) => {
       const fs = Array.from(e.target.files || []);
-      let ok = 0;
-      for (const f of fs) {
-        const m = f.name.match(/(\d{1,2})-(\d{1,2})\.mp3$/i);
-        if (!m) continue;
-        $('#aud-msg').textContent = 'Đang lưu ' + f.name + '…';
-        try { await AudioDB.put(book + '/' + m[1].padStart(2, '0') + '-' + m[2].padStart(2, '0'), f); ok++; } catch (err) { toast('Máy hết chỗ lưu hoặc trình duyệt chặn: ' + err.message); break; }
+      if (!fs.length) return;
+      const msg = $('#aud-msg');
+      const say = (t) => { if (msg) msg.textContent = t; };
+      try {
+        const r = await importBookFiles(book, fs, say);
+        toast(r.au || r.ls ? `Đã nạp ${r.au} file nghe, ${r.ls} bài` : 'Không thấy file nghe hay nội dung bài trong file đã chọn');
+        drawAudioBox(book);
+      } catch (err) {
+        say('Lỗi: ' + (err && err.message ? err.message : err) + ' (chụp màn hình gửi Claude nhé)');
       }
-      toast(ok ? 'Đã lưu ' + ok + ' file nghe' : 'Không thấy file dạng 01-01.mp3');
-      drawAudioBox(book);
     });
     const c = $('#aud-clear');
     if (c) c.addEventListener('click', async () => { await AudioDB.clear(book + '/'); toast('Đã xóa'); drawAudioBox(book); });
@@ -1191,7 +1256,8 @@
     return packCache;
   }
   async function importPack(file) {
-    const d = JSON.parse(await file.text());
+    let d;
+    try { d = JSON.parse((await file.text()).replace(/^\uFEFF/, '')); } catch (e) { throw new Error('File nội dung bị hỏng hoặc chưa tải xong (' + e.message + ')'); }
     if (!d || d.type !== 'tocfl-pack' || !d.books) throw new Error('Không phải file gói nội dung');
     const cur = (await loadPack()) || { type: 'tocfl-pack', version: d.version, books: {} };
     let n = 0;
@@ -1203,30 +1269,6 @@
     await AudioDB.put('pack', cur);
     packCache = cur;
     return n;
-  }
-  function packBox() {
-    return `<h2>Gói bài khóa riêng</h2><div class="card" id="pack-box">
-      <p class="note">Bài khóa, bản dịch, ngữ pháp và bài tập của sách nằm trong một file gói riêng (goi-giao-trinh.json), chỉ lưu trong trình duyệt của máy này. Mỗi máy cần nạp một lần; khi có gói mới thì nạp lại.</p>
-      <label class="btn">📦 Nạp file gói<input type="file" id="pack-in" accept=".json,application/json" style="display:none"></label>
-      <p class="note" id="pack-msg"></p></div>`;
-  }
-  async function bindPackBox() {
-    const inp = $('#pack-in'), msg = $('#pack-msg');
-    if (!inp) return;
-    const show = async () => {
-      const p = await loadPack();
-      if (!msg) return;
-      const ls = p ? Object.entries(p.books).flatMap(([b, bk]) => Object.keys(bk.lessons).map((l) => 'Q' + b + ' bài ' + l)) : [];
-      msg.textContent = ls.length ? 'Đã có trên máy: ' + ls.join(', ') : 'Chưa nạp gói nào trên máy này.';
-    };
-    show();
-    inp.addEventListener('change', async (e) => {
-      const f = e.target.files && e.target.files[0];
-      if (!f) return;
-      try { const n = await importPack(f); toast('Đã nạp ' + n + ' bài'); } catch (err) { toast('Không nạp được: ' + err.message); }
-      show();
-      if (location.hash.startsWith('#/book')) route();
-    });
   }
   function packLessonHTML(L, book) {
     const dl = (L.dialogues || []).map((d, di) => `<h2>${esc(d.title)}</h2>
@@ -1332,7 +1374,7 @@
       const area = $('#pk-area');
       if (!area) return;
       const L = p && p.books[String(bk.book)] && p.books[String(bk.book)].lessons[String(ls.n)];
-      if (!L) { area.innerHTML = `<p class="note">Bài khóa và ngữ pháp của bài này: ${p ? 'gói trên máy chưa có bài này.' : 'chưa nạp gói riêng.'} <a href="#/book/${bk.book}">Nạp file gói</a></p>`; return; }
+      if (!L) { area.innerHTML = `<p class="note">Bài khóa và ngữ pháp của bài này: ${p ? 'gói trên máy chưa có bài này.' : 'chưa nạp gói riêng.'} <a href="#/book/${bk.book}">Nạp file của quyển</a></p>`; return; }
       area.innerHTML = packLessonHTML(L, bk.book);
       bindPackLesson(L, area);
     });
@@ -2031,7 +2073,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v1.14';
+  const APP_VERSION = 'v1.15';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

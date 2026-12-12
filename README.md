@@ -90,3 +90,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 ## v1.14 (2026-12-13)
 - Trang quyển sách có nút **Nạp file gói** (`goi-giao-trinh.json`): gói riêng chứa bài khóa, bản dịch tiếng Việt, ngữ pháp và bài tập. Gói chỉ lưu trong IndexedDB của máy, **không có trong repo này** (nội dung sách có bản quyền).
 - Trang bài hiện bài khóa (pinyin, nghe từng câu, ẩn/hiện tiếng Việt, nút phát file sách), ngữ pháp có ví dụ, câu chọn đáp án và bài tập tự viết có gợi ý.
+
+## v1.15 (2026-12-13)
+- Một nút **Chọn file** cho cả quyển: nhận thẳng file zip (không cần giải nén) gồm file nghe và/hoặc file nội dung .json; cũng nhận .json hay .mp3 lẻ. Zip được đọc ngay trong trình duyệt (DecompressionStream cho file nén), mp3 lưu thành Blob để chạy được trên Safari.
+- Lỗi khi nạp được hiện ngay trên trang.
