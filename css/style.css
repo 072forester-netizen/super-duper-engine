@@ -1,38 +1,54 @@
+/* ---------- v2.8.0 "Mực & Giấy": phông chữ kèm web (OFL, xem fonts/README.md) ---------- */
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 400; font-style: normal; font-display: swap; src: url("../fonts/BeVietnamPro-400.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 600; font-style: normal; font-display: swap; src: url("../fonts/BeVietnamPro-600.woff2") format("woff2"); }
+@font-face { font-family: "Be Vietnam Pro"; font-weight: 700 900; font-style: normal; font-display: swap; src: url("../fonts/BeVietnamPro-700.woff2") format("woff2"); }
+@font-face { font-family: "Noto Serif TC"; font-weight: 300 500; font-style: normal; font-display: swap; src: url("../fonts/NotoSerifTC-500.woff2") format("woff2"); }
+@font-face { font-family: "Noto Serif TC"; font-weight: 600 900; font-style: normal; font-display: swap; src: url("../fonts/NotoSerifTC-700.woff2") format("woff2"); }
+
+/* Màu theo vai trò — mỗi màu một nghĩa:
+   accent = đỏ son (nút chính, đang chọn) · ok = xanh ngọc (✓ xong, đúng, đã nạp)
+   warn = vàng hổ phách (⚠ cảnh báo, chưa nạp, sắp đến hạn) · bad = đỏ gạch (✗ sai, lỗi) · info = xanh mực (thông tin, liên kết) */
 :root {
-  --bg: #f6f4ef;
-  --surface: #ffffff;
-  --surface-2: #efece4;
-  --text: #1d1c1a;
-  --muted: #6b675f;
-  --line: #ddd8cc;
-  --accent: #b8432f;
-  --accent-soft: #f4dfd9;
-  --ok: #2f7d4f;
-  --ok-soft: #dcefe3;
-  --warn: #a86a00;
-  --warn-soft: #f7ead0;
-  --bad: #b3261e;
-  --bad-soft: #f8dcd9;
+  --bg: #f5f0e6;
+  --surface: #fffdf8;
+  --surface-2: #efe8da;
+  --text: #211c17;
+  --muted: #6c6357;
+  --line: #ddd3c1;
+  --accent: #b8322a;
+  --accent-soft: #f5dcd6;
+  --ok: #1d7563;
+  --ok-soft: #d6ece5;
+  --warn: #9a5c00;
+  --warn-soft: #f6e5c4;
+  --bad: #8e3a1c;
+  --bad-soft: #f3dcd1;
+  --info: #2b4f7c;
+  --info-soft: #dce5f1;
   --radius: 14px;
   --zh: "Noto Serif TC", "PingFang TC", "Microsoft JhengHei", "Heiti TC", serif;
-  --ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ui: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* 5 bậc cỡ chữ: tiêu đề trang · tiêu đề mục · nội dung · ghi chú · nhãn */
+  --fs-1: 24px; --fs-2: 18px; --fs-3: 16px; --fs-4: 14px; --fs-5: 12px;
   color-scheme: light;
 }
 html[data-theme="dark"] {
-  --bg: #16181c;
-  --surface: #1f2228;
-  --surface-2: #2a2e35;
-  --text: #ecebe7;
-  --muted: #a3a09a;
-  --line: #353a42;
-  --accent: #e8735d;
-  --accent-soft: #3b2622;
-  --ok: #6cc28f;
-  --ok-soft: #1f3529;
-  --warn: #e2b04f;
-  --warn-soft: #3a311d;
-  --bad: #f08a80;
-  --bad-soft: #3d2321;
+  --bg: #15171b;
+  --surface: #1e2126;
+  --surface-2: #292d34;
+  --text: #ece7dd;
+  --muted: #a49e92;
+  --line: #363a42;
+  --accent: #ee7b64;
+  --accent-soft: #3e2521;
+  --ok: #5ec3a7;
+  --ok-soft: #16332c;
+  --warn: #e7b45c;
+  --warn-soft: #3a301b;
+  --bad: #e58d6c;
+  --bad-soft: #3b2219;
+  --info: #92b8e8;
+  --info-soft: #1c2a3c;
   color-scheme: dark;
 }
 
@@ -47,7 +63,7 @@ body {
   -webkit-tap-highlight-color: transparent;
   padding-bottom: calc(68px + env(safe-area-inset-bottom));
 }
-a { color: var(--accent); }
+a { color: var(--info); text-underline-offset: 2px; }
 button, input, textarea { font: inherit; color: inherit; }
 
 .topbar {
@@ -338,3 +354,100 @@ button.card.row { font: inherit; color: inherit; cursor: pointer; }
 .pk-more summary { cursor: pointer; margin: 6px 0; }
 .pk-mark { font-size: 14px; margin-left: 4px; }
 .pk-warn { color: var(--warn); }
+
+/* =====================================================================
+   v2.8.0 "Mực & Giấy" — lớp thiết kế chung
+   ===================================================================== */
+body { font-size: var(--fs-3); line-height: 1.55; font-feature-settings: "kern"; }
+.zh, .line-zh, .prompt, .opt, .flash .big { font-weight: 500; }
+
+/* Tiêu đề */
+h1 { font-size: var(--fs-1); font-weight: 700; letter-spacing: -.01em; line-height: 1.25; }
+h2 { font-size: var(--fs-2); font-weight: 600; }
+h3 { font-size: var(--fs-3); font-weight: 600; margin: 16px 0 6px; }
+.sub, .note, .notes, .t-detail { font-size: var(--fs-4); }
+.badge, .mins, .tabbar a, .stat span { font-size: var(--fs-5); }
+h1.pt { display: flex; flex-direction: column; gap: 0; margin: 6px 0 12px; }
+h1.pt .pt-zh { font-family: var(--zh); font-weight: 700; font-size: 34px; line-height: 1.15; letter-spacing: .06em; }
+h1.pt .pt-zh::after { content: ""; display: block; width: 28px; height: 3px; border-radius: 2px; background: var(--accent); margin: 8px 0 6px; }
+h1.pt .pt-vi { font-size: var(--fs-4); font-weight: 600; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+@media (min-width: 960px) { h1.pt .pt-zh { font-size: 40px; } h1 { font-size: 26px; } }
+.brand-zh { font-weight: 700; letter-spacing: .04em; }
+
+/* Pinyin: phông giao diện, nhỏ và nhạt để mắt dồn vào chữ Hán */
+.py, .py-line { font-family: var(--ui); font-weight: 400; letter-spacing: .01em; }
+.flash .py { color: var(--muted); font-size: 18px; }
+
+/* Nút: đỏ son = hành động chính */
+.btn { border-radius: 12px; font-weight: 600; transition: background .15s, border-color .15s, transform .05s; }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn.primary { box-shadow: 0 2px 0 color-mix(in srgb, var(--accent) 60%, #000); }
+.chip { font-weight: 600; }
+:focus-visible { outline: 2px solid var(--info); outline-offset: 2px; }
+
+/* Icon nét mảnh (thay emoji) */
+svg.ic { width: 1.15em; height: 1.15em; flex: none; vertical-align: -.2em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.btn svg.ic { vertical-align: 0; }
+.empty .big { line-height: 1; margin-bottom: 6px; }
+.empty .big svg.ic { width: 48px; height: 48px; stroke-width: 1.4; color: var(--muted); }
+.empty .big.ok svg.ic { color: var(--ok); }
+.empty .big.warn svg.ic { color: var(--warn); }
+.empty .big.bad svg.ic { color: var(--bad); }
+
+/* Thông báo dùng một mẫu: dải màu trái + ký hiệu + tiêu đề đậm + 1 dòng giải thích */
+.alert { --x: var(--info); --xs: var(--info-soft);
+  display: grid; grid-template-columns: auto 1fr; column-gap: 10px; align-items: start;
+  padding: 12px 14px; margin: 10px 0; border-radius: var(--radius);
+  background: var(--xs); border: 1px solid color-mix(in srgb, var(--x) 30%, transparent); border-left: 4px solid var(--x); }
+.alert.ok { --x: var(--ok); --xs: var(--ok-soft); }
+.alert.warn { --x: var(--warn); --xs: var(--warn-soft); }
+.alert.bad { --x: var(--bad); --xs: var(--bad-soft); }
+.alert > .a-ic { color: var(--x); grid-row: 1 / span 3; font-size: 22px; line-height: 1; padding-top: 1px; }
+.alert > .a-ic svg.ic { vertical-align: 0; }
+.alert > b, .alert > .a-t { color: var(--x); font-weight: 700; }
+.alert > p { margin: 2px 0 0; font-size: var(--fs-4); color: var(--text); opacity: .85; }
+.alert > .a-body { grid-column: 2; }
+html:not([data-bg="off"]) .alert { background: color-mix(in srgb, var(--xs) 90%, transparent); backdrop-filter: blur(var(--ui-blur, 10px)); -webkit-backdrop-filter: blur(var(--ui-blur, 10px)); }
+/* hộp kết quả đúng/sai cũng theo mẫu */
+.result { border-left: 4px solid var(--line); }
+.result.ok { border-left-color: var(--ok); }
+.result.bad { border-left-color: var(--bad); }
+.toast { border-left: 4px solid var(--accent); box-shadow: 0 8px 24px rgba(0, 0, 0, .25); }
+
+/* Trạng thái từ vựng: dấu chấm + chữ  ○ chưa học · ◔ mới · ◑ chưa vững · ● đã vững */
+.badge { font-weight: 600; letter-spacing: .01em; }
+.badge.st::before { display: inline-block; margin-right: 4px; font-size: 1.05em; line-height: 1; }
+.badge.st.chua_hoc::before { content: "○"; }
+.badge.st.moi::before { content: "◔"; }
+.badge.st.chua_vung::before { content: "◑"; }
+.badge.st.da_vung::before { content: "●"; }
+.badge.st.chua_hoc { background: var(--surface-2); color: var(--muted); }
+.badge.info { background: var(--info-soft); color: var(--info); }
+
+/* Ô bài học / chủ đề: thanh tiến độ mảnh ở cạnh dưới */
+.card.has-bar { position: relative; overflow: hidden; padding-bottom: 16px; }
+.card .cbar { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: color-mix(in srgb, var(--line) 70%, transparent); }
+.card .cbar i { display: block; height: 100%; width: var(--p, 0%); background: var(--accent); border-radius: 0 2px 2px 0; }
+.card .cbar.full i { background: var(--ok); }
+.progress-line i { background: var(--accent); }
+
+/* Ô trạng thái nạp file quyển: dùng mẫu thông báo */
+#aud-box.pk-ready { border: 1px solid color-mix(in srgb, var(--ok) 35%, transparent); border-left: 4px solid var(--ok); }
+#aud-box.pk-need { border-left: 4px solid var(--warn); }
+.pk-seal { background: var(--ok-soft); color: var(--ok); border: 1.5px solid var(--ok); }
+.pk-seal svg.ic { width: 22px; height: 22px; stroke-width: 2.4; }
+.pk-chip { display: inline-flex; align-items: center; gap: 5px; }
+.pk-chip.on { background: var(--ok-soft); }
+.pk-warn { display: inline-flex; align-items: center; gap: 6px; color: var(--warn); }
+
+/* Nền "giấy dó": vân giấy, không ảnh */
+html[data-theme="light"] { --paper: url("../img/paper-day.svg"); }
+html[data-theme="dark"]  { --paper: url("../img/paper-night.svg"); }
+html[data-bg="paper"] body::before { background: var(--paper) 0 0 / 600px 600px repeat, var(--bg); }
+html[data-bg="paper"] .card, html[data-bg="paper"] .stat, html[data-bg="paper"] .flash, html[data-bg="paper"] .opt,
+html[data-bg="paper"] .seg button:not(.on), html[data-bg="paper"] .btn:not(.primary):not(.ok):not(.bad) {
+  background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: 0 1px 2px rgba(60, 40, 10, .06); }
+html[data-bg="paper"] main > h1, html[data-bg="paper"] main > h2, html[data-bg="paper"] main > p, html[data-bg="paper"] main > div > h2 { text-shadow: none; }
+
+/* Màu thanh điệu chỉnh cho rõ trên nền giấy */
+:root { --t1: #1b5fbf; --t2: #1b8546; --t3: #c26600; --t4: #c42b28; --t5: #8a847a; }

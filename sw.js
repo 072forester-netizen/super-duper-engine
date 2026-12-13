@@ -1,7 +1,7 @@
 /* Cho web chạy khi mất mạng: lấy bản mới từ mạng nếu được, không thì dùng bản đã lưu. */
-const CACHE = 'tocfl-v2.7.1';
+const CACHE = 'tocfl-v2.8.0';
 const FILES = [
-  './', 'index.html', 'css/style.css', 'img/bg-day.svg', 'img/bg-night.svg', 'js/hanzi.js', 'js/app.js', 'manifest.webmanifest', 'icon.svg',
+  './', 'index.html', 'css/style.css', 'img/bg-day.svg', 'img/bg-night.svg', 'img/paper-day.svg', 'img/paper-night.svg', 'fonts/BeVietnamPro-400.woff2', 'fonts/BeVietnamPro-600.woff2', 'fonts/BeVietnamPro-700.woff2', 'fonts/NotoSerifTC-500.woff2', 'js/hanzi.js', 'js/app.js', 'manifest.webmanifest', 'icon.svg',
   'data/vocab.json', 'data/writing.json', 'data/listening.json', 'data/schedule.json', 'data/tracker.json',
   'data/extra_words.json', 'data/grammar.json', 'data/chat_log.json', 'data/tbcl.json', 'data/conjunctions.json', 'data/tbcl_vi.json', 'data/reading.json', 'data/textbook.json'
 ];
