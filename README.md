@@ -139,3 +139,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 ## v2.9.3 (2026-12-13)
 - Danh sách bài trong giáo trình: mũi tên và số từ đã học nằm gọn bên phải, không còn đè lên chữ.
 - Ô "Đã nạp file": dòng "Nạp lại hoặc xóa" có mũi tên gập/mở, không còn khung trắng khi bấm; hai nút cùng hàng, cùng chiều cao.
+
+## v2.9.4 (2026-12-13)
+- Tắt pinyin thì pinyin ẩn hẳn, không còn lớp che mờ.
+- Ô "Chưa nạp file": mục còn thiếu hiện thành nhãn viền đứt có chữ "Cần nạp:", thẳng hàng; nút "Chọn file" cách đều.

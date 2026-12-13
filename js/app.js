@@ -1299,7 +1299,7 @@
     box.classList.toggle('pk-ready', !!ready); box.classList.toggle('pk-need', !ready);
     box.innerHTML = (ready ? `<div class="row" style="gap:10px;align-items:center"><span class="pk-seal">${ic('ok')}</span><span class="grow"><b>Đã nạp file Quyển ${book}</b><br><span class="note">Bài khóa & Ngữ pháp đã được mở khóa</span></span></div>`
       : `<b class="pk-warn">${ic('warn')} Chưa nạp file Quyển ${book}</b><p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén). File chỉ lưu trong trình duyệt của máy này; mỗi máy nạp một lần, đừng tắt trang khi đang nạp.</p>`) +
-      `<div class="pk-chips">${chip(keys.length, ic('head'), keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, ic('book'), pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
+      `<div class="pk-chips">${ready ? '' : '<span class="note">Cần nạp:</span>'}${chip(keys.length, ic('head'), keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, ic('book'), pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
       ${ready ? '<details class="pk-more"><summary class="note">Nạp lại hoặc xóa</summary>' : ''}
       <div class="pk-acts"><label class="btn ${ready ? 'small' : 'primary'}">${ic('folder')} ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
       ${keys.length ? '<button class="btn small" id="aud-clear">' + ic('close') + ' Xóa file nghe đã lưu</button>' : ''}</div>
@@ -2172,7 +2172,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.9.3';
+  const APP_VERSION = 'v2.9.4';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

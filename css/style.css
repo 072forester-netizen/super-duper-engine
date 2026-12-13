@@ -470,3 +470,12 @@ html:not([data-bg="off"]) #aud-box.pk-need { background: color-mix(in srgb, var(
 .pk-acts { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 8px; }
 .pk-acts .btn { margin: 0; min-height: 40px; display: inline-flex; align-items: center; gap: 6px; }
 #aud-msg:empty { display: none; }
+
+/* v2.9.4: tắt pinyin = ẩn hẳn (không che mờ) */
+html.no-pinyin .py:not(.peek), html.no-pinyin .py-line:not(.peek) { display: none !important; }
+/* ô "Chưa nạp file": mục còn thiếu hiện rõ dạng nhãn viền đứt, thẳng hàng với chữ */
+.pk-chips { align-items: center; gap: 8px; }
+.pk-chip:not(.on) { opacity: 1; color: var(--text); border: 1.5px dashed color-mix(in srgb, var(--warn) 65%, transparent); background: color-mix(in srgb, var(--surface) 35%, transparent); }
+#aud-box > b.pk-warn { font-size: 16px; }
+#aud-box > p.note { margin: 6px 0 2px; }
+#aud-box .pk-acts { margin-top: 12px; }
