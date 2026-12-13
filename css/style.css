@@ -160,11 +160,7 @@ h2 { font-size: 17px; margin: 22px 0 8px; }
 
 .py-line { color: var(--muted); font-size: 14px; }
 /* Ẩn pinyin: chữ mờ, chạm để xem (ghi lại số lần xem) */
-html.no-pinyin .py:not(.peek), html.no-pinyin .py-line:not(.peek) {
-  filter: blur(5px); opacity: .45; cursor: pointer; user-select: none; -webkit-user-select: none;
-  transition: filter .15s, opacity .15s;
-}
-html.no-pinyin .py:not(.peek):hover, html.no-pinyin .py-line:not(.peek):hover { opacity: .7; }
+/* tắt pinyin = ẩn hẳn (v2.9.5) */
 /* Thi thật: đồng hồ đếm ngược */
 .exam-bar { position: sticky; top: 64px; z-index: 3; }
 .cd { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; color: var(--accent); }
@@ -472,7 +468,7 @@ html:not([data-bg="off"]) #aud-box.pk-need { background: color-mix(in srgb, var(
 #aud-msg:empty { display: none; }
 
 /* v2.9.4: tắt pinyin = ẩn hẳn (không che mờ) */
-html.no-pinyin .py:not(.peek), html.no-pinyin .py-line:not(.peek) { display: none !important; }
+html.no-pinyin .py, html.no-pinyin .py-line { display: none !important; }
 /* ô "Chưa nạp file": mục còn thiếu hiện rõ dạng nhãn viền đứt, thẳng hàng với chữ */
 .pk-chips { align-items: center; gap: 8px; }
 .pk-chip:not(.on) { opacity: 1; color: var(--text); border: 1.5px dashed color-mix(in srgb, var(--warn) 65%, transparent); background: color-mix(in srgb, var(--surface) 35%, transparent); }

@@ -143,3 +143,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 ## v2.9.4 (2026-12-13)
 - Tắt pinyin thì pinyin ẩn hẳn, không còn lớp che mờ.
 - Ô "Chưa nạp file": mục còn thiếu hiện thành nhãn viền đứt có chữ "Cần nạp:", thẳng hàng; nút "Chọn file" cách đều.
+
+## v2.9.5
+- Tắt pinyin: ẩn hẳn mọi dòng pinyin, kể cả dòng đã chạm xem trước đó và dòng pinyin dưới hội thoại giáo trình (bỏ luật làm mờ cũ).
+- Trình duyệt luôn hỏi lại bản mới (service worker dùng `cache: no-cache`, file CSS/JS có `?v=`), để bản sửa hiện ngay, không còn dùng CSS cũ.
