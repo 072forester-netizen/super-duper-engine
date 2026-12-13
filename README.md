@@ -102,9 +102,9 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 ## v1.17 (2026-12-13)
 - Chưa nạp: tiêu đề "⚠️ Chưa nạp file Quyển N". Bỏ dấu 📖 ở từng bài.
 
-## Cách đánh số phiên bản (từ v2.8.0, 2026-12-13)
-- Dạng **vA.B.C**, mỗi số từ 0 đến 9; khi một số lên tới 10 thì về 0 và số bên trái tăng 1.
-- **A** (số thứ 3 tính từ phải): cập nhật lớn (tính năng mới). Khi A tăng, B và C về 0.
-- **B** (số thứ 2): sửa đổi chi tiết nhỏ (giao diện, chữ). Khi B tăng, C về 0.
-- **C** (số thứ 1): dành cho sửa lỗi rất nhỏ.
-- Quy đổi: v1.17 cũ = v2.7.0; lần đổi cách đánh số này = v2.8.0.
+## Cách đánh số phiên bản (từ v2.7.1, 2026-12-13)
+- Dạng **vX.Y.Z**, mỗi số từ 0 đến 9; khi một số lên tới 10 thì về 0 và số bên trái tăng 1.
+- **Y** (số thứ 2): cập nhật lớn (tính năng mới). Khi Y tăng, Z về 0.
+- **Z** (số thứ 3): sửa đổi chi tiết nhỏ (giao diện, chữ).
+- **X** (số thứ 1): chỉ tăng khi Y vượt quá 9.
+- Quy đổi: v1.17 cũ = v2.7.0; lần đổi cách đánh số này (sửa nhỏ) = v2.7.1.
