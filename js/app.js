@@ -1217,7 +1217,7 @@
       <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>
       <div class="list">${bk.lessons.map((l) => {
         const n = tbStat(l.words);
-        return `<a class="card row" data-ls="${l.n}" href="#/book/${bk.book}/${l.n}" style="text-decoration:none;color:inherit"><span class="grow"><b>Bài ${l.n} · <span class="zh">${esc(l.title_zh)}</span></b><br><span class="note">${esc(l.title_vi)} · ${l.words.length} từ</span></span>${n ? `<span class="badge ${n === l.words.length ? 'da_vung' : 'moi'}">${n}/${l.words.length}</span>` : '<span class="go">' + ic('next') + '</span>'}</a>`;
+        return `<a class="card row" data-ls="${l.n}" href="#/book/${bk.book}/${l.n}" style="text-decoration:none;color:inherit"><span class="grow"><b>Bài ${l.n} · <span class="zh">${esc(l.title_zh)}</span></b><br><span class="note">${esc(l.title_vi)} · ${l.words.length} từ</span></span>${n ? `<span class="badge ${n === l.words.length ? 'da_vung' : 'moi'}">${n}/${l.words.length}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
       }).join('')}</div>`;
     drawAudioBox(bk.book);
   }
@@ -1301,8 +1301,8 @@
       : `<b class="pk-warn">${ic('warn')} Chưa nạp file Quyển ${book}</b><p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén). File chỉ lưu trong trình duyệt của máy này; mỗi máy nạp một lần, đừng tắt trang khi đang nạp.</p>`) +
       `<div class="pk-chips">${chip(keys.length, ic('head'), keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, ic('book'), pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
       ${ready ? '<details class="pk-more"><summary class="note">Nạp lại hoặc xóa</summary>' : ''}
-      <label class="btn ${ready ? 'small' : 'primary'}">${ic('folder')} ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
-      ${keys.length ? '<button class="btn small" id="aud-clear">Xóa file nghe đã lưu</button>' : ''}
+      <div class="pk-acts"><label class="btn ${ready ? 'small' : 'primary'}">${ic('folder')} ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
+      ${keys.length ? '<button class="btn small" id="aud-clear">' + ic('close') + ' Xóa file nghe đã lưu</button>' : ''}</div>
       ${ready ? '</details>' : ''}
       <p class="note" id="aud-msg"></p>`;
     $('#aud-in').addEventListener('change', async (e) => {
@@ -2172,7 +2172,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.9.2';
+  const APP_VERSION = 'v2.9.3';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
