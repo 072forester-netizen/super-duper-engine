@@ -118,3 +118,6 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 
 ## v2.8.1 (2026-12-13)
 - Bỏ 3D ở ký hiệu (giữ ký hiệu phẳng, vẫn giữ hiệu ứng khi chạm).
+
+## v2.8.2 (2026-12-13)
+- Ký hiệu cảnh báo đổi lại tam giác thường (đỉnh hướng lên).

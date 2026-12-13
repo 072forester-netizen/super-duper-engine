@@ -40,7 +40,7 @@
     head: "<path d=\"M4.5 16v-4a7.5 7.5 0 0 1 15 0v4\"/><path d=\"M4.5 14.8c0-.7.5-1.2 1.2-1.2h.6c.7 0 1.2.5 1.2 1.2v4c0 .7-.5 1.2-1.2 1.2h-.6c-.7 0-1.2-.5-1.2-1.2zM19.5 14.8c0-.7-.5-1.2-1.2-1.2h-.6c-.7 0-1.2.5-1.2 1.2v4c0 .7.5 1.2 1.2 1.2h.6c.7 0 1.2-.5 1.2-1.2z\"/>",
     ok: "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"4\"/><path d=\"M8 12.3l2.8 2.8L16.2 9.6\"/>",
     bad: "<rect x=\"3.5\" y=\"3.5\" width=\"17\" height=\"17\" rx=\"4\"/><path d=\"M9 9l6 6M15 9l-6 6\"/>",
-    warn: "<path d=\"M10.3 19.7a2 2 0 0 0 3.4 0l7.3-12.7a2 2 0 0 0-1.7-3H4.7a2 2 0 0 0-1.7 3z\"/><path d=\"M12 7.6v4.6M12 15.1v.01\"/>",
+    warn: "<path d=\"M10.3 4.3a2 2 0 0 1 3.4 0l7.3 12.7a2 2 0 0 1-1.7 3H4.7a2 2 0 0 1-1.7-3z\"/><path d=\"M12 9.6v4.4M12 16.8v.01\"/>",
     info: "<circle cx=\"12\" cy=\"12\" r=\"8.75\"/><path d=\"M12 11v5.5M12 7.8v.01\"/>",
     lock: "<rect x=\"5\" y=\"10.5\" width=\"14\" height=\"10\" rx=\"2.5\"/><path d=\"M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5M12 14.5v2\"/>",
     timer: "<circle cx=\"12\" cy=\"13.5\" r=\"7.5\"/><path d=\"M12 13.5V9.5\"/><path d=\"M10 2.8h4M18.5 6.5l1.3-1.3\"/>",
@@ -2151,7 +2151,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.8.1';
+  const APP_VERSION = 'v2.8.2';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
