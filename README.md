@@ -115,3 +115,6 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - Hiệu ứng khi chạm; ký hiệu có khung thì khung đứng yên, chỉ phần trong chuyển động (riêng đồng hồ hết giờ rung như chuông). Tắt khi máy bật giảm chuyển động.
 - Phát / Tạm dừng gộp làm một nút (▶ ⇄ ‖).
 - Màu trạng thái chỉ tô nền + viền, chữ giữ màu mực. Thanh điều hướng trên/dưới giữ kiểu chữ Hán.
+
+## v2.8.1 (2026-12-13)
+- Bỏ 3D ở ký hiệu (giữ ký hiệu phẳng, vẫn giữ hiệu ứng khi chạm).

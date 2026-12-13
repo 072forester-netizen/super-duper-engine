@@ -30,7 +30,7 @@
   const $ = (sel, root) => (root || document).querySelector(sel);
   const $$ = (sel, root) => Array.from((root || document).querySelectorAll(sel));
 
-  /* v2.8.0: bộ ký hiệu riêng "Mực & Giấy" — nét mảnh, 3D ở chính ký hiệu, hiệu ứng khi chạm (tắt khi máy bật giảm chuyển động) */
+  /* v2.8.0: bộ ký hiệu riêng "Mực & Giấy" — nét mảnh, hiệu ứng khi chạm (tắt khi máy bật giảm chuyển động) */
   const ICONS = {
     vol: "<path d=\"M3.5 10.2c0-.7.5-1.2 1.2-1.2H7l4.1-3.5c.6-.5 1.6-.1 1.6.7v11.6c0 .8-1 1.2-1.6.7L7 15H4.7c-.7 0-1.2-.5-1.2-1.2z\"/><path d=\"M16 9.3a3.8 3.8 0 0 1 0 5.4M18.7 6.7a7.6 7.6 0 0 1 0 10.6\"/>",
     slow: "<path d=\"M3.5 10.2c0-.7.5-1.2 1.2-1.2H7l4.1-3.5c.6-.5 1.6-.1 1.6.7v11.6c0 .8-1 1.2-1.6.7L7 15H4.7c-.7 0-1.2-.5-1.2-1.2z\"/><path d=\"M16 9.3a3.8 3.8 0 0 1 0 5.4\"/><path d=\"M18.7 6.7a7.6 7.6 0 0 1 0 10.6\" stroke-dasharray=\"1.2 2.6\"/>",
@@ -63,7 +63,7 @@
     keep: "<path d=\"M3.5 17.5l5.5-5.5 4 4 7-7.5\"/><path d=\"M15 8.5h5v5\"/>",
     medal: "<path d=\"M8 3.5l2.5 6M16 3.5l-2.5 6\"/><circle cx=\"12\" cy=\"14.5\" r=\"5.5\"/><path d=\"M12 12v5M10.5 13l1.5-1\"/>",
   };
-  const ic = (n) => { const p = ICONS[n] || ''; return `<svg class="ic ic-${n}" viewBox="0 0 24 24" aria-hidden="true"><g class="b b2">${p}</g><g class="b">${p}</g><g class="f">${p}</g></svg>`; };
+  const ic = (n) => { const p = ICONS[n] || ''; return `<svg class="ic ic-${n}" viewBox="0 0 24 24" aria-hidden="true"><g class="f">${p}</g></svg>`; };
   const ST_IC = { chua_hoc: 's0', moi: 's1', chua_vung: 's2', da_vung: 's3' };
   const stBadge = (st, style) => `<span class="badge ${esc(st)}"${style ? ` style="${style}"` : ''}>${ic(ST_IC[st] || 's0')} ${esc(stLabel(st))}</span>`;
   function fx(svg) {
@@ -2151,7 +2151,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.8.0';
+  const APP_VERSION = 'v2.8.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

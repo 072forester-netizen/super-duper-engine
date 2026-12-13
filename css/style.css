@@ -347,13 +347,12 @@ button.card.row { font: inherit; color: inherit; cursor: pointer; }
 
 /* =====================================================================
    v2.8.0: bộ ký hiệu riêng "Mực & Giấy"
-   - 3D chỉ ở chính ký hiệu: nét mực đậm dần + 2 lớp bóng đỏ son
+   - ký hiệu phẳng (đã bỏ 3D theo yêu cầu, v2.8.1)
    - ký hiệu có khung: khung đứng yên, chỉ phần bên trong chuyển động
    ===================================================================== */
-svg.ic { width: 1.25em; height: 1.25em; flex: none; vertical-align: -.25em; overflow: visible;
-  filter: drop-shadow(0 1.5px 1.2px rgba(40, 25, 5, .18)); }
+svg.ic { width: 1.25em; height: 1.25em; flex: none; vertical-align: -.25em; overflow: visible; }
 svg.ic g { fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
-svg.ic .f { stroke: url(#ic-ink); }
+svg.ic .f { stroke: currentColor; }
 svg.ic .b { stroke: var(--depth); transform: translate(.8px, 1px); }
 svg.ic .b2 { transform: translate(1.6px, 2px); opacity: .55; }
 svg.ic .b .cut, svg.ic .b .pg { stroke: none; }
