@@ -161,8 +161,8 @@
     });
     // Phông cảnh (chỉ hiện trên màn hình máy tính): núi vẽ → ảnh thật → tắt
     if ($('#btn-bg')) $('#btn-bg').addEventListener('click', () => {
-      const order = ['draw', 'photo', 'paper', 'off'];
-      S.settings.bg = order[(order.indexOf(S.settings.bg) + 1) % order.length];
+      const order = ['draw', 'photo', 'off'];
+      S.settings.bg = order[(order.indexOf(S.settings.bg) + 1) % 3];
       save(); applySettings();
       toast('Phông cảnh: ' + BG_LABEL[S.settings.bg]);
     });
@@ -261,8 +261,8 @@
     if ($('#btn-bg')) $('#btn-bg').title = 'Phông cảnh: ' + BG_LABEL[S.settings.bg] + ' (bấm để đổi)';
   }
   // Giao diện máy tính: độ đục của ô (%), độ mờ phông sau ô (px), cỡ nội dung (%), bề rộng (px)
-  const UI_DEF = { alpha: 80, blur: 14, zoom: window.matchMedia('(min-width: 960px)').matches ? 115 : 100, width: 1180 };
-  const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', paper: 'giấy dó', off: 'tắt' };
+  const UI_DEF = { alpha: 72, blur: 10, zoom: window.matchMedia('(min-width: 960px)').matches ? 115 : 100, width: 1180 };
+  const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', off: 'tắt' };
 
   const stLabel = (st) => String(DATA.tracker.status_values[st] || st).split(' (')[0];
 
@@ -2172,7 +2172,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.0.0';
+  const APP_VERSION = 'v2.9.2';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2184,7 +2184,7 @@
       <h2>Giao diện</h2>
       <div class="card">
         <div class="row space set-row"><b>Sáng / tối</b>${seg('theme', [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']])}</div>
-        <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Ảnh thật'], ['paper', 'Giấy dó'], ['off', 'Tắt']])}</div>
+        <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Ảnh thật'], ['off', 'Tắt']])}</div>
         ${S.settings.bg === 'photo' ? `<p class="note" style="margin:0 0 6px">${$('.credit') ? $('.credit').innerHTML : ''}</p>` : ''}
         ${sw('pinyin', '拼音 Hiện pinyin', 'Tắt thì pinyin mờ đi, chạm vào dòng nào mới hiện dòng đó')}
         ${sw('tones', '聲 Màu theo thanh điệu', 'Thanh 1 xanh dương · 2 xanh lá · 3 cam · 4 đỏ · nhẹ xám')}
