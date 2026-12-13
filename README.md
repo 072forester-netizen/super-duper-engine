@@ -108,3 +108,10 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - **Z** (số thứ 3): sửa đổi chi tiết nhỏ (giao diện, chữ).
 - **X** (số thứ 1): chỉ tăng khi Y vượt quá 9.
 - Quy đổi: v1.17 cũ = v2.7.0; lần đổi cách đánh số này (sửa nhỏ) = v2.7.1.
+
+## v2.8.0 (2026-12-13): bộ ký hiệu riêng "Mực & Giấy"
+- Thay toàn bộ emoji/ký tự ký hiệu bằng bộ ký hiệu tự vẽ (nét 1,75, khung 24×24), `ic(name)` trong js/app.js.
+- 3D chỉ ở chính ký hiệu: nét mực đậm dần + 2 lớp bóng đỏ son. Ô, nút, thông báo giữ phẳng.
+- Hiệu ứng khi chạm; ký hiệu có khung thì khung đứng yên, chỉ phần trong chuyển động (riêng đồng hồ hết giờ rung như chuông). Tắt khi máy bật giảm chuyển động.
+- Phát / Tạm dừng gộp làm một nút (▶ ⇄ ‖).
+- Màu trạng thái chỉ tô nền + viền, chữ giữ màu mực. Thanh điều hướng trên/dưới giữ kiểu chữ Hán.
