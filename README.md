@@ -132,3 +132,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 ## v2.9.1 (2026-12-13)
 - Nghi thức nhận ngọc tự canh theo chiều cao màn hình thật (máy tính bảng nằm ngang, thanh địa chỉ): 恭喜 không bị cắt, 升級 không che chữ "Chạm vào hộp để mở".
 - Trắc nghiệm: đáp án đúng tô xanh rõ, đáp án chọn sai tô đỏ rõ.
+
+## v3.0.0 (2026-12-13) · Quy định 5: Nền
+- Giữ phông phong cảnh (núi vẽ / ảnh thật), nhưng mọi ô (thẻ, nút, lựa chọn, ô trống, thanh trên/dưới, ô nhập) phủ cùng một lớp kính mờ đều: độ đục 80%, nhòe 14px (chỉnh được trong Cài đặt).
+- Thêm nền "Giấy dó" (vân giấy nhẹ, không ảnh, ô đặc không nhòe) theo phong cách bản 2.8 "Mực & Giấy": Cài đặt → Phông cảnh, hoặc nút ⛰ trên máy tính (núi vẽ → ảnh thật → giấy dó → tắt).

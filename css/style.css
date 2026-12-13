@@ -456,3 +456,28 @@ html:not([data-bg="off"]) #aud-box.pk-need { background: color-mix(in srgb, var(
 /* v2.9.1: đáp án đúng tô xanh rõ, sai tô đỏ rõ (vẫn chữ màu mực) */
 .opt.right, html:not([data-bg="off"]) .opt.right { border: 2px solid var(--ok); background: color-mix(in srgb, var(--ok) 30%, var(--surface)); }
 .opt.wrong, html:not([data-bg="off"]) .opt.wrong { border: 2px solid var(--bad); background: color-mix(in srgb, var(--bad) 22%, var(--surface)); }
+
+/* ---------- v3.0.0 · Quy định 5 · Nền ----------
+   Phong cảnh (núi vẽ / ảnh thật): MỌI ô phủ cùng một lớp kính mờ (cùng độ đục, cùng độ nhòe) để chữ luôn dễ đọc.
+   Giấy dó: vân giấy nhẹ, không ảnh, ô đặc không nhòe — cho ai muốn tập trung. */
+html:is([data-bg="draw"], [data-bg="photo"]) :is(.card, .stat, .flash, .opt, .seg button:not(.on), .btn:not(.primary):not(.ok):not(.bad),
+  .empty, details, .sheet, input[type="text"], textarea, select, .topbar, .tabbar) {
+  background-color: color-mix(in srgb, var(--surface) var(--ui-alpha, 80%), transparent);
+  backdrop-filter: blur(var(--ui-blur, 14px)) saturate(1.15); -webkit-backdrop-filter: blur(var(--ui-blur, 14px)) saturate(1.15);
+  border-color: color-mix(in srgb, var(--line) 70%, transparent);
+}
+html:is([data-bg="draw"], [data-bg="photo"]) .empty { border-radius: 18px; border: 1px solid color-mix(in srgb, var(--line) 70%, transparent); box-shadow: 0 6px 22px rgba(10, 12, 30, .10); }
+html:is([data-bg="draw"], [data-bg="photo"]) .opt.right { background: color-mix(in srgb, var(--ok) 30%, var(--surface)); }
+html:is([data-bg="draw"], [data-bg="photo"]) .opt.wrong { background: color-mix(in srgb, var(--bad) 22%, var(--surface)); }
+
+/* Nền giấy dó */
+html[data-theme="light"] { --paper: url("../img/paper-day.svg"); }
+html[data-theme="dark"]  { --paper: url("../img/paper-night.svg"); }
+html[data-bg="paper"] body::before { background: var(--paper) 0 0 / 600px 600px repeat, var(--bg); }
+html[data-bg="paper"] :is(.card, .stat, .flash, .opt, .seg button:not(.on), .btn:not(.primary):not(.ok):not(.bad), .topbar, .tabbar) {
+  background-color: color-mix(in srgb, var(--surface) 94%, transparent); backdrop-filter: none; -webkit-backdrop-filter: none; }
+html[data-bg="paper"] :is(.card, .stat, .flash) { box-shadow: 0 1px 3px rgba(60, 40, 10, .08); }
+html[data-bg="paper"] :is(main > h1, main > h2, main > p, main > div > h2) { text-shadow: none; }
+html[data-bg="paper"] .opt.right { background: color-mix(in srgb, var(--ok) 30%, var(--surface)); }
+html[data-bg="paper"] .opt.wrong { background: color-mix(in srgb, var(--bad) 22%, var(--surface)); }
+html[data-bg="paper"] .opt.sel { background: var(--accent-soft); }
