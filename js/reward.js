@@ -59,13 +59,25 @@
     rit.querySelector('#ritok').addEventListener('click', keep);
     cel.querySelector('#celx').addEventListener('click', () => { cel.classList.remove('on'); clearInterval(cel._t); });
   }
+  /* đo chiều cao thật của khung nghi thức, đặt vị trí chữ/rương/ngọc theo đó */
+  function layout() {
+    const H = rit.clientHeight || innerHeight;
+    const top = 12, bot = Math.round(H * 0.04) + 84, g2h = 52;
+    rit.style.setProperty('--gy1', (top - H / 2) + 'px');
+    rit.style.setProperty('--gy2', (H - bot - g2h - 10 - H / 2) + 'px');
+    rit.style.setProperty('--st', (top + 52 + 56) + 'px');
+    rit.style.setProperty('--sb', (bot + g2h + 18) + 'px');
+    return H - (top + 52 + 56) - (bot + g2h + 18);
+  }
+  addEventListener('resize', () => { if (rit && rit.classList.contains('on')) layout(); });
   let rl = 'A2';
   function ritual(l) {
     mount(); rl = l; rit.dataset.ready = ''; rit.className = 'on s1';
     rit.querySelector('.rt1').textContent = 'Bạn đã đạt cấp ' + l + '. Mời nhận ngọc bội ' + LN[l] + '.';
     rit.querySelector('.rt2').textContent = 'Cấp ' + l + ' · ' + LN[l];
     rit.querySelector('.boxw').innerHTML = BX[l];
-    const pe = rit.querySelector('.pend'); pe.innerHTML = J[l]; pe.style.setProperty('--ph', PH[l] + 'px');
+    const pe = rit.querySelector('.pend'); pe.innerHTML = J[l]; rit.className = 'on'; const room = layout(); rit.className = 'on s1';
+    pe.style.setProperty('--ph', Math.round(Math.max(120, Math.min(PH[l], room * 0.72, (rit.clientHeight || innerHeight) * 0.46))) + 'px');
     rit.querySelectorAll('.spark,.dust').forEach((x) => x.remove());
     chime([523, 659, 784, 1047], .09); clearTimeout(rit._t);
     rit._t = setTimeout(() => {

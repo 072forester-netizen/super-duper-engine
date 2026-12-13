@@ -452,3 +452,7 @@ html:not([data-bg="off"]) #aud-box.pk-need { background: color-mix(in srgb, var(
 .pk-warn { color: var(--text); display: inline-flex; align-items: center; gap: 6px; }
 .pk-chip { display: inline-flex; align-items: center; gap: 5px; }
 .pk-chip.on { color: var(--text); background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 50%, transparent); }
+
+/* v2.9.1: đáp án đúng tô xanh rõ, sai tô đỏ rõ (vẫn chữ màu mực) */
+.opt.right, html:not([data-bg="off"]) .opt.right { border: 2px solid var(--ok); background: color-mix(in srgb, var(--ok) 30%, var(--surface)); }
+.opt.wrong, html:not([data-bg="off"]) .opt.wrong { border: 2px solid var(--bad); background: color-mix(in srgb, var(--bad) 22%, var(--surface)); }

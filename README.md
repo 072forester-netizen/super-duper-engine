@@ -128,3 +128,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - Nghi thức nhận ngọc khi cấp tổng (đọc + nghe) tăng: 恭喜 + 升級 tràn màn hình → tách lên/xuống → rương rơi, niêm phong chéo X → chạm để xé niêm phong, mở nắp → ngọc ra giữa màn hình → "Cất vào Hộp ngọc".
 - Màn hoàn thành bộ thẻ: con dấu 好棒, đếm điểm, giấy và đồng vàng rơi, chuông.
 - Mã: css/reward.css, js/reward.js (sinh từ bản xem trước đã duyệt).
+
+## v2.9.1 (2026-12-13)
+- Nghi thức nhận ngọc tự canh theo chiều cao màn hình thật (máy tính bảng nằm ngang, thanh địa chỉ): 恭喜 không bị cắt, 升級 không che chữ "Chạm vào hộp để mở".
+- Trắc nghiệm: đáp án đúng tô xanh rõ, đáp án chọn sai tô đỏ rõ.

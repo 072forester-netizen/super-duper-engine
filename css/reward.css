@@ -173,3 +173,12 @@ svg.pdt .sh{display:none!important}
 @keyframes rw-thudS{30%{transform:translateY(5px)}60%{transform:translateY(-2px)}}
 @keyframes rw-twk{0%,100%{transform:scale(0) rotate(0);opacity:0}50%{transform:scale(1) rotate(90deg);opacity:1}}
 @keyframes rw-ziin{from{opacity:0}to{opacity:1}}
+/* v2.9.1: bố cục theo chiều cao màn hình thật (máy tính bảng nằm ngang, thanh địa chỉ) — JS đặt --gy1 --gy2 --st --sb */
+#rit .stage{position:absolute;left:50%;top:var(--st,120px);bottom:var(--sb,180px);height:auto;margin:0;transform:translateX(-50%)!important}
+#rit.s2 .stage,#rit.s3 .stage{transform:translateX(-50%)!important}
+#rit .hint{position:absolute;left:0;right:0;bottom:calc(4% + 24px);margin:0;z-index:3}
+@keyframes rw-split1{from{transform:translate(-50%,-104%)}to{transform:translate(-50%,var(--gy1)) scale(.7)}}
+@keyframes rw-split2{from{transform:translate(-50%,4%)}to{transform:translate(-50%,var(--gy2)) scale(.7)}}
+#rit.s2 .tg1,#rit.s3 .tg1{transform:translate(-50%,var(--gy1)) scale(.7)}
+#rit.s2 .tg2,#rit.s3 .tg2{transform:translate(-50%,var(--gy2)) scale(.7)}
+#rit .rt1{font-size:20px}
