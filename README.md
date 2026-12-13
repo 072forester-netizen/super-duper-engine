@@ -94,3 +94,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 ## v1.15 (2026-12-13)
 - Một nút **Chọn file** cho cả quyển: nhận thẳng file zip (không cần giải nén) gồm file nghe và/hoặc file nội dung .json; cũng nhận .json hay .mp3 lẻ. Zip được đọc ngay trong trình duyệt (DecompressionStream cho file nén), mp3 lưu thành Blob để chạy được trên Safari.
 - Lỗi khi nạp được hiện ngay trên trang.
+
+## v1.16 (2026-12-13)
+- Trang quyển: ô trạng thái nằm trên cùng. Đã nạp thì hiện "✓ Đã nạp file Quyển N · Bài khóa & Ngữ pháp đã được mở khóa" với hai nhãn (file nghe, số bài); nút nạp lại/xóa thu gọn. Bài có nội dung hiện dấu 📖.
+- Trang bài không còn dòng nhắc "chưa có file nghe / chưa nạp gói"; nhắc nạp chỉ ở trang quyển.

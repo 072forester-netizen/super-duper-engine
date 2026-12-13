@@ -1150,12 +1150,11 @@
       return;
     }
     app.innerHTML = `<p><a href="#/book">‹ Giáo trình</a></p><h1 class="zh">${esc(bk.title)}</h1>
+      <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>
       <div class="list">${bk.lessons.map((l) => {
         const n = tbStat(l.words);
-        return `<a class="card row" href="#/book/${bk.book}/${l.n}" style="text-decoration:none;color:inherit"><span class="grow"><b>Bài ${l.n} · <span class="zh">${esc(l.title_zh)}</span></b><br><span class="note">${esc(l.title_vi)} · ${l.words.length} từ</span></span>${n ? `<span class="badge ${n === l.words.length ? 'da_vung' : 'moi'}">${n}/${l.words.length}</span>` : '<span class="go">›</span>'}</a>`;
-      }).join('')}</div>
-      <h2>Nạp file của quyển ${bk.book}</h2>
-      <div class="card" id="aud-box"><p class="note">Đang kiểm tra…</p></div>`;
+        return `<a class="card row" data-ls="${l.n}" href="#/book/${bk.book}/${l.n}" style="text-decoration:none;color:inherit"><span class="grow"><b>Bài ${l.n} · <span class="zh">${esc(l.title_zh)}</span></b><br><span class="note">${esc(l.title_vi)} · ${l.words.length} từ</span></span>${n ? `<span class="badge ${n === l.words.length ? 'da_vung' : 'moi'}">${n}/${l.words.length}</span>` : '<span class="go">›</span>'}</a>`;
+      }).join('')}</div>`;
     drawAudioBox(bk.book);
   }
   /* Đọc file zip ngay trong trình duyệt, từng mục một (không nạp cả file vào bộ nhớ). */
@@ -1227,10 +1226,21 @@
     const keys = await audioKeys(book);
     const p = await loadPack();
     const pl = p && p.books[String(book)] ? Object.keys(p.books[String(book)].lessons).sort((a, b) => a - b) : [];
-    box.innerHTML = `<p>File nghe: ${keys.length ? `<b>${keys.length}</b> file` : 'chưa có'} · Bài khóa và ngữ pháp: ${pl.length ? `<b>${pl.length}</b> bài (${pl.join(', ')})` : 'chưa có'}</p>
-      <p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén): file nghe gốc của sách, hoặc file gói Claude gửi (có cả file nghe lẫn bài khóa). Cũng chọn được file .json hay các file .mp3 lẻ. Mọi thứ chỉ lưu trong trình duyệt của máy này, không tải lên mạng; mỗi máy nạp một lần. File lớn có thể mất vài phút, đừng tắt trang.</p>
-      <label class="btn primary">📂 Chọn file<input type="file" id="aud-in" multiple style="display:none"></label>
+    const nL = (DATA.textbook.books.find((b) => String(b.book) === String(book)) || { lessons: [] }).lessons.length;
+    const ready = keys.length && pl.length;
+    $$('[data-ls]', app).forEach((a) => {
+      const t = $('.pk-mark', a); if (t) t.remove();
+      if (pl.includes(String(a.dataset.ls))) $('b', a).insertAdjacentHTML('beforeend', ' <span class="pk-mark" title="Có bài khóa & ngữ pháp">📖</span>');
+    });
+    const chip = (ok, ic, txt) => `<span class="pk-chip ${ok ? 'on' : ''}">${ok ? '✓' : '○'} ${ic} ${txt}</span>`;
+    box.classList.toggle('pk-ready', !!ready);
+    box.innerHTML = (ready ? `<div class="row" style="gap:10px;align-items:center"><span class="pk-seal">✓</span><span class="grow"><b>Đã nạp file Quyển ${book}</b><br><span class="note">Bài khóa & Ngữ pháp đã được mở khóa</span></span></div>`
+      : `<b>Nạp file Quyển ${book}</b><p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén). File chỉ lưu trong trình duyệt của máy này; mỗi máy nạp một lần, đừng tắt trang khi đang nạp.</p>`) +
+      `<div class="pk-chips">${chip(keys.length, '🎧', keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, '📖', pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
+      ${ready ? '<details class="pk-more"><summary class="note">Nạp lại hoặc xóa</summary>' : ''}
+      <label class="btn ${ready ? 'small' : 'primary'}">📂 ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
       ${keys.length ? '<button class="btn small" id="aud-clear">Xóa file nghe đã lưu</button>' : ''}
+      ${ready ? '</details>' : ''}
       <p class="note" id="aud-msg"></p>`;
     $('#aud-in').addEventListener('change', async (e) => {
       const fs = Array.from(e.target.files || []);
@@ -1356,7 +1366,7 @@
         <a class="btn" href="#/book/${bk.book}/${ls.n}?cards=new">Học cả bài</a>
         <a class="btn" href="#/book/${bk.book}/${ls.n}?cards=quiz">Kiểm tra cả bài</a>
       </div>
-      <div class="card" id="aud-lesson"><p class="note">Đang tìm file nghe…</p></div>
+      <div class="card" id="aud-lesson" style="display:none"></div>
       <div id="pk-area"></div>
       <h2>Từ mới</h2>
       ${dlg.map((ws, i) => ws.length ? `<h2>Hội thoại ${i + 1} · ${ws.length} từ</h2><div class="card">${ws.map((w) => {
@@ -1374,7 +1384,7 @@
       const area = $('#pk-area');
       if (!area) return;
       const L = p && p.books[String(bk.book)] && p.books[String(bk.book)].lessons[String(ls.n)];
-      if (!L) { area.innerHTML = `<p class="note">Bài khóa và ngữ pháp của bài này: ${p ? 'gói trên máy chưa có bài này.' : 'chưa nạp gói riêng.'} <a href="#/book/${bk.book}">Nạp file của quyển</a></p>`; return; }
+      if (!L) { area.innerHTML = ''; return; }
       area.innerHTML = packLessonHTML(L, bk.book);
       bindPackLesson(L, area);
     });
@@ -1383,7 +1393,8 @@
       const pre = bk.book + '/' + String(ls.n).padStart(2, '0') + '-';
       const keys = (await audioKeys(bk.book)).filter((k) => k.startsWith(pre));
       if (!box) return;
-      if (!keys.length) { box.innerHTML = `<p class="note">Chưa có file nghe của bài này trên máy. <a href="#/book/${bk.book}">Chọn file nghe quyển ${bk.book}</a></p>`; return; }
+      if (!keys.length) { box.remove(); return; }
+      box.style.display = '';
       box.innerHTML = `<b>File nghe của sách</b><div class="btns">${keys.map((k) => `<button class="btn small" data-trk="${esc(k)}">▶ ${esc(k.split('/')[1])}</button>`).join('')}</div>
         <audio id="aud-pl" controls style="width:100%;margin-top:6px;display:none"></audio>
         <div class="row" style="gap:6px;flex-wrap:wrap"><span class="note">Tốc độ:</span>${[0.75, 0.9, 1].map((r) => `<button class="btn small" data-rate="${r}">${r}×</button>`).join('')}</div>`;
@@ -2073,7 +2084,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v1.15';
+  const APP_VERSION = 'v1.16';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

@@ -328,3 +328,12 @@ button.card.row { font: inherit; color: inherit; cursor: pointer; }
 
 .pk-ans { width: 100%; box-sizing: border-box; margin: 4px 0; font-size: 18px; }
 .pk-line .py { margin-top: 2px; }
+
+/* v1.16: trạng thái nạp file quyển */
+#aud-box.pk-ready { border: 1px solid var(--ok); }
+.pk-seal { width: 40px; height: 40px; border-radius: 50%; background: var(--ok); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 700; flex: none; }
+.pk-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
+.pk-chip { font-size: 13px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); opacity: .75; }
+.pk-chip.on { border-color: var(--ok); color: var(--ok); opacity: 1; }
+.pk-more summary { cursor: pointer; margin: 6px 0; }
+.pk-mark { font-size: 14px; margin-left: 4px; }
