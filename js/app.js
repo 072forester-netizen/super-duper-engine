@@ -1210,7 +1210,7 @@
           const all = b.lessons.flatMap((l) => l.words);
           return `<a class="card row" href="#/book/${b.book}" style="text-decoration:none;color:inherit"><span class="grow"><b class="zh">${esc(b.title)}</b><br><span class="note">${b.lessons.length} bài · ${all.length} từ · đã học ${tbStat(all)}</span></span><span class="go">${ic('next')}</span></a>`;
         }).join('')}</div>
-        <p class="note">Quyển 1, 4, 5, 6 sẽ thêm sau.</p>`;
+        <p class="note">Quyển 4, 5, 6 sẽ thêm sau.</p>`;
       return;
     }
     app.innerHTML = `<p><a href="#/book">${ic('back')} Giáo trình</a></p><h1 class="zh">${esc(bk.title)}</h1>
@@ -2172,7 +2172,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.9.5';
+  const APP_VERSION = 'v2.9.6';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
