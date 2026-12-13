@@ -1230,12 +1230,11 @@
     const ready = keys.length && pl.length;
     $$('[data-ls]', app).forEach((a) => {
       const t = $('.pk-mark', a); if (t) t.remove();
-      if (pl.includes(String(a.dataset.ls))) $('b', a).insertAdjacentHTML('beforeend', ' <span class="pk-mark" title="Có bài khóa & ngữ pháp">📖</span>');
     });
     const chip = (ok, ic, txt) => `<span class="pk-chip ${ok ? 'on' : ''}">${ok ? '✓' : '○'} ${ic} ${txt}</span>`;
     box.classList.toggle('pk-ready', !!ready);
     box.innerHTML = (ready ? `<div class="row" style="gap:10px;align-items:center"><span class="pk-seal">✓</span><span class="grow"><b>Đã nạp file Quyển ${book}</b><br><span class="note">Bài khóa & Ngữ pháp đã được mở khóa</span></span></div>`
-      : `<b>Nạp file Quyển ${book}</b><p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén). File chỉ lưu trong trình duyệt của máy này; mỗi máy nạp một lần, đừng tắt trang khi đang nạp.</p>`) +
+      : `<b class="pk-warn">⚠️ Chưa nạp file Quyển ${book}</b><p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén). File chỉ lưu trong trình duyệt của máy này; mỗi máy nạp một lần, đừng tắt trang khi đang nạp.</p>`) +
       `<div class="pk-chips">${chip(keys.length, '🎧', keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, '📖', pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
       ${ready ? '<details class="pk-more"><summary class="note">Nạp lại hoặc xóa</summary>' : ''}
       <label class="btn ${ready ? 'small' : 'primary'}">📂 ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
@@ -2084,7 +2083,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v1.16';
+  const APP_VERSION = 'v1.17';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

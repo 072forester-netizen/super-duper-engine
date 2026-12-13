@@ -337,3 +337,4 @@ button.card.row { font: inherit; color: inherit; cursor: pointer; }
 .pk-chip.on { border-color: var(--ok); color: var(--ok); opacity: 1; }
 .pk-more summary { cursor: pointer; margin: 6px 0; }
 .pk-mark { font-size: 14px; margin-left: 4px; }
+.pk-warn { color: var(--warn); }

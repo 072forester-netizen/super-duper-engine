@@ -96,5 +96,8 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 - Lỗi khi nạp được hiện ngay trên trang.
 
 ## v1.16 (2026-12-13)
-- Trang quyển: ô trạng thái nằm trên cùng. Đã nạp thì hiện "✓ Đã nạp file Quyển N · Bài khóa & Ngữ pháp đã được mở khóa" với hai nhãn (file nghe, số bài); nút nạp lại/xóa thu gọn. Bài có nội dung hiện dấu 📖.
+- Trang quyển: ô trạng thái nằm trên cùng. Đã nạp thì hiện "✓ Đã nạp file Quyển N · Bài khóa & Ngữ pháp đã được mở khóa" với hai nhãn (file nghe, số bài); nút nạp lại/xóa thu gọn.
 - Trang bài không còn dòng nhắc "chưa có file nghe / chưa nạp gói"; nhắc nạp chỉ ở trang quyển.
+
+## v1.17 (2026-12-13)
+- Chưa nạp: tiêu đề "⚠️ Chưa nạp file Quyển N". Bỏ dấu 📖 ở từng bài.
