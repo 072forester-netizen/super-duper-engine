@@ -121,3 +121,10 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 
 ## v2.8.2 (2026-12-13)
 - Ký hiệu cảnh báo đổi lại tam giác thường (đỉnh hướng lên).
+
+## v2.9.0 (2026-12-13)
+- Khen thưởng ngọc bội đủ 6 cấp TOCFL (A1 Bạch ngọc → C2 Đế vương ngọc), mỗi cấp một hộp đựng riêng. Ngọc có chữ (福 鳳 龍) "thở": chữ sáng lên, ánh sáng lan dần ra từng chi tiết rồi tắt dần.
+- Tiến độ: 玉匣 Hộp ngọc thay cho dòng "Huy hiệu" (cấp đã đạt, cấp mục tiêu kèm %, cấp chưa đạt). Chạm ô đã đạt để xem lại nghi thức.
+- Nghi thức nhận ngọc khi cấp tổng (đọc + nghe) tăng: 恭喜 + 升級 tràn màn hình → tách lên/xuống → rương rơi, niêm phong chéo X → chạm để xé niêm phong, mở nắp → ngọc ra giữa màn hình → "Cất vào Hộp ngọc".
+- Màn hoàn thành bộ thẻ: con dấu 好棒, đếm điểm, giấy và đồng vàng rơi, chuông.
+- Mã: css/reward.css, js/reward.js (sinh từ bản xem trước đã duyệt).

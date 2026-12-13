@@ -489,6 +489,7 @@
     const views = { book: viewBook, read: viewRead, mock: viewMock, speak: viewSpeak, settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
+    if (window.RW) RW.pulseIn(app);
     checkLevelUp();
   }
 
@@ -621,6 +622,11 @@
           ${wrongList.length ? `<p class="note">Cần ôn lại ngày mai: <span class="zh">${wrongList.map(esc).join('、')}</span></p>` : ''}
           <div class="btns"><a class="btn primary" href="#/">Về Hôm nay</a></div></div>`;
         if (onFinish) onFinish(right, ids.length);
+        if (window.RW && ids.length) {
+          const got = mode === 'learn' ? ids.length : right;
+          RW.celebrate(got, ids.length, mode === 'learn' ? 'Học xong ' + ids.length + ' từ mới!' : 'Xong bộ thẻ!',
+            mode === 'learn' ? 'Chuỗi ' + streak() + ' ngày' : 'Nhớ ' + right + '/' + ids.length + ' · chuỗi ' + streak() + ' ngày');
+        }
         return;
       }
       const it = S.items[ids[i]];
@@ -2034,6 +2040,7 @@
     if (!DATA.tbcl) return;
     const r = computeLevels();
     const ups = [];
+    let ritualLv = null;
     Object.keys(SKILL_NAME).concat(['overall']).forEach((k) => {
       const prev = S.levels[k];
       if (!prev) { S.levels[k] = r[k].level || r[k]; return; }
@@ -2041,16 +2048,30 @@
       if (LV.indexOf(now) > LV.indexOf(prev)) {
         S.levels[k] = now;
         S.levelLog.push({ skill: k, level: now, date: today() });
-        ups.push((k === 'overall' ? 'Tổng' : SKILL_NAME[k]) + ' ' + now);
+        if (k === 'overall' && window.RW) ritualLv = now;
+        else ups.push(SKILL_NAME[k] + ' ' + now);
       }
     });
     save();
     if (ups.length) setTimeout(() => toast('Lên cấp! ' + ups.join(' · ')), 400);
+    if (ritualLv) setTimeout(() => RW.ritual(ritualLv), ups.length ? 1600 : 400);
+  }
+  /* 玉匣 Hộp ngọc: ngọc bội theo cấp tổng (đọc + nghe); mục tiêu là cấp kế tiếp */
+  function jadeBox(r) {
+    if (!window.RW) return '';
+    const cur = Math.max(1, LV.indexOf(r.overall));
+    const earned = RW.LVS.slice(0, cur + 1);
+    let goal = null, pct = 0;
+    if (cur < LV.length - 1) {
+      goal = LV[cur + 1];
+      const ps = ['vocab', 'grammar', 'listening'].map((k) => (LV.indexOf(r[k].level) > cur ? 100 : (r[k].next ? r[k].next.pct : 0)));
+      pct = Math.max(0, Math.min(99, Math.min(...ps)));
+    }
+    return RW.box9(earned, goal, pct);
   }
   function levelCard() {
     const r = computeLevels();
     const bar = (pct) => `<div class="progress-line" style="margin:4px 0 0"><i style="width:${pct}%"></i></div>`;
-    const badges = S.levelLog.slice(-6).reverse();
     return `<div class="card">
       <div class="row space"><span>Tổng (đọc + nghe)</span><b style="font-size:20px">${esc(LV_NAME[r.overall])}</b></div>
       <p class="note" style="margin:2px 0 10px">Mục tiêu: B1 · TOCFL 3. Tự tính lại sau mỗi lần học, không cần Claude.</p>
@@ -2058,8 +2079,8 @@
         <div class="row space"><span>${esc(SKILL_NAME[k])}</span><span class="badge ${LV.indexOf(r[k].level) >= 2 ? 'da_vung' : 'moi'}">${esc(r[k].level)}</span></div>
         ${r[k].next ? `<div class="note">Lên ${esc(r[k].next.level)}: ${esc(r[k].next.text)}</div>${bar(r[k].next.pct)}` : '<div class="note">Đã đạt bậc cao nhất trên web ' + ic('done') + '</div>'}
       </div>`).join('')}
-      ${badges.length ? `<p class="note" style="margin:10px 0 4px"><b>Huy hiệu:</b></p><div class="row" style="flex-wrap:wrap;gap:6px">${badges.map((b) => `<span class="badge da_vung">${ic('medal')} ${esc(b.skill === 'overall' ? 'Tổng' : SKILL_NAME[b.skill])} ${esc(b.level)} · ${esc(b.date.slice(5))}</span>`).join('')}</div>` : ''}
-    </div>`;
+    </div>
+    ${jadeBox(r)}`;
   }
 
   /* ---------- Tiến độ ---------- */
@@ -2151,7 +2172,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.8.2';
+  const APP_VERSION = 'v2.9.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

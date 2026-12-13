@@ -1,0 +1,175 @@
+/* v2.9.0 · Khen thưởng: ngọc bội 6 cấp, hộp ngọc, nghi thức nhận ngọc, màn hoàn thành 好棒.
+   Sinh tự động từ bản xem trước đã duyệt (thiet-ke/build_preview.py → gen.py). */
+body{--key:var(--surface)}
+#rit .btn,#cel .btn{margin-top:14px}
+#cel .seal span{display:block;writing-mode:horizontal-tb!important;line-height:1.02;text-align:center;font-size:50px}
+.box9 .slot b{font-size:12.5px}
+@media (prefers-reduced-motion: reduce){svg.pdt .sw,svg.pdt .aura,svg.pdt .crays,.spark,#cel i{animation:none!important}}
+#cel{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(4px)}
+#cel.on{display:grid}
+#cel .box{text-align:center;padding:26px 30px;border-radius:22px;background:var(--key);border:1.5px solid var(--line);position:relative;z-index:2;max-width:320px}
+#cel .seal{width:132px;height:132px;margin:0 auto 10px;display:grid;place-items:center;border-radius:20px;background:#b8322a;color:#fff;font:700 52px/1 "Noto Serif TC",serif;letter-spacing:.04em;transform:rotate(-6deg);box-shadow:inset 0 0 0 6px #b8322a,inset 0 0 0 8px rgba(255,255,255,.85);animation:rw-stamp 1.1s cubic-bezier(.2,.7,.3,1) both}
+#cel .seal span{writing-mode:vertical-rl}
+#cel h3{margin:14px 0 4px;font-size:22px}
+#cel p{margin:0;color:var(--muted)}
+#cel i{position:absolute;top:-10px;width:9px;height:14px;border-radius:2px;animation:rw-fall linear forwards;z-index:1}
+.box9{margin-top:30px;padding:18px;border-radius:18px;border:1.5px solid var(--line);background:var(--key)}
+.box9 h2{margin:0 0 4px}
+.box9 p{margin:0 0 12px;color:var(--muted);font-size:14px}
+.slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.slot{text-align:center;padding:12px 4px 10px;border-radius:14px;border:1.5px solid var(--line);background:var(--bg)}
+.slot b{display:block;font-size:13px;margin-top:4px}
+.slot small{display:block;font-size:12px;color:var(--muted)}
+.slot.goal{border-color:#b8322a;border-style:dashed}
+.box9{background:#8e1f19;border:0;color:#fff4dc;box-shadow:inset 0 0 0 4px #8e1f19,inset 0 0 0 5.5px #e3b54c}
+.box9 h2{color:#ffe2a0;font-family:"Noto Serif TC",serif;font-size:24px;letter-spacing:.04em}
+.box9 h2 small{font-family:var(--ui);font-size:14px;color:#f6d79a;margin-left:6px;letter-spacing:0}
+.box9 p{color:#f3d2b5}
+.slot{background:#fff8ea;border:1.5px solid #e3b54c;color:#2b1d12;--key:#fff8ea}
+.slot small{color:#7a6650}
+.slot.goal{border:2px dashed #ffd36e;background:#fff2d6}
+.slot .bar{height:6px;border-radius:9px;background:#ead9b8;margin:6px 8px 0;overflow:hidden}
+.slot .bar i{display:block;height:100%;background:#2f9a6c;border-radius:9px}
+.slot .q{position:relative}
+.slot.no .q::after{content:"?";position:absolute;inset:0;display:grid;place-items:center;font:700 22px "Noto Serif TC",serif;color:#7a6650}
+.spark{position:absolute;width:16px;height:16px;pointer-events:none;animation:rw-twk 1.6s ease-in-out infinite both}
+.spark::before{content:"";position:absolute;inset:0;background:#ffe39a;clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%)}
+#cel.on .box{animation:rw-thud 1.1s both}
+#cel .drop{position:absolute;border-radius:50%;background:#b8322a;opacity:0;animation:rw-splat .6s .62s ease-out both}
+#cel .score{font:700 40px/1 var(--ui);color:#b8322a;margin-top:10px}
+#cel i.coin{width:13px;height:13px;border-radius:50%!important;background:radial-gradient(circle,#fff3c4 0 22%,#e9b949 23% 100%)!important;box-shadow:inset 0 0 0 1.5px #a6801a}
+.bxc svg.bx{display:block;margin:0 auto}
+svg.pdt{display:block;margin:0 auto;overflow:visible}
+svg.pdt .crays{animation:rw-spin 18s linear infinite}
+svg.pdt .sw{transform-box:view-box;transform-origin:40px 0}
+svg.pdt .sw{animation:rw-idle 3.4s ease-in-out infinite}
+svg.pdt .sh{animation:rw-glint 4.6s ease-in-out infinite}
+svg.pdt .aura{transform-box:fill-box;transform-origin:center}
+svg.pdt .aura{animation:rw-aura 2.6s ease-in-out infinite}
+.slot svg.pdt{height:96px}
+.slot.no svg.pdt{filter:grayscale(1) brightness(.4);opacity:.22}
+.slot.no svg.pdt .sw,.slot.no svg.pdt .aura{animation:none}
+#rit{position:fixed;inset:0;z-index:60;display:none;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 55%,#3a2414,#120c08 70%);color:#fff4dc;text-align:center;overflow:hidden;padding:20px}
+#rit.on{display:flex}
+#rit .rays{position:absolute;left:50%;top:52%;width:640px;height:640px;margin:-320px 0 0 -320px;border-radius:50%;background:repeating-conic-gradient(from 0deg,rgba(255,211,110,.3) 0 8deg,transparent 8deg 20deg);-webkit-mask:radial-gradient(circle,#000 16%,transparent 66%);mask:radial-gradient(circle,#000 16%,transparent 66%);opacity:0}
+#rit .stage{position:relative;width:320px;height:380px;margin-top:6px}
+#rit .boxw{position:absolute;left:50%;bottom:0;transform:translateX(-50%);cursor:pointer;outline:none}
+#rit .boxw svg{display:block;overflow:visible}
+#rit .boxw .bA1{width:150px}
+#rit .boxw .bA2{width:170px}
+#rit .boxw .bB1{width:195px}
+#rit .boxw .bB2{width:220px}
+#rit .boxw .bC1{width:245px}
+#rit .boxw .bC2{width:275px}
+#rit .pend{position:absolute;left:50%;bottom:60px;transform:translateX(-50%);opacity:0;pointer-events:none}
+#rit .pend svg.pdt{height:var(--ph,200px)}
+#rit .hint{margin:14px 0 0;color:#ffd36e;font-size:15px;animation:rw-pulse 1.6s ease-in-out infinite}
+#rit .bot{min-height:120px;opacity:0}
+#rit .bot h3{font:700 50px/1 "Noto Serif TC",serif;color:#ffd36e;letter-spacing:.1em;margin:4px 0 6px}
+#rit .bot .btn{margin-top:14px}
+svg.bx .inner{opacity:0}
+svg.bx .lid{transform-box:view-box}
+svg.bx .seal g[class^=t],svg.bx .seal .stp{transform-box:fill-box;transform-origin:center}
+#rit.s1 .boxw{animation:rw-boxdrop 1s 2.8s both,rw-float 2.6s 4s ease-in-out infinite}
+#rit.s1 .boxw{transform-origin:50% 100%}
+#rit.s1 .boxw{animation-timing-function:cubic-bezier(.55,0,1,.45),ease-in-out}
+#rit .flash{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 40%,rgba(255,226,150,.85),rgba(255,180,80,.25) 45%,transparent 75%);opacity:0;z-index:2}
+#rit.s1 .flash{animation:rw-flashin 1.6s ease-out both}
+#rit.s1 .hint{animation:rw-reveal .5s 3.9s both,rw-pulse 1.6s 4.4s ease-in-out infinite}
+#rit .dust{position:absolute;bottom:-6px;width:26px;height:14px;border-radius:50%;background:rgba(240,215,170,.55);filter:blur(3px);pointer-events:none;animation:rw-dust .9s ease-out both}
+#rit.land .stage{animation:rw-thudS .35s ease-out}
+#rit.s2 .hint,#rit.s3 .hint{visibility:hidden}
+#rit.s2 .boxw{animation:rw-shakebox .45s ease-in-out}
+#rit.s2 svg.bx .seal .t1a,#rit.s2 svg.bx .seal .t2a{animation:rw-tearL .9s .15s cubic-bezier(.3,.6,.4,1) both}
+#rit.s2 svg.bx .seal .t1b,#rit.s2 svg.bx .seal .t2b{animation:rw-tearR .9s .15s cubic-bezier(.3,.6,.4,1) both}
+#rit.s2 svg.bx .seal .stp{animation:rw-stpoff .5s .1s ease-in both}
+#rit.s2 svg.bx .lid{animation:rw-lidoff 1.1s .85s ease-in both}
+#rit.s2 svg.bx .inner{opacity:1;transition:opacity .3s .9s}
+#rit.s2 .rays{animation:rw-fadein 1s 1s both,rw-spin 16s 1s linear infinite}
+#rit.s2 .pend{animation:rw-prise 1.5s 1.15s cubic-bezier(.2,.8,.3,1) both}
+#rit.s2 .pend svg.pdt .sw{animation:rw-idle 3.4s 2.6s ease-in-out infinite}
+#rit.s2 .pend svg.pdt .sh{animation:rw-shine 1.6s 2.2s ease-out,rw-glint 4s 4s ease-in-out infinite}
+#rit.s2 .pend svg.pdt{filter:drop-shadow(0 0 22px rgba(255,220,140,.45))}
+#rit.s2 .bot{animation:rw-reveal .8s 2.6s both}
+#rit.s3 .bot{opacity:0;transition:opacity .3s}
+#rit.s3 .rays{opacity:0;transition:opacity .6s}
+#rit.s3 .pend{opacity:1;animation:rw-sink 1s ease-in both}
+#rit.s3 svg.bx .inner{opacity:0;transition:opacity .2s .9s}
+#rit.s3 svg.bx .lid{animation:rw-lidon .7s .8s ease-out both}
+#rit.s3 .boxw{animation:rw-boxout .8s 1.6s ease-in both}
+svg.pdt .zi{transform-box:fill-box;transform-origin:center}
+#rit svg.pdt .zi{opacity:0}
+#rit.s2 svg.pdt .zi{animation:rw-ziin .9s 2.2s both}
+svg.pdt .sh{display:none!important}
+#rit .stage{transition:transform .7s ease}
+#rit.s2 .stage,#rit.s3 .stage{transform:translateY(30px)}
+#rit.s3 svg.bx .seal{display:none}
+#rit .pend svg.pdt{transition:transform .9s cubic-bezier(.3,.7,.3,1)}
+#rit.ctr .pend svg.pdt{transform:translateY(var(--cy,0px))}
+#rit .boxw{transition:transform .9s cubic-bezier(.3,.7,.3,1),opacity .9s}
+#rit.ctr .boxw{transform:translate(-50%,240px);opacity:0}
+#rit .bot{position:absolute;left:0;right:0;bottom:4%;z-index:3}
+#rit .rays{top:50%}
+#rit .tg{position:absolute;left:50%;top:50%;z-index:3;text-align:center;width:100%;pointer-events:none;will-change:transform}
+#rit .tg h3{font:700 72px/1 "Noto Serif TC",serif;color:#ffd36e;letter-spacing:.1em;margin:0;text-shadow:0 0 18px rgba(255,200,90,.7),0 0 46px rgba(255,160,60,.45)}
+#rit .tg1{transform:translate(-50%,-104%)}
+#rit .tg2{transform:translate(-50%,4%)}
+#rit .gi{will-change:transform,opacity;display:flex;justify-content:center;width:100%}
+#rit .tg h3{flex:none;text-align:center}
+#rit .tg1 .gi{transform-origin:50% 100%}
+#rit .tg2 .gi{transform-origin:50% 0}
+#rit.s1 .gi{animation:rw-gx 1.6s cubic-bezier(.22,.75,.25,1) both}
+#rit .rt1{position:absolute;left:0;right:0;top:100%;margin:10px 0 0;padding:0 24px;color:#f3dcc0;font-size:22px;opacity:0;transition:opacity .4s}
+#rit.s1 .rt1{animation:rw-reveal .7s 2.8s both}
+#rit.s1 .tg1{animation:rw-split1 1s 1.8s cubic-bezier(.4,0,.2,1) both}
+#rit.s1 .tg2{animation:rw-split2 1s 1.8s cubic-bezier(.4,0,.2,1) both}
+#rit.s2 .tg1,#rit.s3 .tg1{transform:translate(-50%,calc(-50vh + 14px)) scale(.7)}
+#rit.s2 .tg2,#rit.s3 .tg2{transform:translate(-50%,calc(50vh - 196px)) scale(.7)}
+#rit .tg1{transform-origin:50% 0}
+#rit .tg2{transform-origin:50% 0}
+#rit.s2 .rt1,#rit.s3 .rt1{opacity:0}
+#rit .tg{transition:opacity .5s}
+#rit.s3 .tg{opacity:0}
+#rit .bot{min-height:0}
+#rit.s3{animation:rw-ritout .5s 2.2s both}
+.slot .sb{position:relative;height:130px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.slot .sb svg.bx{width:86%}
+.slot .sb svg.pdt{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);height:96px}
+.slot:not(.no) .sb svg.bx .lid,.slot:not(.no) .sb svg.bx .seal{display:none}
+.slot:not(.no) .sb svg.bx .inner{opacity:1}
+.slot.no .sb svg.bx{filter:grayscale(.85) brightness(.75);opacity:.45}
+.slot.goal .sb svg.bx{filter:none;opacity:1}
+.slot.flash{animation:rw-flash 1.2s ease-out}
+@keyframes rw-aura{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes rw-boxdrop{0%{opacity:1;transform:translate(-50%,-115vh)}55%{transform:translate(-50%,0);animation-timing-function:ease-out}65%{transform:translate(-50%,0) scale(1.06,.9)}80%{transform:translate(-50%,-16px) scale(.98,1.03)}92%{transform:translate(-50%,0) scale(1.02,.98)}100%{opacity:1;transform:translate(-50%,0)}}
+@keyframes rw-boxout{to{transform:translate(-50%,420px) scale(.3);opacity:0}}
+@keyframes rw-dust{from{opacity:.9;transform:translate(0,0) scale(.5)}to{opacity:0;transform:translate(var(--dx),-10px) scale(1.8)}}
+@keyframes rw-fadein{from{opacity:0;transform:scale(.6)}to{opacity:1}}
+@keyframes rw-fall{to{transform:translateY(110vh) rotate(720deg)}}
+@keyframes rw-flash{0%{box-shadow:0 0 0 0 rgba(255,211,110,.9)}100%{box-shadow:0 0 0 18px rgba(255,211,110,0)}}
+@keyframes rw-flashin{0%{opacity:0}12%{opacity:1}100%{opacity:0}}
+@keyframes rw-float{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,-6px)}}
+@keyframes rw-glint{0%,80%{opacity:0;transform:translate(-7px,7px)}88%{opacity:.9}100%{opacity:0;transform:translate(7px,-7px)}}
+@keyframes rw-gx{0%{opacity:0;transform:scale(6)}25%{opacity:1}100%{opacity:1;transform:scale(1)}}
+@keyframes rw-idle{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes rw-lidoff{0%{transform:none}40%{transform:translate(0,-26px) rotate(-6deg)}100%{transform:translate(-40px,-70px) rotate(-22deg);opacity:0}}
+@keyframes rw-lidon{0%{transform:translate(0,-50px);opacity:0}70%{transform:translate(0,2px);opacity:1}100%{transform:none;opacity:1}}
+@keyframes rw-prise{0%{opacity:0;transform:translate(-50%,70px) scale(.4)}60%{opacity:1}100%{opacity:1;transform:translate(-50%,-70px) scale(1)}}
+@keyframes rw-pulse{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes rw-reveal{from{opacity:0;transform:translateY(14px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes rw-ritout{to{opacity:0}}
+@keyframes rw-shakebox{0%,100%{transform:translate(-50%,0)}25%{transform:translate(calc(-50% - 3px),0) rotate(-2deg)}75%{transform:translate(calc(-50% + 3px),0) rotate(2deg)}}
+@keyframes rw-shine{0%,55%{opacity:0;transform:translate(-7px,7px)}65%{opacity:.85}100%{opacity:0;transform:translate(7px,-7px)}}
+@keyframes rw-sink{from{transform:translate(-50%,-70px) scale(1)}to{transform:translate(-50%,60px) scale(.4);opacity:0}}
+@keyframes rw-spin{to{transform:rotate(360deg)}}
+@keyframes rw-splat{0%{opacity:.9;transform:translate(0,0) scale(.3)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1)}}
+@keyframes rw-split1{from{transform:translate(-50%,-104%)}to{transform:translate(-50%,calc(-50vh + 14px)) scale(.7)}}
+@keyframes rw-split2{from{transform:translate(-50%,4%)}to{transform:translate(-50%,calc(50vh - 196px)) scale(.7)}}
+@keyframes rw-stamp{0%{transform:scale(2.3) rotate(-16deg);opacity:0}45%{opacity:1}58%{transform:scale(.9) rotate(0)}72%{transform:scale(1.06)}100%{transform:none}}
+@keyframes rw-stpoff{0%{transform:scale(1);opacity:1}40%{transform:scale(1.25)}100%{transform:scale(0) rotate(90deg);opacity:0}}
+@keyframes rw-tearL{0%{transform:none;opacity:1}20%{transform:translate(-3px,0) rotate(-4deg);opacity:1}100%{transform:translate(-34px,26px) rotate(-38deg);opacity:0}}
+@keyframes rw-tearR{0%{transform:none;opacity:1}20%{transform:translate(3px,0) rotate(4deg);opacity:1}100%{transform:translate(34px,26px) rotate(38deg);opacity:0}}
+@keyframes rw-thud{0%,55%,100%{transform:none}60%{transform:translate(-4px,3px)}66%{transform:translate(4px,-2px)}72%{transform:translate(-2px,1px)}}
+@keyframes rw-thudS{30%{transform:translateY(5px)}60%{transform:translateY(-2px)}}
+@keyframes rw-twk{0%,100%{transform:scale(0) rotate(0);opacity:0}50%{transform:scale(1) rotate(90deg);opacity:1}}
+@keyframes rw-ziin{from{opacity:0}to{opacity:1}}
