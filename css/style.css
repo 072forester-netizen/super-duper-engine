@@ -483,10 +483,12 @@ html.fam .tabbar .fam-only { display: flex; }
 html.fam .tabbar a[data-tab="home"], html.fam .tabbar a[data-tab="write"], html.fam .tabbar a[data-tab="listen"], html.fam .tabbar a[data-tab="progress"] { display: none; }
 
 /* Báo lỗi: nền + viền màu lỗi nhạt, chữ và ký hiệu giữ màu mực */
-.alert-err { background: color-mix(in srgb, var(--bad) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--bad) 55%, transparent); border-radius: 12px; padding: 8px 12px; margin: 8px 0; color: var(--text); }
-.alert-err p { margin: 4px 0; display: flex; gap: 6px; align-items: flex-start; }
-.alert-err .ae-k { display: inline-flex; align-items: flex-start; gap: 4px; flex: none; }
-.alert-err svg { flex: none; width: 20px; height: 20px; margin-top: 1px; }
+.alert-err, .alert-warn, .alert-info { background: color-mix(in srgb, var(--bad) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--bad) 55%, transparent); border-radius: 12px; padding: 8px 12px; margin: 8px 0; color: var(--text); }
+.alert-warn { background: color-mix(in srgb, var(--warn) 12%, var(--surface)); border-color: color-mix(in srgb, var(--warn) 60%, transparent); }
+.alert-info { background: color-mix(in srgb, var(--muted) 9%, var(--surface)); border-color: color-mix(in srgb, var(--muted) 40%, transparent); }
+.alert-err p, .alert-warn p, .alert-info p { margin: 4px 0; display: flex; gap: 6px; align-items: flex-start; }
+.ae-k { display: inline-flex; align-items: flex-start; gap: 4px; flex: none; }
+.alert-err svg, .alert-warn svg, .alert-info svg { flex: none; width: 20px; height: 20px; margin-top: 1px; }
 .toast.toast-err { background: none; padding: 0; box-shadow: none; }
-.toast.toast-err .alert-err { margin: 0; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+.toast.toast-err > div { margin: 0; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
 .toast.toast-err { width: min(92vw, 440px); max-width: none; }

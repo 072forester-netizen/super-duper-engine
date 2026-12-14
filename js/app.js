@@ -110,19 +110,28 @@
   /* Quy tắc báo lỗi (người học đặt 2026-12-14): mọi lỗi/cảnh báo dùng ký hiệu cảnh báo, chỉ ghi
        [cảnh báo] LỖI: <lỗi gì>.
        [thông tin]: <cách xử lý>. */
-  class Err extends Error { constructor(title, info) { super(title); this.title = title; this.info = info || ''; } }
+  /* Cảnh báo (người học đặt, áp cho toàn web): [cảnh báo] CẢNH BÁO: <điều cần chú ý>. + [thông tin]: <làm gì>.
+     Thông tin/hướng dẫn ngắn: [thông tin]: <nội dung>. Cùng một khung; chỉ khác màu nền + viền. */
+  class Err extends Error { constructor(title, info, kind) { super(title); this.title = title; this.info = info || ''; this.kind = kind || 'err'; } }
+  const Warn = (title, info) => new Err(title, info, 'warn');
   const dot = (t) => (/[.!?…]$/.test(t) ? t : t + '.');
-  function alertHTML(title, info) {
-    return `<div class="alert-err" role="alert"><p><span class="ae-k">${ic('warn')}<b>LỖI:</b></span><span>${esc(dot(title))}</span></p>${info ? `<p><span class="ae-k">${ic('info')}:</span><span>${esc(dot(info))}</span></p>` : ''}</div>`;
+  function noticeHTML(kind, title, info) {
+    const head = kind === 'info' ? '' : `<p><span class="ae-k">${ic('warn')}<b>${kind === 'warn' ? 'CẢNH BÁO' : 'LỖI'}:</b></span><span>${esc(dot(title))}</span></p>`;
+    return `<div class="alert-${kind}" role="${kind === 'info' ? 'note' : 'alert'}">${head}${info ? `<p><span class="ae-k">${ic('info')}:</span><span>${esc(dot(info))}</span></p>` : ''}</div>`;
   }
-  function errOf(e) { return { title: (e && (e.title || e.message)) || String(e), info: (e && e.info) || '' }; }
-  function toastErr(e) {
-    const { title, info } = errOf(e);
+  const alertHTML = (title, info) => noticeHTML('err', title, info);
+  const warnHTML = (title, info) => noticeHTML('warn', title, info);
+  const infoHTML = (info) => noticeHTML('info', '', info);
+  function errOf(e) { return { title: (e && (e.title || e.message)) || String(e), info: (e && e.info) || '', kind: (e && e.kind) || 'err' }; }
+  function toastN(html) {
     const t = document.createElement('div');
-    t.className = 'toast toast-err'; t.innerHTML = alertHTML(title, info);
+    t.className = 'toast toast-err'; t.innerHTML = html;
     document.body.appendChild(t);
     setTimeout(() => t.remove(), 4500);
   }
+  function toastErr(e) { const { title, info, kind } = errOf(e); toastN(noticeHTML(kind, title, info)); }
+  const toastWarn = (title, info) => toastN(warnHTML(title, info));
+  const toastInfo = (info) => toastN(infoHTML(info));
 
   /* ---------- tải dữ liệu ---------- */
   async function loadJSON(name) {
@@ -147,8 +156,7 @@
       }
       names.forEach((n, i) => { DATA[n] = res[i]; });
     } catch (e) {
-      app.innerHTML = '<div class="empty"><div class="big warn">' + ic('warn') + '</div><p>' + esc(e.message) +
-        '</p><p class="note">Trang cần chạy qua máy chủ web (GitHub Pages hoặc <code>python -m http.server</code>), không mở trực tiếp file index.html.</p></div>';
+      app.innerHTML = alertHTML('Không Tải Được Nội Dung: ' + e.message, 'Kiểm tra mạng rồi tải lại trang.');
       return;
     }
     DATA.wordById = {};
@@ -169,7 +177,7 @@
     applySettings();
     $('#btn-pinyin').addEventListener('click', () => {
       S.settings.pinyin = !S.settings.pinyin; save(); applySettings();
-      toast(S.settings.pinyin ? 'Đang hiện pinyin' : 'Ẩn pinyin: chạm vào dòng mờ để xem');
+      toast(S.settings.pinyin ? 'Đang hiện pinyin' : 'Ẩn pinyin');
     });
     initPeek();
     initTones();
@@ -312,7 +320,7 @@
     const ib = $('#b-install');
     if (ib) ib.addEventListener('click', async () => {
       if (installEvt) { installEvt.prompt(); try { await installEvt.userChoice; } catch (e) { /* */ } installEvt = null; viewSettings(); }
-      else toast('Mở menu ⋮ của trình duyệt, chọn "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng"');
+      else toastInfo('Mở menu ⋮ của trình duyệt, chọn "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng".');
     });
     const nb = $('#b-nbak');
     if (nb) nb.addEventListener('click', async () => { const at = await nativeBackup(); if (at) toast('Đã lưu: ' + at); else toastErr(new Err('Không lưu được bản sao lưu.', 'Xem dòng lỗi trong mục Cài app.')); viewSettings(); });
@@ -531,7 +539,7 @@
       voices.find((v) => norm(v) === 'zh-hk') || voices.find((v) => norm(v).startsWith('zh')) || null;
   }
   function speak(lines, onLine) {
-    if (!window.speechSynthesis) { toast('Máy không hỗ trợ đọc giọng nói'); return; }
+    if (!window.speechSynthesis) { toastWarn('Máy Không Hỗ Trợ Đọc Giọng Nói.', 'Cập nhật trình duyệt hoặc cài giọng đọc tiếng Trung trên máy.'); return; }
     speechSynthesis.cancel();
     const v = pickVoice();
     lines.forEach((ln, i) => {
@@ -1206,7 +1214,7 @@
       const it = set.items[i];
       $('.b-check', card).addEventListener('click', () => {
         const v = $('textarea', card).value;
-        if (!norm(v)) { toast('Bạn viết câu trả lời trước nhé'); return; }
+        if (!norm(v)) { toastWarn('Chưa Viết Câu Trả Lời.', 'Viết câu trả lời rồi bấm lại.'); return; }
         show(card, i, [it.answer].concat(it.alt || []).some((a) => norm(a) === norm(v)), false);
       });
       $('.b-show', card).addEventListener('click', () => show(card, i, false, true));
@@ -1442,7 +1450,7 @@
     const chip = (ok, ico, txt) => `<span class="pk-chip ${ok ? 'on' : ''}">${ico} ${txt}</span>`;
     box.classList.toggle('pk-ready', !!ready); box.classList.toggle('pk-need', !ready);
     box.innerHTML = (ready ? `<div class="row" style="gap:10px;align-items:center"><span class="pk-seal">${ic('ok')}</span><span class="grow"><b>Đã nạp file Quyển ${book}</b><br><span class="note">Bài khóa & Ngữ pháp đã được mở khóa</span></span></div>`
-      : `<b class="pk-warn">${ic('warn')} Chưa nạp file Quyển ${book}</b><p class="note">Chọn <b>một file zip</b> của quyển ${book} (không cần giải nén). File chỉ lưu trong trình duyệt của máy này; mỗi máy nạp một lần, đừng tắt trang khi đang nạp.</p>`) +
+      : warnHTML(`Chưa Nạp File Quyển ${book}.`, `Bấm Chọn file, chọn file zip của Quyển ${book}; đừng tắt trang khi đang nạp.`)) +
       `<div class="pk-chips">${ready ? '' : '<span class="note">Cần nạp:</span>'}${chip(keys.length, ic('head'), keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, ic('book'), pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
       ${ready ? '<details class="pk-more"><summary class="note">Nạp lại hoặc xóa</summary>' : ''}
       <div class="pk-acts"><label class="btn ${ready ? 'small' : 'primary'}">${ic('folder')} ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
@@ -1456,11 +1464,12 @@
       const say = (t) => { if (msg) msg.textContent = t; };
       try {
         const r = await importBookFiles(book, fs, say);
-        toast(r.au || r.ls ? `Đã nạp ${r.au} file nghe, ${r.ls} bài` : 'Không thấy file nghe hay nội dung bài trong file đã chọn');
+        if (r.au || r.ls) toast(`Đã nạp ${r.au} file nghe, ${r.ls} bài`);
+        else toastWarn('Không Thấy File Nghe Hay Bài Học.', 'Chọn đúng file zip của quyển này.');
         drawAudioBox(book);
       } catch (err) {
-        const { title, info } = errOf(err);
-        if (msg) msg.innerHTML = alertHTML(title, info);
+        const { title, info, kind } = errOf(err);
+        if (msg) msg.innerHTML = noticeHTML(kind, title, info);
       }
     });
     const c = $('#aud-clear');
@@ -1514,7 +1523,7 @@
       <summary><b class="zh">${gi + 1}. ${esc(g.title)}</b> · ${esc(g.title_vi)}</summary>
       ${g.track ? `<div class="btns"><button class="btn small" data-trk2="${esc(book + '/' + g.track)}">${ic('play')} File sách ${esc(g.track)}</button></div>` : ''}
       <p>${esc(g.explain_vi)}</p>
-      ${g.tip_vi ? `<p class="note">${ic('hint')} ${esc(g.tip_vi)}</p>` : ''}
+      ${g.tip_vi ? infoHTML(g.tip_vi) : ''}
       <h3>Ví dụ</h3>${g.examples.map((x) => `<p><span class="zh" style="font-size:18px">${esc(x.zh)}</span> <button class="btn small" data-say="${esc(x.zh)}" aria-label="Nghe">${ic('vol')}</button><br><span class="note">${esc(x.vi)}</span></p>`).join('')}
       ${(g.quiz || []).length ? `<h3>Chọn đáp án</h3>${g.quiz.map((z) => `<div class="pk-q" data-ans="${z.answer}" style="margin:8px 0">
         <p class="zh" style="font-size:18px">${esc(z.q)}</p>
@@ -1546,7 +1555,7 @@
       if (cur && cur.dataset.key === b.dataset.trk2 && cur.src) { if (cur.paused) cur.play(); else cur.pause(); return; }
       let blob = null;
       try { blob = await AudioDB.get(b.dataset.trk2); if (!(blob instanceof Blob)) blob = null; } catch (e) { /* không có */ }
-      if (!blob) { toast('Chưa có file nghe này trên máy'); return; }
+      if (!blob) { toastWarn('Chưa Có File Nghe Này Trên Máy.', 'Nạp file zip của quyển ở đầu trang Giáo trình.'); return; }
       const pl = $('#aud-pl') || (() => { const a = document.createElement('audio'); a.id = 'aud-pl'; a.controls = true; a.style.width = '100%'; b.parentNode.after(a); return a; })();
       if (audioURL) URL.revokeObjectURL(audioURL);
       audioURL = URL.createObjectURL(blob);
@@ -1573,7 +1582,7 @@
       const n = Number(q.get('n')) || 0;
       let deck = q.get('cards') === 'new' ? fresh : all;
       if (n) deck = deck.slice(0, n);
-      if (!deck.length) { toast('Bài này bạn đã học hết từ mới rồi'); location.hash = '#/book/' + bk.book + '/' + ls.n; return; }
+      if (!deck.length) { toastInfo('Bài này bạn đã học hết từ mới rồi.'); location.hash = '#/book/' + bk.book + '/' + ls.n; return; }
       runDeck('Bài ' + ls.n + ' · ' + ls.title_zh, bk.title, deck, q.get('cards') === 'quiz' ? 'quiz' : 'learn', () => { if (q.get('cards') === 'new') markTask('new_vocab'); });
       return;
     }
@@ -1686,7 +1695,7 @@
       })));
       const sb = $('#b-submit');
       if (sb) sb.addEventListener('click', () => {
-        if (ans.some((a) => a === null)) { toast('Còn câu chưa chọn'); return; }
+        if (ans.some((a) => a === null)) { toastWarn('Còn Câu Chưa Chọn Đáp Án.', 'Chọn đáp án cho mọi câu rồi nộp bài.'); return; }
         done = true;
         const score = ans.filter((a, i) => a === ps.questions[i].answer).length;
         S.reading[ps.id] = { date: today(), score, total: ps.questions.length };
@@ -1725,7 +1734,7 @@
           <button class="card row" data-m="short" style="text-align:left;width:100%"><span class="grow"><b>Bản ngắn · khoảng 20 phút</b><br><span class="note">${MOCK_MODES.short.L} câu nghe + ${MOCK_MODES.short.R} câu đọc</span></span><span class="go">${ic('next')}</span></button>
           <button class="card row" data-m="full" style="text-align:left;width:100%"><span class="grow"><b>Bản đầy đủ · khoảng 45 phút</b><br><span class="note">${MOCK_MODES.full.L} câu nghe + ${MOCK_MODES.full.R} câu đọc (đề thật khoảng 35 + 35 câu)</span></span><span class="go">${ic('next')}</span></button>
         </div>
-        <p class="note">Điểm /100 là ước lượng theo đề do Claude soạn, không phải điểm chính thức. Mốc tham khảo: khoảng 47 điểm mỗi phần ≈ cấp 3, khoảng 62 ≈ cấp 4.${window.speechSynthesis ? '' : ' <b>Máy này không đọc được giọng nói, phần nghe sẽ hiện chữ thay cho âm thanh.</b>'}</p>
+        <p class="note">Điểm /100 là ước lượng theo đề do Claude soạn, không phải điểm chính thức. Mốc tham khảo: khoảng 47 điểm mỗi phần ≈ cấp 3, khoảng 62 ≈ cấp 4.</p>${window.speechSynthesis ? '' : warnHTML('Máy Không Đọc Được Giọng Nói.', 'Phần nghe sẽ hiện chữ thay cho âm thanh.')}
         ${hist.length ? `<h2>Các lần thi</h2><div class="card">${hist.map((h) => `<div class="row space" style="padding:5px 0;border-bottom:1px solid var(--line)"><span>${esc(h.date)} · ${esc(MOCK_MODES[h.mode] ? MOCK_MODES[h.mode].name : h.mode)}</span><span>Nghe <b>${h.L}</b> · Đọc <b>${h.R}</b></span></div>`).join('')}</div>` : ''}`;
       $$('[data-m]', app).forEach((b) => b.addEventListener('click', () => { location.hash = '#/mock?m=' + b.dataset.m; }));
       return;
@@ -1829,7 +1838,7 @@
         }
         app.innerHTML = `${head}<div class="card exam-bar"><div class="row space"><b>Nghe · câu ${n}/${cfg.L}</b><span class="cd" id="cd">${EXAM_SECONDS}</span></div>
             <div class="progress-line"><i id="cdbar" style="width:100%"></i></div></div>
-          ${window.speechSynthesis ? '' : `<div class="card"><p class="note">Máy không đọc được giọng nói, đọc lời thoại thay:</p>${c.it.lines.map((l) => `<div class="line-zh">${esc(l.speaker || '')} ${esc(l.zh)}</div>`).join('')}</div>`}
+          ${window.speechSynthesis ? '' : `<div class="card">${warnHTML('Máy Không Đọc Được Giọng Nói.', 'Đọc lời thoại bên dưới thay cho phần nghe.')}${c.it.lines.map((l) => `<div class="line-zh">${esc(l.speaker || '')} ${esc(l.zh)}</div>`).join('')}</div>`}
           <div class="card"><div class="line-zh">${esc(c.it.q)}</div>${optsHTML(c.it.options, c.sel)}</div>
           <div class="btns"><button class="btn primary" id="b-next">Tiếp ${ic('next')}</button></div>`;
       } else {
@@ -1851,7 +1860,7 @@
       });
     }
     let skipWarned = false;
-    function confirmSkip() { if (skipWarned) return true; skipWarned = true; toast('Chưa chọn đáp án. Bấm Tiếp lần nữa để bỏ qua câu này'); return false; }
+    function confirmSkip() { if (skipWarned) return true; skipWarned = true; toastWarn('Chưa Chọn Đáp Án.', 'Bấm Tiếp lần nữa để bỏ qua câu này.'); return false; }
     function drawResult() {
       const r = T.result;
       const row = (x, i) => {
@@ -1946,7 +1955,7 @@
       if (nx) nx.addEventListener('click', () => { location.hash = '#/speak/' + list[(idx + 1) % list.length].id; });
       $('#b-own').addEventListener('click', () => {
         const t = $('#sp-own').value.trim();
-        if (!Array.from(t).some(Hanzi.isHan)) { toast('Hãy nhập câu có chữ Hán'); return; }
+        if (!Array.from(t).some(Hanzi.isHan)) { toastWarn('Chưa Có Chữ Hán.', 'Nhập câu có chữ Hán.'); return; }
         location.hash = '#/speak?t=' + encodeURIComponent(t);
       });
     }
@@ -1972,7 +1981,7 @@
       };
       rec.onerror = (e) => { toastErr(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? new Err('Chưa cho phép dùng micro.', 'Cho phép micro trong cài đặt trình duyệt rồi thử lại.') : e.error === 'no-speech' ? new Err('Không nghe thấy tiếng.', 'Nói to và rõ hơn rồi thử lại.') : new Err('Không nhận dạng được giọng nói (' + e.error + ').', 'Thử lại sau.')); };
       rec.onend = () => { listening = false; if (location.hash.startsWith('#/speak')) draw(); };
-      try { rec.start(); } catch (e) { listening = false; toast('Không mở được micro'); draw(); }
+      try { rec.start(); } catch (e) { listening = false; toastErr(new Err('Không Mở Được Micro.', 'Cho phép dùng micro rồi thử lại.')); draw(); }
     }
     async function toggleRecord() {
       if (media && media.state === 'recording') { media.stop(); return; }
@@ -1988,7 +1997,7 @@
         };
         media.start(); draw();
         setTimeout(() => { if (media && media.state === 'recording') media.stop(); }, 15000);
-      } catch (e) { toast('Không mở được micro'); }
+      } catch (e) { toastErr(new Err('Không Mở Được Micro.', 'Cho phép dùng micro rồi thử lại.')); }
     }
     draw();
   }
@@ -2120,7 +2129,7 @@
       })));
       const sb = $('#b-submit');
       if (sb) sb.addEventListener('click', () => {
-        if (answers.some((a) => a === null)) { toast('Bạn chọn đáp án cho mọi câu nhé'); return; }
+        if (answers.some((a) => a === null)) { toastWarn('Còn Câu Chưa Chọn Đáp Án.', 'Chọn đáp án cho mọi câu rồi nộp bài.'); return; }
         examUsed = false;
         doSubmit();
       });
@@ -2314,7 +2323,7 @@
 
     $('#f-add').addEventListener('click', () => {
       const hz = $('#f-hz').value.trim();
-      if (!hz) { toast('Nhập chữ Hán hoặc tên lỗi'); return; }
+      if (!hz) { toastWarn('Chưa Nhập Chữ Hán.', 'Nhập chữ Hán hoặc tên lỗi ngữ pháp.'); return; }
       const py = $('#f-py').value.trim();
       const mn = $('#f-mn').value.trim();
       const nt = $('#f-nt').value.trim();
@@ -2334,7 +2343,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.2.1';
+  const APP_VERSION = 'v3.2.2';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2428,7 +2437,7 @@
     });
     const sh = $('#b-share');
     if (sh) sh.addEventListener('click', async () => {
-      try { await navigator.clipboard.writeText(SHARE_URL); toast('Đã chép link'); } catch (e) { $('#f-share').select(); toast('Giữ vào ô link để chép'); }
+      try { await navigator.clipboard.writeText(SHARE_URL); toast('Đã chép link'); } catch (e) { $('#f-share').select(); toastInfo('Giữ vào ô link để chép.'); }
     });
     $('#b-export').addEventListener('click', async () => {
       if (window.NativeApp && NativeApp.canSave) {
@@ -2463,12 +2472,12 @@
     $('#b-copycode').addEventListener('click', async () => {
       const code = toCode(S);
       try { await navigator.clipboard.writeText(code); toast('Đã chép mã sao lưu (' + Math.round(code.length / 1024) + ' KB)'); }
-      catch (e) { $('#f-code').value = code; $('#f-code').select(); toast('Không chép tự động được, hãy chép mã trong ô bên dưới'); }
+      catch (e) { $('#f-code').value = code; $('#f-code').select(); toastWarn('Không Chép Tự Động Được.', 'Chép mã trong ô bên dưới.'); }
     });
     $('#b-loadcode').addEventListener('click', () => {
       let data;
       try { data = fromCode($('#f-code').value.trim()); if (!data.items) throw new Error('bad'); }
-      catch (e) { toast('Mã không đúng, hãy chép lại đầy đủ'); return; }
+      catch (e) { toastErr(new Err('Mã Sao Lưu Không Đúng.', 'Chép lại đầy đủ cả mã rồi dán vào.')); return; }
       if (!confirm('Thay tiến độ hiện tại bằng dữ liệu trong mã này?')) return;
       store.set(STORE_KEY, JSON.stringify(data));
       loadState(); applySettings(); toast('Đã khôi phục tiến độ'); viewSettings();
@@ -2830,7 +2839,7 @@
     const on = $('#b-sync-on');
     if (on) on.addEventListener('click', async () => {
       const v = $('#f-token').value.trim();
-      if (!v) { toast('Dán mã token trước nhé'); return; }
+      if (!v) { toastWarn('Chưa Dán Mã Token.', 'Dán mã ghp_… vào ô rồi bấm Kết nối.'); return; }
       on.disabled = true; on.textContent = 'Đang kết nối…';
       try { const c = await Sync.connect(v); toast(c ? 'Đã kết nối và gộp tiến độ từ máy khác' : 'Đã kết nối đồng bộ'); }
       catch (e) { toastErr(e); }
