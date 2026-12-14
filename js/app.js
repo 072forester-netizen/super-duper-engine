@@ -1523,7 +1523,7 @@
       <summary><b class="zh">${gi + 1}. ${esc(g.title)}</b> · ${esc(g.title_vi)}</summary>
       ${g.track ? `<div class="btns"><button class="btn small" data-trk2="${esc(book + '/' + g.track)}">${ic('play')} File sách ${esc(g.track)}</button></div>` : ''}
       <p>${esc(g.explain_vi)}</p>
-      ${g.tip_vi ? infoHTML(g.tip_vi) : ''}
+      ${g.tip_vi ? `<p class="note">${ic('hint')} ${esc(g.tip_vi)}</p>` : ''}
       <h3>Ví dụ</h3>${g.examples.map((x) => `<p><span class="zh" style="font-size:18px">${esc(x.zh)}</span> <button class="btn small" data-say="${esc(x.zh)}" aria-label="Nghe">${ic('vol')}</button><br><span class="note">${esc(x.vi)}</span></p>`).join('')}
       ${(g.quiz || []).length ? `<h3>Chọn đáp án</h3>${g.quiz.map((z) => `<div class="pk-q" data-ans="${z.answer}" style="margin:8px 0">
         <p class="zh" style="font-size:18px">${esc(z.q)}</p>
@@ -2343,7 +2343,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.2.2';
+  const APP_VERSION = 'v3.2.3';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
