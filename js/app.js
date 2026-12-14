@@ -132,6 +132,10 @@
   function toastErr(e) { const { title, info, kind } = errOf(e); toastN(noticeHTML(kind, title, info)); }
   const toastWarn = (title, info) => toastN(warnHTML(title, info));
   const toastInfo = (info) => toastN(infoHTML(info));
+  /* Quy cách nút nghe (DESIGN.md §4): nút tròn 36px, luôn ở cột phải, thẳng hàng với dòng chữ Hán đầu tiên. */
+  const sayBtn = (text, attr) => `<button class="say" ${attr || `data-say="${esc(text)}"`} aria-label="Nghe">${ic('vol')}</button>`;
+  // Khối câu ví dụ: chữ Hán · pinyin · nghĩa ở cột trái, nút nghe ở cột phải
+  const exRow = (zh, py, vi, big) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh${big ? ' big' : ''}">${esc(zh)}</div>${py ? `<div class="py-line">${esc(py)}</div>` : ''}${vi ? `<div class="note">${esc(vi)}</div>` : ''}</div>${sayBtn(zh)}</div>`;
 
   /* ---------- tải dữ liệu ---------- */
   async function loadJSON(name) {
@@ -866,9 +870,7 @@
           <div class="row space"><span><span class="zh" style="font-size:26px">${esc(w.hanzi)}</span> <span class="py">${esc(w.pinyin)}</span></span>
           ${stBadge(it.status)}</div>
           <div>${esc(w.meaning_vi)} <span class="note">· ${esc(w.hanviet)} · ${esc(w.pos)} · ${w.tbcl_level ? 'TOCFL cấp ' + w.tbcl_level : 'ngoài TOCFL 1–4'}</span></div>
-          <div class="zh" style="margin-top:6px">${esc(w.example.zh)} <button class="btn small" data-say="${esc(w.example.zh)}" aria-label="Nghe">${ic('vol')}</button></div>
-          <div class="py-line">${esc(w.example.pinyin)}</div>
-          <div class="note">${esc(w.example.vi)}</div>
+          ${exRow(w.example.zh, w.example.pinyin, w.example.vi)}
         </div>`;
       }).join('')}`;
     $$('[data-say]', app).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
@@ -964,8 +966,7 @@
             ${it ? `${stBadge(it.status)}` : ''}</div>
             <div class="note">${esc(c.group_vi)}</div></summary>
           <p style="margin:8px 0 4px">${esc(c.explain_vi)}</p>
-          <div class="zh" style="font-size:18px">${esc(c.example.zh)} <button class="btn small" data-say="${esc(c.example.zh)}" aria-label="Nghe">${ic('vol')}</button></div>
-          <div class="note">${esc(c.example.vi)}</div>
+          ${exRow(c.example.zh, '', c.example.vi)}
           ${it && (it.notes || []).length ? `<p class="note" style="margin-bottom:0"><b>Lỗi của bạn:</b></p><ul class="notes">${it.notes.slice(-3).map((n) => `<li>${esc(n.date)}: ${esc(n.issue_vi)}</li>`).join('')}</ul>` : ''}
           <div class="btns"><a class="btn primary" href="#/conj/${c.id}">Luyện ${c.fill.length + c.match.length} câu</a></div>
         </details>`;
@@ -1082,7 +1083,7 @@
           <span class="grow"><span class="zh" style="font-size:21px">${esc(bankForms(hz).join('／'))}</span>${r[4] ? '<sup class="note">*</sup>' : ''} <span class="py">${esc(bankPy(r[2]))}</span>
             ${ownTheme[main] ? ` <a class="note" href="#/vocab/${ownTheme[main]}">${ownTheme[main]}</a>` : ''}
             <br><span class="bank-vi">${esc(bankMeaning(r))}</span></span>
-          <button class="btn small" data-say="${esc(main)}" aria-label="Nghe">${ic('vol')}</button>
+          ${sayBtn(main)}
           ${k ? '<span class="badge da_vung">Đã biết</span>' : `<button class="btn small" data-k="${esc(main)}">Biết</button>${rv ? '<span class="badge moi">Đang ôn</span>' : ownTheme[main] ? '' : `<button class="btn small primary" data-add="${esc(main)}" data-py="${esc(bankPy(r[2]).split(' / ')[0])}" data-vi="${esc(bankMeaning(r))}">+ Ôn</button>`}`}
         </div>`;
       }).join('') : '<p class="note">Bạn đã biết hết từ ở cấp này ' + ic('done') + '</p>'}</div>`;
@@ -1143,9 +1144,7 @@
           </summary>
           <p class="zh" style="font-size:18px;margin:10px 0 4px">${esc(g.pattern)}</p>
           <p style="margin:4px 0">${esc(g.explain_vi)}</p>
-          ${g.examples.map((e) => `<div style="margin-top:8px">
-            <div class="zh" style="font-size:18px">${esc(e.zh)} <button class="btn small" data-say="${esc(e.zh)}" aria-label="Nghe">${ic('vol')}</button></div>
-            <div class="py-line">${esc(e.pinyin)}</div><div class="note">${esc(e.vi)}</div></div>`).join('')}
+          ${g.examples.map((e) => exRow(e.zh, e.pinyin, e.vi)).join('')}
           ${it && (it.notes || []).length ? `<p class="note" style="margin-bottom:0"><b>Lỗi của bạn:</b></p><ul class="notes">${it.notes.slice(-3).map((n) => `<li>${esc(n.date)}: ${esc(n.issue_vi)}</li>`).join('')}</ul>` : ''}
           ${set ? `<div class="btns"><a class="btn primary" href="#/write/${set.id}">Làm bài tập ${esc(set.id)}</a></div>${r ? `<p class="note">Lần gần nhất ${esc(r.date)}: đúng ${r.correct}/${r.total}</p>` : ''}` : ''}
         </details>`;
@@ -1513,18 +1512,18 @@
         <button class="btn small" data-vi="${di}">Hiện / ẩn tiếng Việt</button></div>
         ${(d.pages || []).length ? `${d.page_note ? `<p class="note">${esc(d.page_note)}</p>` : ''}${d.pages.map((u) => /^data:image\/(jpeg|png|webp);base64,/.test(u) ? `<img src="${u}" alt="Trang sách" style="width:100%;height:auto;display:block;margin:6px 0;border:1px solid var(--line);border-radius:8px;background:#fff">` : '').join('')}` : ''}
         ${(d.vi_text || []).length ? `<div class="pk-vi pk-vi-${di}" style="display:none">${d.vi_text.map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
-        ${d.lines.map((ln, i) => `<div class="pk-line" style="padding:8px 0;border-bottom:1px solid var(--line)">
-          <div class="row" style="gap:6px;align-items:flex-start"><span class="grow">${ln.sp ? `<b class="zh">${esc(ln.sp)}：</b>` : ''}<span class="zh" style="font-size:20px">${esc(ln.zh)}</span></span>
-          <button class="btn small" data-sayln="${di}-${i}" aria-label="Nghe">${ic('vol')}</button></div>
-          <div class="py note">${esc(sentencePy(ln.zh))}</div>
-          <div class="pk-vi pk-vi-${di}" style="display:none">${esc(ln.vi)}</div></div>`).join('')}
+        ${d.lines.map((ln, i) => `<div class="exr pk-line"><div class="exr-t">
+          <div class="zh exr-zh">${ln.sp ? `<b>${esc(ln.sp)}：</b>` : ''}${esc(ln.zh)}</div>
+          <div class="py-line">${esc(sentencePy(ln.zh))}</div>
+          <div class="note pk-vi pk-vi-${di}" style="display:none">${esc(ln.vi)}</div></div>
+          ${sayBtn('', `data-sayln="${di}-${i}"`)}</div>`).join('')}
       </div>`).join('');
     const gr = (L.grammar || []).length ? `<h2>Ngữ pháp · ${L.grammar.length} điểm</h2>` + L.grammar.map((g, gi) => `<details class="card">
       <summary><b class="zh">${gi + 1}. ${esc(g.title)}</b> · ${esc(g.title_vi)}</summary>
       ${g.track ? `<div class="btns"><button class="btn small" data-trk2="${esc(book + '/' + g.track)}">${ic('play')} File sách ${esc(g.track)}</button></div>` : ''}
       <p>${esc(g.explain_vi)}</p>
       ${g.tip_vi ? `<p class="note">${ic('hint')} ${esc(g.tip_vi)}</p>` : ''}
-      <h3>Ví dụ</h3>${g.examples.map((x) => `<p><span class="zh" style="font-size:18px">${esc(x.zh)}</span> <button class="btn small" data-say="${esc(x.zh)}" aria-label="Nghe">${ic('vol')}</button><br><span class="note">${esc(x.vi)}</span></p>`).join('')}
+      <h3>Ví dụ</h3>${g.examples.map((x) => exRow(x.zh, typeof sentencePy === 'function' ? sentencePy(x.zh) : '', x.vi)).join('')}
       ${(g.quiz || []).length ? `<h3>Chọn đáp án</h3>${g.quiz.map((z) => `<div class="pk-q" data-ans="${z.answer}" style="margin:8px 0">
         <p class="zh" style="font-size:18px">${esc(z.q)}</p>
         <div class="btns">${z.options.map((o, oi) => `<button class="btn small" data-opt="${oi}">${esc(o)}</button>`).join('')}</div>
@@ -1606,7 +1605,7 @@
           <span class="grow"><span class="note">${w.n}.</span> <span class="zh" style="font-size:22px">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span><br>
           <span>${esc(w.vi)}</span>${hv ? ` <span class="note">· ${esc(hv)}</span>` : ''}</span>
           ${it && it.status !== 'chua_hoc' ? `${stBadge(it.status)}` : ''}
-          <button class="btn small" data-say="${esc(w.hz)}" aria-label="Nghe">${ic('vol')}</button></div>`;
+          ${sayBtn(w.hz)}</div>`;
       }).join('')}</div>` : '').join('')}
       <p class="note">Nghĩa tiếng Việt viết theo nghĩa thường dùng; nếu sách dùng nghĩa khác, theo nghĩa trong sách.</p>`;
     $$('[data-say]', app).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
@@ -2343,7 +2342,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.2.3';
+  const APP_VERSION = 'v3.3.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

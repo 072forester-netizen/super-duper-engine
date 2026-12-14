@@ -492,3 +492,16 @@ html.fam .tabbar a[data-tab="home"], html.fam .tabbar a[data-tab="write"], html.
 .toast.toast-err { background: none; padding: 0; box-shadow: none; }
 .toast.toast-err > div { margin: 0; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
 .toast.toast-err { width: min(92vw, 440px); max-width: none; }
+
+/* §4 Nút nghe + khối ví dụ (DESIGN.md) */
+.say { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--text);
+  display: inline-flex; align-items: center; justify-content: center; padding: 0; cursor: pointer; }
+.say svg { width: 18px; height: 18px; }
+.say:active { transform: scale(.94); }
+.exr { display: grid; grid-template-columns: minmax(0, 1fr) 36px; column-gap: 12px; align-items: start; padding: 10px 0; }
+.exr + .exr { border-top: 1px solid var(--line); }
+.exr-zh { font-size: 19px; line-height: 1.45; min-height: 36px; display: flex; align-items: center; flex-wrap: wrap; }
+.exr-zh.big { font-size: 21px; }
+.exr-t .py-line { margin-top: 2px; }
+.exr-t .note { margin-top: 2px; }
+.card > .exr:first-of-type { margin-top: 4px; }
