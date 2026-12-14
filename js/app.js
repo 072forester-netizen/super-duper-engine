@@ -1302,7 +1302,7 @@
       `<div class="pk-chips">${ready ? '' : '<span class="note">Cần nạp:</span>'}${chip(keys.length, ic('head'), keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, ic('book'), pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
       ${ready ? '<details class="pk-more"><summary class="note">Nạp lại hoặc xóa</summary>' : ''}
       <div class="pk-acts"><label class="btn ${ready ? 'small' : 'primary'}">${ic('folder')} ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
-      ${keys.length ? '<button class="btn small" id="aud-clear">' + ic('close') + ' Xóa file nghe đã lưu</button>' : ''}</div>
+      ${keys.length || pl.length ? `<button class="btn small" id="aud-clear">${ic('close')} Xóa hết file Quyển ${book} (file nghe + bài khóa)</button>` : ''}</div>
       ${ready ? '</details>' : ''}
       <p class="note" id="aud-msg"></p>`;
     $('#aud-in').addEventListener('change', async (e) => {
@@ -1319,7 +1319,10 @@
       }
     });
     const c = $('#aud-clear');
-    if (c) c.addEventListener('click', async () => { await AudioDB.clear(book + '/'); toast('Đã xóa'); drawAudioBox(book); });
+    if (c) c.addEventListener('click', async () => {
+      if (!confirm(`Xóa toàn bộ file nghe và bài khóa, ngữ pháp của Quyển ${book} trên máy này? Muốn dùng lại phải nạp lại file zip.`)) return;
+      await clearBook(book); toast('Đã xóa sạch Quyển ' + book); drawAudioBox(book);
+    });
   }
   /* ---------- v1.14: gói nội dung sách riêng (chỉ lưu trên máy, không có trên web công khai) ---------- */
   let packCache;
@@ -1328,6 +1331,11 @@
     try { const v = await AudioDB.get('pack'); packCache = v && v.type === 'tocfl-pack' ? v : null; } catch (e) { packCache = null; }
     return packCache;
   }
+  async function clearBook(book) {
+    await AudioDB.clear(book + '/');
+    const p = await loadPack();
+    if (p && p.books && p.books[String(book)]) { delete p.books[String(book)]; await AudioDB.put('pack', p); packCache = p; }
+  }
   async function importPack(file) {
     let d;
     try { d = JSON.parse((await file.text()).replace(/^\uFEFF/, '')); } catch (e) { throw new Error('File nội dung bị hỏng hoặc chưa tải xong (' + e.message + ')'); }
@@ -1335,7 +1343,7 @@
     const cur = (await loadPack()) || { type: 'tocfl-pack', version: d.version, books: {} };
     let n = 0;
     for (const [b, bk] of Object.entries(d.books)) {
-      cur.books[b] = cur.books[b] || { lessons: {} };
+      cur.books[b] = { lessons: {} }; // nạp quyển mới thì thay hẳn nội dung cũ của quyển đó, không trộn
       for (const [l, ls] of Object.entries(bk.lessons || {})) { cur.books[b].lessons[l] = ls; n++; }
     }
     cur.made = d.made;
@@ -2174,7 +2182,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.9.7';
+  const APP_VERSION = 'v2.9.8';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
