@@ -107,6 +107,22 @@
     document.body.appendChild(t);
     setTimeout(() => t.remove(), 2200);
   }
+  /* Quy tắc báo lỗi (người học đặt 2026-12-14): mọi lỗi/cảnh báo dùng ký hiệu cảnh báo, chỉ ghi
+       [cảnh báo] LỖI: <lỗi gì>.
+       [thông tin]: <cách xử lý>. */
+  class Err extends Error { constructor(title, info) { super(title); this.title = title; this.info = info || ''; } }
+  const dot = (t) => (/[.!?…]$/.test(t) ? t : t + '.');
+  function alertHTML(title, info) {
+    return `<div class="alert-err" role="alert"><p><span class="ae-k">${ic('warn')}<b>LỖI:</b></span><span>${esc(dot(title))}</span></p>${info ? `<p><span class="ae-k">${ic('info')}:</span><span>${esc(dot(info))}</span></p>` : ''}</div>`;
+  }
+  function errOf(e) { return { title: (e && (e.title || e.message)) || String(e), info: (e && e.info) || '' }; }
+  function toastErr(e) {
+    const { title, info } = errOf(e);
+    const t = document.createElement('div');
+    t.className = 'toast toast-err'; t.innerHTML = alertHTML(title, info);
+    document.body.appendChild(t);
+    setTimeout(() => t.remove(), 4500);
+  }
 
   /* ---------- tải dữ liệu ---------- */
   async function loadJSON(name) {
@@ -279,7 +295,8 @@
       let nb = null; try { nb = JSON.parse(store.get('tocfl.nbak')); } catch (e) { nb = null; }
       const t = nb && nb.t ? new Date(nb.t) : null;
       body = `<p style="margin-top:0"><b>${ic('ok')} Đang dùng app Android.</b> Tiến độ, file nghe và bài khóa nằm trong bộ nhớ của app, xóa dữ liệu trình duyệt không ảnh hưởng.</p>
-        <p class="note">App tự lưu bản sao lưu vào bộ nhớ máy: <b>${esc(nb && nb.at ? nb.at : 'Documents/TOCFL/tocfl-sao-luu.json')}</b>${t ? ' · lần cuối ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : ''}.${nb && nb.err ? ' <span style="color:var(--bad)">Lỗi: ' + esc(nb.err) + '</span>' : ''} Lỡ gỡ app thì cài lại, vào Sao lưu → Nhập bản sao lưu và chọn tệp này.</p>
+        <p class="note">App tự lưu bản sao lưu vào bộ nhớ máy: <b>${esc(nb && nb.at ? nb.at : 'Documents/TOCFL/tocfl-sao-luu.json')}</b>${t ? ' · lần cuối ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : ''}. Lỡ gỡ app thì cài lại, vào Sao lưu → Nhập bản sao lưu và chọn tệp này.</p>
+        ${nb && nb.err ? alertHTML('Không lưu được bản sao lưu: ' + nb.err, 'Bấm Sao lưu vào máy ngay để thử lại.') : ''}
         <div class="btns"><button class="btn small" id="b-nbak">${ic('down')} Sao lưu vào máy ngay</button></div>`;
     } else if (standalone) {
       body = `<p style="margin-top:0"><b>${ic('ok')} Web đã được cài như app trên máy này.</b></p><p class="note">Dữ liệu nằm trong bộ nhớ của trình duyệt. Thỉnh thoảng hãy tải bản sao lưu ở mục dưới.</p>`;
@@ -298,7 +315,7 @@
       else toast('Mở menu ⋮ của trình duyệt, chọn "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng"');
     });
     const nb = $('#b-nbak');
-    if (nb) nb.addEventListener('click', async () => { const at = await nativeBackup(); toast(at ? 'Đã lưu: ' + at : 'Không lưu được, xem lỗi trong mục Cài app'); viewSettings(); });
+    if (nb) nb.addEventListener('click', async () => { const at = await nativeBackup(); if (at) toast('Đã lưu: ' + at); else toastErr(new Err('Không lưu được bản sao lưu.', 'Xem dòng lỗi trong mục Cài app.')); viewSettings(); });
   }
 
   function applySettings() {
@@ -1347,9 +1364,9 @@
     }
     async function issue(devCode) {
       const m = master();
-      if (!m) throw new Error('Máy này chưa có khóa chủ');
+      if (!m) throw new Err('Máy này chưa có khóa chủ.', 'Vào Cài Đặt, nạp khóa chủ rồi thử lại.');
       let pub;
-      try { pub = await crypto.subtle.importKey('raw', unb64(clean(devCode, 'MM')), EC, false, []); } catch (e) { throw new Error('Mã máy không đúng, nhờ người thân chép lại đủ cả mã'); }
+      try { pub = await crypto.subtle.importKey('raw', unb64(clean(devCode, 'MM')), EC, false, []); } catch (e) { throw new Err('Mã máy không đúng.', 'Nhờ người thân bấm Chép mã máy rồi gửi lại đủ cả mã.'); }
       const eph = await crypto.subtle.generateKey(EC, true, ['deriveKey']);
       const wk = await crypto.subtle.deriveKey({ name: 'ECDH', public: pub }, eph.privateKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
       const iv = crypto.getRandomValues(new Uint8Array(12));
@@ -1360,7 +1377,7 @@
     }
     async function unlock(code) {
       const raw = unb64(clean(code, 'MK'));
-      if (raw.length !== 65 + 12 + 48) throw new Error('Mã mở khóa không đủ, hãy chép lại cả mã');
+      if (raw.length !== 65 + 12 + 48) throw new Err('Mã mở khóa không đủ.', 'Chép lại đủ cả mã MK-… rồi dán vào.');
       const d = await device();
       try {
         const ep = await crypto.subtle.importKey('raw', raw.slice(0, 65), EC, false, []);
@@ -1368,17 +1385,17 @@
         const k = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(65, 77) }, wk, raw.slice(77));
         const key = await crypto.subtle.importKey('raw', k, 'AES-GCM', false, ['decrypt']);
         await AudioDB.put('unlock', key); keyP = null;
-      } catch (e) { throw new Error('Mã mở khóa này không dành cho máy này'); }
+      } catch (e) { throw new Err('Mã mở khóa không dành cho máy này.', 'Gửi lại mã máy của máy này để xin mã mở khóa mới.'); }
     }
     async function open(blob) {
       const k = await contentKey();
       if (!k) throw new Error('LOCKED');
       const b = new Uint8Array(await blob.arrayBuffer());
       try { return new Blob([await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, k, b.slice(12))]); }
-      catch (e) { throw new Error('Không mở được file có khóa (mã mở khóa không khớp với file này)'); }
+      catch (e) { throw new Err('Mã mở khóa không khớp với file này.', 'Xin người chia sẻ file zip có khóa mới nhất hoặc mã mở khóa mới.'); }
     }
     return { deviceCode, issue, unlock, open, hasKey: async () => !!(await contentKey()), master,
-      setMaster(t) { const c = clean(t, 'KC'); if (unb64(c).length !== 32) throw new Error('Khóa chủ không đúng'); store.set('tocfl.master', 'KC-' + c); keyP = null; } };
+      setMaster(t) { const c = clean(t, 'KC'); if (unb64(c).length !== 32) throw new Err('Khóa chủ không đúng.', 'Chép lại đủ cả dòng KC-… trong file khóa chủ.'); store.set('tocfl.master', 'KC-' + c); keyP = null; } };
   })();
   async function importBookFiles(book, files, say) {
     let au = 0, ls = 0;
@@ -1388,7 +1405,7 @@
       if (nm.endsWith('.zip')) {
         const ens = await zipEntries(f);
         const base = (n) => n.replace(/\.enc$/i, '');
-        if (ens.some((x) => /\.enc$/i.test(x.name)) && !(await Lock.hasKey())) throw new Error('File này có khóa. Vào Cài đặt, mục "Mở khóa file giáo trình", gửi mã máy cho người chia sẻ để xin mã mở khóa, rồi nạp lại file');
+        if (ens.some((x) => /\.enc$/i.test(x.name)) && !(await Lock.hasKey())) throw new Err('Chưa Mở Khóa File Giáo Trình.', 'Vào Cài Đặt nhập mã khóa File Giáo Trình để mở khóa.');
         const rd = async (en) => { const b = await zipRead(f, en); return /\.enc$/i.test(en.name) ? Lock.open(b) : b; };
         const mp3 = ens.filter((x) => trackKey(book, base(x.name)));
         for (const en of ens) {
@@ -1442,7 +1459,8 @@
         toast(r.au || r.ls ? `Đã nạp ${r.au} file nghe, ${r.ls} bài` : 'Không thấy file nghe hay nội dung bài trong file đã chọn');
         drawAudioBox(book);
       } catch (err) {
-        say('Lỗi: ' + (err && err.message ? err.message : err) + (FAMILY ? ' (chụp màn hình gửi người chia sẻ web)' : ' (chụp màn hình gửi Claude nhé)'));
+        const { title, info } = errOf(err);
+        if (msg) msg.innerHTML = alertHTML(title, info);
       }
     });
     const c = $('#aud-clear');
@@ -1952,7 +1970,7 @@
           save();
         }
       };
-      rec.onerror = (e) => { toast(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? 'Chưa cho phép dùng micro. Hãy cho phép trong cài đặt trình duyệt' : e.error === 'no-speech' ? 'Không nghe thấy tiếng, thử nói to hơn' : 'Lỗi nhận dạng: ' + e.error); };
+      rec.onerror = (e) => { toastErr(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? new Err('Chưa cho phép dùng micro.', 'Cho phép micro trong cài đặt trình duyệt rồi thử lại.') : e.error === 'no-speech' ? new Err('Không nghe thấy tiếng.', 'Nói to và rõ hơn rồi thử lại.') : new Err('Không nhận dạng được giọng nói (' + e.error + ').', 'Thử lại sau.')); };
       rec.onend = () => { listening = false; if (location.hash.startsWith('#/speak')) draw(); };
       try { rec.start(); } catch (e) { listening = false; toast('Không mở được micro'); draw(); }
     }
@@ -2316,7 +2334,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.2.0';
+  const APP_VERSION = 'v3.2.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2414,7 +2432,7 @@
     });
     $('#b-export').addEventListener('click', async () => {
       if (window.NativeApp && NativeApp.canSave) {
-        try { const at = await NativeApp.write('tocfl-tien-do-' + today() + '.json', JSON.stringify(S, null, 2)); toast('Đã lưu vào ' + at); } catch (e) { toast('Không lưu được: ' + (e.message || e)); }
+        try { const at = await NativeApp.write('tocfl-tien-do-' + today() + '.json', JSON.stringify(S, null, 2)); toast('Đã lưu vào ' + at); } catch (e) { toastErr(new Err('Không lưu được: ' + (e.message || e), 'Thử lại sau, hoặc kiểm tra bộ nhớ máy còn trống.')); }
         return;
       }
       const blob = new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' });
@@ -2433,7 +2451,7 @@
         if (!confirm('Thay tiến độ hiện tại bằng bản sao lưu này?')) return;
         store.set(STORE_KEY, JSON.stringify(data));
         loadState(); applySettings(); toast('Đã nhập bản sao lưu'); viewSettings();
-      } catch (err) { toast('File không đúng định dạng'); }
+      } catch (err) { toastErr(new Err('File sao lưu không đúng định dạng.', 'Chọn file tocfl-tien-do-….json hoặc tocfl-sao-luu.json.')); }
     });
     // bỏ các mục chưa học (khi khôi phục sẽ lấy lại từ tracker.json) để mã ngắn hơn
     const toCode = (obj) => {
@@ -2762,7 +2780,7 @@
           $('#lk-out').innerHTML = `${ta('lk-code', '')}<div class="btns"><button class="btn small" id="lk-copy">${ic('copy')} Chép mã mở khóa</button></div>`;
           $('#lk-code').value = code;
           $('#lk-copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(code); toast('Đã chép mã mở khóa'); } catch (e) { $('#lk-code').select(); } });
-        } catch (e) { toast(e.message); }
+        } catch (e) { toastErr(e); }
       });
       return;
     }
@@ -2778,9 +2796,9 @@
     const dc = $('#lk-dcopy');
     if (dc) dc.addEventListener('click', async () => { try { await navigator.clipboard.writeText(dev); toast('Đã chép mã máy'); } catch (e) { $('#lk-dev').select(); } });
     const ub = $('#lk-unlock');
-    if (ub) ub.addEventListener('click', async () => { try { await Lock.unlock($('#lk-in').value); toast('Đã mở khóa máy này'); drawLockCard(); } catch (e) { toast(e.message); } });
+    if (ub) ub.addEventListener('click', async () => { try { await Lock.unlock($('#lk-in').value); toast('Đã mở khóa máy này'); drawLockCard(); } catch (e) { toastErr(e); } });
     const sm = $('#lk-setm');
-    if (sm) sm.addEventListener('click', () => { try { Lock.setMaster($('#lk-master').value); toast('Đã lưu khóa chủ'); viewSettings(); } catch (e) { toast(e.message); } });
+    if (sm) sm.addEventListener('click', () => { try { Lock.setMaster($('#lk-master').value); toast('Đã lưu khóa chủ'); viewSettings(); } catch (e) { toastErr(e); } });
   }
   function syncCard() {
     const i = Sync.info;
@@ -2803,7 +2821,7 @@
       <div class="card">
         <div class="row space"><span><b>${ic('ok')} Đã bật đồng bộ</b><br><span class="note">${t ? 'Lần cuối: ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : 'Chưa đồng bộ lần nào'}</span></span>
         ${i.gistId ? `<a class="note" href="https://gist.github.com/${esc(i.gistId)}" target="_blank" rel="noopener">Xem gist</a>` : ''}</div>
-        ${i.error ? `<p class="note" style="color:var(--bad)">Lỗi lần trước: ${esc(i.error)}</p>` : ''}
+        ${i.error ? alertHTML('Đồng bộ thất bại: ' + i.error, /token|401|403/i.test(i.error) ? 'Bấm Tắt đồng bộ, tạo mã token mới rồi kết nối lại.' : 'Kiểm tra mạng rồi bấm Đồng bộ ngay.') : ''}
         <p class="note">Tự đồng bộ sau mỗi lần học và khi bạn rời trang.</p>
         <div class="btns"><button class="btn" id="b-sync-now">${ic('sync')} Đồng bộ ngay</button><button class="btn small" id="b-sync-off">Tắt đồng bộ</button></div>
       </div>`;
@@ -2815,13 +2833,13 @@
       if (!v) { toast('Dán mã token trước nhé'); return; }
       on.disabled = true; on.textContent = 'Đang kết nối…';
       try { const c = await Sync.connect(v); toast(c ? 'Đã kết nối và gộp tiến độ từ máy khác' : 'Đã kết nối đồng bộ'); }
-      catch (e) { toast(e.message); }
+      catch (e) { toastErr(e); }
       viewSettings();
     });
     const nw = $('#b-sync-now');
     if (nw) nw.addEventListener('click', async () => {
       nw.disabled = true;
-      try { const c = await Sync.now(); toast(c ? 'Đã gộp tiến độ từ máy khác' : 'Đã đồng bộ'); } catch (e) { toast(e.message); }
+      try { const c = await Sync.now(); toast(c ? 'Đã gộp tiến độ từ máy khác' : 'Đã đồng bộ'); } catch (e) { toastErr(e); }
       viewSettings();
     });
     const off = $('#b-sync-off');
@@ -2833,6 +2851,6 @@
   }
 
   init().catch((e) => {
-    app.innerHTML = '<div class="empty"><div class="big bad">' + ic('bad') + '</div><p>Lỗi: ' + esc(e.message) + '</p></div>';
+    app.innerHTML = alertHTML(e.message, 'Tải lại trang; nếu vẫn lỗi, vào Cài Đặt bấm Kiểm tra bản mới.');
   });
 })();
