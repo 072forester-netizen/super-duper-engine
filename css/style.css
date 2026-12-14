@@ -520,3 +520,13 @@ html:not([data-bg="off"]) .secnav { background: color-mix(in srgb, var(--bg) 82%
   background: var(--surface); color: var(--text); text-decoration: none; font-size: 14px; white-space: nowrap; }
 .secnav a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
 #app > h2 { scroll-margin-top: calc(var(--tb-h, 56px) + 64px); }
+
+/* v3.4.0 Chọn cảnh ảnh thật: lưới 3 cột, ảnh nhỏ bo 12, cảnh đang chọn viền màu chính */
+.scn-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 4px 0 8px; }
+.scn { display: flex; flex-direction: column; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); font: inherit; font-size: 12px; cursor: pointer; text-align: center; }
+.scn img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 8px; display: block; }
+.scn.on { border: 2px solid var(--accent); padding: 3px; }
+.scn-auto { justify-content: center; align-items: center; }
+.scn-auto svg { width: 24px; height: 24px; }
+.scn-cr { margin: 0 0 6px; }
+.scn-cr a { color: inherit; }

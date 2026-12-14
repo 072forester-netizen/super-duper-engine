@@ -374,6 +374,9 @@
     document.documentElement.classList.toggle('no-pinyin', !S.settings.pinyin);
     $('#btn-pinyin').setAttribute('aria-pressed', String(S.settings.pinyin));
     document.documentElement.dataset.bg = S.settings.bg;
+    { const sc = curScene(); const img = dark && sc.night ? sc.night : sc.day;
+      document.documentElement.style.setProperty('--scene-photo', `url("${new URL(img, location.href).href}")`);
+      const cr = $('.credit'); if (cr) cr.innerHTML = sceneCredit(sc, dark); }
     const ui = Object.assign({}, UI_DEF, S.settings.ui || {}), rs = document.documentElement.style;
     rs.setProperty('--ui-alpha', ui.alpha + '%');
     rs.setProperty('--ui-blur', ui.blur + 'px');
@@ -386,6 +389,34 @@
     if ($('#btn-bg')) $('#btn-bg').title = 'Phông cảnh: ' + BG_LABEL[S.settings.bg] + ' (bấm để đổi)';
   }
   // Giao diện máy tính: độ đục của ô (%), độ mờ phông sau ô (px), cỡ nội dung (%), bề rộng (px)
+  /* Phông cảnh ảnh thật (v3.4.0): 7 cảnh Đài Loan, ảnh Wikimedia Commons, ghi tên tác giả + giấy phép */
+  const SCN = 'img/scene/';
+  const SCENES = [
+    { id: 'tuyetson', name: 'Núi Tuyết', day: 'img/photo-day.jpg', night: 'img/photo-night.jpg', td: SCN + 'tuyetson-day-t.jpg', tn: SCN + 'tuyetson-night-t.jpg',
+      cr: [['Biển mây núi Tuyết', 'Orioncity', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:Cloud_Ocean_Taiwan_Big_Snow_Mountain.JPG'], ['Hoàng hôn Ngọc Sơn', '邱文強', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:DSC09157_%E5%BE%9E%E7%8E%89%E5%B1%B1%E8%B3%9E%E5%A4%95%E9%99%BD%E9%9B%B2%E6%B9%A7.WDPA_ID_9030.jpg']] },
+    { id: 'nhatnguyet', name: 'Nhật Nguyệt Đàm', day: SCN + 'nhatnguyet-day.jpg', night: SCN + 'nhatnguyet-night.jpg', td: SCN + 'nhatnguyet-day-t.jpg', tn: SCN + 'nhatnguyet-night-t.jpg',
+      cr: [['Nhật Nguyệt Đàm', 'LH Wong', 'CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:2008-12-25_Sun_Moon_Lake_01.jpg'], ['Hoàng hôn Nhật Nguyệt Đàm', 'LH Wong', 'CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:2008-12-25_Sun_Moon_Lake.jpg']] },
+    { id: 'taipei101', name: 'Đài Bắc 101', day: SCN + 'taipei101-day.jpg', night: SCN + 'taipei101-night.jpg', td: SCN + 'taipei101-day-t.jpg', tn: SCN + 'taipei101-night-t.jpg',
+      cr: [['Đài Bắc', 'HC Lin', 'CC BY 2.0', 'https://commons.wikimedia.org/wiki/File:Night_skyline_of_Taipei_20190421.jpg'], ['Đài Bắc về đêm', 'ynes95', 'CC BY-SA 2.0', 'https://commons.wikimedia.org/wiki/File:20150511_Taipei_night_skyline_(2).jpg']] },
+    { id: 'hophoan', name: 'Hợp Hoan Sơn', day: SCN + 'hophoan.jpg', td: SCN + 'hophoan-t.jpg',
+      cr: [['Hợp Hoan Sơn', 'Francisco Carin 范凱令', 'CC BY-SA 3.0', 'https://commons.wikimedia.org/wiki/File:Hehuanshan.jpg']] },
+    { id: 'tailoca', name: 'Thái Lỗ Các', day: SCN + 'tailoca.jpg', td: SCN + 'tailoca-t.jpg',
+      cr: [['Hẻm núi Thái Lỗ Các', 'Balon Greyjoy', 'CC0', 'https://commons.wikimedia.org/wiki/File:20190417_Taroko_Gorge-13.jpg']] },
+    { id: 'alyson', name: 'A Lý Sơn', day: SCN + 'alyson.jpg', td: SCN + 'alyson-t.jpg',
+      cr: [['A Lý Sơn', 'eugene_o', 'CC BY 2.0', 'https://commons.wikimedia.org/wiki/File:20240918_-_Alishan_-_1_(54379634350).jpg']] },
+    { id: 'khandinh', name: 'Khẩn Đinh', day: SCN + 'khandinh.jpg', td: SCN + 'khandinh-t.jpg',
+      cr: [['Khẩn Đinh', 'Junyu-K', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:202602_Kenting_landscape_from_Seaview_tower_in_Kenting_Forest_Recreation_Area_01.jpg']] },
+  ];
+  // 'auto' = mỗi ngày một cảnh, theo thứ tự
+  function curScene() {
+    const id = S.settings.scene || 'tuyetson';
+    if (id === 'auto') { const n = Math.floor(Date.now() / 864e5); return SCENES[n % SCENES.length]; }
+    return SCENES.find((x) => x.id === id) || SCENES[0];
+  }
+  function sceneCredit(sc, dark) {
+    const c = sc.cr.length > 1 ? [sc.cr[dark ? 1 : 0]] : sc.cr;
+    return 'Ảnh: ' + c.map(([t, a, l, f]) => `<a href="${f}" target="_blank" rel="noopener">${esc(t)}, ${esc(a)}</a> · ${esc(l)}`).join(' · ');
+  }
   const UI_DEF = { alpha: 72, blur: 10, zoom: window.matchMedia('(min-width: 960px)').matches ? 115 : 100, width: 1180 };
   const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', off: 'tắt' };
 
@@ -2385,7 +2416,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.3.2';
+  const APP_VERSION = 'v3.4.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2398,7 +2429,12 @@
       <div class="card">
         <div class="row space set-row"><b>Sáng / tối</b>${seg('theme', [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']])}</div>
         <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Ảnh thật'], ['off', 'Tắt']])}</div>
-        ${S.settings.bg === 'photo' ? `<p class="note" style="margin:0 0 6px">${$('.credit') ? $('.credit').innerHTML : ''}</p>` : ''}
+        ${S.settings.bg === 'photo' ? (() => {
+          const dk = document.documentElement.dataset.theme === 'dark', cur = S.settings.scene || 'tuyetson';
+          return `<div class="scn-grid" role="radiogroup" aria-label="Chọn cảnh">${SCENES.map((x) => `<button class="scn ${cur === x.id ? 'on' : ''}" data-scene="${x.id}" role="radio" aria-checked="${cur === x.id}"><img src="${dk && x.tn ? x.tn : x.td}" alt="" loading="lazy"><span>${esc(x.name)}</span></button>`).join('')}
+            <button class="scn scn-auto ${cur === 'auto' ? 'on' : ''}" data-scene="auto" role="radio" aria-checked="${cur === 'auto'}">${ic('sync')}<span>Mỗi ngày một cảnh</span></button></div>
+            <p class="note scn-cr">${sceneCredit(curScene(), dk)}</p>`;
+        })() : ''}
         ${sw('pinyin', '拼音 Hiện pinyin', 'Tắt thì pinyin mờ đi, chạm vào dòng nào mới hiện dòng đó')}
         ${sw('tones', '聲 Màu theo thanh điệu', 'Thanh 1 xanh dương · 2 xanh lá · 3 cam · 4 đỏ · nhẹ xám')}
         ${sw('lookup', '查 Chạm chữ để tra từ', 'Chạm vào chữ Hán bất kỳ để xem pinyin, Hán Việt, nghĩa')}
@@ -2449,6 +2485,7 @@
     secNav();
 
     $$('[data-set]', app).forEach((b) => b.addEventListener('click', () => { S.settings[b.dataset.set] = b.dataset.val; save(); applySettings(); viewSettings(); }));
+    $$('[data-scene]', app).forEach((b) => b.addEventListener('click', () => { S.settings.scene = b.dataset.scene; save(); applySettings(); viewSettings(); }));
     $$('[data-sw]', app).forEach((c) => c.addEventListener('change', () => { S.settings[c.dataset.sw] = c.checked; save(); applySettings(); }));
     $$('[data-ui]', app).forEach((r) => r.addEventListener('input', () => {
       S.settings.ui = Object.assign({}, S.settings.ui, { [r.dataset.ui]: Number(r.value) });
