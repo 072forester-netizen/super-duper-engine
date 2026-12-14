@@ -26,6 +26,8 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 | Nút | `.btn`, `.btn.primary`, `.btn.small` | Một nút chính (primary) cho mỗi khối. Nhóm nút dùng `.btns`. |
 | Nhãn trạng thái | `stBadge()` | Kiểu con dấu, theo quy tắc màu ở mục 2. |
 
+- **Mục lục trang (`secNav()`, v3.3.2):** trang nào có từ 4 mục `<h2>` trở lên (Cài đặt, Tiến độ) thì gọi `secNav()` sau khi vẽ. Thanh nhãn tròn ghim ngay dưới thanh trên cùng, cuộn ngang, bấm là nhảy tới mục, nhãn của mục đang xem tô màu chính. Tên nhãn ngắn (1–2 chữ): đặt `data-nav="..."` cho tiêu đề dài.
+
 ## 5. Ký hiệu
 - Chỉ dùng bộ ký hiệu riêng `ic(name)`, không dùng emoji trong giao diện.
 - **Mẹo** (`ic('hint')`) có ký hiệu riêng, giữ nguyên, không đổi sang khung thông báo.

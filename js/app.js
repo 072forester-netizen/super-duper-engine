@@ -133,6 +133,43 @@
   function toastErr(e) { const { title, info, kind } = errOf(e); toastN(noticeHTML(kind, title, info)); }
   const toastWarn = (title, info) => toastN(warnHTML(title, info));
   const toastInfo = (info) => toastN(infoHTML(info));
+  /* Mục lục trang (DESIGN.md §4): trang dài có thanh mục ghim dưới thanh trên cùng, bấm nhảy thẳng tới mục. */
+  let secNavOff = null;
+  function secNav() {
+    if (secNavOff) { secNavOff(); secNavOff = null; }
+    const hs = $$(':scope > h2', app);
+    if (hs.length < 4) return;
+    const tb = $('.topbar');
+    document.documentElement.style.setProperty('--tb-h', (tb ? tb.offsetHeight : 56) + 'px');
+    const lab = (h) => h.dataset.nav || h.textContent.replace(/\(.*?\)/g, '').replace(/·.*$/, '').trim();
+    hs.forEach((h, i) => { if (!h.id) h.id = 'sec-' + i; });
+    const nav = document.createElement('nav');
+    nav.className = 'secnav'; nav.setAttribute('aria-label', 'Mục lục trang');
+    nav.innerHTML = hs.map((h) => `<a href="#" data-to="${h.id}">${esc(lab(h))}</a>`).join('');
+    const sub = $(':scope > p.sub', app) || $(':scope > h1', app);
+    sub.after(nav);
+    const links = $$('a', nav);
+    nav.addEventListener('click', (e) => {
+      const a = e.target.closest('a[data-to]'); if (!a) return;
+      e.preventDefault();
+      const h = document.getElementById(a.dataset.to); if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      picked = links.indexOf(a); links.forEach((x) => x.classList.toggle('on', x === a));
+    });
+    let picked = -1;
+    const mark = () => {
+      if (!nav.isConnected) { if (secNavOff) { secNavOff(); secNavOff = null; } return; }
+      const y = (tb ? tb.offsetHeight : 56) + nav.offsetHeight + 24;
+      let cur = 0; hs.forEach((h, i) => { if (h.getBoundingClientRect().top <= y) cur = i; });
+      const atEnd = (window.innerHeight + window.scrollY) >= document.documentElement.scrollHeight - 4;
+      if (atEnd) cur = picked >= 0 ? picked : hs.length - 1; else if (picked >= 0 && hs[picked].getBoundingClientRect().top > y + 8) { /* đang cuộn tới mục đã bấm */ cur = picked; } else picked = -1;
+      links.forEach((a, i) => a.classList.toggle('on', i === cur));
+      const on = links[cur]; if (on) nav.scrollTo({ left: on.offsetLeft - 16, behavior: 'smooth' });
+    };
+    let raf = 0; const onS = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; mark(); }); };
+    window.addEventListener('scroll', onS, { passive: true });
+    secNavOff = () => window.removeEventListener('scroll', onS);
+    mark();
+  }
   /* Quy cách nút nghe (DESIGN.md §4): nút tròn 36px, luôn ở cột phải, thẳng hàng với dòng chữ Hán đầu tiên. */
   const sayBtn = (text, attr) => `<button class="say" ${attr || `data-say="${esc(text)}"`} aria-label="Nghe">${ic('vol')}</button>`;
   // Khối câu ví dụ: chữ Hán · pinyin · nghĩa ở cột trái, nút nghe ở cột phải
@@ -2295,7 +2332,7 @@
         </table>
       </div>
 
-      <h2>Chưa vững · ghi chú lỗi (${weak.length})</h2>
+      <h2 data-nav="Chưa vững">Chưa vững · ghi chú lỗi (${weak.length})</h2>
       ${weak.length ? weak.map((x) => {
         const w = x.kind === 'vocab' ? wordInfo(x.id) : null;
         return `<div class="card">
@@ -2307,7 +2344,7 @@
         </div>`;
       }).join('') : '<p class="note">Chưa có mục nào. Tuyệt!</p>'}
 
-      <h2>Ghi lỗi từ tin nhắn với Claude</h2>
+      <h2 data-nav="Ghi lỗi">Ghi lỗi từ tin nhắn với Claude</h2>
       <div class="card">
         <p class="note" style="margin-top:0">Khi Claude sửa câu của bạn, ghi lại từ hoặc lỗi ở đây để được nhắc ôn từ ngày mai.</p>
         <label class="f" for="f-hz">Chữ Hán (hoặc tên lỗi ngữ pháp)</label><input type="text" id="f-hz" lang="zh-Hant">
@@ -2319,11 +2356,12 @@
 
       ${(() => {
         const pk = peekList().slice(0, 15);
-        return pk.length ? `<h2>Chữ bạn hay phải xem pinyin</h2><div class="card">
+        return pk.length ? `<h2 data-nav="Chữ hay xem pinyin">Chữ bạn hay phải xem pinyin</h2><div class="card">
           ${pk.map((x) => `<div class="row space" style="padding:4px 0"><span class="zh" style="font-size:${x.key.length > 6 ? 16 : 20}px">${esc(x.key)}</span><span class="note">${x.n} lần${x.item ? ' · ' + esc(stLabel(x.item.status)) : ''}</span></div>`).join('')}
           <p class="note">Ghi khi bạn ẩn pinyin rồi chạm để xem. Chữ có nhiều lần xem là chữ cần ôn thêm.</p></div>` : '';
       })()}
       <a class="card row" href="#/settings" style="text-decoration:none;color:inherit"><span class="grow"><b>Cài đặt</b><br><span class="note">Giao diện, đồng bộ, sao lưu, cập nhật</span></span><span class="go">${ic('next')}</span></a>`;
+    secNav();
 
     $('#f-add').addEventListener('click', () => {
       const hz = $('#f-hz').value.trim();
@@ -2347,7 +2385,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.3.1';
+  const APP_VERSION = 'v3.3.2';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2373,12 +2411,12 @@
       </div>
 
       ${installCard()}
-      <h2 id="lock-h">${Lock.master() ? 'Cấp mã mở khóa cho người thân' : 'Mở khóa file giáo trình'}</h2>
+      <h2 id="lock-h" data-nav="Mở khóa">${Lock.master() ? 'Cấp mã mở khóa cho người thân' : 'Mở khóa file giáo trình'}</h2>
       <div class="card" id="lock-card"><p class="note" style="margin-top:0">Đang tải…</p></div>
-      ${FAMILY ? `<h2>Chế độ người thân</h2>
+      ${FAMILY ? `<h2 data-nav="Người thân">Chế độ người thân</h2>
       <div class="card"><p class="note" style="margin-top:0">Máy này đang dùng bản gọn: Từ vựng, Giáo trình và Ôn tập. Tiến độ chỉ lưu trên máy này, nên thỉnh thoảng tải bản sao lưu.</p>
         <div class="btns"><button class="btn small" id="b-fam-off">Thoát chế độ người thân</button></div></div>` : syncCard() + `
-      <h2>Chia sẻ cho người thân</h2>
+      <h2 data-nav="Chia sẻ">Chia sẻ cho người thân</h2>
       <div class="card"><p class="note" style="margin-top:0">Gửi link này cho người thân. Họ sẽ có bản gọn chỉ gồm Từ vựng, Giáo trình, Ôn tập, không có phần Claude, tiến độ riêng của họ và không đồng bộ với bạn.</p>
         <input type="text" id="f-share" readonly value="${SHARE_URL}" style="font-family:var(--ui);font-size:14px">
         <div class="btns"><button class="btn small" id="b-share">${ic('copy')} Chép link</button></div>
@@ -2406,8 +2444,9 @@
         <div class="btns"><button class="btn" id="b-update">${ic('sync')} Kiểm tra bản mới</button></div>
       </div>
 
-      <h2>Phím tắt (máy tính)</h2>
+      <h2 data-nav="Phím tắt">Phím tắt (máy tính)</h2>
       <div class="card"><p class="note" style="margin:0"><b>1–4</b> chọn đáp án · <b>Enter</b> kiểm tra hoặc sang câu tiếp · <b>Space</b> lật thẻ · <b>←</b> Quên · <b>→</b> Nhớ</p></div>`;
+    secNav();
 
     $$('[data-set]', app).forEach((b) => b.addEventListener('click', () => { S.settings[b.dataset.set] = b.dataset.val; save(); applySettings(); viewSettings(); }));
     $$('[data-sw]', app).forEach((c) => c.addEventListener('change', () => { S.settings[c.dataset.sw] = c.checked; save(); applySettings(); }));
@@ -2816,7 +2855,7 @@
   function syncCard() {
     const i = Sync.info;
     if (!Sync.on) return `
-      <h2>Đồng bộ điện thoại và máy tính</h2>
+      <h2 data-nav="Đồng bộ">Đồng bộ điện thoại và máy tính</h2>
       <div class="card">
         <p class="note" style="margin-top:0">Lưu tiến độ vào một gist riêng tư trên GitHub của bạn, các máy tự gộp với nhau. Làm một lần trên mỗi máy:</p>
         <ol class="notes" style="margin-bottom:8px">
@@ -2830,7 +2869,7 @@
       </div>`;
     const t = i.last ? new Date(i.last) : null;
     return `
-      <h2>Đồng bộ điện thoại và máy tính</h2>
+      <h2 data-nav="Đồng bộ">Đồng bộ điện thoại và máy tính</h2>
       <div class="card">
         <div class="row space"><span><b>${ic('ok')} Đã bật đồng bộ</b><br><span class="note">${t ? 'Lần cuối: ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : 'Chưa đồng bộ lần nào'}</span></span>
         ${i.gistId ? `<a class="note" href="https://gist.github.com/${esc(i.gistId)}" target="_blank" rel="noopener">Xem gist</a>` : ''}</div>

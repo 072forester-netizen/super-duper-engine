@@ -510,3 +510,13 @@ html.fam .tabbar a[data-tab="home"], html.fam .tabbar a[data-tab="write"], html.
 .exr-t .py-line { margin-top: 2px; }
 .exr-t .note { margin-top: 2px; }
 .card > .exr:first-of-type { margin-top: 4px; }
+
+/* §4 Mục lục trang: thanh mục ghim dưới thanh trên cùng (Cài đặt, Tiến độ) */
+.secnav { position: sticky; top: var(--tb-h, 56px); z-index: 4; display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none;
+  margin: 8px -16px 4px; padding: 8px 16px; background: var(--bg); border-bottom: 1px solid var(--line); }
+html:not([data-bg="off"]) .secnav { background: color-mix(in srgb, var(--bg) 82%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.secnav::-webkit-scrollbar { display: none; }
+.secnav a { flex: none; display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border-radius: 16px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--text); text-decoration: none; font-size: 14px; white-space: nowrap; }
+.secnav a.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+#app > h2 { scroll-margin-top: calc(var(--tb-h, 56px) + 64px); }
