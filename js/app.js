@@ -16,6 +16,19 @@
     set(k, v) { try { localStorage.setItem(k, v); } catch (e) { mem[k] = v; } },
     del(k) { try { localStorage.removeItem(k); } catch (e) { delete mem[k]; } }
   };
+  /* Chế độ người thân: mở bằng link ...?nguoi-than. Chỉ còn Từ vựng, Giáo trình, Ôn tập; không có phần gắn với Claude,
+     không đồng bộ, tiến độ bắt đầu từ số 0. Cờ lưu riêng trên máy (khóa tocfl.mode). */
+  const MODE_KEY = 'tocfl.mode', SHARE_URL = 'https://072forester-netizen.github.io/super-duper-engine/?nguoi-than';
+  let FAMILY = store.get(MODE_KEY) === 'family';
+  if (!FAMILY && /(^|[?&])nguoi-than\b/.test(location.search.slice(1))) {
+    const had = !!store.get(STORE_KEY);
+    if (!had || confirm('Chuyển máy này sang chế độ người thân? Tiến độ cũ trên máy sẽ được thay bằng tiến độ mới từ đầu.')) {
+      if (had) store.del(STORE_KEY);
+      store.set(MODE_KEY, 'family'); store.del('tocfl.sync'); FAMILY = true;
+    }
+  }
+  if (/(^|[?&])nguoi-than\b/.test(location.search.slice(1))) history.replaceState(null, '', location.pathname + location.hash);
+  document.documentElement.classList.toggle('fam', FAMILY);
 
   /* ---------- tiện ích ---------- */
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -136,7 +149,7 @@
     DATA.conjunctions.pairs.forEach((c) => { DATA.cjById[c.id] = c; (DATA.cjByItem[c.item_id] = DATA.cjByItem[c.item_id] || []).push(c); });
 
     loadState();
-    applyChatLog();
+    if (!FAMILY) applyChatLog();
     applySettings();
     $('#btn-pinyin').addEventListener('click', () => {
       S.settings.pinyin = !S.settings.pinyin; save(); applySettings();
@@ -169,13 +182,18 @@
     window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', applySettings);
     window.addEventListener('hashchange', route);
     route();
-    Sync.start();
+    if (!FAMILY) Sync.start();
   }
 
   /* ---------- trạng thái ---------- */
+  function freshItem(it) {
+    const x = JSON.parse(JSON.stringify(it));
+    if (FAMILY) Object.assign(x, { status: 'chua_hoc', source: 'lesson', first_seen: null, last_seen: null, times_seen: 0, wrong_count: 0, correct_streak: 0, srs_stage: 0, next_review: null, notes: [] });
+    return x;
+  }
   function seedItems() {
     const items = {};
-    DATA.tracker.vocab.concat(DATA.tracker.grammar).forEach((it) => { items[it.id] = JSON.parse(JSON.stringify(it)); });
+    DATA.tracker.vocab.concat(DATA.tracker.grammar).forEach((it) => { items[it.id] = freshItem(it); });
     return items;
   }
 
@@ -186,7 +204,7 @@
     S.items = S.items || seedItems();
     // thêm mục mới có trong file nhưng chưa có trong bộ nhớ
     DATA.tracker.vocab.concat(DATA.tracker.grammar).forEach((it) => {
-      if (!S.items[it.id]) S.items[it.id] = JSON.parse(JSON.stringify(it));
+      if (!S.items[it.id]) S.items[it.id] = freshItem(it);
     });
     S.settings = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85, bg: 'draw', tones: true, lookup: false, ui: {} }, S.settings || {});
     S.days = S.days || {};
@@ -482,10 +500,11 @@
     const [path, qs] = h.split('?');
     const q = new URLSearchParams(qs || '');
     const parts = path.split('/').filter(Boolean);
-    const tab = parts[0] || 'home';
+    let tab = parts[0] || 'home';
+    if (FAMILY && !['review', 'quiz', 'vocab', 'bank', 'lookup', 'book', 'settings'].includes(tab)) { tab = 'vocab'; parts.length = 0; }
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
-    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen', book: 'vocab' }[tab] || tab)));
+    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen', book: FAMILY ? 'book' : 'vocab' }[tab] || tab)));
     const views = { book: viewBook, read: viewRead, mock: viewMock, speak: viewSpeak, settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     (views[tab] || viewHome)(parts.slice(1), q);
     window.scrollTo(0, 0);
@@ -736,7 +755,7 @@
       <a class="card row" href="#/bank" style="text-decoration:none;color:inherit;border-color:var(--accent)">
         <span class="grow"><b>Kho từ chính thức TOCFL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–4 · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">${ic('next')}</span></a>
       <a class="card row" href="#/book" style="text-decoration:none;color:inherit;border-color:var(--accent)">
-        <span class="grow"><b>Giáo trình 當代中文課程</b><br><span class="note">Từ mới theo từng bài của quyển 2 và 3, có nghĩa tiếng Việt, học bằng thẻ, nghe file của sách</span></span><span class="go">${ic('next')}</span></a>
+        <span class="grow"><b>Giáo trình 當代中文課程</b><br><span class="note">Từ mới theo từng bài của quyển 1, 2 và 3, có nghĩa tiếng Việt, học bằng thẻ, nghe file của sách</span></span><span class="go">${ic('next')}</span></a>
       <a class="card row" href="#/lookup" style="text-decoration:none;color:inherit">
         <span class="grow"><b>Tra từ · phân tích câu</b><br><span class="note">Dán câu bất kỳ để tách từ, xem pinyin, Hán Việt, nghĩa, cấp TOCFL. Hoặc bật nút 查 rồi chạm vào chữ ở bất cứ trang nào</span></span><span class="go">${ic('next')}</span></a>
       <div class="list">
@@ -745,16 +764,16 @@
           const learned = its.filter((x) => x.status !== 'chua_hoc').length;
           const weak = its.filter((x) => x.status === 'chua_vung').length;
           return `<a class="card" href="#/vocab/${t.id}">
-            <div class="row space"><span class="zh">${esc(t.title_zh)}</span>${plan.theme === t.id ? '<span class="badge moi">Hôm nay</span>' : ''}</div>
+            <div class="row space"><span class="zh">${esc(t.title_zh)}</span>${!FAMILY && plan.theme === t.id ? '<span class="badge moi">Hôm nay</span>' : ''}</div>
             <div class="row space"><span class="note">${esc(t.id)} · ${esc(t.title_vi)}</span><span class="note">${learned}/${its.length}${weak ? ' · <b style="color:var(--bad)">' + weak + ' chưa vững</b>' : ''}</span></div>
           </a>`;
         }).join('')}
       </div>
-      <h2>Từ ngoài chủ đề (ngày 1, bài test, chat)</h2>
+      ${FAMILY ? '' : `<h2>Từ ngoài chủ đề (ngày 1, bài test, chat)</h2>
       <div class="card">${special.map((x) => {
         const w = wordInfo(x.id);
         return `<div class="row space" style="padding:6px 0;border-bottom:1px solid var(--line)"><span><span class="zh" style="font-size:19px">${esc(w.hanzi)}</span> <span class="py">${esc(w.pinyin)}</span> <span class="note">${esc(w.meaning)}</span></span>${stBadge(x.status)}</div>`;
-      }).join('')}</div>`;
+      }).join('')}</div>`}`;
   }
 
   function viewTheme(t, q) {
@@ -1315,7 +1334,7 @@
         toast(r.au || r.ls ? `Đã nạp ${r.au} file nghe, ${r.ls} bài` : 'Không thấy file nghe hay nội dung bài trong file đã chọn');
         drawAudioBox(book);
       } catch (err) {
-        say('Lỗi: ' + (err && err.message ? err.message : err) + ' (chụp màn hình gửi Claude nhé)');
+        say('Lỗi: ' + (err && err.message ? err.message : err) + (FAMILY ? ' (chụp màn hình gửi người chia sẻ web)' : ' (chụp màn hình gửi Claude nhé)'));
       }
     });
     const c = $('#aud-clear');
@@ -1454,7 +1473,7 @@
           ${it && it.status !== 'chua_hoc' ? `${stBadge(it.status)}` : ''}
           <button class="btn small" data-say="${esc(w.hz)}" aria-label="Nghe">${ic('vol')}</button></div>`;
       }).join('')}</div>` : '').join('')}
-      <p class="note">Nghĩa tiếng Việt do Claude viết theo nghĩa thường dùng; nếu sách dùng nghĩa khác, theo nghĩa trong sách.</p>`;
+      <p class="note">Nghĩa tiếng Việt viết theo nghĩa thường dùng; nếu sách dùng nghĩa khác, theo nghĩa trong sách.</p>`;
     $$('[data-say]', app).forEach((b) => b.addEventListener('click', () => speak([{ text: b.dataset.say }])));
     loadPack().then((p) => {
       const area = $('#pk-area');
@@ -2182,7 +2201,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.9.8';
+  const APP_VERSION = 'v2.9.9';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2207,7 +2226,13 @@
         <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>
       </div>
 
-      ${syncCard()}
+      ${FAMILY ? `<h2>Chế độ người thân</h2>
+      <div class="card"><p class="note" style="margin-top:0">Máy này đang dùng bản gọn: Từ vựng, Giáo trình và Ôn tập. Tiến độ chỉ lưu trên máy này, nên thỉnh thoảng tải bản sao lưu.</p>
+        <div class="btns"><button class="btn small" id="b-fam-off">Thoát chế độ người thân</button></div></div>` : syncCard() + `
+      <h2>Chia sẻ cho người thân</h2>
+      <div class="card"><p class="note" style="margin-top:0">Gửi link này cho người thân. Họ sẽ có bản gọn chỉ gồm Từ vựng, Giáo trình, Ôn tập, không có phần Claude, tiến độ riêng của họ và không đồng bộ với bạn.</p>
+        <input type="text" id="f-share" readonly value="${SHARE_URL}" style="font-family:var(--ui);font-size:14px">
+        <div class="btns"><button class="btn small" id="b-share">${ic('copy')} Chép link</button></div></div>`}
 
       <h2>Sao lưu</h2>
       <div class="card">
@@ -2254,6 +2279,12 @@
       } catch (e) { note.textContent = 'Không kiểm tra được (máy đang offline?).'; }
     });
     bindSyncCard();
+    const fo = $('#b-fam-off');
+    if (fo) fo.addEventListener('click', () => { if (confirm('Thoát chế độ người thân trên máy này? Web sẽ hiện đầy đủ các mục.')) { store.del(MODE_KEY); location.reload(); } });
+    const sh = $('#b-share');
+    if (sh) sh.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(SHARE_URL); toast('Đã chép link'); } catch (e) { $('#f-share').select(); toast('Giữ vào ô link để chép'); }
+    });
     $('#b-export').addEventListener('click', () => {
       const blob = new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');

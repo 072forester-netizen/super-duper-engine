@@ -475,3 +475,9 @@ html.no-pinyin .py, html.no-pinyin .py-line { display: none !important; }
 #aud-box > b.pk-warn { font-size: 16px; }
 #aud-box > p.note { margin: 6px 0 2px; }
 #aud-box .pk-acts { margin-top: 12px; }
+
+/* Chế độ người thân: chỉ 4 thẻ dưới */
+.tabbar .fam-only { display: none; }
+html.fam .tabbar { grid-template-columns: repeat(4, 1fr); }
+html.fam .tabbar .fam-only { display: flex; }
+html.fam .tabbar a[data-tab="home"], html.fam .tabbar a[data-tab="write"], html.fam .tabbar a[data-tab="listen"], html.fam .tabbar a[data-tab="progress"] { display: none; }
