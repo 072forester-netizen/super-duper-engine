@@ -441,9 +441,9 @@ svg.ic.go.ic-folder g > .fr { transform-box: view-box; transform-origin: 12px 19
 .result.ok { border: 1.5px solid color-mix(in srgb, var(--ok) 50%, transparent); }
 .result.bad { border: 1.5px solid color-mix(in srgb, var(--bad) 50%, transparent); }
 #aud-box.pk-ready { background: var(--ok-soft); border: 1.5px solid color-mix(in srgb, var(--ok) 50%, transparent); }
-#aud-box.pk-need { background: var(--warn-soft); border: 1.5px solid color-mix(in srgb, var(--warn) 55%, transparent); }
+#aud-box.pk-need { background: var(--surface); border: 1px solid var(--line); } /* khung thường; trạng thái do 1 thông báo bên trong thể hiện */
 html:not([data-bg="off"]) #aud-box.pk-ready { background: color-mix(in srgb, var(--ok-soft) 88%, transparent); }
-html:not([data-bg="off"]) #aud-box.pk-need { background: color-mix(in srgb, var(--warn-soft) 88%, transparent); }
+
 .pk-seal { background: transparent; color: var(--text); width: auto; height: auto; font-size: 30px; }
 .pk-warn { color: var(--text); display: inline-flex; align-items: center; gap: 6px; }
 .pk-chip { display: inline-flex; align-items: center; gap: 5px; }
@@ -471,7 +471,8 @@ html:not([data-bg="off"]) #aud-box.pk-need { background: color-mix(in srgb, var(
 html.no-pinyin .py, html.no-pinyin .py-line { display: none !important; }
 /* ô "Chưa nạp file": mục còn thiếu hiện rõ dạng nhãn viền đứt, thẳng hàng với chữ */
 .pk-chips { align-items: center; gap: 8px; }
-.pk-chip:not(.on) { opacity: 1; color: var(--text); border: 1.5px dashed color-mix(in srgb, var(--warn) 65%, transparent); background: color-mix(in srgb, var(--surface) 35%, transparent); }
+.pk-chip:not(.on) { opacity: 1; color: var(--text); border: 1.5px dashed var(--line); background: transparent; }
+#aud-note .alert { margin: 0 0 12px; }
 #aud-box > b.pk-warn { font-size: 16px; }
 #aud-box > p.note { margin: 6px 0 2px; }
 #aud-box .pk-acts { margin-top: 12px; }
@@ -486,9 +487,13 @@ html.fam .tabbar a[data-tab="home"], html.fam .tabbar a[data-tab="write"], html.
 .alert-err, .alert-warn, .alert-info { background: color-mix(in srgb, var(--bad) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--bad) 55%, transparent); border-radius: 12px; padding: 8px 12px; margin: 8px 0; color: var(--text); }
 .alert-warn { background: color-mix(in srgb, var(--warn) 12%, var(--surface)); border-color: color-mix(in srgb, var(--warn) 60%, transparent); }
 .alert-info { background: color-mix(in srgb, var(--muted) 9%, var(--surface)); border-color: color-mix(in srgb, var(--muted) 40%, transparent); }
-.alert-err p, .alert-warn p, .alert-info p { margin: 4px 0; display: flex; gap: 6px; align-items: flex-start; }
-.ae-k { display: inline-flex; align-items: flex-start; gap: 4px; flex: none; }
-.alert-err svg, .alert-warn svg, .alert-info svg { flex: none; width: 20px; height: 20px; margin-top: 1px; }
+.alert { display: grid; grid-template-columns: max-content 1fr; column-gap: 6px; row-gap: 6px; align-items: start; line-height: 1.45; padding: 10px 12px; }
+.ae-k { display: inline-flex; align-items: center; gap: 0; min-height: 22px; white-space: nowrap; }
+.ae-c { margin-left: 1px; }
+.ae-k b { font-weight: 700; }
+.ae-t { min-height: 22px; padding-top: 1px; }
+.ae-t b { font-weight: 700; letter-spacing: .01em; }
+.alert svg { flex: none; width: 20px; height: 20px; }
 .toast.toast-err { background: none; padding: 0; box-shadow: none; }
 .toast.toast-err > div { margin: 0; box-shadow: 0 6px 20px rgba(0,0,0,.18); }
 .toast.toast-err { width: min(92vw, 440px); max-width: none; }

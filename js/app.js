@@ -116,8 +116,9 @@
   const Warn = (title, info) => new Err(title, info, 'warn');
   const dot = (t) => (/[.!?…]$/.test(t) ? t : t + '.');
   function noticeHTML(kind, title, info) {
-    const head = kind === 'info' ? '' : `<p><span class="ae-k">${ic('warn')}<b>${kind === 'warn' ? 'CẢNH BÁO' : 'LỖI'}:</b></span><span>${esc(dot(title))}</span></p>`;
-    return `<div class="alert-${kind}" role="${kind === 'info' ? 'note' : 'alert'}">${head}${info ? `<p><span class="ae-k">${ic('info')}:</span><span>${esc(dot(info))}</span></p>` : ''}</div>`;
+    // Một khung, lưới 2 cột: cột nhãn (⚠LỖI: / ℹ:) và cột chữ thẳng hàng nhau (DESIGN.md §6)
+    const head = kind === 'info' ? '' : `<span class="ae-k">${ic('warn')}</span><span class="ae-t"><b>${kind === 'warn' ? 'CẢNH BÁO' : 'LỖI'}:</b> ${esc(dot(title))}</span>`;
+    return `<div class="alert alert-${kind}" role="${kind === 'info' ? 'note' : 'alert'}">${head}${info ? `<span class="ae-k">${ic('info')}<b class="ae-c">:</b></span><span class="ae-t">${esc(dot(info))}</span>` : ''}</div>`;
   }
   const alertHTML = (title, info) => noticeHTML('err', title, info);
   const warnHTML = (title, info) => noticeHTML('warn', title, info);
@@ -1449,7 +1450,7 @@
     const chip = (ok, ico, txt) => `<span class="pk-chip ${ok ? 'on' : ''}">${ico} ${txt}</span>`;
     box.classList.toggle('pk-ready', !!ready); box.classList.toggle('pk-need', !ready);
     box.innerHTML = (ready ? `<div class="row" style="gap:10px;align-items:center"><span class="pk-seal">${ic('ok')}</span><span class="grow"><b>Đã nạp file Quyển ${book}</b><br><span class="note">Bài khóa & Ngữ pháp đã được mở khóa</span></span></div>`
-      : warnHTML(`Chưa Nạp File Quyển ${book}.`, `Bấm Chọn file, chọn file zip của Quyển ${book}; đừng tắt trang khi đang nạp.`)) +
+      : `<div id="aud-note">${warnHTML(`Chưa Nạp File Quyển ${book}.`, `Bấm Chọn file, chọn file zip của Quyển ${book}; đừng tắt trang khi đang nạp.`)}</div>`) +
       `<div class="pk-chips">${ready ? '' : '<span class="note">Cần nạp:</span>'}${chip(keys.length, ic('head'), keys.length ? keys.length + ' file nghe' : 'File nghe')}${chip(pl.length, ic('book'), pl.length ? `Bài khóa & ngữ pháp ${pl.length}/${nL} bài` : 'Bài khóa & ngữ pháp')}</div>
       ${ready ? '<details class="pk-more"><summary class="note">Nạp lại hoặc xóa</summary>' : ''}
       <div class="pk-acts"><label class="btn ${ready ? 'small' : 'primary'}">${ic('folder')} ${ready ? 'Nạp lại / cập nhật' : 'Chọn file'}<input type="file" id="aud-in" multiple style="display:none"></label>
@@ -1468,7 +1469,11 @@
         drawAudioBox(book);
       } catch (err) {
         const { title, info, kind } = errOf(err);
-        if (msg) msg.innerHTML = noticeHTML(kind, title, info);
+        if (msg) msg.textContent = '';
+        // Chỉ một thông báo mỗi khối: lỗi thay chỗ cảnh báo, không chồng thêm khung
+        let slot = $('#aud-note');
+        if (!slot) { slot = document.createElement('div'); slot.id = 'aud-note'; box.prepend(slot); }
+        slot.innerHTML = noticeHTML(kind, title, info);
       }
     });
     const c = $('#aud-clear');

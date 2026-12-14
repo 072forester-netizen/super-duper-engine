@@ -35,6 +35,9 @@ Cùng một khung `noticeHTML(kind, title, info)`:
 - **Lỗi:** ⚠ `LỖI: <Lỗi Gì Viết Hoa Chữ Đầu>.` và dòng ℹ `: <cách xử lý>.` — `alertHTML`, `toastErr`, `new Err()`. Nền đỏ nhạt.
 - **Cảnh báo:** ⚠ `CẢNH BÁO: <Điều Cần Chú Ý>.` và dòng ℹ `: <làm gì>.` — `warnHTML`, `toastWarn`. Nền vàng nhạt.
 - **Thông tin:** chỉ dòng ℹ `: <nội dung>.` — `infoHTML`, `toastInfo`. Nền xám nhạt.
+- **Bố cục (v3.3.1):** lưới 2 cột. Cột trái chỉ có ký hiệu (⚠ hoặc ℹ: dính liền, không cách); cột phải là chữ, mọi dòng chữ thẳng một mép trái. Dòng đầu: `**LỖI:** Nội Dung.` (nhãn đậm, 1 dấu cách rồi nội dung).
+- **Mỗi khối chỉ 1 thông báo.** Không lồng thông báo trong khung đã tô màu; khung chứa nó luôn là thẻ thường (nền mặt giấy, viền mảnh). Lỗi mới thay chỗ cảnh báo cũ, không chồng thêm khung.
+- Chữ tiến trình ("Đang nạp…") là chữ ghi chú thường, không dùng khung thông báo.
 - Chỉ viết ngắn như trên, không giải thích dài. Báo thành công ("Đã lưu", "Đã chép") dùng `toast()` thường.
 
 ## 7. Code
