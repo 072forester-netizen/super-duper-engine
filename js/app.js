@@ -1,4 +1,4 @@
-/* TOCFL Band B — web học mỗi ngày.
+/* 華語TOCFL — web học mỗi ngày.
    Web tĩnh: đọc nội dung trong data/*.json, lưu tiến độ trong localStorage. */
 (function () {
   'use strict';
@@ -259,7 +259,47 @@
     if (added) { save(); setTimeout(() => toast('Đã thêm ' + added + ' mục từ tin nhắn với Claude'), 600); }
   }
 
-  function save() { store.set(STORE_KEY, JSON.stringify(S)); if (typeof Sync !== 'undefined') Sync.later(); }
+  let nbTimer = null;
+  function save() {
+    store.set(STORE_KEY, JSON.stringify(S));
+    if (typeof Sync !== 'undefined') Sync.later();
+    // app Android: tự sao lưu ra bộ nhớ máy (Documents/TOCFL) sau mỗi lần học
+    if (window.NativeApp && NativeApp.canSave) { clearTimeout(nbTimer); nbTimer = setTimeout(nativeBackup, 5000); }
+  }
+  async function nativeBackup() {
+    try { const at = await NativeApp.write('tocfl-sao-luu.json', JSON.stringify(S)); store.set('tocfl.nbak', JSON.stringify({ t: Date.now(), at })); return at; } catch (e) { store.set('tocfl.nbak', JSON.stringify({ t: Date.now(), err: String(e && e.message || e) })); return null; }
+  }
+  let installEvt = null;
+  window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; });
+  function installCard() {
+    const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
+    let body;
+    if (window.NativeApp && NativeApp.on) {
+      let nb = null; try { nb = JSON.parse(store.get('tocfl.nbak')); } catch (e) { nb = null; }
+      const t = nb && nb.t ? new Date(nb.t) : null;
+      body = `<p style="margin-top:0"><b>${ic('ok')} Đang dùng app Android.</b> Tiến độ, file nghe và bài khóa nằm trong bộ nhớ của app, xóa dữ liệu trình duyệt không ảnh hưởng.</p>
+        <p class="note">App tự lưu bản sao lưu vào bộ nhớ máy: <b>${esc(nb && nb.at ? nb.at : 'Documents/TOCFL/tocfl-sao-luu.json')}</b>${t ? ' · lần cuối ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : ''}.${nb && nb.err ? ' <span style="color:var(--bad)">Lỗi: ' + esc(nb.err) + '</span>' : ''} Lỡ gỡ app thì cài lại, vào Sao lưu → Nhập bản sao lưu và chọn tệp này.</p>
+        <div class="btns"><button class="btn small" id="b-nbak">${ic('down')} Sao lưu vào máy ngay</button></div>`;
+    } else if (standalone) {
+      body = `<p style="margin-top:0"><b>${ic('ok')} Web đã được cài như app trên máy này.</b></p><p class="note">Dữ liệu nằm trong bộ nhớ của trình duyệt. Thỉnh thoảng hãy tải bản sao lưu ở mục dưới.</p>`;
+    } else if (ios) {
+      body = `<p class="note" style="margin-top:0">Trên iPhone/iPad: mở web bằng <b>Safari</b>, bấm nút <b>Chia sẻ</b> (ô vuông có mũi tên lên), chọn <b>Thêm vào MH chính</b>, rồi bấm <b>Thêm</b>. Biểu tượng 學 華語TOCFL sẽ hiện trên màn hình chính, mở toàn màn hình như app.</p>`;
+    } else {
+      body = `<p class="note" style="margin-top:0">Android: dùng file <b>華語TOCFL.apk</b> (hỏi người chia sẻ web) để dữ liệu nằm trong app. Hoặc cài nhanh từ trình duyệt:</p>
+        <div class="btns"><button class="btn small" id="b-install">${ic('down')} Cài vào màn hình chính</button></div>`;
+    }
+    return `<h2>Cài app</h2><div class="card">${body}</div>`;
+  }
+  function bindInstallCard() {
+    const ib = $('#b-install');
+    if (ib) ib.addEventListener('click', async () => {
+      if (installEvt) { installEvt.prompt(); try { await installEvt.userChoice; } catch (e) { /* */ } installEvt = null; viewSettings(); }
+      else toast('Mở menu ⋮ của trình duyệt, chọn "Thêm vào màn hình chính" hoặc "Cài đặt ứng dụng"');
+    });
+    const nb = $('#b-nbak');
+    if (nb) nb.addEventListener('click', async () => { const at = await nativeBackup(); toast(at ? 'Đã lưu: ' + at : 'Không lưu được, xem lỗi trong mục Cài app'); viewSettings(); });
+  }
 
   function applySettings() {
     const dark = S.settings.theme === 'dark' || (S.settings.theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
@@ -2124,8 +2164,9 @@
       text: n ? 'Làm ' + Math.min(ws.length, n) + '/' + n + ' bộ bài viết, đúng TB ' + Math.round(wAvg * 100) + '% (cần ' + avg * 100 + '%)' : '' }));
     const res = {};
     Object.keys(out).forEach((k) => {
-      let lvl = 1; // sàn A2
-      for (let i = 2; i < 4; i++) { if (out[k][i].ratio >= out[k][i].need && lvl === i - 1) lvl = i; }
+      const floor = FAMILY ? 0 : 1; // sàn A2 (đã thi đậu A2); người thân bắt đầu từ A1
+      let lvl = floor;
+      for (let i = floor + 1; i < 4; i++) { if (out[k][i].ratio >= out[k][i].need && lvl === i - 1) lvl = i; }
       const next = lvl < 3 ? out[k][lvl + 1] : null;
       res[k] = { level: LV[lvl], next: next ? { level: LV[lvl + 1], pct: Math.min(99, Math.round(next.ratio / next.need * 100)), text: next.text } : null };
     });
@@ -2133,9 +2174,15 @@
     res.overall = LV[Math.min(...['vocab', 'grammar', 'listening'].map((k) => LV.indexOf(res[k].level)))];
     return res;
   }
+  function setBrand(lv) {
+    const b = $('#brand-lv');
+    if (b) b.textContent = lv;
+    document.title = '華語TOCFL ' + lv;
+  }
   function checkLevelUp() {
     if (!DATA.tbcl) return;
     const r = computeLevels();
+    setBrand(r.overall);
     const ups = [];
     let ritualLv = null;
     Object.keys(SKILL_NAME).concat(['overall']).forEach((k) => {
@@ -2269,7 +2316,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.1.0';
+  const APP_VERSION = 'v3.2.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2294,6 +2341,7 @@
         <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>
       </div>
 
+      ${installCard()}
       <h2 id="lock-h">${Lock.master() ? 'Cấp mã mở khóa cho người thân' : 'Mở khóa file giáo trình'}</h2>
       <div class="card" id="lock-card"><p class="note" style="margin-top:0">Đang tải…</p></div>
       ${FAMILY ? `<h2>Chế độ người thân</h2>
@@ -2354,6 +2402,7 @@
     const fo = $('#b-fam-off');
     if (fo) fo.addEventListener('click', () => { if (confirm('Thoát chế độ người thân trên máy này? Web sẽ hiện đầy đủ các mục.')) { store.del(MODE_KEY); location.reload(); } });
     drawLockCard();
+    bindInstallCard();
     const fn = $('#b-fam-on');
     if (fn) fn.addEventListener('click', () => {
       if (!confirm('Chuyển máy này sang chế độ người thân? Tiến độ trên máy này sẽ bị xóa để bắt đầu lại từ đầu, và tắt đồng bộ. Đừng bấm trên máy của chính bạn.')) return;
@@ -2363,7 +2412,11 @@
     if (sh) sh.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(SHARE_URL); toast('Đã chép link'); } catch (e) { $('#f-share').select(); toast('Giữ vào ô link để chép'); }
     });
-    $('#b-export').addEventListener('click', () => {
+    $('#b-export').addEventListener('click', async () => {
+      if (window.NativeApp && NativeApp.canSave) {
+        try { const at = await NativeApp.write('tocfl-tien-do-' + today() + '.json', JSON.stringify(S, null, 2)); toast('Đã lưu vào ' + at); } catch (e) { toast('Không lưu được: ' + (e.message || e)); }
+        return;
+      }
       const blob = new Blob([JSON.stringify(S, null, 2)], { type: 'application/json' });
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
