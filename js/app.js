@@ -1275,6 +1275,71 @@
     const m = name.match(/(?:^|[^\d])(\d{1,2})-(\d{1,2})\.mp3$/i);
     return m ? book + '/' + m[1].padStart(2, '0') + '-' + m[2].padStart(2, '0') : null;
   };
+  /* ---------- v3.1: khóa file theo từng máy ----------
+     File zip có khóa: mỗi mục là <tên>.enc = iv(12 byte) + AES-GCM(K). K chỉ nằm ở máy chủ sở hữu ("khóa chủ", localStorage tocfl.master).
+     Máy người thân tự tạo cặp khóa ECDH P-256 (khóa riêng không xuất ra được), "mã máy" = khóa công khai.
+     "Mã mở khóa" = K được gói riêng cho đúng mã máy đó, nên đem sang máy khác không dùng được. */
+  const Lock = (() => {
+    const b64 = (u8) => btoa(String.fromCharCode(...u8)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    const unb64 = (t) => { t = t.replace(/-/g, '+').replace(/_/g, '/'); while (t.length % 4) t += '='; return Uint8Array.from(atob(t), (c) => c.charCodeAt(0)); };
+    const EC = { name: 'ECDH', namedCurve: 'P-256' };
+    const clean = (t, pre) => String(t || '').replace(/\s+/g, '').replace(new RegExp('^' + pre + '-', 'i'), '');
+    let keyP = null;
+    async function device() {
+      let d = null;
+      try { d = await AudioDB.get('devkey'); } catch (e) { d = null; }
+      if (!d || !d.priv || !d.pub) {
+        const kp = await crypto.subtle.generateKey(EC, false, ['deriveKey']);
+        d = { priv: kp.privateKey, pub: b64(new Uint8Array(await crypto.subtle.exportKey('raw', kp.publicKey))) };
+        await AudioDB.put('devkey', d);
+      }
+      return d;
+    }
+    async function deviceCode() { return 'MM-' + (await device()).pub; }
+    const master = () => { const m = store.get('tocfl.master'); return m ? clean(m, 'KC') : null; };
+    async function contentKey() {
+      if (keyP) return keyP;
+      const m = master();
+      if (m) return (keyP = crypto.subtle.importKey('raw', unb64(m), 'AES-GCM', false, ['decrypt']));
+      let k = null;
+      try { k = await AudioDB.get('unlock'); } catch (e) { k = null; }
+      return k || null;
+    }
+    async function issue(devCode) {
+      const m = master();
+      if (!m) throw new Error('Máy này chưa có khóa chủ');
+      let pub;
+      try { pub = await crypto.subtle.importKey('raw', unb64(clean(devCode, 'MM')), EC, false, []); } catch (e) { throw new Error('Mã máy không đúng, nhờ người thân chép lại đủ cả mã'); }
+      const eph = await crypto.subtle.generateKey(EC, true, ['deriveKey']);
+      const wk = await crypto.subtle.deriveKey({ name: 'ECDH', public: pub }, eph.privateKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
+      const iv = crypto.getRandomValues(new Uint8Array(12));
+      const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, wk, unb64(m)));
+      const ep = new Uint8Array(await crypto.subtle.exportKey('raw', eph.publicKey));
+      const out = new Uint8Array(ep.length + 12 + ct.length); out.set(ep); out.set(iv, ep.length); out.set(ct, ep.length + 12);
+      return 'MK-' + b64(out);
+    }
+    async function unlock(code) {
+      const raw = unb64(clean(code, 'MK'));
+      if (raw.length !== 65 + 12 + 48) throw new Error('Mã mở khóa không đủ, hãy chép lại cả mã');
+      const d = await device();
+      try {
+        const ep = await crypto.subtle.importKey('raw', raw.slice(0, 65), EC, false, []);
+        const wk = await crypto.subtle.deriveKey({ name: 'ECDH', public: ep }, d.priv, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
+        const k = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(65, 77) }, wk, raw.slice(77));
+        const key = await crypto.subtle.importKey('raw', k, 'AES-GCM', false, ['decrypt']);
+        await AudioDB.put('unlock', key); keyP = null;
+      } catch (e) { throw new Error('Mã mở khóa này không dành cho máy này'); }
+    }
+    async function open(blob) {
+      const k = await contentKey();
+      if (!k) throw new Error('LOCKED');
+      const b = new Uint8Array(await blob.arrayBuffer());
+      try { return new Blob([await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, k, b.slice(12))]); }
+      catch (e) { throw new Error('Không mở được file có khóa (mã mở khóa không khớp với file này)'); }
+    }
+    return { deviceCode, issue, unlock, open, hasKey: async () => !!(await contentKey()), master,
+      setMaster(t) { const c = clean(t, 'KC'); if (unb64(c).length !== 32) throw new Error('Khóa chủ không đúng'); store.set('tocfl.master', 'KC-' + c); keyP = null; } };
+  })();
   async function importBookFiles(book, files, say) {
     let au = 0, ls = 0;
     const putAudio = async (k, blob) => { await AudioDB.put(k, new Blob([await blob.arrayBuffer()], { type: 'audio/mpeg' })); au++; };
@@ -1282,16 +1347,19 @@
       const nm = f.name.toLowerCase();
       if (nm.endsWith('.zip')) {
         const ens = await zipEntries(f);
-        const mp3 = ens.filter((x) => trackKey(book, x.name));
+        const base = (n) => n.replace(/\.enc$/i, '');
+        if (ens.some((x) => /\.enc$/i.test(x.name)) && !(await Lock.hasKey())) throw new Error('File này có khóa. Vào Cài đặt, mục "Mở khóa file giáo trình", gửi mã máy cho người chia sẻ để xin mã mở khóa, rồi nạp lại file');
+        const rd = async (en) => { const b = await zipRead(f, en); return /\.enc$/i.test(en.name) ? Lock.open(b) : b; };
+        const mp3 = ens.filter((x) => trackKey(book, base(x.name)));
         for (const en of ens) {
-          if (en.name.toLowerCase().endsWith('.json')) {
+          if (base(en.name).toLowerCase().endsWith('.json')) {
             say('Đang nạp nội dung bài học…');
-            ls += await importPack(new File([await zipRead(f, en)], 'pack.json'));
+            ls += await importPack(new File([await rd(en)], 'pack.json'));
           }
         }
         for (const en of mp3) {
           say('Đang lưu file nghe ' + (au + 1) + '/' + mp3.length + '…');
-          await putAudio(trackKey(book, en.name), await zipRead(f, en));
+          await putAudio(trackKey(book, base(en.name)), await rd(en));
         }
       } else if (nm.endsWith('.json') || f.type.includes('json')) {
         say('Đang nạp nội dung bài học…');
@@ -2201,7 +2269,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.0.0';
+  const APP_VERSION = 'v3.1.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2226,6 +2294,8 @@
         <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>
       </div>
 
+      <h2 id="lock-h">${Lock.master() ? 'Cấp mã mở khóa cho người thân' : 'Mở khóa file giáo trình'}</h2>
+      <div class="card" id="lock-card"><p class="note" style="margin-top:0">Đang tải…</p></div>
       ${FAMILY ? `<h2>Chế độ người thân</h2>
       <div class="card"><p class="note" style="margin-top:0">Máy này đang dùng bản gọn: Từ vựng, Giáo trình và Ôn tập. Tiến độ chỉ lưu trên máy này, nên thỉnh thoảng tải bản sao lưu.</p>
         <div class="btns"><button class="btn small" id="b-fam-off">Thoát chế độ người thân</button></div></div>` : syncCard() + `
@@ -2283,6 +2353,7 @@
     bindSyncCard();
     const fo = $('#b-fam-off');
     if (fo) fo.addEventListener('click', () => { if (confirm('Thoát chế độ người thân trên máy này? Web sẽ hiện đầy đủ các mục.')) { store.del(MODE_KEY); location.reload(); } });
+    drawLockCard();
     const fn = $('#b-fam-on');
     if (fn) fn.addEventListener('click', () => {
       if (!confirm('Chuyển máy này sang chế độ người thân? Tiến độ trên máy này sẽ bị xóa để bắt đầu lại từ đầu, và tắt đồng bộ. Đừng bấm trên máy của chính bạn.')) return;
@@ -2623,6 +2694,41 @@
     };
   })();
 
+  async function drawLockCard() {
+    const c = $('#lock-card');
+    if (!c) return;
+    const ta = (id, ph) => `<textarea class="answer" id="${id}" rows="2" placeholder="${ph}" spellcheck="false" style="font-family:var(--ui);font-size:13px;word-break:break-all"></textarea>`;
+    if (Lock.master()) {
+      c.innerHTML = `<p class="note" style="margin-top:0">Máy này giữ khóa chủ. Người thân nạp file zip có khóa sẽ thấy <b>mã máy</b>; họ gửi mã đó cho bạn, bạn dán vào đây để tạo <b>mã mở khóa</b> rồi gửi lại. Mã chỉ dùng được trên đúng máy đó.</p>
+        ${ta('lk-dev', 'Dán mã máy của người thân (MM-…)')}
+        <div class="btns"><button class="btn primary" id="lk-issue">Tạo mã mở khóa</button></div>
+        <div id="lk-out"></div>`;
+      $('#lk-issue').addEventListener('click', async () => {
+        try {
+          const code = await Lock.issue($('#lk-dev').value);
+          $('#lk-out').innerHTML = `${ta('lk-code', '')}<div class="btns"><button class="btn small" id="lk-copy">${ic('copy')} Chép mã mở khóa</button></div>`;
+          $('#lk-code').value = code;
+          $('#lk-copy').addEventListener('click', async () => { try { await navigator.clipboard.writeText(code); toast('Đã chép mã mở khóa'); } catch (e) { $('#lk-code').select(); } });
+        } catch (e) { toast(e.message); }
+      });
+      return;
+    }
+    const has = await Lock.hasKey();
+    let dev = '';
+    try { dev = await Lock.deviceCode(); } catch (e) { dev = ''; }
+    c.innerHTML = (has ? `<p style="margin-top:0"><b>${ic('ok')} Máy này đã được mở khóa.</b> Bạn nạp file zip có khóa ở mục Bài khóa như bình thường.</p>` :
+      `<p class="note" style="margin-top:0">File giáo trình có khóa. Gửi <b>mã máy</b> dưới đây cho người chia sẻ web, nhận lại <b>mã mở khóa</b> rồi dán vào ô bên dưới. Mã mở khóa chỉ dùng được trên máy này.</p>`) +
+      `${dev ? `<p class="note">Mã máy:</p>${ta('lk-dev', '')}<div class="btns"><button class="btn small" id="lk-dcopy">${ic('copy')} Chép mã máy</button></div>` : '<p class="note">Trình duyệt này không tạo được mã máy, hãy cập nhật trình duyệt.</p>'}
+      ${has ? '' : `${ta('lk-in', 'Dán mã mở khóa (MK-…)')}<div class="btns"><button class="btn primary" id="lk-unlock">Mở khóa</button></div>`}
+      ${FAMILY ? '' : `<details><summary class="note">Bạn là người chia sẻ? Nạp khóa chủ</summary>${ta('lk-master', 'Dán khóa chủ (KC-…)')}<div class="btns"><button class="btn small" id="lk-setm">Lưu khóa chủ trên máy này</button></div></details>`}`;
+    if ($('#lk-dev')) { $('#lk-dev').value = dev; $('#lk-dev').readOnly = true; }
+    const dc = $('#lk-dcopy');
+    if (dc) dc.addEventListener('click', async () => { try { await navigator.clipboard.writeText(dev); toast('Đã chép mã máy'); } catch (e) { $('#lk-dev').select(); } });
+    const ub = $('#lk-unlock');
+    if (ub) ub.addEventListener('click', async () => { try { await Lock.unlock($('#lk-in').value); toast('Đã mở khóa máy này'); drawLockCard(); } catch (e) { toast(e.message); } });
+    const sm = $('#lk-setm');
+    if (sm) sm.addEventListener('click', () => { try { Lock.setMaster($('#lk-master').value); toast('Đã lưu khóa chủ'); viewSettings(); } catch (e) { toast(e.message); } });
+  }
   function syncCard() {
     const i = Sync.info;
     if (!Sync.on) return `
