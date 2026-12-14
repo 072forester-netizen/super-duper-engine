@@ -1347,8 +1347,10 @@
     const dl = (L.dialogues || []).map((d, di) => `<h2>${esc(d.title)}</h2>
       <div class="card">
         <div class="btns">${d.track ? `<button class="btn small" data-trk2="${esc(book + '/' + d.track)}">${ic('play')} File sách ${esc(d.track)}</button>` : ''}
-        <button class="btn small" data-sayall="${di}">${ic('vol')} Máy đọc cả bài</button>
+        ${d.lines.length ? `<button class="btn small" data-sayall="${di}">${ic('vol')} Máy đọc cả bài</button>` : ''}
         <button class="btn small" data-vi="${di}">Hiện / ẩn tiếng Việt</button></div>
+        ${(d.pages || []).length ? `${d.page_note ? `<p class="note">${esc(d.page_note)}</p>` : ''}${d.pages.map((u) => /^data:image\/(jpeg|png|webp);base64,/.test(u) ? `<img src="${u}" alt="Trang sách" style="width:100%;height:auto;display:block;margin:6px 0;border:1px solid var(--line);border-radius:8px;background:#fff">` : '').join('')}` : ''}
+        ${(d.vi_text || []).length ? `<div class="pk-vi pk-vi-${di}" style="display:none">${d.vi_text.map((t) => `<p>${esc(t)}</p>`).join('')}</div>` : ''}
         ${d.lines.map((ln, i) => `<div class="pk-line" style="padding:8px 0;border-bottom:1px solid var(--line)">
           <div class="row" style="gap:6px;align-items:flex-start"><span class="grow">${ln.sp ? `<b class="zh">${esc(ln.sp)}：</b>` : ''}<span class="zh" style="font-size:20px">${esc(ln.zh)}</span></span>
           <button class="btn small" data-sayln="${di}-${i}" aria-label="Nghe">${ic('vol')}</button></div>
@@ -2172,7 +2174,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.9.6';
+  const APP_VERSION = 'v2.9.7';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
