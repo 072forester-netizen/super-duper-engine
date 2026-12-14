@@ -2201,7 +2201,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v2.9.9';
+  const APP_VERSION = 'v3.0.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2232,7 +2232,9 @@
       <h2>Chia sẻ cho người thân</h2>
       <div class="card"><p class="note" style="margin-top:0">Gửi link này cho người thân. Họ sẽ có bản gọn chỉ gồm Từ vựng, Giáo trình, Ôn tập, không có phần Claude, tiến độ riêng của họ và không đồng bộ với bạn.</p>
         <input type="text" id="f-share" readonly value="${SHARE_URL}" style="font-family:var(--ui);font-size:14px">
-        <div class="btns"><button class="btn small" id="b-share">${ic('copy')} Chép link</button></div></div>`}
+        <div class="btns"><button class="btn small" id="b-share">${ic('copy')} Chép link</button></div>
+        <p class="note">Trên máy của người thân, nếu web hiện đầy đủ các mục (ví dụ sau khi thêm vào màn hình chính iPhone), bấm nút dưới để chuyển sang bản gọn.</p>
+        <div class="btns"><button class="btn small" id="b-fam-on">Chuyển máy này sang chế độ người thân</button></div></div>`}
 
       <h2>Sao lưu</h2>
       <div class="card">
@@ -2281,6 +2283,11 @@
     bindSyncCard();
     const fo = $('#b-fam-off');
     if (fo) fo.addEventListener('click', () => { if (confirm('Thoát chế độ người thân trên máy này? Web sẽ hiện đầy đủ các mục.')) { store.del(MODE_KEY); location.reload(); } });
+    const fn = $('#b-fam-on');
+    if (fn) fn.addEventListener('click', () => {
+      if (!confirm('Chuyển máy này sang chế độ người thân? Tiến độ trên máy này sẽ bị xóa để bắt đầu lại từ đầu, và tắt đồng bộ. Đừng bấm trên máy của chính bạn.')) return;
+      store.del(STORE_KEY); store.del('tocfl.sync'); store.set(MODE_KEY, 'family'); location.hash = '#/vocab'; location.reload();
+    });
     const sh = $('#b-share');
     if (sh) sh.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(SHARE_URL); toast('Đã chép link'); } catch (e) { $('#f-share').select(); toast('Giữ vào ô link để chép'); }
