@@ -726,3 +726,19 @@ html[data-bg="photo"]:not([data-tab="home"]) .credit { display: none; }
   .tabbar a { padding: 8px 12px; font-size: 14px; gap: 4px; }
 }
 #set-txt .txt-lv { margin: 0; }
+
+/* v3.9.4 Kiểu chọn chung "Nền nhạt" (người dùng chọn C): mục đang chọn = nền hồng nhạt + chữ đỏ đậm, không viền nút.
+   Áp cho thanh mục, thanh tab, nút bật tắt trên đầu, nút chia đoạn (seg) và cỡ chữ. */
+.secnav { gap: 4px; }
+.secnav a { border: 0; background: none; color: var(--muted); font-weight: 500; transition: background var(--t-fast, .15s), color var(--t-fast, .15s); }
+.secnav a:hover { background: color-mix(in srgb, var(--accent-soft) 60%, transparent); color: var(--text); }
+.secnav a.on, .seg button.on, .txt-lv button.on, .chip[aria-pressed="true"] {
+  background: var(--accent-soft); color: var(--accent); border-color: var(--accent-soft); font-weight: 700; }
+#btn-tone[aria-pressed="true"] .t1 { color: var(--accent); }
+.tabbar a.active { color: var(--accent); font-weight: 700; }
+.tabbar a.active .ic { color: var(--accent); }
+@media (min-width: 960px) {
+  .tabbar a.active, .tabbar a.active .ic { background: var(--accent-soft); color: var(--accent); }
+  .tabbar a.active .ic { background: none; }
+}
+@media (max-width: 959px) { .tabbar a.active .ic { background: var(--accent-soft); border-radius: 999px; padding: 0 16px; } }
