@@ -128,14 +128,28 @@ def build_sentences():
             if not counts or sum(counts) != len(core):
                 skip += 1
                 continue
-            tiles, i = [], 0
+            # v4.1.2: dấu câu (，、。？！…) cũng là một mảnh để ghép (người dùng yêu cầu); pinyin của dấu để trống
+            words_t, i = [], 0
             for w, c in zip(words, counts):
-                tiles.append([core[i:i + c], w])
+                words_t.append([core[i:i + c], w])
                 i += c
-            if not 3 <= len(tiles) <= 8:
+            if not 3 <= len(words_t) <= 8:
                 skip += 1
                 continue
-            end = zh[-1] if zh[-1] in "。？！" else "。"
+            tiles, k, pos = [], 0, 0
+            for ch in zh:
+                if ch in PUNCT:
+                    if ch.strip():
+                        tiles.append([ch, ""])
+                    continue
+                if pos == 0:
+                    tiles.append(words_t[k])
+                pos += 1
+                if pos == len(words_t[k][0]):
+                    k, pos = k + 1, 0
+            if zh[-1] not in "。？！":
+                tiles.append(["。", ""])
+            end = ""
             out.append({"g": g["id"], "lv": g.get("level", ""), "pat": g.get("pattern", ""), "t": g["title_vi"], "zh": zh,
                         "tiles": tiles, "end": end, "vi": ex.get("vi", "")})
     return out, skip
