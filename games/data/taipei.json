@@ -1,0 +1,791 @@
+{
+ "note": "Một ngày ở Đài Bắc: tình huống giao tiếp do Claude soạn (tiếng Hoa Đài Loan, chữ Phồn thể). Mỗi lượt có đúng một câu trả lời hợp nhất.",
+ "scenes": [
+  {
+   "id": "s1",
+   "place": "早",
+   "lv": "A2",
+   "zh": "早餐店",
+   "vi": "Tiệm ăn sáng",
+   "time": "07:30",
+   "who": "老闆娘",
+   "turns": [
+    {
+     "npc": {
+      "zh": "帥哥，要吃什麼？",
+      "py": "Shuàigē, yào chī shénme?",
+      "vi": "Anh đẹp trai, ăn gì nào?"
+     },
+     "opts": [
+      {
+       "zh": "我要一個蛋餅跟一杯大冰奶。",
+       "py": "Wǒ yào yí ge dànbǐng gēn yì bēi dà bīngnǎi.",
+       "vi": "Cho tôi một bánh trứng và một ly trà sữa đá lớn.",
+       "ok": true,
+       "why": "Gọi món: 我要 + số lượng + lượng từ + món. 跟 = và (khẩu ngữ Đài Loan)."
+      },
+      {
+       "zh": "我是一個蛋餅。",
+       "py": "Wǒ shì yí ge dànbǐng.",
+       "vi": "Tôi là một cái bánh trứng.",
+       "ok": false,
+       "why": "是 nghĩa là \"là\", câu này thành \"tôi là cái bánh\". Gọi món dùng 我要."
+      },
+      {
+       "zh": "你要吃什麼？",
+       "py": "Nǐ yào chī shénme?",
+       "vi": "Bạn muốn ăn gì?",
+       "ok": false,
+       "why": "Câu này hỏi ngược lại bà chủ, không phải gọi món."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "內用還是外帶？",
+      "py": "Nèiyòng háishì wàidài?",
+      "vi": "Ăn ở đây hay mang đi?"
+     },
+     "opts": [
+      {
+       "zh": "外帶，謝謝。",
+       "py": "Wàidài, xièxie.",
+       "vi": "Mang đi, cảm ơn.",
+       "ok": true,
+       "why": "Câu hỏi lựa chọn 還是: chỉ cần trả lời lựa chọn của mình."
+      },
+      {
+       "zh": "我還是外帶。",
+       "py": "Wǒ háishì wàidài.",
+       "vi": "Tôi vẫn là mang đi.",
+       "ok": false,
+       "why": "還是 dùng trong câu hỏi lựa chọn; khi trả lời thì bỏ đi. Ở đây nghe thành \"vẫn mang đi\"."
+      },
+      {
+       "zh": "我在外面帶。",
+       "py": "Wǒ zài wàimiàn dài.",
+       "vi": "Tôi mang ở bên ngoài.",
+       "ok": false,
+       "why": "外帶 là một từ cố định (mang đi), không tách thành 在外面帶."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "蛋餅要加起司嗎？加十塊。",
+      "py": "Dànbǐng yào jiā qǐsī ma? Jiā shí kuài.",
+      "vi": "Bánh trứng thêm phô mai không? Thêm 10 đồng."
+     },
+     "opts": [
+      {
+       "zh": "好啊，幫我加。",
+       "py": "Hǎo a, bāng wǒ jiā.",
+       "vi": "Được, thêm giúp tôi.",
+       "ok": true,
+       "why": "幫我 + động từ: nhờ người khác làm giúp, rất tự nhiên khi gọi món."
+      },
+      {
+       "zh": "十塊太多了，我不要錢。",
+       "py": "Shí kuài tài duō le, wǒ bú yào qián.",
+       "vi": "10 đồng nhiều quá, tôi không cần tiền.",
+       "ok": false,
+       "why": "不要錢 = \"không lấy tiền / miễn phí\", sai ý. Muốn từ chối chỉ cần 不用了."
+      },
+      {
+       "zh": "起司是什麼時候？",
+       "py": "Qǐsī shì shénme shíhou?",
+       "vi": "Phô mai là lúc nào?",
+       "ok": false,
+       "why": "什麼時候 hỏi thời gian, không hợp. Không biết từ thì hỏi 起司是什麼？"
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "一共七十五塊。",
+      "py": "Yígòng qīshíwǔ kuài.",
+      "vi": "Tổng cộng 75 đồng."
+     },
+     "opts": [
+      {
+       "zh": "可以用悠遊卡嗎？",
+       "py": "Kěyǐ yòng Yōuyóukǎ ma?",
+       "vi": "Dùng thẻ EasyCard được không?",
+       "ok": true,
+       "why": "可以 + 用 + phương tiện + 嗎: hỏi cách trả tiền. Nhiều tiệm ở Đài Loan nhận 悠遊卡."
+      },
+      {
+       "zh": "七十五塊很便宜嗎？",
+       "py": "Qīshíwǔ kuài hěn piányí ma?",
+       "vi": "75 đồng có rẻ lắm không?",
+       "ok": false,
+       "why": "Hỏi người bán xem giá có rẻ không thì kỳ; lúc này nên trả tiền."
+      },
+      {
+       "zh": "我給你一共。",
+       "py": "Wǒ gěi nǐ yígòng.",
+       "vi": "Tôi đưa bạn tổng cộng.",
+       "ok": false,
+       "why": "一共 là phó từ (tổng cộng), phải đi kèm con số: 一共七十五塊."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "place": "捷",
+   "lv": "A2",
+   "zh": "捷運站",
+   "vi": "Ga tàu điện MRT",
+   "time": "09:00",
+   "who": "路人",
+   "turns": [
+    {
+     "npc": {
+      "zh": "你好，需要幫忙嗎？",
+      "py": "Nǐ hǎo, xūyào bāngmáng ma?",
+      "vi": "Chào bạn, cần giúp gì không?"
+     },
+     "opts": [
+      {
+       "zh": "請問，去台北101要坐哪一條線？",
+       "py": "Qǐngwèn, qù Táiběi yīlíngyī yào zuò nǎ yì tiáo xiàn?",
+       "vi": "Xin hỏi, đi Taipei 101 phải đi tuyến nào?",
+       "ok": true,
+       "why": "請問 mở đầu lịch sự; lượng từ của tuyến tàu là 條."
+      },
+      {
+       "zh": "我需要幫忙你。",
+       "py": "Wǒ xūyào bāngmáng nǐ.",
+       "vi": "Tôi cần giúp bạn.",
+       "ok": false,
+       "why": "Ngược ý: đây là \"tôi cần giúp BẠN\". 幫忙 không nhận tân ngữ trực tiếp; nói 幫你 hoặc 幫你的忙."
+      },
+      {
+       "zh": "不用了，謝謝你幫忙我。",
+       "py": "Bú yòng le, xièxie nǐ bāngmáng wǒ.",
+       "vi": "Không cần, cảm ơn bạn giúp tôi.",
+       "ok": false,
+       "why": "Bạn đang cần hỏi đường mà lại từ chối. Ngoài ra 幫忙我 sai, phải là 幫我."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "坐紅線到「台北101/世貿站」就到了。",
+      "py": "Zuò hóngxiàn dào \"Táiběi yīlíngyī / Shìmào zhàn\" jiù dào le.",
+      "vi": "Đi tuyến Đỏ tới ga Taipei 101/World Trade Center là tới."
+     },
+     "opts": [
+      {
+       "zh": "要在哪裡換車嗎？",
+       "py": "Yào zài nǎlǐ huàn chē ma?",
+       "vi": "Có phải đổi tàu ở đâu không?",
+       "ok": true,
+       "why": "Hỏi thêm thông tin cần thiết: 換車 = đổi tàu."
+      },
+      {
+       "zh": "紅線是紅色的嗎？",
+       "py": "Hóngxiàn shì hóngsè de ma?",
+       "vi": "Tuyến đỏ có màu đỏ không?",
+       "ok": false,
+       "why": "Đúng ngữ pháp nhưng câu hỏi thừa, không giúp bạn đi đúng đường."
+      },
+      {
+       "zh": "我坐紅線了到。",
+       "py": "Wǒ zuò hóngxiàn le dào.",
+       "vi": "(sai trật tự)",
+       "ok": false,
+       "why": "了 đặt sai chỗ. Muốn nói \"đi tuyến đỏ là tới\": 坐紅線就到了."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "不用換車，大概二十分鐘。",
+      "py": "Bú yòng huàn chē, dàgài èrshí fēnzhōng.",
+      "vi": "Không phải đổi tàu, khoảng 20 phút."
+     },
+     "opts": [
+      {
+       "zh": "太好了，謝謝你！",
+       "py": "Tài hǎo le, xièxie nǐ!",
+       "vi": "Tốt quá, cảm ơn bạn!",
+       "ok": true,
+       "why": "太…了 diễn tả cảm xúc mạnh, kèm lời cảm ơn."
+      },
+      {
+       "zh": "二十分鐘以前我到了。",
+       "py": "Èrshí fēnzhōng yǐqián wǒ dào le.",
+       "vi": "20 phút trước tôi đã tới rồi.",
+       "ok": false,
+       "why": "以前 = trước đây. Muốn nói \"20 phút nữa tới\" thì dùng 二十分鐘以後就到了."
+      },
+      {
+       "zh": "你不用換車嗎？",
+       "py": "Nǐ bú yòng huàn chē ma?",
+       "vi": "Bạn không phải đổi tàu à?",
+       "ok": false,
+       "why": "Người kia nói về chuyến đi của BẠN, không phải của họ."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "不客氣。出站以後往右走就看得到了。",
+      "py": "Bú kèqì. Chū zhàn yǐhòu wǎng yòu zǒu jiù kàn de dào le.",
+      "vi": "Không có gì. Ra khỏi ga rẽ phải là thấy."
+     },
+     "opts": [
+      {
+       "zh": "好，出站以後往右走，對吧？",
+       "py": "Hǎo, chū zhàn yǐhòu wǎng yòu zǒu, duì ba?",
+       "vi": "Vâng, ra ga rồi đi về bên phải, đúng không?",
+       "ok": true,
+       "why": "Nhắc lại để xác nhận + 對吧 ở cuối: cách giao tiếp rất tự nhiên."
+      },
+      {
+       "zh": "我看不到右邊。",
+       "py": "Wǒ kàn bú dào yòubiān.",
+       "vi": "Tôi không nhìn thấy bên phải.",
+       "ok": false,
+       "why": "Bổ ngữ khả năng 看不到 đúng ngữ pháp nhưng sai tình huống."
+      },
+      {
+       "zh": "出站以前我走右邊。",
+       "py": "Chū zhàn yǐqián wǒ zǒu yòubiān.",
+       "vi": "Trước khi ra ga tôi đi bên phải.",
+       "ok": false,
+       "why": "以前 (trước khi) ngược với 以後 (sau khi) mà người kia nói."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "place": "醫",
+   "lv": "B1",
+   "zh": "診所",
+   "vi": "Phòng khám",
+   "time": "11:00",
+   "who": "醫生",
+   "turns": [
+    {
+     "npc": {
+      "zh": "你哪裡不舒服？",
+      "py": "Nǐ nǎlǐ bù shūfú?",
+      "vi": "Bạn khó chịu ở đâu?"
+     },
+     "opts": [
+      {
+       "zh": "我從昨天開始頭痛，還有一點發燒。",
+       "py": "Wǒ cóng zuótiān kāishǐ tóu tòng, hái yǒu yìdiǎn fāshāo.",
+       "vi": "Tôi bắt đầu đau đầu từ hôm qua, còn hơi sốt.",
+       "ok": true,
+       "why": "從 + thời điểm + 開始: \"bắt đầu từ…\". 有一點 + tính từ/động từ tiêu cực = hơi…"
+      },
+      {
+       "zh": "我昨天頭痛了開始。",
+       "py": "Wǒ zuótiān tóu tòng le kāishǐ.",
+       "vi": "(sai trật tự)",
+       "ok": false,
+       "why": "開始 phải đứng trước việc bắt đầu: 從昨天開始頭痛."
+      },
+      {
+       "zh": "我一點有發燒。",
+       "py": "Wǒ yìdiǎn yǒu fāshāo.",
+       "vi": "(sai trật tự)",
+       "ok": false,
+       "why": "Đúng là 有一點發燒: 有一點 đứng liền nhau, trước từ chỉ triệu chứng."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "有沒有咳嗽？",
+      "py": "Yǒu méi yǒu késòu?",
+      "vi": "Có ho không?"
+     },
+     "opts": [
+      {
+       "zh": "有一點，晚上咳得比較厲害。",
+       "py": "Yǒu yìdiǎn, wǎnshàng ké de bǐjiào lìhài.",
+       "vi": "Có một chút, buổi tối ho nặng hơn.",
+       "ok": true,
+       "why": "Bổ ngữ trạng thái: động từ + 得 + 比較 + tính từ."
+      },
+      {
+       "zh": "我咳嗽得有一點。",
+       "py": "Wǒ késòu de yǒu yìdiǎn.",
+       "vi": "(sai cấu trúc)",
+       "ok": false,
+       "why": "Sau 得 phải là tính từ mô tả mức độ (咳得很厲害), không phải 有一點."
+      },
+      {
+       "zh": "沒有，我咳嗽很多。",
+       "py": "Méiyǒu, wǒ késòu hěn duō.",
+       "vi": "Không, tôi ho nhiều.",
+       "ok": false,
+       "why": "Tự mâu thuẫn: vừa nói không ho vừa nói ho nhiều."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "我開三天的藥給你，一天吃三次，飯後吃。",
+      "py": "Wǒ kāi sān tiān de yào gěi nǐ, yì tiān chī sān cì, fàn hòu chī.",
+      "vi": "Tôi kê thuốc 3 ngày, ngày uống 3 lần, sau bữa ăn."
+     },
+     "opts": [
+      {
+       "zh": "好，那我需要多喝水嗎？",
+       "py": "Hǎo, nà wǒ xūyào duō hē shuǐ ma?",
+       "vi": "Vâng, vậy tôi có cần uống nhiều nước không?",
+       "ok": true,
+       "why": "多 + động từ: làm nhiều hơn (多喝水, 多休息). Hỏi thêm lời khuyên rất hợp."
+      },
+      {
+       "zh": "飯前吃，對嗎？",
+       "py": "Fàn qián chī, duì ma?",
+       "vi": "Uống trước bữa ăn, phải không?",
+       "ok": false,
+       "why": "Nghe nhầm: bác sĩ nói 飯後 (sau bữa ăn)."
+      },
+      {
+       "zh": "我一天吃三次飯。",
+       "py": "Wǒ yì tiān chī sān cì fàn.",
+       "vi": "Một ngày tôi ăn 3 bữa.",
+       "ok": false,
+       "why": "Câu đúng ngữ pháp nhưng không trả lời việc uống thuốc."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "對，多喝水、多休息。如果三天以後還沒好，再回來看。",
+      "py": "Duì, duō hē shuǐ, duō xiūxí. Rúguǒ sān tiān yǐhòu hái méi hǎo, zài huílái kàn.",
+      "vi": "Đúng, uống nhiều nước, nghỉ ngơi nhiều. Nếu 3 ngày sau chưa khỏi thì quay lại khám."
+     },
+     "opts": [
+      {
+       "zh": "好的，謝謝醫生。",
+       "py": "Hǎo de, xièxie yīshēng.",
+       "vi": "Vâng, cảm ơn bác sĩ.",
+       "ok": true,
+       "why": "Kết thúc lịch sự, gọi người bằng nghề: 醫生, 老師, 老闆."
+      },
+      {
+       "zh": "如果好了，我再回來看。",
+       "py": "Rúguǒ hǎo le, wǒ zài huílái kàn.",
+       "vi": "Nếu khỏi rồi tôi sẽ quay lại khám.",
+       "ok": false,
+       "why": "Ngược ý: CHƯA khỏi (還沒好) mới quay lại."
+      },
+      {
+       "zh": "三天以前我回來。",
+       "py": "Sān tiān yǐqián wǒ huílái.",
+       "vi": "Ba ngày trước tôi quay lại.",
+       "ok": false,
+       "why": "以前 chỉ quá khứ; bác sĩ nói 三天以後."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "place": "租",
+   "lv": "B1",
+   "zh": "打電話租房子",
+   "vi": "Gọi điện thuê nhà",
+   "time": "15:00",
+   "who": "房東",
+   "turns": [
+    {
+     "npc": {
+      "zh": "喂，你好，你要看房子嗎？",
+      "py": "Wéi, nǐ hǎo, nǐ yào kàn fángzi ma?",
+      "vi": "Alô, chào bạn, bạn muốn xem nhà à?"
+     },
+     "opts": [
+      {
+       "zh": "對，我在網路上看到您的廣告，房子還在嗎？",
+       "py": "Duì, wǒ zài wǎnglù shàng kàndào nín de guǎnggào, fángzi hái zài ma?",
+       "vi": "Vâng, tôi thấy quảng cáo của ông/bà trên mạng, nhà còn không?",
+       "ok": true,
+       "why": "在…上看到: thấy ở đâu. 您 lịch sự với chủ nhà. 還在嗎 = còn không."
+      },
+      {
+       "zh": "我要看你。",
+       "py": "Wǒ yào kàn nǐ.",
+       "vi": "Tôi muốn nhìn bạn.",
+       "ok": false,
+       "why": "Thiếu tân ngữ đúng: phải là 看房子, không phải 看你."
+      },
+      {
+       "zh": "房子在網路上嗎？",
+       "py": "Fángzi zài wǎnglù shàng ma?",
+       "vi": "Nhà ở trên mạng à?",
+       "ok": false,
+       "why": "Nghe như ngôi nhà nằm trên mạng; ý đúng là 廣告 (quảng cáo) ở trên mạng."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "還在。一個月一萬二，水電另外算。",
+      "py": "Hái zài. Yí ge yuè yíwàn èr, shuǐdiàn lìngwài suàn.",
+      "vi": "Còn. 12.000 một tháng, điện nước tính riêng."
+     },
+     "opts": [
+      {
+       "zh": "押金要付幾個月？",
+       "py": "Yājīn yào fù jǐ ge yuè?",
+       "vi": "Tiền cọc phải trả mấy tháng?",
+       "ok": true,
+       "why": "Câu hỏi thực tế khi thuê nhà ở Đài Loan: 押金 (cọc) thường tính theo tháng."
+      },
+      {
+       "zh": "水電是另外的房子嗎？",
+       "py": "Shuǐdiàn shì lìngwài de fángzi ma?",
+       "vi": "Điện nước là một căn nhà khác à?",
+       "ok": false,
+       "why": "另外算 = tính riêng, không phải \"căn khác\"."
+      },
+      {
+       "zh": "一萬二是一年的嗎？",
+       "py": "Yíwàn èr shì yì nián de ma?",
+       "vi": "12.000 là của một năm à?",
+       "ok": false,
+       "why": "Chủ nhà đã nói rõ 一個月 (một tháng)."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "押金兩個月。你什麼時候方便來看？",
+      "py": "Yājīn liǎng ge yuè. Nǐ shénme shíhou fāngbiàn lái kàn?",
+      "vi": "Cọc hai tháng. Khi nào bạn tiện qua xem?"
+     },
+     "opts": [
+      {
+       "zh": "這個星期六下午可以嗎？",
+       "py": "Zhège xīngqí liù xiàwǔ kěyǐ ma?",
+       "vi": "Chiều thứ Bảy tuần này được không?",
+       "ok": true,
+       "why": "Đề xuất thời gian bằng câu hỏi 可以嗎 nghe mềm mỏng."
+      },
+      {
+       "zh": "我方便的時候是什麼時候？",
+       "py": "Wǒ fāngbiàn de shíhou shì shénme shíhou?",
+       "vi": "Lúc tôi tiện là lúc nào?",
+       "ok": false,
+       "why": "Bạn hỏi lại chính câu được hỏi, không đưa ra thời gian."
+      },
+      {
+       "zh": "星期六下午我看過了。",
+       "py": "Xīngqí liù xiàwǔ wǒ kàn guò le.",
+       "vi": "Chiều thứ Bảy tôi đã xem rồi.",
+       "ok": false,
+       "why": "過了 chỉ việc đã xảy ra; ở đây là hẹn trong tương lai."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "可以，那星期六下午兩點見。",
+      "py": "Kěyǐ, nà xīngqí liù xiàwǔ liǎng diǎn jiàn.",
+      "vi": "Được, vậy 2 giờ chiều thứ Bảy gặp nhé."
+     },
+     "opts": [
+      {
+       "zh": "好，到時候見，麻煩您了。",
+       "py": "Hǎo, dào shíhou jiàn, máfan nín le.",
+       "vi": "Vâng, đến lúc đó gặp, làm phiền ông/bà rồi.",
+       "ok": true,
+       "why": "到時候見 = hẹn gặp lúc đó. 麻煩您了 cảm ơn người đã giúp mình."
+      },
+      {
+       "zh": "好，我們兩點見面過。",
+       "py": "Hǎo, wǒmen liǎng diǎn jiànmiàn guò.",
+       "vi": "Vâng, chúng ta đã gặp lúc 2 giờ.",
+       "ok": false,
+       "why": "過 chỉ kinh nghiệm đã có; hẹn tương lai không dùng 過."
+      },
+      {
+       "zh": "兩點以前我們見了。",
+       "py": "Liǎng diǎn yǐqián wǒmen jiàn le.",
+       "vi": "Trước 2 giờ chúng ta đã gặp.",
+       "ok": false,
+       "why": "Sai thời: 了 + 以前 làm câu thành quá khứ."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "place": "鍋",
+   "lv": "B1",
+   "zh": "跟同事吃火鍋",
+   "vi": "Đi ăn lẩu với đồng nghiệp",
+   "time": "19:00",
+   "who": "同事",
+   "turns": [
+    {
+     "npc": {
+      "zh": "下班以後要不要一起去吃火鍋？",
+      "py": "Xiàbān yǐhòu yào bú yào yìqǐ qù chī huǒguō?",
+      "vi": "Tan làm đi ăn lẩu chung không?"
+     },
+     "opts": [
+      {
+       "zh": "好啊！不過我七點才能下班，你可以等我一下嗎？",
+       "py": "Hǎo a! Búguò wǒ qī diǎn cái néng xiàbān, nǐ kěyǐ děng wǒ yíxià ma?",
+       "vi": "Được chứ! Nhưng 7 giờ tôi mới tan được, bạn đợi tôi chút được không?",
+       "ok": true,
+       "why": "才 = mới (muộn hơn mong đợi). 不過 = nhưng, nhẹ nhàng hơn 但是."
+      },
+      {
+       "zh": "我下班以後就吃過火鍋了。",
+       "py": "Wǒ xiàbān yǐhòu jiù chī guò huǒguō le.",
+       "vi": "Sau khi tan làm tôi đã ăn lẩu rồi.",
+       "ok": false,
+       "why": "Lời mời cho tương lai mà trả lời bằng việc đã xảy ra (過了)."
+      },
+      {
+       "zh": "我七點就能下班才。",
+       "py": "Wǒ qī diǎn jiù néng xiàbān cái.",
+       "vi": "(sai trật tự)",
+       "ok": false,
+       "why": "才 đứng trước động từ: 七點才能下班. Không đặt 才 cuối câu."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "沒問題。你吃辣嗎？",
+      "py": "Méi wèntí. Nǐ chī là ma?",
+      "vi": "Không vấn đề. Bạn ăn cay không?"
+     },
+     "opts": [
+      {
+       "zh": "吃一點點，太辣的我受不了。",
+       "py": "Chī yìdiǎndiǎn, tài là de wǒ shòu bù liǎo.",
+       "vi": "Ăn chút xíu, cay quá thì tôi chịu không nổi.",
+       "ok": true,
+       "why": "受不了 = chịu không nổi (bổ ngữ khả năng). 太辣的 = món cay quá."
+      },
+      {
+       "zh": "我很辣。",
+       "py": "Wǒ hěn là.",
+       "vi": "Tôi rất cay.",
+       "ok": false,
+       "why": "Chủ ngữ là \"tôi\" nên thành \"tôi cay\". Phải nói 我吃辣 / 我很能吃辣."
+      },
+      {
+       "zh": "辣不辣我受得了不了。",
+       "py": "Là bú là wǒ shòu de liǎo bù liǎo.",
+       "vi": "(rối)",
+       "ok": false,
+       "why": "Hai câu hỏi chính-phản chồng lên nhau, người nghe không hiểu."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "那我們點鴛鴦鍋，一半辣一半不辣。",
+      "py": "Nà wǒmen diǎn yuānyāng guō, yíbàn là yíbàn bú là.",
+      "vi": "Vậy gọi lẩu uyên ương, một nửa cay một nửa không."
+     },
+     "opts": [
+      {
+       "zh": "好主意！這樣大家都能吃。",
+       "py": "Hǎo zhǔyì! Zhèyàng dàjiā dōu néng chī.",
+       "vi": "Ý hay! Như vậy ai cũng ăn được.",
+       "ok": true,
+       "why": "這樣 = như vậy (kết quả). 大家都 + động từ = mọi người đều…"
+      },
+      {
+       "zh": "一半辣，一半我。",
+       "py": "Yíbàn là, yíbàn wǒ.",
+       "vi": "Một nửa cay, một nửa tôi.",
+       "ok": false,
+       "why": "Câu thiếu động từ và vô nghĩa."
+      },
+      {
+       "zh": "鴛鴦鍋是什麼時候？",
+       "py": "Yuānyāng guō shì shénme shíhou?",
+       "vi": "Lẩu uyên ương là lúc nào?",
+       "ok": false,
+       "why": "Không biết món thì hỏi 鴛鴦鍋是什麼？, không phải 什麼時候."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "今天我請客！",
+      "py": "Jīntiān wǒ qǐngkè!",
+      "vi": "Hôm nay tôi mời!"
+     },
+     "opts": [
+      {
+       "zh": "那怎麼好意思？下次換我請你。",
+       "py": "Nà zěnme hǎoyìsi? Xià cì huàn wǒ qǐng nǐ.",
+       "vi": "Sao mà ngại thế? Lần sau đến lượt tôi mời bạn.",
+       "ok": true,
+       "why": "怎麼好意思 = ngại quá (khách sáo). 換我 + động từ = đến lượt tôi."
+      },
+      {
+       "zh": "好，你請客，我付錢。",
+       "py": "Hǎo, nǐ qǐngkè, wǒ fù qián.",
+       "vi": "Được, bạn mời, tôi trả tiền.",
+       "ok": false,
+       "why": "Tự mâu thuẫn: 請客 nghĩa là người mời trả tiền."
+      },
+      {
+       "zh": "不好意思，我請客了你。",
+       "py": "Bù hǎoyìsi, wǒ qǐngkè le nǐ.",
+       "vi": "(sai cấu trúc)",
+       "ok": false,
+       "why": "請客 không nhận tân ngữ; mời ai đó thì nói 我請你."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "place": "市",
+   "lv": "A2",
+   "zh": "士林夜市",
+   "vi": "Chợ đêm Sĩ Lâm",
+   "time": "21:30",
+   "who": "老闆",
+   "turns": [
+    {
+     "npc": {
+      "zh": "來喔！這頂帽子一頂三百五。",
+      "py": "Lái o! Zhè dǐng màozi yì dǐng sānbǎi wǔ.",
+      "vi": "Mời vào! Cái mũ này 350 một cái."
+     },
+     "opts": [
+      {
+       "zh": "可以便宜一點嗎？",
+       "py": "Kěyǐ piányí yìdiǎn ma?",
+       "vi": "Bớt một chút được không?",
+       "ok": true,
+       "why": "Tính từ + 一點: \"hơn một chút\". Câu mặc cả quen thuộc nhất."
+      },
+      {
+       "zh": "可以貴一點嗎？",
+       "py": "Kěyǐ guì yìdiǎn ma?",
+       "vi": "Đắt hơn một chút được không?",
+       "ok": false,
+       "why": "貴 = đắt. Mặc cả thì dùng 便宜."
+      },
+      {
+       "zh": "我一點便宜可以嗎？",
+       "py": "Wǒ yìdiǎn piányí kěyǐ ma?",
+       "vi": "(sai trật tự)",
+       "ok": false,
+       "why": "一點 đứng SAU tính từ: 便宜一點, không đứng trước."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "買兩頂的話，算你六百。",
+      "py": "Mǎi liǎng dǐng de huà, suàn nǐ liùbǎi.",
+      "vi": "Mua hai cái thì tính bạn 600."
+     },
+     "opts": [
+      {
+       "zh": "那我買兩頂，一頂送給我朋友。",
+       "py": "Nà wǒ mǎi liǎng dǐng, yì dǐng sòng gěi wǒ péngyǒu.",
+       "vi": "Vậy tôi mua hai cái, một cái tặng bạn tôi.",
+       "ok": true,
+       "why": "那 = vậy thì, nối với điều kiện người bán đưa ra. 送給 + người = tặng cho."
+      },
+      {
+       "zh": "一頂六百太貴了。",
+       "py": "Yì dǐng liùbǎi tài guì le.",
+       "vi": "Một cái 600 đắt quá.",
+       "ok": false,
+       "why": "Nghe nhầm: 600 là cho HAI cái (買兩頂的話)."
+      },
+      {
+       "zh": "我買二頂帽子。",
+       "py": "Wǒ mǎi èr dǐng màozi.",
+       "vi": "Tôi mua hai cái mũ.",
+       "ok": false,
+       "why": "Trước lượng từ dùng 兩, không dùng 二: 兩頂."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "要不要袋子？",
+      "py": "Yào bú yào dàizi?",
+      "vi": "Có lấy túi không?"
+     },
+     "opts": [
+      {
+       "zh": "不用了，我有帶袋子。",
+       "py": "Bú yòng le, wǒ yǒu dài dàizi.",
+       "vi": "Không cần, tôi có mang túi.",
+       "ok": true,
+       "why": "不用了 từ chối lịch sự. 有 + động từ (有帶) là cách nói rất Đài Loan."
+      },
+      {
+       "zh": "要不要。",
+       "py": "Yào bú yào.",
+       "vi": "Có không.",
+       "ok": false,
+       "why": "Câu hỏi chính-phản 要不要 trả lời bằng 要 hoặc 不要, không lặp cả cụm."
+      },
+      {
+       "zh": "我沒有不要袋子。",
+       "py": "Wǒ méiyǒu bú yào dàizi.",
+       "vi": "Tôi không phải là không lấy túi.",
+       "ok": false,
+       "why": "Phủ định kép làm câu rối, người bán không hiểu bạn có lấy hay không."
+      }
+     ]
+    },
+    {
+     "npc": {
+      "zh": "謝謝，歡迎再來喔！",
+      "py": "Xièxie, huānyíng zài lái o!",
+      "vi": "Cảm ơn, lần sau lại ghé nhé!"
+     },
+     "opts": [
+      {
+       "zh": "謝謝老闆，生意興隆！",
+       "py": "Xièxie lǎobǎn, shēngyì xīnglóng!",
+       "vi": "Cảm ơn ông chủ, chúc buôn may bán đắt!",
+       "ok": true,
+       "why": "生意興隆 là lời chúc quen thuộc với người bán, rất được lòng."
+      },
+      {
+       "zh": "不客氣，歡迎再來！",
+       "py": "Bú kèqì, huānyíng zài lái!",
+       "vi": "Không có gì, lần sau lại ghé!",
+       "ok": false,
+       "why": "Đây là lời của người bán. Khách nói vậy là nhầm vai."
+      },
+      {
+       "zh": "我再來過了。",
+       "py": "Wǒ zài lái guò le.",
+       "vi": "Tôi lại đã đến rồi.",
+       "ok": false,
+       "why": "再 chỉ việc sẽ làm lại, không đi với 過了 (đã xảy ra)."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -303,7 +303,30 @@
     S.reading = S.reading || {};
     S.speak = S.speak || {};
     S.mocks = S.mocks || {};
+    if (!FAMILY) drainGameMiss();
     save();
+  }
+
+  /* v4.0.0 Trang trò chơi (games/) ghi từ / ngữ pháp chơi sai vào hàng đợi 'tocfl.gameMiss' → đưa vào Ôn tập ("chưa vững"). */
+  function drainGameMiss() {
+    let q = [];
+    try { q = JSON.parse(localStorage.getItem('tocfl.gameMiss')) || []; } catch (e) { q = []; }
+    if (!q.length) return;
+    q.forEach((m) => {
+      let it = null;
+      if (m.k === 'g') it = S.items[m.id];
+      else if (m.k === 'v' && m.hz) {
+        it = Object.values(S.items).find((x) => x.kind === 'vocab' && x.label === m.hz);
+        if (!it) {
+          const id = 'b-' + m.hz;
+          S.custom[id] = { hanzi: m.hz, pinyin: m.py || '', meaning_vi: m.vi || '', example_zh: '' };
+          it = S.items[id] = { id, kind: 'vocab', label: m.hz, status: 'chua_hoc', source: 'game', first_seen: null, last_seen: null, times_seen: 0,
+            wrong_count: 0, correct_streak: 0, srs_stage: 0, next_review: null, notes: [] };
+        }
+      }
+      if (it) gradeWrong(it, 'game', m.issue);
+    });
+    try { localStorage.removeItem('tocfl.gameMiss'); } catch (e) { /* bỏ qua */ }
   }
 
   /* Dữ liệu riêng (chỉ máy có khóa chủ): giải data/rieng.enc rồi gộp mục từ bài test + chat vào sổ. */
@@ -971,6 +994,7 @@
         <a class="card plain qk" href="#/review?n=5"><span class="qk-zh no-tone">二</span><span><b>Chỉ 2 phút</b><br><span class="note">Ôn 5 thẻ, xong là nghỉ</span></span></a>
         <a class="card plain qk" href="#/speed"><span class="qk-zh no-tone">速</span><span><b>60 giây tốc độ</b><br><span class="note">${S.speed && S.speed.best ? 'Kỷ lục ' + S.speed.best + ' từ' : 'Đoán nghĩa thật nhanh'}</span></span></a>
       </div>
+      ${FAMILY ? '' : `<a class="card row plain" href="games/"><span class="qk-zh no-tone">遊</span><span class="grow"><b>Chơi tiếng Trung</b><br><span class="note">Bắt thanh điệu · Xếp câu · Một ngày ở Đài Bắc</span></span><span class="go">${ic('next')}</span></a>`}
       <div class="card row space">
         <span class="grow"><b>${rec.lite ? 'Đang ở chế độ 5 phút' : 'Hôm nay mệt hay bận?'}</b><br><span class="note">${rec.lite ? 'Chỉ 3 việc nhỏ. Làm xong vẫn tính là học.' : 'Chế độ 5 phút: ôn ' + LITE_REVIEW + ' thẻ, học ' + LITE_WORDS + ' từ, làm 1 câu.'}</span></span>
         <button class="btn small ${rec.lite ? '' : 'primary'}" id="b-lite">${rec.lite ? 'Học đủ 2 giờ' : 'Bật 5 phút'}</button>
@@ -2852,7 +2876,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.9.7';
+  const APP_VERSION = 'v4.0.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
