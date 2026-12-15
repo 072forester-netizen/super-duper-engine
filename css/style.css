@@ -706,3 +706,23 @@ h1.pt .pt-vi { font-size: var(--fs-4); font-weight: 600; color: var(--muted); le
 .secnav { margin: 8px 0 4px; padding: 8px; border: 1px solid var(--line); border-radius: var(--r-m); }
 html:not([data-bg="off"]) .secnav { background: color-mix(in srgb, var(--bg) 92%, transparent); }
 html[data-bg="photo"]:not([data-tab="home"]) .credit { display: none; }
+
+/* v3.9.3 máy tính: thanh tab nằm trên đầu trang (cùng hàng với tên web), các nút nhanh chuyển vào Cài đặt */
+@media (min-width: 960px) {
+  .top-actions { display: none; }
+  .topbar { min-height: 64px; }
+  .tabbar { top: 0; bottom: auto; left: auto; right: 24px; transform: none; width: auto; height: var(--tb-h, 64px);
+    display: flex; align-items: center; gap: 4px; padding: 0; background: none !important; border: 0; box-shadow: none;
+    backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  .tabbar a { flex-direction: row; gap: 8px; padding: 8px 16px; border-radius: var(--r-l); font-size: 15px; color: var(--muted); }
+  .tabbar .ic { font-size: 18px; }
+  .tabbar a.active { background: var(--accent); color: #fff; }
+  .tabbar a.active .ic { color: #fff; }
+  .tabbar a:hover:not(.active) { background: color-mix(in srgb, var(--accent-soft) 70%, transparent); color: var(--text); }
+  body { padding-bottom: 32px; }
+  .toast { bottom: 32px; }
+}
+@media (min-width: 960px) and (max-width: 1180px) {
+  .tabbar a { padding: 8px 12px; font-size: 14px; gap: 4px; }
+}
+#set-txt .txt-lv { margin: 0; }

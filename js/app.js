@@ -2663,9 +2663,10 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.9.2';
+  const APP_VERSION = 'v3.9.3';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
+    setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
     const sw = (key, lb, note) => `<label class="row space sw-row"><span><b>${lb}</b><br><span class="note">${note}</span></span><input type="checkbox" class="sw" data-sw="${key}" ${S.settings[key] ? 'checked' : ''}></label>`;
     app.innerHTML = `
@@ -2674,6 +2675,7 @@
 
       <h2>Giao diện</h2>
       <div class="card">
+        <div class="row space set-row"><b>Cỡ chữ</b><span id="set-txt">${TXT.html()}</span></div>
         <div class="row space set-row"><b>Sáng / tối</b>${seg('theme', [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']])}</div>
         <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Ảnh thật'], ['off', 'Tắt']])}</div>
         ${S.settings.bg === 'photo' ? (() => {

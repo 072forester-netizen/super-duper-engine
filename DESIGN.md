@@ -47,6 +47,7 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 - **Chuyển trang** (`Nav.enter`): khác tab = hiện dần + trồi 8px; vào trang con = trượt từ phải; quay lại = trượt từ trái. Thanh trên, thanh tab đứng yên.
 - **Ghi nhớ** (`Nav`, localStorage `tocfl.nav`): mỗi tab nhớ trang con + vị trí cuộn; bấm tab đang mở = về đầu tab; mở lại app = trang lần trước; nhớ mục đóng/mở và chữ đang gõ dở (textarea có id).
 - **Cỡ chữ** (nút Aa, `TXT`, localStorage `tocfl.txt`): 5 mức 90 · 100 · 112 · 125 · 140 %. Chỉ chữ to lên (rem), khoảng cách giữ px nên bố cục không vỡ. Thanh trên và thanh tab cố định cỡ.
+- **Máy tính (≥960px, v3.9.3):** thanh tab nằm trên đầu trang cùng hàng với tên web (tab đang mở = viên đỏ); không có nút nhanh 拼音 聲 查 Aa ◐ ở trên, các mục đó nằm trong Cài đặt > Giao diện (và phím tắt). Điện thoại giữ thanh tab dưới + nút nhanh.
 - **Độ mượt** (`PreBlur`): trên máy cảm ứng, ô không dùng `backdrop-filter`; ảnh nền được làm mờ sẵn một lần bằng canvas rồi đặt cố định sau ô. Máy tính giữ kính mờ thật. Thanh trên, thanh tab, mục lục vẫn kính mờ thật.
 
 ## 5. Ký hiệu
