@@ -431,7 +431,7 @@
       document.documentElement.style.setProperty('--scene-photo', `url("${new URL(img, location.href).href}")`);
       const cr = $('.credit'); if (cr) cr.innerHTML = sceneCredit(sc, dark); }
     const ui = Object.assign({}, UI_DEF, S.settings.ui || {}), rs = document.documentElement.style;
-    rs.setProperty('--ui-alpha', ui.alpha + '%');
+    ui.alpha = Math.max(60, ui.alpha); rs.setProperty('--ui-alpha', ui.alpha + '%'); // dưới 60% chữ trên ảnh khó đọc
     rs.setProperty('--ui-blur', ui.blur + 'px');
     rs.setProperty('--txt', TXT.get());
     PreBlur.later();
@@ -749,6 +749,7 @@
     if (FAMILY && !['review', 'quiz', 'vocab', 'bank', 'lookup', 'book', 'write', 'conj', 'settings'].includes(tab)) { tab = 'vocab'; parts.length = 0; }
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
+    document.documentElement.dataset.tab = tab;
     $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen', book: FAMILY ? 'book' : 'vocab' }[tab] || tab)));
     const views = { book: viewBook, read: viewRead, mock: viewMock, speak: viewSpeak, settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     Nav.leave();
@@ -2662,7 +2663,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.9.1';
+  const APP_VERSION = 'v3.9.2';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2686,7 +2687,7 @@
         ${sw('lookup', '查 Chạm chữ để tra từ', 'Chạm vào chữ Hán bất kỳ để xem pinyin, Hán Việt, nghĩa')}
       </div>
       <div class="card" id="ui-card">
-        ${[['alpha', 'Độ đục của ô', 20, 100, 1, '%'], ['blur', 'Làm mờ phông sau ô', 0, 24, 1, 'px'], ['width', 'Bề rộng (máy tính)', 800, 1600, 20, 'px']]
+        ${[['alpha', 'Độ đục của ô', 60, 100, 1, '%'], ['blur', 'Làm mờ phông sau ô', 0, 24, 1, 'px'], ['width', 'Bề rộng (máy tính)', 800, 1600, 20, 'px']]
           .map(([k, lb, mn, mx, st, u]) => `<label class="range-row ${k === 'width' ? 'desk-only-grid' : ''}"><span>${lb}</span><input type="range" data-ui="${k}" data-u="${u}" min="${mn}" max="${mx}" step="${st}" value="${ui[k]}"><output data-out="${k}">${ui[k]}${u}</output></label>`).join('')}
         <p class="note">Kéo để xem ngay. Ô càng trong thì thấy phông càng rõ, ô càng đục thì chữ càng dễ đọc.</p>
         <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>

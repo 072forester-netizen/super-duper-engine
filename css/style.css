@@ -701,3 +701,8 @@ h1.pt { display: flex; flex-direction: column; margin: var(--s-1) 0 var(--s-3); 
 h1.pt .pt-zh { font-family: var(--zh); font-weight: 700; font-size: var(--fs-hz); line-height: 1.15; letter-spacing: .06em; }
 h1.pt .pt-zh::after { content: ""; display: block; width: 28px; height: 3px; border-radius: 2px; background: var(--accent); margin: var(--s-2) 0 var(--s-1); }
 h1.pt .pt-vi { font-size: var(--fs-4); font-weight: 600; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+
+/* v3.9.2 (máy tính): thanh mục khớp mép ô nội dung; ghi công ảnh chỉ ở Hôm nay để không đè lên ô */
+.secnav { margin: 8px 0 4px; padding: 8px; border: 1px solid var(--line); border-radius: var(--r-m); }
+html:not([data-bg="off"]) .secnav { background: color-mix(in srgb, var(--bg) 92%, transparent); }
+html[data-bg="photo"]:not([data-tab="home"]) .credit { display: none; }
