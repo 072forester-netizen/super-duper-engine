@@ -789,3 +789,4 @@ html[data-bg="photo"]:not([data-tab="home"]) .credit { display: none; }
 .scn.locked img { filter: grayscale(1) blur(2px); opacity: .6; }
 .scn.locked .note { font-size: var(--fs-5); }
 .opt { font: inherit; }
+#rm-time { padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--surface); color: var(--text); font: inherit; }

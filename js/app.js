@@ -390,6 +390,44 @@
   }
   let installEvt = null;
   window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; });
+  /* v3.9.7 Nhắc học đúng giờ: app Android dùng thông báo của máy; iPhone/máy tính tải tệp lịch (.ics) lặp mỗi ngày có báo thức. */
+  const REMIND_TXT = 'Đến giờ học tiếng Trung rồi! Lười thì bấm "Chỉ 2 phút" cũng được.';
+  function remindCard() {
+    const r = S.settings.remind || {};
+    const app = window.NativeApp && NativeApp.on;
+    return `<h2 data-nav="Nhắc học">Nhắc học mỗi ngày</h2>
+      <div class="card">
+        <div class="row space set-row"><b>Giờ nhắc</b><input type="time" id="rm-time" class="f-ui" value="${esc(r.time || '20:00')}"></div>
+        ${app ? `<p class="note">${r.on ? `${ic('ok')} Đang nhắc lúc <b>${esc(r.time)}</b> mỗi ngày.` : 'App sẽ gửi thông báo đúng giờ này mỗi ngày, kể cả khi không mở app.'}</p>
+          <div class="btns"><button class="btn primary" id="rm-on">${r.on ? 'Đổi giờ nhắc' : 'Bật nhắc học'}</button>${r.on ? '<button class="btn" id="rm-off">Tắt nhắc</button>' : ''}</div>`
+        : `<p class="note">Tải tệp lịch rồi mở nó: iPhone, Android hay máy tính sẽ thêm một lịch "Học tiếng Trung" lặp mỗi ngày, có chuông báo đúng giờ. Muốn tắt thì xóa lịch đó trong ứng dụng Lịch.</p>
+          <div class="btns"><button class="btn primary" id="rm-ics">${ic('down')} Thêm vào lịch</button></div>`}
+      </div>`;
+  }
+  function bindRemind() {
+    const tm = () => ($('#rm-time').value || '20:00');
+    const on = $('#rm-on'), off = $('#rm-off'), ics = $('#rm-ics');
+    if (on) on.addEventListener('click', async () => {
+      const [h, m] = tm().split(':').map(Number);
+      try { await NativeApp.remind(h, m, REMIND_TXT); S.settings.remind = { on: true, time: tm() }; save(); toast('Sẽ nhắc học lúc ' + tm() + ' mỗi ngày'); viewSettings(); }
+      catch (e) { toastErr(new Err('Không Bật Được Nhắc Học.', String(e && e.message || e))); }
+    });
+    if (off) off.addEventListener('click', async () => { await NativeApp.remindOff(); S.settings.remind = { on: false, time: tm() }; save(); toast('Đã tắt nhắc học'); viewSettings(); });
+    if (ics) ics.addEventListener('click', () => {
+      const [h, m] = tm().split(':');
+      const d = today().replace(/-/g, '');
+      const stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+      const txt = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//hua-yu-tocfl//nhac-hoc//VI', 'BEGIN:VEVENT', 'UID:nhac-hoc-' + Date.now() + '@tocfl',
+        'DTSTAMP:' + stamp, 'DTSTART:' + d + 'T' + h + m + '00', 'DURATION:PT20M', 'RRULE:FREQ=DAILY', 'SUMMARY:Học tiếng Trung (華語TOCFL)',
+        'DESCRIPTION:' + REMIND_TXT.replace(/,/g, '\\,') + ' ' + location.href.split('#')[0],
+        'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Đến giờ học tiếng Trung', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([txt], { type: 'text/calendar' })); a.download = 'nhac-hoc-tieng-trung.ics';
+      document.body.appendChild(a); a.click(); a.remove();
+      S.settings.remind = { on: false, time: tm(), ics: true }; save();
+      toast('Đã tải tệp lịch. Mở tệp để thêm vào Lịch.');
+    });
+  }
   function installCard() {
     const ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     const standalone = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
@@ -2814,7 +2852,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.9.6';
+  const APP_VERSION = 'v3.9.7';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -2847,6 +2885,7 @@
         <div class="btns"><button class="btn small" id="ui-reset">Về mặc định</button></div>
       </div>
 
+      ${remindCard()}
       ${installCard()}
       <h2 id="lock-h" data-nav="Mở khóa">${Lock.master() ? 'Cấp mã mở khóa cho người thân' : 'Mở khóa file giáo trình'}</h2>
       <div class="card" id="lock-card"><p class="note">Đang tải…</p></div>
@@ -2904,6 +2943,7 @@
     });
     bindSyncCard();
     drawLockCard();
+    bindRemind();
     bindInstallCard();
     const sh = $('#b-share');
     if (sh) sh.addEventListener('click', async () => {

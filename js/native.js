@@ -42,5 +42,15 @@
       return 'Documents/TOCFL/' + alt;
     }
   }
-  window.NativeApp = { on: true, write, canSave: !!FS };
+  // 3) Nhắc học mỗi ngày bằng thông báo của máy (plugin LocalNotifications), id 1
+  const LN = P.LocalNotifications;
+  async function remind(h, m, body) {
+    if (!LN) throw new Error('App cần cập nhật bản mới để nhắc học');
+    const ok = await LN.requestPermissions();
+    if (ok.display !== 'granted') throw new Error('Chưa cho phép thông báo');
+    try { await LN.cancel({ notifications: [{ id: 1 }] }); } catch (e) { /* */ }
+    await LN.schedule({ notifications: [{ id: 1, title: '華語TOCFL', body, schedule: { on: { hour: h, minute: m }, allowWhileIdle: true } }] });
+  }
+  async function remindOff() { if (LN) try { await LN.cancel({ notifications: [{ id: 1 }] }); } catch (e) { /* */ } }
+  window.NativeApp = { on: true, write, canSave: !!FS, canRemind: !!LN, remind, remindOff };
 })();
