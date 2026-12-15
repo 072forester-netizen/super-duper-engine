@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.0.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.1.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -26,9 +26,8 @@
   G.taipei = G.taipei || { stars: {} };
   const saveG = () => ls.set('tocfl.games', JSON.stringify(G));
   function applySettings() {
-    const dark = SET.theme === 'dark' || (SET.theme === 'auto' && window.matchMedia('(prefers-color-scheme: dark)').matches);
     const h = document.documentElement;
-    h.dataset.theme = dark ? 'dark' : 'light';
+    h.dataset.theme = 'dark'; // trang trò chơi luôn dùng bảng màu "Đêm hội đèn lồng" (v4.1.0)
     h.classList.toggle('no-pinyin', !G.pinyin);
     h.classList.toggle('tones', !!SET.tones);
     $('#btn-pinyin').setAttribute('aria-pressed', String(!!G.pinyin));
@@ -77,10 +76,9 @@
     DATA.scenes = t.scenes;
   }
 
-  /* Khung dưới đáy màn hình (gm-dock) cho phần bấm nhiều: chừa chỗ ở cuối trang đúng bằng chiều cao khung. */
-  function dockPad() { const d = $('.gm-dock'); document.body.style.setProperty('--dock-h', (d ? d.offsetHeight : 0) + 'px'); document.body.classList.toggle('docked', !!d); }
-  function undock() { document.body.classList.remove('docked'); }
-  window.addEventListener('resize', () => { if ($('.gm-dock')) dockPad(); });
+  /* Màn chơi toàn màn hình (gm-full) bắt đầu ngay dưới thanh trên cùng. */
+  function fitFull() { const t = $('.topbar'); document.body.style.setProperty('--tb', (t ? t.offsetHeight : 61) + 'px'); }
+  window.addEventListener('resize', fitFull);
 
   /* ---------- điều hướng ---------- */
   let cleanup = null;
@@ -97,16 +95,15 @@
   function viewHome() {
     const st = Object.values(G.taipei.stars).reduce((a, b) => a + b, 0);
     app.innerHTML = `
-      <h1>Chơi tiếng Trung</h1>
-      <p class="sub">Mỗi trò 2–3 phút. Từ và ngữ pháp chơi sai sẽ vào Ôn tập ở web học.</p>
+      <div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Từ và ngữ pháp chơi sai sẽ vào Ôn tập ở web học.</p></div>
       <div class="gm-list">
-        ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '')}
-        ${card('#/order', '句', 'Xếp câu', 'Sắp các mảnh từ thành câu đúng ngữ pháp', G.order.best ? 'Tốt nhất ' + G.order.best + '/8' : '')}
-        ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '')}
+        ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
+        ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Tốt nhất ' + G.order.best + '/8' : '', 1)}
+        ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 0)}
       </div>
       <p class="note gm-foot">Kỷ lục lưu trên máy này. ${window.speechSynthesis ? '' : 'Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
   }
-  const card = (href, zh, name, desc, badge) => `<a class="card gm-card" href="${href}"><span class="gm-em">${zh}</span>
+  const card = (href, zh, name, desc, badge, c) => `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
   /* =====================================================================
@@ -148,12 +145,13 @@
     const pool = shuffle(DATA.tones.filter((w) => w.lv <= lv && w.hz.length <= 3 && (w.lv === lv || Math.random() < 0.35)));
     let i = 0, score = 0, combo = 0, lives = 3, done = 0, cur = null, pos = 0, last = 0, raf = 0, over = false, pause = 0;
     const missed = [];
-    app.innerHTML = `
+    app.innerHTML = `<div class="gm-full tn-full">
       <div class="gm-hud"><span class="gm-lives" id="tn-lives"></span><span>Chuỗi <b id="tn-combo">0</b></span><span>Điểm <b id="tn-score">0</b></span><button class="btn small" id="tn-stop">Dừng</button></div>
-      <div class="tn-stage card" id="tn-stage"><div class="tn-word" id="tn-word"><div class="tn-hz" id="tn-hz"></div><div class="tn-slots" id="tn-slots"></div></div>
-        <div class="tn-floor"></div><div class="tn-flash" id="tn-flash"></div></div>
-      <div class="gm-dock"><div class="tn-pad" id="tn-pad">${[1, 2, 5, 3, 4].map((t) => `<button class="tn-key k${t} t${t}" data-t="${t}" aria-label="${t === 5 ? 'Thanh nhẹ' : 'Thanh ' + t}">${keyFace(t)}</button>`).join('')}</div></div>`;
-    dockPad();
+      <div class="tn-stage" id="tn-stage"><div class="tn-floor3d"></div><div class="tn-line"></div>
+        <div class="tn-word" id="tn-word"><div class="tn-hz" id="tn-hz"></div><div class="tn-slots" id="tn-slots"></div></div><div class="tn-flash" id="tn-flash"></div></div>
+      <div class="tn-pad" id="tn-pad">${[1, 2, 5, 3, 4].map((t) => `<button class="tn-key k${t} t${t}" data-t="${t}" aria-label="${t === 5 ? 'Thanh nhẹ' : 'Thanh ' + t}">${keyFace(t)}</button>`).join('')}</div>
+    </div>`;
+    fitFull();
     const stage = $('#tn-stage'), word = $('#tn-word');
     const lifeHTML = () => { $('#tn-lives').innerHTML = [0, 1, 2].map((k) => `<i class="${k < lives ? 'on' : ''}"></i>`).join(''); };
     lifeHTML();
@@ -211,7 +209,7 @@
         if (pause <= 0) { $('#tn-flash').className = 'tn-flash'; if (!over) next(); }
       } else if (cur) {
         pos += speed() * dt;
-        word.style.transform = `translateY(${(pos / 100 * Math.max(0, stage.clientHeight - word.offsetHeight - 16)).toFixed(1)}px)`;
+        word.style.transform = `translateY(${(pos / 100 * Math.max(0, stage.clientHeight - word.offsetHeight - 8)).toFixed(1)}px)`;
         if (pos >= 100) loseLife('Chữ chạm đáy.');
       }
       raf = requestAnimationFrame(loop);
@@ -220,7 +218,7 @@
     $('#tn-pad').addEventListener('pointerdown', (e) => { const b = e.target.closest('[data-t]'); if (b) { e.preventDefault(); press(+b.dataset.t); } });
     document.addEventListener('keydown', onKey);
     $('#tn-stop').addEventListener('click', () => { over = true; finish(); });
-    cleanup = () => { over = true; cancelAnimationFrame(raf); document.removeEventListener('keydown', onKey); undock(); };
+    cleanup = () => { over = true; cancelAnimationFrame(raf); document.removeEventListener('keydown', onKey); };
     next(); raf = requestAnimationFrame(loop);
 
     function finish() {
@@ -275,52 +273,60 @@
       // tránh trường hợp xáo xong vẫn đúng thứ tự
       if (bag.map((t) => t.zh).join('') === s.tiles.map((t) => t[0]).join('') && bag.length > 1) bag.push(bag.shift());
       const ans = [];
-      app.innerHTML = `<div class="gm-hud"><span>Câu <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b>${right}</b></span></div>
-        <div class="card">
-          <p class="or-vi">${esc(s.vi)}</p>
-          <p class="note">${esc(s.lv)} · ${esc(s.pat)}</p>
-        </div>
-        <div id="or-res"></div>
-        <div class="gm-dock"><div class="or-ans" id="or-ans"></div>
-          <div class="or-bag" id="or-bag"></div>
-          <div class="btns" id="or-btns"><button class="btn" id="or-clear">Xóa hết</button><button class="btn primary" id="or-check" disabled>Kiểm tra</button></div></div>`;
-      dockPad();
-      const tile = (t, where) => `<button class="or-tile" data-i="${t.k}" data-w="${where}"><span class="zh">${esc(t.zh)}</span><span class="py-line">${esc(t.py)}</span></button>`;
+      let done = false;
+      app.innerHTML = `<div class="gm-full or-full">
+        <div class="gm-hud"><span>Câu <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b>${right}</b></span><button class="btn small" id="or-stop">Dừng</button></div>
+        <div class="card or-q" id="or-q"><p class="or-vi">${esc(s.vi)}</p><p class="note">${esc(s.lv)} · ${esc(s.pat)}</p></div>
+        <div class="or-well" id="or-well"></div>
+        <div class="or-bag" id="or-bag"></div>
+        <div class="or-acts" id="or-acts"><button class="btn" id="or-clear">Xóa hết</button><button class="btn primary" id="or-check" disabled>Kiểm tra</button></div>
+      </div>`;
+      fitFull();
+      $('#or-stop').addEventListener('click', viewOrder);
+      // màu gạch cố định theo mảnh (không theo chỗ đứng) để gạch giữ màu khi bay lên/rơi xuống
+      const tile = (t, where) => `<button class="or-tile c${t.k % 4}" data-i="${t.k}" data-w="${where}"><span class="zh">${esc(t.zh)}</span><span class="py-line">${esc(t.py)}</span></button>`;
       function draw() {
-        requestAnimationFrame(dockPad);
-        $('#or-ans').innerHTML = ans.length ? ans.map((t) => tile(t, 'a')).join('') + `<span class="zh or-end">${esc(s.end)}</span>` : '<span class="note">Bấm các mảnh bên dưới theo thứ tự</span>';
+        $('#or-well').innerHTML = ans.length ? ans.map((t) => tile(t, 'a')).join('') + `<span class="or-end">${esc(s.end)}</span>` : '<span class="or-hint">Bấm mảnh bên dưới, gạch sẽ bắn lên và xếp theo thứ tự câu</span>';
         $('#or-bag').innerHTML = bag.map((t) => tile(t, 'b')).join('');
         $('#or-check').disabled = bag.length > 0;
       }
       draw();
-      cleanup = undock;
+      /* Gạch bay: nhớ chỗ cũ, vẽ lại, rồi cho gạch ở chỗ mới bay từ chỗ cũ tới (bắn lên thì vượt quá một chút rồi đáp xuống). */
+      function fly(id, from, up) {
+        const el = $(`.or-tile[data-i="${id}"]`); if (!el || !el.animate) return;
+        const to = el.getBoundingClientRect();
+        const dx = from.left - to.left, dy = from.top - to.top;
+        el.animate(up
+          ? [{ transform: `translate(${dx}px,${dy}px) scale(.9) rotate(-6deg)` }, { transform: 'translate(0,-14px) scale(1.08) rotate(2deg)', offset: .7 }, { transform: 'none' }]
+          : [{ transform: `translate(${dx}px,${dy}px)` }, { transform: 'translate(0,6px)', offset: .8 }, { transform: 'none' }],
+        { duration: up ? 380 : 280, easing: 'cubic-bezier(.2,.8,.25,1)' });
+        if (up) setTimeout(() => { const w = $('#or-well'); if (w) { w.classList.remove('thud'); void w.offsetWidth; w.classList.add('thud'); } }, 300);
+      }
       const move = (e) => {
         const b = e.target.closest('.or-tile'); if (!b || done) return;
-        const from = b.dataset.w === 'a' ? ans : bag, to = b.dataset.w === 'a' ? bag : ans;
+        const up = b.dataset.w === 'b';
+        const from = up ? bag : ans, to = up ? ans : bag;
         const idx = from.findIndex((t) => String(t.k) === b.dataset.i);
-        to.push(from.splice(idx, 1)[0]); draw();
+        const r = b.getBoundingClientRect();
+        to.push(from.splice(idx, 1)[0]); draw(); fly(b.dataset.i, r, up);
       };
-      let done = false;
-      $('#or-ans').addEventListener('click', move);
+      $('#or-well').addEventListener('click', move);
       $('#or-bag').addEventListener('click', move);
       $('#or-clear').addEventListener('click', () => { if (done) return; while (ans.length) bag.push(ans.shift()); draw(); });
       $('#or-check').addEventListener('click', () => {
         if (done) return; done = true;
         const ok = ans.map((t) => t.zh).join('') === s.tiles.map((t) => t[0]).join('');
         if (ok) right++; else { wrong.push(s); miss({ k: 'g', id: s.g, issue: 'Xếp sai câu: ' + s.zh }); }
-        $('#or-ans').classList.add(ok ? 'right' : 'wrong');
-        $('#or-bag').remove();
-        $('#or-btns').innerHTML = `<button class="btn primary" id="or-next">${n + 1 < qs.length ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
-        $('#or-res').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : 'Chưa đúng. Câu đúng là:'}</b>
+        $('#or-well').classList.add(ok ? 'right' : 'wrong');
+        // khung đáp án thay chỗ đống mảnh, nút "Câu tiếp" vẫn ở dưới cùng
+        $('#or-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : 'Chưa đúng. Câu đúng là:'}</b>
           <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(s.zh)}</div><div class="py-line">${esc(s.tiles.map((t) => t[1]).join(' '))}</div><div class="note">${esc(s.t)}</div></div>${sayBtn(s.zh)}</div></div>`;
-        dockPad();
+        $('#or-acts').innerHTML = `<button class="btn primary" id="or-next">${n + 1 < qs.length ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
         if (ok) speak(s.zh);
         $('#or-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
-        $('#or-next').focus();
       });
     }
     function finish() {
-      undock();
       const prev = G.order.best || 0;
       if (right > prev) G.order.best = right;
       G.order.done = (G.order.done || 0) + 1; saveG();
@@ -347,7 +353,7 @@
       <p class="sub">Sáu tình huống từ sáng tới tối. Chọn câu trả lời tự nhiên nhất.</p>
       <div class="tp-day">${DATA.scenes.map((s) => {
         const st = G.taipei.stars[s.id] || 0;
-        return `<a class="card tp-stop" href="#/taipei/${s.id}"><span class="tp-time">${esc(s.time)}</span><span class="gm-em">${esc(s.place)}</span>
+        return `<a class="card tp-stop" href="#/taipei/${s.id}"><span class="tp-time">${esc(s.time)}</span><span class="gm-em c${DATA.scenes.indexOf(s) % 4}">${esc(s.place)}</span>
           <span class="gm-txt"><b><span class="zh">${esc(s.zh)}</span> · ${esc(s.vi)}</b><span class="note">${esc(s.lv)} · ${s.turns.length} lượt thoại</span></span>
           <span class="tp-stars" aria-label="${st} sao">${[1, 2, 3].map((k) => `<i class="${k <= st ? 'on' : ''}"></i>`).join('')}</span></a>`;
       }).join('')}</div>`;
