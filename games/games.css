@@ -1,0 +1,97 @@
+/* 華語遊戲 v4.0.0 · chỉ phần riêng của trang trò chơi; mọi biến, nút, thẻ lấy từ ../css/style.css (DESIGN.md). */
+
+/* Trang trò chơi không có thanh tab: bỏ khoảng chừa phía dưới, luôn hiện nút 拼音 và 學 trên đầu (cả máy tính) */
+body.gm main { padding-bottom: 32px; }
+body.gm .top-actions { display: flex; }
+.gm-home { text-decoration: none; color: var(--text); font-family: var(--zh); }
+
+/* Trang chủ: thẻ trò chơi = chữ Hán biểu tượng · tên + mô tả · nhãn kỷ lục · mũi tên */
+.gm-list { display: grid; gap: 12px; }
+.gm-list > .card, .tp-day > .card { margin: 0; }
+.gm-card, .tp-stop { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--text); min-height: 56px; }
+.gm-em { flex: none; width: 48px; height: 48px; display: grid; place-items: center; border-radius: var(--r-m);
+  background: var(--accent-soft); color: var(--accent); font-family: var(--zh); font-size: var(--zh-m); font-weight: 700; }
+.gm-txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.gm-badge { flex: none; font-size: var(--fs-5); color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; }
+.gm-card .go, .tp-stop .go { flex: none; color: var(--muted); }
+.gm-card .go svg { width: 18px; height: 18px; }
+.gm-foot { margin-top: 16px; }
+.gm-h { font-family: var(--zh); color: var(--accent); }
+.gm-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.gm-big { font-size: var(--fs-1); font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* Thanh trạng thái khi chơi */
+.gm-hud { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 4px 0 8px; font-size: var(--fs-4); color: var(--muted); }
+.gm-hud b { color: var(--text); font-size: var(--fs-2); font-variant-numeric: tabular-nums; }
+.gm-lives { display: inline-flex; gap: 4px; }
+.gm-lives i { width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--accent); }
+.gm-lives i.on { background: var(--accent); }
+
+/* ---------- 聲調 Bắt thanh điệu ---------- */
+.tn-stage { position: relative; height: min(52vh, 380px); overflow: hidden; padding: 0; }
+.tn-stage.fire { box-shadow: inset 0 0 0 2px var(--accent-soft); }
+.tn-word { position: absolute; left: var(--x, 30%); top: 8px; text-align: center; will-change: transform; }
+.tn-hz { font-family: var(--zh); font-size: var(--zh-l); line-height: 1.1; letter-spacing: 2px; }
+.tn-slots { display: flex; justify-content: center; gap: 4px; margin-top: 4px; }
+.tn-slots i { width: 28px; height: 28px; border-bottom: 2px solid var(--line); font-style: normal; font-size: var(--fs-2); font-weight: 700; line-height: 28px; }
+.tn-slots i.x { background: var(--bad-soft); border-color: var(--bad); border-radius: var(--r-s) var(--r-s) 0 0; }
+.tn-word.pop .tn-hz { animation: tn-pop .4s ease-out forwards; }
+@keyframes tn-pop { to { opacity: 0; transform: scale(1.4); } }
+.tn-floor { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; background: var(--accent-soft); }
+.tn-flash { position: absolute; left: 12px; right: 12px; bottom: 16px; padding: 8px 12px; border-radius: var(--r-m); border: 1px solid var(--line);
+  background: var(--surface); display: grid; gap: 2px; opacity: 0; transform: translateY(8px); transition: opacity .18s, transform .18s; pointer-events: none; }
+.tn-flash.show { opacity: 1; transform: none; }
+.tn-flash.ok { background: var(--ok-soft); border-color: var(--ok); }
+.tn-flash.bad { background: var(--bad-soft); border-color: var(--bad); }
+.tn-flash .zh { font-size: var(--zh-s); }
+.tn-py { font-size: var(--fs-3); }
+.tn-pad { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-top: 12px; touch-action: manipulation; user-select: none; }
+.tn-key { min-height: 64px; border: 1px solid var(--line); border-radius: var(--r-m); background: var(--surface); color: var(--text);
+  display: grid; place-items: center; gap: 0; cursor: pointer; padding: 4px; transition: transform .08s; }
+.tn-key b { font-size: var(--fs-1); line-height: 1.1; }
+.tn-key span { font-size: var(--fs-5); color: var(--muted); }
+.tn-key.down { transform: scale(.94); background: var(--accent-soft); }
+
+/* ---------- 排句 Xếp câu ---------- */
+.or-vi { font-size: var(--fs-3); font-weight: 600; margin: 0 0 4px; }
+.or-ans { min-height: 72px; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 8px; padding: 12px; margin: 12px 0;
+  border: 1px dashed var(--line); border-radius: var(--r-m); }
+.or-ans.right { background: var(--ok-soft); border: 1px solid var(--ok); }
+.or-ans.wrong { background: var(--bad-soft); border: 1px solid var(--bad); }
+.or-bag { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; }
+.or-tile { display: grid; justify-items: center; gap: 0; padding: 8px 12px; min-height: 48px; border: 1px solid var(--line); border-radius: var(--r-m);
+  background: var(--surface); color: var(--text); cursor: pointer; }
+.or-tile .zh { font-size: var(--zh-s); line-height: 1.2; }
+.or-tile .py-line { font-size: var(--fs-5); color: var(--muted); }
+.or-tile:active { transform: scale(.96); }
+.or-ans .or-tile { border-color: var(--accent); }
+.or-end { font-size: var(--zh-s); padding-bottom: 8px; }
+.or-out.ok { background: var(--ok-soft); border-color: var(--ok); }
+.or-out.bad { background: var(--bad-soft); border-color: var(--bad); }
+
+/* ---------- 台北一日 ---------- */
+.tp-day { display: grid; gap: 12px; }
+.tp-time { flex: none; width: 44px; font-size: var(--fs-5); color: var(--muted); font-variant-numeric: tabular-nums; }
+.tp-stars { flex: none; display: inline-flex; gap: 4px; }
+.tp-stars i { width: 12px; height: 12px; border-radius: 50%; border: 1.5px solid var(--line); }
+.tp-stars i.on { background: var(--accent); border-color: var(--accent); }
+.tp-stars.big { gap: 8px; margin: 8px 0; }
+.tp-stars.big i { width: 24px; height: 24px; }
+.tp-chat { display: grid; gap: 12px; margin-bottom: 12px; }
+.tp-b { max-width: 88%; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--surface); }
+.tp-b.npc { justify-self: start; border-top-left-radius: var(--r-s); }
+.tp-b.me { justify-self: end; background: var(--accent-soft); border-color: var(--accent-soft); border-top-right-radius: var(--r-s); }
+.tp-who { font-size: var(--fs-5); color: var(--muted); margin-bottom: 4px; }
+.tp-vi summary { cursor: pointer; list-style: none; }
+.tp-vi summary::-webkit-details-marker { display: none; }
+.tp-vi[open] summary { display: none; }
+.tp-opt { display: grid; gap: 2px; text-align: left; }
+.tp-opt .zh { font-size: var(--zh-s); }
+.tp-why { margin-top: 12px; }
+.tp-why.ok { background: var(--ok-soft); border-color: var(--ok); }
+.tp-why.bad { background: var(--bad-soft); border-color: var(--bad); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tn-word.pop .tn-hz { animation: none; opacity: 0; }
+  .tn-flash { transition: none; }
+}
