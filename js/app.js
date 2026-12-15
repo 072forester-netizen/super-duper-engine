@@ -11,23 +11,32 @@
   const app = document.getElementById('app');
   // localStorage có thể bị chặn (chế độ ẩn danh, trang data:) → dùng bộ nhớ tạm
   const mem = {};
+  /* Hai app riêng trên cùng web: app của chủ (link thường) và app người thân (link có ?nguoi-than).
+     App người thân lưu mọi thứ dưới khóa 'nha:…' và kho file riêng, nên cài cả hai trên một máy vẫn không lẫn. */
+  const FAM_APP = /(^|[?&])nguoi-than\b/.test(location.search.slice(1));
+  const PFX = FAM_APP ? 'nha:' : '';
   const store = {
-    get(k) { try { return localStorage.getItem(k); } catch (e) { return mem[k] || null; } },
-    set(k, v) { try { localStorage.setItem(k, v); } catch (e) { mem[k] = v; } },
-    del(k) { try { localStorage.removeItem(k); } catch (e) { delete mem[k]; } }
+    get(k) { k = PFX + k; try { return localStorage.getItem(k); } catch (e) { return mem[k] || null; } },
+    set(k, v) { k = PFX + k; try { localStorage.setItem(k, v); } catch (e) { mem[k] = v; } },
+    del(k) { k = PFX + k; try { localStorage.removeItem(k); } catch (e) { delete mem[k]; } }
   };
-  /* Chế độ người thân: mở bằng link ...?nguoi-than. Chỉ còn Từ vựng, Giáo trình, Ôn tập; không có phần gắn với Claude,
-     không đồng bộ, tiến độ bắt đầu từ số 0. Cờ lưu riêng trên máy (khóa tocfl.mode). */
-  const MODE_KEY = 'tocfl.mode', SHARE_URL = 'https://072forester-netizen.github.io/super-duper-engine/?nguoi-than';
-  let FAMILY = store.get(MODE_KEY) === 'family';
-  if (!FAMILY && /(^|[?&])nguoi-than\b/.test(location.search.slice(1))) {
-    const had = !!store.get(STORE_KEY);
-    if (!had || confirm('Chuyển máy này sang chế độ người thân? Tiến độ cũ trên máy sẽ được thay bằng tiến độ mới từ đầu.')) {
-      if (had) store.del(STORE_KEY);
-      store.set(MODE_KEY, 'family'); store.del('tocfl.sync'); FAMILY = true;
+  /* App người thân: chỉ Từ vựng, Giáo trình, Ôn tập; không có phần gắn với Claude, không đồng bộ, tiến độ từ số 0. */
+  const SHARE_URL = 'https://072forester-netizen.github.io/super-duper-engine/?nguoi-than';
+  const FAMILY = FAM_APP;
+  // Máy người thân dùng bản cũ (cờ tocfl.mode trên link thường): chuyển dữ liệu sang app người thân rồi mở app đó.
+  if (!FAM_APP) {
+    let old = null; try { old = localStorage.getItem('tocfl.mode'); } catch (e) { old = null; }
+    if (old === 'family') {
+      try {
+        Object.keys(localStorage).filter((k) => k.startsWith('tocfl.')).forEach((k) => {
+          if (k !== 'tocfl.mode' && localStorage.getItem('nha:' + k) == null) localStorage.setItem('nha:' + k, localStorage.getItem(k));
+          if (k !== 'tocfl.master') localStorage.removeItem(k);
+        });
+        localStorage.setItem('nha:idb-shared', '1');
+      } catch (e) { /* bỏ qua */ }
+      location.replace(location.pathname + '?nguoi-than' + location.hash);
     }
   }
-  if (/(^|[?&])nguoi-than\b/.test(location.search.slice(1))) history.replaceState(null, '', location.pathname + location.hash);
   document.documentElement.classList.toggle('fam', FAMILY);
   /* Bản của chủ web: máy đã nạp khóa chủ (hoặc đã bật đồng bộ gist). Chỉ bản này đọc dữ liệu riêng
      (data/rieng.enc: lỗi sửa trong chat với Claude, kết quả bài test, đánh giá của Claude).
@@ -377,7 +386,7 @@
     if (window.NativeApp && NativeApp.canSave) { clearTimeout(nbTimer); nbTimer = setTimeout(nativeBackup, 5000); }
   }
   async function nativeBackup() {
-    try { const at = await NativeApp.write('tocfl-sao-luu.json', JSON.stringify(S)); store.set('tocfl.nbak', JSON.stringify({ t: Date.now(), at })); return at; } catch (e) { store.set('tocfl.nbak', JSON.stringify({ t: Date.now(), err: String(e && e.message || e) })); return null; }
+    try { const at = await NativeApp.write(FAMILY ? 'tocfl-nguoi-than-sao-luu.json' : 'tocfl-sao-luu.json', JSON.stringify(S)); store.set('tocfl.nbak', JSON.stringify({ t: Date.now(), at })); return at; } catch (e) { store.set('tocfl.nbak', JSON.stringify({ t: Date.now(), err: String(e && e.message || e) })); return null; }
   }
   let installEvt = null;
   window.addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); installEvt = e; });
@@ -389,7 +398,7 @@
       let nb = null; try { nb = JSON.parse(store.get('tocfl.nbak')); } catch (e) { nb = null; }
       const t = nb && nb.t ? new Date(nb.t) : null;
       body = `<p><b>${ic('ok')} Đang dùng app Android.</b> Tiến độ, file nghe và bài khóa nằm trong bộ nhớ của app, xóa dữ liệu trình duyệt không ảnh hưởng.</p>
-        <p class="note">App tự lưu bản sao lưu vào bộ nhớ máy: <b>${esc(nb && nb.at ? nb.at : 'Documents/TOCFL/tocfl-sao-luu.json')}</b>${t ? ' · lần cuối ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : ''}. Lỡ gỡ app thì cài lại, vào Sao lưu → Nhập bản sao lưu và chọn tệp này.</p>
+        <p class="note">App tự lưu bản sao lưu vào bộ nhớ máy: <b>${esc(nb && nb.at ? nb.at : 'Documents/TOCFL/' + (FAMILY ? 'tocfl-nguoi-than-sao-luu.json' : 'tocfl-sao-luu.json'))}</b>${t ? ' · lần cuối ' + pad(t.getHours()) + ':' + pad(t.getMinutes()) + ' ' + fmtDate(ymd(t)) : ''}. Lỡ gỡ app thì cài lại, vào Sao lưu → Nhập bản sao lưu và chọn tệp này.</p>
         ${nb && nb.err ? alertHTML('Không lưu được bản sao lưu: ' + nb.err, 'Bấm Sao lưu vào máy ngay để thử lại.') : ''}
         <div class="btns"><button class="btn small" id="b-nbak">${ic('down')} Sao lưu vào máy ngay</button></div>`;
     } else if (standalone) {
@@ -465,8 +474,8 @@
   /* v3.5.0 Cỡ chữ (nút Aa): 5 mức, mỗi máy nhớ riêng; chỉ chữ to lên, khoảng cách giữ nguyên */
   const TXT = {
     LV: [0.9, 1, 1.12, 1.25, 1.4],
-    get() { const v = parseFloat(localStorage.getItem('tocfl.txt')); return this.LV.includes(v) ? v : (window.matchMedia('(min-width: 960px)').matches ? 1.12 : 1); },
-    set(v) { localStorage.setItem('tocfl.txt', String(v)); document.documentElement.style.setProperty('--txt', v); },
+    get() { const v = parseFloat(store.get('tocfl.txt')); return this.LV.includes(v) ? v : (window.matchMedia('(min-width: 960px)').matches ? 1.12 : 1); },
+    set(v) { store.set('tocfl.txt', String(v)); document.documentElement.style.setProperty('--txt', v); },
     html() { const c = this.get(); return `<div class="txt-lv" role="radiogroup" aria-label="Cỡ chữ">${this.LV.map((v, i) => `<button type="button" role="radio" aria-checked="${v === c}" class="${v === c ? 'on' : ''}" data-txt="${v}" style="--k:${0.75 + i * 0.12}">A</button>`).join('')}</div>`; },
   };
   function txtPop() {
@@ -754,10 +763,10 @@
   /* ---------- v3.5.0: chuyển trang, ghi nhớ tab, dọn đầu trang ---------- */
   const Nav = (() => {
     const K = 'tocfl.nav';
-    let st; try { st = JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { st = {}; }
+    let st; try { st = JSON.parse(store.get(K)) || {}; } catch (e) { st = {}; }
     st.tabs = st.tabs || {}; st.y = st.y || {}; st.open = st.open || {}; st.draft = st.draft || {};
     let cur = null, curTab = null, pending = null;
-    const save = () => { try { localStorage.setItem(K, JSON.stringify(st)); } catch (e) { /* đầy bộ nhớ thì bỏ qua */ } };
+    const save = () => store.set(K, JSON.stringify(st));
     const hashNow = () => location.hash || '#/';
     const depth = (h) => h.replace(/^#\/?/, '').split('?')[0].split('/').filter(Boolean).length;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -1524,7 +1533,7 @@
   const AudioDB = (() => {
     let dbp = null;
     const open = () => dbp || (dbp = new Promise((ok, bad) => {
-      const r = indexedDB.open('tocfl-audio', 1);
+      const r = indexedDB.open(FAMILY && !store.get('idb-shared') ? 'tocfl-audio-nha' : 'tocfl-audio', 1);
       r.onupgradeneeded = () => r.result.createObjectStore('files');
       r.onsuccess = () => ok(r.result); r.onerror = () => bad(r.error);
     }));
@@ -2480,8 +2489,8 @@
   }
   function setBrand(lv) {
     const b = $('#brand-lv');
-    if (b) b.textContent = lv;
-    document.title = '華語TOCFL ' + lv;
+    if (b) b.textContent = (FAMILY ? '家 ' : '') + lv;
+    document.title = (FAMILY ? '華語TOCFL 家 ' : '華語TOCFL ') + lv;
   }
   function checkLevelUp() {
     if (!DATA.tbcl) return;
@@ -2616,7 +2625,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.7.0';
+  const APP_VERSION = 'v3.8.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2649,15 +2658,12 @@
       ${installCard()}
       <h2 id="lock-h" data-nav="Mở khóa">${Lock.master() ? 'Cấp mã mở khóa cho người thân' : 'Mở khóa file giáo trình'}</h2>
       <div class="card" id="lock-card"><p class="note">Đang tải…</p></div>
-      ${FAMILY ? `<h2 data-nav="Người thân">Chế độ người thân</h2>
-      <div class="card"><p class="note">Máy này đang dùng bản gọn: Từ vựng, Giáo trình và Ôn tập. Tiến độ chỉ lưu trên máy này, nên thỉnh thoảng tải bản sao lưu.</p>
-        <div class="btns"><button class="btn small" id="b-fam-off">Thoát chế độ người thân</button></div></div>` : syncCard() + `
-      <h2 data-nav="Chia sẻ">Chia sẻ cho người thân</h2>
-      <div class="card"><p class="note">Gửi link này cho người thân. Họ sẽ có bản gọn chỉ gồm Từ vựng, Giáo trình, Ôn tập, không có phần Claude, tiến độ riêng của họ và không đồng bộ với bạn.</p>
+      ${FAMILY ? `<h2 data-nav="Người thân">App người thân</h2>
+      <div class="card"><p class="note">Đây là app riêng cho người thân: Từ vựng, Giáo trình và Ôn tập. Tiến độ lưu riêng, không lẫn với app của người chia sẻ dù cài chung một máy. Thỉnh thoảng hãy tải bản sao lưu.</p></div>` : syncCard() + `
+      <h2 data-nav="Chia sẻ">App cho người thân</h2>
+      <div class="card"><p class="note">Người thân dùng app riêng 華語TOCFL 家: chỉ có Từ vựng, Giáo trình, Ôn tập, không có phần Claude, tiến độ riêng và không đồng bộ với bạn. Gửi link này, họ mở rồi thêm vào màn hình chính.</p>
         <input class="f-ui t-note" type="text" id="f-share" readonly value="${SHARE_URL}">
-        <div class="btns"><button class="btn small" id="b-share">${ic('copy')} Chép link</button></div>
-        <p class="note">Trên máy của người thân, nếu web hiện đầy đủ các mục (ví dụ sau khi thêm vào màn hình chính iPhone), bấm nút dưới để chuyển sang bản gọn.</p>
-        <div class="btns"><button class="btn small" id="b-fam-on">Chuyển máy này sang chế độ người thân</button></div></div>`}
+        <div class="btns"><button class="btn small" id="b-share">${ic('copy')} Chép link</button><a class="btn small" href="./?nguoi-than">Mở app người thân</a></div></div>`}
 
       <h2>Sao lưu</h2>
       <div class="card">
@@ -2706,15 +2712,8 @@
       } catch (e) { note.textContent = 'Không kiểm tra được (máy đang offline?).'; }
     });
     bindSyncCard();
-    const fo = $('#b-fam-off');
-    if (fo) fo.addEventListener('click', () => { if (confirm('Thoát chế độ người thân trên máy này? Web sẽ hiện đầy đủ các mục.')) { store.del(MODE_KEY); location.reload(); } });
     drawLockCard();
     bindInstallCard();
-    const fn = $('#b-fam-on');
-    if (fn) fn.addEventListener('click', () => {
-      if (!confirm('Chuyển máy này sang chế độ người thân? Tiến độ trên máy này sẽ bị xóa để bắt đầu lại từ đầu, và tắt đồng bộ. Đừng bấm trên máy của chính bạn.')) return;
-      store.del(STORE_KEY); store.del('tocfl.sync'); store.set(MODE_KEY, 'family'); location.hash = '#/vocab'; location.reload();
-    });
     const sh = $('#b-share');
     if (sh) sh.addEventListener('click', async () => {
       try { await navigator.clipboard.writeText(SHARE_URL); toast('Đã chép link'); } catch (e) { $('#f-share').select(); toastInfo('Giữ vào ô link để chép.'); }
