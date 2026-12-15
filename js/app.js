@@ -907,6 +907,7 @@
             <span class="t-detail">${esc(x.detail_vi)}</span>
           </${x.href ? 'a' : 'div'}>
           <span class="mins">${x.minutes} phút</span>
+          ${rec.tasks[x.key] ? `<span class="seal-hao no-tone${rec.stamped && rec.stamped[x.key] ? '' : ' new'}" data-k="${esc(x.key)}" aria-hidden="true">好</span>` : ''}
         </div>`).join('')}
       <a class="card row plain" href="#/conj/mix?n=5">
         <span class="grow"><b>Thêm 5 câu liên từ</b> <span class="note">· khoảng 3 phút</span></span><span class="go">${ic('next')}</span></a>
@@ -916,8 +917,39 @@
     $$('.check', app).forEach((b) => b.addEventListener('click', () => {
       const k = b.dataset.key;
       markTask(k, !rec.tasks[k]);
+      if (!rec.tasks[k] && rec.stamped) delete rec.stamped[k];
       viewHome();
     }));
+    stampNew(rec);
+  }
+
+  /* v3.9.5 Đóng dấu 好: việc vừa xong được đóng con dấu đỏ (một lần), kèm tiếng "cạch" và rung nhẹ. */
+  function stampNew(rec) {
+    const fresh = $$('.seal-hao.new', app);
+    if (!fresh.length) return;
+    rec.stamped = rec.stamped || {};
+    fresh.forEach((el, i) => {
+      rec.stamped[el.dataset.k] = true;
+      setTimeout(() => { el.classList.add('go'); setTimeout(stampSound, 260); }, 250 + i * 450);
+    });
+    save();
+  }
+  function stampSound() {
+    try { navigator.vibrate && navigator.vibrate(30); } catch (e) { /* bỏ qua */ }
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return;
+      const a = stampSound.ac || (stampSound.ac = new AC()); if (a.state === 'suspended') a.resume();
+      const t = a.currentTime + .01;
+      const o = a.createOscillator(), g = a.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(180, t); o.frequency.exponentialRampToValueAtTime(60, t + .12);
+      g.gain.setValueAtTime(.4, t); g.gain.exponentialRampToValueAtTime(.001, t + .18);
+      o.connect(g).connect(a.destination); o.start(t); o.stop(t + .2);
+      const n = Math.floor(a.sampleRate * .05), bf = a.createBuffer(1, n, a.sampleRate), d = bf.getChannelData(0);
+      for (let k = 0; k < n; k++) d[k] = (Math.random() * 2 - 1) * Math.pow(1 - k / n, 3);
+      const sr = a.createBufferSource(), f = a.createBiquadFilter(), g2 = a.createGain();
+      f.type = 'bandpass'; f.frequency.value = 2400; g2.gain.value = .5;
+      sr.buffer = bf; sr.connect(f).connect(g2).connect(a.destination); sr.start(t);
+    } catch (e) { /* bỏ qua */ }
   }
 
   /* ---------- bộ thẻ dùng chung ---------- */
@@ -2663,7 +2695,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.9.4';
+  const APP_VERSION = 'v3.9.5';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
