@@ -1625,6 +1625,34 @@
      File zip có khóa: mỗi mục là <tên>.enc = iv(12 byte) + AES-GCM(K). K chỉ nằm ở máy chủ sở hữu ("khóa chủ", localStorage tocfl.master).
      Máy người thân tự tạo cặp khóa ECDH P-256 (khóa riêng không xuất ra được), "mã máy" = khóa công khai.
      "Mã mở khóa" = K được gói riêng cho đúng mã máy đó, nên đem sang máy khác không dùng được. */
+  /* Mã sao lưu v3.8.2: JSON nén deflate rồi base64url, đầu 'SL-' (mã cũ không nén vẫn đọc được). */
+  const b64u = (u8) => { let s = ''; for (let i = 0; i < u8.length; i += 8192) s += String.fromCharCode(...u8.subarray(i, i + 8192)); return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); };
+  const unb64u = (t) => { t = t.replace(/-/g, '+').replace(/_/g, '/'); while (t.length % 4) t += '='; return Uint8Array.from(atob(t), (c) => c.charCodeAt(0)); };
+  const pipeBytes = async (u8, stream) => new Uint8Array(await new Response(new Blob([u8]).stream().pipeThrough(stream)).arrayBuffer());
+  async function packCode(json) {
+    const raw = new TextEncoder().encode(json);
+    if (!window.CompressionStream) return btoa(unescape(encodeURIComponent(json)));
+    return 'SL-' + b64u(await pipeBytes(raw, new CompressionStream('deflate-raw')));
+  }
+  async function unpackCode(code) {
+    code = code.replace(/\s+/g, '');
+    if (/^SL-/i.test(code)) return JSON.parse(new TextDecoder().decode(await pipeBytes(unb64u(code.slice(3)), new DecompressionStream('deflate-raw'))));
+    return JSON.parse(decodeURIComponent(escape(atob(code))));
+  }
+  /* Điểm P-256 dạng nén (33 byte) ↔ dạng đầy đủ (65 byte) để mã máy, mã mở khóa ngắn hơn. */
+  const P256 = { p: 2n ** 256n - 2n ** 224n + 2n ** 192n + 2n ** 96n - 1n, b: 0x5ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604bn };
+  const big = (u8) => u8.reduce((a, x) => (a << 8n) | BigInt(x), 0n);
+  const modpow = (b, e, m) => { let r = 1n; b %= m; while (e > 0n) { if (e & 1n) r = r * b % m; b = b * b % m; e >>= 1n; } return r; };
+  const ptShort = (u8) => { const o = new Uint8Array(33); o[0] = 2 + (u8[64] & 1); o.set(u8.slice(1, 33), 1); return o; };
+  function ptLong(u8) {
+    if (u8.length === 65) return u8;
+    const { p, b } = P256, x = big(u8.slice(1, 33));
+    let y = modpow(((x * x % p) * x - 3n * x + b) % p + p, (p + 1n) / 4n, p);
+    if (Number(y & 1n) !== (u8[0] & 1)) y = p - y;
+    const o = new Uint8Array(65); o[0] = 4; o.set(u8.slice(1, 33), 1);
+    for (let i = 64; i >= 33; i--) { o[i] = Number(y & 255n); y >>= 8n; }
+    return o;
+  }
   const Lock = (() => {
     const b64 = (u8) => btoa(String.fromCharCode(...u8)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
     const unb64 = (t) => { t = t.replace(/-/g, '+').replace(/_/g, '/'); while (t.length % 4) t += '='; return Uint8Array.from(atob(t), (c) => c.charCodeAt(0)); };
@@ -1641,7 +1669,7 @@
       }
       return d;
     }
-    async function deviceCode() { return 'MM-' + (await device()).pub; }
+    async function deviceCode() { return 'MM-' + b64(ptShort(unb64((await device()).pub))); }
     const master = () => { const m = store.get('tocfl.master'); return m ? clean(m, 'KC') : null; };
     async function contentKey() {
       if (keyP) return keyP;
@@ -1655,23 +1683,25 @@
       const m = master();
       if (!m) throw new Err('Máy này chưa có khóa chủ.', 'Vào Cài Đặt, nạp khóa chủ rồi thử lại.');
       let pub;
-      try { pub = await crypto.subtle.importKey('raw', unb64(clean(devCode, 'MM')), EC, false, []); } catch (e) { throw new Err('Mã máy không đúng.', 'Nhờ người thân bấm Chép mã máy rồi gửi lại đủ cả mã.'); }
+      try { pub = await crypto.subtle.importKey('raw', ptLong(unb64(clean(devCode, 'MM'))), EC, false, []); } catch (e) { throw new Err('Mã máy không đúng.', 'Nhờ người thân bấm Chép mã máy rồi gửi lại đủ cả mã.'); }
       const eph = await crypto.subtle.generateKey(EC, true, ['deriveKey']);
       const wk = await crypto.subtle.deriveKey({ name: 'ECDH', public: pub }, eph.privateKey, { name: 'AES-GCM', length: 256 }, false, ['encrypt']);
-      const iv = crypto.getRandomValues(new Uint8Array(12));
-      const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, wk, unb64(m)));
-      const ep = new Uint8Array(await crypto.subtle.exportKey('raw', eph.publicKey));
-      const out = new Uint8Array(ep.length + 12 + ct.length); out.set(ep); out.set(iv, ep.length); out.set(ct, ep.length + 12);
+      // khóa bọc chỉ dùng một lần (cặp khóa tạm mới mỗi mã) nên iv cố định 0 vẫn an toàn
+      const ct = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv: new Uint8Array(12) }, wk, unb64(m)));
+      const ep = ptShort(new Uint8Array(await crypto.subtle.exportKey('raw', eph.publicKey)));
+      const out = new Uint8Array(33 + ct.length); out.set(ep); out.set(ct, 33);
       return 'MK-' + b64(out);
     }
     async function unlock(code) {
       const raw = unb64(clean(code, 'MK'));
-      if (raw.length !== 65 + 12 + 48) throw new Err('Mã mở khóa không đủ.', 'Chép lại đủ cả mã MK-… rồi dán vào.');
+      const short = raw.length === 33 + 48;
+      if (!short && raw.length !== 65 + 12 + 48) throw new Err('Mã mở khóa không đủ.', 'Chép lại đủ cả mã MK-… rồi dán vào.');
       const d = await device();
       try {
-        const ep = await crypto.subtle.importKey('raw', raw.slice(0, 65), EC, false, []);
+        const ep = await crypto.subtle.importKey('raw', short ? ptLong(raw.slice(0, 33)) : raw.slice(0, 65), EC, false, []);
         const wk = await crypto.subtle.deriveKey({ name: 'ECDH', public: ep }, d.priv, { name: 'AES-GCM', length: 256 }, false, ['decrypt']);
-        const k = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(65, 77) }, wk, raw.slice(77));
+        const k = short ? await crypto.subtle.decrypt({ name: 'AES-GCM', iv: new Uint8Array(12) }, wk, raw.slice(33))
+          : await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(65, 77) }, wk, raw.slice(77));
         const key = await crypto.subtle.importKey('raw', k, 'AES-GCM', false, ['decrypt']);
         await AudioDB.put('unlock', key); keyP = null;
       } catch (e) { throw new Err('Mã mở khóa không dành cho máy này.', 'Gửi lại mã máy của máy này để xin mã mở khóa mới.'); }
@@ -2625,7 +2655,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.8.1';
+  const APP_VERSION = 'v3.8.2';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2744,17 +2774,17 @@
     const toCode = (obj) => {
       const items = {};
       Object.values(obj.items).forEach((x) => { if (x.status !== 'chua_hoc' || x.times_seen) items[x.id] = x; });
-      return btoa(unescape(encodeURIComponent(JSON.stringify(Object.assign({}, obj, { items })))));
+      return packCode(JSON.stringify(Object.assign({}, obj, { items })));
     };
-    const fromCode = (code) => JSON.parse(decodeURIComponent(escape(atob(code.replace(/\s+/g, '')))));
+    const fromCode = unpackCode;
     $('#b-copycode').addEventListener('click', async () => {
-      const code = toCode(S);
-      try { await navigator.clipboard.writeText(code); toast('Đã chép mã sao lưu (' + Math.round(code.length / 1024) + ' KB)'); }
+      const code = await toCode(S);
+      try { await navigator.clipboard.writeText(code); toast('Đã chép mã sao lưu'); }
       catch (e) { $('#f-code').value = code; $('#f-code').select(); toastWarn('Không Chép Tự Động Được.', 'Chép mã trong ô bên dưới.'); }
     });
-    $('#b-loadcode').addEventListener('click', () => {
+    $('#b-loadcode').addEventListener('click', async () => {
       let data;
-      try { data = fromCode($('#f-code').value.trim()); if (!data.items) throw new Error('bad'); }
+      try { data = await fromCode($('#f-code').value.trim()); if (!data.items) throw new Error('bad'); }
       catch (e) { toastErr(new Err('Mã Sao Lưu Không Đúng.', 'Chép lại đầy đủ cả mã rồi dán vào.')); return; }
       if (!confirm('Thay tiến độ hiện tại bằng dữ liệu trong mã này?')) return;
       store.set(STORE_KEY, JSON.stringify(data));
