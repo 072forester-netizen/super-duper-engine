@@ -746,7 +746,7 @@
     const q = new URLSearchParams(qs || '');
     const parts = path.split('/').filter(Boolean);
     let tab = parts[0] || 'home';
-    if (FAMILY && !['review', 'quiz', 'vocab', 'bank', 'lookup', 'book', 'settings'].includes(tab)) { tab = 'vocab'; parts.length = 0; }
+    if (FAMILY && !['review', 'quiz', 'vocab', 'bank', 'lookup', 'book', 'write', 'conj', 'settings'].includes(tab)) { tab = 'vocab'; parts.length = 0; }
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
     $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen', book: FAMILY ? 'book' : 'vocab' }[tab] || tab)));
@@ -1422,7 +1422,7 @@
         const it = S.items[g.id];
         const set = setOf[g.id];
         const r = set && S.writing[set.id];
-        const today_ = set && plan.set === set.id;
+        const today_ = !FAMILY && set && plan.set === set.id;
         return `<details class="card" ${open === g.id || today_ ? 'open' : ''}>
           <summary class="sum">
             <span class="grow gp-t">${esc(g.title_vi)}</span>
@@ -1446,8 +1446,8 @@
     let graded = false;
     app.innerHTML = `
       <a class="back" href="#/write">${ic('back')}<span>Ngữ pháp</span></a>
-      <h1>${esc(set.title_vi)}</h1>
-      <p class="sub">${esc(set.why_vi)}</p>
+      <h1>${esc(FAMILY && DATA.gpById[set.grammar_id] ? DATA.gpById[set.grammar_id].title_vi : set.title_vi)}</h1>
+      <p class="sub">${esc(FAMILY ? 'Luyện điểm ngữ pháp cấp ' + ((DATA.gpById[set.grammar_id] || {}).level || 'B1') + '.' : set.why_vi)}</p>
       ${DATA.gpById[set.grammar_id] ? `<div class="card"><div class="zh sz-s">${esc(DATA.gpById[set.grammar_id].pattern)}</div><div class="note">${esc(DATA.gpById[set.grammar_id].explain_vi)}</div></div>` : ''}
       ${set.items.map((it, i) => `
         <div class="card" data-i="${i}">
@@ -1470,14 +1470,14 @@
         if (correct === state.length) { if (state.length >= 3) markMastered(g); else gradeCorrect(g); }
         else gradeWrong(g, 'lesson', 'Bộ ' + set.id + ': sai ' + set.items.filter((_, i) => !state[i].ok).map((x) => x.prompt).join(' | '));
       }
-      if (planFor(today()).set === set.id) markTask('writing');
+      if (!FAMILY && planFor(today()).set === set.id) markTask('writing');
       save();
       const sum = $('#sum');
       sum.hidden = false;
       sum.innerHTML = `<b>Kết quả: ${correct}/${state.length}</b>
         <p class="note">${correct === state.length ? 'Tốt lắm! Điểm ngữ pháp này được dời lịch ôn xa hơn.' : 'Điểm ngữ pháp này được ghi "chưa vững" và sẽ nhắc ôn ngày mai.'}</p>
         ${OWNER ? '<p class="note">Bước cuối: nhắn cho Claude 3–5 câu tiếng Trung tự viết để được sửa.</p>' : ''}
-        <div class="btns"><a class="btn" href="#/">Về Hôm nay</a></div>`;
+        <div class="btns"><a class="btn" href="${FAMILY ? '#/write' : '#/'}">${FAMILY ? 'Về Ngữ pháp' : 'Về Hôm nay'}</a></div>`;
       sum.scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -2662,7 +2662,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.9.0';
+  const APP_VERSION = 'v3.9.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

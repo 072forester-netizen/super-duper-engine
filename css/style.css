@@ -478,9 +478,9 @@ html.no-pinyin .py, html.no-pinyin .py-line { display: none !important; }
 
 /* Chế độ người thân: chỉ 4 thẻ dưới */
 .tabbar .fam-only { display: none; }
-html.fam .tabbar { grid-template-columns: repeat(4, 1fr); }
+html.fam .tabbar { grid-template-columns: repeat(5, 1fr); }
 html.fam .tabbar .fam-only { display: flex; }
-html.fam .tabbar a[data-tab="home"], html.fam .tabbar a[data-tab="write"], html.fam .tabbar a[data-tab="listen"], html.fam .tabbar a[data-tab="progress"] { display: none; }
+html.fam .tabbar a[data-tab="home"], html.fam .tabbar a[data-tab="listen"], html.fam .tabbar a[data-tab="progress"] { display: none; }
 
 /* Báo lỗi: nền + viền màu lỗi nhạt, chữ và ký hiệu giữ màu mực */
 .alert-err, .alert-warn, .alert-info { background: color-mix(in srgb, var(--bad) 10%, var(--surface)); border: 1px solid color-mix(in srgb, var(--bad) 55%, transparent); border-radius: var(--r-m); padding: 8px 12px; margin: 8px 0; color: var(--text); }
