@@ -1,0 +1,1155 @@
+{
+"note": "Ghép bộ thủ: chữ thường gặp TOCFL tách thành 2 bộ phận (Claude soạn). lay: lr trái-phải, tb trên-dưới, out bao ngoài (bộ phận 1 là phần bao).",
+"chars": [
+{
+"hz": "好",
+"py": "hǎo",
+"vi": "tốt",
+"parts": [
+"女",
+"子"
+],
+"lay": "lr"
+},
+{
+"hz": "明",
+"py": "míng",
+"vi": "sáng",
+"parts": [
+"日",
+"月"
+],
+"lay": "lr"
+},
+{
+"hz": "林",
+"py": "lín",
+"vi": "rừng",
+"parts": [
+"木",
+"木"
+],
+"lay": "lr"
+},
+{
+"hz": "休",
+"py": "xiū",
+"vi": "nghỉ",
+"parts": [
+"亻",
+"木"
+],
+"lay": "lr"
+},
+{
+"hz": "你",
+"py": "nǐ",
+"vi": "bạn, anh, chị",
+"parts": [
+"亻",
+"尔"
+],
+"lay": "lr"
+},
+{
+"hz": "他",
+"py": "tā",
+"vi": "anh ấy",
+"parts": [
+"亻",
+"也"
+],
+"lay": "lr"
+},
+{
+"hz": "們",
+"py": "men",
+"vi": "(số nhiều: các, những)",
+"parts": [
+"亻",
+"門"
+],
+"lay": "lr"
+},
+{
+"hz": "住",
+"py": "zhù",
+"vi": "ở, sống",
+"parts": [
+"亻",
+"主"
+],
+"lay": "lr"
+},
+{
+"hz": "作",
+"py": "zuò",
+"vi": "làm",
+"parts": [
+"亻",
+"乍"
+],
+"lay": "lr"
+},
+{
+"hz": "件",
+"py": "jiàn",
+"vi": "cái, kiện (lượng từ)",
+"parts": [
+"亻",
+"牛"
+],
+"lay": "lr"
+},
+{
+"hz": "吃",
+"py": "chī",
+"vi": "ăn",
+"parts": [
+"口",
+"乞"
+],
+"lay": "lr"
+},
+{
+"hz": "喝",
+"py": "hē",
+"vi": "uống",
+"parts": [
+"口",
+"曷"
+],
+"lay": "lr"
+},
+{
+"hz": "唱",
+"py": "chàng",
+"vi": "hát",
+"parts": [
+"口",
+"昌"
+],
+"lay": "lr"
+},
+{
+"hz": "吧",
+"py": "ba",
+"vi": "nhé, đi (trợ từ)",
+"parts": [
+"口",
+"巴"
+],
+"lay": "lr"
+},
+{
+"hz": "嗎",
+"py": "ma",
+"vi": "không? (trợ từ hỏi)",
+"parts": [
+"口",
+"馬"
+],
+"lay": "lr"
+},
+{
+"hz": "吵",
+"py": "chǎo",
+"vi": "ồn ào",
+"parts": [
+"口",
+"少"
+],
+"lay": "lr"
+},
+{
+"hz": "媽",
+"py": "mā",
+"vi": "mẹ",
+"parts": [
+"女",
+"馬"
+],
+"lay": "lr"
+},
+{
+"hz": "姐",
+"py": "jiě",
+"vi": "chị gái",
+"parts": [
+"女",
+"且"
+],
+"lay": "lr"
+},
+{
+"hz": "妹",
+"py": "mèi",
+"vi": "em gái",
+"parts": [
+"女",
+"未"
+],
+"lay": "lr"
+},
+{
+"hz": "她",
+"py": "tā",
+"vi": "cô ấy",
+"parts": [
+"女",
+"也"
+],
+"lay": "lr"
+},
+{
+"hz": "海",
+"py": "hǎi",
+"vi": "biển",
+"parts": [
+"氵",
+"每"
+],
+"lay": "lr"
+},
+{
+"hz": "河",
+"py": "hé",
+"vi": "sông",
+"parts": [
+"氵",
+"可"
+],
+"lay": "lr"
+},
+{
+"hz": "洗",
+"py": "xǐ",
+"vi": "rửa, giặt",
+"parts": [
+"氵",
+"先"
+],
+"lay": "lr"
+},
+{
+"hz": "酒",
+"py": "jiǔ",
+"vi": "rượu",
+"parts": [
+"氵",
+"酉"
+],
+"lay": "lr"
+},
+{
+"hz": "湯",
+"py": "tāng",
+"vi": "canh, súp",
+"parts": [
+"氵",
+"昜"
+],
+"lay": "lr"
+},
+{
+"hz": "打",
+"py": "dǎ",
+"vi": "đánh, gọi (điện)",
+"parts": [
+"扌",
+"丁"
+],
+"lay": "lr"
+},
+{
+"hz": "找",
+"py": "zhǎo",
+"vi": "tìm",
+"parts": [
+"扌",
+"戈"
+],
+"lay": "lr"
+},
+{
+"hz": "把",
+"py": "bǎ",
+"vi": "(giới từ 把), cầm",
+"parts": [
+"扌",
+"巴"
+],
+"lay": "lr"
+},
+{
+"hz": "拍",
+"py": "pāi",
+"vi": "vỗ, chụp (ảnh)",
+"parts": [
+"扌",
+"白"
+],
+"lay": "lr"
+},
+{
+"hz": "說",
+"py": "shuō",
+"vi": "nói",
+"parts": [
+"言",
+"兌"
+],
+"lay": "lr"
+},
+{
+"hz": "話",
+"py": "huà",
+"vi": "lời nói",
+"parts": [
+"言",
+"舌"
+],
+"lay": "lr"
+},
+{
+"hz": "請",
+"py": "qǐng",
+"vi": "mời, xin",
+"parts": [
+"言",
+"青"
+],
+"lay": "lr"
+},
+{
+"hz": "課",
+"py": "kè",
+"vi": "bài học, tiết học",
+"parts": [
+"言",
+"果"
+],
+"lay": "lr"
+},
+{
+"hz": "語",
+"py": "yǔ",
+"vi": "ngôn ngữ",
+"parts": [
+"言",
+"吾"
+],
+"lay": "lr"
+},
+{
+"hz": "認",
+"py": "rèn",
+"vi": "nhận biết",
+"parts": [
+"言",
+"忍"
+],
+"lay": "lr"
+},
+{
+"hz": "晚",
+"py": "wǎn",
+"vi": "tối, muộn",
+"parts": [
+"日",
+"免"
+],
+"lay": "lr"
+},
+{
+"hz": "時",
+"py": "shí",
+"vi": "giờ, lúc",
+"parts": [
+"日",
+"寺"
+],
+"lay": "lr"
+},
+{
+"hz": "晴",
+"py": "qíng",
+"vi": "trời nắng",
+"parts": [
+"日",
+"青"
+],
+"lay": "lr"
+},
+{
+"hz": "飯",
+"py": "fàn",
+"vi": "cơm",
+"parts": [
+"飠",
+"反"
+],
+"lay": "lr"
+},
+{
+"hz": "館",
+"py": "guǎn",
+"vi": "quán, nhà (thư viện, khách sạn)",
+"parts": [
+"飠",
+"官"
+],
+"lay": "lr"
+},
+{
+"hz": "餓",
+"py": "è",
+"vi": "đói",
+"parts": [
+"飠",
+"我"
+],
+"lay": "lr"
+},
+{
+"hz": "給",
+"py": "gěi",
+"vi": "cho, đưa",
+"parts": [
+"糹",
+"合"
+],
+"lay": "lr"
+},
+{
+"hz": "紅",
+"py": "hóng",
+"vi": "đỏ",
+"parts": [
+"糹",
+"工"
+],
+"lay": "lr"
+},
+{
+"hz": "練",
+"py": "liàn",
+"vi": "luyện tập",
+"parts": [
+"糹",
+"柬"
+],
+"lay": "lr"
+},
+{
+"hz": "錢",
+"py": "qián",
+"vi": "tiền",
+"parts": [
+"釒",
+"戔"
+],
+"lay": "lr"
+},
+{
+"hz": "銀",
+"py": "yín",
+"vi": "bạc",
+"parts": [
+"釒",
+"艮"
+],
+"lay": "lr"
+},
+{
+"hz": "鐘",
+"py": "zhōng",
+"vi": "chuông, đồng hồ",
+"parts": [
+"釒",
+"童"
+],
+"lay": "lr"
+},
+{
+"hz": "很",
+"py": "hěn",
+"vi": "rất",
+"parts": [
+"彳",
+"艮"
+],
+"lay": "lr"
+},
+{
+"hz": "狗",
+"py": "gǒu",
+"vi": "chó",
+"parts": [
+"犭",
+"句"
+],
+"lay": "lr"
+},
+{
+"hz": "快",
+"py": "kuài",
+"vi": "nhanh, vui",
+"parts": [
+"忄",
+"夬"
+],
+"lay": "lr"
+},
+{
+"hz": "慢",
+"py": "màn",
+"vi": "chậm",
+"parts": [
+"忄",
+"曼"
+],
+"lay": "lr"
+},
+{
+"hz": "忙",
+"py": "máng",
+"vi": "bận",
+"parts": [
+"忄",
+"亡"
+],
+"lay": "lr"
+},
+{
+"hz": "情",
+"py": "qíng",
+"vi": "tình cảm",
+"parts": [
+"忄",
+"青"
+],
+"lay": "lr"
+},
+{
+"hz": "睡",
+"py": "shuì",
+"vi": "ngủ",
+"parts": [
+"目",
+"垂"
+],
+"lay": "lr"
+},
+{
+"hz": "眼",
+"py": "yǎn",
+"vi": "mắt",
+"parts": [
+"目",
+"艮"
+],
+"lay": "lr"
+},
+{
+"hz": "朋",
+"py": "péng",
+"vi": "bạn bè",
+"parts": [
+"月",
+"月"
+],
+"lay": "lr"
+},
+{
+"hz": "胖",
+"py": "pàng",
+"vi": "mập",
+"parts": [
+"月",
+"半"
+],
+"lay": "lr"
+},
+{
+"hz": "功",
+"py": "gōng",
+"vi": "công, thành tích",
+"parts": [
+"工",
+"力"
+],
+"lay": "lr"
+},
+{
+"hz": "動",
+"py": "dòng",
+"vi": "động, chuyển động",
+"parts": [
+"重",
+"力"
+],
+"lay": "lr"
+},
+{
+"hz": "到",
+"py": "dào",
+"vi": "đến",
+"parts": [
+"至",
+"刂"
+],
+"lay": "lr"
+},
+{
+"hz": "別",
+"py": "bié",
+"vi": "khác, đừng",
+"parts": [
+"另",
+"刂"
+],
+"lay": "lr"
+},
+{
+"hz": "利",
+"py": "lì",
+"vi": "lợi ích",
+"parts": [
+"禾",
+"刂"
+],
+"lay": "lr"
+},
+{
+"hz": "和",
+"py": "hé",
+"vi": "và, với",
+"parts": [
+"禾",
+"口"
+],
+"lay": "lr"
+},
+{
+"hz": "秋",
+"py": "qiū",
+"vi": "mùa thu",
+"parts": [
+"禾",
+"火"
+],
+"lay": "lr"
+},
+{
+"hz": "地",
+"py": "dì",
+"vi": "đất, nơi",
+"parts": [
+"土",
+"也"
+],
+"lay": "lr"
+},
+{
+"hz": "城",
+"py": "chéng",
+"vi": "thành phố",
+"parts": [
+"土",
+"成"
+],
+"lay": "lr"
+},
+{
+"hz": "社",
+"py": "shè",
+"vi": "xã hội, hội",
+"parts": [
+"礻",
+"土"
+],
+"lay": "lr"
+},
+{
+"hz": "福",
+"py": "fú",
+"vi": "phúc",
+"parts": [
+"礻",
+"畐"
+],
+"lay": "lr"
+},
+{
+"hz": "都",
+"py": "dōu",
+"vi": "đều",
+"parts": [
+"者",
+"阝"
+],
+"lay": "lr"
+},
+{
+"hz": "院",
+"py": "yuàn",
+"vi": "viện (bệnh viện, học viện)",
+"parts": [
+"阝",
+"完"
+],
+"lay": "lr"
+},
+{
+"hz": "陽",
+"py": "yáng",
+"vi": "mặt trời",
+"parts": [
+"阝",
+"昜"
+],
+"lay": "lr"
+},
+{
+"hz": "樹",
+"py": "shù",
+"vi": "cây",
+"parts": [
+"木",
+"尌"
+],
+"lay": "lr"
+},
+{
+"hz": "校",
+"py": "xiào",
+"vi": "trường học",
+"parts": [
+"木",
+"交"
+],
+"lay": "lr"
+},
+{
+"hz": "椅",
+"py": "yǐ",
+"vi": "ghế",
+"parts": [
+"木",
+"奇"
+],
+"lay": "lr"
+},
+{
+"hz": "樓",
+"py": "lóu",
+"vi": "lầu, tầng",
+"parts": [
+"木",
+"婁"
+],
+"lay": "lr"
+},
+{
+"hz": "燈",
+"py": "dēng",
+"vi": "đèn",
+"parts": [
+"火",
+"登"
+],
+"lay": "lr"
+},
+{
+"hz": "點",
+"py": "diǎn",
+"vi": "điểm, giờ",
+"parts": [
+"黑",
+"占"
+],
+"lay": "lr"
+},
+{
+"hz": "跑",
+"py": "pǎo",
+"vi": "chạy",
+"parts": [
+"足",
+"包"
+],
+"lay": "lr"
+},
+{
+"hz": "路",
+"py": "lù",
+"vi": "đường",
+"parts": [
+"足",
+"各"
+],
+"lay": "lr"
+},
+{
+"hz": "跳",
+"py": "tiào",
+"vi": "nhảy",
+"parts": [
+"足",
+"兆"
+],
+"lay": "lr"
+},
+{
+"hz": "騎",
+"py": "qí",
+"vi": "cưỡi, đạp (xe)",
+"parts": [
+"馬",
+"奇"
+],
+"lay": "lr"
+},
+{
+"hz": "鮮",
+"py": "xiān",
+"vi": "tươi",
+"parts": [
+"魚",
+"羊"
+],
+"lay": "lr"
+},
+{
+"hz": "想",
+"py": "xiǎng",
+"vi": "nghĩ, muốn",
+"parts": [
+"相",
+"心"
+],
+"lay": "tb"
+},
+{
+"hz": "思",
+"py": "sī",
+"vi": "suy nghĩ",
+"parts": [
+"田",
+"心"
+],
+"lay": "tb"
+},
+{
+"hz": "忘",
+"py": "wàng",
+"vi": "quên",
+"parts": [
+"亡",
+"心"
+],
+"lay": "tb"
+},
+{
+"hz": "您",
+"py": "nín",
+"vi": "ngài (lịch sự)",
+"parts": [
+"你",
+"心"
+],
+"lay": "tb"
+},
+{
+"hz": "字",
+"py": "zì",
+"vi": "chữ",
+"parts": [
+"宀",
+"子"
+],
+"lay": "tb"
+},
+{
+"hz": "安",
+"py": "ān",
+"vi": "yên ổn",
+"parts": [
+"宀",
+"女"
+],
+"lay": "tb"
+},
+{
+"hz": "家",
+"py": "jiā",
+"vi": "nhà",
+"parts": [
+"宀",
+"豕"
+],
+"lay": "tb"
+},
+{
+"hz": "室",
+"py": "shì",
+"vi": "phòng",
+"parts": [
+"宀",
+"至"
+],
+"lay": "tb"
+},
+{
+"hz": "花",
+"py": "huā",
+"vi": "hoa; tiêu (tiền)",
+"parts": [
+"艹",
+"化"
+],
+"lay": "tb"
+},
+{
+"hz": "草",
+"py": "cǎo",
+"vi": "cỏ",
+"parts": [
+"艹",
+"早"
+],
+"lay": "tb"
+},
+{
+"hz": "菜",
+"py": "cài",
+"vi": "rau, món ăn",
+"parts": [
+"艹",
+"采"
+],
+"lay": "tb"
+},
+{
+"hz": "男",
+"py": "nán",
+"vi": "nam",
+"parts": [
+"田",
+"力"
+],
+"lay": "tb"
+},
+{
+"hz": "早",
+"py": "zǎo",
+"vi": "sớm, buổi sáng",
+"parts": [
+"日",
+"十"
+],
+"lay": "tb"
+},
+{
+"hz": "星",
+"py": "xīng",
+"vi": "sao",
+"parts": [
+"日",
+"生"
+],
+"lay": "tb"
+},
+{
+"hz": "雪",
+"py": "xuě",
+"vi": "tuyết",
+"parts": [
+"雨",
+"彐"
+],
+"lay": "tb"
+},
+{
+"hz": "電",
+"py": "diàn",
+"vi": "điện",
+"parts": [
+"雨",
+"电"
+],
+"lay": "tb"
+},
+{
+"hz": "雲",
+"py": "yún",
+"vi": "mây",
+"parts": [
+"雨",
+"云"
+],
+"lay": "tb"
+},
+{
+"hz": "筆",
+"py": "bǐ",
+"vi": "bút",
+"parts": [
+"竹",
+"聿"
+],
+"lay": "tb"
+},
+{
+"hz": "等",
+"py": "děng",
+"vi": "đợi",
+"parts": [
+"竹",
+"寺"
+],
+"lay": "tb"
+},
+{
+"hz": "答",
+"py": "dá",
+"vi": "trả lời",
+"parts": [
+"竹",
+"合"
+],
+"lay": "tb"
+},
+{
+"hz": "笑",
+"py": "xiào",
+"vi": "cười",
+"parts": [
+"竹",
+"夭"
+],
+"lay": "tb"
+},
+{
+"hz": "間",
+"py": "jiān",
+"vi": "giữa, gian",
+"parts": [
+"門",
+"日"
+],
+"lay": "out"
+},
+{
+"hz": "問",
+"py": "wèn",
+"vi": "hỏi",
+"parts": [
+"門",
+"口"
+],
+"lay": "out"
+},
+{
+"hz": "聞",
+"py": "wén",
+"vi": "ngửi, nghe",
+"parts": [
+"門",
+"耳"
+],
+"lay": "out"
+},
+{
+"hz": "國",
+"py": "guó",
+"vi": "nước, quốc gia",
+"parts": [
+"囗",
+"或"
+],
+"lay": "out"
+},
+{
+"hz": "回",
+"py": "huí",
+"vi": "về, trở lại",
+"parts": [
+"囗",
+"口"
+],
+"lay": "out"
+},
+{
+"hz": "園",
+"py": "yuán",
+"vi": "vườn",
+"parts": [
+"囗",
+"袁"
+],
+"lay": "out"
+},
+{
+"hz": "這",
+"py": "zhè",
+"vi": "này, đây",
+"parts": [
+"辶",
+"言"
+],
+"lay": "out"
+},
+{
+"hz": "遠",
+"py": "yuǎn",
+"vi": "xa",
+"parts": [
+"辶",
+"袁"
+],
+"lay": "out"
+},
+{
+"hz": "近",
+"py": "jìn",
+"vi": "gần",
+"parts": [
+"辶",
+"斤"
+],
+"lay": "out"
+},
+{
+"hz": "道",
+"py": "dào",
+"vi": "đường; nói",
+"parts": [
+"辶",
+"首"
+],
+"lay": "out"
+},
+{
+"hz": "病",
+"py": "bìng",
+"vi": "bệnh",
+"parts": [
+"疒",
+"丙"
+],
+"lay": "out"
+},
+{
+"hz": "痛",
+"py": "tòng",
+"vi": "đau",
+"parts": [
+"疒",
+"甬"
+],
+"lay": "out"
+}
+]
+}
