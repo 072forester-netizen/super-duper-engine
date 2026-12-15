@@ -779,7 +779,19 @@
     return { leave, enter, tabClick, start };
   })();
   // dòng phụ dưới tiêu đề tối đa 1 câu; phần còn lại vào mục "Cách dùng" bấm mới mở
+  // v3.6.0 tiêu đề trang chữ Hán (khớp chữ trên thanh tab, để mỗi ngày đọc thêm vài chữ)
+  const PAGE_ZH = { 'Ôn tập': '複習', 'Từ vựng': '詞彙', 'Ngữ pháp': '語法', 'Luyện nghe': '聽力', 'Cài đặt': '設定', 'Tiến độ': '進度',
+    'Giáo trình 當代中文課程': '課本', 'Kho từ TOCFL': '詞庫', 'Kho từ chính thức TOCFL': '詞庫', 'Luyện liên từ': '連接詞', 'Tra từ · phân tích câu': '查詞',
+    'Đọc hiểu kiểu TOCFL': '閱讀', 'Luyện nói theo': '口說', 'Thi thử TOCFL thích ứng': '模擬考', 'Kết quả thi thử': '成績' };
+  function pageTitle() {
+    const h = $(':scope > h1', app); if (!h || h.classList.contains('pt') || h.classList.contains('zh')) return;
+    const t = h.textContent.trim();
+    const home = /^#?\/?$/.test(location.hash.replace(/\?.*$/, ''));
+    const zh = home ? '今日' : PAGE_ZH[t]; if (!zh) return;
+    h.className = 'pt'; h.innerHTML = `<span class="pt-zh">${zh}</span><span class="pt-vi">${esc(t)}</span>`;
+  }
   function tidyPage() {
+    pageTitle();
     $$(':scope > p.sub', app).forEach((p) => {
       if (p.textContent.length < 110) return;
       const nodes = Array.from(p.childNodes);
@@ -1379,7 +1391,7 @@
     let graded = false;
     app.innerHTML = `
       <a class="back" href="#/write">${ic('back')}<span>Ngữ pháp</span></a>
-      <h1>${esc(set.id)} · ${esc(set.title_vi)}</h1>
+      <h1>${esc(set.title_vi)}</h1>
       <p class="sub">${esc(set.why_vi)}</p>
       ${DATA.gpById[set.grammar_id] ? `<div class="card"><div class="zh sz-s">${esc(DATA.gpById[set.grammar_id].pattern)}</div><div class="note">${esc(DATA.gpById[set.grammar_id].explain_vi)}</div></div>` : ''}
       ${set.items.map((it, i) => `
@@ -2294,7 +2306,7 @@
         const qq = sc.questions[exam.qi];
         app.innerHTML = `
           <a class="back" href="#/listen/${esc(sc.id)}">${ic('back')}<span>Thoát chế độ thi</span></a>
-          <h1>${esc(sc.id)} · Thi thật</h1>
+          <h1>${esc(sc.title_vi)} · Thi thật</h1>
           ${exam.phase === 'listen'
             ? `<div class="empty"><div class="big">${ic('head')}</div><p>Đang phát bài nghe (chỉ một lần)…</p><p class="note">Câu hỏi sẽ hiện ra khi bài nghe kết thúc, mỗi câu ${EXAM_SECONDS} giây.</p>
                <div class="btns jc"><button class="btn small" id="b-skipaudio">Bỏ qua, vào câu hỏi</button></div></div>`
@@ -2308,7 +2320,7 @@
       }
       app.innerHTML = `
         <a class="back" href="#/listen">${ic('back')}<span>Luyện nghe</span></a>
-        <h1>${esc(sc.id)} · ${esc(sc.title_vi)}</h1>
+        <h1>${esc(sc.title_vi)}</h1>
         <div class="row space wrap">
           <div class="seg" role="group" aria-label="Chế độ">
             <button data-m="1" class="${mode === '1' ? 'on' : ''}">1 · Chỉ nghe</button>
@@ -2564,7 +2576,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.5.0';
+  const APP_VERSION = 'v3.6.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;

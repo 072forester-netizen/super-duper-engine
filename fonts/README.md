@@ -1,0 +1,4 @@
+# Phông chữ (SIL Open Font License 1.1)
+- Be Vietnam Pro (Lâm Bảo, Tony Le, ViệtAnh Nguyễn): giao diện + tiếng Việt + pinyin. Thu gọn còn chữ Latin, tiếng Việt, dấu pinyin.
+- Noto Serif TC (Google / Adobe): chữ Hán. Thu gọn còn ~5.400 chữ dùng trong nội dung web và giáo trình; chữ ngoài danh sách dùng phông của máy.
+Cả hai đều theo giấy phép OFL 1.1: https://openfontlicense.org

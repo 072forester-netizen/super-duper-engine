@@ -670,3 +670,34 @@ details[open] > summary .gp-x { transform: rotate(-135deg); margin-bottom: -4px;
 /* thanh trên và thanh tab là khung cố định: không phóng theo nút Aa để không xuống dòng */
 .tabbar a { font-size: 12px; }
 .top-actions .chip { font-size: 16px; }
+
+/* =====================================================================
+   v3.6.0 — "Mực & Giấy": phông chữ, màu theo vai trò, tiêu đề trang chữ Hán
+   Mỗi màu một nghĩa: --accent đỏ son = nút chính, đang chọn · --ok xanh ngọc = đúng, xong
+   · --warn hổ phách = cảnh báo · --bad đỏ gạch = sai, lỗi · --info xanh mực = đường link
+   ===================================================================== */
+:root {
+  --ui: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --zh: "Noto Serif TC W", "Noto Serif TC", "PingFang TC", "Microsoft JhengHei", serif;
+  --fs-hz: 2.125rem;
+  --bg: #f5f0e6; --surface: #fffdf8; --surface-2: #efe8da; --text: #211c17; --muted: #6c6357; --line: #ddd3c1;
+  --accent: #b8322a; --accent-soft: #f5dcd6; --ok: #1d7563; --ok-soft: #d6ece5; --warn: #9a5c00; --warn-soft: #f6e5c4;
+  --bad: #8e3a1c; --bad-soft: #f3dcd1; --info: #2b4f7c; --info-soft: #dce5f1;
+  --t1: #1b5fbf; --t2: #1b8546; --t3: #c26600; --t4: #c42b28; --t5: #8a847a;
+}
+html[data-theme="dark"] {
+  --bg: #15171b; --surface: #1e2126; --surface-2: #292d34; --text: #ece7dd; --muted: #a49e92; --line: #363a42;
+  --accent: #ee7b64; --accent-soft: #3e2521; --ok: #5ec3a7; --ok-soft: #16332c; --warn: #e7b45c; --warn-soft: #3a301b;
+  --bad: #e58d6c; --bad-soft: #3b2219; --info: #92b8e8; --info-soft: #1c2a3c;
+}
+body { font-family: var(--ui); font-feature-settings: "kern"; }
+.zh, .line-zh, .prompt, .opt, .flash .big { font-family: var(--zh); font-weight: 500; }
+.py, .py-line { font-family: var(--ui); font-weight: 400; }
+a { color: var(--info); text-underline-offset: 2px; }
+.btn { font-weight: 600; }
+:focus-visible { outline: 2px solid var(--info); outline-offset: 2px; }
+/* tiêu đề trang: chữ Hán lớn + gạch son + tên tiếng Việt nhỏ viết hoa */
+h1.pt { display: flex; flex-direction: column; margin: var(--s-1) 0 var(--s-3); }
+h1.pt .pt-zh { font-family: var(--zh); font-weight: 700; font-size: var(--fs-hz); line-height: 1.15; letter-spacing: .06em; }
+h1.pt .pt-zh::after { content: ""; display: block; width: 28px; height: 3px; border-radius: 2px; background: var(--accent); margin: var(--s-2) 0 var(--s-1); }
+h1.pt .pt-vi { font-size: var(--fs-4); font-weight: 600; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
