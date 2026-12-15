@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "types": {
     "fill": "Điền vào chỗ trống ___",
     "fix": "Sửa câu sai",
@@ -1018,6 +1018,3014 @@
           "alt": [
             "你喝過珍奶嗎？",
             "你有沒有喝過珍珠奶茶？"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w26",
+      "grammar_id": "g26",
+      "title_vi": "是: câu \"A là B\"",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w26-1",
+          "type": "fix",
+          "prompt": "我今天是很忙。",
+          "answer": "我今天很忙。",
+          "answer_pinyin": "Wǒ jīntiān hěn máng.",
+          "explain_vi": "Tính từ (忙) làm vị ngữ thì bỏ 是, dùng 很."
+        },
+        {
+          "id": "w26-2",
+          "type": "fill",
+          "prompt": "她___台灣人，她是韓國人。",
+          "answer": "不是",
+          "answer_pinyin": "Tā bú shì Táiwānrén, tā shì Hánguórén.",
+          "explain_vi": "Phủ định của 是 luôn là 不是, không dùng 沒是."
+        },
+        {
+          "id": "w26-3",
+          "type": "translate",
+          "prompt": "Đây không phải sách của tôi.",
+          "answer": "這不是我的書。",
+          "answer_pinyin": "Zhè bú shì wǒ de shū.",
+          "explain_vi": "這 + 不是 + 我的書."
+        }
+      ]
+    },
+    {
+      "id": "w27",
+      "grammar_id": "g27",
+      "title_vi": "嗎: câu hỏi có/không",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w27-1",
+          "type": "fill",
+          "prompt": "你明天有空___？",
+          "answer": "嗎",
+          "answer_pinyin": "Nǐ míngtiān yǒu kòng ma?",
+          "explain_vi": "Câu hỏi có/không: thêm 嗎 ở cuối."
+        },
+        {
+          "id": "w27-2",
+          "type": "fix",
+          "prompt": "你叫什麼名字嗎？",
+          "answer": "你叫什麼名字？",
+          "answer_pinyin": "Nǐ jiào shénme míngzi?",
+          "explain_vi": "Đã có 什麼 thì bỏ 嗎."
+        },
+        {
+          "id": "w27-3",
+          "type": "translate",
+          "prompt": "Bạn biết nói tiếng Trung không?",
+          "answer": "你會說中文嗎？",
+          "answer_pinyin": "Nǐ huì shuō Zhōngwén ma?",
+          "explain_vi": "Câu kể 你會說中文 + 嗎."
+        }
+      ]
+    },
+    {
+      "id": "w28",
+      "grammar_id": "g28",
+      "title_vi": "V不V: câu hỏi chính phản",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w28-1",
+          "type": "fix",
+          "prompt": "你去不去學校嗎？",
+          "answer": "你去不去學校？",
+          "answer_pinyin": "Nǐ qù bú qù xuéxiào?",
+          "explain_vi": "Dạng 去不去 đã là câu hỏi, bỏ 嗎."
+        },
+        {
+          "id": "w28-2",
+          "type": "fill",
+          "prompt": "你有___有時間？",
+          "answer": "沒",
+          "answer_pinyin": "Nǐ yǒu méi yǒu shíjiān?",
+          "explain_vi": "有 phủ định bằng 沒 nên hỏi là 有沒有."
+        },
+        {
+          "id": "w28-3",
+          "type": "translate",
+          "prompt": "Món này có ngon không? (dùng V不V)",
+          "answer": "這個菜好不好吃？",
+          "answer_pinyin": "Zhège cài hǎo bù hǎochī?",
+          "explain_vi": "Tính từ hai chữ có thể lặp chữ đầu: 好不好吃."
+        }
+      ]
+    },
+    {
+      "id": "w29",
+      "grammar_id": "g29",
+      "title_vi": "Từ để hỏi: 什麼, 誰, 哪裡, 幾, 多少",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w29-1",
+          "type": "fill",
+          "prompt": "你家有___個人？",
+          "answer": "幾",
+          "answer_pinyin": "Nǐ jiā yǒu jǐ ge rén?",
+          "explain_vi": "Số người trong nhà là số nhỏ, dùng 幾 + 個."
+        },
+        {
+          "id": "w29-2",
+          "type": "fix",
+          "prompt": "誰你喜歡？",
+          "answer": "你喜歡誰？",
+          "answer_pinyin": "Nǐ xǐhuān shéi?",
+          "explain_vi": "Người được thích là tân ngữ nên 誰 đứng sau 喜歡."
+        },
+        {
+          "id": "w29-3",
+          "type": "translate",
+          "prompt": "Bạn muốn ăn gì?",
+          "answer": "你想吃什麼？",
+          "answer_pinyin": "Nǐ xiǎng chī shénme?",
+          "explain_vi": "什麼 đứng ở vị trí tân ngữ, sau 吃."
+        }
+      ]
+    },
+    {
+      "id": "w30",
+      "grammar_id": "g30",
+      "title_vi": "呢: hỏi lại \"còn… thì sao?\"",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w30-1",
+          "type": "fill",
+          "prompt": "我喜歡喝茶，你___？",
+          "answer": "呢",
+          "answer_pinyin": "Wǒ xǐhuān hē chá, nǐ ne?",
+          "explain_vi": "Hỏi lại \"còn bạn\" dùng 呢."
+        },
+        {
+          "id": "w30-2",
+          "type": "fix",
+          "prompt": "我很好，你嗎？",
+          "answer": "我很好，你呢？",
+          "answer_pinyin": "Wǒ hěn hǎo, nǐ ne?",
+          "explain_vi": "Chỉ có danh từ/đại từ thì dùng 呢, không dùng 嗎."
+        },
+        {
+          "id": "w30-3",
+          "type": "translate",
+          "prompt": "Tôi đi tàu điện, còn anh ấy?",
+          "answer": "我坐捷運，他呢？",
+          "answer_pinyin": "Wǒ zuò jiéyùn, tā ne?",
+          "explain_vi": "Câu kể + 他呢."
+        }
+      ]
+    },
+    {
+      "id": "w31",
+      "grammar_id": "g31",
+      "title_vi": "有: có, sở hữu và tồn tại",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w31-1",
+          "type": "fix",
+          "prompt": "我不有時間。",
+          "answer": "我沒有時間。",
+          "answer_pinyin": "Wǒ méi yǒu shíjiān.",
+          "explain_vi": "有 phủ định bằng 沒."
+        },
+        {
+          "id": "w31-2",
+          "type": "fill",
+          "prompt": "學校旁邊___一家咖啡店。",
+          "answer": "有",
+          "answer_pinyin": "Xuéxiào pángbiān yǒu yì jiā kāfēidiàn.",
+          "explain_vi": "Nơi chốn + 有 + vật: \"bên cạnh trường có…\"."
+        },
+        {
+          "id": "w31-3",
+          "type": "translate",
+          "prompt": "Trong phòng có hai người.",
+          "answer": "房間裡有兩個人。",
+          "answer_pinyin": "Fángjiān lǐ yǒu liǎng ge rén.",
+          "explain_vi": "Nơi chốn (房間裡) đứng đầu, rồi 有."
+        }
+      ]
+    },
+    {
+      "id": "w32",
+      "grammar_id": "g32",
+      "title_vi": "在: ở đâu, làm gì ở đâu",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w32-1",
+          "type": "fix",
+          "prompt": "我吃飯在餐廳。",
+          "answer": "我在餐廳吃飯。",
+          "answer_pinyin": "Wǒ zài cāntīng chīfàn.",
+          "explain_vi": "在 + nơi chốn đứng trước động từ."
+        },
+        {
+          "id": "w32-2",
+          "type": "fill",
+          "prompt": "他___圖書館看書。",
+          "answer": "在",
+          "answer_pinyin": "Tā zài túshūguǎn kàn shū.",
+          "explain_vi": "Làm việc ở đâu: 在 + nơi + V."
+        },
+        {
+          "id": "w32-3",
+          "type": "translate",
+          "prompt": "Bạn làm việc ở đâu?",
+          "answer": "你在哪裡工作？",
+          "answer_pinyin": "Nǐ zài nǎlǐ gōngzuò?",
+          "explain_vi": "在哪裡 đứng trước 工作."
+        }
+      ]
+    },
+    {
+      "id": "w33",
+      "grammar_id": "g33",
+      "title_vi": "也 và 都: vị trí trong câu",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w33-1",
+          "type": "fix",
+          "prompt": "也我想去。",
+          "answer": "我也想去。",
+          "answer_pinyin": "Wǒ yě xiǎng qù.",
+          "explain_vi": "也 đứng sau chủ ngữ."
+        },
+        {
+          "id": "w33-2",
+          "type": "fill",
+          "prompt": "他們___是我的朋友。",
+          "answer": "都",
+          "answer_pinyin": "Tāmen dōu shì wǒ de péngyǒu.",
+          "explain_vi": "Họ \"đều\" là bạn tôi: 都 trước 是."
+        },
+        {
+          "id": "w33-3",
+          "type": "translate",
+          "prompt": "Chúng tôi cũng đều là người Việt.",
+          "answer": "我們也都是越南人。",
+          "answer_pinyin": "Wǒmen yě dōu shì Yuènánrén.",
+          "explain_vi": "Thứ tự 也 → 都 → động từ."
+        }
+      ]
+    },
+    {
+      "id": "w34",
+      "grammar_id": "g34",
+      "title_vi": "Câu vị ngữ tính từ: 很 + tính từ",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w34-1",
+          "type": "fix",
+          "prompt": "他的房間是很大。",
+          "answer": "他的房間很大。",
+          "answer_pinyin": "Tā de fángjiān hěn dà.",
+          "explain_vi": "Bỏ 是 trước tính từ."
+        },
+        {
+          "id": "w34-2",
+          "type": "fill",
+          "prompt": "台北的冬天___冷。",
+          "answer": "很",
+          "answer_pinyin": "Táiběi de dōngtiān hěn lěng.",
+          "explain_vi": "Câu tính từ khẳng định thêm 很."
+        },
+        {
+          "id": "w34-3",
+          "type": "translate",
+          "prompt": "Bài tập hôm nay không khó.",
+          "answer": "今天的功課不難。",
+          "answer_pinyin": "Jīntiān de gōngkè bù nán.",
+          "explain_vi": "Phủ định tính từ: 不 + tính từ, không 很."
+        }
+      ]
+    },
+    {
+      "id": "w35",
+      "grammar_id": "g35",
+      "title_vi": "想 và 要: muốn",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w35-1",
+          "type": "fill",
+          "prompt": "今天很累，我不___出去。",
+          "answer": "想",
+          "answer_pinyin": "Jīntiān hěn lèi, wǒ bù xiǎng chūqù.",
+          "explain_vi": "\"Không muốn\" dùng 不想."
+        },
+        {
+          "id": "w35-2",
+          "type": "fix",
+          "prompt": "你不要喝什麼？",
+          "answer": "你想喝什麼？",
+          "answer_pinyin": "Nǐ xiǎng hē shénme?",
+          "explain_vi": "Hỏi \"muốn uống gì\" dùng 想 hoặc 要, không dùng 不要 (= đừng)."
+        },
+        {
+          "id": "w35-3",
+          "type": "translate",
+          "prompt": "Đừng nói nữa.",
+          "answer": "不要說了。",
+          "answer_pinyin": "Bú yào shuō le.",
+          "explain_vi": "不要 + V = đừng làm."
+        }
+      ]
+    },
+    {
+      "id": "w36",
+      "grammar_id": "g36",
+      "title_vi": "會, 能, 可以: có thể",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w36-1",
+          "type": "fill",
+          "prompt": "他___開車，他學過。",
+          "answer": "會",
+          "answer_pinyin": "Tā huì kāichē, tā xué guò.",
+          "explain_vi": "Kỹ năng học được dùng 會."
+        },
+        {
+          "id": "w36-2",
+          "type": "fill",
+          "prompt": "我發燒了，今天不___去上課。",
+          "answer": "能",
+          "answer_pinyin": "Wǒ fāshāo le, jīntiān bù néng qù shàngkè.",
+          "explain_vi": "Không đủ điều kiện (bị sốt) dùng 不能."
+        },
+        {
+          "id": "w36-3",
+          "type": "translate",
+          "prompt": "Tôi có thể ngồi đây không?",
+          "answer": "我可以坐這裡嗎？",
+          "answer_pinyin": "Wǒ kěyǐ zuò zhèlǐ ma?",
+          "explain_vi": "Xin phép: 可以…嗎."
+        }
+      ]
+    },
+    {
+      "id": "w37",
+      "grammar_id": "g37",
+      "title_vi": "吧: rủ rê, đoán chừng",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w37-1",
+          "type": "fill",
+          "prompt": "太晚了，我們回家___。",
+          "answer": "吧",
+          "answer_pinyin": "Tài wǎn le, wǒmen huíjiā ba.",
+          "explain_vi": "Rủ \"về nhà thôi\" dùng 吧."
+        },
+        {
+          "id": "w37-2",
+          "type": "fill",
+          "prompt": "他沒來，他生病了___？",
+          "answer": "吧",
+          "answer_pinyin": "Tā méi lái, tā shēngbìng le ba?",
+          "explain_vi": "Đoán và hỏi lại: 吧."
+        },
+        {
+          "id": "w37-3",
+          "type": "translate",
+          "prompt": "Mình nghỉ một chút đi.",
+          "answer": "我們休息一下吧。",
+          "answer_pinyin": "Wǒmen xiūxí yíxià ba.",
+          "explain_vi": "Câu rủ + 吧."
+        }
+      ]
+    },
+    {
+      "id": "w38",
+      "grammar_id": "g38",
+      "title_vi": "太…了: quá…",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w38-1",
+          "type": "fill",
+          "prompt": "你做的菜太好吃___！",
+          "answer": "了",
+          "answer_pinyin": "Nǐ zuò de cài tài hǎochī le!",
+          "explain_vi": "太…了 đi thành cặp."
+        },
+        {
+          "id": "w38-2",
+          "type": "fix",
+          "prompt": "這個問題不太難了。",
+          "answer": "這個問題不太難。",
+          "answer_pinyin": "Zhège wèntí bú tài nán.",
+          "explain_vi": "不太 + tính từ không có 了."
+        },
+        {
+          "id": "w38-3",
+          "type": "translate",
+          "prompt": "Đường đông quá!",
+          "answer": "路上人太多了！",
+          "answer_pinyin": "Lù shàng rén tài duō le!",
+          "explain_vi": "太多了 = đông/nhiều quá."
+        }
+      ]
+    },
+    {
+      "id": "w39",
+      "grammar_id": "g39",
+      "title_vi": "在/正在: đang làm",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w39-1",
+          "type": "fill",
+          "prompt": "別說話，老師___上課。",
+          "answer": "在",
+          "answer_pinyin": "Bié shuōhuà, lǎoshī zài shàngkè.",
+          "explain_vi": "Đang làm: 在 + V."
+        },
+        {
+          "id": "w39-2",
+          "type": "fix",
+          "prompt": "他吃飯在。",
+          "answer": "他在吃飯。",
+          "answer_pinyin": "Tā zài chīfàn.",
+          "explain_vi": "在 đứng trước động từ."
+        },
+        {
+          "id": "w39-3",
+          "type": "translate",
+          "prompt": "Lúc đó tôi đang ngủ.",
+          "answer": "那時候我正在睡覺。",
+          "answer_pinyin": "Nà shíhòu wǒ zhèngzài shuìjiào.",
+          "explain_vi": "Thời gian + 正在 + V."
+        }
+      ]
+    },
+    {
+      "id": "w40",
+      "grammar_id": "g40",
+      "title_vi": "Ngày giờ: từ lớn đến nhỏ",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w40-1",
+          "type": "fix",
+          "prompt": "我三點下午上課。",
+          "answer": "我下午三點上課。",
+          "answer_pinyin": "Wǒ xiàwǔ sān diǎn shàngkè.",
+          "explain_vi": "Buổi (下午) trước giờ (三點)."
+        },
+        {
+          "id": "w40-2",
+          "type": "fix",
+          "prompt": "我們見面十號五月。",
+          "answer": "我們五月十號見面。",
+          "answer_pinyin": "Wǒmen wǔyuè shí hào jiànmiàn.",
+          "explain_vi": "Tháng trước ngày, cả cụm trước động từ."
+        },
+        {
+          "id": "w40-3",
+          "type": "translate",
+          "prompt": "Sáng mai 8 giờ tôi đi làm.",
+          "answer": "我明天早上八點去上班。",
+          "answer_pinyin": "Wǒ míngtiān zǎoshàng bā diǎn qù shàngbān.",
+          "explain_vi": "Ngày → buổi → giờ → động từ."
+        }
+      ]
+    },
+    {
+      "id": "w41",
+      "grammar_id": "g41",
+      "title_vi": "這/那/哪 + lượng từ",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w41-1",
+          "type": "fix",
+          "prompt": "我要買這書。",
+          "answer": "我要買這本書。",
+          "answer_pinyin": "Wǒ yào mǎi zhè běn shū.",
+          "explain_vi": "這 + lượng từ 本 + 書."
+        },
+        {
+          "id": "w41-2",
+          "type": "fill",
+          "prompt": "___些東西都是你的嗎？",
+          "answer": "這",
+          "answer_pinyin": "Zhèxiē dōngxī dōu shì nǐ de ma?",
+          "explain_vi": "Số nhiều: 這些."
+        },
+        {
+          "id": "w41-3",
+          "type": "translate",
+          "prompt": "Hai quyển sách này rất hay.",
+          "answer": "這兩本書很好看。",
+          "answer_pinyin": "Zhè liǎng běn shū hěn hǎokàn.",
+          "explain_vi": "這 + số + lượng từ + danh từ."
+        }
+      ]
+    },
+    {
+      "id": "w42",
+      "grammar_id": "g42",
+      "title_vi": "V一下 và lặp động từ: làm thử, làm một chút",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w42-1",
+          "type": "fill",
+          "prompt": "這個字怎麼念？我查___。",
+          "answer": "一下",
+          "answer_pinyin": "Zhège zì zěnme niàn? Wǒ chá yíxià.",
+          "explain_vi": "Tra \"một chút\": V + 一下."
+        },
+        {
+          "id": "w42-2",
+          "type": "fix",
+          "prompt": "我們休休息息吧。",
+          "answer": "我們休息休息吧。",
+          "answer_pinyin": "Wǒmen xiūxí xiūxí ba.",
+          "explain_vi": "Động từ hai chữ lặp kiểu ABAB."
+        },
+        {
+          "id": "w42-3",
+          "type": "translate",
+          "prompt": "Cho tôi xem thử.",
+          "answer": "讓我看看。",
+          "answer_pinyin": "Ràng wǒ kàn kàn.",
+          "explain_vi": "Lặp động từ 看看 = xem thử."
+        }
+      ]
+    },
+    {
+      "id": "w43",
+      "grammar_id": "g43",
+      "title_vi": "給: cho ai, làm gì cho ai",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w43-1",
+          "type": "fix",
+          "prompt": "我寫信給她每個月。",
+          "answer": "我每個月給她寫信。",
+          "answer_pinyin": "Wǒ měi ge yuè gěi tā xiě xìn.",
+          "explain_vi": "Thời gian trước, rồi 給 + người + V."
+        },
+        {
+          "id": "w43-2",
+          "type": "fill",
+          "prompt": "我想___朋友買一個禮物。",
+          "answer": "給",
+          "answer_pinyin": "Wǒ xiǎng gěi péngyǒu mǎi yí ge lǐwù.",
+          "explain_vi": "Mua cho bạn: 給 + 朋友 + 買."
+        },
+        {
+          "id": "w43-3",
+          "type": "translate",
+          "prompt": "Mẹ nấu cơm cho tôi.",
+          "answer": "媽媽給我做飯。",
+          "answer_pinyin": "Māma gěi wǒ zuò fàn.",
+          "explain_vi": "給我 đứng trước 做飯."
+        }
+      ]
+    },
+    {
+      "id": "w44",
+      "grammar_id": "g44",
+      "title_vi": "跟…一起: cùng với ai",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w44-1",
+          "type": "fix",
+          "prompt": "我去看電影跟朋友。",
+          "answer": "我跟朋友一起去看電影。",
+          "answer_pinyin": "Wǒ gēn péngyǒu yìqǐ qù kàn diànyǐng.",
+          "explain_vi": "跟 + người + 一起 đứng trước động từ."
+        },
+        {
+          "id": "w44-2",
+          "type": "fill",
+          "prompt": "週末我___家人一起去爬山。",
+          "answer": "跟",
+          "answer_pinyin": "Zhōumò wǒ gēn jiārén yìqǐ qù páshān.",
+          "explain_vi": "跟 + người + 一起."
+        },
+        {
+          "id": "w44-3",
+          "type": "translate",
+          "prompt": "Tôi sống cùng bố mẹ.",
+          "answer": "我跟爸媽一起住。",
+          "answer_pinyin": "Wǒ gēn bàmā yìqǐ zhù.",
+          "explain_vi": "跟爸媽一起 + 住."
+        }
+      ]
+    },
+    {
+      "id": "w45",
+      "grammar_id": "g45",
+      "title_vi": "Câu liên động: đi đâu làm gì",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w45-1",
+          "type": "fix",
+          "prompt": "我去上學坐公車。",
+          "answer": "我坐公車去上學。",
+          "answer_pinyin": "Wǒ zuò gōngchē qù shàngxué.",
+          "explain_vi": "Phương tiện (坐公車) trước 去."
+        },
+        {
+          "id": "w45-2",
+          "type": "fill",
+          "prompt": "週末我要___台中看朋友。",
+          "answer": "去",
+          "answer_pinyin": "Zhōumò wǒ yào qù Táizhōng kàn péngyǒu.",
+          "explain_vi": "去 + nơi + V."
+        },
+        {
+          "id": "w45-3",
+          "type": "translate",
+          "prompt": "Tôi đến Đài Loan học tiếng Trung.",
+          "answer": "我來台灣學中文。",
+          "answer_pinyin": "Wǒ lái Táiwān xué Zhōngwén.",
+          "explain_vi": "來 + nơi + V."
+        }
+      ]
+    },
+    {
+      "id": "w46",
+      "grammar_id": "g46",
+      "title_vi": "不 và 沒: hai cách phủ định",
+      "why_vi": "Luyện điểm ngữ pháp cấp A1.",
+      "items": [
+        {
+          "id": "w46-1",
+          "type": "fix",
+          "prompt": "他昨天不來。",
+          "answer": "他昨天沒來。",
+          "answer_pinyin": "Tā zuótiān méi lái.",
+          "explain_vi": "Việc đã qua (昨天) phủ định bằng 沒."
+        },
+        {
+          "id": "w46-2",
+          "type": "fix",
+          "prompt": "我還沒吃飯了。",
+          "answer": "我還沒吃飯。",
+          "answer_pinyin": "Wǒ hái méi chīfàn.",
+          "explain_vi": "Có 沒 thì bỏ 了."
+        },
+        {
+          "id": "w46-3",
+          "type": "fill",
+          "prompt": "明天我___去，我要在家休息。",
+          "answer": "不",
+          "answer_pinyin": "Míngtiān wǒ bú qù, wǒ yào zài jiā xiūxí.",
+          "explain_vi": "Ý định tương lai phủ định bằng 不."
+        }
+      ]
+    },
+    {
+      "id": "w47",
+      "grammar_id": "g47",
+      "title_vi": "要…了 / 快要…了: sắp",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w47-1",
+          "type": "fill",
+          "prompt": "快點，電影要開始___！",
+          "answer": "了",
+          "answer_pinyin": "Kuài diǎn, diànyǐng yào kāishǐ le!",
+          "explain_vi": "要…了 đi thành cặp."
+        },
+        {
+          "id": "w47-2",
+          "type": "fix",
+          "prompt": "明天快要考試了。",
+          "answer": "明天就要考試了。",
+          "answer_pinyin": "Míngtiān jiù yào kǎoshì le.",
+          "explain_vi": "Có thời gian cụ thể dùng 就要…了."
+        },
+        {
+          "id": "w47-3",
+          "type": "translate",
+          "prompt": "Trời sắp mưa rồi.",
+          "answer": "快要下雨了。",
+          "answer_pinyin": "Kuài yào xià yǔ le.",
+          "explain_vi": "快要 + V + 了."
+        }
+      ]
+    },
+    {
+      "id": "w48",
+      "grammar_id": "g48",
+      "title_vi": "已經…了: đã… rồi",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w48-1",
+          "type": "fill",
+          "prompt": "功課我___寫完了。",
+          "answer": "已經",
+          "answer_pinyin": "Gōngkè wǒ yǐjīng xiě wán le.",
+          "explain_vi": "已經 trước động từ."
+        },
+        {
+          "id": "w48-2",
+          "type": "fix",
+          "prompt": "他還沒回來了。",
+          "answer": "他還沒回來。",
+          "answer_pinyin": "Tā hái méi huílái.",
+          "explain_vi": "還沒 không đi với 了."
+        },
+        {
+          "id": "w48-3",
+          "type": "translate",
+          "prompt": "Đã 11 giờ rồi, đi ngủ thôi.",
+          "answer": "已經十一點了，去睡覺吧。",
+          "answer_pinyin": "Yǐjīng shíyī diǎn le, qù shuìjiào ba.",
+          "explain_vi": "已經 + thời điểm + 了."
+        }
+      ]
+    },
+    {
+      "id": "w49",
+      "grammar_id": "g49",
+      "title_vi": "跟…一樣: giống nhau",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w49-1",
+          "type": "fix",
+          "prompt": "他一樣高跟我。",
+          "answer": "他跟我一樣高。",
+          "answer_pinyin": "Tā gēn wǒ yíyàng gāo.",
+          "explain_vi": "Thứ tự: A 跟 B 一樣 + tính từ."
+        },
+        {
+          "id": "w49-2",
+          "type": "fill",
+          "prompt": "台灣的天氣跟越南不___。",
+          "answer": "一樣",
+          "answer_pinyin": "Táiwān de tiānqì gēn Yuènán bù yíyàng.",
+          "explain_vi": "Phủ định: 不一樣."
+        },
+        {
+          "id": "w49-3",
+          "type": "translate",
+          "prompt": "Quyển sách này đắt bằng quyển kia.",
+          "answer": "這本書跟那本一樣貴。",
+          "answer_pinyin": "Zhè běn shū gēn nà běn yíyàng guì.",
+          "explain_vi": "A 跟 B 一樣 + 貴."
+        }
+      ]
+    },
+    {
+      "id": "w50",
+      "grammar_id": "g50",
+      "title_vi": "沒有…那麼: không bằng",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w50-1",
+          "type": "fill",
+          "prompt": "今天___有昨天那麼冷。",
+          "answer": "沒",
+          "answer_pinyin": "Jīntiān méi yǒu zuótiān nàme lěng.",
+          "explain_vi": "沒有 + B + 那麼 + tính từ."
+        },
+        {
+          "id": "w50-2",
+          "type": "fix",
+          "prompt": "我沒有他很高。",
+          "answer": "我沒有他高。",
+          "answer_pinyin": "Wǒ méi yǒu tā gāo.",
+          "explain_vi": "Câu so sánh không dùng 很."
+        },
+        {
+          "id": "w50-3",
+          "type": "translate",
+          "prompt": "Xe buýt không nhanh bằng tàu điện.",
+          "answer": "公車沒有捷運那麼快。",
+          "answer_pinyin": "Gōngchē méi yǒu jiéyùn nàme kuài.",
+          "explain_vi": "A 沒有 B 那麼快."
+        }
+      ]
+    },
+    {
+      "id": "w51",
+      "grammar_id": "g51",
+      "title_vi": "Bổ ngữ xu hướng 來/去",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w51-1",
+          "type": "fill",
+          "prompt": "外面太冷了，快進___吧！",
+          "answer": "來",
+          "answer_pinyin": "Wàimiàn tài lěng le, kuài jìnlái ba!",
+          "explain_vi": "Người nói ở trong nhà, mời vào: 進來."
+        },
+        {
+          "id": "w51-2",
+          "type": "fix",
+          "prompt": "他回去家了。",
+          "answer": "他回家去了。",
+          "answer_pinyin": "Tā huí jiā qù le.",
+          "explain_vi": "Nơi chốn (家) đứng trước 去."
+        },
+        {
+          "id": "w51-3",
+          "type": "translate",
+          "prompt": "Thầy giáo đi lên lầu rồi. (người nói ở dưới)",
+          "answer": "老師上樓去了。",
+          "answer_pinyin": "Lǎoshī shàng lóu qù le.",
+          "explain_vi": "Ra xa người nói: 上樓去."
+        }
+      ]
+    },
+    {
+      "id": "w52",
+      "grammar_id": "g52",
+      "title_vi": "Bổ ngữ thời lượng: làm bao lâu",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w52-1",
+          "type": "fix",
+          "prompt": "我兩個小時看書了。",
+          "answer": "我看了兩個小時的書。",
+          "answer_pinyin": "Wǒ kàn le liǎng ge xiǎoshí de shū.",
+          "explain_vi": "Thời lượng đứng sau động từ."
+        },
+        {
+          "id": "w52-2",
+          "type": "fix",
+          "prompt": "我昨天睡覺了八個小時。",
+          "answer": "我昨天睡了八個小時的覺。",
+          "answer_pinyin": "Wǒ zuótiān shuì le bā ge xiǎoshí de jiào.",
+          "explain_vi": "睡覺 là động từ + tân ngữ: thời lượng chen giữa 睡 và 覺, hoặc lặp động từ 睡覺睡了….",
+          "alt": [
+            "我昨天睡覺睡了八個小時。"
+          ]
+        },
+        {
+          "id": "w52-3",
+          "type": "translate",
+          "prompt": "Tôi đã sống ở Đài Bắc ba tháng.",
+          "answer": "我在台北住了三個月。",
+          "answer_pinyin": "Wǒ zài Táiběi zhù le sān ge yuè.",
+          "explain_vi": "V + 了 + thời lượng."
+        }
+      ]
+    },
+    {
+      "id": "w53",
+      "grammar_id": "g53",
+      "title_vi": "Bổ ngữ động lượng: mấy lần",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w53-1",
+          "type": "fix",
+          "prompt": "我兩次去過台南。",
+          "answer": "我去過台南兩次。",
+          "answer_pinyin": "Wǒ qù guò Táinán liǎng cì.",
+          "explain_vi": "Số lần sau động từ."
+        },
+        {
+          "id": "w53-2",
+          "type": "fill",
+          "prompt": "請你再說一___，我沒聽清楚。",
+          "answer": "遍",
+          "answer_pinyin": "Qǐng nǐ zài shuō yí biàn, wǒ méi tīng qīngchǔ.",
+          "explain_vi": "Nói lại một lượt từ đầu: 一遍."
+        },
+        {
+          "id": "w53-3",
+          "type": "translate",
+          "prompt": "Tuần này tôi đã đi bơi ba lần.",
+          "answer": "這個星期我去游了三次泳。",
+          "answer_pinyin": "Zhège xīngqí wǒ qù yóu le sān cì yǒng.",
+          "explain_vi": "游泳 là động từ + tân ngữ: số lần chen giữa 游 và 泳.",
+          "alt": [
+            "這個星期我游了三次泳。",
+            "我這個星期游了三次泳。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w54",
+      "grammar_id": "g54",
+      "title_vi": "從…到…: từ… đến…",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w54-1",
+          "type": "fill",
+          "prompt": "___明天開始，我每天早上跑步。",
+          "answer": "從",
+          "answer_pinyin": "Cóng míngtiān kāishǐ, wǒ měitiān zǎoshàng pǎobù.",
+          "explain_vi": "Bắt đầu từ: 從…開始."
+        },
+        {
+          "id": "w54-2",
+          "type": "fix",
+          "prompt": "我上課從一點到三點。",
+          "answer": "我從一點到三點上課。",
+          "answer_pinyin": "Wǒ cóng yì diǎn dào sān diǎn shàngkè.",
+          "explain_vi": "Cụm 從…到… đứng trước động từ."
+        },
+        {
+          "id": "w54-3",
+          "type": "translate",
+          "prompt": "Từ Đài Bắc đến Cao Hùng đi tàu cao tốc mất 2 tiếng.",
+          "answer": "從台北到高雄坐高鐵要兩個小時。",
+          "answer_pinyin": "Cóng Táiběi dào Gāoxióng zuò gāotiě yào liǎng ge xiǎoshí.",
+          "explain_vi": "從 A 到 B + 坐… + 要 + thời gian."
+        }
+      ]
+    },
+    {
+      "id": "w55",
+      "grammar_id": "g55",
+      "title_vi": "離: cách (khoảng cách)",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w55-1",
+          "type": "fix",
+          "prompt": "我家從公司很遠。",
+          "answer": "我家離公司很遠。",
+          "answer_pinyin": "Wǒ jiā lí gōngsī hěn yuǎn.",
+          "explain_vi": "Xa/gần dùng 離."
+        },
+        {
+          "id": "w55-2",
+          "type": "fill",
+          "prompt": "___過年還有兩個星期。",
+          "answer": "離",
+          "answer_pinyin": "Lí guònián hái yǒu liǎng ge xīngqí.",
+          "explain_vi": "Còn bao lâu nữa đến mốc: 離…還有."
+        },
+        {
+          "id": "w55-3",
+          "type": "translate",
+          "prompt": "Khách sạn cách ga tàu không xa.",
+          "answer": "飯店離火車站不遠。",
+          "answer_pinyin": "Fàndiàn lí huǒchēzhàn bù yuǎn.",
+          "explain_vi": "A 離 B 不遠."
+        }
+      ]
+    },
+    {
+      "id": "w56",
+      "grammar_id": "g56",
+      "title_vi": "對: đối với, với",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w56-1",
+          "type": "fix",
+          "prompt": "抽菸不好對身體。",
+          "answer": "抽菸對身體不好。",
+          "answer_pinyin": "Chōuyān duì shēntǐ bù hǎo.",
+          "explain_vi": "對 + đối tượng đứng trước tính từ."
+        },
+        {
+          "id": "w56-2",
+          "type": "fill",
+          "prompt": "你___什麼運動有興趣？",
+          "answer": "對",
+          "answer_pinyin": "Nǐ duì shénme yùndòng yǒu xìngqù?",
+          "explain_vi": "對…有興趣."
+        },
+        {
+          "id": "w56-3",
+          "type": "translate",
+          "prompt": "Thầy rất kiên nhẫn với học sinh.",
+          "answer": "老師對學生很有耐心。",
+          "answer_pinyin": "Lǎoshī duì xuéshēng hěn yǒu nàixīn.",
+          "explain_vi": "對 + 學生 + 很有耐心."
+        }
+      ]
+    },
+    {
+      "id": "w57",
+      "grammar_id": "g57",
+      "title_vi": "…的時候: khi, lúc",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w57-1",
+          "type": "fix",
+          "prompt": "的時候我到台灣，我不會說中文。",
+          "answer": "我到台灣的時候，不會說中文。",
+          "answer_pinyin": "Wǒ dào Táiwān de shíhòu, bú huì shuō Zhōngwén.",
+          "explain_vi": "的時候 đứng cuối mệnh đề phụ."
+        },
+        {
+          "id": "w57-2",
+          "type": "fill",
+          "prompt": "我睡覺的___，手機響了。",
+          "answer": "時候",
+          "answer_pinyin": "Wǒ shuìjiào de shíhòu, shǒujī xiǎng le.",
+          "explain_vi": "Lúc…: …的時候."
+        },
+        {
+          "id": "w57-3",
+          "type": "translate",
+          "prompt": "Khi rảnh tôi thích đọc sách.",
+          "answer": "有空的時候，我喜歡看書。",
+          "answer_pinyin": "Yǒu kòng de shíhòu, wǒ xǐhuān kàn shū.",
+          "explain_vi": "Mệnh đề + 的時候 đứng đầu câu."
+        }
+      ]
+    },
+    {
+      "id": "w58",
+      "grammar_id": "g58",
+      "title_vi": "以前 và 以後: trước khi, sau khi",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w58-1",
+          "type": "fix",
+          "prompt": "以前吃飯要洗手。",
+          "answer": "吃飯以前要洗手。",
+          "answer_pinyin": "Chīfàn yǐqián yào xǐshǒu.",
+          "explain_vi": "以前 đứng sau mốc (吃飯)."
+        },
+        {
+          "id": "w58-2",
+          "type": "fill",
+          "prompt": "下課___，我們去喝飲料吧。",
+          "answer": "以後",
+          "answer_pinyin": "Xiàkè yǐhòu, wǒmen qù hē yǐnliào ba.",
+          "explain_vi": "Sau khi tan học: 下課以後."
+        },
+        {
+          "id": "w58-3",
+          "type": "translate",
+          "prompt": "Hai năm sau tôi sẽ thi TOCFL cấp 4.",
+          "answer": "兩年以後我要考TOCFL四級。",
+          "answer_pinyin": "Liǎng nián yǐhòu wǒ yào kǎo TOCFL sì jí.",
+          "explain_vi": "Thời lượng + 以後."
+        }
+      ]
+    },
+    {
+      "id": "w59",
+      "grammar_id": "g59",
+      "title_vi": "有一點 và 一點: hơi và một chút",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w59-1",
+          "type": "fix",
+          "prompt": "我今天一點累。",
+          "answer": "我今天有一點累。",
+          "answer_pinyin": "Wǒ jīntiān yǒu yìdiǎn lèi.",
+          "explain_vi": "\"Hơi\" mệt: 有一點 + tính từ."
+        },
+        {
+          "id": "w59-2",
+          "type": "fix",
+          "prompt": "請說有一點慢。",
+          "answer": "請說慢一點。",
+          "answer_pinyin": "Qǐng shuō màn yìdiǎn.",
+          "explain_vi": "Đề nghị \"chậm hơn chút\": tính từ + 一點."
+        },
+        {
+          "id": "w59-3",
+          "type": "translate",
+          "prompt": "Phòng này hơi nhỏ.",
+          "answer": "這個房間有一點小。",
+          "answer_pinyin": "Zhège fángjiān yǒu yìdiǎn xiǎo.",
+          "explain_vi": "有一點 + 小."
+        }
+      ]
+    },
+    {
+      "id": "w60",
+      "grammar_id": "g60",
+      "title_vi": "應該: nên",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w60-1",
+          "type": "fill",
+          "prompt": "你___早一點睡覺。",
+          "answer": "應該",
+          "answer_pinyin": "Nǐ yīnggāi zǎo yìdiǎn shuìjiào.",
+          "explain_vi": "Lời khuyên: 應該."
+        },
+        {
+          "id": "w60-2",
+          "type": "fix",
+          "prompt": "你不應該說他那樣。",
+          "answer": "你不應該那樣說他。",
+          "answer_pinyin": "Nǐ bù yīnggāi nàyàng shuō tā.",
+          "explain_vi": "那樣 (cách thức) đứng trước động từ."
+        },
+        {
+          "id": "w60-3",
+          "type": "translate",
+          "prompt": "Học sinh không nên đi học muộn.",
+          "answer": "學生不應該遲到。",
+          "answer_pinyin": "Xuéshēng bù yīnggāi chídào.",
+          "explain_vi": "不應該 + V."
+        }
+      ]
+    },
+    {
+      "id": "w61",
+      "grammar_id": "g61",
+      "title_vi": "得 (děi) và 不用: phải, không cần",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w61-1",
+          "type": "fill",
+          "prompt": "太晚了，我___回家了。",
+          "answer": "得",
+          "answer_pinyin": "Tài wǎn le, wǒ děi huíjiā le.",
+          "explain_vi": "\"Phải\" về: 得 (děi)."
+        },
+        {
+          "id": "w61-2",
+          "type": "fix",
+          "prompt": "明天放假，你不得去上班。",
+          "answer": "明天放假，你不用去上班。",
+          "answer_pinyin": "Míngtiān fàngjià, nǐ bú yòng qù shàngbān.",
+          "explain_vi": "\"Không cần\" là 不用."
+        },
+        {
+          "id": "w61-3",
+          "type": "translate",
+          "prompt": "Bạn không cần cảm ơn tôi.",
+          "answer": "你不用謝我。",
+          "answer_pinyin": "Nǐ bú yòng xiè wǒ.",
+          "explain_vi": "不用 + V."
+        }
+      ]
+    },
+    {
+      "id": "w62",
+      "grammar_id": "g62",
+      "title_vi": "好像: hình như",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w62-1",
+          "type": "fill",
+          "prompt": "外面___下雨了，你帶傘吧。",
+          "answer": "好像",
+          "answer_pinyin": "Wàimiàn hǎoxiàng xià yǔ le, nǐ dài sǎn ba.",
+          "explain_vi": "Đoán: 好像."
+        },
+        {
+          "id": "w62-2",
+          "type": "fix",
+          "prompt": "好像他生病了一樣。",
+          "answer": "他好像生病了。",
+          "answer_pinyin": "Tā hǎoxiàng shēngbìng le.",
+          "explain_vi": "Đoán thì không cần 一樣; 好像 sau chủ ngữ."
+        },
+        {
+          "id": "w62-3",
+          "type": "translate",
+          "prompt": "Hình như tôi đã gặp anh ấy rồi.",
+          "answer": "我好像見過他。",
+          "answer_pinyin": "Wǒ hǎoxiàng jiàn guò tā.",
+          "explain_vi": "好像 + V過."
+        }
+      ]
+    },
+    {
+      "id": "w63",
+      "grammar_id": "g63",
+      "title_vi": "一點也不 / 一點都不: chẳng… chút nào",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w63-1",
+          "type": "fill",
+          "prompt": "我一點___不累。",
+          "answer": "也",
+          "answer_pinyin": "Wǒ yìdiǎn yě bú lèi.",
+          "explain_vi": "一點也不 + tính từ."
+        },
+        {
+          "id": "w63-2",
+          "type": "fix",
+          "prompt": "考試一點不難也。",
+          "answer": "考試一點也不難。",
+          "answer_pinyin": "Kǎoshì yìdiǎn yě bù nán.",
+          "explain_vi": "Thứ tự: 一點 + 也 + 不 + tính từ."
+        },
+        {
+          "id": "w63-3",
+          "type": "translate",
+          "prompt": "Anh ấy chẳng sợ chút nào.",
+          "answer": "他一點也不怕。",
+          "answer_pinyin": "Tā yìdiǎn yě bú pà.",
+          "explain_vi": "一點也不 + 怕."
+        }
+      ]
+    },
+    {
+      "id": "w64",
+      "grammar_id": "g64",
+      "title_vi": "還是…吧: tốt hơn là",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w64-1",
+          "type": "fill",
+          "prompt": "太貴了，我___不買吧。",
+          "answer": "還是",
+          "answer_pinyin": "Tài guì le, wǒ háishì bù mǎi ba.",
+          "explain_vi": "Cân nhắc xong: 還是…吧."
+        },
+        {
+          "id": "w64-2",
+          "type": "fill",
+          "prompt": "你喝咖啡___喝茶？",
+          "answer": "還是",
+          "answer_pinyin": "Nǐ hē kāfēi háishì hē chá?",
+          "explain_vi": "Câu hỏi lựa chọn: 還是."
+        },
+        {
+          "id": "w64-3",
+          "type": "translate",
+          "prompt": "Muộn rồi, bạn về nhà thì hơn.",
+          "answer": "太晚了，你還是回家吧。",
+          "answer_pinyin": "Tài wǎn le, nǐ háishì huíjiā ba.",
+          "explain_vi": "還是 + V + 吧."
+        }
+      ]
+    },
+    {
+      "id": "w65",
+      "grammar_id": "g65",
+      "title_vi": "讓/叫: bảo, để, khiến ai làm",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w65-1",
+          "type": "fill",
+          "prompt": "老師___我們寫一篇作文。",
+          "answer": "讓",
+          "answer_pinyin": "Lǎoshī ràng wǒmen xiě yì piān zuòwén.",
+          "explain_vi": "Bảo ai làm: 讓/叫 + người + V."
+        },
+        {
+          "id": "w65-2",
+          "type": "fix",
+          "prompt": "爸爸讓不我出去。",
+          "answer": "爸爸不讓我出去。",
+          "answer_pinyin": "Bàba bú ràng wǒ chūqù.",
+          "explain_vi": "不 đứng trước 讓."
+        },
+        {
+          "id": "w65-3",
+          "type": "translate",
+          "prompt": "Để tôi giúp bạn.",
+          "answer": "讓我幫你吧。",
+          "answer_pinyin": "Ràng wǒ bāng nǐ ba.",
+          "explain_vi": "讓 + 我 + V."
+        }
+      ]
+    },
+    {
+      "id": "w66",
+      "grammar_id": "g66",
+      "title_vi": "怎麼: thế nào và sao lại",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w66-1",
+          "type": "fill",
+          "prompt": "這個字___寫？",
+          "answer": "怎麼",
+          "answer_pinyin": "Zhège zì zěnme xiě?",
+          "explain_vi": "Hỏi cách viết: 怎麼 + V."
+        },
+        {
+          "id": "w66-2",
+          "type": "fill",
+          "prompt": "你覺得這部電影___？",
+          "answer": "怎麼樣",
+          "answer_pinyin": "Nǐ juéde zhè bù diànyǐng zěnmeyàng?",
+          "explain_vi": "Hỏi ý kiến: 怎麼樣."
+        },
+        {
+          "id": "w66-3",
+          "type": "translate",
+          "prompt": "Sao hôm qua bạn không đến?",
+          "answer": "你昨天怎麼沒來？",
+          "answer_pinyin": "Nǐ zuótiān zěnme méi lái?",
+          "explain_vi": "怎麼 + 沒 + V = sao lại không."
+        }
+      ]
+    },
+    {
+      "id": "w67",
+      "grammar_id": "g67",
+      "title_vi": "多 + tính từ: hỏi mức độ",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w67-1",
+          "type": "fill",
+          "prompt": "你哥哥多___？他一百八十公分。",
+          "answer": "高",
+          "answer_pinyin": "Nǐ gēge duō gāo? Tā yìbǎi bāshí gōngfēn.",
+          "explain_vi": "Hỏi chiều cao: 多高."
+        },
+        {
+          "id": "w67-2",
+          "type": "fix",
+          "prompt": "你學中文多少久了？",
+          "answer": "你學中文多久了？",
+          "answer_pinyin": "Nǐ xué Zhōngwén duō jiǔ le?",
+          "explain_vi": "Bao lâu: 多久, không có 少."
+        },
+        {
+          "id": "w67-3",
+          "type": "translate",
+          "prompt": "Hôm nay trời đẹp biết bao!",
+          "answer": "今天天氣多好啊！",
+          "answer_pinyin": "Jīntiān tiānqì duō hǎo a!",
+          "explain_vi": "Cảm thán: 多 + tính từ + 啊."
+        }
+      ]
+    },
+    {
+      "id": "w68",
+      "grammar_id": "g68",
+      "title_vi": "最 và 比較: nhất và tương đối",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w68-1",
+          "type": "fix",
+          "prompt": "這家餐廳很最好吃。",
+          "answer": "這家餐廳最好吃。",
+          "answer_pinyin": "Zhè jiā cāntīng zuì hǎochī.",
+          "explain_vi": "Bỏ 很 khi có 最."
+        },
+        {
+          "id": "w68-2",
+          "type": "fill",
+          "prompt": "我覺得聽力___難，閱讀比較容易。",
+          "answer": "比較",
+          "answer_pinyin": "Wǒ juéde tīnglì bǐjiào nán, yuèdú bǐjiào róngyì.",
+          "explain_vi": "So sánh ngầm: 比較."
+        },
+        {
+          "id": "w68-3",
+          "type": "translate",
+          "prompt": "Ai là người cao nhất lớp bạn?",
+          "answer": "你們班誰最高？",
+          "answer_pinyin": "Nǐmen bān shéi zuì gāo?",
+          "explain_vi": "最 + tính từ."
+        }
+      ]
+    },
+    {
+      "id": "w69",
+      "grammar_id": "g69",
+      "title_vi": "會: sẽ (dự đoán)",
+      "why_vi": "Luyện điểm ngữ pháp cấp A2.",
+      "items": [
+        {
+          "id": "w69-1",
+          "type": "fill",
+          "prompt": "這麼晚了，他還___來嗎？",
+          "answer": "會",
+          "answer_pinyin": "Zhème wǎn le, tā hái huì lái ma?",
+          "explain_vi": "Dự đoán: 會."
+        },
+        {
+          "id": "w69-2",
+          "type": "fix",
+          "prompt": "你放心，我不忘記會。",
+          "answer": "你放心，我不會忘記的。",
+          "answer_pinyin": "Nǐ fàngxīn, wǒ bú huì wàngjì de.",
+          "explain_vi": "不會 + V (+ 的)."
+        },
+        {
+          "id": "w69-3",
+          "type": "translate",
+          "prompt": "Nếu bạn học chăm, bạn sẽ thi đậu.",
+          "answer": "如果你努力學習，你會考上的。",
+          "answer_pinyin": "Rúguǒ nǐ nǔlì xuéxí, nǐ huì kǎo shàng de.",
+          "explain_vi": "會 + V + 的: khẳng định."
+        }
+      ]
+    },
+    {
+      "id": "w70",
+      "grammar_id": "g70",
+      "title_vi": "V起來: bắt đầu, nhìn/nghe có vẻ",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w70-1",
+          "type": "fill",
+          "prompt": "這個蛋糕吃___很甜。",
+          "answer": "起來",
+          "answer_pinyin": "Zhège dàngāo chī qǐlái hěn tián.",
+          "explain_vi": "Đánh giá qua vị giác: 吃起來."
+        },
+        {
+          "id": "w70-2",
+          "type": "fix",
+          "prompt": "大家聽了都笑了起來了。",
+          "answer": "大家聽了都笑起來了。",
+          "answer_pinyin": "Dàjiā tīng le dōu xiào qǐlái le.",
+          "explain_vi": "Chỉ một 了 cuối câu."
+        },
+        {
+          "id": "w70-3",
+          "type": "translate",
+          "prompt": "Nghe có vẻ không khó.",
+          "answer": "聽起來不難。",
+          "answer_pinyin": "Tīng qǐlái bù nán.",
+          "explain_vi": "聽起來 + tính từ."
+        }
+      ]
+    },
+    {
+      "id": "w71",
+      "grammar_id": "g71",
+      "title_vi": "Bổ ngữ xu hướng kép",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w71-1",
+          "type": "fix",
+          "prompt": "他跑回來家了。",
+          "answer": "他跑回家來了。",
+          "answer_pinyin": "Tā pǎo huí jiā lái le.",
+          "explain_vi": "Nơi chốn (家) đứng trước 來."
+        },
+        {
+          "id": "w71-2",
+          "type": "fill",
+          "prompt": "請把垃圾拿___去。",
+          "answer": "出",
+          "answer_pinyin": "Qǐng bǎ lèsè ná chūqù.",
+          "explain_vi": "Mang ra ngoài: 拿出去."
+        },
+        {
+          "id": "w71-3",
+          "type": "translate",
+          "prompt": "Con mèo nhảy lên bàn.",
+          "answer": "貓跳上桌子去了。",
+          "answer_pinyin": "Māo tiào shàng zhuōzi qù le.",
+          "explain_vi": "V + 上 + nơi + 去.",
+          "alt": [
+            "貓跳到桌子上去了。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w72",
+      "grammar_id": "g72",
+      "title_vi": "Câu tồn hiện: nơi chốn + V + người/vật",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w72-1",
+          "type": "fix",
+          "prompt": "一個人在門口站著。",
+          "answer": "門口站著一個人。",
+          "answer_pinyin": "Ménkǒu zhàn zhe yí ge rén.",
+          "explain_vi": "Người chưa xác định → câu tồn hiện: nơi + V著 + người."
+        },
+        {
+          "id": "w72-2",
+          "type": "fill",
+          "prompt": "桌子上放___很多書。",
+          "answer": "著",
+          "answer_pinyin": "Zhuōzi shàng fàng zhe hěn duō shū.",
+          "explain_vi": "Trạng thái tồn tại: V + 著."
+        },
+        {
+          "id": "w72-3",
+          "type": "translate",
+          "prompt": "Phía trước có một chiếc xe chạy tới.",
+          "answer": "前面開過來一輛車。",
+          "answer_pinyin": "Qiánmiàn kāi guòlái yí liàng chē.",
+          "explain_vi": "Nơi + V + xu hướng + vật."
+        }
+      ]
+    },
+    {
+      "id": "w73",
+      "grammar_id": "g73",
+      "title_vi": "不是…嗎 và 是不是: câu hỏi xác nhận",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w73-1",
+          "type": "fill",
+          "prompt": "你___是會說中文嗎？怎麼不說？",
+          "answer": "不",
+          "answer_pinyin": "Nǐ bú shì huì shuō Zhōngwén ma? Zěnme bù shuō?",
+          "explain_vi": "Tu từ: 不是…嗎."
+        },
+        {
+          "id": "w73-2",
+          "type": "fix",
+          "prompt": "他是不是生氣了嗎？",
+          "answer": "他是不是生氣了？",
+          "answer_pinyin": "Tā shì bú shì shēngqì le?",
+          "explain_vi": "是不是 đã là câu hỏi, bỏ 嗎."
+        },
+        {
+          "id": "w73-3",
+          "type": "translate",
+          "prompt": "Chẳng phải hôm nay là thứ Bảy sao?",
+          "answer": "今天不是星期六嗎？",
+          "answer_pinyin": "Jīntiān bú shì xīngqíliù ma?",
+          "explain_vi": "不是…嗎."
+        }
+      ]
+    },
+    {
+      "id": "w74",
+      "grammar_id": "g74",
+      "title_vi": "Từ để hỏi phiếm chỉ: 什麼都, 誰都, 哪裡都",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w74-1",
+          "type": "fix",
+          "prompt": "我不知道什麼。",
+          "answer": "我什麼都不知道。",
+          "answer_pinyin": "Wǒ shénme dōu bù zhīdào.",
+          "explain_vi": "\"Không biết gì cả\": 什麼都不 + V."
+        },
+        {
+          "id": "w74-2",
+          "type": "fill",
+          "prompt": "這個問題太簡單了，___都會。",
+          "answer": "誰",
+          "answer_pinyin": "Zhège wèntí tài jiǎndān le, shéi dōu huì.",
+          "explain_vi": "Ai cũng: 誰都."
+        },
+        {
+          "id": "w74-3",
+          "type": "translate",
+          "prompt": "Thế nào tôi cũng không ngủ được.",
+          "answer": "我怎麼都睡不著。",
+          "answer_pinyin": "Wǒ zěnme dōu shuì bù zháo.",
+          "explain_vi": "怎麼都 + 不/V不 = thế nào cũng không."
+        }
+      ]
+    },
+    {
+      "id": "w75",
+      "grammar_id": "g75",
+      "title_vi": "V下去: tiếp tục",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w75-1",
+          "type": "fill",
+          "prompt": "中文很難，但是我會繼續學___。",
+          "answer": "下去",
+          "answer_pinyin": "Zhōngwén hěn nán, dànshì wǒ huì jìxù xué xiàqù.",
+          "explain_vi": "Tiếp tục học: 學下去."
+        },
+        {
+          "id": "w75-2",
+          "type": "fix",
+          "prompt": "我累得走不下來了。",
+          "answer": "我累得走不下去了。",
+          "answer_pinyin": "Wǒ lèi de zǒu bú xiàqù le.",
+          "explain_vi": "Không thể tiếp tục: V不下去."
+        },
+        {
+          "id": "w75-3",
+          "type": "translate",
+          "prompt": "Phim này dở quá, tôi xem không nổi nữa.",
+          "answer": "這部電影太難看了，我看不下去了。",
+          "answer_pinyin": "Zhè bù diànyǐng tài nánkàn le, wǒ kàn bú xiàqù le.",
+          "explain_vi": "V不下去 = không tiếp tục nổi."
+        }
+      ]
+    },
+    {
+      "id": "w76",
+      "grammar_id": "g76",
+      "title_vi": "V出來: nhận ra, làm ra",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w76-1",
+          "type": "fill",
+          "prompt": "這個問題我想不___。",
+          "answer": "出來",
+          "answer_pinyin": "Zhège wèntí wǒ xiǎng bù chūlái.",
+          "explain_vi": "Nghĩ không ra: 想不出來."
+        },
+        {
+          "id": "w76-2",
+          "type": "fix",
+          "prompt": "你看得出去他幾歲嗎？",
+          "answer": "你看得出來他幾歲嗎？",
+          "answer_pinyin": "Nǐ kàn de chūlái tā jǐ suì ma?",
+          "explain_vi": "Nhận ra: 出來, không phải 出去."
+        },
+        {
+          "id": "w76-3",
+          "type": "translate",
+          "prompt": "Ai nghĩ ra cách này vậy?",
+          "answer": "這個辦法是誰想出來的？",
+          "answer_pinyin": "Zhège bànfǎ shì shéi xiǎng chūlái de?",
+          "explain_vi": "想出來 = nghĩ ra."
+        }
+      ]
+    },
+    {
+      "id": "w77",
+      "grammar_id": "g77",
+      "title_vi": "對…來說: đối với ai mà nói",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w77-1",
+          "type": "fill",
+          "prompt": "對外國人___，聲調很難。",
+          "answer": "來說",
+          "answer_pinyin": "Duì wàiguórén lái shuō, shēngdiào hěn nán.",
+          "explain_vi": "對…來說."
+        },
+        {
+          "id": "w77-2",
+          "type": "fix",
+          "prompt": "我來說，健康最重要。",
+          "answer": "對我來說，健康最重要。",
+          "answer_pinyin": "Duì wǒ lái shuō, jiànkāng zuì zhòngyào.",
+          "explain_vi": "Thiếu 對."
+        },
+        {
+          "id": "w77-3",
+          "type": "translate",
+          "prompt": "Với tôi, gia đình quan trọng nhất.",
+          "answer": "對我來說，家人最重要。",
+          "answer_pinyin": "Duì wǒ lái shuō, jiārén zuì zhòngyào.",
+          "explain_vi": "對我來說 đứng đầu câu."
+        }
+      ]
+    },
+    {
+      "id": "w78",
+      "grammar_id": "g78",
+      "title_vi": "本來 và 原來",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w78-1",
+          "type": "fill",
+          "prompt": "我以為他是老師，___他也是學生。",
+          "answer": "原來",
+          "answer_pinyin": "Wǒ yǐwéi tā shì lǎoshī, yuánlái tā yě shì xuéshēng.",
+          "explain_vi": "Phát hiện sự thật: 原來."
+        },
+        {
+          "id": "w78-2",
+          "type": "fill",
+          "prompt": "我們___打算坐火車，後來改坐高鐵了。",
+          "answer": "本來",
+          "answer_pinyin": "Wǒmen běnlái dǎsuàn zuò huǒchē, hòulái gǎi zuò gāotiě le.",
+          "explain_vi": "Dự định lúc đầu rồi thay đổi: 本來."
+        },
+        {
+          "id": "w78-3",
+          "type": "translate",
+          "prompt": "Hóa ra hôm nay là sinh nhật bạn!",
+          "answer": "原來今天是你的生日！",
+          "answer_pinyin": "Yuánlái jīntiān shì nǐ de shēngrì!",
+          "explain_vi": "原來 = hóa ra."
+        }
+      ]
+    },
+    {
+      "id": "w79",
+      "grammar_id": "g79",
+      "title_vi": "差一點(就): suýt nữa",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w79-1",
+          "type": "fill",
+          "prompt": "路很滑，我___一點摔倒。",
+          "answer": "差",
+          "answer_pinyin": "Lù hěn huá, wǒ chà yìdiǎn shuāidǎo.",
+          "explain_vi": "Suýt: 差一點."
+        },
+        {
+          "id": "w79-2",
+          "type": "fix",
+          "prompt": "我一點差忘了。",
+          "answer": "我差一點忘了。",
+          "answer_pinyin": "Wǒ chà yìdiǎn wàng le.",
+          "explain_vi": "Thứ tự: 差一點 + V."
+        },
+        {
+          "id": "w79-3",
+          "type": "translate",
+          "prompt": "Tôi suýt nữa lỡ chuyến tàu cuối.",
+          "answer": "我差一點沒趕上最後一班車。",
+          "answer_pinyin": "Wǒ chà yìdiǎn méi gǎn shàng zuìhòu yì bān chē.",
+          "explain_vi": "差一點沒趕上 = suýt không kịp."
+        }
+      ]
+    },
+    {
+      "id": "w80",
+      "grammar_id": "g80",
+      "title_vi": "不是…就是: không… thì…",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w80-1",
+          "type": "fill",
+          "prompt": "他每天早餐不是吃麵包，___是吃飯糰。",
+          "answer": "就",
+          "answer_pinyin": "Tā měitiān zǎocān bú shì chī miànbāo, jiù shì chī fàntuán.",
+          "explain_vi": "不是…就是."
+        },
+        {
+          "id": "w80-2",
+          "type": "fill",
+          "prompt": "我不是不想去，___是沒時間。",
+          "answer": "而",
+          "answer_pinyin": "Wǒ bú shì bù xiǎng qù, ér shì méi shíjiān.",
+          "explain_vi": "Không phải A mà là B: 不是…而是."
+        },
+        {
+          "id": "w80-3",
+          "type": "translate",
+          "prompt": "Anh ấy không ở thư viện thì ở lớp học.",
+          "answer": "他不是在圖書館，就是在教室。",
+          "answer_pinyin": "Tā bú shì zài túshūguǎn, jiù shì zài jiàoshì.",
+          "explain_vi": "不是 A 就是 B."
+        }
+      ]
+    },
+    {
+      "id": "w81",
+      "grammar_id": "g81",
+      "title_vi": "Hai chữ 了: việc vẫn đang tiếp diễn",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w81-1",
+          "type": "fill",
+          "prompt": "我在台灣住了三年___，還想再住幾年。",
+          "answer": "了",
+          "answer_pinyin": "Wǒ zài Táiwān zhù le sān nián le, hái xiǎng zài zhù jǐ nián.",
+          "explain_vi": "Vẫn đang ở: thêm 了 cuối câu."
+        },
+        {
+          "id": "w81-2",
+          "type": "fix",
+          "prompt": "他等了你半個小時，現在還在等。",
+          "answer": "他等了你半個小時了，現在還在等。",
+          "answer_pinyin": "Tā děng le nǐ bàn ge xiǎoshí le, xiànzài hái zài děng.",
+          "explain_vi": "Đang tiếp diễn cần 了 thứ hai."
+        },
+        {
+          "id": "w81-3",
+          "type": "translate",
+          "prompt": "Tôi đã uống ba ly cà phê rồi (hôm nay).",
+          "answer": "我今天已經喝了三杯咖啡了。",
+          "answer_pinyin": "Wǒ jīntiān yǐjīng hē le sān bēi kāfēi le.",
+          "explain_vi": "V了 + số lượng + O + 了."
+        }
+      ]
+    },
+    {
+      "id": "w82",
+      "grammar_id": "g82",
+      "title_vi": "把…V在/到/給/成",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w82-1",
+          "type": "fix",
+          "prompt": "我放手機在桌子上了。",
+          "answer": "我把手機放在桌子上了。",
+          "answer_pinyin": "Wǒ bǎ shǒujī fàng zài zhuōzi shàng le.",
+          "explain_vi": "V + 在 + nơi chốn: phải dùng 把."
+        },
+        {
+          "id": "w82-2",
+          "type": "fill",
+          "prompt": "請把這封信交___王先生。",
+          "answer": "給",
+          "answer_pinyin": "Qǐng bǎ zhè fēng xìn jiāo gěi Wáng xiānshēng.",
+          "explain_vi": "Đưa cho ai: V + 給."
+        },
+        {
+          "id": "w82-3",
+          "type": "translate",
+          "prompt": "Tôi đã mang sách về nhà rồi.",
+          "answer": "我把書帶回家了。",
+          "answer_pinyin": "Wǒ bǎ shū dài huí jiā le.",
+          "explain_vi": "把 + O + V + 回 + nơi."
+        }
+      ]
+    },
+    {
+      "id": "w83",
+      "grammar_id": "g83",
+      "title_vi": "Số ước lượng: 左右, 多, 幾",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w83-1",
+          "type": "fix",
+          "prompt": "我們班有二十個多學生。",
+          "answer": "我們班有二十多個學生。",
+          "answer_pinyin": "Wǒmen bān yǒu èrshí duō ge xuéshēng.",
+          "explain_vi": "多 đứng trước lượng từ."
+        },
+        {
+          "id": "w83-2",
+          "type": "fill",
+          "prompt": "從這裡走過去要十分鐘___。",
+          "answer": "左右",
+          "answer_pinyin": "Cóng zhèlǐ zǒu guòqù yào shí fēnzhōng zuǒyòu.",
+          "explain_vi": "Khoảng: số + 左右."
+        },
+        {
+          "id": "w83-3",
+          "type": "translate",
+          "prompt": "Tôi đã mua vài quyển sách.",
+          "answer": "我買了幾本書。",
+          "answer_pinyin": "Wǒ mǎi le jǐ běn shū.",
+          "explain_vi": "幾 trong câu kể = vài."
+        }
+      ]
+    },
+    {
+      "id": "w84",
+      "grammar_id": "g84",
+      "title_vi": "又…又…: vừa… vừa…",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w84-1",
+          "type": "fill",
+          "prompt": "她___聰明又努力。",
+          "answer": "又",
+          "answer_pinyin": "Tā yòu cōngmíng yòu nǔlì.",
+          "explain_vi": "又…又…."
+        },
+        {
+          "id": "w84-2",
+          "type": "fix",
+          "prompt": "房間又很大又很乾淨。",
+          "answer": "房間又大又乾淨。",
+          "answer_pinyin": "Fángjiān yòu dà yòu gānjìng.",
+          "explain_vi": "Không dùng 很 sau 又."
+        },
+        {
+          "id": "w84-3",
+          "type": "translate",
+          "prompt": "Ngày hôm nay vừa nóng vừa ẩm.",
+          "answer": "今天又熱又濕。",
+          "answer_pinyin": "Jīntiān yòu rè yòu shī.",
+          "explain_vi": "又熱又濕.",
+          "alt": [
+            "今天又熱又悶。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w85",
+      "grammar_id": "g85",
+      "title_vi": "V來V去: … đi … lại",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w85-1",
+          "type": "fill",
+          "prompt": "我找___找去，都找不到鑰匙。",
+          "answer": "來",
+          "answer_pinyin": "Wǒ zhǎo lái zhǎo qù, dōu zhǎo bú dào yàoshi.",
+          "explain_vi": "V來V去."
+        },
+        {
+          "id": "w85-2",
+          "type": "fix",
+          "prompt": "他們討論去討論來，沒有結果。",
+          "answer": "他們討論來討論去，沒有結果。",
+          "answer_pinyin": "Tāmen tǎolùn lái tǎolùn qù, méi yǒu jiéguǒ.",
+          "explain_vi": "來 trước, 去 sau."
+        },
+        {
+          "id": "w85-3",
+          "type": "translate",
+          "prompt": "Tôi chọn đi chọn lại vẫn không biết mua cái nào.",
+          "answer": "我挑來挑去，還是不知道買哪一個。",
+          "answer_pinyin": "Wǒ tiāo lái tiāo qù, háishì bù zhīdào mǎi nǎ yí ge.",
+          "explain_vi": "挑來挑去."
+        }
+      ]
+    },
+    {
+      "id": "w86",
+      "grammar_id": "g86",
+      "title_vi": "好不容易: mãi mới, vất vả lắm mới",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w86-1",
+          "type": "fill",
+          "prompt": "他好不容易___找到工作。",
+          "answer": "才",
+          "answer_pinyin": "Tā hǎobù róngyì cái zhǎo dào gōngzuò.",
+          "explain_vi": "好不容易 + 才."
+        },
+        {
+          "id": "w86-2",
+          "type": "fix",
+          "prompt": "我好不容易才寫不完功課。",
+          "answer": "我好不容易才寫完功課。",
+          "answer_pinyin": "Wǒ hǎobù róngyì cái xiě wán gōngkè.",
+          "explain_vi": "好不容易 đã nghĩa là \"vất vả mới làm được\", động từ ở dạng khẳng định."
+        },
+        {
+          "id": "w86-3",
+          "type": "translate",
+          "prompt": "Tôi mãi mới hiểu được bài này.",
+          "answer": "這一課我好不容易才看懂。",
+          "answer_pinyin": "Zhè yí kè wǒ hǎobù róngyì cái kàn dǒng.",
+          "explain_vi": "好不容易才 + V + kết quả."
+        }
+      ]
+    },
+    {
+      "id": "w87",
+      "grammar_id": "g87",
+      "title_vi": "一天比一天: ngày càng",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w87-1",
+          "type": "fill",
+          "prompt": "我的中文一天___一天進步。",
+          "answer": "比",
+          "answer_pinyin": "Wǒ de Zhōngwén yì tiān bǐ yì tiān jìnbù.",
+          "explain_vi": "一天比一天."
+        },
+        {
+          "id": "w87-2",
+          "type": "fix",
+          "prompt": "房價一年比一年很貴。",
+          "answer": "房價一年比一年貴。",
+          "answer_pinyin": "Fángjià yì nián bǐ yì nián guì.",
+          "explain_vi": "Câu so sánh 比 không dùng 很."
+        },
+        {
+          "id": "w87-3",
+          "type": "translate",
+          "prompt": "Người đến ngày càng đông.",
+          "answer": "來的人一天比一天多。",
+          "answer_pinyin": "Lái de rén yì tiān bǐ yì tiān duō.",
+          "explain_vi": "一天比一天多."
+        }
+      ]
+    },
+    {
+      "id": "w88",
+      "grammar_id": "g88",
+      "title_vi": "什麼的 / 等等: vân vân",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w88-1",
+          "type": "fill",
+          "prompt": "冰箱裡有牛奶、雞蛋___的。",
+          "answer": "什麼",
+          "answer_pinyin": "Bīngxiāng lǐ yǒu niúnǎi, jīdàn shénme de.",
+          "explain_vi": "Khẩu ngữ: 什麼的."
+        },
+        {
+          "id": "w88-2",
+          "type": "fix",
+          "prompt": "我買了蘋果、香蕉的什麼。",
+          "answer": "我買了蘋果、香蕉什麼的。",
+          "answer_pinyin": "Wǒ mǎi le píngguǒ, xiāngjiāo shénme de.",
+          "explain_vi": "Thứ tự đúng: 什麼的."
+        },
+        {
+          "id": "w88-3",
+          "type": "translate",
+          "prompt": "Lớp học có người Nhật, người Hàn, người Mỹ v.v.",
+          "answer": "班上有日本人、韓國人、美國人等等。",
+          "answer_pinyin": "Bān shàng yǒu Rìběnrén, Hánguórén, Měiguórén děngděng.",
+          "explain_vi": "Liệt kê dùng 、 rồi 等等."
+        }
+      ]
+    },
+    {
+      "id": "w89",
+      "grammar_id": "g89",
+      "title_vi": "剛 và 剛才: vừa mới",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w89-1",
+          "type": "fix",
+          "prompt": "剛我看到他了。",
+          "answer": "剛才我看到他了。",
+          "answer_pinyin": "Gāngcái wǒ kàn dào tā le.",
+          "explain_vi": "Đứng đầu câu phải là 剛才."
+        },
+        {
+          "id": "w89-2",
+          "type": "fill",
+          "prompt": "我___搬來，還不認識鄰居。",
+          "answer": "剛",
+          "answer_pinyin": "Wǒ gāng bān lái, hái bú rènshì línjū.",
+          "explain_vi": "Vừa mới chuyển đến: 剛 + V."
+        },
+        {
+          "id": "w89-3",
+          "type": "translate",
+          "prompt": "Lúc nãy bạn nói gì?",
+          "answer": "你剛才說什麼？",
+          "answer_pinyin": "Nǐ gāngcái shuō shénme?",
+          "explain_vi": "剛才 = lúc nãy."
+        }
+      ]
+    },
+    {
+      "id": "w90",
+      "grammar_id": "g90",
+      "title_vi": "再…也: dù… cũng",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w90-1",
+          "type": "fill",
+          "prompt": "你再說___沒用，我不會改變主意。",
+          "answer": "也",
+          "answer_pinyin": "Nǐ zài shuō yě méi yòng, wǒ bú huì gǎibiàn zhǔyì.",
+          "explain_vi": "再…也."
+        },
+        {
+          "id": "w90-2",
+          "type": "fix",
+          "prompt": "天氣也再冷，他都去跑步。",
+          "answer": "天氣再冷，他也去跑步。",
+          "answer_pinyin": "Tiānqì zài lěng, tā yě qù pǎobù.",
+          "explain_vi": "Thứ tự: 再 + Adj，(S) + 也 + V."
+        },
+        {
+          "id": "w90-3",
+          "type": "translate",
+          "prompt": "Dù mệt đến mấy tôi cũng phải làm xong.",
+          "answer": "再累我也要做完。",
+          "answer_pinyin": "Zài lèi wǒ yě yào zuò wán.",
+          "explain_vi": "再累 + 也."
+        }
+      ]
+    },
+    {
+      "id": "w91",
+      "grammar_id": "g91",
+      "title_vi": "有的…有的…: có người… có người…",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w91-1",
+          "type": "fill",
+          "prompt": "___人喜歡夏天，有的人喜歡冬天。",
+          "answer": "有的",
+          "answer_pinyin": "Yǒude rén xǐhuān xiàtiān, yǒude rén xǐhuān dōngtiān.",
+          "explain_vi": "有的…有的…."
+        },
+        {
+          "id": "w91-2",
+          "type": "fix",
+          "prompt": "有一些人來了，有一些沒來。",
+          "answer": "有的人來了，有的沒來。",
+          "answer_pinyin": "Yǒude rén lái le, yǒude méi lái.",
+          "explain_vi": "Chia nhóm dùng 有的…有的…."
+        },
+        {
+          "id": "w91-3",
+          "type": "translate",
+          "prompt": "Có người đi xe buýt, có người đi tàu điện.",
+          "answer": "有的人坐公車，有的人坐捷運。",
+          "answer_pinyin": "Yǒude rén zuò gōngchē, yǒude rén zuò jiéyùn.",
+          "explain_vi": "有的人 + V，有的人 + V."
+        }
+      ]
+    },
+    {
+      "id": "w92",
+      "grammar_id": "g92",
+      "title_vi": "只好: đành phải",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w92-1",
+          "type": "fill",
+          "prompt": "下大雨了，比賽___取消。",
+          "answer": "只好",
+          "answer_pinyin": "Xià dà yǔ le, bǐsài zhǐhǎo qǔxiāo.",
+          "explain_vi": "Đành phải: 只好."
+        },
+        {
+          "id": "w92-2",
+          "type": "fix",
+          "prompt": "只好我自己去。",
+          "answer": "我只好自己去。",
+          "answer_pinyin": "Wǒ zhǐhǎo zìjǐ qù.",
+          "explain_vi": "只好 đứng sau chủ ngữ."
+        },
+        {
+          "id": "w92-3",
+          "type": "translate",
+          "prompt": "Không ai giúp, tôi đành tự làm.",
+          "answer": "沒有人幫忙，我只好自己做。",
+          "answer_pinyin": "Méi yǒu rén bāngmáng, wǒ zhǐhǎo zìjǐ zuò.",
+          "explain_vi": "Lý do + 只好 + V."
+        }
+      ]
+    },
+    {
+      "id": "w93",
+      "grammar_id": "g93",
+      "title_vi": "難道…嗎: lẽ nào",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w93-1",
+          "type": "fill",
+          "prompt": "___你不想家嗎？",
+          "answer": "難道",
+          "answer_pinyin": "Nándào nǐ bù xiǎng jiā ma?",
+          "explain_vi": "Lẽ nào: 難道…嗎."
+        },
+        {
+          "id": "w93-2",
+          "type": "fix",
+          "prompt": "難道他是你哥哥呢？",
+          "answer": "難道他是你哥哥嗎？",
+          "answer_pinyin": "Nándào tā shì nǐ gēge ma?",
+          "explain_vi": "難道 đi với 嗎."
+        },
+        {
+          "id": "w93-3",
+          "type": "translate",
+          "prompt": "Lẽ nào anh ấy không biết sao?",
+          "answer": "難道他不知道嗎？",
+          "answer_pinyin": "Nándào tā bù zhīdào ma?",
+          "explain_vi": "難道 + câu phủ định + 嗎."
+        }
+      ]
+    },
+    {
+      "id": "w94",
+      "grammar_id": "g94",
+      "title_vi": "隨著: cùng với (sự thay đổi)",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w94-1",
+          "type": "fill",
+          "prompt": "___天氣變冷，感冒的人越來越多。",
+          "answer": "隨著",
+          "answer_pinyin": "Suízhe tiānqì biàn lěng, gǎnmào de rén yuè lái yuè duō.",
+          "explain_vi": "隨著 + sự thay đổi."
+        },
+        {
+          "id": "w94-2",
+          "type": "fix",
+          "prompt": "人越來越多隨著經濟發展。",
+          "answer": "隨著經濟發展，人越來越多。",
+          "answer_pinyin": "Suízhe jīngjì fāzhǎn, rén yuè lái yuè duō.",
+          "explain_vi": "Cụm 隨著 đứng đầu câu."
+        },
+        {
+          "id": "w94-3",
+          "type": "translate",
+          "prompt": "Cùng với việc học tiếng Trung, tôi càng hiểu văn hóa Đài Loan.",
+          "answer": "隨著學習中文，我越來越了解台灣文化。",
+          "answer_pinyin": "Suízhe xuéxí Zhōngwén, wǒ yuè lái yuè liǎojiě Táiwān wénhuà.",
+          "explain_vi": "隨著…，越來越…."
+        }
+      ]
+    },
+    {
+      "id": "w95",
+      "grammar_id": "g95",
+      "title_vi": "趁: nhân lúc",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w95-1",
+          "type": "fill",
+          "prompt": "___還沒下雨，我們快回家吧。",
+          "answer": "趁",
+          "answer_pinyin": "Chèn hái méi xià yǔ, wǒmen kuài huíjiā ba.",
+          "explain_vi": "Nhân lúc chưa mưa: 趁."
+        },
+        {
+          "id": "w95-2",
+          "type": "fix",
+          "prompt": "去旅行趁年輕。",
+          "answer": "趁年輕去旅行。",
+          "answer_pinyin": "Chèn niánqīng qù lǚxíng.",
+          "explain_vi": "Cụm 趁 đứng trước động từ."
+        },
+        {
+          "id": "w95-3",
+          "type": "translate",
+          "prompt": "Tranh thủ còn trẻ, hãy học nhiều thêm.",
+          "answer": "趁年輕，多學一點吧。",
+          "answer_pinyin": "Chèn niánqīng, duō xué yìdiǎn ba.",
+          "explain_vi": "趁 + điều kiện + V."
+        }
+      ]
+    },
+    {
+      "id": "w96",
+      "grammar_id": "g96",
+      "title_vi": "何況: huống hồ",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w96-1",
+          "type": "fill",
+          "prompt": "平常都塞車，___是下雨天。",
+          "answer": "何況",
+          "answer_pinyin": "Píngcháng dōu sāichē, hékuàng shì xià yǔ tiān.",
+          "explain_vi": "Huống hồ: 何況."
+        },
+        {
+          "id": "w96-2",
+          "type": "fix",
+          "prompt": "何況週末，平常人都很多。",
+          "answer": "平常人都很多，何況週末。",
+          "answer_pinyin": "Píngcháng rén dōu hěn duō, hékuàng zhōumò.",
+          "explain_vi": "Vế 都 trước, 何況 sau."
+        },
+        {
+          "id": "w96-3",
+          "type": "translate",
+          "prompt": "Người bản xứ còn thấy khó, huống hồ người nước ngoài.",
+          "answer": "本地人都覺得難，何況外國人。",
+          "answer_pinyin": "Běndìrén dōu juéde nán, hékuàng wàiguórén.",
+          "explain_vi": "A 都…，何況 B."
+        }
+      ]
+    },
+    {
+      "id": "w97",
+      "grammar_id": "g97",
+      "title_vi": "V著V著: đang… thì (bỗng)",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w97-1",
+          "type": "fill",
+          "prompt": "我們走著走___，就到了海邊。",
+          "answer": "著",
+          "answer_pinyin": "Wǒmen zǒu zhe zǒu zhe, jiù dào le hǎibiān.",
+          "explain_vi": "V著V著."
+        },
+        {
+          "id": "w97-2",
+          "type": "fix",
+          "prompt": "孩子玩了玩了就睡著了。",
+          "answer": "孩子玩著玩著就睡著了。",
+          "answer_pinyin": "Háizi wán zhe wán zhe jiù shuìzháo le.",
+          "explain_vi": "Dùng 著, không dùng 了."
+        },
+        {
+          "id": "w97-3",
+          "type": "translate",
+          "prompt": "Tôi đọc đọc rồi bỗng hiểu ra.",
+          "answer": "我看著看著就明白了。",
+          "answer_pinyin": "Wǒ kàn zhe kàn zhe jiù míngbái le.",
+          "explain_vi": "V著V著就…."
+        }
+      ]
+    },
+    {
+      "id": "w98",
+      "grammar_id": "g98",
+      "title_vi": "非…不可: nhất định phải",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w98-1",
+          "type": "fill",
+          "prompt": "這件事非他___不可。",
+          "answer": "來",
+          "answer_pinyin": "Zhè jiàn shì fēi tā lái bùkě.",
+          "explain_vi": "Nhất định anh ấy phải đến: 非…不可."
+        },
+        {
+          "id": "w98-2",
+          "type": "fix",
+          "prompt": "我非要考上不。",
+          "answer": "我非考上不可。",
+          "answer_pinyin": "Wǒ fēi kǎo shàng bùkě.",
+          "explain_vi": "Cấu trúc đủ: 非…不可."
+        },
+        {
+          "id": "w98-3",
+          "type": "translate",
+          "prompt": "Lần này tôi nhất định phải thi đậu cấp 4.",
+          "answer": "這次我非考上四級不可。",
+          "answer_pinyin": "Zhè cì wǒ fēi kǎo shàng sì jí bùkě.",
+          "explain_vi": "非 + V + 不可."
+        }
+      ]
+    },
+    {
+      "id": "w99",
+      "grammar_id": "g99",
+      "title_vi": "不得不: buộc phải",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w99-1",
+          "type": "fill",
+          "prompt": "身體不舒服，我___不請假。",
+          "answer": "不得",
+          "answer_pinyin": "Shēntǐ bù shūfú, wǒ bùdébù qǐngjià.",
+          "explain_vi": "Buộc phải: 不得不."
+        },
+        {
+          "id": "w99-2",
+          "type": "fix",
+          "prompt": "我不得不不去。",
+          "answer": "我不得不去。",
+          "answer_pinyin": "Wǒ bùdébù qù.",
+          "explain_vi": "不得不 + V khẳng định."
+        },
+        {
+          "id": "w99-3",
+          "type": "translate",
+          "prompt": "Xe hỏng, tôi buộc phải đi bộ về nhà.",
+          "answer": "車壞了，我不得不走路回家。",
+          "answer_pinyin": "Chē huài le, wǒ bùdébù zǒulù huíjiā.",
+          "explain_vi": "不得不 + V."
+        }
+      ]
+    },
+    {
+      "id": "w100",
+      "grammar_id": "g100",
+      "title_vi": "以…為…: lấy… làm…",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w100-1",
+          "type": "fill",
+          "prompt": "這次考試以聽力和閱讀___主。",
+          "answer": "為",
+          "answer_pinyin": "Zhè cì kǎoshì yǐ tīnglì hàn yuèdú wéi zhǔ.",
+          "explain_vi": "以…為主."
+        },
+        {
+          "id": "w100-2",
+          "type": "fix",
+          "prompt": "我們以為健康最重要的事。",
+          "answer": "我們以健康為最重要的事。",
+          "answer_pinyin": "Wǒmen yǐ jiànkāng wéi zuì zhòngyào de shì.",
+          "explain_vi": "Tách 以 + A + 為 + B (khác 以為 = tưởng rằng)."
+        },
+        {
+          "id": "w100-3",
+          "type": "translate",
+          "prompt": "Thức ăn ở đây chủ yếu là rau.",
+          "answer": "這裡的食物以蔬菜為主。",
+          "answer_pinyin": "Zhèlǐ de shíwù yǐ shūcài wéi zhǔ.",
+          "explain_vi": "以 + 蔬菜 + 為主."
+        }
+      ]
+    },
+    {
+      "id": "w101",
+      "grammar_id": "g101",
+      "title_vi": "關於 và 對於",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w101-1",
+          "type": "fill",
+          "prompt": "我在看一本___台灣歷史的書。",
+          "answer": "關於",
+          "answer_pinyin": "Wǒ zài kàn yì běn guānyú Táiwān lìshǐ de shū.",
+          "explain_vi": "Sách \"về\" chủ đề: 關於…的書."
+        },
+        {
+          "id": "w101-2",
+          "type": "fix",
+          "prompt": "我關於這件事不太清楚。",
+          "answer": "關於這件事，我不太清楚。",
+          "answer_pinyin": "Guānyú zhè jiàn shì, wǒ bú tài qīngchǔ.",
+          "explain_vi": "關於 không đứng sau chủ ngữ.",
+          "alt": [
+            "對於這件事，我不太清楚。"
+          ]
+        },
+        {
+          "id": "w101-3",
+          "type": "translate",
+          "prompt": "Đối với người mới học, ngữ điệu rất khó.",
+          "answer": "對於初學者來說，聲調很難。",
+          "answer_pinyin": "Duìyú chūxuézhě lái shuō, shēngdiào hěn nán.",
+          "explain_vi": "對於 + đối tượng (+ 來說).",
+          "alt": [
+            "對於初學者，聲調很難。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w102",
+      "grammar_id": "g102",
+      "title_vi": "使/令: khiến (văn viết)",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w102-1",
+          "type": "fill",
+          "prompt": "那次旅行___人難忘。",
+          "answer": "令",
+          "answer_pinyin": "Nà cì lǚxíng lìng rén nánwàng.",
+          "explain_vi": "令人 + cảm xúc."
+        },
+        {
+          "id": "w102-2",
+          "type": "fix",
+          "prompt": "這本書使得我很感動了。",
+          "answer": "這本書使我很感動。",
+          "answer_pinyin": "Zhè běn shū shǐ wǒ hěn gǎndòng.",
+          "explain_vi": "Bỏ 了 sau tính từ có 很; 使 + người + tính từ."
+        },
+        {
+          "id": "w102-3",
+          "type": "translate",
+          "prompt": "Kết quả này khiến mọi người thất vọng.",
+          "answer": "這個結果使大家很失望。",
+          "answer_pinyin": "Zhège jiéguǒ shǐ dàjiā hěn shīwàng.",
+          "explain_vi": "使/令 + người + tính từ.",
+          "alt": [
+            "這個結果令大家很失望。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w103",
+      "grammar_id": "g103",
+      "title_vi": "至於: còn về",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w103-1",
+          "type": "fill",
+          "prompt": "時間定了，___地點，明天再決定。",
+          "answer": "至於",
+          "answer_pinyin": "Shíjiān dìng le, zhìyú dìdiǎn, míngtiān zài juédìng.",
+          "explain_vi": "Còn về: 至於."
+        },
+        {
+          "id": "w103-2",
+          "type": "fix",
+          "prompt": "我喜歡這個工作，關於薪水，還可以。",
+          "answer": "我喜歡這個工作，至於薪水，還可以。",
+          "answer_pinyin": "Wǒ xǐhuān zhège gōngzuò, zhìyú xīnshuǐ, hái kěyǐ.",
+          "explain_vi": "Chuyển chủ đề \"còn về\" dùng 至於."
+        },
+        {
+          "id": "w103-3",
+          "type": "translate",
+          "prompt": "Tôi đã học xong từ vựng, còn ngữ pháp thì mai học.",
+          "answer": "生詞我學完了，至於語法，明天再學。",
+          "answer_pinyin": "Shēngcí wǒ xué wán le, zhìyú yǔfǎ, míngtiān zài xué.",
+          "explain_vi": "…，至於 + chủ đề，…."
+        }
+      ]
+    },
+    {
+      "id": "w104",
+      "grammar_id": "g104",
+      "title_vi": "由: do (ai làm, phụ trách)",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w104-1",
+          "type": "fill",
+          "prompt": "晚餐___我來準備。",
+          "answer": "由",
+          "answer_pinyin": "Wǎncān yóu wǒ lái zhǔnbèi.",
+          "explain_vi": "Do tôi chuẩn bị: 由."
+        },
+        {
+          "id": "w104-2",
+          "type": "fix",
+          "prompt": "這本書被王老師寫的。",
+          "answer": "這本書是由王老師寫的。",
+          "answer_pinyin": "Zhè běn shū shì yóu Wáng lǎoshī xiě de.",
+          "explain_vi": "Nói tác giả/người làm (trung tính) dùng 是由…的."
+        },
+        {
+          "id": "w104-3",
+          "type": "translate",
+          "prompt": "Câu hỏi này do bạn trả lời.",
+          "answer": "這個問題由你來回答。",
+          "answer_pinyin": "Zhège wèntí yóu nǐ lái huídá.",
+          "explain_vi": "由 + người + (來) + V."
+        }
+      ]
+    },
+    {
+      "id": "w105",
+      "grammar_id": "g105",
+      "title_vi": "在…下 / 在…上 / 在…中",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w105-1",
+          "type": "fill",
+          "prompt": "在老師的鼓勵___，我參加了比賽。",
+          "answer": "下",
+          "answer_pinyin": "Zài lǎoshī de gǔlì xià, wǒ cānjiā le bǐsài.",
+          "explain_vi": "Dưới sự động viên: 在…下."
+        },
+        {
+          "id": "w105-2",
+          "type": "fill",
+          "prompt": "在學習___，你有什麼困難嗎？",
+          "answer": "上",
+          "answer_pinyin": "Zài xuéxí shàng, nǐ yǒu shénme kùnnán ma?",
+          "explain_vi": "Về mặt học tập: 在…上."
+        },
+        {
+          "id": "w105-3",
+          "type": "translate",
+          "prompt": "Trong cuộc sống, ai cũng sẽ gặp khó khăn.",
+          "answer": "在生活中，每個人都會遇到困難。",
+          "answer_pinyin": "Zài shēnghuó zhōng, měi ge rén dōu huì yù dào kùnnán.",
+          "explain_vi": "在…中."
+        }
+      ]
+    },
+    {
+      "id": "w106",
+      "grammar_id": "g106",
+      "title_vi": "從來不/沒: chưa bao giờ, xưa nay không",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w106-1",
+          "type": "fill",
+          "prompt": "我從來沒吃___臭豆腐。",
+          "answer": "過",
+          "answer_pinyin": "Wǒ cónglái méi chī guò chòudòufu.",
+          "explain_vi": "從來沒 + V + 過."
+        },
+        {
+          "id": "w106-2",
+          "type": "fix",
+          "prompt": "她從來沒遲到了。",
+          "answer": "她從來沒遲到過。",
+          "answer_pinyin": "Tā cónglái méi chídào guò.",
+          "explain_vi": "Dùng 過, không dùng 了."
+        },
+        {
+          "id": "w106-3",
+          "type": "translate",
+          "prompt": "Bố tôi xưa nay không hút thuốc.",
+          "answer": "我爸爸從來不抽菸。",
+          "answer_pinyin": "Wǒ bàba cónglái bù chōuyān.",
+          "explain_vi": "Thói quen: 從來不."
+        }
+      ]
+    },
+    {
+      "id": "w107",
+      "grammar_id": "g107",
+      "title_vi": "卻 và 倒是: lại (trái với mong đợi)",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w107-1",
+          "type": "fix",
+          "prompt": "我叫他早點來，卻他遲到了。",
+          "answer": "我叫他早點來，他卻遲到了。",
+          "answer_pinyin": "Wǒ jiào tā zǎo diǎn lái, tā què chídào le.",
+          "explain_vi": "卻 đứng sau chủ ngữ."
+        },
+        {
+          "id": "w107-2",
+          "type": "fill",
+          "prompt": "大家都去了，他___沒去。",
+          "answer": "卻",
+          "answer_pinyin": "Dàjiā dōu qù le, tā què méi qù.",
+          "explain_vi": "Trái mong đợi: 卻."
+        },
+        {
+          "id": "w107-3",
+          "type": "translate",
+          "prompt": "Mùa đông ở đây không lạnh, mùa hè lại rất nóng.",
+          "answer": "這裡冬天不冷，夏天卻很熱。",
+          "answer_pinyin": "Zhèlǐ dōngtiān bù lěng, xiàtiān què hěn rè.",
+          "explain_vi": "Chủ ngữ + 卻 + vị ngữ.",
+          "alt": [
+            "這裡冬天不冷，夏天倒是很熱。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w108",
+      "grammar_id": "g108",
+      "title_vi": "V得了 / V不了: làm nổi, làm không nổi",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w108-1",
+          "type": "fill",
+          "prompt": "我明天有事，去不___了。",
+          "answer": "了",
+          "answer_pinyin": "Wǒ míngtiān yǒu shì, qù bù liǎo le.",
+          "explain_vi": "Không đi được: 去不了."
+        },
+        {
+          "id": "w108-2",
+          "type": "fix",
+          "prompt": "這麼多工作，你一個人做得了不？",
+          "answer": "這麼多工作，你一個人做得了嗎？",
+          "answer_pinyin": "Zhème duō gōngzuò, nǐ yí ge rén zuò de liǎo ma?",
+          "explain_vi": "Hỏi: V得了 + 嗎 (hoặc V得了V不了)."
+        },
+        {
+          "id": "w108-3",
+          "type": "translate",
+          "prompt": "Trời nóng quá, tôi chịu không nổi.",
+          "answer": "天氣太熱了，我受不了。",
+          "answer_pinyin": "Tiānqì tài rè le, wǒ shòu bù liǎo.",
+          "explain_vi": "受不了."
+        }
+      ]
+    },
+    {
+      "id": "w109",
+      "grammar_id": "g109",
+      "title_vi": "之所以…是因為: sở dĩ… là vì",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w109-1",
+          "type": "fill",
+          "prompt": "我之所以遲到，___因為塞車。",
+          "answer": "是",
+          "answer_pinyin": "Wǒ zhīsuǒyǐ chídào, shì yīnwèi sāichē.",
+          "explain_vi": "之所以…是因為."
+        },
+        {
+          "id": "w109-2",
+          "type": "fix",
+          "prompt": "之所以他生氣，是因為你沒來。",
+          "answer": "他之所以生氣，是因為你沒來。",
+          "answer_pinyin": "Tā zhīsuǒyǐ shēngqì, shì yīnwèi nǐ méi lái.",
+          "explain_vi": "之所以 đứng sau chủ ngữ."
+        },
+        {
+          "id": "w109-3",
+          "type": "translate",
+          "prompt": "Sở dĩ tôi thích Đài Bắc là vì người ở đây rất thân thiện.",
+          "answer": "我之所以喜歡台北，是因為這裡的人很友善。",
+          "answer_pinyin": "Wǒ zhīsuǒyǐ xǐhuān Táiběi, shì yīnwèi zhèlǐ de rén hěn yǒushàn.",
+          "explain_vi": "S + 之所以…，是因為…."
+        }
+      ]
+    },
+    {
+      "id": "w110",
+      "grammar_id": "g110",
+      "title_vi": "果然 và 竟然: quả nhiên, không ngờ",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w110-1",
+          "type": "fill",
+          "prompt": "我以為他會來，沒想到他___沒來。",
+          "answer": "竟然",
+          "answer_pinyin": "Wǒ yǐwéi tā huì lái, méi xiǎngdào tā jìngrán méi lái.",
+          "explain_vi": "Bất ngờ: 竟然."
+        },
+        {
+          "id": "w110-2",
+          "type": "fill",
+          "prompt": "大家都說這家很好吃，___名不虛傳。",
+          "answer": "果然",
+          "answer_pinyin": "Dàjiā dōu shuō zhè jiā hěn hǎochī, guǒrán míng bù xū chuán.",
+          "explain_vi": "Đúng như lời đồn: 果然."
+        },
+        {
+          "id": "w110-3",
+          "type": "translate",
+          "prompt": "Không ngờ anh ấy lại quên sinh nhật tôi.",
+          "answer": "他竟然忘了我的生日。",
+          "answer_pinyin": "Tā jìngrán wàng le wǒ de shēngrì.",
+          "explain_vi": "竟然 + V."
+        }
+      ]
+    },
+    {
+      "id": "w111",
+      "grammar_id": "g111",
+      "title_vi": "再也不/沒: không bao giờ… nữa",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w111-1",
+          "type": "fill",
+          "prompt": "我再___不吃那麼辣的東西了。",
+          "answer": "也",
+          "answer_pinyin": "Wǒ zài yě bù chī nàme là de dōngxī le.",
+          "explain_vi": "再也不."
+        },
+        {
+          "id": "w111-2",
+          "type": "fix",
+          "prompt": "他搬走以後，再也不來過。",
+          "answer": "他搬走以後，再也沒來過。",
+          "answer_pinyin": "Tā bān zǒu yǐhòu, zài yě méi lái guò.",
+          "explain_vi": "Việc đã qua: 再也沒…過."
+        },
+        {
+          "id": "w111-3",
+          "type": "translate",
+          "prompt": "Tôi sẽ không bao giờ đến muộn nữa.",
+          "answer": "我再也不遲到了。",
+          "answer_pinyin": "Wǒ zài yě bù chídào le.",
+          "explain_vi": "再也不 + V + 了."
+        }
+      ]
+    },
+    {
+      "id": "w112",
+      "grammar_id": "g112",
+      "title_vi": "Bổ ngữ mức độ: 極了, 得很, 得不得了, 死了",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w112-1",
+          "type": "fix",
+          "prompt": "今天很熱極了。",
+          "answer": "今天熱極了。",
+          "answer_pinyin": "Jīntiān rè jí le.",
+          "explain_vi": "Bỏ 很 khi có 極了."
+        },
+        {
+          "id": "w112-2",
+          "type": "fill",
+          "prompt": "走了一整天，累___了！",
+          "answer": "死",
+          "answer_pinyin": "Zǒu le yì zhěng tiān, lèi sǐ le!",
+          "explain_vi": "Khẩu ngữ: 累死了."
+        },
+        {
+          "id": "w112-3",
+          "type": "translate",
+          "prompt": "Món này ngon tuyệt.",
+          "answer": "這道菜好吃極了。",
+          "answer_pinyin": "Zhè dào cài hǎochī jí le.",
+          "explain_vi": "Adj + 極了."
+        }
+      ]
+    },
+    {
+      "id": "w113",
+      "grammar_id": "g113",
+      "title_vi": "Lặp lượng từ và 每…都: mọi, ai cũng",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w113-1",
+          "type": "fix",
+          "prompt": "每天我早上六點起床。",
+          "answer": "我每天早上都六點起床。",
+          "answer_pinyin": "Wǒ měitiān zǎoshàng dōu liù diǎn qǐchuáng.",
+          "explain_vi": "Có 每 thì nên thêm 都 trước động từ."
+        },
+        {
+          "id": "w113-2",
+          "type": "fill",
+          "prompt": "這些蘋果個個___很甜。",
+          "answer": "都",
+          "answer_pinyin": "Zhèxiē píngguǒ gège dōu hěn tián.",
+          "explain_vi": "Lượng từ lặp + 都."
+        },
+        {
+          "id": "w113-3",
+          "type": "translate",
+          "prompt": "Mỗi lần gặp tôi, anh ấy đều cười.",
+          "answer": "他每次見到我都笑。",
+          "answer_pinyin": "Tā měi cì jiàn dào wǒ dōu xiào.",
+          "explain_vi": "每次… 都…."
+        }
+      ]
+    },
+    {
+      "id": "w114",
+      "grammar_id": "g114",
+      "title_vi": "所 + V + 的: điều mà…",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w114-1",
+          "type": "fill",
+          "prompt": "大家___關心的問題是價錢。",
+          "answer": "所",
+          "answer_pinyin": "Dàjiā suǒ guānxīn de wèntí shì jiàqián.",
+          "explain_vi": "所 + V + 的."
+        },
+        {
+          "id": "w114-2",
+          "type": "fix",
+          "prompt": "我所的學到東西很有用。",
+          "answer": "我所學到的東西很有用。",
+          "answer_pinyin": "Wǒ suǒ xué dào de dōngxī hěn yǒuyòng.",
+          "explain_vi": "Thứ tự: 所 + V + 的 + N."
+        },
+        {
+          "id": "w114-3",
+          "type": "translate",
+          "prompt": "Những gì thầy dạy, tôi đều nhớ.",
+          "answer": "老師所教的，我都記得。",
+          "answer_pinyin": "Lǎoshī suǒ jiāo de, wǒ dōu jìdé.",
+          "explain_vi": "S + 所 + V + 的."
+        }
+      ]
+    },
+    {
+      "id": "w115",
+      "grammar_id": "g115",
+      "title_vi": "不見得 / 未必: chưa chắc",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w115-1",
+          "type": "fill",
+          "prompt": "天氣預報說會下雨，但是___見得會下。",
+          "answer": "不",
+          "answer_pinyin": "Tiānqì yùbào shuō huì xià yǔ, dànshì bú jiànde huì xià.",
+          "explain_vi": "Chưa chắc: 不見得."
+        },
+        {
+          "id": "w115-2",
+          "type": "fix",
+          "prompt": "他不見得不會來的。",
+          "answer": "他不見得會來。",
+          "answer_pinyin": "Tā bú jiànde huì lái.",
+          "explain_vi": "Tránh phủ định kép khó hiểu; 不見得 + V khẳng định."
+        },
+        {
+          "id": "w115-3",
+          "type": "translate",
+          "prompt": "Học lâu chưa chắc đã giỏi.",
+          "answer": "學得久不見得學得好。",
+          "answer_pinyin": "Xué de jiǔ bú jiànde xué de hǎo.",
+          "explain_vi": "不見得 / 未必 + Adj.",
+          "alt": [
+            "學得久未必學得好。"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "w116",
+      "grammar_id": "g116",
+      "title_vi": "動不動就: hơi một tí là",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w116-1",
+          "type": "fill",
+          "prompt": "你別動不動___發脾氣。",
+          "answer": "就",
+          "answer_pinyin": "Nǐ bié dòngbúdòng jiù fā píqì.",
+          "explain_vi": "動不動就."
+        },
+        {
+          "id": "w116-2",
+          "type": "fix",
+          "prompt": "她動不動很生氣。",
+          "answer": "她動不動就生氣。",
+          "answer_pinyin": "Tā dòngbúdòng jiù shēngqì.",
+          "explain_vi": "Phải có 就, bỏ 很."
+        },
+        {
+          "id": "w116-3",
+          "type": "translate",
+          "prompt": "Bạn ấy hơi tí là than mệt.",
+          "answer": "他動不動就說累。",
+          "answer_pinyin": "Tā dòngbúdòng jiù shuō lèi.",
+          "explain_vi": "動不動就 + V."
+        }
+      ]
+    },
+    {
+      "id": "w117",
+      "grammar_id": "g117",
+      "title_vi": "跟/與…相比: so với",
+      "why_vi": "Luyện điểm ngữ pháp cấp B2.",
+      "items": [
+        {
+          "id": "w117-1",
+          "type": "fill",
+          "prompt": "跟以前___比，現在的手機方便多了。",
+          "answer": "相",
+          "answer_pinyin": "Gēn yǐqián xiāngbǐ, xiànzài de shǒujī fāngbiàn duō le.",
+          "explain_vi": "跟…相比."
+        },
+        {
+          "id": "w117-2",
+          "type": "fix",
+          "prompt": "相比跟台北，台南比較安靜。",
+          "answer": "跟台北相比，台南比較安靜。",
+          "answer_pinyin": "Gēn Táiběi xiāngbǐ, Táinán bǐjiào ānjìng.",
+          "explain_vi": "Thứ tự: 跟 + B + 相比."
+        },
+        {
+          "id": "w117-3",
+          "type": "translate",
+          "prompt": "So với nghe, đọc dễ hơn đối với tôi.",
+          "answer": "跟聽力相比，閱讀對我來說比較容易。",
+          "answer_pinyin": "Gēn tīnglì xiāngbǐ, yuèdú duì wǒ lái shuō bǐjiào róngyì.",
+          "explain_vi": "跟…相比，… 比較 + Adj."
+        }
+      ]
+    },
+    {
+      "id": "w118",
+      "grammar_id": "g118",
+      "title_vi": "一 + lượng từ + 也不/沒: không một… nào",
+      "why_vi": "Luyện điểm ngữ pháp cấp B1.",
+      "items": [
+        {
+          "id": "w118-1",
+          "type": "fill",
+          "prompt": "我今天一口飯___沒吃。",
+          "answer": "都",
+          "answer_pinyin": "Wǒ jīntiān yì kǒu fàn dōu méi chī.",
+          "explain_vi": "一 + lượng từ + N + 都 + 沒."
+        },
+        {
+          "id": "w118-2",
+          "type": "fix",
+          "prompt": "我沒有一個朋友在這裡也。",
+          "answer": "我在這裡一個朋友也沒有。",
+          "answer_pinyin": "Wǒ zài zhèlǐ yí ge péngyǒu yě méi yǒu.",
+          "explain_vi": "Thứ tự: 一個朋友 + 也 + 沒有."
+        },
+        {
+          "id": "w118-3",
+          "type": "translate",
+          "prompt": "Tôi không hiểu một chữ nào.",
+          "answer": "我一個字也看不懂。",
+          "answer_pinyin": "Wǒ yí ge zì yě kàn bù dǒng.",
+          "explain_vi": "一個字 + 也 + V不懂.",
+          "alt": [
+            "我一個字都看不懂。",
+            "我一個字也聽不懂。"
           ]
         }
       ]
