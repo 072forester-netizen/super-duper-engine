@@ -460,12 +460,48 @@
       cr: [['A Lý Sơn', 'eugene_o', 'CC BY 2.0', 'https://commons.wikimedia.org/wiki/File:20240918_-_Alishan_-_1_(54379634350).jpg']] },
     { id: 'khandinh', name: 'Khẩn Đinh', day: SCN + 'khandinh.jpg', td: SCN + 'khandinh-t.jpg',
       cr: [['Khẩn Đinh', 'Junyu-K', 'CC BY-SA 4.0', 'https://commons.wikimedia.org/wiki/File:202602_Kenting_landscape_from_Seaview_tower_in_Kenting_Forest_Recreation_Area_01.jpg']] },
+    // v3.9.6 phong cảnh thưởng: mỗi lần đủ 7 con dấu liền (7 ngày học xong) mở thêm một cảnh, theo thứ tự lock
+    { id: 'cuuphan', name: 'Cửu Phần', day: SCN + 'cuuphan.jpg', td: SCN + 'cuuphan-t.jpg', lock: 1,
+      cr: [["Trà quán A Muội, Cửu Phần", "lumoplank", 'CC0', "https://commons.wikimedia.org/wiki/File:A-mei_Tea_House.jpg"]] },
+    { id: 'thapphan', name: 'Thác Thập Phần', day: SCN + 'thapphan.jpg', td: SCN + 'thapphan-t.jpg', lock: 2,
+      cr: [["Thác Thập Phần", "Weihao.chiu", 'CC BY-SA 3.0', "https://commons.wikimedia.org/wiki/File:ShiFengWaterFall_002.jpg"]] },
+    { id: 'thattinh', name: 'Thất Tinh Đàm', day: SCN + 'thattinh.jpg', td: SCN + 'thattinh-t.jpg', lock: 3,
+      cr: [["Vịnh Thất Tinh Đàm", "Fred Hsu", 'CC BY-SA 3.0', "https://commons.wikimedia.org/wiki/File:Taiwan_2009_HuaLien_City_CiSingTan_Bay_FRD_8343.jpg"]] },
+    { id: 'banhho', name: 'Bành Hồ', day: SCN + 'banhho.jpg', td: SCN + 'banhho-t.jpg', lock: 4,
+      cr: [["Vách đá huyền vũ, Bành Hồ", "Tony kang peppy", 'CC BY-SA 4.0', "https://commons.wikimedia.org/wiki/File:South_Penghu_Marine_National_Park_(10).jpg"]] },
+    { id: 'lantu', name: 'Lan Tự', day: SCN + 'lantu.jpg', td: SCN + 'lantu-t.jpg', lock: 5,
+      cr: [["Đảo Lan Tự", "Văn phòng Tổng thống (Simon Liu)", 'CC BY 2.0', "https://commons.wikimedia.org/wiki/File:06.21_副總統參訪「野銀部落地下屋」_(50029231857).jpg"]] },
   ];
   // 'auto' = mỗi ngày một cảnh, theo thứ tự
   function curScene() {
     const id = S.settings.scene || 'tuyetson';
-    if (id === 'auto') { const n = Math.floor(Date.now() / 864e5); return SCENES[n % SCENES.length]; }
-    return SCENES.find((x) => x.id === id) || SCENES[0];
+    const open = SCENES.filter(scnOpen);
+    if (id === 'auto') { const n = Math.floor(Date.now() / 864e5); return open[n % open.length]; }
+    const sc = SCENES.find((x) => x.id === id);
+    return sc && scnOpen(sc) ? sc : SCENES[0];
+  }
+  const scnOpen = (sc) => !sc.lock || (S && stampBook().unlocked >= sc.lock);
+  /* Sổ con dấu 印章本: ngày làm xong mọi việc = 1 con dấu. Đủ 7 dấu liền = mở 1 phong cảnh (rồi đếm lại).
+     Hôm nay chưa xong thì chưa tính là đứt chuỗi. */
+  function stampBook() {
+    const keys = Object.keys(S.days).filter((d) => /^\d{4}-\d\d-\d\d$/.test(d)).sort();
+    const t = today();
+    let run = 0, unlocked = 0, total = 0;
+    if (keys.length) for (let d = keys[0]; d <= t; d = addDays(d, 1)) {
+      if (dayLevel(d) === 2) { total++; run++; if (run === 7) { unlocked++; run = 0; } }
+      else if (d !== t) run = 0;
+    }
+    return { run, unlocked, total };
+  }
+  function checkSceneUnlock() {
+    if (FAMILY) return;
+    const sb = stampBook();
+    const had = S.scnUnlocked || 0;
+    if (sb.unlocked > had) {
+      S.scnUnlocked = sb.unlocked; save();
+      const sc = SCENES.find((x) => x.lock === Math.min(sb.unlocked, SCENES.filter((y) => y.lock).length));
+      if (sc && window.RW) setTimeout(() => RW.celebrate(7, 7, 'Mở phong cảnh mới: ' + sc.name, 'Đủ 7 con dấu liền. Vào Cài đặt > Phông cảnh để dùng.'), 700);
+    }
   }
   function sceneCredit(sc, dark) {
     const c = sc.cr.length > 1 ? [sc.cr[dark ? 1 : 0]] : sc.cr;
@@ -750,14 +786,15 @@
     // thử ngày khác: #/?date=2026-12-20 (bỏ bằng #/?date=)
     if (q.has('date')) { S.settings.debugDate = /^\d{4}-\d\d-\d\d$/.test(q.get('date')) ? q.get('date') : null; save(); }
     document.documentElement.dataset.tab = tab;
-    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen', book: FAMILY ? 'book' : 'vocab' }[tab] || tab)));
-    const views = { book: viewBook, read: viewRead, mock: viewMock, speak: viewSpeak, settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
+    $$('.tabbar a').forEach((a) => a.classList.toggle('active', a.dataset.tab === ({ quiz: 'review', speed: 'review', bank: 'vocab', conj: 'write', lookup: 'vocab', read: 'listen', mock: 'listen', speak: 'listen', book: FAMILY ? 'book' : 'vocab' }[tab] || tab)));
+    const views = { book: viewBook, read: viewRead, mock: viewMock, speak: viewSpeak, settings: viewSettings, lookup: viewLookup, conj: viewConj, bank: viewBank, home: viewHome, review: viewReview, speed: viewSpeed, vocab: viewVocab, write: viewWrite, listen: viewListen, progress: viewProgress, quiz: viewQuiz };
     Nav.leave();
     (views[tab] || viewHome)(parts.slice(1), q);
     tidyPage();
     Nav.enter(tab, path);
     if (window.RW) RW.pulseIn(app);
     checkLevelUp();
+    checkSceneUnlock();
   }
 
 
@@ -892,6 +929,10 @@
       <a class="card row plain" href="#/progress"><span class="grow">Trình độ: <b>${esc(LV_NAME[computeLevels().overall])}</b> <span class="note">· mục tiêu B1</span></span><span class="go">${ic('next')}</span></a>
       ${weak ? `<a class="card row plain" href="#/progress">
         ${stBadge('chua_vung')}<span class="grow">${weak} mục cần chú ý. Xem ghi chú lỗi</span><span class="go">${ic('next')}</span></a>` : ''}
+      <div class="quick2">
+        <a class="card plain qk" href="#/review?n=5"><span class="qk-zh no-tone">二</span><span><b>Chỉ 2 phút</b><br><span class="note">Ôn 5 thẻ, xong là nghỉ</span></span></a>
+        <a class="card plain qk" href="#/speed"><span class="qk-zh no-tone">速</span><span><b>60 giây tốc độ</b><br><span class="note">${S.speed && S.speed.best ? 'Kỷ lục ' + S.speed.best + ' từ' : 'Đoán nghĩa thật nhanh'}</span></span></a>
+      </div>
       <div class="card row space">
         <span class="grow"><b>${rec.lite ? 'Đang ở chế độ 5 phút' : 'Hôm nay mệt hay bận?'}</b><br><span class="note">${rec.lite ? 'Chỉ 3 việc nhỏ. Làm xong vẫn tính là học.' : 'Chế độ 5 phút: ôn ' + LITE_REVIEW + ' thẻ, học ' + LITE_WORDS + ' từ, làm 1 câu.'}</span></span>
         <button class="btn small ${rec.lite ? '' : 'primary'}" id="b-lite">${rec.lite ? 'Học đủ 2 giờ' : 'Bật 5 phút'}</button>
@@ -1104,8 +1145,20 @@
   }
 
   /* ---------- Ôn tập ---------- */
-  function viewReview() {
+  function viewReview(parts, q) {
     const due = dueItems();
+    const mini = q && Number(q.get('n'));
+    if (mini) {
+      // "Chỉ 2 phút": thẻ đến hạn trước, thiếu thì lấy từ đã học lâu chưa gặp
+      const ids = due.slice(0, mini).map((x) => x.id);
+      if (ids.length < mini) {
+        Object.values(S.items).filter((x) => x.status !== 'chua_hoc' && !ids.includes(x.id) && (x.kind === 'grammar' || wordInfo(x.id).meaning))
+          .sort((a, b) => String(a.last_seen || '').localeCompare(String(b.last_seen || ''))).slice(0, mini - ids.length).forEach((x) => ids.push(x.id));
+      }
+      if (ids.length < mini) shuffle(DATA.vocab.words.map((w) => w.id).filter((id) => !ids.includes(id))).slice(0, mini - ids.length).forEach((id) => ids.push(id));
+      runDeck('Chỉ 2 phút', 'Ôn ' + ids.length + ' thẻ rồi nghỉ. Muốn học tiếp thì cứ học.', ids, 'review', null);
+      return;
+    }
     if (!due.length) {
       app.innerHTML = `<h1>Ôn tập</h1><div class="empty"><div class="big ok">${ic('ok')}</div><p>Hôm nay không còn thẻ nào đến hạn.</p>
         <p class="note">Thẻ mới sẽ đến hạn sau khi bạn học từ mới ở mục Từ vựng.</p>
@@ -1116,6 +1169,65 @@
     const lite = isLite(today());
     const list = lite ? due.slice(0, LITE_REVIEW) : due;
     runDeck('Ôn tập', lite ? 'Chế độ 5 phút · ' + list.length + '/' + due.length + ' thẻ' : 'Mục "chưa vững" lên trước', list.map((x) => x.id), 'review', () => markTask('review'));
+  }
+
+  /* v3.9.6 60 giây tốc độ: nhìn chữ Hán, chọn nghĩa đúng nhanh nhất có thể; sai thì hiện đáp án 0,6 giây. */
+  function viewSpeed() {
+    S.speed = S.speed || { best: 0, runs: 0 };
+    const seen = Object.values(S.items).filter((x) => x.kind === 'vocab' && x.status !== 'chua_hoc').map((x) => x.id);
+    const pool = [...new Set(seen.concat(DATA.vocab.words.map((w) => w.id)))].map((id) => Object.assign({ id }, wordInfo(id))).filter((w) => w.hanzi && w.meaning);
+    const intro = () => {
+      app.innerHTML = `<h1>60 giây tốc độ</h1>
+        <p class="sub">Nhìn chữ Hán, chọn nghĩa đúng. Càng nhanh càng nhiều điểm. Sai không bị trừ, nhưng mất thời gian xem đáp án.</p>
+        <div class="card ta-c"><div class="sp-best">${S.speed.best ? `Kỷ lục: <b>${S.speed.best}</b> từ` : 'Chưa có kỷ lục'}</div>
+        <div class="btns jc"><button class="btn primary" id="sp-go">Bắt đầu</button></div></div>`;
+      $('#sp-go').addEventListener('click', play);
+    };
+    function play() {
+      let score = 0, n = 0, lock = false, left = 60;
+      const end = Date.now() + 60000;
+      app.innerHTML = `<div class="sp-top"><span class="sp-time"><b id="sp-s">60</b> giây</span><span class="sp-score">Đúng <b id="sp-n">0</b></span></div>
+        <div class="sp-bar"><i id="sp-bar"></i></div>
+        <div class="card sp-card"><div class="zh sp-hz" id="sp-hz"></div></div><div class="opts" id="sp-opts"></div>`;
+      const bar = $('#sp-bar');
+      const tick = setInterval(() => {
+        left = Math.max(0, (end - Date.now()) / 1000);
+        $('#sp-s') && ($('#sp-s').textContent = Math.ceil(left));
+        if (bar) bar.style.transform = `scaleX(${left / 60})`;
+        if (left <= 0) finish();
+      }, 100);
+      practiceCleanup = () => clearInterval(tick);
+      function next() {
+        if (!$('#sp-hz')) return;
+        const w = pool[Math.floor(Math.random() * pool.length)];
+        const others = shuffle(pool.filter((x) => x.meaning !== w.meaning)).slice(0, 3);
+        const opts = shuffle([w].concat(others));
+        $('#sp-hz').textContent = w.hanzi;
+        $('#sp-opts').innerHTML = opts.map((o) => `<button class="opt" data-ok="${o.id === w.id ? 1 : 0}">${esc(o.meaning)}</button>`).join('');
+        lock = false;
+        $$('#sp-opts .opt').forEach((b) => b.addEventListener('click', () => {
+          if (lock) return; lock = true; n++;
+          const ok = b.dataset.ok === '1';
+          b.classList.add(ok ? 'right' : 'wrong');
+          if (ok) { score++; $('#sp-n').textContent = score; setTimeout(next, 180); }
+          else { $('#sp-opts .opt[data-ok="1"]').classList.add('right'); setTimeout(next, 600); }
+        }));
+      }
+      function finish() {
+        clearInterval(tick); practiceCleanup = null;
+        const rec = score > (S.speed.best || 0);
+        const prev = S.speed.best || 0;
+        if (rec) S.speed.best = score;
+        S.speed.runs = (S.speed.runs || 0) + 1; S.speed.last = score; save();
+        app.innerHTML = `<h1>60 giây tốc độ</h1><div class="card ta-c"><div class="sp-res"><b>${score}</b> từ đúng</div>
+          <p class="note">${n} câu đã trả lời · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + S.speed.best}</p>
+          <div class="btns jc"><button class="btn primary" id="sp-again">Chơi lại</button><a class="btn" href="#/">Về Hôm nay</a></div></div>`;
+        $('#sp-again').addEventListener('click', play);
+        if (rec && window.RW) RW.celebrate(score, Math.max(score, n), 'Kỷ lục mới!', prev ? 'Hơn kỷ lục cũ ' + (score - prev) + ' từ.' : 'Lần sau thử vượt con số này nhé.');
+      }
+      next();
+    }
+    intro();
   }
 
   function viewQuiz(parts, q) {
@@ -2628,8 +2740,15 @@
       <h1>Tiến độ</h1>
       <p class="sub">Đã học ${Object.keys(S.days).filter((d) => dayLevel(d) > 0).length} ngày · chuỗi ${streak()} ngày · còn ${Math.max(0, diffDays(t, EXAM_DATE))} ngày tới kỳ thi cấp 3</p>
       <div class="card"><div class="cal">${['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'].map((x) => `<div class="cal-h">${x}</div>`).join('')}
-        ${days.map((d) => `<div class="d${d <= t ? dayLevel(d) : 0} ${d === t ? 'today' : ''}">${parseYmd(d).getDate()}</div>`).join('')}</div>
-        <p class="note mt-2 mb-0">Xanh: xong cả ngày · Vàng: làm một phần</p></div>
+        ${days.map((d) => { const lv = d <= t ? dayLevel(d) : 0; return `<div class="d${lv} ${d === t ? 'today' : ''}">${lv === 2 ? `<span class="cal-seal no-tone">好</span><span class="cal-n">${parseYmd(d).getDate()}</span>` : parseYmd(d).getDate()}</div>`; }).join('')}</div>
+        <p class="note mt-2 mb-0">Dấu <span class="no-tone">好</span>: xong cả ngày · Vàng: làm một phần</p></div>
+      ${FAMILY ? '' : (() => {
+        const sb = stampBook(), nx = SCENES.find((x) => x.lock === sb.unlocked + 1);
+        return `<h2 data-nav="印章本">Sổ con dấu 印章本</h2><div class="card stampbook">
+          <div class="sb-row">${[0, 1, 2, 3, 4, 5, 6].map((k) => `<span class="sb-slot ${k < sb.run ? 'on' : ''}">${k < sb.run ? '<b class="no-tone">好</b>' : k + 1}</span>`).join('')}</div>
+          <p class="note mb-0">${nx ? `Thêm <b>${7 - sb.run}</b> ngày học xong liền nhau để mở phong cảnh <b>${esc(nx.name)}</b>.` : 'Đã mở hết phong cảnh. Giữ chuỗi dấu nhé!'} Tổng: ${sb.total} con dấu · đã mở ${Math.min(sb.unlocked, SCENES.filter((x) => x.lock).length)}/${SCENES.filter((x) => x.lock).length} cảnh thưởng.</p>
+          ${nx ? `<div class="sb-next"><img src="${nx.td}" alt="" loading="lazy"><span>${ic('lock')} ${esc(nx.name)}</span></div>` : ''}</div>`;
+      })()}
 
       <h2>Trình độ (tự tính)</h2>
       ${levelCard()}
@@ -2695,7 +2814,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.9.5';
+  const APP_VERSION = 'v3.9.6';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -2712,7 +2831,8 @@
         <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Ảnh thật'], ['off', 'Tắt']])}</div>
         ${S.settings.bg === 'photo' ? (() => {
           const dk = document.documentElement.dataset.theme === 'dark', cur = S.settings.scene || 'tuyetson';
-          return `<div class="scn-grid" role="radiogroup" aria-label="Chọn cảnh">${SCENES.map((x) => `<button class="scn ${cur === x.id ? 'on' : ''}" data-scene="${x.id}" role="radio" aria-checked="${cur === x.id}"><img src="${dk && x.tn ? x.tn : x.td}" alt="" loading="lazy"><span>${esc(x.name)}</span></button>`).join('')}
+          return `<div class="scn-grid" role="radiogroup" aria-label="Chọn cảnh">${SCENES.map((x) => scnOpen(x) ? `<button class="scn ${cur === x.id ? 'on' : ''}" data-scene="${x.id}" role="radio" aria-checked="${cur === x.id}"><img src="${dk && x.tn ? x.tn : x.td}" alt="" loading="lazy"><span>${esc(x.name)}</span></button>`
+              : `<div class="scn locked" aria-disabled="true"><img src="${x.td}" alt="" loading="lazy"><span>${ic('lock')} ${esc(x.name)}<br><span class="note">Mở bằng ${7 * (x.lock - stampBook().unlocked) - stampBook().run} con dấu nữa</span></span></div>`).join('')}
             <button class="scn scn-auto ${cur === 'auto' ? 'on' : ''}" data-scene="auto" role="radio" aria-checked="${cur === 'auto'}">${ic('sync')}<span>Mỗi ngày một cảnh</span></button></div>
             <p class="note scn-cr">${sceneCredit(curScene(), dk)}</p>`;
         })() : ''}
