@@ -18,7 +18,7 @@ Web dùng được khi mất mạng sau lần mở đầu tiên (`sw.js`). Nút 
 ## Dữ liệu
 
 - Nội dung nằm trong `data/*.json` (xem `data/README.md`). `data/extra_words.json` bổ sung pinyin, nghĩa cho các từ ngày 1, từ phải tra trong bài test và từ học qua chat.
-- `data/chat_log.json`: Claude ghi các từ và lỗi đã sửa trong chat. Web tự gộp mỗi mục vào sổ theo dõi đúng một lần (nhớ theo `id`). Mỗi mục: `id`, `date`, `kind` (`vocab`/`grammar`), `hanzi`/`pinyin`/`meaning_vi` hoặc `target_id` (vd. `g16`), `issue_vi`, và `result: "new"` nếu chỉ là từ mới chứ không phải lỗi.
+- `data/rieng.enc`: dữ liệu riêng của chủ web (lỗi Claude sửa trong chat, kết quả bài test, đánh giá của Claude), mã hóa bằng khóa chủ (`tools/build_private.py`). Chỉ máy đã nạp khóa chủ (hoặc đã bật đồng bộ) mới dùng; bản thường bắt đầu trống. `tracker.json` công khai chỉ còn danh sách mục ở trạng thái mới.
 - Tiến độ lưu trong `localStorage` của trình duyệt (khóa `tocfl.v1`). Đổi máy hoặc xóa dữ liệu trình duyệt sẽ mất, nên thỉnh thoảng bấm **Tải bản sao lưu** ở mục Tiến độ.
 - Sau khi sửa file JSON, chạy `python tools/build_bundle.py` để cập nhật `data/bundle.js` (bản gộp dùng khi mở thẳng file `index.html` không qua máy chủ).
 

@@ -29,6 +29,10 @@
   }
   if (/(^|[?&])nguoi-than\b/.test(location.search.slice(1))) history.replaceState(null, '', location.pathname + location.hash);
   document.documentElement.classList.toggle('fam', FAMILY);
+  /* Bản của chủ web: máy đã nạp khóa chủ (hoặc đã bật đồng bộ gist). Chỉ bản này đọc dữ liệu riêng
+     (data/rieng.enc: lỗi sửa trong chat với Claude, kết quả bài test, đánh giá của Claude).
+     Bản thường (ai mở link thường) bắt đầu trống, không có dữ liệu riêng. */
+  const OWNER = !FAMILY && !!(store.get('tocfl.master') || store.get('tocfl.sync'));
 
   /* ---------- tiện ích ---------- */
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -184,7 +188,7 @@
 
   async function init() {
     try {
-      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'chat_log', 'tbcl', 'conjunctions', 'tbcl_vi', 'reading', 'textbook'];
+      const names = ['vocab', 'writing', 'listening', 'schedule', 'tracker', 'extra_words', 'grammar', 'tbcl', 'conjunctions', 'tbcl_vi', 'reading', 'textbook'];
       let res;
       try {
         res = await Promise.all(names.map(loadJSON));
@@ -215,7 +219,7 @@
     DATA.conjunctions.pairs.forEach((c) => { DATA.cjById[c.id] = c; (DATA.cjByItem[c.item_id] = DATA.cjByItem[c.item_id] || []).push(c); });
 
     loadState();
-    if (!FAMILY) applyChatLog();
+    if (OWNER) await loadPrivate(); else if (!FAMILY) purgePrivate();
     applySettings();
     $('#btn-pinyin').addEventListener('click', () => {
       S.settings.pinyin = !S.settings.pinyin; save(); applySettings();
@@ -293,9 +297,44 @@
     save();
   }
 
-  /* Claude ghi lỗi sửa trong chat vào data/chat_log.json; mỗi mục gộp vào sổ đúng một lần. */
-  function applyChatLog() {
-    const entries = (DATA.chat_log && DATA.chat_log.entries) || [];
+  /* Dữ liệu riêng (chỉ máy có khóa chủ): giải data/rieng.enc rồi gộp mục từ bài test + chat vào sổ. */
+  async function loadPrivate() {
+    let priv = null;
+    try {
+      const k = await Lock.ownerKey();
+      const r = k && await fetch('data/rieng.enc', { cache: 'no-cache' });
+      if (r && r.ok) { const b = new Uint8Array(await r.arrayBuffer()); priv = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, k, b.slice(12)))); }
+    } catch (e) { priv = null; }
+    if (!priv) return;
+    DATA.tracker.level_estimate = priv.level_estimate || null;
+    Object.values(priv.items || {}).forEach((it) => {
+      const cur = S.items[it.id];
+      if (!cur || (!cur.first_seen && !cur.times_seen)) S.items[it.id] = JSON.parse(JSON.stringify(it));
+    });
+    save();
+    applyChatLog(priv.chat_log);
+  }
+  /* Bản thường: gỡ dữ liệu riêng mà bản cũ (trước v3.7.0) đã chép vào máy. Web chạy từ 2026-12-11,
+     nên mục có ngày trước đó là dữ liệu mẫu của chủ web; mục và ghi chú nguồn chat/bài test cũng gỡ. */
+  function purgePrivate() {
+    if (S.privPurged) return;
+    const base = {};
+    DATA.tracker.vocab.concat(DATA.tracker.grammar).forEach((it) => { base[it.id] = it; });
+    let n = 0;
+    Object.keys(S.items).forEach((id) => {
+      const it = S.items[id];
+      const mine = it.source === 'chat' || it.source === 'test' || (it.first_seen && it.first_seen < '2026-12-11');
+      if (mine) { n++; if (base[id]) S.items[id] = JSON.parse(JSON.stringify(base[id])); else { delete S.items[id]; delete S.custom[id]; } }
+      else if (it.notes && it.notes.length) it.notes = it.notes.filter((x) => x.source !== 'chat' && x.source !== 'test');
+    });
+    S.chatApplied = {};
+    S.privPurged = true;
+    save();
+  }
+
+  /* Claude ghi lỗi sửa trong chat vào dữ liệu riêng (rieng.enc); mỗi mục gộp vào sổ đúng một lần. */
+  function applyChatLog(log) {
+    const entries = (log && log.entries) || [];
     let added = 0;
     entries.forEach((e) => {
       if (!e.id || S.chatApplied[e.id]) return;
@@ -618,7 +657,7 @@
       };
       return tpl.sun.map((t) => Object.assign({}, t, {
         href: href[t.key],
-        detail_vi: t.key === 'mock_writing' ? 'Đề: ' + plan.prompt + ' Viết xong gửi Claude sửa.' : t.detail_vi
+        detail_vi: t.key === 'mock_writing' ? 'Đề: ' + plan.prompt + (OWNER ? ' Viết xong gửi Claude sửa.' : '') : t.detail_vi
       }));
     }
     const th = DATA.themeById[plan.theme];
@@ -1072,7 +1111,7 @@
           </a>`;
         }).join('')}
       </div>
-      ${FAMILY ? '' : `<h2>Từ ngoài chủ đề (ngày 1, bài test, chat)</h2>
+      ${!OWNER ? '' : `<h2>Từ ngoài chủ đề (ngày 1, bài test, chat)</h2>
       <div class="card">${special.map((x) => {
         const w = wordInfo(x.id);
         return `<div class="row space li-row"><span><span class="zh sz-s">${esc(w.hanzi)}</span> <span class="py">${esc(w.pinyin)}</span> <span class="note">${esc(w.meaning)}</span></span>${stBadge(x.status)}</div>`;
@@ -1421,7 +1460,7 @@
       sum.hidden = false;
       sum.innerHTML = `<b>Kết quả: ${correct}/${state.length}</b>
         <p class="note">${correct === state.length ? 'Tốt lắm! Điểm ngữ pháp này được dời lịch ôn xa hơn.' : 'Điểm ngữ pháp này được ghi "chưa vững" và sẽ nhắc ôn ngày mai.'}</p>
-        <p class="note">Bước cuối: nhắn cho Claude 3–5 câu tiếng Trung tự viết để được sửa.</p>
+        ${OWNER ? '<p class="note">Bước cuối: nhắn cho Claude 3–5 câu tiếng Trung tự viết để được sửa.</p>' : ''}
         <div class="btns"><a class="btn" href="#/">Về Hôm nay</a></div>`;
       sum.scrollIntoView({ behavior: 'smooth' });
     }
@@ -1635,7 +1674,8 @@
       try { return new Blob([await crypto.subtle.decrypt({ name: 'AES-GCM', iv: b.slice(0, 12) }, k, b.slice(12))]); }
       catch (e) { throw new Err('Mã mở khóa không khớp với file này.', 'Xin người chia sẻ file zip có khóa mới nhất hoặc mã mở khóa mới.'); }
     }
-    return { deviceCode, issue, unlock, open, hasKey: async () => !!(await contentKey()), master,
+    const ownerKey = () => { const m = master(); return m ? crypto.subtle.importKey('raw', unb64(m), 'AES-GCM', false, ['decrypt']) : null; };
+    return { deviceCode, issue, unlock, open, hasKey: async () => !!(await contentKey()), master, ownerKey,
       setMaster(t) { const c = clean(t, 'KC'); if (unb64(c).length !== 32) throw new Err('Khóa chủ không đúng.', 'Chép lại đủ cả dòng KC-… trong file khóa chủ.'); store.set('tocfl.master', 'KC-' + c); keyP = null; } };
   })();
   async function importBookFiles(book, files, say) {
@@ -2514,10 +2554,10 @@
 
       <h2>Trình độ (tự tính)</h2>
       ${levelCard()}
-      <details class="card"><summary class="note sum">Đánh giá của Claude (${esc(lv.updated)})</summary>
+      ${lv ? `<details class="card"><summary class="note sum">Đánh giá của Claude (${esc(lv.updated)})</summary>
         <div>Ngữ pháp: <b>${esc(lv.grammar)}</b> · Đọc chữ Hán: <b>${esc(lv.reading_characters)}</b></div>
         <div>Viết: <b>${esc(lv.writing)}</b> · Nghe: <b>${esc(lv.listening)}</b></div>
-      </details>
+      </details>` : ''}
 
       <h2>Sổ theo dõi</h2>
       ${['vocab', 'grammar'].map((k) => `<div class="card"><h3 class="trk-h">${k === 'vocab' ? 'Từ vựng' : 'Ngữ pháp'}</h3>
@@ -2535,7 +2575,7 @@
         </div>`;
       }).join('') : '<p class="note">Chưa có mục nào. Tuyệt!</p>'}
 
-      <h2 data-nav="Ghi lỗi">Ghi lỗi từ tin nhắn với Claude</h2>
+      ${OWNER ? `      <h2 data-nav="Ghi lỗi">Ghi lỗi từ tin nhắn với Claude</h2>
       <div class="card">
         <p class="note">Khi Claude sửa câu của bạn, ghi lại từ hoặc lỗi ở đây để được nhắc ôn từ ngày mai.</p>
         <label class="f" for="f-hz">Chữ Hán (hoặc tên lỗi ngữ pháp)</label><input type="text" id="f-hz" lang="zh-Hant">
@@ -2543,7 +2583,7 @@
         <label class="f" for="f-mn">Nghĩa / câu đúng</label><input type="text" id="f-mn">
         <label class="f" for="f-nt">Bạn đã sai gì?</label><input type="text" id="f-nt">
         <div class="btns"><button class="btn primary" id="f-add">Thêm vào sổ</button></div>
-      </div>
+      </div>` : ''}
 
       ${(() => {
         const pk = peekList().slice(0, 15);
@@ -2554,7 +2594,7 @@
       <a class="card row plain" href="#/settings"><span class="grow"><b>Cài đặt</b><br><span class="note">Giao diện, đồng bộ, sao lưu, cập nhật</span></span><span class="go">${ic('next')}</span></a>`;
     secNav();
 
-    $('#f-add').addEventListener('click', () => {
+    if ($('#f-add')) $('#f-add').addEventListener('click', () => {
       const hz = $('#f-hz').value.trim();
       if (!hz) { toastWarn('Chưa Nhập Chữ Hán.', 'Nhập chữ Hán hoặc tên lỗi ngữ pháp.'); return; }
       const py = $('#f-py').value.trim();
@@ -2576,7 +2616,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.6.0';
+  const APP_VERSION = 'v3.7.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -3047,7 +3087,7 @@
     const ub = $('#lk-unlock');
     if (ub) ub.addEventListener('click', async () => { try { await Lock.unlock($('#lk-in').value); toast('Đã mở khóa máy này'); drawLockCard(); } catch (e) { toastErr(e); } });
     const sm = $('#lk-setm');
-    if (sm) sm.addEventListener('click', () => { try { Lock.setMaster($('#lk-master').value); toast('Đã lưu khóa chủ'); viewSettings(); } catch (e) { toastErr(e); } });
+    if (sm) sm.addEventListener('click', () => { try { Lock.setMaster($('#lk-master').value); toast('Đã lưu khóa chủ, đang mở bản của bạn'); setTimeout(() => location.reload(), 900); } catch (e) { toastErr(e); } });
   }
   function syncCard() {
     const i = Sync.info;
