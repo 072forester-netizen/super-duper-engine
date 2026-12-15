@@ -2489,8 +2489,8 @@
   }
   function setBrand(lv) {
     const b = $('#brand-lv');
-    if (b) b.textContent = (FAMILY ? '家 ' : '') + lv;
-    document.title = (FAMILY ? '華語TOCFL 家 ' : '華語TOCFL ') + lv;
+    if (b) b.textContent = lv;
+    document.title = '華語TOCFL ' + lv;
   }
   function checkLevelUp() {
     if (!DATA.tbcl) return;
@@ -2625,7 +2625,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.8.0';
+  const APP_VERSION = 'v3.8.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
@@ -2658,10 +2658,9 @@
       ${installCard()}
       <h2 id="lock-h" data-nav="Mở khóa">${Lock.master() ? 'Cấp mã mở khóa cho người thân' : 'Mở khóa file giáo trình'}</h2>
       <div class="card" id="lock-card"><p class="note">Đang tải…</p></div>
-      ${FAMILY ? `<h2 data-nav="Người thân">App người thân</h2>
-      <div class="card"><p class="note">Đây là app riêng cho người thân: Từ vựng, Giáo trình và Ôn tập. Tiến độ lưu riêng, không lẫn với app của người chia sẻ dù cài chung một máy. Thỉnh thoảng hãy tải bản sao lưu.</p></div>` : syncCard() + `
+      ${FAMILY ? '' : syncCard() + `
       <h2 data-nav="Chia sẻ">App cho người thân</h2>
-      <div class="card"><p class="note">Người thân dùng app riêng 華語TOCFL 家: chỉ có Từ vựng, Giáo trình, Ôn tập, không có phần Claude, tiến độ riêng và không đồng bộ với bạn. Gửi link này, họ mở rồi thêm vào màn hình chính.</p>
+      <div class="card"><p class="note">Người thân dùng app riêng: chỉ có Từ vựng, Giáo trình, Ôn tập, không có phần Claude, tiến độ riêng và không đồng bộ với bạn. Gửi link này, họ mở rồi thêm vào màn hình chính.</p>
         <input class="f-ui t-note" type="text" id="f-share" readonly value="${SHARE_URL}">
         <div class="btns"><button class="btn small" id="b-share">${ic('copy')} Chép link</button><a class="btn small" href="./?nguoi-than">Mở app người thân</a></div></div>`}
 
