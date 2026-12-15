@@ -182,7 +182,7 @@
   }
 
   /* ---------- tô màu DOM ---------- */
-  const SKIP = 'textarea, input, script, style, .py, .py-line, .spk, .tc, .no-tone';
+  const SKIP = 'textarea, input, script, style, .py, .py-line, .spk, .tc, .no-tone, h1, h2, a.card, .list a, .back, .secnav'; // v3.5: màu thanh điệu chỉ cho chữ đang học, không cho tiêu đề và mục điều hướng
   function wrapText(node, tones, start) {
     const cs = Array.from(node.nodeValue);
     const frag = document.createDocumentFragment();

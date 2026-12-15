@@ -5,13 +5,18 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 ## 1. Nguyên tắc
 - **Thẳng hàng.** Mỗi khối dùng lưới rõ ràng: nội dung ở cột trái, nút hành động ở cột phải, cùng một mép. Không đặt nút chen giữa dòng chữ.
 - **Ngăn nắp.** Mỗi việc chỉ có một kiểu thành phần (một kiểu nút nghe, một kiểu khối ví dụ, một kiểu thông báo).
-- **Hiện đại, gọn.** Khoảng cách theo thang 4 · 8 · 12 · 16 · 24 px. Bo góc: thẻ 16, khung thông báo 12, nút tròn 50%.
+- **Hiện đại, gọn.** Mọi giá trị lấy từ biến chung trong `css/style.css` (khối "v3.5.0 — Bộ luật thiết kế chung"):
+  - **Khoảng cách:** chỉ 4 · 8 · 12 · 16 · 24 · 32 px (`--s-1`…`--s-6`). Lề trang 16, giữa các thẻ 12, giữa các mục 24.
+  - **Cỡ chữ (5 bậc, theo rem để nút Aa phóng được):** `--fs-1` 24 tiêu đề trang · `--fs-2` 18 tiêu đề mục · `--fs-3` 16 nội dung · `--fs-4` 14 ghi chú · `--fs-5` 12 nhãn.
+  - **Chữ Hán học tập (3 bậc):** `--zh-s` 20 trong câu · `--zh-m` 28 trong danh sách lớn · `--zh-l` 44 trên thẻ ôn. Lớp tiện dùng: `.sz-s` `.sz-m` `.sz-l`.
+  - **Bo góc:** `--r-s` 8 ô nhập, nhãn nhỏ · `--r-m` 12 nút, thông báo · `--r-l` 16 thẻ · 999 nhãn tròn · 50% nút tròn.
+  - **Viền:** thẻ luôn viền mảnh màu `--line`. Không viền đỏ để "làm nổi"; muốn nổi thì dùng nền nhạt.
 - **Đồng bộ.** Một tính năng phải chạy giống nhau trên web, app Android (Capacitor) và chế độ người thân.
 
 ## 2. Màu
 - Dùng biến CSS: `--text`, `--muted`, `--line`, `--surface`, `--accent` (son đỏ), `--ok`, `--bad`, `--warn`.
 - Màu trạng thái chỉ là **nền nhạt và viền cùng màu**. Chữ và ký hiệu giữ màu mực. Không tô màu chữ, không dùng vạch dày bên trái.
-- Màu thanh điệu chỉ dùng cho chữ Hán và pinyin.
+- Màu thanh điệu chỉ dùng cho **chữ đang học**. Tiêu đề (`h1`, `h2`), thẻ dẫn trang (`a.card`, `.list a`), nút quay lại không tô màu (danh sách SKIP trong `js/hanzi.js`).
 
 ## 3. Chữ
 - Chữ Hán `.zh`: ví dụ 19 px, từ chính trong thẻ 26 px.
@@ -24,9 +29,25 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 | Khối ví dụ / câu thoại | `exRow(zh, py, vi)` → `.exr` | Lưới 2 cột `1fr 36px`, cách 12 px. Trái: chữ Hán, pinyin, nghĩa. Phải: nút nghe. Các khối cách nhau bằng đường kẻ mảnh. |
 | Dòng từ trong danh sách | `.row.space` | Trái: chữ, pinyin, nghĩa. Phải: nhãn trạng thái, nút nghe, nút tác vụ theo đúng thứ tự đó. |
 | Nút | `.btn`, `.btn.primary`, `.btn.small` | Một nút chính (primary) cho mỗi khối. Nhóm nút dùng `.btns`. |
-| Nhãn trạng thái | `stBadge()` | Kiểu con dấu, theo quy tắc màu ở mục 2. |
+| Nhãn trạng thái | `stBadge(st, cls)` | Kiểu con dấu, theo quy tắc màu ở mục 2. |
+| Đầu trang | `.back` + `h1` + `p.sub` | Nút quay lại nhỏ màu nhạt (`<a class="back">`), tiêu đề, dòng phụ **tối đa 1 câu**. Câu thừa tự vào mục "Cách dùng" (`tidyPage()`). |
+| Thẻ dẫn trang | `.list > a.card` | Tên đậm, 1 dòng phụ, bên phải: nhãn rồi mũi tên. Cao tối thiểu 56. Mũi tên tự thêm nếu thẻ chưa có `.go`. |
+| Hàng mở/đóng | `details.card > summary.sum` | Tên · nhãn · mũi tên xuống (`.gp-x`). Không hiện mã nội bộ (g01, w02, l03). |
+| Hàng việc | `.task` | Tick trái · tên + 1 dòng mô tả (bấm cả hàng để mở) · "20 phút" phải. |
+| Hàng trong thẻ | `.li-row` | Kẻ mảnh giữa các hàng, cách 8. |
+| Ô số | `.stat`, `.trk-c` | Số `--fs-1` + nhãn; luôn vừa màn hình (tự xuống 2 cột). |
+| Nút | `.btn` | Cao 44 (thường) hoặc 36 (`.small`), chữ **không xuống dòng**. |
 
 - **Mục lục trang (`secNav()`, v3.3.2):** trang nào có từ 4 mục `<h2>` trở lên (Cài đặt, Tiến độ) thì gọi `secNav()` sau khi vẽ. Thanh nhãn tròn ghim ngay dưới thanh trên cùng, cuộn ngang, bấm là nhảy tới mục, nhãn của mục đang xem tô màu chính. Tên nhãn ngắn (1–2 chữ): đặt `data-nav="..."` cho tiêu đề dài.
+
+- **Chữ trên giao diện:** không có mã nội bộ, tên file hay chữ kỹ thuật (next_review, .json, g01). Nút là động từ ngắn.
+
+### Chuyển động và hành vi (v3.5.0)
+- Chỉ chuyển động bằng dịch chuyển + độ mờ, 150–250 ms, gia tốc `--ease`. Máy bật "Giảm chuyển động" thì tắt hết.
+- **Chuyển trang** (`Nav.enter`): khác tab = hiện dần + trồi 8px; vào trang con = trượt từ phải; quay lại = trượt từ trái. Thanh trên, thanh tab đứng yên.
+- **Ghi nhớ** (`Nav`, localStorage `tocfl.nav`): mỗi tab nhớ trang con + vị trí cuộn; bấm tab đang mở = về đầu tab; mở lại app = trang lần trước; nhớ mục đóng/mở và chữ đang gõ dở (textarea có id).
+- **Cỡ chữ** (nút Aa, `TXT`, localStorage `tocfl.txt`): 5 mức 90 · 100 · 112 · 125 · 140 %. Chỉ chữ to lên (rem), khoảng cách giữ px nên bố cục không vỡ. Thanh trên và thanh tab cố định cỡ.
+- **Độ mượt** (`PreBlur`): trên máy cảm ứng, ô không dùng `backdrop-filter`; ảnh nền được làm mờ sẵn một lần bằng canvas rồi đặt cố định sau ô. Máy tính giữ kính mờ thật. Thanh trên, thanh tab, mục lục vẫn kính mờ thật.
 
 ## 5. Ký hiệu
 - Chỉ dùng bộ ký hiệu riêng `ic(name)`, không dùng emoji trong giao diện.
@@ -43,11 +64,13 @@ Cùng một khung `noticeHTML(kind, title, info)`:
 - Chỉ viết ngắn như trên, không giải thích dài. Báo thành công ("Đã lưu", "Đã chép") dùng `toast()` thường.
 
 ## 7. Code
-- Phần mới không dùng `style="…"` viết thẳng trong thẻ. Thêm class vào `css/style.css` theo đúng mục của quy cách.
+- Không dùng `style="…"` viết thẳng trong thẻ. Thêm class vào `css/style.css` theo đúng mục của quy cách. Ngoại lệ duy nhất: giá trị động (`style="width:${pct}%"`, biến `--k`) và `display:none`.
+- Tiện ích có sẵn: `.m-0 .mt-1..3 .mb-0..3 .my-1..3 .py-1 .ta-l .ta-c .ta-r .jc .ai-start .wrap .g-3 .flex .w-full .w-half .plain .f-ui .t-note .t-bad .sum .lh-zh .lh-tight`. Không dùng tên `.tc` (đã là lớp chữ tô màu thanh điệu).
 - Dùng hàm dùng chung (`sayBtn`, `exRow`, `noticeHTML`, `stBadge`, `ic`), không tự viết lại.
 - Đánh số phiên bản vX.Y.Z (mỗi số 0–9): cập nhật lớn thì Y+1, sửa nhỏ thì Z+1. Đổi cùng lúc `APP_VERSION`, `CACHE` trong `sw.js` và `?v=` trong `index.html`.
 
 ## 8. Kiểm tra trước khi phát hành
+0. Chạy `node tools/lint-design.js`: phải báo "không có chỗ lệch luật" (cỡ chữ, bo góc, khoảng cách, style viết thẳng).
 1. Chụp màn hình điện thoại 420 px: các cột thẳng hàng, nút nghe cùng một cột.
 2. Giao diện tối, và khi tắt 拼音.
 3. Chế độ người thân (`?nguoi-than`).

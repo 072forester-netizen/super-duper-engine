@@ -9,35 +9,35 @@
         "minutes": 20,
         "key": "review",
         "title_vi": "Ôn thẻ từ đến hạn",
-        "detail_vi": "Mở sổ theo dõi, ôn mọi từ + điểm ngữ pháp có next_review ≤ hôm nay. Nhìn chữ Hán trước, ẩn pinyin, đoán rồi mới lật."
+        "detail_vi": "Nhìn chữ Hán, đoán nghĩa rồi mới lật thẻ."
       },
       {
         "order": 2,
         "minutes": 20,
         "key": "new_vocab",
         "title_vi": "10 từ mới theo chủ đề",
-        "detail_vi": "Đọc từ + Hán Việt, đọc to câu ví dụ 3 lần, tự đặt 1 câu mới với mỗi từ."
+        "detail_vi": "Học 10 từ, đọc to câu ví dụ, tự đặt 1 câu mỗi từ."
       },
       {
         "order": 3,
         "minutes": 30,
         "key": "reading",
         "title_vi": "Đọc hiểu",
-        "detail_vi": "Đọc lại kịch bản bài nghe hôm nay (ẩn pinyin) + 1 bài đọc ngắn bên ngoài (tin tức dễ, bảng thông báo). Gạch chân từ phải tra."
+        "detail_vi": "Đọc kịch bản bài nghe hôm nay, không xem pinyin."
       },
       {
         "order": 4,
         "minutes": 30,
         "key": "listening",
         "title_vi": "Nghe",
-        "detail_vi": "Bài nghe hôm nay theo 3 lần (xem listening.json). Quy tắc 10 giây mỗi câu hỏi."
+        "detail_vi": "Nghe 3 lần, mỗi câu trả lời trong 10 giây."
       },
       {
         "order": 5,
         "minutes": 20,
         "key": "writing",
         "title_vi": "Ngữ pháp + viết",
-        "detail_vi": "Làm 4 câu của bộ bài tập hôm nay, rồi nhắn cho Claude 3–5 câu tiếng Trung tự viết để được sửa và ghi vào sổ theo dõi."
+        "detail_vi": "Làm 4 câu bài tập, rồi viết 3–5 câu gửi Claude sửa."
       }
     ],
     "sun": [
@@ -46,28 +46,28 @@
         "minutes": 40,
         "key": "mock_listening",
         "title_vi": "Thi thử nghe",
-        "detail_vi": "Nghe lại 6 bài của tuần, không xem chữ, 18 câu, 10 giây/câu. Ghi điểm."
+        "detail_vi": "Nghe lại 6 bài trong tuần, 10 giây mỗi câu."
       },
       {
         "order": 2,
         "minutes": 40,
         "key": "mock_reading",
         "title_vi": "Thi thử đọc",
-        "detail_vi": "Đề mẫu chính thức trên tocfl.edu.tw (phần đọc) hoặc 6 kịch bản của tuần ẩn pinyin + câu hỏi. Bấm giờ."
+        "detail_vi": "Đọc 6 bài trong tuần không pinyin, có bấm giờ."
       },
       {
         "order": 3,
         "minutes": 20,
         "key": "mock_vocab",
         "title_vi": "Kiểm tra 60 từ của tuần",
-        "detail_vi": "Nhìn chữ Hán → nói pinyin + nghĩa. Từ sai → đánh dấu 'chưa vững' trong sổ theo dõi."
+        "detail_vi": "Nhìn chữ Hán, nói pinyin và nghĩa."
       },
       {
         "order": 4,
         "minutes": 20,
         "key": "mock_writing",
         "title_vi": "Viết đoạn văn",
-        "detail_vi": "Viết 100–150 chữ theo đề của tuần, gửi Claude sửa."
+        "detail_vi": "Viết 100–150 chữ theo đề, gửi Claude sửa."
       }
     ]
   },

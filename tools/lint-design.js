@@ -1,0 +1,38 @@
+#!/usr/bin/env node
+/* Kiểm tra thiết kế trước khi phát hành (DESIGN.md §8). Chạy: node tools/lint-design.js
+   Báo lỗi nếu có cỡ chữ, bo góc, khoảng cách nằm ngoài luật, hoặc style viết thẳng trong code. */
+const fs = require('fs');
+const path = require('path');
+const root = path.join(__dirname, '..');
+const css = fs.readFileSync(path.join(root, 'css/style.css'), 'utf8');
+const errs = [];
+// cỡ chữ cố định (px) chỉ được dùng cho ký hiệu / logo, không cho chữ đọc
+const FS_OK = ['html', '.tabbar', '.top-actions', '.go', '.sheet-x', '.empty .big', '.pk-seal', '.tabbar .ic', '.brand', '.credit', '.txt-', '.secnav'];
+const RAD_OK = new Set(['0', '50%', '999px', '2px', 'var(--r-s)', 'var(--r-m)', 'var(--r-l)', 'var(--radius)', 'inherit']);
+const SP_OK = new Set([0, 1, 2, 4, 8, 12, 16, 24, 32, 40, 44, 48, 56, 64, 68, 80, 96]); // số lớn: chừa chỗ cho thanh tab, mũi tên
+css.replace(/([^{}]+)\{([^{}]*)\}/g, (m, sel, body) => {
+  sel = sel.trim().split('\n').pop();
+  const line = css.slice(0, css.indexOf(m)).split('\n').length;
+  for (const d of body.split(';')) {
+    const [prop, ...rest] = d.split(':'); if (!rest.length) continue;
+    const p = prop.trim(), v = rest.join(':').trim();
+    if (p === 'font-size' && /\dpx/.test(v) && !FS_OK.some((x) => sel.includes(x))) errs.push(`css:${line} ${sel} → font-size ${v} (dùng var(--fs-*) / var(--zh-*))`);
+    if (p.startsWith('border') && p.endsWith('radius') && !v.split(/\s+/).every((x) => RAD_OK.has(x))) errs.push(`css:${line} ${sel} → border-radius ${v} (8 · 12 · 16 · 999)`);
+    if (/^(margin|padding|gap|row-gap|column-gap)/.test(p)) {
+      for (const mm of v.matchAll(/(?<![\w.-])(\d+)px/g)) if (!SP_OK.has(+mm[1])) errs.push(`css:${line} ${sel} → ${p} ${v} (thang 4 · 8 · 12 · 16 · 24 · 32)`);
+    }
+  }
+  return m;
+});
+for (const f of ['js/app.js', 'js/reward.js']) {
+  const src = fs.readFileSync(path.join(root, f), 'utf8');
+  src.split('\n').forEach((l, i) => {
+    for (const mm of l.matchAll(/style="([^"]*)"/g)) {
+      const v = mm[1];
+      if (v.includes('${') || v.startsWith('--') || v === 'display:none') continue; // giá trị động / trạng thái ẩn
+      errs.push(`${f}:${i + 1} style="${v}" (thêm class theo DESIGN.md)`);
+    }
+  });
+}
+if (errs.length) { console.log(errs.join('\n')); console.log(`\n${errs.length} chỗ lệch luật thiết kế.`); process.exit(1); }
+console.log('Thiết kế: không có chỗ lệch luật.');
