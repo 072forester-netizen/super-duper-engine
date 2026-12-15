@@ -1410,10 +1410,15 @@
     const open = q.get('g');
     app.innerHTML = `
       <h1>Ngữ pháp</h1>
-      <p class="sub">${DATA.grammar.points.length} điểm ngữ pháp, mỗi điểm có công thức, giải thích, ví dụ và bộ bài tập 4 câu (${Object.values(DATA.writing.types).map(esc).join(' · ')}).</p>
+      <p class="sub">${DATA.grammar.points.length} điểm ngữ pháp TOCFL từ A1 đến B2, chia theo cấp. Mỗi điểm có công thức, giải thích, ví dụ và bộ bài tập (${Object.values(DATA.writing.types).map(esc).join(' · ')}).</p>
       <a class="card row plain" href="#/conj">
         <span class="grow"><b>Luyện liên từ</b><br><span class="note">${DATA.conjunctions.pairs.length} liên từ từ A1 đến B2, mở dần theo trình độ. Bài điền và ghép vế câu</span></span><span class="go">${ic('next')}</span></a>
-      <div class="list">${DATA.grammar.points.map((g) => {
+      ${LV.map((lv) => {
+        const gs = DATA.grammar.points.filter((g) => (g.level || 'B1') === lv);
+        if (!gs.length) return '';
+        const learned = gs.filter((g) => S.items[g.id] && S.items[g.id].status !== 'chua_hoc').length;
+        return `<h2 data-nav="${lv}">${esc(LV_NAME[lv])} · ${learned}/${gs.length} đã học</h2>
+      <div class="list">${gs.map((g) => {
         const it = S.items[g.id];
         const set = setOf[g.id];
         const r = set && S.writing[set.id];
@@ -1431,6 +1436,8 @@
           ${set ? `<div class="btns"><a class="btn primary" href="#/write/${set.id}">Làm bài tập</a></div>${r ? `<p class="note">Lần gần nhất ${esc(r.date)}: đúng ${r.correct}/${r.total}</p>` : ''}` : ''}
         </details>`;
       }).join('')}</div>`;
+      }).join('')}`;
+    secNav();
     $$('[data-say]', app).forEach((b) => b.addEventListener('click', (e) => { e.preventDefault(); speak([{ text: b.dataset.say }]); }));
   }
 
@@ -2477,10 +2484,10 @@
     const vocabCrit = LV.map((l, i) => ({ ratio: cum[i] / tot[i], need: 0.6,
       text: 'Biết ' + cum[i] + '/' + Math.ceil(tot[i] * 0.6) + ' từ TOCFL cấp 1–' + (i + 1) }));
     out.vocab = vocabCrit;
-    // Ngữ pháp: ≥ 70% liên từ cấp đó trở xuống luyện ổn; từ B1 cần thêm ≥ 60% điểm ngữ pháp g01–g25 ổn
-    const gps = DATA.grammar.points.map((g) => S.items[g.id]);
-    const gpOk = gps.filter(isGood).length;
+    // Ngữ pháp: ≥ 70% liên từ cấp đó trở xuống luyện ổn; từ B1 cần thêm điểm ngữ pháp cấp A1 đến cấp đó luyện ổn (B1 ≥ 60%, B2 ≥ 85%)
     out.grammar = LV.map((l, i) => {
+      const gps = DATA.grammar.points.filter((g) => LV.indexOf(g.level || 'B1') <= i).map((g) => S.items[g.id]);
+      const gpOk = gps.filter(isGood).length;
       const its = DATA.conjunctions.pairs.filter((c) => LV.indexOf(c.level) <= i).map((c) => S.items[c.item_id]);
       const uniq = [...new Set(its)];
       const good = uniq.filter(isGood).length;
@@ -2489,7 +2496,7 @@
       if (i >= 2) {
         const need = i === 2 ? 0.6 : 0.85;
         ratio = Math.min(ratio, gpOk / gps.length / need);
-        text += ' và ' + gpOk + '/' + Math.ceil(gps.length * need) + ' điểm ngữ pháp';
+        text += ' và ' + gpOk + '/' + Math.ceil(gps.length * need) + ' điểm ngữ pháp A1–' + l;
       }
       return { ratio, need: 1, text };
     });
@@ -2655,7 +2662,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v3.8.2';
+  const APP_VERSION = 'v3.9.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     const seg = (key, opts) => `<div class="seg" role="group">${opts.map(([v, lb]) => `<button data-set="${key}" data-val="${v}" class="${String(S.settings[key]) === String(v) ? 'on' : ''}">${lb}</button>`).join('')}</div>`;
