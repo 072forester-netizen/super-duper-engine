@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.1.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.1.2 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -417,9 +417,11 @@
       fitFull();
       $('#or-stop').addEventListener('click', viewOrder);
       // màu gạch cố định theo mảnh (không theo chỗ đứng) để gạch giữ màu khi bay lên/rơi xuống
-      const tile = (t, where) => `<button class="or-tile c${t.k % 4}" data-i="${t.k}" data-w="${where}"><span class="zh">${esc(t.zh)}</span><span class="py-line">${esc(t.py)}</span></button>`;
+      const tile = (t, where) => t.py
+        ? `<button class="or-tile c${t.k % 4}" data-i="${t.k}" data-w="${where}"><span class="zh">${esc(t.zh)}</span><span class="py-line">${esc(t.py)}</span></button>`
+        : `<button class="or-tile pu" data-i="${t.k}" data-w="${where}" aria-label="Dấu ${esc(t.zh)}"><span class="zh">${esc(t.zh)}</span></button>`; // gạch dấu câu
       function draw() {
-        $('#or-well').innerHTML = ans.length ? ans.map((t) => tile(t, 'a')).join('') + `<span class="or-end">${esc(s.end)}</span>` : '<span class="or-hint">Bấm mảnh bên dưới, gạch sẽ bắn lên và xếp theo thứ tự câu</span>';
+        $('#or-well').innerHTML = ans.length ? ans.map((t) => tile(t, 'a')).join('') : '<span class="or-hint">Bấm mảnh bên dưới, gạch sẽ bắn lên và xếp theo thứ tự câu. Dấu câu cũng là một gạch.</span>';
         $('#or-bag').innerHTML = bag.map((t) => tile(t, 'b')).join('');
         $('#or-check').disabled = bag.length > 0;
       }
@@ -454,7 +456,7 @@
         $('#or-well').classList.add(ok ? 'right' : 'wrong');
         // khung đáp án thay chỗ đống mảnh, nút "Câu tiếp" vẫn ở dưới cùng
         $('#or-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : 'Chưa đúng. Câu đúng là:'}</b>
-          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(s.zh)}</div><div class="py-line">${esc(s.tiles.map((t) => t[1]).join(' '))}</div><div class="note">${esc(s.t)}</div></div>${sayBtn(s.zh)}</div></div>`;
+          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(s.zh)}</div><div class="py-line">${esc(s.tiles.map((t) => t[1]).filter(Boolean).join(' '))}</div><div class="note">${esc(s.t)}</div></div>${sayBtn(s.zh)}</div></div>`;
         $('#or-acts').innerHTML = `<button class="btn primary" id="or-next">${n + 1 < qs.length ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
         if (ok) speak(s.zh);
         $('#or-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
