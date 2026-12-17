@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.5.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v4.6.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -310,8 +310,8 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 #pt-acts .btn:disabled { opacity: .45; }
 .pt-exp { display: grid; gap: 8px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--line); }
 .pt-exp-r { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: center; }
-.pt-exp-p { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-s); font-size: var(--zh-s); font-weight: 700; color: var(--g-ink-sky);
-  background: var(--k-sky); box-shadow: 0 4px 0 var(--g-sky-d); }
+.pt-exp-p { display: grid; place-items: center; width: 44px; height: 44px; border-radius: var(--r-s); font-size: var(--zh-s); font-weight: 700; color: var(--g-ink);
+  background: var(--k-paper); box-shadow: 0 4px 0 var(--g-paper-d); }
 .pt-exp-r.snd .pt-exp-p { color: var(--g-ink-gold); background: var(--k-gold); box-shadow: 0 4px 0 var(--g-gold-d); }
 .pt-exp .note { margin: 4px 0 0; }
 
@@ -393,7 +393,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   margin-bottom: 8px; transition: transform .15s, box-shadow .15s; }
 .rd-ex:active { transform: translateY(4px); box-shadow: var(--k-hi), 0 2px 0 var(--g-gold-d); }
 .rd-ex .py-line, .rd-ex .note { color: var(--g-ink-2); }
-.rd-ex .zh { font-size: var(--zh-m); font-weight: 700; }
+.rd-ex > .zh { font-size: var(--zh-m); font-weight: 700; }
 .rd-ex .note { font-size: var(--fs-5); line-height: 1.3; }
 .rd-ex .py-line { font-size: var(--fs-4); }
 /* v4.5.0 · Trọng tâm: hướng dẫn dài gập vào "Cách chơi" */
@@ -402,3 +402,34 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-how summary::-webkit-details-marker { display: none; }
 .gm-how summary::after { content: " ▾"; }
 .gm-how[open] summary::after { content: " ▴"; }
+/* v4.6.0 · Sân chơi chung .gm-arena: khung + nền cảnh riêng từng trò (scenes.css). Nút điều khiển (.or-acts) nằm NGOÀI sân, phẳng. */
+.gm-arena { position: relative; isolation: isolate; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column;
+  border-radius: var(--r-l); border: 1px solid var(--line); overflow: hidden; background: rgba(11, 9, 32, .55); }
+.gm-arena::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.ga-in { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 12px; overflow-y: auto; overscroll-behavior: contain; }
+.ga-in > * { flex-shrink: 0; }
+.ga-in > .tn-stage, .ga-in > .or-well, .ga-in > .pr-grid { flex: 1 1 auto; flex-shrink: 1; }
+.gm-arena .tn-stage { border-color: transparent; background: none; }
+.gm-arena .pr-grid, .gm-arena .pt-bag { padding-bottom: 8px; }
+.gm-arena .ls-opts { padding-bottom: 0; }
+.gm-full.pt-full, .gm-full.ls-full { overflow: hidden; }
+.gm-full > .or-acts { margin-bottom: max(3vh, 8px); }
+.tp-arena { flex: none; min-height: 60vh; }
+.tp-arena .ga-in { overflow: visible; }
+.gm-arena .or-well { background: rgba(11, 9, 32, .35); }
+.rd-ex .note .zh { font-size: inherit; font-weight: 600; }
+/* v4.6.0 · Ô ly 米字格: chạm đúng bộ phận → nét của bộ đó viết dần (thứ tự nét); đủ bộ → viết lại cả chữ */
+.pt-frame.pt-oly { width: 208px; height: 208px; padding: 8px; display: block; }
+.pt-frame.pt-oly::before { display: none; }
+.pt-oly-svg { display: block; width: 100%; height: 100%; }
+.pt-grid rect, .pt-grid path { fill: none; stroke: var(--g-red); stroke-opacity: .3; stroke-width: 6; stroke-dasharray: 22 18; }
+.pt-grid rect { stroke-dasharray: none; stroke-opacity: .45; }
+.pt-oly .sk { fill: none; stroke: var(--g-ink); stroke-width: 150; stroke-linecap: round; stroke-linejoin: round; visibility: hidden; }
+.pt-oly .sk.on { visibility: visible; }
+.pt-frame.pt-oly.merge.bad .sk { stroke: var(--g-red-d); }
+.pt-frame.pt-oly.step { animation: pt-step .35s ease-out; }
+@keyframes pt-step { 50% { transform: rotateX(12deg) scale(1.04); } }
+.pt-piece.off { opacity: .35; filter: grayscale(.6); }
+.pt-piece.shake { animation: pt-pshake .35s ease-in-out; }
+@keyframes pt-pshake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) { .pt-frame.pt-oly.step, .pt-piece.shake { animation: none; } }
