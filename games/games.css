@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.3.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v4.4.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -368,3 +368,21 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 /* thẻ giải thích dài: cho cuộn trong màn chơi để luôn bấm được "Câu tiếp" */
 .gm-full.pt-full, .gm-full.ls-full { overflow-y: auto; overscroll-behavior: contain; }
 .gm-full.pt-full > *, .gm-full.ls-full > * { flex-shrink: 0; }
+/* v4.4.0 · 部首 Học bộ thủ, Chữ của tôi */
+.pt-mine { display: inline-block; margin-top: 8px; }
+.rd-q { font-size: calc(var(--zh-l) * 2); font-weight: 700; line-height: 1.1; color: var(--g-gold); }
+.rd-qc { text-align: center; }
+.rd-opts { margin-top: auto; padding-top: 16px; }
+.rd-opts.txt .ls-opt { min-height: 64px; font-size: var(--fs-4); font-weight: 600; }
+.ls-opt.gl { font-size: var(--zh-l); font-weight: 700; }
+.rd-card { display: grid; gap: 8px; margin-top: 8px; }
+.rd-head { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; }
+.rd-big { display: grid; place-items: center; width: 64px; height: 64px; border-radius: var(--r-m); font-size: var(--zh-l); font-weight: 700; color: #3d2400;
+  background: linear-gradient(170deg, #ffdc7d, var(--g-gold)); box-shadow: 0 4px 0 var(--g-gold-d); }
+#rd-out .card { margin-top: 8px; }
+.rd-exs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; align-items: start; }
+.rd-ex { display: grid; justify-items: center; gap: 4px; padding: 8px 4px; border: 1px solid rgba(255, 255, 255, .14); border-radius: var(--r-s);
+  background: rgba(255, 255, 255, .06); color: inherit; font: inherit; cursor: pointer; text-align: center; }
+.rd-ex .zh { font-size: var(--zh-m); font-weight: 700; }
+.rd-ex .note { font-size: var(--fs-5); line-height: 1.3; }
+.rd-ex .py-line { font-size: var(--fs-4); }

@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.3.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.4.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -261,7 +261,7 @@
         ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Tốt nhất ' + G.order.best + '/8' : '', 1)}
         ${card('#/pairs', '對', 'Lật cặp', 'Lật thẻ tìm cặp chữ Hán với nghĩa hoặc pinyin', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
         ${card('#/listen', '聽', 'Nghe chọn chữ', 'Nghe từ, chạm đúng chữ Hán giữa các từ đọc gần giống', G.listen.best[G.listen.lv] ? 'Kỷ lục ' + G.listen.best[G.listen.lv] : '', 1)}
-        ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ, tìm họ chữ, đoán bộ gợi âm', nkAll ? 'Thuộc ' + nkAll : '', 0)}
+        ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ, họ chữ, gợi âm, 214 bộ thủ', nkAll ? 'Thuộc ' + nkAll : '', 0)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
       </div>
       <div class="gm-stats">
@@ -647,7 +647,7 @@
   }
 
   /* =====================================================================
-     5 · 部件 Ghép bộ thủ (v4.3.0: theo chữ hiện đại, có mức độ)
+     5 · 部件 Ghép bộ thủ (v4.3.0: theo chữ hiện đại, có mức độ; v4.4.0: Học 214 bộ thủ, Chữ của tôi)
      Tách chữ theo hình chữ phồn thể đang viết hôm nay; bộ thủ tra từ điển theo Unihan (Khang Hy).
      Một bộ phận chỉ được gọi là "gợi âm" khi âm đọc hôm nay còn giống/gần (sm 2/1).
      Chọn mức: Cấp 1–4 (cấp TBCL thấp nhất của từ có chữ đó) và Cấu tạo (cx: 1 = 2 bộ phận, 2 = 3 bộ phận, 3 = nhiều tầng).
@@ -659,14 +659,14 @@
      Sổ chữ: G.parts.k {hz: [đúng, sai, lần gần nhất đúng]}; câu hỏi ưu tiên chữ hay sai và chữ chưa gặp. "Đã thuộc" = đúng ≥2 lần và lần gần nhất đúng.
      ===================================================================== */
   const LAY = { lr: 'Trái · phải', tb: 'Trên · dưới', out: 'Bao ngoài' };
-  const PMODE = { build: 'Ghép chữ', fam: 'Họ chữ', sound: 'Âm hay nghĩa' };
+  const PMODE = { build: 'Ghép chữ', fam: 'Họ chữ', sound: 'Âm hay nghĩa', rad: 'Học bộ thủ' };
   const PCX = { 1: '2 bộ phận', 2: '3 bộ phận', 3: 'Nhiều tầng' };
   const pk = () => (G.parts.k = G.parts.k || {});
   const known = (hz) => { const r = pk()[hz]; return !!r && r[0] >= 2 && r[2] === 1; };
   const markK = (hz, ok) => { const r = pk()[hz] || [0, 0, 0]; r[ok ? 0 : 1]++; r[2] = ok ? 1 : 0; pk()[hz] = r; };
   // Chọn n chữ: chữ sai gần nhất trước, rồi chữ chưa gặp, rồi chữ gặp ít; mỗi nhóm trộn ngẫu nhiên.
   function pickChars(pool, n) {
-    const k = pk(), w = (c) => { const r = k[c.hz]; return !r ? 1 : r[2] === 0 ? 0 : 2 + r[0]; };
+    const k = pk(), w = (c) => { const r = k[c.hz]; return (!r ? 1 : r[2] === 0 ? 0 : 2 + r[0]) - (isMine(c) ? 0.5 : 0); };
     return shuffle(pool).sort((x, y) => w(x) - w(y)).slice(0, n);
   }
   const radOf = (q) => DATA.bjRad[q.r] || { zh: '', hv: '', vi: '' };
@@ -704,31 +704,74 @@
       <p class="note pt-dict">Tra từ điển: bộ <b class="zh no-tone">${esc(R.zh)}</b> ${esc(R.hv)} · ${q.st} nét · Cấp ${Math.min(q.lv, 4)}</p></div>`;
   }
   const charRow = (q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)} <span class="note">&nbsp;= ${esc(q.parts[0])} + ${esc(q.parts[1])}</span></div><div class="py-line">${esc(q.py)}</div><div class="note">${esc(q.vi)}</div></div>${sayBtn(q.hz)}</div>`;
+  /* Chữ của tôi: chữ trong từ bạn hay sai ở web học (Ôn tập, lỗi trò chơi đang chờ, chữ phải chạm xem pinyin)
+     và chữ trong bài giáo trình bạn mở gần nhất. Chỉ đọc dữ liệu của web học, không ghi. */
+  let MINE = null;
+  const hzOf = (t) => (String(t || '').match(/[\u4e00-\u9fff]/g) || []);
+  async function loadMine() {
+    if (MINE) return MINE;
+    const weak = new Set(), book = new Set();
+    Object.values(MAIN.items || {}).forEach((it) => {
+      if (it && it.kind === 'vocab' && (it.status === 'chua_vung' || it.wrong_count > 0)) hzOf(it.label).forEach((c) => weak.add(c));
+    });
+    readJSON('tocfl.gameMiss', []).forEach((m) => { if (m.k === 'v') hzOf(m.hz).forEach((c) => weak.add(c)); });
+    Object.keys(MAIN.peeks || {}).forEach((k) => { if (k.length <= 4) hzOf(k).forEach((c) => weak.add(c)); });
+    // bài giáo trình mở gần nhất (web học nhớ các trang đã mở theo thứ tự trong 'tocfl.nav')
+    let les = null;
+    const nav = readJSON('tocfl.nav', {});
+    const routes = Object.keys(nav.y || {}).concat(Object.values(nav.tabs || {}));
+    routes.forEach((r) => { const m = /^#\/book\/(\d+)\/(\d+)/.exec(r); if (m) les = [+m[1], +m[2]]; });
+    if (les) {
+      try {
+        const tb = await fetch('../data/textbook.json', { cache: 'no-cache' }).then((r) => r.json());
+        const bk = tb.books.find((b) => b.book === les[0]);
+        const ls = bk && bk.lessons.find((l) => l.n === les[1]);
+        if (ls) ls.words.forEach((w) => hzOf(w.hz).forEach((c) => book.add(c)));
+        else les = null;
+      } catch (e) { les = null; }
+    }
+    const has = new Set(DATA.bj.map((c) => c.hz));
+    const w = [...weak].filter((c) => has.has(c)), b = [...book].filter((c) => has.has(c));
+    MINE = { set: new Set(w.concat(b)), weak: w.length, book: b.length, les };
+    return MINE;
+  }
+  const isMine = (c) => !!MINE && MINE.set.has(c.hz);
   const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 4) === +lv;
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
-  function viewParts() {
+  async function viewParts() {
     const m = G.parts.mode || 'build';
+    if (m === 'rad') return viewRad();
+    const mine = await loadMine();
     const nk = DATA.bj.filter((c) => known(c.hz)).length;
+    const src = mine.set.size ? (G.parts.src || 'all') : 'all';
+    const mineLine = mine.set.size
+      ? `Chữ của tôi: <b>${mine.set.size}</b> chữ (${[mine.weak ? mine.weak + ' chữ trong từ hay sai' : '', mine.les ? mine.book + ' chữ ở Quyển ' + mine.les[0] + ' Bài ' + mine.les[1] : ''].filter(Boolean).join(', ')})`
+      : 'Chữ của tôi: chưa có (cần từ sai trong Ôn tập hoặc mở một bài Giáo trình ở web học)';
     startScreen({
-      zh: '部', c: 0, title: 'Ghép bộ thủ', desc: 'Hiểu chữ Hán từ bên trong: bộ nào chỉ nghĩa, bộ nào gợi âm, tra từ điển bộ gì. Mỗi lượt 10 câu.',
+      back: '#/', zh: '部', c: 0, title: 'Ghép bộ thủ', desc: 'Hiểu chữ Hán từ bên trong: bộ nào chỉ nghĩa, bộ nào gợi âm, tra từ điển bộ gì. Mỗi lượt 10 câu.',
       opts: [
-        { id: 'mode', label: 'Chế độ', items: Object.entries(PMODE), cur: m, set: (v) => { G.parts.mode = v; } },
+        { id: 'mode', label: 'Chế độ', items: Object.entries(PMODE), cur: m, set: (v) => { G.parts.mode = v; saveG(); viewParts(); } },
+        { id: 'src', label: 'Nguồn chữ', items: [['all', 'Tất cả'], ['mine', 'Chữ của tôi']], cur: src, set: (v) => { G.parts.src = v; } },
         { id: 'lv', label: 'Cấp chữ', items: [['all', 'Tất cả'], [1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.parts.lv || 'all', set: (v) => { G.parts.lv = v; } },
         { id: 'cx', label: 'Cấu tạo', items: [['all', 'Tất cả']].concat(Object.entries(PCX)), cur: G.parts.cx || 'all', set: (v) => { G.parts.cx = v; } },
         { id: 'hard', label: 'Độ khó', items: [[0, 'Dễ'], [1, 'Khó']], cur: G.parts.hard ? 1 : 0, set: (v) => { G.parts.hard = +v; } }
       ],
       best: `<span class="pt-book"><span class="pt-bar"><i data-p="${Math.round(nk * 100 / DATA.bj.length)}"></i></span><span>Sổ chữ: đã thuộc <b>${nk}</b>/${DATA.bj.length}</span></span>`
-        + (G.parts.bm && G.parts.bm[m] ? ` · Tốt nhất ${esc(PMODE[m])} <b>${G.parts.bm[m]}</b>/10` : ''),
-      note: 'Cấp chữ theo danh sách từ TOCFL. Cấu tạo: chữ nhiều tầng thì ghép từng tầng, từ trong ra ngoài. Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Âm hay nghĩa: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
-      go: () => playParts(G.parts.mode || 'build', String(G.parts.lv || 'all'), String(G.parts.cx || 'all'), !!G.parts.hard)
+        + (G.parts.bm && G.parts.bm[m] ? ` · Tốt nhất ${esc(PMODE[m])} <b>${G.parts.bm[m]}</b>/10` : '')
+        + `<br><span class="pt-mine">${mineLine}</span>`,
+      note: 'Chữ của tôi: chữ trong từ bạn hay sai ở web học và trong bài Giáo trình mở gần nhất; ít chữ quá thì thêm chữ khác cho đủ. Cấp chữ theo danh sách từ TOCFL. Cấu tạo: chữ nhiều tầng thì ghép từng tầng, từ trong ra ngoài. Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Âm hay nghĩa: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
+      go: () => playParts(G.parts.mode || 'build', String(G.parts.lv || 'all'), String(G.parts.cx || 'all'), !!G.parts.hard, mine.set.size ? (G.parts.src || 'all') : 'all')
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
   }
 
-  function playParts(mode, lv, cx, hard) {
+  function playParts(mode, lv, cx, hard, src) {
+    src = src || 'all';
     const base = DATA.bj.filter((c) => inLv(c, lv) && inCx(c, cx));
-    const pool = mode === 'sound' ? base.filter((c) => c.s != null) : base;
+    let pool = mode === 'sound' ? base.filter((c) => c.s != null) : base;
+    // Chữ của tôi: chỉ lấy chữ của tôi; dưới 10 chữ thì thêm chữ khác (pickChars vẫn đưa chữ của tôi lên trước)
+    if (src === 'mine') { const mp = pool.filter(isMine); if (mp.length >= 10) pool = mp; }
     const allParts = [...new Set(DATA.bj.flatMap((c) => c.parts).concat(Object.values(DATA.bjSub).flatMap((v) => v.slice(0, 2))))];
     const N = 10;
     let n = 0, right = 0, streak = 0, bestStreak = 0;
@@ -737,12 +780,14 @@
     if (mode === 'fam') {
       const cnt = {};
       base.forEach((c) => { (cnt[c.r] = cnt[c.r] || []).push(c); });
-      qs = shuffle(Object.keys(cnt).filter((r) => cnt[r].length >= 3)).slice(0, N).map((r) => ({ r: +r, has: cnt[r] }));
+      const rs = Object.keys(cnt).filter((r) => cnt[r].length >= 3);
+      const mineR = src === 'mine' ? rs.filter((r) => cnt[r].some(isMine)) : [];
+      qs = shuffle(mineR).concat(shuffle(rs.filter((r) => !mineR.includes(r)))).slice(0, N).map((r) => ({ r: +r, has: cnt[r] }));
     } else qs = pickChars(pool, N);
     if (!qs.length) {
       // lọc quá hẹp (ví dụ Nhiều tầng + Cấp 1): nới Cấu tạo rồi tới Cấp
-      if (cx !== 'all') { playParts(mode, lv, 'all', hard); return; }
-      if (lv !== 'all') { playParts(mode, 'all', cx, hard); return; }
+      if (cx !== 'all') { playParts(mode, lv, 'all', hard, src); return; }
+      if (lv !== 'all') { playParts(mode, 'all', cx, hard, src); return; }
     }
     music('parts');
     const hud = () => `<div class="gm-hud"><span>Câu <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b id="pt-r">${right}</b></span><span class="pt-streak${streak >= 3 ? ' hot' : ''}" id="pt-sk">Chuỗi <b>${streak}</b></span><button class="btn small" id="pt-stop">Dừng</button></div>`;
@@ -910,11 +955,106 @@
       resultScreen({
         zh: '部', c: 0, big: `${right}/${qs.length}`, stars: right === qs.length ? 3 : right >= qs.length - 3 ? 2 : right ? 1 : 0, win: right === qs.length,
         sub: `${esc(PMODE[mode])} · chuỗi dài nhất ${bestStreak} · Sổ chữ: đã thuộc ${nk}/${DATA.bj.length}`,
-        againLabel: 'Lượt mới', again: () => playParts(mode, lv, cx, hard), home: '#/parts', homeLabel: 'Đổi chế độ',
+        againLabel: 'Lượt mới', again: () => playParts(mode, lv, cx, hard, src), home: '#/parts', homeLabel: 'Đổi chế độ',
         listTitle: 'Chữ cần ôn', listNote: wrong.length ? `Đã gửi ${wrong.length} chữ sang Ôn tập của web học; lượt sau sẽ hỏi lại các chữ này trước.` : 'Không có chữ nào sai.',
         list: wrong.map(charRow).join('') || ' '
       });
     }
+    show();
+  }
+
+  /* --- 部首 Học bộ thủ: 214 bộ thủ Khang Hy, thẻ hỏi đáp có lặp lại ngắt quãng ---
+     G.rad.k {số bộ: [bậc, ngày đến hạn]}; đúng → lên bậc, hẹn 1·3·7·14·30·60 ngày; sai → về bậc 0, hỏi lại ngay lượt sau.
+     Thứ tự bộ mới: bộ có nhiều chữ TOCFL trước. "Thường gặp" = bộ có từ 5 chữ TOCFL trở lên. */
+  const RAD_GAP = [1, 3, 7, 14, 30, 60];
+  const dayNo = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+  const rk = () => ((G.rad = G.rad || { ask: 'zh', set: 'common', k: {} }).k = G.rad.k || {});
+  const radList = (set) => Object.keys(DATA.bjRad).map(Number).filter((n) => set === 'all' || DATA.bjRad[n].n >= 5)
+    .sort((a, b) => DATA.bjRad[b].n - DATA.bjRad[a].n || a - b);
+  const radDue = (list) => list.filter((n) => rk()[n] && rk()[n][1] <= dayNo());
+  const radKnown = (list) => list.filter((n) => rk()[n] && rk()[n][0] >= 2).length;
+  const radMain = (n) => radShapes(n)[0] || '';
+  const radAlt = (n) => radShapes(n).slice(1).join(' ');
+  const radMean = (R) => `${R.hv} · ${R.vi}`;
+  function radCard(n) {
+    const R = DATA.bjRad[n];
+    const ex = (R.ex || []).map((e) => `<button class="rd-ex" data-say="${esc(e.hz)}"><span class="zh">${esc(e.hz)}</span><span class="py-line">${esc(e.py)}</span>${e.vi ? `<span class="note">${esc(e.vi)}</span>` : ''}</button>`).join('');
+    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
+      ${ex ? `<p class="note">Chữ hay gặp (chạm để nghe):</p><div class="rd-exs">${ex}</div>` : '<p class="note">Không có chữ TOCFL nào tra bộ này; vẫn nên biết để tra từ điển.</p>'}</div>`;
+  }
+  function viewRad() {
+    G.rad = G.rad || { ask: 'zh', set: 'common', k: {} };
+    const list = radList(G.rad.set || 'common'), all = radList('all');
+    const due = radDue(list).length;
+    startScreen({
+      zh: '部', c: 0, title: 'Học bộ thủ', desc: 'Nhớ 214 bộ thủ: hình, âm Hán Việt, nghĩa và chữ hay gặp. Mỗi lượt 10 thẻ; thẻ đến hạn ôn hỏi trước, thẻ sai hỏi lại lượt sau.',
+      opts: [
+        { id: 'mode', label: 'Chế độ', items: Object.entries(PMODE), cur: 'rad', set: (v) => { G.parts.mode = v; saveG(); viewParts(); } },
+        { id: 'ask', label: 'Hỏi', items: [['zh', 'Hình → nghĩa'], ['vi', 'Nghĩa → hình']], cur: G.rad.ask || 'zh', set: (v) => { G.rad.ask = v; } },
+        { id: 'set', label: 'Bộ', items: [['common', 'Thường gặp (' + radList('common').length + ')'], ['all', 'Đủ 214']], cur: G.rad.set || 'common', set: (v) => { G.rad.set = v; saveG(); viewRad(); } }
+      ],
+      best: `<span class="pt-book"><span class="pt-bar"><i data-p="${Math.round(radKnown(all) * 100 / all.length)}"></i></span><span>Đã nhớ <b>${radKnown(all)}</b>/214 bộ</span></span>${due ? ` · Đến hạn ôn <b>${due}</b>` : ''}`,
+      note: 'Đã nhớ = trả lời đúng ít nhất 2 lần liền. Bộ thủ là phần tra từ điển (Khang Hy); dạng trong ngoặc là hình khi bộ đứng làm bộ phận, ví dụ 水 → 氵.',
+      go: () => playRad(G.rad.ask || 'zh', G.rad.set || 'common')
+    });
+    const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
+  }
+  function playRad(ask, set) {
+    const list = radList(set), k = rk(), N = 10;
+    const due = radDue(list).sort((a, b) => k[a][1] - k[b][1]);
+    const fresh = list.filter((n) => !k[n]);
+    const rest = list.filter((n) => k[n] && !due.includes(n)).sort((a, b) => k[a][0] - k[b][0] || k[a][1] - k[b][1]);
+    const qs = due.concat(fresh, rest).slice(0, N);
+    let n = 0, right = 0;
+    const wrong = [];
+    music('parts');
+    const sameMean = (a, b) => DATA.bjRad[a].hv === DATA.bjRad[b].hv || DATA.bjRad[a].vi === DATA.bjRad[b].vi || radMain(a) === radMain(b);
+    function show() {
+      const q = qs[n], R = DATA.bjRad[q];
+      const others = shuffle(radList('all').filter((x) => x !== q && !sameMean(x, q)));
+      // nhiễu: ưu tiên bộ có số nét gần bằng (hình dễ nhầm hơn)
+      others.sort((a, b) => Math.abs(DATA.bjRad[a].st - R.st) - Math.abs(DATA.bjRad[b].st - R.st));
+      const pickd = [];
+      others.forEach((x) => { if (pickd.length < 3 && !pickd.some((y) => sameMean(x, y))) pickd.push(x); });
+      const opts = shuffle([q].concat(pickd));
+      const st = k[q] ? `<span class="pt-step">${k[q][1] <= dayNo() ? 'Ôn lại' : 'Củng cố'}</span>` : '<span class="pt-step">Bộ mới</span>';
+      const head = ask === 'zh'
+        ? `<div class="rd-q zh no-tone">${esc(radMain(q))}</div><p class="note">${st}${radAlt(q) ? 'Dạng bộ phận: <span class="zh no-tone">' + esc(radAlt(q)) + '</span> · ' : ''}${R.st} nét</p>`
+        : `<p class="or-vi">${esc(radMean(R))}</p><p class="note">${st}Chọn hình bộ thủ</p>`;
+      app.innerHTML = `<div class="gm-full pt-full"><div class="gm-hud"><span>Thẻ <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b>${right}</b></span><button class="btn small" id="rd-stop">Dừng</button></div>
+        <div class="card or-q rd-qc">${head}</div>
+        <div id="rd-out"></div>
+        <div class="ls-opts rd-opts${ask === 'zh' ? ' txt' : ''}" id="rd-opts">${opts.map((x) => `<button class="ls-opt rd-o${ask === 'vi' ? ' zh no-tone gl' : ''}" data-n="${x}">${esc(ask === 'zh' ? radMean(DATA.bjRad[x]) : radMain(x))}</button>`).join('')}</div>
+        <div class="or-acts" id="rd-acts"></div></div>`;
+      fitFull();
+      $('#rd-stop').addEventListener('click', viewRad);
+      let done = false;
+      $('#rd-opts').addEventListener('click', (e) => {
+        const b = e.target.closest('.rd-o'); if (!b || done) return; done = true;
+        const ok = +b.dataset.n === q;
+        $$('.rd-o').forEach((x) => x.classList.add(+x.dataset.n === q ? 'hit' : 'off'));
+        if (!ok) b.classList.add('wrong');
+        sfx(ok ? 'ok' : 'bad');
+        const r = k[q] || [0, 0];
+        if (ok) { right++; r[1] = dayNo() + RAD_GAP[Math.min(r[0], RAD_GAP.length - 1)]; r[0]++; } else { r[0] = 0; r[1] = dayNo(); if (!wrong.includes(q)) wrong.push(q); }
+        k[q] = r; saveG();
+        $('#rd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : 'Chưa đúng.'}</b>${radCard(q)}</div>`;
+        $('#rd-acts').innerHTML = `<button class="btn primary" id="rd-next">${n + 1 < qs.length ? 'Thẻ tiếp' : 'Xem kết quả'}</button>`;
+        $('#rd-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
+      });
+    }
+    function finish() {
+      lastSong = null; Music.stop();
+      const all = radList('all');
+      resultScreen({
+        zh: '部', c: 0, big: `${right}/${qs.length}`, stars: right === qs.length ? 3 : right >= qs.length - 3 ? 2 : right ? 1 : 0, win: right === qs.length,
+        sub: `Học bộ thủ · đã nhớ ${radKnown(all)}/214 bộ`,
+        againLabel: 'Lượt mới', again: () => playRad(ask, set), home: '#/parts', homeLabel: 'Đổi chế độ',
+        listTitle: 'Bộ cần ôn', listNote: wrong.length ? 'Các bộ này sẽ được hỏi lại đầu lượt sau.' : 'Không có bộ nào sai.',
+        list: wrong.map((x) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(radMain(x))} <span class="note">&nbsp;${esc(radAlt(x))}</span></div><div class="note">Bộ ${x} · ${esc(radMean(DATA.bjRad[x]))}</div></div></div>`).join('') || ' '
+      });
+    }
+    if (!qs.length) { viewRad(); return; }
     show();
   }
 
