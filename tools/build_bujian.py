@@ -1,0 +1,879 @@
+"""Sinh games/data/bujian.json cho trò 部件 Ghép bộ thủ.
+Mỗi dòng: chữ | pinyin | bộ phận A+B | kiểu (lr trái-phải, tb trên-dưới, out bao ngoài; bộ phận 1 là phần bao) | s | nghĩa
+s = vị trí bộ phận gợi âm (0 hoặc 1) với chữ hình thanh; '-' = hội ý hoặc không rõ âm.
+Claude soạn, tách theo cách phổ biến trong sách dạy chữ phồn thể; không phải bảng chính thức.
+Chạy: python3 -I tools/build_bujian.py  (cần pypinyin để ghi âm đọc của bộ phận)."""
+import json, os
+from pypinyin import pinyin
+
+CH = """
+好|hǎo|女+子|lr|-|tốt
+明|míng|日+月|lr|-|sáng
+林|lín|木+木|lr|-|rừng
+休|xiū|亻+木|lr|-|nghỉ
+你|nǐ|亻+尔|lr|1|bạn, anh, chị
+他|tā|亻+也|lr|-|anh ấy
+們|men|亻+門|lr|1|(số nhiều: các, những)
+住|zhù|亻+主|lr|1|ở, sống
+作|zuò|亻+乍|lr|1|làm
+件|jiàn|亻+牛|lr|-|cái, kiện (lượng từ)
+信|xìn|亻+言|lr|-|thư; tin
+借|jiè|亻+昔|lr|1|mượn
+位|wèi|亻+立|lr|-|vị (lượng từ người)
+健|jiàn|亻+建|lr|1|khỏe
+倒|dào|亻+到|lr|1|đổ, rót
+吃|chī|口+乞|lr|1|ăn
+喝|hē|口+曷|lr|1|uống
+唱|chàng|口+昌|lr|1|hát
+吧|ba|口+巴|lr|1|nhé, đi (trợ từ)
+嗎|ma|口+馬|lr|1|không? (trợ từ hỏi)
+吵|chǎo|口+少|lr|1|ồn ào
+呢|ne|口+尼|lr|1|thì sao? (trợ từ)
+哪|nǎ|口+那|lr|1|nào, đâu
+啊|a|口+阿|lr|1|à, a (trợ từ)
+咖|kā|口+加|lr|1|cà (cà phê)
+啡|fēi|口+非|lr|1|phê (cà phê)
+味|wèi|口+未|lr|1|vị, mùi vị
+吸|xī|口+及|lr|1|hút, hít
+媽|mā|女+馬|lr|1|mẹ
+姐|jiě|女+且|lr|1|chị gái
+妹|mèi|女+未|lr|1|em gái
+她|tā|女+也|lr|-|cô ấy
+姓|xìng|女+生|lr|1|họ (tên họ)
+婚|hūn|女+昏|lr|1|cưới, hôn nhân
+始|shǐ|女+台|lr|1|bắt đầu
+奶|nǎi|女+乃|lr|1|sữa; bà nội
+海|hǎi|氵+每|lr|1|biển
+河|hé|氵+可|lr|1|sông
+洗|xǐ|氵+先|lr|1|rửa, giặt
+酒|jiǔ|氵+酉|lr|1|rượu
+湯|tāng|氵+昜|lr|1|canh, súp
+汽|qì|氵+气|lr|1|hơi (xe hơi)
+清|qīng|氵+青|lr|1|trong, sạch
+港|gǎng|氵+巷|lr|1|cảng
+油|yóu|氵+由|lr|1|dầu
+泳|yǒng|氵+永|lr|1|bơi
+法|fǎ|氵+去|lr|-|phép, cách
+冷|lěng|冫+令|lr|1|lạnh
+冰|bīng|冫+水|lr|-|băng, đá
+次|cì|冫+欠|lr|-|lần
+打|dǎ|扌+丁|lr|1|đánh, gọi (điện)
+找|zhǎo|扌+戈|lr|-|tìm
+把|bǎ|扌+巴|lr|1|(giới từ 把), cầm
+拍|pāi|扌+白|lr|1|vỗ, chụp (ảnh)
+提|tí|扌+是|lr|1|xách, nhắc đến
+換|huàn|扌+奐|lr|1|đổi
+推|tuī|扌+隹|lr|1|đẩy
+指|zhǐ|扌+旨|lr|1|ngón tay, chỉ
+拉|lā|扌+立|lr|1|kéo
+抱|bào|扌+包|lr|1|ôm
+說|shuō|言+兌|lr|1|nói
+話|huà|言+舌|lr|-|lời nói
+請|qǐng|言+青|lr|1|mời, xin
+課|kè|言+果|lr|1|bài học, tiết học
+語|yǔ|言+吾|lr|1|ngôn ngữ
+認|rèn|言+忍|lr|1|nhận biết
+讀|dú|言+賣|lr|-|đọc
+謝|xiè|言+射|lr|1|cảm ơn
+試|shì|言+式|lr|1|thử
+記|jì|言+己|lr|1|nhớ, ghi
+訴|sù|言+斥|lr|1|kể, tố
+該|gāi|言+亥|lr|1|nên
+誰|shéi|言+隹|lr|-|ai
+讓|ràng|言+襄|lr|1|để, cho, nhường
+議|yì|言+義|lr|1|bàn, nghị
+晚|wǎn|日+免|lr|1|tối, muộn
+時|shí|日+寺|lr|1|giờ, lúc
+晴|qíng|日+青|lr|1|trời nắng
+昨|zuó|日+乍|lr|1|hôm qua
+暗|àn|日+音|lr|1|tối, mờ
+飯|fàn|飠+反|lr|1|cơm
+館|guǎn|飠+官|lr|1|quán, nhà (thư viện, khách sạn)
+餓|è|飠+我|lr|1|đói
+飲|yǐn|飠+欠|lr|-|uống (đồ uống)
+餅|bǐng|飠+并|lr|1|bánh
+飽|bǎo|飠+包|lr|1|no
+給|gěi|糹+合|lr|1|cho, đưa
+紅|hóng|糹+工|lr|1|đỏ
+練|liàn|糹+柬|lr|1|luyện tập
+紙|zhǐ|糹+氏|lr|1|giấy
+級|jí|糹+及|lr|1|cấp, lớp
+經|jīng|糹+巠|lr|1|trải qua, kinh
+綠|lǜ|糹+彔|lr|1|xanh lá
+結|jié|糹+吉|lr|1|kết, buộc
+約|yuē|糹+勺|lr|1|hẹn
+細|xì|糹+田|lr|-|nhỏ, mảnh
+錢|qián|釒+戔|lr|1|tiền
+銀|yín|釒+艮|lr|1|bạc
+鐘|zhōng|釒+童|lr|1|chuông, đồng hồ
+鏡|jìng|釒+竟|lr|1|gương, kính
+錯|cuò|釒+昔|lr|1|sai
+很|hěn|彳+艮|lr|1|rất
+往|wǎng|彳+主|lr|-|về phía, đi đến
+狗|gǒu|犭+句|lr|1|chó
+貓|māo|豸+苗|lr|1|mèo
+快|kuài|忄+夬|lr|1|nhanh, vui
+慢|màn|忄+曼|lr|1|chậm
+忙|máng|忄+亡|lr|1|bận
+情|qíng|忄+青|lr|1|tình cảm
+怕|pà|忄+白|lr|1|sợ
+懂|dǒng|忄+董|lr|1|hiểu
+慣|guàn|忄+貫|lr|1|quen
+睡|shuì|目+垂|lr|1|ngủ
+眼|yǎn|目+艮|lr|1|mắt
+睛|jīng|目+青|lr|1|tròng mắt (眼睛)
+朋|péng|月+月|lr|-|bạn bè
+胖|pàng|月+半|lr|1|mập
+腳|jiǎo|月+卻|lr|1|chân, bàn chân
+肚|dù|月+土|lr|1|bụng
+期|qī|其+月|lr|0|kỳ, thời kỳ
+功|gōng|工+力|lr|0|công, thành tích
+動|dòng|重+力|lr|0|động, chuyển động
+加|jiā|力+口|lr|-|thêm, cộng
+助|zhù|且+力|lr|0|giúp
+到|dào|至+刂|lr|1|đến
+別|bié|另+刂|lr|-|khác, đừng
+利|lì|禾+刂|lr|-|lợi ích
+刻|kè|亥+刂|lr|0|khắc; 15 phút
+副|fù|畐+刂|lr|0|phó, phụ
+和|hé|禾+口|lr|0|và, với
+秋|qiū|禾+火|lr|-|mùa thu
+種|zhǒng|禾+重|lr|1|loại; trồng
+租|zū|禾+且|lr|1|thuê
+科|kē|禾+斗|lr|-|khoa, môn
+秒|miǎo|禾+少|lr|1|giây
+地|dì|土+也|lr|1|đất, nơi
+城|chéng|土+成|lr|1|thành phố
+場|chǎng|土+昜|lr|1|bãi, sân, nơi
+塊|kuài|土+鬼|lr|1|miếng, đồng (tiền)
+境|jìng|土+竟|lr|1|cảnh, vùng
+社|shè|礻+土|lr|-|xã hội, hội
+福|fú|礻+畐|lr|1|phúc
+祝|zhù|礻+兄|lr|-|chúc
+神|shén|礻+申|lr|1|thần
+都|dōu|者+阝|lr|0|đều
+部|bù|咅+阝|lr|0|bộ, phần
+院|yuàn|阝+完|lr|1|viện (bệnh viện, học viện)
+陽|yáng|阝+昜|lr|1|mặt trời
+附|fù|阝+付|lr|1|gần, phụ
+除|chú|阝+余|lr|1|trừ
+樹|shù|木+尌|lr|1|cây
+校|xiào|木+交|lr|1|trường học
+椅|yǐ|木+奇|lr|1|ghế
+樓|lóu|木+婁|lr|1|lầu, tầng
+機|jī|木+幾|lr|1|máy
+橋|qiáo|木+喬|lr|1|cầu
+材|cái|木+才|lr|1|vật liệu
+根|gēn|木+艮|lr|1|rễ, gốc
+板|bǎn|木+反|lr|1|tấm, bảng
+相|xiāng|木+目|lr|-|nhau, cùng
+燈|dēng|火+登|lr|1|đèn
+炒|chǎo|火+少|lr|1|xào
+烤|kǎo|火+考|lr|1|nướng
+點|diǎn|黑+占|lr|1|điểm, giờ
+跑|pǎo|足+包|lr|1|chạy
+路|lù|足+各|lr|1|đường
+跳|tiào|足+兆|lr|1|nhảy
+距|jù|足+巨|lr|1|cự ly, cách
+踢|tī|足+易|lr|1|đá (bóng)
+騎|qí|馬+奇|lr|1|cưỡi, đạp (xe)
+鮮|xiān|魚+羊|lr|-|tươi
+鴨|yā|甲+鳥|lr|0|vịt
+雞|jī|奚+隹|lr|0|gà
+外|wài|夕+卜|lr|-|ngoài
+被|bèi|衤+皮|lr|1|bị; chăn
+褲|kù|衤+庫|lr|1|quần
+短|duǎn|矢+豆|lr|1|ngắn
+知|zhī|矢+口|lr|-|biết
+破|pò|石+皮|lr|1|vỡ, rách
+研|yán|石+开|lr|-|nghiên cứu
+放|fàng|方+攵|lr|0|đặt, thả
+故|gù|古+攵|lr|0|cũ; cố ý
+教|jiào|孝+攵|lr|-|dạy
+數|shù|婁+攵|lr|0|số; đếm
+救|jiù|求+攵|lr|0|cứu
+新|xīn|亲+斤|lr|0|mới
+歌|gē|哥+欠|lr|0|bài hát
+頭|tóu|豆+頁|lr|0|đầu
+題|tí|是+頁|lr|0|đề, câu hỏi
+顏|yán|彥+頁|lr|0|màu, sắc mặt
+順|shùn|川+頁|lr|0|thuận
+影|yǐng|景+彡|lr|0|bóng, phim
+形|xíng|开+彡|lr|-|hình
+想|xiǎng|相+心|tb|0|nghĩ, muốn
+思|sī|田+心|tb|-|suy nghĩ
+忘|wàng|亡+心|tb|0|quên
+您|nín|你+心|tb|0|ngài (lịch sự)
+意|yì|音+心|tb|-|ý
+感|gǎn|咸+心|tb|0|cảm
+念|niàn|今+心|tb|0|nhớ, đọc
+息|xī|自+心|tb|-|hơi thở, nghỉ
+怎|zěn|乍+心|tb|0|sao, thế nào
+志|zhì|士+心|tb|0|chí
+字|zì|宀+子|tb|1|chữ
+安|ān|宀+女|tb|-|yên ổn
+家|jiā|宀+豕|tb|-|nhà
+室|shì|宀+至|tb|1|phòng
+客|kè|宀+各|tb|1|khách
+寫|xiě|宀+舄|tb|1|viết
+容|róng|宀+谷|tb|-|chứa; dễ (容易)
+宜|yí|宀+且|tb|-|nên; rẻ (便宜)
+寄|jì|宀+奇|tb|1|gửi
+花|huā|艹+化|tb|1|hoa; tiêu (tiền)
+草|cǎo|艹+早|tb|1|cỏ
+菜|cài|艹+采|tb|1|rau, món ăn
+茶|chá|艹+余|tb|-|trà
+藥|yào|艹+樂|tb|1|thuốc
+葉|yè|艹+枼|tb|1|lá
+蘋|píng|艹+頻|tb|1|táo (蘋果)
+男|nán|田+力|tb|-|nam
+累|lèi|田+糸|tb|-|mệt
+早|zǎo|日+十|tb|-|sớm, buổi sáng
+星|xīng|日+生|tb|1|sao
+景|jǐng|日+京|tb|1|cảnh
+暑|shǔ|日+者|tb|1|nóng (nghỉ hè)
+最|zuì|曰+取|tb|-|nhất
+雪|xuě|雨+彐|tb|-|tuyết
+電|diàn|雨+电|tb|-|điện
+雲|yún|雨+云|tb|1|mây
+需|xū|雨+而|tb|-|cần
+零|líng|雨+令|tb|1|số không
+雷|léi|雨+田|tb|-|sấm
+露|lù|雨+路|tb|1|sương; lộ ra
+筆|bǐ|竹+聿|tb|-|bút
+等|děng|竹+寺|tb|-|đợi
+答|dá|竹+合|tb|1|trả lời
+笑|xiào|竹+夭|tb|-|cười
+節|jié|竹+即|tb|1|tiết, lễ
+筷|kuài|竹+快|tb|1|đũa
+箱|xiāng|竹+相|tb|1|thùng, hộp
+簡|jiǎn|竹+間|tb|1|đơn giản
+員|yuán|口+貝|tb|-|nhân viên
+買|mǎi|罒+貝|tb|-|mua
+資|zī|次+貝|tb|0|vốn, tư liệu
+貨|huò|化+貝|tb|0|hàng hóa
+費|fèi|弗+貝|tb|0|phí
+盒|hé|合+皿|tb|0|hộp
+盤|pán|般+皿|tb|0|đĩa, mâm
+照|zhào|昭+灬|tb|0|chiếu; chụp (ảnh)
+爸|bà|父+巴|tb|1|bố
+爺|yé|父+耶|tb|1|ông nội
+拿|ná|合+手|tb|-|cầm, lấy
+看|kàn|手+目|tb|-|nhìn, xem
+尖|jiān|小+大|tb|-|nhọn
+分|fēn|八+刀|tb|-|chia; phút
+公|gōng|八+厶|tb|-|công, chung
+間|jiān|門+日|out|-|giữa, gian
+問|wèn|門+口|out|0|hỏi
+聞|wén|門+耳|out|0|ngửi, nghe
+開|kāi|門+开|out|-|mở
+閱|yuè|門+兌|out|1|đọc, duyệt
+閒|xián|門+月|out|-|rảnh
+國|guó|囗+或|out|1|nước, quốc gia
+回|huí|囗+口|out|-|về, trở lại
+園|yuán|囗+袁|out|1|vườn
+團|tuán|囗+專|out|1|đoàn, nhóm
+圓|yuán|囗+員|out|1|tròn
+圖|tú|囗+啚|out|-|hình, bản đồ
+因|yīn|囗+大|out|-|vì, nguyên nhân
+這|zhè|辶+言|out|-|này, đây
+遠|yuǎn|辶+袁|out|1|xa
+近|jìn|辶+斤|out|1|gần
+道|dào|辶+首|out|-|đường; nói
+進|jìn|辶+隹|out|-|vào, tiến
+過|guò|辶+咼|out|1|qua
+還|hái|辶+睘|out|1|còn; trả
+連|lián|辶+車|out|-|liền, nối
+通|tōng|辶+甬|out|1|thông, qua được
+運|yùn|辶+軍|out|1|vận chuyển; vận may
+選|xuǎn|辶+巽|out|1|chọn
+建|jiàn|廴+聿|out|-|xây dựng
+店|diàn|广+占|out|1|cửa hàng
+床|chuáng|广+木|out|-|giường
+座|zuò|广+坐|out|1|chỗ ngồi
+府|fǔ|广+付|out|1|phủ, chính phủ
+房|fáng|戶+方|out|1|phòng, nhà
+病|bìng|疒+丙|out|1|bệnh
+痛|tòng|疒+甬|out|1|đau
+瘦|shòu|疒+叟|out|1|gầy
+起|qǐ|走+己|out|1|dậy, lên
+趣|qù|走+取|out|1|thú vị
+越|yuè|走+戉|out|1|càng, vượt
+句|jù|勹+口|out|-|câu
+包|bāo|勹+巳|out|-|bao, túi
+區|qū|匚+品|out|-|khu
+樣|yàng|木+羕|lr|1|dáng, kiểu
+便|biàn|亻+更|lr|-|tiện; rẻ (便宜)
+計|jì|言+十|lr|-|tính, kế
+程|chéng|禾+呈|lr|1|trình, quá trình
+視|shì|礻+見|lr|-|xem (電視)
+叫|jiào|口+丩|lr|1|gọi, kêu
+低|dī|亻+氐|lr|1|thấp
+鞋|xié|革+圭|lr|-|giày
+站|zhàn|立+占|lr|1|đứng; trạm
+張|zhāng|弓+長|lr|1|tấm, trương (lượng từ)
+孩|hái|子+亥|lr|1|trẻ con
+杯|bēi|木+不|lr|1|cốc, ly
+碗|wǎn|石+宛|lr|1|bát, chén
+枝|zhī|木+支|lr|1|cành; cây (lượng từ bút)
+豬|zhū|豕+者|lr|1|heo
+嘴|zuǐ|口+觜|lr|1|miệng
+紹|shào|糹+召|lr|1|giới thiệu (介紹)
+輛|liàng|車+兩|lr|1|chiếc (lượng từ xe)
+漂|piào|氵+票|lr|1|đẹp (漂亮)
+舒|shū|舍+予|lr|1|thoải mái (舒服)
+跟|gēn|足+艮|lr|1|với; đi theo
+穿|chuān|穴+牙|tb|-|mặc, xỏ
+矮|ǎi|矢+委|lr|-|thấp (người)
+歡|huān|雚+欠|lr|0|vui (喜歡)
+灣|wān|氵+彎|lr|1|vịnh (台灣)
+接|jiē|扌+妾|lr|1|nối; đón
+網|wǎng|糹+罔|lr|1|lưới, mạng
+背|bèi|北+月|tb|0|lưng; học thuộc
+習|xí|羽+白|tb|-|học, tập
+香|xiāng|禾+日|tb|-|thơm
+準|zhǔn|淮+十|tb|0|chuẩn
+講|jiǎng|言+冓|lr|1|nói, giảng
+緊|jǐn|臤+糸|tb|-|căng, gấp
+輕|qīng|車+巠|lr|1|nhẹ
+怪|guài|忄+圣|lr|-|lạ
+總|zǒng|糹+悤|lr|1|tổng, luôn
+袋|dài|代+衣|tb|0|túi
+護|hù|言+蒦|lr|1|bảo vệ
+髮|fà|髟+犮|tb|1|tóc
+苦|kǔ|艹+古|tb|1|đắng, khổ
+臉|liǎn|月+僉|lr|1|mặt
+識|shí|言+戠|lr|1|biết (認識)
+屋|wū|尸+至|tb|-|nhà, phòng
+願|yuàn|原+頁|lr|0|mong muốn
+梯|tī|木+弟|lr|1|thang
+壞|huài|土+褱|lr|1|hỏng, xấu
+籃|lán|竹+監|tb|1|giỏ, rổ
+煩|fán|火+頁|lr|-|phiền
+游|yóu|氵+斿|lr|1|bơi
+棒|bàng|木+奉|lr|1|gậy; giỏi
+但|dàn|亻+旦|lr|1|nhưng
+聊|liáo|耳+卯|lr|-|tán gẫu
+呀|ya|口+牙|lr|1|à, nhỉ (trợ từ)
+搬|bān|扌+般|lr|1|dọn, khiêng
+笨|bèn|竹+本|tb|1|ngốc
+淋|lín|氵+林|lr|1|dầm (mưa)
+窗|chuāng|穴+囪|tb|1|cửa sổ
+糕|gāo|米+羔|lr|1|bánh
+址|zhǐ|土+止|lr|1|địa chỉ
+付|fù|亻+寸|lr|-|trả (tiền)
+掛|guà|扌+卦|lr|1|treo
+汁|zhī|氵+十|lr|-|nước ép
+碼|mǎ|石+馬|lr|1|mã số
+腿|tuǐ|月+退|lr|1|chân, đùi
+瓶|píng|并+瓦|lr|0|chai, lọ
+治|zhì|氵+台|lr|-|trị
+糖|táng|米+唐|lr|1|đường (ngọt), kẹo
+池|chí|氵+也|lr|-|ao, hồ
+較|jiào|車+交|lr|1|so sánh (比較)
+績|jī|糹+責|lr|1|thành tích (成績)
+份|fèn|亻+分|lr|1|phần
+淨|jìng|氵+爭|lr|1|sạch
+迎|yíng|辶+卬|out|1|đón, nghênh
+庭|tíng|广+廷|out|1|sân; gia đình
+啦|la|口+拉|lr|1|trợ từ (rồi mà)
+努|nǔ|奴+力|tb|0|cố gắng (努力)
+送|sòng|辶+关|out|-|tặng, tiễn
+轉|zhuǎn|車+專|lr|1|chuyển
+注|zhù|氵+主|lr|1|chú ý; rót
+錶|biǎo|釒+表|lr|1|đồng hồ đeo tay
+聰|cōng|耳+悤|lr|1|thông minh (聰明)
+掉|diào|扌+卓|lr|-|rơi, mất
+堡|bǎo|保+土|tb|0|thành lũy (漢堡)
+餃|jiǎo|飠+交|lr|1|sủi cảo
+渴|kě|氵+曷|lr|1|khát
+藍|lán|艹+監|tb|1|xanh lam
+饅|mán|飠+曼|lr|1|bánh bao (饅頭)
+帽|mào|巾+冒|lr|1|mũ
+啤|pí|口+卑|lr|1|bia (啤酒)
+裙|qún|衤+君|lr|1|váy
+酸|suān|酉+夋|lr|1|chua
+脫|tuō|月+兌|lr|-|cởi
+喂|wèi|口+畏|lr|1|alô
+蕉|jiāo|艹+焦|tb|1|chuối (香蕉)
+澡|zǎo|氵+喿|lr|1|tắm (洗澡)
+炸|zhá|火+乍|lr|1|chiên, rán
+剛|gāng|岡+刂|lr|0|vừa mới
+票|piào|覀+示|tb|-|vé
+特|tè|牛+寺|lr|-|đặc biệt
+超|chāo|走+召|out|1|siêu, vượt
+決|jué|冫+夬|lr|1|quyết
+化|huà|亻+匕|lr|-|hóa
+假|jià|亻+叚|lr|1|giả; nghỉ (放假)
+物|wù|牛+勿|lr|1|vật
+詞|cí|言+司|lr|1|từ
+親|qīn|亲+見|lr|0|thân, cha mẹ
+證|zhèng|言+登|lr|-|chứng
+觀|guān|雚+見|lr|0|xem, quan
+傳|chuán|亻+專|lr|-|truyền
+排|pái|扌+非|lr|-|xếp
+沙|shā|氵+少|lr|1|cát
+速|sù|辶+束|out|1|nhanh, tốc độ
+溫|wēn|氵+昷|lr|1|ấm
+管|guǎn|竹+官|tb|1|quản; ống
+架|jià|加+木|tb|0|giá, kệ
+論|lùn|言+侖|lr|1|bàn luận
+完|wán|宀+元|tb|1|xong
+統|tǒng|糹+充|lr|1|thống
+訂|dìng|言+丁|lr|1|đặt (trước)
+居|jū|尸+古|tb|1|ở
+例|lì|亻+列|lr|1|ví dụ
+紀|jì|糹+己|lr|1|kỷ (紀念)
+鬆|sōng|髟+松|tb|1|lỏng, thoải mái
+適|shì|辶+啇|out|-|thích hợp
+停|tíng|亻+亭|lr|1|dừng
+裝|zhuāng|壯+衣|tb|0|lắp; quần áo
+保|bǎo|亻+呆|lr|-|bảo vệ
+改|gǎi|己+攵|lr|-|sửa
+談|tán|言+炎|lr|1|nói chuyện
+婆|pó|波+女|tb|0|bà
+查|chá|木+旦|tb|-|tra
+底|dǐ|广+氐|out|1|đáy
+肥|féi|月+巴|lr|-|béo, mập
+務|wù|敄+力|tb|-|việc (服務)
+趕|gǎn|走+旱|out|1|đuổi kịp
+涼|liáng|氵+京|lr|1|mát
+汗|hàn|氵+干|lr|1|mồ hôi
+浴|yù|氵+谷|lr|1|tắm
+洋|yáng|氵+羊|lr|1|đại dương
+料|liào|米+斗|lr|-|liệu, nguyên liệu
+顧|gù|雇+頁|lr|0|chăm sóc
+姑|gū|女+古|lr|1|cô
+極|jí|木+亟|lr|1|cực
+減|jiǎn|氵+咸|lr|1|giảm
+深|shēn|氵+罙|lr|-|sâu
+熟|shú|孰+灬|tb|0|chín; quen
+許|xǔ|言+午|lr|-|cho phép; có lẽ
+切|qiē|七+刀|lr|-|cắt
+效|xiào|交+攵|lr|0|hiệu quả
+遍|biàn|辶+扁|out|1|lượt, khắp
+折|zhé|扌+斤|lr|-|gãy; giảm giá
+封|fēng|圭+寸|lr|-|phong (thư)
+逛|guàng|辶+狂|out|1|đi dạo
+環|huán|王+睘|lr|1|vòng; môi trường
+醬|jiàng|將+酉|tb|0|tương
+訊|xùn|言+卂|lr|1|tin tức
+季|jì|禾+子|tb|-|mùa
+泡|pào|氵+包|lr|1|ngâm; bọt
+爬|pá|爪+巴|lr|1|leo, bò
+簽|qiān|竹+僉|tb|1|ký
+巧|qiǎo|工+丂|lr|-|khéo; tình cờ
+精|jīng|米+青|lr|1|tinh
+蔥|cōng|艹+悤|tb|1|hành lá
+究|jiū|穴+九|tb|1|cứu (研究)
+響|xiǎng|鄉+音|tb|0|vang
+遊|yóu|辶+斿|out|1|chơi, du
+標|biāo|木+票|lr|-|tiêu chuẩn
+案|àn|安+木|tb|0|án, hồ sơ
+律|lǜ|彳+聿|lr|-|luật
+燒|shāo|火+堯|lr|1|đốt, nướng
+櫃|guì|木+匱|lr|1|tủ
+咳|ké|口+亥|lr|1|ho
+娘|niáng|女+良|lr|1|mẹ; cô gái
+孫|sūn|子+系|lr|-|cháu
+討|tǎo|言+寸|lr|-|thảo luận; đòi
+偷|tōu|亻+俞|lr|1|trộm
+須|xū|彡+頁|lr|-|phải (必須)
+廁|cè|广+則|out|1|nhà vệ sinh
+廚|chú|广+尌|out|1|bếp
+搭|dā|扌+荅|lr|1|đi (xe), bắc
+概|gài|木+既|lr|-|khái
+腐|fǔ|府+肉|tb|0|hủ (豆腐)
+漿|jiāng|將+水|tb|0|nước (豆漿)
+茄|qié|艹+加|tb|1|cà
+皂|zào|白+七|tb|-|xà phòng (肥皂)
+梨|lí|利+木|tb|0|lê
+捷|jié|扌+疌|lr|1|nhanh (捷運)
+橘|jú|木+矞|lr|-|quýt
+顆|kē|果+頁|lr|0|viên (lượng từ)
+垃|lā|土+立|lr|1|rác (垃圾)
+圾|jī|土+及|lr|1|rác (垃圾)
+鄰|lín|粦+阝|lr|0|hàng xóm
+芒|máng|艹+亡|tb|1|xoài (芒果)
+摩|mó|麻+手|tb|0|ma sát (摩托車)
+托|tuō|扌+乇|lr|1|nâng, nhờ
+沐|mù|氵+木|lr|1|gội (沐浴)
+弄|nòng|王+廾|tb|-|làm, nghịch
+陪|péi|阝+咅|lr|1|đi cùng
+葡|pú|艹+匍|tb|1|nho (葡萄)
+萄|táo|艹+匋|tb|1|nho (葡萄)
+颱|tái|風+台|lr|1|bão (颱風)
+險|xiǎn|阝+僉|lr|-|nguy hiểm
+泉|quán|白+水|tb|-|suối
+李|lǐ|木+子|tb|-|mận; họ Lý
+膏|gāo|高+月|tb|0|cao, kem
+鑰|yào|釒+龠|lr|1|chìa khóa (鑰匙)
+髒|zāng|骨+葬|lr|1|bẩn
+括|kuò|扌+舌|lr|-|bao gồm
+倍|bèi|亻+咅|lr|1|lần, gấp
+層|céng|尸+曾|tb|1|tầng
+陸|lù|阝+坴|lr|1|lục địa
+擔|dān|扌+詹|lr|1|gánh (擔心)
+授|shòu|扌+受|lr|1|trao (教授)
+惜|xí|忄+昔|lr|1|tiếc (可惜)
+困|kùn|囗+木|out|-|khốn, buồn ngủ
+貌|mào|豸+皃|lr|1|diện mạo
+拼|pīn|扌+并|lr|1|ghép
+淺|qiǎn|氵+戔|lr|1|nông, nhạt
+蚊|wén|虫+文|lr|1|muỗi
+汙|wū|氵+亏|lr|-|bẩn
+染|rǎn|氿+木|tb|-|nhuộm, nhiễm
+擇|zé|扌+睪|lr|1|chọn (選擇)
+陰|yīn|阝+侌|lr|1|âm u
+誌|zhì|言+志|lr|1|tạp chí
+枕|zhěn|木+冘|lr|-|gối
+抓|zhuā|扌+爪|lr|1|bắt, nắm
+理|lǐ|王+里|lr|1|lý, để ý
+演|yǎn|氵+寅|lr|-|diễn
+性|xìng|忄+生|lr|1|tính
+格|gé|木+各|lr|1|cách
+洲|zhōu|氵+州|lr|1|châu (lục)
+碰|pèng|石+並|lr|1|va, gặp
+任|rèn|亻+壬|lr|1|nhiệm
+掃|sǎo|扌+帚|lr|-|quét
+攤|tān|扌+難|lr|1|sạp hàng
+價|jià|亻+賈|lr|1|giá
+線|xiàn|糹+泉|lr|-|sợi, tuyến
+騙|piàn|馬+扁|lr|1|lừa
+待|dài|彳+寺|lr|-|đợi; đối xử
+型|xíng|刑+土|tb|0|kiểu, loại
+粉|fěn|米+分|lr|1|bột
+據|jù|扌+豦|lr|1|căn cứ
+靜|jìng|青+爭|lr|1|yên tĩnh
+購|gòu|貝+冓|lr|1|mua
+規|guī|夫+見|lr|-|quy (規定)
+則|zé|貝+刂|lr|-|quy tắc
+技|jì|扌+支|lr|1|kỹ thuật
+術|shù|行+朮|out|1|thuật
+續|xù|糹+賣|lr|-|tiếp tục
+靠|kào|告+非|tb|0|dựa
+迷|mí|辶+米|out|1|mê
+暖|nuǎn|日+爰|lr|-|ấm
+牌|pái|片+卑|lr|1|bảng, nhãn hiệu
+確|què|石+隺|lr|1|chắc chắn
+調|diào|言+周|lr|1|điều
+退|tuì|辶+艮|out|-|lùi
+預|yù|予+頁|lr|0|dự
+政|zhèng|正+攵|lr|0|chính
+持|chí|扌+寺|lr|1|giữ
+堂|táng|尚+土|tb|0|phòng lớn
+達|dá|辶+幸|out|-|đạt
+創|chuàng|倉+刂|lr|0|sáng tạo
+造|zào|辶+告|out|1|tạo
+舅|jiù|臼+男|tb|1|cậu
+按|àn|扌+安|lr|1|ấn, theo
+博|bó|十+尃|lr|1|bác (博物館)
+誤|wù|言+吳|lr|1|lỗi, nhầm
+招|zhāo|扌+召|lr|1|vẫy; chiêu
+呼|hū|口+乎|lr|1|gọi, thở
+導|dǎo|道+寸|tb|0|dẫn
+童|tóng|立+里|tb|-|trẻ em
+翻|fān|番+羽|lr|0|lật; dịch
+訪|fǎng|言+方|lr|1|thăm
+婦|fù|女+帚|lr|-|phụ nữ
+複|fù|衤+复|lr|1|phức, lặp lại
+蓋|gài|艹+盍|tb|1|nắp; che
+琴|qín|珏+今|tb|1|đàn
+際|jì|阝+祭|lr|1|tế (國際)
+椒|jiāo|木+叔|lr|1|tiêu, ớt
+忽|hū|勿+心|tb|1|bỗng
+滑|huá|氵+骨|lr|1|trơn
+激|jī|氵+敫|lr|1|kích
+錄|lù|釒+彔|lr|1|ghi
+剪|jiǎn|前+刀|tb|0|cắt
+獎|jiǎng|將+大|tb|0|thưởng
+郊|jiāo|交+阝|lr|0|ngoại ô
+恐|kǒng|巩+心|tb|0|sợ
+懶|lǎn|忄+賴|lr|1|lười
+浪|làng|氵+良|lr|1|sóng
+密|mì|宓+山|tb|0|mật
+仔|zǐ|亻+子|lr|1|kỹ (仔細)
+設|shè|言+殳|lr|-|thiết
+剩|shèng|乘+刂|lr|0|thừa
+使|shǐ|亻+吏|lr|-|khiến, dùng
+膠|jiāo|月+翏|lr|-|keo
+疼|téng|疒+冬|out|1|đau
+醒|xǐng|酉+星|lr|1|tỉnh
+挑|tiāo|扌+兆|lr|1|chọn
+投|tóu|扌+殳|lr|-|ném
+章|zhāng|音+十|tb|-|chương
+引|yǐn|弓+丨|lr|-|dẫn
+嚇|xià|口+赫|lr|-|dọa
+宵|xiāo|宀+肖|tb|1|đêm (宵夜)
+壓|yā|厭+土|tb|0|ép
+煙|yān|火+垔|lr|1|khói
+移|yí|禾+多|lr|-|dời
+勇|yǒng|甬+力|tb|0|dũng
+遇|yù|辶+禺|out|1|gặp
+戰|zhàn|單+戈|lr|0|chiến
+陣|zhèn|阝+車|lr|-|trận
+值|zhí|亻+直|lr|1|giá trị
+煮|zhǔ|者+灬|tb|0|nấu
+賺|zhuàn|貝+兼|lr|-|kiếm (tiền)
+源|yuán|氵+原|lr|1|nguồn
+祖|zǔ|礻+且|lr|1|tổ
+醉|zuì|酉+卒|lr|1|say
+扮|bàn|扌+分|lr|1|hóa trang
+採|cǎi|扌+采|lr|1|hái
+稱|chēng|禾+爯|lr|1|gọi
+衝|chōng|行+重|out|1|xông
+圍|wéi|囗+韋|out|1|vây
+灘|tān|氵+難|lr|1|bãi (sông, biển)
+集|jí|隹+木|tb|-|tụ
+漸|jiàn|氵+斬|lr|1|dần dần
+扣|kòu|扌+口|lr|1|trừ; cài
+膩|nì|月+貳|lr|-|ngán
+嫂|sǎo|女+叟|lr|1|chị dâu
+販|fàn|貝+反|lr|1|bán
+吐|tǔ|口+土|lr|1|nôn; nhổ
+娃|wá|女+圭|lr|1|búp bê
+握|wò|扌+屋|lr|1|nắm
+帳|zhàng|巾+長|lr|1|sổ sách; màn
+組|zǔ|糹+且|lr|1|tổ, nhóm
+植|zhí|木+直|lr|1|trồng
+擺|bǎi|扌+罷|lr|1|bày
+歉|qiàn|兼+欠|lr|0|hối lỗi
+怨|yuàn|夗+心|tb|0|oán
+鞭|biān|革+便|lr|1|roi
+炮|pào|火+包|lr|1|pháo
+玻|bō|王+皮|lr|1|thủy tinh
+璃|lí|王+离|lr|1|ly (玻璃)
+擦|cā|扌+察|lr|1|lau
+猜|cāi|犭+青|lr|1|đoán
+潮|cháo|氵+朝|lr|1|thủy triều; ẩm
+庫|kù|广+車|out|-|kho
+襯|chèn|衤+親|lr|1|lót (襯衫)
+衫|shān|衤+彡|lr|1|áo
+醜|chǒu|酉+鬼|lr|-|xấu
+抽|chōu|扌+由|lr|1|rút; hút
+吹|chuī|口+欠|lr|-|thổi
+醋|cù|酉+昔|lr|1|giấm
+粗|cū|米+且|lr|-|thô
+淡|dàn|氵+炎|lr|1|nhạt
+震|zhèn|雨+辰|tb|1|rung
+扇|shàn|戶+羽|out|-|quạt
+棟|dòng|木+東|lr|1|tòa (nhà)
+洞|dòng|氵+同|lr|1|hang, lỗ
+獨|dú|犭+蜀|lr|-|độc, một mình
+堆|duī|土+隹|lr|1|đống
+頓|dùn|屯+頁|lr|0|bữa, trận
+躲|duǒ|身+朵|lr|1|trốn
+譯|yì|言+睪|lr|1|dịch
+鋼|gāng|釒+岡|lr|1|thép
+廠|chǎng|广+敞|out|1|xưởng
+"""
+
+# Bộ thủ chỉ nghĩa: âm Hán Việt và nghĩa ngắn
+BS = {
+ '亻': ('nhân', 'người'), '口': ('khẩu', 'miệng'), '女': ('nữ', 'phụ nữ'), '氵': ('thủy', 'nước'), '冫': ('băng', 'băng, lạnh'),
+ '扌': ('thủ', 'tay'), '手': ('thủ', 'tay'), '言': ('ngôn', 'lời nói'), '日': ('nhật', 'mặt trời, ngày'), '曰': ('viết', 'nói'),
+ '月': ('nguyệt / nhục', 'mặt trăng; thịt, cơ thể'), '飠': ('thực', 'ăn'), '糹': ('mịch', 'sợi tơ'), '糸': ('mịch', 'sợi tơ'),
+ '釒': ('kim', 'kim loại'), '彳': ('xích', 'bước đi'), '犭': ('khuyển', 'thú vật'), '豸': ('trãi', 'thú có vuốt'),
+ '忄': ('tâm', 'lòng, tình cảm'), '心': ('tâm', 'lòng, tình cảm'), '目': ('mục', 'mắt'), '力': ('lực', 'sức'), '刂': ('đao', 'dao'),
+ '刀': ('đao', 'dao'), '禾': ('hòa', 'lúa'), '土': ('thổ', 'đất'), '礻': ('kỳ', 'thần, cúng bái'), '阝': ('ấp / phụ', 'thành ấp; gò đất'),
+ '木': ('mộc', 'cây gỗ'), '火': ('hỏa', 'lửa'), '灬': ('hỏa', 'lửa'), '黑': ('hắc', 'đen'), '足': ('túc', 'chân'), '馬': ('mã', 'ngựa'),
+ '魚': ('ngư', 'cá'), '鳥': ('điểu', 'chim'), '隹': ('chuy', 'chim đuôi ngắn'), '夕': ('tịch', 'buổi chiều'), '衤': ('y', 'áo quần'),
+ '矢': ('thỉ', 'mũi tên'), '石': ('thạch', 'đá'), '攵': ('phộc', 'đánh, làm'), '斤': ('cân', 'cái rìu'), '欠': ('khiếm', 'há miệng'),
+ '頁': ('hiệt', 'cái đầu'), '彡': ('sam', 'lông, nét vẽ'), '宀': ('miên', 'mái nhà'), '艹': ('thảo', 'cỏ'), '田': ('điền', 'ruộng'),
+ '雨': ('vũ', 'mưa'), '竹': ('trúc', 'tre'), '貝': ('bối', 'vỏ sò, tiền'), '罒': ('võng', 'lưới'), '皿': ('mãnh', 'bát đĩa'),
+ '父': ('phụ', 'cha'), '小': ('tiểu', 'nhỏ'), '大': ('đại', 'lớn'), '八': ('bát', 'tám, chia ra'), '門': ('môn', 'cửa'),
+ '囗': ('vi', 'vây quanh'), '辶': ('sước', 'đi, chạy'), '廴': ('dẫn', 'bước dài'), '广': ('nghiễm', 'mái hiên, nhà'),
+ '戶': ('hộ', 'cửa một cánh'), '疒': ('nạch', 'bệnh'), '走': ('tẩu', 'đi, chạy'), '勹': ('bao', 'bao bọc'), '匚': ('phương', 'cái hộp'),
+ '子': ('tử', 'con'), '耳': ('nhĩ', 'tai'), '水': ('thủy', 'nước'), '工': ('công', 'thợ, công việc'), '自': ('tự', 'mũi; tự mình'),
+ '十': ('thập', 'mười'), '生': ('sinh', 'sinh ra'), '方': ('phương', 'vuông, hướng'), '車': ('xa', 'xe'), '音': ('âm', 'âm thanh'),
+ '至': ('chí', 'đến'), '立': ('lập', 'đứng'), '牛': ('ngưu', 'trâu bò'), '舌': ('thiệt', 'lưỡi'), '羊': ('dương', 'dê'),
+ '卜': ('bốc', 'bói'), '豆': ('đậu', 'hạt đậu'), '戈': ('qua', 'cây giáo'), '去': ('khứ', 'đi'), '厶': ('khư', 'riêng tư'),
+ '豕': ('thỉ', 'con heo'), '品': ('phẩm', 'đồ vật'), '彐': ('kệ', 'đầu con nhím'), '电': ('điện', 'tia chớp'), '取': ('thủ', 'lấy'),
+ '斗': ('đẩu', 'cái đấu đo'), '而': ('nhi', 'râu'), '吉': ('cát', 'tốt lành'), '开': ('khai', 'mở'), '聿': ('duật', 'cây bút'),
+}
+# Bộ phận ghép được tiếp (theo hình chữ hiện nay): chơi "nhiều tầng" thì ghép từng tầng, từ trong ra ngoài.
+SUB = {
+ '射': '身+寸|lr', '賣': '士+買|tb', '買': '罒+貝|tb', '相': '木+目|lr', '間': '門+日|out', '昌': '日+日|tb', '員': '口+貝|tb',
+ '哥': '可+可|tb', '昏': '氏+日|tb', '忍': '刃+心|tb', '吾': '五+口|tb', '童': '立+里|tb', '竟': '音+儿|tb', '音': '立+日|tb',
+ '昭': '日+召|lr', '召': '刀+口|tb', '次': '冫+欠|lr', '化': '亻+匕|lr', '快': '忄+夬|lr', '你': '亻+尔|lr', '完': '宀+元|tb',
+ '奇': '大+可|tb', '包': '勹+巳|out', '董': '艹+重|tb', '頻': '步+頁|lr', '早': '日+十|tb', '采': '爫+木|tb', '寺': '土+寸|tb',
+ '路': '足+各|lr', '軍': '冖+車|tb', '取': '耳+又|lr', '占': '卜+口|tb', '付': '亻+寸|lr', '台': '厶+口|tb', '義': '羊+我|tb',
+ '旨': '匕+日|tb', '吉': '士+口|tb', '戔': '戈+戈|tb', '句': '勹+口|out', '苗': '艹+田|tb', '景': '日+京|tb', '各': '夂+口|tb',
+ '古': '十+口|tb', '亲': '立+木|tb', '般': '舟+殳|lr', '耶': '耳+阝|lr', '庫': '广+車|out', '星': '日+生|tb', '明': '日+月|lr',
+ '林': '木+木|lr', '安': '宀+女|tb', '加': '力+口|lr', '志': '士+心|tb', '利': '禾+刂|lr', '原': '厂+泉|out', '泉': '白+水|tb',
+ '炎': '火+火|tb', '屋': '尸+至|tb', '君': '尹+口|tb', '罷': '罒+能|tb', '察': '宀+祭|tb', '親': '亲+見|lr', '便': '亻+更|lr',
+ '委': '禾+女|tb', '列': '歹+刂|lr', '敞': '尚+攵|lr', '分': '八+刀|tb', '男': '田+力|tb', '思': '田+心|tb', '字': '宀+子|tb',
+ '朋': '月+月|lr', '好': '女+子|lr', '知': '矢+口|lr', '問': '門+口|out', '聞': '門+耳|out', '開': '門+开|out', '果': '日+木|tb',
+ '架': '加+木|tb', '梨': '利+木|tb', '案': '安+木|tb', '暑': '日+者|tb', '晴': '日+青|lr', '請': '言+青|lr', '情': '忄+青|lr',
+ '時': '日+寺|lr', '等': '竹+寺|tb', '答': '竹+合|tb', '給': '糹+合|lr', '盒': '合+皿|tb', '拿': '合+手|tb', '只': '口+八|tb',
+ '息': '自+心|tb', '想': '相+心|tb', '箱': '竹+相|tb', '簡': '竹+間|tb', '閒': '門+月|out', '圓': '囗+員|out', '歌': '哥+欠|lr',
+ '婚': '女+昏|lr', '認': '言+忍|lr', '語': '言+吾|lr', '鐘': '釒+童|lr', '境': '土+竟|lr', '鏡': '釒+竟|lr', '意': '音+心|tb',
+ '暗': '日+音|lr', '章': '音+十|tb', '照': '昭+灬|tb', '招': '扌+召|lr', '紹': '糹+召|lr', '超': '走+召|out', '資': '次+貝|tb',
+ '花': '艹+化|tb', '貨': '化+貝|tb', '筷': '竹+快|tb', '您': '你+心|tb', '院': '阝+完|lr', '椅': '木+奇|lr', '騎': '馬+奇|lr',
+ '寄': '宀+奇|tb', '跑': '足+包|lr', '飽': '飠+包|lr', '抱': '扌+包|lr', '泡': '氵+包|lr', '炮': '火+包|lr', '懂': '忄+董|lr',
+ '蘋': '艹+頻|tb', '草': '艹+早|tb', '菜': '艹+采|tb', '採': '扌+采|lr', '持': '扌+寺|lr', '待': '彳+寺|lr', '特': '牛+寺|lr',
+ '露': '雨+路|tb', '運': '辶+軍|out', '趣': '走+取|out', '最': '曰+取|tb', '店': '广+占|out', '點': '黑+占|lr', '站': '立+占|lr',
+ '附': '阝+付|lr', '府': '广+付|out', '始': '女+台|lr', '颱': '風+台|lr', '治': '氵+台|lr', '議': '言+義|lr', '指': '扌+旨|lr',
+ '結': '糹+吉|lr', '錢': '釒+戔|lr', '淺': '氵+戔|lr', '狗': '犭+句|lr', '貓': '豸+苗|lr', '影': '景+彡|lr', '格': '木+各|lr',
+ '客': '宀+各|tb', '故': '古+攵|lr', '姑': '女+古|lr', '居': '尸+古|tb', '苦': '艹+古|tb', '新': '亲+斤|lr', '盤': '般+皿|tb',
+ '搬': '扌+般|lr', '爺': '父+耶|tb', '褲': '衤+庫|lr', '醒': '酉+星|lr', '源': '氵+原|lr', '願': '原+頁|lr', '線': '糹+泉|lr',
+ '談': '言+炎|lr', '淡': '氵+炎|lr', '握': '扌+屋|lr', '裙': '衤+君|lr', '擺': '扌+罷|lr', '擦': '扌+察|lr', '襯': '衤+親|lr',
+ '鞭': '革+便|lr', '矮': '矢+委|lr', '例': '亻+列|lr', '廠': '广+敞|out', '份': '亻+分|lr', '粉': '米+分|lr', '扮': '扌+分|lr',
+ '舅': '臼+男|tb', '茄': '艹+加|tb', '咖': '口+加|lr', '誌': '言+志|lr', '剪': '前+刀|tb',
+ '可': '丁+口|out', '元': '二+儿|tb', '里': '田+土|tb', '者': '耂+日|tb', '舌': '千+口|tb', '交': '亠+父|tb',
+}
+# Bộ thủ Khang Hy (số → chữ hiển thị (dạng biến thể), âm Hán Việt, nghĩa)
+RAD = {
+ 1: ('一', 'nhất', 'một'), 2: ('丨', 'cổn', 'nét sổ'), 3: ('丶', 'chủ', 'điểm'), 4: ('丿', 'phiệt', 'nét phẩy'), 5: ('乙', 'ất', 'can Ất'), 6: ('亅', 'quyết', 'nét móc'),
+ 7: ('二', 'nhị', 'hai'), 8: ('亠', 'đầu', 'nắp'), 9: ('人 (亻)', 'nhân', 'người'), 10: ('儿', 'nhân', 'người đi'), 11: ('入', 'nhập', 'vào'), 12: ('八', 'bát', 'tám'),
+ 13: ('冂', 'quynh', 'vùng xa'), 14: ('冖', 'mịch', 'trùm'), 15: ('冫', 'băng', 'băng, lạnh'), 16: ('几', 'kỷ', 'ghế'), 17: ('凵', 'khảm', 'há miệng'), 18: ('刀 (刂)', 'đao', 'dao'),
+ 19: ('力', 'lực', 'sức'), 20: ('勹', 'bao', 'bao bọc'), 21: ('匕', 'chủy', 'cái thìa'), 22: ('匚', 'phương', 'cái hộp'), 23: ('匸', 'hệ', 'che giấu'), 24: ('十', 'thập', 'mười'),
+ 25: ('卜', 'bốc', 'bói'), 26: ('卩', 'tiết', 'đốt tre'), 27: ('厂', 'hán', 'sườn núi'), 28: ('厶', 'khư', 'riêng tư'), 29: ('又', 'hựu', 'tay; lại'), 30: ('口', 'khẩu', 'miệng'),
+ 31: ('囗', 'vi', 'vây quanh'), 32: ('土', 'thổ', 'đất'), 33: ('士', 'sĩ', 'kẻ sĩ'), 35: ('夊', 'tuy', 'đi chậm'), 36: ('夕', 'tịch', 'buổi chiều'), 37: ('大', 'đại', 'lớn'),
+ 38: ('女', 'nữ', 'phụ nữ'), 39: ('子', 'tử', 'con'), 40: ('宀', 'miên', 'mái nhà'), 41: ('寸', 'thốn', 'tấc'), 42: ('小', 'tiểu', 'nhỏ'), 43: ('尢', 'uông', 'yếu'),
+ 44: ('尸', 'thi', 'thây'), 46: ('山', 'sơn', 'núi'), 47: ('川', 'xuyên', 'sông'), 48: ('工', 'công', 'thợ'), 49: ('己', 'kỷ', 'bản thân'), 50: ('巾', 'cân', 'khăn'),
+ 51: ('干', 'can', 'khiên'), 52: ('幺', 'yêu', 'nhỏ'), 53: ('广', 'nghiễm', 'mái hiên'), 54: ('廴', 'dẫn', 'bước dài'), 55: ('廾', 'củng', 'chắp tay'), 56: ('弋', 'dặc', 'bắn'),
+ 57: ('弓', 'cung', 'cây cung'), 58: ('彐', 'kệ', 'đầu nhím'), 59: ('彡', 'sam', 'lông, nét vẽ'), 60: ('彳', 'xích', 'bước đi'), 61: ('心 (忄)', 'tâm', 'lòng, tình cảm'),
+ 62: ('戈', 'qua', 'cây giáo'), 63: ('戶', 'hộ', 'cửa một cánh'), 64: ('手 (扌)', 'thủ', 'tay'), 65: ('支', 'chi', 'cành'), 66: ('攴 (攵)', 'phộc', 'đánh, làm'),
+ 67: ('文', 'văn', 'văn vẻ'), 68: ('斗', 'đẩu', 'cái đấu'), 69: ('斤', 'cân', 'cái rìu'), 70: ('方', 'phương', 'vuông, hướng'), 71: ('无', 'vô', 'không'), 72: ('日', 'nhật', 'mặt trời, ngày'),
+ 73: ('曰', 'viết', 'nói'), 74: ('月', 'nguyệt', 'mặt trăng'), 75: ('木', 'mộc', 'cây gỗ'), 76: ('欠', 'khiếm', 'há miệng'), 77: ('止', 'chỉ', 'dừng'), 78: ('歹', 'ngạt', 'xấu, chết'),
+ 79: ('殳', 'thù', 'binh khí'), 80: ('毋', 'vô', 'chớ'), 81: ('比', 'tỷ', 'so sánh'), 82: ('毛', 'mao', 'lông'), 83: ('氏', 'thị', 'họ'), 84: ('气', 'khí', 'hơi'),
+ 85: ('水 (氵)', 'thủy', 'nước'), 86: ('火 (灬)', 'hỏa', 'lửa'), 87: ('爪', 'trảo', 'móng vuốt'), 88: ('父', 'phụ', 'cha'), 90: ('爿', 'tường', 'mảnh gỗ'), 91: ('片', 'phiến', 'tấm'),
+ 93: ('牛', 'ngưu', 'trâu bò'), 94: ('犬 (犭)', 'khuyển', 'chó, thú'), 95: ('玄', 'huyền', 'đen huyền'), 96: ('玉 (王)', 'ngọc', 'ngọc'), 97: ('瓜', 'qua', 'dưa'), 98: ('瓦', 'ngõa', 'ngói'),
+ 99: ('甘', 'cam', 'ngọt'), 100: ('生', 'sinh', 'sinh ra'), 101: ('用', 'dụng', 'dùng'), 102: ('田', 'điền', 'ruộng'), 104: ('疒', 'nạch', 'bệnh'), 105: ('癶', 'bát', 'gạt ra'),
+ 106: ('白', 'bạch', 'trắng'), 107: ('皮', 'bì', 'da'), 108: ('皿', 'mãnh', 'bát đĩa'), 109: ('目', 'mục', 'mắt'), 110: ('矛', 'mâu', 'cây mâu'), 111: ('矢', 'thỉ', 'mũi tên'),
+ 112: ('石', 'thạch', 'đá'), 113: ('示 (礻)', 'kỳ', 'thần, cúng bái'), 115: ('禾', 'hòa', 'lúa'), 116: ('穴', 'huyệt', 'hang'), 117: ('立', 'lập', 'đứng'), 118: ('竹', 'trúc', 'tre'),
+ 119: ('米', 'mễ', 'gạo'), 120: ('糸 (糹)', 'mịch', 'sợi tơ'), 122: ('网 (罒)', 'võng', 'lưới'), 123: ('羊', 'dương', 'dê'), 124: ('羽', 'vũ', 'lông vũ'), 125: ('老', 'lão', 'già'),
+ 126: ('而', 'nhi', 'mà'), 128: ('耳', 'nhĩ', 'tai'), 129: ('聿', 'duật', 'cây bút'), 130: ('肉 (月)', 'nhục', 'thịt, cơ thể'), 131: ('臣', 'thần', 'bề tôi'), 132: ('自', 'tự', 'mũi; tự mình'),
+ 133: ('至', 'chí', 'đến'), 134: ('臼', 'cữu', 'cái cối'), 135: ('舌', 'thiệt', 'lưỡi'), 137: ('舟', 'chu', 'thuyền'), 138: ('艮', 'cấn', 'quẻ Cấn'), 139: ('色', 'sắc', 'màu'),
+ 140: ('艸 (艹)', 'thảo', 'cỏ'), 141: ('虍', 'hô', 'vằn hổ'), 142: ('虫', 'trùng', 'sâu bọ'), 143: ('血', 'huyết', 'máu'), 144: ('行', 'hành', 'đi'), 145: ('衣 (衤)', 'y', 'áo quần'),
+ 146: ('襾', 'á', 'che đậy'), 147: ('見', 'kiến', 'thấy'), 148: ('角', 'giác', 'sừng'), 149: ('言', 'ngôn', 'lời nói'), 150: ('谷', 'cốc', 'thung lũng'), 151: ('豆', 'đậu', 'hạt đậu'),
+ 152: ('豕', 'thỉ', 'con heo'), 153: ('豸', 'trãi', 'thú có vuốt'), 154: ('貝', 'bối', 'vỏ sò, tiền'), 155: ('赤', 'xích', 'đỏ'), 156: ('走', 'tẩu', 'đi, chạy'), 157: ('足', 'túc', 'chân'),
+ 158: ('身', 'thân', 'thân mình'), 159: ('車', 'xa', 'xe'), 160: ('辛', 'tân', 'cay'), 161: ('辰', 'thần', 'thìn'), 162: ('辵 (辶)', 'sước', 'đi, chạy'), 163: ('邑 (阝 phải)', 'ấp', 'thành ấp'),
+ 164: ('酉', 'dậu', 'bình rượu'), 165: ('釆', 'biện', 'phân biệt'), 166: ('里', 'lý', 'dặm, làng'), 167: ('金 (釒)', 'kim', 'kim loại'), 168: ('長', 'trường', 'dài'), 169: ('門', 'môn', 'cửa'),
+ 170: ('阜 (阝 trái)', 'phụ', 'gò đất'), 172: ('隹', 'chuy', 'chim đuôi ngắn'), 173: ('雨', 'vũ', 'mưa'), 174: ('青', 'thanh', 'xanh'), 175: ('非', 'phi', 'không phải'), 176: ('面', 'diện', 'mặt'),
+ 177: ('革', 'cách', 'da thuộc'), 178: ('韋', 'vi', 'da thuộc'), 180: ('音', 'âm', 'âm thanh'), 181: ('頁', 'hiệt', 'cái đầu'), 182: ('風', 'phong', 'gió'), 183: ('飛', 'phi', 'bay'), 184: ('食 (飠)', 'thực', 'ăn'), 185: ('首', 'thủ', 'đầu'),
+ 186: ('香', 'hương', 'thơm'), 187: ('馬', 'mã', 'ngựa'), 188: ('骨', 'cốt', 'xương'), 189: ('高', 'cao', 'cao'), 190: ('髟', 'tiêu', 'tóc dài'), 195: ('魚', 'ngư', 'cá'),
+ 196: ('鳥', 'điểu', 'chim'), 199: ('麥', 'mạch', 'lúa mì'), 201: ('黃', 'hoàng', 'vàng'), 203: ('黑', 'hắc', 'đen'), 207: ('鼓', 'cổ', 'trống'), 208: ('鼠', 'thử', 'chuột'),
+ 209: ('鼻', 'tị', 'mũi'), 210: ('齊', 'tề', 'ngang bằng'), 211: ('齒', 'xỉ', 'răng'), 212: ('龍', 'long', 'rồng'),
+}
+# Bộ phận dễ nhầm, dùng làm nhiễu ở mức Khó
+LIKE = [
+ '氵冫', '亻彳', '木禾', '日目曰', '土士', '扌才手', '忄心', '糹糸', '月肉', '艹竹', '宀穴', '辶廴', '疒广', '囗口', '刂力刀',
+ '衤礻', '門開', '大太犬', '人入八', '己已巳', '未末', '貝見頁', '田由甲申', '青靑', '令今', '白自', '采釆', '戶尸',
+]
+
+# Âm đọc của bộ gợi âm đúng với chữ này (khi bộ phận có nhiều cách đọc)
+SPY = {'藥': 'yào'}
+# Ghi chú riêng cho chữ có bộ phận viết biến dạng hoặc dễ hiểu sai
+NOTE = {
+ '看': 'Phần trên là chữ 手 (tay) viết biến dạng: đưa tay lên che trên mắt để nhìn.',
+ '拿': 'Phần dưới là 手 (tay): cầm lấy bằng tay.',
+}
+# Chữ hội ý: nghĩa ghép từ nghĩa hai bộ phận
+HY = set('好明林休信位件冰安男看拿尖相知外床因間閒息分公')
+
+import re, unicodedata
+def bare(p):
+    p = unicodedata.normalize('NFD', p)
+    return re.sub(r'[^a-z]', '', re.sub(r'[\u0300-\u036f]', '', p).replace('ü', 'v').lower())
+INI = ('zh', 'ch', 'sh', 'b', 'p', 'm', 'f', 'd', 't', 'n', 'l', 'g', 'k', 'h', 'j', 'q', 'x', 'r', 'z', 'c', 's', 'y', 'w')
+def split(x):
+    for i in INI:
+        if x.startswith(i):
+            return i, x[len(i):]
+    return '', x
+def match(a, b):
+    """2 = cùng âm tiết (khác thanh cũng được), 1 = cùng vần hoặc cùng phụ âm đầu, 0 = khác xa."""
+    a, b = bare(a), bare(b)
+    if a == b:
+        return 2
+    ia, fa = split(a); ib, fb = split(b)
+    return 1 if fa == fb or (ia and ia == ib) else 0
+
+root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+out, bad = [], []
+for ln in CH.strip().splitlines():
+    hz, py, parts, lay, s, vi = ln.split('|')
+    a, b = parts.split('+')
+    s = -1 if s == '-' else int(s)
+    rec = {'hz': hz, 'py': py, 'vi': vi, 'parts': [a, b], 'lay': lay}
+    sm = match(py, SPY.get(hz) or pinyin([a, b][s])[0][0]) if s >= 0 else -1
+    if sm >= 1:  # theo chữ hiện đại: chỉ gọi là gợi âm khi âm đọc hôm nay còn giống/gần
+        rec['s'] = s
+        rec['sm'] = sm
+        if hz in SPY:
+            rec['spy'] = SPY[hz]
+    if hz in HY:
+        rec['y'] = 1
+    if hz in NOTE:
+        rec['n'] = NOTE[hz]
+    out.append(rec)
+seen = set()
+for r in out:
+    assert r['hz'] not in seen, r['hz']; seen.add(r['hz'])
+parts = sorted({p for r in out for p in r['parts']})
+pp = {p: pinyin(p)[0][0] for p in set(parts) | set(SUB) | {x for v in SUB.values() for x in v.split('|')[0].split('+')}}
+bs = {p: {'hv': BS[p][0], 'vi': BS[p][1]} for p in parts if p in BS}
+like = [list(x) for x in LIKE]
+data = {
+    'note': 'Ghép bộ thủ: chữ thường gặp TOCFL tách thành 2 bộ phận (Claude soạn). lay: lr trái-phải, tb trên-dưới, out bao ngoài (bộ phận 1 là phần bao). s = bộ phận gợi âm (chữ hình thanh); sm = mức gợi âm theo âm đọc hôm nay (2 giống, 1 gần; khác xa thì không ghi s); spy = âm của bộ gợi âm nếu khác py; y = hội ý; n = ghi chú; r = số bộ thủ Khang Hy (tra từ điển, theo Unihan kRSUnicode); st = số nét; lv = cấp TBCL thấp nhất của từ có chữ này. bs = nghĩa bộ thủ; py = âm đọc bộ phận; like = nhóm dễ nhầm.',
+    'chars': out, 'bs': bs, 'py': pp, 'like': like,
+}
+with open(os.path.join(root, 'games/data/bujian.json'), 'w', encoding='utf-8') as f:
+    json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+# Bộ thủ tra từ điển (Khang Hy) và số nét: từ Unihan (Unicode, giấy phép Unicode). Tải Unihan.zip, giải nén, truyền thư mục qua UNIHAN.
+UNI = os.environ.get('UNIHAN', '/tmp/unihan')
+rsu, stc = {}, {}
+for ln in open(os.path.join(UNI, 'Unihan_IRGSources.txt'), encoding='utf-8'):
+    if ln.startswith('#') or not ln.strip():
+        continue
+    cp, f, v = ln.rstrip('\n').split('\t')
+    if f == 'kRSUnicode':
+        rsu[chr(int(cp[2:], 16))] = int(re.match(r'(\d+)', v).group(1))
+    elif f == 'kTotalStrokes':
+        stc[chr(int(cp[2:], 16))] = int(v.split()[0])
+tb = json.load(open(os.path.join(root, 'data/tbcl.json'), encoding='utf-8'))
+clv = {}
+for seq, w, wpy, lv, star in tb['words']:
+    for ch in re.sub(r'[^\u3400-\u9fff]', '', w.split('／')[0]):
+        clv[ch] = min(clv.get(ch, 9), lv)
+for r in out:
+    r['r'] = rsu[r['hz']]; r['st'] = stc[r['hz']]; r['lv'] = clv.get(r['hz'], 5)
+rads = {}
+for r in out:
+    n = r['r']
+    if n not in RAD:
+        raise SystemExit('thiếu bộ thủ số %d (%s)' % (n, r['hz']))
+    rads[str(n)] = {'zh': RAD[n][0], 'hv': RAD[n][1], 'vi': RAD[n][2]}
+data['rad'] = rads
+with open(os.path.join(root, 'games/data/bujian.json'), 'w', encoding='utf-8') as f:
+    json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+# kiểm tra: mọi bộ phận phải là chữ thường gặp hiển thị được (khối CJK chính hoặc bộ thủ phụ), không trùng
+def ok_glyph(ch):
+    return '\u4e00' <= ch <= '\u9fff' or '\u2e80' <= ch <= '\u2fdf'
+CHS = {r['hz']: r for r in out}
+for r in out:
+    for x in r['parts']:
+        assert ok_glyph(x), (r['hz'], x)
+for k, v in SUB.items():
+    a, b = v.split('|')[0].split('+')
+    assert ok_glyph(a) and ok_glyph(b), k
+    if k in CHS:
+        assert CHS[k]['parts'] == [a, b], ('SUB khác dòng chữ', k, CHS[k]['parts'], a, b)
+sub = {k: v.split('|')[0].split('+') + [v.split('|')[1]] for k, v in SUB.items()}
+def leaves(x, d=0):
+    if x in sub and d < 4:
+        return leaves(sub[x][0], d + 1) + leaves(sub[x][1], d + 1)
+    return 1
+for r in out:
+    n = leaves(r['parts'][0]) + leaves(r['parts'][1])
+    r['cx'] = 1 if n == 2 else 2 if n == 3 else 3
+data['sub'] = sub
+with open(os.path.join(root, 'games/data/bujian.json'), 'w', encoding='utf-8') as f:
+    json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+from collections import Counter
+print('cấu tạo', dict(Counter(r['cx'] for r in out)))
+print('cấp', dict(Counter(r['lv'] for r in out)))
+print('mức gợi âm', dict(Counter(r['sm'] for r in out if 'sm' in r)), 'hội ý', sum('y' in r for r in out), 'ghi chú', sum('n' in r for r in out))
+print(len(out), 'chữ;', sum('s' in r for r in out), 'hình thanh;', len(bs), 'bộ có nghĩa; thiếu nghĩa:', ''.join(p for p in parts if p not in BS)[:200])

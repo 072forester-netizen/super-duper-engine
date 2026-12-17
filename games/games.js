@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.2.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.3.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -26,6 +26,7 @@
   G.taipei = G.taipei || { stars: {} };
   G.pairs = G.pairs || { lv: 2, mode: 'vi', best: {} };
   G.parts = G.parts || { lay: 'all', best: 0 };
+  G.listen = G.listen || { lv: 2, show: 'hz', best: {} };
   const saveG = () => ls.set('tocfl.games', JSON.stringify(G));
   function applySettings() {
     const h = document.documentElement;
@@ -96,6 +97,10 @@
       lead: [[9, _, _, _, 7, _, _, _, 5, _, 7, _, _, _, _, _, 10, _, _, _, 9, _, 7, _, 9, _, _, _, _, _, _, _],
         [12, _, _, _, 10, _, 9, _, 7, _, _, _, 9, _, _, _, 7, _, 5, _, _, _, 4, _, 5, _, _, _, _, _, _, _]],
       bass: [0, _, _, _, _, _, _, _, 1, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, 0, _, _, _, _, _, _, _] },
+    listen: { bpm: 70, wave: 'sine', lv: .06, decay: 1.4, pluck: true, hat: 0, kick: false, pad: [[0, 2, 4], [3, 5, 7], [1, 3, 5], [0, 2, 4]],
+      lead: [[7, _, _, _, _, _, 9, _, _, _, _, _, _, _, _, _, 5, _, _, _, _, _, 4, _, _, _, _, _, _, _, _, _],
+        [9, _, _, _, _, _, 10, _, _, _, 9, _, _, _, _, _, 7, _, _, _, _, _, _, _, 5, _, _, _, _, _, _, _]],
+      bass: [0, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _] },
     taipei: { bpm: 90, wave: 'sine', lv: .08, decay: .5, hat: .012, kick: true, pad: [[0, 2, 4], [3, 5, 7], [1, 3, 5], [3, 5, 8]],
       lead: [[_, _, 9, _, _, 7, _, _, 8, _, _, _, 7, _, 5, _, _, _, 7, _, _, 9, _, 10, 9, _, _, _, _, _, _, _],
         [_, _, 10, _, _, 9, _, 7, _, _, 9, _, 7, _, _, _, _, _, 5, _, 7, _, 8, _, 7, _, _, _, _, _, _, _]],
@@ -131,7 +136,7 @@
         const i = step % 32, lead = song.lead[loop % song.lead.length][i], bs = song.bass[i];
         if (lead >= 0) tone(hz(P[lead]), nextT, song.decay, song.wave, song.lv, song.pluck);
         if (bs >= 0) tone(hz(P[bs] - 12), nextT, sp * 3.5, 'triangle', 0.11);
-        if (song.pad && i % 8 === 0) song.pad[(i / 8) | 0].forEach((k) => tone(hz(P[k]), nextT, sp * 7.5, 'sine', 0.035));
+        if (song.pad && i % 8 === 0) song.pad[((i / 8) | 0) % song.pad.length].forEach((k) => tone(hz(P[k]), nextT, sp * 7.5, 'sine', 0.035));
         if (song.hat && i % 2 === 1) noise(nextT, song.hat);
         if (song.kick && i % 8 === 0) kick(nextT);
         nextT += sp; step++;
@@ -170,13 +175,13 @@
   let voices = [];
   const loadVoices = () => { voices = window.speechSynthesis ? speechSynthesis.getVoices() : []; };
   if (window.speechSynthesis) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
-  function speak(text) {
+  function speak(text, rate) {
     if (!window.speechSynthesis) return;
     speechSynthesis.cancel();
     const n = (v) => v.lang.replace('_', '-').toLowerCase();
     const v = voices.find((x) => n(x) === 'zh-tw') || voices.find((x) => n(x).startsWith('zh-hant')) || voices.find((x) => n(x).startsWith('zh')) || null;
     const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = SET.rate || 0.85;
+    u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = rate || SET.rate || 0.85;
     Music.duck(true); u.onend = u.onerror = () => Music.duck(false);
     speechSynthesis.speak(u);
   }
@@ -187,7 +192,7 @@
   async function load() {
     const get = (u) => fetch(u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
     const [g, t, bj] = await Promise.all([get('data/games.json'), get('data/taipei.json'), get('data/bujian.json')]);
-    DATA.bj = bj.chars;
+    DATA.bj = bj.chars; DATA.bjBs = bj.bs || {}; DATA.bjPy = bj.py || {}; DATA.bjLike = bj.like || []; DATA.bjSub = bj.sub || {}; DATA.bjRad = bj.rad || {};
     DATA.tones = g.tones.map(([hz, py, tn, lv, vi]) => ({ hz, py, tn, lv, vi }));
     DATA.sents = g.sentences;
     DATA.scenes = t.scenes;
@@ -204,7 +209,7 @@
     if (window.speechSynthesis) speechSynthesis.cancel();
     lastSong = null; Music.stop();
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, listen: viewListen }[name] || viewHome;
     v(arg);
     window.scrollTo(0, 0);
   }
@@ -247,20 +252,25 @@
   /* ---------- trang chủ ---------- */
   function viewHome() {
     const st = Object.values(G.taipei.stars).reduce((a, b) => a + b, 0);
+    const nkAll = DATA.bj.filter((c) => known(c.hz)).length;
+    const lb = Math.max(0, ...Object.values(G.listen.best));
     app.innerHTML = `
       <div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Từ và ngữ pháp chơi sai sẽ vào Ôn tập ở web học.</p></div>
       <div class="gm-list">
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
         ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Tốt nhất ' + G.order.best + '/8' : '', 1)}
         ${card('#/pairs', '對', 'Lật cặp', 'Lật thẻ tìm cặp chữ Hán với nghĩa hoặc pinyin', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
-        ${card('#/parts', '部', 'Ghép bộ thủ', 'Chọn hai bộ phận ghép thành chữ đúng nghĩa', G.parts.best ? 'Tốt nhất ' + G.parts.best + '/10' : '', 0)}
+        ${card('#/listen', '聽', 'Nghe chọn chữ', 'Nghe từ, chạm đúng chữ Hán giữa các từ đọc gần giống', G.listen.best[G.listen.lv] ? 'Kỷ lục ' + G.listen.best[G.listen.lv] : '', 1)}
+        ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ, tìm họ chữ, đoán bộ gợi âm', nkAll ? 'Thuộc ' + nkAll : '', 0)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
       </div>
-      <div class="gm-stats gm-stats4">
+      <div class="gm-stats">
         <div><b>${G.tones.best || 0}</b><span>Kỷ lục thanh điệu</span></div>
         <div><b>${G.order.best || 0}/8</b><span>Xếp câu tốt nhất</span></div>
+        <div><b>${lb}</b><span>Điểm nghe cao nhất</span></div>
+        <div><b>${nkAll}</b><span>Chữ đã thuộc</span></div>
+        <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
         <div><b>${st}</b><span>Sao Đài Bắc</span></div>
-        <div><b>${G.parts.best || 0}/10</b><span>Ghép bộ thủ</span></div>
       </div>
       <p class="note gm-foot">Kỷ lục lưu trên máy này.${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
   }
@@ -637,89 +647,360 @@
   }
 
   /* =====================================================================
-     5 · 部件 Ghép bộ thủ
-     10 câu mỗi lượt. Cho nghĩa + pinyin của một chữ; chọn 2 bộ phận trong 6 viên để ghép thành chữ đó.
-     Khung ghép theo kiểu chữ: trái-phải, trên-dưới, bao ngoài. Sai thì viên rơi ra, được thử lại; sai 2 lần thì hiện đáp án.
+     5 · 部件 Ghép bộ thủ (v4.3.0: theo chữ hiện đại, có mức độ)
+     Tách chữ theo hình chữ phồn thể đang viết hôm nay; bộ thủ tra từ điển theo Unihan (Khang Hy).
+     Một bộ phận chỉ được gọi là "gợi âm" khi âm đọc hôm nay còn giống/gần (sm 2/1).
+     Chọn mức: Cấp 1–4 (cấp TBCL thấp nhất của từ có chữ đó) và Cấu tạo (cx: 1 = 2 bộ phận, 2 = 3 bộ phận, 3 = nhiều tầng).
+     Ba chế độ:
+       拼 Ghép chữ  — ghép 2 bộ phận; chữ nhiều tầng thì ghép từng tầng từ trong ra (身 + 寸 → 射, 言 + 射 → 謝).
+                      Dễ 6 viên; Khó 9 viên với bộ phận dễ nhầm (氵/冫, 木/禾…).
+       族 Họ chữ    — cho một bộ thủ tra từ điển, chạm mọi chữ thuộc bộ đó. Mức Khó cài chữ có chứa hình bộ đó nhưng tra bộ khác (問 có 口 nhưng thuộc bộ 門).
+       聲 Âm hay nghĩa — chạm bộ phận gợi âm đọc (chỉ hỏi chữ có âm còn giống/gần).
+     Sổ chữ: G.parts.k {hz: [đúng, sai, lần gần nhất đúng]}; câu hỏi ưu tiên chữ hay sai và chữ chưa gặp. "Đã thuộc" = đúng ≥2 lần và lần gần nhất đúng.
      ===================================================================== */
   const LAY = { lr: 'Trái · phải', tb: 'Trên · dưới', out: 'Bao ngoài' };
+  const PMODE = { build: 'Ghép chữ', fam: 'Họ chữ', sound: 'Âm hay nghĩa' };
+  const PCX = { 1: '2 bộ phận', 2: '3 bộ phận', 3: 'Nhiều tầng' };
+  const pk = () => (G.parts.k = G.parts.k || {});
+  const known = (hz) => { const r = pk()[hz]; return !!r && r[0] >= 2 && r[2] === 1; };
+  const markK = (hz, ok) => { const r = pk()[hz] || [0, 0, 0]; r[ok ? 0 : 1]++; r[2] = ok ? 1 : 0; pk()[hz] = r; };
+  // Chọn n chữ: chữ sai gần nhất trước, rồi chữ chưa gặp, rồi chữ gặp ít; mỗi nhóm trộn ngẫu nhiên.
+  function pickChars(pool, n) {
+    const k = pk(), w = (c) => { const r = k[c.hz]; return !r ? 1 : r[2] === 0 ? 0 : 2 + r[0]; };
+    return shuffle(pool).sort((x, y) => w(x) - w(y)).slice(0, n);
+  }
+  const radOf = (q) => DATA.bjRad[q.r] || { zh: '', hv: '', vi: '' };
+  // các hình của một bộ thủ: chữ gốc + dạng biến thể trong ngoặc, ví dụ "水 (氵)" → 水, 氵
+  const radShapes = (r) => [...((DATA.bjRad[r] || {}).zh || '')].filter((ch) => /[\u2e80-\u2fdf\u4e00-\u9fff]/.test(ch));
+  // các bước ghép (từ trong ra ngoài) của một chữ
+  function steps(q) {
+    const out = [];
+    const walk = (node, parts, lay, d) => {
+      parts.forEach((x) => { const sb = DATA.bjSub[x]; if (sb && d < 4) walk(x, sb.slice(0, 2), sb[2], d + 1); });
+      out.push({ node, parts, lay });
+    };
+    walk(q.hz, q.parts, q.lay, 0);
+    return out;
+  }
+  const SM = ['', 'gợi âm gần giống', 'gợi âm giống hẳn'];
+  function explain(q) {
+    const hasS = q.s != null, sm = q.sm || 2;
+    const sp = hasS ? (q.spy || DATA.bjPy[q.parts[q.s]] || '') : '';
+    const mp = hasS ? q.parts[1 - q.s] : '';
+    const mb = DATA.bjBs[mp];
+    const row = (p, i) => {
+      const b = DATA.bjBs[p], snd = hasS && q.s === i;
+      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}<span class="note"> ${snd ? '→ ' + SM[sm] : b ? '→ chỉ nghĩa' : ''}</span></span></div>`;
+    };
+    let kind;
+    if (hasS && sm === 2) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} đọc ${esc(sp)} nên chữ đọc ${esc(q.py)}.`;
+    else if (hasS) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} (${esc(sp)}) gợi âm gần giống: ${esc(q.py)}.`;
+    else if (q.y) kind = `<b>Hội ý:</b> nghĩa của chữ ghép từ nghĩa hai bộ phận.`;
+    else kind = `Không bộ phận nào gợi âm đọc hôm nay: nhớ chữ theo hình và nghĩa từng bộ phận.`;
+    const st = steps(q);
+    const layers = st.length > 1 ? `<p class="note"><b>Các tầng:</b> ${st.map((x) => `${esc(x.node)} = ${esc(x.parts[0])} + ${esc(x.parts[1])}`).join(' · ')}</p>` : '';
+    const R = radOf(q);
+    return `<div class="pt-exp">${q.parts.map(row).join('')}<p class="note">${kind}</p>${layers}${q.n ? `<p class="note">${esc(q.n)}</p>` : ''}
+      <p class="note pt-dict">Tra từ điển: bộ <b class="zh no-tone">${esc(R.zh)}</b> ${esc(R.hv)} · ${q.st} nét · Cấp ${Math.min(q.lv, 4)}</p></div>`;
+  }
+  const charRow = (q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)} <span class="note">&nbsp;= ${esc(q.parts[0])} + ${esc(q.parts[1])}</span></div><div class="py-line">${esc(q.py)}</div><div class="note">${esc(q.vi)}</div></div>${sayBtn(q.hz)}</div>`;
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 4) === +lv;
+  const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
+
   function viewParts() {
+    const m = G.parts.mode || 'build';
+    const nk = DATA.bj.filter((c) => known(c.hz)).length;
     startScreen({
-      zh: '部', c: 0, title: 'Ghép bộ thủ', desc: 'Đọc nghĩa và pinyin, chọn hai bộ phận để ghép thành chữ đúng. Mỗi lượt 10 chữ.',
-      opts: [{ id: 'lay', label: 'Kiểu ghép', items: [['all', 'Tất cả']].concat(Object.entries(LAY)), cur: G.parts.lay || 'all', set: (v) => { G.parts.lay = v; } }],
-      best: G.parts.best ? `Tốt nhất <b>${G.parts.best}</b>/10 chữ` : '',
-      note: `${DATA.bj.length} chữ thường gặp. Chữ ghép sai sẽ vào Ôn tập.`,
-      go: () => playParts(G.parts.lay || 'all')
+      zh: '部', c: 0, title: 'Ghép bộ thủ', desc: 'Hiểu chữ Hán từ bên trong: bộ nào chỉ nghĩa, bộ nào gợi âm, tra từ điển bộ gì. Mỗi lượt 10 câu.',
+      opts: [
+        { id: 'mode', label: 'Chế độ', items: Object.entries(PMODE), cur: m, set: (v) => { G.parts.mode = v; } },
+        { id: 'lv', label: 'Cấp chữ', items: [['all', 'Tất cả'], [1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.parts.lv || 'all', set: (v) => { G.parts.lv = v; } },
+        { id: 'cx', label: 'Cấu tạo', items: [['all', 'Tất cả']].concat(Object.entries(PCX)), cur: G.parts.cx || 'all', set: (v) => { G.parts.cx = v; } },
+        { id: 'hard', label: 'Độ khó', items: [[0, 'Dễ'], [1, 'Khó']], cur: G.parts.hard ? 1 : 0, set: (v) => { G.parts.hard = +v; } }
+      ],
+      best: `<span class="pt-book"><span class="pt-bar"><i data-p="${Math.round(nk * 100 / DATA.bj.length)}"></i></span><span>Sổ chữ: đã thuộc <b>${nk}</b>/${DATA.bj.length}</span></span>`
+        + (G.parts.bm && G.parts.bm[m] ? ` · Tốt nhất ${esc(PMODE[m])} <b>${G.parts.bm[m]}</b>/10` : ''),
+      note: 'Cấp chữ theo danh sách từ TOCFL. Cấu tạo: chữ nhiều tầng thì ghép từng tầng, từ trong ra ngoài. Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Âm hay nghĩa: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
+      go: () => playParts(G.parts.mode || 'build', String(G.parts.lv || 'all'), String(G.parts.cx || 'all'), !!G.parts.hard)
     });
+    const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
   }
 
-  function playParts(lay) {
-    const qs = shuffle(DATA.bj.filter((c) => lay === 'all' || c.lay === lay)).slice(0, 10);
-    const allParts = [...new Set(DATA.bj.flatMap((c) => c.parts))];
-    let n = 0, right = 0;
+  function playParts(mode, lv, cx, hard) {
+    const base = DATA.bj.filter((c) => inLv(c, lv) && inCx(c, cx));
+    const pool = mode === 'sound' ? base.filter((c) => c.s != null) : base;
+    const allParts = [...new Set(DATA.bj.flatMap((c) => c.parts).concat(Object.values(DATA.bjSub).flatMap((v) => v.slice(0, 2))))];
+    const N = 10;
+    let n = 0, right = 0, streak = 0, bestStreak = 0;
     const wrong = [];
-    music('parts');
-    function show() {
-      const q = qs[n];
-      const need = q.parts.slice();
-      const extra = shuffle(allParts.filter((x) => !need.includes(x))).slice(0, 6 - new Set(need).size);
-      const bag = shuffle(need.concat(extra)).map((x, k) => ({ k, x }));
-      let pick = [], tries = 0, done = false;
-      app.innerHTML = `<div class="gm-full pt-full">
-        <div class="gm-hud"><span>Chữ <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b id="pt-r">${right}</b></span><button class="btn small" id="pt-stop">Dừng</button></div>
-        <div class="card or-q"><p class="or-vi">${esc(q.vi)}</p><p class="note"><span class="pt-py">${esc(q.py)}</span> · ${LAY[q.lay]}</p></div>
-        <div class="pt-stage"><div class="pt-frame ${q.lay}" id="pt-frame"><span class="pt-slot" data-s="0"></span><span class="pt-slot" data-s="1"></span><span class="pt-res zh" id="pt-res"></span></div></div>
-        <div class="pt-bag" id="pt-bag">${bag.map((b) => `<button class="pt-piece" data-k="${b.k}"><span class="zh">${esc(b.x)}</span></button>`).join('')}</div>
-        <div class="or-acts" id="pt-acts"><button class="btn" id="pt-clear">Xóa</button><button class="btn" id="pt-skip">Bỏ qua</button></div>
-      </div>`;
-      fitFull();
-      $('#pt-stop').addEventListener('click', viewParts);
-      const slots = $$('.pt-slot');
-      const paint = () => {
-        slots.forEach((el, i) => { el.textContent = pick[i] ? pick[i].x : ''; el.classList.toggle('on', !!pick[i]); });
-        $$('.pt-piece').forEach((el) => el.classList.toggle('used', pick.some((p) => String(p.k) === el.dataset.k)));
-      };
-      const reveal = (ok) => {
-        done = true;
-        sfx(ok ? 'ok' : 'bad');
-        if (ok) { right++; $('#pt-r').textContent = right; } else { wrong.push(q); miss({ k: 'v', hz: q.hz, py: q.py, vi: q.vi, issue: 'Ghép sai bộ thủ' }); }
-        pick = q.parts.map((x) => ({ k: -1, x })); paint();
-        const f = $('#pt-frame'); f.classList.add('merge', ok ? 'ok' : 'bad');
-        $('#pt-res').textContent = q.hz;
-        speak(q.hz);
-        $('#pt-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : 'Chữ đúng là:'}</b>
-          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)} <span class="note">&nbsp;= ${esc(q.parts[0])} + ${esc(q.parts[1])}</span></div><div class="py-line">${esc(q.py)}</div><div class="note">${esc(q.vi)}</div></div>${sayBtn(q.hz)}</div></div>`;
-        $('#pt-acts').innerHTML = `<button class="btn primary" id="pt-next">${n + 1 < qs.length ? 'Chữ tiếp' : 'Xem kết quả'}</button>`;
-        $('#pt-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
-      };
-      $('#pt-bag').addEventListener('click', (e) => {
-        const b = e.target.closest('.pt-piece'); if (!b || done || b.classList.contains('used') || pick.length >= 2) return;
-        sfx('tap');
-        pick.push(bag[+b.dataset.k]); paint();
-        if (pick.length < 2) return;
-        const got = pick.map((p) => p.x).sort().join(''), want = q.parts.slice().sort().join('');
-        if (got === want) { reveal(true); return; }
-        tries++;
-        sfx('bad');
-        const f = $('#pt-frame'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake');
-        if (tries >= 2) { setTimeout(() => reveal(false), 450); return; }
-        setTimeout(() => { pick = []; paint(); }, 500);
-      });
-      $('#pt-clear').addEventListener('click', () => { if (!done) { pick = []; paint(); } });
-      $('#pt-skip').addEventListener('click', () => { if (!done) reveal(false); });
+    let qs;
+    if (mode === 'fam') {
+      const cnt = {};
+      base.forEach((c) => { (cnt[c.r] = cnt[c.r] || []).push(c); });
+      qs = shuffle(Object.keys(cnt).filter((r) => cnt[r].length >= 3)).slice(0, N).map((r) => ({ r: +r, has: cnt[r] }));
+    } else qs = pickChars(pool, N);
+    if (!qs.length) {
+      // lọc quá hẹp (ví dụ Nhiều tầng + Cấp 1): nới Cấu tạo rồi tới Cấp
+      if (cx !== 'all') { playParts(mode, lv, 'all', hard); return; }
+      if (lv !== 'all') { playParts(mode, 'all', cx, hard); return; }
     }
+    music('parts');
+    const hud = () => `<div class="gm-hud"><span>Câu <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b id="pt-r">${right}</b></span><span class="pt-streak${streak >= 3 ? ' hot' : ''}" id="pt-sk">Chuỗi <b>${streak}</b></span><button class="btn small" id="pt-stop">Dừng</button></div>`;
+    const after = (ok, qList) => {
+      sfx(ok ? 'ok' : 'bad');
+      if (ok) { right++; streak++; bestStreak = Math.max(bestStreak, streak); } else streak = 0;
+      const r = $('#pt-r'); if (r) r.textContent = right;
+      const sk = $('#pt-sk'); if (sk) { sk.querySelector('b').textContent = streak; sk.classList.toggle('hot', streak >= 3); }
+      qList.forEach(([q, good]) => { markK(q.hz, good); if (!good && !wrong.includes(q)) { wrong.push(q); miss({ k: 'v', hz: q.hz, py: q.py, vi: q.vi, issue: 'Nhầm bộ thủ' }); } });
+      saveG();
+      $('#pt-acts').innerHTML = `<button class="btn primary" id="pt-next">${n + 1 < qs.length ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
+      $('#pt-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
+    };
+    const bind = () => { fitFull(); $('#pt-stop').addEventListener('click', viewParts); };
+
+    function show() { ({ build: showBuild, fam: showFam, sound: showSound })[mode](qs[n]); }
+
+    /* --- 拼 Ghép chữ, chữ nhiều tầng ghép từng tầng --- */
+    function showBuild(q) {
+      const st = steps(q);
+      let k = 0, hinted = false;
+      function bagFor(need) {
+        let extra;
+        if (hard) {
+          const like = new Set();
+          need.forEach((p) => DATA.bjLike.forEach((g) => { if (g.includes(p)) g.forEach((x) => { if (!need.includes(x)) like.add(x); }); }));
+          DATA.bj.forEach((c) => { if (c !== q && c.parts.some((x) => need.includes(x))) c.parts.forEach((x) => { if (!need.includes(x)) like.add(x); }); });
+          extra = shuffle([...like]).slice(0, 5);
+          extra = extra.concat(shuffle(allParts.filter((x) => !need.includes(x) && !extra.includes(x))).slice(0, 9 - new Set(need).size - extra.length));
+        } else extra = shuffle(allParts.filter((x) => !need.includes(x))).slice(0, 6 - new Set(need).size);
+        return shuffle(need.concat(extra)).map((x, i) => ({ k: i, x }));
+      }
+      function stepView() {
+        const S = st[k], last = k === st.length - 1;
+        const bag = bagFor(S.parts);
+        let pick = [], tries = 0, done = false;
+        const stepTag = st.length > 1 ? `<span class="pt-step">Tầng ${k + 1}/${st.length}</span>` : '';
+        const ask = last
+          ? `<p class="or-vi">${esc(q.vi)}</p><p class="note">${stepTag}<span class="pt-py">${esc(q.py)}</span> · ${LAY[q.lay]}</p>`
+          : `<p class="or-vi">Ghép phần <span class="zh no-tone pt-node">${esc(S.node)}</span></p><p class="note">${stepTag}${DATA.bjPy[S.node] ? `<span class="pt-py">${esc(DATA.bjPy[S.node])}</span> · ` : ''}${LAY[S.lay]} · rồi ghép tiếp thành chữ “${esc(q.vi)}”</p>`;
+        app.innerHTML = `<div class="gm-full pt-full">${hud()}
+          <div class="card or-q">${ask}</div>
+          <div class="pt-stage"><div class="pt-frame ${S.lay}" id="pt-frame"><span class="pt-slot"></span><span class="pt-slot"></span><span class="pt-res zh" id="pt-res"></span></div></div>
+          <div class="pt-bag${bag.length > 6 ? ' n9' : ''}" id="pt-bag">${bag.map((b) => `<button class="pt-piece" data-k="${b.k}"><span class="zh no-tone">${esc(b.x)}</span></button>`).join('')}</div>
+          <div class="or-acts" id="pt-acts"><button class="btn" id="pt-clear">Xóa</button><button class="btn" id="pt-hint"${hinted ? ' disabled' : ''}>Gợi ý</button><button class="btn" id="pt-skip">Bỏ qua</button></div>
+        </div>`;
+        bind();
+        const slots = $$('.pt-slot');
+        const paint = () => {
+          slots.forEach((el, i) => { el.textContent = pick[i] ? pick[i].x : ''; el.classList.toggle('on', !!pick[i]); });
+          $$('.pt-piece').forEach((el) => el.classList.toggle('used', pick.some((p) => String(p.k) === el.dataset.k)));
+        };
+        const reveal = (ok) => {
+          done = true;
+          pick = S.parts.map((x) => ({ k: -1, x })); paint();
+          const f = $('#pt-frame'); f.classList.add('merge', ok ? 'ok' : 'bad');
+          $('#pt-res').textContent = q.hz;
+          speak(q.hz);
+          $('#pt-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (hinted ? 'Đúng (có gợi ý)' : 'Đúng rồi!') : 'Chữ đúng là:'}</b>${charRow(q)}${explain(q)}</div>`;
+          after(ok && !hinted, [[q, ok && !hinted]]);
+        };
+        const stepDone = () => {
+          done = true; sfx('ok');
+          const f = $('#pt-frame'); f.classList.add('merge', 'ok');
+          $('#pt-res').textContent = S.node;
+          setTimeout(() => { k++; stepView(); }, 900);
+        };
+        $('#pt-bag').addEventListener('click', (e) => {
+          const b = e.target.closest('.pt-piece'); if (!b || done || b.classList.contains('used') || pick.length >= 2) return;
+          sfx('tap');
+          pick.push(bag[+b.dataset.k]); paint();
+          if (pick.length < 2) return;
+          const got = pick.map((p) => p.x).sort().join(''), want = S.parts.slice().sort().join('');
+          if (got === want) { if (last) reveal(true); else stepDone(); return; }
+          tries++;
+          sfx('bad');
+          const f = $('#pt-frame'); f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake');
+          if (tries >= 2) { setTimeout(() => { if (!last) { k = st.length - 1; } reveal(false); }, 450); return; }
+          setTimeout(() => { pick = []; paint(); }, 500);
+        });
+        $('#pt-clear').addEventListener('click', () => { if (!done) { pick = []; paint(); } });
+        $('#pt-skip').addEventListener('click', () => { if (!done) reveal(false); });
+        $('#pt-hint').addEventListener('click', (e) => {
+          if (done || hinted) return; hinted = true; e.currentTarget.disabled = true;
+          const hp = last && q.s != null ? q.parts[1 - q.s] : S.parts[0];
+          const el = $$('.pt-piece').find((x) => bag[+x.dataset.k].x === hp); if (el) el.classList.add('hint');
+          const b = DATA.bjBs[hp];
+          $('.or-q .note').insertAdjacentHTML('beforeend', ` · <span class="pt-hint-t">Có ${esc(hp)}${b ? ' (' + esc(b.vi) + ')' : ''}</span>`);
+        });
+      }
+      stepView();
+    }
+
+    /* --- 族 Họ chữ: bộ thủ tra từ điển --- */
+    function showFam(f) {
+      const R = DATA.bjRad[f.r];
+      const shapes = radShapes(f.r);
+      const k = hard ? 4 : 3;
+      const yes = shuffle(f.has).slice(0, Math.min(k, f.has.length));
+      const noAll = shuffle(DATA.bj.filter((c) => c.r !== f.r));
+      // Khó: cài chữ có chứa hình bộ thủ đó nhưng tra từ điển ở bộ khác
+      const trap = hard ? noAll.filter((c) => c.parts.some((x) => shapes.includes(x)) || shapes.some((sh) => c.hz.includes(sh))) : [];
+      const no = trap.slice(0, 3).concat(noAll.filter((c) => !trap.includes(c))).slice(0, 9 - yes.length);
+      const grid = shuffle(yes.concat(no));
+      let done = false;
+      app.innerHTML = `<div class="gm-full pt-full">${hud()}
+        <div class="fm-head"><span class="fm-rad zh no-tone">${esc(shapes[shapes.length - 1] || R.zh)}</span><div><b>Bộ ${esc(R.zh)} · ${esc(R.hv)}</b><p class="note">${esc(R.vi)} · chạm mọi chữ tra từ điển thuộc bộ này</p></div></div>
+        <div class="fm-grid" id="fm-grid">${grid.map((c, i) => `<button class="fm-ch" data-i="${i}"><span class="zh no-tone">${esc(c.hz)}</span><span class="fm-vi">${esc(c.vi)}</span></button>`).join('')}</div>
+        <div class="or-acts" id="pt-acts"><button class="btn primary" id="fm-ok">Xong</button></div>
+      </div>`;
+      bind();
+      $('#fm-grid').addEventListener('click', (e) => {
+        const el = e.target.closest('.fm-ch'); if (!el || done) return;
+        sfx('tap'); el.classList.toggle('sel');
+      });
+      $('#fm-ok').addEventListener('click', () => {
+        if (done) return; done = true;
+        const res = [];
+        let ok = true;
+        const traps = [];
+        $$('.fm-ch').forEach((el) => {
+          const c = grid[+el.dataset.i], has = c.r === f.r, sel = el.classList.contains('sel');
+          el.classList.add('shown', has ? 'hit' : 'no');
+          if (has !== sel) { ok = false; el.classList.add('wrong'); }
+          if (has) res.push([c, sel]); else if (sel) res.push([c, false]);
+          if (!has && trap.includes(c)) traps.push(c);
+        });
+        $('#fm-grid').insertAdjacentHTML('afterend', `<p class="note fm-sum">${yes.map((c) => `${esc(c.hz)} = ${esc(c.parts[0])} + ${esc(c.parts[1])}`).join(' · ')}</p>`
+          + (traps.length ? `<p class="note fm-sum">${traps.map((c) => `${esc(c.hz)} có hình ${esc(shapes.join('/'))} nhưng tra bộ ${esc(radOf(c).zh)}`).join(' · ')}</p>` : ''));
+        after(ok, res);
+      });
+    }
+
+    /* --- 聲 Âm hay nghĩa --- */
+    function showSound(q) {
+      let done = false;
+      app.innerHTML = `<div class="gm-full pt-full">${hud()}
+        <div class="sd-q"><span class="sd-hz zh no-tone">${esc(q.hz)}</span><span class="sd-py${hard ? ' hide' : ''}">${esc(q.py)}</span><span class="note">${esc(q.vi)}</span></div>
+        <p class="sd-ask">Bộ phận nào <b>gợi âm đọc</b>? <span class="note">(thứ tự viên được xáo)</span></p>
+        <div class="sd-opts" id="sd-opts">${shuffle([0, 1]).map((i) => `<button class="pt-piece sd-p" data-i="${i}"><span class="zh no-tone">${esc(q.parts[i])}</span></button>`).join('')}</div>
+        <div id="sd-out"></div>
+        <div class="or-acts" id="pt-acts"></div>
+      </div>`;
+      bind();
+      $('#sd-opts').addEventListener('click', (e) => {
+        const el = e.target.closest('.sd-p'); if (!el || done) return; done = true;
+        const ok = +el.dataset.i === q.s;
+        $$('.sd-p').forEach((x) => x.classList.add(+x.dataset.i === q.s ? 'snd' : 'mean'));
+        if (!ok) el.classList.add('wrong');
+        $('.sd-py').classList.remove('hide');
+        speak(q.hz);
+        $('#sd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : 'Chưa đúng.'}</b>${explain(q)}</div>`;
+        after(ok, [[q, ok]]);
+      });
+    }
+
     function finish() {
       lastSong = null; Music.stop();
-      const prev = G.parts.best || 0;
-      if (right > prev) G.parts.best = right; saveG();
+      G.parts.bm = G.parts.bm || {};
+      const prev = G.parts.bm[mode] || 0;
+      if (right > prev) G.parts.bm[mode] = right;
+      if (mode === 'build' && right > (G.parts.best || 0)) G.parts.best = right;
+      saveG();
+      const nk = DATA.bj.filter((c) => known(c.hz)).length;
       resultScreen({
         zh: '部', c: 0, big: `${right}/${qs.length}`, stars: right === qs.length ? 3 : right >= qs.length - 3 ? 2 : right ? 1 : 0, win: right === qs.length,
-        sub: right === qs.length ? 'Ghép đúng cả 10 chữ!' : 'Tốt nhất: ' + G.parts.best + '/10',
-        againLabel: 'Lượt mới', again: () => playParts(lay),
-        listTitle: 'Chữ cần ôn', listNote: `Đã gửi ${wrong.length} chữ sang Ôn tập của web học.`,
-        list: wrong.map((q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)} <span class="note">&nbsp;= ${esc(q.parts[0])} + ${esc(q.parts[1])}</span></div><div class="py-line">${esc(q.py)}</div><div class="note">${esc(q.vi)}</div></div>${sayBtn(q.hz)}</div>`).join('')
+        sub: `${esc(PMODE[mode])} · chuỗi dài nhất ${bestStreak} · Sổ chữ: đã thuộc ${nk}/${DATA.bj.length}`,
+        againLabel: 'Lượt mới', again: () => playParts(mode, lv, cx, hard), home: '#/parts', homeLabel: 'Đổi chế độ',
+        listTitle: 'Chữ cần ôn', listNote: wrong.length ? `Đã gửi ${wrong.length} chữ sang Ôn tập của web học; lượt sau sẽ hỏi lại các chữ này trước.` : 'Không có chữ nào sai.',
+        list: wrong.map(charRow).join('') || ' '
       });
     }
     show();
+  }
+
+  /* =====================================================================
+     4 · 聽音 Nghe chọn chữ
+     Nghe một từ, chọn đúng chữ Hán trong 4 thẻ. Thẻ nhiễu ưu tiên từ đọc gần giống (cùng âm khác thanh, cùng vần),
+     nên phải nghe kỹ thanh điệu. Nghe lại / nghe chậm không giới hạn. Trả lời trong 5 giây được thêm điểm.
+     ===================================================================== */
+  const bare = (py) => py.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ü/g, 'v').toLowerCase().replace(/[^a-z]/g, '');
+  function viewListen() {
+    const lv = G.listen.lv || 2;
+    startScreen({
+      zh: '聽', c: 1, title: 'Nghe chọn chữ', desc: 'Nghe từ rồi chạm đúng chữ Hán. Thẻ nhiễu đọc gần giống nhau, phải nghe rõ thanh điệu. Mỗi lượt 12 từ.',
+      opts: [
+        { id: 'lv', label: 'Cấp từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: lv, set: (v) => { G.listen.lv = +v; } },
+        { id: 'show', label: 'Thẻ hiện', items: [['hz', 'Chữ Hán'], ['py', 'Chữ + pinyin']], cur: G.listen.show || 'hz', set: (v) => { G.listen.show = v; } }
+      ],
+      best: G.listen.best[lv] ? `Kỷ lục cấp ${lv}: <b>${G.listen.best[lv]}</b> điểm` : '',
+      note: window.speechSynthesis ? 'Cần bật âm lượng. Từ nghe nhầm sẽ vào Ôn tập.' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được.',
+      go: () => playListen(G.listen.lv || 2, G.listen.show || 'hz')
+    });
+  }
+
+  function playListen(lv, show) {
+    const pool = DATA.tones.filter((w) => w.lv <= lv && w.lv >= Math.max(1, lv - 1));
+    const words = shuffle(pool.filter((w) => w.lv === lv)).slice(0, 12);
+    const N = words.length;
+    let n = 0, score = 0, right = 0, streak = 0, t0 = 0;
+    const wrong = [];
+    music('listen');
+    function opts(w) {
+      const b = bare(w.py), len = w.hz.length, used = new Set([w.hz]);
+      const pyN = (x) => x.normalize('NFC').toLowerCase().replace(/[^a-zà-ǜ]/g, '');
+      pool.forEach((x) => { if (pyN(x.py) === pyN(w.py)) used.add(x.hz); }); // đồng âm hoàn toàn: nghe không phân biệt được
+      const sameB = pool.filter((x) => x.hz !== w.hz && bare(x.py) === b);
+      const vowel = (s) => s.replace(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])/, '');
+      const nearB = pool.filter((x) => x.hz !== w.hz && x.hz.length === len && bare(x.py) !== b && (vowel(bare(x.py)) === vowel(b) || x.hz[0] === w.hz[0] || x.hz[len - 1] === w.hz[len - 1]));
+      const same = pool.filter((x) => x.hz.length === len);
+      const out = [];
+      for (const src of [shuffle(sameB), shuffle(nearB), shuffle(same)]) for (const x of src) { if (out.length >= 3) break; if (!used.has(x.hz)) { used.add(x.hz); out.push(x); } }
+      return shuffle(out.concat(w));
+    }
+    function showQ() {
+      const w = words[n], os = opts(w);
+      let done = false;
+      app.innerHTML = `<div class="gm-full ls-full">
+        <div class="gm-hud"><span>Từ <b>${n + 1}</b>/${N}</span><span>Điểm <b>${score}</b></span><span class="pt-streak${streak >= 3 ? ' hot' : ''}">Chuỗi <b>${streak}</b></span><button class="btn small" id="ls-stop">Dừng</button></div>
+        <div class="ls-stage"><button class="ls-ear" id="ls-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button>
+          <button class="btn small" id="ls-slow">Nghe chậm</button></div>
+        <div class="ls-opts" id="ls-opts">${os.map((o, i) => `<button class="ls-opt" data-i="${i}"><span class="zh no-tone">${esc(o.hz)}</span>${show === 'py' ? `<span class="ls-py">${esc(o.py)}</span>` : ''}</button>`).join('')}</div>
+        <div id="ls-out"></div>
+        <div class="or-acts" id="ls-acts"></div>
+      </div>`;
+      fitFull();
+      $('#ls-stop').addEventListener('click', viewListen);
+      const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(w.hz, rate); };
+      $('#ls-play').addEventListener('click', () => play());
+      $('#ls-slow').addEventListener('click', () => play(0.55));
+      setTimeout(() => { play(); t0 = Date.now(); }, 350);
+      $('#ls-opts').addEventListener('click', (e) => {
+        const el = e.target.closest('.ls-opt'); if (!el || done) return; done = true;
+        const o = os[+el.dataset.i], ok = o === w, fast = Date.now() - t0 < 5000;
+        $$('.ls-opt').forEach((x) => { const oo = os[+x.dataset.i]; x.classList.add(oo === w ? 'hit' : 'off'); x.insertAdjacentHTML('beforeend', show === 'py' ? '' : `<span class="ls-py">${esc(oo.py)}</span>`); });
+        if (!ok) el.classList.add('wrong');
+        sfx(ok ? 'ok' : 'bad');
+        if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; }
+        else { streak = 0; wrong.push([w, o]); miss({ k: 'v', hz: w.hz, py: w.py, vi: w.vi, issue: 'Nghe nhầm thành ' + o.hz }); }
+        $('#ls-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (fast ? 'Đúng, nhanh! +' + (15 + Math.min(streak - 1, 5) * 2) : 'Đúng rồi!') : 'Bạn chọn ' + esc(o.hz) + ' (' + esc(o.py) + ')'}</b>
+          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div></div>`;
+        $('#ls-acts').innerHTML = `<button class="btn primary" id="ls-next">${n + 1 < N ? 'Từ tiếp' : 'Xem kết quả'}</button>`;
+        $('#ls-next').addEventListener('click', () => { n++; if (n < N) showQ(); else finish(); });
+      });
+    }
+    function finish() {
+      lastSong = null; Music.stop();
+      const prev = G.listen.best[lv] || 0, rec = score > prev;
+      if (rec) G.listen.best[lv] = score; saveG();
+      resultScreen({
+        zh: '聽', c: 1, big: String(score), stars: right === N ? 3 : right >= N - 3 ? 2 : right ? 1 : 0, win: rec,
+        sub: `Đúng ${right}/${N} từ · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
+        again: () => playListen(lv, show), home: '#/listen', homeLabel: 'Đổi cấp',
+        listTitle: 'Từ nghe nhầm', listNote: wrong.length ? `Đã gửi ${wrong.length} từ sang Ôn tập.` : 'Không nghe nhầm từ nào.',
+        list: wrong.map(([w, o]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(w.hz)} <span class="note">&nbsp;≠ ${esc(o.hz)} ${esc(o.py)}</span></div><div class="py-line">${esc(w.py)}</div><div class="note">${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('') || ' '
+      });
+    }
+    showQ();
   }
 
   /* ---------- khởi động ---------- */
