@@ -78,3 +78,19 @@ Cùng một khung `noticeHTML(kind, title, info)`:
 3. Chế độ người thân (`?nguoi-than`).
 4. App Android: giọng đọc qua plugin, sao lưu vào `Documents/TOCFL`.
 5. Không có lỗi JavaScript.
+
+## 9. Trang trò chơi — ngôn ngữ thiết kế (v4.5.0)
+Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên tắc thành luật kiểm được:
+
+1. **Tiên phong.** Dấu ấn riêng là **khối chữ Hán nổi** (khối vàng, có gờ dưới) trong sân chơi, trên nền đêm hội đèn lồng; xung quanh phẳng để khối nổi bật. Mỗi lần chạm có phản hồi: khối lún, âm thanh ngắn.
+2. **Hiện đại.** Một hướng chuyển màu duy nhất (170°), bo góc theo `--r-*`, chuyển động 150–250 ms bằng `transform`/`opacity`, tôn trọng "giảm chuyển động". Không họa tiết giả cổ, không bóng mờ nhòe trên chữ.
+3. **Trọng tâm.** Mỗi màn chỉ có **một** điểm nhìn chính (câu hỏi hoặc chữ lớn) và **một** nút chính (đỏ). Hướng dẫn dài gập vào "Cách chơi". Màu vàng chỉ đánh dấu thứ đang chọn hoặc đáp án gợi ý, không dùng để trang trí.
+4. **Sắc nét.** Gờ khối là bóng cứng (không nhòe), nhòe chỉ ở bóng đổ dưới đất. Chữ trên khối có độ tương phản ≥ 4.5:1 (chữ nâu đậm trên vàng/giấy, chữ trắng trên đỏ/ngọc/trời). Phát sáng chỉ dùng để báo đúng.
+5. **Đồng bộ.** **Khối nổi chỉ dùng trong sân chơi** (ô chữ, mảnh ghép, thẻ, đáp án, phím thanh điệu, thẻ giải thích sau khi trả lời). Ngoài sân chơi (trang chủ, màn bắt đầu, màn kết quả, thanh trên, nút Dừng/Xóa/Gợi ý/Bắt đầu/Câu tiếp, nút tùy chọn) là **phẳng**: giữ màu và luật màu chữ, không gờ, không bóng đổ, không nghiêng 3D; chạm thì co nhẹ (scale .98). Mọi khối trong sân chơi lấy màu và bóng từ biến trong `games/games.css` (`body.gm`):
+   - Sắc khối: `--k-red` (hành động, mặt sau thẻ), `--k-gold` (đang chọn, bộ gợi âm, chữ ví dụ), `--k-sky` (bộ phận để ghép), `--k-jade` (nghe), `--k-paper` (đáp án để chọn), `--k-ok` (đáp án đúng), `--k-night` (phím thanh điệu).
+   - Gờ: khối thường 6 px, khối nhỏ 4 px, khối sân khấu 8 px; khi chạm lún 4 px và gờ còn 2 px.
+   - Bóng: `--k-hi` (viền sáng trên), `--k-drop` / `--k-drop-l` (bóng đổ), `--k-ring-bad` (chọn sai), `--k-ring-sel` (đang chọn), `--k-glow-ok` (đúng).
+   - **Màu chữ trên khối = chính màu khối pha tối** (`--g-ink-gold`, `--g-ink-red`, `--g-ink-jade`, `--g-ink-sky`; giấy dùng `--g-ink`), không dùng chữ trắng, không bóng chữ. Khối tối (tím, đêm) thì ngược lại: chữ là màu khối pha sáng (`--g-ink-violet`). Riêng mặt sau thẻ Lật cặp giữ chữ vàng trên đỏ (hoa văn, không phải chữ để đọc).
+   - `node tools/lint-design.js` báo lỗi nếu `background`/`box-shadow` trong luật riêng có mã màu viết thẳng.
+6. **Thanh trên khi chơi** dùng `hudBar(stopId, slots)`: luôn 3 ô (tiến độ · điểm/đúng · chuỗi/sai/giờ), nhãn chữ hoa nhỏ ở trên, số vàng ở dưới, nút Dừng ở phải. Trò mới phải theo đúng mẫu này.
+7. **Dữ liệu trò chơi** (`tocfl.games`): phần thành tích (kỷ lục, sao, Sổ chữ, lịch ôn bộ thủ) đi kèm đồng bộ gist của web học (`gamesOut`/`mergeGames` trong `js/app.js`); cài đặt từng máy (nhạc, âm, pinyin, cấp đang chọn) không đồng bộ. Trò mới có thành tích thì thêm vào hai hàm này.

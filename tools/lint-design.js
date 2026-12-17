@@ -34,5 +34,20 @@ for (const f of ['js/app.js', 'js/reward.js', 'games/games.js']) {
     }
   });
 }
+// Trang trò chơi (DESIGN.md §9): màu khối và bóng chỉ lấy từ biến --k-* / --g-*; không viết mã màu thẳng trong luật riêng
+{
+  const g = fs.readFileSync(path.join(root, 'games/games.css'), 'utf8');
+  const tokEnd = g.indexOf('}', g.indexOf('body.gm {'));
+  g.slice(tokEnd).replace(/([^{}]+)\{([^{}]*)\}/g, (m, sel, body) => {
+    sel = sel.trim().split('\n').pop();
+    for (const d of body.split(';')) {
+      const [prop, ...rest] = d.split(':'); if (!rest.length) continue;
+      const pp = prop.trim(), v = rest.join(':');
+      if ((pp === 'background' || pp === 'box-shadow') && /linear-gradient\([^)]*#|box-shadow/.test(pp === 'background' ? v : 'box-shadow' + v.replace(/rgba?\([^)]*\)|var\([^)]*\)/g, '')) && /#[0-9a-f]{3,6}/i.test(v.replace(/var\([^)]*\)/g, '')) && !/radial-gradient/.test(v))
+        errs.push(`games.css ${sel} → ${pp} có mã màu thẳng (dùng biến --k-* / --g-*)`);
+    }
+    return m;
+  });
+}
 if (errs.length) { console.log(errs.join('\n')); console.log(`\n${errs.length} chỗ lệch luật thiết kế.`); process.exit(1); }
 console.log('Thiết kế: không có chỗ lệch luật.');
