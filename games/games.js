@@ -55,6 +55,8 @@
     next: '<path d="M9.5 5.5 16 12l-6.5 6.5"/>'
   };
   const ic = (n) => `<svg class="ic ic-${n}" viewBox="0 0 24 24" aria-hidden="true"><g class="f">${ICONS[n]}</g></svg>`;
+  /* Thanh trên khi chơi (v4.5.0): mọi trò cùng 3 ô (tiến độ · điểm/đúng · chuỗi/sai/giờ) + nút Dừng. slot = [nhãn, html giá trị, id, class] */
+  const hudBar = (stop, slots) => `<div class="gm-hud">${slots.map(([l, v, id, cls]) => `<span class="gm-slot${cls ? ' ' + cls : ''}"${id ? ` id="${id}"` : ''}><small>${l}</small><span class="gm-val">${v}</span></span>`).join('')}<button class="btn small" id="${stop}">Dừng</button></div>`;
   const sayBtn = (text) => `<button class="say" data-say="${esc(text)}" aria-label="Nghe">${ic('vol')}</button>`;
   /* Âm thanh ngắn tự tạo bằng WebAudio (không tải file): đúng, sai, bấm, gạch đáp, hoàn thành. Tắt/bật bằng nút 音. */
   let actx = null;
@@ -308,7 +310,7 @@
     const missed = [];
     SONGS.tones.bpm = SONGS.tones.base; music('tones');
     app.innerHTML = `<div class="gm-full tn-full">
-      <div class="gm-hud"><span class="gm-lives" id="tn-lives"></span><span>Chuỗi <b id="tn-combo">0</b></span><span>Điểm <b id="tn-score">0</b></span><button class="btn small" id="tn-stop">Dừng</button></div>
+      ${hudBar('tn-stop', [['Mạng', '<span class="gm-lives" id="tn-lives"></span>'], ['Điểm', '<b id="tn-score">0</b>'], ['Chuỗi', '<b id="tn-combo">0</b>']])}
       <div class="tn-stage" id="tn-stage"><div class="tn-floor3d"></div><div class="tn-line"></div>
         <div class="tn-word" id="tn-word"><div class="tn-hz" id="tn-hz"></div><div class="tn-slots" id="tn-slots"></div></div><div class="tn-flash" id="tn-flash"></div></div>
       <div class="tn-pad" id="tn-pad">${[1, 2, 5, 3, 4].map((t) => `<button class="tn-key k${t} t${t}" data-t="${t}" aria-label="${t === 5 ? 'Thanh nhẹ' : 'Thanh ' + t}">${keyFace(t)}</button>`).join('')}</div>
@@ -434,7 +436,7 @@
       const ans = [];
       let done = false;
       app.innerHTML = `<div class="gm-full or-full">
-        <div class="gm-hud"><span>Câu <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b id="pt-r">${right}</b></span><button class="btn small" id="or-stop">Dừng</button></div>
+        ${hudBar('or-stop', [['Câu', `<b>${n + 1}</b>/${qs.length}`], ['Đúng', `<b id="pt-r">${right}</b>`], ['Sai', `<b>${n - right}</b>`]])}
         <div class="card or-q" id="or-q"><p class="or-vi">${esc(s.vi)}</p><p class="note">${esc(s.lv)} · ${esc(s.pat)}</p></div>
         <div class="or-well" id="or-well"></div>
         <div class="or-bag" id="or-bag"></div>
@@ -599,7 +601,7 @@
     const wrongBy = {};
     music('pairs');
     app.innerHTML = `<div class="gm-full pr-full">
-      <div class="gm-hud"><span>Cặp <b id="pr-f">0</b>/8</span><span>Lượt <b id="pr-m">0</b></span><span><b id="pr-t">0:00</b></span><button class="btn small" id="pr-stop">Dừng</button></div>
+      ${hudBar('pr-stop', [['Cặp', '<b id="pr-f">0</b>/8'], ['Lượt', '<b id="pr-m">0</b>'], ['Giờ', '<b id="pr-t">0:00</b>']])}
       <div class="pr-grid" id="pr-grid">${cards.map((c, i) => `<button class="pr-card" data-i="${i}" aria-label="Thẻ ${i + 1}"><span class="pr-in">
         <span class="pr-face pr-back"><span>對</span></span>
         <span class="pr-face pr-front ${c.side}">${c.side === 'hz' ? `<span class="zh">${esc(c.w.hz)}</span>` : c.side === 'py' ? `<span class="pr-py">${esc(c.w.py)}</span>` : `<span class="pr-vi">${esc(c.w.vi)}</span>`}</span>
@@ -790,7 +792,7 @@
       if (lv !== 'all') { playParts(mode, 'all', cx, hard, src); return; }
     }
     music('parts');
-    const hud = () => `<div class="gm-hud"><span>Câu <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b id="pt-r">${right}</b></span><span class="pt-streak${streak >= 3 ? ' hot' : ''}" id="pt-sk">Chuỗi <b>${streak}</b></span><button class="btn small" id="pt-stop">Dừng</button></div>`;
+    const hud = () => hudBar('pt-stop', [['Câu', `<b>${n + 1}</b>/${qs.length}`], ['Đúng', `<b id="pt-r">${right}</b>`], ['Chuỗi', `<b>${streak}</b>`, 'pt-sk', 'pt-streak' + (streak >= 3 ? ' hot' : '')]]);
     const after = (ok, qList) => {
       sfx(ok ? 'ok' : 'bad');
       if (ok) { right++; streak++; bestStreak = Math.max(bestStreak, streak); } else streak = 0;
@@ -1021,7 +1023,7 @@
       const head = ask === 'zh'
         ? `<div class="rd-q zh no-tone">${esc(radMain(q))}</div><p class="note">${st}${radAlt(q) ? 'Dạng bộ phận: <span class="zh no-tone">' + esc(radAlt(q)) + '</span> · ' : ''}${R.st} nét</p>`
         : `<p class="or-vi">${esc(radMean(R))}</p><p class="note">${st}Chọn hình bộ thủ</p>`;
-      app.innerHTML = `<div class="gm-full pt-full"><div class="gm-hud"><span>Thẻ <b>${n + 1}</b>/${qs.length}</span><span>Đúng <b>${right}</b></span><button class="btn small" id="rd-stop">Dừng</button></div>
+      app.innerHTML = `<div class="gm-full pt-full">${hudBar('rd-stop', [['Thẻ', `<b>${n + 1}</b>/${qs.length}`], ['Đúng', `<b>${right}</b>`], ['Sai', `<b>${n - right}</b>`]])}
         <div class="card or-q rd-qc">${head}</div>
         <div id="rd-out"></div>
         <div class="ls-opts rd-opts${ask === 'zh' ? ' txt' : ''}" id="rd-opts">${opts.map((x) => `<button class="ls-opt rd-o${ask === 'vi' ? ' zh no-tone gl' : ''}" data-n="${x}">${esc(ask === 'zh' ? radMean(DATA.bjRad[x]) : radMain(x))}</button>`).join('')}</div>
@@ -1101,7 +1103,7 @@
       const w = words[n], os = opts(w);
       let done = false;
       app.innerHTML = `<div class="gm-full ls-full">
-        <div class="gm-hud"><span>Từ <b>${n + 1}</b>/${N}</span><span>Điểm <b>${score}</b></span><span class="pt-streak${streak >= 3 ? ' hot' : ''}">Chuỗi <b>${streak}</b></span><button class="btn small" id="ls-stop">Dừng</button></div>
+        ${hudBar('ls-stop', [['Từ', `<b>${n + 1}</b>/${N}`], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         <div class="ls-stage"><button class="ls-ear" id="ls-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button>
           <button class="btn small" id="ls-slow">Nghe chậm</button></div>
         <div class="ls-opts" id="ls-opts">${os.map((o, i) => `<button class="ls-opt" data-i="${i}"><span class="zh no-tone">${esc(o.hz)}</span>${show === 'py' ? `<span class="ls-py">${esc(o.py)}</span>` : ''}</button>`).join('')}</div>

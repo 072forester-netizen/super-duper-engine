@@ -92,3 +92,5 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
    - Bóng: `--k-hi` (viền sáng trên), `--k-drop` / `--k-drop-l` (bóng đổ), `--k-ring-bad` (chọn sai), `--k-ring-sel` (đang chọn), `--k-glow-ok` (đúng).
    - **Màu chữ trên khối = chính màu khối pha tối** (`--g-ink-gold`, `--g-ink-red`, `--g-ink-jade`, `--g-ink-sky`; giấy dùng `--g-ink`), không dùng chữ trắng, không bóng chữ. Khối tối (tím, đêm) thì ngược lại: chữ là màu khối pha sáng (`--g-ink-violet`). Riêng mặt sau thẻ Lật cặp giữ chữ vàng trên đỏ (hoa văn, không phải chữ để đọc).
    - `node tools/lint-design.js` báo lỗi nếu `background`/`box-shadow` trong luật riêng có mã màu viết thẳng.
+6. **Thanh trên khi chơi** dùng `hudBar(stopId, slots)`: luôn 3 ô (tiến độ · điểm/đúng · chuỗi/sai/giờ), nhãn chữ hoa nhỏ ở trên, số vàng ở dưới, nút Dừng ở phải. Trò mới phải theo đúng mẫu này.
+7. **Dữ liệu trò chơi** (`tocfl.games`): phần thành tích (kỷ lục, sao, Sổ chữ, lịch ôn bộ thủ) đi kèm đồng bộ gist của web học (`gamesOut`/`mergeGames` trong `js/app.js`); cài đặt từng máy (nhạc, âm, pinyin, cấp đang chọn) không đồng bộ. Trò mới có thành tích thì thêm vào hai hàm này.

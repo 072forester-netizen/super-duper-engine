@@ -109,7 +109,10 @@ body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var
 /* ---------- Màn chơi toàn màn hình (dưới thanh trên cùng) ---------- */
 .gm-full { position: fixed; left: 0; right: 0; bottom: 0; top: var(--tb, 61px); display: flex; flex-direction: column; gap: 12px;
   padding: 12px 16px calc(16px + env(safe-area-inset-bottom)); max-width: 640px; margin: 0 auto; }
-.gm-hud { display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: var(--fs-4); color: var(--muted); }
+.gm-hud { display: grid; grid-template-columns: repeat(3, 1fr) auto; align-items: center; gap: 8px; font-size: var(--fs-4); color: var(--muted); }
+.gm-slot { display: grid; justify-items: center; gap: 0; line-height: 1.2; }
+.gm-slot small { font-size: var(--fs-5); text-transform: uppercase; letter-spacing: 1px; }
+.gm-val { display: inline-flex; align-items: baseline; gap: 2px; min-height: 24px; }
 .gm-hud b { color: var(--g-gold); font-size: var(--fs-2); font-variant-numeric: tabular-nums; }
 .gm-hud .btn.small { min-height: 32px; }
 .gm-lives { display: inline-flex; gap: 4px; }

@@ -994,7 +994,7 @@
         <a class="card plain qk" href="#/review?n=5"><span class="qk-zh no-tone">二</span><span><b>Chỉ 2 phút</b><br><span class="note">Ôn 5 thẻ, xong là nghỉ</span></span></a>
         <a class="card plain qk" href="#/speed"><span class="qk-zh no-tone">速</span><span><b>60 giây tốc độ</b><br><span class="note">${S.speed && S.speed.best ? 'Kỷ lục ' + S.speed.best + ' từ' : 'Đoán nghĩa thật nhanh'}</span></span></a>
       </div>
-      ${FAMILY ? '' : `<a class="card row plain" href="games/"><span class="qk-zh no-tone">遊</span><span class="grow"><b>Chơi tiếng Trung</b><br><span class="note">Bắt thanh điệu · Xếp câu · Một ngày ở Đài Bắc</span></span><span class="go">${ic('next')}</span></a>`}
+      ${FAMILY ? '' : `<a class="card row plain" href="games/"><span class="qk-zh no-tone">遊</span><span class="grow"><b>Chơi tiếng Trung</b><br><span class="note">6 trò: thanh điệu, xếp câu, lật cặp, nghe chọn chữ, ghép bộ thủ, một ngày ở Đài Bắc</span></span><span class="go">${ic('next')}</span></a>`}
       <div class="card row space">
         <span class="grow"><b>${rec.lite ? 'Đang ở chế độ 5 phút' : 'Hôm nay mệt hay bận?'}</b><br><span class="note">${rec.lite ? 'Chỉ 3 việc nhỏ. Làm xong vẫn tính là học.' : 'Chế độ 5 phút: ôn ' + LITE_REVIEW + ' thẻ, học ' + LITE_WORDS + ' từ, làm 1 câu.'}</span></span>
         <button class="btn small ${rec.lite ? '' : 'primary'}" id="b-lite">${rec.lite ? 'Học đủ 2 giờ' : 'Bật 5 phút'}</button>
@@ -3216,7 +3216,49 @@
     function payload() {
       const items = {};
       Object.values(S.items).forEach((x) => { if (x.status !== 'chua_hoc' || x.times_seen) items[x.id] = x; });
-      return JSON.stringify(Object.assign({}, S, { items, settings: undefined, syncedAt: Date.now() }));
+      return JSON.stringify(Object.assign({}, S, { items, settings: undefined, games: gamesOut(), syncedAt: Date.now() }));
+    }
+    /* v4.5.0: kỷ lục và sổ học của trang trò chơi (localStorage 'tocfl.games', trang trò chơi tự ghi) đi kèm gist.
+       Chỉ gửi phần thành tích, không gửi cài đặt từng máy (nhạc, âm, pinyin, cấp đang chọn). */
+    const GKEY = 'tocfl.games';
+    const readG = () => { try { return JSON.parse(localStorage.getItem(GKEY)) || {}; } catch (e) { return {}; } };
+    function gamesOut() {
+      const G = readG(), o = {};
+      if (G.tones) o.tones = { best: G.tones.best || 0 };
+      if (G.order) o.order = { best: G.order.best || 0, done: G.order.done || 0 };
+      if (G.taipei) o.taipei = { stars: G.taipei.stars || {} };
+      if (G.pairs) o.pairs = { best: G.pairs.best || {} };
+      if (G.listen) o.listen = { best: G.listen.best || {} };
+      if (G.parts) o.parts = { best: G.parts.best || 0, bm: G.parts.bm || {}, k: G.parts.k || {} };
+      if (G.rad) o.rad = { k: G.rad.k || {} };
+      return o;
+    }
+    function mergeGames(R) {
+      if (!R || FAMILY) return false;
+      const G = readG(), before = JSON.stringify(G);
+      const sec = (k) => (G[k] = G[k] || {});
+      const max = (o, k, v) => { if ((v || 0) > (o[k] || 0)) o[k] = v; };
+      const maxMap = (o, k, m) => { o[k] = o[k] || {}; Object.entries(m || {}).forEach(([x, v]) => max(o[k], x, v)); };
+      if (R.tones) max(sec('tones'), 'best', R.tones.best);
+      if (R.order) { max(sec('order'), 'best', R.order.best); max(sec('order'), 'done', R.order.done); }
+      if (R.taipei) maxMap(sec('taipei'), 'stars', R.taipei.stars);
+      if (R.listen) maxMap(sec('listen'), 'best', R.listen.best);
+      if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
+        const b = sec('pairs').best = sec('pairs').best || {};
+        Object.entries(R.pairs.best || {}).forEach(([x, v]) => { if (v && (!b[x] || v < b[x])) b[x] = v; });
+      }
+      if (R.parts) {
+        const P = sec('parts'); max(P, 'best', R.parts.best); maxMap(P, 'bm', R.parts.bm);
+        P.k = P.k || {}; // sổ chữ: giữ bản có nhiều lần trả lời hơn
+        Object.entries(R.parts.k || {}).forEach(([hz, r]) => { const l = P.k[hz]; if (!l || r[0] + r[1] > l[0] + l[1]) P.k[hz] = r; });
+      }
+      if (R.rad) { // bộ thủ: giữ bản có ngày đến hạn muộn hơn (ôn gần đây hơn)
+        const D = sec('rad'); D.k = D.k || {};
+        Object.entries(R.rad.k || {}).forEach(([n, r]) => { const l = D.k[n]; if (!l || r[1] > l[1]) D.k[n] = r; });
+      }
+      const after = JSON.stringify(G);
+      if (after !== before) { try { localStorage.setItem(GKEY, after); } catch (e) { /* bỏ qua */ } }
+      return false; // không tính là thay đổi tiến độ học
     }
     const stamp = (x) => [x.mt || 0, x.last_seen || '', x.times_seen || 0];
     function newer(a, b) { // b mới hơn a?
@@ -3249,6 +3291,7 @@
         const l = L.peeks[k];
         if (!l || v.n > l.n) { L.peeks[k] = v; changed = true; }
       });
+      mergeGames(R.games);
       const seen = new Set((L.levelLog || []).map((x) => x.skill + x.level + x.date));
       (R.levelLog || []).forEach((x) => { if (!seen.has(x.skill + x.level + x.date)) { L.levelLog.push(x); changed = true; } });
       return changed;
