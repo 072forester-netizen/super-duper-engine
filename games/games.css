@@ -362,3 +362,9 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 #ls-out .card { margin-top: 8px; }
 @media (prefers-reduced-motion: reduce) { .ls-ring { animation: none !important; } }
 .pt-exp-r.snd.old .pt-exp-p { color: var(--g-ink); background: linear-gradient(170deg, #f3efe4, #cfc8b6); box-shadow: 0 4px 0 #9e8f6a; }
+.pt-step { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; background: var(--g-gold); color: #3d2400; font-weight: 700; }
+.pt-node { font-size: var(--zh-m); font-weight: 700; color: var(--g-gold); }
+.pt-dict { margin-top: 4px; }
+/* thẻ giải thích dài: cho cuộn trong màn chơi để luôn bấm được "Câu tiếp" */
+.gm-full.pt-full, .gm-full.ls-full { overflow-y: auto; overscroll-behavior: contain; }
+.gm-full.pt-full > *, .gm-full.ls-full > * { flex-shrink: 0; }
