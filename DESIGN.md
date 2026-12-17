@@ -78,3 +78,16 @@ Cùng một khung `noticeHTML(kind, title, info)`:
 3. Chế độ người thân (`?nguoi-than`).
 4. App Android: giọng đọc qua plugin, sao lưu vào `Documents/TOCFL`.
 5. Không có lỗi JavaScript.
+
+## 9. Trang trò chơi — ngôn ngữ thiết kế (v4.5.0)
+Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên tắc thành luật kiểm được:
+
+1. **Tiên phong.** Dấu ấn riêng là **khối chữ Hán nổi** (khối vàng, có gờ dưới) trên nền đêm hội đèn lồng. Không dùng giao diện web mặc định (nút xám phẳng, khung viền trơn) cho phần chơi. Mỗi lần chạm có phản hồi: khối lún, âm thanh ngắn.
+2. **Hiện đại.** Một hướng chuyển màu duy nhất (170°), bo góc theo `--r-*`, chuyển động 150–250 ms bằng `transform`/`opacity`, tôn trọng "giảm chuyển động". Không họa tiết giả cổ, không bóng mờ nhòe trên chữ.
+3. **Trọng tâm.** Mỗi màn chỉ có **một** điểm nhìn chính (câu hỏi hoặc chữ lớn) và **một** nút chính (đỏ). Hướng dẫn dài gập vào "Cách chơi". Màu vàng chỉ đánh dấu thứ đang chọn hoặc đáp án gợi ý, không dùng để trang trí.
+4. **Sắc nét.** Gờ khối là bóng cứng (không nhòe), nhòe chỉ ở bóng đổ dưới đất. Chữ trên khối có độ tương phản ≥ 4.5:1 (chữ nâu đậm trên vàng/giấy, chữ trắng trên đỏ/ngọc/trời). Phát sáng chỉ dùng để báo đúng.
+5. **Đồng bộ.** Mọi ô bấm là **khối**, lấy màu và bóng từ biến trong `games/games.css` (`body.gm`):
+   - Sắc khối: `--k-red` (hành động, mặt sau thẻ), `--k-gold` (đang chọn, bộ gợi âm, chữ ví dụ), `--k-sky` (bộ phận để ghép), `--k-jade` (nghe), `--k-paper` (đáp án để chọn), `--k-ok` (đáp án đúng), `--k-night` (phím thanh điệu).
+   - Gờ: khối thường 6 px, khối nhỏ 4 px, khối sân khấu 8 px; khi chạm lún 4 px và gờ còn 2 px.
+   - Bóng: `--k-hi` (viền sáng trên), `--k-drop` / `--k-drop-l` (bóng đổ), `--k-ring-bad` (chọn sai), `--k-ring-sel` (đang chọn), `--k-glow-ok` (đúng).
+   - `node tools/lint-design.js` báo lỗi nếu `background`/`box-shadow` trong luật riêng có mã màu viết thẳng.

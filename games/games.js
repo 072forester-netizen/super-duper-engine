@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.4.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.5.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -225,7 +225,7 @@
         ${o.opts.map((op) => `<div class="gm-opt"><div class="gm-opt-l">${esc(op.label)}</div><div class="gm-picks" data-op="${op.id}">${op.items.map(([v, l]) => `<button class="gm-pick${String(v) === String(op.cur) ? ' on' : ''}" data-v="${v}">${esc(l)}</button>`).join('')}</div></div>`).join('')}
         <button class="btn primary gm-go" id="gm-go">Bắt đầu</button>
         ${o.best ? `<p class="gm-best">${o.best}</p>` : ''}
-        ${o.note ? `<p class="note gm-note">${esc(o.note)}</p>` : ''}
+        ${o.note ? `<details class="gm-how"><summary>Cách chơi</summary><p class="note gm-note">${esc(o.note)}</p></details>` : ''}
       </div>`;
     $$('.gm-picks').forEach((box) => box.addEventListener('click', (e) => {
       const b = e.target.closest('.gm-pick'); if (!b) return;
