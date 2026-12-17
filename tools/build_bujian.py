@@ -929,6 +929,17 @@ for seq, w, wpy, lv, star in tb['words']:
     for ch in set(re.sub(r'[^\u4e00-\u9fff]', '', w.split('／')[0])):
         cnt[ch] = cnt.get(ch, 0) + 1
 CHV = {r['hz']: r for r in out}
+MV = json.load(open(os.path.join(root, 'data/tbcl_vi.json'), encoding='utf-8'))['meanings']
+def short(m):
+    m = m.split(';')[0].strip()
+    return m if len(m) <= 28 else m[:27].rsplit(' ', 1)[0] + '…'
+wvi, wlv = {}, {}
+# chữ ví dụ mà danh sách nghĩa TOCFL chưa có từ chứa nó
+EXV = {'厲': ('厲害', 'giỏi, ghê gớm'), '既': ('既然', 'đã… thì'), '甚': ('甚至', 'thậm chí'), '麻': ('麻煩', 'phiền phức')}
+for seq, w, wpy, lv, star in tb['words']:
+    w0 = re.sub(r'[0-9]', '', w.split('／')[0])
+    if str(seq) in MV and w0 not in wvi:
+        wvi[w0] = short(MV[str(seq)]); wlv[w0] = lv
 byrad = {}
 for ch, lv in clv.items():
     if ch in rsu:
@@ -941,6 +952,14 @@ for n, (zh, hv, vi) in RAD.items():
         e = {'hz': c, 'py': CHV[c]['py'] if c in CHV else pinyin(c)[0][0], 'lv': min(clv[c], 4)}
         if c in CHV:
             e['vi'] = CHV[c]['vi']
+        elif c in wvi:
+            e['vi'] = wvi[c]
+        else:  # chữ không đứng một mình: lấy nghĩa từ ngắn nhất, cấp thấp nhất có chữ này
+            w = min((x for x in wvi if c in x), key=lambda x: (wlv[x], len(x), x), default=None)
+            if w:
+                e['w'] = w; e['vi'] = wvi[w]
+            elif c in EXV:
+                e['w'], e['vi'] = EXV[c]
         ex.append(e)
     rads[str(n)] = {'zh': zh, 'hv': hv, 'vi': vi, 'st': stc.get(zh[0], 0), 'n': len(chs), 'ex': ex}
 data['rad'] = rads

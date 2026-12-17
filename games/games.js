@@ -978,7 +978,7 @@
   const radMean = (R) => `${R.hv} · ${R.vi}`;
   function radCard(n) {
     const R = DATA.bjRad[n];
-    const ex = (R.ex || []).map((e) => `<button class="rd-ex" data-say="${esc(e.hz)}"><span class="zh">${esc(e.hz)}</span><span class="py-line">${esc(e.py)}</span>${e.vi ? `<span class="note">${esc(e.vi)}</span>` : ''}</button>`).join('');
+    const ex = (R.ex || []).map((e) => `<button class="rd-ex" data-say="${esc(e.hz)}"><span class="zh">${esc(e.hz)}</span><span class="py-line">${esc(e.py)}</span>${e.vi ? `<span class="note">${e.w ? `<span class="zh no-tone">${esc(e.w)}</span>: ` : ''}${esc(e.vi)}</span>` : ''}</button>`).join('');
     return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
       ${ex ? `<p class="note">Chữ hay gặp (chạm để nghe):</p><div class="rd-exs">${ex}</div>` : '<p class="note">Không có chữ TOCFL nào tra bộ này; vẫn nên biết để tra từ điển.</p>'}</div>`;
   }
