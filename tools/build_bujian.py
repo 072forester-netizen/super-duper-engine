@@ -73,7 +73,7 @@ CH = """
 課|kè|言+果|lr|1|bài học, tiết học
 語|yǔ|言+吾|lr|1|ngôn ngữ
 認|rèn|言+忍|lr|1|nhận biết
-讀|dú|言+賣|lr|1|đọc
+讀|dú|言+賣|lr|-|đọc
 謝|xiè|言+射|lr|1|cảm ơn
 試|shì|言+式|lr|1|thử
 記|jì|言+己|lr|1|nhớ, ghi
@@ -101,7 +101,7 @@ CH = """
 經|jīng|糹+巠|lr|1|trải qua, kinh
 綠|lǜ|糹+彔|lr|1|xanh lá
 結|jié|糹+吉|lr|1|kết, buộc
-約|yuē|糹+勺|lr|-|hẹn
+約|yuē|糹+勺|lr|1|hẹn
 細|xì|糹+田|lr|-|nhỏ, mảnh
 錢|qián|釒+戔|lr|1|tiền
 銀|yín|釒+艮|lr|1|bạc
@@ -109,7 +109,7 @@ CH = """
 鏡|jìng|釒+竟|lr|1|gương, kính
 錯|cuò|釒+昔|lr|1|sai
 很|hěn|彳+艮|lr|1|rất
-往|wǎng|彳+主|lr|1|về phía, đi đến
+往|wǎng|彳+主|lr|-|về phía, đi đến
 狗|gǒu|犭+句|lr|1|chó
 貓|māo|豸+苗|lr|1|mèo
 快|kuài|忄+夬|lr|1|nhanh, vui
@@ -142,7 +142,7 @@ CH = """
 租|zū|禾+且|lr|1|thuê
 科|kē|禾+斗|lr|-|khoa, môn
 秒|miǎo|禾+少|lr|1|giây
-地|dì|土+也|lr|-|đất, nơi
+地|dì|土+也|lr|1|đất, nơi
 城|chéng|土+成|lr|1|thành phố
 場|chǎng|土+昜|lr|1|bãi, sân, nơi
 塊|kuài|土+鬼|lr|1|miếng, đồng (tiền)
@@ -183,14 +183,14 @@ CH = """
 外|wài|夕+卜|lr|-|ngoài
 被|bèi|衤+皮|lr|1|bị; chăn
 褲|kù|衤+庫|lr|1|quần
-短|duǎn|矢+豆|lr|-|ngắn
+短|duǎn|矢+豆|lr|1|ngắn
 知|zhī|矢+口|lr|-|biết
 破|pò|石+皮|lr|1|vỡ, rách
-研|yán|石+开|lr|1|nghiên cứu
+研|yán|石+开|lr|-|nghiên cứu
 放|fàng|方+攵|lr|0|đặt, thả
 故|gù|古+攵|lr|0|cũ; cố ý
 教|jiào|孝+攵|lr|-|dạy
-數|shù|婁+攵|lr|-|số; đếm
+數|shù|婁+攵|lr|0|số; đếm
 救|jiù|求+攵|lr|0|cứu
 新|xīn|亲+斤|lr|0|mới
 歌|gē|哥+欠|lr|0|bài hát
@@ -333,14 +333,57 @@ LIKE = [
  '衤礻', '門開', '大太犬', '人入八', '己已巳', '未末', '貝見頁', '田由甲申', '青靑', '令今', '白自', '采釆', '戶尸',
 ]
 
+# Âm đọc của bộ gợi âm đúng với chữ này (khi bộ phận có nhiều cách đọc)
+SPY = {'藥': 'yào'}
+# Ghi chú riêng cho chữ có bộ phận viết biến dạng hoặc dễ hiểu sai
+NOTE = {
+ '讀': 'Bên phải là một bộ cổ đọc yù, viết giống chữ 賣 (mài) nhưng không phải chữ 賣; xưa nó gợi âm cho 讀.',
+ '研': 'Bên phải là bộ 幵 (jiān), viết gần giống 开; xưa nó gợi âm cho 研.',
+ '形': 'Bên trái là bộ 幵 (jiān), viết gần giống 开; xưa nó gợi âm cho 形.',
+ '往': 'Bên phải không phải chữ 主 mà là dạng biến đổi của một bộ gợi âm cổ, gần với 王 (wáng).',
+ '看': 'Phần trên là chữ 手 (tay) viết biến dạng: đưa tay lên che trên mắt để nhìn.',
+ '拿': 'Phần dưới là 手 (tay): cầm lấy bằng tay.',
+}
+# Bộ gợi âm viết dạng cổ/biến dạng, trông giống chữ khác: (vị trí, âm thật của bộ). Không hỏi trong chế độ Âm hay nghĩa.
+OLDF = {'讀': (1, 'yù'), '研': (1, 'jiān'), '形': (0, 'jiān'), '往': (1, 'wáng')}
+# Chữ hội ý: nghĩa ghép từ nghĩa hai bộ phận
+HY = set('好明林休信位件冰安男看拿尖相知外床因間閒息分公')
+
+import re, unicodedata
+def bare(p):
+    p = unicodedata.normalize('NFD', p)
+    return re.sub(r'[^a-z]', '', re.sub(r'[\u0300-\u036f]', '', p).replace('ü', 'v').lower())
+INI = ('zh', 'ch', 'sh', 'b', 'p', 'm', 'f', 'd', 't', 'n', 'l', 'g', 'k', 'h', 'j', 'q', 'x', 'r', 'z', 'c', 's', 'y', 'w')
+def split(x):
+    for i in INI:
+        if x.startswith(i):
+            return i, x[len(i):]
+    return '', x
+def match(a, b):
+    """2 = cùng âm tiết (khác thanh cũng được), 1 = cùng vần hoặc cùng phụ âm đầu, 0 = khác xa."""
+    a, b = bare(a), bare(b)
+    if a == b:
+        return 2
+    ia, fa = split(a); ib, fb = split(b)
+    return 1 if fa == fb or (ia and ia == ib) else 0
+
 out, bad = [], []
 for ln in CH.strip().splitlines():
     hz, py, parts, lay, s, vi = ln.split('|')
     a, b = parts.split('+')
     s = -1 if s == '-' else int(s)
     rec = {'hz': hz, 'py': py, 'vi': vi, 'parts': [a, b], 'lay': lay}
-    if s >= 0:
+    if hz in OLDF:
+        rec.update(s=OLDF[hz][0], spy=OLDF[hz][1], sm=0, od=1)
+    elif s >= 0:
         rec['s'] = s
+        if hz in SPY:
+            rec['spy'] = SPY[hz]
+        rec['sm'] = match(py, SPY.get(hz) or pinyin([a, b][s])[0][0])
+    elif hz in HY:
+        rec['y'] = 1
+    if hz in NOTE:
+        rec['n'] = NOTE[hz]
     out.append(rec)
 seen = set()
 for r in out:
@@ -351,9 +394,11 @@ bs = {p: {'hv': BS[p][0], 'vi': BS[p][1]} for p in parts if p in BS}
 like = [list(x) for x in LIKE]
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 data = {
-    'note': 'Ghép bộ thủ: chữ thường gặp TOCFL tách thành 2 bộ phận (Claude soạn). lay: lr trái-phải, tb trên-dưới, out bao ngoài (bộ phận 1 là phần bao). s = bộ phận gợi âm (chữ hình thanh). bs = nghĩa bộ thủ; py = âm đọc bộ phận; like = nhóm dễ nhầm.',
+    'note': 'Ghép bộ thủ: chữ thường gặp TOCFL tách thành 2 bộ phận (Claude soạn). lay: lr trái-phải, tb trên-dưới, out bao ngoài (bộ phận 1 là phần bao). s = bộ phận gợi âm (chữ hình thanh); sm = mức gợi âm ngày nay (2 giống, 1 gần, 0 xa); spy = âm của bộ gợi âm nếu khác py; od = bộ gợi âm dạng cổ; y = hội ý; n = ghi chú. bs = nghĩa bộ thủ; py = âm đọc bộ phận; like = nhóm dễ nhầm.',
     'chars': out, 'bs': bs, 'py': pp, 'like': like,
 }
 with open(os.path.join(root, 'games/data/bujian.json'), 'w', encoding='utf-8') as f:
     json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+from collections import Counter
+print('mức gợi âm', dict(Counter(r['sm'] for r in out if 'sm' in r)), 'hội ý', sum('y' in r for r in out), 'ghi chú', sum('n' in r for r in out))
 print(len(out), 'chữ;', sum('s' in r for r in out), 'hình thanh;', len(bs), 'bộ có nghĩa; thiếu nghĩa:', ''.join(p for p in parts if p not in BS)[:200])

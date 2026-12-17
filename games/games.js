@@ -666,15 +666,26 @@
     return shuffle(pool).sort((x, y) => w(x) - w(y)).slice(0, n);
   }
   const bsName = (p) => { const b = DATA.bjBs[p]; return b ? `${b.hv} · ${b.vi}` : (DATA.bjPy[p] || ''); };
+  // Thẻ giải thích: từng bộ phận (Hán Việt + nghĩa, hoặc âm đọc nếu là bộ gợi âm) và loại chữ.
+  // sm: mức bộ gợi âm còn giống âm đọc ngày nay (2 giống, 1 gần, 0 xa — chỉ đúng về nguồn gốc).
+  const SM = ['gợi âm cổ, nay đã khác', 'gợi âm gần giống', 'gợi âm giống hẳn'];
   function explain(q) {
+    const hasS = q.s != null, sm = q.sm == null ? 2 : q.sm;
+    const sp = hasS ? (q.spy || DATA.bjPy[q.parts[q.s]] || '') : '';
+    const mp = hasS ? q.parts[1 - q.s] : '';
+    const mb = DATA.bjBs[mp];
     const row = (p, i) => {
-      const b = DATA.bjBs[p], snd = q.s === i;
-      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${b && !snd ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}` : `<b>${esc(DATA.bjPy[p] || '')}</b>${b ? ' · ' + esc(b.vi) : ''}`}<span class="note"> ${snd ? '→ gợi âm' : b ? '→ chỉ nghĩa' : ''}</span></span></div>`;
+      const b = DATA.bjBs[p], snd = hasS && q.s === i;
+      return `<div class="pt-exp-r${snd ? ' snd' : ''}${snd && !sm ? ' old' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}<span class="note"> ${snd ? '→ ' + (q.od ? 'bộ gợi âm dạng cổ' : SM[sm]) : b ? '→ chỉ nghĩa' : ''}</span></span></div>`;
     };
-    const kind = q.s != null
-      ? `<b>Hình thanh:</b> ${esc(q.parts[1 - q.s])} ${DATA.bjBs[q.parts[1 - q.s]] ? '(' + esc(DATA.bjBs[q.parts[1 - q.s]].vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} (${esc(DATA.bjPy[q.parts[q.s]] || '')}) gợi âm → ${esc(q.py)}.`
-      : `<b>Hội ý / ghép hình:</b> nghĩa của chữ đến từ hai bộ phận cộng lại.`;
-    return `<div class="pt-exp">${q.parts.map(row).join('')}<p class="note">${kind}</p></div>`;
+    let kind;
+    if (q.od) kind = `<b>Hình thanh:</b> bộ gợi âm ở đây là dạng cổ, đọc ${esc(sp)}. Nhớ chữ theo bộ ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''}.`;
+    else if (hasS && sm === 2) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} đọc ${esc(sp)} nên chữ đọc ${esc(q.py)}.`;
+    else if (hasS && sm === 1) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} (${esc(sp)}) gợi âm gần giống: ${esc(q.py)}.`;
+    else if (hasS) kind = `<b>Hình thanh cổ:</b> ${esc(q.parts[q.s])} (${esc(sp)}) từng gợi âm, nhưng nay chữ đọc ${esc(q.py)}, khác xa. Nhớ chữ theo bộ ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''}.`;
+    else if (q.y) kind = `<b>Hội ý:</b> nghĩa của chữ ghép từ nghĩa hai bộ phận.`;
+    else kind = `Không có bộ gợi âm rõ ràng: nhớ chữ theo hình và nghĩa từng bộ phận.`;
+    return `<div class="pt-exp">${q.parts.map(row).join('')}<p class="note">${kind}</p>${q.n ? `<p class="note">${esc(q.n)}</p>` : ''}</div>`;
   }
   const charRow = (q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)} <span class="note">&nbsp;= ${esc(q.parts[0])} + ${esc(q.parts[1])}</span></div><div class="py-line">${esc(q.py)}</div><div class="note">${esc(q.vi)}</div></div>${sayBtn(q.hz)}</div>`;
 
@@ -690,7 +701,7 @@
       ],
       best: `<span class="pt-book"><span class="pt-bar"><i data-p="${Math.round(nk * 100 / DATA.bj.length)}"></i></span><span>Sổ chữ: đã thuộc <b>${nk}</b>/${DATA.bj.length}</span></span>`
         + (G.parts.bm && G.parts.bm[m] ? ` · Tốt nhất ${esc(PMODE[m])} <b>${G.parts.bm[m]}</b>/10` : ''),
-      note: 'Ghép chữ: chọn 2 bộ phận. Họ chữ: chạm mọi chữ có bộ thủ đã cho. Âm hay nghĩa: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
+      note: 'Ghép chữ: chọn 2 bộ phận. Họ chữ: chạm mọi chữ có bộ thủ đã cho. Âm hay nghĩa: chạm bộ phận gợi âm đọc (chỉ hỏi chữ có âm còn giống hoặc gần giống). Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
       go: () => playParts(G.parts.mode || 'build', G.parts.lay || 'all', !!G.parts.hard)
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
@@ -698,7 +709,8 @@
 
   function playParts(mode, lay, hard) {
     const base = DATA.bj.filter((c) => lay === 'all' || c.lay === lay);
-    const pool = mode === 'sound' ? base.filter((c) => c.s != null) : base;
+    // Âm hay nghĩa chỉ hỏi chữ có bộ gợi âm còn giống hoặc gần giống âm đọc ngày nay
+    const pool = mode === 'sound' ? base.filter((c) => c.s != null && (c.sm == null || c.sm >= 1)) : base;
     const allParts = [...new Set(DATA.bj.flatMap((c) => c.parts))];
     const N = 10;
     let n = 0, right = 0, streak = 0, bestStreak = 0;
