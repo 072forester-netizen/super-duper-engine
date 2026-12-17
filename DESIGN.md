@@ -79,7 +79,7 @@ Cùng một khung `noticeHTML(kind, title, info)`:
 4. App Android: giọng đọc qua plugin, sao lưu vào `Documents/TOCFL`.
 5. Không có lỗi JavaScript.
 
-## 9. Trang trò chơi — ngôn ngữ thiết kế (v4.5.0)
+## 9. Trang trò chơi — ngôn ngữ thiết kế (v4.5.0, v4.6.0)
 Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên tắc thành luật kiểm được:
 
 1. **Tiên phong.** Dấu ấn riêng là **khối chữ Hán nổi** (khối vàng, có gờ dưới) trong sân chơi, trên nền đêm hội đèn lồng; xung quanh phẳng để khối nổi bật. Mỗi lần chạm có phản hồi: khối lún, âm thanh ngắn.
@@ -94,3 +94,6 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
    - `node tools/lint-design.js` báo lỗi nếu `background`/`box-shadow` trong luật riêng có mã màu viết thẳng.
 6. **Thanh trên khi chơi** dùng `hudBar(stopId, slots)`: luôn 3 ô (tiến độ · điểm/đúng · chuỗi/sai/giờ), nhãn chữ hoa nhỏ ở trên, số vàng ở dưới, nút Dừng ở phải. Trò mới phải theo đúng mẫu này.
 7. **Dữ liệu trò chơi** (`tocfl.games`): phần thành tích (kỷ lục, sao, Sổ chữ, lịch ôn bộ thủ) đi kèm đồng bộ gist của web học (`gamesOut`/`mergeGames` trong `js/app.js`); cài đặt từng máy (nhạc, âm, pinyin, cấp đang chọn) không đồng bộ. Trò mới có thành tích thì thêm vào hai hàm này.
+8. **Sân chơi** (v4.6.0): mọi màn chơi đặt phần chơi trong `arena(cảnh, html)` → `.gm-arena.sc-<cảnh> > .ga-in`. Khung chung (bo `--r-l`, viền `--line`), nền cảnh riêng từng trò ở `games/scenes.css`, **sinh bởi `tools/build_scenes.py`** (sửa ở đó rồi chạy lại). Cảnh: `tones` sân khấu đêm 4 sóng màu thanh · `order` tường gạch · `pairs` bàn sơn mài mây vàng · `listen` hồ đêm gợn sóng · `parts` giấy 米字格 trên gỗ · `rad` kệ thư pháp bộ thủ mờ · `taipei` phố đêm có 101. Nền cảnh chỉ là họa tiết mờ phía sau (độ đậm thấp), không bao giờ làm khối khó đọc. Phần trong sân cuộn được; **nút điều khiển (`.or-acts`) nằm sau sân, ngoài khung**, nên "Câu tiếp" luôn đứng yên ở vùng thấp, thẻ giải thích cuộn phía trên (`showIn()` đưa thẻ vào tầm nhìn).
+9. **Màn bắt đầu chỉ hiện tùy chọn có tác dụng** với chế độ đang chọn (ví dụ Cấu tạo chỉ có ở Ghép chữ); nhãn mức Khó nói rõ khó ở đâu.
+10. **Thẻ giải thích chữ**: bộ phận chỉ nghĩa = khối giấy (`--k-paper`), bộ phận gợi âm = khối vàng (`--k-gold`).
