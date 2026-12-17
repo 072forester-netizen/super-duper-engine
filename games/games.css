@@ -49,30 +49,28 @@ body.gm .seg button { background: transparent; color: var(--muted); }
 body.gm .seg button.on { background: var(--accent-soft); color: var(--g-gold); font-weight: 700; }
 .gm-home { text-decoration: none; color: var(--text); font-family: var(--zh); }
 
-/* Nút chính kiểu phím game nổi: mặt sáng + cạnh dày phía dưới, bấm thì lún xuống */
-body.gm .btn.primary { background: var(--k-red); color: var(--g-ink-red); border: 0;
-  box-shadow: 0 6px 0 var(--g-red-d), var(--k-drop); transition: transform .08s, box-shadow .08s; }
-body.gm .btn.primary:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 2px 0 var(--g-red-d); }
-body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var(--muted); box-shadow: 0 6px 0 rgba(0, 0, 0, .3); opacity: 1; }
+/* Nút chính: phẳng (khối nổi chỉ dùng trong sân chơi, DESIGN.md §9) */
+body.gm .btn.primary { background: var(--k-red); color: var(--g-ink-red); border: 0; box-shadow: none; transition: transform .08s; }
+body.gm .btn.primary:active:not(:disabled) { transform: scale(.98); }
+body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var(--muted); box-shadow: none; opacity: 1; }
 
 /* ---------- Trang chủ ---------- */
 .gm-hero { text-align: center; margin: 16px 0 24px; perspective: 600px; }
 .gm-logo { font-family: var(--zh); font-size: var(--zh-l); font-weight: 700; line-height: 1.1; color: var(--g-gold); letter-spacing: 4px;
-  transform: rotateX(18deg); display: inline-block;
-  text-shadow: 0 1px 0 #d99d2b, 0 2px 0 #c88d22, 0 3px 0 #b67d1b, 0 4px 0 #a06c15, 0 5px 0 #8a5c10, 0 6px 0 #744d0c, 0 10px 18px rgba(0, 0, 0, .55), 0 0 32px var(--g-glow); }
+  display: inline-block; }
 .gm-hero p { color: var(--muted); margin: 12px 0 0; font-size: var(--fs-4); }
 .gm-list { display: grid; gap: 16px; perspective: 900px; }
 .gm-list > .card, .tp-day > .card { margin: 0; }
 .gm-card, .tp-stop { display: flex; align-items: center; gap: 16px; text-decoration: none; color: var(--text); min-height: 56px; }
-.gm-card { padding: 16px; border-radius: var(--r-l); transform: rotateX(8deg); transform-origin: bottom; transition: transform .2s; }
-.gm-card:hover, .gm-card:focus-visible { transform: rotateX(0) translateY(-4px); }
-.gm-card:active { transform: rotateX(0) translateY(2px); }
+.gm-card { padding: 16px; border-radius: var(--r-l); transition: transform .15s; }
+.gm-card:hover, .gm-card:focus-visible { border-color: var(--g-gold); }
+.gm-card:active { transform: scale(.98); }
 .gm-em { flex: none; width: 56px; height: 56px; display: grid; place-items: center; border-radius: var(--r-m);
   font-family: var(--zh); font-size: var(--zh-m); font-weight: 700; color: var(--g-ink-red); }
-.gm-em, .gm-em.c0 { background: var(--k-red); box-shadow: 0 6px 0 var(--g-red-d), var(--k-drop); }
-.gm-em.c1 { background: var(--k-jade); color: var(--g-ink-jade); box-shadow: 0 6px 0 var(--g-jade-d), var(--k-drop); }
-.gm-em.c2 { background: var(--k-gold); color: var(--g-ink-gold); box-shadow: 0 6px 0 var(--g-gold-d), var(--k-drop); }
-.gm-em.c3 { background: var(--k-sky); color: var(--g-ink-sky); box-shadow: 0 6px 0 var(--g-sky-d), var(--k-drop); }
+.gm-em, .gm-em.c0 { background: var(--k-red); }
+.gm-em.c1 { background: var(--k-jade); color: var(--g-ink-jade); }
+.gm-em.c2 { background: var(--k-gold); color: var(--g-ink-gold); }
+.gm-em.c3 { background: var(--k-sky); color: var(--g-ink-sky); }
 .gm-txt { flex: 1; min-width: 0; display: grid; gap: 2px; }
 .gm-badge { flex: none; font-size: var(--fs-5); color: var(--g-gold); border: 1px solid rgba(245, 194, 76, .45); border-radius: 999px; padding: 2px 8px; }
 .gm-card .go, .tp-stop .go { flex: none; color: var(--muted); }
@@ -80,24 +78,20 @@ body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var
 .gm-foot { margin-top: 24px; text-align: center; }
 .gm-h { font-family: var(--zh); color: var(--g-gold); }
 .gm-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.gm-big { font-size: var(--zh-l); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--g-gold);
-  text-shadow: 0 2px 0 #b67d1b, 0 4px 0 #8a5c10, 0 8px 16px rgba(0, 0, 0, .5); }
+.gm-big { font-size: var(--zh-l); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--g-gold); }
 
 /* ---------- Màn bắt đầu / kết quả của mỗi trò ---------- */
 .gm-start { display: grid; justify-items: center; text-align: center; gap: 12px; margin: 8px auto 24px; max-width: 440px; }
 .gm-start h1 { margin: 8px 0 0; font-size: var(--fs-1); }
-.gm-em.xl { width: 96px; height: 96px; border-radius: var(--r-l); font-size: var(--zh-l); transform: rotate(-4deg); }
-.gm-em.xl.c0 { box-shadow: 0 10px 0 var(--g-red-d), var(--k-drop-l); }
-.gm-em.xl.c1 { box-shadow: 0 10px 0 var(--g-jade-d), var(--k-drop-l); }
-.gm-em.xl.c3 { box-shadow: 0 10px 0 var(--g-sky-d), var(--k-drop-l); }
+.gm-em.xl { width: 96px; height: 96px; border-radius: var(--r-l); font-size: var(--zh-l); }
 .gm-desc { color: var(--muted); margin: 0; font-size: var(--fs-3); line-height: 1.5; }
 .gm-opt { width: 100%; display: grid; gap: 8px; margin-top: 8px; }
 .gm-opt-l { font-size: var(--fs-5); color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
 .gm-picks { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
 .gm-pick { min-height: 44px; padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--muted);
-  font-size: var(--fs-4); cursor: pointer; box-shadow: 0 4px 0 rgba(0, 0, 0, .35); transition: transform .08s, box-shadow .08s; }
-.gm-pick:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(0, 0, 0, .35); }
-.gm-pick.on { background: var(--k-gold); color: var(--g-ink-gold); border-color: transparent; font-weight: 700; box-shadow: 0 4px 0 var(--g-gold-d); }
+  font-size: var(--fs-4); cursor: pointer; transition: transform .08s; }
+.gm-pick:active { transform: scale(.97); }
+.gm-pick.on { background: var(--k-gold); color: var(--g-ink-gold); border-color: transparent; font-weight: 700; box-shadow: none; }
 .gm-go { width: 100%; min-height: 56px; font-size: var(--fs-2); margin-top: 16px; }
 .gm-go2 { width: 100%; text-align: center; }
 .gm-best { margin: 4px 0 0; color: var(--g-gold); font-size: var(--fs-3); }
