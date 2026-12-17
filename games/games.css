@@ -418,3 +418,18 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .tp-arena .ga-in { overflow: visible; }
 .gm-arena .or-well { background: rgba(11, 9, 32, .35); }
 .rd-ex .note .zh { font-size: inherit; font-weight: 600; }
+/* v4.6.0 · Ô ly 米字格: chạm đúng bộ phận → nét của bộ đó viết dần (thứ tự nét); đủ bộ → viết lại cả chữ */
+.pt-frame.pt-oly { width: 208px; height: 208px; padding: 8px; display: block; }
+.pt-frame.pt-oly::before { display: none; }
+.pt-oly-svg { display: block; width: 100%; height: 100%; }
+.pt-grid rect, .pt-grid path { fill: none; stroke: var(--g-red); stroke-opacity: .3; stroke-width: 6; stroke-dasharray: 22 18; }
+.pt-grid rect { stroke-dasharray: none; stroke-opacity: .45; }
+.pt-oly .sk { fill: none; stroke: var(--g-ink); stroke-width: 150; stroke-linecap: round; stroke-linejoin: round; visibility: hidden; }
+.pt-oly .sk.on { visibility: visible; }
+.pt-frame.pt-oly.merge.bad .sk { stroke: var(--g-red-d); }
+.pt-frame.pt-oly.step { animation: pt-step .35s ease-out; }
+@keyframes pt-step { 50% { transform: rotateX(12deg) scale(1.04); } }
+.pt-piece.off { opacity: .35; filter: grayscale(.6); }
+.pt-piece.shake { animation: pt-pshake .35s ease-in-out; }
+@keyframes pt-pshake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+@media (prefers-reduced-motion: reduce) { .pt-frame.pt-oly.step, .pt-piece.shake { animation: none; } }
