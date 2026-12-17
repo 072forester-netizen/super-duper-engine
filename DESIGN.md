@@ -90,4 +90,5 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
    - Sắc khối: `--k-red` (hành động, mặt sau thẻ), `--k-gold` (đang chọn, bộ gợi âm, chữ ví dụ), `--k-sky` (bộ phận để ghép), `--k-jade` (nghe), `--k-paper` (đáp án để chọn), `--k-ok` (đáp án đúng), `--k-night` (phím thanh điệu).
    - Gờ: khối thường 6 px, khối nhỏ 4 px, khối sân khấu 8 px; khi chạm lún 4 px và gờ còn 2 px.
    - Bóng: `--k-hi` (viền sáng trên), `--k-drop` / `--k-drop-l` (bóng đổ), `--k-ring-bad` (chọn sai), `--k-ring-sel` (đang chọn), `--k-glow-ok` (đúng).
+   - **Màu chữ trên khối = chính màu khối pha tối** (`--g-ink-gold`, `--g-ink-red`, `--g-ink-jade`, `--g-ink-sky`; giấy dùng `--g-ink`), không dùng chữ trắng, không bóng chữ. Khối tối (tím, đêm) thì ngược lại: chữ là màu khối pha sáng (`--g-ink-violet`). Riêng mặt sau thẻ Lật cặp giữ chữ vàng trên đỏ (hoa văn, không phải chữ để đọc).
    - `node tools/lint-design.js` báo lỗi nếu `background`/`box-shadow` trong luật riêng có mã màu viết thẳng.
