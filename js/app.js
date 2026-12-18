@@ -2876,7 +2876,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v4.6.0';
+  const APP_VERSION = 'v4.6.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -3218,7 +3218,7 @@
       Object.values(S.items).forEach((x) => { if (x.status !== 'chua_hoc' || x.times_seen) items[x.id] = x; });
       return JSON.stringify(Object.assign({}, S, { items, settings: undefined, games: gamesOut(), syncedAt: Date.now() }));
     }
-    /* v4.6.0: kỷ lục và sổ học của trang trò chơi (localStorage 'tocfl.games', trang trò chơi tự ghi) đi kèm gist.
+    /* v4.6.1: kỷ lục và sổ học của trang trò chơi (localStorage 'tocfl.games', trang trò chơi tự ghi) đi kèm gist.
        Chỉ gửi phần thành tích, không gửi cài đặt từng máy (nhạc, âm, pinyin, cấp đang chọn). */
     const GKEY = 'tocfl.games';
     const readG = () => { try { return JSON.parse(localStorage.getItem(GKEY)) || {}; } catch (e) { return {}; } };

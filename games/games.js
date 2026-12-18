@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.6.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.6.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -693,26 +693,24 @@
     walk(q.hz, q.parts, q.lay, 0, []);
     return out;
   }
-  const SM = ['', 'gợi âm gần giống', 'gợi âm giống hẳn'];
+  // nghĩa của một bộ phận: bảng bộ phận, rồi tới bảng 214 bộ thủ theo hình (王 → bộ Ngọc)
+  let radByShape = null;
+  const partMean = (p) => {
+    if (DATA.bjBs[p]) return DATA.bjBs[p];
+    if (!radByShape) { radByShape = {}; Object.keys(DATA.bjRad).forEach((n) => radShapes(n).forEach((ch) => { if (!radByShape[ch]) radByShape[ch] = DATA.bjRad[n]; })); }
+    return radByShape[p] || null;
+  };
   function explain(q) {
-    const hasS = q.s != null, sm = q.sm || 2;
+    const hasS = q.s != null;
     const sp = hasS ? (q.spy || DATA.bjPy[q.parts[q.s]] || '') : '';
-    const mp = hasS ? q.parts[1 - q.s] : '';
-    const mb = DATA.bjBs[mp];
+    // mỗi bộ phận: chỉ nghĩa → Hán Việt · nghĩa; gợi âm → âm đọc · "chỉ gợi âm"
     const row = (p, i) => {
-      const b = DATA.bjBs[p], snd = hasS && q.s === i;
-      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}<span class="note"> ${snd ? '→ ' + SM[sm] : b ? '→ chỉ nghĩa' : ''}</span></span></div>`;
+      const b = partMean(p), snd = hasS && q.s === i;
+      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b><span class="note"> → chỉ gợi âm</span>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}<span class="note"> → chỉ nghĩa</span>` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}</span></div>`;
     };
-    let kind;
-    if (hasS && sm === 2) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} đọc ${esc(sp)} nên chữ đọc ${esc(q.py)}.`;
-    else if (hasS) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} (${esc(sp)}) gợi âm gần giống: ${esc(q.py)}.`;
-    else if (q.y) kind = `<b>Hội ý:</b> nghĩa của chữ ghép từ nghĩa hai bộ phận.`;
-    else kind = `Không bộ phận nào gợi âm đọc hôm nay: nhớ chữ theo hình và nghĩa từng bộ phận.`;
-    const st = steps(q);
+    const st = steps(q).filter((x) => x.path.length <= 1); // như cách chơi: không xé nhỏ hơn một lần
     const layers = st.length > 1 ? `<p class="note"><b>Các tầng:</b> ${st.map((x) => `${esc(x.node)} = ${esc(x.parts[0])} + ${esc(x.parts[1])}`).join(' · ')}</p>` : '';
-    const R = radOf(q);
-    return `<div class="pt-exp">${q.parts.map(row).join('')}<p class="note">${kind}</p>${layers}${q.n ? `<p class="note">${esc(q.n)}</p>` : ''}
-      <p class="note pt-dict">Tra từ điển: bộ <b class="zh no-tone">${esc(R.zh)}</b> ${esc(R.hv)} · ${q.st} nét · Cấp ${Math.min(q.lv, 4)}</p></div>`;
+    return `<div class="pt-exp">${q.parts.map(row).join('')}${layers}${q.n ? `<p class="note">${esc(q.n)}</p>` : ''}</div>`;
   }
   const charRow = (q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)} <span class="note">&nbsp;= ${esc(q.parts[0])} + ${esc(q.parts[1])}</span></div><div class="py-line">${esc(q.py)}</div><div class="note">${esc(q.vi)}</div></div>${sayBtn(q.hz)}</div>`;
   /* Chữ của tôi: chữ trong từ bạn hay sai ở web học (Ôn tập, lỗi trò chơi đang chờ, chữ phải chạm xem pinyin)
@@ -774,7 +772,7 @@
       best: `<span class="pt-book"><span class="pt-bar"><i data-p="${Math.round(nk * 100 / DATA.bj.length)}"></i></span><span>Sổ chữ: đã thuộc <b>${nk}</b>/${DATA.bj.length}</span></span>`
         + (G.parts.bm && G.parts.bm[m] ? ` · Tốt nhất ${esc(PMODE[m])} <b>${G.parts.bm[m]}</b>/10` : '')
         + `<br><span class="pt-mine">${mineLine}</span>`,
-      note: 'Chữ của tôi: chữ trong từ bạn hay sai ở web học và trong bài Giáo trình mở gần nhất; ít chữ quá thì thêm chữ khác cho đủ. Cấp chữ theo danh sách từ TOCFL. Ghép chữ: chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; nét của bộ đó viết dần trên ô ly, đủ bộ thì cả chữ viết lại đúng thứ tự nét (thứ tự nét theo dữ liệu Make Me a Hanzi, chuẩn đại lục, vài chữ khác chuẩn Đài Loan). Chạm sai 2 lần thì xem đáp án. Cấu tạo: chữ nhiều tầng thì tìm bộ phận từng tầng, từ trong ra ngoài. Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Tìm bộ gợi âm: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
+      note: 'Chữ của tôi: chữ trong từ bạn hay sai ở web học và trong bài Giáo trình mở gần nhất; ít chữ quá thì thêm chữ khác cho đủ. Cấp chữ theo danh sách từ TOCFL. Ghép chữ: chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; nét của bộ đó viết dần trên ô ly, đủ bộ thì cả chữ viết lại đúng thứ tự nét (thứ tự nét theo dữ liệu Make Me a Hanzi, chuẩn đại lục, vài chữ khác chuẩn Đài Loan). Chạm sai 2 lần thì xem đáp án. Cấu tạo: chữ nhiều tầng thì tách thêm một lần rồi chọn một lượt (嘴 = 口 + 此 + 角), không xé nhỏ hơn. Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Tìm bộ gợi âm: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
       go: () => playParts(m, String(G.parts.lv || 'all'), m === 'build' ? String(G.parts.cx || 'all') : 'all', !!G.parts.hard, mine.set.size ? (G.parts.src || 'all') : 'all')
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
@@ -821,13 +819,17 @@
 
     /* --- 拼 Ghép chữ: chạm đúng bộ phận → nét của bộ đó viết dần trên ô ly; đủ bộ → cả chữ viết lại đúng thứ tự nét --- */
     function showBuild(q) {
-      const st = steps(q);
+      // chữ nhiều tầng: tách thêm một lần rồi chọn một lượt (鐘 = 金 + 立 + 里, 嘴 = 口 + 此 + 角), không xé nhỏ hơn
+      const leaves = [];
+      const walkL = (parts, path, d) => parts.forEach((x, j) => { const sb = DATA.bjSub[x]; if (sb && d < 1) walkL(sb.slice(0, 2), path.concat(j), d + 1); else leaves.push({ x, key: path.concat(j).join('.') }); });
+      walkL(q.parts, [], 0);
+      const st = [{ node: q.hz, parts: leaves.map((l) => l.x), keys: leaves.map((l) => l.key), lay: q.lay, path: [] }];
       let k = 0, hinted = false, tries = 0, done = false, used = new Set();
       const drawn = new Set();
       const D = STK && STK[q.hz];
       const NS = D ? D.s.length : 0;
       const grp = (path) => (path === '' ? [...Array(NS).keys()] : (D && D.g[path]) || []);
-      const keyOf = (S, j) => S.path.concat(j).join('.');
+      const keyOf = (S, j) => (S.keys ? S.keys[j] : S.path.concat(j).join('.'));
       function bagFor(need) {
         let extra;
         if (hard) {
@@ -836,7 +838,7 @@
           DATA.bj.forEach((c) => { if (c !== q && c.parts.some((x) => need.includes(x))) c.parts.forEach((x) => { if (!need.includes(x)) like.add(x); }); });
           extra = shuffle([...like]).slice(0, 5);
           extra = extra.concat(shuffle(allParts.filter((x) => !need.includes(x) && !extra.includes(x))).slice(0, 9 - new Set(need).size - extra.length));
-        } else extra = shuffle(allParts.filter((x) => !need.includes(x))).slice(0, 6 - new Set(need).size);
+        } else extra = shuffle(allParts.filter((x) => !need.includes(x))).slice(0, Math.max(2, 6 - new Set(need).size));
         return shuffle(need.concat(extra)).map((x, i) => ({ k: i, x }));
       }
       // ô ly 米字格 + một lớp nét cho mỗi nét chữ (tọa độ 1024, gốc Make Me a Hanzi lật trục y)
@@ -921,7 +923,7 @@
         if (D) { write([...Array(NS).keys()]); rewrite().then(() => f && f.classList.add('merge', ok ? 'ok' : 'bad')); }
         else { $('#pt-res').textContent = q.hz; f.classList.add('merge', ok ? 'ok' : 'bad'); }
         speak(q.hz);
-        $('#pt-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (hinted ? 'Đúng (có gợi ý)' : 'Đúng rồi!') : 'Chữ đúng là:'}</b>${charRow(q)}${explain(q)}</div>`;
+        $('#pt-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (hinted ? 'Đúng (có gợi ý)' : 'Đúng rồi!') : 'Chữ đúng là:'}</b>${explain(q)}</div>`;
         showIn($('.ga-in .or-out'));
         after(ok && !hinted, [[q, ok && !hinted]]);
       }

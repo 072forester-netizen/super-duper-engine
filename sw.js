@@ -1,5 +1,5 @@
 /* Cho web chạy khi mất mạng: lấy bản mới từ mạng nếu được, không thì dùng bản đã lưu. */
-const CACHE = 'tocfl-v4.6.0';
+const CACHE = 'tocfl-v4.6.1';
 const FILES = [
   './', 'index.html', 'css/style.css', 'css/fonts.css', 'fonts/NotoSerifTC-500-a.woff2', 'fonts/NotoSerifTC-700-a.woff2', 'fonts/BeVietnamPro-400.woff2', 'fonts/BeVietnamPro-600.woff2', 'fonts/BeVietnamPro-700.woff2', 'css/reward.css', 'js/reward.js', 'img/bg-day.svg', 'img/bg-night.svg', 'js/hanzi.js', 'js/app.js', 'js/native.js', 'manifest.webmanifest', 'manifest-nha.webmanifest', 'icon.svg', 'img/icon-nha.svg', 'img/icon-nha-180.png', 'img/icon-nha-192.png', 'img/icon-nha-512.png', 'img/icon-180.png', 'img/icon-192.png', 'img/icon-512.png',
   'data/vocab.json', 'data/writing.json', 'data/listening.json', 'data/schedule.json', 'data/tracker.json',

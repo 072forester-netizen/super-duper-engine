@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.6.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v4.6.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -433,3 +433,5 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .pt-piece.shake { animation: pt-pshake .35s ease-in-out; }
 @keyframes pt-pshake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 @media (prefers-reduced-motion: reduce) { .pt-frame.pt-oly.step, .pt-piece.shake { animation: none; } }
+.gm-arena .pt-stage { padding: 32px 0 24px; }
+.gm-arena .sd-q { margin-top: 24px; }
