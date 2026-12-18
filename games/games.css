@@ -433,3 +433,5 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .pt-piece.shake { animation: pt-pshake .35s ease-in-out; }
 @keyframes pt-pshake { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
 @media (prefers-reduced-motion: reduce) { .pt-frame.pt-oly.step, .pt-piece.shake { animation: none; } }
+.gm-arena .pt-stage { padding: 32px 0 24px; }
+.gm-arena .sd-q { margin-top: 24px; }
