@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.6.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.6.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -697,22 +697,13 @@
   function explain(q) {
     const hasS = q.s != null, sm = q.sm || 2;
     const sp = hasS ? (q.spy || DATA.bjPy[q.parts[q.s]] || '') : '';
-    const mp = hasS ? q.parts[1 - q.s] : '';
-    const mb = DATA.bjBs[mp];
     const row = (p, i) => {
       const b = DATA.bjBs[p], snd = hasS && q.s === i;
       return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}<span class="note"> ${snd ? '→ ' + SM[sm] : b ? '→ chỉ nghĩa' : ''}</span></span></div>`;
     };
-    let kind;
-    if (hasS && sm === 2) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} đọc ${esc(sp)} nên chữ đọc ${esc(q.py)}.`;
-    else if (hasS) kind = `<b>Hình thanh:</b> ${esc(mp)}${mb ? ' (' + esc(mb.vi) + ')' : ''} chỉ nghĩa, ${esc(q.parts[q.s])} (${esc(sp)}) gợi âm gần giống: ${esc(q.py)}.`;
-    else if (q.y) kind = `<b>Hội ý:</b> nghĩa của chữ ghép từ nghĩa hai bộ phận.`;
-    else kind = `Không bộ phận nào gợi âm đọc hôm nay: nhớ chữ theo hình và nghĩa từng bộ phận.`;
     const st = steps(q);
     const layers = st.length > 1 ? `<p class="note"><b>Các tầng:</b> ${st.map((x) => `${esc(x.node)} = ${esc(x.parts[0])} + ${esc(x.parts[1])}`).join(' · ')}</p>` : '';
-    const R = radOf(q);
-    return `<div class="pt-exp">${q.parts.map(row).join('')}<p class="note">${kind}</p>${layers}${q.n ? `<p class="note">${esc(q.n)}</p>` : ''}
-      <p class="note pt-dict">Tra từ điển: bộ <b class="zh no-tone">${esc(R.zh)}</b> ${esc(R.hv)} · ${q.st} nét · Cấp ${Math.min(q.lv, 4)}</p></div>`;
+    return `<div class="pt-exp">${q.parts.map(row).join('')}${layers}${q.n ? `<p class="note">${esc(q.n)}</p>` : ''}</div>`;
   }
   const charRow = (q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)} <span class="note">&nbsp;= ${esc(q.parts[0])} + ${esc(q.parts[1])}</span></div><div class="py-line">${esc(q.py)}</div><div class="note">${esc(q.vi)}</div></div>${sayBtn(q.hz)}</div>`;
   /* Chữ của tôi: chữ trong từ bạn hay sai ở web học (Ôn tập, lỗi trò chơi đang chờ, chữ phải chạm xem pinyin)
@@ -921,7 +912,7 @@
         if (D) { write([...Array(NS).keys()]); rewrite().then(() => f && f.classList.add('merge', ok ? 'ok' : 'bad')); }
         else { $('#pt-res').textContent = q.hz; f.classList.add('merge', ok ? 'ok' : 'bad'); }
         speak(q.hz);
-        $('#pt-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (hinted ? 'Đúng (có gợi ý)' : 'Đúng rồi!') : 'Chữ đúng là:'}</b>${charRow(q)}${explain(q)}</div>`;
+        $('#pt-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (hinted ? 'Đúng (có gợi ý)' : 'Đúng rồi!') : 'Chữ đúng là:'}</b>${explain(q)}</div>`;
         showIn($('.ga-in .or-out'));
         after(ok && !hinted, [[q, ok && !hinted]]);
       }
