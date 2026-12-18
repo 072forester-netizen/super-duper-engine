@@ -693,13 +693,20 @@
     walk(q.hz, q.parts, q.lay, 0, []);
     return out;
   }
-  const SM = ['', 'gợi âm gần giống', 'gợi âm giống hẳn'];
+  // nghĩa của một bộ phận: bảng bộ phận, rồi tới bảng 214 bộ thủ theo hình (王 → bộ Ngọc)
+  let radByShape = null;
+  const partMean = (p) => {
+    if (DATA.bjBs[p]) return DATA.bjBs[p];
+    if (!radByShape) { radByShape = {}; Object.keys(DATA.bjRad).forEach((n) => radShapes(n).forEach((ch) => { if (!radByShape[ch]) radByShape[ch] = DATA.bjRad[n]; })); }
+    return radByShape[p] || null;
+  };
   function explain(q) {
-    const hasS = q.s != null, sm = q.sm || 2;
+    const hasS = q.s != null;
     const sp = hasS ? (q.spy || DATA.bjPy[q.parts[q.s]] || '') : '';
+    // mỗi bộ phận: chỉ nghĩa → Hán Việt · nghĩa; gợi âm → âm đọc · "chỉ gợi âm"
     const row = (p, i) => {
-      const b = DATA.bjBs[p], snd = hasS && q.s === i;
-      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}<span class="note"> ${snd ? '→ ' + SM[sm] : b ? '→ chỉ nghĩa' : ''}</span></span></div>`;
+      const b = partMean(p), snd = hasS && q.s === i;
+      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b><span class="note"> → chỉ gợi âm</span>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}<span class="note"> → chỉ nghĩa</span>` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}</span></div>`;
     };
     const st = steps(q);
     const layers = st.length > 1 ? `<p class="note"><b>Các tầng:</b> ${st.map((x) => `${esc(x.node)} = ${esc(x.parts[0])} + ${esc(x.parts[1])}`).join(' · ')}</p>` : '';
