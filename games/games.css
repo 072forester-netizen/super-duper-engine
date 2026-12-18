@@ -466,9 +466,12 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 #ms-flash { top: auto; bottom: 24px; }
 .ms-np, .ms-n { white-space: nowrap; }
 
-/* v4.8.0 · đồng hồ đếm ngược dùng chung: thanh vàng ngắn dần, còn 1/4 thì chuyển đỏ */
+/* v4.8.0 · đồng hồ đếm ngược dùng chung: xanh → còn một nửa thì vàng → 10 giây cuối thì đỏ */
 .gm-time { margin: 0; color: var(--muted); font-size: var(--fs-3); }
 .gm-time b { color: var(--g-gold); }
 .gm-clock { flex: none; }
+.gm-clock i { background: var(--k-jade); transition: transform .1s linear, background-color .3s; }
+.gm-clock.mid i { background: var(--k-gold); }
 .gm-clock.low i { background: var(--k-red); }
 #tp-ask .gm-clock { margin-bottom: 8px; }
+@media (prefers-reduced-motion: reduce) { .gm-clock i { transition: none; } }
