@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.7.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v4.8.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -465,3 +465,10 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 /* Lượng từ: khung đáp án nằm dưới, không che chữ đang rơi */
 #ms-flash { top: auto; bottom: 24px; }
 .ms-np, .ms-n { white-space: nowrap; }
+
+/* v4.8.0 · đồng hồ đếm ngược dùng chung: thanh vàng ngắn dần, còn 1/4 thì chuyển đỏ */
+.gm-time { margin: 0; color: var(--muted); font-size: var(--fs-3); }
+.gm-time b { color: var(--g-gold); }
+.gm-clock { flex: none; }
+.gm-clock.low i { background: var(--k-red); }
+#tp-ask .gm-clock { margin-bottom: 8px; }
