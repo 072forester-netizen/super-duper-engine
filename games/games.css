@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.6.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v4.7.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -435,3 +435,33 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 @media (prefers-reduced-motion: reduce) { .pt-frame.pt-oly.step, .pt-piece.shake { animation: none; } }
 .gm-arena .pt-stage { padding: 32px 0 24px; }
 .gm-arena .sd-q { margin-top: 24px; }
+/* v4.7.0 · 量 Lượng từ: "一 ＿ 書" rơi xuống, 4 viên lượng từ (khối giấy, dùng chung .ls-opt) */
+.ms-word { left: var(--x, 20%); }
+.ms-np { display: inline-flex; align-items: baseline; gap: 4px; padding: 8px 16px; border-radius: var(--r-m); background: var(--k-paper); box-shadow: var(--k-hi), 0 6px 0 var(--g-paper-d), var(--k-drop); }
+.ms-np .zh { font-size: var(--zh-l); font-weight: 700; line-height: 1.15; color: var(--g-ink); }
+.ms-gap { display: inline-grid; place-items: center; min-width: 1.3em; color: var(--g-ink-2); }
+.ms-gap.ok { color: var(--g-ink-jade); }
+.ms-gap.bad { color: var(--g-red-d); }
+.ms-py { margin-top: 8px; font-size: var(--fs-4); }
+.ms-word.pop .ms-np { animation: tn-pop .45s ease-out forwards; }
+.ms-word.hit .ms-np { animation: tn-shake .4s; }
+.ms-opts { grid-template-columns: repeat(4, 1fr); gap: 8px; padding-bottom: 0; }
+.ms-opts .ls-opt { min-height: 88px; }
+/* v4.7.0 · 填 Điền ngữ pháp */
+.fl-time { height: 6px; border-radius: var(--r-s); background: rgba(255, 255, 255, .08); overflow: hidden; }
+.fl-time i { display: block; height: 100%; background: var(--k-gold); transform-origin: left; transition: transform .1s linear; }
+.fl-q { text-align: center; }
+.fl-zh { margin: 8px 0; font-size: var(--zh-m); font-weight: 700; line-height: 1.8; }
+.fl-gap { display: inline-block; min-width: 2.2em; margin: 0 4px; padding: 0 8px; border-bottom: 3px solid var(--g-gold); color: var(--g-gold); }
+.fl-gap.ok { border-radius: var(--r-s); border-bottom: 0; background: var(--k-gold); color: var(--g-ink-gold); box-shadow: var(--k-hi), 0 4px 0 var(--g-gold-d); }
+.fl-gap.bad { border-bottom-color: var(--bad); color: var(--g-gold); }
+.fl-vi { min-height: 24px; }
+.fl-opts { margin-top: auto; }
+.fl-opts .ls-opt { min-height: 72px; }
+.fl-opts .ls-opt .zh { font-size: var(--zh-m); }
+.fl-opts.two { grid-template-columns: 1fr 1fr; }
+.fl-ans { color: var(--g-gold); }
+@media (prefers-reduced-motion: reduce) { .fl-time i { transition: none; } }
+/* Lượng từ: khung đáp án nằm dưới, không che chữ đang rơi */
+#ms-flash { top: auto; bottom: 24px; }
+.ms-np, .ms-n { white-space: nowrap; }
