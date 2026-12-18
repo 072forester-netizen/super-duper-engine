@@ -253,18 +253,21 @@
     el.classList.toggle('low', red);
     el.classList.toggle('mid', !red && l <= 0.5);
   }
-  const timeBar = (id) => `<div class="fl-time gm-clock" id="${id}"><i></i></div>`;
+  // thanh giờ + số giây còn lại bên phải (người dùng 2026-12-18: hiện thời gian đếm ngược)
+  const timeBar = (id) => `<div class="gm-clockrow"><div class="fl-time gm-clock" id="${id}"><i></i></div><b class="gm-sec" id="${id}-s" aria-live="off"></b></div>`;
+  const secLeft = (el, l, sec) => { const t = el && el.parentNode.querySelector('.gm-sec'); if (t) t.textContent = Math.ceil(l * sec - 0.001); };
   // chạy thanh giờ trong #id; hết giờ → onEnd(). Rời màn (thanh bị gỡ) thì tự dừng.
   function clock(id, sec, onEnd) {
     const el = $('#' + id), bar = el && el.querySelector('i'), T = sec * 1000, t0 = performance.now();
     let tm = 0;
+    secLeft(el, 1, sec);
     const left = () => Math.max(0, 1 - (performance.now() - t0) / T);
     const stop = () => { clearInterval(tm); tm = 0; };
     tm = setInterval(() => {
       if (!el || !el.isConnected) { stop(); return; }
       const l = left();
       bar.style.transform = `scaleX(${l.toFixed(3)})`;
-      clockTint(el, l, sec);
+      clockTint(el, l, sec); secLeft(el, l, sec);
       if (l <= 0) { stop(); onEnd(); }
     }, 100);
     return { stop, left };
@@ -501,7 +504,7 @@
       let done = false;
       app.innerHTML = `<div class="gm-full ls-full">
         ${hudBar('fl-stop', [['Câu', `<b>${n + 1}</b>/${qs.length}`], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
-        ${arena('fill', `<div class="fl-time gm-clock" id="fl-clock"><i id="fl-bar"></i></div>
+        ${arena('fill', `${timeBar('fl-clock')}
         <div class="card or-q fl-q"><p class="fl-zh zh no-tone">${fillSent(q, (p, i) => `<span class="fl-gap" data-i="${i}"></span>`)}</p><p class="note fl-vi" id="fl-vi"><span class="pt-step">${esc(q.lv)}</span></p></div>
         <div id="fl-out"></div>
         <div class="ls-opts fl-opts${opts.length === 2 ? ' two' : ''}" id="fl-opts">${opts.map((o, k) => `<button class="ls-opt fl-o" data-k="${k}"><span class="zh no-tone">${esc(o)}</span></button>`).join('')}</div>`)}
@@ -510,11 +513,11 @@
       fitFull();
       $('#fl-stop').addEventListener('click', () => { clearInterval(timer); finish(); });
       t0 = performance.now();
-      const bar = $('#fl-bar');
+      const bar = $('#fl-clock i'); secLeft(bar.parentNode, 1, T / 1000);
       clearInterval(timer);
       timer = setInterval(() => {
         const left = Math.max(0, 1 - (performance.now() - t0) / T);
-        if (bar) { bar.style.transform = `scaleX(${left.toFixed(3)})`; clockTint(bar.parentNode, left, T / 1000); }
+        if (bar) { bar.style.transform = `scaleX(${left.toFixed(3)})`; clockTint(bar.parentNode, left, T / 1000); secLeft(bar.parentNode, left, T / 1000); }
         if (left <= 0 && !done) answer(-1);
       }, 100);
       cleanup = () => clearInterval(timer);

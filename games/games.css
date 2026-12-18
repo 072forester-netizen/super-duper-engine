@@ -473,5 +473,11 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-clock i { background: var(--k-jade); transition: transform .1s linear, background-color .3s; }
 .gm-clock.mid i { background: var(--k-gold); }
 .gm-clock.low i { background: var(--k-red); }
-#tp-ask .gm-clock { margin-bottom: 8px; }
 @media (prefers-reduced-motion: reduce) { .gm-clock i { transition: none; } }
+/* số giây còn lại cạnh thanh giờ, cùng màu với thanh */
+.gm-clockrow { flex: none; display: flex; align-items: center; gap: 8px; }
+.gm-clockrow .gm-clock { flex: 1 1 auto; }
+.gm-sec { min-width: 32px; text-align: right; font-size: var(--fs-3); font-variant-numeric: tabular-nums; color: var(--g-jade); line-height: 1; }
+.gm-clock.mid + .gm-sec { color: var(--g-gold); }
+.gm-clock.low + .gm-sec { color: var(--g-red); }
+#tp-ask .gm-clockrow { margin-bottom: 8px; }
