@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.6.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.7.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -272,6 +272,7 @@
         ${card('#/listen', '聽', 'Nghe chọn chữ', 'Nghe từ, chạm đúng chữ Hán giữa các từ đọc gần giống', G.listen.best[G.listen.lv] ? 'Kỷ lục ' + G.listen.best[G.listen.lv] : '', 1)}
         ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ từ bộ phận, tìm họ chữ, tìm bộ gợi âm', nkAll ? 'Thuộc ' + nkAll : '', 0)}
         ${card('#/radicals', '首', 'Học bộ thủ', 'Nhớ 214 bộ thủ: hình, âm Hán Việt, nghĩa, chữ hay gặp', radKnown(radList('all')) ? 'Nhớ ' + radKnown(radList('all')) + '/214' : '', 2)}
+        ${card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
       </div>
       <div class="gm-stats">

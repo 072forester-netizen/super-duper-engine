@@ -1,207 +1,320 @@
-"""Sinh games/data/canh.json cho trò 景 Khung cảnh (v4.7.0).
-Mỗi cảnh là một bức tranh SVG tự vẽ (khung 360×440). Mỗi đồ vật là một nhóm <g data-o="id"> chạm được.
-Đồ vật có chữ Hán, pinyin (cách đọc Đài Loan, viết biến điệu 一/不 như các trò khác), nghĩa,
-và các câu hợp với cảnh đó (ai nói, chữ, pinyin, nghĩa). Cùng một từ ở cảnh khác sẽ có câu khác.
-Cấp từ lấy từ data/tbcl.json (từ ngoài TBCL để cấp 0 = "ngoài danh sách").
+"""Sinh canh/data/world.json cho web 景 Một ngày ở Đài Bắc · game nhập vai 3D (v4.7.0).
+Chỉ chứa chữ: nơi chốn, đồ vật (chữ Hán, pinyin Đài Loan, nghĩa, câu theo cảnh), người để nói chuyện,
+ca làm của nghề 店員 và mạch truyện. Hình 3D của từng đồ vật dựng trong canh/models.js theo id.
+Pinyin viết biến điệu 一/不 như các trò khác. Cấp từ lấy từ data/tbcl.json (0 = ngoài danh sách).
+Mỗi câu có 'who' = vai người nói: 我 (bạn), 店員, 客人, 服務生, 店長, 阿伯, 室友, 路人.
 Chạy: python3 -I tools/build_canh.py"""
 import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TB = {w[1]: w[3] for w in json.load(open(os.path.join(ROOT, 'data/tbcl.json'), encoding='utf-8'))['words']}
 
-W, H = 360, 440
+def L(who, zh, py, vi):
+    return {'who': who, 'zh': zh, 'py': py, 'vi': vi}
 
-# ---------- nét vẽ dùng chung ----------
-def rect(x, y, w, h, fill, rx=0, extra=''):
-    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{rx}" fill="{fill}" {extra}/>'
+def O(oid, hz, py, vi, *lines):
+    return {'id': oid, 'hz': hz, 'py': py, 'vi': vi, 'lines': list(lines)}
 
-def poly(pts, fill, extra=''):
-    return f'<polygon points="{" ".join(f"{a},{b}" for a, b in pts)}" fill="{fill}" {extra}/>'
+WHO = {'我': 'Bạn', '店員': 'Nhân viên', '客人': 'Khách', '服務生': 'Phục vụ', '店長': 'Cửa hàng trưởng',
+       '阿伯': 'Ông cụ', '室友': 'Bạn cùng phòng', '路人': 'Người qua đường'}
 
-def box(x, y, w, h, d, front, top, side, rx=0):
-    """Khối giả 3D: mặt trước + mặt trên + mặt bên phải (chiều sâu d lệch lên phải)."""
-    dx, dy = d * .6, -d * .5
-    return (poly([(x, y), (x + dx, y + dy), (x + w + dx, y + dy), (x + w, y)], top)
-            + poly([(x + w, y), (x + w + dx, y + dy), (x + w + dx, y + h + dy), (x + w, y + h)], side)
-            + rect(x, y, w, h, front, rx))
+# ---------- nơi chốn trên bản đồ (toạ độ ô lưới, x sang phải, z xuống dưới) ----------
+PLACES = [
+    {'id': 'apt', 'zh': '公寓', 'py': 'gōngyù', 'vi': 'chung cư, nhà trọ của bạn', 'door': [4.5, 9.8], 'room': 'apt'},
+    {'id': 'store', 'zh': '便利商店', 'py': 'biànlì shāngdiàn', 'vi': 'cửa hàng tiện lợi', 'door': [2.2, 4.5], 'room': 'store', 'job': '店員'},
+    {'id': 'rest', 'zh': '餐廳', 'py': 'cāntīng', 'vi': 'nhà hàng, quán ăn', 'door': [9.7, 4.5], 'room': 'rest'},
+    {'id': 'park', 'zh': '公園', 'py': 'gōngyuán', 'vi': 'công viên', 'door': [10.4, 10.4]},
+    {'id': 'mrt', 'zh': '捷運站', 'py': 'jiéyùnzhàn', 'vi': 'ga tàu điện (MRT)', 'door': [9, 7.8], 'lock': 'B1',
+     'lockLine': L('路人', '捷運站還在整修，下個月才開。', 'Jiéyùnzhàn hái zài zhěngxiū, xià ge yuè cái kāi.', 'Ga tàu điện còn đang sửa, tháng sau mới mở.')},
+]
 
-def obj(oid, body):
-    return f'<g class="cj-o" data-o="{oid}">{body}</g>'
+# ---------- đồ vật ngoài phố ----------
+CITY = [
+    O('honglvdeng', '紅綠燈', 'hónglǜdēng', 'đèn giao thông',
+      L('我', '紅燈的時候不能過馬路。', 'Hóngdēng de shíhou bù néng guò mǎlù.', 'Lúc đèn đỏ thì không được qua đường.'),
+      L('路人', '過了紅綠燈就是捷運站。', 'Guò le hónglǜdēng jiù shì jiéyùnzhàn.', 'Qua đèn giao thông là tới ga tàu điện.')),
+    O('banmaxian', '斑馬線', 'bānmǎxiàn', 'vạch qua đường',
+      L('我', '過馬路要走斑馬線。', 'Guò mǎlù yào zǒu bānmǎxiàn.', 'Qua đường phải đi trên vạch kẻ.'),
+      L('路人', '這條斑馬線很長，要走快一點。', 'Zhè tiáo bānmǎxiàn hěn cháng, yào zǒu kuài yìdiǎn.', 'Vạch qua đường này dài lắm, phải đi nhanh một chút.')),
+    O('jiche', '機車', 'jīchē', 'xe máy',
+      L('路人', '台北的機車真的很多。', 'Táiběi de jīchē zhēnde hěn duō.', 'Xe máy ở Đài Bắc nhiều thật.'),
+      L('我', '機車不可以停在這裡。', 'Jīchē bù kěyǐ tíng zài zhèlǐ.', 'Xe máy không được đỗ ở đây.')),
+    O('gongchezhan', '公車站', 'gōngchēzhàn', 'trạm xe buýt',
+      L('我', '請問這個公車站有到台北車站的車嗎？', 'Qǐngwèn zhège gōngchēzhàn yǒu dào Táiběi Chēzhàn de chē ma?', 'Cho hỏi trạm xe buýt này có xe tới Ga Đài Bắc không?'),
+      L('路人', '公車快來了，再等兩分鐘。', 'Gōngchē kuài lái le, zài děng liǎng fēnzhōng.', 'Xe buýt sắp tới rồi, đợi thêm hai phút.')),
+    O('ludeng', '路燈', 'lùdēng', 'đèn đường',
+      L('我', '天黑了，路燈都亮了。', 'Tiān hēi le, lùdēng dōu liàng le.', 'Trời tối rồi, đèn đường sáng hết cả.'),
+      L('阿伯', '晚上這裡有路燈，很安全。', 'Wǎnshàng zhèlǐ yǒu lùdēng, hěn ānquán.', 'Buổi tối ở đây có đèn đường, an toàn lắm.')),
+    O('changyi', '長椅', 'chángyǐ', 'ghế dài',
+      L('我', '我走累了，在長椅上坐一下。', 'Wǒ zǒu lèi le, zài chángyǐ shàng zuò yíxià.', 'Tôi đi mệt rồi, ngồi ghế dài một lát.'),
+      L('阿伯', '來，這張長椅給你坐。', 'Lái, zhè zhāng chángyǐ gěi nǐ zuò.', 'Lại đây, ghế dài này cho cháu ngồi.')),
+    O('penshuichi', '噴水池', 'pēnshuǐchí', 'đài phun nước',
+      L('我', '公園中間有一個噴水池。', 'Gōngyuán zhōngjiān yǒu yí ge pēnshuǐchí.', 'Giữa công viên có một đài phun nước.'),
+      L('阿伯', '小孩子很喜歡在噴水池旁邊玩。', 'Xiǎo háizi hěn xǐhuān zài pēnshuǐchí pángbiān wán.', 'Trẻ con rất thích chơi cạnh đài phun nước.')),
+    O('shu', '樹', 'shù', 'cây',
+      L('我', '夏天可以在樹下休息。', 'Xiàtiān kěyǐ zài shù xià xiūxí.', 'Mùa hè có thể nghỉ dưới gốc cây.'),
+      L('阿伯', '這棵樹比我還老！', 'Zhè kē shù bǐ wǒ hái lǎo!', 'Cái cây này còn già hơn cả ông!')),
+    O('jiaotache', '腳踏車', 'jiǎotàchē', 'xe đạp',
+      L('我', '我想租一台腳踏車去河邊。', 'Wǒ xiǎng zū yì tái jiǎotàchē qù hébiān.', 'Tôi muốn thuê một chiếc xe đạp ra bờ sông.'),
+      L('路人', '騎腳踏車要注意機車。', 'Qí jiǎotàchē yào zhùyì jīchē.', 'Đi xe đạp phải để ý xe máy.')),
+    O('lesetong_c', '垃圾桶', 'lèsètǒng', 'thùng rác',
+      L('我', '台北路上的垃圾桶不多。', 'Táiběi lùshàng de lèsètǒng bù duō.', 'Trên đường ở Đài Bắc không có nhiều thùng rác.'),
+      L('路人', '垃圾可以丟在公園的垃圾桶。', 'Lèsè kěyǐ diū zài gōngyuán de lèsètǒng.', 'Rác có thể bỏ vào thùng rác của công viên.')),
+]
 
-def shadow(cx, cy, rx, ry=6):
-    return f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#000" fill-opacity=".18"/>'
+# ---------- bên trong các nơi ----------
+STORE = [
+    O('bingxiang', '冰箱', 'bīngxiāng', 'tủ lạnh, tủ mát',
+      L('店員', '飲料都在冰箱裡，您自己拿。', 'Yǐnliào dōu zài bīngxiāng lǐ, nín zìjǐ ná.', 'Đồ uống đều ở trong tủ mát, anh/chị tự lấy nhé.'),
+      L('客人', '冰箱裡的綠茶是冰的嗎？', 'Bīngxiāng lǐ de lǜchá shì bīng de ma?', 'Trà xanh trong tủ mát có lạnh không?')),
+    O('zazhi', '雜誌', 'zázhì', 'tạp chí',
+      L('客人', '這本雜誌是這個月的嗎？', 'Zhè běn zázhì shì zhège yuè de ma?', 'Cuốn tạp chí này là số tháng này à?'),
+      L('店員', '雜誌不能拆開看喔。', 'Zázhì bù néng chāikāi kàn o.', 'Tạp chí không được bóc ra xem đâu nhé.')),
+    O('biandang', '便當', 'biàndāng', 'cơm hộp',
+      L('店員', '便當要加熱嗎？', 'Biàndāng yào jiārè ma?', 'Cơm hộp có cần hâm nóng không?'),
+      L('客人', '請給我一個雞腿便當。', 'Qǐng gěi wǒ yí ge jītuǐ biàndāng.', 'Cho tôi một hộp cơm đùi gà.')),
+    O('kafeiji', '咖啡機', 'kāfēijī', 'máy pha cà phê',
+      L('客人', '我要一杯大杯熱拿鐵。', 'Wǒ yào yì bēi dà bēi rè nátiě.', 'Cho tôi một ly latte nóng cỡ lớn.'),
+      L('店員', '咖啡機在洗，要等五分鐘。', 'Kāfēijī zài xǐ, yào děng wǔ fēnzhōng.', 'Máy pha cà phê đang được rửa, phải đợi năm phút.')),
+    O('weibolu', '微波爐', 'wéibōlú', 'lò vi sóng',
+      L('店員', '便當幫您微波一分鐘。', 'Biàndāng bāng nín wéibō yì fēnzhōng.', 'Tôi hâm cơm hộp cho anh/chị một phút nhé.'),
+      L('客人', '可以借用微波爐嗎？', 'Kěyǐ jièyòng wéibōlú ma?', 'Tôi dùng nhờ lò vi sóng được không?')),
+    O('shouyinji', '收銀機', 'shōuyínjī', 'máy tính tiền',
+      L('店員', '一共一百二十五元。', 'Yígòng yìbǎi èrshíwǔ yuán.', 'Tổng cộng một trăm hai mươi lăm đồng.'),
+      L('店員', '這台收銀機壞了，請到旁邊結帳。', 'Zhè tái shōuyínjī huài le, qǐng dào pángbiān jiézhàng.', 'Máy tính tiền này hỏng rồi, mời qua bên cạnh thanh toán.')),
+    O('fapiao', '發票', 'fāpiào', 'hóa đơn',
+      L('店員', '發票要存載具嗎？', 'Fāpiào yào cún zàijù ma?', 'Hóa đơn có lưu vào mã hóa đơn điện tử (載具) không?'),
+      L('客人', '發票不用了，謝謝。', 'Fāpiào búyòng le, xièxie.', 'Hóa đơn thì thôi, cảm ơn.')),
+    O('chayedan', '茶葉蛋', 'cháyèdàn', 'trứng luộc trà',
+      L('客人', '茶葉蛋一顆多少錢？', 'Cháyèdàn yì kē duōshǎo qián?', 'Trứng trà bao nhiêu tiền một quả?'),
+      L('店員', '茶葉蛋一顆十三元。', 'Cháyèdàn yì kē shísān yuán.', 'Trứng trà mười ba đồng một quả.')),
+    O('kuangquanshui', '礦泉水', 'kuàngquánshuǐ', 'nước khoáng',
+      L('客人', '有沒有冰的礦泉水？', 'Yǒu méiyǒu bīng de kuàngquánshuǐ?', 'Có nước khoáng lạnh không?'),
+      L('客人', '我只買一瓶礦泉水。', 'Wǒ zhǐ mǎi yì píng kuàngquánshuǐ.', 'Tôi chỉ mua một chai nước khoáng.')),
+    O('daizi', '袋子', 'dàizi', 'túi',
+      L('店員', '需要袋子嗎？', 'Xūyào dàizi ma?', 'Có cần túi không?'),
+      L('客人', '不用袋子，我自己有。', 'Búyòng dàizi, wǒ zìjǐ yǒu.', 'Không cần túi, tôi có túi rồi.')),
+    O('tikuanji', '提款機', 'tíkuǎnjī', 'máy rút tiền (ATM)',
+      L('客人', '請問這裡有提款機嗎？', 'Qǐngwèn zhèlǐ yǒu tíkuǎnjī ma?', 'Cho hỏi ở đây có máy rút tiền không?'),
+      L('客人', '我先去提款機領錢。', 'Wǒ xiān qù tíkuǎnjī lǐng qián.', 'Tôi ra máy ATM rút tiền trước đã.')),
+    O('yusan', '雨傘', 'yǔsǎn', 'ô, dù',
+      L('客人', '外面下雨了，我想買一把雨傘。', 'Wàimiàn xià yǔ le, wǒ xiǎng mǎi yì bǎ yǔsǎn.', 'Ngoài trời mưa rồi, tôi muốn mua một cái ô.'),
+      L('店員', '雨傘一把一百九十九元。', 'Yǔsǎn yì bǎ yìbǎi jiǔshíjiǔ yuán.', 'Ô một trăm chín mươi chín đồng một cái.')),
+    O('lesetong', '垃圾桶', 'lèsètǒng', 'thùng rác',
+      L('客人', '請問垃圾桶在哪裡？', 'Qǐngwèn lèsètǒng zài nǎlǐ?', 'Cho hỏi thùng rác ở đâu?'),
+      L('店員', '垃圾桶要分類，瓶子丟這邊。', 'Lèsètǒng yào fēnlèi, píngzi diū zhèbiān.', 'Thùng rác có phân loại, chai thì bỏ bên này.')),
+]
 
-def person(cx, top, shirt, hair='#2a1c14', skin='#f1c9a5', apron=None, cap=None):
-    """Người đứng sau quầy (chỉ thấy nửa trên)."""
-    s = rect(cx - 30, top + 52, 60, 80, shirt, 18)
-    if apron:
-        s += rect(cx - 20, top + 62, 40, 70, apron, 6)
-    s += rect(cx - 7, top + 40, 14, 14, skin)
-    s += f'<circle cx="{cx}" cy="{top + 24}" r="22" fill="{skin}"/>'
-    s += f'<path d="M{cx - 23} {top + 22}c0-16 10-24 23-24s23 8 23 24c-6-8-14-10-23-10s-17 2-23 10z" fill="{hair}"/>'
-    if cap:
-        s += f'<path d="M{cx - 24} {top + 14}c2-14 12-20 24-20s22 6 24 20z" fill="{cap}"/>' + rect(cx - 2, top + 8, 34, 6, cap, 3)
-    s += f'<circle cx="{cx - 8}" cy="{top + 26}" r="2.4" fill="#2a1c14"/><circle cx="{cx + 8}" cy="{top + 26}" r="2.4" fill="#2a1c14"/>'
-    s += f'<path d="M{cx - 7} {top + 35}q7 6 14 0" fill="none" stroke="#a3533d" stroke-width="2.2" stroke-linecap="round"/>'
-    return s
+REST = [
+    O('caidan', '菜單', 'càidān', 'thực đơn',
+      L('客人', '可以給我看一下菜單嗎？', 'Kěyǐ gěi wǒ kàn yíxià càidān ma?', 'Cho tôi xem thực đơn một chút được không?'),
+      L('服務生', '這是我們的菜單，有中文和英文。', 'Zhè shì wǒmen de càidān, yǒu Zhōngwén hàn Yīngwén.', 'Đây là thực đơn của chúng tôi, có tiếng Trung và tiếng Anh.')),
+    O('niuroumian', '牛肉麵', 'niúròumiàn', 'mì bò',
+      L('客人', '我要一碗牛肉麵，不要太辣。', 'Wǒ yào yì wǎn niúròumiàn, búyào tài là.', 'Cho tôi một bát mì bò, đừng cay quá.'),
+      L('服務生', '我們的牛肉麵是招牌菜。', 'Wǒmen de niúròumiàn shì zhāopáicài.', 'Mì bò là món đặc trưng của quán.')),
+    O('kuaizi', '筷子', 'kuàizi', 'đũa',
+      L('客人', '不好意思，可以再給我一雙筷子嗎？', 'Bù hǎoyìsi, kěyǐ zài gěi wǒ yì shuāng kuàizi ma?', 'Xin lỗi, cho tôi thêm một đôi đũa được không?'),
+      L('服務生', '筷子和湯匙在桌上。', 'Kuàizi hàn tāngchí zài zhuō shàng.', 'Đũa và thìa ở trên bàn.')),
+    O('wan', '碗', 'wǎn', 'bát, tô',
+      L('客人', '這碗湯好燙！', 'Zhè wǎn tāng hǎo tàng!', 'Bát canh này nóng quá!'),
+      L('服務生', '小心，碗很燙。', 'Xiǎoxīn, wǎn hěn tàng.', 'Cẩn thận, bát nóng lắm.')),
+    O('shui', '水', 'shuǐ', 'nước',
+      L('客人', '可以給我一杯水嗎？', 'Kěyǐ gěi wǒ yì bēi shuǐ ma?', 'Cho tôi một cốc nước được không?'),
+      L('服務生', '水是免費的，請自己倒。', 'Shuǐ shì miǎnfèi de, qǐng zìjǐ dào.', 'Nước miễn phí, mời tự rót.')),
+    O('zhuozi', '桌子', 'zhuōzi', 'cái bàn',
+      L('客人', '我們有四個人，有大一點的桌子嗎？', 'Wǒmen yǒu sì ge rén, yǒu dà yìdiǎn de zhuōzi ma?', 'Chúng tôi có bốn người, có bàn lớn hơn chút không?'),
+      L('服務生', '這張桌子已經有人訂了。', 'Zhè zhāng zhuōzi yǐjīng yǒu rén dìng le.', 'Bàn này đã có người đặt rồi.')),
+    O('yizi', '椅子', 'yǐzi', 'cái ghế',
+      L('服務生', '請坐，我幫您拿椅子。', 'Qǐng zuò, wǒ bāng nín ná yǐzi.', 'Mời ngồi, để tôi lấy ghế cho anh/chị.'),
+      L('客人', '這把椅子有點搖。', 'Zhè bǎ yǐzi yǒudiǎn yáo.', 'Cái ghế này hơi lung lay.')),
+    O('chahu', '茶壺', 'cháhú', 'ấm trà',
+      L('服務生', '茶壺裡是熱的烏龍茶。', 'Cháhú lǐ shì rè de wūlóngchá.', 'Trong ấm là trà ô long nóng.'),
+      L('客人', '茶壺沒有茶了，可以再加一點嗎？', 'Cháhú méiyǒu chá le, kěyǐ zài jiā yìdiǎn ma?', 'Ấm hết trà rồi, châm thêm chút được không?')),
+    O('weishengzhi', '衛生紙', 'wèishēngzhǐ', 'giấy ăn, giấy vệ sinh',
+      L('客人', '桌上沒有衛生紙了。', 'Zhuō shàng méiyǒu wèishēngzhǐ le.', 'Trên bàn hết giấy ăn rồi.'),
+      L('服務生', '衛生紙在櫃台旁邊。', 'Wèishēngzhǐ zài guìtái pángbiān.', 'Giấy ăn ở cạnh quầy.')),
+    O('zhangdan', '帳單', 'zhàngdān', 'hóa đơn tính tiền',
+      L('客人', '麻煩你，我要買單。', 'Máfan nǐ, wǒ yào mǎidān.', 'Phiền anh/chị, tôi muốn thanh toán.'),
+      L('服務生', '這是您的帳單，在櫃台付錢。', 'Zhè shì nín de zhàngdān, zài guìtái fù qián.', 'Đây là hóa đơn của anh/chị, trả tiền ở quầy.')),
+]
 
-def bottle(x, y, h, c, cap='#e9e9e9', w=10):
-    return rect(x, y + 8, w, h - 8, c, 3) + rect(x + w * .25, y, w * .5, 9, cap, 1.5) + rect(x + 1.5, y + h * .45, w - 3, h * .22, '#fff', 1, 'fill-opacity=".55"')
+APT = [
+    O('chuang', '床', 'chuáng', 'giường',
+      L('我', '好累，我要上床睡覺了。', 'Hǎo lèi, wǒ yào shàng chuáng shuìjiào le.', 'Mệt quá, tôi lên giường đi ngủ đây.'),
+      L('室友', '你的床好亂喔！', 'Nǐ de chuáng hǎo luàn o!', 'Giường cậu bừa quá!')),
+    O('zhentou', '枕頭', 'zhěntou', 'gối',
+      L('我', '這個枕頭太高了，我睡不好。', 'Zhège zhěntou tài gāo le, wǒ shuì bù hǎo.', 'Cái gối này cao quá, tôi ngủ không ngon.'),
+      L('室友', '我多一個枕頭，借你。', 'Wǒ duō yí ge zhěntou, jiè nǐ.', 'Tớ thừa một cái gối, cho cậu mượn.')),
+    O('shuzhuo', '書桌', 'shūzhuō', 'bàn học',
+      L('我', '我每天晚上在書桌前念書。', 'Wǒ měitiān wǎnshàng zài shūzhuō qián niàn shū.', 'Tối nào tôi cũng học bài ở bàn học.'),
+      L('室友', '你的書桌上都是考試的書。', 'Nǐ de shūzhuō shàng dōu shì kǎoshì de shū.', 'Trên bàn học của cậu toàn sách ôn thi.')),
+    O('diannao', '電腦', 'diànnǎo', 'máy tính',
+      L('我', '我用電腦練習聽力。', 'Wǒ yòng diànnǎo liànxí tīnglì.', 'Tôi dùng máy tính luyện nghe.'),
+      L('室友', '你的電腦可以借我查一下資料嗎？', 'Nǐ de diànnǎo kěyǐ jiè wǒ chá yíxià zīliào ma?', 'Cho tớ mượn máy tính tra tài liệu một chút được không?')),
+    O('yigui', '衣櫃', 'yīguì', 'tủ quần áo',
+      L('我', '冬天的衣服都在衣櫃裡。', 'Dōngtiān de yīfú dōu zài yīguì lǐ.', 'Quần áo mùa đông đều ở trong tủ.'),
+      L('室友', '衣櫃太小，放不下了。', 'Yīguì tài xiǎo, fàng bú xià le.', 'Tủ quần áo nhỏ quá, không để vừa nữa.')),
+    O('chuanghu', '窗戶', 'chuānghù', 'cửa sổ',
+      L('我', '打開窗戶，讓空氣流通一下。', 'Dǎkāi chuānghù, ràng kōngqì liútōng yíxià.', 'Mở cửa sổ cho thoáng khí một chút.'),
+      L('室友', '外面在下雨，窗戶要關好。', 'Wàimiàn zài xià yǔ, chuānghù yào guān hǎo.', 'Ngoài trời đang mưa, phải đóng kỹ cửa sổ.')),
+    O('naozhong', '鬧鐘', 'nàozhōng', 'đồng hồ báo thức',
+      L('我', '明天要上班，鬧鐘設七點。', 'Míngtiān yào shàngbān, nàozhōng shè qī diǎn.', 'Mai phải đi làm, đặt báo thức bảy giờ.'),
+      L('室友', '你的鬧鐘響了好久！', 'Nǐ de nàozhōng xiǎng le hǎo jiǔ!', 'Đồng hồ báo thức của cậu kêu lâu lắm rồi!')),
+    O('taideng', '檯燈', 'táidēng', 'đèn bàn',
+      L('我', '房間太暗了，開一下檯燈。', 'Fángjiān tài àn le, kāi yíxià táidēng.', 'Phòng tối quá, bật đèn bàn lên chút.'),
+      L('室友', '睡覺前記得關檯燈。', 'Shuìjiào qián jìde guān táidēng.', 'Trước khi ngủ nhớ tắt đèn bàn.')),
+    O('lengqi', '冷氣', 'lěngqì', 'máy lạnh, điều hòa',
+      L('我', '今天好熱，開冷氣吧。', 'Jīntiān hǎo rè, kāi lěngqì ba.', 'Hôm nay nóng quá, bật điều hòa đi.'),
+      L('室友', '冷氣開太冷會感冒。', 'Lěngqì kāi tài lěng huì gǎnmào.', 'Bật điều hòa lạnh quá sẽ bị cảm.')),
+    O('shu_b', '書', 'shū', 'sách',
+      L('我', '這本書是我的TOCFL練習本。', 'Zhè běn shū shì wǒ de TOCFL liànxí běn.', 'Cuốn sách này là sách luyện TOCFL của tôi.'),
+      L('室友', '這本書你看完了嗎？', 'Zhè běn shū nǐ kàn wán le ma?', 'Cuốn sách này cậu đọc xong chưa?')),
+]
 
-# ---------- cảnh 1 · 便利商店 cửa hàng tiện lợi ----------
-def store_svg():
-    s = ''
-    # trần, tường, sàn
-    s += rect(0, 0, W, 44, '#2c3446')
-    for x in (30, 150, 270):
-        s += rect(x, 14, 70, 10, '#fffbe6', 4) + rect(x - 6, 24, 82, 18, '#fffbe6', 0, 'fill-opacity=".10"')
-    s += rect(0, 44, W, 236, '#f3ede0')
-    s += rect(0, 44, W, 20, '#3a6f9e') + rect(0, 64, W, 3, '#f2c94c')
-    s += poly([(0, 280), (W, 280), (W, H), (0, H)], '#d9d2c3')
-    for i in range(1, 6):
-        y = 280 + i * i * 5.6
-        s += f'<line x1="0" y1="{y:.0f}" x2="{W}" y2="{y:.0f}" stroke="#c4bba9" stroke-width="1.2"/>'
-    for i in range(-6, 13):
-        x0 = 180 + i * 30
-        s += f'<line x1="{x0}" y1="280" x2="{180 + (x0 - 180) * 2.4:.0f}" y2="{H}" stroke="#c4bba9" stroke-width="1.2"/>'
-    # tủ lạnh 冰箱 (trái)
-    f = box(6, 84, 104, 206, 14, '#8f99a8', '#b8c0cc', '#6c7584', 4)
-    f += rect(14, 92, 88, 188, '#bfe3f5', 3)
-    for i, row in enumerate([['#e5533d', '#2f9e6e', '#e5533d', '#f2b632', '#2f9e6e'], ['#ffffff', '#9fd1ec', '#ffffff', '#9fd1ec', '#ffffff'], ['#7b4a2c', '#f2b632', '#7b4a2c', '#f2b632', '#7b4a2c'], ['#3d7fd1', '#3d7fd1', '#e88bb0', '#3d7fd1', '#e88bb0']]):
-        y = 100 + i * 45
-        f += rect(14, y + 38, 88, 4, '#8f99a8')
-        for k, c in enumerate(row):
-            f += bottle(19 + k * 17, y + 6, 32, c, w=11)
-    f += rect(56, 92, 3, 188, '#8f99a8') + rect(48, 170, 4, 30, '#dfe5ec', 2) + rect(62, 170, 4, 30, '#dfe5ec', 2)
-    f += '<path d="M18 96l22 0-30 60z" fill="#fff" fill-opacity=".28"/>'
-    s += obj('bingxiang', f)
-    # kệ tạp chí 雜誌 (tường giữa)
-    m = rect(124, 86, 96, 74, '#c9a36b', 3) + rect(124, 120, 96, 4, '#9c7a48') + rect(124, 156, 96, 4, '#9c7a48')
-    for k, c in enumerate(['#e5533d', '#3d7fd1', '#f2b632', '#2f9e6e', '#e88bb0']):
-        m += rect(128 + k * 18, 90 + (k % 2) * 2, 16, 30, c, 1.5) + rect(131 + k * 18, 96 + (k % 2) * 2, 10, 3, '#fff', 0, 'fill-opacity=".8"')
-    for k, c in enumerate(['#7d5ba6', '#f08a3a', '#3fa7a0', '#d94f6b', '#4b6cb7']):
-        m += rect(128 + k * 18, 126 + (k % 2) * 2, 16, 30, c, 1.5) + rect(131 + k * 18, 140 + (k % 2) * 2, 10, 3, '#fff', 0, 'fill-opacity=".8"')
-    s += obj('zazhi', m)
-    # tủ mát mở bán 便當 (dưới kệ tạp chí)
-    b = box(122, 196, 100, 82, 10, '#5d7b8f', '#8fb0c2', '#46606f', 3)
-    b += rect(128, 202, 88, 30, '#dff1f7', 2)
-    for k in range(3):
-        x = 131 + k * 28
-        b += rect(x, 210, 25, 18, '#2a2a2a', 2) + rect(x + 2, 212, 12, 14, '#fbf8ef', 2) + f'<ellipse cx="{x + 19}" cy="216" rx="4" ry="3" fill="#b8642e"/>' + rect(x + 15, 221, 8, 4, '#6cbf5a', 1.5)
-    b += rect(128, 240, 88, 4, '#46606f')
-    s += obj('biandang', b)
-    # quầy sau: máy pha cà phê 咖啡機 + lò vi sóng 微波爐
-    s += box(232, 156, 124, 124, 10, '#a9825a', '#c79f74', '#8a6844')
-    c = box(240, 92, 44, 64, 8, '#3a3a3a', '#585858', '#262626', 4)
-    c += rect(246, 100, 32, 16, '#8fd3ff', 2) + rect(250, 126, 24, 8, '#1a1a1a', 2) + rect(254, 140, 16, 14, '#ffffff', 2) + rect(256, 143, 12, 3, '#7b4a2c')
-    s += obj('kafeiji', c)
-    w = box(292, 112, 56, 42, 8, '#e8e8e8', '#ffffff', '#c2c2c2', 3)
-    w += rect(297, 117, 34, 32, '#3a3f45', 2) + rect(336, 118, 8, 6, '#2f9e6e', 1) + rect(336, 128, 8, 4, '#9aa0a6', 1) + rect(336, 135, 8, 4, '#9aa0a6', 1)
-    s += obj('weibolu', w)
-    # nhân viên 店員
-    s += obj('dianyuan', person(262, 168, '#ffffff', apron='#3a6f9e', cap='#3a6f9e'))
-    # máy rút tiền 提款機 (giữa, trước tủ mát)
-    a = shadow(150, 384, 30) + box(122, 270, 54, 112, 10, '#4a5a6e', '#6f8197', '#36434f', 4)
-    a += rect(128, 278, 42, 30, '#9fe0d0', 2) + rect(132, 284, 26, 3, '#2f6e60') + rect(132, 291, 18, 3, '#2f6e60')
-    a += rect(130, 316, 38, 6, '#1f2630', 2) + ''.join(rect(132 + (k % 3) * 12, 328 + (k // 3) * 9, 9, 6, '#dfe5ec', 1.5) for k in range(9)) + rect(134, 360, 30, 4, '#1f2630', 2)
-    s += obj('tikuanji', a)
-    # thùng ô 雨傘 (trái trước)
-    u = shadow(40, 410, 26)
-    for x, col in ((26, '#e5533d'), (38, '#3d7fd1'), (50, '#f2b632')):
-        u += f'<path d="M{x} 330c-8 6-9 18-6 34h12c3-16 2-28-6-34z" fill="{col}"/>' + rect(x - 1, 318, 2, 14, '#5a5a5a') + f'<path d="M{x - 1} 318q0-6 5-6" fill="none" stroke="#5a5a5a" stroke-width="2"/>'
-    u += box(18, 358, 44, 50, 8, '#7f8c99', '#a2adb8', '#64707c', 3)
-    s += obj('yusan', u)
-    # thùng rác 垃圾桶
-    t = shadow(92, 414, 22) + box(72, 360, 40, 52, 8, '#2f9e6e', '#4fbf8c', '#23795a', 4) + rect(80, 368, 24, 6, '#1d5c43', 3)
-    t += f'<path d="M86 384l4 8 4-8m-8 10h8" fill="none" stroke="#fff" stroke-width="2" stroke-opacity=".8"/>'
-    s += obj('lesetong', t)
-    # quầy tính tiền (mặt trước)
-    s += box(186, 300, 174, 80, 14, '#c98d5a', '#efe6d4', '#a06c40')
-    s += rect(186, 300, 174, 8, '#3a6f9e') + ''.join(rect(196 + k * 42, 318, 32, 52, '#b67d4c', 3) for k in range(4))
-    # máy tính tiền 收銀機 + hóa đơn 發票
-    r = box(300, 262, 54, 36, 8, '#3a3f45', '#585f67', '#262a2f', 3) + rect(306, 268, 30, 14, '#7ff0b4', 2) + rect(309, 272, 20, 3, '#1c5b3c')
-    r += box(310, 242, 26, 20, 4, '#5a6068', '#767d86', '#40454b', 2)
-    s += obj('shouyinji', r)
-    p = f'<path d="M316 216h16v26h-16z" fill="#ffffff"/><path d="M316 216l3-3 3 3 3-3 3 3 3-3 1 3" fill="#ffffff"/>' + ''.join(rect(318, 222 + k * 5, 12 - (k % 2) * 4, 1.6, '#8a8a8a') for k in range(4))
-    s += obj('fapiao', p)
-    # nồi trứng trà 茶葉蛋
-    e = f'<ellipse cx="208" cy="298" rx="22" ry="6" fill="#2a2a2a"/>' + rect(186, 270, 44, 28, '#4a4a4a', 4) + f'<ellipse cx="208" cy="270" rx="22" ry="7" fill="#5b3a22"/>'
-    for ex, ey in ((198, 268), (210, 266), (219, 270), (204, 272)):
-        e += f'<ellipse cx="{ex}" cy="{ey}" rx="6" ry="4.5" fill="#a0643a"/><path d="M{ex - 4} {ey}l3-2 2 2 3-2" fill="none" stroke="#5b3a22" stroke-width=".8"/>'
-    e += '<path d="M200 258c-2-6 3-8 1-14M212 256c-2-6 3-8 1-14" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>'
-    s += obj('chayedan', e)
-    # chai nước khoáng 礦泉水
-    s += obj('kuangquanshui', bottle(240, 252, 46, '#cde9f7', '#3d7fd1', 14) + rect(242, 270, 10, 8, '#3d7fd1', 1))
-    # túi 袋子
-    g = f'<path d="M262 260h30l3 38h-36z" fill="#f7f7f2" stroke="#d0cfc6"/><path d="M268 260c0-12 18-12 18 0" fill="none" stroke="#d0cfc6" stroke-width="3"/>' + rect(270, 274, 14, 10, '#2f9e6e', 2)
-    s += obj('daizi', g)
-    return f'<svg viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="便利商店">{s}</svg>'
+ROOMS = {
+    'store': {'zh': '便利商店', 'objs': STORE, 'npc': 'boss'},
+    'rest': {'zh': '餐廳', 'objs': REST, 'npc': 'waiter'},
+    'apt': {'zh': '我的房間', 'objs': APT, 'npc': 'roomie'},
+}
 
-L = lambda who, zh, py, vi: {'who': who, 'zh': zh, 'py': py, 'vi': vi}
-YOU, CLERK = 'Bạn', '店員'
+# ---------- người để nói chuyện (hội thoại chọn câu trả lời) ----------
+def T(npc, *opts):
+    return {'npc': npc, 'opts': list(opts)}
+def A(zh, py, vi, ok, why):
+    return {'zh': zh, 'py': py, 'vi': vi, 'ok': ok, 'why': why}
+def N(zh, py, vi):
+    return {'zh': zh, 'py': py, 'vi': vi}
 
-STORE = {
-    'id': 'store', 'zh': '便利商店', 'py': 'biànlì shāngdiàn', 'vi': 'Cửa hàng tiện lợi', 'place': '店',
-    'intro': 'Ghé cửa hàng tiện lợi ở Đài Bắc: mua đồ ăn, hâm nóng cơm hộp, trả tiền, lấy hóa đơn.',
-    'svg': store_svg(),
-    'objs': [
-        {'id': 'bingxiang', 'hz': '冰箱', 'py': 'bīngxiāng', 'vi': 'tủ lạnh, tủ mát', 'lines': [
-            L(CLERK, '飲料都在冰箱裡，您自己拿。', 'Yǐnliào dōu zài bīngxiāng lǐ, nín zìjǐ ná.', 'Đồ uống đều ở trong tủ mát, anh/chị tự lấy nhé.'),
-            L(YOU, '冰箱裡的牛奶是今天的嗎？', 'Bīngxiāng lǐ de niúnǎi shì jīntiān de ma?', 'Sữa trong tủ mát là sữa hôm nay à?')]},
-        {'id': 'zazhi', 'hz': '雜誌', 'py': 'zázhì', 'vi': 'tạp chí', 'lines': [
-            L(YOU, '這本雜誌是這個月的嗎？', 'Zhè běn zázhì shì zhège yuè de ma?', 'Cuốn tạp chí này là số tháng này à?'),
-            L(CLERK, '雜誌不能拆開看喔。', 'Zázhì bù néng chāikāi kàn o.', 'Tạp chí không được bóc ra xem đâu nhé.')]},
-        {'id': 'biandang', 'hz': '便當', 'py': 'biàndāng', 'vi': 'cơm hộp', 'lines': [
-            L(CLERK, '便當要加熱嗎？', 'Biàndāng yào jiārè ma?', 'Cơm hộp có cần hâm nóng không?'),
-            L(YOU, '我要這個雞腿便當。', 'Wǒ yào zhège jītuǐ biàndāng.', 'Cho tôi hộp cơm đùi gà này.')]},
-        {'id': 'kafeiji', 'hz': '咖啡機', 'py': 'kāfēijī', 'vi': 'máy pha cà phê', 'lines': [
-            L(CLERK, '咖啡機在洗，要等五分鐘。', 'Kāfēijī zài xǐ, yào děng wǔ fēnzhōng.', 'Máy pha cà phê đang được rửa, phải đợi năm phút.'),
-            L(YOU, '我要一杯大杯熱拿鐵。', 'Wǒ yào yì bēi dà bēi rè nátiě.', 'Cho tôi một ly latte nóng cỡ lớn.')]},
-        {'id': 'weibolu', 'hz': '微波爐', 'py': 'wéibōlú', 'vi': 'lò vi sóng', 'lines': [
-            L(CLERK, '微波爐在那邊，您可以自己熱。', 'Wéibōlú zài nàbiān, nín kěyǐ zìjǐ rè.', 'Lò vi sóng ở đằng kia, anh/chị có thể tự hâm.'),
-            L(YOU, '這個要用微波爐熱幾分鐘？', 'Zhège yào yòng wéibōlú rè jǐ fēnzhōng?', 'Món này phải hâm lò vi sóng mấy phút?')]},
-        {'id': 'dianyuan', 'hz': '店員', 'py': 'diànyuán', 'vi': 'nhân viên cửa hàng', 'lines': [
-            L(CLERK, '歡迎光臨！', 'Huānyíng guānglín!', 'Xin chào quý khách! (câu chào khi khách bước vào)'),
-            L(YOU, '不好意思，我想問一下店員，這裡有賣電池嗎？', 'Bù hǎoyìsi, wǒ xiǎng wèn yíxià diànyuán, zhèlǐ yǒu mài diànchí ma?', 'Xin lỗi, cho tôi hỏi nhân viên một chút, ở đây có bán pin không?')]},
-        {'id': 'shouyinji', 'hz': '收銀機', 'py': 'shōuyínjī', 'vi': 'máy tính tiền', 'lines': [
-            L(CLERK, '一共一百二十五元。', 'Yígòng yìbǎi èrshíwǔ yuán.', 'Tổng cộng một trăm hai mươi lăm đồng.'),
-            L(CLERK, '這台收銀機壞了，請到旁邊結帳。', 'Zhè tái shōuyínjī huài le, qǐng dào pángbiān jiézhàng.', 'Máy tính tiền này hỏng rồi, mời qua bên cạnh thanh toán.')]},
-        {'id': 'fapiao', 'hz': '發票', 'py': 'fāpiào', 'vi': 'hóa đơn', 'lines': [
-            L(CLERK, '發票要存載具嗎？', 'Fāpiào yào cún zàijù ma?', 'Hóa đơn có lưu vào mã hóa đơn điện tử (載具) không?'),
-            L(YOU, '發票不用了，謝謝。', 'Fāpiào búyòng le, xièxie.', 'Hóa đơn thì thôi, cảm ơn.')]},
-        {'id': 'chayedan', 'hz': '茶葉蛋', 'py': 'cháyèdàn', 'vi': 'trứng luộc trà', 'lines': [
-            L(YOU, '茶葉蛋一顆多少錢？', 'Cháyèdàn yì kē duōshǎo qián?', 'Trứng trà bao nhiêu tiền một quả?'),
-            L(YOU, '我要兩顆茶葉蛋。', 'Wǒ yào liǎng kē cháyèdàn.', 'Cho tôi hai quả trứng trà.')]},
-        {'id': 'kuangquanshui', 'hz': '礦泉水', 'py': 'kuàngquánshuǐ', 'vi': 'nước khoáng', 'lines': [
-            L(YOU, '有沒有冰的礦泉水？', 'Yǒu méiyǒu bīng de kuàngquánshuǐ?', 'Có nước khoáng lạnh không?'),
-            L(YOU, '我只買一瓶礦泉水。', 'Wǒ zhǐ mǎi yì píng kuàngquánshuǐ.', 'Tôi chỉ mua một chai nước khoáng.')]},
-        {'id': 'daizi', 'hz': '袋子', 'py': 'dàizi', 'vi': 'túi', 'lines': [
-            L(CLERK, '需要袋子嗎？', 'Xūyào dàizi ma?', 'Có cần túi không?'),
-            L(YOU, '不用袋子，我自己有。', 'Búyòng dàizi, wǒ zìjǐ yǒu.', 'Không cần túi, tôi có túi rồi.')]},
-        {'id': 'tikuanji', 'hz': '提款機', 'py': 'tíkuǎnjī', 'vi': 'máy rút tiền (ATM)', 'lines': [
-            L(YOU, '請問這裡有提款機嗎？', 'Qǐngwèn zhèlǐ yǒu tíkuǎnjī ma?', 'Cho hỏi ở đây có máy rút tiền không?'),
-            L(YOU, '我先去提款機領錢。', 'Wǒ xiān qù tíkuǎnjī lǐng qián.', 'Tôi ra máy ATM rút tiền trước đã.')]},
-        {'id': 'yusan', 'hz': '雨傘', 'py': 'yǔsǎn', 'vi': 'ô, dù', 'lines': [
-            L(YOU, '外面下雨了，我想買一把雨傘。', 'Wàimiàn xià yǔ le, wǒ xiǎng mǎi yì bǎ yǔsǎn.', 'Ngoài trời mưa rồi, tôi muốn mua một cái ô.'),
-            L(CLERK, '雨傘可以放在門口。', 'Yǔsǎn kěyǐ fàng zài ménkǒu.', 'Ô có thể để ở cửa.')]},
-        {'id': 'lesetong', 'hz': '垃圾桶', 'py': 'lèsètǒng', 'vi': 'thùng rác', 'lines': [
-            L(YOU, '請問垃圾桶在哪裡？', 'Qǐngwèn lèsètǒng zài nǎlǐ?', 'Cho hỏi thùng rác ở đâu?'),
-            L(CLERK, '垃圾桶要分類，瓶子丟這邊。', 'Lèsètǒng yào fēnlèi, píngzi diū zhèbiān.', 'Thùng rác có phân loại, chai thì bỏ bên này.')]},
-    ]}
+NPCS = {
+    'boss': {'zh': '店長', 'py': 'diànzhǎng', 'vi': 'cửa hàng trưởng', 'where': 'store', 'shirt': '#3a6f9e', 'turns': [
+        T(N('你好！你是來應徵的嗎？', 'Nǐ hǎo! Nǐ shì lái yìngzhēng de ma?', 'Chào cháu! Cháu tới xin việc à?'),
+          A('對，我看到門口的徵人廣告。', 'Duì, wǒ kàndào ménkǒu de zhēngrén guǎnggào.', 'Vâng, cháu thấy tờ tuyển người ở cửa.', True, '對 = đúng vậy; 徵人廣告 = quảng cáo tuyển người.'),
+          A('我要一杯咖啡。', 'Wǒ yào yì bēi kāfēi.', 'Cho tôi một ly cà phê.', False, 'Đây là câu của khách mua hàng, không phải người xin việc.'),
+          A('不客氣。', 'Bú kèqì.', 'Không có gì.', False, '不客氣 dùng để đáp lại lời cảm ơn.')),
+        T(N('你會說中文嗎？以前做過這種工作嗎？', 'Nǐ huì shuō Zhōngwén ma? Yǐqián zuò guò zhè zhǒng gōngzuò ma?', 'Cháu biết nói tiếng Trung không? Trước đây làm việc này chưa?'),
+          A('我會說一點，以前沒做過，可是我學得很快。', 'Wǒ huì shuō yìdiǎn, yǐqián méi zuò guò, kěshì wǒ xué de hěn kuài.', 'Cháu nói được một chút, trước chưa làm, nhưng cháu học nhanh lắm.', True, 'Trả lời đủ hai câu hỏi; V得很快 = làm V nhanh.'),
+          A('我是越南人。', 'Wǒ shì Yuènán rén.', 'Cháu là người Việt Nam.', False, 'Đúng nhưng chưa trả lời câu hỏi.'),
+          A('我做過了，我不會說。', 'Wǒ zuò guò le, wǒ bú huì shuō.', 'Cháu làm rồi, cháu không biết nói.', False, 'Câu này lủng củng và nói ngược ý mình.')),
+        T(N('好，你明天可以來上班嗎？', 'Hǎo, nǐ míngtiān kěyǐ lái shàngbān ma?', 'Được, mai cháu tới làm được không?'),
+          A('可以！我幾點要到？', 'Kěyǐ! Wǒ jǐ diǎn yào dào?', 'Được ạ! Mấy giờ cháu phải có mặt?', True, 'Nhận lời rồi hỏi giờ: 幾點 = mấy giờ.'),
+          A('明天是星期幾？', 'Míngtiān shì xīngqí jǐ?', 'Mai là thứ mấy?', False, 'Chưa trả lời có tới được không.'),
+          A('我明天不可以，謝謝。', 'Wǒ míngtiān bù kěyǐ, xièxie.', 'Mai cháu không được, cảm ơn.', False, 'Như vậy là từ chối việc.'))]},
+    'waiter': {'zh': '服務生', 'py': 'fúwùshēng', 'vi': 'phục vụ', 'where': 'rest', 'shirt': '#2b2d42', 'turns': [
+        T(N('歡迎光臨，請問幾位？', 'Huānyíng guānglín, qǐngwèn jǐ wèi?', 'Xin chào, cho hỏi mấy người ạ?'),
+          A('一位，謝謝。', 'Yí wèi, xièxie.', 'Một người, cảm ơn.', True, '位 là lượng từ lịch sự cho người.'),
+          A('我很好。', 'Wǒ hěn hǎo.', 'Tôi khỏe.', False, 'Người ta hỏi số người, không hỏi sức khỏe.'),
+          A('一個碗。', 'Yí ge wǎn.', 'Một cái bát.', False, 'Hỏi 幾位 là hỏi số người.')),
+        T(N('這是菜單，想吃什麼？', 'Zhè shì càidān, xiǎng chī shénme?', 'Đây là thực đơn, muốn ăn gì ạ?'),
+          A('我要一碗牛肉麵，小辣。', 'Wǒ yào yì wǎn niúròumiàn, xiǎo là.', 'Cho tôi một bát mì bò, cay ít.', True, '小辣 = cay ít; 碗 là lượng từ cho món nước.'),
+          A('我是牛肉麵。', 'Wǒ shì niúròumiàn.', 'Tôi là mì bò.', False, 'Gọi món dùng 我要, không dùng 是.'),
+          A('菜單很好吃。', 'Càidān hěn hǎochī.', 'Thực đơn ngon lắm.', False, 'Thực đơn thì không ăn được.')),
+        T(N('好的，還需要別的嗎？', 'Hǎo de, hái xūyào bié de ma?', 'Vâng, còn cần gì khác không ạ?'),
+          A('不用了，再給我一杯水就好。', 'Búyòng le, zài gěi wǒ yì bēi shuǐ jiù hǎo.', 'Không cần nữa, cho thêm một cốc nước là được.', True, '就好 = là được rồi.'),
+          A('對不起，我不吃。', 'Duìbùqǐ, wǒ bù chī.', 'Xin lỗi, tôi không ăn.', False, 'Vừa gọi món xong lại nói không ăn.'),
+          A('需要，不需要。', 'Xūyào, bù xūyào.', 'Cần, không cần.', False, 'Câu này không rõ ý.'))]},
+    'roomie': {'zh': '室友', 'py': 'shìyǒu', 'vi': 'bạn cùng phòng', 'where': 'apt', 'shirt': '#8e5ea2', 'turns': [
+        T(N('早！今天有什麼計畫？', 'Zǎo! Jīntiān yǒu shénme jìhuà?', 'Chào buổi sáng! Hôm nay có kế hoạch gì?'),
+          A('我想先去便利商店買早餐。', 'Wǒ xiǎng xiān qù biànlì shāngdiàn mǎi zǎocān.', 'Tớ định ra cửa hàng tiện lợi mua bữa sáng trước.', True, '先 + V = làm V trước.'),
+          A('我昨天很忙。', 'Wǒ zuótiān hěn máng.', 'Hôm qua tớ bận lắm.', False, 'Hỏi kế hoạch hôm nay, không hỏi hôm qua.'),
+          A('計畫在桌子上。', 'Jìhuà zài zhuōzi shàng.', 'Kế hoạch ở trên bàn.', False, 'Hiểu nhầm 計畫 thành đồ vật.')),
+        T(N('要不要我帶你認識一下附近？', 'Yào bú yào wǒ dài nǐ rènshì yíxià fùjìn?', 'Có muốn tớ dẫn cậu đi làm quen quanh đây không?'),
+          A('好啊，謝謝你！', 'Hǎo a, xièxie nǐ!', 'Được chứ, cảm ơn cậu!', True, 'Nhận lời một cách tự nhiên.'),
+          A('我不認識你。', 'Wǒ bú rènshì nǐ.', 'Tớ không quen cậu.', False, 'Nói vậy với bạn cùng phòng thì kỳ.'),
+          A('附近有很多。', 'Fùjìn yǒu hěn duō.', 'Gần đây có nhiều.', False, 'Chưa trả lời có muốn hay không.'))]},
+    'grandpa': {'zh': '阿伯', 'py': 'ābó', 'vi': 'ông cụ trong công viên', 'where': 'park', 'pos': [10.9, 11.3], 'shirt': '#6a994e', 'turns': [
+        T(N('少年仔，你是外國人喔？', 'Shàoniánzǎi, nǐ shì wàiguó rén o?', 'Cậu trai trẻ, cháu là người nước ngoài à?'),
+          A('對，我是從越南來的。', 'Duì, wǒ shì cóng Yuènán lái de.', 'Vâng, cháu từ Việt Nam tới.', True, '是從…來的 = đến từ… (nhấn mạnh nơi xuất phát).'),
+          A('我很年輕。', 'Wǒ hěn niánqīng.', 'Cháu còn trẻ.', False, 'Ông hỏi quốc tịch, không hỏi tuổi.'),
+          A('外國很遠。', 'Wàiguó hěn yuǎn.', 'Nước ngoài xa lắm.', False, 'Câu không trả lời câu hỏi.')),
+        T(N('來台灣多久了？習慣嗎？', 'Lái Táiwān duōjiǔ le? Xíguàn ma?', 'Tới Đài Loan bao lâu rồi? Quen chưa?'),
+          A('來了三天，還在慢慢習慣。', 'Lái le sān tiān, hái zài mànmàn xíguàn.', 'Mới tới ba ngày, cháu vẫn đang quen dần.', True, 'V了 + thời gian = đã làm V được bao lâu.'),
+          A('我習慣三天。', 'Wǒ xíguàn sān tiān.', 'Cháu quen ba ngày.', False, 'Thời lượng đặt sai chỗ.'),
+          A('台灣很多久。', 'Táiwān hěn duōjiǔ.', 'Đài Loan rất bao lâu.', False, 'Câu sai ngữ pháp.')),
+        T(N('要多說中文，才會進步喔！', 'Yào duō shuō Zhōngwén, cái huì jìnbù o!', 'Phải nói tiếng Trung nhiều thì mới tiến bộ đó!'),
+          A('我知道，所以我每天都來跟大家聊天。', 'Wǒ zhīdào, suǒyǐ wǒ měitiān dōu lái gēn dàjiā liáotiān.', 'Cháu biết, nên ngày nào cháu cũng ra nói chuyện với mọi người.', True, '所以 = cho nên; 跟…聊天 = trò chuyện với…'),
+          A('我不要進步。', 'Wǒ búyào jìnbù.', 'Cháu không muốn tiến bộ.', False, 'Ngược ý.'),
+          A('中文說多。', 'Zhōngwén shuō duō.', 'Tiếng Trung nói nhiều.', False, 'Trật tự từ chưa đúng: 多說中文.'))]},
+}
 
-SCENES = [STORE]
+# ---------- nghề 店員: món khách gọi và giá ----------
+# lv = cấp ca nhỏ nhất dùng câu này; tap = đồ vật phải chạm; price = giá (元); heat = phải hỏi hâm nóng
+ORDERS = [
+    {'lv': 1, 'tap': 'kuangquanshui', 'price': 20, 'zh': '我要一瓶礦泉水。', 'py': 'Wǒ yào yì píng kuàngquánshuǐ.', 'vi': 'Cho tôi một chai nước khoáng.'},
+    {'lv': 1, 'tap': 'biandang', 'price': 89, 'heat': True, 'zh': '請給我一個便當。', 'py': 'Qǐng gěi wǒ yí ge biàndāng.', 'vi': 'Cho tôi một hộp cơm.'},
+    {'lv': 1, 'tap': 'kafeiji', 'price': 65, 'zh': '我要一杯大杯拿鐵。', 'py': 'Wǒ yào yì bēi dà bēi nátiě.', 'vi': 'Cho tôi một ly latte cỡ lớn.'},
+    {'lv': 1, 'tap': 'chayedan', 'price': 13, 'zh': '我要一顆茶葉蛋。', 'py': 'Wǒ yào yì kē cháyèdàn.', 'vi': 'Cho tôi một quả trứng trà.'},
+    {'lv': 1, 'tap': 'yusan', 'price': 199, 'zh': '我要買一把雨傘。', 'py': 'Wǒ yào mǎi yì bǎ yǔsǎn.', 'vi': 'Tôi muốn mua một cái ô.'},
+    {'lv': 1, 'tap': 'zazhi', 'price': 120, 'zh': '我要買這本雜誌。', 'py': 'Wǒ yào mǎi zhè běn zázhì.', 'vi': 'Tôi muốn mua cuốn tạp chí này.'},
+    {'lv': 2, 'tap': 'bingxiang', 'price': 25, 'zh': '有沒有冰的綠茶？', 'py': 'Yǒu méiyǒu bīng de lǜchá?', 'vi': 'Có trà xanh lạnh không?'},
+    {'lv': 2, 'tap': 'kafeiji', 'price': 55, 'zh': '我想喝熱咖啡，中杯就好。', 'py': 'Wǒ xiǎng hē rè kāfēi, zhōng bēi jiù hǎo.', 'vi': 'Tôi muốn uống cà phê nóng, cỡ vừa là được.'},
+    {'lv': 2, 'tap': 'yusan', 'price': 199, 'zh': '外面下雨了，你們有賣雨傘嗎？', 'py': 'Wàimiàn xià yǔ le, nǐmen yǒu mài yǔsǎn ma?', 'vi': 'Ngoài trời mưa rồi, ở đây có bán ô không?'},
+    {'lv': 2, 'tap': 'biandang', 'price': 79, 'heat': True, 'zh': '我要這個排骨便當。', 'py': 'Wǒ yào zhège páigǔ biàndāng.', 'vi': 'Tôi lấy hộp cơm sườn này.'},
+    {'lv': 3, 'tap': 'biandang', 'price': 85, 'heat': True, 'zh': '我肚子好餓，有沒有可以當午餐的？', 'py': 'Wǒ dùzi hǎo è, yǒu méiyǒu kěyǐ dāng wǔcān de?', 'vi': 'Tôi đói quá, có gì ăn trưa được không?'},
+    {'lv': 3, 'tap': 'chayedan', 'price': 26, 'zh': '我想吃兩顆熱熱的蛋。', 'py': 'Wǒ xiǎng chī liǎng kē rèrè de dàn.', 'vi': 'Tôi muốn ăn hai quả trứng nóng hổi.'},
+    {'lv': 3, 'tap': 'bingxiang', 'price': 30, 'zh': '好渴喔，我要一瓶冰冰的飲料。', 'py': 'Hǎo kě o, wǒ yào yì píng bīngbīng de yǐnliào.', 'vi': 'Khát quá, cho tôi một chai đồ uống thật lạnh.'},
+    {'lv': 3, 'tap': 'kuangquanshui', 'price': 20, 'zh': '我要一瓶水，不要有味道的。', 'py': 'Wǒ yào yì píng shuǐ, búyào yǒu wèidào de.', 'vi': 'Cho tôi một chai nước, loại không có vị.'},
+]
+
+# câu đúng luôn đứng đầu danh sách; khi chơi sẽ xáo thứ tự
+GREET = [N('歡迎光臨！', 'Huānyíng guānglín!', 'Xin chào quý khách!'), N('謝謝光臨！', 'Xièxie guānglín!', 'Cảm ơn quý khách đã ghé!'), N('不客氣！', 'Bú kèqì!', 'Không có gì!')]
+BYE = [N('謝謝光臨，歡迎再來！', 'Xièxie guānglín, huānyíng zài lái!', 'Cảm ơn quý khách, mời lần sau ghé lại!'), N('歡迎光臨！', 'Huānyíng guānglín!', 'Xin chào quý khách!'), N('對不起！', 'Duìbùqǐ!', 'Xin lỗi!')]
+HEAT = [N('便當要加熱嗎？', 'Biàndāng yào jiārè ma?', 'Cơm hộp có cần hâm nóng không?'), N('便當要洗嗎？', 'Biàndāng yào xǐ ma?', 'Cơm hộp có cần rửa không?'), N('便當好吃嗎？', 'Biàndāng hǎochī ma?', 'Cơm hộp có ngon không?')]
+BAG = [N('需要袋子嗎？', 'Xūyào dàizi ma?', 'Có cần túi không?'), N('袋子在哪裡？', 'Dàizi zài nǎlǐ?', 'Túi ở đâu?'), N('你是袋子嗎？', 'Nǐ shì dàizi ma?', 'Anh là cái túi à?')]
+BAG_ANS = [{'a': N('要，謝謝。', 'Yào, xièxie.', 'Có, cảm ơn.'), 'bag': True}, {'a': N('不用了，我自己有。', 'Búyòng le, wǒ zìjǐ yǒu.', 'Không cần, tôi có rồi.'), 'bag': False}]
+RECEIPT = [N('發票要存載具嗎？', 'Fāpiào yào cún zàijù ma?', 'Hóa đơn có lưu vào mã điện tử không?'), N('發票要加熱嗎？', 'Fāpiào yào jiārè ma?', 'Hóa đơn có cần hâm nóng không?'), N('發票很貴嗎？', 'Fāpiào hěn guì ma?', 'Hóa đơn có đắt không?')]
+
+SHIFT = {
+    'job': '店員', 'place': 'store',
+    'levels': [
+        {'lv': 1, 'n': 4, 'exp': 0, 'pay': 160, 'vi': 'Ca sáng: khách gọi thẳng tên món'},
+        {'lv': 2, 'n': 5, 'exp': 60, 'pay': 220, 'vi': 'Ca trưa: tự hỏi hâm cơm, hỏi túi, chào khách về'},
+        {'lv': 3, 'n': 6, 'exp': 150, 'pay': 300, 'vi': 'Ca tối: khách nói vòng vo, thối tiền, hỏi hóa đơn'},
+    ],
+    'orders': ORDERS, 'greet': GREET, 'bye': BYE, 'heat': HEAT, 'bag': BAG, 'bagAns': BAG_ANS, 'receipt': RECEIPT,
+}
+
+# ---------- mạch truyện: mỗi ngày vài việc gợi ý; ev = sự kiện hoàn thành ----------
+STORY = {
+    'intro': [
+        'Bạn là du học sinh vừa tới Đài Bắc, thuê một phòng nhỏ ở khu 大安區.',
+        'Mục tiêu: sống được bằng tiếng Trung, đi làm thêm, và cuối cùng thi đậu TOCFL Band B.',
+    ],
+    'days': [
+        {'day': 1, 'vi': 'Ngày đầu ở Đài Bắc', 'quests': [
+            {'ev': 'talk:roomie', 'vi': 'Chào 室友 (bạn cùng phòng) trong phòng'},
+            {'ev': 'tap:store/kuangquanshui', 'vi': 'Vào 便利商店, tìm 礦泉水'},
+            {'ev': 'talk:waiter', 'vi': 'Ăn tối ở 餐廳: gọi món với 服務生'},
+            {'ev': 'sleep', 'vi': 'Về phòng, chạm 床 để ngủ'}]},
+        {'day': 2, 'vi': 'Đi xin việc', 'quests': [
+            {'ev': 'talk:boss', 'vi': 'Gặp 店長 ở 便利商店 để xin việc'},
+            {'ev': 'shift:1', 'vi': 'Làm ca đầu tiên làm 店員'},
+            {'ev': 'sleep', 'vi': 'Về phòng ngủ'}]},
+        {'day': 3, 'vi': 'Làm quen khu phố', 'quests': [
+            {'ev': 'talk:grandpa', 'vi': 'Ra 公園 nói chuyện với 阿伯'},
+            {'ev': 'tap:mrt', 'vi': 'Ghé 捷運站 xem đã mở chưa'},
+            {'ev': 'shift:any', 'vi': 'Làm thêm một ca nữa'},
+            {'ev': 'sleep', 'vi': 'Về phòng ngủ'}]},
+    ],
+    'end': 'Bạn đã quen khu phố! Ga tàu điện và các nghề mới sẽ mở ở bản sau. Giờ bạn có thể tự do đi lại và làm ca để lên cấp 店員.',
+}
 
 def main():
-    out = []
-    for sc in SCENES:
-        for o in sc['objs']:
-            o['lv'] = TB.get(o['hz'], 0)
-            assert any(o['hz'] in l['zh'] for l in o['lines']), o['hz']
-        out.append(sc)
-    path = os.path.join(ROOT, 'games/data/canh.json')
+    allobjs = CITY + STORE + REST + APT
+    for o in allobjs:
+        o['lv'] = TB.get(o['hz'], 0)
+        for l in o['lines']:
+            assert l['who'] in WHO, l
+    ids = [o['id'] for o in allobjs]
+    assert len(ids) == len(set(ids)), 'trùng id'
+    for r in ORDERS:
+        assert r['tap'] in ids, r
+    out = {'note': 'Sinh bởi tools/build_canh.py. Câu do Claude soạn; hình 3D tự dựng trong canh/models.js.',
+           'who': WHO, 'places': PLACES, 'city': CITY, 'rooms': ROOMS, 'npcs': NPCS, 'shift': SHIFT, 'story': STORY}
+    os.makedirs(os.path.join(ROOT, 'canh/data'), exist_ok=True)
+    path = os.path.join(ROOT, 'canh/data/world.json')
     with open(path, 'w', encoding='utf-8') as f:
-        json.dump({'note': 'Sinh bởi tools/build_canh.py. Tranh tự vẽ; câu do Claude soạn.', 'scenes': out}, f, ensure_ascii=False, separators=(',', ':'))
-    print(path, os.path.getsize(path), 'bytes,', sum(len(s['objs']) for s in out), 'đồ vật')
+        json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+    print(path, os.path.getsize(path), 'bytes,', len(allobjs), 'đồ vật,', len(NPCS), 'người')
 
 if __name__ == '__main__':
     main()
