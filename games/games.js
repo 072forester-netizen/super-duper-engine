@@ -708,7 +708,7 @@
       const b = partMean(p), snd = hasS && q.s === i;
       return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b><span class="note"> → chỉ gợi âm</span>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}<span class="note"> → chỉ nghĩa</span>` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}</span></div>`;
     };
-    const st = steps(q);
+    const st = steps(q).filter((x) => x.path.length <= 1); // như cách chơi: không xé nhỏ hơn một lần
     const layers = st.length > 1 ? `<p class="note"><b>Các tầng:</b> ${st.map((x) => `${esc(x.node)} = ${esc(x.parts[0])} + ${esc(x.parts[1])}`).join(' · ')}</p>` : '';
     return `<div class="pt-exp">${q.parts.map(row).join('')}${layers}${q.n ? `<p class="note">${esc(q.n)}</p>` : ''}</div>`;
   }
@@ -772,7 +772,7 @@
       best: `<span class="pt-book"><span class="pt-bar"><i data-p="${Math.round(nk * 100 / DATA.bj.length)}"></i></span><span>Sổ chữ: đã thuộc <b>${nk}</b>/${DATA.bj.length}</span></span>`
         + (G.parts.bm && G.parts.bm[m] ? ` · Tốt nhất ${esc(PMODE[m])} <b>${G.parts.bm[m]}</b>/10` : '')
         + `<br><span class="pt-mine">${mineLine}</span>`,
-      note: 'Chữ của tôi: chữ trong từ bạn hay sai ở web học và trong bài Giáo trình mở gần nhất; ít chữ quá thì thêm chữ khác cho đủ. Cấp chữ theo danh sách từ TOCFL. Ghép chữ: chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; nét của bộ đó viết dần trên ô ly, đủ bộ thì cả chữ viết lại đúng thứ tự nét (thứ tự nét theo dữ liệu Make Me a Hanzi, chuẩn đại lục, vài chữ khác chuẩn Đài Loan). Chạm sai 2 lần thì xem đáp án. Cấu tạo: chữ nhiều tầng thì chọn một lượt mọi bộ nhỏ nhất (鐘 = 金 + 立 + 里). Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Tìm bộ gợi âm: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
+      note: 'Chữ của tôi: chữ trong từ bạn hay sai ở web học và trong bài Giáo trình mở gần nhất; ít chữ quá thì thêm chữ khác cho đủ. Cấp chữ theo danh sách từ TOCFL. Ghép chữ: chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; nét của bộ đó viết dần trên ô ly, đủ bộ thì cả chữ viết lại đúng thứ tự nét (thứ tự nét theo dữ liệu Make Me a Hanzi, chuẩn đại lục, vài chữ khác chuẩn Đài Loan). Chạm sai 2 lần thì xem đáp án. Cấu tạo: chữ nhiều tầng thì tách thêm một lần rồi chọn một lượt (嘴 = 口 + 此 + 角), không xé nhỏ hơn. Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Tìm bộ gợi âm: chạm bộ phận gợi âm đọc. Chữ sai vào Ôn tập và được hỏi lại sớm hơn.',
       go: () => playParts(m, String(G.parts.lv || 'all'), m === 'build' ? String(G.parts.cx || 'all') : 'all', !!G.parts.hard, mine.set.size ? (G.parts.src || 'all') : 'all')
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
@@ -819,9 +819,9 @@
 
     /* --- 拼 Ghép chữ: chạm đúng bộ phận → nét của bộ đó viết dần trên ô ly; đủ bộ → cả chữ viết lại đúng thứ tự nét --- */
     function showBuild(q) {
-      // chữ nhiều tầng: chọn một lượt mọi bộ nhỏ nhất (鐘 = 金 + 立 + 里), không tách từng tầng
+      // chữ nhiều tầng: tách thêm một lần rồi chọn một lượt (鐘 = 金 + 立 + 里, 嘴 = 口 + 此 + 角), không xé nhỏ hơn
       const leaves = [];
-      const walkL = (parts, path, d) => parts.forEach((x, j) => { const sb = DATA.bjSub[x]; if (sb && d < 4) walkL(sb.slice(0, 2), path.concat(j), d + 1); else leaves.push({ x, key: path.concat(j).join('.') }); });
+      const walkL = (parts, path, d) => parts.forEach((x, j) => { const sb = DATA.bjSub[x]; if (sb && d < 1) walkL(sb.slice(0, 2), path.concat(j), d + 1); else leaves.push({ x, key: path.concat(j).join('.') }); });
       walkL(q.parts, [], 0);
       const st = [{ node: q.hz, parts: leaves.map((l) => l.x), keys: leaves.map((l) => l.key), lay: q.lay, path: [] }];
       let k = 0, hinted = false, tries = 0, done = false, used = new Set();
