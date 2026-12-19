@@ -99,7 +99,11 @@ def build_tones():
         if not tones or len(tones) != len(hz):
             skip += 1
             continue
-        out.append([hz, py, "".join(map(str, tones)), lv, vi.get(str(seq), "")])
+        m = vi.get(str(seq), "")
+        if lv >= 5:  # nghĩa cấp 5–7 (phần lớn CVDICT) có thể dài: giữ 2 nghĩa đầu, ≤ 40 ký tự
+            m = "; ".join(m.split("; ")[:2])
+            m = m if len(m) <= 40 else m[:39].rsplit(" ", 1)[0] + "…"
+        out.append([hz, py, "".join(map(str, tones)), lv, m])
     return out, skip
 
 
@@ -211,6 +215,10 @@ if __name__ == "__main__":
     tones, s1 = build_tones()
     sents, s2 = build_sentences()
     o = ROOT / "games" / "data" / "games.json"
-    o.write_text(json.dumps({"note": "Tự sinh bởi tools/build_games.py — đừng sửa tay.", "tones": tones, "sentences": sents},
+    o.write_text(json.dumps({"note": "Tự sinh bởi tools/build_games.py — đừng sửa tay.", "tones": [t for t in tones if t[3] <= 4], "sentences": sents},
                             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"tones {len(tones)} (bỏ {s1}) · sentences {len(sents)} (bỏ {s2}) → {o} {o.stat().st_size} bytes")
+    # từ cấp 5–7 (C1–C2+, v5.4.0) để file riêng, trang chỉ tải khi người chơi chọn cấp cao
+    oc = ROOT / "games" / "data" / "words-c.json"
+    oc.write_text(json.dumps({"note": "Tự sinh bởi tools/build_games.py — từ TBCL cấp 5–7.", "tones": [t for t in tones if t[3] >= 5]},
+                             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"tones {len(tones)} (bỏ {s1}) · sentences {len(sents)} (bỏ {s2}) → {o} {o.stat().st_size} bytes · {oc.name} {oc.stat().st_size} bytes")

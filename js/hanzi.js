@@ -120,11 +120,12 @@
     });
     Object.entries(DATA.extra_words.words || {}).forEach(([id, w]) => addWord(w.hanzi, { pinyin: w.pinyin, meaning: w.meaning_vi, id }));
     Object.entries(custom || {}).forEach(([id, w]) => addWord(w.hanzi, { pinyin: w.pinyin, meaning: w.meaning_vi, id }));
+    const cvd = new Set(((DATA.tbcl_vi && DATA.tbcl_vi.cvdict) || []).map(String));
     (DATA.tbcl.words || []).forEach((r) => {
       const forms = String(r[1]).split(/[／\/]/).map((x) => x.trim().replace(/\d+$/, ''));
       const pys = String(r[2]).replace(/\s*\(變\)[^\/]*/g, '').split(/\s*\/\s*/);
       const vi = (DATA.tbcl_vi && DATA.tbcl_vi.meanings[r[0]]) || '';
-      forms.forEach((f, i) => addWord(f, { pinyin: pys[i] || pys[0], level: r[3], meaning: vi, mSrc: 'claude' }));
+      forms.forEach((f, i) => addWord(f, { pinyin: pys[i] || pys[0], level: r[3], meaning: vi, mSrc: cvd.has(String(r[0])) ? 'cvdict' : 'claude' }));
     });
     ((DATA.textbook && DATA.textbook.books) || []).forEach((b) => b.lessons.forEach((l) => l.words.forEach((w) => addWord(w.hz, { pinyin: w.py, meaning: w.vi, mSrc: 'claude' }))));
     DATA.listening.scripts.forEach((s) => {

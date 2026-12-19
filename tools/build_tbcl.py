@@ -12,7 +12,7 @@ from pathlib import Path
 import openpyxl
 
 ROOT = Path(__file__).resolve().parent.parent
-MAX_LEVEL = 4  # cấp 1–4 ≈ vốn từ cần cho TOCFL cấp 3 (進階, Band B)
+MAX_LEVEL = 7  # cả 7 cấp (người dùng 2026-12-19: "nạp đến cấp 7"); cấp 1–4 ≈ Band A–B, 5–7 = Band C
 
 wb = openpyxl.load_workbook(sys.argv[1], read_only=True)
 rows = list(wb.worksheets[0].iter_rows(values_only=True))[1:]
@@ -36,7 +36,7 @@ for r in rows:
 
 out = {
     "source": "TBCL華語文詞表2026修訂版（國家教育研究院，coct.naer.edu.tw）",
-    "note_vi": "Từ cấp 1–4 trong danh sách chính thức TBCL 2026. Cấp 1–4 tương đương khoảng vốn từ cần cho TOCFL cấp 3 (Band B). Dấu * là từ thường dùng trong khẩu ngữ / bối cảnh cụ thể.",
+    "note_vi": "Toàn bộ 7 cấp của danh sách chính thức TBCL 2026. Cấp TBCL ↔ TOCFL: 1 A1, 2 A2, 3 B1, 4 B2, 5 C1, 6 C2, 7 trên C2. Dấu * là từ thường dùng trong khẩu ngữ / bối cảnh cụ thể.",
     "fields": ["seq", "hanzi", "pinyin", "level", "star"],
     "words": words,
 }
