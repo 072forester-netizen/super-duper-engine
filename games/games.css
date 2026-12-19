@@ -499,7 +499,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-kind { margin-left: 8px; }
 .nm-v { font-size: var(--fs-1); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--g-ink); letter-spacing: .02em; }
 .nm-opts .ls-opt { min-height: 72px; }
-/* 反 Trái nghĩa / gần nghĩa */
+/* 反 Trái nghĩa / đồng nghĩa */
 .op-q .pt-step { margin: 0 0 8px; }
 .op-pair { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 8px 0 4px; font-size: var(--zh-m); font-weight: 700; }
 .op-sym { color: var(--g-gold); font-size: var(--fs-1); }

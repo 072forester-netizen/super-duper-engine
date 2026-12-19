@@ -344,7 +344,7 @@
         ${card('#/fill', '填', 'Điền ngữ pháp', 'Chọn nhanh từ đúng cho chỗ trống: 了, 把, 才, 就, 雖然…', G.fill.best[G.fill.lv] ? 'Kỷ lục ' + G.fill.best[G.fill.lv] : '', 2)}
         ${card('#/chain', '接', 'Nối chữ', 'Chữ cuối từ trước là chữ đầu từ sau: 學生 → 生日 → 日本', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
         ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Nghe giá tiền, giờ, ngày tháng, số điện thoại, chọn đúng số', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
-        ${card('#/opp', '反', 'Trái nghĩa, gần nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc gần nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
+        ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
       </div>
       <div class="gm-stats">
@@ -856,23 +856,23 @@
   }
 
   /* =====================================================================
-     反 Trái nghĩa / gần nghĩa (v4.9.0)
-     Cho một từ, chọn từ trái nghĩa (大 → 小) hoặc gần nghĩa (高興 → 快樂). Mỗi lượt 12 câu.
-     Ở chế độ Trái nghĩa có cài từ gần nghĩa làm bẫy, và ngược lại.
+     反 Trái nghĩa / đồng nghĩa (v4.9.0)
+     Cho một từ, chọn từ trái nghĩa (大 → 小) hoặc đồng nghĩa (高興 → 快樂). Mỗi lượt 12 câu.
+     Ở chế độ Trái nghĩa có cài từ đồng nghĩa làm bẫy, và ngược lại.
      ===================================================================== */
-  const OPP_KIND = { t: 'Trái nghĩa', g: 'Gần nghĩa', mix: 'Trộn' };
+  const OPP_KIND = { t: 'Trái nghĩa', g: 'Đồng nghĩa', mix: 'Trộn' };
   function viewOpp() {
     G.opp = G.opp || { lv: 2, kind: 't', best: {} };
     const key = () => (G.opp.kind || 't') + (G.opp.lv || 2), b = G.opp.best[key()];
     startScreen({
-      zh: '反', c: 1, title: 'Trái nghĩa, gần nghĩa', desc: 'Cho một từ, chọn nhanh từ trái nghĩa (大 → 小) hoặc gần nghĩa (高興 → 快樂). Mỗi lượt 12 câu.',
+      zh: '反', c: 1, title: 'Trái nghĩa, đồng nghĩa', desc: 'Cho một từ, chọn nhanh từ trái nghĩa (大 → 小) hoặc đồng nghĩa (高興 → 快樂). Mỗi lượt 12 câu.',
       opts: [
         { id: 'kind', label: 'Tìm từ', items: Object.entries(OPP_KIND), cur: G.opp.kind || 't', set: (v) => { G.opp.kind = v; } },
         { id: 'lv', label: 'Cấp từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.opp.lv || 2, set: (v) => { G.opp.lv = +v; } }
       ],
       time: () => `Mỗi câu <b>${TIME.opp(G.opp.lv || 2, G.opp.kind || 't')} giây</b>`,
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
-      note: `${DATA.drill.fan.pairs.filter((p) => p.k === 't').length} cặp trái nghĩa, ${DATA.drill.fan.pairs.filter((p) => p.k === 'g').length} cặp gần nghĩa theo danh sách từ TOCFL. Cấp cao có cả từ cấp thấp hơn. Ở chế độ Trái nghĩa có cài từ gần nghĩa làm bẫy, và ngược lại. Từ sai vào Ôn tập. Máy tính: phím 1–4.`,
+      note: `${DATA.drill.fan.pairs.filter((p) => p.k === 't').length} cặp trái nghĩa, ${DATA.drill.fan.pairs.filter((p) => p.k === 'g').length} cặp đồng nghĩa theo danh sách từ TOCFL. Cấp cao có cả từ cấp thấp hơn. Ở chế độ Trái nghĩa có cài từ đồng nghĩa làm bẫy, và ngược lại. Từ sai vào Ôn tập. Máy tính: phím 1–4.`,
       go: () => playOpp(G.opp.kind || 't', G.opp.lv || 2)
     });
   }
@@ -901,7 +901,7 @@
         ${arena('opp', `${timeBar('op-clock')}
           <div class="op-q"><span class="pt-step">${esc(OPP_KIND[q.k])}</span><div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
           <div class="py-line">${esc(W0.py)}</div><div class="note">${esc(W0.vi)}</div></div>
-          <p class="note ch-ask">${q.k === 't' ? 'Từ nào <b>trái nghĩa</b>?' : 'Từ nào <b>gần nghĩa</b>?'}</p>
+          <p class="note ch-ask">${q.k === 't' ? 'Từ nào <b>trái nghĩa</b>?' : 'Từ nào <b>đồng nghĩa</b>?'}</p>
           <div id="op-out"></div>
           <div class="ls-opts" id="op-opts">${opts.map((o, i) => `<button class="ls-opt op-o" data-i="${i}"><span class="zh no-tone">${esc(o)}</span><span class="ls-py py-line">${esc(Wd[o].py)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="op-acts"></div>
@@ -917,8 +917,8 @@
         if (i >= 0 && !good) $(`.op-o[data-i="${i}"]`).classList.add('wrong');
         sfx(good ? 'ok' : 'bad');
         if (good) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; }
-        else { streak = 0; wrong.push([q, a, o]); miss({ k: 'v', hz: a, py: Wd[a].py, vi: Wd[a].vi, issue: (q.k === 't' ? 'Trái nghĩa của ' : 'Gần nghĩa với ') + q.w }); }
-        const trap = o && other.includes(o) ? ` ${esc(o)} là từ ${q.k === 't' ? 'gần nghĩa' : 'trái nghĩa'}, không phải ${q.k === 't' ? 'trái nghĩa' : 'gần nghĩa'}.` : '';
+        else { streak = 0; wrong.push([q, a, o]); miss({ k: 'v', hz: a, py: Wd[a].py, vi: Wd[a].vi, issue: (q.k === 't' ? 'Trái nghĩa của ' : 'Đồng nghĩa với ') + q.w }); }
+        const trap = o && other.includes(o) ? ` ${esc(o)} là từ ${q.k === 't' ? 'đồng nghĩa' : 'trái nghĩa'}, không phải ${q.k === 't' ? 'trái nghĩa' : 'đồng nghĩa'}.` : '';
         $('#op-out').innerHTML = `<div class="card or-out ${good ? 'ok' : 'bad'}"><b>${good ? 'Đúng rồi!' : o ? 'Chưa đúng.' : 'Hết giờ.'}</b>${trap}
           <div class="op-pair"><span class="zh no-tone">${esc(q.w)}</span><span class="op-sym">${q.k === 't' ? '↔' : '≈'}</span><span class="zh no-tone">${esc(a)}</span></div>
           <p class="note">${esc(q.w)}: ${esc(W0.vi)} · ${esc(a)}: ${esc(Wd[a].vi)}</p></div>`;

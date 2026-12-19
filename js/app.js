@@ -994,7 +994,7 @@
         <a class="card plain qk" href="#/review?n=5"><span class="qk-zh no-tone">二</span><span><b>Chỉ 2 phút</b><br><span class="note">Ôn 5 thẻ, xong là nghỉ</span></span></a>
         <a class="card plain qk" href="#/speed"><span class="qk-zh no-tone">速</span><span><b>60 giây tốc độ</b><br><span class="note">${S.speed && S.speed.best ? 'Kỷ lục ' + S.speed.best + ' từ' : 'Đoán nghĩa thật nhanh'}</span></span></a>
       </div>
-      ${FAMILY ? '' : `<a class="card row plain" href="games/"><span class="qk-zh no-tone">遊</span><span class="grow"><b>Chơi tiếng Trung</b><br><span class="note">12 trò: thanh điệu, xếp câu, lật cặp, nghe chọn chữ, lượng từ, điền ngữ pháp, nối chữ, nghe số, trái nghĩa, ghép bộ thủ, học bộ thủ, một ngày ở Đài Bắc</span></span><span class="go">${ic('next')}</span></a>`}
+      ${FAMILY ? '' : `<a class="card row plain" href="games/"><span class="qk-zh no-tone">遊</span><span class="grow"><b>Chơi tiếng Trung</b><br><span class="note">12 trò: thanh điệu, xếp câu, lật cặp, nghe chọn chữ, lượng từ, điền ngữ pháp, nối chữ, nghe số, trái nghĩa đồng nghĩa, ghép bộ thủ, học bộ thủ, một ngày ở Đài Bắc</span></span><span class="go">${ic('next')}</span></a>`}
       <div class="card row space">
         <span class="grow"><b>${rec.lite ? 'Đang ở chế độ 5 phút' : 'Hôm nay mệt hay bận?'}</b><br><span class="note">${rec.lite ? 'Chỉ 3 việc nhỏ. Làm xong vẫn tính là học.' : 'Chế độ 5 phút: ôn ' + LITE_REVIEW + ' thẻ, học ' + LITE_WORDS + ' từ, làm 1 câu.'}</span></span>
         <button class="btn small ${rec.lite ? '' : 'primary'}" id="b-lite">${rec.lite ? 'Học đủ 2 giờ' : 'Bật 5 phút'}</button>

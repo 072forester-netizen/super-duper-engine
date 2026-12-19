@@ -2,7 +2,7 @@
 """Sinh games/data/drill.json cho hai trò:
   量 Lượng từ  — danh từ rơi xuống, chạm đúng lượng từ.
   填 Điền ngữ pháp — câu có chỗ trống, chọn từ đúng.
-  反 Trái nghĩa / gần nghĩa — cho một từ, chọn từ trái nghĩa hoặc gần nghĩa (v4.9.0).
+  反 Trái nghĩa / đồng nghĩa — cho một từ, chọn từ trái nghĩa hoặc đồng nghĩa (v4.9.0).
 
     python3 -I tools/build_drill.py
 
@@ -170,7 +170,7 @@ FILL = [
 ]
 
 
-# --- 反: cặp trái nghĩa / gần nghĩa (Claude soạn; mỗi từ chỉ có MỘT đáp án trong cặp của nó) ---
+# --- 反: cặp trái nghĩa / đồng nghĩa (Claude soạn; mỗi từ chỉ có MỘT đáp án trong cặp của nó) ---
 FAN = """大 小|多 少|高 矮|長 短|胖 瘦|快 慢|早 晚|新 舊|好 壞|對 錯|冷 熱|遠 近|貴 便宜|難 容易|忙 閒|
 前 後|左 右|上 下|進 出|來 去|開 關|買 賣|哭 笑|男 女|輕 重|深 淺|乾淨 髒|安靜 熱鬧|高興 難過|真 假|
 黑 白|寬 窄|厚 薄|硬 軟|甜 苦|成功 失敗|開始 結束|喜歡 討厭|記得 忘記|贏 輸|增加 減少|簡單 複雜|
@@ -296,4 +296,4 @@ dst = ROOT / 'games/data/drill.json'
 dst.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'drill.json {dst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'
       f' · {len(fill)} câu điền ({nc} câu liên từ)'
-      f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp gần nghĩa (thiếu: {" ".join(fmiss) or "-"})')
+      f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp đồng nghĩa (thiếu: {" ".join(fmiss) or "-"})')
