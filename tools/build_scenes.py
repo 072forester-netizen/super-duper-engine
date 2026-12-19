@@ -92,47 +92,85 @@ def skyline():
     win = ''.join(f'<rect x="{x}" y="{y}" width="3" height="4" fill="#f5c24c" fill-opacity=".45"/>' for x, y in [(8, 90), (20, 102), (44, 70), (70, 100), (104, 60), (110, 80), (240, 80), (250, 96), (270, 104), (308, 70), (316, 90), (340, 92), (352, 110), (380, 110)])
     return wrap(400, 140, b + win, 'preserveAspectRatio="xMidYMax meet"')
 
-# 10 · 接 một sợi dây uốn chữ S xâu các hạt (mỗi hạt = một từ được nối), đuôi nhạt dần — v4.9.0 vẽ lại
-def links():
-    pts = []
-    for k in range(0, 101):
-        t = k / 100
-        x = 20 + t * 360
-        y = 70 + math.sin(t * math.pi * 2.2 - .6) * 34
-        pts.append((x, y))
-    d = 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)
-    body = f'<path d="{d}" fill="none" stroke="#f5c24c" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"/>'
-    for n, k in enumerate(range(6, 100, 12)):
-        x, y = pts[k]
-        op = .16 + .04 * (n % 3)
-        body += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{9 if n % 2 else 7}" fill="#f5c24c" fill-opacity="{op:.2f}"/>'
-        body += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{14 if n % 2 else 11}" fill="none" stroke="#f5c24c" stroke-opacity=".08"/>'
-    return wrap(400, 140, body, 'preserveAspectRatio="xMidYMid meet"')
+# --- v4.9.0 (vẽ lại lần 2, người dùng: "chưa ấn tượng, chưa thẩm mĩ"): cảnh minh họa có chiều sâu, cả khung 400×800, cover ---
+def S(body, defs=''):
+    return wrap(400, 800, f'<defs>{defs}</defs>{body}', 'preserveAspectRatio="xMidYMid slice"')
 
-# 11 · 數 một bàn tính (算盤) gọn ở phía trên, hạt xếp như đang tính — v4.9.0 vẽ lại
+def lantern(x, y, r, op=1):
+    return (f'<g opacity="{op}"><line x1="{x}" y1="0" x2="{x}" y2="{y - r}" stroke="#f5c24c" stroke-opacity=".5" stroke-width="1.5"/>'
+            f'<circle cx="{x}" cy="{y}" r="{r * 2.6}" fill="url(#lg)"/>'
+            f'<rect x="{x - r * .45}" y="{y - r * 1.05}" width="{r * .9}" height="{r * .25}" rx="2" fill="#f5c24c"/>'
+            f'<ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r * .82}" fill="url(#lr)"/>'
+            f'<path d="M{x - r * .55} {y - r * .7}Q{x - r * .2} {y} {x - r * .55} {y + r * .7}M{x + r * .55} {y - r * .7}Q{x + r * .2} {y} {x + r * .55} {y + r * .7}" fill="none" stroke="#7a1410" stroke-opacity=".5" stroke-width="1.5"/>'
+            f'<rect x="{x - r * .45}" y="{y + r * .8}" width="{r * .9}" height="{r * .25}" rx="2" fill="#f5c24c"/>'
+            f'<line x1="{x}" y1="{y + r * 1.05}" x2="{x}" y2="{y + r * 1.9}" stroke="#f5c24c" stroke-width="2.5" stroke-linecap="round"/></g>')
+
+# 10 · 接 Nối chữ: rồng vàng múa (舞龍) uốn lượn đuổi viên ngọc, đèn lồng treo trên cao
+def links():
+    defs = ('<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0d22"/><stop offset=".55" stop-color="#22091f"/><stop offset="1" stop-color="#14071a"/></linearGradient>'
+            '<radialGradient id="lg"><stop offset="0" stop-color="#ff9a5a" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a5a" stop-opacity="0"/></radialGradient>'
+            '<radialGradient id="lr" cx=".4" cy=".35"><stop offset="0" stop-color="#ff8a6a"/><stop offset=".6" stop-color="#d8322a"/><stop offset="1" stop-color="#8e1712"/></radialGradient>'
+            '<linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe49a"/><stop offset=".5" stop-color="#f5b83c"/><stop offset="1" stop-color="#d9772a"/></linearGradient>'
+            '<radialGradient id="pearl" cx=".4" cy=".35"><stop offset="0" stop-color="#fffbe8"/><stop offset=".5" stop-color="#ffd76e"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient>')
+    d = 'M-40 440 C 40 340, 120 340, 170 420 S 290 520, 340 420 S 420 280, 460 340'
+    body = '<rect width="400" height="800" fill="url(#sky)"/>'
+    body += ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffe7b0" fill-opacity="{o}"/>' for x, y, r, o in [(40, 260, 1.2, .5), (90, 330, 1, .4), (300, 280, 1.4, .5), (360, 340, 1, .35), (220, 230, 1, .4), (150, 620, 1.2, .3), (330, 650, 1, .3)])
+    body += lantern(70, 70, 20) + lantern(200, 110, 24) + lantern(330, 64, 18) + lantern(130, 40, 12, .7) + lantern(270, 36, 13, .7)
+    body += '<g opacity=".62">'
+    body += f'<path d="{d}" fill="none" stroke="#7a2a10" stroke-width="44" stroke-linecap="round" opacity=".5" transform="translate(0 8)"/>'
+    body += f'<path d="{d}" fill="none" stroke="url(#body)" stroke-width="38" stroke-linecap="round"/>'
+    body += f'<path d="{d}" fill="none" stroke="#b5521c" stroke-width="30" stroke-dasharray="3 13" stroke-linecap="round" opacity=".55"/>'
+    body += f'<path d="{d}" fill="none" stroke="#fff1c2" stroke-width="5" stroke-dasharray="1 15" stroke-linecap="round" opacity=".8" transform="translate(0 -11)"/>'
+    body += f'<path d="{d}" fill="none" stroke="#d8322a" stroke-width="7" stroke-dasharray="10 8" opacity=".85" transform="translate(0 -21)"/>'
+    body += '</g>'
+    body += '<circle cx="360" cy="290" r="46" fill="url(#pearl)" opacity=".75"/><circle cx="360" cy="290" r="13" fill="#fff6d6" opacity=".85"/>'
+    body += '<rect y="560" width="400" height="240" fill="#14071a" fill-opacity=".55"/>'
+    return S(body, defs)
+
+# 11 · 數 Nghe số: bàn tính gỗ nổi khối, hạt sơn đỏ và vàng, dưới ánh đèn bàn
 def abacus():
-    c = '#9fe3d1'
-    body = f'<rect x="12" y="10" width="376" height="120" rx="10" fill="none" stroke="{c}" stroke-opacity=".20" stroke-width="3"/>'
-    body += f'<line x1="12" y1="46" x2="388" y2="46" stroke="{c}" stroke-opacity=".20" stroke-width="3"/>'
+    defs = ('<radialGradient id="spot" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#1f5a55"/><stop offset=".6" stop-color="#0f2b2e"/><stop offset="1" stop-color="#081519"/></radialGradient>'
+            '<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58a4a"/><stop offset=".5" stop-color="#8a5228"/><stop offset="1" stop-color="#5a3216"/></linearGradient>'
+            '<linearGradient id="rod" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b6250"/><stop offset=".5" stop-color="#e9dcb8"/><stop offset="1" stop-color="#6b6250"/></linearGradient>'
+            '<radialGradient id="bR" cx=".4" cy=".3"><stop offset="0" stop-color="#ff8a74"/><stop offset=".55" stop-color="#c8281f"/><stop offset="1" stop-color="#6e0f0b"/></radialGradient>'
+            '<radialGradient id="bG" cx=".4" cy=".3"><stop offset="0" stop-color="#fff0b8"/><stop offset=".55" stop-color="#e0a83a"/><stop offset="1" stop-color="#7a5212"/></radialGradient>')
+    body = '<rect width="400" height="800" fill="url(#spot)"/>'
+    body += '<g opacity=".5" transform="translate(200 440) rotate(-8) scale(.88) translate(-180 -110)">'
+    body += '<rect x="6" y="14" width="360" height="220" rx="14" fill="#000" opacity=".35"/>'
+    body += '<rect x="0" y="0" width="360" height="220" rx="14" fill="url(#wood)"/><rect x="16" y="16" width="328" height="188" rx="6" fill="#1b0f08" opacity=".85"/>'
     ups = [1, 0, 0, 1, 0, 1, 0, 0, 1]
     lows = [3, 1, 4, 0, 2, 2, 1, 3, 0]
     for r in range(9):
-        x = 36 + r * 41
-        body += f'<line x1="{x}" y1="12" x2="{x}" y2="128" stroke="{c}" stroke-opacity=".12" stroke-width="2"/>'
-        y = 38 if ups[r] else 22
-        body += f'<rect x="{x - 14}" y="{y - 6}" width="28" height="12" rx="6" fill="{c}" fill-opacity=".16"/>'
+        x = 36 + r * 36
+        body += f'<rect x="{x - 2.5}" y="16" width="5" height="188" fill="url(#rod)"/>'
+        y = 70 if ups[r] else 34
+        bead = 'bG' if r in (2, 6) else 'bR'
+        body += f'<ellipse cx="{x}" cy="{y}" rx="16" ry="11" fill="url(#{bead})"/><ellipse cx="{x - 4}" cy="{y - 4}" rx="5" ry="2.5" fill="#fff" opacity=".45"/>'
         for k in range(4):
-            yy = 58 + k * 13 if k < lows[r] else 72 + k * 13
-            body += f'<rect x="{x - 14}" y="{yy - 6}" width="28" height="12" rx="6" fill="{c}" fill-opacity=".13"/>'
-    return wrap(400, 140, body, 'preserveAspectRatio="xMidYMid meet"')
+            yy = 108 + k * 23 if k < lows[r] else 126 + k * 23
+            yy = min(yy, 192)
+            body += f'<ellipse cx="{x}" cy="{yy}" rx="16" ry="11" fill="url(#{bead})"/><ellipse cx="{x - 4}" cy="{yy - 4}" rx="5" ry="2.5" fill="#fff" opacity=".45"/>'
+    body += '<rect x="0" y="84" width="360" height="12" fill="url(#wood)"/><rect x="0" y="84" width="360" height="3" fill="#f3c88a" opacity=".5"/>'
+    body += '</g>'
+    body += ''.join(f'<text x="{x}" y="{y}" font-family="serif" font-size="{sz}" fill="#9fe3d1" fill-opacity="{o}" text-anchor="middle">{t}</text>' for x, y, sz, t, o in [(60, 210, 44, '三', .10), (340, 250, 52, '八', .09), (90, 700, 40, '五', .08), (320, 720, 48, '九', .08), (210, 170, 36, '零', .07)])
+    return S(body, defs)
 
-# 12 · 反 vòng thái cực mảnh, nửa ấm nửa lạnh — v4.9.0 vẽ lại (không còn nền cắt chéo)
+# 12 · 反 Trái nghĩa: nửa trái là ngày (mặt trời, mây), nửa phải là đêm (trăng khuyết, sao), núi chung một dải
 def yinyang():
-    body = ('<circle cx="100" cy="100" r="92" fill="none" stroke="#f5c24c" stroke-opacity=".18" stroke-width="1.5"/>'
-            '<path d="M100 8a46 46 0 0 1 0 92a46 46 0 0 0 0 92a92 92 0 0 1 0 -184z" fill="#ffd58a" fill-opacity=".07"/>'
-            '<path d="M100 8a46 46 0 0 1 0 92a46 46 0 0 0 0 92" fill="none" stroke="#f5c24c" stroke-opacity=".18" stroke-width="1.5"/>'
-            '<circle cx="100" cy="54" r="8" fill="#9fc8ff" fill-opacity=".16"/><circle cx="100" cy="146" r="8" fill="#ffd58a" fill-opacity=".16"/>')
-    return wrap(200, 200, body)
+    defs = ('<linearGradient id="dn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4a2c"/><stop offset=".38" stop-color="#5a3a3a"/><stop offset=".62" stop-color="#1e2350"/><stop offset="1" stop-color="#0d1236"/></linearGradient>'
+            '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0b0820" stop-opacity=".9"/></linearGradient>'
+            '<radialGradient id="sun"><stop offset="0" stop-color="#fff0b0"/><stop offset=".35" stop-color="#ffc25a"/><stop offset="1" stop-color="#ff8a3a" stop-opacity="0"/></radialGradient>'
+            '<radialGradient id="moonG"><stop offset="0" stop-color="#cfe3ff" stop-opacity=".5"/><stop offset="1" stop-color="#cfe3ff" stop-opacity="0"/></radialGradient>'
+            '<linearGradient id="mt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2a22"/><stop offset=".5" stop-color="#241c33"/><stop offset="1" stop-color="#0c1030"/></linearGradient>')
+    body = '<rect width="400" height="800" fill="url(#dn)"/>'
+    body += '<circle cx="80" cy="150" r="110" fill="url(#sun)" opacity=".8"/><circle cx="80" cy="150" r="26" fill="#ffe7a0" opacity=".9"/>'
+    body += '<g fill="#ffe7c8" opacity=".22"><ellipse cx="60" cy="260" rx="48" ry="14"/><ellipse cx="96" cy="250" rx="30" ry="14"/><ellipse cx="150" cy="320" rx="40" ry="11"/></g>'
+    body += '<circle cx="320" cy="140" r="80" fill="url(#moonG)"/><path d="M332 108a34 34 0 1 0 0 64a27 27 0 1 1 0 -64z" fill="#e8f1ff" opacity=".9"/>'
+    body += ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" fill-opacity="{o}"/>' for x, y, r, o in [(250, 70, 1.4, .8), (370, 230, 1.2, .7), (290, 260, 1, .6), (230, 190, 1.1, .5), (380, 60, 1.6, .8), (260, 330, 1, .5), (350, 360, 1.3, .6)])
+    body += '<path d="M0 560 L60 500 L110 540 L170 470 L230 530 L290 480 L340 520 L400 470 L400 800 L0 800z" fill="url(#mt)" opacity=".9"/>'
+    body += '<path d="M0 620 L80 580 L150 610 L230 570 L310 610 L400 580 L400 800 L0 800z" fill="#0b0820" opacity=".6"/>'
+    body += '<rect width="400" height="800" fill="url(#fade)"/>'
+    return S(body, defs)
 
 css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File SINH TỰ ĐỘNG bởi tools/build_scenes.py: sửa ở đó rồi chạy lại.
    Đây là hình vẽ trang trí, không phải màu khối: nằm ngoài luật màu --k-* của games.css (DESIGN.md §9). */
@@ -148,9 +186,9 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-parts::before { background: repeating-linear-gradient(95deg, rgba(122, 78, 40, .10) 0 3px, rgba(60, 34, 20, .10) 3px 11px), linear-gradient(180deg, #2a1a14, #160f14); }
 .gm-arena.sc-measure::before { background: %(shelves)s top left / 240px 160px repeat, linear-gradient(180deg, #2a1d12, #1a1210 60%%, #140d14); }
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
-.gm-arena.sc-chain::before { background: %(links)s center 6%% / 100%% auto no-repeat, radial-gradient(90%% 60%% at 50%% 0%%, rgba(232, 71, 60, .22), transparent 70%%), linear-gradient(180deg, #2a0f24, #1b0c22 60%%, #120a1e); }
-.gm-arena.sc-nums::before { background: %(abacus)s center 56%% / 92%% auto no-repeat, radial-gradient(80%% 50%% at 50%% 55%%, rgba(95, 220, 180, .12), transparent 70%%), linear-gradient(180deg, #0e2a2e, #0b1d26 55%%, #0a1420); }
-.gm-arena.sc-opp::before { background: %(yinyang)s center 14%% / 200px 200px no-repeat, radial-gradient(70%% 55%% at 15%% 10%%, rgba(255, 178, 77, .16), transparent 70%%), radial-gradient(70%% 55%% at 85%% 90%%, rgba(111, 182, 255, .16), transparent 70%%), linear-gradient(180deg, #1d1638, #151030); }
+.gm-arena.sc-chain::before { background: %(links)s center / cover no-repeat, #14071a; }
+.gm-arena.sc-nums::before { background: %(abacus)s center / cover no-repeat, #081519; }
+.gm-arena.sc-opp::before { background: %(yinyang)s center / cover no-repeat, #0b0820; }
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: absolute; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }
