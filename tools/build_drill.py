@@ -2,6 +2,7 @@
 """Sinh games/data/drill.json cho hai trò:
   量 Lượng từ  — danh từ rơi xuống, chạm đúng lượng từ.
   填 Điền ngữ pháp — câu có chỗ trống, chọn từ đúng.
+  反 Trái nghĩa / đồng nghĩa — cho một từ, chọn từ trái nghĩa hoặc đồng nghĩa (v4.9.0).
 
     python3 -I tools/build_drill.py
 
@@ -168,6 +169,37 @@ FILL = [
     ('B2', 'g117', '跟去年＿，今年的遊客多了很多。', '相比', '一樣 一起 比較', 'So với năm ngoái, năm nay khách du lịch nhiều hơn hẳn.'),
 ]
 
+
+# --- 反: cặp trái nghĩa / đồng nghĩa (Claude soạn; mỗi từ chỉ có MỘT đáp án trong cặp của nó) ---
+FAN = """大 小|多 少|高 矮|長 短|胖 瘦|快 慢|早 晚|新 舊|好 壞|對 錯|冷 熱|遠 近|貴 便宜|難 容易|忙 閒|
+前 後|左 右|上 下|進 出|來 去|開 關|買 賣|哭 笑|男 女|輕 重|深 淺|乾淨 髒|安靜 熱鬧|高興 難過|真 假|
+黑 白|寬 窄|厚 薄|硬 軟|甜 苦|成功 失敗|開始 結束|喜歡 討厭|記得 忘記|贏 輸|增加 減少|簡單 複雜|
+安全 危險|舒服 難受|方便 麻煩|聰明 笨|認真 馬虎|樂觀 悲觀|進步 退步|優點 缺點|好處 壞處|借 還|
+問 答|推 拉|站 坐|飽 餓|窮 有錢|美 醜|南 北|東 西|夏天 冬天|春天 秋天|起床 睡覺|上班 下班|
+上課 下課|白天 晚上|內 外|同意 反對|準時 遲到|熟悉 陌生|普通 特別|正確 錯誤|開心 傷心|老 年輕|
+入口 出口|出發 到達|接受 拒絕|勇敢 膽小|主動 被動|乾 濕|熱情 冷淡|整齊 亂|生 死|
+早上 晚上|以前 以後|最好 最差|大人 小孩|老師 學生|客人 主人|天堂 地獄|勝利 失敗|健康 生病"""
+JIN = """高興 快樂|漂亮 美麗|幫忙 幫助|知道 曉得|馬上 立刻|突然 忽然|常常 經常|一起 一塊兒|非常 十分|
+辦法 方法|原因 理由|準備 預備|覺得 認為|生氣 憤怒|簡單 容易|旅行 旅遊|舒服 舒適|爸爸 父親|
+媽媽 母親|醫生 大夫|每天 天天|剛才 剛剛|也許 可能|必須 一定|希望 盼望|改變 變化|有名 著名|
+優秀 出色|溫暖 暖和|寂寞 孤單|偶爾 有時候|終於 最後|本來 原來|仍然 還是|竟然 居然|互相 彼此|
+參加 加入|選擇 挑選|解釋 說明|討論 商量|害怕 怕|朋友 友人|房間 屋子|衣服 服裝|告訴 通知|
+看見 看到|開始 起初|特別 尤其|立刻 趕快|大概 差不多|美 好看|錢 金錢|拿手 擅長|快 迅速|
+發生 出現|保護 愛護|故鄉 老家|東西 物品|樣子 外表|詳細 仔細|安靜 寧靜|國家 祖國"""
+FAN_EXTRA = {'曉得': ('xiǎode', 'biết', 3), '一塊兒': ('yíkuàir', 'cùng nhau', 2), '預備': ('yùbèi', 'chuẩn bị', 4),
+             '友人': ('yǒurén', 'bạn bè (văn viết)', 4), '起初': ('qǐchū', 'ban đầu', 4), '物品': ('wùpǐn', 'đồ vật', 4),
+             '天堂': ('tiāntáng', 'thiên đường', 4), '地獄': ('dìyù', 'địa ngục', 4), '最差': ('zuìchà', 'tệ nhất', 3),
+             '膽小': ('dǎnxiǎo', 'nhát gan', 3), '馬虎': ('mǎhu', 'cẩu thả', 3), '難受': ('nánshòu', 'khó chịu', 3),
+             '寧靜': ('níngjìng', 'yên tĩnh, thanh bình', 4), '金錢': ('jīnqián', 'tiền bạc', 4), '擅長': ('shàncháng', 'giỏi về', 4),
+             '憤怒': ('fènnù', 'phẫn nộ', 4), '盼望': ('pànwàng', 'mong mỏi', 4), '著名': ('zhùmíng', 'nổi tiếng', 3),
+             '閒': ('xián', 'rảnh rỗi', 2), '窄': ('zhǎi', 'hẹp', 3), '薄': ('báo', 'mỏng', 3), '悲觀': ('bēiguān', 'bi quan', 4),
+             '陌生': ('mòshēng', 'lạ lẫm', 4), '被動': ('bèidòng', 'bị động', 4), '濕': ('shī', 'ướt', 3), '冷淡': ('lěngdàn', 'lạnh nhạt', 4),
+             '整齊': ('zhěngqí', 'ngăn nắp', 3), '舒適': ('shūshì', 'dễ chịu, tiện nghi', 4), '大夫': ('dàifu', 'bác sĩ', 3),
+             '每天': ('měitiān', 'mỗi ngày', 1), '天天': ('tiāntiān', 'ngày ngày', 2), '優秀': ('yōuxiù', 'xuất sắc', 3),
+             '出色': ('chūsè', 'nổi bật, xuất sắc', 4), '寂寞': ('jímò', 'cô đơn', 4), '孤單': ('gūdān', 'lẻ loi', 4),
+             '彼此': ('bǐcǐ', 'lẫn nhau', 4), '挑選': ('tiāoxuǎn', 'chọn lựa', 4), '好看': ('hǎokàn', 'đẹp, hay', 1),
+             '愛護': ('àihù', 'yêu quý bảo vệ', 4), '老家': ('lǎojiā', 'quê nhà', 3), '祖國': ('zǔguó', 'tổ quốc', 4)}
+
 words = json.loads((D / 'tbcl.json').read_text(encoding='utf-8'))['words']
 vi = json.loads((D / 'tbcl_vi.json').read_text(encoding='utf-8'))['meanings']
 W = {}
@@ -182,6 +214,23 @@ for seq, hz, py, lv, star in words:
 
 for h, (py, v, lv) in EXTRA.items():
     W.setdefault(h, {'py': py, 'lv': lv, 'vi': v})
+for h, (py, v, lv) in FAN_EXTRA.items():
+    W.setdefault(h, {'py': py, 'lv': lv, 'vi': v})
+# nghĩa còn thiếu trong tbcl_vi.json (từ có nhiều cách viết)
+FAN_VI = dict(x.split('=') for x in '出發=khởi hành|原因=nguyên nhân|參加=tham gia|反對=phản đối|同意=đồng ý|壞=xấu, hỏng|差不多=gần như, xấp xỉ|拒絕=từ chối|本來=vốn dĩ|減少=giảm bớt|準備=chuẩn bị|準時=đúng giờ|熱鬧=náo nhiệt|理由=lý do|發生=xảy ra|突然=đột nhiên|終於=cuối cùng thì|討論=thảo luận|說明=giải thích, thuyết minh|贏=thắng|輸=thua|進步=tiến bộ|錯誤=sai lầm|麻煩=phiền phức|機會=cơ hội|地圖=bản đồ|行李=hành lý|新聞=tin tức|餐廳=nhà hàng|禮物=quà tặng|資料=tài liệu|比賽=cuộc thi đấu'.split('|'))
+for h, v in FAN_VI.items():
+    if h in W and not W[h]['vi']:
+        W[h]['vi'] = v
+# --- 反 ---
+fan, fmiss = [], []
+for kind, txt in (('t', FAN), ('g', JIN)):
+    for pr in txt.replace('\n', '').split('|'):
+        a, b = pr.split()
+        if a not in W or b not in W:
+            fmiss += [x for x in (a, b) if x not in W]; continue
+        fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W[a]['lv'], W[b]['lv']), 4)})
+fw = sorted({x for f in fan for x in (f['a'], f['b'])})
+fwords = {h: {'py': W[h]['py'], 'vi': W[h]['vi'], 'lv': min(W[h]['lv'], 4)} for h in fw}
 # --- 量 ---
 valid = {}
 for m, *_rest in LIANG:
@@ -242,8 +291,9 @@ for p in cj['pairs']:
         nc += 1
 gt = {g: {'t': gp[g]['title_vi'], 'lv': gp[g]['level']} for g in {f['g'] for f in fill if 'g' in f}}
 
-out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'gt': gt}
+out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'gt': gt, 'fan': {'pairs': fan, 'w': fwords}}
 dst = ROOT / 'games/data/drill.json'
 dst.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'drill.json {dst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'
-      f' · {len(fill)} câu điền ({nc} câu liên từ)')
+      f' · {len(fill)} câu điền ({nc} câu liên từ)'
+      f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp đồng nghĩa (thiếu: {" ".join(fmiss) or "-"})')

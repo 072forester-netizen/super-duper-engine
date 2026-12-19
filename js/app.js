@@ -994,7 +994,7 @@
         <a class="card plain qk" href="#/review?n=5"><span class="qk-zh no-tone">二</span><span><b>Chỉ 2 phút</b><br><span class="note">Ôn 5 thẻ, xong là nghỉ</span></span></a>
         <a class="card plain qk" href="#/speed"><span class="qk-zh no-tone">速</span><span><b>60 giây tốc độ</b><br><span class="note">${S.speed && S.speed.best ? 'Kỷ lục ' + S.speed.best + ' từ' : 'Đoán nghĩa thật nhanh'}</span></span></a>
       </div>
-      ${FAMILY ? '' : `<a class="card row plain" href="games/"><span class="qk-zh no-tone">遊</span><span class="grow"><b>Chơi tiếng Trung</b><br><span class="note">9 trò: thanh điệu, xếp câu, lật cặp, nghe chọn chữ, lượng từ, điền ngữ pháp, ghép bộ thủ, học bộ thủ, một ngày ở Đài Bắc</span></span><span class="go">${ic('next')}</span></a>`}
+      ${FAMILY ? '' : `<a class="card row plain" href="games/"><span class="qk-zh no-tone">遊</span><span class="grow"><b>Chơi tiếng Trung</b><br><span class="note">12 trò: thanh điệu, xếp câu, lật cặp, nghe chọn chữ, lượng từ, điền ngữ pháp, nối chữ, nghe số, trái nghĩa đồng nghĩa, ghép bộ thủ, học bộ thủ, một ngày ở Đài Bắc</span></span><span class="go">${ic('next')}</span></a>`}
       <div class="card row space">
         <span class="grow"><b>${rec.lite ? 'Đang ở chế độ 5 phút' : 'Hôm nay mệt hay bận?'}</b><br><span class="note">${rec.lite ? 'Chỉ 3 việc nhỏ. Làm xong vẫn tính là học.' : 'Chế độ 5 phút: ôn ' + LITE_REVIEW + ' thẻ, học ' + LITE_WORDS + ' từ, làm 1 câu.'}</span></span>
         <button class="btn small ${rec.lite ? '' : 'primary'}" id="b-lite">${rec.lite ? 'Học đủ 2 giờ' : 'Bật 5 phút'}</button>
@@ -2876,7 +2876,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v4.9.0';
+  const APP_VERSION = 'v4.10.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -3233,6 +3233,7 @@
       if (G.rad) o.rad = { k: G.rad.k || {} };
       if (G.measure) o.measure = { best: G.measure.best || {} };
       if (G.fill) o.fill = { best: G.fill.best || {} };
+      ['chain', 'nums', 'opp'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
       return o;
     }
     function mergeGames(R) {
@@ -3247,6 +3248,7 @@
       if (R.listen) maxMap(sec('listen'), 'best', R.listen.best);
       if (R.measure) maxMap(sec('measure'), 'best', R.measure.best);
       if (R.fill) maxMap(sec('fill'), 'best', R.fill.best);
+      ['chain', 'nums', 'opp'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
       if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
         const b = sec('pairs').best = sec('pairs').best || {};
         Object.entries(R.pairs.best || {}).forEach(([x, v]) => { if (v && (!b[x] || v < b[x])) b[x] = v; });
