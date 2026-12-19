@@ -937,6 +937,58 @@ SUB = {
  '多': '夕+夕|tb', '見': '目+儿|tb', '肰': '月+犬|lr', '雔': '隹+隹|lr', '封': '圭+寸|lr', '圭': '土+土|tb', '帛': '白+巾|tb', '品': '口+吅|tb', '吅': '口+口|lr', '佰': '亻+百|lr', '沓': '水+曰|tb', '尌': '壴+寸|lr', '喿': '品+木|tb', '觜': '此+角|tb', '此': '止+匕|lr', '楚': '林+疋|tb', '胡': '古+月|lr', '宛': '宀+夗|tb', '建': '廴+聿|out', '咅': '立+口|tb', '登': '癶+豆|tb', '畀': '田+丌|tb',
 }
 # Bộ thủ Khang Hy (số → chữ hiển thị (dạng biến thể), âm Hán Việt, nghĩa)
+# Biến thể của bộ thủ (người dùng 2026-12-19: "cập nhật các biến thể của tất cả các bộ thủ, ý nghĩa của nó", chỉ hiện ở bản máy tính).
+# số bộ: [(dạng, tên gọi, vị trí trong chữ, nghĩa / cách nhận ra, 'chữ ví dụ')]. Chỉ ghi dạng dùng trong chữ phồn thể Đài Loan.
+VAR = {
+    5: [('乚', 'ất móc', 'bên phải hoặc dưới', 'nét cong có móc, như 乙', '乳 亂')],
+    9: [('亻', 'nhân đứng', 'bên trái', 'người, việc con người làm', '你 他 住 做')],
+    12: [('丷', 'bát ngửa', 'trên đầu', 'tám; tách ra hai bên', '半 曾 兌=đổi (兌換)')],
+    18: [('刂', 'đao đứng', 'bên phải', 'dao, cắt, chia', '到 別 利 刻'),
+         ('⺈', 'đao nằm', 'trên đầu', 'dao (dạng nằm trên đầu chữ)', '色 免 象')],
+    25: [('⺊', 'bốc đầu', 'trên đầu', 'bói, đoán', '占=chiếm; xem bói 卓=cao, nổi bật')],
+    26: [('㔾', 'tiết cong', 'bên phải hoặc dưới', 'người quỳ; đốt tre', '危 犯 卷')],
+    42: [('⺌', 'tiểu đầu', 'trên đầu', 'nhỏ; ánh sáng toả ra', '光 當 常')],
+    47: [('巛', 'xuyên gốc', 'trên đầu hoặc giữa', 'dòng nước chảy (dạng gốc của 川)', '災=tai họa 巡=đi tuần')],
+    58: [('彑', 'kệ', 'trên đầu', 'đầu con nhím, đầu heo', '彙=gom lại (詞彙: từ vựng)')],
+    61: [('忄', 'tâm đứng', 'bên trái', 'lòng, cảm xúc, tâm trạng', '快 忙 情 慢'),
+         ('⺗', 'tâm dưới', 'dưới đáy', 'lòng (dạng nằm dưới)', '恭 慕=ngưỡng mộ')],
+    64: [('扌', 'thủ đứng (tài gảy)', 'bên trái', 'tay, động tác của tay', '打 找 推 接'),
+         ('龵', 'thủ trên', 'trên đầu hoặc trái', 'tay (dạng nằm trên)', '看 拜')],
+    66: [('攵', 'phộc văn', 'bên phải', 'đánh, làm, khiến cho', '教 放 收 數')],
+    71: [('旡', 'ký', 'bên phải', 'nghẹn; không (dạng của 无)', '既')],
+    78: [('歺', 'ngạt trên', 'trên trái', 'xấu, chết (dạng trên)', '餐')],
+    80: [('母', 'mẫu', 'trong chữ', 'mẹ; dạng thường gặp của 毋', '每 毒')],
+    85: [('氵', 'ba chấm thủy', 'bên trái', 'nước, chất lỏng, sông biển', '洗 海 河 沒'),
+         ('氺', 'thủy dưới', 'dưới đáy', 'nước (dạng nằm dưới)', '泰=yên ổn; Thái (泰國)')],
+    86: [('灬', 'bốn chấm hỏa', 'dưới đáy', 'lửa, nóng, nấu', '熱 點 照 然')],
+    87: [('爫', 'trảo đầu', 'trên đầu', 'móng vuốt, bàn tay chụp xuống', '愛 爭 采=hái; dáng vẻ')],
+    93: [('牜', 'ngưu đứng', 'bên trái', 'trâu bò; vật nuôi', '物 特'),
+         ('⺧', 'ngưu trên', 'trên đầu', 'trâu bò (dạng trên)', '告')],
+    94: [('犭', 'khuyển đứng', 'bên trái', 'chó, thú vật', '狗 猜 獨 猴')],
+    96: [('王', 'ngọc (dạng vương)', 'bên trái', 'ngọc, đá quý (không phải vua)', '玩 現 理 球')],
+    103: [('⺪', 'sơ', 'bên trái hoặc trên', 'chân (dạng của 疋)', '疏=thưa, sơ sài 蛋')],
+    113: [('礻', 'kỳ đứng', 'bên trái', 'thần, cúng bái, điềm lành', '禮 祝 福 神')],
+    118: [('⺮', 'trúc đầu', 'trên đầu', 'tre, đồ làm bằng tre', '筆 等 答 第')],
+    120: [('糹', 'mịch đứng', 'bên trái', 'sợi tơ, dây, dệt', '紅 給 經 練')],
+    122: [('罒', 'võng đầu', 'trên đầu', 'lưới; bắt, tội', '買 罪 置 罵')],
+    123: [('⺶', 'dương đầu', 'trên đầu', 'dê; điều tốt đẹp', '美 義=nghĩa, lẽ phải 差')],
+    125: [('耂', 'lão đầu', 'trên đầu', 'già, người lớn tuổi', '考 者 孝=hiếu thảo')],
+    129: [('⺻', 'duật đầu', 'trên đầu', 'cây bút, viết', '書 畫')],
+    130: [('月', 'nhục đứng (dạng nguyệt)', 'bên trái hoặc dưới', 'thịt, bộ phận cơ thể; trông như 月 mặt trăng', '腳 臉 胖 能')],
+    140: [('艹', 'thảo đầu', 'trên đầu', 'cỏ, cây, rau', '花 茶 菜 草')],
+    145: [('衤', 'y đứng', 'bên trái', 'áo, quần, vải', '褲 襪 被 裙')],
+    146: [('覀', 'á đầu', 'trên đầu', 'che phủ (dạng giống 西)', '要 票')],
+    149: [('訁', 'ngôn đứng', 'bên trái', 'lời nói, ngôn ngữ', '說 話 請 讀')],
+    157: [('⻊', 'túc đứng', 'bên trái', 'chân, đi lại', '跑 跳 路 踢')],
+    162: [('辶', 'sước', 'bên trái, đỡ cả chữ', 'đi, chạy, đường đi', '這 進 還 送')],
+    163: [('阝', 'ấp (bên phải)', 'bên phải', 'vùng đất, thành ấp, nơi chốn', '都 部 那 郵')],
+    167: [('釒', 'kim đứng', 'bên trái', 'kim loại, tiền', '錢 鐘 銀 錯')],
+    168: [('镸', 'trường đứng', 'bên trái', 'dài (dạng của 長)', '肆=phóng túng; tiệm (茶肆)')],
+    170: [('阝', 'phụ (bên trái)', 'bên trái', 'đồi đất, bậc thềm, chỗ cao', '院 陽 除 隊')],
+    173: [('⻗', 'vũ đầu', 'trên đầu', 'mưa, hiện tượng thời tiết', '雪 電 零 需')],
+    184: [('飠', 'thực đứng', 'bên trái', 'ăn uống', '飯 飲 餓 館')],
+}
+
 RAD = {
  1: ('一', 'nhất', 'một'), 2: ('丨', 'cổn', 'nét sổ'), 3: ('丶', 'chủ', 'điểm'), 4: ('丿', 'phiệt', 'nét phẩy'), 5: ('乙', 'ất', 'can Ất'), 6: ('亅', 'quyết', 'nét móc'),
  7: ('二', 'nhị', 'hai'), 8: ('亠', 'đầu', 'nắp'), 9: ('人 (亻)', 'nhân', 'người'), 10: ('儿', 'nhân', 'người đi'), 11: ('入', 'nhập', 'vào'), 12: ('八', 'bát', 'tám'),
@@ -1079,24 +1131,36 @@ byrad = {}
 for ch, lv in clv.items():
     if ch in rsu:
         byrad.setdefault(rsu[ch], []).append(ch)
+def exOf(c):
+    e = {'hz': c, 'py': CHV[c]['py'] if c in CHV else pinyin(c)[0][0], 'lv': min(clv.get(c, 4), 4)}
+    if c in CHV:
+        e['vi'] = CHV[c]['vi']
+    elif c in wvi:
+        e['vi'] = wvi[c]
+    else:  # chữ không đứng một mình: lấy nghĩa từ ngắn nhất, cấp thấp nhất có chữ này
+        w = min((x for x in wvi if c in x), key=lambda x: (wlv[x], len(x), x), default=None)
+        if w:
+            e['w'] = w; e['vi'] = wvi[w]
+        elif c in EXV:
+            e['w'], e['vi'] = EXV[c]
+    return e
+
+def exVar(tok):  # 'chữ' hoặc 'chữ=nghĩa' khi chữ chưa có nghĩa trong dữ liệu
+    c, _, m = tok.partition('=')
+    e = exOf(c)
+    if m:
+        e.pop('w', None); e['vi'] = m
+    return e
+
+
 rads = {}
 for n, (zh, hv, vi) in RAD.items():
     chs = sorted(byrad.get(n, []), key=lambda c: (clv[c], -cnt.get(c, 0), c))
-    ex = []
-    for c in chs[:6]:
-        e = {'hz': c, 'py': CHV[c]['py'] if c in CHV else pinyin(c)[0][0], 'lv': min(clv[c], 4)}
-        if c in CHV:
-            e['vi'] = CHV[c]['vi']
-        elif c in wvi:
-            e['vi'] = wvi[c]
-        else:  # chữ không đứng một mình: lấy nghĩa từ ngắn nhất, cấp thấp nhất có chữ này
-            w = min((x for x in wvi if c in x), key=lambda x: (wlv[x], len(x), x), default=None)
-            if w:
-                e['w'] = w; e['vi'] = wvi[w]
-            elif c in EXV:
-                e['w'], e['vi'] = EXV[c]
-        ex.append(e)
+    ex = [exOf(c) for c in chs[:6]]
     rads[str(n)] = {'zh': zh, 'hv': hv, 'vi': vi, 'st': stc.get(zh[0], 0), 'n': len(chs), 'ex': ex}
+    if n in VAR:
+        rads[str(n)]['var'] = [{'f': f, 'ten': ten, 'vt': vt, 'y': y, 'ex': [exVar(t) for t in re.split(r'\s+(?=[\u4e00-\u9fff])', exs)]} for f, ten, vt, y, exs in VAR[n]]
+assert not set(VAR) - set(RAD), set(VAR) - set(RAD)
 data['rad'] = rads
 with open(os.path.join(root, 'games/data/bujian.json'), 'w', encoding='utf-8') as f:
     json.dump(data, f, ensure_ascii=False, separators=(',', ':'))

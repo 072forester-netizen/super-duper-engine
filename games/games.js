@@ -1969,14 +1969,24 @@
   const radMain = (n) => radShapes(n)[0] || '';
   const radAlt = (n) => radShapes(n).slice(1).join(' ');
   const radMean = (R) => `${R.hv} · ${R.vi}`;
+  /* Biến thể của bộ thủ (người dùng 2026-12-19, chỉ bản máy tính ≥ 960px): dạng, tên gọi, vị trí, nghĩa, chữ ví dụ có nghĩa.
+     Dữ liệu: bujian.json rad[n].var từ bảng VAR trong tools/build_bujian.py. */
+  const varEx = (v) => v.ex.map((e) => `<span class="rd-vx"><span class="zh no-tone">${esc(e.hz)}</span> ${esc(e.vi || '')}</span>`).join('');
+  const radVar = (n) => {
+    const V = DATA.bjRad[n].var;
+    return V ? `<div class="rd-var pc-only"><p class="note">Biến thể (dạng khi làm bộ phận):</p>${V.map((v) => `<div class="rd-vr"><span class="zh no-tone rd-vf">${esc(v.f)}</span>
+      <span><b>${esc(v.ten)}</b> · <span class="note">${esc(v.vt)}</span><br>${esc(v.y)}<span class="rd-vxs">${varEx(v)}</span></span></div>`).join('')}</div>` : '';
+  };
   function radCard(n) {
     const R = DATA.bjRad[n];
     const ex = (R.ex || []).map((e) => `<button class="rd-ex" data-say="${esc(e.hz)}"><span class="zh">${esc(e.hz)}</span><span class="py-line">${esc(e.py)}</span>${e.vi ? `<span class="note">${e.w ? `<span class="zh no-tone">${esc(e.w)}</span>: ` : ''}${esc(e.vi)}</span>` : ''}</button>`).join('');
-    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
+    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note${DATA.bjRad[n].var ? ' pc-hide' : ''}">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
+      ${radVar(n)}
       ${ex ? `<p class="note">Chữ hay gặp (chạm để nghe):</p><div class="rd-exs">${ex}</div>` : '<p class="note">Không có chữ TOCFL nào tra bộ này; vẫn nên biết để tra từ điển.</p>'}</div>`;
   }
-  function viewRad() {
+  function viewRad(arg) {
     G.rad = G.rad || { ask: 'zh', set: 'common', k: {} };
+    if (arg === 'bang') { viewRadTable(); return; }
     const list = radList(G.rad.set || 'common'), all = radList('all');
     const due = radDue(list).length;
     startScreen({
@@ -1991,6 +2001,26 @@
       go: () => playRad(G.rad.ask || 'zh', G.rad.set || 'common')
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
+    const nv = Object.values(DATA.bjRad).filter((R) => R.var).length;
+    $('#gm-go').insertAdjacentHTML('afterend', `<a class="btn gm-go2 pc-only" href="#/radicals/bang">Bảng 214 bộ thủ · ${nv} bộ có biến thể</a>`);
+  }
+  // Bảng tra 214 bộ thủ và biến thể: chỉ bản máy tính (màn hình ≥ 960px)
+  function viewRadTable() {
+    const f = G.rad.tf || 'var';
+    const all = Object.keys(DATA.bjRad).map(Number).sort((a, b) => a - b);
+    const ns = all.filter((n) => f === 'all' || DATA.bjRad[n].var);
+    const row = (n) => {
+      const R = DATA.bjRad[n], V = R.var || [];
+      return `<div class="rt-row"><span class="rt-n">${n}</span><span class="zh no-tone rt-zh">${esc(radMain(n))}</span>
+        <span><b>${esc(R.hv)}</b><br><span class="note">${esc(R.vi)} · ${R.st} nét</span></span>
+        <span class="rt-vs">${V.length ? V.map((v) => `<span class="rt-v"><span class="zh no-tone rd-vf">${esc(v.f)}</span><span><b>${esc(v.ten)}</b> · <span class="note">${esc(v.vt)}</span><br>${esc(v.y)}<span class="rd-vxs">${varEx(v)}</span></span></span>`).join('') : '<span class="note">Không có biến thể</span>'}</span></div>`;
+    };
+    app.innerHTML = `${back('#/radicals', 'Học bộ thủ')}
+      <div class="rt-page"><h1>Bảng bộ thủ và biến thể</h1>
+      <p class="note pc-hide">Bảng này dành cho bản máy tính (màn hình rộng). Trên điện thoại, biến thể hiện ở thẻ giải thích khi mở trên máy tính.</p>
+      <div class="pc-only"><div class="gm-picks" id="rt-f">${[['var', 'Bộ có biến thể (' + all.filter((n) => DATA.bjRad[n].var).length + ')'], ['all', 'Đủ 214 bộ']].map(([v, l]) => `<button class="gm-pick${v === f ? ' on' : ''}" data-v="${v}">${esc(l)}</button>`).join('')}</div>
+      <div class="card rt-table"><div class="rt-row rt-headr"><span>Số</span><span>Bộ</span><span>Hán Việt · nghĩa</span><span>Biến thể · tên gọi · vị trí · nghĩa · chữ ví dụ</span></div>${ns.map(row).join('')}</div></div></div>`;
+    $('#rt-f').addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (!b) return; sfx('tap'); G.rad.tf = b.dataset.v; saveG(); viewRadTable(); });
   }
   function playRad(ask, set) {
     const list = radList(set), k = rk(), N = 10;
