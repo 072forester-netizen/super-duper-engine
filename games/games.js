@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.4.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.5.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -469,7 +469,7 @@
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
     rad: (ask) => (ask === 'zh' ? 12 : 10),
     chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50, 5: 60, 6: 60, 7: 60 }[lv] || 75),                             // cả ván
-    nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + (k === 'phone' ? 4 : 0),   // số điện thoại dài hơn
+    nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + ({ phone: 4, order: 6, serial: 6, item: 4, model: 4, plate: 2 }[k] || 0),   // số, mã dài hơn thì thêm giờ
     opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
     taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22 }[lv] || 28)                          // mỗi lượt thoại
   };
@@ -564,7 +564,7 @@
         ${card('#/measure', '量', 'Lượng từ', 'Danh từ rơi xuống, chạm đúng lượng từ: 本, 張, 件, 條…', G.measure.best[G.measure.lv] ? 'Kỷ lục ' + G.measure.best[G.measure.lv] : '', 1)}
         ${card('#/fill', '填', 'Điền ngữ pháp', 'Chọn nhanh từ đúng cho chỗ trống: 了, 把, 才, 就, 雖然…', G.fill.best[G.fill.lv] ? 'Kỷ lục ' + G.fill.best[G.fill.lv] : '', 2)}
         ${card('#/chain', '接', 'Nối chữ', 'Chữ cuối từ trước là chữ đầu từ sau: 學生 → 生日 → 日本', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
-        ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Nghe giá tiền, giờ, ngày tháng, số điện thoại, chọn đúng số', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
+        ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Giá, giờ, ngày, số điện thoại, mã đơn hàng, mã hàng, số seri, biển số kiểu Đài Loan, đề tự sinh', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
         ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
         ${card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
@@ -980,99 +980,201 @@
   const digits = (str) => str.split('').map((c) => (/\d/.test(c) ? CN[+c] : c === '-' ? '，' : c)).join('');
   const WD = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'], WZ = '天一二三四五六';
   const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
-  const NUM_KIND = { price: 'Giá tiền', time: 'Giờ', date: 'Ngày tháng', phone: 'Số điện thoại', mix: 'Trộn' };
-  // mỗi câu: { zh (đọc), a (đáp án hiện), d (nhiễu) }
+  const NUM_KIND = { price: 'Giá tiền', time: 'Giờ', date: 'Ngày tháng', phone: 'Số điện thoại', order: 'Mã đơn hàng', item: 'Mã hàng', serial: 'Số seri', model: 'Số máy', plate: 'Biển số xe', mix: 'Ngẫu nhiên' };
+  const NUM_ZH = { price: '價錢', time: '時間', date: '日期', phone: '電話', order: '訂單編號', item: '商品編號', serial: '序號', model: '型號', plate: '車牌' };
+  /* v5.5.0 (người dùng 2026-12-19: "ghi theo kiểu Đài Loan, thêm mã đơn hàng, mã hàng, số seri, số máy, biển số… code tự động tráo
+     số, chữ, không cần phải soạn"): mọi câu do máy sinh ngẫu nhiên, đáp án nhiễu cũng do máy tráo từ đáp án đúng.
+     Cách ghi kiểu Đài Loan: NT$1,250 · 下午 3:20 · 12/19（六）tháng trước ngày · 民國115年 · 0912-345-678 · (02)2345-6789 ·
+     biển số ABC-1234 (biển Đài Loan bỏ số 4, chữ I và O). Đọc mã: từng chữ số, chữ cái đọc riêng, gạch nối đọc 槓. */
+  const pick1 = (a) => a[Math.floor(Math.random() * a.length)];
+  const LET = 'ABCDEFGHJKLMNPQRSTUVWXYZ';                 // bỏ I, O như mã thật (dễ nhầm với 1, 0)
+  // chữ cái nghe dễ nhầm khi đọc kiểu tiếng Anh
+  const LET_NEAR = ['BDEGPTVZ', 'MN', 'FSX', 'AHJK', 'QUW', 'CTZ', 'LR', 'Y'];
+  // chữ số nghe dễ nhầm: 一/七, 六/九, 四/十(零), 三/八 (nghe nhanh), 二/兩
+  const DIG_NEAR = { 0: '4', 1: '7', 2: '8', 3: '8', 4: '0', 5: '9', 6: '9', 7: '1', 8: '3', 9: '6' };
+  const nearLet = (c) => { const g = LET_NEAR.find((x) => x.includes(c) && x.length > 1); return g ? pick1(g.replace(c, '').split('')) : pick1(LET.replace(c, '').split('')); };
+  const rd = (n, no4) => Array.from({ length: n }, () => (no4 ? '012356789' : '0123456789')[rnd(0, no4 ? 8 : 9)]).join('');
+  const rl = (n) => Array.from({ length: n }, () => pick1(LET.split(''))).join('');
+  // đọc một mã: số đọc từng chữ số, chữ cái đọc riêng (cách nhau), "-" đọc 槓 hoặc ngắt hơi
+  function readCode(s, dash = '槓') {
+    return Array.from(s).map((c) => (/\d/.test(c) ? CN[+c] : /[A-Z]/.test(c) ? ' ' + c + ' ' : c === '-' ? (dash === '，' ? '，' : ' ' + dash + ' ') : c === ' ' ? '，' : c)).join('').replace(/\s+/g, ' ').trim();
+  }
+  // tráo một mã thành mã gần giống: đổi 1 chữ số / chữ cái sang chữ dễ nghe nhầm, hoặc đảo 2 ký tự liền nhau cùng loại
+  function scramble(s, from = 0, no4 = false) {
+    const ch = Array.from(s), idx = ch.map((c, i) => (i >= from && /[0-9A-Z]/.test(c) ? i : -1)).filter((i) => i >= 0);
+    if (!idx.length) return s;
+    const r = Math.random();
+    if (r < .3) {
+      const pairs = idx.filter((i) => idx.includes(i + 1) && /\d/.test(ch[i]) === /\d/.test(ch[i + 1]) && ch[i] !== ch[i + 1]);
+      if (pairs.length) { const i = pick1(pairs); [ch[i], ch[i + 1]] = [ch[i + 1], ch[i]]; return ch.join(''); }
+    }
+    const i = pick1(idx), c = ch[i];
+    if (/\d/.test(c)) {
+      let d = r < .75 ? DIG_NEAR[c] : String(rnd(0, 9));
+      if (d === c) d = String((+c + 1) % 10);
+      if (no4 && d === '4') d = c === '1' ? '7' : '1';
+      ch[i] = d;
+    }
+    else ch[i] = nearLet(c);
+    return ch.join('');
+  }
+  function codeQ(a, zh, from, no4, rate) {
+    const d = [];
+    for (let t = 0; t < 40 && d.length < 3; t++) { const v = scramble(a, from, no4); if (v !== a && !d.includes(v)) d.push(v); }
+    return { zh, a, d, rate };
+  }
+  const tw = (n) => n.toLocaleString('en-US');                 // 1,250 kiểu Đài Loan
+  // mỗi câu: { zh (đọc), a (đáp án hiện), d (nhiễu), rate? }
   function numQ(kind, lv) {
     const uniq = (a, list) => [...new Set(list.filter((x) => x !== a))];
+    const fast = lv === 4 ? 1.05 : lv === 3 ? 0.95 : 0.85;
     if (kind === 'price') {
-      const n = lv === 1 ? rnd(2, 99) : lv === 2 ? rnd(10, 99) * 10 + (Math.random() < .4 ? 0 : rnd(1, 9)) : lv === 3 ? rnd(1, 9) * 1000 + [0, rnd(1, 9) * 10, rnd(1, 9) * 100 + rnd(0, 9) * 10][rnd(0, 2)] : rnd(1, 99) * 1000 + [0, rnd(1, 9) * 100, 5000][rnd(0, 2)];
+      const n = lv === 1 ? rnd(2, 99) : lv === 2 ? rnd(10, 99) * 10 + (Math.random() < .4 ? 0 : rnd(1, 9)) : lv === 3 ? rnd(1, 9) * 1000 + [0, rnd(1, 9) * 10, rnd(1, 9) * 100 + rnd(0, 9) * 10][rnd(0, 2)] : [rnd(1, 99) * 1000 + [0, rnd(1, 9) * 100, 5000][rnd(0, 2)], rnd(11, 99) * 100, rnd(11, 99) * 1000][rnd(0, 2)];
+      let say = zh2(n);
+      // kiểu nói tắt ở Đài Loan: 一千二 = 1.200, 兩萬三 = 23.000 (cấp 4)
+      if (lv === 4 && n >= 1100 && n < 10000 && n % 1000 && !(n % 100) && Math.random() < .6) say = zhNum(Math.floor(n / 1000) * 1000) + CN[n % 1000 / 100];
+      if (lv === 4 && n >= 11000 && n < 100000 && n % 10000 && !(n % 1000) && Math.random() < .6) say = zhNum(Math.floor(n / 10000) * 10000) + CN[n % 10000 / 1000];
       const s = String(n), sw = s.length > 1 ? s[1] + s[0] + s.slice(2) : s;
       const fz = n.toString().replace(/4/g, '§').replace(/10/g, '4').replace(/§/g, '10'); // 四 ↔ 十
-      const cand = uniq(n, [+sw, n * 10, Math.round(n / 10) || n + 1, +fz, n + (lv > 2 ? 100 : 10), n - (lv > 2 ? 100 : 1), +(s.replace(/0/, '') || 0), +(s.slice(0, 1) + '0' + s.slice(1))]).filter((x) => x > 0 && x !== n);
-      const f = (x) => x.toLocaleString('vi-VN') + ' 元';
-      return { zh: zh2(n) + '塊', a: f(n), d: shuffle(cand).slice(0, 3).map(f) };
+      const tail = n >= 1000 && !(n % 100) ? Math.floor(n / 1000) * 1000 + (n % 1000) / 10 : 0;   // 一千二 ↔ 一千零二十
+      const cand = uniq(n, [+sw, n * 10, Math.round(n / 10) || n + 1, +fz, tail, n + (lv > 2 ? 100 : 10), n - (lv > 2 ? 100 : 1), +(s.replace(/0/, '') || 0), +(s.slice(0, 1) + '0' + s.slice(1))]).filter((x) => x > 0 && x !== n);
+      const f = (x) => 'NT$' + tw(x);
+      return { zh: say + pick1(['塊', '塊', '塊錢', '元']), a: f(n), d: shuffle(cand).slice(0, 3).map(f), rate: fast };
     }
     if (kind === 'time') {
-      // buổi: 早上 6–11 giờ, 下午 12–5 giờ, 晚上 6–11 giờ (hiện kiểu 24 giờ)
-      const part = lv >= 3 ? ['早上', '下午', '晚上'][rnd(0, 2)] : '';
-      const h = part === '早上' ? rnd(6, 11) : part === '下午' ? [12, 1, 2, 3, 4, 5][rnd(0, 5)] : part === '晚上' ? rnd(6, 11) : rnd(1, 12);
-      const m = lv === 1 ? [0, 30][rnd(0, 1)] : lv === 2 ? rnd(0, 11) * 5 : lv === 4 && Math.random() < .35 ? [50, 55][rnd(0, 1)] : rnd(0, 59);
-      const h24 = part === '下午' ? (h === 12 ? 12 : h + 12) : part === '晚上' ? h + 12 : h;
+      // buổi: 早上 6–11, 中午 12, 下午 1–5, 晚上 6–11, 凌晨 1–4 (cấp 4). Hiện kiểu Đài Loan: 下午 3:20; cấp 4 có giờ tàu xe 24 giờ (15:20)
+      const parts = lv >= 4 ? ['早上', '中午', '下午', '晚上', '凌晨'] : ['早上', '中午', '下午', '晚上'];
+      const h24mode = lv === 4 && Math.random() < .35;
+      const part = lv >= 3 && !h24mode ? pick1(parts) : '';
+      const h = h24mode ? rnd(0, 23) : part === '早上' ? rnd(6, 11) : part === '中午' ? 12 : part === '下午' ? rnd(1, 5) : part === '晚上' ? rnd(6, 11) : part === '凌晨' ? rnd(1, 4) : rnd(1, 12);
+      const m = lv === 1 ? [0, 30][rnd(0, 1)] : lv === 2 ? rnd(0, 11) * 5 : lv === 4 && !h24mode && Math.random() < .3 ? [50, 55][rnd(0, 1)] : rnd(0, 59);
+      const mm = (x) => String(x).padStart(2, '0');
+      const disp = (p, hh, x) => (p ? p + ' ' : '') + (h24mode ? mm(hh) : hh) + ':' + mm(x);
       let zh;
-      if (lv === 4 && m >= 50) zh = `${part}差${zhNum(60 - m)}分${zh2(h % 12 + 1)}點`; // 差五分三點 = 2:55
-      else zh = `${part}${zh2(h)}點` + (m === 0 ? '' : m === 30 && Math.random() < .6 ? '半' : (m < 10 ? '零' : '') + zhNum(m, false) + '分');
-      const disp = (hh, mm) => (lv >= 3 ? String(hh).padStart(2, '0') : hh) + ':' + String(mm).padStart(2, '0');
-      const H = lv >= 3 ? h24 : h;
-      const nh = (x) => (lv >= 3 ? (x + 24) % 24 : ((x + 11) % 12) + 1);
-      const cand = [disp(nh(H + 1), m), disp(nh(H - 1), m), disp(H, (m + 10) % 60), disp(H, m < 10 ? m * 10 % 60 : m % 10 * 10 + Math.floor(m / 10)), disp(H, (m + 30) % 60)];
-      if (lv >= 3) cand.push(disp((H + 12) % 24, m));
-      const a = disp(H, m);
-      return { zh, a, d: shuffle(uniq(a, cand)).slice(0, 3) };
+      if (h24mode) zh = `${zhNum(h, false)}點` + (m === 0 ? '整' : (m < 10 ? '零' : '') + zhNum(m, false) + '分');
+      else if (lv === 4 && m >= 50) zh = `${part}差${zhNum(60 - m)}分${zh2(h % 12 + 1)}點`; // 差五分三點 = 2:55
+      else zh = `${part}${zh2(h)}點` + (m === 0 ? '' : m === 30 && Math.random() < .6 ? '半' : (m < 10 ? '零' : '') + zhNum(m, false) + (m >= 10 && lv >= 3 && Math.random() < .5 ? '' : '分'));
+      const nh = (x) => (h24mode ? (x + 24) % 24 : ((x + 11) % 12) + 1);
+      const a = disp(part, h, m);
+      const rev = m < 10 ? m * 10 % 60 : m % 10 * 10 + Math.floor(m / 10);
+      const cand = [disp(part, nh(h + 1), m), disp(part, nh(h - 1), m), disp(part, h, (m + 10) % 60), disp(part, h, rev % 60), disp(part, h, (m + 30) % 60)];
+      if (part) cand.push(disp(pick1(parts.filter((x) => x !== part)), h, m), disp(pick1(parts.filter((x) => x !== part)), h, m));
+      if (h24mode) cand.push(disp('', (h + 12) % 24, m));
+      return { zh, a, d: shuffle(uniq(a, cand)).slice(0, 3), rate: fast };
     }
     if (kind === 'date') {
-      const mo = rnd(1, 12), dd = rnd(1, 28), wd = rnd(0, 6);
+      // Đài Loan ghi tháng trước ngày: 12/19（六）; năm dương lịch 2026/12/19 hoặc năm Dân Quốc 115/12/19 (= 2026 − 1911)
+      const Y = lv === 4 ? rnd(2018, 2032) : new Date().getFullYear();
+      const mo = rnd(1, 12), dd = rnd(1, 28), wdOf = (y, m2, d2) => new Date(y, m2 - 1, d2).getDay(), wd = wdOf(Y, mo, dd);
       if (lv === 1) {
-        const a = WD[wd];
-        return { zh: '星期' + WZ[wd], a, d: shuffle(WD.filter((x) => x !== a)).slice(0, 3) };
+        const a = '週' + WZ[wd].replace('天', '日');
+        return { zh: '星期' + WZ[wd], a, d: shuffle(Array.from(WZ).map((c) => '週' + c.replace('天', '日')).filter((x) => x !== a)).slice(0, 3) };
       }
-      const f = (m2, d2, w2) => `${d2}/${m2}` + (lv >= 3 ? ' · ' + WD[w2] : '');
-      const zh = `${zhNum(mo, false)}月${zhNum(dd, false)}號` + (lv >= 3 ? '，星期' + WZ[wd] : '');
-      const yr = lv === 4 ? rnd(2020, 2030) : 0;
-      const fy = (s, y) => (yr ? `${s} · ${y}` : s);
-      const a = fy(f(mo, dd, wd), yr);
+      const roc = lv === 4 && Math.random() < .5;
+      const f = (y, m2, d2, w2) => (lv === 4 ? (roc ? y - 1911 : y) + '/' : '') + `${m2}/${d2}` + (lv >= 3 ? `（${WZ[w2].replace('天', '日')}）` : '');
+      const zh = (lv === 4 ? (roc ? '民國' + zhNum(Y - 1911, false) : digits(String(Y))) + '年' : '') + `${zhNum(mo, false)}月${zhNum(dd, false)}號` + (lv >= 3 ? '，星期' + WZ[wd] : '');
+      const a = f(Y, mo, dd, wd);
       const swapOk = dd <= 12 && dd !== mo;
-      const cand = [fy(f(mo, dd === 28 ? 27 : dd + 1, wd), yr), fy(f(mo === 12 ? 11 : mo + 1, dd, wd), yr), fy(f(mo, dd, (wd + 1) % 7), yr), swapOk ? fy(f(dd, mo, wd), yr) : fy(f(mo, dd > 10 ? dd - 10 : dd + 10, wd), yr), yr ? fy(f(mo, dd, wd), yr + 1) : fy(f(mo, Math.max(1, dd - 2), wd), yr)];
-      return { zh: (yr ? digits(String(yr)) + '年' : '') + zh, a, d: shuffle(uniq(a, cand)).slice(0, 3) };
+      const cand = [f(Y, mo, dd === 28 ? 27 : dd + 1, wd), f(Y, mo === 12 ? 11 : mo + 1, dd, wd), f(Y, mo, dd > 10 ? dd - 10 : dd + 10, wd),
+        swapOk ? f(Y, dd, mo, wd) : f(Y, mo, Math.max(1, dd - 2), wd)];
+      if (lv >= 3) cand.push(f(Y, mo, dd, (wd + 1) % 7), f(Y, mo, dd, (wd + 6) % 7));
+      if (lv === 4) cand.push(f(Y + 1, mo, dd, wd), f(Y - 10, mo, dd, wd));
+      return { zh, a, d: shuffle(uniq(a, cand)).slice(0, 3), rate: fast };
     }
-    // phone
-    const len = { 1: 4, 2: 7, 3: 10, 4: 10 }[lv];
-    let s = lv >= 3 ? '09' + Array.from({ length: 8 }, () => rnd(0, 9)).join('') : Array.from({ length: len }, () => rnd(0, 9)).join('');
-    const fmt = (x) => (x.length === 10 ? `${x.slice(0, 4)}-${x.slice(4, 7)}-${x.slice(7)}` : x.length === 7 ? `${x.slice(0, 3)}-${x.slice(3)}` : x);
-    const mut = (x) => {
-      const i = rnd(lv >= 3 ? 2 : 0, x.length - 1), c = x[i];
-      const sub = { 1: '7', 7: '1', 4: '0', 0: '4', 6: '9', 9: '6', 3: '8', 8: '3', 2: '5', 5: '2' }[c];
-      return x.slice(0, i) + sub + x.slice(i + 1);
-    };
-    const swap = (x) => { const i = rnd(lv >= 3 ? 2 : 0, x.length - 2); return x.slice(0, i) + x[i + 1] + x[i] + x.slice(i + 2); };
-    const a = fmt(s);
-    const cand = [];
-    for (let t = 0; t < 12 && cand.length < 6; t++) { const v = fmt(t % 3 === 2 ? swap(s) : mut(s)); if (v !== a && !cand.includes(v)) cand.push(v); }
-    return { zh: digits(fmt(s)), a, d: shuffle(cand).slice(0, 3), rate: lv === 4 ? 1.05 : 0.85 };
+    if (kind === 'phone') {
+      // Đài Loan: số máy lẻ 分機 · số bàn Đài Bắc 2345-6789 · di động 0912-345-678 · (02)2345-6789 轉 123
+      let a, zh, from = 0;
+      if (lv === 1) { const x = rd(rnd(3, 4)); a = '分機 ' + x; zh = '分機' + readCode(x); from = 3; }
+      else if (lv === 2) { const x = rnd(2, 8) + rd(3) + '-' + rd(4); a = x; zh = readCode(x, '，'); }
+      else if (lv === 3) { const x = '09' + rd(2) + '-' + rd(3) + '-' + rd(3); a = x; zh = readCode(x, '，'); from = 2; }
+      else {
+        const area = pick1(['02', '03', '04', '05', '06', '07']), body = area === '02' ? rnd(2, 8) + rd(3) + '-' + rd(4) : rnd(2, 8) + rd(2) + '-' + rd(4);
+        const ext = Math.random() < .5 ? rd(3) : '';
+        a = `(${area})${body}` + (ext ? ' #' + ext : '');
+        zh = readCode(area, '，') + '，' + readCode(body, '，') + (ext ? '，轉' + readCode(ext) : ''); from = 4;
+      }
+      return codeQ(a, zh, from, false, lv === 4 ? 1.05 : 0.85);
+    }
+    if (kind === 'order') {
+      // 訂單編號: số dài theo ngày đặt hàng, cấp cao có chữ cái như mã sàn thương mại điện tử
+      const d0 = new Date(Date.now() - rnd(0, 60) * 864e5), ymd = String(d0.getFullYear()).slice(2) + String(d0.getMonth() + 1).padStart(2, '0') + String(d0.getDate()).padStart(2, '0');
+      const a = lv === 1 ? rd(6) : lv === 2 ? ymd + rd(4) : lv === 3 ? rl(2) + ymd + rd(4) : ymd + rl(2) + rd(2) + rl(2) + rd(2);
+      return codeQ(a, (lv >= 2 ? pick1(['您的訂單編號是', '訂單編號', '訂單號碼是']) : '訂單') + readCode(a), 0, false, fast);
+    }
+    if (kind === 'item') {
+      // 商品編號 / 貨號 kiểu nhãn kệ hàng
+      const a = lv === 1 ? rl(1) + '-' + rd(3) : lv === 2 ? rl(2) + '-' + rd(4) : lv === 3 ? rl(2) + '-' + rd(4) + '-' + rl(1) : rl(2) + rd(1) + '-' + rd(4) + '-' + rl(2);
+      return codeQ(a, pick1(['商品編號', '貨號', '這個商品的編號是']) + readCode(a), 0, false, fast);
+    }
+    if (kind === 'serial') {
+      // 序號 trên máy, phiếu bảo hành
+      const g = () => Array.from({ length: 4 }, () => (Math.random() < .5 ? rl(1) : rd(1))).join('');
+      const a = lv === 1 ? 'SN' + rd(4) : lv === 2 ? g() + rd(2) : lv === 3 ? g() + '-' + g() : g() + '-' + g() + '-' + g();
+      return codeQ(a, pick1(['序號', '產品序號是', '序號是']) + readCode(a), lv === 1 ? 2 : 0, false, fast);
+    }
+    if (kind === 'model') {
+      // 型號 (số máy / mã máy) như trên tủ lạnh, máy giặt, điện thoại
+      const a = lv === 1 ? rl(1) + rd(2) : lv === 2 ? rl(2) + '-' + rd(3) : lv === 3 ? rl(2) + '-' + rl(1) + rd(4) : rl(2) + '-' + rl(2) + rd(4) + rl(1);
+      return codeQ(a, pick1(['型號', '這台機器的型號是', '機型']) + readCode(a), 0, false, fast);
+    }
+    // plate: biển số Đài Loan, không có số 4 và chữ I, O. Xe máy 123-ABC, ô tô ABC-1234
+    const a = lv === 1 ? rl(2) + '-' + rd(3, true) : lv === 2 ? rd(3, true) + '-' + rl(3) : rl(3) + '-' + rd(4, true);
+    return codeQ(a, pick1(['車牌', '車牌號碼是', '那台車的車牌是']) + readCode(a, '，'), 0, true, lv === 4 ? 1.05 : 0.85);
   }
 
   function viewNums() {
     G.nums = G.nums || { lv: 2, kind: 'mix', best: {} };
     const key = () => (G.nums.kind || 'mix') + (G.nums.lv || 2), b = G.nums.best[key()];
     startScreen({
-      life: 'nums', zh: '數', c: 3, title: 'Nghe số, giá, giờ', desc: 'Nghe giá tiền, giờ, ngày tháng, số điện thoại đọc bằng tiếng Trung, chọn đúng con số. Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván.',
+      life: 'nums', zh: '數', c: 3, title: 'Nghe số, giá, giờ', desc: 'Nghe giá tiền, giờ, ngày tháng, số điện thoại, mã đơn hàng, mã hàng, số seri, số máy, biển số xe đọc bằng tiếng Trung, chọn đúng cách ghi kiểu Đài Loan. Đề do máy tự sinh, không hết câu. Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván.',
       opts: [
         { id: 'kind', label: 'Loại số', items: Object.entries(NUM_KIND), cur: G.nums.kind || 'mix', set: (v) => { G.nums.kind = v; } },
         { id: 'lv', label: 'Độ khó', items: [[1, 'Dễ'], [2, 'Vừa'], [3, 'Khó'], [4, 'Rất khó']], cur: G.nums.lv || 2, set: (v) => { G.nums.lv = +v; } }
       ],
-      time: () => (G.nums.kind === 'mix' || !G.nums.kind ? `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, 'price')}–${TIME.nums(G.nums.lv || 2, 'phone')} giây</b> tùy loại số` : `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, G.nums.kind)} giây</b>`),
+      time: () => (G.nums.kind === 'mix' || !G.nums.kind ? `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, 'price')}–${TIME.nums(G.nums.lv || 2, 'order')} giây</b> tùy loại số` : `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, G.nums.kind)} giây</b>`),
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
       note: (window.speechSynthesis ? 'Cần bật âm lượng. ' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được. ')
-        + 'Cấp 1: số nhỏ, giờ chẵn/rưỡi, thứ trong tuần, 4 chữ số. Cấp 2: hàng trăm, giờ phút chẵn 5, ngày tháng, 7 chữ số. Cấp 3: hàng nghìn có 零, giờ có 早上/下午/晚上 (hiện kiểu 24 giờ), ngày + thứ, số di động. Cấp 4: hàng vạn 萬, 差五分三點 (= 2:55), có năm, đọc nhanh hơn. Đáp án nhiễu là chỗ hay nhầm: 四/十, 一/七, có hay không có 零, đảo chữ số. Nghe lại / nghe chậm không giới hạn.',
+        + 'Ghi kiểu Đài Loan: NT$1,250 · 下午 3:20 · 12/19（六）tháng trước ngày · 民國115年 · 0912-345-678 · (02)2345-6789 · biển số ABC-1234 (không có số 4, chữ I, O). Mã đọc từng chữ số, chữ cái đọc riêng, gạch nối đọc 槓. Dễ: số nhỏ, giờ chẵn/rưỡi, 週六, mã ngắn. Vừa: hàng trăm, phút chẵn 5, 12/19, số bàn 8 số. Khó: hàng nghìn có 零, 早上/中午/下午/晚上, kèm thứ, di động, mã có chữ cái. Rất khó: 萬, nói tắt 一千二 / 兩萬三, 差五分三點, 凌晨, giờ tàu xe 24 giờ, năm Dân Quốc, số máy lẻ 轉, đọc nhanh. Đáp án nhiễu do máy tráo chỗ hay nhầm: 一/七, 六/九, B/D/E/P, M/N, đảo hai ký tự. Câu sai gặp lại ở ván sau; câu đúng 7 ngày sau mới gặp lại.',
       go: () => playNums(G.nums.kind || 'mix', G.nums.lv || 2)
     });
   }
 
   function playNums(kind, lv) {
-    const kinds = ['price', 'time', 'date', 'phone'], qs = [];
-    const gen = () => { const k = kind === 'mix' ? (qs.length < 4 ? shuffle(kinds.slice())[0] : kinds[Math.floor(Math.random() * 4)]) : kind; qs.push(Object.assign({ k }, numQ(k, lv))); };
+    const kinds = Object.keys(NUM_ZH), qs = [];
+    /* Câu sai ván trước (G.nums.redo) ra đầu ván sau; câu đúng ghi vào G.seen.nums, 7 ngày không sinh lại câu đó. */
+    const S = seenOf('nums'), qkey = (q) => q.k + lv + '|' + q.a, used = new Set();
+    G.nums.redo = (G.nums.redo || []).filter((q) => q && q.a && NUM_ZH[q.k]);
+    const redo = shuffle(G.nums.redo.filter((q) => q.lv === lv && (kind === 'mix' || q.k === kind)));
+    let bag = [];
+    const nextKind = () => { if (kind !== 'mix') return kind; if (!bag.length) bag = shuffle(kinds.slice()); return bag.pop(); };
+    const gen = () => {
+      if (redo.length) { const q = redo.shift(); used.add(qkey(q)); qs.push(Object.assign({}, q, { d: shuffle(q.d.slice()), redo: 1 })); return; }
+      const k = nextKind();
+      let q;
+      for (let t = 0; t < 25; t++) { q = Object.assign({ k, lv }, numQ(k, lv)); if (!used.has(qkey(q)) && !S[qkey(q)] && q.d.length === 3) break; }
+      used.add(qkey(q)); qs.push(q);
+    };
+    const remember = (q, ok) => {
+      const key = qkey(q);
+      S[key] = [today(), ok ? 1 : 0];
+      G.nums.redo = G.nums.redo.filter((x) => qkey(x) !== key);
+      if (!ok) { G.nums.redo.push({ k: q.k, lv: q.lv, zh: q.zh, a: q.a, d: q.d, rate: q.rate }); G.nums.redo = G.nums.redo.slice(-60); }
+      saveG();
+    };
     let n = 0, score = 0, right = 0, streak = 0, lives = livesOf('nums');
     const L0 = lives, wrong = [];
     music('nums');
     function show() {
       if (!qs[n]) gen();
       const q = qs[n], opts = shuffle([q.a].concat(q.d));
+      const vw = (o) => o.length + (o.match(/[\u3000-\u9fff\uff00-\uffef]/g) || []).length;   // chữ Hán, ngoặc （） rộng gấp đôi
       let done = false, t0 = 0, ck = null;
-      app.innerHTML = `<div class="gm-full ls-full">
+      app.innerHTML = `<div class="gm-full ls-full nm-full">
         ${hudBar('nm-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         ${arena('nums', `${timeBar('nm-clock')}<div class="ls-stage"><button class="ls-ear" id="nm-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button>
-          <button class="btn small" id="nm-slow">Nghe chậm</button><span class="pt-step nm-kind">${esc(NUM_KIND[q.k])}</span></div>
+          <button class="btn small" id="nm-slow">Nghe chậm</button><span class="pt-step nm-kind">${esc(NUM_KIND[q.k])} · <span class="zh">${NUM_ZH[q.k]}</span>${q.redo ? ' · gặp lại' : ''}</span></div>
         <div class="nm-board" id="nm-board" aria-hidden="true"></div>
-        <div class="ls-opts nm-opts" id="nm-opts">${opts.map((o, i) => `<button class="ls-opt nm-o" data-i="${i}"><span class="nm-v${o.length > 9 ? ' long' : ''}">${esc(o)}</span></button>`).join('')}</div>
+        <div class="ls-opts nm-opts${opts.some((o) => vw(o) > 16) ? ' one' : ''}" id="nm-opts">${opts.map((o, i) => `<button class="ls-opt nm-o" data-i="${i}"><span class="nm-v${vw(o) > 12 ? ' xl' : vw(o) > 7 ? ' long' : ''}">${esc(o)}</span></button>`).join('')}</div>
         `)}
         <div class="or-acts" id="nm-acts"></div>
       </div>`;
@@ -1092,6 +1194,7 @@
         sfx(ok ? 'ok' : 'bad');
         board(q.a, true);
         deskPush(q.a, NUM_KIND[q.k] || '', ok);
+        remember(q, ok);
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; } else { streak = 0; wrong.push([q, o]); lives--; lifeUI(lives, L0); }
         const go = lives > 0;
         $('#nm-acts').innerHTML = endBtn('nm-next', go, true);
@@ -1099,11 +1202,11 @@
       }
     }
     /* Bảng giờ lật số ở sân ga (người dùng 2026-12-19: nền động theo lúc chơi): vào câu mới các ô số lật rào rào rồi dừng
-       ở dấu ?, trả lời xong lật ra đáp án đúng. Ký tự không phải số (: / 元 月 日 …) đứng yên. */
+       ở dấu ?, trả lời xong lật ra đáp án đúng. Ký tự không phải số, không phải chữ cái của mã (: / NT$ （六） …) đứng yên. */
     function board(text, reveal) {
       const el = $('#nm-board'); if (!el) return;
-      const ch = Array.from(text), dg = (c) => /[0-9]/.test(c);
-      el.className = 'nm-board' + (ch.length > 14 ? ' xs' : ch.length > 9 ? ' s' : '') + (reveal ? ' on' : '');
+      const ch = Array.from(text), dg = (c) => /[0-9A-Z]/.test(c) && !/^NT\$/.test(text.slice(0, 3)) || /[0-9]/.test(c);   // mã có chữ cái: chữ cái cũng che
+      el.className = 'nm-board' + (ch.length > 11 ? ' xs' : ch.length > 8 ? ' s' : '') + (reveal ? ' on' : '');
       el.innerHTML = ch.map((c) => (c === ' ' ? '<span class="nm-gap"></span>' : `<span class="nm-f${dg(c) ? '' : ' sep'}"><b>${dg(c) && !reveal ? '?' : esc(c)}</b></span>`)).join('');
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       $$('.nm-f:not(.sep)', el).forEach((f, i) => {
@@ -1112,7 +1215,7 @@
         const t = setInterval(() => {
           if (!b.isConnected) { clearInterval(t); return; }
           f.classList.remove('fl'); void f.offsetWidth; f.classList.add('fl');
-          k++; b.textContent = k >= steps ? fin : String(Math.floor(Math.random() * 10));
+          k++; b.textContent = k >= steps ? fin : /[A-Z]/.test(fin) ? LET[Math.floor(Math.random() * LET.length)] : String(Math.floor(Math.random() * 10));
           if (k >= steps) clearInterval(t);
         }, 60);
       });

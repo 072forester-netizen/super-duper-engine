@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.4.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v5.5.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -705,4 +705,34 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   body.gm { background-attachment: scroll; }
   body.gm .topbar { backdrop-filter: none; background: rgba(18, 15, 46, .94); }
   .ch-lamp .lf { animation: none; }
+}
+/* 數 v5.5.0: mã dài (số bàn có mã vùng, mã đơn hàng) xếp 1 cột để không bị cắt */
+.nm-opts.one { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+.nm-opts.one .ls-opt { min-height: 52px; }
+.nm-kind .zh { font-weight: 700; }
+/* màn hình thấp (điện thoại): thu gọn để cả 4 ô đáp án nằm gọn trong màn hình, không phải cuộn */
+@media (max-height: 820px) {
+  .nm-full .ls-stage { gap: 12px; padding: 12px 0 8px; }
+  .nm-full .ls-ear { width: 96px; height: 96px; }
+  .nm-full .ls-ear .ic { width: 40px; height: 40px; }
+  .nm-full .nm-board { margin-bottom: 8px; padding: 8px 12px; }
+  .nm-full .nm-opts .ls-opt { min-height: 60px; }
+  .nm-full .nm-opts.one .ls-opt { min-height: 44px; }
+}
+.nm-v.xl { font-size: var(--fs-4); letter-spacing: 0; }
+/* điện thoại hẹp: chữ trong ô đáp án và bảng lật co theo bề ngang để mã dài không bị cắt */
+@media (max-width: 480px) {
+  .nm-v.long { font-size: min(var(--fs-3), 4.4vw); }
+  .nm-v.xl { font-size: min(var(--fs-4), 3.6vw); }
+  .nm-board { max-width: 100%; }
+  .nm-board.xs { gap: 1px; padding: 8px 4px; }
+  .nm-board.xs .nm-f { min-width: 0; width: 5.2vw; max-width: 16px; padding: 0; }
+  .nm-board.xs .nm-f.sep { width: auto; }
+}
+@media (max-height: 620px) {
+  .nm-full .ls-stage { gap: 8px; padding: 8px 0 4px; }
+  .nm-full .ls-ear { width: 72px; height: 72px; }
+  .nm-full .ls-ear .ic { width: 32px; height: 32px; }
+  .nm-full .nm-opts .ls-opt { min-height: 48px; }
+  .nm-full .nm-opts.one .ls-opt { min-height: 40px; }
 }

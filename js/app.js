@@ -2933,7 +2933,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.4.1';
+  const APP_VERSION = 'v5.5.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -3415,6 +3415,7 @@
       if (G.measure) o.measure = { best: G.measure.best || {} };
       if (G.fill) o.fill = { best: G.fill.best || {} };
       ['chain', 'nums', 'opp'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
+      if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;   // v5.5.0: câu Nghe số trả lời sai, gặp lại ván sau
       if (G.seen) o.seen = G.seen;   // v5.1.0: câu đã gặp trong 7 ngày, để máy khác cũng không lặp
       return o;
     }
@@ -3431,6 +3432,10 @@
       if (R.measure) maxMap(sec('measure'), 'best', R.measure.best);
       if (R.fill) maxMap(sec('fill'), 'best', R.fill.best);
       ['chain', 'nums', 'opp'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
+      if (R.nums && R.nums.redo) { // câu sai của máy khác: gộp lại, bỏ câu mà máy này đã trả lời đúng sau đó
+        const N = sec('nums'), sn = (G.seen || {}).nums || {}, kq = (q) => q.k + q.lv + '|' + q.a, have = new Set((N.redo || []).map(kq));
+        N.redo = (N.redo || []).concat(R.nums.redo.filter((q) => q && !have.has(kq(q)) && !(sn[kq(q)] && sn[kq(q)][1]))).slice(-60);
+      }
       // câu đã gặp: mỗi khóa giữ bản ghi có ngày mới hơn
       Object.entries(R.seen || {}).forEach(([gm, m]) => { const S = (sec('seen')[gm] = sec('seen')[gm] || {}); Object.entries(m || {}).forEach(([k, v]) => { if (!S[k] || (v && v[0] > S[k][0])) S[k] = v; }); });
       if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
