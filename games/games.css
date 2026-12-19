@@ -39,6 +39,14 @@ body.gm::after { content: ""; position: fixed; inset: 0; z-index: -1; pointer-ev
 body.gm .topbar { background: rgba(18, 15, 46, .82); border-color: var(--line); backdrop-filter: blur(8px); }
 body.gm .brand { color: var(--text); }
 body.gm .brand-zh { color: var(--g-gold); }
+/* ngày giờ bên trái thanh trên: chỉ bản máy tính, tắt bằng nút 時 */
+.gm-now { display: none; }
+@media (min-width: 960px) {
+  .gm-now { display: inline-flex; gap: 12px; align-items: baseline; margin-left: 24px; margin-right: auto; color: var(--muted); font-size: var(--fs-4); font-variant-numeric: tabular-nums; }
+  .gm-now b { color: var(--g-gold); font-size: var(--fs-3); }
+  .no-now .gm-now { display: none; }
+  .chip.pc-only { display: inline-flex; }
+}
 body.gm .chip { background: var(--surface); color: var(--text); border-color: var(--line); }
 body.gm .chip[aria-pressed="true"] { background: var(--accent-soft); color: var(--g-gold); border-color: transparent; }
 body.gm main { padding-bottom: 32px; }

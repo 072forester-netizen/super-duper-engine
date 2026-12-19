@@ -60,7 +60,20 @@
     $('#btn-pinyin').setAttribute('aria-pressed', String(!!G.pinyin));
     $('#btn-sound').setAttribute('aria-pressed', String(G.sound !== false));
     $('#btn-music').setAttribute('aria-pressed', String(G.music !== false));
+    $('#btn-clock').setAttribute('aria-pressed', String(G.clock !== false));
+    h.classList.toggle('no-now', G.clock === false);
   }
+  /* Ngày tháng năm + đồng hồ bên trái thanh trên (người dùng 2026-12-19), chỉ bản máy tính, nút 時 bật/tắt (G.clock). */
+  const THU = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+  const p2 = (x) => String(x).padStart(2, '0');
+  function tickNow() {
+    const el = $('#gm-now'); if (!el) return;
+    const d = new Date();
+    el.dateTime = d.toISOString();
+    el.innerHTML = `<span>${THU[d.getDay()]}, ${p2(d.getDate())}/${p2(d.getMonth() + 1)}/${d.getFullYear()}</span><b>${p2(d.getHours())}:${p2(d.getMinutes())}:${p2(d.getSeconds())}</b>`;
+  }
+  tickNow(); setInterval(tickNow, 1000);
+  $('#btn-clock').addEventListener('click', () => { G.clock = G.clock === false; saveG(); applySettings(); });
   $('#btn-pinyin').addEventListener('click', () => { G.pinyin = !G.pinyin; saveG(); applySettings(); });
   $('#btn-music').addEventListener('click', () => { G.music = G.music === false; saveG(); applySettings(); if (G.music && lastSong) Music.play(lastSong); else Music.stop(); });
   $('#btn-sound').addEventListener('click', () => { G.sound = G.sound === false; saveG(); applySettings(); if (G.sound) sfx('ok'); });
