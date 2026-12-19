@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.3.3 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.4.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -1147,6 +1147,12 @@
   function playOpp(kind, lv) {
     const F = DATA.drill.fan, Wd = F.w, N = 12;
     const partners = (h, k) => F.pairs.filter((p) => p.k === k && (p.a === h || p.b === h)).map((p) => (p.a === h ? p.b : p.a));
+    // từ đồng nghĩa nối tiếp (公車 = 巴士 = 公共汽車) và trái nghĩa của chúng cũng là đáp án đúng, nên không bao giờ làm đáp án nhiễu
+    const synOf = (h) => { const s = new Set([h]); for (const x of s) partners(x, 'g').forEach((y) => s.add(y)); return s; };
+    const accept = (h, k) => {
+      const sy = synOf(h); if (k === 'g') { sy.delete(h); return [...sy]; }
+      const r = new Set(); sy.forEach((x) => partners(x, 't').forEach((y) => synOf(y).forEach((z) => r.add(z)))); r.delete(h); return [...r];
+    };
     let pool = F.pairs.filter((p) => (kind === 'mix' || p.k === kind) && p.lv <= lv);
     const pk2 = (p) => p.k + p.a + '|' + p.b;
     const top = fresh('opp', pool.filter((p) => p.lv === lv), pk2), low = fresh('opp', pool.filter((p) => p.lv < lv), pk2);
@@ -1190,8 +1196,8 @@
       }));
     }
     function show() {
-      const q = qs[n], ok = partners(q.w, q.k), other = partners(q.w, q.k === 't' ? 'g' : 't');
-      const a = shuffle(ok)[0], W0 = Wd[q.w];
+      const q = qs[n], direct = partners(q.w, q.k), ok = accept(q.w, q.k), other = partners(q.w, q.k === 't' ? 'g' : 't').filter((h) => !ok.includes(h));
+      const a = shuffle(direct)[0], W0 = Wd[q.w];
       const bad = new Set(ok.concat(q.w));
       const all = Object.keys(Wd).filter((h) => !bad.has(h));
       const sameLen = all.filter((h) => h.length === q.w.length);

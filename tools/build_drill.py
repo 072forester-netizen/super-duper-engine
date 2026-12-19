@@ -229,6 +229,84 @@ for kind, txt in (('t', FAN), ('g', JIN)):
         if a not in W or b not in W:
             fmiss += [x for x in (a, b) if x not in W]; continue
         fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W[a]['lv'], W[b]['lv']), 4)})
+# --- 反 tự sinh (v5.4.0, người dùng 2026-12-19: "tự động soạn đề trong bộ từ vựng") ---
+# Ba bộ dò chạy trên toàn bộ từ TOCFL (W), rồi bỏ các cặp trong AUTO_DENY (Claude đã đọc từng cặp, cặp sai nghĩa / lệch loại từ
+# / chỉ khác cách viết bị chặn). Từ vựng TOCFL thêm từ mới → chạy lại là có cặp mới; cặp mới cần xem lại trước khi phát hành.
+#  1. Đổi chữ trái nghĩa trong từ ghép: 上午 → 下午, 室內 → 室外 (bảng ANT_CH), từ mới phải có trong TOCFL.
+#  2. Đổi từ trái nghĩa trong nghĩa tiếng Việt: "lối vào" ↔ "lối ra" (bảng ANT_VI), chỉ từ 2 chữ trở lên.
+#  3. Đồng nghĩa: hai–ba từ có chung một nghĩa tiếng Việt (bỏ lượng từ, bỏ cặp chứa nhau như 猴/猴子).
+ANT_CH = ('大小 多少 長短 高低 快慢 早晚 新舊 好壞 冷熱 遠近 前後 左右 上下 進出 出入 來去 開關 買賣 男女 輕重 深淺 真假 黑白 '
+          '寬窄 厚薄 硬軟 甜苦 南北 東西 內外 生死 有沒 加減 增減 正反 老少 先後 勝敗 成敗 得失 強弱 明暗 難易 美醜 哭笑 借還 '
+          '問答 推拉 晴陰 窮富 冬夏 春秋 早遲 動靜 胖瘦 飽餓 乾濕 始終 冷熱').split()
+ANT_VI = ('tăng giảm|mở đóng|vào ra|trước sau|lên xuống|trên dưới|trong ngoài|sáng tối|nhiều ít|lớn nhỏ|to nhỏ|dài ngắn|cao thấp|'
+          'nhanh chậm|sớm muộn|mới cũ|tốt xấu|đúng sai|nóng lạnh|xa gần|đắt rẻ|khó dễ|bận rảnh|nặng nhẹ|sâu nông|thật giả|đen trắng|'
+          'rộng hẹp|dày mỏng|cứng mềm|ngọt đắng|thắng thua|thích ghét|nhớ quên|vui buồn|giàu nghèo|đẹp xấu|sống chết|mua bán|'
+          'khóc cười|đứng ngồi|no đói|khô ướt|sạch bẩn|nhập xuất|trái phải|đông tây|nam bắc|mạnh yếu|nam nữ|già trẻ|đầu cuối').split('|')
+AUTO_ANT1 = ('低 高|粗 細|亮 暗|強 弱|死 活|恨 愛|外 裡|先 後|涼 熱|提高 降低|結婚 離婚|出生 死亡|鬆 緊|安靜 吵|有趣 無聊|容易 困難|'
+             '教 學|生 熟|大方 小氣|努力 懶|快樂 痛苦|和平 戰爭|整體 部分|高興 生氣|接 送')  # Claude soạn, đã dò có trong TOCFL
+AUTO_DENY = set(x for x in """大學 小學|兄弟 弟弟|開心 關心|兒子 女子|新年 老年|母親 父親|伯母 伯父|祖母 祖父|當地 當天|上午 晚上|
+外頭 裡面|前面 背後|早飯 晚餐|早餐 晚飯|早點 晚餐|早點 晚飯|忘記 想|將近 遠|接近 遠|遠 靠近|結束 開動|輕便 重|開放 關門|
+女子 男性|女性 男子|良好 醜|之前 以後|有一點 有點|開動 開始|部分 部門|早飯 早點|早餐 早點|女兒 女生|兒子 男生|其他 剩下|
+可以 可能|可以 能夠|可能 能夠|表哥 表妹|一同 一塊|一塊 一起|感到 感覺|感覺 覺得|仔細 小心|商店 門市|窗口 窗子|窗口 窗戶|
+旅行 觀光|旅遊 觀光|郵件 電郵|筆記 記錄|口音 聲音|將近 接近|將近 靠近|最近 附近|完全 根本|影像 畫面|單子 帳單|冰淇淋 奶油|
+大概 左右|一帶 區域|一帶 地區|其他 另外|持續 連續|擔心 著急|回頭 待會|最初 當初|入口 進口|教室 課堂|購物 購買|人們 大家|
+一旁 一邊|一下 一會|一下子 一會|休息 休閒|另外 還有|日子 日期|明星 星星|快速 趕緊|趕緊 迅速|屋子 房子|這樣 這麼|那樣 那麼|
+受到 得到|聊天 說話|聊天 講話|國外 外國|來回 來往|大名 貴姓|電扇 風扇|管理 經理|後來 接著|出生 產生|思考 想法|差一點 差點|
+創新 創造|健康 身體|下課 放學|從事 追求|自在 舒服|自在 輕鬆|舒服 輕鬆|常常 往往|往往 通常|偶爾 偶而|年代 時代|化妝 打扮|
+交換 溝通|成年 成熟|成年 成長|成熟 成長|度過 經過|文件 材料|比較 相當|一切 所有|全部 所有|個子 身材|不得了 十分|不得了 非常|
+沒有用 沒用|急忙 趕緊|不好意思 對不起|不好意思 抱歉|先生 阿公|上學 上課|上學 念書|上課 念書|經過 通過|經過 過去|通過 過去|
+公路 馬路|得到 達到|中間 當中|作文 文章|旁邊 身邊|自己 自我|用功 認真|慢跑 跑步|丈夫 先生|先生 老公|看得起 重視|
+感到 感覺|必要 必需|教學 教書|一樣 同樣|同樣 相同|乒乓球 桌球|文件 資料|材料 資料|新聞 消息|舒適 難受""".replace('\n', '').split('|'))
+AUTO_DENY = {tuple(sorted(x.split())) for x in AUTO_DENY}
+def _segs(v):
+    return [re.sub(r'\(.*?\)', '', x).strip().lower() for x in re.split(r'[;,/]', v)]
+def _ok(h):
+    return h in W and W[h]['vi'] and 'lượng từ' not in W[h]['vi']
+have = {tuple(sorted((f['a'], f['b']))) for f in fan}
+auto = {}
+def _add(kind, a, b):
+    k = tuple(sorted((a, b)))
+    if a == b or k in have or k in AUTO_DENY or k in auto or not (_ok(a) and _ok(b)):
+        return
+    auto[k] = kind
+for pr in AUTO_ANT1.split('|'):
+    _add('t', *pr.split())
+_M = {}
+for pr in ANT_CH:
+    _M.setdefault(pr[0], set()).add(pr[1]); _M.setdefault(pr[1], set()).add(pr[0])
+for w in sorted(W):
+    if len(w) < 2: continue
+    for i, c in enumerate(w):
+        for d in sorted(_M.get(c, ())):
+            _add('t', w, w[:i] + d + w[i + 1:])
+_G = {}
+for h in sorted(W):
+    if not _ok(h): continue
+    for sg in _segs(W[h]['vi']):
+        if sg: _G.setdefault(sg, set()).add(h)
+_V = {}
+for pr in ANT_VI:
+    a, b = pr.split(' ', 1) if pr.count(' ') == 1 else pr.split(' ')
+    _V.setdefault(a, set()).add(b); _V.setdefault(b, set()).add(a)
+for sg, hs in sorted(_G.items()):
+    for a, bs in _V.items():
+        rx = r'(^| )' + re.escape(a) + r'($| )'
+        if not re.search(rx, sg): continue
+        for b in sorted(bs):
+            s2 = re.sub(rx, r'\g<1>' + b + r'\g<2>', sg, count=1)
+            for x in sorted(hs):
+                for y in sorted(_G.get(s2, ())):
+                    if len(x) > 1 and len(y) > 1: _add('t', x, y)
+for sg, hs in sorted(_G.items()):
+    hs = sorted(h for h in hs if len(h) > 1)
+    if len(sg) > 2 and 2 <= len(hs) <= 3:
+        for i in range(len(hs)):
+            for j in range(i + 1, len(hs)):
+                a, b = hs[i], hs[j]
+                if a not in b and b not in a: _add('g', a, b)
+for (a, b), kind in sorted(auto.items()):
+    fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W[a]['lv'], W[b]['lv']), 4), 'auto': 1})
+nauto = len(auto)
 fw = sorted({x for f in fan for x in (f['a'], f['b'])})
 fwords = {h: {'py': W[h]['py'], 'vi': W[h]['vi'], 'lv': min(W[h]['lv'], 4)} for h in fw}
 # --- 量 ---
@@ -296,4 +374,4 @@ dst = ROOT / 'games/data/drill.json'
 dst.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'drill.json {dst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'
       f' · {len(fill)} câu điền ({nc} câu liên từ)'
-      f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp đồng nghĩa (thiếu: {" ".join(fmiss) or "-"})')
+      f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp đồng nghĩa, {nauto} cặp tự sinh (thiếu: {" ".join(fmiss) or "-"})')
