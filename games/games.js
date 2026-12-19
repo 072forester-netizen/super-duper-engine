@@ -229,13 +229,16 @@
   if (window.speechSynthesis) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
   function speak(text, rate) {
     if (!window.speechSynthesis) return;
-    speechSynthesis.cancel();
+    /* Chrome Android hay nuốt mất câu nếu speak() chạy ngay sau cancel(): chỉ cancel khi đang đọc, rồi đọc sau 80 ms. */
+    const busy = speechSynthesis.speaking || speechSynthesis.pending;
+    if (busy) speechSynthesis.cancel();
+    if (speechSynthesis.paused) speechSynthesis.resume();
     const n = (v) => v.lang.replace('_', '-').toLowerCase();
     const v = voices.find((x) => n(x) === 'zh-tw') || voices.find((x) => n(x).startsWith('zh-hant')) || voices.find((x) => n(x).startsWith('zh')) || null;
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = rate || SET.rate || 0.85;
     Music.duck(true); u.onend = u.onerror = () => Music.duck(false);
-    speechSynthesis.speak(u);
+    if (busy) setTimeout(() => speechSynthesis.speak(u), 80); else speechSynthesis.speak(u);
   }
   app.addEventListener('click', (e) => { const b = e.target.closest('[data-say]'); if (b) speak(b.dataset.say); });
 
