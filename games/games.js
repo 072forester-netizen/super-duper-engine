@@ -886,6 +886,41 @@
     let n = 0, score = 0, right = 0, streak = 0;
     const wrong = [];
     music('opp');
+    /* Trời động (người dùng 2026-12-19: cân bằng mặt trời và mặt trăng, có hiệu ứng nối tiếp, chuyển cảnh):
+       mặt trời và trăng cùng cỡ, đối xứng hai bên chữ. Sang câu mới: thân bên trái vượt vòng cung qua đỉnh trời
+       sang phải, thân bên phải lặn xuống sau núi rồi mọc lại bên trái; nền ngày ↔ đêm đổi theo (lớp ::after lật gương). */
+    function sky(turn) {
+      const ar = $('.gm-arena'); if (!ar) return;
+      const W = ar.clientWidth, y = 132, L = [W * 0.2, y], Rr = [W * 0.8, y];
+      const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      ar.insertAdjacentHTML('afterbegin', `<div class="op-sky" aria-hidden="true">
+        <div class="op-stars l">${[[8, 22], [24, 12], [14, 40], [34, 30], [6, 58], [30, 52]].map(([x, t], k) => `<i style="left:${x}%;top:${t}%;animation-delay:${k * .7}s"></i>`).join('')}</div>
+        <div class="op-stars r">${[[92, 22], [76, 12], [86, 40], [66, 30], [94, 58], [70, 52]].map(([x, t], k) => `<i style="left:${x}%;top:${t}%;animation-delay:${k * .7}s"></i>`).join('')}</div>
+        <div class="op-clouds l"><i class="c1"></i><i class="c2"></i></div>
+        <div class="op-clouds r"><i class="c3"></i><i class="c4"></i></div>
+        <i class="op-body op-sun"></i><i class="op-body op-moon"></i></div>`);
+      const sunL = turn % 2 === 0, sk = ar.querySelector('.op-sky');
+      const sun = sk.querySelector('.op-sun'), moon = sk.querySelector('.op-moon');
+      const at = (el, p) => { el.style.transform = `translate(${p[0]}px, ${p[1]}px)`; };
+      // trạng thái trước khi đổi (câu trước), rồi chạy sang trạng thái mới
+      const prevSunL = turn === 0 ? sunL : !sunL;
+      ar.classList.toggle('flip', !prevSunL);
+      sk.classList.toggle('sun-r', !prevSunL);
+      at(sun, prevSunL ? L : Rr); at(moon, prevSunL ? Rr : L);
+      if (turn === 0 || still) { ar.classList.toggle('flip', !sunL); sk.classList.toggle('sun-r', !sunL); at(sun, sunL ? L : Rr); at(moon, sunL ? Rr : L); return; }
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        ar.classList.toggle('flip', !sunL); sk.classList.toggle('sun-r', !sunL);
+        const over = [prevSunL ? L : Rr, [W / 2, y - 70], sunL ? L : Rr];          // vượt đỉnh trời
+        const under = [prevSunL ? Rr : L, [W / 2, y + 420], sunL ? Rr : L];        // lặn sau núi rồi mọc lại
+        const tf = (p) => ({ transform: `translate(${p[0]}px, ${p[1]}px)` });
+        const go = (el, path, fade) => {
+          const a = el.animate([Object.assign(tf(path[0]), { opacity: 1 }), Object.assign(tf(path[1]), { opacity: fade ? 0 : 1 }), Object.assign(tf(path[2]), { opacity: 1 })], { duration: 1600, easing: 'cubic-bezier(.45,0,.25,1)', fill: 'forwards' });
+          a.finished.then(() => { at(el, path[2]); a.cancel(); }, () => {});
+        };
+        // thân đang ở bên trái luôn đi vòng trên, thân bên phải đi vòng dưới
+        go(prevSunL ? sun : moon, over, false); go(prevSunL ? moon : sun, under, true);
+      }));
+    }
     function show() {
       const q = qs[n], ok = partners(q.w, q.k), other = partners(q.w, q.k === 't' ? 'g' : 't');
       const a = shuffle(ok)[0], W0 = Wd[q.w];
@@ -907,6 +942,7 @@
         <div class="or-acts" id="op-acts"></div>
       </div>`;
       fitFull();
+      sky(n);
       $('#op-stop').addEventListener('click', viewOpp);
       const t0 = Date.now();
       const ck = clock('op-clock', TIME.opp(lv, kind), () => pick2(-1));

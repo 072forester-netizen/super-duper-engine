@@ -507,3 +507,23 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-v.long { font-size: var(--fs-3); letter-spacing: 0; }
 .nm-opts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .nm-opts .ls-opt { min-width: 0; }
+
+/* v4.9.0 · 反 trời động: mặt trời và trăng cùng cỡ, đối xứng; đổi chỗ theo vòng cung mỗi câu (sky() trong games.js) */
+.op-sky { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.sc-opp .ga-in { position: relative; z-index: 1; }
+.op-body { position: absolute; left: 0; top: 0; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; will-change: transform; }
+.op-sun { background: radial-gradient(circle at 40% 35%, rgba(255, 248, 220, 1), rgba(255, 204, 96, 1) 55%, rgba(255, 150, 64, 1));
+  box-shadow: 0 0 0 8px rgba(255, 190, 90, .14), 0 0 48px 16px rgba(255, 170, 70, .35); animation: op-sun 4s ease-in-out infinite alternate; }
+.op-moon { background: transparent; box-shadow: inset -16px 8px 0 0 rgba(234, 242, 255, .95), 0 0 48px 12px rgba(170, 200, 255, .28); animation: op-moon 4s ease-in-out infinite alternate; }
+@keyframes op-sun { to { box-shadow: 0 0 0 12px rgba(255, 190, 90, .10), 0 0 64px 24px rgba(255, 170, 70, .45); } }
+@keyframes op-moon { to { box-shadow: inset -16px 8px 0 0 rgba(234, 242, 255, .95), 0 0 64px 18px rgba(170, 200, 255, .36); } }
+.op-stars, .op-clouds { position: absolute; inset: 0; transition: opacity 1.6s ease-in-out; }
+.op-stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: rgba(255, 255, 255, .95); animation: op-tw 3s ease-in-out infinite; }
+.op-clouds i { position: absolute; width: 72px; height: 16px; border-radius: 999px; background: rgba(255, 231, 200, .22); animation: op-drift 9s ease-in-out infinite alternate; }
+@keyframes op-tw { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+@keyframes op-drift { to { transform: translateX(16px); } }
+.op-stars.l, .op-clouds.r, .op-sky.sun-r .op-stars.r, .op-sky.sun-r .op-clouds.l { opacity: 0; }
+.op-sky.sun-r .op-stars.l, .op-sky.sun-r .op-clouds.r { opacity: 1; }
+@media (prefers-reduced-motion: reduce) { .op-sun, .op-moon, .op-stars i, .op-clouds i { animation: none; } .gm-arena.sc-opp::after, .op-stars, .op-clouds { transition: none; } }
+.op-clouds .c1 { left: 6%; top: 30%; } .op-clouds .c2 { left: 22%; top: 38%; }
+.op-clouds .c3 { left: 70%; top: 30%; } .op-clouds .c4 { left: 84%; top: 38%; }

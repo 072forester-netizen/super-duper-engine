@@ -155,19 +155,14 @@ def abacus():
     body += ''.join(f'<text x="{x}" y="{y}" font-family="serif" font-size="{sz}" fill="#9fe3d1" fill-opacity="{o}" text-anchor="middle">{t}</text>' for x, y, sz, t, o in [(60, 210, 44, '三', .10), (340, 250, 52, '八', .09), (90, 700, 40, '五', .08), (320, 720, 48, '九', .08), (210, 170, 36, '零', .07)])
     return S(body, defs)
 
-# 12 · 反 Trái nghĩa: nửa trái là ngày (mặt trời, mây), nửa phải là đêm (trăng khuyết, sao), núi chung một dải
+# 12 · 反 Trái nghĩa: nửa trái ngày, nửa phải đêm, chung một dải núi. Mặt trời, trăng, sao, mây là lớp động .op-sky
+#      trong games.js (đổi chỗ theo vòng cung mỗi câu); lớp ::after là cảnh lật gương để chuyển ngày ↔ đêm mượt (v4.9.0).
 def yinyang():
-    defs = ('<linearGradient id="dn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4a2c"/><stop offset=".38" stop-color="#5a3a3a"/><stop offset=".62" stop-color="#1e2350"/><stop offset="1" stop-color="#0d1236"/></linearGradient>'
+    defs = ('<linearGradient id="dn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5530"/><stop offset=".4" stop-color="#5e3d40"/><stop offset=".6" stop-color="#262a58"/><stop offset="1" stop-color="#10153c"/></linearGradient>'
             '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0b0820" stop-opacity=".9"/></linearGradient>'
-            '<radialGradient id="sun"><stop offset="0" stop-color="#fff0b0"/><stop offset=".35" stop-color="#ffc25a"/><stop offset="1" stop-color="#ff8a3a" stop-opacity="0"/></radialGradient>'
-            '<radialGradient id="moonG"><stop offset="0" stop-color="#cfe3ff" stop-opacity=".5"/><stop offset="1" stop-color="#cfe3ff" stop-opacity="0"/></radialGradient>'
-            '<linearGradient id="mt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2a22"/><stop offset=".5" stop-color="#241c33"/><stop offset="1" stop-color="#0c1030"/></linearGradient>')
+            '<linearGradient id="mt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3e2c22"/><stop offset=".5" stop-color="#261d34"/><stop offset="1" stop-color="#0d1132"/></linearGradient>')
     body = '<rect width="400" height="800" fill="url(#dn)"/>'
-    body += '<circle cx="80" cy="150" r="110" fill="url(#sun)" opacity=".8"/><circle cx="80" cy="150" r="26" fill="#ffe7a0" opacity=".9"/>'
-    body += '<g fill="#ffe7c8" opacity=".22"><ellipse cx="60" cy="260" rx="48" ry="14"/><ellipse cx="96" cy="250" rx="30" ry="14"/><ellipse cx="150" cy="320" rx="40" ry="11"/></g>'
-    body += '<circle cx="320" cy="140" r="80" fill="url(#moonG)"/><path d="M332 108a34 34 0 1 0 0 64a27 27 0 1 1 0 -64z" fill="#e8f1ff" opacity=".9"/>'
-    body += ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" fill-opacity="{o}"/>' for x, y, r, o in [(250, 70, 1.4, .8), (370, 230, 1.2, .7), (290, 260, 1, .6), (230, 190, 1.1, .5), (380, 60, 1.6, .8), (260, 330, 1, .5), (350, 360, 1.3, .6)])
-    body += '<path d="M0 560 L60 500 L110 540 L170 470 L230 530 L290 480 L340 520 L400 470 L400 800 L0 800z" fill="url(#mt)" opacity=".9"/>'
+    body += '<path d="M0 560 L60 500 L110 540 L170 470 L230 530 L290 480 L340 520 L400 470 L400 800 L0 800z" fill="url(#mt)" opacity=".92"/>'
     body += '<path d="M0 620 L80 580 L150 610 L230 570 L310 610 L400 580 L400 800 L0 800z" fill="#0b0820" opacity=".6"/>'
     body += '<rect width="400" height="800" fill="url(#fade)"/>'
     return S(body, defs)
@@ -188,7 +183,9 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
 .gm-arena.sc-chain::before { background: %(links)s center / cover no-repeat, #14071a; }
 .gm-arena.sc-nums::before { background: %(abacus)s center / cover no-repeat, #081519; }
-.gm-arena.sc-opp::before { background: %(yinyang)s center / cover no-repeat, #0b0820; }
+.gm-arena.sc-opp::before, .gm-arena.sc-opp::after { background: %(yinyang)s center / cover no-repeat, #0b0820; }
+.gm-arena.sc-opp::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transform: scaleX(-1); opacity: 0; transition: opacity 1.6s ease-in-out; }
+.gm-arena.sc-opp.flip::after { opacity: 1; }
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: absolute; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }
