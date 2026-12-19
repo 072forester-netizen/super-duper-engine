@@ -627,6 +627,34 @@
         <div class="ls-opts" id="ch-opts"></div>`)}
     </div>`;
     fitFull();
+    /* Sông đèn hoa đăng (người dùng 2026-12-19: nền động theo lúc chơi, có hiệu ứng nối tiếp):
+       mỗi từ nối đúng thả thêm một đèn từ mép trái, các đèn trôi nối đuôi nhau thành chuỗi; sai thì cả chuỗi tắt và chìm. */
+    $('.gm-arena').insertAdjacentHTML('afterbegin', '<div class="ch-river" id="ch-river" aria-hidden="true"></div>');
+    const LAMP = '<svg viewBox="0 0 48 40"><ellipse cx="24" cy="34" rx="20" ry="5" class="lw"/><path d="M8 30 Q4 18 14 14 Q16 24 24 30z M40 30 Q44 18 34 14 Q32 24 24 30z" class="lp2"/>'
+      + '<path d="M14 30 Q12 14 24 6 Q36 14 34 30z" class="lp"/><path d="M24 30 Q18 20 24 10 Q30 20 24 30z" class="lp3"/><ellipse cx="24" cy="12" rx="3" ry="5" class="lf"/></svg>';
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function lamps() {
+      const rv = $('#ch-river'); if (!rv) return;
+      const live = $$('.ch-lamp:not(.out)', rv), MAX = 7;
+      const place = () => $$('.ch-lamp:not(.out)', rv).forEach((el, i, all) => {
+        const j = all.length - 1 - i;                       // đèn mới nhất ở gần mép trái
+        const x = 14 + j * 12, y = 62 + Math.sin(j * 0.9) * 3 - j * 1.4;
+        el.style.left = x + '%'; el.style.top = y + '%';
+        el.classList.toggle('far', j >= MAX - 1);
+      });
+      if (chain === 0) {
+        live.forEach((el) => { el.classList.add('out'); setTimeout(() => el.remove(), 1400); });
+        return;
+      }
+      const el = document.createElement('i');
+      el.className = 'ch-lamp new'; el.innerHTML = LAMP + '<b class="ch-ref"></b>';
+      el.style.left = "-12%"; el.style.top = "64%";
+      el.firstChild.style.animationDelay = (-Math.random() * 3).toFixed(2) + 's';
+      rv.appendChild(el);
+      $$('.ch-lamp:not(.out)', rv).slice(0, -MAX).forEach((o) => { o.classList.add('gone'); setTimeout(() => o.remove(), 1200); });
+      if (still) { el.classList.remove('new'); place(); return; }
+      requestAnimationFrame(() => requestAnimationFrame(() => { el.classList.remove('new'); place(); }));
+    }
     $('#ch-stop').addEventListener('click', () => { over = true; finish(); });
     const ck = clock('ch-clock', TIME.chain(lv), () => { over = true; finish(); });
     function drawCur() {
@@ -669,6 +697,7 @@
       speak(ans.hz);
       $('#ch-s').textContent = score; $('#ch-c').textContent = chain; $('#ch-l').textContent = longest;
       const sk = $('#ch-ck'); if (sk) sk.classList.toggle('hot', chain >= 3);
+      lamps();
       cur = ans; used.add(cur.hz); trail.push(cur);
       setTimeout(() => { if (!over && $('#ch-opts')) ask(); }, ok ? 650 : 1400);
     }
@@ -815,11 +844,13 @@
         ${hudBar('nm-stop', [['Câu', `<b>${n + 1}</b>/${N}`], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         ${arena('nums', `${timeBar('nm-clock')}<div class="ls-stage"><button class="ls-ear" id="nm-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button>
           <button class="btn small" id="nm-slow">Nghe chậm</button><span class="pt-step nm-kind">${esc(NUM_KIND[q.k])}</span></div>
+        <div class="nm-board" id="nm-board" aria-hidden="true"></div>
         <div class="ls-opts nm-opts" id="nm-opts">${opts.map((o, i) => `<button class="ls-opt nm-o" data-i="${i}"><span class="nm-v${o.length > 9 ? ' long' : ''}">${esc(o)}</span></button>`).join('')}</div>
         <div id="nm-out"></div>`)}
         <div class="or-acts" id="nm-acts"></div>
       </div>`;
       fitFull();
+      board(q.a, false);
       $('#nm-stop').addEventListener('click', viewNums);
       const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(q.zh, rate || q.rate); };
       $('#nm-play').addEventListener('click', () => play());
@@ -832,6 +863,7 @@
         $$('.nm-o').forEach((x) => x.classList.add(opts[+x.dataset.i] === q.a ? 'hit' : 'off'));
         if (!ok && el) el.classList.add('wrong');
         sfx(ok ? 'ok' : 'bad');
+        board(q.a, true);
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; } else { streak = 0; wrong.push([q, o]); }
         $('#nm-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : o ? 'Bạn chọn ' + esc(o) + '.' : 'Hết giờ.'}</b>
           <div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${esc(q.zh)}</div><div class="note">= ${esc(q.a)}</div></div>${sayBtn(q.zh)}</div></div>`;
@@ -839,6 +871,25 @@
         $('#nm-acts').innerHTML = `<button class="btn primary" id="nm-next">${n + 1 < N ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
         $('#nm-next').addEventListener('click', () => { n++; if (n < N) show(); else finish(); });
       }
+    }
+    /* Bảng giờ lật số ở sân ga (người dùng 2026-12-19: nền động theo lúc chơi): vào câu mới các ô số lật rào rào rồi dừng
+       ở dấu ?, trả lời xong lật ra đáp án đúng. Ký tự không phải số (: / 元 月 日 …) đứng yên. */
+    function board(text, reveal) {
+      const el = $('#nm-board'); if (!el) return;
+      const ch = Array.from(text), dg = (c) => /[0-9]/.test(c);
+      el.className = 'nm-board' + (ch.length > 14 ? ' xs' : ch.length > 9 ? ' s' : '') + (reveal ? ' on' : '');
+      el.innerHTML = ch.map((c) => (c === ' ' ? '<span class="nm-gap"></span>' : `<span class="nm-f${dg(c) ? '' : ' sep'}"><b>${dg(c) && !reveal ? '?' : esc(c)}</b></span>`)).join('');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      $$('.nm-f:not(.sep)', el).forEach((f, i) => {
+        const b = f.firstChild, fin = b.textContent, steps = 5 + i * 2;
+        let k = 0;
+        const t = setInterval(() => {
+          if (!b.isConnected) { clearInterval(t); return; }
+          f.classList.remove('fl'); void f.offsetWidth; f.classList.add('fl');
+          k++; b.textContent = k >= steps ? fin : String(Math.floor(Math.random() * 10));
+          if (k >= steps) clearInterval(t);
+        }, 60);
+      });
     }
     function finish() {
       lastSong = null; Music.stop();

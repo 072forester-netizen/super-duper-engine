@@ -105,54 +105,110 @@ def lantern(x, y, r, op=1):
             f'<rect x="{x - r * .45}" y="{y + r * .8}" width="{r * .9}" height="{r * .25}" rx="2" fill="#f5c24c"/>'
             f'<line x1="{x}" y1="{y + r * 1.05}" x2="{x}" y2="{y + r * 1.9}" stroke="#f5c24c" stroke-width="2.5" stroke-linecap="round"/></g>')
 
-# 10 · 接 Nối chữ: rồng vàng múa (舞龍) uốn lượn đuổi viên ngọc, đèn lồng treo trên cao
-def links():
-    defs = ('<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0d22"/><stop offset=".55" stop-color="#22091f"/><stop offset="1" stop-color="#14071a"/></linearGradient>'
-            '<radialGradient id="lg"><stop offset="0" stop-color="#ff9a5a" stop-opacity=".45"/><stop offset="1" stop-color="#ff9a5a" stop-opacity="0"/></radialGradient>'
-            '<radialGradient id="lr" cx=".4" cy=".35"><stop offset="0" stop-color="#ff8a6a"/><stop offset=".6" stop-color="#d8322a"/><stop offset="1" stop-color="#8e1712"/></radialGradient>'
-            '<linearGradient id="body" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe49a"/><stop offset=".5" stop-color="#f5b83c"/><stop offset="1" stop-color="#d9772a"/></linearGradient>'
-            '<radialGradient id="pearl" cx=".4" cy=".35"><stop offset="0" stop-color="#fffbe8"/><stop offset=".5" stop-color="#ffd76e"/><stop offset="1" stop-color="#ff9a3a" stop-opacity="0"/></radialGradient>')
-    d = 'M-40 440 C 40 340, 120 340, 170 420 S 290 520, 340 420 S 420 280, 460 340'
+# 10 · 接 Nối chữ: dòng sông đêm thả đèn hoa đăng. Cầu đá vòm và phố cổ ở bờ xa, ánh đèn soi bóng xuống nước.
+#      Đèn hoa đăng của chuỗi nối là lớp động .ch-river trong games.js (đúng thì thả thêm một chiếc, sai thì cả chuỗi tắt).
+def river():
+    defs = ('<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0826"/><stop offset=".6" stop-color="#1d1245"/><stop offset="1" stop-color="#3a1a4a"/></linearGradient>'
+            '<linearGradient id="wat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1748"/><stop offset=".25" stop-color="#160f3a"/><stop offset="1" stop-color="#070618"/></linearGradient>'
+            '<linearGradient id="refl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb35a" stop-opacity=".55"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></linearGradient>'
+            '<radialGradient id="glow"><stop offset="0" stop-color="#ffb35a" stop-opacity=".5"/><stop offset="1" stop-color="#ffb35a" stop-opacity="0"/></radialGradient>'
+            '<radialGradient id="leaf" cx=".45" cy=".4"><stop offset="0" stop-color="#2f6b4a"/><stop offset="1" stop-color="#123424"/></radialGradient>'
+            '<style>.rp{animation:rp 6s ease-in-out infinite alternate}.rp2{animation-delay:-3s}.tw{animation:tw 3.4s ease-in-out infinite}'
+            '@keyframes rp{to{transform:translateX(18px)}}@keyframes tw{50%{opacity:.25}}'
+            '@media (prefers-reduced-motion:reduce){.rp,.tw{animation:none}}</style>')
+    H = 400  # mặt nước
     body = '<rect width="400" height="800" fill="url(#sky)"/>'
-    body += ''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#ffe7b0" fill-opacity="{o}"/>' for x, y, r, o in [(40, 260, 1.2, .5), (90, 330, 1, .4), (300, 280, 1.4, .5), (360, 340, 1, .35), (220, 230, 1, .4), (150, 620, 1.2, .3), (330, 650, 1, .3)])
-    body += lantern(70, 70, 20) + lantern(200, 110, 24) + lantern(330, 64, 18) + lantern(130, 40, 12, .7) + lantern(270, 36, 13, .7)
-    body += '<g opacity=".62">'
-    body += f'<path d="{d}" fill="none" stroke="#7a2a10" stroke-width="44" stroke-linecap="round" opacity=".5" transform="translate(0 8)"/>'
-    body += f'<path d="{d}" fill="none" stroke="url(#body)" stroke-width="38" stroke-linecap="round"/>'
-    body += f'<path d="{d}" fill="none" stroke="#b5521c" stroke-width="30" stroke-dasharray="3 13" stroke-linecap="round" opacity=".55"/>'
-    body += f'<path d="{d}" fill="none" stroke="#fff1c2" stroke-width="5" stroke-dasharray="1 15" stroke-linecap="round" opacity=".8" transform="translate(0 -11)"/>'
-    body += f'<path d="{d}" fill="none" stroke="#d8322a" stroke-width="7" stroke-dasharray="10 8" opacity=".85" transform="translate(0 -21)"/>'
-    body += '</g>'
-    body += '<circle cx="360" cy="290" r="46" fill="url(#pearl)" opacity=".75"/><circle cx="360" cy="290" r="13" fill="#fff6d6" opacity=".85"/>'
-    body += '<rect y="560" width="400" height="240" fill="#14071a" fill-opacity=".55"/>'
+    body += ''.join(f'<circle class="tw" cx="{x}" cy="{y}" r="{r}" fill="#fff4d8" opacity="{o}" style="animation-delay:-{d}s"/>' for x, y, r, o, d in
+                    [(30, 40, 1.2, .8, 0), (80, 120, 1, .6, 1.1), (150, 60, 1.4, .8, 2), (240, 30, 1, .6, .5), (300, 100, 1.3, .8, 1.6), (370, 50, 1, .7, 2.6), (200, 150, .9, .5, .9), (340, 180, 1, .5, 2.2), (60, 210, .9, .5, 1.4)])
+    # núi xa
+    body += f'<path d="M0 {H - 40} L50 {H - 78} L95 {H - 52} L150 {H - 96} L210 {H - 58} L260 {H - 84} L320 {H - 50} L370 {H - 72} L400 {H - 60} L400 {H} L0 {H}z" fill="#241640" opacity=".9"/>'
+    # phố cổ bờ xa: mái cong + cửa sổ ấm
+    houses = [(0, 34, 26), (30, 40, 34), (66, 30, 22), (280, 36, 30), (312, 44, 38), (352, 48, 28)]
+    for x, w, h in houses:
+        y = H - h
+        body += f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="#130c2c"/>'
+        body += f'<path d="M{x - 5} {y + 2} Q{x + w / 2} {y - 10} {x + w + 5} {y + 2} L{x + w} {y + 6} L{x} {y + 6}z" fill="#0d0822"/>'
+        for k in range(int(w // 12)):
+            body += f'<rect x="{x + 5 + k * 12}" y="{y + 12}" width="6" height="7" rx="1" fill="#ffc46a" opacity=".85"/>'
+    # cầu đá vòm ở giữa, đèn lồng trên lan can
+    bx0, bx1, by = 96, 284, H - 34
+    body += f'<path d="M{bx0} {H} L{bx0} {by} Q200 {by - 26} {bx1} {by} L{bx1} {H} L{bx1 - 22} {H} Q200 {by - 2} {bx0 + 22} {H}z" fill="#1a1036"/>'
+    body += f'<path d="M{bx0} {by} Q200 {by - 26} {bx1} {by}" fill="none" stroke="#3a2758" stroke-width="2"/>'
+    for k in range(7):
+        t = (k + .5) / 7; x = bx0 + (bx1 - bx0) * t; y = by - 26 * 4 * t * (1 - t) - 8
+        body += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="11" fill="url(#glow)"/><ellipse cx="{x:.1f}" cy="{y:.1f}" rx="3.6" ry="3" fill="#ff7a4a"/>'
+    # mặt sông + bóng đèn kéo dài
+    body += f'<rect y="{H}" width="400" height="{800 - H}" fill="url(#wat)"/>'
+    body += f'<path d="M96 {H} Q200 {H + 40} 284 {H} Q200 {H + 18} 96 {H}z" fill="#120a2a" opacity=".8"/>'
+    for x, w in [(17, 10), (47, 12), (84, 8), (298, 10), (333, 12), (369, 10), (200, 16)]:   # bóng đèn vỡ thành vệt sóng ngắn
+        for k in range(9):
+            ww = w * (1 + (k % 3) * .35); y = H + 6 + k * 13
+            body += f'<rect x="{x - ww / 2 + (k % 2) * 3:.1f}" y="{y}" width="{ww:.1f}" height="2.2" rx="1.1" fill="#ffb35a" opacity="{.5 - k * .05:.2f}"/>'
+    for k in range(14):
+        y = H + 14 + k * k * 2.6 + k * 8
+        w = 60 + k * 14
+        x = (k * 97) % 300 - 20
+        body += f'<g class="rp{" rp2" if k % 2 else ""}"><rect x="{x}" y="{y:.0f}" width="{w}" height="1.6" rx="1" fill="#c9b6ff" opacity="{.28 - k * .012:.3f}"/></g>'
+    # lá sen hai mép
+    for x, y, r, rot in [(18, 520, 34, -10), (380, 560, 40, 20), (34, 640, 28, 30), (360, 470, 22, -30)]:
+        body += f'<g transform="translate({x} {y}) rotate({rot})"><ellipse rx="{r}" ry="{r * .42}" fill="url(#leaf)" opacity=".85"/><path d="M0 0 L{r} {-r * .1}" stroke="#0c2418" stroke-width="2"/></g>'
+    body += f'<rect y="{H}" width="400" height="{800 - H}" fill="#070618" opacity=".15"/>'
     return S(body, defs)
 
-# 11 · 數 Nghe số: bàn tính gỗ nổi khối, hạt sơn đỏ và vàng, dưới ánh đèn bàn
-def abacus():
-    defs = ('<radialGradient id="spot" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#1f5a55"/><stop offset=".6" stop-color="#0f2b2e"/><stop offset="1" stop-color="#081519"/></radialGradient>'
-            '<linearGradient id="wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c58a4a"/><stop offset=".5" stop-color="#8a5228"/><stop offset="1" stop-color="#5a3216"/></linearGradient>'
-            '<linearGradient id="rod" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b6250"/><stop offset=".5" stop-color="#e9dcb8"/><stop offset="1" stop-color="#6b6250"/></linearGradient>'
-            '<radialGradient id="bR" cx=".4" cy=".3"><stop offset="0" stop-color="#ff8a74"/><stop offset=".55" stop-color="#c8281f"/><stop offset="1" stop-color="#6e0f0b"/></radialGradient>'
-            '<radialGradient id="bG" cx=".4" cy=".3"><stop offset="0" stop-color="#fff0b8"/><stop offset=".55" stop-color="#e0a83a"/><stop offset="1" stop-color="#7a5212"/></radialGradient>')
-    body = '<rect width="400" height="800" fill="url(#spot)"/>'
-    body += '<g opacity=".5" transform="translate(200 440) rotate(-8) scale(.88) translate(-180 -110)">'
-    body += '<rect x="6" y="14" width="360" height="220" rx="14" fill="#000" opacity=".35"/>'
-    body += '<rect x="0" y="0" width="360" height="220" rx="14" fill="url(#wood)"/><rect x="16" y="16" width="328" height="188" rx="6" fill="#1b0f08" opacity=".85"/>'
-    ups = [1, 0, 0, 1, 0, 1, 0, 0, 1]
-    lows = [3, 1, 4, 0, 2, 2, 1, 3, 0]
-    for r in range(9):
-        x = 36 + r * 36
-        body += f'<rect x="{x - 2.5}" y="16" width="5" height="188" fill="url(#rod)"/>'
-        y = 70 if ups[r] else 34
-        bead = 'bG' if r in (2, 6) else 'bR'
-        body += f'<ellipse cx="{x}" cy="{y}" rx="16" ry="11" fill="url(#{bead})"/><ellipse cx="{x - 4}" cy="{y - 4}" rx="5" ry="2.5" fill="#fff" opacity=".45"/>'
-        for k in range(4):
-            yy = 108 + k * 23 if k < lows[r] else 126 + k * 23
-            yy = min(yy, 192)
-            body += f'<ellipse cx="{x}" cy="{yy}" rx="16" ry="11" fill="url(#{bead})"/><ellipse cx="{x - 4}" cy="{yy - 4}" rx="5" ry="2.5" fill="#fff" opacity=".45"/>'
-    body += '<rect x="0" y="84" width="360" height="12" fill="url(#wood)"/><rect x="0" y="84" width="360" height="3" fill="#f3c88a" opacity=".5"/>'
-    body += '</g>'
-    body += ''.join(f'<text x="{x}" y="{y}" font-family="serif" font-size="{sz}" fill="#9fe3d1" fill-opacity="{o}" text-anchor="middle">{t}</text>' for x, y, sz, t, o in [(60, 210, 44, '三', .10), (340, 250, 52, '八', .09), (90, 700, 40, '五', .08), (320, 720, 48, '九', .08), (210, 170, 36, '零', .07)])
+# 11 · 數 Nghe số: sân ga tàu đêm, đường ray hội tụ về một điểm sáng, mái che có đèn treo, đèn sân ga chạy nối tiếp
+#      về phía xa. Bảng giờ lật số là lớp động .nm-board trong games.js.
+def station():
+    VX, VY = 200, 370
+    defs = ('<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#061317"/><stop offset=".45" stop-color="#0d2a30"/><stop offset="1" stop-color="#123a3c"/></linearGradient>'
+            '<radialGradient id="vp"><stop offset="0" stop-color="#fff2c8" stop-opacity=".95"/><stop offset=".25" stop-color="#ffd27a" stop-opacity=".45"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>'
+            '<radialGradient id="lamp"><stop offset="0" stop-color="#ffe3a0" stop-opacity=".7"/><stop offset="1" stop-color="#ffe3a0" stop-opacity="0"/></radialGradient>'
+            '<linearGradient id="plat" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#2c4a4a"/><stop offset="1" stop-color="#173032"/></linearGradient>'
+            '<linearGradient id="bed" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0b1517"/><stop offset="1" stop-color="#0f2224"/></linearGradient>'
+            '<style>.ch{animation:ch 2.4s linear infinite;opacity:.15}.vp{animation:vp 3.6s ease-in-out infinite alternate}.fl{animation:fl 5s steps(1) infinite}'
+            '@keyframes ch{0%{opacity:1}30%,100%{opacity:.15}}@keyframes vp{to{opacity:.55}}@keyframes fl{0%,92%,96%{opacity:1}94%{opacity:.4}}'
+            '@media (prefers-reduced-motion:reduce){.ch,.vp,.fl{animation:none;opacity:.8}}</style>')
+    body = '<rect width="400" height="800" fill="url(#sky)"/>'
+    # thành phố xa ở chân trời
+    for x, w, h in [(0, 40, 60), (36, 30, 90), (64, 46, 50), (106, 28, 74), (262, 34, 70), (292, 44, 104), (332, 30, 58), (360, 40, 82)]:
+        body += f'<rect x="{x}" y="{VY - h}" width="{w}" height="{h}" fill="#0a1d21"/>'
+        for r in range(int(h // 16)):
+            for c in range(int(w // 10)):
+                if (x + r * 7 + c * 3) % 5 < 2:
+                    body += f'<rect x="{x + 3 + c * 10}" y="{VY - h + 6 + r * 16}" width="4" height="6" fill="#ffd98a" opacity=".55"/>'
+    body += f'<circle class="vp" cx="{VX}" cy="{VY}" r="90" fill="url(#vp)"/>'
+    # nền ray (lòng đường) và hai sân ga
+    body += f'<path d="M{VX - 6} {VY} L{VX + 6} {VY} L330 800 L70 800z" fill="url(#bed)"/>'
+    body += f'<path d="M0 {VY + 40} L{VX - 8} {VY} L70 800 L0 800z" fill="url(#plat)"/>'
+    body += f'<path d="M400 {VY + 40} L{VX + 8} {VY} L330 800 L400 800z" fill="url(#plat)"/>'
+    # vạch vàng mép sân ga
+    body += f'<path d="M{VX - 8} {VY} L70 800" stroke="#e8c050" stroke-width="5" opacity=".75"/><path d="M{VX + 8} {VY} L330 800" stroke="#e8c050" stroke-width="5" opacity=".75"/>'
+    # ray + tà vẹt theo phối cảnh
+    for k in range(18):
+        t = (k / 18) ** 2
+        y = VY + (800 - VY) * t; hw = 6 + (130 - 6) * t
+        body += f'<rect x="{VX - hw * 1.05:.1f}" y="{y:.1f}" width="{hw * 2.1:.1f}" height="{1 + 9 * t:.1f}" fill="#3a2a1c" opacity=".8"/>'
+    for sx in (-1, 1):
+        body += f'<path d="M{VX + sx * 2} {VY} L{VX + sx * 86} 800" stroke="#9fb7b5" stroke-width="3" opacity=".8"/>'
+        body += f'<path d="M{VX + sx * 5} {VY} L{VX + sx * 128} 800" stroke="#9fb7b5" stroke-width="3" opacity=".8"/>'
+    # đèn sân ga chạy nối tiếp về phía điểm sáng
+    for sx, ex in ((-1, 70), (1, 330)):
+        for k in range(12):
+            t = 1 - (k / 12) ** 1.6
+            x = VX + sx * 10 + (ex - VX - sx * 10) * t; y = VY + (800 - VY) * t
+            r = 1.2 + 4.5 * t
+            body += f'<circle class="ch" cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="#7ff0d4" style="animation-delay:{k * .2:.1f}s"/>'
+    # cột sân ga
+    for t in (.12, .3, .6, 1.0):
+        for sx, ex in ((-1, -20), (1, 420)):
+            x = VX + sx * 30 + (ex - VX - sx * 30) * t; yb = VY + 20 + (800 - VY) * t
+            h = 30 + 520 * t; w = 2 + 14 * t
+            body += f'<rect x="{x - w / 2:.1f}" y="{yb - h:.1f}" width="{w:.1f}" height="{h:.1f}" fill="#0b1c1f" opacity=".9"/>'
+    # mái che + đèn treo
+    body += '<path d="M0 0 L400 0 L400 120 L270 170 L130 170 L0 120z" fill="#071012"/>'
+    body += ''.join(f'<path d="M{x} 0 L{x2} 170" stroke="#16272a" stroke-width="3"/>' for x, x2 in [(40, 150), (120, 175), (200, 200), (280, 225), (360, 250)])
+    for x, y in [(70, 150), (200, 182), (330, 150)]:
+        body += f'<line x1="{x}" y1="{y - 30}" x2="{x}" y2="{y - 8}" stroke="#2a3a3c" stroke-width="2"/><g class="fl"><circle cx="{x}" cy="{y}" r="60" fill="url(#lamp)"/><path d="M{x - 14} {y - 6} L{x + 14} {y - 6} L{x + 9} {y + 4} L{x - 9} {y + 4}z" fill="#ffe7b0"/></g>'
+    body += '<rect y="620" width="400" height="180" fill="#061012" opacity=".35"/>'
     return S(body, defs)
 
 # 12 · 反 Trái nghĩa: nửa trái ngày, nửa phải đêm, chung một dải núi. Mặt trời, trăng, sao, mây là lớp động .op-sky
@@ -181,15 +237,15 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-parts::before { background: repeating-linear-gradient(95deg, rgba(122, 78, 40, .10) 0 3px, rgba(60, 34, 20, .10) 3px 11px), linear-gradient(180deg, #2a1a14, #160f14); }
 .gm-arena.sc-measure::before { background: %(shelves)s top left / 240px 160px repeat, linear-gradient(180deg, #2a1d12, #1a1210 60%%, #140d14); }
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
-.gm-arena.sc-chain::before { background: %(links)s center / cover no-repeat, #14071a; }
-.gm-arena.sc-nums::before { background: %(abacus)s center / cover no-repeat, #081519; }
+.gm-arena.sc-chain::before { background: %(river)s center / cover no-repeat, #070618; }
+.gm-arena.sc-nums::before { background: %(station)s center / cover no-repeat, #061317; }
 .gm-arena.sc-opp::before, .gm-arena.sc-opp::after { background: %(yinyang)s center / cover no-repeat, #0b0820; }
 .gm-arena.sc-opp::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transform: scaleX(-1); opacity: 0; transition: opacity 1.6s ease-in-out; }
 .gm-arena.sc-opp.flip::after { opacity: 1; }
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: absolute; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }
-""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk()), 'links': uri(links()), 'abacus': uri(abacus()), 'yinyang': uri(yinyang())}
+""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk()), 'river': uri(river()), 'station': uri(station()), 'yinyang': uri(yinyang())}
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 open(os.path.join(root, 'games/scenes.css'), 'w', encoding='utf-8').write(css)
 print('scenes.css', len(css), 'byte')
