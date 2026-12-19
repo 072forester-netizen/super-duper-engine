@@ -36,6 +36,7 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 | Hàng việc | `.task` | Tick trái · tên + 1 dòng mô tả (bấm cả hàng để mở) · "20 phút" phải. |
 | Hàng trong thẻ | `.li-row` | Kẻ mảnh giữa các hàng, cách 8. |
 | Ô số | `.stat`, `.trk-c` | Số `--fs-1` + nhãn; luôn vừa màn hình (tự xuống 2 cột). |
+| Hàng phím tắt (v5.3.0) | `.li-row.kb-row` + `kbd.key` | Tên việc trái · các phím (ô `kbd.key`: nền `--surface-2`, viền mảnh, đáy dày 2px, chữ đậm `--fs-4`) · nút "Đổi" phải. Bấm Đổi: hàng dùng kiểu chọn chung (nền `--accent-soft`, chữ "Bấm phím mới…" màu chính) và có "Bỏ trống", "Hủy"; Esc hoặc bấm ra ngoài cũng hủy. Phím trùng giữa hai việc: ô phím tô kiểu cảnh báo + một khung CẢNH BÁO. Phím lưu ở `tocfl.keys` (mỗi máy), dùng chung với trang trò chơi (trò chơi chỉ ghi id `g.*`). Điện thoại không bàn phím: không hiện mục này. |
 | Thưởng giờ (v5.2.2) | `.sp-plus` | Viên nhỏ cạnh đồng hồ khi trả lời đúng ("+5 giây"): nền `--ok-soft`, viền `--ok`, chữ mực. Hiện 0,9 s: vào 200 ms, đứng yên, ra 200 ms; máy giảm chuyển động thì hiện tĩnh. |
 | Nút | `.btn` | Cao 44 (thường) hoặc 36 (`.small`), chữ **không xuống dòng**. |
 
@@ -101,7 +102,7 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
 11. **Ghép chữ trên ô ly** (v4.6.0): không còn ô trống để ghép. Người chơi chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; bộ đúng thì nét của bộ đó viết dần trên ô ly 米字格 (khối giấy) đúng vị trí trong chữ; bộ sai lắc rồi mờ đi, sai 2 lần thì xem đáp án. Đủ bộ thì cả chữ viết lại từ nét đầu tới nét cuối. Nét lấy từ `games/data/strokes.json`, **sinh bởi `tools/build_strokes.py`** từ Make Me a Hanzi (giấy phép trong `games/data/strokes-LICENSE.txt`, phải đi kèm). Thứ tự nét theo chuẩn đại lục, vài chữ khác chuẩn Đài Loan.
 
 - **Nhãn cấp TOCFL** (v5.2.1): mọi chỗ hiện cấp A1–B2 trong trò chơi dùng `lvTag(lv)` → `.gm-lv`, mỗi cấp một màu cố định: A1 ngọc, A2 lam, B1 vàng, B2 đỏ; chữ là màu đậm cùng sắc. Không viết cấp bằng chữ xám thường.
-- **Phím tắt máy tính** (v5.2.3): trang `#/keys` (lối vào ở chân trang chủ, ẩn trên máy cảm ứng). Lưu chung `localStorage tocfl.keys` với web học; trò chơi chỉ ghi id `g.*` (g.o1–g.o5, g.go, g.say, g.clear, g.stop), đọc g.oN/g.go trước rồi o1–o5/go của web học rồi mặc định. Trò mới bắt phím chọn đáp án bằng `optIdx(e, n)`, không viết cứng 1–4.
+- **Phím tắt máy tính** (v5.3.1): trang `#/keys` (lối vào ở chân trang chủ, ẩn trên máy cảm ứng). Lưu chung `localStorage tocfl.keys` với web học; trò chơi chỉ ghi id `g.*` (g.o1–g.o5, g.go, g.say, g.clear, g.stop), đọc g.oN/g.go trước rồi o1–o5/go của web học rồi mặc định. Trò mới bắt phím chọn đáp án bằng `optIdx(e, n)`, không viết cứng 1–4.
 ## 10. 景 Khung cảnh (/canh, v5.1.0)
 
 - Trò nhập vai 3D riêng, dùng three.js r170 để sẵn trong `canh/vendor/` (giấy phép MIT kèm theo, không gọi CDN).

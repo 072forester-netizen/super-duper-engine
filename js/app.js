@@ -2930,7 +2930,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.2.3';
+  const APP_VERSION = 'v5.3.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -2994,8 +2994,9 @@
         <div class="btns"><button class="btn" id="b-update">${ic('sync')} Kiểm tra bản mới</button></div>
       </div>
 
-      <h2 data-nav="Phím tắt">Phím tắt (máy tính)</h2>
-      <div class="card"><p class="note m-0"><b>1–4</b> chọn đáp án · <b>Enter</b> kiểm tra hoặc sang câu tiếp · <b>Space</b> lật thẻ · <b>←</b> Quên · <b>→</b> Nhớ</p></div>`;
+      ${KEYS_ON() ? `<h2 data-nav="Phím tắt">Phím tắt (máy tính)</h2>
+      <div class="card" id="keys-card"></div>` : ''}`;
+    bindKeys();
     secNav();
 
     $$('[data-set]', app).forEach((b) => b.addEventListener('click', () => { S.settings[b.dataset.set] = b.dataset.val; save(); applySettings(); viewSettings(); }));
@@ -3217,35 +3218,158 @@
   }
 
   /* ---------- Phím tắt (máy tính) ---------- */
-  // 1–4 hoặc A–D: chọn đáp án · Enter: kiểm tra / câu tiếp · Space: lật thẻ · ← Quên · → Nhớ
+  /* v5.3.0 Phím tắt đổi được (người dùng: "phím tắt máy tính có thể tùy chỉnh").
+     Lưu từng máy ở localStorage 'tocfl.keys' (không đồng bộ gist) dạng {id: [phím…]}, chỉ các mục đã đổi; [] = bỏ trống.
+     Khóa này dùng chung với trang trò chơi: trò chơi chỉ ghi id 'g.*' và đọc o1–o5 / go của web học khi chưa đặt riêng.
+     Web học chỉ sửa id trong KEY_ACTS, không bao giờ xóa id khác. Tên phím = KeyboardEvent.key, chữ cái viết thường, ' ' là Space. */
+  const KEY_LS = 'tocfl.keys';
+  const KEY_GROUPS = ['Khi học và làm bài', 'Hiển thị'];
+  const KEY_ACTS = [
+    { id: 'o1', g: 0, name: 'Chọn đáp án 1', def: ['1', 'a'] },
+    { id: 'o2', g: 0, name: 'Chọn đáp án 2', def: ['2', 'b'] },
+    { id: 'o3', g: 0, name: 'Chọn đáp án 3', def: ['3', 'c'] },
+    { id: 'o4', g: 0, name: 'Chọn đáp án 4', def: ['4', 'd'] },
+    { id: 'go', g: 0, name: 'Kiểm tra / câu tiếp', def: ['Enter'] },
+    { id: 'flip', g: 0, name: 'Lật thẻ', def: [' '] },
+    { id: 'wrong', g: 0, name: 'Quên', def: ['ArrowLeft'] },
+    { id: 'right', g: 0, name: 'Nhớ', def: ['ArrowRight'] },
+    { id: 'say', g: 0, name: 'Nghe', def: ['r'] },
+    { id: 'py', g: 1, name: 'Bật/tắt pinyin', def: ['p'] },
+    { id: 'tone', g: 1, name: 'Bật/tắt màu thanh điệu', def: ['t'] },
+    { id: 'look', g: 1, name: 'Bật/tắt tra từ', def: ['l'] },
+    { id: 'theme', g: 1, name: 'Sáng / tối', def: ['s'] },
+    { id: 'big', g: 1, name: 'Chữ to hơn', def: ['=', '+'] },
+    { id: 'small', g: 1, name: 'Chữ nhỏ hơn', def: ['-'] },
+  ];
+  const KEY_NOPE = ['Shift', 'Control', 'Alt', 'AltGraph', 'Meta', 'OS', 'Fn', 'CapsLock', 'NumLock', 'ScrollLock', 'Dead', 'Process', 'Unidentified', 'Compose'];
+  const KEY_NAME = { ' ': 'Space', ArrowLeft: '←', ArrowRight: '→', ArrowUp: '↑', ArrowDown: '↓', Escape: 'Esc', Backspace: 'Backspace', Delete: 'Delete', Enter: 'Enter' };
+  const normKey = (k) => (k.length === 1 ? k.toLowerCase() : k);
+  const keyLabel = (k) => KEY_NAME[k] || (k.length === 1 ? k.toUpperCase() : k);
+  function keyMap() { try { const m = JSON.parse(store.get(KEY_LS)); return m && typeof m === 'object' ? m : {}; } catch (e) { return {}; } }
+  const keysOf = (a, m) => (Object.prototype.hasOwnProperty.call(m, a.id) ? [].concat(m[a.id]) : a.def).filter((k) => typeof k === 'string' && k);
+  function keySave(m) {
+    KEY_ACTS.forEach((a) => { if (m[a.id] && m[a.id].join('\n') === a.def.join('\n')) delete m[a.id]; }); // giống mặc định thì khỏi lưu
+    if (Object.keys(m).length) store.set(KEY_LS, JSON.stringify(m)); else store.del(KEY_LS);
+  }
+  // Mỗi việc trả về true nếu đã làm được ở trang đang mở; không làm được thì phím chuyển cho việc kế tiếp cùng phím.
+  const optGroup = () => $$('.opts', app).find((g) => !$('.opt.sel, .opt.right, .opt.wrong', g) && $$('.opt', g).some((b) => !b.disabled));
+  const tap = (el) => { if (el && !el.disabled && el.offsetParent !== null) { el.click(); return true; } return false; };
+  const pickOpt = (i) => { const g = optGroup(); return !!g && tap($$('.opt', g)[i]); };
+  function sayTarget() {
+    const all = $$('[data-say], #b-play', app).filter((b) => b.offsetParent !== null);
+    const inView = all.find((b) => { const r = b.getBoundingClientRect(); return r.bottom > 0 && r.top < window.innerHeight; });
+    return inView || all[0] || null;
+  }
+  function txtStep(d) {
+    const L = TXT.LV, i = Math.max(0, L.indexOf(TXT.get())), j = Math.max(0, Math.min(L.length - 1, i + d));
+    if (j !== i) { TXT.set(L[j]); const s = $('#set-txt'); if (s) s.innerHTML = TXT.html(); const p = $('#txt-pop'); if (p) p.remove(); }
+    toast('Cỡ chữ ' + Math.round(L[j] * 100) + '%');
+    return true;
+  }
+  const KEY_DO = {
+    o1: () => pickOpt(0) || tap($('#b-wrong')), // thẻ lật không có đáp án: 1 = Quên, 2 = Nhớ (như trước)
+    o2: () => pickOpt(1) || tap($('#b-right')),
+    o3: () => pickOpt(2),
+    o4: () => pickOpt(3),
+    go: () => tap($('#b-next')) || tap($('#b-flip')) || tap($('#b-submit')),
+    flip: () => tap($('#b-flip')),
+    wrong: () => tap($('#b-wrong')),
+    right: () => tap($('#b-right')) || tap($('#b-next')),
+    say: () => { const b = sayTarget(); if (!b) return false; b.click(); return true; },
+    py: () => { $('#btn-pinyin').click(); return true; },
+    tone: () => { $('#btn-tone').click(); return true; },
+    look: () => { $('#btn-look').click(); return true; },
+    theme: () => { $('#btn-theme').click(); return true; },
+    big: () => txtStep(1),
+    small: () => txtStep(-1),
+  };
   function initKeys() {
     document.addEventListener('keydown', (e) => {
-      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.ctrlKey || e.metaKey || e.altKey || e.defaultPrevented) return;
       const t = e.target;
-      const typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable);
-      const click = (el) => { if (el && !el.disabled && el.offsetParent !== null) { e.preventDefault(); el.click(); return true; } return false; };
-      if (typing) {
+      const typing = t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable);
+      if (typing) { // đang gõ: chỉ Enter trong ô trả lời để kiểm tra (Shift+Enter xuống dòng)
         if (e.key === 'Enter' && !e.shiftKey && t.matches('textarea.answer')) {
           const card = t.closest('.card');
-          click(card && $('.b-check', card));
+          if (tap(card && $('.b-check', card))) e.preventDefault();
         }
         return;
       }
-      const k = e.key.toLowerCase();
-      const idx = '1234'.indexOf(k) >= 0 ? '1234'.indexOf(k) : 'abcd'.indexOf(k);
-      if (idx >= 0 && k.length === 1) {
-        const group = $$('.opts', app).find((g) => !$('.opt.sel, .opt.right, .opt.wrong', g) && $$('.opt', g).some((b) => !b.disabled));
-        if (group) { click($$('.opt', group)[idx]); return; }
-        if (k === '1' && click($('#b-wrong'))) return;
-        if (k === '2' && click($('#b-right'))) return;
-        return;
+      if ($('#cel.on, #rit.on')) return; // màn chúc mừng / nhận ngọc bội đang mở
+      const k = normKey(e.key);
+      if (k === 'Enter' && t && t.closest && t.closest('a, button, summary')) return; // để Enter bấm nút đang chọn
+      const m = keyMap();
+      for (const a of KEY_ACTS) {
+        if (keysOf(a, m).includes(k) && KEY_DO[a.id]()) { e.preventDefault(); return; }
       }
-      if (e.key === ' ' || e.key === 'Spacebar') { click($('#b-flip')); return; }
-      if (e.key === 'ArrowLeft') { click($('#b-wrong')); return; }
-      if (e.key === 'ArrowRight') { click($('#b-right')) || click($('#b-next')); return; }
-      if (e.key === 'Enter') {
-        if (t && t.closest && t.closest('a, button')) return; // để Enter bấm nút đang chọn
-        click($('#b-next')) || click($('#b-flip')) || click($('#b-submit'));
+    });
+    // Đang chờ bấm phím mới trong Cài đặt: bắt phím trước mọi thứ khác
+    window.addEventListener('keydown', (e) => {
+      if (!keyWait) return;
+      if (!$('#keys-card')) { keyWait = null; return; }
+      const t = e.target;
+      if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) { keyWait = null; drawKeys(); return; } // đi gõ chỗ khác: thôi chờ
+      e.preventDefault(); e.stopImmediatePropagation();
+      if (e.repeat || KEY_NOPE.includes(e.key)) return;
+      if (e.key === 'Escape') { keyWait = null; drawKeys(); return; }
+      if (e.key === 'Tab' || e.ctrlKey || e.metaKey || e.altKey) { toastInfo('Phím Tab và tổ hợp Ctrl, Alt không gán được. Hãy bấm một phím đơn.'); return; }
+      keyAssign(keyWait, normKey(e.key));
+    }, true);
+    // bấm ra ngoài hàng đang chờ: thôi chờ (vẽ lại sau, để nút vừa bấm vẫn nhận được cú bấm)
+    document.addEventListener('click', (e) => {
+      if (keyWait && !(e.target.closest && e.target.closest('.kb-row.on'))) { keyWait = null; setTimeout(drawKeys, 0); }
+    }, true);
+  }
+  /* Cài đặt > Phím tắt: mỗi hàng là tên việc, các phím (kbd), nút Đổi. Bấm Đổi → hàng chờ phím mới (Esc hủy, Bỏ trống). */
+  let keyWait = null;
+  const KEYS_ON = () => !window.matchMedia('(hover: none) and (pointer: coarse)').matches; // điện thoại không bàn phím: ẩn mục này
+  function keysHTML() {
+    const m = keyMap(), cnt = {};
+    KEY_ACTS.forEach((a) => keysOf(a, m).forEach((k) => { cnt[k] = (cnt[k] || 0) + 1; }));
+    const kbd = (k) => `<kbd class="key${cnt[k] > 1 ? ' dup' : ''}"${cnt[k] > 1 ? ' title="Phím này đang dùng cho hai việc"' : ''}>${esc(keyLabel(k))}</kbd>`;
+    const row = (a) => {
+      if (keyWait === a.id) {
+        return `<div class="li-row kb-row on" data-kid="${a.id}" tabindex="-1"><span class="kb-name">${esc(a.name)}</span><span class="kb-wait">Bấm phím mới…</span>
+          <span class="kb-acts"><button class="btn small" data-kclr="${a.id}">Bỏ trống</button><button class="btn small" data-kcancel="1">Hủy</button></span></div>`;
+      }
+      const ks = keysOf(a, m);
+      return `<div class="li-row kb-row" data-kid="${a.id}"><span class="kb-name">${esc(a.name)}</span>
+        <span class="kb-keys">${ks.length ? ks.map(kbd).join('') : '<span class="note">Chưa đặt</span>'}</span>
+        <span class="kb-acts"><button class="btn small" data-kchg="${a.id}">Đổi</button></span></div>`;
+    };
+    const dup = Object.values(cnt).some((n) => n > 1);
+    return KEY_GROUPS.map((g, gi) => `<h3 class="kb-h">${g}</h3>` + KEY_ACTS.filter((a) => a.g === gi).map(row).join('')).join('')
+      + (dup ? warnHTML('Có Phím Dùng Cho Hai Việc', 'Bấm Đổi ở một trong hai việc để đặt phím khác') : '')
+      + `<div class="btns"><button class="btn" id="kb-reset">Khôi phục mặc định</button></div>`;
+  }
+  function drawKeys() {
+    const c = $('#keys-card'); if (!c) return;
+    c.innerHTML = keysHTML();
+    const w = $('.kb-row.on', c); if (w) w.focus({ preventScroll: true });
+  }
+  function keyAssign(id, k) {
+    const m = keyMap(), a0 = KEY_ACTS.find((a) => a.id === id), moved = [];
+    KEY_ACTS.forEach((a) => {
+      if (a.id === id) return;
+      const ks = keysOf(a, m);
+      if (ks.includes(k)) { m[a.id] = ks.filter((x) => x !== k); moved.push(a.name); }
+    });
+    m[id] = [k];
+    keySave(m); keyWait = null; drawKeys();
+    if (moved.length) toastInfo(`Phím ${keyLabel(k)} chuyển từ "${moved.join('", "')}" sang "${a0.name}"`);
+    else toast(`Đã đặt phím ${keyLabel(k)} cho "${a0.name}"`);
+  }
+  function bindKeys() {
+    const c = $('#keys-card'); if (!c) return;
+    keyWait = null; drawKeys();
+    c.addEventListener('click', (e) => {
+      const chg = e.target.closest('[data-kchg]'), clr = e.target.closest('[data-kclr]');
+      if (chg) { keyWait = chg.dataset.kchg; drawKeys(); return; }
+      if (clr) { const m = keyMap(); m[clr.dataset.kclr] = []; keySave(m); keyWait = null; drawKeys(); toast('Đã bỏ trống phím'); return; }
+      if (e.target.closest('[data-kcancel]')) { keyWait = null; drawKeys(); return; }
+      if (e.target.closest('#kb-reset')) {
+        const m = keyMap(); KEY_ACTS.forEach((a) => delete m[a.id]); keySave(m); keyWait = null; drawKeys();
+        toast('Đã khôi phục phím mặc định');
       }
     });
   }

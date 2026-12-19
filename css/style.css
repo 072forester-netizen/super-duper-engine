@@ -779,6 +779,21 @@ html[data-bg="photo"]:not([data-tab="home"]) .credit { display: none; }
   background: var(--ok-soft); color: var(--text); font-size: var(--fs-4); font-weight: 600; white-space: nowrap; pointer-events: none; animation: sp-plus .9s var(--ease) forwards; }
 @keyframes sp-plus { 0% { opacity: 0; transform: translateY(8px); } 22%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-8px); } }
 @media (prefers-reduced-motion: reduce) { .sp-plus { animation: none; } }
+/* v5.3.0 Phím tắt đổi được (Cài đặt): tên việc · ô phím (kbd) · nút Đổi; hàng đang chờ phím = kiểu chọn chung (nền nhạt, chữ màu chính) */
+.kb-h { margin: var(--s-4) 0 0; font-size: var(--fs-4); font-weight: 600; color: var(--muted); }
+.kb-h:first-child { margin-top: 0; }
+.kb-row { min-height: 44px; }
+.kb-row:focus { outline: none; }
+.kb-name { flex: 1; min-width: 0; }
+.kb-keys, .kb-acts { display: flex; gap: var(--s-1); align-items: center; flex: none; }
+kbd.key { display: inline-grid; place-items: center; min-width: 28px; height: 28px; padding: 0 var(--s-2); box-sizing: border-box;
+  border: 1px solid var(--line); border-bottom-width: 2px; border-radius: var(--r-s); background: var(--surface-2);
+  font-family: var(--ui); font-size: var(--fs-4); font-weight: 600; line-height: 1; color: var(--text); white-space: nowrap; }
+kbd.key.dup { border-color: var(--warn); background: var(--warn-soft); }
+.kb-row.on { background: var(--accent-soft); border-radius: var(--r-s); padding-left: var(--s-2); padding-right: var(--s-2);
+  margin-left: calc(-1 * var(--s-2)); margin-right: calc(-1 * var(--s-2)); border-bottom-color: transparent; }
+.kb-wait { color: var(--accent); font-weight: 700; }
+#keys-card .alert { margin-top: var(--s-3); }
 
 /* v3.9.6 Sổ con dấu 印章本 */
 .cal div.d2 { position: relative; background: var(--accent-soft); color: var(--accent); }
