@@ -104,6 +104,7 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
 - **Nhãn cấp TOCFL** (v5.2.1): mọi chỗ hiện cấp A1–B2 trong trò chơi dùng `lvTag(lv)` → `.gm-lv`, mỗi cấp một màu cố định: A1 ngọc, A2 lam, B1 vàng, B2 đỏ; chữ là màu đậm cùng sắc. Không viết cấp bằng chữ xám thường.
 - **Phím tắt máy tính** (v5.3.1): trang `#/keys` (lối vào ở chân trang chủ, ẩn trên máy cảm ứng). Lưu chung `localStorage tocfl.keys` với web học; trò chơi chỉ ghi id `g.*` (g.o1–g.o5, g.go, g.say, g.clear, g.stop), đọc g.oN/g.go trước rồi o1–o5/go của web học rồi mặc định. Trò mới bắt phím chọn đáp án bằng `optIdx(e, n)`, không viết cứng 1–4.
 - **Chỉ bản máy tính** (v5.3.1): class `.pc-only` (chỉ hiện ở màn ≥ 960px) và `.pc-hide` (ẩn ở đó). Biến thể bộ thủ (`rad[n].var`, bảng VAR trong tools/build_bujian.py) hiện trong thẻ giải thích Học bộ thủ và ở bảng tra `#/radicals/bang`, chỉ bản máy tính.
+- **Ba cột ở bản máy tính** (v5.3.1, người dùng chọn "A: Ba cột"): màn ≥ 960px, `desk()` (MutationObserver trên #app) biến `.gm-full` thành lưới 3 cột: trái = `.gm-hud` dựng dọc + `.gm-keyhelp`; giữa = sân chơi + `.or-acts`; phải = `.gm-side` (ô giải thích `#xx-out` được dời sang + "Câu vừa làm" từ `mark()` / `deskPush()`, có nghĩa tiếng Việt). Nút chọn và nút chính có nhãn phím (`data-kh`). Trò mới: đặt ô giải thích trong phần tử id `xx-out` và gọi `mark()` hoặc `deskPush()` để hiện ở cột phải.
 ## 10. 景 Khung cảnh (/canh, v5.1.0)
 
 - Trò nhập vai 3D riêng, dùng three.js r170 để sẵn trong `canh/vendor/` (giấy phép MIT kèm theo, không gọi CDN).

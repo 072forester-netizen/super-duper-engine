@@ -632,3 +632,35 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-plus { position: absolute; right: 44px; top: -8px; font-size: var(--fs-4); font-weight: 700; color: var(--g-jade); pointer-events: none; animation: gm-plus 1.2s ease-out forwards; }
 @keyframes gm-plus { 0% { transform: translateY(8px); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-24px); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .ls-opt.wrong, .gm-hud b.roll, .gm-plus { animation: none; } }
+
+/* ---------- Bản máy tính: ba cột (v5.3.1, người dùng chọn "A: Ba cột") ----------
+   trái: số liệu dựng dọc + bảng phím · giữa: sân chơi + nút · phải: giải thích + câu vừa làm. Cột bên phẳng (ngoài sân chơi). */
+.gm-side, .gm-keyhelp { display: none; }
+@media (min-width: 960px) {
+  .gm-full.desk { max-width: 1280px; display: grid; gap: 16px 24px; grid-template-columns: 220px minmax(0, 1fr) 320px;
+    grid-template-rows: auto 1fr auto; grid-template-areas: "hud arena side" "keys arena side" ". acts side"; }
+  .gm-full.desk > .gm-hud { grid-area: hud; grid-template-columns: 1fr; justify-items: stretch; gap: 12px; padding: 16px; }
+  .gm-full.desk > .gm-hud .gm-slot { grid-template-columns: auto 1fr; justify-items: start; align-items: baseline; gap: 12px; }
+  .gm-full.desk > .gm-hud .gm-val { justify-self: end; }
+  .gm-full.desk > .gm-keyhelp { grid-area: keys; align-self: start; display: grid; gap: 8px; padding: 16px; border-radius: var(--r-m);
+    background: rgba(11, 9, 32, .45); color: var(--muted); font-size: var(--fs-5); position: relative; z-index: 2; }
+  .gm-keyhelp > div { display: grid; grid-template-columns: auto 1fr; gap: 8px; align-items: center; }
+  .gm-keyhelp kbd, .gm-full.desk [data-kh]::after { display: inline-block; min-width: 24px; padding: 0 4px; margin-right: 4px; border: 1px solid var(--line);
+    border-radius: var(--r-s); font-size: var(--fs-5); font-weight: 700; line-height: 1.6; text-align: center; color: var(--text); }
+  .gm-full.desk > .gm-arena { grid-area: arena; }
+  .gm-full.desk > .or-acts { grid-area: acts; }
+  .gm-full.desk > .gm-side { grid-area: side; display: flex; flex-direction: column; gap: 12px; min-height: 0; overflow-y: auto; padding: 16px;
+    border-radius: var(--r-m); background: rgba(11, 9, 32, .45); position: relative; z-index: 2; }
+  .gm-side-out .or-out { margin: 0; }
+  .gm-side-out:has(> [id$="-out"] > *) .gm-side-ph { display: none; }
+  .gm-side-h { margin: 8px 0 0; font-size: var(--fs-5); text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+  .gm-hist { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .gm-hist li { display: grid; grid-template-columns: 12px 1fr; gap: 8px; align-items: start; font-size: var(--fs-4); line-height: 1.4; }
+  .gm-hist i { margin-top: 8px; }
+  .gm-hist li.note { display: block; }
+  .gm-hist i { width: 8px; height: 8px; border-radius: 999px; background: var(--g-jade); }
+  .gm-hist li.bad i { background: var(--g-red); }
+  .gm-full.desk [data-kh] { position: relative; }
+  .gm-full.desk [data-kh]::after { content: attr(data-kh); position: absolute; top: 8px; left: 8px; margin: 0; background: rgba(11, 9, 32, .55); color: var(--muted); }
+  .gm-full.desk .or-acts [data-kh]::after { position: static; margin-left: 8px; background: none; color: inherit; border-color: currentColor; }
+}

@@ -38,7 +38,7 @@
     rest.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
     return shuffle(bad).concat(shuffle(neu), rest.map((r) => r[2]));
   }
-  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); }
+  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); deskLog(game, k, ok); }
   G.pinyin = G.pinyin == null ? SET.pinyin : G.pinyin;
   G.tones = G.tones || { best: 0, lv: 2 };
   G.order = G.order || { best: 0, lv: 'all', done: 0 };
@@ -297,7 +297,7 @@
   let cleanup = null;
   function route() {
     if (cleanup) { cleanup(); cleanup = null; }
-    keyCapture = null;
+    keyCapture = null; deskHist = [];
     if (window.speechSynthesis) speechSynthesis.cancel();
     lastSong = null; Music.stop();
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
@@ -387,6 +387,57 @@
     };
     draw();
   }
+  /* ---------- Bản máy tính: ba cột (người dùng 2026-12-19 chọn "A: Ba cột") ----------
+     Màn ≥ 960px: trái = thanh số liệu dựng dọc + bảng phím; giữa = sân chơi; phải = thẻ giải thích + "Câu vừa làm".
+     Không sửa từng trò: sau mỗi lần vẽ lại #app, desk() chèn cột phải, dời ô giải thích (#xx-out) sang đó và gắn nhãn phím lên nút.
+     Điện thoại giữ nguyên bố cục một cột. */
+  const DESK = matchMedia('(min-width: 960px)');
+  let deskHist = [];
+  function deskText(game, k) {
+    if (game === 'opp') { const [a, b] = k.slice(1).split('|'); return `${a} ${k[0] === 't' ? '↔' : '≈'} ${b}`; }
+    if (game === 'fill') { const [zh, a] = k.split('|'); return `${a} · ${zh}`; }
+    return k.split('|').join(' · ');
+  }
+  // nghĩa tiếng Việt cho mỗi dòng "Câu vừa làm" (mọi từ hiện ra đều có nghĩa)
+  let viMap = null;
+  function deskVi(game, k) {
+    if (!viMap) { viMap = {}; (DATA.bj || []).forEach((c) => { if (c.vi) viMap[c.hz] = c.vi; }); (DATA.tones || []).forEach((w) => { if (w.vi) viMap[w.hz] = w.vi; }); }
+    if (game === 'order') { const x = (DATA.sents || []).find((q) => q.zh === k); return x ? x.vi : ''; }
+    if (game === 'fill') { const x = ((DATA.drill || {}).fill || []).find((q) => q.zh + '|' + q.a === k); return x ? x.vi : ''; }
+    if (game === 'opp') { const [a, b] = k.slice(1).split('|'); return [a, b].map((w) => viMap[w] || '').filter(Boolean).join(' · '); }
+    return viMap[k] || '';
+  }
+  function deskPush(t, vi, ok) { deskHist.unshift({ t, vi, ok }); deskHist = deskHist.slice(0, 30); desk(); }
+  function deskLog(game, k, ok) { k = String(k); deskPush(deskText(game, k), deskVi(game, k), ok); }
+  function desk() {
+    const full = $('.gm-full');
+    if (!full || !DESK.matches) return;
+    let side = full.querySelector(':scope > .gm-side');
+    if (!side) {
+      full.classList.add('desk');
+      full.insertAdjacentHTML('beforeend', `<aside class="gm-side"><div class="gm-side-out"><p class="note gm-side-ph">Giải thích hiện ở đây sau mỗi câu.</p></div>
+        <h3 class="gm-side-h">Câu vừa làm</h3><ol class="gm-hist"></ol></aside>`);
+      side = full.querySelector(':scope > .gm-side');
+      const hud = full.querySelector(':scope > .gm-hud');
+      const keyRow = (ids, label) => { const ks = ids.map((id) => keysOf(id)[0]).filter(Boolean); return ks.length ? `<div><span>${ks.map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('')}</span><span>${label}</span></div>` : ''; };
+      if (hud) hud.insertAdjacentHTML('afterend', `<div class="gm-keyhelp">${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'], 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div>`);
+    }
+    const out = full.querySelector('.gm-arena [id$="-out"]');
+    if (out) side.querySelector('.gm-side-out').appendChild(out);
+    const hl = side.querySelector('.gm-hist');
+    const top = (deskHist[0] || {}).t || '';
+    if (hl.dataset.n !== String(deskHist.length) || hl.dataset.t !== top) {
+      hl.dataset.n = deskHist.length; hl.dataset.t = top;
+      hl.innerHTML = deskHist.length ? deskHist.map((h) => `<li class="${h.ok ? 'ok' : 'bad'}"><i></i><span><span class="zh no-tone">${esc(h.t)}</span>${h.vi ? `<br><span class="note">${esc(h.vi)}</span>` : ''}</span></li>`).join('') : '<li class="note">Chưa có câu nào.</li>';
+    }
+    // nhãn phím trên nút (chỉ hiện ở bản máy tính)
+    $$('.ls-opts', full).forEach((box) => $$(':scope > button', box).forEach((b, i) => { if (!b.dataset.kh && i < 4) b.dataset.kh = kName(keysOf('g.o' + (i + 1))[0] || ''); }));
+    $$('#tn-pad [data-t]', full).forEach((b) => { if (!b.dataset.kh) b.dataset.kh = kName(keysOf('g.o' + b.dataset.t)[0] || ''); });
+    const go = full.querySelector('.or-acts .btn.primary');
+    if (go && !go.dataset.kh) go.dataset.kh = kName(keysOf('g.go')[0] || '');
+  }
+  new MutationObserver(() => desk()).observe(app, { childList: true, subtree: true });
+  DESK.addEventListener('change', () => route());
   /* Mạng theo mức chơi (người dùng 2026-12-19): Dễ 5 mạng, Trung bình 3, Khó 1. Sai hoặc hết giờ mất một mạng, hết mạng là hết ván.
      Áp cho mọi trò hỏi từng câu và hai trò chữ rơi; mỗi trò nhớ mức riêng ở G[trò].life (mặc định Trung bình). */
   const LIFE = { 1: 5, 2: 3, 3: 1 };
@@ -1028,6 +1079,7 @@
         if (!ok && el) el.classList.add('wrong');
         sfx(ok ? 'ok' : 'bad');
         board(q.a, true);
+        deskPush(q.a, NUM_KIND[q.k] || '', ok);
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; } else { streak = 0; wrong.push([q, o]); lives--; lifeUI(lives, L0); }
         const go = lives > 0;
         $('#nm-acts').innerHTML = endBtn('nm-next', go, true);
@@ -2076,6 +2128,7 @@
         const r = k[q] || [0, 0];
         if (ok) { right++; r[1] = dayNo() + RAD_GAP[Math.min(r[0], RAD_GAP.length - 1)]; r[0]++; } else { r[0] = 0; r[1] = dayNo(); if (!wrong.includes(q)) wrong.push(q); }
         k[q] = r; saveG();
+        deskPush(radMain(q), 'Bộ ' + q + ' · ' + radMean(R), ok);
         $('#rd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : b ? 'Chưa đúng.' : 'Hết giờ.'}</b>${radCard(q)}</div>`;
         $('#rd-acts').innerHTML = `<button class="btn primary" id="rd-next">${n + 1 < qs.length ? 'Thẻ tiếp' : 'Xem kết quả'}</button>`;
         $('#rd-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
