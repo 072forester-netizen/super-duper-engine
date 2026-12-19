@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.9.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.9.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -846,7 +846,7 @@
           <button class="btn small" id="nm-slow">Nghe chậm</button><span class="pt-step nm-kind">${esc(NUM_KIND[q.k])}</span></div>
         <div class="nm-board" id="nm-board" aria-hidden="true"></div>
         <div class="ls-opts nm-opts" id="nm-opts">${opts.map((o, i) => `<button class="ls-opt nm-o" data-i="${i}"><span class="nm-v${o.length > 9 ? ' long' : ''}">${esc(o)}</span></button>`).join('')}</div>
-        <div id="nm-out"></div>`)}
+        `)}
         <div class="or-acts" id="nm-acts"></div>
       </div>`;
       fitFull();
@@ -865,9 +865,6 @@
         sfx(ok ? 'ok' : 'bad');
         board(q.a, true);
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; } else { streak = 0; wrong.push([q, o]); }
-        $('#nm-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : o ? 'Bạn chọn ' + esc(o) + '.' : 'Hết giờ.'}</b>
-          <div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${esc(q.zh)}</div><div class="note">= ${esc(q.a)}</div></div>${sayBtn(q.zh)}</div></div>`;
-        showIn($('#nm-out'));
         $('#nm-acts').innerHTML = `<button class="btn primary" id="nm-next">${n + 1 < N ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
         $('#nm-next').addEventListener('click', () => { n++; if (n < N) show(); else finish(); });
       }
