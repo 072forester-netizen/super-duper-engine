@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.0.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.1.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -381,6 +381,7 @@
         ${card('#/chain', '接', 'Nối chữ', 'Chữ cuối từ trước là chữ đầu từ sau: 學生 → 生日 → 日本', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
         ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Nghe giá tiền, giờ, ngày tháng, số điện thoại, chọn đúng số', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
         ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
+        ${card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
       </div>
       <div class="gm-stats">

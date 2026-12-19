@@ -98,3 +98,12 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
 9. **Màn bắt đầu chỉ hiện tùy chọn có tác dụng** với chế độ đang chọn (ví dụ Cấu tạo chỉ có ở Ghép chữ); nhãn mức Khó nói rõ khó ở đâu.
 10. **Thẻ giải thích chữ**: bộ phận chỉ nghĩa = khối giấy (`--k-paper`), bộ phận gợi âm = khối vàng (`--k-gold`).
 11. **Ghép chữ trên ô ly** (v4.6.0): không còn ô trống để ghép. Người chơi chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; bộ đúng thì nét của bộ đó viết dần trên ô ly 米字格 (khối giấy) đúng vị trí trong chữ; bộ sai lắc rồi mờ đi, sai 2 lần thì xem đáp án. Đủ bộ thì cả chữ viết lại từ nét đầu tới nét cuối. Nét lấy từ `games/data/strokes.json`, **sinh bởi `tools/build_strokes.py`** từ Make Me a Hanzi (giấy phép trong `games/data/strokes-LICENSE.txt`, phải đi kèm). Thứ tự nét theo chuẩn đại lục, vài chữ khác chuẩn Đài Loan.
+
+## 10. 景 Khung cảnh (/canh, v5.1.0)
+
+- Trò nhập vai 3D riêng, dùng three.js r170 để sẵn trong `canh/vendor/` (giấy phép MIT kèm theo, không gọi CDN).
+- Dữ liệu sinh bằng `python3 -I tools/build_canh.py` → `canh/data/world.json`. Sửa nội dung ở script rồi chạy lại.
+- 3D chỉ ở cảnh (thành phố, trong nhà, nhân vật). HUD, thẻ nhiệm vụ và bảng dưới phẳng: nền giấy, chữ mực, nút đỏ/vàng như trang trò chơi.
+- Ngày đêm theo đồng hồ máy; thử giờ khác bằng `?gio=21`. `?thu` chỉ để chạy thử tự động.
+- Không dùng màu, chữ hay hình của thương hiệu thật (tiệm tiện lợi chỉ ghi 便利商店).
+- Từ sai ghi vào `tocfl.gameMiss` (from: 'canh'); web học đưa vào Ôn tập. Tiến độ ở `tocfl.canh`.
