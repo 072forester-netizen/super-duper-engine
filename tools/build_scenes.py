@@ -216,10 +216,10 @@ def station():
 def yinyang():
     def hg(i, l, m, r):  # gradient ngang: trái (ngày) → phải (đêm)
         return f'<linearGradient id="{i}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="0"><stop offset="0" stop-color="{l}"/><stop offset=".45" stop-color="{m}"/><stop offset=".55" stop-color="{m}"/><stop offset="1" stop-color="{r}"/></linearGradient>'
-    defs = (hg('sky', '#e9a15c', '#7a5a78', '#151a4a') + hg('sky2', '#ffd9a0', '#a88aa0', '#2a3470')
-            + hg('m1', '#c98a6e', '#6e5a80', '#2c3266') + hg('m2', '#8e5a4a', '#46395e', '#1c2050')
-            + hg('m3', '#5a3328', '#2a2240', '#10123a') + hg('m4', '#2e1a16', '#171228', '#080a22')
-            + hg('lake', '#c88a5e', '#5a4a70', '#141a46')
+    defs = (hg('sky', '#7e6488', '#7a5a78', '#6a5486') + hg('sky2', '#a88aa0', '#a88aa0', '#a88aa0')
+            + hg('m1', '#7a6488', '#6e5a80', '#655882') + hg('m2', '#4e3f66', '#46395e', '#40385e')
+            + hg('m3', '#2e2444', '#2a2240', '#26213e') + hg('m4', '#171228', '#171228', '#141026')
+            + hg('lake', '#62527a', '#5a4a70', '#544a74')
             + '<linearGradient id="vs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>'
             '<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#ffe9d6" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
             '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0820" stop-opacity="0"/><stop offset="1" stop-color="#0b0820" stop-opacity=".85"/></linearGradient>'
@@ -263,9 +263,9 @@ def yinyang():
             t += f'<path d="M{x - w:.1f} {yy:.1f} L{x} {yy - h * 0.42:.1f} L{x + w:.1f} {yy:.1f}z" fill="{c}"/>'
         return t + f'<rect x="{x - 2}" y="{y}" width="4" height="{h * .12:.0f}" fill="{c}"/>'
     for x, y, h in [(18, W + 48, 110), (52, W + 40, 80), (88, W + 62, 64)]:
-        body += pine(x, y, h, '#1c1210')
+        body += pine(x, y, h, '#120d1e')
     for x, y, h in [(384, W + 38, 118), (348, W + 34, 84), (312, W + 60, 62)]:
-        body += pine(x, y, h, '#080a22')
+        body += pine(x, y, h, '#120d1e')
     body += '<rect y="600" width="400" height="200" fill="url(#fade)"/>'
     return S(body, defs)
 
@@ -285,9 +285,7 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
 .gm-arena.sc-chain::before { background: %(river)s center / cover no-repeat, #070618; }
 .gm-arena.sc-nums::before { background: %(station)s center / cover no-repeat, #061317; }
-.gm-arena.sc-opp::before, .gm-arena.sc-opp::after { background: %(yinyang)s center / cover no-repeat, #0b0820; }
-.gm-arena.sc-opp::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transform: scaleX(-1); opacity: 0; transition: opacity 1.6s ease-in-out; }
-.gm-arena.sc-opp.flip::after { opacity: 1; }
+.gm-arena.sc-opp::before { background: %(yinyang)s center / cover no-repeat, #0b0820; }
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: absolute; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }

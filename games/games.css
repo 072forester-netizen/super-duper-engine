@@ -509,24 +509,39 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-opts .ls-opt { min-width: 0; }
 
 /* v4.9.0 · 反 trời động: mặt trời và trăng cùng cỡ, đối xứng; đổi chỗ theo vòng cung mỗi câu (sky() trong games.js) */
-.op-sky { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.op-sky { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .sc-opp .ga-in { position: relative; z-index: 1; }
+.op-half { position: absolute; inset: 0; transition: opacity 1.6s ease-in-out; }
+.op-half.ul { clip-path: polygon(0 0, 100% 0, 0 100%); }
+.op-half.lr { clip-path: polygon(100% 0, 100% 100%, 0 100%); }
+.op-day { mix-blend-mode: screen; }
+.op-day.ul { background: radial-gradient(circle at var(--ulx) var(--uly), rgba(255, 236, 190, .8) 0, rgba(255, 190, 110, .48) 22%, rgba(240, 140, 80, .26) 55%, rgba(200, 110, 70, .16) 100%); }
+.op-day.lr { background: radial-gradient(circle at var(--lrx) var(--lry), rgba(255, 236, 190, .8) 0, rgba(255, 190, 110, .48) 22%, rgba(240, 140, 80, .26) 55%, rgba(200, 110, 70, .16) 100%); }
+.op-rays { position: absolute; width: 1600px; height: 1600px; margin: -800px 0 0 -800px; border-radius: 50%; opacity: .55;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 240, 200, .5) 0 4deg, rgba(255, 240, 200, 0) 4deg 15deg);
+  -webkit-mask-image: radial-gradient(circle, #000 4%, transparent 42%); mask-image: radial-gradient(circle, #000 4%, transparent 42%); animation: op-spin 40s linear infinite; }
+.op-day.ul .op-rays { left: var(--ulx); top: var(--uly); }
+.op-day.lr .op-rays { left: var(--lrx); top: var(--lry); }
+.op-night { mix-blend-mode: multiply; background: linear-gradient(160deg, rgba(40, 52, 130, 1), rgba(24, 28, 84, 1)); }
+.op-night .op-stars, .op-mglow { position: absolute; inset: 0; mix-blend-mode: screen; }
+.op-mglow { background: radial-gradient(circle at var(--ulx) var(--uly), rgba(200, 220, 255, .55) 0, rgba(150, 180, 255, .22) 25%, rgba(120, 150, 255, 0) 60%); }
+.op-night.lr .op-mglow { background: radial-gradient(circle at var(--lrx) var(--lry), rgba(200, 220, 255, .55) 0, rgba(150, 180, 255, .22) 25%, rgba(120, 150, 255, 0) 60%); }
+.op-stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: rgba(255, 255, 255, .95); animation: op-tw 3s ease-in-out infinite; }
+.op-seam { position: absolute; left: 50%; top: 50%; width: 200%; height: 2px; margin-left: -100%; transform: rotate(var(--seam));
+  background: linear-gradient(90deg, transparent, rgba(255, 226, 170, .55) 30%, rgba(190, 210, 255, .55) 70%, transparent); filter: blur(1px); }
+/* trạng thái: mặc định mặt trời ở nửa trên trái */
+.op-day.lr, .op-night.ul { opacity: 0; }
+.op-sky.sun-lr .op-day.ul, .op-sky.sun-lr .op-night.lr { opacity: 0; }
+.op-sky.sun-lr .op-day.lr, .op-sky.sun-lr .op-night.ul { opacity: 1; }
 .op-body { position: absolute; left: 0; top: 0; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; will-change: transform; }
 .op-sun { background: radial-gradient(circle at 40% 35%, rgba(255, 248, 220, 1), rgba(255, 204, 96, 1) 55%, rgba(255, 150, 64, 1));
   box-shadow: 0 0 0 8px rgba(255, 190, 90, .14), 0 0 48px 16px rgba(255, 170, 70, .35); animation: op-sun 4s ease-in-out infinite alternate; }
 .op-moon { background: transparent; box-shadow: inset -16px 8px 0 0 rgba(234, 242, 255, .95), 0 0 48px 12px rgba(170, 200, 255, .28); animation: op-moon 4s ease-in-out infinite alternate; }
 @keyframes op-sun { to { box-shadow: 0 0 0 12px rgba(255, 190, 90, .10), 0 0 64px 24px rgba(255, 170, 70, .45); } }
 @keyframes op-moon { to { box-shadow: inset -16px 8px 0 0 rgba(234, 242, 255, .95), 0 0 64px 18px rgba(170, 200, 255, .36); } }
-.op-stars, .op-clouds { position: absolute; inset: 0; transition: opacity 1.6s ease-in-out; }
-.op-stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: rgba(255, 255, 255, .95); animation: op-tw 3s ease-in-out infinite; }
-.op-clouds i { position: absolute; width: 72px; height: 16px; border-radius: 999px; background: rgba(255, 231, 200, .22); animation: op-drift 9s ease-in-out infinite alternate; }
 @keyframes op-tw { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
-@keyframes op-drift { to { transform: translateX(16px); } }
-.op-stars.l, .op-clouds.r, .op-sky.sun-r .op-stars.r, .op-sky.sun-r .op-clouds.l { opacity: 0; }
-.op-sky.sun-r .op-stars.l, .op-sky.sun-r .op-clouds.r { opacity: 1; }
-@media (prefers-reduced-motion: reduce) { .op-sun, .op-moon, .op-stars i, .op-clouds i { animation: none; } .gm-arena.sc-opp::after, .op-stars, .op-clouds { transition: none; } }
-.op-clouds .c1 { left: 6%; top: 30%; } .op-clouds .c2 { left: 22%; top: 38%; }
-.op-clouds .c3 { left: 70%; top: 30%; } .op-clouds .c4 { left: 84%; top: 38%; }
+@keyframes op-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .op-sun, .op-moon, .op-stars i, .op-rays { animation: none; } .op-half { transition: none; } }
 
 /* 接 sông đèn hoa đăng (v4.9.0): lớp động sau sân chơi */
 .ch-river { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
@@ -562,3 +577,6 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-board.on .nm-f:not(.sep) b { color: var(--g-gold); }
 .nm-board.s .nm-f { min-width: 22px; height: 38px; } .nm-board.s .nm-f b { font-size: var(--fs-3); }
 .nm-board.xs { gap: 2px; padding: 8px; } .nm-board.xs .nm-f { min-width: 16px; height: 32px; padding: 0 2px; } .nm-board.xs .nm-f b { font-size: var(--fs-4); }
+/* chữ nằm trên vùng nắng sáng vẫn đọc rõ: nền mờ tối phía sau dòng phiên âm, nghĩa, câu hỏi */
+.sc-opp .op-q > .py-line, .sc-opp .op-q > .note, .sc-opp .ch-ask { justify-self: center; padding: 0 8px; border-radius: 999px; background: rgba(11, 8, 32, .5); }
+.sc-opp .ch-ask { display: table; margin: 8px auto 0; }
