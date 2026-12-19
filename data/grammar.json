@@ -697,7 +697,7 @@
         {
           "zh": "我們一起吃飯吧！",
           "pinyin": "Wǒmen yìqǐ chīfàn ba!",
-          "vi": "Mình cùng đi ăn đi!"
+          "vi": "Chúng ta cùng ăn cơm nhé!"
         },
         {
           "zh": "你是新來的吧？",
@@ -759,7 +759,7 @@
         {
           "zh": "我們星期六下午三點見。",
           "pinyin": "Wǒmen xīngqíliù xiàwǔ sān diǎn jiàn.",
-          "vi": "Chiều thứ bảy 3 giờ mình gặp nhau."
+          "vi": "3 giờ chiều thứ Bảy chúng ta gặp nhau."
         }
       ]
     },
@@ -1018,9 +1018,9 @@
       "explain_vi": "Nói khoảng thời gian hoặc quãng đường. Cả cụm đứng trước động từ: 從八點到十點上課.",
       "examples": [
         {
-          "zh": "我從九點到五點上班。",
-          "pinyin": "Wǒ cóng jiǔ diǎn dào wǔ diǎn shàngbān.",
-          "vi": "Tôi làm từ 9 giờ đến 5 giờ."
+          "zh": "我從早上九點到下午五點上班。",
+          "pinyin": "Wǒ cóng zǎoshang jiǔ diǎn dào xiàwǔ wǔ diǎn shàngbān.",
+          "vi": "Tôi đi làm từ 9 giờ sáng đến 5 giờ chiều."
         },
         {
           "zh": "從這裡到車站要走十分鐘。",
@@ -1248,7 +1248,7 @@
         {
           "zh": "去火車站怎麼走？",
           "pinyin": "Qù huǒchēzhàn zěnme zǒu?",
-          "vi": "Đi ga tàu thế nào?"
+          "vi": "Đến ga tàu đi đường nào?"
         },
         {
           "zh": "你怎麼現在才來？",
@@ -1627,12 +1627,12 @@
       "examples": [
         {
           "zh": "我好不容易才買到票。",
-          "pinyin": "Wǒ hǎobù róngyì cái mǎi dào piào.",
+          "pinyin": "Wǒ hǎobùróngyì cái mǎi dào piào.",
           "vi": "Tôi vất vả lắm mới mua được vé."
         },
         {
           "zh": "等了一個小時，公車好不容易來了。",
-          "pinyin": "Děng le yí ge xiǎoshí, gōngchē hǎobù róngyì lái le.",
+          "pinyin": "Děng le yí ge xiǎoshí, gōngchē hǎobùróngyì lái le.",
           "vi": "Đợi một tiếng, xe buýt mãi mới tới."
         }
       ]

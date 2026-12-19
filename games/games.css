@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.2.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v5.2.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -375,6 +375,12 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 @media (prefers-reduced-motion: reduce) { .ls-ring { animation: none !important; } }
 .pt-exp-r.snd.old .pt-exp-p { color: var(--g-ink); background: var(--k-paper); box-shadow: 0 4px 0 var(--g-paper-d); }
 .pt-step { display: inline-block; margin-right: 8px; padding: 0 8px; border-radius: 999px; background: var(--g-gold); color: var(--g-ink-gold); font-weight: 700; }
+/* nhãn cấp TOCFL: mỗi cấp một màu, chữ cùng màu đậm (v5.2.1) */
+.gm-lv { display: inline-block; margin-right: 8px; padding: 0 12px; border-radius: 999px; font-size: var(--fs-4); font-weight: 800; letter-spacing: .5px; vertical-align: 1px; }
+.gm-lv.lv-A1 { background: var(--k-jade); color: var(--g-ink-jade); }
+.gm-lv.lv-A2 { background: var(--k-sky); color: var(--g-ink-sky); }
+.gm-lv.lv-B1 { background: var(--k-gold); color: var(--g-ink-gold); }
+.gm-lv.lv-B2 { background: var(--k-red); color: var(--g-ink-red); }
 .pt-node { font-size: var(--zh-m); font-weight: 700; color: var(--g-gold); }
 .pt-dict { margin-top: 4px; }
 /* thẻ giải thích dài: cho cuộn trong màn chơi để luôn bấm được "Câu tiếp" */

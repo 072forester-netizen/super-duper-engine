@@ -99,6 +99,7 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
 10. **Thẻ giải thích chữ**: bộ phận chỉ nghĩa = khối giấy (`--k-paper`), bộ phận gợi âm = khối vàng (`--k-gold`).
 11. **Ghép chữ trên ô ly** (v4.6.0): không còn ô trống để ghép. Người chơi chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; bộ đúng thì nét của bộ đó viết dần trên ô ly 米字格 (khối giấy) đúng vị trí trong chữ; bộ sai lắc rồi mờ đi, sai 2 lần thì xem đáp án. Đủ bộ thì cả chữ viết lại từ nét đầu tới nét cuối. Nét lấy từ `games/data/strokes.json`, **sinh bởi `tools/build_strokes.py`** từ Make Me a Hanzi (giấy phép trong `games/data/strokes-LICENSE.txt`, phải đi kèm). Thứ tự nét theo chuẩn đại lục, vài chữ khác chuẩn Đài Loan.
 
+- **Nhãn cấp TOCFL** (v5.2.1): mọi chỗ hiện cấp A1–B2 trong trò chơi dùng `lvTag(lv)` → `.gm-lv`, mỗi cấp một màu cố định: A1 ngọc, A2 lam, B1 vàng, B2 đỏ; chữ là màu đậm cùng sắc. Không viết cấp bằng chữ xám thường.
 ## 10. 景 Khung cảnh (/canh, v5.1.0)
 
 - Trò nhập vai 3D riêng, dùng three.js r170 để sẵn trong `canh/vendor/` (giấy phép MIT kèm theo, không gọi CDN).

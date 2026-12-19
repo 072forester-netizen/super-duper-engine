@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.2.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.2.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -305,6 +305,8 @@
   const livesOf = (g) => LIFE[G[g].life] || 3;
   const hearts = (n, max) => `<span class="gm-lives">${Array.from({ length: max }, (_, k) => `<i class="${k < n ? 'on' : ''}"></i>`).join('')}</span>`;
   const lifeUI = (n, max) => { const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
+  /* Nhãn cấp TOCFL (người dùng 2026-12-19: làm nổi bật cấp độ): mỗi cấp một màu, A1 ngọc · A2 lam · B1 vàng · B2 đỏ. */
+  const lvTag = (lv) => (/^[AB][12]$/.test(lv) ? `<span class="gm-lv lv-${lv}">${lv}</span>` : '');
   const endBtn = (id, ok, more, label) => `<button class="btn primary" id="${id}">${ok && more ? label || 'Câu tiếp' : 'Xem kết quả'}</button>`;
   const TIME = {
     bonus: { chain: 3, pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
@@ -402,7 +404,7 @@
       <div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Từ và ngữ pháp chơi sai sẽ vào Ôn tập ở web học.</p></div>
       <div class="gm-list">
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
-        ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Tốt nhất ' + G.order.best + '/8' : '', 1)}
+        ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Kỷ lục ' + G.order.best + ' câu' : '', 1)}
         ${card('#/pairs', '對', 'Lật cặp', 'Lật thẻ tìm cặp chữ Hán với nghĩa hoặc pinyin', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
         ${card('#/listen', '聽', 'Nghe chọn chữ', 'Nghe từ, chạm đúng chữ Hán giữa các từ đọc gần giống', G.listen.best[G.listen.lv] ? 'Kỷ lục ' + G.listen.best[G.listen.lv] : '', 1)}
         ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ từ bộ phận, tìm họ chữ, tìm bộ gợi âm', nkAll ? 'Thuộc ' + nkAll : '', 0)}
@@ -417,7 +419,7 @@
       </div>
       <div class="gm-stats">
         <div><b>${G.tones.best || 0}</b><span>Kỷ lục thanh điệu</span></div>
-        <div><b>${G.order.best || 0}/8</b><span>Xếp câu tốt nhất</span></div>
+        <div><b>${G.order.best || 0}</b><span>Kỷ lục xếp câu</span></div>
         <div><b>${lb}</b><span>Điểm nghe cao nhất</span></div>
         <div><b>${nkAll}</b><span>Chữ đã thuộc</span></div>
         <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
@@ -598,7 +600,7 @@
       app.innerHTML = `<div class="gm-full ls-full">
         ${hudBar('fl-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         ${arena('fill', `${timeBar('fl-clock')}
-        <div class="card or-q fl-q"><p class="fl-zh zh no-tone">${fillSent(q, (p, i) => `<span class="fl-gap" data-i="${i}"></span>`)}</p><p class="note fl-vi" id="fl-vi"><span class="pt-step">${esc(q.lv)}</span></p></div>
+        <div class="card or-q fl-q"><p class="fl-zh zh no-tone">${fillSent(q, (p, i) => `<span class="fl-gap" data-i="${i}"></span>`)}</p><p class="note fl-vi" id="fl-vi">${lvTag(q.lv)}</p></div>
         <div id="fl-out"></div>
         <div class="ls-opts fl-opts${opts.length === 2 ? ' two' : ''}" id="fl-opts">${opts.map((o, k) => `<button class="ls-opt fl-o" data-k="${k}"><span class="zh no-tone">${esc(o)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="fl-acts"></div>
@@ -620,7 +622,7 @@
         const left = Math.max(0, 1 - (performance.now() - t0) / T);
         const parts = fillParts(q); document.querySelectorAll('.fl-gap').forEach((gap) => { gap.textContent = parts[+gap.dataset.i] || ''; gap.classList.add(ok ? 'ok' : 'bad'); });
         $$('#fl-opts .fl-o').forEach((x) => { const o = opts[+x.dataset.k]; x.classList.add(o === q.a ? 'hit' : (o === pick ? 'wrong' : 'off')); });
-        $('#fl-vi').innerHTML = `<span class="pt-step">${esc(q.lv)}</span>${esc(q.vi)}`;
+        $('#fl-vi').innerHTML = `${lvTag(q.lv)}${esc(q.vi)}`;
         mark('fill', fk(q), ok);
         if (ok) {
           const gain = 10 + Math.round(left * 10);
@@ -1272,7 +1274,7 @@
       let done = false;
       app.innerHTML = `<div class="gm-full or-full">
         ${hudBar('or-stop', [['Mạng', hearts(lives, L0)], ['Câu', `<b>${n + 1}</b>`], ['Đúng', `<b id="pt-r">${right}</b>`]])}
-        ${arena('order', `${timeBar('or-clock')}<div class="card or-q" id="or-q"><p class="or-vi">${esc(s.vi)}</p><p class="note">${esc(s.lv)} · ${esc(s.pat)}</p></div>
+        ${arena('order', `${timeBar('or-clock')}<div class="card or-q" id="or-q"><p class="or-vi">${esc(s.vi)}</p><p class="note or-pat">${lvTag(s.lv)}${esc(s.pat)}</p></div>
         <div class="or-well" id="or-well"></div>
         <div class="or-bag" id="or-bag"></div>`)}
         <div class="or-acts" id="or-acts"><button class="btn" id="or-clear">Xóa hết</button><button class="btn primary" id="or-check" disabled>Kiểm tra</button></div>
@@ -1315,7 +1317,9 @@
       $('#or-check').addEventListener('click', () => check(false));
       function check(late) {
         if (done) return; done = true; ck.stop();
-        const ok = !bag.length && ans.map((t) => t.zh).join('') === s.tiles.map((t) => t[0]).join('');
+        const got = ans.map((t) => t.zh).join('');
+        // câu có nhiều cách xếp đúng: s.alt (tools/build_games.py ALT)
+        const ok = !bag.length && (got === s.tiles.map((t) => t[0]).join('') || (s.alt || []).includes(got));
         sfx(ok ? 'ok' : 'bad');
         mark('order', s.zh, ok);
         if (ok) { right++; $('#pt-r').textContent = right; } else { lives--; lifeUI(lives, L0); wrong.push(s); miss({ k: 'g', id: s.g, issue: 'Xếp sai câu: ' + s.zh }); }
@@ -1358,7 +1362,7 @@
       <div class="tp-day">${DATA.scenes.map((s) => {
         const st = G.taipei.stars[s.id] || 0;
         return `<a class="card tp-stop" href="#/taipei/${s.id}"><span class="tp-time">${esc(s.time)}</span><span class="gm-em c${DATA.scenes.indexOf(s) % 4}">${esc(s.place)}</span>
-          <span class="gm-txt"><b><span class="zh">${esc(s.zh)}</span> · ${esc(s.vi)}</b><span class="note">${esc(s.lv)} · ${s.turns.length} lượt thoại</span></span>
+          <span class="gm-txt"><b><span class="zh">${esc(s.zh)}</span> · ${esc(s.vi)}</b><span class="note">${lvTag(s.lv)}${s.turns.length} lượt thoại</span></span>
           <span class="tp-stars" aria-label="${st} sao">${[1, 2, 3].map((k) => `<i class="${k <= st ? 'on' : ''}"></i>`).join('')}</span></a>`;
       }).join('')}</div>`;
   }
