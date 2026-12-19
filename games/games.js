@@ -420,7 +420,9 @@
       side = full.querySelector(':scope > .gm-side');
       const hud = full.querySelector(':scope > .gm-hud');
       const keyRow = (ids, label) => { const ks = ids.map((id) => keysOf(id)[0]).filter(Boolean); return ks.length ? `<div><span>${ks.map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('')}</span><span>${label}</span></div>` : ''; };
-      if (hud) hud.insertAdjacentHTML('afterend', `<div class="gm-keyhelp">${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'], 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div>`);
+      // cột trái là MỘT khung cao hết màn: thanh số liệu + bảng phím (dời .gm-hud vào, id nút Dừng giữ nguyên)
+      full.insertAdjacentHTML('afterbegin', `<aside class="gm-left"><div class="gm-keyhelp"><h3 class="gm-side-h">Phím tắt</h3>${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'], 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div></aside>`);
+      if (hud) full.querySelector(':scope > .gm-left').prepend(hud);
     }
     const out = full.querySelector('.gm-arena [id$="-out"]');
     if (out) side.querySelector('.gm-side-out').appendChild(out);
