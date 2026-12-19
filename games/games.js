@@ -935,41 +935,34 @@
     let n = 0, score = 0, right = 0, streak = 0;
     const wrong = [];
     music('opp');
-    /* Trời chia chéo (người dùng 2026-12-19): đường chéo từ góc trên phải xuống góc dưới trái chia sân chơi làm hai nửa.
-       Nửa có mặt trời được rọi sáng cả vùng (quầng nắng + tia nắng xoay chậm), nửa kia là đêm (phủ xanh đêm, ánh trăng bạc, sao).
-       Sang câu mới mặt trời và trăng đổi nửa cho nhau theo vòng cung, ánh sáng hai nửa chuyển theo. */
+    /* Vòng quay ngày đêm (người dùng chọn phương án B, 2026-12-19): câu chẵn là ngày, câu lẻ là đêm. Sang câu mới cả bầu trời
+       chuyển qua hoàng hôn; mặt trời lặn sau dãy núi bên phải trong khi trăng mọc từ sau núi bên trái (và ngược lại).
+       Mặt trời và trăng cùng cỡ, đứng đối xứng hai bên. Lớp núi (.op-mt) vẽ đè lên trên nên thân lặn thật sự khuất sau núi. */
     function sky(turn) {
       const ar = $('.gm-arena'); if (!ar) return;
       const W = ar.clientWidth, H = ar.clientHeight;
-      const UL = [W * 0.2, Math.min(132, H * 0.2)], LR = [W * 0.8, H * 0.56];
+      const S = [W * 0.84, H * 0.4], M = [W * 0.16, H * 0.4];           // chỗ đứng khi ở trên trời
+      const Sd = [W * 0.96, H * 0.62], Md = [W * 0.04, H * 0.62];        // chỗ khuất sau núi
       const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      const stars = (pts) => pts.map(([x, t], k) => `<i style="left:${x}%;top:${t}%;animation-delay:${(k * .6).toFixed(1)}s"></i>`).join('');
-      const half = (h) => `<div class="op-half op-day ${h}"><i class="op-rays"></i></div>
-        <div class="op-half op-night ${h}"><div class="op-stars">${stars(h === 'ul' ? [[6, 8], [30, 6], [52, 4], [14, 30], [40, 22], [8, 52], [24, 44], [62, 12]] : [[94, 34], [70, 52], [88, 62], [56, 74], [96, 84], [40, 88], [78, 26], [66, 92]])}</div><i class="op-mglow"></i></div>`;
-      ar.insertAdjacentHTML('afterbegin', `<div class="op-sky" aria-hidden="true">${half('ul')}${half('lr')}<i class="op-seam"></i>
-        <i class="op-body op-sun"></i><i class="op-body op-moon"></i></div>`);
-      const sk = ar.querySelector('.op-sky');
-      sk.style.setProperty('--ulx', UL[0] + 'px'); sk.style.setProperty('--uly', UL[1] + 'px');
-      sk.style.setProperty('--lrx', LR[0] + 'px'); sk.style.setProperty('--lry', LR[1] + 'px');
-      sk.style.setProperty('--seam', Math.atan2(H, -W) * 180 / Math.PI + 'deg');
-      const sunUL = turn % 2 === 0;
-      const sun = sk.querySelector('.op-sun'), moon = sk.querySelector('.op-moon');
+      const st = [[6, 6], [18, 14], [30, 4], [44, 12], [58, 6], [70, 16], [84, 8], [94, 18], [12, 26], [36, 22], [64, 26], [88, 30], [50, 32], [24, 36]];
+      ar.insertAdjacentHTML('afterbegin', `<div class="op-sky" aria-hidden="true">
+        <div class="op-sk day"></div><div class="op-sk dusk"></div><div class="op-sk night"><div class="op-stars">${st.map(([x, t], k) => `<i style="left:${x}%;top:${t}%;animation-delay:${(k * .45).toFixed(2)}s"></i>`).join('')}</div></div>
+        <i class="op-body op-sun"></i><i class="op-body op-moon"></i>
+        <div class="op-mt day"></div><div class="op-mt night"></div></div>`);
+      const sk = ar.querySelector('.op-sky'), sun = sk.querySelector('.op-sun'), moon = sk.querySelector('.op-moon');
+      const night = turn % 2 === 1, prev = turn === 0 ? night : !night;
       const at = (el, p) => { el.style.transform = `translate(${p[0]}px, ${p[1]}px)`; };
-      const prevUL = turn === 0 ? sunUL : !sunUL;
-      sk.classList.toggle('sun-lr', !prevUL);
-      at(sun, prevUL ? UL : LR); at(moon, prevUL ? LR : UL);
-      if (turn === 0 || still) { sk.classList.toggle('sun-lr', !sunUL); at(sun, sunUL ? UL : LR); at(moon, sunUL ? LR : UL); return; }
+      const put = (n) => { sk.classList.toggle('is-night', n); at(sun, n ? Sd : S); at(moon, n ? M : Md); };
+      put(prev);
+      if (turn === 0 || still) { put(night); return; }
       requestAnimationFrame(() => requestAnimationFrame(() => {
-        sk.classList.toggle('sun-lr', !sunUL);
-        const tf = (p, o) => ({ transform: `translate(${p[0]}px, ${p[1]}px)`, opacity: o });
-        const go = (el, from, mid, to, fade) => {
-          const a = el.animate([tf(from, 1), tf(mid, fade ? 0 : 1), tf(to, 1)], { duration: 1600, easing: 'cubic-bezier(.45,0,.25,1)', fill: 'forwards' });
-          a.finished.then(() => { at(el, to); a.cancel(); }, () => {});
-        };
-        // thân đi từ trên trái → dưới phải vòng qua góc trên phải; thân kia vòng qua góc dưới trái, mờ đi giữa đường
-        const viaTR = [W * 0.86, H * 0.12], viaBL = [W * 0.14, H * 0.62];
-        const a = prevUL ? sun : moon, b2 = prevUL ? moon : sun;
-        go(a, UL, viaTR, LR, false); go(b2, LR, viaBL, UL, true);
+        sk.classList.toggle('is-night', night);
+        const dur = 1800, ease = 'cubic-bezier(.45,0,.3,1)';
+        const tf = (p) => ({ transform: `translate(${p[0]}px, ${p[1]}px)` });
+        const mv = (el, a, b) => { const an = el.animate([tf(a), tf(b)], { duration: dur, easing: ease, fill: 'forwards' }); an.finished.then(() => { at(el, b); an.cancel(); }, () => {}); };
+        mv(sun, night ? S : Sd, night ? Sd : S);
+        mv(moon, night ? Md : M, night ? M : Md);
+        sk.querySelector('.op-sk.dusk').animate([{ opacity: 0 }, { opacity: 1, offset: .5 }, { opacity: 0 }], { duration: dur, easing: 'ease-in-out' });
       }));
     }
     function show() {
