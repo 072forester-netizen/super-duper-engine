@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.1.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v5.2.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -119,6 +119,10 @@ body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var
 .gm-lives { display: inline-flex; gap: 4px; }
 .gm-lives i { width: 16px; height: 20px; border-radius: 999px; border: 1.5px solid var(--g-red); }
 .gm-lives i.on { background: radial-gradient(circle at 40% 35%, #ff9a8e, var(--g-red) 60%, var(--g-red-d)); box-shadow: 0 0 12px rgba(232, 71, 60, .6); }
+/* mạng vừa mất: chớp đỏ rồi tắt (v5.2.0) */
+.gm-lives i.lost { animation: gm-lost .7s ease-out; }
+@keyframes gm-lost { 0% { transform: scale(1.35); background: var(--g-red); } 100% { transform: scale(1); } }
+@media (prefers-reduced-motion: reduce) { .gm-lives i.lost { animation: none; } }
 
 /* ---------- 聲調 Bắt thanh điệu ---------- */
 .tn-stage { position: relative; flex: 1; min-height: 200px; overflow: hidden; border-radius: var(--r-l); border: 1px solid var(--line);
