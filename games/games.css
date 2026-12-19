@@ -660,7 +660,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   .gm-keyhelp kbd, .gm-full.desk [data-kh]::after { display: inline-block; min-width: 24px; padding: 0 4px; margin-right: 4px; border: 1px solid var(--line);
     border-radius: var(--r-s); font-size: var(--fs-5); font-weight: 700; line-height: 1.8; text-align: center; color: var(--text); }
   .gm-full.desk > .gm-arena { grid-area: arena; }
-  .gm-full.desk .ga-in { padding: 0; gap: 16px; }
+  .gm-full.desk .ga-in { padding: 0 0 16px; gap: 16px; } /* chừa chỗ cho đế khối 3D của hàng ô cuối, không bị cắt */
   .gm-full.desk > .or-acts { grid-area: acts; margin-bottom: 0; }
   .gm-full.desk > .or-acts .btn { min-height: 56px; font-size: var(--fs-3); }
   /* sân giữa rộng hơn: ô chọn, chữ to theo màn */
