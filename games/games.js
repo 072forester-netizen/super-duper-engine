@@ -400,6 +400,12 @@
   }
   // nghĩa tiếng Việt cho mỗi dòng "Câu vừa làm" (mọi từ hiện ra đều có nghĩa)
   let viMap = null;
+  // Từ cấp 5–7 (C1–C2+) ở file riêng, chỉ tải khi người chơi chọn cấp cao (v5.4.0, người dùng 2026-12-20: "đồng bộ hết")
+  let wcP = null;
+  const needLv = (lv) => (+lv < 5 ? Promise.resolve() : wcP || (wcP = fetch('data/words-c.json', { cache: 'no-cache' })
+    .then((r) => { if (!r.ok) throw new Error('words-c'); return r.json(); })
+    .then((d) => { DATA.tones.push(...d.tones.map(([hz, py, tn, lv2, vi]) => ({ hz, py, tn, lv: lv2, vi }))); viMap = null; })
+    .catch((e) => { wcP = null; throw e; })));
   function deskVi(game, k) {
     if (!viMap) { viMap = {}; (DATA.bj || []).forEach((c) => { if (c.vi) viMap[c.hz] = c.vi; }); (DATA.tones || []).forEach((w) => { if (w.vi) viMap[w.hz] = w.vi; }); }
     if (game === 'order') { const x = (DATA.sents || []).find((q) => q.zh === k); return x ? x.vi : ''; }
@@ -450,17 +456,19 @@
   /* Nhãn cấp TOCFL (người dùng 2026-12-19: làm nổi bật cấp độ): mỗi cấp một màu, A1 ngọc · A2 lam · B1 vàng · B2 đỏ. */
   // nhãn cấp TOCFL; nhận 'A1'…'C2+' hoặc số cấp TBCL 1–7 (v5.4.0: từ vựng đủ 7 cấp)
   const TOC = ['', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'];
+  const LV7 = [1, 2, 3, 4, 5, 6, 7].map((n) => [n, TOC[n]]);   // nút chọn cấp A1…C2+ dùng chung (trò lấy từ trong kho từ TOCFL)
+  const LV4 = [1, 2, 3, 4].map((n) => [n, TOC[n]]);            // trò có dữ liệu riêng chỉ tới B2
   const lvTag = (lv) => { const t = typeof lv === 'number' ? TOC[lv] : lv; return TOC.includes(t) && t ? `<span class="gm-lv lv-${t.replace('+', 'p')}">${t}</span>` : ''; };
   const endBtn = (id, ok, more, label) => `<button class="btn primary" id="${id}">${ok && more ? label || 'Câu tiếp' : 'Xem kết quả'}</button>`;
   const TIME = {
     bonus: { chain: 3, pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
     order: (lv, tiles) => tiles * ({ A1: 4, A2: 5, B1: 5, B2: 6 }[lv] || 5) + 8,          // mỗi câu, theo số mảnh
     fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0),
-    listen: (lv, show) => ({ 1: 12, 2: 10, 3: 9, 4: 8 }[lv] || 10) + (show === 'py' ? 0 : 2), // hiện pinyin thì dễ hơn → ít giờ hơn
-    pairs: (lv, mode) => ({ 1: 75, 2: 90, 3: 105, 4: 120 }[lv] || 90) + (mode === 'py' ? 15 : 0), // cả ván
+    listen: (lv, show) => ({ 1: 12, 2: 10, 3: 9, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 10) + (show === 'py' ? 0 : 2), // hiện pinyin thì dễ hơn → ít giờ hơn
+    pairs: (lv, mode) => ({ 1: 75, 2: 90, 3: 105, 4: 120, 5: 130, 6: 140, 7: 150 }[lv] || 90) + (mode === 'py' ? 15 : 0), // cả ván
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
     rad: (ask) => (ask === 'zh' ? 12 : 10),
-    chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50 }[lv] || 75),                             // cả ván
+    chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50, 5: 60, 6: 60, 7: 60 }[lv] || 75),                             // cả ván
     nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + (k === 'phone' ? 4 : 0),   // số điện thoại dài hơn
     opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
     taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22 }[lv] || 28)                          // mỗi lượt thoại
@@ -586,8 +594,8 @@
     const b = G.measure.best[G.measure.lv];
     startScreen({
       life: 'measure', zh: '量', c: 1, title: 'Lượng từ', desc: 'Danh từ rơi xuống. Chạm đúng lượng từ (本, 張, 件, 條…) trước khi chữ chạm vạch đỏ.',
-      opts: [{ id: 'lv', label: 'Cấp danh từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.measure.lv || 2, set: (v) => { G.measure.lv = +v; } }],
-      best: b ? `Kỷ lục cấp ${G.measure.lv}: <b>${b}</b> điểm` : '',
+      opts: [{ id: 'lv', label: 'Cấp TOCFL', items: LV4, cur: G.measure.lv || 2, set: (v) => { G.measure.lv = +v; } }],
+      best: b ? `Kỷ lục ${TOC[G.measure.lv] || ''}: <b>${b}</b> điểm` : '',
       time: () => "Giờ = tốc độ rơi: cấp càng cao chữ rơi càng nhanh, và nhanh dần trong ván",
       note: 'Danh từ theo cấp từ TOCFL; cấp cao có cả danh từ cấp thấp hơn. Một danh từ có thể đi với nhiều lượng từ (一支/一部手機), trò chỉ cho một lựa chọn đúng trong 4 viên. Chuỗi 5 câu đúng thì điểm nhân lên. Máy tính: phím 1–4.',
       go: () => playMeasure(G.measure.lv || 2)
@@ -688,7 +696,7 @@
       saveG();
       resultScreen({
         zh: '量', c: 1, big: String(score), win: rec, home: '#/measure', homeLabel: 'Đổi cấp',
-        sub: `${done} danh từ đúng · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục cấp ' + lv + ': ' + prev}`,
+        sub: `${done} danh từ đúng · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục ' + (TOC[lv] || '') + ': ' + prev}`,
         again: () => playMeasure(lv),
         listTitle: 'Lượng từ cần ôn', listNote: `Đã gửi ${missed.length} danh từ này sang Ôn tập của web học.`,
         list: missed.map((n) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">一${esc(n.a[0])}${esc(n.hz)}</div><div class="py-line">${esc(n.py)}</div><div class="note">${esc(n.vi)} · dùng ${esc(n.a.join(' / '))}${n.a[0] && CL[n.a[0]] ? ' (' + esc(CL[n.a[0]].vi) + ')' : ''}</div></div>${sayBtn('一' + n.a[0] + n.hz)}</div>`).join('')
@@ -718,7 +726,7 @@
     startScreen({
       life: 'fill', zh: '填', c: 2, title: 'Điền ngữ pháp', desc: 'Câu có một chỗ trống. Chọn nhanh từ đúng: 了, 過, 把, 被, 才, 就, 雖然, 但是…',
       opts: [
-        { id: 'lv', label: 'Cấp', items: [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['all', 'Trộn']], cur: G.fill.lv || 'A2', set: (v) => { G.fill.lv = v; } },
+        { id: 'lv', label: 'Cấp TOCFL', items: [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['all', 'Trộn']], cur: G.fill.lv || 'A2', set: (v) => { G.fill.lv = v; } },
         { id: 'src', label: 'Loại câu', items: [['all', 'Tất cả'], ['g', 'Ngữ pháp'], ['c', 'Liên từ']], cur: G.fill.src || 'all', set: (v) => { G.fill.src = v; } }
       ],
       best: b ? `Kỷ lục ${G.fill.lv === 'all' ? 'Trộn' : G.fill.lv}: <b>${b}</b> điểm` : '',
@@ -813,15 +821,15 @@
      Đồng hồ chạy cả ván; chọn sai thì đứt chuỗi (chuỗi về 0) và từ đúng vẫn được nối để chơi tiếp.
      ===================================================================== */
   function viewChain() {
-    G.chain = G.chain || { lv: 2, best: {} };
+    G.chain = G.chain || { lv: 2, best: {} }; G.chain.best = G.chain.best || {};
     const b = G.chain.best[G.chain.lv];
     startScreen({
       zh: '接', c: 0, title: 'Nối chữ', desc: 'Chữ cuối của từ trước là chữ đầu của từ sau: 學生 → 生日 → 日本. Nối càng dài càng tốt trước khi hết giờ.',
-      opts: [{ id: 'lv', label: 'Cấp từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.chain.lv || 2, set: (v) => { G.chain.lv = +v; } }],
+      opts: [{ id: 'lv', label: 'Cấp TOCFL', items: LV7, cur: G.chain.lv || 2, set: (v) => { G.chain.lv = +v; } }],
       time: () => `Cả ván <b>${secTxt(TIME.chain(G.chain.lv || 2))}</b>`,
-      best: b ? `Kỷ lục cấp ${G.chain.lv}: <b>${b}</b> từ` : '',
+      best: b ? `Kỷ lục ${TOC[G.chain.lv] || ''}: <b>${b}</b> từ` : '',
       note: 'Từ lấy theo danh sách TOCFL đến cấp đã chọn. Thẻ nhiễu có chữ đó ở vị trí khác hoặc nối ngược chiều, phải nhìn đúng chữ đầu. Từ cuối không còn từ nào nối tiếp thì đổi sang từ mới. Từ chọn sai vào Ôn tập. Máy tính: phím 1–4.',
-      go: () => playChain(G.chain.lv || 2)
+      go: () => needLv(G.chain.lv || 2).then(() => playChain(G.chain.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
 
@@ -878,7 +886,7 @@
     function drawCur() {
       const last = cur.hz[cur.hz.length - 1];
       $('#ch-cur').innerHTML = `<div class="ch-word"><span class="zh no-tone">${esc(cur.hz.slice(0, -1))}<b class="ch-end">${esc(last)}</b></span></div>
-        <div class="py-line ch-py">${esc(cur.py)}</div><div class="note">${esc(cur.vi)}</div>`;
+        <div class="py-line ch-py">${esc(cur.py)}</div><div class="note">${lvTag(cur.lv)}${esc(cur.vi)}</div>`;
       $('#ch-ask').innerHTML = `Từ nào bắt đầu bằng <b class="zh no-tone">${esc(last)}</b>?`;
       $('#ch-trail').innerHTML = trail.slice(-5).map((w) => `<span class="ch-chip zh no-tone">${esc(w.hz)}</span>`).join('<span class="ch-arr">→</span>');
     }
@@ -935,7 +943,7 @@
         again: () => playChain(lv), home: '#/chain', homeLabel: 'Đổi cấp',
         listTitle: 'Chuỗi vừa nối', listNote: wrong.length ? `Đã gửi ${wrong.length} từ chọn sai sang Ôn tập.` : 'Không chọn sai từ nào.',
         list: `<p class="zh no-tone ch-all">${trail.map((w) => (wrong.includes(w) ? `<b class="fl-ans">${esc(w.hz)}</b>` : esc(w.hz))).join(' → ')}</p>`
-          + wrong.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(w.hz)}</div><div class="py-line">${esc(w.py)}</div><div class="note">${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
+          + wrong.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(w.hz)}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
       });
     }
     ask();
@@ -1039,7 +1047,7 @@
       life: 'nums', zh: '數', c: 3, title: 'Nghe số, giá, giờ', desc: 'Nghe giá tiền, giờ, ngày tháng, số điện thoại đọc bằng tiếng Trung, chọn đúng con số. Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván.',
       opts: [
         { id: 'kind', label: 'Loại số', items: Object.entries(NUM_KIND), cur: G.nums.kind || 'mix', set: (v) => { G.nums.kind = v; } },
-        { id: 'lv', label: 'Cấp', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.nums.lv || 2, set: (v) => { G.nums.lv = +v; } }
+        { id: 'lv', label: 'Độ khó', items: [[1, 'Dễ'], [2, 'Vừa'], [3, 'Khó'], [4, 'Rất khó']], cur: G.nums.lv || 2, set: (v) => { G.nums.lv = +v; } }
       ],
       time: () => (G.nums.kind === 'mix' || !G.nums.kind ? `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, 'price')}–${TIME.nums(G.nums.lv || 2, 'phone')} giây</b> tùy loại số` : `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, G.nums.kind)} giây</b>`),
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
@@ -1279,13 +1287,13 @@
     startScreen({
       life: 'tones', zh: '聲', c: 3, title: 'Bắt thanh điệu', desc: 'Chữ rơi từ trên xuống. Bấm thanh của từng chữ theo thứ tự trước khi chữ chạm vạch đỏ.',
       opts: [
-        { id: 'lv', label: 'Độ khó', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.tones.lv || 2, set: (v) => { G.tones.lv = +v; } },
+        { id: 'lv', label: 'Cấp TOCFL', items: LV7, cur: G.tones.lv || 2, set: (v) => { G.tones.lv = +v; } },
         { id: 'keys', label: 'Phím hiện', items: [['mark', 'Dấu thanh'], ['num', 'Số']], cur: G.tones.keys || 'mark', set: (v) => { G.tones.keys = v; } }
       ],
       time: () => "Giờ = tốc độ rơi: cấp càng cao chữ rơi càng nhanh, và nhanh dần trong ván",
       best: G.tones.best ? `Kỷ lục <b>${G.tones.best}</b> điểm` : '',
       note: 'Cấp theo danh sách từ TOCFL (1–2 ≈ A, 3–4 ≈ B1). Máy tính: phím số 1–5.',
-      go: () => playTones(G.tones.lv || 2)
+      go: () => needLv(G.tones.lv || 2).then(() => playTones(G.tones.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
 
@@ -1304,7 +1312,7 @@
     const stage = $('#tn-stage'), word = $('#tn-word');
     const lifeHTML = () => { $('#tn-lives').innerHTML = Array.from({ length: L0 }, (_, k) => `<i class="${k < lives ? 'on' : ''}"></i>`).join(''); };
     lifeHTML();
-    const speed = () => 0.012 + Math.min(done, 40) * 0.0003 + (lv - 1) * 0.001; // % chiều cao mỗi ms: lúc đầu ~8 giây mới chạm đáy, sau 40 từ còn ~4 giây
+    const speed = () => 0.012 + Math.min(done, 40) * 0.0003 + (Math.min(lv, 4) - 1) * 0.001; // % chiều cao mỗi ms: lúc đầu ~8 giây mới chạm đáy, sau 40 từ còn ~4 giây
     function next() {
       if (i >= pool.length) i = 0;
       cur = { w: pool[i++], k: 0 };
@@ -1384,7 +1392,7 @@
         sub: `${done} từ đúng · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : (G.tones.best ? 'Kỷ lục: ' + G.tones.best : 'Chưa có kỷ lục, thử lại nhé!')}`,
         again: () => playTones(lv),
         listTitle: 'Từ cần ôn', listNote: `Đã gửi ${missed.length} từ này sang Ôn tập của web học.`,
-        list: missed.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div>${w.vi ? `<div class="note">${esc(w.vi)}</div>` : ''}</div>${sayBtn(w.hz)}</div>`).join('')
+        list: missed.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div>${w.vi ? `<div class="note">${lvTag(w.lv)}${esc(w.vi)}</div>` : ''}</div>${sayBtn(w.hz)}</div>`).join('')
       });
     }
   }
@@ -1583,12 +1591,12 @@
       zh: '對', c: 2, title: 'Lật cặp', desc: 'Lật hai thẻ một lần. Tìm đủ 8 cặp chữ Hán với nghĩa của nó càng nhanh càng tốt.',
       opts: [
         { id: 'mode', label: 'Ghép với', items: [['vi', 'Nghĩa'], ['py', 'Pinyin']], cur: G.pairs.mode || 'vi', set: (v) => { G.pairs.mode = v; } },
-        { id: 'lv', label: 'Độ khó', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.pairs.lv || 2, set: (v) => { G.pairs.lv = +v; } }
+        { id: 'lv', label: 'Cấp TOCFL', items: LV7, cur: G.pairs.lv || 2, set: (v) => { G.pairs.lv = +v; } }
       ],
       best: G.pairs.best[key()] ? `Tốt nhất <b>${fmtT(G.pairs.best[key()])}</b>` : '',
       time: () => `Cả ván <b>${secTxt(TIME.pairs(G.pairs.lv || 2, G.pairs.mode || 'vi'))}</b> · hết giờ là thua`,
       note: 'Từ lấy theo danh sách TOCFL. Kỷ lục tính riêng cho từng kiểu ghép và cấp.',
-      go: () => playPairs(G.pairs.mode || 'vi', G.pairs.lv || 2)
+      go: () => needLv(G.pairs.lv || 2).then(() => playPairs(G.pairs.mode || 'vi', G.pairs.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
 
@@ -1651,7 +1659,7 @@
         sub: over ? `Hết giờ · tìm được ${found}/8 cặp sau ${moves} lượt lật` : `${moves} lượt lật · ${rec ? (prev ? 'Nhanh hơn kỷ lục cũ ' + fmtT(prev) + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + fmtT(prev)}`,
         again: () => playPairs(mode, lv),
         listTitle: over ? 'Từ trong ván' : 'Từ vừa ghép', listNote: missed.length ? `Đã gửi ${missed.length} từ bạn lật nhầm nhiều lần sang Ôn tập.` : 'Không có từ nào bị nhầm nhiều lần.',
-        list: words.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
+        list: words.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
       });
     }
   }
@@ -1765,7 +1773,7 @@
       opts: [
         { id: 'mode', label: 'Chế độ', items: Object.entries(PMODE), cur: m, set: (v) => { G.parts.mode = v; saveG(); viewParts(); } },
         { id: 'src', label: 'Nguồn chữ', items: [['all', 'Tất cả'], ['mine', 'Chữ của tôi']], cur: src, set: (v) => { G.parts.src = v; } },
-        { id: 'lv', label: 'Cấp chữ', items: [['all', 'Tất cả'], [1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.parts.lv || 'all', set: (v) => { G.parts.lv = v; } },
+        { id: 'lv', label: 'Cấp chữ', items: [['all', 'Tất cả']].concat(LV4), cur: G.parts.lv || 'all', set: (v) => { G.parts.lv = v; } },
         // chỉ hiện tùy chọn có tác dụng với chế độ đang chọn: Cấu tạo chỉ dùng cho Ghép chữ
         m === 'build' ? { id: 'cx', label: 'Cấu tạo', items: [['all', 'Tất cả']].concat(Object.entries(PCX)), cur: G.parts.cx || 'all', set: (v) => { G.parts.cx = v; } } : null,
         { id: 'hard', label: 'Độ khó', items: [[0, 'Dễ'], [1, HARD[m]]], cur: G.parts.hard ? 1 : 0, set: (v) => { G.parts.hard = +v; } }
@@ -2171,13 +2179,13 @@
     startScreen({
       life: 'listen', zh: '聽', c: 1, title: 'Nghe chọn chữ', desc: 'Nghe từ rồi chạm đúng chữ Hán. Thẻ nhiễu đọc gần giống nhau, phải nghe rõ thanh điệu. Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván.',
       opts: [
-        { id: 'lv', label: 'Cấp từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: lv, set: (v) => { G.listen.lv = +v; } },
+        { id: 'lv', label: 'Cấp TOCFL', items: LV7, cur: lv, set: (v) => { G.listen.lv = +v; } },
         { id: 'show', label: 'Thẻ hiện', items: [['hz', 'Chữ Hán'], ['py', 'Chữ + pinyin']], cur: G.listen.show || 'hz', set: (v) => { G.listen.show = v; } }
       ],
-      best: G.listen.best[lv] ? `Kỷ lục cấp ${lv}: <b>${G.listen.best[lv]}</b> điểm` : '',
+      best: G.listen.best[lv] ? `Kỷ lục ${TOC[lv] || ''}: <b>${G.listen.best[lv]}</b> điểm` : '',
       time: () => `Mỗi từ <b>${TIME.listen(G.listen.lv || 2, G.listen.show || 'hz')} giây</b> (cấp cao ít giờ hơn; hiện pinyin bớt 2 giây)`,
       note: window.speechSynthesis ? 'Cần bật âm lượng. Từ nghe nhầm sẽ vào Ôn tập.' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được.',
-      go: () => playListen(G.listen.lv || 2, G.listen.show || 'hz')
+      go: () => needLv(G.listen.lv || 2).then(() => playListen(G.listen.lv || 2, G.listen.show || 'hz'), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
 
@@ -2229,7 +2237,7 @@
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; }
         else { streak = 0; lives--; lifeUI(lives, L0); wrong.push([w, o]); miss({ k: 'v', hz: w.hz, py: w.py, vi: w.vi, issue: o ? 'Nghe nhầm thành ' + o.hz : 'Nghe không kịp' }); }
         $('#ls-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (fast ? 'Đúng, nhanh! +' + (15 + Math.min(streak - 1, 5) * 2) : 'Đúng rồi!') : o ? 'Bạn chọn ' + esc(o.hz) + ' (' + esc(o.py) + ')' : 'Hết giờ.'}</b>
-          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div></div>`;
+          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div></div>`;
         const go = lives > 0 && n + 1 < N;
         $('#ls-acts').innerHTML = endBtn('ls-next', go, true, 'Từ tiếp');
         $('#ls-next').addEventListener('click', () => { if (go) { n++; showQ(); } else finish(); });
@@ -2244,7 +2252,7 @@
         sub: `Đúng ${right} từ · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
         again: () => playListen(lv, show), home: '#/listen', homeLabel: 'Đổi cấp',
         listTitle: 'Từ nghe nhầm', listNote: wrong.length ? `Đã gửi ${wrong.length} từ sang Ôn tập.` : 'Không nghe nhầm từ nào.',
-        list: wrong.map(([w, o]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(w.hz)} <span class="note">&nbsp;${o ? '≠ ' + esc(o.hz) + ' ' + esc(o.py) : 'hết giờ'}</span></div><div class="py-line">${esc(w.py)}</div><div class="note">${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('') || ' '
+        list: wrong.map(([w, o]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(w.hz)} <span class="note">&nbsp;${o ? '≠ ' + esc(o.hz) + ' ' + esc(o.py) : 'hết giờ'}</span></div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('') || ' '
       });
     }
     showQ();
