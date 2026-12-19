@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.0.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.1.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -20,6 +20,25 @@
   const MAIN = readJSON('tocfl.v1', {});
   const SET = Object.assign({ pinyin: true, theme: 'auto', rate: 0.85, tones: true }, MAIN.settings || {});
   const G = readJSON('tocfl.games', {});
+  /* Không lặp câu (người dùng 2026-12-19): câu trả lời ĐÚNG thì 7 ngày sau mới gặp lại; câu SAI gặp lại ngay ván sau
+     (xếp lên đầu). Nhớ theo từng trò ở G.seen[trò][khóa] = [ngày, 1 đúng / 0 sai]. Hết câu mới thì mới dùng câu cũ nhất. */
+  const REST = 7;
+  const today = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 864e5);
+  (function prune() {
+    const d = today();
+    Object.values(G.seen || {}).forEach((S) => Object.keys(S).forEach((k) => { if (S[k][1] && d - S[k][0] >= REST) delete S[k]; }));
+  })();
+  const seenOf = (game) => { G.seen = G.seen || {}; return (G.seen[game] = G.seen[game] || {}); };
+  function fresh(game, list, key) {
+    const S = seenOf(game), d = today(), bad = [], neu = [], rest = [];
+    for (const x of list) {
+      const r = S[key(x)];
+      if (!r || (r[1] && d - r[0] >= REST)) neu.push(x); else if (!r[1]) bad.push(x); else rest.push([r[0], Math.random(), x]);
+    }
+    rest.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+    return shuffle(bad).concat(shuffle(neu), rest.map((r) => r[2]));
+  }
+  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); }
   G.pinyin = G.pinyin == null ? SET.pinyin : G.pinyin;
   G.tones = G.tones || { best: 0, lv: 2 };
   G.order = G.order || { best: 0, lv: 'all', done: 0 };
@@ -418,7 +437,7 @@
   function playMeasure(lv) {
     const L = DATA.drill.liang, CL = {};
     L.cls.forEach((c) => { CL[c.m] = c; });
-    const pool = shuffle(L.nouns.filter((x) => x.lv <= lv));
+    let pool = fresh('measure', L.nouns.filter((x) => x.lv <= lv), (x) => x.hz);
     let i = 0, score = 0, combo = 0, lives = 3, done = 0, cur = null, pos = 0, last = 0, raf = 0, over = false, pause = 0;
     const missed = [];
     music('measure');
@@ -436,7 +455,7 @@
     const speed = () => 0.011 + Math.min(done, 40) * 0.00028 + (lv - 1) * 0.0008;
     let opts = [];
     function next() {
-      if (i >= pool.length) { i = 0; shuffle(pool); }
+      if (i >= pool.length) { i = 0; pool = fresh('measure', pool, (x) => x.hz); }
       const n = pool[i++];
       const ans = n.a[Math.floor(Math.random() * n.a.length)];
       const bad = shuffle(L.cls.filter((c) => c.m !== '個' && !n.ok.includes(c.m) && c.lv <= lv + 1)).slice(0, 3).map((c) => c.m);
@@ -458,6 +477,7 @@
     function loseLife(why) {
       lives--; combo = 0; lifeHTML(); $('#ms-combo').textContent = 0;
       const n = cur.n;
+      mark('measure', n.hz, false);
       if (!missed.includes(n)) { missed.push(n); miss({ k: 'v', hz: n.hz, py: n.py, vi: n.vi, issue: 'Sai lượng từ: 一' + n.a.join('/') + n.hz }); }
       $('#ms-gap').textContent = cur.ans; $('#ms-gap').className = 'ms-gap zh bad';
       $$('#ms-opts .ms-o').forEach((x) => { const m = opts[+x.dataset.k]; x.classList.add(m === cur.ans ? 'hit' : 'off'); });
@@ -470,7 +490,7 @@
       if (!cur || pause > 0 || over) return;
       const m = opts[k], b = $(`#ms-opts [data-k="${k}"]`);
       if (m !== cur.ans) { sfx('bad'); if (b) b.classList.add('wrong'); loseLife('Bạn chọn ' + m + (CL[m] ? ' (' + CL[m].vi + ')' : '') + '.'); return; }
-      combo++; done++;
+      combo++; done++; mark('measure', cur.n.hz, true);
       const gain = 10 * Math.min(1 + Math.floor(combo / 5), 4);
       score += gain;
       $('#ms-score').textContent = score; $('#ms-combo').textContent = combo;
@@ -552,7 +572,8 @@
     const F = DATA.drill.fill, GT = DATA.drill.gt, N = 12;
     let pool = F.filter((f) => (lv === 'all' || f.lv === lv) && (src === 'all' || (src === 'g' ? f.g : f.c)));
     if (pool.length < N) pool = pool.concat(F.filter((f) => !pool.includes(f) && (src === 'all' || (src === 'g' ? f.g : f.c))));
-    const qs = shuffle(pool).slice(0, N);
+    const fk = (q) => q.zh + '|' + q.a;
+    const qs = fresh('fill', pool, fk).slice(0, N);
     let n = 0, score = 0, right = 0, streak = 0, timer = 0, t0 = 0;
     const wrong = [];
     music('fill');
@@ -586,6 +607,7 @@
         const parts = fillParts(q); document.querySelectorAll('.fl-gap').forEach((gap) => { gap.textContent = parts[+gap.dataset.i] || ''; gap.classList.add(ok ? 'ok' : 'bad'); });
         $$('#fl-opts .fl-o').forEach((x) => { const o = opts[+x.dataset.k]; x.classList.add(o === q.a ? 'hit' : (o === pick ? 'wrong' : 'off')); });
         $('#fl-vi').innerHTML = `<span class="pt-step">${esc(q.lv)}</span>${esc(q.vi)}`;
+        mark('fill', fk(q), ok);
         if (ok) {
           const gain = 10 + Math.round(left * 10);
           score += gain; right++; streak++; sfx('ok');
@@ -708,7 +730,7 @@
         cand = nexts(cur, used);
       }
       const last = cur.hz[cur.hz.length - 1];
-      ans = shuffle(cand)[0];
+      ans = fresh('chain', cand, (w) => w.hz)[0];
       const notStart = pool.filter((w) => w.hz[0] !== last && w !== cur);
       const pick = [];
       const add = (list) => { for (const x of shuffle(list)) { if (pick.length >= 3) break; if (!pick.includes(x) && x.hz[0] !== last) pick.push(x); } };
@@ -724,6 +746,7 @@
       if (lock || over) return; lock = true;
       const o = opts[k], ok = o === ans;
       $$('#ch-opts .ch-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === ans ? 'hit' : 'off'));
+      mark('chain', ans.hz, ok);
       if (ok) { score++; chain++; longest = Math.max(longest, chain); sfx('ok'); ck.add(TIME.bonus.chain); }
       else {
         chain = 0; sfx('bad');
@@ -965,8 +988,12 @@
     const F = DATA.drill.fan, Wd = F.w, N = 12;
     const partners = (h, k) => F.pairs.filter((p) => p.k === k && (p.a === h || p.b === h)).map((p) => (p.a === h ? p.b : p.a));
     let pool = F.pairs.filter((p) => (kind === 'mix' || p.k === kind) && p.lv <= lv);
-    const top = shuffle(pool.filter((p) => p.lv === lv)), low = shuffle(pool.filter((p) => p.lv < lv));
-    const qs = top.concat(low).slice(0, N).map((p) => { const flip = Math.random() < .5; return { k: p.k, w: flip ? p.b : p.a }; });
+    const pk2 = (p) => p.k + p.a + '|' + p.b;
+    const top = fresh('opp', pool.filter((p) => p.lv === lv), pk2), low = fresh('opp', pool.filter((p) => p.lv < lv), pk2);
+    // câu mới / câu sai của cấp đang chọn trước, rồi cấp dưới; câu đúng trong 7 ngày chỉ dùng khi hết câu
+    const isNew = (p) => { const r = seenOf('opp')[pk2(p)]; return !r || !r[1]; };
+    const ord = top.filter(isNew).concat(low.filter(isNew), top.filter((p) => !isNew(p)), low.filter((p) => !isNew(p)));
+    const qs = ord.slice(0, N).map((p) => { const flip = Math.random() < .5; return { k: p.k, w: flip ? p.b : p.a, key: pk2(p) }; });
     if (kind === 'mix') shuffle(qs);
     let n = 0, score = 0, right = 0, streak = 0;
     const wrong = [];
@@ -1031,6 +1058,7 @@
         $$('.op-o').forEach((x) => x.classList.add(opts[+x.dataset.i] === a ? 'hit' : 'off'));
         if (i >= 0 && !good) $(`.op-o[data-i="${i}"]`).classList.add('wrong');
         sfx(good ? 'ok' : 'bad');
+        mark('opp', q.key, good);
         if (good) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; }
         else { streak = 0; wrong.push([q, a, o]); miss({ k: 'v', hz: a, py: Wd[a].py, vi: Wd[a].vi, issue: (q.k === 't' ? 'Trái nghĩa của ' : 'Đồng nghĩa với ') + q.w }); }
         const trap = o && other.includes(o) ? ` ${esc(o)} là từ ${q.k === 't' ? 'đồng nghĩa' : 'trái nghĩa'}, không phải ${q.k === 't' ? 'trái nghĩa' : 'đồng nghĩa'}.` : '';
@@ -1092,7 +1120,7 @@
   }
 
   function playTones(lv) {
-    const pool = shuffle(DATA.tones.filter((w) => w.lv <= lv && w.hz.length <= 3 && (w.lv === lv || Math.random() < 0.35)));
+    const pool = fresh('tones', DATA.tones.filter((w) => w.lv <= lv && w.hz.length <= 3 && (w.lv === lv || Math.random() < 0.35)), (w) => w.hz);
     let i = 0, score = 0, combo = 0, lives = 3, done = 0, cur = null, pos = 0, last = 0, raf = 0, over = false, pause = 0;
     const missed = [];
     SONGS.tones.bpm = SONGS.tones.base; music('tones');
@@ -1126,6 +1154,7 @@
     function loseLife(why) {
       lives--; combo = 0; lifeHTML(); $('#tn-combo').textContent = 0;
       const w = cur.w;
+      mark('tones', w.hz, false);
       if (!missed.find((m) => m.hz === w.hz)) { missed.push(w); miss({ k: 'v', hz: w.hz, py: w.py, vi: w.vi, issue: 'Sai thanh điệu (trò Bắt thanh điệu)' }); }
       reveal();
       flash(`<span class="tn-fl"><span class="zh">${toneHz(w)}</span><span class="tn-ms">${toneMarks(w)}</span></span><span class="tn-py">${esc(w.py)}</span><span class="note">${esc(why)}</span>`);
@@ -1143,7 +1172,7 @@
       sfx('tap');
       cur.k++;
       if (cur.k >= cur.w.hz.length) {
-        combo++; done++;
+        combo++; done++; mark('tones', cur.w.hz, true);
         const gain = 10 * cur.w.hz.length * Math.min(1 + Math.floor(combo / 5), 4);
         score += gain;
         Music.tempo(1 + Math.min(done, 40) * 0.006); // tới 40 từ thì nhạc nhanh hơn ~24%
@@ -1212,7 +1241,7 @@
     let pool = DATA.sents.filter((s) => lv === 'all' || s.lv === lv);
     // mỗi điểm ngữ pháp tối đa 1 câu mỗi lượt cho đa dạng
     const seen = new Set();
-    const qs = shuffle(pool).filter((s) => (seen.has(s.g) ? false : seen.add(s.g))).slice(0, 8);
+    const qs = fresh('order', pool, (s) => s.zh).filter((s) => (seen.has(s.g) ? false : seen.add(s.g))).slice(0, 8);
     let n = 0, right = 0;
     const wrong = [];
     music('order');
@@ -1270,6 +1299,7 @@
         if (done) return; done = true; ck.stop();
         const ok = !bag.length && ans.map((t) => t.zh).join('') === s.tiles.map((t) => t[0]).join('');
         sfx(ok ? 'ok' : 'bad');
+        mark('order', s.zh, ok);
         if (ok) { right++; $('#pt-r').textContent = right; } else { wrong.push(s); miss({ k: 'g', id: s.g, issue: 'Xếp sai câu: ' + s.zh }); }
         $('#or-well').classList.add(ok ? 'right' : 'wrong');
         // khung đáp án thay chỗ đống mảnh, nút "Câu tiếp" vẫn ở dưới cùng
@@ -1388,7 +1418,7 @@
   }
 
   function playPairs(mode, lv) {
-    const pool = shuffle(DATA.tones.filter((w) => w.lv === lv && w.vi && w.vi.length <= 22));
+    const pool = fresh('pairs', DATA.tones.filter((w) => w.lv === lv && w.vi && w.vi.length <= 22), (w) => w.hz);
     const words = [];
     for (const w of pool) { if (words.length >= 8) break; if (!words.find((x) => x.vi === w.vi || x.py === w.py)) words.push(w); }
     const cards = shuffle(words.flatMap((w, i) => [{ p: i, side: 'hz', w }, { p: i, side: mode, w }]));
@@ -1438,6 +1468,7 @@
       const ms = Date.now() - t0, key = mode + lv, prev = G.pairs.best[key] || 0, rec = !over && (!prev || ms < prev);
       if (rec) G.pairs.best[key] = ms; saveG();
       const missed = words.filter((w, i) => (wrongBy[i] || 0) >= 2);
+      words.forEach((w, i) => mark('pairs', w.hz, !missed.includes(w) && (!over || (wrongBy[i] || 0) === 0)));
       missed.forEach((w) => miss({ k: 'v', hz: w.hz, py: w.py, vi: w.vi, issue: 'Nhớ nhầm khi lật cặp' }));
       const stars = over ? 0 : moves <= 12 ? 3 : moves <= 18 ? 2 : 1;
       resultScreen({
@@ -1471,7 +1502,8 @@
   // Chọn n chữ: chữ sai gần nhất trước, rồi chữ chưa gặp, rồi chữ gặp ít; mỗi nhóm trộn ngẫu nhiên.
   function pickChars(pool, n) {
     const k = pk(), w = (c) => { const r = k[c.hz]; return (!r ? 1 : r[2] === 0 ? 0 : 2 + r[0]) - (isMine(c) ? 0.5 : 0); };
-    return shuffle(pool).sort((x, y) => w(x) - w(y)).slice(0, n);
+    const S = seenOf('parts'), d = today(), rested = (c) => { const r = S[c.hz]; return r && r[1] && d - r[0] < REST ? 1 : 0; };
+    return shuffle(pool).sort((x, y) => rested(x) - rested(y) || w(x) - w(y)).slice(0, n);
   }
   const radOf = (q) => DATA.bjRad[q.r] || { zh: '', hv: '', vi: '' };
   // các hình của một bộ thủ: chữ gốc + dạng biến thể trong ngoặc, ví dụ "水 (氵)" → 水, 氵
@@ -1603,7 +1635,7 @@
       if (ok) { right++; streak++; bestStreak = Math.max(bestStreak, streak); } else streak = 0;
       const r = $('#pt-r'); if (r) r.textContent = right;
       const sk = $('#pt-sk'); if (sk) { sk.querySelector('b').textContent = streak; sk.classList.toggle('hot', streak >= 3); }
-      qList.forEach(([q, good]) => { markK(q.hz, good); if (!good && !wrong.includes(q)) { wrong.push(q); miss({ k: 'v', hz: q.hz, py: q.py, vi: q.vi, issue: 'Nhầm bộ thủ' }); } });
+      qList.forEach(([q, good]) => { markK(q.hz, good); mark('parts', q.hz, good); if (!good && !wrong.includes(q)) { wrong.push(q); miss({ k: 'v', hz: q.hz, py: q.py, vi: q.vi, issue: 'Nhầm bộ thủ' }); } });
       saveG();
       $('#pt-acts').innerHTML = `<button class="btn primary" id="pt-next">${n + 1 < qs.length ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
       $('#pt-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
@@ -1942,7 +1974,7 @@
 
   function playListen(lv, show) {
     const pool = DATA.tones.filter((w) => w.lv <= lv && w.lv >= Math.max(1, lv - 1));
-    const words = shuffle(pool.filter((w) => w.lv === lv)).slice(0, 12);
+    const words = fresh('listen', pool.filter((w) => w.lv === lv), (w) => w.hz).slice(0, 12);
     const N = words.length;
     let n = 0, score = 0, right = 0, streak = 0, t0 = 0;
     const wrong = [];
@@ -1984,6 +2016,7 @@
         $$('.ls-opt').forEach((x) => { const oo = os[+x.dataset.i]; x.classList.add(oo === w ? 'hit' : 'off'); x.insertAdjacentHTML('beforeend', show === 'py' ? '' : `<span class="ls-py">${esc(oo.py)}</span>`); });
         if (!ok && el) el.classList.add('wrong');
         sfx(ok ? 'ok' : 'bad');
+        mark('listen', w.hz, ok);
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; }
         else { streak = 0; wrong.push([w, o]); miss({ k: 'v', hz: w.hz, py: w.py, vi: w.vi, issue: o ? 'Nghe nhầm thành ' + o.hz : 'Nghe không kịp' }); }
         $('#ls-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (fast ? 'Đúng, nhanh! +' + (15 + Math.min(streak - 1, 5) * 2) : 'Đúng rồi!') : o ? 'Bạn chọn ' + esc(o.hz) + ' (' + esc(o.py) + ')' : 'Hết giờ.'}</b>
