@@ -2966,7 +2966,7 @@
           "type": "fill",
           "prompt": "他好不容易___找到工作。",
           "answer": "才",
-          "answer_pinyin": "Tā hǎobù róngyì cái zhǎo dào gōngzuò.",
+          "answer_pinyin": "Tā hǎobùróngyì cái zhǎo dào gōngzuò.",
           "explain_vi": "好不容易 + 才."
         },
         {
@@ -2974,7 +2974,7 @@
           "type": "fix",
           "prompt": "我好不容易才寫不完功課。",
           "answer": "我好不容易才寫完功課。",
-          "answer_pinyin": "Wǒ hǎobù róngyì cái xiě wán gōngkè.",
+          "answer_pinyin": "Wǒ hǎobùróngyì cái xiě wán gōngkè.",
           "explain_vi": "好不容易 đã nghĩa là \"vất vả mới làm được\", động từ ở dạng khẳng định."
         },
         {
@@ -2982,7 +2982,7 @@
           "type": "translate",
           "prompt": "Tôi mãi mới hiểu được bài này.",
           "answer": "這一課我好不容易才看懂。",
-          "answer_pinyin": "Zhè yí kè wǒ hǎobù róngyì cái kàn dǒng.",
+          "answer_pinyin": "Zhè yí kè wǒ hǎobùróngyì cái kàn dǒng.",
           "explain_vi": "好不容易才 + V + kết quả."
         }
       ]
