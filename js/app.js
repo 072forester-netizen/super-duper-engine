@@ -3234,6 +3234,7 @@
       if (G.measure) o.measure = { best: G.measure.best || {} };
       if (G.fill) o.fill = { best: G.fill.best || {} };
       ['chain', 'nums', 'opp'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
+      if (G.seen) o.seen = G.seen;   // v5.1.0: câu đã gặp trong 7 ngày, để máy khác cũng không lặp
       return o;
     }
     function mergeGames(R) {
@@ -3249,6 +3250,8 @@
       if (R.measure) maxMap(sec('measure'), 'best', R.measure.best);
       if (R.fill) maxMap(sec('fill'), 'best', R.fill.best);
       ['chain', 'nums', 'opp'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
+      // câu đã gặp: mỗi khóa giữ bản ghi có ngày mới hơn
+      Object.entries(R.seen || {}).forEach(([gm, m]) => { const S = (sec('seen')[gm] = sec('seen')[gm] || {}); Object.entries(m || {}).forEach(([k, v]) => { if (!S[k] || (v && v[0] > S[k][0])) S[k] = v; }); });
       if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
         const b = sec('pairs').best = sec('pairs').best || {};
         Object.entries(R.pairs.best || {}).forEach(([x, v]) => { if (v && (!b[x] || v < b[x])) b[x] = v; });
