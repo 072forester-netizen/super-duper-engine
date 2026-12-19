@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.3.2 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.3.3 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -1158,10 +1158,11 @@
     let n = 0, score = 0, right = 0, streak = 0, lives = livesOf('opp');
     const L0 = lives, wrong = [];
     music('opp');
-    /* Vòng quay ngày đêm (người dùng chọn phương án B, 2026-12-19): câu chẵn là ngày, câu lẻ là đêm. Sang câu mới cả bầu trời
+    /* Vòng quay ngày đêm (người dùng chọn phương án B, 2026-12-19). Luật nền (người dùng, 2026-12-19): câu hỏi TRÁI NGHĨA = trời tối,
+       câu ĐỒNG NGHĨA = trời sáng. Chỉ khi loại câu đổi thì cả bầu trời
        chuyển qua hoàng hôn; mặt trời lặn sau dãy núi bên phải trong khi trăng mọc từ sau núi bên trái (và ngược lại).
        Mặt trời và trăng cùng cỡ, đứng đối xứng hai bên. Lớp núi (.op-mt) vẽ đè lên trên nên thân lặn thật sự khuất sau núi. */
-    function sky(turn) {
+    function sky(night, prev) {
       const ar = $('.gm-arena'); if (!ar) return;
       const W = innerWidth, H = innerHeight;
       const S = [W * 0.84, H * 0.4], M = [W * 0.16, H * 0.4];           // chỗ đứng khi ở trên trời
@@ -1173,11 +1174,11 @@
         <i class="op-body op-sun"></i><i class="op-body op-moon"></i>
         <div class="op-mt day"></div><div class="op-mt night"></div></div>`);
       const sk = ar.querySelector('.op-sky'), sun = sk.querySelector('.op-sun'), moon = sk.querySelector('.op-moon');
-      const night = turn % 2 === 1, prev = turn === 0 ? night : !night;
+
       const at = (el, p) => { el.style.transform = `translate(${p[0]}px, ${p[1]}px)`; };
       const put = (n) => { sk.classList.toggle('is-night', n); at(sun, n ? Sd : S); at(moon, n ? M : Md); };
       put(prev);
-      if (turn === 0 || still) { put(night); return; }
+      if (prev === night || still) { put(night); return; }
       requestAnimationFrame(() => requestAnimationFrame(() => {
         sk.classList.toggle('is-night', night);
         const dur = 1800, ease = 'cubic-bezier(.45,0,.3,1)';
@@ -1208,7 +1209,7 @@
         <div class="or-acts" id="op-acts"></div>
       </div>`;
       fitFull();
-      sky(n);
+      sky(q.k === 't', n ? qs[n - 1].k === 't' : q.k === 't');
       $('#op-stop').addEventListener('click', viewOpp);
       const t0 = Date.now();
       const ck = clock('op-clock', TIME.opp(lv, kind), () => pick2(-1));
