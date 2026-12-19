@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.8.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.8.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -392,7 +392,11 @@
       $('#ms-gap').textContent = '＿'; $('#ms-gap').className = 'ms-gap zh';
       $('#ms-n').textContent = n.hz; $('#ms-py').textContent = n.py;
       word.classList.remove('pop', 'hit');
-      word.style.setProperty('--x', (6 + Math.random() * 30).toFixed(1) + '%');
+      // chữ dài (珍珠奶茶) nhỏ lại một cỡ; vị trí ngang luôn để cả khối nằm gọn trong khung (v4.8.1)
+      word.classList.toggle('long', n.hz.length >= 3);
+      word.style.setProperty('--x', '0px');
+      const room = Math.max(0, stage.clientWidth - word.offsetWidth - 24);
+      word.style.setProperty('--x', Math.round(12 + Math.random() * room) + 'px');
       $('#ms-opts').innerHTML = opts.map((m, k) => `<button class="ls-opt ms-o" data-k="${k}"><span class="zh no-tone">${esc(m)}</span><span class="ls-py">${esc(CL[m] ? CL[m].py : '')}</span></button>`).join('');
     }
     function flash(html) { const f = $('#ms-flash'); f.className = 'tn-flash show'; f.innerHTML = html; }
