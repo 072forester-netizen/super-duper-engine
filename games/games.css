@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.8.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v4.9.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -483,3 +483,27 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 #tp-ask .gm-clockrow { margin-bottom: 8px; }
 /* v4.8.1 · Lượng từ: danh từ 3–4 chữ nhỏ một cỡ để không bị khung cắt */
 .ms-word.long .ms-np .zh { font-size: var(--zh-m); }
+
+/* v4.9.0 · 接 Nối chữ: chuỗi từ đã nối + từ hiện tại (khối giấy, chữ cuối là ô vàng) */
+.ch-trail { flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px; min-height: 32px; }
+.ch-chip { padding: 0 8px; border-radius: 999px; background: rgba(255, 255, 255, .08); color: var(--muted); font-size: var(--fs-3); line-height: 1.8; }
+.ch-arr { color: var(--g-gold); font-size: var(--fs-4); }
+.ch-cur, .op-q { flex: none; display: grid; justify-items: center; gap: 4px; text-align: center; }
+.ch-word, .op-word { display: inline-flex; padding: 8px 16px; border-radius: var(--r-m); background: var(--k-paper); box-shadow: var(--k-hi), 0 6px 0 var(--g-paper-d), var(--k-drop); margin-bottom: 8px; }
+.ch-word .zh, .op-word .zh { font-size: var(--zh-l); font-weight: 700; line-height: 1.15; color: var(--g-ink); white-space: nowrap; }
+.ch-end { display: inline-block; margin-left: 4px; padding: 0 4px; border-radius: var(--r-s); background: var(--k-gold); color: var(--g-ink-gold); box-shadow: 0 4px 0 var(--g-gold-d); }
+.ch-ask { flex: none; margin: 0; text-align: center; }
+.ch-ask b { color: var(--g-gold); }
+.ch-all { line-height: 2; margin: 0 0 8px; }
+/* 數 Nghe số */
+.nm-kind { margin-left: 8px; }
+.nm-v { font-size: var(--fs-1); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--g-ink); letter-spacing: .02em; }
+.nm-opts .ls-opt { min-height: 72px; }
+/* 反 Trái nghĩa / gần nghĩa */
+.op-q .pt-step { margin: 0 0 8px; }
+.op-pair { display: flex; align-items: center; justify-content: center; gap: 12px; margin: 8px 0 4px; font-size: var(--zh-m); font-weight: 700; }
+.op-sym { color: var(--g-gold); font-size: var(--fs-1); }
+.nm-v { white-space: nowrap; }
+.nm-v.long { font-size: var(--fs-3); letter-spacing: 0; }
+.nm-opts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.nm-opts .ls-opt { min-width: 0; }

@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.8.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.9.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -29,6 +29,9 @@
   G.listen = G.listen || { lv: 2, show: 'hz', best: {} };
   G.measure = G.measure || { lv: 2, best: {} };
   G.fill = G.fill || { lv: 'A2', src: 'all', best: {} };
+  G.chain = G.chain || { lv: 2, best: {} };
+  G.nums = G.nums || { lv: 2, kind: 'mix', best: {} };
+  G.opp = G.opp || { lv: 2, kind: 't', best: {} };
   const saveG = () => ls.set('tocfl.games', JSON.stringify(G));
   function applySettings() {
     const h = document.documentElement;
@@ -113,6 +116,15 @@
       lead: [[5, _, 7, _, 9, _, 7, 5, _, _, 9, _, 10, _, 9, _, 7, _, 9, _, 12, _, 10, 9, _, _, 7, _, 5, _, _, _],
         [9, _, 10, _, 12, _, 10, 9, _, _, 7, _, 9, _, 7, _, 5, _, 4, _, 5, _, 7, 9, _, _, 7, _, 5, _, _, _]],
       bass: [0, _, _, _, 0, _, 3, _, 0, _, _, _, 5, _, 3, _, 1, _, _, _, 1, _, 5, _, 3, _, _, _, 3, _, 5, _] },
+    chain: { bpm: 132, wave: 'square', lv: .04, decay: .14, hat: .03, kick: true, pad: [[0, 2, 4], [3, 5, 7]],
+      lead: [[7, -1, 9, -1, 11, 9, 7, -1, 4, -1, 7, -1, 9, -1, -1, -1, 7, -1, 9, -1, 11, -1, 12, 11, 9, -1, 7, -1, 4, -1, -1, -1]],
+      bass: [0, -1, -1, -1, 0, -1, -1, -1, 3, -1, -1, -1, 3, -1, -1, -1, 4, -1, -1, -1, 4, -1, -1, -1, 0, -1, -1, -1, 0, -1, -1, -1] },
+    nums: { bpm: 104, wave: 'triangle', lv: .07, decay: .3, pluck: true, hat: .02, kick: true,
+      lead: [[4, -1, 4, -1, 7, -1, -1, -1, 5, -1, 5, -1, 9, -1, -1, -1, 4, -1, 7, -1, 9, -1, 7, -1, 5, -1, 4, -1, 2, -1, -1, -1]],
+      bass: [0, -1, -1, -1, -1, -1, 0, -1, 2, -1, -1, -1, -1, -1, 2, -1, 3, -1, -1, -1, -1, -1, 3, -1, 4, -1, -1, -1, 4, -1, -1, -1] },
+    opp: { bpm: 90, wave: 'sine', lv: .09, decay: .6, pluck: true, hat: .01, kick: false, pad: [[0, 2, 4], [5, 7, 9]],
+      lead: [[9, -1, -1, 7, -1, -1, 4, -1, 2, -1, -1, 4, -1, -1, 7, -1, 9, -1, -1, 11, -1, -1, 9, -1, 7, -1, -1, -1, -1, -1, -1, -1]],
+      bass: [0, -1, -1, -1, -1, -1, -1, -1, 5, -1, -1, -1, -1, -1, -1, -1, 3, -1, -1, -1, -1, -1, -1, -1, 4, -1, -1, -1, -1, -1, -1, -1] },
     fill: { bpm: 96, wave: 'triangle', lv: .08, decay: .5, pluck: true, hat: .012, kick: false, pad: [[0, 2, 4], [1, 3, 5], [3, 5, 7], [0, 2, 4]],
       lead: [[7, _, _, 9, _, _, 10, _, 9, _, 7, _, _, _, _, _, 5, _, _, 7, _, _, 9, _, 7, _, 5, _, _, _, _, _],
         [10, _, _, 12, _, _, 10, _, 9, _, _, _, 7, _, _, _, 9, _, 7, _, 5, _, 4, _, 5, _, _, _, _, _, _, _]],
@@ -229,7 +241,7 @@
     if (window.speechSynthesis) speechSynthesis.cancel();
     lastSong = null; Music.stop();
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp }[name] || viewHome;
     v(arg);
     window.scrollTo(0, 0);
   }
@@ -244,6 +256,9 @@
     pairs: (lv, mode) => ({ 1: 75, 2: 90, 3: 105, 4: 120 }[lv] || 90) + (mode === 'py' ? 15 : 0), // cả ván
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
     rad: (ask) => (ask === 'zh' ? 12 : 10),
+    chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50 }[lv] || 75),                             // cả ván
+    nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + (k === 'phone' ? 4 : 0),   // số điện thoại dài hơn
+    opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
     taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22 }[lv] || 28)                          // mỗi lượt thoại
   };
   // màu thanh giờ (người dùng 2026-12-18): xanh → còn một nửa thì vàng → 10 giây cuối thì đỏ.
@@ -327,6 +342,9 @@
         ${card('#/radicals', '首', 'Học bộ thủ', 'Nhớ 214 bộ thủ: hình, âm Hán Việt, nghĩa, chữ hay gặp', radKnown(radList('all')) ? 'Nhớ ' + radKnown(radList('all')) + '/214' : '', 2)}
         ${card('#/measure', '量', 'Lượng từ', 'Danh từ rơi xuống, chạm đúng lượng từ: 本, 張, 件, 條…', G.measure.best[G.measure.lv] ? 'Kỷ lục ' + G.measure.best[G.measure.lv] : '', 1)}
         ${card('#/fill', '填', 'Điền ngữ pháp', 'Chọn nhanh từ đúng cho chỗ trống: 了, 把, 才, 就, 雖然…', G.fill.best[G.fill.lv] ? 'Kỷ lục ' + G.fill.best[G.fill.lv] : '', 2)}
+        ${card('#/chain', '接', 'Nối chữ', 'Chữ cuối từ trước là chữ đầu từ sau: 學生 → 生日 → 日本', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
+        ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Nghe giá tiền, giờ, ngày tháng, số điện thoại, chọn đúng số', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
+        ${card('#/opp', '反', 'Trái nghĩa, gần nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc gần nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
       </div>
       <div class="gm-stats">
@@ -568,6 +586,368 @@
         list: wrong.map((q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${fillSent(q, (p) => `<b class="fl-ans">${esc(p)}</b>`)}</div><div class="note">${esc(q.vi)}</div><div class="note">${esc(q.g ? (GT[q.g] ? GT[q.g].t : '') : q.t)}</div></div>${sayBtn(fillSent(q, (p) => p, true))}</div>`).join('')
       });
     }
+    show();
+  }
+
+  /* =====================================================================
+     接 Nối chữ (v4.9.0)
+     Chữ cuối của từ trước là chữ đầu của từ sau (學生 → 生日 → 日本). Chọn đúng từ nối tiếp trong 4 thẻ.
+     Đồng hồ chạy cả ván; chọn sai thì đứt chuỗi (chuỗi về 0) và từ đúng vẫn được nối để chơi tiếp.
+     ===================================================================== */
+  function viewChain() {
+    G.chain = G.chain || { lv: 2, best: {} };
+    const b = G.chain.best[G.chain.lv];
+    startScreen({
+      zh: '接', c: 0, title: 'Nối chữ', desc: 'Chữ cuối của từ trước là chữ đầu của từ sau: 學生 → 生日 → 日本. Nối càng dài càng tốt trước khi hết giờ.',
+      opts: [{ id: 'lv', label: 'Cấp từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.chain.lv || 2, set: (v) => { G.chain.lv = +v; } }],
+      time: () => `Cả ván <b>${secTxt(TIME.chain(G.chain.lv || 2))}</b>`,
+      best: b ? `Kỷ lục cấp ${G.chain.lv}: <b>${b}</b> từ` : '',
+      note: 'Từ lấy theo danh sách TOCFL đến cấp đã chọn. Thẻ nhiễu có chữ đó ở vị trí khác hoặc nối ngược chiều, phải nhìn đúng chữ đầu. Từ cuối không còn từ nào nối tiếp thì đổi sang từ mới. Từ chọn sai vào Ôn tập. Máy tính: phím 1–4.',
+      go: () => playChain(G.chain.lv || 2)
+    });
+  }
+
+  function playChain(lv) {
+    const pool = DATA.tones.filter((w) => w.lv <= lv && w.vi && w.hz.length >= 2 && w.hz.length <= 3);
+    const byFirst = {};
+    pool.forEach((w) => { (byFirst[w.hz[0]] = byFirst[w.hz[0]] || []).push(w); });
+    const nexts = (w, used) => (byFirst[w.hz[w.hz.length - 1]] || []).filter((x) => x !== w && !used.has(x.hz));
+    const starts = pool.filter((w) => nexts(w, new Set()).length);
+    const used = new Set();
+    let cur = shuffle(starts)[0], score = 0, chain = 0, longest = 0, over = false, lock = false, opts = [], ans = null, keyH = null;
+    const wrong = [], trail = [cur];
+    used.add(cur.hz);
+    music('chain');
+    app.innerHTML = `<div class="gm-full ls-full">
+      ${hudBar('ch-stop', [['Nối', '<b id="ch-s">0</b>'], ['Chuỗi', '<b id="ch-c">0</b>', 'ch-ck', 'pt-streak'], ['Dài nhất', '<b id="ch-l">0</b>']])}
+      ${arena('chain', `${timeBar('ch-clock')}
+        <div class="ch-trail" id="ch-trail"></div>
+        <div class="ch-cur" id="ch-cur"></div>
+        <p class="note ch-ask" id="ch-ask"></p>
+        <div class="ls-opts" id="ch-opts"></div>`)}
+    </div>`;
+    fitFull();
+    $('#ch-stop').addEventListener('click', () => { over = true; finish(); });
+    const ck = clock('ch-clock', TIME.chain(lv), () => { over = true; finish(); });
+    function drawCur() {
+      const last = cur.hz[cur.hz.length - 1];
+      $('#ch-cur').innerHTML = `<div class="ch-word"><span class="zh no-tone">${esc(cur.hz.slice(0, -1))}<b class="ch-end">${esc(last)}</b></span></div>
+        <div class="py-line ch-py">${esc(cur.py)}</div><div class="note">${esc(cur.vi)}</div>`;
+      $('#ch-ask').innerHTML = `Từ nào bắt đầu bằng <b class="zh no-tone">${esc(last)}</b>?`;
+      $('#ch-trail').innerHTML = trail.slice(-5).map((w) => `<span class="ch-chip zh no-tone">${esc(w.hz)}</span>`).join('<span class="ch-arr">→</span>');
+    }
+    function ask() {
+      let cand = nexts(cur, used);
+      if (!cand.length) { // hết đường: đổi sang từ mới còn nối được
+        const fresh = starts.filter((w) => !used.has(w.hz) && nexts(w, used).length);
+        cur = shuffle(fresh.length ? fresh : starts)[0]; used.add(cur.hz); trail.push(cur);
+        cand = nexts(cur, used);
+      }
+      const last = cur.hz[cur.hz.length - 1];
+      ans = shuffle(cand)[0];
+      const notStart = pool.filter((w) => w.hz[0] !== last && w !== cur);
+      const pick = [];
+      const add = (list) => { for (const x of shuffle(list)) { if (pick.length >= 3) break; if (!pick.includes(x) && x.hz[0] !== last) pick.push(x); } };
+      add(notStart.filter((w) => w.hz.includes(last)).slice(0, 40));                 // có chữ đó nhưng ở chỗ khác
+      add(notStart.filter((w) => w.hz[0] === cur.hz[0]).slice(0, 40));                // cùng chữ đầu với từ đang có (dễ nhầm hướng nối)
+      add(notStart);
+      opts = shuffle([ans].concat(pick.slice(0, 3)));
+      drawCur();
+      $('#ch-opts').innerHTML = opts.map((o, k) => `<button class="ls-opt ch-o" data-k="${k}"><span class="zh no-tone">${esc(o.hz)}</span><span class="ls-py py-line">${esc(o.py)}</span></button>`).join('');
+      lock = false;
+    }
+    function answer(k) {
+      if (lock || over) return; lock = true;
+      const o = opts[k], ok = o === ans;
+      $$('#ch-opts .ch-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === ans ? 'hit' : 'off'));
+      if (ok) { score++; chain++; longest = Math.max(longest, chain); sfx('ok'); }
+      else {
+        chain = 0; sfx('bad');
+        $(`#ch-opts .ch-o[data-k="${k}"]`).classList.add('wrong');
+        if (!wrong.includes(ans)) { wrong.push(ans); miss({ k: 'v', hz: ans.hz, py: ans.py, vi: ans.vi, issue: 'Nối chữ: không nhận ra ' + ans.hz }); }
+      }
+      speak(ans.hz);
+      $('#ch-s').textContent = score; $('#ch-c').textContent = chain; $('#ch-l').textContent = longest;
+      const sk = $('#ch-ck'); if (sk) sk.classList.toggle('hot', chain >= 3);
+      cur = ans; used.add(cur.hz); trail.push(cur);
+      setTimeout(() => { if (!over && $('#ch-opts')) ask(); }, ok ? 650 : 1400);
+    }
+    $('#ch-opts').addEventListener('click', (e) => { const b = e.target.closest('.ch-o'); if (b) answer(+b.dataset.k); });
+    keyH = (e) => { if (/^[1-4]$/.test(e.key)) answer(+e.key - 1); };
+    document.addEventListener('keydown', keyH);
+    cleanup = () => { over = true; ck.stop(); document.removeEventListener('keydown', keyH); };
+    function finish() {
+      if (lock === 'end') return; lock = 'end';
+      ck.stop(); document.removeEventListener('keydown', keyH); cleanup = null; lastSong = null; Music.stop();
+      const prev = G.chain.best[lv] || 0, rec = score > prev;
+      if (rec) G.chain.best[lv] = score; saveG();
+      resultScreen({
+        zh: '接', c: 0, big: String(score), win: rec, stars: longest >= 10 ? 3 : longest >= 5 ? 2 : score ? 1 : 0,
+        sub: `Nối được ${score} từ · chuỗi dài nhất ${longest} · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
+        again: () => playChain(lv), home: '#/chain', homeLabel: 'Đổi cấp',
+        listTitle: 'Chuỗi vừa nối', listNote: wrong.length ? `Đã gửi ${wrong.length} từ chọn sai sang Ôn tập.` : 'Không chọn sai từ nào.',
+        list: `<p class="zh no-tone ch-all">${trail.map((w) => (wrong.includes(w) ? `<b class="fl-ans">${esc(w.hz)}</b>` : esc(w.hz))).join(' → ')}</p>`
+          + wrong.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(w.hz)}</div><div class="py-line">${esc(w.py)}</div><div class="note">${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
+      });
+    }
+    ask();
+  }
+
+  /* =====================================================================
+     數 Nghe số, giá, giờ, ngày (v4.9.0)
+     Nghe một con số đọc bằng tiếng Trung (giá tiền, giờ, ngày tháng, số điện thoại), chọn đúng trong 4 đáp án.
+     Đáp án nhiễu là những chỗ hay nghe nhầm: 四/十, 一/七, có hay không có 零, đảo chữ số, lệch một đơn vị.
+     ===================================================================== */
+  const CN = '零一二三四五六七八九';
+  // số → cách đọc (đến hàng trăm triệu); liang = đọc 兩 trước 百/千/萬
+  function zhNum(n, liang = true) {
+    if (n === 0) return '零';
+    const four = (x, lead) => { // 0..9999
+      const d = [Math.floor(x / 1000), Math.floor(x / 100) % 10, Math.floor(x / 10) % 10, x % 10], u = ['千', '百', '十', ''];
+      let s = '', zero = false, started = false;
+      d.forEach((v, i) => {
+        if (v === 0) { if (started) zero = true; return; }
+        if (zero) { s += '零'; zero = false; }
+        if (lead && !started && i === 2 && v === 1) s += '十';          // 十二 chứ không 一十二 (đứng đầu số)
+        else s += (v === 2 && liang && (i === 0 || i === 1) ? '兩' : CN[v]) + u[i];
+        started = true;
+      });
+      return s;
+    };
+    if (n < 10000) return four(n, true);
+    const hi = Math.floor(n / 10000), lo = n % 10000;
+    let s = (hi === 2 && liang ? '兩' : four(hi, true)) + '萬';
+    if (lo) s += (lo < 1000 ? '零' : '') + four(lo, false);
+    return s;
+  }
+  const zh2 = (n) => (n === 2 ? '兩' : zhNum(n)); // 兩塊, 兩點
+  const digits = (str) => str.split('').map((c) => (/\d/.test(c) ? CN[+c] : c === '-' ? '，' : c)).join('');
+  const WD = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'], WZ = '天一二三四五六';
+  const rnd = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+  const NUM_KIND = { price: 'Giá tiền', time: 'Giờ', date: 'Ngày tháng', phone: 'Số điện thoại', mix: 'Trộn' };
+  // mỗi câu: { zh (đọc), a (đáp án hiện), d (nhiễu) }
+  function numQ(kind, lv) {
+    const uniq = (a, list) => [...new Set(list.filter((x) => x !== a))];
+    if (kind === 'price') {
+      const n = lv === 1 ? rnd(2, 99) : lv === 2 ? rnd(10, 99) * 10 + (Math.random() < .4 ? 0 : rnd(1, 9)) : lv === 3 ? rnd(1, 9) * 1000 + [0, rnd(1, 9) * 10, rnd(1, 9) * 100 + rnd(0, 9) * 10][rnd(0, 2)] : rnd(1, 99) * 1000 + [0, rnd(1, 9) * 100, 5000][rnd(0, 2)];
+      const s = String(n), sw = s.length > 1 ? s[1] + s[0] + s.slice(2) : s;
+      const fz = n.toString().replace(/4/g, '§').replace(/10/g, '4').replace(/§/g, '10'); // 四 ↔ 十
+      const cand = uniq(n, [+sw, n * 10, Math.round(n / 10) || n + 1, +fz, n + (lv > 2 ? 100 : 10), n - (lv > 2 ? 100 : 1), +(s.replace(/0/, '') || 0), +(s.slice(0, 1) + '0' + s.slice(1))]).filter((x) => x > 0 && x !== n);
+      const f = (x) => x.toLocaleString('vi-VN') + ' 元';
+      return { zh: zh2(n) + '塊', a: f(n), d: shuffle(cand).slice(0, 3).map(f) };
+    }
+    if (kind === 'time') {
+      // buổi: 早上 6–11 giờ, 下午 12–5 giờ, 晚上 6–11 giờ (hiện kiểu 24 giờ)
+      const part = lv >= 3 ? ['早上', '下午', '晚上'][rnd(0, 2)] : '';
+      const h = part === '早上' ? rnd(6, 11) : part === '下午' ? [12, 1, 2, 3, 4, 5][rnd(0, 5)] : part === '晚上' ? rnd(6, 11) : rnd(1, 12);
+      const m = lv === 1 ? [0, 30][rnd(0, 1)] : lv === 2 ? rnd(0, 11) * 5 : lv === 4 && Math.random() < .35 ? [50, 55][rnd(0, 1)] : rnd(0, 59);
+      const h24 = part === '下午' ? (h === 12 ? 12 : h + 12) : part === '晚上' ? h + 12 : h;
+      let zh;
+      if (lv === 4 && m >= 50) zh = `${part}差${zhNum(60 - m)}分${zh2(h % 12 + 1)}點`; // 差五分三點 = 2:55
+      else zh = `${part}${zh2(h)}點` + (m === 0 ? '' : m === 30 && Math.random() < .6 ? '半' : (m < 10 ? '零' : '') + zhNum(m, false) + '分');
+      const disp = (hh, mm) => (lv >= 3 ? String(hh).padStart(2, '0') : hh) + ':' + String(mm).padStart(2, '0');
+      const H = lv >= 3 ? h24 : h;
+      const nh = (x) => (lv >= 3 ? (x + 24) % 24 : ((x + 11) % 12) + 1);
+      const cand = [disp(nh(H + 1), m), disp(nh(H - 1), m), disp(H, (m + 10) % 60), disp(H, m < 10 ? m * 10 % 60 : m % 10 * 10 + Math.floor(m / 10)), disp(H, (m + 30) % 60)];
+      if (lv >= 3) cand.push(disp((H + 12) % 24, m));
+      const a = disp(H, m);
+      return { zh, a, d: shuffle(uniq(a, cand)).slice(0, 3) };
+    }
+    if (kind === 'date') {
+      const mo = rnd(1, 12), dd = rnd(1, 28), wd = rnd(0, 6);
+      if (lv === 1) {
+        const a = WD[wd];
+        return { zh: '星期' + WZ[wd], a, d: shuffle(WD.filter((x) => x !== a)).slice(0, 3) };
+      }
+      const f = (m2, d2, w2) => `${d2}/${m2}` + (lv >= 3 ? ' · ' + WD[w2] : '');
+      const zh = `${zhNum(mo, false)}月${zhNum(dd, false)}號` + (lv >= 3 ? '，星期' + WZ[wd] : '');
+      const yr = lv === 4 ? rnd(2020, 2030) : 0;
+      const fy = (s, y) => (yr ? `${s} · ${y}` : s);
+      const a = fy(f(mo, dd, wd), yr);
+      const swapOk = dd <= 12 && dd !== mo;
+      const cand = [fy(f(mo, dd === 28 ? 27 : dd + 1, wd), yr), fy(f(mo === 12 ? 11 : mo + 1, dd, wd), yr), fy(f(mo, dd, (wd + 1) % 7), yr), swapOk ? fy(f(dd, mo, wd), yr) : fy(f(mo, dd > 10 ? dd - 10 : dd + 10, wd), yr), yr ? fy(f(mo, dd, wd), yr + 1) : fy(f(mo, Math.max(1, dd - 2), wd), yr)];
+      return { zh: (yr ? digits(String(yr)) + '年' : '') + zh, a, d: shuffle(uniq(a, cand)).slice(0, 3) };
+    }
+    // phone
+    const len = { 1: 4, 2: 7, 3: 10, 4: 10 }[lv];
+    let s = lv >= 3 ? '09' + Array.from({ length: 8 }, () => rnd(0, 9)).join('') : Array.from({ length: len }, () => rnd(0, 9)).join('');
+    const fmt = (x) => (x.length === 10 ? `${x.slice(0, 4)}-${x.slice(4, 7)}-${x.slice(7)}` : x.length === 7 ? `${x.slice(0, 3)}-${x.slice(3)}` : x);
+    const mut = (x) => {
+      const i = rnd(lv >= 3 ? 2 : 0, x.length - 1), c = x[i];
+      const sub = { 1: '7', 7: '1', 4: '0', 0: '4', 6: '9', 9: '6', 3: '8', 8: '3', 2: '5', 5: '2' }[c];
+      return x.slice(0, i) + sub + x.slice(i + 1);
+    };
+    const swap = (x) => { const i = rnd(lv >= 3 ? 2 : 0, x.length - 2); return x.slice(0, i) + x[i + 1] + x[i] + x.slice(i + 2); };
+    const a = fmt(s);
+    const cand = [];
+    for (let t = 0; t < 12 && cand.length < 6; t++) { const v = fmt(t % 3 === 2 ? swap(s) : mut(s)); if (v !== a && !cand.includes(v)) cand.push(v); }
+    return { zh: digits(fmt(s)), a, d: shuffle(cand).slice(0, 3), rate: lv === 4 ? 1.05 : 0.85 };
+  }
+
+  function viewNums() {
+    G.nums = G.nums || { lv: 2, kind: 'mix', best: {} };
+    const key = () => (G.nums.kind || 'mix') + (G.nums.lv || 2), b = G.nums.best[key()];
+    startScreen({
+      zh: '數', c: 3, title: 'Nghe số, giá, giờ', desc: 'Nghe giá tiền, giờ, ngày tháng, số điện thoại đọc bằng tiếng Trung, chọn đúng con số. Mỗi lượt 10 câu.',
+      opts: [
+        { id: 'kind', label: 'Loại số', items: Object.entries(NUM_KIND), cur: G.nums.kind || 'mix', set: (v) => { G.nums.kind = v; } },
+        { id: 'lv', label: 'Cấp', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.nums.lv || 2, set: (v) => { G.nums.lv = +v; } }
+      ],
+      time: () => (G.nums.kind === 'mix' || !G.nums.kind ? `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, 'price')}–${TIME.nums(G.nums.lv || 2, 'phone')} giây</b> tùy loại số` : `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, G.nums.kind)} giây</b>`),
+      best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
+      note: (window.speechSynthesis ? 'Cần bật âm lượng. ' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được. ')
+        + 'Cấp 1: số nhỏ, giờ chẵn/rưỡi, thứ trong tuần, 4 chữ số. Cấp 2: hàng trăm, giờ phút chẵn 5, ngày tháng, 7 chữ số. Cấp 3: hàng nghìn có 零, giờ có 早上/下午/晚上 (hiện kiểu 24 giờ), ngày + thứ, số di động. Cấp 4: hàng vạn 萬, 差五分三點 (= 2:55), có năm, đọc nhanh hơn. Đáp án nhiễu là chỗ hay nhầm: 四/十, 一/七, có hay không có 零, đảo chữ số. Nghe lại / nghe chậm không giới hạn.',
+      go: () => playNums(G.nums.kind || 'mix', G.nums.lv || 2)
+    });
+  }
+
+  function playNums(kind, lv) {
+    const N = 10, kinds = ['price', 'time', 'date', 'phone'];
+    const qs = Array.from({ length: N }, (x, i) => { const k = kind === 'mix' ? kinds[i % 4] : kind; return Object.assign({ k }, numQ(k, lv)); });
+    if (kind === 'mix') shuffle(qs);
+    let n = 0, score = 0, right = 0, streak = 0;
+    const wrong = [];
+    music('nums');
+    function show() {
+      const q = qs[n], opts = shuffle([q.a].concat(q.d));
+      let done = false, t0 = 0, ck = null;
+      app.innerHTML = `<div class="gm-full ls-full">
+        ${hudBar('nm-stop', [['Câu', `<b>${n + 1}</b>/${N}`], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
+        ${arena('nums', `${timeBar('nm-clock')}<div class="ls-stage"><button class="ls-ear" id="nm-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button>
+          <button class="btn small" id="nm-slow">Nghe chậm</button><span class="pt-step nm-kind">${esc(NUM_KIND[q.k])}</span></div>
+        <div class="ls-opts nm-opts" id="nm-opts">${opts.map((o, i) => `<button class="ls-opt nm-o" data-i="${i}"><span class="nm-v${o.length > 9 ? ' long' : ''}">${esc(o)}</span></button>`).join('')}</div>
+        <div id="nm-out"></div>`)}
+        <div class="or-acts" id="nm-acts"></div>
+      </div>`;
+      fitFull();
+      $('#nm-stop').addEventListener('click', viewNums);
+      const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(q.zh, rate || q.rate); };
+      $('#nm-play').addEventListener('click', () => play());
+      $('#nm-slow').addEventListener('click', () => play(0.55));
+      setTimeout(() => { if (!$('#nm-clock')) return; play(); t0 = Date.now(); ck = clock('nm-clock', TIME.nums(lv, q.k), () => pick(null)); }, 350);
+      $('#nm-opts').addEventListener('click', (e) => { const el = e.target.closest('.nm-o'); if (el && t0) pick(el); });
+      function pick(el) {
+        if (done) return; done = true; if (ck) ck.stop();
+        const o = el ? opts[+el.dataset.i] : null, ok = o === q.a, fast = Date.now() - t0 < 5000;
+        $$('.nm-o').forEach((x) => x.classList.add(opts[+x.dataset.i] === q.a ? 'hit' : 'off'));
+        if (!ok && el) el.classList.add('wrong');
+        sfx(ok ? 'ok' : 'bad');
+        if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; } else { streak = 0; wrong.push([q, o]); }
+        $('#nm-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : o ? 'Bạn chọn ' + esc(o) + '.' : 'Hết giờ.'}</b>
+          <div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${esc(q.zh)}</div><div class="note">= ${esc(q.a)}</div></div>${sayBtn(q.zh)}</div></div>`;
+        showIn($('#nm-out'));
+        $('#nm-acts').innerHTML = `<button class="btn primary" id="nm-next">${n + 1 < N ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
+        $('#nm-next').addEventListener('click', () => { n++; if (n < N) show(); else finish(); });
+      }
+    }
+    function finish() {
+      lastSong = null; Music.stop();
+      const key = kind + lv, prev = G.nums.best[key] || 0, rec = score > prev;
+      if (rec) G.nums.best[key] = score; saveG();
+      resultScreen({
+        zh: '數', c: 3, big: String(score), stars: right === N ? 3 : right >= N - 3 ? 2 : right ? 1 : 0, win: rec,
+        sub: `Đúng ${right}/${N} câu · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
+        again: () => playNums(kind, lv), home: '#/nums', homeLabel: 'Đổi loại số',
+        listTitle: 'Số nghe nhầm', listNote: wrong.length ? 'Chạm loa để nghe lại.' : 'Không nghe nhầm câu nào.',
+        list: wrong.map(([q, o]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${esc(q.zh)}</div><div class="note">= ${esc(q.a)}${o ? ' · bạn chọn ' + esc(o) : ' · hết giờ'}</div></div>${sayBtn(q.zh)}</div>`).join('') || ' '
+      });
+    }
+    show();
+  }
+
+  /* =====================================================================
+     反 Trái nghĩa / gần nghĩa (v4.9.0)
+     Cho một từ, chọn từ trái nghĩa (大 → 小) hoặc gần nghĩa (高興 → 快樂). Mỗi lượt 12 câu.
+     Ở chế độ Trái nghĩa có cài từ gần nghĩa làm bẫy, và ngược lại.
+     ===================================================================== */
+  const OPP_KIND = { t: 'Trái nghĩa', g: 'Gần nghĩa', mix: 'Trộn' };
+  function viewOpp() {
+    G.opp = G.opp || { lv: 2, kind: 't', best: {} };
+    const key = () => (G.opp.kind || 't') + (G.opp.lv || 2), b = G.opp.best[key()];
+    startScreen({
+      zh: '反', c: 1, title: 'Trái nghĩa, gần nghĩa', desc: 'Cho một từ, chọn nhanh từ trái nghĩa (大 → 小) hoặc gần nghĩa (高興 → 快樂). Mỗi lượt 12 câu.',
+      opts: [
+        { id: 'kind', label: 'Tìm từ', items: Object.entries(OPP_KIND), cur: G.opp.kind || 't', set: (v) => { G.opp.kind = v; } },
+        { id: 'lv', label: 'Cấp từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.opp.lv || 2, set: (v) => { G.opp.lv = +v; } }
+      ],
+      time: () => `Mỗi câu <b>${TIME.opp(G.opp.lv || 2, G.opp.kind || 't')} giây</b>`,
+      best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
+      note: `${DATA.drill.fan.pairs.filter((p) => p.k === 't').length} cặp trái nghĩa, ${DATA.drill.fan.pairs.filter((p) => p.k === 'g').length} cặp gần nghĩa theo danh sách từ TOCFL. Cấp cao có cả từ cấp thấp hơn. Ở chế độ Trái nghĩa có cài từ gần nghĩa làm bẫy, và ngược lại. Từ sai vào Ôn tập. Máy tính: phím 1–4.`,
+      go: () => playOpp(G.opp.kind || 't', G.opp.lv || 2)
+    });
+  }
+
+  function playOpp(kind, lv) {
+    const F = DATA.drill.fan, Wd = F.w, N = 12;
+    const partners = (h, k) => F.pairs.filter((p) => p.k === k && (p.a === h || p.b === h)).map((p) => (p.a === h ? p.b : p.a));
+    let pool = F.pairs.filter((p) => (kind === 'mix' || p.k === kind) && p.lv <= lv);
+    const top = shuffle(pool.filter((p) => p.lv === lv)), low = shuffle(pool.filter((p) => p.lv < lv));
+    const qs = top.concat(low).slice(0, N).map((p) => { const flip = Math.random() < .5; return { k: p.k, w: flip ? p.b : p.a }; });
+    let n = 0, score = 0, right = 0, streak = 0;
+    const wrong = [];
+    music('opp');
+    function show() {
+      const q = qs[n], ok = partners(q.w, q.k), other = partners(q.w, q.k === 't' ? 'g' : 't');
+      const a = shuffle(ok)[0], W0 = Wd[q.w];
+      const bad = new Set(ok.concat(q.w));
+      const all = Object.keys(Wd).filter((h) => !bad.has(h));
+      const sameLen = all.filter((h) => h.length === q.w.length);
+      const pick = shuffle(other.filter((h) => !bad.has(h))).slice(0, 1);
+      for (const src of [shuffle(sameLen), shuffle(all)]) for (const h of src) { if (pick.length >= 3) break; if (!pick.includes(h)) pick.push(h); }
+      const opts = shuffle([a].concat(pick));
+      let done = false;
+      app.innerHTML = `<div class="gm-full ls-full">
+        ${hudBar('op-stop', [['Câu', `<b>${n + 1}</b>/${qs.length}`], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
+        ${arena('opp', `${timeBar('op-clock')}
+          <div class="op-q"><span class="pt-step">${esc(OPP_KIND[q.k])}</span><div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
+          <div class="py-line">${esc(W0.py)}</div><div class="note">${esc(W0.vi)}</div></div>
+          <p class="note ch-ask">${q.k === 't' ? 'Từ nào <b>trái nghĩa</b>?' : 'Từ nào <b>gần nghĩa</b>?'}</p>
+          <div id="op-out"></div>
+          <div class="ls-opts" id="op-opts">${opts.map((o, i) => `<button class="ls-opt op-o" data-i="${i}"><span class="zh no-tone">${esc(o)}</span><span class="ls-py py-line">${esc(Wd[o].py)}</span></button>`).join('')}</div>`)}
+        <div class="or-acts" id="op-acts"></div>
+      </div>`;
+      fitFull();
+      $('#op-stop').addEventListener('click', viewOpp);
+      const t0 = Date.now();
+      const ck = clock('op-clock', TIME.opp(lv, kind), () => pick2(-1));
+      function pick2(i) {
+        if (done) return; done = true; ck.stop();
+        const o = i >= 0 ? opts[i] : null, good = ok.includes(o), fast = Date.now() - t0 < 4000;
+        $$('.op-o').forEach((x) => x.classList.add(opts[+x.dataset.i] === a ? 'hit' : 'off'));
+        if (i >= 0 && !good) $(`.op-o[data-i="${i}"]`).classList.add('wrong');
+        sfx(good ? 'ok' : 'bad');
+        if (good) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; }
+        else { streak = 0; wrong.push([q, a, o]); miss({ k: 'v', hz: a, py: Wd[a].py, vi: Wd[a].vi, issue: (q.k === 't' ? 'Trái nghĩa của ' : 'Gần nghĩa với ') + q.w }); }
+        const trap = o && other.includes(o) ? ` ${esc(o)} là từ ${q.k === 't' ? 'gần nghĩa' : 'trái nghĩa'}, không phải ${q.k === 't' ? 'trái nghĩa' : 'gần nghĩa'}.` : '';
+        $('#op-out').innerHTML = `<div class="card or-out ${good ? 'ok' : 'bad'}"><b>${good ? 'Đúng rồi!' : o ? 'Chưa đúng.' : 'Hết giờ.'}</b>${trap}
+          <div class="op-pair"><span class="zh no-tone">${esc(q.w)}</span><span class="op-sym">${q.k === 't' ? '↔' : '≈'}</span><span class="zh no-tone">${esc(a)}</span></div>
+          <p class="note">${esc(q.w)}: ${esc(W0.vi)} · ${esc(a)}: ${esc(Wd[a].vi)}</p></div>`;
+        speak(q.w + '，' + a);
+        $('#op-acts').innerHTML = `<button class="btn primary" id="op-next">${n + 1 < qs.length ? 'Câu tiếp' : 'Xem kết quả'}</button>`;
+        $('#op-next').addEventListener('click', next);
+        showIn($('#op-out'));
+      }
+      $('#op-opts').addEventListener('click', (e) => { const b = e.target.closest('.op-o'); if (b) pick2(+b.dataset.i); });
+      keyOpp = (e) => { if (/^[1-4]$/.test(e.key)) pick2(+e.key - 1); else if (e.key === 'Enter' && done && $('#op-next')) next(); };
+    }
+    let keyOpp = null;
+    const keyH = (e) => { if (keyOpp) keyOpp(e); };
+    document.addEventListener('keydown', keyH);
+    cleanup = () => document.removeEventListener('keydown', keyH);
+    function next() { n++; if (n < qs.length) show(); else finish(); }
+    function finish() {
+      document.removeEventListener('keydown', keyH); cleanup = null; lastSong = null; Music.stop();
+      const key = kind + lv, prev = G.opp.best[key] || 0, rec = score > prev;
+      if (rec) G.opp.best[key] = score; saveG();
+      resultScreen({
+        zh: '反', c: 1, big: String(score), stars: right === qs.length ? 3 : right >= qs.length - 3 ? 2 : right ? 1 : 0, win: rec,
+        sub: `Đúng ${right}/${qs.length} câu · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
+        again: () => playOpp(kind, lv), home: '#/opp', homeLabel: 'Đổi cấp',
+        listTitle: 'Cặp cần ôn', listNote: wrong.length ? `Đã gửi ${wrong.length} từ sang Ôn tập.` : 'Không sai câu nào.',
+        list: wrong.map(([q, a]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${esc(q.w)} ${q.k === 't' ? '↔' : '≈'} ${esc(a)}</div><div class="py-line">${esc(Wd[q.w].py)} · ${esc(Wd[a].py)}</div><div class="note">${esc(Wd[q.w].vi)} · ${esc(Wd[a].vi)}</div></div>${sayBtn(q.w + '，' + a)}</div>`).join('') || ' '
+      });
+    }
+    if (!qs.length) { viewOpp(); return; }
     show();
   }
 

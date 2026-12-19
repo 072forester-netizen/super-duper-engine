@@ -92,6 +92,35 @@ def skyline():
     win = ''.join(f'<rect x="{x}" y="{y}" width="3" height="4" fill="#f5c24c" fill-opacity=".45"/>' for x, y in [(8, 90), (20, 102), (44, 70), (70, 100), (104, 60), (110, 80), (240, 80), (250, 96), (270, 104), (308, 70), (316, 90), (340, 92), (352, 110), (380, 110)])
     return wrap(400, 140, b + win, 'preserveAspectRatio="xMidYMax meet"')
 
+# 10 · 接 vòng xích nối nhau (接龍) chạy chéo
+def links():
+    body = ''
+    for i in range(6):
+        x, y = 10 + i * 34, 120 - i * 20
+        body += f'<ellipse cx="{x}" cy="{y}" rx="20" ry="11" transform="rotate(-30 {x} {y})" fill="none" stroke="#f5c24c" stroke-opacity=".14" stroke-width="5"/>'
+    return wrap(200, 140, body)
+
+# 11 · 數 bàn tính (算盤): thanh ngang + hạt
+def abacus():
+    body = '<rect x="0" y="40" width="220" height="4" fill="#9fe3d1" fill-opacity=".14"/>'
+    for c in range(8):
+        x = 14 + c * 27
+        body += f'<line x1="{x}" y1="6" x2="{x}" y2="154" stroke="#9fe3d1" stroke-opacity=".10" stroke-width="2"/>'
+        ups = (c * 3) % 2
+        body += f'<ellipse cx="{x}" cy="{16 if ups else 30}" rx="11" ry="7" fill="#9fe3d1" fill-opacity=".10"/>'
+        n = (c * 5 + 2) % 5
+        for k in range(4):
+            yy = 60 + k * 16 if k < n else 96 + k * 16
+            body += f'<ellipse cx="{x}" cy="{yy}" rx="11" ry="7" fill="#9fe3d1" fill-opacity=".09"/>'
+    return wrap(220, 160, body)
+
+# 12 · 反 âm dương: hình thái cực mờ ở giữa, hai nửa nền ấm / lạnh
+def yinyang():
+    body = ('<g fill="none" stroke="#f5c24c" stroke-opacity=".16" stroke-width="3"><circle cx="100" cy="100" r="90"/>'
+            '<path d="M100 10a45 45 0 0 1 0 90a45 45 0 0 0 0 90"/></g>'
+            '<circle cx="100" cy="55" r="9" fill="#f5c24c" fill-opacity=".14"/><circle cx="100" cy="145" r="9" fill="#9fc8ff" fill-opacity=".14"/>')
+    return wrap(200, 200, body)
+
 css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File SINH TỰ ĐỘNG bởi tools/build_scenes.py: sửa ở đó rồi chạy lại.
    Đây là hình vẽ trang trí, không phải màu khối: nằm ngoài luật màu --k-* của games.css (DESIGN.md §9). */
 .gm-arena.sc-tones::before { background: %(waves)s top 8%% center / 100%% 45%% no-repeat, linear-gradient(180deg, rgba(79, 168, 255, .10), rgba(232, 71, 60, .06)); }
@@ -106,10 +135,13 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-parts::before { background: repeating-linear-gradient(95deg, rgba(122, 78, 40, .10) 0 3px, rgba(60, 34, 20, .10) 3px 11px), linear-gradient(180deg, #2a1a14, #160f14); }
 .gm-arena.sc-measure::before { background: %(shelves)s top left / 240px 160px repeat, linear-gradient(180deg, #2a1d12, #1a1210 60%%, #140d14); }
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
+.gm-arena.sc-chain::before { background: %(links)s top left / 200px 140px repeat, linear-gradient(160deg, #3a1020, #24102a 55%%, #160c24); }
+.gm-arena.sc-nums::before { background: %(abacus)s top left / 220px 160px repeat, linear-gradient(180deg, #0f2a2c, #0c1f26 60%%, #0a1522); }
+.gm-arena.sc-opp::before { background: %(yinyang)s center 30%% / 220px 220px no-repeat, linear-gradient(115deg, #3a2412 0 50%%, #12223f 50%% 100%%); }
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: absolute; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }
-""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk())}
+""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk()), 'links': uri(links()), 'abacus': uri(abacus()), 'yinyang': uri(yinyang())}
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 open(os.path.join(root, 'games/scenes.css'), 'w', encoding='utf-8').write(css)
 print('scenes.css', len(css), 'byte')
