@@ -42,7 +42,9 @@ body.gm .brand-zh { color: var(--g-gold); }
 /* ngày giờ bên trái thanh trên: chỉ bản máy tính, tắt bằng nút 時 */
 .gm-now { display: none; }
 @media (min-width: 960px) {
-  .gm-now { display: inline-flex; gap: 12px; align-items: baseline; margin-left: 24px; margin-right: auto; color: var(--muted); font-size: var(--fs-4); font-variant-numeric: tabular-nums; }
+  /* ngày giờ đặt chính giữa thanh trên (người dùng 2026-12-19) */
+  body.gm .topbar { position: relative; }
+  .gm-now { display: inline-flex; gap: 12px; align-items: baseline; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; color: var(--muted); font-size: var(--fs-4); font-variant-numeric: tabular-nums; }
   .gm-now b { color: var(--g-gold); font-size: var(--fs-3); }
   .no-now .gm-now { display: none; }
   .chip.pc-only { display: inline-flex; }
