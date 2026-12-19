@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.4.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v5.4.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -462,6 +462,8 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
    cảnh (::before) và các lớp động (.op-sky, .ch-river) cố định phủ cả màn hình, nằm sau thanh trên, HUD và nút. */
 .gm-arena { position: relative; isolation: isolate; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
 .gm-arena::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+/* v5.4.1: lớp nền cố định giữ chiều cao lớn nhất của màn hình: thanh địa chỉ trượt ra/vào không làm co giãn, vẽ lại cảnh */
+.gm-arena::before, .op-sky, .ch-river, body.gm::after { bottom: auto; height: 100vh; height: 100lvh; transform: translateZ(0); }
 .gm-full > .gm-hud, .gm-full > .or-acts { position: relative; z-index: 2; }
 .gm-full > .gm-hud { padding: 4px 8px; border-radius: var(--r-m); background: rgba(11, 9, 32, .45); }
 .ga-in { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 12px; overflow-y: auto; overscroll-behavior: contain; }
@@ -579,12 +581,15 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .op-stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: rgba(255, 255, 255, .95); animation: op-tw 3s ease-in-out infinite; }
 .op-body { position: absolute; left: 0; top: 0; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; will-change: transform; }
 .op-sun { background: radial-gradient(circle at 40% 35%, rgba(255, 248, 220, 1), rgba(255, 204, 96, 1) 55%, rgba(255, 150, 64, 1));
-  box-shadow: 0 0 0 10px rgba(255, 220, 140, .18), 0 0 80px 40px rgba(255, 200, 110, .45); animation: op-sun 4s ease-in-out infinite alternate; }
-.op-moon { background: transparent; box-shadow: inset -16px 8px 0 0 rgba(238, 244, 255, .98), 0 0 72px 30px rgba(170, 200, 255, .3); animation: op-moon 4s ease-in-out infinite alternate; }
-@keyframes op-sun { to { box-shadow: 0 0 0 14px rgba(255, 220, 140, .12), 0 0 96px 52px rgba(255, 200, 110, .55); } }
-@keyframes op-moon { to { box-shadow: inset -16px 8px 0 0 rgba(238, 244, 255, .98), 0 0 88px 38px rgba(170, 200, 255, .38); } }
+  box-shadow: 0 0 0 10px rgba(255, 220, 140, .18); }
+.op-moon { background: transparent; box-shadow: inset -16px 8px 0 0 rgba(238, 244, 255, .98); }
+/* v5.4.1: quầng sáng là lớp riêng, chỉ đổi opacity + scale (không vẽ lại) thay cho box-shadow động làm giật trên máy tính bảng */
+.op-body::before { content: ""; position: absolute; inset: -80px; z-index: -1; border-radius: 50%; pointer-events: none; animation: op-glow 4s ease-in-out infinite alternate; }
+.op-sun::before { background: radial-gradient(closest-side, rgba(255, 200, 110, .6), rgba(255, 200, 110, .25) 55%, transparent); }
+.op-moon::before { background: radial-gradient(closest-side, rgba(170, 200, 255, .4), rgba(170, 200, 255, .15) 55%, transparent); }
+@keyframes op-glow { from { opacity: .75; transform: scale(.9); } to { opacity: 1; transform: scale(1.08); } }
 @keyframes op-tw { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
-@media (prefers-reduced-motion: reduce) { .op-sun, .op-moon, .op-stars i { animation: none; } .op-sk, .op-mt { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .op-body::before, .op-stars i { animation: none; } .op-sk, .op-mt { transition: none; } }
 
 /* 接 sông đèn hoa đăng (v4.9.0): lớp động sau sân chơi */
 .ch-river { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
@@ -694,4 +699,10 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   .gm-full.desk [data-kh] { position: relative; }
   .gm-full.desk [data-kh]::after { content: attr(data-kh); position: absolute; top: 8px; left: 8px; margin: 0; background: rgba(11, 9, 32, .55); color: var(--muted); }
   .gm-full.desk .or-acts [data-kh]::after { position: static; margin-left: 8px; background: none; color: inherit; border-color: currentColor; }
+}
+/* v5.4.1 · Màn hình cảm ứng (máy tính bảng, điện thoại): bỏ các hiệu ứng bắt trình duyệt vẽ lại cả màn hình mỗi khung hình */
+@media (hover: none), (pointer: coarse) {
+  body.gm { background-attachment: scroll; }
+  body.gm .topbar { backdrop-filter: none; background: rgba(18, 15, 46, .94); }
+  .ch-lamp .lf { animation: none; }
 }

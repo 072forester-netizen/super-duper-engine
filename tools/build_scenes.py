@@ -3,6 +3,10 @@ Vẽ bằng SVG nhúng (data URI) + gradient, cùng tông đêm hội, độ đ�
 Chạy: python3 -I tools/build_scenes.py"""
 import os, math, urllib.parse
 
+def still(svg):
+    # v5.4.1: bản đứng yên cho màn hình cảm ứng (máy tính bảng, điện thoại): ảnh SVG có hoạt ảnh bên trong
+    # bị trình duyệt vẽ lại cả màn hình mỗi khung hình → nền giật. Luật "giảm chuyển động" luôn được áp dụng.
+    return svg.replace('@media (prefers-reduced-motion:reduce){', '@media all{')
 def uri(svg):
     return 'url("data:image/svg+xml,' + urllib.parse.quote(svg.strip().replace('"', "'"), safe=" =:/';,.-#()") .replace('#', '%23') + '")'
 
@@ -267,15 +271,22 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-parts::before { background: repeating-linear-gradient(95deg, rgba(122, 78, 40, .10) 0 3px, rgba(60, 34, 20, .10) 3px 11px), linear-gradient(180deg, #2a1a14, #160f14); }
 .gm-arena.sc-measure::before { background: %(shelves)s top left / 240px 160px repeat, linear-gradient(180deg, #2a1d12, #1a1210 60%%, #140d14); }
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
-.gm-arena.sc-chain::before { background: %(river)s center / cover no-repeat, #070618; }
-.gm-arena.sc-nums::before { background: %(station)s center / cover no-repeat, #061317; }
+.gm-arena.sc-chain::before { background: %(river_s)s center / cover no-repeat, #070618; }
+.gm-arena.sc-nums::before { background: %(station_s)s center / cover no-repeat, #061317; }
 .gm-arena.sc-opp::before { background: linear-gradient(180deg, #050820, #23306a); }
-.op-mt.day { background: %(land_day)s center / cover no-repeat; }
-.op-mt.night { background: %(land_night)s center / cover no-repeat; }
+.op-mt.day { background: %(land_day_s)s center / cover no-repeat; }
+.op-mt.night { background: %(land_night_s)s center / cover no-repeat; }
+/* v5.4.1: nền có hoạt ảnh bên trong ảnh chỉ dùng cho máy có chuột (máy tính); màn hình cảm ứng dùng bản đứng yên ở trên */
+@media (hover: hover) and (pointer: fine) {
+  .gm-arena.sc-chain::before { background: %(river)s center / cover no-repeat, #070618; }
+  .gm-arena.sc-nums::before { background: %(station)s center / cover no-repeat, #061317; }
+  .op-mt.day { background: %(land_day)s center / cover no-repeat; }
+  .op-mt.night { background: %(land_night)s center / cover no-repeat; }
+}
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: fixed; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }
-""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk()), 'river': uri(river()), 'station': uri(station()), 'land_day': uri(land('day')), 'land_night': uri(land('night'))}
+""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk()), 'river': uri(river()), 'station': uri(station()), 'land_day': uri(land('day')), 'land_night': uri(land('night')), 'river_s': uri(still(river())), 'station_s': uri(still(station())), 'land_day_s': uri(still(land('day'))), 'land_night_s': uri(still(land('night')))}
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 open(os.path.join(root, 'games/scenes.css'), 'w', encoding='utf-8').write(css)
 print('scenes.css', len(css), 'byte')
