@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.9.2 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.0.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -66,6 +66,30 @@
   // đưa thẻ giải thích vào tầm nhìn trong sân (sân cuộn, nút điều khiển đứng yên bên dưới)
   const showIn = (el) => { if (el) setTimeout(() => el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 60); };
   const hudBar = (stop, slots) => `<div class="gm-hud">${slots.map(([l, v, id, cls]) => `<span class="gm-slot${cls ? ' ' + cls : ''}"${id ? ` id="${id}"` : ''}><small>${l}</small><span class="gm-val">${v}</span></span>`).join('')}<button class="btn small" id="${stop}">Dừng</button></div>`;
+  /* Số trên thanh HUD (Câu, Điểm, Chuỗi…) chạy tăng dần và trồi lên khi tăng (người dùng 2026-12-19).
+     Theo dõi mọi thay đổi trong #app; giá trị cũ nhớ theo trò (hash) + vị trí ô. Giảm (ván mới) thì đặt thẳng. */
+  const hudLast = {};
+  function hudRoll() {
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    $$('.gm-hud .gm-slot').forEach((sl, i) => {
+      const b = sl.querySelector('b'); if (!b || b.dataset.rolling) return;
+      const v = parseInt(b.textContent, 10); if (isNaN(v) || String(v) !== b.textContent.trim()) return;
+      const key = location.hash + '|' + i, old = hudLast[key];
+      hudLast[key] = v;
+      if (old === undefined || v <= old || still) return;
+      b.dataset.rolling = '1';
+      const t0 = performance.now(), dur = Math.min(900, 320 + (v - old) * 30);
+      b.classList.remove('roll'); void b.offsetWidth; b.classList.add('roll');
+      const step = (t) => {
+        if (!b.isConnected) return;
+        const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
+        b.textContent = String(Math.round(old + (v - old) * e));
+        if (k < 1) requestAnimationFrame(step); else delete b.dataset.rolling;
+      };
+      b.textContent = String(old); requestAnimationFrame(step);
+    });
+  }
+  new MutationObserver(hudRoll).observe(app, { childList: true, subtree: true, characterData: true });
   const sayBtn = (text) => `<button class="say" data-say="${esc(text)}" aria-label="Nghe">${ic('vol')}</button>`;
   /* Âm thanh ngắn tự tạo bằng WebAudio (không tải file): đúng, sai, bấm, gạch đáp, hoàn thành. Tắt/bật bằng nút 音. */
   let actx = null;
@@ -205,13 +229,16 @@
   if (window.speechSynthesis) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
   function speak(text, rate) {
     if (!window.speechSynthesis) return;
-    speechSynthesis.cancel();
+    /* Chrome Android hay nuốt mất câu nếu speak() chạy ngay sau cancel(): chỉ cancel khi đang đọc, rồi đọc sau 80 ms. */
+    const busy = speechSynthesis.speaking || speechSynthesis.pending;
+    if (busy) speechSynthesis.cancel();
+    if (speechSynthesis.paused) speechSynthesis.resume();
     const n = (v) => v.lang.replace('_', '-').toLowerCase();
     const v = voices.find((x) => n(x) === 'zh-tw') || voices.find((x) => n(x).startsWith('zh-hant')) || voices.find((x) => n(x).startsWith('zh')) || null;
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = rate || SET.rate || 0.85;
     Music.duck(true); u.onend = u.onerror = () => Music.duck(false);
-    speechSynthesis.speak(u);
+    if (busy) setTimeout(() => speechSynthesis.speak(u), 80); else speechSynthesis.speak(u);
   }
   app.addEventListener('click', (e) => { const b = e.target.closest('[data-say]'); if (b) speak(b.dataset.say); });
 
@@ -250,6 +277,7 @@
      Mọi trò đều tính giờ theo cấp và chế độ chơi. Số giây của tất cả các trò nằm ở TIME.
      Trò chữ rơi (Bắt thanh điệu, Lượng từ) đã tính giờ bằng tốc độ rơi theo cấp nên không có thanh giờ. */
   const TIME = {
+    bonus: { chain: 3, pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
     order: (lv, tiles) => tiles * ({ A1: 4, A2: 5, B1: 5, B2: 6 }[lv] || 5) + 8,          // mỗi câu, theo số mảnh
     fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0),
     listen: (lv, show) => ({ 1: 12, 2: 10, 3: 9, 4: 8 }[lv] || 10) + (show === 'py' ? 0 : 2), // hiện pinyin thì dễ hơn → ít giờ hơn
@@ -273,11 +301,19 @@
   const secLeft = (el, l, sec) => { const t = el && el.parentNode.querySelector('.gm-sec'); if (t) t.textContent = Math.ceil(l * sec - 0.001); };
   // chạy thanh giờ trong #id; hết giờ → onEnd(). Rời màn (thanh bị gỡ) thì tự dừng.
   function clock(id, sec, onEnd) {
-    const el = $('#' + id), bar = el && el.querySelector('i'), T = sec * 1000, t0 = performance.now();
-    let tm = 0;
+    const el = $('#' + id), bar = el && el.querySelector('i'), T = sec * 1000;
+    let tm = 0, tEnd = performance.now() + T;
     secLeft(el, 1, sec);
-    const left = () => Math.max(0, 1 - (performance.now() - t0) / T);
+    const left = () => Math.max(0, (tEnd - performance.now()) / T);
     const stop = () => { clearInterval(tm); tm = 0; };
+    /* cộng giây khi trả lời đúng (người dùng 2026-12-19, tùy trò: chỉ trò tính giờ cả lượt). Thanh không vượt quá đầy. */
+    const add = (s2) => {
+      if (!tm) return;
+      tEnd = Math.min(performance.now() + T, tEnd + s2 * 1000);
+      const row = el && el.parentNode; if (!row) return;
+      const p = document.createElement('span'); p.className = 'gm-plus'; p.textContent = '+' + s2 + ' giây';
+      row.appendChild(p); setTimeout(() => p.remove(), 1200);
+    };
     tm = setInterval(() => {
       if (!el || !el.isConnected) { stop(); return; }
       const l = left();
@@ -285,7 +321,7 @@
       clockTint(el, l, sec); secLeft(el, l, sec);
       if (l <= 0) { stop(); onEnd(); }
     }, 100);
-    return { stop, left };
+    return { stop, left, add };
   }
   const secTxt = (s) => (s >= 60 ? `${Math.floor(s / 60)} phút${s % 60 ? ' ' + (s % 60) + ' giây' : ''}` : `${s} giây`);
 
@@ -688,7 +724,7 @@
       if (lock || over) return; lock = true;
       const o = opts[k], ok = o === ans;
       $$('#ch-opts .ch-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === ans ? 'hit' : 'off'));
-      if (ok) { score++; chain++; longest = Math.max(longest, chain); sfx('ok'); }
+      if (ok) { score++; chain++; longest = Math.max(longest, chain); sfx('ok'); ck.add(TIME.bonus.chain); }
       else {
         chain = 0; sfx('bad');
         $(`#ch-opts .ch-o[data-k="${k}"]`).classList.add('wrong');
@@ -940,7 +976,7 @@
        Mặt trời và trăng cùng cỡ, đứng đối xứng hai bên. Lớp núi (.op-mt) vẽ đè lên trên nên thân lặn thật sự khuất sau núi. */
     function sky(turn) {
       const ar = $('.gm-arena'); if (!ar) return;
-      const W = ar.clientWidth, H = ar.clientHeight;
+      const W = innerWidth, H = innerHeight;
       const S = [W * 0.84, H * 0.4], M = [W * 0.16, H * 0.4];           // chỗ đứng khi ở trên trời
       const Sd = [W * 0.96, H * 0.62], Md = [W * 0.04, H * 0.62];        // chỗ khuất sau núi
       const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1358,6 +1394,7 @@
     const cards = shuffle(words.flatMap((w, i) => [{ p: i, side: 'hz', w }, { p: i, side: mode, w }]));
     let open = [], found = 0, moves = 0, lock = false, t0 = 0, tick = 0, over = false;
     const LIM = TIME.pairs(lv, mode) * 1000;
+    let prCk = null;
     const wrongBy = {};
     music('pairs');
     app.innerHTML = `<div class="gm-full pr-full">
@@ -1374,8 +1411,8 @@
       const b = e.target.closest('.pr-card'); if (!b || lock || over || b.classList.contains('up')) return;
       if (!t0) {
         t0 = Date.now();
-        tick = setInterval(() => { const el = $('#pr-t'); if (el) el.textContent = fmtT(Math.max(0, LIM - (Date.now() - t0))); }, 250);
-        clock('pr-clock', LIM / 1000, () => { if (found < 8) { over = true; finish(); } });
+        tick = setInterval(() => { const el = $('#pr-t'); if (el && prCk) el.textContent = fmtT(prCk.left() * LIM); }, 250);
+        prCk = clock('pr-clock', LIM / 1000, () => { if (found < 8) { over = true; finish(); } });
       }
       b.classList.add('up'); sfx('tap');
       const c = cards[+b.dataset.i];
@@ -1385,7 +1422,7 @@
       moves++; $('#pr-m').textContent = moves;
       const [x, y] = open.map((el) => cards[+el.dataset.i]); const pair = open; open = [];
       if (x.p === y.p) {
-        found++; $('#pr-f').textContent = found; sfx('ok');
+        found++; $('#pr-f').textContent = found; sfx('ok'); if (prCk && found < 8) prCk.add(TIME.bonus.pairs);
         setTimeout(() => pair.forEach((el) => el.classList.add('got')), 250);
         if (found === 8) setTimeout(finish, 700);
       } else {
