@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.3.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v5.3.2 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -45,7 +45,8 @@ body.gm .brand-zh { color: var(--g-gold); }
   /* ngày giờ đặt chính giữa thanh trên (người dùng 2026-12-19) */
   body.gm .topbar { position: relative; }
   .gm-now { display: inline-flex; gap: 12px; align-items: baseline; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; color: var(--muted); font-size: var(--fs-4); font-variant-numeric: tabular-nums; }
-  .gm-now b { color: var(--g-gold); font-size: var(--fs-3); }
+  /* giờ có bề rộng cố định: số giây đổi không đẩy ngày tháng (người dùng 2026-12-19) */
+  .gm-now b { display: inline-block; width: 5.2em; text-align: left; color: var(--g-gold); font-size: var(--fs-3); font-variant-numeric: tabular-nums; }
   .no-now .gm-now { display: none; }
   .chip.pc-only { display: inline-flex; }
 }
