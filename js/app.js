@@ -1365,7 +1365,7 @@
       <h1>Từ vựng</h1>
       <p class="sub">${DATA.vocab.words.length} từ theo ${DATA.vocab.themes.length} chủ đề · ${esc(DATA.vocab.script)}. ${esc(DATA.vocab.pinyin_note)}</p>
       <a class="card row plain" href="#/bank">
-        <span class="grow"><b>Kho từ chính thức TOCFL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–4 · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">${ic('next')}</span></a>
+        <span class="grow"><b>Kho từ chính thức TOCFL</b><br><span class="note">${DATA.tbcl.words.length} từ cấp 1–7 (A1–C2) · đã biết ${bankStats().known}. Đánh dấu từ đã biết, thêm từ chưa biết vào ôn tập</span></span><span class="go">${ic('next')}</span></a>
       <a class="card row plain" href="#/book">
         <span class="grow"><b>Giáo trình 當代中文課程</b><br><span class="note">Từ mới theo từng bài của quyển 1, 2 và 3, có nghĩa tiếng Việt, học bằng thẻ, nghe file của sách</span></span><span class="go">${ic('next')}</span></a>
       <a class="card row plain" href="#/lookup">
@@ -1412,7 +1412,7 @@
         return `<div class="card">
           <div class="row space"><span><span class="zh sz-m">${esc(w.hanzi)}</span> <span class="py">${esc(w.pinyin)}</span></span>
           ${stBadge(it.status)}</div>
-          <div>${esc(w.meaning_vi)} <span class="note">· ${esc(w.hanviet)} · ${esc(w.pos)} · ${w.tbcl_level ? 'TOCFL cấp ' + w.tbcl_level : 'ngoài TOCFL 1–4'}</span></div>
+          <div>${esc(w.meaning_vi)} <span class="note">· ${esc(w.hanviet)} · ${esc(w.pos)} · ${w.tbcl_level ? 'TOCFL ' + TOC_LV[w.tbcl_level] : 'ngoài TOCFL'}</span></div>
           ${exRow(w.example.zh, w.example.pinyin, w.example.vi)}
         </div>`;
       }).join('')}`;
@@ -1583,12 +1583,15 @@
     return set;
   }
   // "本1", "多少2" → bỏ số phân nghĩa ở cuối
+  // Cấp TBCL ↔ cấp TOCFL (v5.4.0, người dùng 2026-12-19: nạp đủ 7 cấp, ghi nhãn cấp TOCFL của từ)
+  const TOC_LV = { 1: 'A1', 2: 'A2', 3: 'B1', 4: 'B2', 5: 'C1', 6: 'C2', 7: 'C2+' };
+  const tocTag = (n) => (TOC_LV[n] ? `<span class="badge lvt lv${n}">TOCFL ${TOC_LV[n]}</span>` : '<span class="badge">ngoài TOCFL</span>');
   const bankForms = (hz) => hz.split(/[／\/]/).map((x) => x.trim().replace(/\d+$/, ''));
   const bankPy = (py) => String(py).replace(/\s*\(變\)[^\/]*/g, '').trim();
   const bankMeaning = (r) => (DATA.tbcl_vi && DATA.tbcl_vi.meanings[r[0]]) || ((Hanzi.dict.word[bankForms(r[1])[0]] || {}).meaning) || '';
   function bankStats() {
     const known = knownHanzi();
-    const by = { 1: [0, 0], 2: [0, 0], 3: [0, 0], 4: [0, 0] };
+    const by = { 1: [0, 0], 2: [0, 0], 3: [0, 0], 4: [0, 0], 5: [0, 0], 6: [0, 0], 7: [0, 0] };
     let k = 0;
     DATA.tbcl.words.forEach((r) => {
       const ok = bankForms(r[1]).some((f) => known.has(f));
@@ -1607,17 +1610,17 @@
     DATA.vocab.words.forEach((w) => { ownTheme[w.hanzi] = w.theme; });
     let rows = DATA.tbcl.words.filter((r) => r[3] === lv);
     if (only === 'todo') rows = rows.filter((r) => !bankForms(r[1]).some((f) => known.has(f)));
-    const lvBtn = (n) => `<button class="${n === lv ? 'on' : ''}" data-lv="${n}">Cấp ${n}<br><small>${st.by[n][0]}/${st.by[n][1]}</small></button>`;
+    const lvBtn = (n) => `<button class="${n === lv ? 'on' : ''}" data-lv="${n}">${TOC_LV[n]}<br><small>cấp ${n}</small></button>`;
     app.innerHTML = `
       <a class="back" href="#/vocab">${ic('back')}<span>Từ vựng</span></a>
       <h1>Kho từ TOCFL</h1>
-      <p class="sub">Danh sách từ vựng chính thức dùng cho TOCFL (華語文詞表 2026, Bộ Giáo dục Đài Loan). Thi TOCFL cấp 3 cần nắm khoảng cấp 1–4. Bạn đã biết <b>${st.known}/${DATA.tbcl.words.length}</b> từ.</p>
-      <div class="seg w-full flex">${[1, 2, 3, 4].map(lvBtn).join('')}</div>
+      <p class="sub">Danh sách từ vựng chính thức dùng cho TOCFL (華語文詞表 2026, Bộ Giáo dục Đài Loan). Đủ 7 cấp: cấp 1–2 là Band A, 3–4 là Band B, 5–7 là Band C. Bạn đã biết <b>${st.known}/${DATA.tbcl.words.length}</b> từ, cấp ${lv} (TOCFL ${TOC_LV[lv]}) <b>${st.by[lv][0]}/${st.by[lv][1]}</b>.</p>
+      <div class="seg w-full seg-7">${[1, 2, 3, 4, 5, 6, 7].map(lvBtn).join('')}</div>
       <div class="row space my-3">
         <div class="seg"><button class="${only === 'todo' ? 'on' : ''}" data-f="todo">Chưa biết</button><button class="${only === 'all' ? 'on' : ''}" data-f="all">Tất cả</button></div>
         <input class="w-half" type="text" id="bank-q" placeholder="Tìm chữ, pinyin, nghĩa">
       </div>
-      <p class="note">Chạm <b>Biết</b> cho từ bạn đã biết chắc. Chạm <b>+ Ôn</b> để đưa từ vào thẻ ôn tập (ngày mai đến hạn). Từ có dấu * là từ hay dùng khi nói.</p>
+      <p class="note">Chạm <b>Biết</b> cho từ bạn đã biết chắc. Chạm <b>+ Ôn</b> để đưa từ vào thẻ ôn tập (ngày mai đến hạn). Từ có dấu * là từ hay dùng khi nói.${lv >= 5 ? ' Nghĩa phần lớn từ cấp 5–7 lấy từ từ điển <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (Phong Phan, CC BY-SA 4.0).' : ''}</p>
       <div class="card" id="bank-list">${rows.length ? rows.map((r) => {
         const hz = r[1], main = bankForms(hz)[0];
         const k = bankForms(hz).some((f) => known.has(f));
@@ -3131,11 +3134,11 @@
     return `<div class="row space ai-start">
         <div><div class="zh lh-tight ${big ? 'sz-l' : 'sz-m'}">${esc(c.hz)}</div>
           ${c.py ? `<div class="py">${esc(c.py)}</div>${c.guessed ? '<div class="note">pinyin ghép theo từng chữ, có thể khác khi đọc cả từ</div>' : ''}` : ''}</div>
-        <div class="ta-r">${c.level ? `<span class="badge">TOCFL ${esc(c.level)}</span>` : '<span class="badge">ngoài TOCFL 1–4</span>'}
+        <div class="ta-r">${tocTag(c.level)}
           ${c.it && c.it.status !== 'chua_hoc' ? `<br>${stBadge(c.it.status, 'mt-1')}` : ''}</div>
       </div>
       ${c.hv ? `<div class="note mt-1">Hán Việt: <b>${esc(c.hv)}</b>${c.w && c.w.hanviet ? '' : ' <span class="note">(ghép theo từng chữ, tham khảo)</span>'}</div>` : ''}
-      <div class="mt-1">${c.meaning ? esc(c.meaning) + (c.w && c.w.mSrc === 'claude' && c.w.meaning === c.meaning ? ' <span class="note">(nghĩa do Claude soạn)</span>' : '') : '<span class="note">Chưa có nghĩa trong dữ liệu của web. Hỏi Claude nếu cần.</span>'}</div>
+      <div class="mt-1">${c.meaning ? esc(c.meaning) + (c.w && c.w.meaning === c.meaning && c.w.mSrc === 'claude' ? ' <span class="note">(nghĩa do Claude soạn)</span>' : c.w && c.w.meaning === c.meaning && c.w.mSrc === 'cvdict' ? ' <span class="note">(nghĩa theo từ điển CVDICT)</span>' : '') : '<span class="note">Chưa có nghĩa trong dữ liệu của web. Hỏi Claude nếu cần.</span>'}</div>
       <div class="btns"><button class="btn small" data-say="${esc(c.hz)}">${ic('vol')} Nghe</button>
         ${c.it && c.it.status !== 'chua_hoc' ? '' : `<button class="btn small" data-addrev="${esc(c.hz)}">＋ Thêm vào ôn tập</button>`}</div>`;
   }

@@ -7,7 +7,7 @@ Chạy: python3 -I tools/build_canh.py"""
 import json, os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TB = {w[1]: w[3] for w in json.load(open(os.path.join(ROOT, 'data/tbcl.json'), encoding='utf-8'))['words']}
+TB = {w[1]: w[3] for w in json.load(open(os.path.join(ROOT, 'data/tbcl.json'), encoding='utf-8'))['words'] if w[3] <= 4}
 
 def L(who, zh, py, vi):
     return {'who': who, 'zh': zh, 'py': py, 'vi': vi}

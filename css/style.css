@@ -195,6 +195,9 @@ textarea.answer {
 .seg { display: inline-flex; border: 1px solid var(--line); border-radius: var(--r-m); overflow: hidden; }
 .seg button { border: 0; background: var(--surface); padding: 8px 12px; min-height: 40px; cursor: pointer; font-size: var(--fs-4); }
 .seg button.on { background: var(--accent); color: #fff; }
+/* 7 nút cấp TOCFL (Kho từ): chia đều, không tràn trên điện thoại */
+.seg.seg-7 { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.seg.seg-7 button { padding: 8px 0; }
 
 .list a.card { display: block; text-decoration: none; color: var(--text); }
 .list .zh { font-size: var(--zh-s); }

@@ -81,6 +81,7 @@ HAN = re.compile(r"[㐀-鿿]")
 
 def build_tones():
     tb = json.loads((D / "tbcl.json").read_text(encoding="utf-8"))
+    tb["words"] = [w for w in tb["words"] if w[3] <= 4]  # tbcl.json có cả cấp 5–7 từ v5.4.0; trò này giữ cấp 1–4
     vi = json.loads((D / "tbcl_vi.json").read_text(encoding="utf-8"))["meanings"]
     out, skip = [], 0
     for seq, hz, py, lv, star in tb["words"]:

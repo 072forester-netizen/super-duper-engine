@@ -1101,6 +1101,7 @@ for ln in open(os.path.join(UNI, 'Unihan_IRGSources.txt'), encoding='utf-8'):
     elif f == 'kTotalStrokes':
         stc[chr(int(cp[2:], 16))] = int(v.split()[0])
 tb = json.load(open(os.path.join(root, 'data/tbcl.json'), encoding='utf-8'))
+tb['words'] = [w for w in tb['words'] if w[3] <= 4]  # tbcl.json có cả cấp 5–7 từ v5.4.0; bộ thủ giữ cấp 1–4
 clv = {}
 for seq, w, wpy, lv, star in tb['words']:
     for ch in re.sub(r'[^\u3400-\u9fff]', '', w.split('／')[0]):

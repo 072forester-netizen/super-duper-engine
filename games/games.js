@@ -448,7 +448,9 @@
   const hearts = (n, max) => `<span class="gm-lives">${Array.from({ length: max }, (_, k) => `<i class="${k < n ? 'on' : ''}"></i>`).join('')}</span>`;
   const lifeUI = (n, max) => { const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
   /* Nhãn cấp TOCFL (người dùng 2026-12-19: làm nổi bật cấp độ): mỗi cấp một màu, A1 ngọc · A2 lam · B1 vàng · B2 đỏ. */
-  const lvTag = (lv) => (/^[AB][12]$/.test(lv) ? `<span class="gm-lv lv-${lv}">${lv}</span>` : '');
+  // nhãn cấp TOCFL; nhận 'A1'…'C2+' hoặc số cấp TBCL 1–7 (v5.4.0: từ vựng đủ 7 cấp)
+  const TOC = ['', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'];
+  const lvTag = (lv) => { const t = typeof lv === 'number' ? TOC[lv] : lv; return TOC.includes(t) && t ? `<span class="gm-lv lv-${t.replace('+', 'p')}">${t}</span>` : ''; };
   const endBtn = (id, ok, more, label) => `<button class="btn primary" id="${id}">${ok && more ? label || 'Câu tiếp' : 'Xem kết quả'}</button>`;
   const TIME = {
     bonus: { chain: 3, pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
@@ -460,7 +462,7 @@
     rad: (ask) => (ask === 'zh' ? 12 : 10),
     chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50 }[lv] || 75),                             // cả ván
     nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + (k === 'phone' ? 4 : 0),   // số điện thoại dài hơn
-    opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
+    opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
     taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22 }[lv] || 28)                          // mỗi lượt thoại
   };
   // màu thanh giờ (người dùng 2026-12-18): xanh → còn một nửa thì vàng → 10 giây cuối thì đỏ.
@@ -1135,11 +1137,11 @@
       life: 'opp', zh: '反', c: 1, title: 'Trái nghĩa, đồng nghĩa', desc: 'Cho một từ, chọn nhanh từ trái nghĩa (大 → 小) hoặc đồng nghĩa (高興 → 快樂). Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván.',
       opts: [
         { id: 'kind', label: 'Tìm từ', items: Object.entries(OPP_KIND), cur: G.opp.kind || 't', set: (v) => { G.opp.kind = v; } },
-        { id: 'lv', label: 'Cấp từ', items: [[1, 'Cấp 1'], [2, 'Cấp 2'], [3, 'Cấp 3'], [4, 'Cấp 4']], cur: G.opp.lv || 2, set: (v) => { G.opp.lv = +v; } }
+        { id: 'lv', label: 'Cấp TOCFL', items: [1, 2, 3, 4, 5, 6, 7].map((n) => [n, TOC[n]]), cur: G.opp.lv || 2, set: (v) => { G.opp.lv = +v; } }
       ],
       time: () => `Mỗi câu <b>${TIME.opp(G.opp.lv || 2, G.opp.kind || 't')} giây</b>`,
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
-      note: `${DATA.drill.fan.pairs.filter((p) => p.k === 't').length} cặp trái nghĩa, ${DATA.drill.fan.pairs.filter((p) => p.k === 'g').length} cặp đồng nghĩa theo danh sách từ TOCFL. Cấp cao có cả từ cấp thấp hơn. Ở chế độ Trái nghĩa có cài từ đồng nghĩa làm bẫy, và ngược lại. Từ sai vào Ôn tập. Máy tính: phím 1–4.`,
+      note: `${DATA.drill.fan.pairs.filter((p) => p.k === 't').length} cặp trái nghĩa, ${DATA.drill.fan.pairs.filter((p) => p.k === 'g').length} cặp đồng nghĩa theo danh sách từ TOCFL cấp A1 đến C2+, do máy tự dò trong bộ từ vựng rồi Claude duyệt. Cấp cao có cả từ cấp thấp hơn. Ở chế độ Trái nghĩa có cài từ đồng nghĩa làm bẫy, và ngược lại. Từ sai vào Ôn tập. Máy tính: phím 1–4.`,
       go: () => playOpp(G.opp.kind || 't', G.opp.lv || 2)
     });
   }
@@ -1199,7 +1201,7 @@
       const q = qs[n], direct = partners(q.w, q.k), ok = accept(q.w, q.k), other = partners(q.w, q.k === 't' ? 'g' : 't').filter((h) => !ok.includes(h));
       const a = shuffle(direct)[0], W0 = Wd[q.w];
       const bad = new Set(ok.concat(q.w));
-      const all = Object.keys(Wd).filter((h) => !bad.has(h));
+      const all = Object.keys(Wd).filter((h) => !bad.has(h) && Wd[h].lv <= Math.max(lv, 2));  // nhiễu không khó hơn cấp đang chơi
       const sameLen = all.filter((h) => h.length === q.w.length);
       const pick = shuffle(other.filter((h) => !bad.has(h))).slice(0, 1);
       for (const src of [shuffle(sameLen), shuffle(all)]) for (const h of src) { if (pick.length >= 3) break; if (!pick.includes(h)) pick.push(h); }
@@ -1208,7 +1210,7 @@
       app.innerHTML = `<div class="gm-full ls-full">
         ${hudBar('op-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         ${arena('opp', `${timeBar('op-clock')}
-          <div class="op-q"><span class="pt-step">${esc(OPP_KIND[q.k])}</span><div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
+          <div class="op-q"><span class="pt-step">${esc(OPP_KIND[q.k])}</span>${lvTag(W0.lv)}<div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
           <div class="py-line">${esc(W0.py)}</div><div class="note">${esc(W0.vi)}</div></div>
           <div id="op-out"></div>
           <div class="ls-opts" id="op-opts">${opts.map((o, i) => `<button class="ls-opt op-o" data-i="${i}"><span class="zh no-tone">${esc(o)}</span><span class="ls-py py-line">${esc(Wd[o].py)}</span></button>`).join('')}</div>`)}
@@ -1231,7 +1233,7 @@
         const trap = o && other.includes(o) ? ` ${esc(o)} là từ ${q.k === 't' ? 'đồng nghĩa' : 'trái nghĩa'}, không phải ${q.k === 't' ? 'trái nghĩa' : 'đồng nghĩa'}.` : '';
         $('#op-out').innerHTML = `<div class="card or-out ${good ? 'ok' : 'bad'}"><b>${good ? 'Đúng rồi!' : o ? 'Chưa đúng.' : 'Hết giờ.'}</b>${trap}
           <div class="op-pair"><span class="zh no-tone">${esc(q.w)}</span><span class="op-sym">${q.k === 't' ? '↔' : '≈'}</span><span class="zh no-tone">${esc(a)}</span></div>
-          <p class="note">${esc(q.w)}: ${esc(W0.vi)} · ${esc(a)}: ${esc(Wd[a].vi)}</p></div>`;
+          <p class="note">${lvTag(W0.lv)}${esc(q.w)}: ${esc(W0.vi)}</p><p class="note">${lvTag(Wd[a].lv)}${esc(a)}: ${esc(Wd[a].vi)}</p></div>`;
         speak(q.w + '，' + a);
         const go = lives > 0 && n + 1 < qs.length;
         $('#op-acts').innerHTML = endBtn('op-next', go, true);

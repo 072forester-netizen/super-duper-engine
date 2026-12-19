@@ -185,7 +185,7 @@ JIN = """高興 快樂|漂亮 美麗|幫忙 幫助|知道 曉得|馬上 立刻|�
 優秀 出色|溫暖 暖和|寂寞 孤單|偶爾 有時候|終於 最後|本來 原來|仍然 還是|竟然 居然|互相 彼此|
 參加 加入|選擇 挑選|解釋 說明|討論 商量|害怕 怕|朋友 友人|房間 屋子|衣服 服裝|告訴 通知|
 看見 看到|開始 起初|特別 尤其|立刻 趕快|大概 差不多|美 好看|錢 金錢|拿手 擅長|快 迅速|
-發生 出現|保護 愛護|故鄉 老家|東西 物品|樣子 外表|詳細 仔細|安靜 寧靜|國家 祖國"""
+發生 出現|保護 愛護|故鄉 老家|東西 物品|樣子 外表|詳細 仔細|安靜 寧靜|國家 祖國|個性 性格"""
 FAN_EXTRA = {'曉得': ('xiǎode', 'biết', 3), '一塊兒': ('yíkuàir', 'cùng nhau', 2), '預備': ('yùbèi', 'chuẩn bị', 4),
              '友人': ('yǒurén', 'bạn bè (văn viết)', 4), '起初': ('qǐchū', 'ban đầu', 4), '物品': ('wùpǐn', 'đồ vật', 4),
              '天堂': ('tiāntáng', 'thiên đường', 4), '地獄': ('dìyù', 'địa ngục', 4), '最差': ('zuìchà', 'tệ nhất', 3),
@@ -201,16 +201,19 @@ FAN_EXTRA = {'曉得': ('xiǎode', 'biết', 3), '一塊兒': ('yíkuàir', 'cù
              '愛護': ('àihù', 'yêu quý bảo vệ', 4), '老家': ('lǎojiā', 'quê nhà', 3), '祖國': ('zǔguó', 'tổ quốc', 4)}
 
 words = json.loads((D / 'tbcl.json').read_text(encoding='utf-8'))['words']
-vi = json.loads((D / 'tbcl_vi.json').read_text(encoding='utf-8'))['meanings']
-W = {}
+_tv = json.loads((D / 'tbcl_vi.json').read_text(encoding='utf-8'))
+vi, CV = _tv['meanings'], set(_tv.get('cvdict', []))
+W7 = {}
 for seq, hz, py, lv, star in words:
     # 'A／B' + 'a / b' là hai cách viết; '筆1' = từ đồng âm thứ 1
     hs, ps = hz.split('／'), py.split(' / ')
     for i, h in enumerate(hs):
         h = h.rstrip('0123456789')
         y = ps[i] if i < len(ps) else ps[0]
-        if h not in W or lv < W[h]['lv']:
-            W[h] = {'py': y, 'lv': lv, 'vi': vi.get(str(seq), '')}
+        if h not in W7 or lv < W7[h]['lv']:
+            W7[h] = {'py': y, 'lv': lv, 'vi': vi.get(str(seq), ''), 'cv': str(seq) in CV}
+# W = cấp 1–4 (lượng từ, điền, cặp đã duyệt); W7 = cả 7 cấp (từ v5.4.0) chỉ dùng cho cặp 反 tự sinh cấp 5–7
+W = {h: dict(x) for h, x in W7.items() if x['lv'] <= 4}
 
 for h, (py, v, lv) in EXTRA.items():
     W.setdefault(h, {'py': py, 'lv': lv, 'vi': v})
@@ -219,8 +222,9 @@ for h, (py, v, lv) in FAN_EXTRA.items():
 # nghĩa còn thiếu trong tbcl_vi.json (từ có nhiều cách viết)
 FAN_VI = dict(x.split('=') for x in '出發=khởi hành|原因=nguyên nhân|參加=tham gia|反對=phản đối|同意=đồng ý|壞=xấu, hỏng|差不多=gần như, xấp xỉ|拒絕=từ chối|本來=vốn dĩ|減少=giảm bớt|準備=chuẩn bị|準時=đúng giờ|熱鬧=náo nhiệt|理由=lý do|發生=xảy ra|突然=đột nhiên|終於=cuối cùng thì|討論=thảo luận|說明=giải thích, thuyết minh|贏=thắng|輸=thua|進步=tiến bộ|錯誤=sai lầm|麻煩=phiền phức|機會=cơ hội|地圖=bản đồ|行李=hành lý|新聞=tin tức|餐廳=nhà hàng|禮物=quà tặng|資料=tài liệu|比賽=cuộc thi đấu'.split('|'))
 for h, v in FAN_VI.items():
-    if h in W and not W[h]['vi']:
-        W[h]['vi'] = v
+    if h in W:  # nghĩa Claude viết thắng nghĩa CVDICT
+        W[h]['vi'] = v; W[h]['cv'] = False
+W7.update(W)  # từ bổ sung + nghĩa sửa ở trên áp cho cả kho 7 cấp
 # --- 反 ---
 fan, fmiss = [], []
 for kind, txt in (('t', FAN), ('g', JIN)):
@@ -228,7 +232,7 @@ for kind, txt in (('t', FAN), ('g', JIN)):
         a, b = pr.split()
         if a not in W or b not in W:
             fmiss += [x for x in (a, b) if x not in W]; continue
-        fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W[a]['lv'], W[b]['lv']), 4)})
+        fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W[a]['lv'], W[b]['lv']), 7)})
 # --- 反 tự sinh (v5.4.0, người dùng 2026-12-19: "tự động soạn đề trong bộ từ vựng") ---
 # Ba bộ dò chạy trên toàn bộ từ TOCFL (W), rồi bỏ các cặp trong AUTO_DENY (Claude đã đọc từng cặp, cặp sai nghĩa / lệch loại từ
 # / chỉ khác cách viết bị chặn). Từ vựng TOCFL thêm từ mới → chạy lại là có cặp mới; cặp mới cần xem lại trước khi phát hành.
@@ -258,57 +262,80 @@ AUTO_DENY = set(x for x in """大學 小學|兄弟 弟弟|開心 關心|兒子 �
 公路 馬路|得到 達到|中間 當中|作文 文章|旁邊 身邊|自己 自我|用功 認真|慢跑 跑步|丈夫 先生|先生 老公|看得起 重視|
 感到 感覺|必要 必需|教學 教書|一樣 同樣|同樣 相同|乒乓球 桌球|文件 資料|材料 資料|新聞 消息|舒適 難受""".replace('\n', '').split('|'))
 AUTO_DENY = {tuple(sorted(x.split())) for x in AUTO_DENY}
+# cặp cấp 5–7 (và cặp mới do nghĩa CVDICT) Claude đã đọc và chặn: tools/fan_deny.txt
+AUTO_DENY |= {tuple(sorted(x.split())) for x in (ROOT / 'tools' / 'fan_deny.txt').read_text(encoding='utf-8').splitlines()
+              if x.strip() and not x.startswith('#')}
 def _segs(v):
     return [re.sub(r'\(.*?\)', '', x).strip().lower() for x in re.split(r'[;,/]', v)]
-def _ok(h):
-    return h in W and W[h]['vi'] and 'lượng từ' not in W[h]['vi']
 have = {tuple(sorted((f['a'], f['b']))) for f in fan}
 auto = {}
-def _add(kind, a, b):
-    k = tuple(sorted((a, b)))
-    if a == b or k in have or k in AUTO_DENY or k in auto or not (_ok(a) and _ok(b)):
-        return
-    auto[k] = kind
-for pr in AUTO_ANT1.split('|'):
-    _add('t', *pr.split())
 _M = {}
 for pr in ANT_CH:
     _M.setdefault(pr[0], set()).add(pr[1]); _M.setdefault(pr[1], set()).add(pr[0])
-for w in sorted(W):
-    if len(w) < 2: continue
-    for i, c in enumerate(w):
-        for d in sorted(_M.get(c, ())):
-            _add('t', w, w[:i] + d + w[i + 1:])
-_G = {}
-for h in sorted(W):
-    if not _ok(h): continue
-    for sg in _segs(W[h]['vi']):
-        if sg: _G.setdefault(sg, set()).add(h)
 _V = {}
 for pr in ANT_VI:
     a, b = pr.split(' ', 1) if pr.count(' ') == 1 else pr.split(' ')
     _V.setdefault(a, set()).add(b); _V.setdefault(b, set()).add(a)
-for sg, hs in sorted(_G.items()):
-    for a, bs in _V.items():
-        rx = r'(^| )' + re.escape(a) + r'($| )'
-        if not re.search(rx, sg): continue
-        for b in sorted(bs):
-            s2 = re.sub(rx, r'\g<1>' + b + r'\g<2>', sg, count=1)
-            for x in sorted(hs):
-                for y in sorted(_G.get(s2, ())):
-                    if len(x) > 1 and len(y) > 1: _add('t', x, y)
-for sg, hs in sorted(_G.items()):
-    hs = sorted(h for h in hs if len(h) > 1)
-    if len(sg) > 2 and 2 <= len(hs) <= 3:
-        for i in range(len(hs)):
-            for j in range(i + 1, len(hs)):
-                a, b = hs[i], hs[j]
-                if a not in b and b not in a: _add('g', a, b)
+
+
+def gen(WS, strict):
+    """Dò cặp trên kho WS. strict (cấp 5–7, nghĩa phần lớn từ CVDICT nhiều nghĩa): chỉ so NGHĨA ĐẦU TIÊN của mỗi từ,
+    và ít nhất một từ trong cặp thuộc cấp 5–7 (cặp toàn cấp 1–4 đã do lượt không strict lo); cặp đồng nghĩa phải có
+    chung ít nhất một chữ (寂寞/孤寂) để bớt cặp chỉ trùng nghĩa dịch."""
+    def ok(h):
+        return h in WS and WS[h]['vi'] and 'lượng từ' not in WS[h]['vi'] and 'LT:' not in WS[h]['vi']
+    def add(kind, a, b):
+        k = tuple(sorted((a, b)))
+        if a == b or k in have or k in AUTO_DENY or k in auto or not (ok(a) and ok(b)):
+            return
+        if strict and max(WS[a]['lv'], WS[b]['lv']) <= 4:
+            return
+        auto[k] = kind
+    if not strict:
+        for pr in AUTO_ANT1.split('|'):
+            add('t', *pr.split())
+    for w in sorted(WS):
+        if len(w) < 2: continue
+        for i, c in enumerate(w):
+            for d in sorted(_M.get(c, ())):
+                add('t', w, w[:i] + d + w[i + 1:])
+    G = {}
+    for h in sorted(WS):
+        if not ok(h): continue
+        sg = _segs(WS[h]['vi'])
+        for x in (sg[:1] if strict or WS[h].get('cv') else sg):  # nghĩa CVDICT: chỉ nghĩa đầu
+            if x: G.setdefault(x, set()).add(h)
+    for sg, hs in sorted(G.items()):
+        for a, bs in _V.items():
+            rx = r'(^| )' + re.escape(a) + r'($| )'
+            if not re.search(rx, sg): continue
+            for b in sorted(bs):
+                s2 = re.sub(rx, r'\g<1>' + b + r'\g<2>', sg, count=1)
+                for x in sorted(hs):
+                    for y in sorted(G.get(s2, ())):
+                        if len(x) > 1 and len(y) > 1: add('t', x, y)
+    for sg, hs in sorted(G.items()):
+        hs = sorted(h for h in hs if len(h) > 1)
+        if len(sg) > 2 and 2 <= len(hs) <= 3:
+            for i in range(len(hs)):
+                for j in range(i + 1, len(hs)):
+                    a, b = hs[i], hs[j]
+                    if a not in b and b not in a and (not (strict or WS[a].get('cv') or WS[b].get('cv')) or set(a) & set(b)): add('g', a, b)
+
+
+for line in (ROOT / 'tools' / 'fan_ok.txt').read_text(encoding='utf-8').splitlines():
+    if line.strip() and not line.startswith('#'):
+        kd, a, b = line.split()
+        k = tuple(sorted((a, b)))
+        if k not in have and a in W7 and b in W7:
+            auto[k] = kd
+gen(W, False)
+gen(W7, True)
 for (a, b), kind in sorted(auto.items()):
-    fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W[a]['lv'], W[b]['lv']), 4), 'auto': 1})
+    fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W7[a]['lv'], W7[b]['lv']), 7), 'auto': 1})
 nauto = len(auto)
 fw = sorted({x for f in fan for x in (f['a'], f['b'])})
-fwords = {h: {'py': W[h]['py'], 'vi': W[h]['vi'], 'lv': min(W[h]['lv'], 4)} for h in fw}
+fwords = {h: {'py': W7[h]['py'], 'vi': W7[h]['vi'], 'lv': W7[h]['lv']} for h in fw}
 # --- 量 ---
 valid = {}
 for m, *_rest in LIANG:
