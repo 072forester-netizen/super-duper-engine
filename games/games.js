@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.9.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.9.2 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -908,7 +908,7 @@
      Cho một từ, chọn từ trái nghĩa (大 → 小) hoặc đồng nghĩa (高興 → 快樂). Mỗi lượt 12 câu.
      Ở chế độ Trái nghĩa có cài từ đồng nghĩa làm bẫy, và ngược lại.
      ===================================================================== */
-  const OPP_KIND = { t: 'Trái nghĩa', g: 'Đồng nghĩa', mix: 'Trộn' };
+  const OPP_KIND = { t: 'Trái nghĩa', g: 'Đồng nghĩa', mix: 'Ngẫu nhiên' };
   function viewOpp() {
     G.opp = G.opp || { lv: 2, kind: 't', best: {} };
     const key = () => (G.opp.kind || 't') + (G.opp.lv || 2), b = G.opp.best[key()];
@@ -931,42 +931,38 @@
     let pool = F.pairs.filter((p) => (kind === 'mix' || p.k === kind) && p.lv <= lv);
     const top = shuffle(pool.filter((p) => p.lv === lv)), low = shuffle(pool.filter((p) => p.lv < lv));
     const qs = top.concat(low).slice(0, N).map((p) => { const flip = Math.random() < .5; return { k: p.k, w: flip ? p.b : p.a }; });
+    if (kind === 'mix') shuffle(qs);
     let n = 0, score = 0, right = 0, streak = 0;
     const wrong = [];
     music('opp');
-    /* Trời động (người dùng 2026-12-19: cân bằng mặt trời và mặt trăng, có hiệu ứng nối tiếp, chuyển cảnh):
-       mặt trời và trăng cùng cỡ, đối xứng hai bên chữ. Sang câu mới: thân bên trái vượt vòng cung qua đỉnh trời
-       sang phải, thân bên phải lặn xuống sau núi rồi mọc lại bên trái; nền ngày ↔ đêm đổi theo (lớp ::after lật gương). */
+    /* Vòng quay ngày đêm (người dùng chọn phương án B, 2026-12-19): câu chẵn là ngày, câu lẻ là đêm. Sang câu mới cả bầu trời
+       chuyển qua hoàng hôn; mặt trời lặn sau dãy núi bên phải trong khi trăng mọc từ sau núi bên trái (và ngược lại).
+       Mặt trời và trăng cùng cỡ, đứng đối xứng hai bên. Lớp núi (.op-mt) vẽ đè lên trên nên thân lặn thật sự khuất sau núi. */
     function sky(turn) {
       const ar = $('.gm-arena'); if (!ar) return;
-      const W = ar.clientWidth, y = 132, L = [W * 0.2, y], Rr = [W * 0.8, y];
+      const W = ar.clientWidth, H = ar.clientHeight;
+      const S = [W * 0.84, H * 0.4], M = [W * 0.16, H * 0.4];           // chỗ đứng khi ở trên trời
+      const Sd = [W * 0.96, H * 0.62], Md = [W * 0.04, H * 0.62];        // chỗ khuất sau núi
       const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const st = [[6, 6], [18, 14], [30, 4], [44, 12], [58, 6], [70, 16], [84, 8], [94, 18], [12, 26], [36, 22], [64, 26], [88, 30], [50, 32], [24, 36]];
       ar.insertAdjacentHTML('afterbegin', `<div class="op-sky" aria-hidden="true">
-        <div class="op-stars l">${[[8, 22], [24, 12], [14, 40], [34, 30], [6, 58], [30, 52]].map(([x, t], k) => `<i style="left:${x}%;top:${t}%;animation-delay:${k * .7}s"></i>`).join('')}</div>
-        <div class="op-stars r">${[[92, 22], [76, 12], [86, 40], [66, 30], [94, 58], [70, 52]].map(([x, t], k) => `<i style="left:${x}%;top:${t}%;animation-delay:${k * .7}s"></i>`).join('')}</div>
-        <div class="op-clouds l"><i class="c1"></i><i class="c2"></i></div>
-        <div class="op-clouds r"><i class="c3"></i><i class="c4"></i></div>
-        <i class="op-body op-sun"></i><i class="op-body op-moon"></i></div>`);
-      const sunL = turn % 2 === 0, sk = ar.querySelector('.op-sky');
-      const sun = sk.querySelector('.op-sun'), moon = sk.querySelector('.op-moon');
+        <div class="op-sk day"></div><div class="op-sk dusk"></div><div class="op-sk night"><div class="op-stars">${st.map(([x, t], k) => `<i style="left:${x}%;top:${t}%;animation-delay:${(k * .45).toFixed(2)}s"></i>`).join('')}</div></div>
+        <i class="op-body op-sun"></i><i class="op-body op-moon"></i>
+        <div class="op-mt day"></div><div class="op-mt night"></div></div>`);
+      const sk = ar.querySelector('.op-sky'), sun = sk.querySelector('.op-sun'), moon = sk.querySelector('.op-moon');
+      const night = turn % 2 === 1, prev = turn === 0 ? night : !night;
       const at = (el, p) => { el.style.transform = `translate(${p[0]}px, ${p[1]}px)`; };
-      // trạng thái trước khi đổi (câu trước), rồi chạy sang trạng thái mới
-      const prevSunL = turn === 0 ? sunL : !sunL;
-      ar.classList.toggle('flip', !prevSunL);
-      sk.classList.toggle('sun-r', !prevSunL);
-      at(sun, prevSunL ? L : Rr); at(moon, prevSunL ? Rr : L);
-      if (turn === 0 || still) { ar.classList.toggle('flip', !sunL); sk.classList.toggle('sun-r', !sunL); at(sun, sunL ? L : Rr); at(moon, sunL ? Rr : L); return; }
+      const put = (n) => { sk.classList.toggle('is-night', n); at(sun, n ? Sd : S); at(moon, n ? M : Md); };
+      put(prev);
+      if (turn === 0 || still) { put(night); return; }
       requestAnimationFrame(() => requestAnimationFrame(() => {
-        ar.classList.toggle('flip', !sunL); sk.classList.toggle('sun-r', !sunL);
-        const over = [prevSunL ? L : Rr, [W / 2, y - 70], sunL ? L : Rr];          // vượt đỉnh trời
-        const under = [prevSunL ? Rr : L, [W / 2, y + 420], sunL ? Rr : L];        // lặn sau núi rồi mọc lại
+        sk.classList.toggle('is-night', night);
+        const dur = 1800, ease = 'cubic-bezier(.45,0,.3,1)';
         const tf = (p) => ({ transform: `translate(${p[0]}px, ${p[1]}px)` });
-        const go = (el, path, fade) => {
-          const a = el.animate([Object.assign(tf(path[0]), { opacity: 1 }), Object.assign(tf(path[1]), { opacity: fade ? 0 : 1 }), Object.assign(tf(path[2]), { opacity: 1 })], { duration: 1600, easing: 'cubic-bezier(.45,0,.25,1)', fill: 'forwards' });
-          a.finished.then(() => { at(el, path[2]); a.cancel(); }, () => {});
-        };
-        // thân đang ở bên trái luôn đi vòng trên, thân bên phải đi vòng dưới
-        go(prevSunL ? sun : moon, over, false); go(prevSunL ? moon : sun, under, true);
+        const mv = (el, a, b) => { const an = el.animate([tf(a), tf(b)], { duration: dur, easing: ease, fill: 'forwards' }); an.finished.then(() => { at(el, b); an.cancel(); }, () => {}); };
+        mv(sun, night ? S : Sd, night ? Sd : S);
+        mv(moon, night ? Md : M, night ? M : Md);
+        sk.querySelector('.op-sk.dusk').animate([{ opacity: 0 }, { opacity: 1, offset: .5 }, { opacity: 0 }], { duration: dur, easing: 'ease-in-out' });
       }));
     }
     function show() {
@@ -984,7 +980,6 @@
         ${arena('opp', `${timeBar('op-clock')}
           <div class="op-q"><span class="pt-step">${esc(OPP_KIND[q.k])}</span><div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
           <div class="py-line">${esc(W0.py)}</div><div class="note">${esc(W0.vi)}</div></div>
-          <p class="note ch-ask">${q.k === 't' ? 'Từ nào <b>trái nghĩa</b>?' : 'Từ nào <b>đồng nghĩa</b>?'}</p>
           <div id="op-out"></div>
           <div class="ls-opts" id="op-opts">${opts.map((o, i) => `<button class="ls-opt op-o" data-i="${i}"><span class="zh no-tone">${esc(o)}</span><span class="ls-py py-line">${esc(Wd[o].py)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="op-acts"></div>
