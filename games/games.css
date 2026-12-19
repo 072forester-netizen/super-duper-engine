@@ -563,5 +563,4 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-board.s .nm-f { min-width: 22px; height: 38px; } .nm-board.s .nm-f b { font-size: var(--fs-3); }
 .nm-board.xs { gap: 2px; padding: 8px; } .nm-board.xs .nm-f { min-width: 16px; height: 32px; padding: 0 2px; } .nm-board.xs .nm-f b { font-size: var(--fs-4); }
 /* chữ nằm trên vùng nắng sáng vẫn đọc rõ: nền mờ tối phía sau dòng phiên âm, nghĩa, câu hỏi */
-.sc-opp .op-q > .py-line, .sc-opp .op-q > .note, .sc-opp .ch-ask { justify-self: center; padding: 0 8px; border-radius: 999px; background: rgba(11, 8, 32, .5); }
-.sc-opp .ch-ask { display: table; margin: 8px auto 0; }
+.sc-opp .op-q > .py-line, .sc-opp .op-q > .note { justify-self: center; padding: 0 8px; border-radius: 999px; background: rgba(11, 8, 32, .5); }

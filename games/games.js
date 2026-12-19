@@ -980,7 +980,6 @@
         ${arena('opp', `${timeBar('op-clock')}
           <div class="op-q"><span class="pt-step">${esc(OPP_KIND[q.k])}</span><div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
           <div class="py-line">${esc(W0.py)}</div><div class="note">${esc(W0.vi)}</div></div>
-          <p class="note ch-ask">${q.k === 't' ? 'Từ nào <b>trái nghĩa</b>?' : 'Từ nào <b>đồng nghĩa</b>?'}</p>
           <div id="op-out"></div>
           <div class="ls-opts" id="op-opts">${opts.map((o, i) => `<button class="ls-opt op-o" data-i="${i}"><span class="zh no-tone">${esc(o)}</span><span class="ls-py py-line">${esc(Wd[o].py)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="op-acts"></div>
