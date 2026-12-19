@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.2.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.3.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -38,7 +38,7 @@
     rest.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
     return shuffle(bad).concat(shuffle(neu), rest.map((r) => r[2]));
   }
-  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); }
+  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); deskLog(game, k, ok); }
   G.pinyin = G.pinyin == null ? SET.pinyin : G.pinyin;
   G.tones = G.tones || { best: 0, lv: 2 };
   G.order = G.order || { best: 0, lv: 'all', done: 0 };
@@ -60,7 +60,20 @@
     $('#btn-pinyin').setAttribute('aria-pressed', String(!!G.pinyin));
     $('#btn-sound').setAttribute('aria-pressed', String(G.sound !== false));
     $('#btn-music').setAttribute('aria-pressed', String(G.music !== false));
+    $('#btn-clock').setAttribute('aria-pressed', String(G.clock !== false));
+    h.classList.toggle('no-now', G.clock === false);
   }
+  /* Ngày tháng năm + đồng hồ bên trái thanh trên (người dùng 2026-12-19), chỉ bản máy tính, nút 時 bật/tắt (G.clock). */
+  const THU = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+  const p2 = (x) => String(x).padStart(2, '0');
+  function tickNow() {
+    const el = $('#gm-now'); if (!el) return;
+    const d = new Date();
+    el.dateTime = d.toISOString();
+    el.innerHTML = `<span>${THU[d.getDay()]}, ${p2(d.getDate())}/${p2(d.getMonth() + 1)}/${d.getFullYear()}</span><b>${p2(d.getHours())}:${p2(d.getMinutes())}:${p2(d.getSeconds())}</b>`;
+  }
+  tickNow(); setInterval(tickNow, 1000);
+  $('#btn-clock').addEventListener('click', () => { G.clock = G.clock === false; saveG(); applySettings(); });
   $('#btn-pinyin').addEventListener('click', () => { G.pinyin = !G.pinyin; saveG(); applySettings(); });
   $('#btn-music').addEventListener('click', () => { G.music = G.music === false; saveG(); applySettings(); if (G.music && lastSong) Music.play(lastSong); else Music.stop(); });
   $('#btn-sound').addEventListener('click', () => { G.sound = G.sound === false; saveG(); applySettings(); if (G.sound) sfx('ok'); });
@@ -284,10 +297,11 @@
   let cleanup = null;
   function route() {
     if (cleanup) { cleanup(); cleanup = null; }
+    keyCapture = null; deskHist = [];
     if (window.speechSynthesis) speechSynthesis.cancel();
     lastSong = null; Music.stop();
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp, keys: viewKeys }[name] || viewHome;
     v(arg);
     window.scrollTo(0, 0);
   }
@@ -298,6 +312,134 @@
   /* Chơi không giới hạn (người dùng 2026-12-19): các trò hỏi từng câu không còn chốt số câu; còn đúng và kịp giờ là chơi tiếp,
      sai hoặc hết giờ thì mất một mạng, hết mạng là hết ván. Sao: 1 câu đúng ★, 10 câu ★★, 20 câu ★★★. */
   const starsN = (r) => (r >= 20 ? 3 : r >= 10 ? 2 : r ? 1 : 0);
+  /* ---------- Phím tắt máy tính, đổi được (người dùng 2026-12-19: "trò chơi cũng vậy") ----------
+     Lưu chung với web học ở localStorage 'tocfl.keys' = { id: [phím…] } (chuỗi hoặc mảng), chỉ chứa mục đã đổi.
+     Trò chơi chỉ GHI id 'g.*'. Khi đọc g.o1–g.o5 / g.go: lấy của trò chơi, chưa có thì lấy o1–o5 / go của web học, rồi mới tới mặc định.
+     Tên phím = KeyboardEvent.key, một ký tự thì viết thường. */
+  const KS = 'tocfl.keys';
+  const KEYDEF = [
+    ['g.o1', 'Chọn ô 1 · thanh 1', ['1', 'a']], ['g.o2', 'Chọn ô 2 · thanh 2', ['2', 'b']],
+    ['g.o3', 'Chọn ô 3 · thanh 3', ['3', 'c']], ['g.o4', 'Chọn ô 4 · thanh 4', ['4', 'd']],
+    ['g.o5', 'Thanh nhẹ 輕', ['5']], ['g.go', 'Bắt đầu · Kiểm tra · Câu tiếp', ['Enter']],
+    ['g.say', 'Nghe lại', [' ']], ['g.clear', 'Xóa hết (Xếp câu)', ['Backspace']], ['g.stop', 'Dừng', ['Escape']]
+  ];
+  const keysRaw = () => { try { const m = JSON.parse(localStorage.getItem(KS)); return m && typeof m === 'object' ? m : {}; } catch (e) { return {}; } };
+  const keyList = (v) => [].concat(v).filter((x) => typeof x === 'string' && x);
+  function keysOf(id, m = keysRaw()) {
+    if (id in m) return keyList(m[id]);
+    const web = id.replace(/^g\.(o\d|go)$/, '$1');
+    if (web !== id && web in m) return keyList(m[web]);
+    return KEYDEF.find((x) => x[0] === id)[2];
+  }
+  const nk = (k) => (k.length === 1 ? k.toLowerCase() : k);
+  const hitKey = (e, id) => keysOf(id).includes(nk(e.key));
+  const optIdx = (e, n) => { for (let i = 1; i <= n; i++) if (hitKey(e, 'g.o' + i)) return i - 1; return -1; };
+  const KNAME = { ' ': 'Space', Escape: 'Esc', Enter: 'Enter', Backspace: '⌫', ArrowLeft: '←', ArrowRight: '→', ArrowUp: '↑', ArrowDown: '↓', Tab: 'Tab', Delete: 'Del' };
+  const kName = (k) => KNAME[k] || (k.length === 1 ? k.toUpperCase() : k);
+  let keyCapture = null; // đang chờ bấm phím mới trong trang Phím tắt
+  document.addEventListener('keydown', (e) => {
+    if (keyCapture) { keyCapture(e); return; }
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    const vis = (el) => el && !el.disabled && el.offsetParent !== null;
+    const press = (sel) => { const el = $$(sel).find(vis); if (el) { e.preventDefault(); el.click(); } return !!el; };
+    if (hitKey(e, 'g.go')) { press('#gm-go, #gm-again, .or-acts .btn.primary, #tp-next, #rd-next'); return; }
+    if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play'); return; }
+    if (hitKey(e, 'g.clear')) { press('#or-clear'); return; }
+    if (hitKey(e, 'g.stop')) { press('.gm-hud [id$="-stop"]'); return; }
+    // trò không tự bắt phím: Nghe chọn chữ, Nghe số, Học bộ thủ (các trò khác tự bắt g.o1–g.o5)
+    const box = $('#ls-opts, #nm-opts, #rd-opts');
+    const i = box ? optIdx(e, 4) : -1;
+    if (i >= 0) { const b = $$('button', box)[i]; if (b && !b.disabled) { e.preventDefault(); b.click(); } }
+  });
+  function viewKeys() {
+    let m = keysRaw(), wait = null, note = '';
+    const save = () => {
+      const cur = keysRaw();
+      KEYDEF.forEach(([id]) => { if (id in m) cur[id] = m[id]; else Reflect.deleteProperty(cur, id); });
+      localStorage.setItem(KS, JSON.stringify(cur));
+    };
+    const draw = () => {
+      app.innerHTML = `${back('#/', 'Trò chơi')}
+        <div class="gm-start gm-keys"><h1>Phím tắt</h1><p class="gm-desc">Dùng khi chơi trên máy tính có bàn phím. Mục nào chưa đổi ở đây thì theo phím đã đặt ở web học.</p>
+        <div class="card gm-krows">${KEYDEF.map(([id, label]) => `<div class="gm-krow">
+          <span class="gm-kl">${esc(label)}</span>
+          <span class="gm-kk">${wait === id ? '<span class="note">Bấm phím mới… (Esc để hủy)</span>' : (keysOf(id, m).map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('') || '<span class="note">Bỏ trống</span>')}</span>
+          ${wait === id ? `<button class="btn small" data-clear="${id}">Bỏ trống</button>` : `<button class="btn small" data-k="${id}">Đổi</button>`}</div>`).join('')}
+        ${note ? `<p class="note gm-knote">${note}</p>` : ''}</div>
+        <button class="btn gm-go2" id="gm-kreset">Khôi phục mặc định</button></div>`;
+      $$('[data-k]').forEach((b) => b.addEventListener('click', () => { sfx('tap'); wait = b.dataset.k; note = ''; draw(); }));
+      $$('[data-clear]').forEach((b) => b.addEventListener('click', () => { m[wait] = []; wait = null; save(); draw(); }));
+      $('#gm-kreset').addEventListener('click', () => { KEYDEF.forEach(([id]) => Reflect.deleteProperty(m, id)); wait = null; note = ''; save(); draw(); });
+    };
+    keyCapture = (e) => {
+      if (!$('.gm-keys')) { keyCapture = null; return; }
+      if (!wait) return;
+      if (['Shift', 'Control', 'Alt', 'Meta', 'CapsLock'].includes(e.key)) return;
+      e.preventDefault();
+      if (e.key === 'Escape') { wait = null; draw(); return; }
+      const k = nk(e.key), lost = [];
+      KEYDEF.forEach(([id, label]) => { if (id !== wait && keysOf(id, m).includes(k)) { m[id] = keysOf(id, m).filter((x) => x !== k); lost.push(label); } });
+      m[wait] = [k]; wait = null;
+      note = lost.length ? `Phím <kbd>${esc(kName(k))}</kbd> đã được bỏ khỏi: ${lost.map(esc).join(', ')}.` : '';
+      save(); sfx('ok'); draw();
+    };
+    draw();
+  }
+  /* ---------- Bản máy tính: ba cột (người dùng 2026-12-19 chọn "A: Ba cột") ----------
+     Màn ≥ 960px: trái = thanh số liệu dựng dọc + bảng phím; giữa = sân chơi; phải = thẻ giải thích + "Câu vừa làm".
+     Không sửa từng trò: sau mỗi lần vẽ lại #app, desk() chèn cột phải, dời ô giải thích (#xx-out) sang đó và gắn nhãn phím lên nút.
+     Điện thoại giữ nguyên bố cục một cột. */
+  const DESK = matchMedia('(min-width: 960px)');
+  let deskHist = [];
+  function deskText(game, k) {
+    if (game === 'opp') { const [a, b] = k.slice(1).split('|'); return `${a} ${k[0] === 't' ? '↔' : '≈'} ${b}`; }
+    if (game === 'fill') { const [zh, a] = k.split('|'); return `${a} · ${zh}`; }
+    return k.split('|').join(' · ');
+  }
+  // nghĩa tiếng Việt cho mỗi dòng "Câu vừa làm" (mọi từ hiện ra đều có nghĩa)
+  let viMap = null;
+  function deskVi(game, k) {
+    if (!viMap) { viMap = {}; (DATA.bj || []).forEach((c) => { if (c.vi) viMap[c.hz] = c.vi; }); (DATA.tones || []).forEach((w) => { if (w.vi) viMap[w.hz] = w.vi; }); }
+    if (game === 'order') { const x = (DATA.sents || []).find((q) => q.zh === k); return x ? x.vi : ''; }
+    if (game === 'fill') { const x = ((DATA.drill || {}).fill || []).find((q) => q.zh + '|' + q.a === k); return x ? x.vi : ''; }
+    if (game === 'opp') { const [a, b] = k.slice(1).split('|'); return [a, b].map((w) => viMap[w] || '').filter(Boolean).join(' · '); }
+    return viMap[k] || '';
+  }
+  function deskPush(t, vi, ok) { deskHist.unshift({ t, vi, ok }); deskHist = deskHist.slice(0, 30); desk(); }
+  function deskLog(game, k, ok) { k = String(k); deskPush(deskText(game, k), deskVi(game, k), ok); }
+  function desk() {
+    const full = $('.gm-full');
+    if (!full || !DESK.matches) return;
+    let side = full.querySelector(':scope > .gm-side');
+    if (!side) {
+      full.classList.add('desk');
+      full.insertAdjacentHTML('beforeend', `<aside class="gm-side"><div class="gm-side-out"><p class="note gm-side-ph">Giải thích hiện ở đây sau mỗi câu.</p></div>
+        <h3 class="gm-side-h">Câu vừa làm</h3><ol class="gm-hist"></ol></aside>`);
+      side = full.querySelector(':scope > .gm-side');
+      const hud = full.querySelector(':scope > .gm-hud');
+      const keyRow = (ids, label) => { const ks = ids.map((id) => keysOf(id)[0]).filter(Boolean); return ks.length ? `<div><span>${ks.map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('')}</span><span>${label}</span></div>` : ''; };
+      // cột trái là MỘT khung cao hết màn: thanh số liệu + bảng phím (dời .gm-hud vào, id nút Dừng giữ nguyên)
+      full.insertAdjacentHTML('afterbegin', `<aside class="gm-left"><div class="gm-keyhelp"><h3 class="gm-side-h">Phím tắt</h3>${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'], 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div></aside>`);
+      if (hud) full.querySelector(':scope > .gm-left').prepend(hud);
+    }
+    const out = full.querySelector('.gm-arena [id$="-out"]');
+    if (out) side.querySelector('.gm-side-out').appendChild(out);
+    const hl = side.querySelector('.gm-hist');
+    const top = (deskHist[0] || {}).t || '';
+    if (hl.dataset.n !== String(deskHist.length) || hl.dataset.t !== top) {
+      hl.dataset.n = deskHist.length; hl.dataset.t = top;
+      hl.innerHTML = deskHist.length ? deskHist.map((h) => `<li class="${h.ok ? 'ok' : 'bad'}"><i></i><span><span class="zh no-tone">${esc(h.t)}</span>${h.vi ? `<br><span class="note">${esc(h.vi)}</span>` : ''}</span></li>`).join('') : '<li class="note">Chưa có câu nào.</li>';
+    }
+    // nhãn phím trên nút (chỉ hiện ở bản máy tính)
+    $$('.ls-opts', full).forEach((box) => $$(':scope > button', box).forEach((b, i) => { if (!b.dataset.kh && i < 4) b.dataset.kh = kName(keysOf('g.o' + (i + 1))[0] || ''); }));
+    $$('#tn-pad [data-t]', full).forEach((b) => { if (!b.dataset.kh) b.dataset.kh = kName(keysOf('g.o' + b.dataset.t)[0] || ''); });
+    const go = full.querySelector('.or-acts .btn.primary');
+    if (go && !go.dataset.kh) go.dataset.kh = kName(keysOf('g.go')[0] || '');
+  }
+  new MutationObserver(() => desk()).observe(app, { childList: true, subtree: true });
+  DESK.addEventListener('change', () => route());
   /* Mạng theo mức chơi (người dùng 2026-12-19): Dễ 5 mạng, Trung bình 3, Khó 1. Sai hoặc hết giờ mất một mạng, hết mạng là hết ván.
      Áp cho mọi trò hỏi từng câu và hai trò chữ rơi; mỗi trò nhớ mức riêng ở G[trò].life (mặc định Trung bình). */
   const LIFE = { 1: 5, 2: 3, 3: 1 };
@@ -425,7 +567,7 @@
         <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
         <div><b>${st}</b><span>Sao Đài Bắc</span></div>
       </div>
-      <p class="note gm-foot">Kỷ lục lưu trên máy này.${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
+      <p class="note gm-foot">Kỷ lục lưu trên máy này.<span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const card = (href, zh, name, desc, badge, c) => `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
@@ -529,7 +671,7 @@
       }
       raf = requestAnimationFrame(loop);
     }
-    const onKey = (e) => { if (/^[1-4]$/.test(e.key)) press(+e.key - 1); };
+    const onKey = (e) => { const k = optIdx(e, 4); if (k >= 0) press(k); };
     $('#ms-opts').addEventListener('pointerdown', (e) => { const b = e.target.closest('[data-k]'); if (b) { e.preventDefault(); press(+b.dataset.k); } });
     document.addEventListener('keydown', onKey);
     $('#ms-stop').addEventListener('click', () => { over = true; finish(); });
@@ -639,7 +781,7 @@
         }
       }
       $('#fl-opts').addEventListener('click', (e) => { const b = e.target.closest('.fl-o'); if (b) answer(+b.dataset.k); });
-      onKeyFill = (e) => { if (/^[1-4]$/.test(e.key) && +e.key <= opts.length) answer(+e.key - 1); else if (e.key === 'Enter' && done && $('#fl-next')) $('#fl-next').click(); };
+      onKeyFill = (e) => { const k = optIdx(e, opts.length); if (k >= 0) answer(k); };
     }
     let onKeyFill = null;
     const keyH = (e) => { if (onKeyFill) onKeyFill(e); };
@@ -777,7 +919,7 @@
       setTimeout(() => { if (!over && $('#ch-opts')) ask(); }, ok ? 650 : 1400);
     }
     $('#ch-opts').addEventListener('click', (e) => { const b = e.target.closest('.ch-o'); if (b) answer(+b.dataset.k); });
-    keyH = (e) => { if (/^[1-4]$/.test(e.key)) answer(+e.key - 1); };
+    keyH = (e) => { const k = optIdx(e, 4); if (k >= 0) answer(k); };
     document.addEventListener('keydown', keyH);
     cleanup = () => { over = true; ck.stop(); document.removeEventListener('keydown', keyH); };
     function finish() {
@@ -939,6 +1081,7 @@
         if (!ok && el) el.classList.add('wrong');
         sfx(ok ? 'ok' : 'bad');
         board(q.a, true);
+        deskPush(q.a, NUM_KIND[q.k] || '', ok);
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; } else { streak = 0; wrong.push([q, o]); lives--; lifeUI(lives, L0); }
         const go = lives > 0;
         $('#nm-acts').innerHTML = endBtn('nm-next', go, true);
@@ -1089,7 +1232,7 @@
         showIn($('#op-out'));
       }
       $('#op-opts').addEventListener('click', (e) => { const b = e.target.closest('.op-o'); if (b) pick2(+b.dataset.i); });
-      keyOpp = (e) => { if (/^[1-4]$/.test(e.key)) pick2(+e.key - 1); else if (e.key === 'Enter' && done && $('#op-next')) $('#op-next').click(); };
+      keyOpp = (e) => { const k = optIdx(e, 4); if (k >= 0) pick2(k); };
     }
     let keyOpp = null;
     const keyH = (e) => { if (keyOpp) keyOpp(e); };
@@ -1214,7 +1357,7 @@
       }
       raf = requestAnimationFrame(loop);
     }
-    const onKey = (e) => { if (/^[1-5]$/.test(e.key)) press(+e.key); };
+    const onKey = (e) => { const k = optIdx(e, 5); if (k >= 0) press(k + 1); };
     $('#tn-pad').addEventListener('pointerdown', (e) => { const b = e.target.closest('[data-t]'); if (b) { e.preventDefault(); press(+b.dataset.t); } });
     document.addEventListener('keydown', onKey);
     $('#tn-stop').addEventListener('click', () => { over = true; finish(); });
@@ -1893,14 +2036,24 @@
   const radMain = (n) => radShapes(n)[0] || '';
   const radAlt = (n) => radShapes(n).slice(1).join(' ');
   const radMean = (R) => `${R.hv} · ${R.vi}`;
+  /* Biến thể của bộ thủ (người dùng 2026-12-19, chỉ bản máy tính ≥ 960px): dạng, tên gọi, vị trí, nghĩa, chữ ví dụ có nghĩa.
+     Dữ liệu: bujian.json rad[n].var từ bảng VAR trong tools/build_bujian.py. */
+  const varEx = (v) => v.ex.map((e) => `<span class="rd-vx"><span class="zh no-tone">${esc(e.hz)}</span> ${esc(e.vi || '')}</span>`).join('');
+  const radVar = (n) => {
+    const V = DATA.bjRad[n].var;
+    return V ? `<div class="rd-var pc-only"><p class="note">Biến thể (dạng khi làm bộ phận):</p>${V.map((v) => `<div class="rd-vr"><span class="zh no-tone rd-vf">${esc(v.f)}</span>
+      <span><b>${esc(v.ten)}</b> · <span class="note">${esc(v.vt)}</span><br>${esc(v.y)}<span class="rd-vxs">${varEx(v)}</span></span></div>`).join('')}</div>` : '';
+  };
   function radCard(n) {
     const R = DATA.bjRad[n];
     const ex = (R.ex || []).map((e) => `<button class="rd-ex" data-say="${esc(e.hz)}"><span class="zh">${esc(e.hz)}</span><span class="py-line">${esc(e.py)}</span>${e.vi ? `<span class="note">${e.w ? `<span class="zh no-tone">${esc(e.w)}</span>: ` : ''}${esc(e.vi)}</span>` : ''}</button>`).join('');
-    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
+    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note${DATA.bjRad[n].var ? ' pc-hide' : ''}">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
+      ${radVar(n)}
       ${ex ? `<p class="note">Chữ hay gặp (chạm để nghe):</p><div class="rd-exs">${ex}</div>` : '<p class="note">Không có chữ TOCFL nào tra bộ này; vẫn nên biết để tra từ điển.</p>'}</div>`;
   }
-  function viewRad() {
+  function viewRad(arg) {
     G.rad = G.rad || { ask: 'zh', set: 'common', k: {} };
+    if (arg === 'bang') { viewRadTable(); return; }
     const list = radList(G.rad.set || 'common'), all = radList('all');
     const due = radDue(list).length;
     startScreen({
@@ -1915,6 +2068,26 @@
       go: () => playRad(G.rad.ask || 'zh', G.rad.set || 'common')
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
+    const nv = Object.values(DATA.bjRad).filter((R) => R.var).length;
+    $('#gm-go').insertAdjacentHTML('afterend', `<a class="btn gm-go2 pc-only" href="#/radicals/bang">Bảng 214 bộ thủ · ${nv} bộ có biến thể</a>`);
+  }
+  // Bảng tra 214 bộ thủ và biến thể: chỉ bản máy tính (màn hình ≥ 960px)
+  function viewRadTable() {
+    const f = G.rad.tf || 'var';
+    const all = Object.keys(DATA.bjRad).map(Number).sort((a, b) => a - b);
+    const ns = all.filter((n) => f === 'all' || DATA.bjRad[n].var);
+    const row = (n) => {
+      const R = DATA.bjRad[n], V = R.var || [];
+      return `<div class="rt-row"><span class="rt-n">${n}</span><span class="zh no-tone rt-zh">${esc(radMain(n))}</span>
+        <span><b>${esc(R.hv)}</b><br><span class="note">${esc(R.vi)} · ${R.st} nét</span></span>
+        <span class="rt-vs">${V.length ? V.map((v) => `<span class="rt-v"><span class="zh no-tone rd-vf">${esc(v.f)}</span><span><b>${esc(v.ten)}</b> · <span class="note">${esc(v.vt)}</span><br>${esc(v.y)}<span class="rd-vxs">${varEx(v)}</span></span></span>`).join('') : '<span class="note">Không có biến thể</span>'}</span></div>`;
+    };
+    app.innerHTML = `${back('#/radicals', 'Học bộ thủ')}
+      <div class="rt-page"><h1>Bảng bộ thủ và biến thể</h1>
+      <p class="note pc-hide">Bảng này dành cho bản máy tính (màn hình rộng). Trên điện thoại, biến thể hiện ở thẻ giải thích khi mở trên máy tính.</p>
+      <div class="pc-only"><div class="gm-picks" id="rt-f">${[['var', 'Bộ có biến thể (' + all.filter((n) => DATA.bjRad[n].var).length + ')'], ['all', 'Đủ 214 bộ']].map(([v, l]) => `<button class="gm-pick${v === f ? ' on' : ''}" data-v="${v}">${esc(l)}</button>`).join('')}</div>
+      <div class="card rt-table"><div class="rt-row rt-headr"><span>Số</span><span>Bộ</span><span>Hán Việt · nghĩa</span><span>Biến thể · tên gọi · vị trí · nghĩa · chữ ví dụ</span></div>${ns.map(row).join('')}</div></div></div>`;
+    $('#rt-f').addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (!b) return; sfx('tap'); G.rad.tf = b.dataset.v; saveG(); viewRadTable(); });
   }
   function playRad(ask, set) {
     const list = radList(set), k = rk(), N = 10;
@@ -1957,6 +2130,7 @@
         const r = k[q] || [0, 0];
         if (ok) { right++; r[1] = dayNo() + RAD_GAP[Math.min(r[0], RAD_GAP.length - 1)]; r[0]++; } else { r[0] = 0; r[1] = dayNo(); if (!wrong.includes(q)) wrong.push(q); }
         k[q] = r; saveG();
+        deskPush(radMain(q), 'Bộ ' + q + ' · ' + radMean(R), ok);
         $('#rd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : b ? 'Chưa đúng.' : 'Hết giờ.'}</b>${radCard(q)}</div>`;
         $('#rd-acts').innerHTML = `<button class="btn primary" id="rd-next">${n + 1 < qs.length ? 'Thẻ tiếp' : 'Xem kết quả'}</button>`;
         $('#rd-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
