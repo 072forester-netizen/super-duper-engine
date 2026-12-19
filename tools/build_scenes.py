@@ -211,17 +211,48 @@ def station():
     body += '<rect y="620" width="400" height="180" fill="#061012" opacity=".35"/>'
     return S(body, defs)
 
-# 12 · 反 Trái nghĩa: nửa trái ngày, nửa phải đêm, chung một dải núi. Mặt trời, trăng, sao, mây là lớp động .op-sky
-#      trong games.js (đổi chỗ theo vòng cung mỗi câu); lớp ::after là cảnh lật gương để chuyển ngày ↔ đêm mượt (v4.9.0).
-def yinyang():
-    defs = ('<linearGradient id="dn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5530"/><stop offset=".4" stop-color="#5e3d40"/><stop offset=".6" stop-color="#262a58"/><stop offset="1" stop-color="#10153c"/></linearGradient>'
-            '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0b0820" stop-opacity=".9"/></linearGradient>'
-            '<linearGradient id="mt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3e2c22"/><stop offset=".5" stop-color="#261d34"/><stop offset="1" stop-color="#0d1132"/></linearGradient>')
-    body = '<rect width="400" height="800" fill="url(#dn)"/>'
-    body += '<path d="M0 560 L60 500 L110 540 L170 470 L230 530 L290 480 L340 520 L400 470 L400 800 L0 800z" fill="url(#mt)" opacity=".92"/>'
-    body += '<path d="M0 620 L80 580 L150 610 L230 570 L310 610 L400 580 L400 800 L0 800z" fill="#0b0820" opacity=".6"/>'
-    body += '<rect width="400" height="800" fill="url(#fade)"/>'
-    return S(body, defs)
+# 12 · 反 Trái nghĩa: vòng quay ngày đêm (người dùng chọn phương án B, 2026-12-19). Cảnh núi, chùa, sương, hồ, rặng thông
+#      vẽ hai bản màu ngày và đêm, phần trời để TRONG SUỐT: bầu trời, mặt trời, trăng, sao là lớp .op-sky trong games.js
+#      nằm phía sau, nên mặt trời lặn được sau núi. Mỗi câu cả cảnh chuyển ngày → hoàng hôn → đêm hoặc ngược lại.
+PAL = {
+    'day': dict(m1='#a9bfd6', m2='#7392ac', m3='#41606e', m4='#1f3330', lake0='#9cc8e2', lake1='#3d6f8c', pine='#16261e', pag='#2c3e48', mist='#ffffff'),
+    'night': dict(m1='#2e3a72', m2='#1f2656', m3='#121838', m4='#080a1e', lake0='#1c2a5e', lake1='#060820', pine='#05071a', pag='#0c1030', mist='#9fb0ff'),
+}
+def ridge_pts(base, amp, seed, step=16):
+    return [(x, base - amp * (0.55 * math.sin(x / 47 + seed) + 0.3 * math.sin(x / 19 + seed * 2.3) + 0.15 * math.sin(x / 9 + seed * 5))) for x in range(-20, 421, step)]
+def rpath(pts, cy):
+    return f'M-20 {cy} L' + ' L'.join(f'{x},{y:.0f}' for x, y in pts) + f' L420 {cy}z'
+def land(k):
+    p = PAL[k]; H = 520
+    d = (f'<linearGradient id="lk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{p["lake0"]}"/><stop offset="1" stop-color="{p["lake1"]}"/></linearGradient>'
+         f'<linearGradient id="mi" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{p["mist"]}" stop-opacity="0"/><stop offset=".5" stop-color="{p["mist"]}" stop-opacity=".3"/><stop offset="1" stop-color="{p["mist"]}" stop-opacity="0"/></linearGradient>'
+         '<style>.ms{animation:ms 14s ease-in-out infinite alternate}.ms2{animation-duration:19s;animation-direction:alternate-reverse}.wv{animation:wv 5s ease-in-out infinite alternate}'
+         '@keyframes ms{to{transform:translateX(34px)}}@keyframes wv{to{transform:translateX(-14px)}}@media (prefers-reduced-motion:reduce){.ms,.wv{animation:none}}</style>')
+    b = f'<path d="{rpath(ridge_pts(H - 160, 60, .4, 14), 800)}" fill="{p["m1"]}"/>'
+    b += f'<rect class="ms" x="-40" y="{H - 190}" width="480" height="70" fill="url(#mi)"/>'
+    b += f'<path d="{rpath(ridge_pts(H - 110, 54, 2.1), 800)}" fill="{p["m2"]}"/>'
+    px, py = 286, H - 156
+    for i, w in enumerate([30, 24, 18]):
+        y = py - i * 14
+        b += f'<path d="M{px - w} {y} Q{px} {y - 6} {px + w} {y} L{px + w - 6} {y - 4} L{px - w + 6} {y - 4}z" fill="{p["pag"]}"/><rect x="{px - w * .55:.1f}" y="{y}" width="{w * 1.1:.1f}" height="10" fill="{p["pag"]}"/>'
+    b += f'<line x1="{px}" y1="{py - 42}" x2="{px}" y2="{py - 56}" stroke="{p["pag"]}" stroke-width="2"/>'
+    if k == 'night':  # cửa sổ chùa sáng đèn ban đêm
+        b += ''.join(f'<rect x="{px - 6 + j * 5}" y="{py + 3 - i * 14}" width="3" height="4" fill="#ffd27a"/>' for i in range(3) for j in range(3 - i))
+    b += f'<rect class="ms ms2" x="-60" y="{H - 110}" width="520" height="60" fill="url(#mi)"/>'
+    r3 = ridge_pts(H - 55, 40, 4.2, 18)
+    b += f'<path d="{rpath(r3, 800)}" fill="{p["m3"]}"/>'
+    b += f'<rect y="{H}" width="400" height="{800 - H}" fill="url(#lk)"/>'
+    b += f'<g transform="translate(0 {2 * H}) scale(1 -1)" opacity=".35"><path d="{rpath(r3, H)}" fill="{p["m3"]}"/></g>'
+    for i in range(10):
+        y = H + 8 + i * i * 2.2 + i * 6
+        b += f'<g class="wv"><rect x="{(i * 83) % 260 - 10}" y="{y:.0f}" width="{90 + i * 16}" height="1.6" rx=".8" fill="#fff" opacity="{.3 - i * .022:.2f}"/></g>'
+    b += f'<path d="M-20 800 L-20 {H + 40} Q60 {H + 20} 120 {H + 70} Q150 {H + 110} 130 800z" fill="{p["m4"]}"/>'
+    b += f'<path d="M420 800 L420 {H + 30} Q340 {H + 10} 290 {H + 80} Q260 {H + 120} 280 800z" fill="{p["m4"]}"/>'
+    def pine(x, y, h):
+        return ''.join(f'<path d="M{x - h * (0.32 - i * 0.06):.1f} {y - h * i / 4:.1f} L{x} {y - h * i / 4 - h * 0.42:.1f} L{x + h * (0.32 - i * 0.06):.1f} {y - h * i / 4:.1f}z" fill="{p["pine"]}"/>' for i in range(4))
+    for x, y, h in [(18, H + 48, 110), (52, H + 40, 80), (88, H + 62, 64), (384, H + 38, 118), (348, H + 34, 84), (312, H + 60, 62)]:
+        b += pine(x, y, h)
+    return S(b, d)
 
 css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File SINH TỰ ĐỘNG bởi tools/build_scenes.py: sửa ở đó rồi chạy lại.
    Đây là hình vẽ trang trí, không phải màu khối: nằm ngoài luật màu --k-* của games.css (DESIGN.md §9). */
@@ -239,13 +270,13 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
 .gm-arena.sc-chain::before { background: %(river)s center / cover no-repeat, #070618; }
 .gm-arena.sc-nums::before { background: %(station)s center / cover no-repeat, #061317; }
-.gm-arena.sc-opp::before, .gm-arena.sc-opp::after { background: %(yinyang)s center / cover no-repeat, #0b0820; }
-.gm-arena.sc-opp::after { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; transform: scaleX(-1); opacity: 0; transition: opacity 1.6s ease-in-out; }
-.gm-arena.sc-opp.flip::after { opacity: 1; }
+.gm-arena.sc-opp::before { background: linear-gradient(180deg, #050820, #23306a); }
+.op-mt.day { background: %(land_day)s center / cover no-repeat; }
+.op-mt.night { background: %(land_night)s center / cover no-repeat; }
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: absolute; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }
-""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk()), 'river': uri(river()), 'station': uri(station()), 'yinyang': uri(yinyang())}
+""" % {'waves': uri(waves()), 'bricks': uri(bricks()), 'clouds': uri(clouds()), 'ripples': uri(ripples()), 'mizige': uri(mizige()), 'skyline': uri(skyline()), 'shelves': uri(shelves()), 'chalk': uri(chalk()), 'river': uri(river()), 'station': uri(station()), 'land_day': uri(land('day')), 'land_night': uri(land('night'))}
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 open(os.path.join(root, 'games/scenes.css'), 'w', encoding='utf-8').write(css)
 print('scenes.css', len(css), 'byte')

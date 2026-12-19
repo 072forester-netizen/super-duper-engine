@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.9.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v4.9.2 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -509,24 +509,24 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-opts .ls-opt { min-width: 0; }
 
 /* v4.9.0 · 反 trời động: mặt trời và trăng cùng cỡ, đối xứng; đổi chỗ theo vòng cung mỗi câu (sky() trong games.js) */
-.op-sky { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.op-sky { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
 .sc-opp .ga-in { position: relative; z-index: 1; }
+.op-sk, .op-mt { position: absolute; inset: 0; transition: opacity 1.8s ease-in-out; }
+.op-sk.day { background: linear-gradient(180deg, rgb(63, 143, 214) 0, rgb(140, 190, 232) 30%, rgb(255, 224, 174) 50%); }
+.op-sk.dusk { opacity: 0; background: linear-gradient(180deg, rgb(58, 42, 106) 0, rgb(170, 90, 120) 30%, rgb(255, 154, 98) 50%); }
+.op-sk.night { opacity: 0; background: linear-gradient(180deg, rgb(5, 8, 32) 0, rgb(18, 26, 74) 30%, rgb(35, 48, 106) 50%); }
+.op-mt.night, .op-sky.is-night .op-sk.day, .op-sky.is-night .op-mt.day { opacity: 0; }
+.op-sky.is-night .op-sk.night, .op-sky.is-night .op-mt.night { opacity: 1; }
+.op-stars { position: absolute; inset: 0; }
+.op-stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: rgba(255, 255, 255, .95); animation: op-tw 3s ease-in-out infinite; }
 .op-body { position: absolute; left: 0; top: 0; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; will-change: transform; }
 .op-sun { background: radial-gradient(circle at 40% 35%, rgba(255, 248, 220, 1), rgba(255, 204, 96, 1) 55%, rgba(255, 150, 64, 1));
-  box-shadow: 0 0 0 8px rgba(255, 190, 90, .14), 0 0 48px 16px rgba(255, 170, 70, .35); animation: op-sun 4s ease-in-out infinite alternate; }
-.op-moon { background: transparent; box-shadow: inset -16px 8px 0 0 rgba(234, 242, 255, .95), 0 0 48px 12px rgba(170, 200, 255, .28); animation: op-moon 4s ease-in-out infinite alternate; }
-@keyframes op-sun { to { box-shadow: 0 0 0 12px rgba(255, 190, 90, .10), 0 0 64px 24px rgba(255, 170, 70, .45); } }
-@keyframes op-moon { to { box-shadow: inset -16px 8px 0 0 rgba(234, 242, 255, .95), 0 0 64px 18px rgba(170, 200, 255, .36); } }
-.op-stars, .op-clouds { position: absolute; inset: 0; transition: opacity 1.6s ease-in-out; }
-.op-stars i { position: absolute; width: 3px; height: 3px; border-radius: 50%; background: rgba(255, 255, 255, .95); animation: op-tw 3s ease-in-out infinite; }
-.op-clouds i { position: absolute; width: 72px; height: 16px; border-radius: 999px; background: rgba(255, 231, 200, .22); animation: op-drift 9s ease-in-out infinite alternate; }
+  box-shadow: 0 0 0 10px rgba(255, 220, 140, .18), 0 0 80px 40px rgba(255, 200, 110, .45); animation: op-sun 4s ease-in-out infinite alternate; }
+.op-moon { background: transparent; box-shadow: inset -16px 8px 0 0 rgba(238, 244, 255, .98), 0 0 72px 30px rgba(170, 200, 255, .3); animation: op-moon 4s ease-in-out infinite alternate; }
+@keyframes op-sun { to { box-shadow: 0 0 0 14px rgba(255, 220, 140, .12), 0 0 96px 52px rgba(255, 200, 110, .55); } }
+@keyframes op-moon { to { box-shadow: inset -16px 8px 0 0 rgba(238, 244, 255, .98), 0 0 88px 38px rgba(170, 200, 255, .38); } }
 @keyframes op-tw { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
-@keyframes op-drift { to { transform: translateX(16px); } }
-.op-stars.l, .op-clouds.r, .op-sky.sun-r .op-stars.r, .op-sky.sun-r .op-clouds.l { opacity: 0; }
-.op-sky.sun-r .op-stars.l, .op-sky.sun-r .op-clouds.r { opacity: 1; }
-@media (prefers-reduced-motion: reduce) { .op-sun, .op-moon, .op-stars i, .op-clouds i { animation: none; } .gm-arena.sc-opp::after, .op-stars, .op-clouds { transition: none; } }
-.op-clouds .c1 { left: 6%; top: 30%; } .op-clouds .c2 { left: 22%; top: 38%; }
-.op-clouds .c3 { left: 70%; top: 30%; } .op-clouds .c4 { left: 84%; top: 38%; }
+@media (prefers-reduced-motion: reduce) { .op-sun, .op-moon, .op-stars i { animation: none; } .op-sk, .op-mt { transition: none; } }
 
 /* 接 sông đèn hoa đăng (v4.9.0): lớp động sau sân chơi */
 .ch-river { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
@@ -562,3 +562,5 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-board.on .nm-f:not(.sep) b { color: var(--g-gold); }
 .nm-board.s .nm-f { min-width: 22px; height: 38px; } .nm-board.s .nm-f b { font-size: var(--fs-3); }
 .nm-board.xs { gap: 2px; padding: 8px; } .nm-board.xs .nm-f { min-width: 16px; height: 32px; padding: 0 2px; } .nm-board.xs .nm-f b { font-size: var(--fs-4); }
+/* chữ nằm trên vùng nắng sáng vẫn đọc rõ: nền mờ tối phía sau dòng phiên âm, nghĩa, câu hỏi */
+.sc-opp .op-q > .py-line, .sc-opp .op-q > .note { justify-self: center; padding: 0 8px; border-radius: 999px; background: rgba(11, 8, 32, .5); }
