@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.2.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.2.3 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -284,10 +284,11 @@
   let cleanup = null;
   function route() {
     if (cleanup) { cleanup(); cleanup = null; }
+    keyCapture = null;
     if (window.speechSynthesis) speechSynthesis.cancel();
     lastSong = null; Music.stop();
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp, keys: viewKeys }[name] || viewHome;
     v(arg);
     window.scrollTo(0, 0);
   }
@@ -298,6 +299,81 @@
   /* Chơi không giới hạn (người dùng 2026-12-19): các trò hỏi từng câu không còn chốt số câu; còn đúng và kịp giờ là chơi tiếp,
      sai hoặc hết giờ thì mất một mạng, hết mạng là hết ván. Sao: 1 câu đúng ★, 10 câu ★★, 20 câu ★★★. */
   const starsN = (r) => (r >= 20 ? 3 : r >= 10 ? 2 : r ? 1 : 0);
+  /* ---------- Phím tắt máy tính, đổi được (người dùng 2026-12-19: "trò chơi cũng vậy") ----------
+     Lưu chung với web học ở localStorage 'tocfl.keys' = { id: [phím…] } (chuỗi hoặc mảng), chỉ chứa mục đã đổi.
+     Trò chơi chỉ GHI id 'g.*'. Khi đọc g.o1–g.o5 / g.go: lấy của trò chơi, chưa có thì lấy o1–o5 / go của web học, rồi mới tới mặc định.
+     Tên phím = KeyboardEvent.key, một ký tự thì viết thường. */
+  const KS = 'tocfl.keys';
+  const KEYDEF = [
+    ['g.o1', 'Chọn ô 1 · thanh 1', ['1', 'a']], ['g.o2', 'Chọn ô 2 · thanh 2', ['2', 'b']],
+    ['g.o3', 'Chọn ô 3 · thanh 3', ['3', 'c']], ['g.o4', 'Chọn ô 4 · thanh 4', ['4', 'd']],
+    ['g.o5', 'Thanh nhẹ 輕', ['5']], ['g.go', 'Bắt đầu · Kiểm tra · Câu tiếp', ['Enter']],
+    ['g.say', 'Nghe lại', [' ']], ['g.clear', 'Xóa hết (Xếp câu)', ['Backspace']], ['g.stop', 'Dừng', ['Escape']]
+  ];
+  const keysRaw = () => { try { const m = JSON.parse(localStorage.getItem(KS)); return m && typeof m === 'object' ? m : {}; } catch (e) { return {}; } };
+  const keyList = (v) => [].concat(v).filter((x) => typeof x === 'string' && x);
+  function keysOf(id, m = keysRaw()) {
+    if (id in m) return keyList(m[id]);
+    const web = id.replace(/^g\.(o\d|go)$/, '$1');
+    if (web !== id && web in m) return keyList(m[web]);
+    return KEYDEF.find((x) => x[0] === id)[2];
+  }
+  const nk = (k) => (k.length === 1 ? k.toLowerCase() : k);
+  const hitKey = (e, id) => keysOf(id).includes(nk(e.key));
+  const optIdx = (e, n) => { for (let i = 1; i <= n; i++) if (hitKey(e, 'g.o' + i)) return i - 1; return -1; };
+  const KNAME = { ' ': 'Space', Escape: 'Esc', Enter: 'Enter', Backspace: '⌫', ArrowLeft: '←', ArrowRight: '→', ArrowUp: '↑', ArrowDown: '↓', Tab: 'Tab', Delete: 'Del' };
+  const kName = (k) => KNAME[k] || (k.length === 1 ? k.toUpperCase() : k);
+  let keyCapture = null; // đang chờ bấm phím mới trong trang Phím tắt
+  document.addEventListener('keydown', (e) => {
+    if (keyCapture) { keyCapture(e); return; }
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
+    const vis = (el) => el && !el.disabled && el.offsetParent !== null;
+    const press = (sel) => { const el = $$(sel).find(vis); if (el) { e.preventDefault(); el.click(); } return !!el; };
+    if (hitKey(e, 'g.go')) { press('#gm-go, #gm-again, .or-acts .btn.primary, #tp-next, #rd-next'); return; }
+    if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play'); return; }
+    if (hitKey(e, 'g.clear')) { press('#or-clear'); return; }
+    if (hitKey(e, 'g.stop')) { press('.gm-hud [id$="-stop"]'); return; }
+    // trò không tự bắt phím: Nghe chọn chữ, Nghe số, Học bộ thủ (các trò khác tự bắt g.o1–g.o5)
+    const box = $('#ls-opts, #nm-opts, #rd-opts');
+    const i = box ? optIdx(e, 4) : -1;
+    if (i >= 0) { const b = $$('button', box)[i]; if (b && !b.disabled) { e.preventDefault(); b.click(); } }
+  });
+  function viewKeys() {
+    let m = keysRaw(), wait = null, note = '';
+    const save = () => {
+      const cur = keysRaw();
+      KEYDEF.forEach(([id]) => { if (id in m) cur[id] = m[id]; else Reflect.deleteProperty(cur, id); });
+      localStorage.setItem(KS, JSON.stringify(cur));
+    };
+    const draw = () => {
+      app.innerHTML = `${back('#/', 'Trò chơi')}
+        <div class="gm-start gm-keys"><h1>Phím tắt</h1><p class="gm-desc">Dùng khi chơi trên máy tính có bàn phím. Mục nào chưa đổi ở đây thì theo phím đã đặt ở web học.</p>
+        <div class="card gm-krows">${KEYDEF.map(([id, label]) => `<div class="gm-krow">
+          <span class="gm-kl">${esc(label)}</span>
+          <span class="gm-kk">${wait === id ? '<span class="note">Bấm phím mới… (Esc để hủy)</span>' : (keysOf(id, m).map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('') || '<span class="note">Bỏ trống</span>')}</span>
+          ${wait === id ? `<button class="btn small" data-clear="${id}">Bỏ trống</button>` : `<button class="btn small" data-k="${id}">Đổi</button>`}</div>`).join('')}
+        ${note ? `<p class="note gm-knote">${note}</p>` : ''}</div>
+        <button class="btn gm-go2" id="gm-kreset">Khôi phục mặc định</button></div>`;
+      $$('[data-k]').forEach((b) => b.addEventListener('click', () => { sfx('tap'); wait = b.dataset.k; note = ''; draw(); }));
+      $$('[data-clear]').forEach((b) => b.addEventListener('click', () => { m[wait] = []; wait = null; save(); draw(); }));
+      $('#gm-kreset').addEventListener('click', () => { KEYDEF.forEach(([id]) => Reflect.deleteProperty(m, id)); wait = null; note = ''; save(); draw(); });
+    };
+    keyCapture = (e) => {
+      if (!$('.gm-keys')) { keyCapture = null; return; }
+      if (!wait) return;
+      if (['Shift', 'Control', 'Alt', 'Meta', 'CapsLock'].includes(e.key)) return;
+      e.preventDefault();
+      if (e.key === 'Escape') { wait = null; draw(); return; }
+      const k = nk(e.key), lost = [];
+      KEYDEF.forEach(([id, label]) => { if (id !== wait && keysOf(id, m).includes(k)) { m[id] = keysOf(id, m).filter((x) => x !== k); lost.push(label); } });
+      m[wait] = [k]; wait = null;
+      note = lost.length ? `Phím <kbd>${esc(kName(k))}</kbd> đã được bỏ khỏi: ${lost.map(esc).join(', ')}.` : '';
+      save(); sfx('ok'); draw();
+    };
+    draw();
+  }
   /* Mạng theo mức chơi (người dùng 2026-12-19): Dễ 5 mạng, Trung bình 3, Khó 1. Sai hoặc hết giờ mất một mạng, hết mạng là hết ván.
      Áp cho mọi trò hỏi từng câu và hai trò chữ rơi; mỗi trò nhớ mức riêng ở G[trò].life (mặc định Trung bình). */
   const LIFE = { 1: 5, 2: 3, 3: 1 };
@@ -425,7 +501,7 @@
         <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
         <div><b>${st}</b><span>Sao Đài Bắc</span></div>
       </div>
-      <p class="note gm-foot">Kỷ lục lưu trên máy này.${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
+      <p class="note gm-foot">Kỷ lục lưu trên máy này.<span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const card = (href, zh, name, desc, badge, c) => `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
@@ -529,7 +605,7 @@
       }
       raf = requestAnimationFrame(loop);
     }
-    const onKey = (e) => { if (/^[1-4]$/.test(e.key)) press(+e.key - 1); };
+    const onKey = (e) => { const k = optIdx(e, 4); if (k >= 0) press(k); };
     $('#ms-opts').addEventListener('pointerdown', (e) => { const b = e.target.closest('[data-k]'); if (b) { e.preventDefault(); press(+b.dataset.k); } });
     document.addEventListener('keydown', onKey);
     $('#ms-stop').addEventListener('click', () => { over = true; finish(); });
@@ -639,7 +715,7 @@
         }
       }
       $('#fl-opts').addEventListener('click', (e) => { const b = e.target.closest('.fl-o'); if (b) answer(+b.dataset.k); });
-      onKeyFill = (e) => { if (/^[1-4]$/.test(e.key) && +e.key <= opts.length) answer(+e.key - 1); else if (e.key === 'Enter' && done && $('#fl-next')) $('#fl-next').click(); };
+      onKeyFill = (e) => { const k = optIdx(e, opts.length); if (k >= 0) answer(k); };
     }
     let onKeyFill = null;
     const keyH = (e) => { if (onKeyFill) onKeyFill(e); };
@@ -777,7 +853,7 @@
       setTimeout(() => { if (!over && $('#ch-opts')) ask(); }, ok ? 650 : 1400);
     }
     $('#ch-opts').addEventListener('click', (e) => { const b = e.target.closest('.ch-o'); if (b) answer(+b.dataset.k); });
-    keyH = (e) => { if (/^[1-4]$/.test(e.key)) answer(+e.key - 1); };
+    keyH = (e) => { const k = optIdx(e, 4); if (k >= 0) answer(k); };
     document.addEventListener('keydown', keyH);
     cleanup = () => { over = true; ck.stop(); document.removeEventListener('keydown', keyH); };
     function finish() {
@@ -1089,7 +1165,7 @@
         showIn($('#op-out'));
       }
       $('#op-opts').addEventListener('click', (e) => { const b = e.target.closest('.op-o'); if (b) pick2(+b.dataset.i); });
-      keyOpp = (e) => { if (/^[1-4]$/.test(e.key)) pick2(+e.key - 1); else if (e.key === 'Enter' && done && $('#op-next')) $('#op-next').click(); };
+      keyOpp = (e) => { const k = optIdx(e, 4); if (k >= 0) pick2(k); };
     }
     let keyOpp = null;
     const keyH = (e) => { if (keyOpp) keyOpp(e); };
@@ -1214,7 +1290,7 @@
       }
       raf = requestAnimationFrame(loop);
     }
-    const onKey = (e) => { if (/^[1-5]$/.test(e.key)) press(+e.key); };
+    const onKey = (e) => { const k = optIdx(e, 5); if (k >= 0) press(k + 1); };
     $('#tn-pad').addEventListener('pointerdown', (e) => { const b = e.target.closest('[data-t]'); if (b) { e.preventDefault(); press(+b.dataset.t); } });
     document.addEventListener('keydown', onKey);
     $('#tn-stop').addEventListener('click', () => { over = true; finish(); });

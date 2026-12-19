@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.2.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v5.2.3 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -77,6 +77,14 @@ body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var
 .gm-card .go, .tp-stop .go { flex: none; color: var(--muted); }
 .gm-card .go svg { width: 18px; height: 18px; }
 .gm-foot { margin-top: 24px; text-align: center; }
+/* Phím tắt máy tính: lối vào chỉ hiện ở máy có chuột/bàn phím; trang phẳng như màn bắt đầu */
+@media (hover: none) { .gm-klink { display: none; } }
+.gm-krows { width: 100%; text-align: left; }
+.gm-krow { display: grid; grid-template-columns: 1fr auto auto; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.gm-krow:last-of-type { border-bottom: 0; }
+.gm-kk { display: inline-flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.gm-keys kbd { display: inline-block; min-width: 32px; padding: 0 8px; border: 1px solid var(--line); border-radius: var(--r-s); font-weight: 700; font-size: var(--fs-4); line-height: 1.8; text-align: center; }
+.gm-knote { margin-top: 8px; }
 .gm-h { font-family: var(--zh); color: var(--g-gold); }
 .gm-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 .gm-big { font-size: var(--zh-l); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--g-gold); }
