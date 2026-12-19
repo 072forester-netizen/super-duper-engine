@@ -1233,56 +1233,110 @@
     runDeck('Ôn tập', lite ? 'Chế độ 5 phút · ' + list.length + '/' + due.length + ' thẻ' : 'Mục "chưa vững" lên trước', list.map((x) => x.id), 'review', () => markTask('review'));
   }
 
-  /* v3.9.6 60 giây tốc độ: nhìn chữ Hán, chọn nghĩa đúng nhanh nhất có thể; sai thì hiện đáp án 0,6 giây. */
-  function viewSpeed() {
+  /* v3.9.6 60 giây tốc độ: nhìn chữ Hán, chọn nghĩa đúng nhanh nhất có thể.
+     v5.2.2 (luật của người dùng): mỗi câu đúng +5 giây; từ sai hỏi lại sau 3 câu và đứng đầu ván sau cho tới khi đúng;
+     từ đúng nghỉ 3 ngày mới gặp lại. S.speed.seen[chữ Hán] = [ngày, 1 đúng | 0 sai, giờ máy] (đồng bộ qua gist).
+     Thứ tự hỏi: từ sai → từ của bạn (đang học + bộ chủ đề) → kho TOCFL cấp 1 → 4, mỗi nhóm xáo trộn. */
+  const SPEED_REST = 3, SPEED_BONUS = 5, SPEED_START = 60;
+  function speedSeen() {
     S.speed = S.speed || { best: 0, runs: 0 };
-    const seen = Object.values(S.items).filter((x) => x.kind === 'vocab' && x.status !== 'chua_hoc').map((x) => x.id);
-    const pool = [...new Set(seen.concat(DATA.vocab.words.map((w) => w.id)))].map((id) => Object.assign({ id }, wordInfo(id))).filter((w) => w.hanzi && w.meaning);
+    const seen = (S.speed.seen = S.speed.seen || {}), t = today();
+    Object.keys(seen).forEach((k) => { if (seen[k][1] && diffDays(seen[k][0], t) >= SPEED_REST) delete seen[k]; }); // nghỉ đủ 3 ngày: thành từ mới
+    return seen;
+  }
+  function speedPool() {
+    const out = [], have = new Set();
+    const add = (hz, meaning, tier) => {
+      hz = String(hz || '').trim();
+      if (!hz || !meaning || have.has(hz)) return;
+      have.add(hz); out.push({ k: hz, hanzi: hz, meaning, tier });
+    };
+    Object.values(S.items).forEach((x) => { if (x.kind === 'vocab' && x.status !== 'chua_hoc') { const w = wordInfo(x.id); add(w.hanzi, w.meaning, 0); } });
+    DATA.vocab.words.forEach((w) => add(w.hanzi, w.meaning_vi, 0));
+    if (DATA.tbcl) DATA.tbcl.words.forEach((r) => add(bankForms(r[1])[0], bankMeaning(r), r[3]));
+    return out;
+  }
+  function viewSpeed() {
+    const pool = speedPool(), tiers = {};
+    pool.forEach((w) => (tiers[w.tier] = tiers[w.tier] || []).push(w));
+    const isWrong = (seen, w) => seen[w.k] && !seen[w.k][1];
+    function order(seen) {
+      const wrong = [], fresh = {};
+      pool.forEach((w) => { if (isWrong(seen, w)) wrong.push(w); else if (!seen[w.k]) (fresh[w.tier] = fresh[w.tier] || []).push(w); });
+      return shuffle(wrong).concat(...Object.keys(fresh).sort().map((t) => shuffle(fresh[t])));
+    }
+    // 3 nghĩa nhiễu cùng nhóm, không trùng nghĩa (kể cả trùng vế đầu như "thích" / "thích; yêu")
+    const head = (m) => String(m).split(/[,;，；(（]/)[0].trim().toLowerCase();
+    function others(w) {
+      const src = (tiers[w.tier] || []).length >= 12 ? tiers[w.tier] : pool, out = [], hw = head(w.meaning);
+      for (let i = 0; i < 300 && out.length < 3; i++) {
+        const x = src[Math.floor(Math.random() * src.length)];
+        if (x.k === w.k || x.meaning === w.meaning || head(x.meaning) === hw || out.some((o) => o.k === x.k || o.meaning === x.meaning)) continue;
+        out.push(x);
+      }
+      return out;
+    }
     const intro = () => {
+      const seen = speedSeen(), wrongN = pool.filter((w) => isWrong(seen, w)).length;
       app.innerHTML = `<h1>60 giây tốc độ</h1>
-        <p class="sub">Nhìn chữ Hán, chọn nghĩa đúng. Càng nhanh càng nhiều điểm. Sai không bị trừ, nhưng mất thời gian xem đáp án.</p>
+        <p class="sub">Nhìn chữ Hán, chọn nghĩa đúng. Mỗi câu đúng được cộng ${SPEED_BONUS} giây. Từ sai sẽ hỏi lại, từ đúng ${SPEED_REST} ngày sau mới gặp lại.</p>
         <div class="card ta-c"><div class="sp-best">${S.speed.best ? `Kỷ lục: <b>${S.speed.best}</b> từ` : 'Chưa có kỷ lục'}</div>
+        ${wrongN ? `<p class="note">${wrongN} từ sai lần trước sẽ được hỏi trước.</p>` : ''}
         <div class="btns jc"><button class="btn primary" id="sp-go">Bắt đầu</button></div></div>`;
       $('#sp-go').addEventListener('click', play);
     };
     function play() {
-      let score = 0, n = 0, lock = false, left = 60;
-      const end = Date.now() + 60000;
-      app.innerHTML = `<div class="sp-top"><span class="sp-time"><b id="sp-s">60</b> giây</span><span class="sp-score">Đúng <b id="sp-n">0</b></span></div>
+      const seen = speedSeen(), queue = order(seen), miss = [], t0 = Date.now();
+      let score = 0, n = 0, lock = false, end = t0 + SPEED_START * 1000;
+      app.innerHTML = `<div class="sp-top"><span class="sp-time"><b id="sp-s">${SPEED_START}</b> giây</span><span class="sp-score">Đúng <b id="sp-n">0</b></span></div>
         <div class="sp-bar"><i id="sp-bar"></i></div>
         <div class="card sp-card"><div class="zh sp-hz" id="sp-hz"></div></div><div class="opts" id="sp-opts"></div>`;
-      const bar = $('#sp-bar');
-      const tick = setInterval(() => {
-        left = Math.max(0, (end - Date.now()) / 1000);
-        $('#sp-s') && ($('#sp-s').textContent = Math.ceil(left));
-        if (bar) bar.style.transform = `scaleX(${left / 60})`;
-        if (left <= 0) finish();
-      }, 100);
-      practiceCleanup = () => clearInterval(tick);
+      const bar = $('#sp-bar'), sec = $('#sp-s');
+      const draw = () => {
+        const left = Math.max(0, (end - Date.now()) / 1000);
+        sec.textContent = Math.ceil(left);
+        bar.style.transform = `scaleX(${Math.min(1, left / SPEED_START)})`;
+        return left;
+      };
+      const tick = setInterval(() => { if (draw() <= 0) finish(); }, 100);
+      practiceCleanup = () => { clearInterval(tick); save(); }; // rời trang giữa chừng vẫn giữ các từ đã trả lời
+      function bonus() {
+        end += SPEED_BONUS * 1000; draw();
+        const p = document.createElement('span');
+        p.className = 'sp-plus'; p.textContent = '+' + SPEED_BONUS + ' giây';
+        $('.sp-time').appendChild(p); setTimeout(() => p.remove(), 900);
+      }
       function next() {
         if (!$('#sp-hz')) return;
-        const w = pool[Math.floor(Math.random() * pool.length)];
-        const others = shuffle(pool.filter((x) => x.meaning !== w.meaning)).slice(0, 3);
-        const opts = shuffle([w].concat(others));
+        const w = queue.shift();
+        if (!w) { finish(true); return; }
+        const opts = shuffle([w].concat(others(w)));
         $('#sp-hz').textContent = w.hanzi;
-        $('#sp-opts').innerHTML = opts.map((o) => `<button class="opt" data-ok="${o.id === w.id ? 1 : 0}">${esc(o.meaning)}</button>`).join('');
+        $('#sp-opts').innerHTML = opts.map((o) => `<button class="opt" data-ok="${o.k === w.k ? 1 : 0}">${esc(o.meaning)}</button>`).join('');
         lock = false;
         $$('#sp-opts .opt').forEach((b) => b.addEventListener('click', () => {
-          if (lock) return; lock = true; n++;
+          if (lock || Date.now() >= end) return; lock = true; n++;
           const ok = b.dataset.ok === '1';
           b.classList.add(ok ? 'right' : 'wrong');
-          if (ok) { score++; $('#sp-n').textContent = score; setTimeout(next, 180); }
-          else { $('#sp-opts .opt[data-ok="1"]').classList.add('right'); setTimeout(next, 600); }
+          seen[w.k] = [today(), ok ? 1 : 0, Date.now()];
+          if (n % 5 === 0) save();
+          if (ok) { score++; $('#sp-n').textContent = score; bonus(); setTimeout(next, 180); return; }
+          if (!miss.includes(w)) miss.push(w);
+          queue.splice(Math.min(3, queue.length), 0, w); // sai: hỏi lại sau 3 câu
+          $('#sp-opts .opt[data-ok="1"]').classList.add('right'); setTimeout(next, 600);
         }));
       }
-      function finish() {
+      function finish(out) {
         clearInterval(tick); practiceCleanup = null;
-        const rec = score > (S.speed.best || 0);
-        const prev = S.speed.best || 0;
+        const prev = S.speed.best || 0, rec = score > prev;
         if (rec) S.speed.best = score;
         S.speed.runs = (S.speed.runs || 0) + 1; S.speed.last = score; save();
+        const secs = Math.round((Date.now() - t0) / 1000);
+        const again = miss.filter((w) => isWrong(seen, w)).map((w) => w.hanzi);
         app.innerHTML = `<h1>60 giây tốc độ</h1><div class="card ta-c"><div class="sp-res"><b>${score}</b> từ đúng</div>
-          <p class="note">${n} câu đã trả lời · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + S.speed.best}</p>
+          <p class="note">${n} câu trong ${secs} giây · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + S.speed.best}</p>
+          ${again.length ? `<p class="note">Sẽ hỏi lại: <span class="zh">${again.map(esc).join('、')}</span></p>` : ''}
+          ${out ? `<p class="note">Đã hỏi hết từ. Từ đúng sẽ quay lại sau ${SPEED_REST} ngày.</p>` : ''}
           <div class="btns jc"><button class="btn primary" id="sp-again">Chơi lại</button><a class="btn" href="#/">Về Hôm nay</a></div></div>`;
         $('#sp-again').addEventListener('click', play);
         if (rec && window.RW) RW.celebrate(score, Math.max(score, n), 'Kỷ lục mới!', prev ? 'Hơn kỷ lục cũ ' + (score - prev) + ' từ.' : 'Lần sau thử vượt con số này nhé.');
@@ -2876,7 +2930,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.2.1';
+  const APP_VERSION = 'v5.2.2';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -3301,6 +3355,16 @@
         if (!l || v.n > l.n) { L.peeks[k] = v; changed = true; }
       });
       mergeGames(R.games);
+      if (R.speed) { // v5.2.2 60 giây tốc độ: kỷ lục lớn hơn; mỗi từ giữ lần trả lời mới hơn (bỏ từ đúng đã nghỉ đủ 3 ngày)
+        const P = (L.speed = L.speed || { best: 0, runs: 0 }), sn = (P.seen = P.seen || {}), t = today();
+        if ((R.speed.best || 0) > (P.best || 0)) { P.best = R.speed.best; changed = true; }
+        if ((R.speed.runs || 0) > (P.runs || 0)) P.runs = R.speed.runs;
+        Object.entries(R.speed.seen || {}).forEach(([k, r]) => {
+          if (!Array.isArray(r) || (r[1] && diffDays(r[0], t) >= SPEED_REST)) return;
+          const l = sn[k];
+          if (!l || r[0] > l[0] || (r[0] === l[0] && (r[2] || 0) > (l[2] || 0))) { sn[k] = r; changed = true; }
+        });
+      }
       const seen = new Set((L.levelLog || []).map((x) => x.skill + x.level + x.date));
       (R.levelLog || []).forEach((x) => { if (!seen.has(x.skill + x.level + x.date)) { L.levelLog.push(x); changed = true; } });
       return changed;

@@ -36,6 +36,7 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 | Hàng việc | `.task` | Tick trái · tên + 1 dòng mô tả (bấm cả hàng để mở) · "20 phút" phải. |
 | Hàng trong thẻ | `.li-row` | Kẻ mảnh giữa các hàng, cách 8. |
 | Ô số | `.stat`, `.trk-c` | Số `--fs-1` + nhãn; luôn vừa màn hình (tự xuống 2 cột). |
+| Thưởng giờ (v5.2.2) | `.sp-plus` | Viên nhỏ cạnh đồng hồ khi trả lời đúng ("+5 giây"): nền `--ok-soft`, viền `--ok`, chữ mực. Hiện 0,9 s: vào 200 ms, đứng yên, ra 200 ms; máy giảm chuyển động thì hiện tĩnh. |
 | Nút | `.btn` | Cao 44 (thường) hoặc 36 (`.small`), chữ **không xuống dòng**. |
 
 - **Mục lục trang (`secNav()`, v3.3.2):** trang nào có từ 4 mục `<h2>` trở lên (Cài đặt, Tiến độ) thì gọi `secNav()` sau khi vẽ. Thanh nhãn tròn ghim ngay dưới thanh trên cùng, cuộn ngang, bấm là nhảy tới mục, nhãn của mục đang xem tô màu chính. Tên nhãn ngắn (1–2 chữ): đặt `data-nav="..."` cho tiêu đề dài.

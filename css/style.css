@@ -773,6 +773,12 @@ html[data-bg="photo"]:not([data-tab="home"]) .credit { display: none; }
 .sp-hz { font-size: var(--zh-l); }
 .sp-best { font-size: var(--fs-2); margin: var(--s-2) 0 var(--s-3); }
 .sp-res b { font-size: var(--zh-l); color: var(--accent); }
+/* v5.2.2: câu đúng +5 giây — viên nhỏ hiện cạnh đồng hồ (vào/ra 200 ms) */
+.sp-time { position: relative; }
+.sp-plus { position: absolute; left: 100%; top: 0; margin-left: var(--s-2); padding: 0 var(--s-2); border: 1px solid var(--ok); border-radius: 999px;
+  background: var(--ok-soft); color: var(--text); font-size: var(--fs-4); font-weight: 600; white-space: nowrap; pointer-events: none; animation: sp-plus .9s var(--ease) forwards; }
+@keyframes sp-plus { 0% { opacity: 0; transform: translateY(8px); } 22%, 78% { opacity: 1; transform: none; } 100% { opacity: 0; transform: translateY(-8px); } }
+@media (prefers-reduced-motion: reduce) { .sp-plus { animation: none; } }
 
 /* v3.9.6 Sổ con dấu 印章本 */
 .cal div.d2 { position: relative; background: var(--accent-soft); color: var(--accent); }
