@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.9.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v4.9.2 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -908,7 +908,7 @@
      Cho một từ, chọn từ trái nghĩa (大 → 小) hoặc đồng nghĩa (高興 → 快樂). Mỗi lượt 12 câu.
      Ở chế độ Trái nghĩa có cài từ đồng nghĩa làm bẫy, và ngược lại.
      ===================================================================== */
-  const OPP_KIND = { t: 'Trái nghĩa', g: 'Đồng nghĩa', mix: 'Trộn' };
+  const OPP_KIND = { t: 'Trái nghĩa', g: 'Đồng nghĩa', mix: 'Ngẫu nhiên' };
   function viewOpp() {
     G.opp = G.opp || { lv: 2, kind: 't', best: {} };
     const key = () => (G.opp.kind || 't') + (G.opp.lv || 2), b = G.opp.best[key()];
@@ -931,6 +931,7 @@
     let pool = F.pairs.filter((p) => (kind === 'mix' || p.k === kind) && p.lv <= lv);
     const top = shuffle(pool.filter((p) => p.lv === lv)), low = shuffle(pool.filter((p) => p.lv < lv));
     const qs = top.concat(low).slice(0, N).map((p) => { const flip = Math.random() < .5; return { k: p.k, w: flip ? p.b : p.a }; });
+    if (kind === 'mix') shuffle(qs);
     let n = 0, score = 0, right = 0, streak = 0;
     const wrong = [];
     music('opp');

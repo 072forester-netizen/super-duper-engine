@@ -214,13 +214,59 @@ def station():
 # 12 · 反 Trái nghĩa: nửa trái ngày, nửa phải đêm, chung một dải núi. Mặt trời, trăng, sao, mây là lớp động .op-sky
 #      trong games.js (đổi chỗ theo vòng cung mỗi câu); lớp ::after là cảnh lật gương để chuyển ngày ↔ đêm mượt (v4.9.0).
 def yinyang():
-    defs = ('<linearGradient id="dn" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5530"/><stop offset=".4" stop-color="#5e3d40"/><stop offset=".6" stop-color="#262a58"/><stop offset="1" stop-color="#10153c"/></linearGradient>'
-            '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#0b0820" stop-opacity=".9"/></linearGradient>'
-            '<linearGradient id="mt" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3e2c22"/><stop offset=".5" stop-color="#261d34"/><stop offset="1" stop-color="#0d1132"/></linearGradient>')
-    body = '<rect width="400" height="800" fill="url(#dn)"/>'
-    body += '<path d="M0 560 L60 500 L110 540 L170 470 L230 530 L290 480 L340 520 L400 470 L400 800 L0 800z" fill="url(#mt)" opacity=".92"/>'
-    body += '<path d="M0 620 L80 580 L150 610 L230 570 L310 610 L400 580 L400 800 L0 800z" fill="#0b0820" opacity=".6"/>'
-    body += '<rect width="400" height="800" fill="url(#fade)"/>'
+    def hg(i, l, m, r):  # gradient ngang: trái (ngày) → phải (đêm)
+        return f'<linearGradient id="{i}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="0"><stop offset="0" stop-color="{l}"/><stop offset=".45" stop-color="{m}"/><stop offset=".55" stop-color="{m}"/><stop offset="1" stop-color="{r}"/></linearGradient>'
+    defs = (hg('sky', '#e9a15c', '#7a5a78', '#151a4a') + hg('sky2', '#ffd9a0', '#a88aa0', '#2a3470')
+            + hg('m1', '#c98a6e', '#6e5a80', '#2c3266') + hg('m2', '#8e5a4a', '#46395e', '#1c2050')
+            + hg('m3', '#5a3328', '#2a2240', '#10123a') + hg('m4', '#2e1a16', '#171228', '#080a22')
+            + hg('lake', '#c88a5e', '#5a4a70', '#141a46')
+            + '<linearGradient id="vs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>'
+            '<linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#ffe9d6" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'
+            '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0820" stop-opacity="0"/><stop offset="1" stop-color="#0b0820" stop-opacity=".85"/></linearGradient>'
+            '<style>.ms{animation:ms 14s ease-in-out infinite alternate}.ms2{animation-duration:19s;animation-direction:alternate-reverse}.wv{animation:wv 5s ease-in-out infinite alternate}'
+            '@keyframes ms{to{transform:translateX(34px)}}@keyframes wv{to{transform:translateX(-14px)}}'
+            '@media (prefers-reduced-motion:reduce){.ms,.wv{animation:none}}</style>')
+    def ridge(base, amp, seed, step=20):
+        pts = []
+        for x in range(-20, 421, step):
+            y = base - amp * (0.55 * math.sin(x / 47 + seed) + 0.3 * math.sin(x / 19 + seed * 2.3) + 0.15 * math.sin(x / 9 + seed * 5))
+            pts.append(f'{x},{y:.0f}')
+        return 'M-20 800 L' + ' L'.join(pts) + ' L420 800z'
+    W = 520  # mặt hồ
+    body = '<rect width="400" height="800" fill="url(#sky)"/><rect width="400" height="560" fill="url(#vs)"/>'
+    # 4 lớp núi, xa nhạt → gần đậm (phối cảnh không khí)
+    body += f'<path d="{ridge(360, 60, 0.4, 14)}" fill="url(#m1)" opacity=".55"/>'
+    body += f'<rect class="ms" x="-40" y="340" width="480" height="70" fill="url(#mist)"/>'
+    body += f'<path d="{ridge(410, 54, 2.1, 16)}" fill="url(#m2)" opacity=".8"/>'
+    # chùa trên đỉnh lớp giữa
+    px, py = 286, 364
+    for k, (w, h) in enumerate([(30, 10), (24, 9), (18, 8)]):
+        y = py - k * 14
+        body += f'<path d="M{px - w} {y} Q{px} {y - 6} {px + w} {y} L{px + w - 6} {y - 4} L{px - w + 6} {y - 4}z" fill="#1a1636"/><rect x="{px - w * .55:.1f}" y="{y}" width="{w * 1.1:.1f}" height="{h}" fill="#1a1636"/>'
+    body += f'<line x1="{px}" y1="{py - 42}" x2="{px}" y2="{py - 56}" stroke="#1a1636" stroke-width="2"/>'
+    body += f'<rect class="ms ms2" x="-60" y="410" width="520" height="60" fill="url(#mist)"/>'
+    body += f'<path d="{ridge(465, 40, 4.2, 18)}" fill="url(#m3)"/>'
+    # mặt hồ + bóng núi soi ngược
+    body += f'<rect y="{W}" width="400" height="{800 - W}" fill="url(#lake)"/>'
+    rf = ridge(465, 40, 4.2, 18).replace('M-20 800 L', f'M-20 {W} L').replace(' L420 800z', f' L420 {W}z')
+    body += f'<g transform="translate(0 {2 * W}) scale(1 -1)" opacity=".35"><path d="{rf}" fill="url(#m3)"/></g>'
+    for k in range(10):
+        y = W + 8 + k * k * 2.2 + k * 6
+        body += f'<g class="wv"><rect x="{(k * 83) % 260 - 10}" y="{y:.0f}" width="{90 + k * 16}" height="1.6" rx=".8" fill="#fff" opacity="{.3 - k * .022:.2f}"/></g>'
+    # bờ gần + rặng thông hai bên
+    body += f'<path d="M-20 800 L-20 {W + 40} Q60 {W + 20} 120 {W + 70} Q150 {W + 110} 130 800z" fill="url(#m4)"/>'
+    body += f'<path d="M420 800 L420 {W + 30} Q340 {W + 10} 290 {W + 80} Q260 {W + 120} 280 800z" fill="url(#m4)"/>'
+    def pine(x, y, h, c):
+        t = ''
+        for k in range(4):
+            yy = y - h * k / 4; w = h * (0.32 - k * 0.06)
+            t += f'<path d="M{x - w:.1f} {yy:.1f} L{x} {yy - h * 0.42:.1f} L{x + w:.1f} {yy:.1f}z" fill="{c}"/>'
+        return t + f'<rect x="{x - 2}" y="{y}" width="4" height="{h * .12:.0f}" fill="{c}"/>'
+    for x, y, h in [(18, W + 48, 110), (52, W + 40, 80), (88, W + 62, 64)]:
+        body += pine(x, y, h, '#1c1210')
+    for x, y, h in [(384, W + 38, 118), (348, W + 34, 84), (312, W + 60, 62)]:
+        body += pine(x, y, h, '#080a22')
+    body += '<rect y="600" width="400" height="200" fill="url(#fade)"/>'
     return S(body, defs)
 
 css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File SINH TỰ ĐỘNG bởi tools/build_scenes.py: sửa ở đó rồi chạy lại.
