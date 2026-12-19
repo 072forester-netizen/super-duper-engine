@@ -92,33 +92,46 @@ def skyline():
     win = ''.join(f'<rect x="{x}" y="{y}" width="3" height="4" fill="#f5c24c" fill-opacity=".45"/>' for x, y in [(8, 90), (20, 102), (44, 70), (70, 100), (104, 60), (110, 80), (240, 80), (250, 96), (270, 104), (308, 70), (316, 90), (340, 92), (352, 110), (380, 110)])
     return wrap(400, 140, b + win, 'preserveAspectRatio="xMidYMax meet"')
 
-# 10 · 接 vòng xích nối nhau (接龍) chạy chéo
+# 10 · 接 một sợi dây uốn chữ S xâu các hạt (mỗi hạt = một từ được nối), đuôi nhạt dần — v4.9.0 vẽ lại
 def links():
-    body = ''
-    for i in range(6):
-        x, y = 10 + i * 34, 120 - i * 20
-        body += f'<ellipse cx="{x}" cy="{y}" rx="20" ry="11" transform="rotate(-30 {x} {y})" fill="none" stroke="#f5c24c" stroke-opacity=".14" stroke-width="5"/>'
-    return wrap(200, 140, body)
+    pts = []
+    for k in range(0, 101):
+        t = k / 100
+        x = 20 + t * 360
+        y = 70 + math.sin(t * math.pi * 2.2 - .6) * 34
+        pts.append((x, y))
+    d = 'M' + ' L'.join(f'{x:.1f} {y:.1f}' for x, y in pts)
+    body = f'<path d="{d}" fill="none" stroke="#f5c24c" stroke-opacity=".22" stroke-width="2" stroke-linecap="round"/>'
+    for n, k in enumerate(range(6, 100, 12)):
+        x, y = pts[k]
+        op = .16 + .04 * (n % 3)
+        body += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{9 if n % 2 else 7}" fill="#f5c24c" fill-opacity="{op:.2f}"/>'
+        body += f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{14 if n % 2 else 11}" fill="none" stroke="#f5c24c" stroke-opacity=".08"/>'
+    return wrap(400, 140, body, 'preserveAspectRatio="xMidYMid meet"')
 
-# 11 · 數 bàn tính (算盤): thanh ngang + hạt
+# 11 · 數 một bàn tính (算盤) gọn ở phía trên, hạt xếp như đang tính — v4.9.0 vẽ lại
 def abacus():
-    body = '<rect x="0" y="40" width="220" height="4" fill="#9fe3d1" fill-opacity=".14"/>'
-    for c in range(8):
-        x = 14 + c * 27
-        body += f'<line x1="{x}" y1="6" x2="{x}" y2="154" stroke="#9fe3d1" stroke-opacity=".10" stroke-width="2"/>'
-        ups = (c * 3) % 2
-        body += f'<ellipse cx="{x}" cy="{16 if ups else 30}" rx="11" ry="7" fill="#9fe3d1" fill-opacity=".10"/>'
-        n = (c * 5 + 2) % 5
+    c = '#9fe3d1'
+    body = f'<rect x="12" y="10" width="376" height="120" rx="10" fill="none" stroke="{c}" stroke-opacity=".20" stroke-width="3"/>'
+    body += f'<line x1="12" y1="46" x2="388" y2="46" stroke="{c}" stroke-opacity=".20" stroke-width="3"/>'
+    ups = [1, 0, 0, 1, 0, 1, 0, 0, 1]
+    lows = [3, 1, 4, 0, 2, 2, 1, 3, 0]
+    for r in range(9):
+        x = 36 + r * 41
+        body += f'<line x1="{x}" y1="12" x2="{x}" y2="128" stroke="{c}" stroke-opacity=".12" stroke-width="2"/>'
+        y = 38 if ups[r] else 22
+        body += f'<rect x="{x - 14}" y="{y - 6}" width="28" height="12" rx="6" fill="{c}" fill-opacity=".16"/>'
         for k in range(4):
-            yy = 60 + k * 16 if k < n else 96 + k * 16
-            body += f'<ellipse cx="{x}" cy="{yy}" rx="11" ry="7" fill="#9fe3d1" fill-opacity=".09"/>'
-    return wrap(220, 160, body)
+            yy = 58 + k * 13 if k < lows[r] else 72 + k * 13
+            body += f'<rect x="{x - 14}" y="{yy - 6}" width="28" height="12" rx="6" fill="{c}" fill-opacity=".13"/>'
+    return wrap(400, 140, body, 'preserveAspectRatio="xMidYMid meet"')
 
-# 12 · 反 âm dương: hình thái cực mờ ở giữa, hai nửa nền ấm / lạnh
+# 12 · 反 vòng thái cực mảnh, nửa ấm nửa lạnh — v4.9.0 vẽ lại (không còn nền cắt chéo)
 def yinyang():
-    body = ('<g fill="none" stroke="#f5c24c" stroke-opacity=".16" stroke-width="3"><circle cx="100" cy="100" r="90"/>'
-            '<path d="M100 10a45 45 0 0 1 0 90a45 45 0 0 0 0 90"/></g>'
-            '<circle cx="100" cy="55" r="9" fill="#f5c24c" fill-opacity=".14"/><circle cx="100" cy="145" r="9" fill="#9fc8ff" fill-opacity=".14"/>')
+    body = ('<circle cx="100" cy="100" r="92" fill="none" stroke="#f5c24c" stroke-opacity=".18" stroke-width="1.5"/>'
+            '<path d="M100 8a46 46 0 0 1 0 92a46 46 0 0 0 0 92a92 92 0 0 1 0 -184z" fill="#ffd58a" fill-opacity=".07"/>'
+            '<path d="M100 8a46 46 0 0 1 0 92a46 46 0 0 0 0 92" fill="none" stroke="#f5c24c" stroke-opacity=".18" stroke-width="1.5"/>'
+            '<circle cx="100" cy="54" r="8" fill="#9fc8ff" fill-opacity=".16"/><circle cx="100" cy="146" r="8" fill="#ffd58a" fill-opacity=".16"/>')
     return wrap(200, 200, body)
 
 css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File SINH TỰ ĐỘNG bởi tools/build_scenes.py: sửa ở đó rồi chạy lại.
@@ -135,9 +148,9 @@ css = """/* 華語遊戲 · nền cảnh riêng trong sân chơi (v4.6.0). File 
 .gm-arena.sc-parts::before { background: repeating-linear-gradient(95deg, rgba(122, 78, 40, .10) 0 3px, rgba(60, 34, 20, .10) 3px 11px), linear-gradient(180deg, #2a1a14, #160f14); }
 .gm-arena.sc-measure::before { background: %(shelves)s top left / 240px 160px repeat, linear-gradient(180deg, #2a1d12, #1a1210 60%%, #140d14); }
 .gm-arena.sc-fill::before { background: %(chalk)s top left / 200px 160px repeat, radial-gradient(120%% 80%% at 50%% 30%%, #1f3a2e, #142820 70%%, #0e1c18); }
-.gm-arena.sc-chain::before { background: %(links)s top left / 200px 140px repeat, linear-gradient(160deg, #3a1020, #24102a 55%%, #160c24); }
-.gm-arena.sc-nums::before { background: %(abacus)s top left / 220px 160px repeat, linear-gradient(180deg, #0f2a2c, #0c1f26 60%%, #0a1522); }
-.gm-arena.sc-opp::before { background: %(yinyang)s center 30%% / 220px 220px no-repeat, linear-gradient(115deg, #3a2412 0 50%%, #12223f 50%% 100%%); }
+.gm-arena.sc-chain::before { background: %(links)s center 6%% / 100%% auto no-repeat, radial-gradient(90%% 60%% at 50%% 0%%, rgba(232, 71, 60, .22), transparent 70%%), linear-gradient(180deg, #2a0f24, #1b0c22 60%%, #120a1e); }
+.gm-arena.sc-nums::before { background: %(abacus)s center 56%% / 92%% auto no-repeat, radial-gradient(80%% 50%% at 50%% 55%%, rgba(95, 220, 180, .12), transparent 70%%), linear-gradient(180deg, #0e2a2e, #0b1d26 55%%, #0a1420); }
+.gm-arena.sc-opp::before { background: %(yinyang)s center 14%% / 200px 200px no-repeat, radial-gradient(70%% 55%% at 15%% 10%%, rgba(255, 178, 77, .16), transparent 70%%), radial-gradient(70%% 55%% at 85%% 90%%, rgba(111, 182, 255, .16), transparent 70%%), linear-gradient(180deg, #1d1638, #151030); }
 .gm-arena.sc-rad::before { background: repeating-linear-gradient(180deg, transparent 0 92px, rgba(245, 194, 76, .16) 92px 94px, rgba(0, 0, 0, .35) 94px 100px), linear-gradient(180deg, #231a2e, #140f22); }
 .gm-arena.sc-rad::after { content: "氵 木 口 扌 艹 心 亻 言 糹 日 月 土 宀 辶 金 火"; position: absolute; inset: 12px; z-index: -1; font-family: var(--zh); font-size: var(--zh-l); line-height: 2.1; letter-spacing: 12px; color: rgba(245, 194, 76, .07); overflow: hidden; pointer-events: none; text-align: center; }
 .gm-arena.sc-taipei::before { background: %(skyline)s bottom center / 100%% auto no-repeat, radial-gradient(60%% 40%% at 70%% 15%%, rgba(255, 220, 150, .12), transparent 70%%), linear-gradient(180deg, #1c1442 0%%, #2b1145 60%%, #3a1d3f 100%%); }
