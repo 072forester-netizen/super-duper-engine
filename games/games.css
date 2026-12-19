@@ -1,4 +1,4 @@
-/* 華語遊戲 v4.9.2 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 華語遊戲 v5.0.0 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -18,7 +18,8 @@ body.gm {
   --k-paper-sky: linear-gradient(170deg, #e6f2ff, #bcd8f5); --k-paper-gold: linear-gradient(170deg, #fff4d6, #f3d99a);
   --g-paper-d: #9e8f6a; --g-night-d: #14102e; --g-violet-d: #1d1747; --g-psky-d: #6f8fb3; --g-pgold-d: #b08a3a; --g-ink-gold: #3d2400; --g-ink-red: #2d0502; --g-ink-jade: #03301f; --g-ink-sky: #04264d; --g-ink-violet: #e9e4ff; --g-ink-2: #5b4a2c;
   --k-hi: inset 0 1px 0 rgba(255, 255, 255, .45); --k-drop: 0 10px 14px rgba(0, 0, 0, .4); --k-drop-l: 0 16px 24px rgba(0, 0, 0, .5);
-  --k-ring-bad: 0 0 0 3px var(--g-red); --k-ring-sel: 0 0 0 3px var(--g-gold);
+  --k-ring-bad: 0 0 0 3px var(--g-red);
+  --k-bad: linear-gradient(170deg, #ffc4ba, #ff6e5e); --g-bad-d: #a3352a; --g-ink-bad: #3a0703; --k-glow-bad: 0 0 28px rgba(255, 84, 64, .75); --k-ring-sel: 0 0 0 3px var(--g-gold);
   --k-glow-ok: 0 0 20px rgba(47, 193, 146, .55); --k-glow-gold: 0 0 24px var(--g-glow);
   color: var(--text);
   background: radial-gradient(120% 70% at 50% -10%, #3a1d63 0%, var(--g-plum) 35%, var(--g-night) 75%) fixed, var(--g-night);
@@ -365,7 +366,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .ls-opt:active { transform: translateY(4px); }
 .ls-opt.hit { background: var(--k-ok); box-shadow: var(--k-hi), 0 6px 0 var(--g-jade-d), var(--k-glow-ok); }
 .ls-opt.off { opacity: .55; }
-.ls-opt.wrong { opacity: 1; box-shadow: var(--k-hi), 0 6px 0 var(--g-paper-d), var(--k-ring-bad); }
+.ls-opt.wrong { opacity: 1; }
 #ls-out .card { margin-top: 8px; }
 @media (prefers-reduced-motion: reduce) { .ls-ring { animation: none !important; } }
 .pt-exp-r.snd.old .pt-exp-p { color: var(--g-ink); background: var(--k-paper); box-shadow: 0 4px 0 var(--g-paper-d); }
@@ -403,9 +404,12 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-how summary::after { content: " ▾"; }
 .gm-how[open] summary::after { content: " ▴"; }
 /* v4.6.0 · Sân chơi chung .gm-arena: khung + nền cảnh riêng từng trò (scenes.css). Nút điều khiển (.or-acts) nằm NGOÀI sân, phẳng. */
-.gm-arena { position: relative; isolation: isolate; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column;
-  border-radius: var(--r-l); border: 1px solid var(--line); overflow: hidden; background: rgba(11, 9, 32, .55); }
-.gm-arena::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+/* v4.10.0 (người dùng 2026-12-19: nền tràn toàn màn hình, không đặt trong khung): sân chơi không viền, không nền;
+   cảnh (::before) và các lớp động (.op-sky, .ch-river) cố định phủ cả màn hình, nằm sau thanh trên, HUD và nút. */
+.gm-arena { position: relative; isolation: isolate; flex: 1 1 0; min-height: 0; display: flex; flex-direction: column; }
+.gm-arena::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; }
+.gm-full > .gm-hud, .gm-full > .or-acts { position: relative; z-index: 2; }
+.gm-full > .gm-hud { padding: 4px 8px; border-radius: var(--r-m); background: rgba(11, 9, 32, .45); }
 .ga-in { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 12px; padding: 12px; overflow-y: auto; overscroll-behavior: contain; }
 .ga-in > * { flex-shrink: 0; }
 .ga-in > .tn-stage, .ga-in > .or-well, .ga-in > .pr-grid { flex: 1 1 auto; flex-shrink: 1; }
@@ -509,7 +513,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-opts .ls-opt { min-width: 0; }
 
 /* v4.9.0 · 反 trời động: mặt trời và trăng cùng cỡ, đối xứng; đổi chỗ theo vòng cung mỗi câu (sky() trong games.js) */
-.op-sky { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.op-sky { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
 .sc-opp .ga-in { position: relative; z-index: 1; }
 .op-sk, .op-mt { position: absolute; inset: 0; transition: opacity 1.8s ease-in-out; }
 .op-sk.day { background: linear-gradient(180deg, rgb(63, 143, 214) 0, rgb(140, 190, 232) 30%, rgb(255, 224, 174) 50%); }
@@ -529,7 +533,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 @media (prefers-reduced-motion: reduce) { .op-sun, .op-moon, .op-stars i { animation: none; } .op-sk, .op-mt { transition: none; } }
 
 /* 接 sông đèn hoa đăng (v4.9.0): lớp động sau sân chơi */
-.ch-river { position: absolute; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+.ch-river { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
 .sc-chain .ga-in { position: relative; z-index: 1; }
 .ch-lamp { position: absolute; width: 56px; height: 48px; margin: -24px 0 0 -28px; transition: left 1.2s cubic-bezier(.3, 0, .2, 1), top 1.2s cubic-bezier(.3, 0, .2, 1), opacity .9s, transform .9s, filter .9s; }
 .ch-lamp svg { display: block; width: 100%; height: 100%; overflow: visible; animation: ch-bob 3.2s ease-in-out infinite; filter: drop-shadow(0 0 10px rgba(255, 170, 80, .75)); }
@@ -564,3 +568,19 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .nm-board.xs { gap: 2px; padding: 8px; } .nm-board.xs .nm-f { min-width: 16px; height: 32px; padding: 0 2px; } .nm-board.xs .nm-f b { font-size: var(--fs-4); }
 /* chữ nằm trên vùng nắng sáng vẫn đọc rõ: nền mờ tối phía sau dòng phiên âm, nghĩa, câu hỏi */
 .sc-opp .op-q > .py-line, .sc-opp .op-q > .note { justify-self: center; padding: 0 8px; border-radius: 999px; background: rgba(11, 8, 32, .5); }
+
+/* v4.10.0 · ô chọn sai sáng đỏ (người dùng 2026-12-19), dùng chung cho mọi trò có ô đáp án */
+.ls-opt.wrong, .fm-ch.shown.wrong, .sd-p.wrong, .pt-piece.shake, .pr-card.no .pr-front {
+  background: var(--k-bad); color: var(--g-ink-bad); box-shadow: var(--k-hi), 0 6px 0 var(--g-bad-d), var(--k-glow-bad); }
+.ls-opt.wrong .zh, .ls-opt.wrong .ls-py, .ls-opt.wrong .nm-v, .pr-card.no .pr-front * { color: var(--g-ink-bad); }
+.ls-opt.wrong { animation: gm-bad .5s ease-out; }
+@keyframes gm-bad { 0% { transform: translateX(0); } 20% { transform: translateX(-6px); } 40% { transform: translateX(6px); } 60% { transform: translateX(-3px); } 80% { transform: translateX(3px); } 100% { transform: none; } }
+/* số HUD trồi lên khi tăng */
+.gm-hud b { display: inline-block; }
+.gm-hud b.roll { animation: hud-roll .45s cubic-bezier(.2, .8, .3, 1.2); }
+@keyframes hud-roll { 0% { transform: translateY(70%); opacity: .2; } 60% { color: var(--g-ink-violet); } 100% { transform: none; opacity: 1; } }
+/* giây được cộng */
+.gm-clockrow { position: relative; }
+.gm-plus { position: absolute; right: 44px; top: -8px; font-size: var(--fs-4); font-weight: 700; color: var(--g-jade); pointer-events: none; animation: gm-plus 1.2s ease-out forwards; }
+@keyframes gm-plus { 0% { transform: translateY(8px); opacity: 0; } 20% { opacity: 1; } 100% { transform: translateY(-24px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ls-opt.wrong, .gm-hud b.roll, .gm-plus { animation: none; } }
