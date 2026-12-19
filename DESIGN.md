@@ -36,6 +36,7 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 | Hàng việc | `.task` | Tick trái · tên + 1 dòng mô tả (bấm cả hàng để mở) · "20 phút" phải. |
 | Hàng trong thẻ | `.li-row` | Kẻ mảnh giữa các hàng, cách 8. |
 | Ô số | `.stat`, `.trk-c` | Số `--fs-1` + nhãn; luôn vừa màn hình (tự xuống 2 cột). |
+| Hàng phím tắt (v5.3.0) | `.li-row.kb-row` + `kbd.key` | Tên việc trái · các phím (ô `kbd.key`: nền `--surface-2`, viền mảnh, đáy dày 2px, chữ đậm `--fs-4`) · nút "Đổi" phải. Bấm Đổi: hàng dùng kiểu chọn chung (nền `--accent-soft`, chữ "Bấm phím mới…" màu chính) và có "Bỏ trống", "Hủy"; Esc hoặc bấm ra ngoài cũng hủy. Phím trùng giữa hai việc: ô phím tô kiểu cảnh báo + một khung CẢNH BÁO. Phím lưu ở `tocfl.keys` (mỗi máy), dùng chung với trang trò chơi (trò chơi chỉ ghi id `g.*`). Điện thoại không bàn phím: không hiện mục này. |
 | Thưởng giờ (v5.2.2) | `.sp-plus` | Viên nhỏ cạnh đồng hồ khi trả lời đúng ("+5 giây"): nền `--ok-soft`, viền `--ok`, chữ mực. Hiện 0,9 s: vào 200 ms, đứng yên, ra 200 ms; máy giảm chuyển động thì hiện tĩnh. |
 | Nút | `.btn` | Cao 44 (thường) hoặc 36 (`.small`), chữ **không xuống dòng**. |
 
