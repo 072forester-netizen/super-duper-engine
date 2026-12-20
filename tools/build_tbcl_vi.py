@@ -106,6 +106,14 @@ for seq, hz, py, lv, star in words:
         src.add(k)
     else:
         miss.append(hz)
+# nghĩa một từ đơn đã làm rõ (tools/vi_ro.txt, v5.8.0)
+for line in (ROOT / 'tools' / 'vi_ro.txt').read_text(encoding='utf-8').splitlines():
+    if line and not line.startswith('#'):
+        k, rest = line.split('|', 1)
+        old, new = rest.split('=', 1)
+        for seq, hz, *_ in words:
+            if hz == k and mean.get(str(seq)) == old:
+                mean[str(seq)] = new
 vi['meanings'] = dict(sorted(mean.items(), key=lambda kv: int(kv[0])))
 vi['cvdict'] = sorted(src, key=int)
 vi['note_vi'] = ('Nghĩa tiếng Việt. Cấp 1–4 và từ có trong từ vựng / giáo trình của web: Claude soạn. Từ có số seq trong "cvdict": lấy từ từ điển CVDICT '

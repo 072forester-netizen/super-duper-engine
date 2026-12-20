@@ -895,7 +895,7 @@
       "pinyin": "fāshāo",
       "hanviet": "phát thiêu",
       "pos": "V",
-      "meaning_vi": "sốt",
+      "meaning_vi": "sốt (bị sốt)",
       "example": {
         "zh": "我昨天晚上發燒到三十九度。",
         "pinyin": "Wǒ zuótiān wǎnshàng fāshāo dào sānshíjiǔ dù.",
@@ -910,7 +910,7 @@
       "pinyin": "késòu",
       "hanviet": "khái thấu",
       "pos": "V",
-      "meaning_vi": "ho",
+      "meaning_vi": "ho (bị ho)",
       "example": {
         "zh": "他咳嗽咳了一個禮拜了。",
         "pinyin": "Tā késòu ké le yí ge lǐbài le.",
@@ -1285,7 +1285,7 @@
       "pinyin": "lèsè",
       "hanviet": "lạp sắc",
       "pos": "N",
-      "meaning_vi": "rác",
+      "meaning_vi": "rác (rác thải)",
       "example": {
         "zh": "在台灣，倒垃圾要等垃圾車來。",
         "pinyin": "Zài Táiwān, dào lèsè yào děng lèsèchē lái.",
@@ -1795,7 +1795,7 @@
       "pinyin": "táifēng",
       "hanviet": "đài phong",
       "pos": "N",
-      "meaning_vi": "bão",
+      "meaning_vi": "bão (bão nhiệt đới)",
       "example": {
         "zh": "颱風來了，學校明天停課。",
         "pinyin": "Táifēng lái le, xuéxiào míngtiān tíngkè.",
@@ -2410,7 +2410,7 @@
       "pinyin": "shū",
       "hanviet": "thâu",
       "pos": "V",
-      "meaning_vi": "thua",
+      "meaning_vi": "thua (thua cuộc)",
       "example": {
         "zh": "我們昨天輸了兩分。",
         "pinyin": "Wǒmen zuótiān shū le liǎng fēn.",
@@ -2425,7 +2425,7 @@
       "pinyin": "yíng",
       "hanviet": "doanh",
       "pos": "V",
-      "meaning_vi": "thắng",
+      "meaning_vi": "thắng (thắng cuộc)",
       "example": {
         "zh": "這次一定要贏！",
         "pinyin": "Zhè cì yídìng yào yíng!",
@@ -2800,7 +2800,7 @@
       "pinyin": "huài",
       "hanviet": "hoại",
       "pos": "Vs",
-      "meaning_vi": "hỏng",
+      "meaning_vi": "hỏng, xấu",
       "example": {
         "zh": "我的電腦壞了，得拿去修。",
         "pinyin": "Wǒ de diànnǎo huài le, děi ná qù xiū.",
@@ -2920,7 +2920,7 @@
       "pinyin": "lǐwù",
       "hanviet": "lễ vật",
       "pos": "N",
-      "meaning_vi": "quà",
+      "meaning_vi": "quà (món quà)",
       "example": {
         "zh": "這是我送你的生日禮物。",
         "pinyin": "Zhè shì wǒ sòng nǐ de shēngrì lǐwù.",
@@ -3190,7 +3190,7 @@
       "pinyin": "huàn",
       "hanviet": "hoán",
       "pos": "V",
-      "meaning_vi": "đổi",
+      "meaning_vi": "đổi (thay đổi)",
       "example": {
         "zh": "可以換大一點的嗎？",
         "pinyin": "Kěyǐ huàn dà yìdiǎn de ma?",
@@ -3745,7 +3745,7 @@
       "pinyin": "yǐjīng",
       "hanviet": "dĩ kinh",
       "pos": "Adv",
-      "meaning_vi": "đã",
+      "meaning_vi": "đã (đã rồi)",
       "example": {
         "zh": "我已經吃過飯了。",
         "pinyin": "Wǒ yǐjīng chī guò fàn le.",
@@ -3940,7 +3940,7 @@
       "pinyin": "rúguǒ",
       "hanviet": "như quả",
       "pos": "Conj",
-      "meaning_vi": "nếu",
+      "meaning_vi": "nếu (nếu như)",
       "example": {
         "zh": "如果明天下雨，我們就不去了。",
         "pinyin": "Rúguǒ míngtiān xià yǔ, wǒmen jiù bú qù le.",
