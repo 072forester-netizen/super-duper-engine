@@ -260,7 +260,7 @@
       submit(game, key, score) {
         if (!this.on() || !ticket) return;
         const t = ticket; ticket = null;
-        t.then((run) => run && call('/api/score', { method: 'POST', body: { run, game, key, score } })).catch(() => {});
+        t.then((run) => run && call('/api/score', { method: 'POST', body: { run, game, key, score } })).then(() => setTimeout(tierCheck, 1500)).catch(() => {});
       },
       async rename(name) { await ready(); const j = await call('/api/name', { method: 'POST', body: { name } }); const m = me(); m.name = j.name; setMe(m); return j.name; },
       async restore(code) {
@@ -592,6 +592,12 @@
       else if (kind === 'tap') note(520, 0, .06, 'square', .05);
       else if (kind === 'land') { note(220, 0, .09, 'triangle', .2); note(110, .02, .12, 'sine', .2); }
       else if (kind === 'win') { [523, 659, 784, 1046].forEach((f, i) => note(f, i * .09, .22)); }
+      else if (kind === 'promo') { // thăng hạng: chuỗi nốt đi lên rồi hợp âm lớn ngân dài, lấp lánh ở trên
+        [262, 330, 392, 523, 659, 784].forEach((f, i) => note(f, i * .07, .3, 'triangle', .14));
+        [523, 659, 784, 1046].forEach((f) => { note(f, .5, 1.8, 'sawtooth', .035); note(f, .5, 1.8, 'triangle', .1); });
+        [2093, 2637, 3136, 2637, 3520].forEach((f, i) => note(f, .6 + i * .12, .25, 'sine', .05));
+        note(65, .5, 1.6, 'sine', .3);
+      }
     } catch (e) { /* máy không có âm thanh: bỏ qua */ }
   }
   /* Nhạc nền v4.1.1: mỗi trò một bản lặp ngắn, ngũ cung Rê (D E F# A B) kiểu Á Đông, tự tạo bằng WebAudio (không tải file, không bản quyền).
@@ -1133,6 +1139,48 @@
   const TIERS = [[0, 'Đồng', 'r1'], [2000, 'Bạc', 'r2'], [5000, 'Vàng', 'r3'], [10000, 'Bạch kim', 'r4'], [20000, 'Kim cương', 'r5'], [35000, 'Cao thủ', 'r6'], [50000, 'Đại Cao thủ', 'r7']];
   const tierOf = (pts, rank) => (rank && rank <= 3 && pts > 0 ? [Infinity, 'Thách đấu', 'r8'] : TIERS.filter((t) => pts >= t[0]).pop());
   const tierTag = (pts, rank) => { const t = tierOf(pts, rank); return `<span class="gm-tier ${t[2]}">${t[1]}</span>`; };
+  /* Huy hiệu hạng (v5.11.0, /choi; người dùng 2026-12-21): hình nền là huy hiệu bậc của mình (G.bgEm: 'me' | 'off' | 'rN' đã đạt),
+     và màn THĂNG HẠNG toàn màn hình khi bậc tổng thể (Mọi lúc) tăng. Hình vẽ ở games/emblem.js. */
+  const TIER_ALL = TIERS.concat([[Infinity, 'Thách đấu', 'r8']]);
+  const tLv = (r) => +(String(r || 'r1').slice(1)) || 1;
+  const tName = (r) => TIER_ALL.find((t) => t[2] === r)[1];
+  let emNow = '';
+  function emPaint() {
+    if (!SITE.solo || !window.Emblem) return;
+    const mine = G.tier || 'r1', want = G.bgEm || 'me';
+    const r = want === 'off' ? '' : want === 'me' ? mine : tLv(want) <= tLv(mine) ? want : mine;
+    if (r === emNow) return;
+    emNow = r; const old = $('.em-bg'); if (old) old.remove();
+    if (r) document.body.insertAdjacentHTML('afterbegin', Emblem.bg(r));
+  }
+  function tierSet(m) {
+    if (!m) return;
+    const t = tierOf(m.pts, m.rank)[2], was = G.tier;
+    if (t === was) return;
+    G.tier = t; saveG(); emPaint();
+    if (was && tLv(t) > tLv(was)) promo(t, was);
+  }
+  let tierBusy = false;
+  function tierCheck() {
+    if (!Rank.on() || !Rank.me().code || tierBusy) return;
+    tierBusy = true;
+    Rank.overall('all').then((j) => tierSet(j.mine)).catch(() => {}).finally(() => { tierBusy = false; });
+  }
+  function promo(r, was) {
+    if (!window.Emblem) return;
+    const old = $('#em-promo'); if (old) old.remove();
+    const from = was && tLv(was) < tLv(r) ? was : 'r' + Math.max(1, tLv(r) - 1);
+    document.body.insertAdjacentHTML('beforeend', `<div class="em-promo ${r}" id="em-promo" role="dialog" aria-label="Thăng hạng ${esc(tName(r))}">
+      <div class="em-pr-rays"></div><div class="em-pr-flash"></div>
+      <div class="em-pr-old">${Emblem.svg(from, { id: 'po' })}</div>
+      <div class="em-pr-new">${Emblem.svg(r, { id: 'pn' })}</div>
+      <div class="em-pr-txt"><small>THĂNG HẠNG</small><b class="gm-tier big ${r}">${esc(tName(r))}</b></div>
+      <button class="btn primary em-pr-go" id="em-pr-go">Tiếp tục</button></div>`);
+    const el = $('#em-promo');
+    setTimeout(() => sfx('promo'), 900);
+    const close = () => { el.classList.add('out'); setTimeout(() => el.remove(), 350); };
+    el.addEventListener('click', close);
+  }
   const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const fmtScore = (g, v) => (g === 'pairs' ? fmtT(v) : String(v));
   function viewRank() {
@@ -1199,6 +1247,7 @@
       if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, pts: j.mine.pts, me: true }, j.mine.rank)}`;
       box.innerHTML = h || `<p class="note">Chưa ai có điểm${p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu!</p>`;
       const mb = $('#rk-mine'), m = j.mine;
+      if (p === 'all') tierSet(m);
       if (mb) {
         mb.hidden = false;
         if (!m) { mb.innerHTML = '<p class="note">Bạn chưa có điểm xếp hạng. Chơi bất kỳ trò nào để vào bảng.</p>'; return; }
@@ -1223,8 +1272,19 @@
             : '<p class="note">Máy này chưa có mã. Mã sẽ được tạo khi bạn chơi ván đầu tiên.</p>'}
         ${on ? `<h3 class="gm-side-h">Dùng tiến trình từ máy khác</h3><p class="note">Nhập mã khôi phục của máy kia. Tiến trình của hai máy sẽ được gộp lại.</p>
           <div class="gm-srow"><input id="sy-in" maxlength="11" placeholder="ABCDE-FGHJK" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="sy-go">Dùng mã này</button></div>` : ''}
-        <p class="note" id="sy-msg"><span id="gm-sync"></span></p></div></div>`;
+        <p class="note" id="sy-msg"><span id="gm-sync"></span></p></div>
+      ${window.Emblem ? `<div class="card gm-sform"><h3 class="gm-side-h">Hình nền huy hiệu hạng</h3>
+        <p class="note">Bậc của bạn: <span class="gm-tier ${G.tier || 'r1'}">${esc(tName(G.tier || 'r1'))}</span>. Bậc càng cao, huy hiệu càng nhiều chi tiết và hiệu ứng. Chọn được các bậc đã đạt.</p>
+        <div class="gm-picks" id="em-mode">${[['me', 'Theo bậc của tôi'], ['off', 'Tắt']].map(([v, l]) => `<button class="gm-pick${(G.bgEm || 'me') === v ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>
+        <div class="em-pick" id="em-pick">${TIER_ALL.map((t) => `<button data-v="${t[2]}"${tLv(t[2]) > tLv(G.tier) ? ' disabled' : ''} class="${G.bgEm === t[2] ? 'on' : ''}">${Emblem.svg(t[2], { id: 'k' })}<span>${esc(t[1])}</span></button>`).join('')}</div>
+        <p class="note"><a href="#/sync" id="em-try">Xem thử màn thăng hạng</a></p></div>` : ''}</div>`;
     footNote();
+    if ($('#em-pick')) {
+      const setEm = (v) => { G.bgEm = v; saveG(); emPaint(); document.querySelectorAll('#em-mode .gm-pick, #em-pick button').forEach((x) => x.classList.toggle('on', x.dataset.v === v)); };
+      $('#em-mode').addEventListener('click', (e) => { const x = e.target.closest('[data-v]'); if (x) { sfx('tap'); setEm(x.dataset.v); } });
+      $('#em-pick').addEventListener('click', (e) => { const x = e.target.closest('[data-v]'); if (x && !x.disabled) { sfx('tap'); setEm(x.dataset.v); } });
+      $('#em-try').addEventListener('click', (e) => { e.preventDefault(); promo(G.tier && G.tier !== 'r1' ? G.tier : 'r2'); });
+    }
     const nmsg = $('#sy-nmsg'), msg = $('#sy-msg');
     $('#sy-save').addEventListener('click', async () => {
       const v = $('#sy-name').value.trim().replace(/\s+/g, ' ');
@@ -3067,7 +3127,7 @@
   /* ---------- khởi động ---------- */
   applySettings();
   window.addEventListener('hashchange', route);
-  load().then(() => { route(); Sync.start(); }).catch((e) => {
+  load().then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
     app.innerHTML = `<div class="card"><p><b>LỖI:</b> Không Tải Được Trò Chơi.</p><p class="note">Kiểm tra mạng rồi tải lại trang. (${esc(e.message)})</p></div>`;
   });
 })();
