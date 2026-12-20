@@ -1,0 +1,12 @@
+# Chỉ cần khi cài bằng dòng lệnh (npx wrangler deploy). Cài bằng trang web Cloudflare thì không dùng file này.
+name = "hoa-ngu-xep-hang"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+ALLOW_ORIGIN = "https://072forester-netizen.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hoa-ngu-xep-hang"
+database_id = "DIEN_ID_SAU_KHI_TAO"

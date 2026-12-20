@@ -737,6 +737,27 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   .nm-full .nm-opts.one .ls-opt { min-height: 40px; }
 }
 
+<<<<<<< HEAD
+/* ---------- v5.9.0: Bảng xếp hạng và Tên/Đồng bộ (chỉ web /choi), phẳng như màn bắt đầu ---------- */
+.gm-rank, .gm-syncp { max-width: 560px; }
+.gm-rank .gm-picks .zh { color: var(--g-gold); }
+.gm-rank .gm-pick.on .zh { color: inherit; }
+.gm-board { width: 100%; text-align: left; display: grid; gap: 2px; }
+.gm-brow { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; padding: 8px 4px; border-bottom: 1px solid var(--line); }
+.gm-brow:last-child { border-bottom: 0; }
+.gm-brow.me { background: var(--surface-2); border-radius: var(--r-s); }
+.gm-bn { font-weight: 700; color: var(--muted); text-align: center; font-variant-numeric: tabular-nums; }
+.gm-brow:nth-child(-n+3) .gm-bn { color: var(--g-gold); }
+.gm-bname { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.gm-bs { font-variant-numeric: tabular-nums; color: var(--g-gold); }
+.gm-bgap { text-align: center; color: var(--muted); }
+.gm-sform { width: 100%; text-align: left; display: grid; gap: 8px; }
+.gm-sform .gm-side-h { margin: 8px 0 0; }
+.gm-srow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.gm-srow input { flex: 1; min-width: 160px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--surface); color: var(--text); font: inherit; }
+.gm-code { flex: 1; font-size: var(--fs-2); font-weight: 700; letter-spacing: .12em; font-variant-numeric: tabular-nums; }
+.gm-rankcard { margin-top: 12px; }
+=======
 /* ===== v5.8.0 · Viên bộ phận ghi pinyin + nghĩa (người dùng 2026-12-20) ===== */
 .pt-piece { display: grid; justify-items: center; align-content: center; gap: 2px; padding: 8px 4px; font: inherit; }
 .pt-piece .zh { line-height: 1.1; }
@@ -759,3 +780,4 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   .gm-full .gm-arena.sc-parts .pt-stage::before { width: 176px; height: 176px; }
   .pt-bag { gap: 8px; }
 }
+>>>>>>> origin/main
