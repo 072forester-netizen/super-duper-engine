@@ -1089,8 +1089,14 @@
     const nkAll = DATA.bj.filter((c) => known(c.hz)).length;
     const lb = Math.max(0, ...Object.values(G.listen.best));
     app.innerHTML = `
-      <div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>
-      <div class="gm-list">
+      ${SITE.solo ? `<section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
+      <div class="lb-acts">
+        ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
+        <a class="card lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Tổng thể, từng trò, solo</small></a>
+      </div>
+      <h2 class="lb-h">Chọn trò</h2>`
+      : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
+      <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
         ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Kỷ lục ' + G.order.best + ' câu' : '', 1)}
         ${card('#/pairs', '對', 'Lật cặp', 'Lật thẻ tìm cặp chữ Hán với nghĩa hoặc pinyin', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
@@ -1105,7 +1111,7 @@
         ${SITE.solo ? '' : card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
         ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
       </div>
-      <div class="gm-stats">
+      <div class="gm-stats"${SITE.solo ? ' hidden' : ''}>
         <div><b>${G.tones.best || 0}</b><span>Kỷ lục thanh điệu</span></div>
         <div><b>${G.order.best || 0}</b><span>Kỷ lục xếp câu</span></div>
         <div><b>${lb}</b><span>Điểm nghe cao nhất</span></div>
@@ -1113,8 +1119,8 @@
         <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
         <div><b>${st}</b><span>Sao Đài Bắc</span></div>
       </div>
-      ${SITE.solo && Rank.on() ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
-      ${SITE.solo ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
+      ${false ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
+      ${false ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
     footNote();
   }
@@ -1149,13 +1155,29 @@
     if (!SITE.solo || !window.Emblem) return;
     const mine = G.tier || 'r1', want = G.bgEm || 'me';
     const r = want === 'off' ? '' : want === 'me' ? mine : tLv(want) <= tLv(mine) ? want : mine;
+    /* Sảnh v5.12.0 (người dùng 2026-12-21 "thiết kế lại web cho đẹp, phù hợp với bối cảnh mới"): màu viền, nút, thanh tiến độ theo bậc */
+    const P = Emblem.names[r || mine], h = document.documentElement;
+    h.classList.add('solo');
+    [['lt', P[0][3]], ['md', P[0][2]], ['dk', P[0][1]], ['deep', P[0][0]], ['hi', P[0][4]], ['gm', P[1][1]], ['gl', P[1][0]]].forEach(([k, v]) => h.style.setProperty('--tier-' + k, v));
     if (r === emNow) return;
     emNow = r; const old = $('.em-bg'); if (old) old.remove();
     if (r) document.body.insertAdjacentHTML('afterbegin', Emblem.bg(r));
   }
+  function heroHtml() {
+    const r = G.tier || 'r1', me = Rank.me(), pts = G.tierPts || 0, nx = TIERS.find((x) => x[0] > pts), cur = TIERS.filter((x) => pts >= x[0]).pop();
+    const pc = r === 'r8' || !nx ? 100 : Math.round(((pts - cur[0]) / (nx[0] - cur[0])) * 100);
+    return `<div class="lb-em">${window.Emblem ? Emblem.svg(r, { id: 'hero' }) : ''}</div>
+      <div class="lb-who"><small>Người chơi</small><b class="lb-name">${esc(me.name || 'Khách')}</b>
+        <div class="lb-tierrow"><span class="gm-tier ${r}">${esc(tName(r))}</span>${G.tierRank ? `<span class="note">Hạng ${G.tierRank}</span>` : ''}</div>
+        <div class="lb-bar" role="progressbar" aria-valuenow="${pc}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>
+        <span class="note">${!Rank.on() ? 'Chưa nối máy chủ xếp hạng' : `${fmtN(pts)} điểm${r === 'r8' ? ' · nhóm 3 người đầu' : nx ? ` · còn ${fmtN(nx[0] - pts)} lên ${esc(nx[1])}` : ' · vào top 3 để Thách đấu'}`}</span></div>
+      <a class="lb-edit" href="#/sync" aria-label="Hồ sơ và đồng bộ">${ic('next')}</a>`;
+  }
+  function paintHero() { const el = $('#lb-hero'); if (el) el.innerHTML = heroHtml(); }
   function tierSet(m) {
     if (!m) return;
     const t = tierOf(m.pts, m.rank)[2], was = G.tier;
+    if (G.tierPts !== m.pts || G.tierRank !== m.rank) { G.tierPts = m.pts; G.tierRank = m.rank; saveG(); if (/^#?\/?$/.test(location.hash)) paintHero(); }
     if (t === was) return;
     G.tier = t; saveG(); emPaint();
     if (was && tLv(t) > tLv(was)) promo(t, was);
@@ -1310,7 +1332,9 @@
     });
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
-  const card = (href, zh, name, desc, badge, c) => `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
+  const card = (href, zh, name, desc, badge, c) => SITE.solo
+    ? `<a class="card lb-tile" href="${href}"><span class="gm-em c${c}">${zh}</span><b>${esc(name)}</b><small>${esc(badge || desc)}</small></a>`
+    : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
   /* =====================================================================
