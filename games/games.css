@@ -836,8 +836,9 @@ html.duel #nm-slow, html.duel #ls-slow { display: none !important; }
 .em-stage > b { position: absolute; width: 18px; height: 18px; margin: -9px; opacity: 0; animation: em-twinkle 3.2s ease-in-out infinite;
   background: radial-gradient(closest-side, #fff, transparent); clip-path: polygon(50% 0, 60% 40%, 100% 50%, 60% 60%, 50% 100%, 40% 60%, 0 50%, 40% 40%); }
 .em-wing { transform-box: view-box; }
-.em-bg.r6 .em-wr, .em-bg.r7 .em-wr, .em-bg.r8 .em-wr { animation: em-flap 4.5s ease-in-out infinite; transform-origin: 262px 236px; }
-.em-bg.r6 .em-wl, .em-bg.r7 .em-wl, .em-bg.r8 .em-wl { animation: em-flap 4.5s ease-in-out infinite; transform-origin: 262px 236px; }
+.em-bg.r6 .em-wr, .em-bg.r7 .em-wr, .em-bg.r8 .em-wr { animation: em-flap 4.5s ease-in-out infinite; transform-origin: 252px 200px; }
+.em-bg.r6 .em-wl, .em-bg.r7 .em-wl, .em-bg.r8 .em-wl { animation: em-flap-l 4.5s ease-in-out infinite; transform-origin: 148px 200px; }
+.em-gglow { animation: em-breathe 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
 .em-dot { animation: em-dot 3s ease-in-out infinite; }
 .em-orbit { position: absolute; inset: -6%; animation: em-spin 14s linear infinite; }
 .em-orbit span { position: absolute; left: 50%; top: 0; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%;
@@ -855,6 +856,7 @@ html.duel #nm-slow, html.duel #ls-slow { display: none !important; }
 @keyframes em-gem { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.6) drop-shadow(0 0 6px var(--e-gm)); } }
 @keyframes em-twinkle { 0%, 100% { opacity: 0; transform: scale(.3) rotate(0); } 50% { opacity: 1; transform: scale(1) rotate(45deg); } }
 @keyframes em-flap { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-5deg); } }
+@keyframes em-flap-l { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(5deg); } }
 @keyframes em-dot { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
 @keyframes em-hue { 0%, 100% { filter: hue-rotate(0); } 50% { filter: hue-rotate(-28deg); } }
 @media (prefers-reduced-motion: reduce) { .em-bg *, .em-bg *::after { animation: none !important; } }
