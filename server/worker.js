@@ -1,4 +1,4 @@
-/* 華語遊戲 · máy chủ xếp hạng + đồng bộ cho web trò chơi /choi (Cloudflare Worker + D1). v5.8.0
+/* 華語遊戲 · máy chủ xếp hạng + đồng bộ cho web trò chơi /choi (Cloudflare Worker + D1). v5.9.0
    Không tài khoản, không email: mỗi người chơi có MÃ KHÔI PHỤC 10 ký tự (gửi trong header Authorization: Bearer <mã>).
    Máy chủ chỉ lưu bản băm của mã, biệt danh, điểm và tiến trình trò chơi.
 

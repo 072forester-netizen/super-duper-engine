@@ -904,6 +904,116 @@ BS = {
  '童': ('đồng', 'trẻ em'),
  '相': ('tương', 'cùng nhau; tướng mạo'),
 }
+# Bộ phận gợi âm và bộ phận khác chưa có nghĩa (v5.8.0, người dùng 2026-12-20: mọi bộ phận ghi đủ nghĩa và pinyin)
+BS2 = {
+ '丁': ('đinh', 'cái đinh; người (nhân đinh)'), '丌': ('cơ', 'cái kệ, giá đỡ'), '不': ('bất', 'không (phủ định)'), '丙': ('bính', 'can Bính (thứ ba)'),
+ '丩': ('củ', 'dây quấn vào nhau'), '乃': ('nãi', 'bèn, là'), '乇': ('thác', 'mầm cỏ nhú lên'), '乎': ('hồ', 'trợ từ hỏi, cảm thán'),
+ '乘': ('thừa', 'cưỡi, đi (xe)'), '九': ('cửu', 'số chín'), '乞': ('khất', 'xin, ăn xin'), '予': ('dư', 'cho, trao'),
+ '于': ('vu', 'ở, tại'), '云': ('vân', 'nói; mây'), '五': ('ngũ', 'số năm'), '亟': ('cức', 'gấp, vội'),
+ '亡': ('vong', 'mất, chết'), '交': ('giao', 'qua lại, giao nhau'), '亭': ('đình', 'cái đình, chòi'), '亲': ('thân', 'thân thiết (dạng giản)'),
+ '介': ('giới', 'ở giữa, giới thiệu'), '付': ('phó', 'trả (tiền), giao cho'), '代': ('đại', 'thay thế; đời'), '令': ('lệnh', 'mệnh lệnh'),
+ '余': ('dư', 'tôi (cổ); thừa'), '你': ('nễ', 'bạn, anh, chị (ngôi 2)'), '侌': ('âm', 'mây che tối'), '侖': ('luân', 'thứ tự, mạch lạc'),
+ '便': ('tiện', 'tiện lợi; rẻ'), '保': ('bảo', 'bảo vệ, giữ gìn'), '充': ('sung', 'đầy, bổ sung'), '先': ('tiên', 'trước, đầu tiên'),
+ '兩': ('lưỡng', 'hai, đôi'), '其': ('kỳ', 'cái đó, của nó'), '冒': ('mạo', 'bốc lên; liều'), '刃': ('nhận', 'lưỡi dao'),
+ '刑': ('hình', 'hình phạt'), '列': ('liệt', 'hàng, xếp hàng'), '利': ('lợi', 'lợi ích; sắc bén'), '到': ('đáo', 'đến, tới'),
+ '則': ('tắc', 'quy tắc; thì'), '前': ('tiền', 'phía trước'), '包': ('bao', 'gói, bọc; túi'), '匋': ('đào', 'đồ gốm'),
+ '匍': ('bồ', 'bò sát đất'), '化': ('hóa', 'biến đổi'), '北': ('bắc', 'phía bắc'), '匱': ('quỹ', 'cái hòm; thiếu'),
+ '卂': ('tấn', 'bay nhanh'), '千': ('thiên', 'nghìn (1.000)'), '卒': ('tốt', 'lính; kết thúc'), '卦': ('quái', 'quẻ bói'),
+ '即': ('tức', 'tức là, ngay'), '原': ('nguyên', 'nguồn gốc, ban đầu'), '厭': ('yếm', 'chán, ghét'), '及': ('cập', 'kịp, đến; và'),
+ '反': ('phản', 'ngược lại'), '受': ('thụ', 'nhận, chịu'), '叚': ('giả', 'mượn (vay mượn)'), '叟': ('tẩu', 'ông già'),
+ '古': ('cổ', 'xưa, cũ'), '召': ('triệu', 'gọi đến'), '号': ('hiệu', 'số, dấu hiệu'), '司': ('ty', 'quản lý, coi sóc'),
+ '同': ('đồng', 'cùng, giống nhau'), '君': ('quân', 'vua; ngài'), '吳': ('ngô', 'nước Ngô; họ Ngô'), '吾': ('ngô', 'ta, tôi (cổ)'),
+ '呈': ('trình', 'dâng lên, trình bày'), '告': ('cáo', 'báo cho biết'), '咼': ('oa', 'miệng méo lệch'), '員': ('viên', 'nhân viên, thành viên'),
+ '哥': ('ca', 'anh trai'), '唐': ('đường', 'nhà Đường'), '喬': ('kiều', 'cao vút'), '單': ('đơn', 'đơn, một mình; tờ đơn'),
+ '喿': ('táo', 'chim kêu ríu rít'), '坐': ('tọa', 'ngồi (ngồi xuống)'), '坴': ('lục', 'gò đất'), '垔': ('nhân', 'lấp kín'),
+ '堯': ('nghiêu', 'vua Nghiêu; cao'), '壬': ('nhâm', 'can Nhâm (thứ chín)'), '壯': ('tráng', 'khỏe mạnh, cường tráng'), '复': ('phục', 'đi lại, trở lại'),
+ '夗': ('uyển', 'nằm co mình'), '夷': ('di', 'bằng phẳng; người phương xa'), '奇': ('kỳ', 'lạ, kỳ lạ'), '奐': ('hoán', 'rực rỡ'),
+ '奚': ('hề', 'sao, gì (cổ)'), '奴': ('nô', 'đầy tớ, nô lệ'), '妾': ('thiếp', 'vợ lẽ'), '孰': ('thục', 'ai, cái nào (cổ)'),
+ '安': ('an', 'yên ổn'), '宓': ('mật', 'yên lặng'), '官': ('quan', 'quan chức'), '宛': ('uyển', 'quanh co; giống như'),
+ '察': ('sát', 'xem xét kỹ'), '將': ('tương', 'sắp; tướng'), '尌': ('thụ', 'dựng đứng'), '尗': ('thúc', 'hạt đậu'),
+ '尚': ('thượng', 'còn; coi trọng'), '尹': ('doãn', 'cai quản'), '尼': ('ni', 'ni cô; gần'), '屋': ('ốc', 'nhà, phòng'),
+ '屯': ('đồn', 'tích trữ; đồn trại'), '岡': ('cương', 'sườn núi'), '州': ('châu', 'châu, bang'), '巠': ('kinh', 'mạch nước ngầm'),
+ '巨': ('cự', 'to lớn'), '巩': ('củng', 'ôm giữ, bền chặt'), '巽': ('tốn', 'quẻ Tốn; khiêm nhường'), '幾': ('kỷ', 'mấy, bao nhiêu'),
+ '府': ('phủ', 'phủ, chính phủ'), '庫': ('khố', 'nhà kho'), '廷': ('đình', 'triều đình'), '建': ('kiến', 'xây dựng'),
+ '式': ('thức', 'kiểu, cách thức'), '弗': ('phất', 'không (cổ)'), '弟': ('đệ', 'em trai'), '彎': ('loan', 'cong, khúc quanh'),
+ '彔': ('lục', 'khắc gỗ'), '彥': ('ngạn', 'người tài giỏi'), '忍': ('nhẫn', 'nhịn, chịu đựng'), '志': ('chí', 'ý chí'),
+ '快': ('khoái', 'nhanh; vui'), '悤': ('thông', 'vội vàng'), '戉': ('việt', 'cái rìu lớn'), '成': ('thành', 'trở thành, xong'),
+ '戔': ('tiên', 'nhỏ bé, ít ỏi'), '或': ('hoặc', 'hoặc, có lẽ'), '戠': ('chí', 'ghi dấu'), '扁': ('biển', 'dẹt, mỏng'),
+ '才': ('tài', 'tài năng; mới'), '拉': ('lạp', 'kéo (lôi kéo)'), '敞': ('sưởng', 'rộng rãi, mở rộng'), '敫': ('kiểu', 'ánh sáng chiếu'),
+ '斿': ('du', 'lá cờ bay'), '旨': ('chỉ', 'ý chỉ; ngon'), '旱': ('hạn', 'hạn hán'), '昌': ('xương', 'thịnh vượng'),
+ '昏': ('hôn', 'chiều tối; mê man'), '易': ('dịch / dị', 'đổi; dễ'), '昜': ('dương', 'mặt trời mọc'), '星': ('tinh', 'ngôi sao'),
+ '昭': ('chiêu', 'sáng tỏ'), '是': ('thị', 'là; đúng'), '昷': ('ôn', 'ấm (ấm áp)'), '景': ('cảnh', 'phong cảnh'),
+ '曷': ('hạt', 'sao, gì (cổ)'), '曼': ('mạn', 'kéo dài, mềm mại'), '曾': ('tằng', 'đã từng'), '朝': ('triều / triêu', 'triều đại; buổi sáng'),
+ '未': ('vị', 'chưa (chưa có)'), '本': ('bản', 'gốc, vốn'), '朮': ('truật', 'cây truật (vị thuốc)'), '朵': ('đóa', 'bông (hoa)'),
+ '束': ('thúc', 'bó, buộc'), '東': ('đông', 'phía đông'), '松': ('tùng', 'cây thông'), '枼': ('diệp', 'lá cây'),
+ '柬': ('giản', 'chọn lựa; thiệp'), '楚': ('sở', 'rõ ràng; nước Sở'), '樂': ('lạc / nhạc', 'vui; âm nhạc'), '次': ('thứ', 'lần, thứ tự'),
+ '正': ('chính', 'ngay thẳng, đúng'), '步': ('bộ', 'bước chân'), '殹': ('ế', 'tiếng va đập'), '氐': ('đê', 'gốc rễ; thấp'),
+ '永': ('vĩnh', 'mãi mãi'), '求': ('cầu', 'xin, tìm'), '沓': ('đạp', 'dồn dập'), '波': ('ba', 'sóng nước'),
+ '炎': ('viêm', 'nóng, cháy bùng'), '焦': ('tiêu', 'cháy sém; lo lắng'), '爫': ('trảo', 'móng vuốt, bàn tay'), '爯': ('xứng', 'nhấc lên'),
+ '犮': ('bạt', 'chó chạy'), '狂': ('cuồng', 'điên, dữ dội'), '甬': ('dũng', 'đường hẹp có tường'), '由': ('do', 'từ, do'),
+ '申': ('thân', 'trình bày; giờ Thân'), '畀': ('tý', 'cho, trao'), '畏': ('úy', 'sợ (kính sợ)'), '畐': ('phúc', 'đầy (đầy đủ)'),
+ '番': ('phiên', 'lần, lượt'), '畫': ('họa', 'vẽ; bức tranh'), '疌': ('tiệp', 'nhanh nhẹn'), '百': ('bách', 'trăm (100)'),
+ '皃': ('mạo', 'dáng vẻ'), '直': ('trực', 'thẳng (ngay thẳng)'), '祭': ('tế', 'cúng tế'), '离': ('ly', 'lìa xa'),
+ '竟': ('cánh', 'cuối cùng; kết thúc'), '粦': ('lân', 'lửa ma trơi'), '罔': ('võng', 'lưới; không có'), '罷': ('bãi', 'thôi, bãi bỏ'),
+ '羔': ('cao', 'dê con'), '羕': ('dạng', 'nước chảy dài'), '義': ('nghĩa', 'nghĩa, lẽ phải'), '考': ('khảo', 'thi, khảo sát'),
+ '耶': ('da', 'trợ từ hỏi; Giê-su'), '聽': ('thính', 'nghe (bằng tai)'), '肖': ('tiếu', 'giống như'), '肰': ('nhiên', 'thịt chó (cổ)'),
+ '胡': ('hồ', 'râu; bừa bãi'), '能': ('năng', 'có thể, năng lực'), '舄': ('tích', 'chiếc giày'), '般': ('ban', 'loại, kiểu'),
+ '良': ('lương', 'tốt, lành'), '苗': ('miêu', 'mầm cây non'), '荅': ('đáp', 'hạt đậu nhỏ'), '董': ('đổng', 'giám đốc; họ Đổng'),
+ '葬': ('táng', 'chôn cất'), '蒦': ('hoạch', 'đo lường'), '表': ('biểu', 'bề ngoài; biểu thị'), '袁': ('viên', 'áo dài; họ Viên'),
+ '褱': ('hoài', 'ôm ấp trong lòng'), '觜': ('chủy', 'mỏ chim'), '詹': ('chiêm', 'nói nhiều'), '象': ('tượng', 'con voi; hình tượng'),
+ '豦': ('cự', 'thú dữ'), '貫': ('quán', 'xâu tiền; xuyên qua'), '買': ('mãi', 'mua (hàng)'), '賈': ('cổ', 'buôn bán'),
+ '賴': ('lại', 'dựa vào; chối'), '路': ('lộ', 'đường đi'), '軍': ('quân', 'quân đội'), '退': ('thoái', 'lùi lại'),
+ '道': ('đạo', 'đường; nói'), '那': ('na', 'kia, đó'), '鄉': ('hương', 'làng quê'), '采': ('thái', 'hái lượm'),
+ '重': ('trọng', 'nặng; coi trọng'), '間': ('gian', 'khoảng giữa'), '阿': ('a', 'tiếng gọi thân mật'), '雇': ('cố', 'thuê mướn'),
+ '雚': ('quán', 'con cò'), '難': ('nan', 'khó (khó khăn)'), '頻': ('tần', 'nhiều lần'),
+}
+for _k, _v in BS2.items():
+    BS.setdefault(_k, _v)
+# Nghĩa bộ thủ / bộ phận chỉ một từ đơn: làm rõ (v5.8.0)
+PART_RO = {
+ '上': 'trên, phía trên', '主': 'chủ, người chủ', '也': 'cũng (cũng vậy)', '亻': 'người (con người)', '人': 'người (con người)', '佰': 'trăm (100)',
+ '倉': 'kho (kho thóc)', '兄': 'anh (anh trai)', '兌': 'đổi (trao đổi)', '刀': 'dao (con dao)', '刂': 'dao (con dao)', '分': 'chia (chia ra)',
+ '力': 'sức (sức lực)', '加': 'thêm (cộng vào)', '勿': 'chớ (đừng)', '十': 'mười (số 10)', '卑': 'thấp (thấp hèn)', '卜': 'bói (xem bói)',
+ '去': 'đi (rời khỏi)', '叔': 'chú (em của bố)', '取': 'lấy (nhận lấy)', '口': 'miệng (cái miệng)', '呆': 'ngốc (đờ đẫn)', '土': 'đất (bùn đất)',
+ '多': 'nhiều (số lượng)', '大': 'lớn (to)', '奉': 'dâng (kính dâng)', '子': 'con (con cái)', '寺': 'chùa (ngôi chùa)', '射': 'bắn (bắn cung)',
+ '小': 'nhỏ (bé)', '少': 'ít (số lượng)', '帛': 'lụa (tơ lụa)', '开': 'mở (dạng giản)', '我': 'tôi (ngôi thứ nhất)', '手': 'tay (bàn tay)',
+ '扌': 'tay (bàn tay)', '斬': 'chém (chặt đứt)', '既': 'đã (đã rồi)', '早': 'sớm (buổi sớm)', '曰': 'nói (rằng)', '林': 'rừng (rừng cây)',
+ '此': 'này (cái này)', '每': 'mỗi (mỗi một)', '水': 'nước (dòng nước)', '氵': 'nước (dòng nước)', '泉': 'suối (suối nước)', '火': 'lửa (ngọn lửa)',
+ '灬': 'lửa (ngọn lửa)', '父': 'cha (bố)', '田': 'ruộng (đồng ruộng)', '疒': 'bệnh (ốm đau)', '目': 'mắt (con mắt)', '石': 'đá (hòn đá)',
+ '票': 'vé (tấm vé)', '禾': 'lúa (cây lúa)', '立': 'đứng (đứng thẳng)', '竹': 'tre (cây tre, trúc)', '罒': 'lưới (tấm lưới)', '罙': 'sâu (sâu thẳm)',
+ '羊': 'dê (con dê, cừu)', '耂': 'già (người già)', '而': 'râu (râu cằm); mà', '耳': 'tai (lỗ tai)', '至': 'đến (tới nơi)', '舌': 'lưỡi (cái lưỡi)',
+ '艹': 'cỏ (cây cỏ)', '貳': 'hai (số 2)', '賣': 'bán (bán hàng)', '足': 'chân (bàn chân)', '車': 'xe (xe cộ)', '門': 'cửa (cánh cửa)',
+ '雨': 'mưa (nước mưa)', '飠': 'ăn (thức ăn)', '馬': 'ngựa (con ngựa)', '魚': 'cá (con cá)', '鳥': 'chim (con chim)', '黑': 'đen (màu đen)',
+ '一': 'một (số 1)', '丶': 'điểm (dấu chấm)', '二': 'hai (số 2)', '亠': 'nắp (đầu, mái che)', '入': 'vào (đi vào)', '八': 'tám (số 8)',
+ '冖': 'trùm (khăn phủ)', '几': 'ghế (ghế dựa, bàn nhỏ)', '寸': 'tấc (đơn vị đo; bàn tay)', '尢': 'yếu (què, yếu ớt)', '尸': 'thây (xác; thân người)',
+ '山': 'núi (ngọn núi)', '川': 'sông (dòng sông)', '工': 'thợ (công việc)', '巾': 'khăn (tấm khăn)', '干': 'khiên (lá chắn)', '幺': 'nhỏ (sợi nhỏ)',
+ '弋': 'bắn (bắn bằng dây)', '支': 'cành (nhánh; chống đỡ)', '无': 'không (không có)', '止': 'dừng (ngừng lại)', '毋': 'chớ (đừng)', '毛': 'lông (lông tóc)',
+ '氏': 'họ (dòng họ)', '气': 'hơi (hơi nước, khí)', '片': 'tấm (mảnh, miếng)', '玉': 'ngọc (đá quý)', '王': 'ngọc (đá quý); vua', '瓜': 'dưa (quả dưa)',
+ '瓦': 'ngói (đồ gốm)', '甘': 'ngọt (ngon ngọt)', '用': 'dùng (sử dụng)', '白': 'trắng (màu trắng)', '皮': 'da (lớp da)', '穴': 'hang (hang lỗ)',
+ '米': 'gạo (hạt gạo)', '网': 'lưới (tấm lưới)', '老': 'già (người già)', '舟': 'thuyền (con thuyền)', '色': 'màu (màu sắc)', '艸': 'cỏ (cây cỏ)',
+ '血': 'máu (huyết)', '行': 'đi (đi lại); hàng', '見': 'thấy (nhìn thấy)', '角': 'sừng (góc)', '赤': 'đỏ (màu đỏ)', '辛': 'cay (vất vả)',
+ '辰': 'thìn (giờ Thìn; thời gian)', '長': 'dài (lâu; lớn)', '青': 'xanh (màu xanh)', '面': 'mặt (khuôn mặt)', '風': 'gió (cơn gió)', '飛': 'bay (bay lượn)',
+ '食': 'ăn (thức ăn)', '首': 'đầu (cái đầu)', '香': 'thơm (mùi thơm)', '骨': 'xương (bộ xương)', '高': 'cao (chiều cao)', '黃': 'vàng (màu vàng)',
+ '鼓': 'trống (cái trống)', '鼠': 'chuột (con chuột)', '鼻': 'mũi (cái mũi)', '齒': 'răng (hàm răng)', '龍': 'rồng (con rồng)', '句': 'câu (câu văn)',
+}
+
+
+def ro1(zh, vi):
+    """Nghĩa chỉ một từ đơn → nghĩa rõ hơn trong PART_RO (theo hình đầu tiên của bộ)."""
+    one = vi and not any(c in vi for c in ',;()…/') and len(vi.split()) == 1
+    return PART_RO.get(zh[:1], vi) if one else vi
+
+
+BS = {k: (hv, ro1(k, vi)) for k, (hv, vi) in BS.items()}
+# nghĩa chữ: bảng tools/vi_ro.txt dùng chung với các bộ từ vựng của web (chữ|nghĩa cũ=nghĩa mới)
+VI_RO = {}
+for _ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vi_ro.txt'), encoding='utf-8'):
+    _ln = _ln.rstrip('\n')
+    if _ln and not _ln.startswith('#'):
+        _k, _r = _ln.split('|', 1)
+        _o, _n = _r.split('=', 1)
+        for _f in _k.split('／'):
+            VI_RO.setdefault((_f.strip().rstrip('0123456789'), _o), _n)
 # Bộ phận ghép được tiếp (theo hình chữ hiện nay): chơi "nhiều tầng" thì ghép từng tầng, từ trong ra ngoài.
 SUB = {
  '射': '身+寸|lr', '賣': '士+買|tb', '買': '罒+貝|tb', '相': '木+目|lr', '間': '門+日|out', '昌': '日+日|tb', '員': '口+貝|tb',
@@ -1064,6 +1174,7 @@ for ln in CH.strip().splitlines():
     hz, py, parts, lay, s, vi = ln.split('|')
     a, b = parts.split('+')
     s = -1 if s == '-' else int(s)
+    vi = VI_RO.get((hz, vi), vi)
     rec = {'hz': hz, 'py': py, 'vi': vi, 'parts': [a, b], 'lay': lay}
     sm = match(py, SPY.get(hz) or pinyin([a, b][s])[0][0]) if s >= 0 else -1
     if sm >= 1:  # theo chữ hiện đại: chỉ gọi là gợi âm khi âm đọc hôm nay còn giống/gần
@@ -1081,7 +1192,8 @@ for r in out:
     assert r['hz'] not in seen, r['hz']; seen.add(r['hz'])
 parts = sorted({p for r in out for p in r['parts']})
 pp = {p: pinyin(p)[0][0] for p in set(parts) | set(SUB) | {x for v in SUB.values() for x in v.split('|')[0].split('+')}}
-bs = {p: {'hv': BS[p][0], 'vi': BS[p][1]} for p in parts if p in BS}
+subp = {x for v in SUB.values() for x in v.split('|')[0].split('+')}
+bs = {p: {'hv': BS[p][0], 'vi': BS[p][1]} for p in sorted(set(parts) | subp) if p in BS}
 like = [list(x) for x in LIKE]
 data = {
     'note': 'Ghép bộ thủ: chữ thường gặp TOCFL tách thành 2 bộ phận (Claude soạn). lay: lr trái-phải, tb trên-dưới, out bao ngoài (bộ phận 1 là phần bao). s = bộ phận gợi âm (chữ hình thanh); sm = mức gợi âm theo âm đọc hôm nay (2 giống, 1 gần; khác xa thì không ghi s); spy = âm của bộ gợi âm nếu khác py; y = hội ý; n = ghi chú; r = số bộ thủ Khang Hy (tra từ điển, theo Unihan kRSUnicode); st = số nét; lv = cấp TBCL thấp nhất của từ có chữ này. bs = nghĩa bộ thủ; py = âm đọc bộ phận; like = nhóm dễ nhầm.',
@@ -1119,7 +1231,8 @@ for seq, w, wpy, lv, star in tb['words']:
 CHV = {r['hz']: r for r in out}
 MV = json.load(open(os.path.join(root, 'data/tbcl_vi.json'), encoding='utf-8'))['meanings']
 def short(m):
-    m = m.split(';')[0].strip()
+    ps = [x.strip() for x in m.split(';')]
+    m = ps[0] if len(ps[0].split()) > 1 or len(ps) == 1 else ps[0] + ', ' + ps[1]  # nghĩa đầu chỉ một từ đơn: lấy thêm nghĩa thứ hai
     return m if len(m) <= 28 else m[:27].rsplit(' ', 1)[0] + '…'
 wvi, wlv = {}, {}
 # chữ ví dụ mà danh sách nghĩa TOCFL chưa có từ chứa nó
@@ -1158,7 +1271,7 @@ rads = {}
 for n, (zh, hv, vi) in RAD.items():
     chs = sorted(byrad.get(n, []), key=lambda c: (clv[c], -cnt.get(c, 0), c))
     ex = [exOf(c) for c in chs[:6]]
-    rads[str(n)] = {'zh': zh, 'hv': hv, 'vi': vi, 'st': stc.get(zh[0], 0), 'n': len(chs), 'ex': ex}
+    rads[str(n)] = {'zh': zh, 'py': pinyin(zh[0])[0][0], 'hv': hv, 'vi': ro1(zh, vi), 'st': stc.get(zh[0], 0), 'n': len(chs), 'ex': ex}
     if n in VAR:
         rads[str(n)]['var'] = [{'f': f, 'ten': ten, 'vt': vt, 'y': y, 'ex': [exVar(t) for t in re.split(r'\s+(?=[\u4e00-\u9fff])', exs)]} for f, ten, vt, y, exs in VAR[n]]
 assert not set(VAR) - set(RAD), set(VAR) - set(RAD)
