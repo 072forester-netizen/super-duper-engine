@@ -31,3 +31,34 @@ CREATE TABLE IF NOT EXISTS hits (   -- giới hạn số người chơi mới m�
   n INTEGER NOT NULL,
   t INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS duels (  -- solo 1 đấu 1: phòng bằng mã, đấu trực tiếp (v5.11.0)
+  code TEXT PRIMARY KEY,
+  game TEXT NOT NULL,
+  opts TEXT NOT NULL,
+  seed INTEGER NOT NULL,
+  a INTEGER NOT NULL,
+  b INTEGER,
+  sa INTEGER,
+  sb INTEGER,
+  t INTEGER NOT NULL,
+  ra INTEGER NOT NULL DEFAULT 0,    -- đấu trực tiếp: A, B đã sẵn sàng
+  rb INTEGER NOT NULL DEFAULT 0,
+  start INTEGER,                    -- giờ máy chủ bắt đầu ván chung (ms)
+  oka INTEGER NOT NULL DEFAULT 0,   -- tiến độ lúc đang chơi: số câu đúng / số câu đã trả lời
+  na INTEGER NOT NULL DEFAULT 0,
+  okb INTEGER NOT NULL DEFAULT 0,
+  nb INTEGER NOT NULL DEFAULT 0,
+  rated INTEGER NOT NULL DEFAULT 0, -- đã tính điểm solo (Elo) chưa
+  da INTEGER,                       -- điểm solo A, B được cộng/trừ sau trận
+  db INTEGER
+);
+CREATE INDEX IF NOT EXISTS duels_a ON duels (a, t);
+CREATE INDEX IF NOT EXISTS duels_b ON duels (b, t);
+CREATE TABLE IF NOT EXISTS elo (    -- điểm solo kiểu Elo: bắt đầu 1000, thắng cộng, thua trừ (v5.11.0)
+  player INTEGER PRIMARY KEY,
+  r INTEGER NOT NULL DEFAULT 1000,
+  w INTEGER NOT NULL DEFAULT 0,
+  l INTEGER NOT NULL DEFAULT 0,
+  d INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS elo_r ON elo (r);

@@ -786,3 +786,19 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-tier.r4 { color: #7fe3cf; } .gm-tier.r5 { color: var(--g-sky); } .gm-tier.r6 { color: #c9a2ff; } .gm-tier.r7 { color: #ff8fc7; } .gm-tier.r8 { color: var(--g-red); }
 .gm-mine { width: 100%; text-align: left; }
 .gm-mrow { display: flex; gap: 12px; align-items: center; }
+
+/* ---------- v5.11.0: Đấu trực tiếp (phẳng; viên đối thủ nổi trên sân chơi) ---------- */
+.gm-vs { position: fixed; z-index: 5; bottom: calc(4px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); padding: 4px 12px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); font-size: var(--fs-4); white-space: nowrap; pointer-events: none; }
+.gm-vs .zh, .gm-vs b { color: var(--g-gold); }
+.gm-vsres { margin-bottom: 12px; display: grid; gap: 8px; }
+.gm-vshead { font-size: var(--fs-1); font-weight: 700; text-align: center; }
+.gm-vshead.win { color: var(--g-gold); }
+.gm-vshead.lose { color: var(--muted); }
+.gm-vsrow { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.gm-vsrow b { color: var(--g-gold); font-variant-numeric: tabular-nums; }
+.gm-vslink { color: inherit; text-decoration: none; }
+.gm-count { font-size: var(--zh-l); font-weight: 700; color: var(--g-gold); text-align: center; font-variant-numeric: tabular-nums; }
+.gm-link { font-size: var(--fs-4); letter-spacing: 0; word-break: break-all; }
+.gm-lobby { max-width: 520px; }
+.gm-elo { margin: 0; text-align: center; font-weight: 700; font-size: var(--fs-2); }
+.gm-elo.up { color: var(--g-gold); } .gm-elo.down { color: var(--muted); }
