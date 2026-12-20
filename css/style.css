@@ -815,12 +815,13 @@ kbd.key.dup { border-color: var(--warn); background: var(--warn-soft); }
 .opt { font: inherit; }
 #rm-time { padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--surface); color: var(--text); font: inherit; }
 
-/* v5.7.1 · Số chảy xuống (js/flip.js, người dùng 2026-12-20): số giữ nguyên kiểu chữ cũ; chữ số nào đổi thì số cũ trượt xuống mờ đi,
-   số mới từ trên trượt xuống vào chỗ. Chỉ animate transform/opacity (DESIGN.md §4). */
-.fx-d { position: relative; display: inline-block; }
+/* v5.7.2 · Số cuộn (js/flip.js, người dùng 2026-12-20): số giữ kiểu chữ cũ; chữ số nào đổi thì cuộn xuống trong ô của nó
+   như đồng hồ đo quãng đường: số cũ trượt ra phía dưới, số mới từ trên trượt vào. Không mờ dần (người dùng: "bỏ kiểu mờ dần").
+   Chỉ animate transform (DESIGN.md §4). */
+.fx-d { position: relative; display: inline-block; overflow: hidden; vertical-align: bottom; line-height: 1.2; }
 .fx-d i { display: inline-block; font-style: normal; }
-.fx-d i.out { position: absolute; left: 0; top: 0; animation: fx-out .32s ease-in forwards; pointer-events: none; }
-.fx-d i.in { animation: fx-in .32s cubic-bezier(.2, .8, .3, 1); }
-@keyframes fx-out { to { transform: translateY(.6em); opacity: 0; } }
-@keyframes fx-in { from { transform: translateY(-.6em); opacity: 0; } }
+.fx-d i.out { position: absolute; left: 0; top: 0; animation: fx-out .32s cubic-bezier(.4, 0, .2, 1) forwards; pointer-events: none; }
+.fx-d i.in { animation: fx-in .32s cubic-bezier(.4, 0, .2, 1); }
+@keyframes fx-out { to { transform: translateY(100%); } }
+@keyframes fx-in { from { transform: translateY(-100%); } }
 @media (prefers-reduced-motion: reduce) { .fx-d i.in, .fx-d i.out { animation: none; } .fx-d i.out { display: none; } }

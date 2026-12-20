@@ -1,6 +1,6 @@
-/* Số chảy xuống (v5.7.1, người dùng 2026-12-20: "trở lại bản cũ… chỉ thay đổi thời gian chảy xuống mượt mà").
+/* Số cuộn (v5.7.2; người dùng 2026-12-20: "trở lại bản cũ… chỉ thay đổi thời gian chảy xuống mượt mà", rồi "bỏ kiểu mờ dần đi").
    Dùng chung cho web học (60 giây tốc độ) và trang trò chơi (giây đếm ngược, giờ trên thanh trên).
-   Flip.set(el, '09:41'): số vẫn là chữ thường như cũ; chữ số nào đổi thì số cũ trượt xuống mờ đi, số mới từ trên trượt xuống.
+   Flip.set(el, '09:41'): số vẫn là chữ thường như cũ; chữ số nào đổi thì số cũ cuộn ra phía dưới, số mới từ trên cuộn vào (không mờ).
    Chỉ đổi transform/opacity nên máy tính bảng không phải vẽ lại cả màn hình. Giảm chuyển động thì đổi ngay. */
 (function () {
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
