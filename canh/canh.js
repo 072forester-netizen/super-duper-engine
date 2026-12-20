@@ -2,7 +2,7 @@
    Đi lại trong một khu phố, vào cửa hàng tiện lợi / quán ăn / phòng trọ, chạm đồ vật để xem chữ Hán,
    pinyin, nghĩa và câu theo cảnh; nói chuyện với người trong phố; làm ca 店員 để có lương và lên cấp.
    Ngày đêm theo đồng hồ máy (thử giờ khác: ?gio=21). Tiến độ lưu ở localStorage 'tocfl.canh';
-   từ làm sai trong ca làm được ghi vào 'tocfl.gameMiss' để web học đưa vào Ôn tập. */
+   v5.6.0: từ làm sai không còn gửi sang Ôn tập; tiến độ đồng bộ giữa các máy khi mở trang trò chơi (games.js GSync). */
 import * as THREE from './vendor/three.module.min.js';
 import { buildCity, buildRoom, person, walkPose, tex } from './models.js';
 
@@ -20,10 +20,6 @@ const mem = {};
 const ls = { get: (k) => { try { return localStorage.getItem(k); } catch (e) { return mem[k] || null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { mem[k] = v; } } };
 const S = Object.assign({ v: 1, name: null, shirt: '#3a86ff', money: 500, exp: 0, day: 1, done: {}, seen: {}, shifts: 0, job: false, py: true, best: {} }, (() => { try { return JSON.parse(ls.get(KEY)) || {}; } catch (e) { return {}; } })());
 const save = () => ls.set(KEY, JSON.stringify(Object.assign({}, S, { t: Date.now() })));
-function miss(e) {
-  let q = []; try { q = JSON.parse(ls.get('tocfl.gameMiss')) || []; } catch (x) { q = []; }
-  q.push(Object.assign({ t: Date.now(), from: 'canh' }, e)); ls.set('tocfl.gameMiss', JSON.stringify(q.slice(-200)));
-}
 const setPy = () => document.body.classList.toggle('no-py', !S.py);
 
 /* ---------- đọc TTS ---------- */
@@ -421,7 +417,7 @@ function shiftMenu() {
   const top = jobLv(), nx = SH().levels.find((l) => l.exp > S.exp);
   sheet(`<div class="hz">上班</div><div class="vi">Làm ca 店員 ở cửa hàng tiện lợi. Kinh nghiệm: <b>${S.exp}</b>${nx ? ` · cấp ${nx.lv} mở ở ${nx.exp}` : ''}</div>
     <div class="opts">${SH().levels.map((l) => `<button class="opt" data-lv="${l.lv}" ${l.lv > top ? 'disabled style="opacity:.45"' : ''}><b>Cấp ${l.lv}</b> · ${l.n} khách · lương tới ${l.pay}元<br><span class="note">${esc(l.vi)}${l.lv > top ? ' · 🔒' : ''}${S.best[l.lv] ? ` · tốt nhất ${S.best[l.lv]}%` : ''}</span></button>`).join('')}</div>
-    <p class="note">Khách nói tiếng Trung, bạn chọn câu đúng hoặc chạm đúng món trong cửa hàng. Món làm sai sẽ vào Ôn tập.</p>`, () => {
+    <p class="note">Khách nói tiếng Trung, bạn chọn câu đúng hoặc chạm đúng món trong cửa hàng.</p>`, () => {
     ui.querySelectorAll('.opt[data-lv]').forEach((b) => b.onclick = () => { if (!b.disabled) startShift(+b.dataset.lv); });
   });
 }
@@ -458,7 +454,7 @@ function nextCustomer() {
   sheet(`<div class="prog">Khách ${F.n + 1}/${F.orders.length}</div><p>🔔 Có khách vào…</p>`);
   moveAnim(F.cust, sp.cust, 1.3, () => { F.cust.rotation.y = Math.PI; runStep(); });
 }
-function scoreStep(ok, word) { const F = SHF; F.total++; if (ok) F.ok++; else if (word) { F.missed.push(word); miss({ k: 'v', hz: word.hz, py: word.py, vi: word.vi, issue: 'Làm ca 店員' }); } }
+function scoreStep(ok, word) { const F = SHF; F.total++; if (ok) F.ok++; else if (word) F.missed.push(word); }
 const WORDS = { heat: { hz: '加熱', py: 'jiārè', vi: 'hâm nóng' }, bag: { hz: '袋子', py: 'dàizi', vi: 'túi' }, receipt: { hz: '發票', py: 'fāpiào', vi: 'hóa đơn' }, greet: { hz: '歡迎光臨', py: 'huānyíng guānglín', vi: 'xin chào quý khách' }, bye: { hz: '謝謝光臨', py: 'xièxie guānglín', vi: 'cảm ơn quý khách' } };
 function custSays(zh, py, vi) { speak(zh); return `<div class="bub"><div class="t"><div class="who">客人 · Khách</div><div class="zh">${esc(zh)}</div><div class="py">${esc(py)}</div><details><summary class="note">Nghĩa</summary><div class="vi">${esc(vi)}</div></details></div>${sayBtn(zh)}</div>`; }
 function choose(head, opts, onPick) {
@@ -521,7 +517,7 @@ function shiftTap(oid, obj) {
     setTimeout(() => { highlight(null); F.si++; runStep(); }, 1100);
   } else {
     const o = findObj(oid); st.err++;
-    if (st.err === 1) { const w = findObj(st.want); F.missed.push(w); miss({ k: 'v', hz: w.hz, py: w.py, vi: w.vi, issue: 'Làm ca 店員: chạm nhầm ' + (o ? o.hz : '') }); }
+    if (st.err === 1) { const w = findObj(st.want); F.missed.push(w); }
     if (o) $('#out').innerHTML = `<div class="why">Đó là <span class="zh">${esc(o.hz)}</span> (${esc(o.vi)}). Thử lại!</div>`;
     obj.position.x += 0.04; setTimeout(() => { obj.position.x -= 0.04; }, 120);
     if (st.err >= 3) { const g = room.children.find((c) => c.userData.oid === st.want); if (g) highlight(g); }
@@ -535,7 +531,7 @@ function endShift() {
   const missed = [...new Map(F.missed.filter(Boolean).map((w) => [w.hz, w])).values()];
   sheet(`<div class="hz">${acc >= 0.9 ? '辛苦了，做得很好！' : '辛苦了！'}</div><p class="py">Xīnkǔ le! — Vất vả rồi!</p>
     <p>Đúng <b>${F.ok}/${F.total}</b> bước · Lương <b>+${pay}元</b> · Kinh nghiệm <b>+${gain}</b>${up ? `<br>🎉 Lên <b>店員 cấp ${jobLv()}</b>!` : ''}</p>
-    ${missed.length ? `<div class="note">Từ cần ôn (đã gửi sang Ôn tập):</div>${missed.map((w) => `<div class="ln"><div class="t"><span class="zh" style="font-size:18px">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> · <span class="vi">${esc(w.vi)}</span></div>${sayBtn(w.hz)}</div>`).join('')}` : '<p class="note">Không sai bước nào!</p>'}
+    ${missed.length ? `<div class="note">Từ cần ôn:</div>${missed.map((w) => `<div class="ln"><div class="t"><span class="zh" style="font-size:18px">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> · <span class="vi">${esc(w.vi)}</span></div>${sayBtn(w.hz)}</div>`).join('')}` : '<p class="note">Không sai bước nào!</p>'}
     <div class="acts"><button class="b" id="b-again">Làm ca nữa</button><button class="b pri" id="b-ok">Xong</button></div>`, () => {
     $('#b-again').onclick = () => { finishShift(); shiftMenu(); };
     $('#b-ok').onclick = () => { finishShift(); closeSheet(); };

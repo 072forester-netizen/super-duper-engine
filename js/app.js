@@ -307,27 +307,8 @@
     save();
   }
 
-  /* v4.0.0 Trang trò chơi (games/) ghi từ / ngữ pháp chơi sai vào hàng đợi 'tocfl.gameMiss' → đưa vào Ôn tập ("chưa vững"). */
-  function drainGameMiss() {
-    let q = [];
-    try { q = JSON.parse(localStorage.getItem('tocfl.gameMiss')) || []; } catch (e) { q = []; }
-    if (!q.length) return;
-    q.forEach((m) => {
-      let it = null;
-      if (m.k === 'g') it = S.items[m.id];
-      else if (m.k === 'v' && m.hz) {
-        it = Object.values(S.items).find((x) => x.kind === 'vocab' && x.label === m.hz);
-        if (!it) {
-          const id = 'b-' + m.hz;
-          S.custom[id] = { hanzi: m.hz, pinyin: m.py || '', meaning_vi: m.vi || '', example_zh: '' };
-          it = S.items[id] = { id, kind: 'vocab', label: m.hz, status: 'chua_hoc', source: 'game', first_seen: null, last_seen: null, times_seen: 0,
-            wrong_count: 0, correct_streak: 0, srs_stage: 0, next_review: null, notes: [] };
-        }
-      }
-      if (it) gradeWrong(it, 'game', m.issue);
-    });
-    try { localStorage.removeItem('tocfl.gameMiss'); } catch (e) { /* bỏ qua */ }
-  }
+  /* v5.6.0 (người dùng 2026-12-20): câu chơi sai ở trang trò chơi không còn vào Ôn tập. Xóa hàng đợi cũ 'tocfl.gameMiss' nếu còn. */
+  function drainGameMiss() { try { localStorage.removeItem('tocfl.gameMiss'); } catch (e) { /* bỏ qua */ } }
 
   /* Dữ liệu riêng (chỉ máy có khóa chủ): giải data/rieng.enc rồi gộp mục từ bài test + chat vào sổ. */
   async function loadPrivate() {
@@ -2933,7 +2914,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.5.3';
+  const APP_VERSION = 'v5.6.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -3397,64 +3378,9 @@
     function payload() {
       const items = {};
       Object.values(S.items).forEach((x) => { if (x.status !== 'chua_hoc' || x.times_seen) items[x.id] = x; });
-      return JSON.stringify(Object.assign({}, S, { items, settings: undefined, games: gamesOut(), syncedAt: Date.now() }));
+      return JSON.stringify(Object.assign({}, S, { items, settings: undefined, syncedAt: Date.now() }));
     }
-    /* v4.7.0: kỷ lục và sổ học của trang trò chơi (localStorage 'tocfl.games', trang trò chơi tự ghi) đi kèm gist.
-       Chỉ gửi phần thành tích, không gửi cài đặt từng máy (nhạc, âm, pinyin, cấp đang chọn). */
-    const GKEY = 'tocfl.games';
-    const readG = () => { try { return JSON.parse(localStorage.getItem(GKEY)) || {}; } catch (e) { return {}; } };
-    function gamesOut() {
-      const G = readG(), o = {};
-      if (G.tones) o.tones = { best: G.tones.best || 0 };
-      if (G.order) o.order = { best: G.order.best || 0, done: G.order.done || 0 };
-      if (G.taipei) o.taipei = { stars: G.taipei.stars || {} };
-      if (G.pairs) o.pairs = { best: G.pairs.best || {} };
-      if (G.listen) o.listen = { best: G.listen.best || {} };
-      if (G.parts) o.parts = { best: G.parts.best || 0, bm: G.parts.bm || {}, k: G.parts.k || {} };
-      if (G.rad) o.rad = { k: G.rad.k || {} };
-      if (G.measure) o.measure = { best: G.measure.best || {} };
-      if (G.fill) o.fill = { best: G.fill.best || {} };
-      ['chain', 'nums', 'opp'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
-      if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;   // v5.5.0: câu Nghe số trả lời sai, gặp lại ván sau
-      if (G.seen) o.seen = G.seen;   // v5.1.0: câu đã gặp trong 7 ngày, để máy khác cũng không lặp
-      return o;
-    }
-    function mergeGames(R) {
-      if (!R || FAMILY) return false;
-      const G = readG(), before = JSON.stringify(G);
-      const sec = (k) => (G[k] = G[k] || {});
-      const max = (o, k, v) => { if ((v || 0) > (o[k] || 0)) o[k] = v; };
-      const maxMap = (o, k, m) => { o[k] = o[k] || {}; Object.entries(m || {}).forEach(([x, v]) => max(o[k], x, v)); };
-      if (R.tones) max(sec('tones'), 'best', R.tones.best);
-      if (R.order) { max(sec('order'), 'best', R.order.best); max(sec('order'), 'done', R.order.done); }
-      if (R.taipei) maxMap(sec('taipei'), 'stars', R.taipei.stars);
-      if (R.listen) maxMap(sec('listen'), 'best', R.listen.best);
-      if (R.measure) maxMap(sec('measure'), 'best', R.measure.best);
-      if (R.fill) maxMap(sec('fill'), 'best', R.fill.best);
-      ['chain', 'nums', 'opp'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
-      if (R.nums && R.nums.redo) { // câu sai của máy khác: gộp lại, bỏ câu mà máy này đã trả lời đúng sau đó
-        const N = sec('nums'), sn = (G.seen || {}).nums || {}, kq = (q) => q.k + q.lv + '|' + q.a, have = new Set((N.redo || []).map(kq));
-        N.redo = (N.redo || []).concat(R.nums.redo.filter((q) => q && !have.has(kq(q)) && !(sn[kq(q)] && sn[kq(q)][1]))).slice(-60);
-      }
-      // câu đã gặp: mỗi khóa giữ bản ghi có ngày mới hơn
-      Object.entries(R.seen || {}).forEach(([gm, m]) => { const S = (sec('seen')[gm] = sec('seen')[gm] || {}); Object.entries(m || {}).forEach(([k, v]) => { if (!S[k] || (v && v[0] > S[k][0])) S[k] = v; }); });
-      if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
-        const b = sec('pairs').best = sec('pairs').best || {};
-        Object.entries(R.pairs.best || {}).forEach(([x, v]) => { if (v && (!b[x] || v < b[x])) b[x] = v; });
-      }
-      if (R.parts) {
-        const P = sec('parts'); max(P, 'best', R.parts.best); maxMap(P, 'bm', R.parts.bm);
-        P.k = P.k || {}; // sổ chữ: giữ bản có nhiều lần trả lời hơn
-        Object.entries(R.parts.k || {}).forEach(([hz, r]) => { const l = P.k[hz]; if (!l || r[0] + r[1] > l[0] + l[1]) P.k[hz] = r; });
-      }
-      if (R.rad) { // bộ thủ: giữ bản có ngày đến hạn muộn hơn (ôn gần đây hơn)
-        const D = sec('rad'); D.k = D.k || {};
-        Object.entries(R.rad.k || {}).forEach(([n, r]) => { const l = D.k[n]; if (!l || r[1] > l[1]) D.k[n] = r; });
-      }
-      const after = JSON.stringify(G);
-      if (after !== before) { try { localStorage.setItem(GKEY, after); } catch (e) { /* bỏ qua */ } }
-      return false; // không tính là thay đổi tiến độ học
-    }
+    /* v5.6.0: tiến trình trò chơi do trang trò chơi tự đồng bộ, file riêng 'tocfl-games.json' trong cùng gist (games/games.js GSync). */
     const stamp = (x) => [x.mt || 0, x.last_seen || '', x.times_seen || 0];
     function newer(a, b) { // b mới hơn a?
       const A = stamp(a), B = stamp(b);
@@ -3486,7 +3412,6 @@
         const l = L.peeks[k];
         if (!l || v.n > l.n) { L.peeks[k] = v; changed = true; }
       });
-      mergeGames(R.games);
       if (R.speed) { // v5.2.2 60 giây tốc độ: kỷ lục lớn hơn; mỗi từ giữ lần trả lời mới hơn (bỏ từ đúng đã nghỉ đủ 3 ngày)
         const P = (L.speed = L.speed || { best: 0, runs: 0 }), sn = (P.seen = P.seen || {}), t = today();
         if ((R.speed.best || 0) > (P.best || 0)) { P.best = R.speed.best; changed = true; }
@@ -3504,7 +3429,7 @@
     async function findOrCreate() {
       for (let page = 1; page <= 3; page++) {
         const list = await gh('/gists?per_page=100&page=' + page);
-        const g = list.find((x) => x.files && x.files[FILE]);
+        const g = list.find((x) => x.files && (x.files[FILE] || x.files['tocfl-games.json']));
         if (g) return g.id;
         if (list.length < 100) break;
       }
@@ -3596,7 +3521,7 @@
     if (!Sync.on) return `
       <h2 data-nav="Đồng bộ">Đồng bộ điện thoại và máy tính</h2>
       <div class="card">
-        <p class="note">Lưu tiến độ vào một gist riêng tư trên GitHub của bạn, các máy tự gộp với nhau. Làm một lần trên mỗi máy:</p>
+        <p class="note">Lưu tiến độ học và tiến trình trò chơi vào một gist riêng tư trên GitHub của bạn, các máy tự gộp với nhau. Làm một lần trên mỗi máy:</p>
         <ol class="notes mb-2">
           <li>Mở <a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=TOCFL%20B%20sync" target="_blank" rel="noopener">trang tạo token</a> (đã chọn sẵn quyền <b>gist</b>). Chọn thời hạn, ví dụ 1 năm, rồi bấm <b>Generate token</b>.</li>
           <li>Chép mã bắt đầu bằng <code>ghp_</code> và dán vào ô dưới.</li>
