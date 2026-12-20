@@ -1,4 +1,4 @@
-/* 華語遊戲 · máy chủ xếp hạng + đồng bộ cho web trò chơi /choi (Cloudflare Worker + D1). v5.9.0
+/* 華語遊戲 · máy chủ xếp hạng + đồng bộ cho web trò chơi /choi (Cloudflare Worker + D1). v5.10.0
    Không tài khoản, không email: mỗi người chơi có MÃ KHÔI PHỤC 10 ký tự (gửi trong header Authorization: Bearer <mã>).
    Máy chủ chỉ lưu bản băm của mã, biệt danh, điểm và tiến trình trò chơi.
 
@@ -9,6 +9,7 @@
      POST /api/run                 → {run}               xin vé trước mỗi ván; máy chủ ghi giờ bắt đầu
      POST /api/score {run, game, key, score} → {ok, best}  điểm chỉ được nhận nếu hợp lý với thời gian từ vé tới lúc gửi
      GET  /api/top?game=&key=&period=week|all → {top:[{name,score,me}], mine:{rank,score}|null}
+     GET  /api/overall?period=week|all → {top:[{name,pts,boards,me}], mine:{rank,pts,boards}|null}   xếp hạng tổng thể
      GET  /api/sync                → {data, t}           tiến trình đã lưu
      PUT  /api/sync {data}         → {t}
 
@@ -33,6 +34,9 @@ const GAMES = {
   nums:    { key: /^(price|time|date|phone|order|item|serial|model|plate|mix)[1-4]$/, max: (sec) => 25 + sec * 13 },
   opp:     { key: /^(t|g|mix)[1-7]$/, max: (sec) => 25 + sec * 13 }
 };
+// hệ số cấp cho điểm tổng: A1 ×1 … C2+ ×2,2 (khóa kết thúc bằng số cấp 1–7); Xếp câu/Điền A1–B2 theo tên cấp; còn lại (Trộn, Ghép bộ thủ) ×1,3
+const WEIGHT = `CASE WHEN key = 'A1' THEN 1.0 WHEN key = 'A2' THEN 1.2 WHEN key = 'B1' THEN 1.4 WHEN key = 'B2' THEN 1.6
+  WHEN key GLOB '*[1-7]' THEN 1.0 + 0.2 * (CAST(substr(key, -1) AS INTEGER) - 1) ELSE 1.3 END`;
 const BAD = ['địt', 'đụ', 'lồn', 'cặc', 'buồi', 'đéo', 'fuck', 'shit', 'bitch', 'cunt', 'nigg', '幹你', '操你', '屄', '雞巴', 'admin', 'claude'];
 
 const json = (o, status, cors) => new Response(JSON.stringify(o), { status: status || 200, headers: Object.assign({ 'Content-Type': 'application/json; charset=utf-8' }, cors) });
@@ -116,6 +120,24 @@ async function route(req, env, cors) {
       }
     }
     return json({ top: rows.map((r) => ({ name: r.name, score: r.score, me: !!me && r.player === me.id })), mine }, 200, cors);
+  }
+
+  if (path === '/api/overall' && req.method === 'GET') {
+    // Xếp hạng tổng thể (v5.10.0): mỗi bảng (trò + mục), người đầu bảng 1000 điểm, người khác theo tỉ lệ với người đầu
+    // (Lật cặp: thời gian người đầu / thời gian của bạn), nhân hệ số cấp; cộng mọi bảng = điểm xếp hạng.
+    const period = url.searchParams.get('period') === 'all' ? 'all' : String(WEEK(now));
+    const me = await auth();
+    const sql = `WITH p AS (
+        SELECT player, (CASE WHEN game = 'pairs' THEN 1000.0 * MIN(score) OVER w / score ELSE 1000.0 * score / MAX(score) OVER w END) * (${WEIGHT}) AS pts
+        FROM best WHERE period = ? WINDOW w AS (PARTITION BY game, key)),
+      t AS (SELECT player, CAST(ROUND(SUM(pts)) AS INTEGER) AS pts, COUNT(*) AS boards FROM p GROUP BY player)`;
+    const rows = (await DB.prepare(sql + ` SELECT t.player, p2.name, t.pts, t.boards FROM t JOIN players p2 ON p2.id = t.player ORDER BY t.pts DESC, t.player ASC LIMIT 50`).bind(period).all()).results || [];
+    let mine = null;
+    if (me) {
+      const r = await DB.prepare(sql + ` SELECT pts, boards, (SELECT COUNT(*) FROM t AS o WHERE o.pts > t.pts OR (o.pts = t.pts AND o.player < t.player)) + 1 AS rank FROM t WHERE player = ?`).bind(period, me.id).first();
+      if (r) mine = { rank: r.rank, pts: r.pts, boards: r.boards };
+    }
+    return json({ top: rows.map((r) => ({ name: r.name, pts: r.pts, boards: r.boards, me: !!me && r.player === me.id })), mine }, 200, cors);
   }
 
   const me = await auth();

@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.9.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học và web riêng /choi.
+/* 華語遊戲 v5.10.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học và web riêng /choi.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Kỷ lục, câu đã gặp và sổ học lưu ở 'tocfl.games' và tự đồng bộ giữa các máy qua gist của web học (file tocfl-games.json).
    v5.6.0: câu chơi sai không còn gửi sang Ôn tập của web học; chỉ gặp lại ở ván sau trong trò chơi. */
@@ -257,6 +257,7 @@
         setMe({ code: c, name: j.name });
         return j.name;
       },
+      overall: (period) => call('/api/overall?period=' + period),
       top: (game, key, period) => call('/api/top?game=' + encodeURIComponent(game) + '&key=' + encodeURIComponent(key) + '&period=' + period)
     };
   })();
@@ -832,7 +833,7 @@
         <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
         <div><b>${st}</b><span>Sao Đài Bắc</span></div>
       </div>
-      ${SITE.solo ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Theo từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
+      ${SITE.solo ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
     footNote();
   }
@@ -842,6 +843,7 @@
     const L7 = LV7.map(([v, l]) => [String(v), l]), L4 = LV4.map(([v, l]) => [String(v), l]);
     const AB = [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['all', 'Trộn']];
     return [
+      ['overall', '總', 'Tổng thể', []],
       ['tones', '聲', 'Bắt thanh điệu', [L7]], ['order', '句', 'Xếp câu', [[['all', 'Tất cả']].concat(AB.slice(0, 4))]],
       ['pairs', '對', 'Lật cặp', [[['vi', 'Nghĩa'], ['py', 'Pinyin']], L7]], ['listen', '聽', 'Nghe chọn chữ', [L7]],
       ['parts', '部', 'Ghép bộ thủ', [Object.entries(PMODE)]], ['measure', '量', 'Lượng từ', [L4]],
@@ -850,7 +852,13 @@
       ['opp', '反', 'Trái nghĩa', [Object.entries(OPP_KIND), L7]]
     ];
   };
-  const RK = { g: 'tones', sel: {}, p: 'week' };
+  const RK = { g: 'overall', sel: {}, p: 'week' };
+  /* Xếp hạng tổng thể (v5.10.0, người dùng 2026-12-20 "xếp hạng tính tổng thể như game chuyên nghiệp"):
+     máy chủ cộng điểm mọi bảng (đầu bảng 1000 × hệ số cấp, người khác theo tỉ lệ) → bậc hạng theo ngưỡng; 3 người đầu là Thách đấu. */
+  const TIERS = [[0, 'Đồng', 'r1'], [2000, 'Bạc', 'r2'], [5000, 'Vàng', 'r3'], [10000, 'Bạch kim', 'r4'], [20000, 'Kim cương', 'r5'], [35000, 'Cao thủ', 'r6']];
+  const tierOf = (pts, rank) => (rank && rank <= 3 && pts > 0 ? [Infinity, 'Thách đấu', 'r7'] : TIERS.filter((t) => pts >= t[0]).pop());
+  const tierTag = (pts, rank) => { const t = tierOf(pts, rank); return `<span class="gm-tier ${t[2]}">${t[1]}</span>`; };
+  const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const fmtScore = (g, v) => (g === 'pairs' ? fmtT(v) : String(v));
   function viewRank() {
     const list = RANKS(), def = list.find((x) => x[0] === RK.g) || list[0];
@@ -868,12 +876,15 @@
       ${dims.map((d, i) => d.length > 1 ? `<div class="gm-opt"><div class="gm-opt-l">${i === 0 && dims.length > 1 ? 'Loại' : 'Cấp'}</div><div class="gm-picks" data-d="${i}">${d.map(([v, l]) => `<button class="gm-pick${v === sel[i] ? ' on' : ''}" data-v="${v}">${esc(l)}</button>`).join('')}</div></div>` : '').join('')}
       <div class="gm-opt"><div class="gm-opt-l">Thời gian</div><div class="gm-picks" id="rk-p">${[['week', 'Tuần này'], ['all', 'Mọi lúc']].map(([v, l]) => `<button class="gm-pick${v === RK.p ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>
       <div class="card gm-board" id="rk-list"><p class="note">${Rank.on() ? 'Đang tải…' : ''}</p></div>
-      <p class="note">${RK.p === 'week' ? 'Bảng tuần tính lại từ 0 giờ sáng thứ Hai (giờ Đài Loan).' : 'Điểm cao nhất từ trước tới nay.'} ${g === 'pairs' ? 'Lật cặp: thời gian ít hơn đứng trên.' : ''}</p></div>`;
+      ${g === 'overall' ? '<div class="card gm-mine" id="rk-mine" hidden></div>' : ''}
+      <p class="note">${RK.p === 'week' ? 'Bảng tuần tính lại từ 0 giờ sáng thứ Hai (giờ Đài Loan).' : 'Điểm cao nhất từ trước tới nay.'} ${g === 'pairs' ? 'Lật cặp: thời gian ít hơn đứng trên.' : ''}</p>
+      ${g === 'overall' ? `<details class="gm-how"><summary>Cách tính điểm tổng</summary><p class="note gm-note">Mỗi trò, mỗi cấp là một bảng. Người đứng đầu bảng được 1.000 điểm, người khác được theo tỉ lệ so với người đầu (Lật cặp: so thời gian). Cấp càng cao càng nhân nhiều: A1 ×1, A2 ×1,2, B1 ×1,4, B2 ×1,6, C1 ×1,8, C2 ×2, C2+ ×2,2; Trộn và Ghép bộ thủ ×1,3. Cộng mọi bảng là điểm xếp hạng. Bậc: ${TIERS.map((t) => t[1] + ' ' + fmtN(t[0])).join(' · ')} · 3 người đầu là Thách đấu.</p></details>` : ''}</div>`;
     const pick = (box, fn) => box && box.addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (b) { sfx('tap'); fn(b.dataset.v); viewRank(); } });
     pick($('#rk-g'), (v) => { RK.g = v; });
     pick($('#rk-p'), (v) => { RK.p = v; });
     $$('[data-d]').forEach((box) => pick(box, (v) => { sel[+box.dataset.d] = v; }));
     const box = $('#rk-list');
+    if (g === 'overall') { overallList(box); return; }
     const row = (r, i, me) => `<div class="gm-brow${me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)}</span><b class="gm-bs">${esc(fmtScore(g, r.score))}</b></div>`;
     if (!Rank.on()) {
       box.innerHTML = `${myLocal != null ? row({ name: Rank.me().name, score: myLocal }, '–', true) : '<p class="note">Bạn chưa có điểm ở mục này.</p>'}
@@ -886,6 +897,25 @@
       let h = rows.map((r, i) => row(r, i + 1, r.me)).join('');
       if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, score: j.mine.score }, j.mine.rank, true)}`;
       box.innerHTML = h || `<p class="note">Chưa ai có điểm ở mục này${RK.p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu bảng!</p>`;
+    }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
+  }
+  function overallList(box) {
+    const p = RK.p;
+    if (!Rank.on()) { box.innerHTML = '<p class="note">Bảng tổng thể cần máy chủ xếp hạng.</p>'; return; }
+    Rank.overall(p).then((j) => {
+      if (!$('#rk-list') || RK.g !== 'overall' || RK.p !== p) return;
+      const row = (r, i) => `<div class="gm-brow gm-orow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} ${tierTag(r.pts, i)}</span><b class="gm-bs">${fmtN(r.pts)}</b></div>`;
+      const rows = j.top || [];
+      let h = rows.map((r, i) => row(r, i + 1)).join('');
+      if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, pts: j.mine.pts, me: true }, j.mine.rank)}`;
+      box.innerHTML = h || `<p class="note">Chưa ai có điểm${p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu!</p>`;
+      const mb = $('#rk-mine'), m = j.mine;
+      if (mb) {
+        mb.hidden = false;
+        if (!m) { mb.innerHTML = '<p class="note">Bạn chưa có điểm xếp hạng. Chơi bất kỳ trò nào để vào bảng.</p>'; return; }
+        const t = tierOf(m.pts, m.rank), nx = TIERS.find((x) => x[0] > m.pts);
+        mb.innerHTML = `<div class="gm-mrow"><span class="gm-tier big ${t[2]}">${t[1]}</span><div><b>Hạng ${m.rank}</b> · ${fmtN(m.pts)} điểm<div class="note">${t[2] === 'r7' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
+      }
     }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
   }
   function viewSync() {

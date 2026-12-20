@@ -737,7 +737,6 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   .nm-full .nm-opts.one .ls-opt { min-height: 40px; }
 }
 
-<<<<<<< HEAD
 /* ---------- v5.9.0: Bảng xếp hạng và Tên/Đồng bộ (chỉ web /choi), phẳng như màn bắt đầu ---------- */
 .gm-rank, .gm-syncp { max-width: 560px; }
 .gm-rank .gm-picks .zh { color: var(--g-gold); }
@@ -757,7 +756,6 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-srow input { flex: 1; min-width: 160px; padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--surface); color: var(--text); font: inherit; }
 .gm-code { flex: 1; font-size: var(--fs-2); font-weight: 700; letter-spacing: .12em; font-variant-numeric: tabular-nums; }
 .gm-rankcard { margin-top: 12px; }
-=======
 /* ===== v5.8.0 · Viên bộ phận ghi pinyin + nghĩa (người dùng 2026-12-20) ===== */
 .pt-piece { display: grid; justify-items: center; align-content: center; gap: 2px; padding: 8px 4px; font: inherit; }
 .pt-piece .zh { line-height: 1.1; }
@@ -780,4 +778,11 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   .gm-full .gm-arena.sc-parts .pt-stage::before { width: 176px; height: 176px; }
   .pt-bag { gap: 8px; }
 }
->>>>>>> origin/main
+
+/* ---------- v5.10.0: Xếp hạng tổng thể · bậc hạng (chữ màu theo bậc, khung mảnh, phẳng) ---------- */
+.gm-tier { display: inline-block; margin-left: 4px; padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font-size: var(--fs-4); font-weight: 700; line-height: 1.6; vertical-align: middle; }
+.gm-tier.big { margin: 0; padding: 4px 12px; font-size: var(--fs-3); }
+.gm-tier.r1 { color: #d9935f; } .gm-tier.r2 { color: #cfd6e2; } .gm-tier.r3 { color: var(--g-gold); }
+.gm-tier.r4 { color: #7fe3cf; } .gm-tier.r5 { color: var(--g-sky); } .gm-tier.r6 { color: #c9a2ff; } .gm-tier.r7 { color: var(--g-red); }
+.gm-mine { width: 100%; text-align: left; }
+.gm-mrow { display: flex; gap: 12px; align-items: center; }
