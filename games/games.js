@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.7.2 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.8.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Kỷ lục, câu đã gặp và sổ học lưu ở 'tocfl.games' và tự đồng bộ giữa các máy qua gist của web học (file tocfl-games.json).
    v5.6.0: câu chơi sai không còn gửi sang Ôn tập của web học; chỉ gặp lại ở ván sau trong trò chơi. */
@@ -1953,13 +1953,19 @@
     if (!radByShape) { radByShape = {}; Object.keys(DATA.bjRad).forEach((n) => radShapes(n).forEach((ch) => { if (!radByShape[ch]) radByShape[ch] = DATA.bjRad[n]; })); }
     return radByShape[p] || null;
   };
+  // pinyin + nghĩa của một bộ phận (người dùng 2026-12-20: ghi rõ đủ nghĩa tiếng Việt và pinyin)
+  const partPy = (p) => DATA.bjPy[p] || '';
+  const partVi = (p) => { const b = partMean(p); return b ? b.vi : ''; };
+  // viên bộ phận: pinyin trên, chữ giữa, nghĩa dưới; noPy = ẩn pinyin tới khi trả lời (Tìm bộ gợi âm)
+  const pieceIn = (x, noPy) => `<span class="pt-ppy${noPy ? ' hide' : ''}">${esc(partPy(x))}</span><span class="zh no-tone">${esc(x)}</span><span class="pt-pvi">${esc(partVi(x))}</span>`;
   function explain(q) {
     const hasS = q.s != null;
     const sp = hasS ? (q.spy || DATA.bjPy[q.parts[q.s]] || '') : '';
     // mỗi bộ phận: chỉ nghĩa → Hán Việt · nghĩa; gợi âm → âm đọc · "chỉ gợi âm"
     const row = (p, i) => {
       const b = partMean(p), snd = hasS && q.s === i;
-      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span>${snd ? `<b>${esc(sp)}</b><span class="note"> → chỉ gợi âm</span>` : b ? `<b>${esc(b.hv)}</b> · ${esc(b.vi)}<span class="note"> → chỉ nghĩa</span>` : `<b>${esc(DATA.bjPy[p] || '')}</b>`}</span></div>`;
+      const py = snd ? sp || partPy(p) : partPy(p);
+      return `<div class="pt-exp-r${snd ? ' snd' : ''}"><span class="pt-exp-p zh no-tone">${esc(p)}</span><span><b class="pt-exp-py">${esc(py)}</b>${b ? ` · <b>${esc(b.hv)}</b> · ${esc(b.vi)}` : ''}<span class="note"> → ${snd ? 'chỉ gợi âm' : 'chỉ nghĩa'}</span></span></div>`;
     };
     const st = steps(q).filter((x) => x.path.length <= 1); // như cách chơi: không xé nhỏ hơn một lần
     const layers = st.length > 1 ? `<p class="note"><b>Các tầng:</b> ${st.map((x) => `${esc(x.node)} = ${esc(x.parts[0])} + ${esc(x.parts[1])}`).join(' · ')}</p>` : '';
@@ -2082,7 +2088,7 @@
       const walkL = (parts, path, d) => parts.forEach((x, j) => { const sb = DATA.bjSub[x]; if (sb && d < 1) walkL(sb.slice(0, 2), path.concat(j), d + 1); else leaves.push({ x, key: path.concat(j).join('.') }); });
       walkL(q.parts, [], 0);
       const st = [{ node: q.hz, parts: leaves.map((l) => l.x), keys: leaves.map((l) => l.key), lay: q.lay, path: [] }];
-      let k = 0, hinted = false, tries = 0, done = false, used = new Set();
+      let k = 0, hinted = false, tries = 0, done = false, used = new Set(), curBag = [];
       const drawn = new Set();
       const D = STK && STK[q.hz];
       const NS = D ? D.s.length : 0;
@@ -2142,6 +2148,7 @@
       function stepView() {
         const S = st[k], last = k === st.length - 1;
         const bag = bagFor(S.parts);
+        curBag = bag.map((b) => b.x);
         used = new Set();
         const stepTag = st.length > 1 ? `<span class="pt-step">Tầng ${k + 1}/${st.length}</span>` : '';
         $('#pt-ask').innerHTML = last
@@ -2149,7 +2156,7 @@
           : `<p class="or-vi">Tìm bộ phận của <span class="zh no-tone pt-node">${esc(S.node)}</span></p><p class="note">${stepTag}${DATA.bjPy[S.node] ? `<span class="pt-py">${esc(DATA.bjPy[S.node])}</span> · ` : ''}${LAY[S.lay]} · rồi tới chữ “${esc(q.vi)}”</p>`;
         const box = $('#pt-bag');
         box.className = 'pt-bag' + (bag.length > 6 ? ' n9' : '');
-        box.innerHTML = bag.map((b) => `<button class="pt-piece" data-k="${b.k}"><span class="zh no-tone">${esc(b.x)}</span></button>`).join('');
+        box.innerHTML = bag.map((b) => `<button class="pt-piece" data-k="${b.k}">${pieceIn(b.x)}</button>`).join('');
         box.onclick = (e) => {
           const b = e.target.closest('.pt-piece'); if (!b || done || b.classList.contains('used') || b.classList.contains('off')) return;
           const x = bag[+b.dataset.k].x;
@@ -2191,9 +2198,9 @@
         const S = st[k], last = k === st.length - 1;
         const left = S.parts.filter((p, j) => !used.has(j));
         const hp = last && q.s != null && left.includes(q.parts[1 - q.s]) ? q.parts[1 - q.s] : left[0];
-        const el = $$('.pt-piece').find((x) => !x.classList.contains('used') && x.textContent.trim() === hp); if (el) el.classList.add('hint');
+        const el = $$('.pt-piece').find((x) => !x.classList.contains('used') && curBag[+x.dataset.k] === hp); if (el) el.classList.add('hint');
         const b = DATA.bjBs[hp];
-        $('#pt-ask .note').insertAdjacentHTML('beforeend', ` · <span class="pt-hint-t">Có ${esc(hp)}${b ? ' (' + esc(b.vi) + ')' : ''}</span>`);
+        $('#pt-ask .note').insertAdjacentHTML('beforeend', ` · <span class="pt-hint-t">Có ${esc(hp)} (${esc([partPy(hp), b && b.vi].filter(Boolean).join(' · '))})</span>`);
       });
       const ck = clock('pt-clock', TIME.parts('build', hard, leaves.length), () => { if (!done) finish(false, true); });
       stepView();
@@ -2212,8 +2219,8 @@
       const grid = shuffle(yes.concat(no));
       let done = false;
       app.innerHTML = `<div class="gm-full pt-full">${hud()}
-        ${arena('parts', `${timeBar('pt-clock')}<div class="fm-head"><span class="fm-rad zh no-tone">${esc(shapes[shapes.length - 1] || R.zh)}</span><div><b>Bộ ${esc(R.zh)} · ${esc(R.hv)}</b><p class="note">${esc(R.vi)} · chạm mọi chữ tra từ điển thuộc bộ này</p></div></div>
-        <div class="fm-grid" id="fm-grid">${grid.map((c, i) => `<button class="fm-ch" data-i="${i}"><span class="zh no-tone">${esc(c.hz)}</span><span class="fm-vi">${esc(c.vi)}</span></button>`).join('')}</div>`)}
+        ${arena('parts', `${timeBar('pt-clock')}<div class="fm-head"><span class="fm-rad zh no-tone">${esc(shapes[shapes.length - 1] || R.zh)}</span><div><b>Bộ ${esc(R.zh)} · <span class="pt-py">${esc(R.py || '')}</span> · ${esc(R.hv)}</b><p class="note">${esc(R.vi)} · chạm mọi chữ tra từ điển thuộc bộ này</p></div></div>
+        <div class="fm-grid" id="fm-grid">${grid.map((c, i) => `<button class="fm-ch" data-i="${i}"><span class="zh no-tone">${esc(c.hz)}</span><span class="fm-vi"><b>${esc(c.py)}</b><br>${esc(c.vi)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="pt-acts"><button class="btn primary" id="fm-ok">Xong</button></div>
       </div>`;
       bind();
@@ -2235,7 +2242,7 @@
           if (has) res.push([c, sel]); else if (sel) res.push([c, false]);
           if (!has && trap.includes(c)) traps.push(c);
         });
-        $('#fm-grid').insertAdjacentHTML('afterend', `${late ? '<p class="note fm-sum"><b>Hết giờ.</b> Chấm theo các chữ bạn đã chạm.</p>' : ''}<p class="note fm-sum">${yes.map((c) => `${esc(c.hz)} = ${esc(c.parts[0])} + ${esc(c.parts[1])}`).join(' · ')}</p>`
+        $('#fm-grid').insertAdjacentHTML('afterend', `${late ? '<p class="note fm-sum"><b>Hết giờ.</b> Chấm theo các chữ bạn đã chạm.</p>' : ''}<p class="note fm-sum">${yes.map((c) => `${esc(c.hz)} ${esc(c.py)} = ${esc(c.parts[0])} + ${esc(c.parts[1])}`).join(' · ')}</p>`
           + (traps.length ? `<p class="note fm-sum">${traps.map((c) => `${esc(c.hz)} có hình ${esc(shapes.join('/'))} nhưng tra bộ ${esc(radOf(c).zh)}`).join(' · ')}</p>` : ''));
         after(ok, res);
       }
@@ -2247,7 +2254,7 @@
       app.innerHTML = `<div class="gm-full pt-full">${hud()}
         ${arena('parts', `${timeBar('pt-clock')}<div class="sd-q"><span class="sd-hz zh no-tone">${esc(q.hz)}</span><span class="sd-py${hard ? ' hide' : ''}">${esc(q.py)}</span><span class="note">${esc(q.vi)}</span></div>
         <p class="sd-ask">Bộ phận nào <b>gợi âm đọc</b>? <span class="note">(thứ tự viên được xáo)</span></p>
-        <div class="sd-opts" id="sd-opts">${shuffle([0, 1]).map((i) => `<button class="pt-piece sd-p" data-i="${i}"><span class="zh no-tone">${esc(q.parts[i])}</span></button>`).join('')}</div>
+        <div class="sd-opts" id="sd-opts">${shuffle([0, 1]).map((i) => `<button class="pt-piece sd-p" data-i="${i}">${pieceIn(q.parts[i], true)}</button>`).join('')}</div>
         <div id="sd-out"></div>`)}
         <div class="or-acts" id="pt-acts"></div>
       </div>`;
@@ -2260,6 +2267,7 @@
         $$('.sd-p').forEach((x) => x.classList.add(+x.dataset.i === q.s ? 'snd' : 'mean'));
         if (!ok && el) el.classList.add('wrong');
         $('.sd-py').classList.remove('hide');
+        $$('.sd-p .pt-ppy').forEach((x) => x.classList.remove('hide'));
         speak(q.hz);
         $('#sd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : el ? 'Chưa đúng.' : 'Hết giờ.'}</b>${explain(q)}</div>`; showIn($('#sd-out'));
         after(ok, [[q, ok]]);
@@ -2298,6 +2306,7 @@
   const radMain = (n) => radShapes(n)[0] || '';
   const radAlt = (n) => radShapes(n).slice(1).join(' ');
   const radMean = (R) => `${R.hv} · ${R.vi}`;
+  const radPy = (R) => (R.py ? `<span class="pt-py">${esc(R.py)}</span> · ` : '');
   /* Biến thể của bộ thủ (người dùng 2026-12-19, chỉ bản máy tính ≥ 960px): dạng, tên gọi, vị trí, nghĩa, chữ ví dụ có nghĩa.
      Dữ liệu: bujian.json rad[n].var từ bảng VAR trong tools/build_bujian.py. */
   const varEx = (v) => v.ex.map((e) => `<span class="rd-vx"><span class="zh no-tone">${esc(e.hz)}</span> ${esc(e.vi || '')}</span>`).join('');
@@ -2309,7 +2318,7 @@
   function radCard(n) {
     const R = DATA.bjRad[n];
     const ex = (R.ex || []).map((e) => `<button class="rd-ex" data-say="${esc(e.hz)}"><span class="zh">${esc(e.hz)}</span><span class="py-line">${esc(e.py)}</span>${e.vi ? `<span class="note">${e.w ? `<span class="zh no-tone">${esc(e.w)}</span>: ` : ''}${esc(e.vi)}</span>` : ''}</button>`).join('');
-    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note${DATA.bjRad[n].var ? ' pc-hide' : ''}">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
+    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${radPy(R)}${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note${DATA.bjRad[n].var ? ' pc-hide' : ''}">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
       ${radVar(n)}
       ${ex ? `<p class="note">Chữ hay gặp (chạm để nghe):</p><div class="rd-exs">${ex}</div>` : '<p class="note">Không có chữ TOCFL nào tra bộ này; vẫn nên biết để tra từ điển.</p>'}</div>`;
   }
@@ -2341,7 +2350,7 @@
     const row = (n) => {
       const R = DATA.bjRad[n], V = R.var || [];
       return `<div class="rt-row"><span class="rt-n">${n}</span><span class="zh no-tone rt-zh">${esc(radMain(n))}</span>
-        <span><b>${esc(R.hv)}</b><br><span class="note">${esc(R.vi)} · ${R.st} nét</span></span>
+        <span>${radPy(R)}<b>${esc(R.hv)}</b><br><span class="note">${esc(R.vi)} · ${R.st} nét</span></span>
         <span class="rt-vs">${V.length ? V.map((v) => `<span class="rt-v"><span class="zh no-tone rd-vf">${esc(v.f)}</span><span><b>${esc(v.ten)}</b> · <span class="note">${esc(v.vt)}</span><br>${esc(v.y)}<span class="rd-vxs">${varEx(v)}</span></span></span>`).join('') : '<span class="note">Không có biến thể</span>'}</span></div>`;
     };
     app.innerHTML = `${back('#/radicals', 'Học bộ thủ')}
@@ -2371,8 +2380,8 @@
       const opts = shuffle([q].concat(pickd));
       const st = k[q] ? `<span class="pt-step">${k[q][1] <= dayNo() ? 'Ôn lại' : 'Củng cố'}</span>` : '<span class="pt-step">Bộ mới</span>';
       const head = ask === 'zh'
-        ? `<div class="rd-q zh no-tone">${esc(radMain(q))}</div><p class="note">${st}${radAlt(q) ? 'Dạng bộ phận: <span class="zh no-tone">' + esc(radAlt(q)) + '</span> · ' : ''}${R.st} nét</p>`
-        : `<p class="or-vi">${esc(radMean(R))}</p><p class="note">${st}Chọn hình bộ thủ</p>`;
+        ? `<div class="rd-q zh no-tone">${esc(radMain(q))}</div><p class="note">${st}${radPy(R)}${radAlt(q) ? 'Dạng bộ phận: <span class="zh no-tone">' + esc(radAlt(q)) + '</span> · ' : ''}${R.st} nét</p>`
+        : `<p class="or-vi">${esc(radMean(R))}</p><p class="note">${st}${radPy(R)}Chọn hình bộ thủ</p>`;
       app.innerHTML = `<div class="gm-full pt-full">${hudBar('rd-stop', [['Thẻ', `<b>${n + 1}</b>/${qs.length}`], ['Đúng', `<b>${right}</b>`], ['Sai', `<b>${n - right}</b>`]])}
         ${arena('rad', `${timeBar('rd-clock')}<div class="card or-q rd-qc">${head}</div>
         <div id="rd-out"></div>
