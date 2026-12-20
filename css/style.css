@@ -815,21 +815,12 @@ kbd.key.dup { border-color: var(--warn); background: var(--warn-soft); }
 .opt { font: inherit; }
 #rm-time { padding: 8px 12px; border: 1px solid var(--line); border-radius: var(--r-s); background: var(--surface); color: var(--text); font: inherit; }
 
-/* v5.7.0 · Số lật (js/flip.js, người dùng 2026-12-20): mỗi chữ số là một thẻ phẳng chia đôi; khi đổi, nửa trên gập xuống
-   rồi nửa dưới mở ra. Chỉ animate transform (DESIGN.md §4). Màu chữ theo chữ chứa nó; nền thẻ = --fx-bg. */
-.fx { display: inline-flex; align-items: center; gap: .08em; font-variant-numeric: tabular-nums; line-height: 1; vertical-align: middle; }
-.fx-d { position: relative; display: inline-block; width: .8em; height: 1.24em; border-radius: 2px; background: var(--fx-bg, var(--surface-2)); }
-.fx-d::after { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; margin-top: -.5px; background: var(--fx-line, var(--bg)); z-index: 3; }
-.fx-h { position: absolute; left: 0; right: 0; height: 50%; overflow: hidden; background: var(--fx-bg, var(--surface-2)); }
-.fx-t { top: 0; border-radius: 2px 2px 0 0; }
-.fx-b { top: 50%; border-radius: 0 0 2px 2px; }
-.fx-h i { position: absolute; left: 0; right: 0; height: 200%; display: flex; align-items: center; justify-content: center; font-style: normal; }
-.fx-t i { top: 0; }
-.fx-b i { top: -100%; }
-.fx-ft, .fx-fb { display: none; z-index: 2; }
-.fx-d.go .fx-ft { display: block; transform-origin: 50% 100%; animation: fx-top .15s ease-in forwards; }
-.fx-d.go .fx-fb { display: block; transform-origin: 50% 0; transform: scaleY(0); animation: fx-bot .15s ease-out .15s forwards; }
-@keyframes fx-top { to { transform: scaleY(0); } }
-@keyframes fx-bot { from { transform: scaleY(0); } to { transform: scaleY(1); } }
-.fx-s { display: inline-block; padding: 0 .04em; }
-@media (prefers-reduced-motion: reduce) { .fx-d.go .fx-ft, .fx-d.go .fx-fb { animation: none; display: none; } }
+/* v5.7.1 · Số chảy xuống (js/flip.js, người dùng 2026-12-20): số giữ nguyên kiểu chữ cũ; chữ số nào đổi thì số cũ trượt xuống mờ đi,
+   số mới từ trên trượt xuống vào chỗ. Chỉ animate transform/opacity (DESIGN.md §4). */
+.fx-d { position: relative; display: inline-block; }
+.fx-d i { display: inline-block; font-style: normal; }
+.fx-d i.out { position: absolute; left: 0; top: 0; animation: fx-out .32s ease-in forwards; pointer-events: none; }
+.fx-d i.in { animation: fx-in .32s cubic-bezier(.2, .8, .3, 1); }
+@keyframes fx-out { to { transform: translateY(.6em); opacity: 0; } }
+@keyframes fx-in { from { transform: translateY(-.6em); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .fx-d i.in, .fx-d i.out { animation: none; } .fx-d i.out { display: none; } }
