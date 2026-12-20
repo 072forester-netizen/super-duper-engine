@@ -304,11 +304,37 @@
     S.speak = S.speak || {};
     S.mocks = S.mocks || {};
     if (!FAMILY) drainGameMiss();
+    cleanGameItems(S);
     save();
   }
 
   /* v5.6.0 (người dùng 2026-12-20): câu chơi sai ở trang trò chơi không còn vào Ôn tập. Xóa hàng đợi cũ 'tocfl.gameMiss' nếu còn. */
   function drainGameMiss() { try { localStorage.removeItem('tocfl.gameMiss'); } catch (e) { /* bỏ qua */ } }
+  /* v5.6.1 (người dùng 2026-12-20 "Xóa"): xóa khỏi Ôn tập mọi thứ trò chơi đã gửi sang trước đây.
+     Từ do trò chơi thêm (source 'game') bị xóa hẳn; từ có sẵn thì bỏ các lần sai ghi từ trò chơi (ghi chú source 'game'),
+     trừ lại số lần sai; nếu không còn lần sai nào khác thì về "mới" (hoặc "chưa học" nếu chưa từng học ở web).
+     Chạy mỗi lần mở và sau mỗi lần gộp gist, để bản cũ trên gist không đưa chúng quay lại. */
+  function cleanGameItems(T) {
+    let n = 0;
+    Object.keys(T.items || {}).forEach((id) => {
+      const it = T.items[id];
+      if (!it) return;
+      if (it.source === 'game') { delete T.items[id]; if (T.custom) delete T.custom[id]; n++; return; }
+      const notes = it.notes || [], keep = notes.filter((x) => !x || x.source !== 'game');
+      if (keep.length === notes.length) return;
+      const lastGame = notes.length && notes[notes.length - 1] && notes[notes.length - 1].source === 'game';
+      it.notes = keep;
+      it.wrong_count = Math.max(0, (it.wrong_count || 0) - (notes.length - keep.length));
+      if (lastGame && !it.wrong_count && it.status === 'chua_vung') {
+        const learned = keep.length || (it.srs_stage || 0) > 0 || (it.correct_streak || 0) > 0;
+        it.status = learned ? 'moi' : 'chua_hoc';
+        if (!learned) it.next_review = null;
+      }
+      it.mt = Date.now();
+      n++;
+    });
+    return n;
+  }
 
   /* Dữ liệu riêng (chỉ máy có khóa chủ): giải data/rieng.enc rồi gộp mục từ bài test + chat vào sổ. */
   async function loadPrivate() {
@@ -3424,6 +3450,7 @@
       }
       const seen = new Set((L.levelLog || []).map((x) => x.skill + x.level + x.date));
       (R.levelLog || []).forEach((x) => { if (!seen.has(x.skill + x.level + x.date)) { L.levelLog.push(x); changed = true; } });
+      cleanGameItems(L);   // v5.6.1: bản cũ trên gist không đưa từ của trò chơi quay lại Ôn tập
       return changed;
     }
     async function findOrCreate() {
