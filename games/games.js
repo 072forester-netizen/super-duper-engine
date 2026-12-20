@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.7.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.7.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Kỷ lục, câu đã gặp và sổ học lưu ở 'tocfl.games' và tự đồng bộ giữa các máy qua gist của web học (file tocfl-games.json).
    v5.6.0: câu chơi sai không còn gửi sang Ôn tập của web học; chỉ gặp lại ở ván sau trong trò chơi. */
@@ -205,7 +205,7 @@
     const el = $('#gm-now'); if (!el) return;
     const d = new Date();
     el.dateTime = d.toISOString();
-    // ngày là chữ thường, giờ là số lật (v5.7.0): dựng một lần, sau đó chỉ cập nhật chữ số đổi
+    // ngày là chữ thường, giờ là số lật (v5.7.1): dựng một lần, sau đó chỉ cập nhật chữ số đổi
     if (!el.firstChild) el.innerHTML = '<span></span><b></b>';
     const day = `${THU[d.getDay()]}, ${p2(d.getDate())}/${p2(d.getMonth() + 1)}/${d.getFullYear()}`;
     if (el.firstChild.textContent !== day) el.firstChild.textContent = day;
@@ -614,7 +614,7 @@
   }
   // thanh giờ + số giây còn lại bên phải (người dùng 2026-12-18: hiện thời gian đếm ngược)
   const timeBar = (id) => `<div class="gm-clockrow"><div class="fl-time gm-clock" id="${id}"><i></i></div><b class="gm-sec" id="${id}-s" aria-live="off"></b></div>`;
-  // số giây là số lật (v5.7.0, js/flip.js): chỉ chữ số đổi mới lật
+  // số giây là số lật (v5.7.1, js/flip.js): chỉ chữ số đổi mới lật
   const secLeft = (el, l, sec) => { const t = el && el.parentNode.querySelector('.gm-sec'); if (t) Flip.set(t, Math.ceil(l * sec - 0.001)); };
   // chạy thanh giờ trong #id; hết giờ → onEnd(). Rời màn (thanh bị gỡ) thì tự dừng.
   function clock(id, sec, onEnd) {

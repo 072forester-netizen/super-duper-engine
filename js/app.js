@@ -1301,7 +1301,7 @@
       const bar = $('#sp-bar'), sec = $('#sp-s');
       const draw = () => {
         const left = Math.max(0, (end - Date.now()) / 1000);
-        Flip.set(sec, Math.ceil(left));   // số lật (v5.7.0, js/flip.js)
+        Flip.set(sec, Math.ceil(left));   // số lật (v5.7.1, js/flip.js)
         bar.style.transform = `scaleX(${Math.min(1, left / SPEED_START)})`;
         return left;
       };
@@ -2940,7 +2940,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.7.0';
+  const APP_VERSION = 'v5.7.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
