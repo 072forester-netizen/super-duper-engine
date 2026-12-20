@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.5.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.5.1 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -995,6 +995,12 @@
   const nearLet = (c) => { const g = LET_NEAR.find((x) => x.includes(c) && x.length > 1); return g ? pick1(g.replace(c, '').split('')) : pick1(LET.replace(c, '').split('')); };
   const rd = (n, no4) => Array.from({ length: n }, () => (no4 ? '012356789' : '0123456789')[rnd(0, no4 ? 8 : 9)]).join('');
   const rl = (n) => Array.from({ length: n }, () => pick1(LET.split(''))).join('');
+  /* v5.5.1 (người dùng 2026-12-20: "thêm accent nói chữ cái tiếng Anh của người Đài Loan"): giọng zh-TW đọc chữ cái theo
+     cách người Đài Loan hay nói, ghi bằng chữ Hán gần âm (A 欸, F 欸夫, R 阿爾, W 達布六, Z 賊…). Chọn ở màn bắt đầu
+     "Đọc chữ cái": Giọng Đài Loan (mặc định) hoặc Kiểu tiếng Anh (để máy tự đọc chữ Latin). */
+  const TW_ABC = { A: '欸', B: '逼', C: '西', D: '低', E: '衣', F: '欸夫', G: '基', H: '欸曲', I: '愛', J: '接', K: '開', L: '欸樓', M: '欸母',
+    N: '恩', O: '歐', P: '批', Q: '克優', R: '阿爾', S: '欸斯', T: '踢', U: '優', V: '威', W: '達布六', X: '欸克斯', Y: '歪', Z: '賊' };
+  const accent = (zh) => ((G.nums && G.nums.acc) === 'en' ? zh : zh.replace(/ ?\b([A-Z])\b ?/g, (m, c) => TW_ABC[c] + '，').replace(/，(?=[，。]|$)/g, ''));
   // đọc một mã: số đọc từng chữ số, chữ cái đọc riêng (cách nhau), "-" đọc 槓 hoặc ngắt hơi
   function readCode(s, dash = '槓') {
     return Array.from(s).map((c) => (/\d/.test(c) ? CN[+c] : /[A-Z]/.test(c) ? ' ' + c + ' ' : c === '-' ? (dash === '，' ? '，' : ' ' + dash + ' ') : c === ' ' ? '，' : c)).join('').replace(/\s+/g, ' ').trim();
@@ -1129,12 +1135,13 @@
       life: 'nums', zh: '數', c: 3, title: 'Nghe số, giá, giờ', desc: 'Nghe giá tiền, giờ, ngày tháng, số điện thoại, mã đơn hàng, mã hàng, số seri, số máy, biển số xe đọc bằng tiếng Trung, chọn đúng cách ghi kiểu Đài Loan. Đề do máy tự sinh, không hết câu. Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván.',
       opts: [
         { id: 'kind', label: 'Loại số', items: Object.entries(NUM_KIND), cur: G.nums.kind || 'mix', set: (v) => { G.nums.kind = v; } },
-        { id: 'lv', label: 'Độ khó', items: [[1, 'Dễ'], [2, 'Vừa'], [3, 'Khó'], [4, 'Rất khó']], cur: G.nums.lv || 2, set: (v) => { G.nums.lv = +v; } }
+        { id: 'lv', label: 'Độ khó', items: [[1, 'Dễ'], [2, 'Vừa'], [3, 'Khó'], [4, 'Rất khó']], cur: G.nums.lv || 2, set: (v) => { G.nums.lv = +v; } },
+        { id: 'acc', label: 'Đọc chữ cái', items: [['tw', 'Giọng Đài Loan'], ['en', 'Kiểu tiếng Anh']], cur: G.nums.acc || 'tw', set: (v) => { G.nums.acc = v; } }
       ],
       time: () => (G.nums.kind === 'mix' || !G.nums.kind ? `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, 'price')}–${TIME.nums(G.nums.lv || 2, 'order')} giây</b> tùy loại số` : `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, G.nums.kind)} giây</b>`),
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
       note: (window.speechSynthesis ? 'Cần bật âm lượng. ' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được. ')
-        + 'Ghi kiểu Đài Loan: NT$1,250 · 下午 3:20 · 12/19（六）tháng trước ngày · 民國115年 · 0912-345-678 · (02)2345-6789 · biển số ABC-1234 (không có số 4, chữ I, O). Mã đọc từng chữ số, chữ cái đọc riêng, gạch nối đọc 槓. Dễ: số nhỏ, giờ chẵn/rưỡi, 週六, mã ngắn. Vừa: hàng trăm, phút chẵn 5, 12/19, số bàn 8 số. Khó: hàng nghìn có 零, 早上/中午/下午/晚上, kèm thứ, di động, mã có chữ cái. Rất khó: 萬, nói tắt 一千二 / 兩萬三, 差五分三點, 凌晨, giờ tàu xe 24 giờ, năm Dân Quốc, số máy lẻ 轉, đọc nhanh. Đáp án nhiễu do máy tráo chỗ hay nhầm: 一/七, 六/九, B/D/E/P, M/N, đảo hai ký tự. Câu sai gặp lại ở ván sau; câu đúng 7 ngày sau mới gặp lại.',
+        + 'Ghi kiểu Đài Loan: NT$1,250 · 下午 3:20 · 12/19（六）tháng trước ngày · 民國115年 · 0912-345-678 · (02)2345-6789 · biển số ABC-1234 (không có số 4, chữ I, O). Mã đọc từng chữ số, chữ cái đọc riêng theo giọng người Đài Loan (A 欸, F 欸夫, R 阿爾, W 達布六, Z 賊…; đổi ở «Đọc chữ cái»), gạch nối đọc 槓. Dễ: số nhỏ, giờ chẵn/rưỡi, 週六, mã ngắn. Vừa: hàng trăm, phút chẵn 5, 12/19, số bàn 8 số. Khó: hàng nghìn có 零, 早上/中午/下午/晚上, kèm thứ, di động, mã có chữ cái. Rất khó: 萬, nói tắt 一千二 / 兩萬三, 差五分三點, 凌晨, giờ tàu xe 24 giờ, năm Dân Quốc, số máy lẻ 轉, đọc nhanh. Đáp án nhiễu do máy tráo chỗ hay nhầm: 一/七, 六/九, B/D/E/P, M/N, đảo hai ký tự. Câu sai gặp lại ở ván sau; câu đúng 7 ngày sau mới gặp lại.',
       go: () => playNums(G.nums.kind || 'mix', G.nums.lv || 2)
     });
   }
@@ -1181,7 +1188,7 @@
       fitFull();
       board(q.a, false);
       $('#nm-stop').addEventListener('click', viewNums);
-      const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(q.zh, rate || q.rate); };
+      const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(accent(q.zh), rate || q.rate); };
       $('#nm-play').addEventListener('click', () => play());
       $('#nm-slow').addEventListener('click', () => play(0.55));
       setTimeout(() => { if (!$('#nm-clock')) return; play(); t0 = Date.now(); ck = clock('nm-clock', TIME.nums(lv, q.k), () => pick(null)); }, 350);
@@ -1229,7 +1236,7 @@
         sub: `Đúng ${right} câu · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
         again: () => playNums(kind, lv), home: '#/nums', homeLabel: 'Đổi loại số',
         listTitle: 'Số nghe nhầm', listNote: wrong.length ? 'Chạm loa để nghe lại.' : 'Không nghe nhầm câu nào.',
-        list: wrong.map(([q, o]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${esc(q.zh)}</div><div class="note">= ${esc(q.a)}${o ? ' · bạn chọn ' + esc(o) : ' · hết giờ'}</div></div>${sayBtn(q.zh)}</div>`).join('') || ' '
+        list: wrong.map(([q, o]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${esc(q.zh)}</div><div class="note">= ${esc(q.a)}${o ? ' · bạn chọn ' + esc(o) : ' · hết giờ'}</div></div>${sayBtn(accent(q.zh))}</div>`).join('') || ' '
       });
     }
     show();
