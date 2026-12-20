@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.9.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học và web riêng /choi.
+/* 華語遊戲 v5.11.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học và web riêng /choi.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Kỷ lục, câu đã gặp và sổ học lưu ở 'tocfl.games' và tự đồng bộ giữa các máy qua gist của web học (file tocfl-games.json).
    v5.6.0: câu chơi sai không còn gửi sang Ôn tập của web học; chỉ gặp lại ở ván sau trong trò chơi. */
@@ -35,7 +35,19 @@
     const d = today();
     Object.values(G.seen || {}).forEach((S) => Object.keys(S).forEach((k) => { if (S[k][1] && d - S[k][0] >= REST) delete S[k]; }));
   })();
-  const seenOf = (game) => { G.seen = G.seen || {}; return (G.seen[game] = G.seen[game] || {}); };
+  /* Solo đấu trực tiếp (v5.11.0, chỉ /choi): trong ván đấu, Math.random dùng hạt giống chung của phòng để hai người gặp cùng bộ câu,
+     và không dùng lịch sử câu đã gặp của riêng mình (seenOf trả sổ tạm). */
+  const DUEL = { on: false, pend: null, done: null, code: '', game: '', seen: {}, ok: 0, n: 0 };
+  const RAND0 = Math.random;
+  function seedRand(seed) {
+    let a = seed >>> 0;
+    Math.random = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+  function duelOff() { DUEL.on = false; Math.random = RAND0; document.documentElement.classList.remove('duel-mix', 'duel'); applySettings(); }
+  const seenOf = (game) => {
+    if (DUEL.on) return (DUEL.seen[game] = DUEL.seen[game] || {});
+    G.seen = G.seen || {}; return (G.seen[game] = G.seen[game] || {});
+  };
   function fresh(game, list, key) {
     const S = seenOf(game), d = today(), bad = [], neu = [], rest = [];
     for (const x of list) {
@@ -45,7 +57,7 @@
     rest.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
     return shuffle(bad).concat(shuffle(neu), rest.map((r) => r[2]));
   }
-  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); deskLog(game, k, ok); }
+  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); deskLog(game, k, ok); duelTick(ok); }
   G.pinyin = G.pinyin == null ? SET.pinyin : G.pinyin;
   G.tones = G.tones || { best: 0, lv: 2 };
   G.order = G.order || { best: 0, lv: 'all', done: 0 };
@@ -205,6 +217,8 @@
     Object.entries(W.b).forEach(([k, v]) => { if (better(k.split('|')[0], v, L.b[k])) L.b[k] = v; });
   }
   function scoreRun(game, key, score) {
+    if (DUEL.on && DUEL.game === game) { duelFinish(score); return; }
+    if (!(score > 0)) return;
     const w = weekNo();
     if (!G.week || G.week.w !== w) G.week = { w, b: {} };
     const k = game + '|' + key;
@@ -246,7 +260,7 @@
       submit(game, key, score) {
         if (!this.on() || !ticket) return;
         const t = ticket; ticket = null;
-        t.then((run) => run && call('/api/score', { method: 'POST', body: { run, game, key, score } })).catch(() => {});
+        t.then((run) => run && call('/api/score', { method: 'POST', body: { run, game, key, score } })).then(() => setTimeout(tierCheck, 1500)).catch(() => {});
       },
       async rename(name) { await ready(); const j = await call('/api/name', { method: 'POST', body: { name } }); const m = me(); m.name = j.name; setMe(m); return j.name; },
       async restore(code) {
@@ -257,6 +271,8 @@
         setMe({ code: c, name: j.name });
         return j.name;
       },
+      duelScore(code, score, round, forfeit) { const t = ticket; ticket = null; return (t || Promise.resolve(null)).then((run) => call('/api/duel/' + code + '/score', { method: 'POST', body: { run, score, round, forfeit: !!forfeit } })); },
+      overall: (period) => call('/api/overall?period=' + period),
       top: (game, key, period) => call('/api/top?game=' + encodeURIComponent(game) + '&key=' + encodeURIComponent(key) + '&period=' + period)
     };
   })();
@@ -299,6 +315,188 @@
     };
   })();
   const Sync = SITE.solo ? SSync : GSync;
+  /* ---------- Solo đấu trực tiếp: phòng, đối thủ đang chơi, kết quả (v5.11.0, người dùng 2026-12-20 chọn "Đấu trực tiếp cùng lúc") ----------
+     Máy chủ (server/worker.js /api/duel…) giữ phòng 6 ký tự. Hai người bấm Sẵn sàng → máy chủ đặt giờ bắt đầu chung →
+     cùng đếm ngược rồi vào trò với cùng hạt giống. Lúc chơi mỗi câu gửi tiến độ (số câu đúng/đã trả lời), mỗi 1,5 giây hỏi tiến độ đối thủ. */
+  const VS_GAMES = { tones: 'Bắt thanh điệu', order: 'Xếp câu', pairs: 'Lật cặp', listen: 'Nghe chọn chữ', parts: 'Ghép bộ thủ', measure: 'Lượng từ', fill: 'Điền ngữ pháp', chain: 'Nối chữ', nums: 'Nghe số', opp: 'Trái nghĩa, đồng nghĩa' };
+  const VS_LOW = { pairs: 1 };
+  VS_GAMES.mix = 'Hỗn hợp';
+  /* Solo Hỗn hợp (người dùng 2026-12-20): 3 hoặc 5 vòng, mỗi vòng một trò bốc từ hạt giống phòng; thắng nhiều vòng hơn thì thắng trận.
+     mixList PHẢI giống hệt hàm cùng tên trong server/worker.js. */
+  const MIX_POOL = ['opp', 'listen', 'fill', 'nums', 'order', 'parts', 'tones', 'measure', 'chain']; // không có Lật cặp: Hỗn hợp tắt nghĩa tiếng Việt và pinyin
+  function mixList(seed, n) {
+    let a = seed >>> 0;
+    const r = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const x = MIX_POOL.slice();
+    for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; }
+    return x.slice(0, n);
+  }
+  // tùy chọn của từng trò trong vòng Hỗn hợp (người dùng 2026-12-21): 1 mạng, cấp cao nhất trò đó có, chế độ trộn
+  function mixOpts(game) {
+    return Object.assign({ life: '3' }, {
+      fill: { lv: 'B2', src: 'all' }, order: { lv: 'B2' }, opp: { kind: 'mix', lv: '7' }, nums: { kind: 'mix', lv: '4' }, listen: { lv: '7', show: 'hz' },
+      parts: { mode: 'build', lv: '4', src: 'all' }, measure: { lv: '4' }, tones: { lv: '7' }, chain: { lv: '7' }
+    }[game]);
+  }
+  function startMixRound(i) {
+    const M = DUEL.mix, game = M.list[i];
+    const opts = mixOpts(game);
+    DUEL.pend = { code: M.code, game, seed: (M.seed + (i + 1) * 7919) >>> 0, opts, vs: M.vs, round: i };
+    const G2 = (G[game] = G[game] || {});
+    Object.entries(opts).forEach(([k, v]) => { G2[k] = /^\d+$/.test(v) ? +v : v; });
+    location.hash = '#/' + game;
+  }
+  let vsTimer = 0, vsSent = 0, vsLast = 0;
+  const vsUrl = (code) => location.origin + location.pathname + '#/duel/' + code;
+  function vsStop() { clearInterval(vsTimer); vsTimer = 0; const el = $('#gm-vs'); if (el) el.remove(); }
+  function vsPaint(d) {
+    const el = $('#gm-vs'); if (!el || !d) return;
+    const o = d.role === 'a' ? d.b : d.a, p = d.role === 'a' ? d.live.b : d.live.a;
+    const rd = DUEL.mix ? `Vòng ${(DUEL.round || 0) + 1}/${DUEL.mix.list.length} · ` : '';
+    const gone = d.ff && d.ff !== d.role;
+    if (gone && DUEL.on && !DUEL.oppFF) { DUEL.oppFF = true; document.documentElement.classList.remove('duel'); } // đối thủ đã thua: nút trở lại "Dừng", bấm là xong trận
+    el.innerHTML = `${rd}<span class="zh">鬥</span> ${esc(o ? o.name : 'Đối thủ')}: ${gone ? '<b>đã đầu hàng</b>' : `đúng <b>${p.ok}</b>/${p.n}${o && o.played ? ' · xong' : ''}`}`;
+  }
+  function vsShow() {
+    vsStop();
+    document.body.insertAdjacentHTML('beforeend', '<div class="gm-vs" id="gm-vs" aria-live="off"></div>');
+    vsPaint(DUEL.vs);
+    vsTimer = setInterval(() => { if (Date.now() - vsSent > 1200) Rank.call('/api/duel/' + DUEL.code).then(vsPaint).catch(() => {}); }, 1500);
+  }
+  function duelTick(ok) {
+    if (!DUEL.on) return;
+    DUEL.n++; if (ok) DUEL.ok++;
+    const now = Date.now(); if (now - vsLast < 700) return; vsLast = now;
+    vsSent = now;
+    Rank.call('/api/duel/' + DUEL.code + '/p', { method: 'POST', body: { ok: DUEL.ok, n: DUEL.n } }).then(vsPaint).catch(() => {});
+  }
+  /* Nút Dừng trong trận = Đầu hàng (người dùng 2026-12-21): thua ngay, bị trừ gấp đôi điểm solo; Hỗn hợp: các vòng còn lại 0 điểm */
+  document.addEventListener('click', (e) => { if (DUEL.on && !DUEL.oppFF && e.target.closest('.gm-hud [id$="-stop"]')) DUEL.ff = true; }, true);
+  function duelFinish(score) {
+    const code = DUEL.code, game = DUEL.game, ok = DUEL.ok, n = DUEL.n, round = DUEL.round, ff = !!DUEL.ff && !DUEL.oppFF, M = DUEL.mix, stop = ff || DUEL.oppFF;
+    DUEL.ff = false; DUEL.oppFF = false; if (ff) score = 0;
+    duelOff(); vsStop();
+    Rank.call('/api/duel/' + code + '/p', { method: 'POST', body: { ok, n } }).catch(() => {});
+    let p = Rank.duelScore(code, score, round, ff);
+    if (stop && M && round != null) p = p.then(async (v) => { for (let i = round + 1; i < M.list.length; i++) v = await Rank.call('/api/duel/' + code + '/score', { method: 'POST', body: { score: 0, round: i } }).catch(() => v); return v; });
+    DUEL.done = { code, game, round, score, p };
+    if (round == null || stop) DUEL.mix = null;
+  }
+  app.addEventListener('click', (e) => { if (e.target.closest('[data-solo]')) RK.g = 'solo'; });
+  function duelQuit(show) {
+    const code = DUEL.code;
+    DUEL.ff = true; duelFinish(0); const p0 = DUEL.done.p; DUEL.done = null;
+    if (show !== false) p0.catch(() => {}).then(() => { location.hash = '#/duel/' + code; }); // xem kết quả trận trong phòng
+  }
+  function duelResult(d) {
+    const box = $('#gm-vsres');
+    const draw = (v) => {
+      if (!$('#gm-vsres')) return true;
+      const me = v.role === 'a' ? v.a : v.b, op = v.role === 'a' ? v.b : v.a, low = VS_LOW[v.game];
+      const sc = (x) => (x == null ? '…' : v.mix ? x + ' vòng' : low ? (x ? fmtT(x) : 'chưa xong') : x);
+      const head = v.ff && v.role ? (v.ff === v.role ? 'Bạn đã đầu hàng' : 'Đối thủ đầu hàng, bạn thắng!')
+        : v.done ? (v.winner === 'draw' ? 'Hòa!' : v.winner === v.role ? 'Bạn thắng!' : 'Bạn thua') : 'Đối thủ đang chơi…';
+      const de = v.elo && v.role ? v.elo[v.role] : null;
+      box.innerHTML = `<div class="gm-vshead ${v.ff && v.role ? (v.ff === v.role ? 'lose' : 'win') : v.done ? (v.winner === v.role ? 'win' : v.winner === 'draw' ? '' : 'lose') : ''}">${head}</div>
+        ${v.ff === v.role && !v.done ? '<p class="note">Điểm solo được tính khi đối thủ chơi xong.</p>' : ''}
+        <div class="gm-vsrow"><span>${esc(me ? me.name : 'Bạn')}</span><b>${sc(me && me.score)}</b></div>
+        <div class="gm-vsrow"><span>${esc(op ? op.name : 'Đối thủ')}</span><b>${op && op.played ? sc(op.score) : 'đúng ' + (v.role === 'a' ? v.live.b.ok : v.live.a.ok) + ' câu…'}</b></div>
+        ${v.mix ? `<div class="gm-mixr">${v.mix.list.map((g, k) => { const mine = (v.role === 'a' ? v.mix.a : v.mix.b)[k], his = (v.role === 'a' ? v.mix.b : v.mix.a)[k], f = (x) => (x == null ? '…' : VS_LOW[g] ? (x ? fmtT(x) : '–') : x); return `<div class="gm-vsrow"><span>${k + 1}. ${esc(VS_GAMES[g])}</span><span>${f(mine)} : ${f(his)}</span></div>`; }).join('')}</div>` : ''}
+        ${de != null ? `<p class="gm-elo ${de >= 0 ? 'up' : 'down'}">${de >= 0 ? '+' : '−'}${Math.abs(de)} điểm solo${v.ff === v.role ? ' (gấp đôi vì đầu hàng)' : ''}</p>` : ''}
+        <a class="btn gm-go2" href="#/duel">Phòng đấu</a> <a class="btn gm-go2" href="#/rank" data-solo>Bảng solo</a>`;
+      if (v.done && v.winner === v.role) sfx('win');
+      return v.done;
+    };
+    d.p.then((v) => {
+      if (draw(v)) return;
+      const t = setInterval(() => {
+        if (!$('#gm-vsres')) { clearInterval(t); return; }
+        Rank.call('/api/duel/' + d.code).then((x) => { if (draw(x)) clearInterval(t); }).catch(() => {});
+      }, 2000);
+    }).catch((e) => { box.innerHTML = `<p class="note">Không nộp được điểm trận đấu: ${esc(e.message)}.</p>`; });
+  }
+  function optText(game, opts) {
+    const L = { lv: (v) => (/^\d$/.test(v) ? (game === 'nums' ? ({ 1: 'Dễ', 2: 'Vừa', 3: 'Khó', 4: 'Rất khó' }[v]) : TOC[v]) : v === 'all' ? 'Tất cả' : v),
+      kind: (v) => (game === 'nums' ? NUM_KIND[v] : OPP_KIND[v]) || v, mode: (v) => (game === 'parts' ? PMODE[v] : { vi: 'Ghép nghĩa', py: 'Ghép pinyin' }[v]) || v,
+      life: (v) => ({ 1: '5 mạng', 2: '3 mạng', 3: '1 mạng' }[v] || ''), rounds: (v) => v + ' vòng' };
+    if (game === 'mix') return L.rounds(opts.rounds || 3) + ' · 1 mạng · cấp cao nhất · không pinyin, không nghĩa';
+    return Object.entries(opts || {}).map(([k, v]) => (L[k] ? L[k](String(v)) : '')).filter(Boolean).join(' · ');
+  }
+  let lobbyT = 0;
+  function viewDuel(code) {
+    clearInterval(lobbyT); lobbyT = 0;
+    if (!Rank.on()) { app.innerHTML = `${back('#/', 'Trò chơi')}<div class="card"><p class="note">Đấu trực tiếp cần máy chủ xếp hạng.</p></div>`; return; }
+    code = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (code.length !== 6) { duelHome(); return; }
+    app.innerHTML = `${back('#/duel', 'Phòng đấu')}<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Phòng ${esc(code)}</h1><div class="card gm-sform" id="lb-box"><p class="note">Đang vào phòng…</p></div></div>`;
+    let off = 0, joined = false, started = false;
+    const paint = (d) => {
+      const box = $('#lb-box'); if (!box) { clearInterval(lobbyT); return; }
+      off = d.now - Date.now();
+      const me = d.role, A = d.a, B = d.b;
+      const ready = (x, r) => (x ? `${esc(x.name)} ${r ? '<span class="gm-tier r3">Sẵn sàng</span>' : '<span class="note">chưa sẵn sàng</span>'}` : '<span class="note">Đang chờ đối thủ vào phòng…</span>');
+      if (d.done || (me && (me === 'a' ? A.played : B && B.played))) { clearInterval(lobbyT); DUEL.done = null; box.innerHTML = '<div id="gm-vsres"></div>'; DUEL.done = null; duelResult({ code, p: Promise.resolve(d) }); return; }
+      if (d.expired) { box.innerHTML = '<p class="note">Phòng đã hết hạn 24 giờ.</p><a class="btn primary" href="#/duel">Tạo phòng mới</a>'; clearInterval(lobbyT); return; }
+      if (!me && B) { box.innerHTML = '<p class="note">Phòng này đã đủ hai người.</p>'; clearInterval(lobbyT); return; }
+      const st = d.live.start;
+      box.innerHTML = `<p><b>${esc(VS_GAMES[d.game] || d.game)}</b> · ${esc(optText(d.game, d.opts))}</p>
+        <div class="gm-vsrow"><span>Chủ phòng</span><span>${ready(A, d.live.ra)}</span></div>
+        <div class="gm-vsrow"><span>Đối thủ</span><span>${ready(B, d.live.rb)}</span></div>
+        ${st ? `<div class="gm-count" id="lb-count"></div>`
+          : !me ? '<button class="btn primary gm-go" id="lb-join">Vào đấu</button>'
+          : (me === 'a' ? d.live.ra : d.live.rb) ? '<p class="note">Chờ đối thủ bấm Sẵn sàng…</p>' : '<button class="btn primary gm-go" id="lb-ready">Sẵn sàng</button>'}
+        ${me === 'a' && !B ? `<p class="note">Gửi mã <b>${esc(code)}</b> hoặc đường link này cho bạn bè:</p><div class="gm-srow"><code class="gm-code gm-link">${esc(vsUrl(code))}</code><button class="btn" id="lb-copy">Chép</button></div>` : ''}`;
+      const j = $('#lb-join'); if (j) j.addEventListener('click', () => { j.disabled = true; Rank.ready().then(() => Rank.call('/api/duel/' + code + '/join', { method: 'POST' })).then((x) => { joined = true; paint(x); }).catch((e) => { j.disabled = false; box.insertAdjacentHTML('beforeend', `<p class="note">${esc(e.message)}</p>`); }); });
+      const r = $('#lb-ready'); if (r) r.addEventListener('click', () => { r.disabled = true; sfx('tap'); Rank.call('/api/duel/' + code + '/ready', { method: 'POST' }).then(paint).catch(() => { r.disabled = false; }); });
+      const c = $('#lb-copy'); if (c) c.addEventListener('click', () => { (navigator.clipboard ? navigator.clipboard.writeText(vsUrl(code)) : Promise.reject()).then(() => { c.textContent = 'Đã chép'; }, () => {}); });
+      if (st && me && !started) {
+        started = true; clearInterval(lobbyT);
+        const tick = () => {
+          const left = st - (Date.now() + off), el = $('#lb-count');
+          if (!el) return;
+          if (left > 0) { el.textContent = Math.ceil(left / 1000); sfx('tap'); setTimeout(tick, Math.min(1000, left % 1000 || 1000)); return; }
+          if (d.game === 'mix') { DUEL.mix = { code, seed: d.seed, opts: d.opts, vs: d, list: mixList(d.seed, +d.opts.rounds || 3) }; DUEL.ok = 0; DUEL.n = 0; startMixRound(0); return; }
+          DUEL.mix = null;
+          DUEL.pend = { code, game: d.game, seed: d.seed, opts: d.opts, vs: d };
+          const G2 = (G[d.game] = G[d.game] || {});
+          Object.entries(d.opts || {}).forEach(([k, v]) => { G2[k] = /^\d+$/.test(v) ? +v : v; });
+          location.hash = '#/' + d.game;
+        };
+        tick();
+      }
+    };
+    const load = () => Rank.ready().then(() => Rank.call('/api/duel/' + code)).then(paint).catch((e) => { const b = $('#lb-box'); if (b) b.innerHTML = `<p class="note">${esc(e.message)}</p>`; clearInterval(lobbyT); });
+    load(); lobbyT = setInterval(() => { if (!$('#lb-box')) { clearInterval(lobbyT); return; } if (!started) load(); }, 1500);
+    void joined;
+  }
+  function duelHome() {
+    app.innerHTML = `${back('#/', 'Trò chơi')}<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Đấu trực tiếp</h1>
+      <p class="gm-desc">Hai người cùng chơi một bộ câu cùng lúc và thấy điểm của nhau. Muốn tạo phòng: mở một trò, chọn cấp rồi bấm <b>Đấu với bạn</b>.</p>
+      <div class="card gm-sform"><h3 class="gm-side-h">Hỗn hợp: mỗi vòng một trò</h3>
+        <p class="note">Máy bốc ngẫu nhiên các trò khác nhau, hai người cùng thứ tự trò và cùng bộ câu. Thắng nhiều vòng hơn là thắng trận.</p>
+        <p class="note">Luật Hỗn hợp: mỗi vòng 1 mạng, cấp cao nhất của trò đó, không pinyin, không nghĩa tiếng Việt.</p>
+        ${[['rounds', 'Số vòng', [['3', '3 vòng'], ['5', '5 vòng']], '3']]
+          .map(([id, lb, items, cur]) => `<div class="gm-opt"><div class="gm-opt-l">${lb}</div><div class="gm-picks" data-mx="${id}">${items.map(([v, l]) => `<button class="gm-pick${v === cur ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>`).join('')}
+        <button class="btn primary gm-go" id="mx-go">Tạo phòng Hỗn hợp</button></div>
+      <div class="card gm-sform"><h3 class="gm-side-h">Vào phòng của bạn bè</h3><div class="gm-srow"><input id="dh-in" maxlength="6" placeholder="Mã 6 ký tự" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="dh-go">Vào</button></div></div>
+      <div class="card gm-sform" id="dh-list"><p class="note">Đang tải trận gần đây…</p></div></div>`;
+    const go = () => { const v = $('#dh-in').value.toUpperCase().replace(/[^A-Z0-9]/g, ''); if (v.length === 6) location.hash = '#/duel/' + v; };
+    $('#dh-go').addEventListener('click', go);
+    $$('[data-mx]').forEach((box) => box.addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (!b) return; sfx('tap'); $$('.gm-pick', box).forEach((x) => x.classList.toggle('on', x === b)); }));
+    $('#mx-go').addEventListener('click', (e) => {
+      const opts = {}; $$('[data-mx]').forEach((box) => { opts[box.dataset.mx] = +$('.gm-pick.on', box).dataset.v; });
+      e.target.disabled = true; e.target.textContent = 'Đang tạo phòng…';
+      Rank.ready().then(() => Rank.call('/api/duel', { method: 'POST', body: { game: 'mix', opts } })).then((j) => { location.hash = '#/duel/' + j.code; })
+        .catch((er) => { e.target.disabled = false; e.target.textContent = 'Tạo phòng Hỗn hợp'; e.target.insertAdjacentHTML('afterend', `<p class="note">${esc(er.message)}</p>`); });
+    });
+    $('#dh-in').addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
+    Rank.ready().then(() => Rank.call('/api/duels')).then((j) => {
+      const box = $('#dh-list'); if (!box) return;
+      const res = (v) => (v.done ? (v.winner === 'draw' ? 'Hòa' : v.winner === v.role ? 'Thắng' : 'Thua') : v.expired ? 'Hết hạn' : 'Đang chờ');
+      box.innerHTML = `<h3 class="gm-side-h">Thành tích: ${j.rec.win} thắng · ${j.rec.lose} thua · ${j.rec.draw} hòa</h3>`
+        + (j.list.length ? j.list.map((v) => { const op = v.role === 'a' ? v.b : v.a; return `<a class="gm-vsrow gm-vslink" href="#/duel/${v.code}"><span>${esc(VS_GAMES[v.game] || v.game)} · ${esc(op ? op.name : 'chưa có đối thủ')}</span><b>${res(v)}</b></a>`; }).join('') : '<p class="note">Chưa có trận nào.</p>');
+    }).catch((e) => { const b = $('#dh-list'); if (b) b.innerHTML = `<p class="note">${esc(e.message)}</p>`; });
+  }
   /* dòng cuối trang chủ: kỷ lục đang đồng bộ hay chỉ lưu trên máy này */
   function footNote() {
     const el = $('#gm-sync'); if (!el) return;
@@ -311,7 +509,7 @@
   function applySettings() {
     const h = document.documentElement;
     h.dataset.theme = 'dark'; // trang trò chơi luôn dùng bảng màu "Đêm hội đèn lồng" (v4.1.0)
-    h.classList.toggle('no-pinyin', !G.pinyin);
+    h.classList.toggle('no-pinyin', !G.pinyin || h.classList.contains('duel-mix'));
     h.classList.toggle('tones', !!SET.tones);
     $('#btn-pinyin').setAttribute('aria-pressed', String(!!G.pinyin));
     $('#btn-sound').setAttribute('aria-pressed', String(G.sound !== false));
@@ -394,6 +592,12 @@
       else if (kind === 'tap') note(520, 0, .06, 'square', .05);
       else if (kind === 'land') { note(220, 0, .09, 'triangle', .2); note(110, .02, .12, 'sine', .2); }
       else if (kind === 'win') { [523, 659, 784, 1046].forEach((f, i) => note(f, i * .09, .22)); }
+      else if (kind === 'promo') { // thăng hạng: chuỗi nốt đi lên rồi hợp âm lớn ngân dài, lấp lánh ở trên
+        [262, 330, 392, 523, 659, 784].forEach((f, i) => note(f, i * .07, .3, 'triangle', .14));
+        [523, 659, 784, 1046].forEach((f) => { note(f, .5, 1.8, 'sawtooth', .035); note(f, .5, 1.8, 'triangle', .1); });
+        [2093, 2637, 3136, 2637, 3520].forEach((f, i) => note(f, .6 + i * .12, .25, 'sine', .05));
+        note(65, .5, 1.6, 'sine', .3);
+      }
     } catch (e) { /* máy không có âm thanh: bỏ qua */ }
   }
   /* Nhạc nền v4.1.1: mỗi trò một bản lặp ngắn, ngũ cung Rê (D E F# A B) kiểu Á Đông, tự tạo bằng WebAudio (không tải file, không bản quyền).
@@ -467,7 +671,45 @@
       g.gain.setValueAtTime(0.22, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.18);
       o.connect(g).connect(bus); o.start(t); o.stop(t + 0.2);
     }
+    /* Nhạc trận Hỗn hợp (người dùng 2026-12-21: gay cấn, hồi hộp tăng dần khi sắp hết; kiểu dàn nhạc hùng tráng).
+       Tự soạn: Rê thứ, vòng Dm–B♭–F–C. Dây kéo móc đơn, kèn đồng nhấn đầu ô nhịp, hợp xướng nền, trống lớn.
+       tension 0→1 (mạng mất, giờ cả ván sắp hết, thời gian chơi) làm nhạc nhanh hơn, dày trống hơn, dây sáng hơn. */
+    let tension = 0, t0 = 0;
+    const EPIC = [[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]];
+    function saw(f, t, dur, vol, cut) {
+      const o = actx.createOscillator(), o2 = actx.createOscillator(), fl = actx.createBiquadFilter(), g = actx.createGain();
+      o.type = o2.type = 'sawtooth'; o.frequency.setValueAtTime(f, t); o2.frequency.setValueAtTime(f * 1.006, t);
+      fl.type = 'lowpass'; fl.frequency.setValueAtTime(cut, t); fl.Q.value = 0.7;
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + Math.min(0.04, dur / 4)); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(fl); o2.connect(fl); fl.connect(g).connect(bus); o.start(t); o2.start(t); o.stop(t + dur + 0.05); o2.stop(t + dur + 0.05);
+    }
+    function drum(t, vol) {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.frequency.setValueAtTime(95, t); o.frequency.exponentialRampToValueAtTime(38, t + 0.25);
+      g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.45);
+      o.connect(g).connect(bus); o.start(t); o.stop(t + 0.5);
+      const b = actx.createBuffer(1, 4410, 44100), d = b.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 3);
+      const s = actx.createBufferSource(), f = actx.createBiquadFilter(), g2 = actx.createGain();
+      f.type = 'lowpass'; f.frequency.value = 700; g2.gain.value = vol * 0.6; s.buffer = b; s.connect(f).connect(g2).connect(bus); s.start(t);
+    }
+    function epicTick() {
+      tension = Math.max(tension, Math.min(0.5, (actx.currentTime - t0) / 360)); // tự dâng dần theo thời gian
+      const T = tension, sp = 60 / (92 + T * 44) / 4;
+      while (nextT < actx.currentTime + 0.15) {
+        const i = step % 16, ch = EPIC[((step / 16) | 0) % 4];
+        if (i % 2 === 0) saw(hz(ch[[0, 1, 2, 1, 0, 2, 1, 2][i / 2]] + 12), nextT, sp * 1.7, 0.045, 1400 + T * 3000);
+        if (T > 0.35 && i % 2 === 1) saw(hz(ch[(i >> 1) % 3] + 24), nextT, sp * 0.9, 0.022 + T * 0.015, 2600 + T * 2000);
+        if (i === 0) { saw(hz(ch[0] - 12), nextT, sp * 15, 0.07, 500 + T * 300); ch.forEach((n) => tone(hz(n + 12), nextT, sp * 15, 'triangle', 0.028)); }
+        if (T > 0.15 && (i === 0 || (T > 0.5 && i === 10))) ch.forEach((n) => saw(hz(n), nextT, sp * (i ? 2 : 4), 0.04, 1200 + T * 1500));
+        const pat = T < 0.3 ? [0, 8] : T < 0.6 ? [0, 6, 8, 12] : T < 0.85 ? [0, 3, 6, 8, 11, 12, 14] : [0, 2, 3, 4, 6, 8, 10, 11, 12, 13, 14, 15];
+        if (pat.includes(i)) drum(nextT, i === 0 ? 0.4 : 0.22 + T * 0.1);
+        if (T > 0.7 && i % 2 === 1) noise(nextT, 0.02 + T * 0.02);
+        nextT += sp; step++;
+      }
+    }
     function tick() {
+      if (song && song.epic) { epicTick(); return; }
       const sp = 60 / song.bpm / 4; // một nốt móc kép
       while (nextT < actx.currentTime + 0.15) {
         const i = step % 32, lead = song.lead[loop % song.lead.length][i], bs = song.bass[i];
@@ -487,7 +729,7 @@
         this.stop();
         try { ctx(); } catch (e) { return; }
         bus = actx.createGain(); bus.gain.value = 0.9; bus.connect(actx.destination);
-        song = SONGS[name]; step = 0; loop = 0; nextT = actx.currentTime + 0.05;
+        song = SONGS[name]; step = 0; loop = 0; nextT = actx.currentTime + 0.05; tension = 0; t0 = actx.currentTime;
         timer = setInterval(tick, 30); tick();
       },
       stop() {
@@ -497,14 +739,16 @@
       },
       // nhanh dần theo trò (Bắt thanh điệu: chữ rơi nhanh hơn thì nhạc cũng nhanh hơn)
       tempo(k) { if (song) song.bpm = Math.round(SONGS.tones.base * k); },
+      tense(x) { if (song && song.epic) tension = Math.max(tension, Math.min(1, x)); },
       duck(d) { if (bus) bus.gain.setTargetAtTime(d ? 0.25 : 0.9, actx.currentTime, 0.1); }, // nhỏ nhạc khi đang đọc tiếng Trung
       get on() { return !!timer; }
     };
   })();
   SONGS.tones.base = SONGS.tones.bpm;
+  SONGS.epic = { epic: true };
   let lastSong = null;
-  const music = (name) => { lastSong = name; Music.play(name); };
-  document.addEventListener('visibilitychange', () => { if (document.hidden) Music.stop(); else if (lastSong) Music.play(lastSong); });
+  const music = (name) => { lastSong = name; Music.play(DUEL.on && DUEL.round != null ? 'epic' : name); };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) Music.stop(); else if (lastSong) music(lastSong); });
 
   const back = (href, label) => `<a class="back" href="${href}">${ic('back')}${esc(label)}</a>`;
 
@@ -551,10 +795,12 @@
   function route() {
     if (cleanup) { cleanup(); cleanup = null; }
     keyCapture = null; deskHist = [];
+    if (DUEL.on) duelQuit(false); // rời trận giữa chừng = đầu hàng
+    vsStop();
     if (window.speechSynthesis) speechSynthesis.cancel();
     lastSong = null; Music.stop();
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp, keys: viewKeys, rank: viewRank, sync: viewSync }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     v(arg);
     window.scrollTo(0, 0);
   }
@@ -705,7 +951,7 @@
   const lifeOpt = (g) => ({ id: 'life', label: 'Mức chơi', items: [[1, 'Dễ · 5 mạng'], [2, 'Trung bình · 3 mạng'], [3, 'Khó · 1 mạng']], cur: G[g].life || 2, set: (v) => { G[g].life = +v; } });
   const livesOf = (g) => LIFE[G[g].life] || 3;
   const hearts = (n, max) => `<span class="gm-lives">${Array.from({ length: max }, (_, k) => `<i class="${k < n ? 'on' : ''}"></i>`).join('')}</span>`;
-  const lifeUI = (n, max) => { const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
+  const lifeUI = (n, max) => { if (max) Music.tense(max === 1 ? 0.9 : 1 - n / max * 0.75); const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
   /* Nhãn cấp TOCFL (người dùng 2026-12-19: làm nổi bật cấp độ): mỗi cấp một màu, A1 ngọc · A2 lam · B1 vàng · B2 đỏ. */
   // nhãn cấp TOCFL; nhận 'A1'…'C2+' hoặc số cấp TBCL 1–7 (v5.4.0: từ vựng đủ 7 cấp)
   const TOC = ['', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'];
@@ -729,6 +975,7 @@
   // màu thanh giờ (người dùng 2026-12-18): xanh → còn một nửa thì vàng → 10 giây cuối thì đỏ.
   // Giờ ngắn (≤ 20 giây) thì đỏ ở 1/4 cuối, để thanh không đỏ ngay từ đầu.
   function clockTint(el, l, sec) {
+    if (sec > 30) Music.tense(1 - l); // trò tính giờ cả ván (Nối chữ): giờ càng ít nhạc càng gấp
     const red = l * sec <= (sec > 20 ? 10 : sec / 4);
     el.classList.toggle('low', red);
     el.classList.toggle('mid', !red && l <= 0.5);
@@ -766,6 +1013,7 @@
   /* ---------- màn bắt đầu & màn kết quả dùng chung cho mọi trò ---------- */
   // opts: [{ id, label, items: [[giá trị, nhãn]], cur, set(v) }]
   function startScreen(o) {
+    if (DUEL.on) duelQuit(); // bấm Dừng giữa trận đấu = bỏ cuộc (Hỗn hợp: mọi vòng còn lại 0 điểm)
     if (o.life) o.opts = o.opts.concat([lifeOpt(o.life)]);
     app.innerHTML = `${back(o.back || '#/', 'Trò chơi')}
       <div class="gm-start">
@@ -775,6 +1023,7 @@
         ${o.opts.map((op) => `<div class="gm-opt"><div class="gm-opt-l">${esc(op.label)}</div><div class="gm-picks" data-op="${op.id}">${op.items.map(([v, l]) => `<button class="gm-pick${String(v) === String(op.cur) ? ' on' : ''}" data-v="${v}">${esc(l)}</button>`).join('')}</div></div>`).join('')}
         ${o.time ? `<p class="gm-time" id="gm-time">${o.time()}</p>` : ''}
         <button class="btn primary gm-go" id="gm-go">Bắt đầu</button>
+        ${SITE.solo && o.duel && Rank.on() ? '<button class="btn gm-go2" id="gm-vsgo">Đấu với bạn</button>' : ''}
         ${o.best ? `<p class="gm-best">${o.best}</p>` : ''}
         ${o.note ? `<details class="gm-how"><summary>Cách chơi</summary><p class="note gm-note">${esc(o.note)}</p></details>` : ''}
       </div>`;
@@ -785,7 +1034,28 @@
       o.opts.find((x) => x.id === box.dataset.op).set(b.dataset.v); saveG();
       const tm = $('#gm-time'); if (tm && o.time) tm.innerHTML = o.time();
     }));
-    $('#gm-go').addEventListener('click', () => { sfx('tap'); Rank.begin(); o.go(); });
+    $('#gm-go').addEventListener('click', () => { sfx('tap'); if (DUEL.on) duelOff(); Rank.begin(); o.go(); });
+    const vsb = $('#gm-vsgo');
+    if (vsb) vsb.addEventListener('click', () => {
+      sfx('tap');
+      const opts = {};
+      $$('.gm-picks').forEach((box) => { const on = $('.gm-pick.on', box); if (on) opts[box.dataset.op] = on.dataset.v; });
+      if (opts.src === 'mine') opts.src = 'all';
+      vsb.disabled = true; vsb.textContent = 'Đang tạo phòng…';
+      Rank.ready().then(() => Rank.call('/api/duel', { method: 'POST', body: { game: o.duel, opts } }))
+        .then((j) => { location.hash = '#/duel/' + j.code; })
+        .catch((e) => { vsb.disabled = false; vsb.textContent = 'Đấu với bạn'; const n = $('#gm-time') || vsb; n.insertAdjacentHTML('afterend', `<p class="note">${esc(e.message)}</p>`); });
+    });
+    // vào từ phòng đấu: dùng đúng tùy chọn của phòng rồi bắt đầu ngay
+    if (DUEL.pend && DUEL.pend.game === o.duel) {
+      const P = DUEL.pend; DUEL.pend = null;
+      o.opts.forEach((op) => { if (op.id in P.opts && String(op.cur) !== String(P.opts[op.id])) op.set(P.opts[op.id]); });
+      document.documentElement.classList.add('duel');
+      Object.assign(DUEL, { on: true, ff: false, oppFF: false, code: P.code, game: P.game, seen: {}, ok: DUEL.mix ? DUEL.ok : 0, n: DUEL.mix ? DUEL.n : 0, vs: P.vs, round: P.round == null ? null : P.round });
+      /* Hỗn hợp (người dùng 2026-12-21): tắt pinyin và nghĩa tiếng Việt, nhạc dàn nhạc gay cấn tăng dần */
+      if (P.round != null) { document.documentElement.classList.add('duel-mix'); applySettings(); }
+      seedRand(P.seed); Rank.begin(); vsShow(); o.go();
+    }
   }
   function resultScreen(o) {
     app.innerHTML = `<div class="gm-start gm-res">
@@ -799,6 +1069,17 @@
       </div>
       ${o.list ? `<h2 class="gm-h2">${esc(o.listTitle)}</h2><div class="card gm-review">${o.list}<p class="note">${esc(o.listNote)}</p></div>` : ''}`;
     $('#gm-again').addEventListener('click', () => { Rank.begin(); o.again(); });
+    if (DUEL.done && DUEL.mix && DUEL.done.round != null && DUEL.done.round < DUEL.mix.list.length - 1) {
+      const d = DUEL.done, M = DUEL.mix, nx = d.round + 1; DUEL.done = null;
+      app.innerHTML = `<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Xong vòng ${nx}/${M.list.length}</h1>
+        <p class="gm-desc">${esc(VS_GAMES[d.game])}: <b>${esc(VS_LOW[d.game] ? (d.score ? fmtT(d.score) : 'chưa xong') : d.score)}</b></p>
+        <p class="gm-desc">Vòng ${nx + 1}: <b>${esc(VS_GAMES[M.list[nx]])}</b></p><div class="gm-count" id="mx-count">3</div></div>`;
+      let k = 3;
+      d.p.catch(() => {});
+      const t = setInterval(() => { const el = $('#mx-count'); if (!el) { clearInterval(t); return; } k--; if (k > 0) { el.textContent = k; sfx('tap'); return; } clearInterval(t); startMixRound(nx); }, 1000);
+      return;
+    }
+    if (DUEL.done) { const d = DUEL.done; DUEL.done = null; DUEL.mix = null; app.insertAdjacentHTML('afterbegin', '<div class="card gm-vsres" id="gm-vsres"><p class="note">Đang chờ kết quả trận đấu…</p></div>'); duelResult(d); }
     if (o.win) sfx('win');
   }
 
@@ -832,7 +1113,8 @@
         <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
         <div><b>${st}</b><span>Sao Đài Bắc</span></div>
       </div>
-      ${SITE.solo ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Theo từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
+      ${SITE.solo && Rank.on() ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
+      ${SITE.solo ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
     footNote();
   }
@@ -842,6 +1124,7 @@
     const L7 = LV7.map(([v, l]) => [String(v), l]), L4 = LV4.map(([v, l]) => [String(v), l]);
     const AB = [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['all', 'Trộn']];
     return [
+      ['overall', '總', 'Tổng thể', []], ['solo', '鬥', 'Solo', []],
       ['tones', '聲', 'Bắt thanh điệu', [L7]], ['order', '句', 'Xếp câu', [[['all', 'Tất cả']].concat(AB.slice(0, 4))]],
       ['pairs', '對', 'Lật cặp', [[['vi', 'Nghĩa'], ['py', 'Pinyin']], L7]], ['listen', '聽', 'Nghe chọn chữ', [L7]],
       ['parts', '部', 'Ghép bộ thủ', [Object.entries(PMODE)]], ['measure', '量', 'Lượng từ', [L4]],
@@ -850,7 +1133,55 @@
       ['opp', '反', 'Trái nghĩa', [Object.entries(OPP_KIND), L7]]
     ];
   };
-  const RK = { g: 'tones', sel: {}, p: 'week' };
+  const RK = { g: 'overall', sel: {}, p: 'week' };
+  /* Xếp hạng tổng thể (v5.10.0, người dùng 2026-12-20 "xếp hạng tính tổng thể như game chuyên nghiệp"):
+     máy chủ cộng điểm mọi bảng (đầu bảng 1000 × hệ số cấp, người khác theo tỉ lệ) → bậc hạng theo ngưỡng; 3 người đầu là Thách đấu. */
+  const TIERS = [[0, 'Đồng', 'r1'], [2000, 'Bạc', 'r2'], [5000, 'Vàng', 'r3'], [10000, 'Bạch kim', 'r4'], [20000, 'Kim cương', 'r5'], [35000, 'Cao thủ', 'r6'], [50000, 'Đại Cao thủ', 'r7']];
+  const tierOf = (pts, rank) => (rank && rank <= 3 && pts > 0 ? [Infinity, 'Thách đấu', 'r8'] : TIERS.filter((t) => pts >= t[0]).pop());
+  const tierTag = (pts, rank) => { const t = tierOf(pts, rank); return `<span class="gm-tier ${t[2]}">${t[1]}</span>`; };
+  /* Huy hiệu hạng (v5.11.0, /choi; người dùng 2026-12-21): hình nền là huy hiệu bậc của mình (G.bgEm: 'me' | 'off' | 'rN' đã đạt),
+     và màn THĂNG HẠNG toàn màn hình khi bậc tổng thể (Mọi lúc) tăng. Hình vẽ ở games/emblem.js. */
+  const TIER_ALL = TIERS.concat([[Infinity, 'Thách đấu', 'r8']]);
+  const tLv = (r) => +(String(r || 'r1').slice(1)) || 1;
+  const tName = (r) => TIER_ALL.find((t) => t[2] === r)[1];
+  let emNow = '';
+  function emPaint() {
+    if (!SITE.solo || !window.Emblem) return;
+    const mine = G.tier || 'r1', want = G.bgEm || 'me';
+    const r = want === 'off' ? '' : want === 'me' ? mine : tLv(want) <= tLv(mine) ? want : mine;
+    if (r === emNow) return;
+    emNow = r; const old = $('.em-bg'); if (old) old.remove();
+    if (r) document.body.insertAdjacentHTML('afterbegin', Emblem.bg(r));
+  }
+  function tierSet(m) {
+    if (!m) return;
+    const t = tierOf(m.pts, m.rank)[2], was = G.tier;
+    if (t === was) return;
+    G.tier = t; saveG(); emPaint();
+    if (was && tLv(t) > tLv(was)) promo(t, was);
+  }
+  let tierBusy = false;
+  function tierCheck() {
+    if (!Rank.on() || !Rank.me().code || tierBusy) return;
+    tierBusy = true;
+    Rank.overall('all').then((j) => tierSet(j.mine)).catch(() => {}).finally(() => { tierBusy = false; });
+  }
+  function promo(r, was) {
+    if (!window.Emblem) return;
+    const old = $('#em-promo'); if (old) old.remove();
+    const from = was && tLv(was) < tLv(r) ? was : 'r' + Math.max(1, tLv(r) - 1);
+    document.body.insertAdjacentHTML('beforeend', `<div class="em-promo ${r}" id="em-promo" role="dialog" aria-label="Thăng hạng ${esc(tName(r))}">
+      <div class="em-pr-rays"></div><div class="em-pr-flash"></div>
+      <div class="em-pr-old">${Emblem.svg(from, { id: 'po' })}</div>
+      <div class="em-pr-new">${Emblem.svg(r, { id: 'pn' })}</div>
+      <div class="em-pr-txt"><small>THĂNG HẠNG</small><b class="gm-tier big ${r}">${esc(tName(r))}</b></div>
+      <button class="btn primary em-pr-go" id="em-pr-go">Tiếp tục</button></div>`);
+    const el = $('#em-promo');
+    setTimeout(() => sfx('promo'), 900);
+    const close = () => { el.classList.add('out'); setTimeout(() => el.remove(), 350); };
+    el.addEventListener('click', close);
+  }
+  const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const fmtScore = (g, v) => (g === 'pairs' ? fmtT(v) : String(v));
   function viewRank() {
     const list = RANKS(), def = list.find((x) => x[0] === RK.g) || list[0];
@@ -866,14 +1197,18 @@
       <p class="gm-desc">Tên bạn: <b id="rk-name">${esc(Rank.me().name)}</b> · <a href="#/sync">Đổi tên, mã khôi phục</a></p>
       <div class="gm-opt"><div class="gm-opt-l">Trò</div><div class="gm-picks" id="rk-g">${list.map(([id, zh, nm]) => `<button class="gm-pick${id === g ? ' on' : ''}" data-v="${id}"><span class="zh">${zh}</span> ${esc(nm)}</button>`).join('')}</div></div>
       ${dims.map((d, i) => d.length > 1 ? `<div class="gm-opt"><div class="gm-opt-l">${i === 0 && dims.length > 1 ? 'Loại' : 'Cấp'}</div><div class="gm-picks" data-d="${i}">${d.map(([v, l]) => `<button class="gm-pick${v === sel[i] ? ' on' : ''}" data-v="${v}">${esc(l)}</button>`).join('')}</div></div>` : '').join('')}
-      <div class="gm-opt"><div class="gm-opt-l">Thời gian</div><div class="gm-picks" id="rk-p">${[['week', 'Tuần này'], ['all', 'Mọi lúc']].map(([v, l]) => `<button class="gm-pick${v === RK.p ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>
+      <div class="gm-opt"${g === 'solo' ? ' hidden' : ''}><div class="gm-opt-l">Thời gian</div><div class="gm-picks" id="rk-p">${[['week', 'Tuần này'], ['all', 'Mọi lúc']].map(([v, l]) => `<button class="gm-pick${v === RK.p ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>
       <div class="card gm-board" id="rk-list"><p class="note">${Rank.on() ? 'Đang tải…' : ''}</p></div>
-      <p class="note">${RK.p === 'week' ? 'Bảng tuần tính lại từ 0 giờ sáng thứ Hai (giờ Đài Loan).' : 'Điểm cao nhất từ trước tới nay.'} ${g === 'pairs' ? 'Lật cặp: thời gian ít hơn đứng trên.' : ''}</p></div>`;
+      ${g === 'overall' || g === 'solo' ? '<div class="card gm-mine" id="rk-mine" hidden></div>' : ''}
+      <p class="note">${g === 'solo' ? 'Điểm solo kiểu Elo: ai cũng bắt đầu 1.000. Thắng được cộng, thua bị trừ đúng số đó; thắng người mạnh hơn được nhiều hơn (tối đa 32). Chơi ở trang Đấu trực tiếp.' : RK.p === 'week' ? 'Bảng tuần tính lại từ 0 giờ sáng thứ Hai (giờ Đài Loan).' : 'Điểm cao nhất từ trước tới nay.'} ${g === 'pairs' ? 'Lật cặp: thời gian ít hơn đứng trên.' : ''}</p>
+      ${g === 'overall' ? `<details class="gm-how"><summary>Cách tính điểm tổng</summary><p class="note gm-note">Mỗi trò, mỗi cấp là một bảng. Người đứng đầu bảng được 1.000 điểm, người khác được theo tỉ lệ so với người đầu (Lật cặp: so thời gian). Cấp càng cao càng nhân nhiều: A1 ×1, A2 ×1,2, B1 ×1,4, B2 ×1,6, C1 ×1,8, C2 ×2, C2+ ×2,2; Trộn và Ghép bộ thủ ×1,3. Cộng mọi bảng là điểm xếp hạng. Bậc: ${TIERS.map((t) => t[1] + ' ' + fmtN(t[0])).join(' · ')} · 3 người đầu là Thách đấu.</p></details>` : ''}</div>`;
     const pick = (box, fn) => box && box.addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (b) { sfx('tap'); fn(b.dataset.v); viewRank(); } });
     pick($('#rk-g'), (v) => { RK.g = v; });
     pick($('#rk-p'), (v) => { RK.p = v; });
     $$('[data-d]').forEach((box) => pick(box, (v) => { sel[+box.dataset.d] = v; }));
     const box = $('#rk-list');
+    if (g === 'overall') { overallList(box); return; }
+    if (g === 'solo') { soloList(box); return; }
     const row = (r, i, me) => `<div class="gm-brow${me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)}</span><b class="gm-bs">${esc(fmtScore(g, r.score))}</b></div>`;
     if (!Rank.on()) {
       box.innerHTML = `${myLocal != null ? row({ name: Rank.me().name, score: myLocal }, '–', true) : '<p class="note">Bạn chưa có điểm ở mục này.</p>'}
@@ -886,6 +1221,39 @@
       let h = rows.map((r, i) => row(r, i + 1, r.me)).join('');
       if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, score: j.mine.score }, j.mine.rank, true)}`;
       box.innerHTML = h || `<p class="note">Chưa ai có điểm ở mục này${RK.p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu bảng!</p>`;
+    }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
+  }
+  function soloList(box) {
+    if (!Rank.on()) { box.innerHTML = '<p class="note">Bảng solo cần máy chủ xếp hạng.</p>'; return; }
+    Rank.ready().then(() => Rank.call('/api/elo')).then((j) => {
+      if (!$('#rk-list') || RK.g !== 'solo') return;
+      const row = (r, i) => `<div class="gm-brow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} <span class="note">${r.w}T ${r.l}B${r.d ? ' ' + r.d + 'H' : ''}</span></span><b class="gm-bs">${fmtN(r.r)}</b></div>`;
+      const rows = j.top || [], m = j.mine;
+      let h = rows.map((r, i) => row(r, i + 1)).join('');
+      if (m && m.rank && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row(Object.assign({ name: Rank.me().name, me: true }, m), m.rank)}`;
+      box.innerHTML = h || '<p class="note">Chưa ai đấu solo. Vào Đấu trực tiếp để mở màn!</p>';
+      const mb = $('#rk-mine');
+      if (mb) { mb.hidden = false; mb.innerHTML = `<div class="gm-mrow"><span class="gm-tier big r3">${fmtN(m.r)}</span><div><b>${m.rank ? 'Hạng solo ' + m.rank : 'Chưa có trận solo'}</b><div class="note">${m.w} thắng · ${m.l} thua · ${m.d} hòa · <a href="#/duel">Đấu trực tiếp</a></div></div></div>`; }
+    }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
+  }
+  function overallList(box) {
+    const p = RK.p;
+    if (!Rank.on()) { box.innerHTML = '<p class="note">Bảng tổng thể cần máy chủ xếp hạng.</p>'; return; }
+    Rank.overall(p).then((j) => {
+      if (!$('#rk-list') || RK.g !== 'overall' || RK.p !== p) return;
+      const row = (r, i) => `<div class="gm-brow gm-orow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} ${tierTag(r.pts, i)}</span><b class="gm-bs">${fmtN(r.pts)}</b></div>`;
+      const rows = j.top || [];
+      let h = rows.map((r, i) => row(r, i + 1)).join('');
+      if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, pts: j.mine.pts, me: true }, j.mine.rank)}`;
+      box.innerHTML = h || `<p class="note">Chưa ai có điểm${p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu!</p>`;
+      const mb = $('#rk-mine'), m = j.mine;
+      if (p === 'all') tierSet(m);
+      if (mb) {
+        mb.hidden = false;
+        if (!m) { mb.innerHTML = '<p class="note">Bạn chưa có điểm xếp hạng. Chơi bất kỳ trò nào để vào bảng.</p>'; return; }
+        const t = tierOf(m.pts, m.rank), nx = TIERS.find((x) => x[0] > m.pts);
+        mb.innerHTML = `<div class="gm-mrow"><span class="gm-tier big ${t[2]}">${t[1]}</span><div><b>Hạng ${m.rank}</b> · ${fmtN(m.pts)} điểm<div class="note">${t[2] === 'r8' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
+      }
     }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
   }
   function viewSync() {
@@ -904,8 +1272,19 @@
             : '<p class="note">Máy này chưa có mã. Mã sẽ được tạo khi bạn chơi ván đầu tiên.</p>'}
         ${on ? `<h3 class="gm-side-h">Dùng tiến trình từ máy khác</h3><p class="note">Nhập mã khôi phục của máy kia. Tiến trình của hai máy sẽ được gộp lại.</p>
           <div class="gm-srow"><input id="sy-in" maxlength="11" placeholder="ABCDE-FGHJK" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="sy-go">Dùng mã này</button></div>` : ''}
-        <p class="note" id="sy-msg"><span id="gm-sync"></span></p></div></div>`;
+        <p class="note" id="sy-msg"><span id="gm-sync"></span></p></div>
+      ${window.Emblem ? `<div class="card gm-sform"><h3 class="gm-side-h">Hình nền huy hiệu hạng</h3>
+        <p class="note">Bậc của bạn: <span class="gm-tier ${G.tier || 'r1'}">${esc(tName(G.tier || 'r1'))}</span>. Bậc càng cao, huy hiệu càng nhiều chi tiết và hiệu ứng. Chọn được các bậc đã đạt.</p>
+        <div class="gm-picks" id="em-mode">${[['me', 'Theo bậc của tôi'], ['off', 'Tắt']].map(([v, l]) => `<button class="gm-pick${(G.bgEm || 'me') === v ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>
+        <div class="em-pick" id="em-pick">${TIER_ALL.map((t) => `<button data-v="${t[2]}"${tLv(t[2]) > tLv(G.tier) ? ' disabled' : ''} class="${G.bgEm === t[2] ? 'on' : ''}">${Emblem.svg(t[2], { id: 'k' })}<span>${esc(t[1])}</span></button>`).join('')}</div>
+        <p class="note"><a href="#/sync" id="em-try">Xem thử màn thăng hạng</a></p></div>` : ''}</div>`;
     footNote();
+    if ($('#em-pick')) {
+      const setEm = (v) => { G.bgEm = v; saveG(); emPaint(); document.querySelectorAll('#em-mode .gm-pick, #em-pick button').forEach((x) => x.classList.toggle('on', x.dataset.v === v)); };
+      $('#em-mode').addEventListener('click', (e) => { const x = e.target.closest('[data-v]'); if (x) { sfx('tap'); setEm(x.dataset.v); } });
+      $('#em-pick').addEventListener('click', (e) => { const x = e.target.closest('[data-v]'); if (x && !x.disabled) { sfx('tap'); setEm(x.dataset.v); } });
+      $('#em-try').addEventListener('click', (e) => { e.preventDefault(); promo(G.tier && G.tier !== 'r1' ? G.tier : 'r2'); });
+    }
     const nmsg = $('#sy-nmsg'), msg = $('#sy-msg');
     $('#sy-save').addEventListener('click', async () => {
       const v = $('#sy-name').value.trim().replace(/\s+/g, ' ');
@@ -949,6 +1328,7 @@
       best: b ? `Kỷ lục ${TOC[G.measure.lv] || ''}: <b>${b}</b> điểm` : '',
       time: () => "Giờ = tốc độ rơi: cấp càng cao chữ rơi càng nhanh, và nhanh dần trong ván",
       note: 'Danh từ theo cấp từ TOCFL; cấp cao có cả danh từ cấp thấp hơn. Một danh từ có thể đi với nhiều lượng từ (一支/一部手機), trò chỉ cho một lựa chọn đúng trong 4 viên. Chuỗi 5 câu đúng thì điểm nhân lên. Máy tính: phím 1–4.',
+      duel: 'measure',
       go: () => playMeasure(G.measure.lv || 2)
     });
   }
@@ -1084,6 +1464,7 @@
       best: b ? `Kỷ lục ${G.fill.lv === 'all' ? 'Trộn' : G.fill.lv}: <b>${b}</b> điểm` : '',
       time: () => (G.fill.lv === 'all' ? 'Mỗi câu 12–20 giây tùy cấp của câu' : `Mỗi câu <b>${TIME.fill(G.fill.lv, { zh: '', a: '' })} giây</b>`) + ' · câu liên từ hai chỗ trống thêm 4 giây',
       note: 'Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván. Đúng được 10 điểm, cộng thêm điểm theo thời gian còn lại (tối đa +10). Câu sai gặp lại ở ván sau. Máy tính: phím 1–4.',
+      duel: 'fill',
       go: () => playFill(G.fill.lv || 'A2', G.fill.src || 'all')
     });
   }
@@ -1182,6 +1563,7 @@
       time: () => `Cả ván <b>${secTxt(TIME.chain(G.chain.lv || 2))}</b>`,
       best: b ? `Kỷ lục ${TOC[G.chain.lv] || ''}: <b>${b}</b> từ` : '',
       note: 'Từ lấy theo danh sách TOCFL đến cấp đã chọn. Thẻ nhiễu có chữ đó ở vị trí khác hoặc nối ngược chiều, phải nhìn đúng chữ đầu. Từ cuối không còn từ nào nối tiếp thì đổi sang từ mới. Từ chọn sai gặp lại ở ván sau. Máy tính: phím 1–4.',
+      duel: 'chain',
       go: () => needLv(G.chain.lv || 2).then(() => playChain(G.chain.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
@@ -1496,6 +1878,7 @@
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
       note: (window.speechSynthesis ? 'Cần bật âm lượng. ' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được. ')
         + 'Ghi kiểu Đài Loan: NT$1,250 · 下午 3:20 · 12/19（六）tháng trước ngày · 民國115年 · 0912-345-678 · (02)2345-6789 · biển số ABC-1234 (không có số 4, chữ I, O). Mã đọc từng chữ số, chữ cái đọc riêng theo giọng người Đài Loan (F 欸夫, R 阿爾, S 欸似, W 達布六, X 嚓…; đổi ở «Đọc chữ cái»), gạch nối đọc 槓. Dễ: số nhỏ, giờ chẵn/rưỡi, 週六, mã ngắn. Vừa: hàng trăm, phút chẵn 5, 12/19, số bàn 8 số. Khó: hàng nghìn có 零, 早上/中午/下午/晚上, kèm thứ, di động, mã có chữ cái. Rất khó: 萬, nói tắt 一千二 / 兩萬三, 差五分三點, 凌晨, giờ tàu xe 24 giờ, năm Dân Quốc, số máy lẻ 轉, đọc nhanh. Đáp án nhiễu do máy tráo chỗ hay nhầm: 一/七, 六/九, B/D/E/P, M/N, đảo hai ký tự. Câu sai gặp lại ở ván sau; câu đúng 7 ngày sau mới gặp lại.',
+      duel: 'nums',
       go: () => playNums(G.nums.kind || 'mix', G.nums.lv || 2)
     });
   }
@@ -1505,7 +1888,7 @@
     /* Câu sai ván trước (G.nums.redo) ra đầu ván sau; câu đúng ghi vào G.seen.nums, 7 ngày không sinh lại câu đó. */
     const S = seenOf('nums'), qkey = (q) => q.k + lv + '|' + q.a, used = new Set();
     G.nums.redo = (G.nums.redo || []).filter((q) => q && q.a && NUM_ZH[q.k]);
-    const redo = shuffle(G.nums.redo.filter((q) => q.lv === lv && (kind === 'mix' || q.k === kind)));
+    const redo = DUEL.on ? [] : shuffle(G.nums.redo.filter((q) => q.lv === lv && (kind === 'mix' || q.k === kind)));
     let bag = [];
     const nextKind = () => { if (kind !== 'mix') return kind; if (!bag.length) bag = shuffle(kinds.slice()); return bag.pop(); };
     const gen = () => {
@@ -1517,7 +1900,8 @@
     };
     const remember = (q, ok) => {
       const key = qkey(q);
-      S[key] = [today(), ok ? 1 : 0];
+      S[key] = [today(), ok ? 1 : 0]; duelTick(ok);
+      if (DUEL.on) return;
       G.nums.redo = G.nums.redo.filter((x) => qkey(x) !== key);
       if (!ok) { G.nums.redo.push({ k: q.k, lv: q.lv, zh: q.zh, a: q.a, d: q.d, rate: q.rate }); G.nums.redo = G.nums.redo.slice(-60); }
       saveG();
@@ -1614,6 +1998,7 @@
       time: () => `Mỗi câu <b>${TIME.opp(G.opp.lv || 2, G.opp.kind || 't')} giây</b>`,
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
       note: `${DATA.drill.fan.pairs.filter((p) => p.k === 't').length} cặp trái nghĩa, ${DATA.drill.fan.pairs.filter((p) => p.k === 'g').length} cặp đồng nghĩa theo danh sách từ TOCFL cấp A1 đến C2+, do máy tự dò trong bộ từ vựng rồi Claude duyệt. Cấp cao có cả từ cấp thấp hơn. Ở chế độ Trái nghĩa có cài từ đồng nghĩa làm bẫy, và ngược lại. Từ sai vào Ôn tập. Máy tính: phím 1–4.`,
+      duel: 'opp',
       go: () => playOpp(G.opp.kind || 't', G.opp.lv || 2)
     });
   }
@@ -1757,6 +2142,7 @@
       time: () => "Giờ = tốc độ rơi: cấp càng cao chữ rơi càng nhanh, và nhanh dần trong ván",
       best: G.tones.best ? `Kỷ lục <b>${G.tones.best}</b> điểm` : '',
       note: 'Cấp theo danh sách từ TOCFL (1–2 ≈ A, 3–4 ≈ B1). Máy tính: phím số 1–5.',
+      duel: 'tones',
       go: () => needLv(G.tones.lv || 2).then(() => playTones(G.tones.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
@@ -1876,6 +2262,7 @@
       best: G.order.best ? `Kỷ lục: <b>${G.order.best}</b> câu` : '',
       time: () => `Giờ mỗi câu theo số mảnh: <b>${{ A1: 4, A2: 5, B1: 5, B2: 6 }[G.order.lv] || 5} giây</b> mỗi mảnh + 8 giây`,
       note: `${DATA.sents.length} câu từ ${new Set(DATA.sents.map((s) => s.g)).size} điểm ngữ pháp. Câu sai sẽ gặp lại ở ván sau.`,
+      duel: 'order',
       go: () => playOrder(G.order.lv || 'all')
     });
   }
@@ -2062,6 +2449,7 @@
       best: G.pairs.best[key()] ? `Tốt nhất <b>${fmtT(G.pairs.best[key()])}</b>` : '',
       time: () => `Cả ván <b>${secTxt(TIME.pairs(G.pairs.lv || 2, G.pairs.mode || 'vi'))}</b> · hết giờ là thua`,
       note: 'Từ lấy theo danh sách TOCFL. Kỷ lục tính riêng cho từng kiểu ghép và cấp.',
+      duel: 'pairs',
       go: () => needLv(G.pairs.lv || 2).then(() => playPairs(G.pairs.mode || 'vi', G.pairs.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
@@ -2115,7 +2503,7 @@
       if (lock === 'end') return; lock = 'end';
       clearInterval(tick); cleanup = null; lastSong = null; Music.stop();
       const ms = Date.now() - t0, key = mode + lv, prev = G.pairs.best[key] || 0, rec = !over && (!prev || ms < prev);
-      if (rec) G.pairs.best[key] = ms; if (!over) scoreRun('pairs', key, ms); saveG();
+      if (rec) G.pairs.best[key] = ms; scoreRun('pairs', key, over ? 0 : ms); saveG();
       const missed = words.filter((w, i) => (wrongBy[i] || 0) >= 2);
       words.forEach((w, i) => mark('pairs', w.hz, !missed.includes(w) && (!over || (wrongBy[i] || 0) === 0)));
       const stars = over ? 0 : moves <= 12 ? 3 : moves <= 18 ? 2 : 1;
@@ -2255,6 +2643,7 @@
         + `<br><span class="pt-mine">${mineLine}</span>`,
       time: () => (m === 'build' ? `Mỗi chữ <b>${TIME.parts('build', G.parts.hard, 2)}–${TIME.parts('build', G.parts.hard, 3)} giây</b> (thêm 5 giây cho mỗi bộ phận)` : `Mỗi câu <b>${TIME.parts(m, G.parts.hard)} giây</b>`) + (G.parts.hard ? ' · mức Khó thêm giờ vì nhiều mảnh hơn' : ''),
       note: (SITE.solo ? 'Chữ của tôi: chữ bạn chơi sai gần đây ở các trò về từ, chữ' : 'Chữ của tôi: chữ trong từ bạn hay sai ở web học và trong bài Giáo trình mở gần nhất') + '; ít chữ quá thì thêm chữ khác cho đủ. Cấp chữ theo danh sách từ TOCFL. Ghép chữ: chạm các bộ phận có trong chữ, theo thứ tự nào cũng được; nét của bộ đó viết dần trên ô ly, đủ bộ thì cả chữ viết lại đúng thứ tự nét (thứ tự nét theo dữ liệu Make Me a Hanzi, chuẩn đại lục, vài chữ khác chuẩn Đài Loan). Chạm sai 2 lần thì xem đáp án. Cấu tạo: chữ nhiều tầng thì tách thêm một lần rồi chọn một lượt (嘴 = 口 + 此 + 角), không xé nhỏ hơn. Họ chữ: chạm mọi chữ tra từ điển thuộc bộ đã cho. Tìm bộ gợi âm: chạm bộ phận gợi âm đọc. Chữ sai được hỏi lại sớm hơn.',
+      duel: 'parts',
       go: () => playParts(m, String(G.parts.lv || 'all'), m === 'build' ? String(G.parts.cx || 'all') : 'all', !!G.parts.hard, mine.set.size ? (G.parts.src || 'all') : 'all')
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
@@ -2661,6 +3050,7 @@
       best: G.listen.best[lv] ? `Kỷ lục ${TOC[lv] || ''}: <b>${G.listen.best[lv]}</b> điểm` : '',
       time: () => `Mỗi từ <b>${TIME.listen(G.listen.lv || 2, G.listen.show || 'hz')} giây</b> (cấp cao ít giờ hơn; hiện pinyin bớt 2 giây)`,
       note: window.speechSynthesis ? 'Cần bật âm lượng. Từ nghe nhầm sẽ gặp lại ở ván sau.' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được.',
+      duel: 'listen',
       go: () => needLv(G.listen.lv || 2).then(() => playListen(G.listen.lv || 2, G.listen.show || 'hz'), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
@@ -2737,7 +3127,7 @@
   /* ---------- khởi động ---------- */
   applySettings();
   window.addEventListener('hashchange', route);
-  load().then(() => { route(); Sync.start(); }).catch((e) => {
+  load().then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
     app.innerHTML = `<div class="card"><p><b>LỖI:</b> Không Tải Được Trò Chơi.</p><p class="note">Kiểm tra mạng rồi tải lại trang. (${esc(e.message)})</p></div>`;
   });
 })();

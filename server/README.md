@@ -16,6 +16,11 @@ Không có khóa bí mật nào trong repo: người chơi chỉ có mã khôi p
 
 Kiểm tra nhanh: mở `https://…workers.dev/api/top?game=opp&key=t2` trên trình duyệt, thấy `{"top":[],"mine":null}` là đúng.
 
+## Cập nhật máy chủ khi có bản mới
+
+1. Chép lại toàn bộ `worker.js` mới vào **Edit code** của Worker, bấm **Deploy**.
+2. Chạy lại toàn bộ `schema.sql` trong D1 Console (an toàn: bảng đã có thì bỏ qua, chỉ tạo bảng mới như `duels`, `elo`).
+
 ## Cài bằng dòng lệnh (tùy chọn)
 
 ```
@@ -29,6 +34,10 @@ npx wrangler deploy
 ## Gói miễn phí
 
 Workers: 100.000 lượt gọi mỗi ngày. D1: 5 GB, 5 triệu lượt đọc và 100.000 lượt ghi mỗi ngày. Một ván chơi tốn khoảng 3 lượt gọi, dư cho vài nghìn ván mỗi ngày.
+
+## Đấu trực tiếp và điểm solo
+
+Phòng 6 ký tự (`/api/duel…`): hai người bấm Sẵn sàng, máy chủ đặt giờ bắt đầu chung, cả hai chơi cùng hạt giống bộ câu; tiến độ đối thủ cập nhật khoảng mỗi giây (hỏi lại máy chủ, không cần Durable Objects). Điểm trận vẫn phải qua vé ván. Sau trận, điểm solo kiểu Elo (bắt đầu 1000, K = 32) cộng cho người thắng và trừ đúng số đó ở người thua.
 
 ## Chống gian lận
 
