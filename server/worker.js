@@ -158,13 +158,20 @@ async function route(req, env, cors) {
   const me = await auth();
   if (!me) return err('Mã khôi phục không đúng', 401, cors);
 
-  if (path === '/api/me' && req.method === 'GET') return json({ name: me.name }, 200, cors);
+  // Đổi tên: mỗi người 1 lần / 30 ngày (người dùng 2026-12-21). Lần đổi đầu tiên được ngay.
+  const RENAME_GAP = 30 * 864e5;
+  const nextRename = async () => { const r = await DB.prepare('SELECT t FROM renames WHERE player = ?').bind(me.id).first(); return r ? r.t + RENAME_GAP : 0; };
+  if (path === '/api/me' && req.method === 'GET') { const nx = await nextRename(); return json({ name: me.name, nextRename: nx > now ? nx : 0 }, 200, cors); }
 
   if (path === '/api/name' && req.method === 'POST') {
     const name = cleanName((await body()).name);
     if (!name) return err('Tên cần 2–16 ký tự, không chứa từ xấu, email hay số điện thoại', 400, cors);
-    await DB.prepare('UPDATE players SET name = ? WHERE id = ?').bind(name, me.id).run();
-    return json({ name }, 200, cors);
+    if (name === me.name) return json({ name, nextRename: 0 }, 200, cors);
+    const nx = await nextRename();
+    if (nx > now) return json({ error: 'Mỗi tháng chỉ được đổi tên 1 lần', nextRename: nx }, 429, cors);
+    await DB.batch([DB.prepare('UPDATE players SET name = ? WHERE id = ?').bind(name, me.id),
+      DB.prepare('INSERT INTO renames (player, t) VALUES (?, ?) ON CONFLICT(player) DO UPDATE SET t = ?').bind(me.id, now, now)]);
+    return json({ name, nextRename: now + RENAME_GAP }, 200, cors);
   }
 
   if (path === '/api/run' && req.method === 'POST') {

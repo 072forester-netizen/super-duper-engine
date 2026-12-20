@@ -73,3 +73,7 @@ CREATE TABLE IF NOT EXISTS duel_ff (   -- ai đầu hàng trong trận (thua, b�
   code TEXT PRIMARY KEY,
   side TEXT NOT NULL
 );
+CREATE TABLE IF NOT EXISTS renames (   -- lần đổi tên gần nhất: mỗi người 1 lần / 30 ngày
+  player INTEGER PRIMARY KEY,
+  t INTEGER NOT NULL
+);
