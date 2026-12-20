@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.5.2 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
+/* 華語遊戲 v5.5.3 · Trang trò chơi tiếng Trung, đặt trong /games của web học.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Từ / điểm ngữ pháp chơi sai được xếp vào hàng đợi 'tocfl.gameMiss'; web học đọc hàng đợi này khi mở
    và đưa các mục đó vào Ôn tập (trạng thái "chưa vững"). Kỷ lục trò chơi lưu ở 'tocfl.games'. */
@@ -998,8 +998,8 @@
   /* v5.5.1 (người dùng 2026-12-20: "thêm accent nói chữ cái tiếng Anh của người Đài Loan"): giọng zh-TW đọc chữ cái theo
      cách người Đài Loan hay nói, ghi bằng chữ Hán gần âm (A 欸, F 欸夫, R 阿爾, W 達布六, Z 賊…). Chọn ở màn bắt đầu
      "Đọc chữ cái": Giọng Đài Loan (mặc định) hoặc Kiểu tiếng Anh (để máy tự đọc chữ Latin). */
-  // người dùng 2026-12-20 sửa: X 嚓, S 欸似 (S nối sì), D đọc như "two" tiếng Anh; A, K, V để máy đọc kiểu tiếng Anh (null)
-  const TW_ABC = { A: null, B: '逼', C: '西', D: ' two ', E: '衣', F: '欸夫', G: '基', H: '欸曲', I: '愛', J: '接', K: null, L: '欸樓', M: '欸母',
+  // người dùng 2026-12-20 sửa: X 嚓, S 欸似 (S nối sì), D đọc như "two" tiếng Anh; A, K, V, M để máy đọc kiểu tiếng Anh (null)
+  const TW_ABC = { A: null, B: '逼', C: '西', D: ' two ', E: '衣', F: '欸夫', G: '基', H: '欸曲', I: '愛', J: '接', K: null, L: '欸樓', M: null,
     N: '恩', O: '歐', P: '批', Q: '克優', R: '阿爾', S: '欸似', T: '踢', U: '優', V: null, W: '達布六', X: '嚓', Y: '歪', Z: '賊' };
   const accent = (zh) => ((G.nums && G.nums.acc) === 'en' ? zh : zh.replace(/ ?\b([A-Z])\b ?/g, (m, c) => (TW_ABC[c] || ' ' + c + ' ') + '，').replace(/，(?=[，。]|$)/g, ''));
   // đọc một mã: số đọc từng chữ số, chữ cái đọc riêng (cách nhau), "-" đọc 槓 hoặc ngắt hơi
