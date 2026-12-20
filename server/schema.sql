@@ -62,3 +62,10 @@ CREATE TABLE IF NOT EXISTS elo (    -- điểm solo kiểu Elo: bắt đầu 100
   d INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS elo_r ON elo (r);
+CREATE TABLE IF NOT EXISTS duel_rounds ( -- solo Hỗn hợp: điểm từng vòng (v5.11.0)
+  code TEXT NOT NULL,
+  side TEXT NOT NULL,
+  i INTEGER NOT NULL,
+  score INTEGER NOT NULL,
+  PRIMARY KEY (code, side, i)
+);

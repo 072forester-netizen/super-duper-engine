@@ -37,8 +37,18 @@ const GAMES = {
   fill:    { key: new RegExp('^' + AB + '$'), max: (sec) => 20 + sec * 11 },                 // mỗi câu ≤ 20 điểm
   chain:   { key: new RegExp('^' + LV7 + '$'), max: (sec) => 2 + sec },                      // số từ nối được
   nums:    { key: /^(price|time|date|phone|order|item|serial|model|plate|mix)[1-4]$/, max: (sec) => 25 + sec * 13 },
-  opp:     { key: /^(t|g|mix)[1-7]$/, max: (sec) => 25 + sec * 13 }
+  opp:     { key: /^(t|g|mix)[1-7]$/, max: (sec) => 25 + sec * 13 },
+  mix:     { key: /(?!)/, max: () => 0 }   // solo Hỗn hợp: không có bảng riêng; điểm trận = số vòng thắng
 };
+/* Solo Hỗn hợp: danh sách trò của các vòng sinh từ hạt giống của phòng. games.js có hàm y hệt (mixList), hai bên phải khớp. */
+const MIX_POOL = ['opp', 'listen', 'fill', 'nums', 'order', 'parts', 'tones', 'measure', 'chain']; // không có Lật cặp: Hỗn hợp tắt nghĩa tiếng Việt và pinyin
+function mixList(seed, n) {
+  let a = seed >>> 0;
+  const r = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const x = MIX_POOL.slice();
+  for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; }
+  return x.slice(0, n);
+}
 // hệ số cấp cho điểm tổng: A1 ×1 … C2+ ×2,2 (khóa kết thúc bằng số cấp 1–7); Xếp câu/Điền A1–B2 theo tên cấp; còn lại (Trộn, Ghép bộ thủ) ×1,3
 const WEIGHT = `CASE WHEN key = 'A1' THEN 1.0 WHEN key = 'A2' THEN 1.2 WHEN key = 'B1' THEN 1.4 WHEN key = 'B2' THEN 1.6
   WHEN key GLOB '*[1-7]' THEN 1.0 + 0.2 * (CAST(substr(key, -1) AS INTEGER) - 1) ELSE 1.3 END`;
@@ -172,6 +182,7 @@ async function route(req, env, cors) {
   async function checkRun(game, score, runId, allowZero) {
     const G = GAMES[game];
     if (!G || !Number.isInteger(score) || score < (allowZero ? 0 : 1) || score > 1e7) return 'Điểm không hợp lệ';
+    if (allowZero && score === 0) return null; // bỏ cuộc / 0 điểm trong trận đấu: không cần vé, không lợi gì để gian lận
     if (now - me.last_score < 3000) return 'Gửi điểm quá nhanh';
     const run = await DB.prepare('SELECT t0 FROM runs WHERE id = ? AND player = ?').bind(String(runId || ''), me.id).first();
     if (!run) return 'Vé ván chơi không có hoặc đã dùng';
@@ -198,8 +209,10 @@ async function route(req, env, cors) {
      Người A tạo trận (trò + tùy chọn), máy chủ cấp mã 6 ký tự và hạt giống bộ câu; A chơi, nộp điểm.
      Người B mở mã trong 24 giờ, nhận trận, chơi đúng bộ câu đó, nộp điểm. B chỉ thấy điểm A sau khi B nộp.
      Lật cặp: điểm là thời gian, ít hơn thắng; 0 = không xong ván (thua). */
-  const duelView = (d) => {
+  const duelView = (d, R) => {
     const role = d.a === me.id ? 'a' : d.b === me.id ? 'b' : null, G = GAMES[d.game];
+    const opts0 = JSON.parse(d.opts || '{}'), nR = d.game === 'mix' ? (+opts0.rounds || 3) : 0;
+    const playedA = nR ? !!R && R.a.length === nR : d.sa != null, playedB = nR ? !!R && R.b.length === nR : d.sb != null;
     const expired = now - d.t > 864e5, done = d.sa != null && d.sb != null;
     const showA = role === 'a' || d.sb != null || expired, showB = d.sb != null;
     let winner = null;
@@ -208,16 +221,24 @@ async function route(req, env, cors) {
       winner = sa === sb ? 'draw' : (G.low ? sa < sb : sa > sb) ? 'a' : 'b';
     }
     return { code: d.code, game: d.game, opts: JSON.parse(d.opts || '{}'), seed: d.seed, role, expired: expired && !done, done, winner,
-      a: { name: d.an, score: showA ? d.sa : null, played: d.sa != null }, b: d.b ? { name: d.bn, score: showB ? d.sb : null, played: d.sb != null } : null,
+      a: { name: d.an, score: showA ? d.sa : null, played: playedA }, b: d.b ? { name: d.bn, score: showB ? d.sb : null, played: playedB } : null,
+      mix: nR ? { list: mixList(d.seed, nR), a: R ? R.a : [], b: R ? R.b : [] } : null,
       left: Math.max(0, d.t + 864e5 - now), now, elo: d.rated ? { a: d.da, b: d.db } : null,
       live: { ra: !!d.ra, rb: !!d.rb, start: d.start || null, a: { ok: d.oka || 0, n: d.na || 0 }, b: { ok: d.okb || 0, n: d.nb || 0 } } };
   };
+  const roundsOf = async (d) => {
+    if (d.game !== 'mix') return null;
+    const rs = (await DB.prepare('SELECT side, i, score FROM duel_rounds WHERE code = ? ORDER BY i').bind(d.code).all()).results || [];
+    return { a: rs.filter((r) => r.side === 'a').map((r) => r.score), b: rs.filter((r) => r.side === 'b').map((r) => r.score) };
+  };
+  const view = async (code) => { const d = await duelGet(code); return duelView(d, await roundsOf(d)); };
   const duelGet = (code) => DB.prepare(`SELECT d.*, pa.name AS an, pb.name AS bn FROM duels d JOIN players pa ON pa.id = d.a LEFT JOIN players pb ON pb.id = d.b WHERE d.code = ?`).bind(code).first();
   const dm = /^\/api\/duel\/([A-Z0-9]{6})(\/(join|score|ready|p))?$/.exec(path);
 
   if (path === '/api/duel' && req.method === 'POST') {
     const b = await body();
     if (!GAMES[b.game]) return err('Trò này chưa có solo', 400, cors);
+    if (b.game === 'mix' && ![3, 5].includes(+((b.opts || {}).rounds))) return err('Số vòng phải là 3 hoặc 5', 400, cors);
     const opts = JSON.stringify(b.opts && typeof b.opts === 'object' ? b.opts : {});
     if (opts.length > 600) return err('Tùy chọn quá dài', 400, cors);
     const n = await DB.prepare('SELECT COUNT(*) AS n FROM duels WHERE a = ? AND t > ?').bind(me.id, now - 3600e3).first();
@@ -230,7 +251,7 @@ async function route(req, env, cors) {
   if (dm && !dm[2] && req.method === 'GET') {
     const d = await duelGet(dm[1]);
     if (!d) return err('Không có trận này', 404, cors);
-    return json(duelView(d), 200, cors);
+    return json(duelView(d, await roundsOf(d)), 200, cors);
   }
   if (dm && dm[3] === 'join' && req.method === 'POST') {
     const d = await duelGet(dm[1]);
@@ -239,13 +260,31 @@ async function route(req, env, cors) {
     if (d.b && d.b !== me.id) return err('Trận này đã có người nhận', 409, cors);
     if (now - d.t > 864e5) return err('Trận đã hết hạn 24 giờ', 410, cors);
     if (!d.b) await DB.prepare('UPDATE duels SET b = ? WHERE code = ? AND b IS NULL').bind(me.id, d.code).run();
-    return json(duelView(await duelGet(d.code)), 200, cors);
+    return json(await view(d.code), 200, cors);
   }
   if (dm && dm[3] === 'score' && req.method === 'POST') {
     const d = await duelGet(dm[1]), b = await body(), score = Number(b.score);
     if (!d) return err('Không có trận này', 404, cors);
     const col = d.a === me.id ? 'sa' : d.b === me.id ? 'sb' : null;
     if (!col) return err('Bạn không ở trong trận này', 403, cors);
+    if (d.game === 'mix') {
+      const n = +JSON.parse(d.opts).rounds || 3, list = mixList(d.seed, n), side = col === 'sa' ? 'a' : 'b', i = Number(b.round);
+      if (!Number.isInteger(i) || i < 0 || i >= n) return err('Vòng không hợp lệ', 400, cors);
+      if (now - d.t > 864e5 + 3 * 3600e3) return err('Trận đã hết hạn', 410, cors);
+      const R0 = await roundsOf(d);
+      if (R0[side].length !== i) return err('Vòng này đã nộp hoặc chưa tới', 409, cors);
+      const bad = await checkRun(list[i], score, b.run, true);
+      if (bad) return err(bad, 400, cors);
+      await DB.batch([DB.prepare('INSERT INTO duel_rounds (code, side, i, score) VALUES (?, ?, ?, ?)').bind(d.code, side, i, score), DB.prepare('UPDATE players SET last_score = ? WHERE id = ?').bind(now, me.id)]);
+      const R = await roundsOf(d);
+      if (R.a.length === n && R.b.length === n && d.sa == null) { // cả hai xong mọi vòng: đếm vòng thắng
+        let wa = 0, wb = 0;
+        list.forEach((g, k) => { const lo = GAMES[g].low, x = lo && !R.a[k] ? Infinity : R.a[k], y = lo && !R.b[k] ? Infinity : R.b[k]; if (x !== y) { if (lo ? x < y : x > y) wa++; else wb++; } });
+        await DB.prepare('UPDATE duels SET sa = ?, sb = ? WHERE code = ? AND sa IS NULL').bind(wa, wb, d.code).run();
+        const d2 = await duelGet(d.code); if (!d2.rated) await rate(d2);
+      }
+      return json(await view(d.code), 200, cors);
+    }
     if (d[col] != null) return err('Bạn đã nộp điểm trận này', 409, cors);
     if (col === 'sb' && now - d.t > 864e5 + 3 * 3600e3) return err('Trận đã hết hạn', 410, cors);
     const bad = await checkRun(d.game, score, b.run, true);
@@ -253,7 +292,7 @@ async function route(req, env, cors) {
     await DB.batch([DB.prepare(`UPDATE duels SET ${col} = ? WHERE code = ?`).bind(score, d.code), DB.prepare('UPDATE players SET last_score = ? WHERE id = ?').bind(now, me.id)]);
     const d2 = await duelGet(d.code);
     if (d2.sa != null && d2.sb != null && !d2.rated) await rate(d2);
-    return json(duelView(await duelGet(d.code)), 200, cors);
+    return json(await view(d.code), 200, cors);
   }
   /* đấu trực tiếp: cả hai bấm Sẵn sàng → máy chủ đặt giờ bắt đầu chung (4 giây sau); lúc chơi mỗi bên gửi tiến độ, nhận tiến độ đối thủ */
   if (dm && dm[3] === 'ready' && req.method === 'POST') {
@@ -263,7 +302,7 @@ async function route(req, env, cors) {
     if (!col) return err('Bạn không ở trong phòng này', 403, cors);
     await DB.prepare(`UPDATE duels SET ${col} = 1 WHERE code = ?`).bind(d.code).run();
     await DB.prepare('UPDATE duels SET start = ? WHERE code = ? AND ra = 1 AND rb = 1 AND start IS NULL').bind(now + 4000, d.code).run();
-    return json(duelView(await duelGet(d.code)), 200, cors);
+    return json(await view(d.code), 200, cors);
   }
   if (dm && dm[3] === 'p' && req.method === 'POST') {
     const d = await duelGet(dm[1]), b = await body();
@@ -272,7 +311,7 @@ async function route(req, env, cors) {
     if (!side) return err('Bạn không ở trong phòng này', 403, cors);
     const ok = Math.max(0, Math.min(10000, Number(b.ok) | 0)), n = Math.max(ok, Math.min(10000, Number(b.n) | 0));
     await DB.prepare(`UPDATE duels SET ok${side} = ?, n${side} = ? WHERE code = ?`).bind(ok, n, d.code).run();
-    return json(duelView(await duelGet(d.code)), 200, cors);
+    return json(await view(d.code), 200, cors);
   }
   /* Điểm solo kiểu Elo (người dùng 2026-12-20: "người thắng có điểm, người thua bị trừ điểm"): K = 32, tổng không đổi. */
   async function rate(d) {
@@ -303,7 +342,7 @@ async function route(req, env, cors) {
     const all = (await DB.prepare(`SELECT game, a, b, sa, sb FROM duels WHERE (a = ? OR b = ?) AND sa IS NOT NULL AND sb IS NOT NULL`).bind(me.id, me.id).all()).results || [];
     const rec = { win: 0, lose: 0, draw: 0 };
     all.forEach((d) => { const v = duelView(Object.assign({ t: now }, d)); const mine = d.a === me.id ? 'a' : 'b'; rec[v.winner === 'draw' ? 'draw' : v.winner === mine ? 'win' : 'lose']++; });
-    return json({ list: rows.map(duelView), rec }, 200, cors);
+    return json({ list: rows.map((r) => duelView(r)), rec }, 200, cors);
   }
 
   if (path === '/api/sync' && req.method === 'GET') {

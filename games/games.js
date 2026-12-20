@@ -43,7 +43,7 @@
     let a = seed >>> 0;
     Math.random = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   }
-  function duelOff() { DUEL.on = false; Math.random = RAND0; }
+  function duelOff() { DUEL.on = false; Math.random = RAND0; document.documentElement.classList.remove('duel-mix'); applySettings(); }
   const seenOf = (game) => {
     if (DUEL.on) return (DUEL.seen[game] = DUEL.seen[game] || {});
     G.seen = G.seen || {}; return (G.seen[game] = G.seen[game] || {});
@@ -271,7 +271,7 @@
         setMe({ code: c, name: j.name });
         return j.name;
       },
-      duelScore(code, score) { const t = ticket; ticket = null; return (t || Promise.resolve(null)).then((run) => call('/api/duel/' + code + '/score', { method: 'POST', body: { run, score } })); },
+      duelScore(code, score, round) { const t = ticket; ticket = null; return (t || Promise.resolve(null)).then((run) => call('/api/duel/' + code + '/score', { method: 'POST', body: { run, score, round } })); },
       overall: (period) => call('/api/overall?period=' + period),
       top: (game, key, period) => call('/api/top?game=' + encodeURIComponent(game) + '&key=' + encodeURIComponent(key) + '&period=' + period)
     };
@@ -320,13 +320,40 @@
      cùng đếm ngược rồi vào trò với cùng hạt giống. Lúc chơi mỗi câu gửi tiến độ (số câu đúng/đã trả lời), mỗi 1,5 giây hỏi tiến độ đối thủ. */
   const VS_GAMES = { tones: 'Bắt thanh điệu', order: 'Xếp câu', pairs: 'Lật cặp', listen: 'Nghe chọn chữ', parts: 'Ghép bộ thủ', measure: 'Lượng từ', fill: 'Điền ngữ pháp', chain: 'Nối chữ', nums: 'Nghe số', opp: 'Trái nghĩa, đồng nghĩa' };
   const VS_LOW = { pairs: 1 };
+  VS_GAMES.mix = 'Hỗn hợp';
+  /* Solo Hỗn hợp (người dùng 2026-12-20): 3 hoặc 5 vòng, mỗi vòng một trò bốc từ hạt giống phòng; thắng nhiều vòng hơn thì thắng trận.
+     mixList PHẢI giống hệt hàm cùng tên trong server/worker.js. */
+  const MIX_POOL = ['opp', 'listen', 'fill', 'nums', 'order', 'parts', 'tones', 'measure', 'chain']; // không có Lật cặp: Hỗn hợp tắt nghĩa tiếng Việt và pinyin
+  function mixList(seed, n) {
+    let a = seed >>> 0;
+    const r = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const x = MIX_POOL.slice();
+    for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; }
+    return x.slice(0, n);
+  }
+  // tùy chọn của từng trò trong vòng Hỗn hợp (người dùng 2026-12-21): 1 mạng, cấp cao nhất trò đó có, chế độ trộn
+  function mixOpts(game) {
+    return Object.assign({ life: '3' }, {
+      fill: { lv: 'B2', src: 'all' }, order: { lv: 'B2' }, opp: { kind: 'mix', lv: '7' }, nums: { kind: 'mix', lv: '4' }, listen: { lv: '7', show: 'hz' },
+      parts: { mode: 'build', lv: '4', src: 'all' }, measure: { lv: '4' }, tones: { lv: '7' }, chain: { lv: '7' }
+    }[game]);
+  }
+  function startMixRound(i) {
+    const M = DUEL.mix, game = M.list[i];
+    const opts = mixOpts(game);
+    DUEL.pend = { code: M.code, game, seed: (M.seed + (i + 1) * 7919) >>> 0, opts, vs: M.vs, round: i };
+    const G2 = (G[game] = G[game] || {});
+    Object.entries(opts).forEach(([k, v]) => { G2[k] = /^\d+$/.test(v) ? +v : v; });
+    location.hash = '#/' + game;
+  }
   let vsTimer = 0, vsSent = 0, vsLast = 0;
   const vsUrl = (code) => location.origin + location.pathname + '#/duel/' + code;
   function vsStop() { clearInterval(vsTimer); vsTimer = 0; const el = $('#gm-vs'); if (el) el.remove(); }
   function vsPaint(d) {
     const el = $('#gm-vs'); if (!el || !d) return;
     const o = d.role === 'a' ? d.b : d.a, p = d.role === 'a' ? d.live.b : d.live.a;
-    el.innerHTML = `<span class="zh">鬥</span> ${esc(o ? o.name : 'Đối thủ')}: đúng <b>${p.ok}</b>/${p.n}${o && o.played ? ' · xong' : ''}`;
+    const rd = DUEL.mix ? `Vòng ${(DUEL.round || 0) + 1}/${DUEL.mix.list.length} · ` : '';
+    el.innerHTML = `${rd}<span class="zh">鬥</span> ${esc(o ? o.name : 'Đối thủ')}: đúng <b>${p.ok}</b>/${p.n}${o && o.played ? ' · xong' : ''}`;
   }
   function vsShow() {
     vsStop();
@@ -342,23 +369,30 @@
     Rank.call('/api/duel/' + DUEL.code + '/p', { method: 'POST', body: { ok: DUEL.ok, n: DUEL.n } }).then(vsPaint).catch(() => {});
   }
   function duelFinish(score) {
-    const code = DUEL.code, game = DUEL.game, ok = DUEL.ok, n = DUEL.n;
+    const code = DUEL.code, game = DUEL.game, ok = DUEL.ok, n = DUEL.n, round = DUEL.round;
     duelOff(); vsStop();
     Rank.call('/api/duel/' + code + '/p', { method: 'POST', body: { ok, n } }).catch(() => {});
-    DUEL.done = { code, game, p: Rank.duelScore(code, score) };
+    DUEL.done = { code, game, round, score, p: Rank.duelScore(code, score, round) };
+    if (round == null) DUEL.mix = null;
   }
   app.addEventListener('click', (e) => { if (e.target.closest('[data-solo]')) RK.g = 'solo'; });
+  function duelQuit() {
+    const M = DUEL.mix, code = DUEL.code, r0 = DUEL.round;
+    duelFinish(0); const p0 = DUEL.done.p; DUEL.done = null; DUEL.mix = null;
+    if (M && r0 != null) (async () => { await p0.catch(() => {}); for (let i = r0 + 1; i < M.list.length; i++) await Rank.call('/api/duel/' + code + '/score', { method: 'POST', body: { score: 0, round: i } }).catch(() => {}); })();
+  }
   function duelResult(d) {
     const box = $('#gm-vsres');
     const draw = (v) => {
       if (!$('#gm-vsres')) return true;
       const me = v.role === 'a' ? v.a : v.b, op = v.role === 'a' ? v.b : v.a, low = VS_LOW[v.game];
-      const sc = (x) => (x == null ? '…' : low ? (x ? fmtT(x) : 'chưa xong') : x);
+      const sc = (x) => (x == null ? '…' : v.mix ? x + ' vòng' : low ? (x ? fmtT(x) : 'chưa xong') : x);
       const head = v.done ? (v.winner === 'draw' ? 'Hòa!' : v.winner === v.role ? 'Bạn thắng!' : 'Bạn thua') : 'Đối thủ đang chơi…';
       const de = v.elo && v.role ? v.elo[v.role] : null;
       box.innerHTML = `<div class="gm-vshead ${v.done ? (v.winner === v.role ? 'win' : v.winner === 'draw' ? '' : 'lose') : ''}">${head}</div>
         <div class="gm-vsrow"><span>${esc(me ? me.name : 'Bạn')}</span><b>${sc(me && me.score)}</b></div>
         <div class="gm-vsrow"><span>${esc(op ? op.name : 'Đối thủ')}</span><b>${op && op.played ? sc(op.score) : 'đúng ' + (v.role === 'a' ? v.live.b.ok : v.live.a.ok) + ' câu…'}</b></div>
+        ${v.mix ? `<div class="gm-mixr">${v.mix.list.map((g, k) => { const mine = (v.role === 'a' ? v.mix.a : v.mix.b)[k], his = (v.role === 'a' ? v.mix.b : v.mix.a)[k], f = (x) => (x == null ? '…' : VS_LOW[g] ? (x ? fmtT(x) : '–') : x); return `<div class="gm-vsrow"><span>${k + 1}. ${esc(VS_GAMES[g])}</span><span>${f(mine)} : ${f(his)}</span></div>`; }).join('')}</div>` : ''}
         ${de != null ? `<p class="gm-elo ${de >= 0 ? 'up' : 'down'}">${de >= 0 ? '+' : '−'}${Math.abs(de)} điểm solo</p>` : ''}
         <a class="btn gm-go2" href="#/duel">Phòng đấu</a> <a class="btn gm-go2" href="#/rank" data-solo>Bảng solo</a>`;
       if (v.done && v.winner === v.role) sfx('win');
@@ -375,7 +409,8 @@
   function optText(game, opts) {
     const L = { lv: (v) => (/^\d$/.test(v) ? (game === 'nums' ? ({ 1: 'Dễ', 2: 'Vừa', 3: 'Khó', 4: 'Rất khó' }[v]) : TOC[v]) : v === 'all' ? 'Tất cả' : v),
       kind: (v) => (game === 'nums' ? NUM_KIND[v] : OPP_KIND[v]) || v, mode: (v) => (game === 'parts' ? PMODE[v] : { vi: 'Ghép nghĩa', py: 'Ghép pinyin' }[v]) || v,
-      life: (v) => ({ 1: '5 mạng', 2: '3 mạng', 3: '1 mạng' }[v] || '') };
+      life: (v) => ({ 1: '5 mạng', 2: '3 mạng', 3: '1 mạng' }[v] || ''), rounds: (v) => v + ' vòng' };
+    if (game === 'mix') return L.rounds(opts.rounds || 3) + ' · 1 mạng · cấp cao nhất · không pinyin, không nghĩa';
     return Object.entries(opts || {}).map(([k, v]) => (L[k] ? L[k](String(v)) : '')).filter(Boolean).join(' · ');
   }
   let lobbyT = 0;
@@ -411,6 +446,8 @@
           const left = st - (Date.now() + off), el = $('#lb-count');
           if (!el) return;
           if (left > 0) { el.textContent = Math.ceil(left / 1000); sfx('tap'); setTimeout(tick, Math.min(1000, left % 1000 || 1000)); return; }
+          if (d.game === 'mix') { DUEL.mix = { code, seed: d.seed, opts: d.opts, vs: d, list: mixList(d.seed, +d.opts.rounds || 3) }; DUEL.ok = 0; DUEL.n = 0; startMixRound(0); return; }
+          DUEL.mix = null;
           DUEL.pend = { code, game: d.game, seed: d.seed, opts: d.opts, vs: d };
           const G2 = (G[d.game] = G[d.game] || {});
           Object.entries(d.opts || {}).forEach(([k, v]) => { G2[k] = /^\d+$/.test(v) ? +v : v; });
@@ -426,10 +463,23 @@
   function duelHome() {
     app.innerHTML = `${back('#/', 'Trò chơi')}<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Đấu trực tiếp</h1>
       <p class="gm-desc">Hai người cùng chơi một bộ câu cùng lúc và thấy điểm của nhau. Muốn tạo phòng: mở một trò, chọn cấp rồi bấm <b>Đấu với bạn</b>.</p>
+      <div class="card gm-sform"><h3 class="gm-side-h">Hỗn hợp: mỗi vòng một trò</h3>
+        <p class="note">Máy bốc ngẫu nhiên các trò khác nhau, hai người cùng thứ tự trò và cùng bộ câu. Thắng nhiều vòng hơn là thắng trận.</p>
+        <p class="note">Luật Hỗn hợp: mỗi vòng 1 mạng, cấp cao nhất của trò đó, không pinyin, không nghĩa tiếng Việt.</p>
+        ${[['rounds', 'Số vòng', [['3', '3 vòng'], ['5', '5 vòng']], '3']]
+          .map(([id, lb, items, cur]) => `<div class="gm-opt"><div class="gm-opt-l">${lb}</div><div class="gm-picks" data-mx="${id}">${items.map(([v, l]) => `<button class="gm-pick${v === cur ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>`).join('')}
+        <button class="btn primary gm-go" id="mx-go">Tạo phòng Hỗn hợp</button></div>
       <div class="card gm-sform"><h3 class="gm-side-h">Vào phòng của bạn bè</h3><div class="gm-srow"><input id="dh-in" maxlength="6" placeholder="Mã 6 ký tự" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="dh-go">Vào</button></div></div>
       <div class="card gm-sform" id="dh-list"><p class="note">Đang tải trận gần đây…</p></div></div>`;
     const go = () => { const v = $('#dh-in').value.toUpperCase().replace(/[^A-Z0-9]/g, ''); if (v.length === 6) location.hash = '#/duel/' + v; };
     $('#dh-go').addEventListener('click', go);
+    $$('[data-mx]').forEach((box) => box.addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (!b) return; sfx('tap'); $$('.gm-pick', box).forEach((x) => x.classList.toggle('on', x === b)); }));
+    $('#mx-go').addEventListener('click', (e) => {
+      const opts = {}; $$('[data-mx]').forEach((box) => { opts[box.dataset.mx] = +$('.gm-pick.on', box).dataset.v; });
+      e.target.disabled = true; e.target.textContent = 'Đang tạo phòng…';
+      Rank.ready().then(() => Rank.call('/api/duel', { method: 'POST', body: { game: 'mix', opts } })).then((j) => { location.hash = '#/duel/' + j.code; })
+        .catch((er) => { e.target.disabled = false; e.target.textContent = 'Tạo phòng Hỗn hợp'; e.target.insertAdjacentHTML('afterend', `<p class="note">${esc(er.message)}</p>`); });
+    });
     $('#dh-in').addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
     Rank.ready().then(() => Rank.call('/api/duels')).then((j) => {
       const box = $('#dh-list'); if (!box) return;
@@ -450,7 +500,7 @@
   function applySettings() {
     const h = document.documentElement;
     h.dataset.theme = 'dark'; // trang trò chơi luôn dùng bảng màu "Đêm hội đèn lồng" (v4.1.0)
-    h.classList.toggle('no-pinyin', !G.pinyin);
+    h.classList.toggle('no-pinyin', !G.pinyin || h.classList.contains('duel-mix'));
     h.classList.toggle('tones', !!SET.tones);
     $('#btn-pinyin').setAttribute('aria-pressed', String(!!G.pinyin));
     $('#btn-sound').setAttribute('aria-pressed', String(G.sound !== false));
@@ -606,7 +656,45 @@
       g.gain.setValueAtTime(0.22, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.18);
       o.connect(g).connect(bus); o.start(t); o.stop(t + 0.2);
     }
+    /* Nhạc trận Hỗn hợp (người dùng 2026-12-21: gay cấn, hồi hộp tăng dần khi sắp hết; kiểu dàn nhạc hùng tráng).
+       Tự soạn: Rê thứ, vòng Dm–B♭–F–C. Dây kéo móc đơn, kèn đồng nhấn đầu ô nhịp, hợp xướng nền, trống lớn.
+       tension 0→1 (mạng mất, giờ cả ván sắp hết, thời gian chơi) làm nhạc nhanh hơn, dày trống hơn, dây sáng hơn. */
+    let tension = 0, t0 = 0;
+    const EPIC = [[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]];
+    function saw(f, t, dur, vol, cut) {
+      const o = actx.createOscillator(), o2 = actx.createOscillator(), fl = actx.createBiquadFilter(), g = actx.createGain();
+      o.type = o2.type = 'sawtooth'; o.frequency.setValueAtTime(f, t); o2.frequency.setValueAtTime(f * 1.006, t);
+      fl.type = 'lowpass'; fl.frequency.setValueAtTime(cut, t); fl.Q.value = 0.7;
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + Math.min(0.04, dur / 4)); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(fl); o2.connect(fl); fl.connect(g).connect(bus); o.start(t); o2.start(t); o.stop(t + dur + 0.05); o2.stop(t + dur + 0.05);
+    }
+    function drum(t, vol) {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.frequency.setValueAtTime(95, t); o.frequency.exponentialRampToValueAtTime(38, t + 0.25);
+      g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.45);
+      o.connect(g).connect(bus); o.start(t); o.stop(t + 0.5);
+      const b = actx.createBuffer(1, 4410, 44100), d = b.getChannelData(0);
+      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 3);
+      const s = actx.createBufferSource(), f = actx.createBiquadFilter(), g2 = actx.createGain();
+      f.type = 'lowpass'; f.frequency.value = 700; g2.gain.value = vol * 0.6; s.buffer = b; s.connect(f).connect(g2).connect(bus); s.start(t);
+    }
+    function epicTick() {
+      tension = Math.max(tension, Math.min(0.5, (actx.currentTime - t0) / 360)); // tự dâng dần theo thời gian
+      const T = tension, sp = 60 / (92 + T * 44) / 4;
+      while (nextT < actx.currentTime + 0.15) {
+        const i = step % 16, ch = EPIC[((step / 16) | 0) % 4];
+        if (i % 2 === 0) saw(hz(ch[[0, 1, 2, 1, 0, 2, 1, 2][i / 2]] + 12), nextT, sp * 1.7, 0.045, 1400 + T * 3000);
+        if (T > 0.35 && i % 2 === 1) saw(hz(ch[(i >> 1) % 3] + 24), nextT, sp * 0.9, 0.022 + T * 0.015, 2600 + T * 2000);
+        if (i === 0) { saw(hz(ch[0] - 12), nextT, sp * 15, 0.07, 500 + T * 300); ch.forEach((n) => tone(hz(n + 12), nextT, sp * 15, 'triangle', 0.028)); }
+        if (T > 0.15 && (i === 0 || (T > 0.5 && i === 10))) ch.forEach((n) => saw(hz(n), nextT, sp * (i ? 2 : 4), 0.04, 1200 + T * 1500));
+        const pat = T < 0.3 ? [0, 8] : T < 0.6 ? [0, 6, 8, 12] : T < 0.85 ? [0, 3, 6, 8, 11, 12, 14] : [0, 2, 3, 4, 6, 8, 10, 11, 12, 13, 14, 15];
+        if (pat.includes(i)) drum(nextT, i === 0 ? 0.4 : 0.22 + T * 0.1);
+        if (T > 0.7 && i % 2 === 1) noise(nextT, 0.02 + T * 0.02);
+        nextT += sp; step++;
+      }
+    }
     function tick() {
+      if (song && song.epic) { epicTick(); return; }
       const sp = 60 / song.bpm / 4; // một nốt móc kép
       while (nextT < actx.currentTime + 0.15) {
         const i = step % 32, lead = song.lead[loop % song.lead.length][i], bs = song.bass[i];
@@ -626,7 +714,7 @@
         this.stop();
         try { ctx(); } catch (e) { return; }
         bus = actx.createGain(); bus.gain.value = 0.9; bus.connect(actx.destination);
-        song = SONGS[name]; step = 0; loop = 0; nextT = actx.currentTime + 0.05;
+        song = SONGS[name]; step = 0; loop = 0; nextT = actx.currentTime + 0.05; tension = 0; t0 = actx.currentTime;
         timer = setInterval(tick, 30); tick();
       },
       stop() {
@@ -636,14 +724,16 @@
       },
       // nhanh dần theo trò (Bắt thanh điệu: chữ rơi nhanh hơn thì nhạc cũng nhanh hơn)
       tempo(k) { if (song) song.bpm = Math.round(SONGS.tones.base * k); },
+      tense(x) { if (song && song.epic) tension = Math.max(tension, Math.min(1, x)); },
       duck(d) { if (bus) bus.gain.setTargetAtTime(d ? 0.25 : 0.9, actx.currentTime, 0.1); }, // nhỏ nhạc khi đang đọc tiếng Trung
       get on() { return !!timer; }
     };
   })();
   SONGS.tones.base = SONGS.tones.bpm;
+  SONGS.epic = { epic: true };
   let lastSong = null;
-  const music = (name) => { lastSong = name; Music.play(name); };
-  document.addEventListener('visibilitychange', () => { if (document.hidden) Music.stop(); else if (lastSong) Music.play(lastSong); });
+  const music = (name) => { lastSong = name; Music.play(DUEL.on && DUEL.round != null ? 'epic' : name); };
+  document.addEventListener('visibilitychange', () => { if (document.hidden) Music.stop(); else if (lastSong) music(lastSong); });
 
   const back = (href, label) => `<a class="back" href="${href}">${ic('back')}${esc(label)}</a>`;
 
@@ -846,7 +936,7 @@
   const lifeOpt = (g) => ({ id: 'life', label: 'Mức chơi', items: [[1, 'Dễ · 5 mạng'], [2, 'Trung bình · 3 mạng'], [3, 'Khó · 1 mạng']], cur: G[g].life || 2, set: (v) => { G[g].life = +v; } });
   const livesOf = (g) => LIFE[G[g].life] || 3;
   const hearts = (n, max) => `<span class="gm-lives">${Array.from({ length: max }, (_, k) => `<i class="${k < n ? 'on' : ''}"></i>`).join('')}</span>`;
-  const lifeUI = (n, max) => { const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
+  const lifeUI = (n, max) => { if (max) Music.tense(max === 1 ? 0.9 : 1 - n / max * 0.75); const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
   /* Nhãn cấp TOCFL (người dùng 2026-12-19: làm nổi bật cấp độ): mỗi cấp một màu, A1 ngọc · A2 lam · B1 vàng · B2 đỏ. */
   // nhãn cấp TOCFL; nhận 'A1'…'C2+' hoặc số cấp TBCL 1–7 (v5.4.0: từ vựng đủ 7 cấp)
   const TOC = ['', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'];
@@ -870,6 +960,7 @@
   // màu thanh giờ (người dùng 2026-12-18): xanh → còn một nửa thì vàng → 10 giây cuối thì đỏ.
   // Giờ ngắn (≤ 20 giây) thì đỏ ở 1/4 cuối, để thanh không đỏ ngay từ đầu.
   function clockTint(el, l, sec) {
+    if (sec > 30) Music.tense(1 - l); // trò tính giờ cả ván (Nối chữ): giờ càng ít nhạc càng gấp
     const red = l * sec <= (sec > 20 ? 10 : sec / 4);
     el.classList.toggle('low', red);
     el.classList.toggle('mid', !red && l <= 0.5);
@@ -907,7 +998,7 @@
   /* ---------- màn bắt đầu & màn kết quả dùng chung cho mọi trò ---------- */
   // opts: [{ id, label, items: [[giá trị, nhãn]], cur, set(v) }]
   function startScreen(o) {
-    if (DUEL.on) { duelFinish(0); DUEL.done = null; } // bấm Dừng giữa trận đấu = bỏ cuộc
+    if (DUEL.on) duelQuit(); // bấm Dừng giữa trận đấu = bỏ cuộc (Hỗn hợp: mọi vòng còn lại 0 điểm)
     if (o.life) o.opts = o.opts.concat([lifeOpt(o.life)]);
     app.innerHTML = `${back(o.back || '#/', 'Trò chơi')}
       <div class="gm-start">
@@ -944,7 +1035,9 @@
     if (DUEL.pend && DUEL.pend.game === o.duel) {
       const P = DUEL.pend; DUEL.pend = null;
       o.opts.forEach((op) => { if (op.id in P.opts && String(op.cur) !== String(P.opts[op.id])) op.set(P.opts[op.id]); });
-      Object.assign(DUEL, { on: true, code: P.code, game: P.game, seen: {}, ok: 0, n: 0, vs: P.vs });
+      Object.assign(DUEL, { on: true, code: P.code, game: P.game, seen: {}, ok: DUEL.mix ? DUEL.ok : 0, n: DUEL.mix ? DUEL.n : 0, vs: P.vs, round: P.round == null ? null : P.round });
+      /* Hỗn hợp (người dùng 2026-12-21): tắt pinyin và nghĩa tiếng Việt, nhạc dàn nhạc gay cấn tăng dần */
+      if (P.round != null) { document.documentElement.classList.add('duel-mix'); applySettings(); }
       seedRand(P.seed); Rank.begin(); vsShow(); o.go();
     }
   }
@@ -960,7 +1053,17 @@
       </div>
       ${o.list ? `<h2 class="gm-h2">${esc(o.listTitle)}</h2><div class="card gm-review">${o.list}<p class="note">${esc(o.listNote)}</p></div>` : ''}`;
     $('#gm-again').addEventListener('click', () => { Rank.begin(); o.again(); });
-    if (DUEL.done) { const d = DUEL.done; DUEL.done = null; app.insertAdjacentHTML('afterbegin', '<div class="card gm-vsres" id="gm-vsres"><p class="note">Đang chờ kết quả trận đấu…</p></div>'); duelResult(d); }
+    if (DUEL.done && DUEL.mix && DUEL.done.round != null && DUEL.done.round < DUEL.mix.list.length - 1) {
+      const d = DUEL.done, M = DUEL.mix, nx = d.round + 1; DUEL.done = null;
+      app.innerHTML = `<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Xong vòng ${nx}/${M.list.length}</h1>
+        <p class="gm-desc">${esc(VS_GAMES[d.game])}: <b>${esc(VS_LOW[d.game] ? (d.score ? fmtT(d.score) : 'chưa xong') : d.score)}</b></p>
+        <p class="gm-desc">Vòng ${nx + 1}: <b>${esc(VS_GAMES[M.list[nx]])}</b></p><div class="gm-count" id="mx-count">3</div></div>`;
+      let k = 3;
+      d.p.catch(() => {});
+      const t = setInterval(() => { const el = $('#mx-count'); if (!el) { clearInterval(t); return; } k--; if (k > 0) { el.textContent = k; sfx('tap'); return; } clearInterval(t); startMixRound(nx); }, 1000);
+      return;
+    }
+    if (DUEL.done) { const d = DUEL.done; DUEL.done = null; DUEL.mix = null; app.insertAdjacentHTML('afterbegin', '<div class="card gm-vsres" id="gm-vsres"><p class="note">Đang chờ kết quả trận đấu…</p></div>'); duelResult(d); }
     if (o.win) sfx('win');
   }
 
