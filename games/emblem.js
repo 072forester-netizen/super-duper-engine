@@ -79,7 +79,7 @@
   }
   function svg(r, opt) {
     r = PAL[r] ? r : 'r1';
-    const lv = LV(r), M = PAL[r][0], G = PAL[r][1], id = 'em' + r + (opt && opt.id ? opt.id : '');
+    const lv = LV(r), M = (opt && opt.metal) || PAL[r][0], G = (opt && opt.gem) || PAL[r][1], id = 'em' + r + (opt && opt.id ? opt.id : '');
     let back = '', mid = '', wr = '', wl = '', en = '';
     blade.inlay = lv >= 3 ? G[1] : '';
     // vòng hào quang (r5+): kim loại mảnh, r6+ có vạch, r7+ hai vòng, r8 thêm tia mảnh
@@ -186,5 +186,7 @@
         ${svg(r, { id: 'bg' })}${tw}</div>
       ${n ? `<div class="em-parts">${parts}</div>` : ''}</div>`;
   }
-  window.Emblem = { svg, bg, names: PAL };
+  /* logo web /choi: dáng bậc Bạch kim (2 lưỡi mỗi bên, mào 3 lưỡi, viền ngoài) bằng vàng, đá ngọc bích xanh */
+  const logo = (id) => svg('r4', { id: id || 'logo', metal: PAL.r3[0], gem: ['#d9fff4', '#2fd4a8', '#08503f'] });
+  window.Emblem = { svg, bg, logo, names: PAL };
 })();
