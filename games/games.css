@@ -894,3 +894,10 @@ html.duel #nm-slow, html.duel #ls-slow { display: none !important; }
 @keyframes em-rays-in { from { opacity: 0; transform: scale(.4); } to { opacity: .35; transform: scale(1); } }
 @keyframes em-txt { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .em-promo *, .em-promo { animation-duration: .01s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; } }
+/* bản 3 (người dùng: "chưa đủ wow"): lưỡi năng lượng thở sáng, kênh sáng trong khung chạy nhịp, chớp sao trên đá quý */
+.em-energy { animation: em-pulse 3.2s ease-in-out infinite; }
+.em-chan { animation: em-pulse 2.4s ease-in-out infinite; }
+.em-flare { transform-box: fill-box; transform-origin: center; animation: em-flare 4s ease-in-out infinite; }
+.em-pick .em-flare, .em-pick .em-energy, .em-pick .em-chan { animation: none; }
+@keyframes em-pulse { 0%, 100% { opacity: .55; } 50% { opacity: 1; } }
+@keyframes em-flare { 0%, 70%, 100% { transform: scale(.35) rotate(0); opacity: .4; } 82% { transform: scale(1.15) rotate(45deg); opacity: 1; } }
