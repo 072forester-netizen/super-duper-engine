@@ -20,6 +20,7 @@ body.gm {
   --k-hi: inset 0 1px 0 rgba(255, 255, 255, .45); --k-drop: 0 10px 14px rgba(0, 0, 0, .4); --k-drop-l: 0 16px 24px rgba(0, 0, 0, .5);
   --k-ring-bad: 0 0 0 3px var(--g-red);
   --k-bad: linear-gradient(170deg, #ffc4ba, #ff6e5e); --g-bad-d: #a3352a; --g-ink-bad: #3a0703; --k-glow-bad: 0 0 28px rgba(255, 84, 64, .75); --k-ring-sel: 0 0 0 3px var(--g-gold);
+  --fx-bg: #302a5c; --fx-line: var(--g-ink);   /* thẻ số lật (v5.7.0) */
   --k-glow-ok: 0 0 20px rgba(47, 193, 146, .55); --k-glow-gold: 0 0 24px var(--g-glow);
   color: var(--text);
   background: radial-gradient(120% 70% at 50% -10%, #3a1d63 0%, var(--g-plum) 35%, var(--g-night) 75%) fixed, var(--g-night);
@@ -44,9 +45,10 @@ body.gm .brand-zh { color: var(--g-gold); }
 @media (min-width: 960px) {
   /* ngày giờ đặt chính giữa thanh trên (người dùng 2026-12-19) */
   body.gm .topbar { position: relative; }
-  .gm-now { display: inline-flex; gap: 12px; align-items: baseline; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; color: var(--muted); font-size: var(--fs-4); font-variant-numeric: tabular-nums; }
+  .gm-now { display: inline-flex; gap: 12px; align-items: center; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; color: var(--muted); font-size: var(--fs-4); font-variant-numeric: tabular-nums; }
   /* giờ có bề rộng cố định: số giây đổi không đẩy ngày tháng (người dùng 2026-12-19) */
-  .gm-now b { display: inline-block; width: 5.2em; text-align: left; color: var(--g-gold); font-size: var(--fs-3); font-variant-numeric: tabular-nums; }
+  /* giờ là số lật (v5.7.0): thẻ số rộng cố định nên giây đổi không đẩy ngày tháng */
+  .gm-now b { display: inline-flex; color: var(--g-gold); font-size: var(--fs-3); font-variant-numeric: tabular-nums; }
   .no-now .gm-now { display: none; }
   .chip.pc-only { display: inline-flex; }
 }
@@ -537,7 +539,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 /* số giây còn lại cạnh thanh giờ, cùng màu với thanh */
 .gm-clockrow { flex: none; display: flex; align-items: center; gap: 8px; }
 .gm-clockrow .gm-clock { flex: 1 1 auto; }
-.gm-sec { min-width: 32px; text-align: right; font-size: var(--fs-3); font-variant-numeric: tabular-nums; color: var(--g-jade); line-height: 1; }
+.gm-sec { min-width: 32px; display: inline-flex; justify-content: flex-end; font-size: var(--fs-2); font-variant-numeric: tabular-nums; color: var(--g-jade); line-height: 1; }
 .gm-clock.mid + .gm-sec { color: var(--g-gold); }
 .gm-clock.low + .gm-sec { color: var(--g-red); }
 #tp-ask .gm-clockrow { margin-bottom: 8px; }
