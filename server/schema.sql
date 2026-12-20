@@ -69,3 +69,7 @@ CREATE TABLE IF NOT EXISTS duel_rounds ( -- solo Hỗn hợp: điểm từng vò
   score INTEGER NOT NULL,
   PRIMARY KEY (code, side, i)
 );
+CREATE TABLE IF NOT EXISTS duel_ff (   -- ai đầu hàng trong trận (thua, bị trừ gấp đôi điểm solo)
+  code TEXT PRIMARY KEY,
+  side TEXT NOT NULL
+);

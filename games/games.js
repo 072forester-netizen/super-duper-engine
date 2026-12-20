@@ -43,7 +43,7 @@
     let a = seed >>> 0;
     Math.random = () => { a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
   }
-  function duelOff() { DUEL.on = false; Math.random = RAND0; document.documentElement.classList.remove('duel-mix'); applySettings(); }
+  function duelOff() { DUEL.on = false; Math.random = RAND0; document.documentElement.classList.remove('duel-mix', 'duel'); applySettings(); }
   const seenOf = (game) => {
     if (DUEL.on) return (DUEL.seen[game] = DUEL.seen[game] || {});
     G.seen = G.seen || {}; return (G.seen[game] = G.seen[game] || {});
@@ -271,7 +271,7 @@
         setMe({ code: c, name: j.name });
         return j.name;
       },
-      duelScore(code, score, round) { const t = ticket; ticket = null; return (t || Promise.resolve(null)).then((run) => call('/api/duel/' + code + '/score', { method: 'POST', body: { run, score, round } })); },
+      duelScore(code, score, round, forfeit) { const t = ticket; ticket = null; return (t || Promise.resolve(null)).then((run) => call('/api/duel/' + code + '/score', { method: 'POST', body: { run, score, round, forfeit: !!forfeit } })); },
       overall: (period) => call('/api/overall?period=' + period),
       top: (game, key, period) => call('/api/top?game=' + encodeURIComponent(game) + '&key=' + encodeURIComponent(key) + '&period=' + period)
     };
@@ -353,7 +353,9 @@
     const el = $('#gm-vs'); if (!el || !d) return;
     const o = d.role === 'a' ? d.b : d.a, p = d.role === 'a' ? d.live.b : d.live.a;
     const rd = DUEL.mix ? `Vòng ${(DUEL.round || 0) + 1}/${DUEL.mix.list.length} · ` : '';
-    el.innerHTML = `${rd}<span class="zh">鬥</span> ${esc(o ? o.name : 'Đối thủ')}: đúng <b>${p.ok}</b>/${p.n}${o && o.played ? ' · xong' : ''}`;
+    const gone = d.ff && d.ff !== d.role;
+    if (gone && DUEL.on && !DUEL.oppFF) { DUEL.oppFF = true; document.documentElement.classList.remove('duel'); } // đối thủ đã thua: nút trở lại "Dừng", bấm là xong trận
+    el.innerHTML = `${rd}<span class="zh">鬥</span> ${esc(o ? o.name : 'Đối thủ')}: ${gone ? '<b>đã đầu hàng</b>' : `đúng <b>${p.ok}</b>/${p.n}${o && o.played ? ' · xong' : ''}`}`;
   }
   function vsShow() {
     vsStop();
@@ -368,18 +370,23 @@
     vsSent = now;
     Rank.call('/api/duel/' + DUEL.code + '/p', { method: 'POST', body: { ok: DUEL.ok, n: DUEL.n } }).then(vsPaint).catch(() => {});
   }
+  /* Nút Dừng trong trận = Đầu hàng (người dùng 2026-12-21): thua ngay, bị trừ gấp đôi điểm solo; Hỗn hợp: các vòng còn lại 0 điểm */
+  document.addEventListener('click', (e) => { if (DUEL.on && !DUEL.oppFF && e.target.closest('.gm-hud [id$="-stop"]')) DUEL.ff = true; }, true);
   function duelFinish(score) {
-    const code = DUEL.code, game = DUEL.game, ok = DUEL.ok, n = DUEL.n, round = DUEL.round;
+    const code = DUEL.code, game = DUEL.game, ok = DUEL.ok, n = DUEL.n, round = DUEL.round, ff = !!DUEL.ff && !DUEL.oppFF, M = DUEL.mix, stop = ff || DUEL.oppFF;
+    DUEL.ff = false; DUEL.oppFF = false; if (ff) score = 0;
     duelOff(); vsStop();
     Rank.call('/api/duel/' + code + '/p', { method: 'POST', body: { ok, n } }).catch(() => {});
-    DUEL.done = { code, game, round, score, p: Rank.duelScore(code, score, round) };
-    if (round == null) DUEL.mix = null;
+    let p = Rank.duelScore(code, score, round, ff);
+    if (stop && M && round != null) p = p.then(async (v) => { for (let i = round + 1; i < M.list.length; i++) v = await Rank.call('/api/duel/' + code + '/score', { method: 'POST', body: { score: 0, round: i } }).catch(() => v); return v; });
+    DUEL.done = { code, game, round, score, p };
+    if (round == null || stop) DUEL.mix = null;
   }
   app.addEventListener('click', (e) => { if (e.target.closest('[data-solo]')) RK.g = 'solo'; });
-  function duelQuit() {
-    const M = DUEL.mix, code = DUEL.code, r0 = DUEL.round;
-    duelFinish(0); const p0 = DUEL.done.p; DUEL.done = null; DUEL.mix = null;
-    if (M && r0 != null) (async () => { await p0.catch(() => {}); for (let i = r0 + 1; i < M.list.length; i++) await Rank.call('/api/duel/' + code + '/score', { method: 'POST', body: { score: 0, round: i } }).catch(() => {}); })();
+  function duelQuit(show) {
+    const code = DUEL.code;
+    DUEL.ff = true; duelFinish(0); const p0 = DUEL.done.p; DUEL.done = null;
+    if (show !== false) p0.catch(() => {}).then(() => { location.hash = '#/duel/' + code; }); // xem kết quả trận trong phòng
   }
   function duelResult(d) {
     const box = $('#gm-vsres');
@@ -387,13 +394,15 @@
       if (!$('#gm-vsres')) return true;
       const me = v.role === 'a' ? v.a : v.b, op = v.role === 'a' ? v.b : v.a, low = VS_LOW[v.game];
       const sc = (x) => (x == null ? '…' : v.mix ? x + ' vòng' : low ? (x ? fmtT(x) : 'chưa xong') : x);
-      const head = v.done ? (v.winner === 'draw' ? 'Hòa!' : v.winner === v.role ? 'Bạn thắng!' : 'Bạn thua') : 'Đối thủ đang chơi…';
+      const head = v.ff && v.role ? (v.ff === v.role ? 'Bạn đã đầu hàng' : 'Đối thủ đầu hàng, bạn thắng!')
+        : v.done ? (v.winner === 'draw' ? 'Hòa!' : v.winner === v.role ? 'Bạn thắng!' : 'Bạn thua') : 'Đối thủ đang chơi…';
       const de = v.elo && v.role ? v.elo[v.role] : null;
-      box.innerHTML = `<div class="gm-vshead ${v.done ? (v.winner === v.role ? 'win' : v.winner === 'draw' ? '' : 'lose') : ''}">${head}</div>
+      box.innerHTML = `<div class="gm-vshead ${v.ff && v.role ? (v.ff === v.role ? 'lose' : 'win') : v.done ? (v.winner === v.role ? 'win' : v.winner === 'draw' ? '' : 'lose') : ''}">${head}</div>
+        ${v.ff === v.role && !v.done ? '<p class="note">Điểm solo được tính khi đối thủ chơi xong.</p>' : ''}
         <div class="gm-vsrow"><span>${esc(me ? me.name : 'Bạn')}</span><b>${sc(me && me.score)}</b></div>
         <div class="gm-vsrow"><span>${esc(op ? op.name : 'Đối thủ')}</span><b>${op && op.played ? sc(op.score) : 'đúng ' + (v.role === 'a' ? v.live.b.ok : v.live.a.ok) + ' câu…'}</b></div>
         ${v.mix ? `<div class="gm-mixr">${v.mix.list.map((g, k) => { const mine = (v.role === 'a' ? v.mix.a : v.mix.b)[k], his = (v.role === 'a' ? v.mix.b : v.mix.a)[k], f = (x) => (x == null ? '…' : VS_LOW[g] ? (x ? fmtT(x) : '–') : x); return `<div class="gm-vsrow"><span>${k + 1}. ${esc(VS_GAMES[g])}</span><span>${f(mine)} : ${f(his)}</span></div>`; }).join('')}</div>` : ''}
-        ${de != null ? `<p class="gm-elo ${de >= 0 ? 'up' : 'down'}">${de >= 0 ? '+' : '−'}${Math.abs(de)} điểm solo</p>` : ''}
+        ${de != null ? `<p class="gm-elo ${de >= 0 ? 'up' : 'down'}">${de >= 0 ? '+' : '−'}${Math.abs(de)} điểm solo${v.ff === v.role ? ' (gấp đôi vì đầu hàng)' : ''}</p>` : ''}
         <a class="btn gm-go2" href="#/duel">Phòng đấu</a> <a class="btn gm-go2" href="#/rank" data-solo>Bảng solo</a>`;
       if (v.done && v.winner === v.role) sfx('win');
       return v.done;
@@ -780,7 +789,7 @@
   function route() {
     if (cleanup) { cleanup(); cleanup = null; }
     keyCapture = null; deskHist = [];
-    if (DUEL.on) duelOff();
+    if (DUEL.on) duelQuit(false); // rời trận giữa chừng = đầu hàng
     vsStop();
     if (window.speechSynthesis) speechSynthesis.cancel();
     lastSong = null; Music.stop();
@@ -1035,7 +1044,8 @@
     if (DUEL.pend && DUEL.pend.game === o.duel) {
       const P = DUEL.pend; DUEL.pend = null;
       o.opts.forEach((op) => { if (op.id in P.opts && String(op.cur) !== String(P.opts[op.id])) op.set(P.opts[op.id]); });
-      Object.assign(DUEL, { on: true, code: P.code, game: P.game, seen: {}, ok: DUEL.mix ? DUEL.ok : 0, n: DUEL.mix ? DUEL.n : 0, vs: P.vs, round: P.round == null ? null : P.round });
+      document.documentElement.classList.add('duel');
+      Object.assign(DUEL, { on: true, ff: false, oppFF: false, code: P.code, game: P.game, seen: {}, ok: DUEL.mix ? DUEL.ok : 0, n: DUEL.mix ? DUEL.n : 0, vs: P.vs, round: P.round == null ? null : P.round });
       /* Hỗn hợp (người dùng 2026-12-21): tắt pinyin và nghĩa tiếng Việt, nhạc dàn nhạc gay cấn tăng dần */
       if (P.round != null) { document.documentElement.classList.add('duel-mix'); applySettings(); }
       seedRand(P.seed); Rank.begin(); vsShow(); o.go();

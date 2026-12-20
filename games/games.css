@@ -806,3 +806,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 /* Solo Hỗn hợp (người dùng 2026-12-21): tắt nghĩa tiếng Việt và pinyin trong sân chơi (pinyin tắt qua html.no-pinyin) */
 html.duel-mix .gm-full .note, html.duel-mix .gm-full .or-vi, html.duel-mix .gm-full #fl-vi, html.duel-mix .gm-full .tn-py,
 html.duel-mix .gm-full .pt-py, html.duel-mix .gm-full .ls-py, html.duel-mix .gm-full .sd-py, html.duel-mix .gm-full .fm-vi, html.duel-mix .gm-full .pt-exp { display: none !important; }
+/* v5.11.0: trong trận solo, nút Dừng là "Đầu hàng" (người dùng 2026-12-21); không có nút Nghe chậm */
+html.duel .gm-hud [id$="-stop"] { font-size: 0; }
+html.duel .gm-hud [id$="-stop"]::after { content: 'Đầu hàng'; font-size: var(--fs-4); }
+html.duel #nm-slow, html.duel #ls-slow { display: none !important; }

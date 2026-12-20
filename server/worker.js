@@ -216,14 +216,15 @@ async function route(req, env, cors) {
     const expired = now - d.t > 864e5, done = d.sa != null && d.sb != null;
     const showA = role === 'a' || d.sb != null || expired, showB = d.sb != null;
     let winner = null;
-    if (done) {
+    if (done && d.ff) winner = d.ff === 'a' ? 'b' : 'a'; // đầu hàng = thua, bất kể điểm
+    else if (done) {
       const sa = G.low && d.sa === 0 ? Infinity : d.sa, sb = G.low && d.sb === 0 ? Infinity : d.sb;
       winner = sa === sb ? 'draw' : (G.low ? sa < sb : sa > sb) ? 'a' : 'b';
     }
     return { code: d.code, game: d.game, opts: JSON.parse(d.opts || '{}'), seed: d.seed, role, expired: expired && !done, done, winner,
       a: { name: d.an, score: showA ? d.sa : null, played: playedA }, b: d.b ? { name: d.bn, score: showB ? d.sb : null, played: playedB } : null,
       mix: nR ? { list: mixList(d.seed, nR), a: R ? R.a : [], b: R ? R.b : [] } : null,
-      left: Math.max(0, d.t + 864e5 - now), now, elo: d.rated ? { a: d.da, b: d.db } : null,
+      left: Math.max(0, d.t + 864e5 - now), now, ff: d.ff || null, elo: d.rated ? { a: d.da, b: d.db } : null,
       live: { ra: !!d.ra, rb: !!d.rb, start: d.start || null, a: { ok: d.oka || 0, n: d.na || 0 }, b: { ok: d.okb || 0, n: d.nb || 0 } } };
   };
   const roundsOf = async (d) => {
@@ -232,7 +233,8 @@ async function route(req, env, cors) {
     return { a: rs.filter((r) => r.side === 'a').map((r) => r.score), b: rs.filter((r) => r.side === 'b').map((r) => r.score) };
   };
   const view = async (code) => { const d = await duelGet(code); return duelView(d, await roundsOf(d)); };
-  const duelGet = (code) => DB.prepare(`SELECT d.*, pa.name AS an, pb.name AS bn FROM duels d JOIN players pa ON pa.id = d.a LEFT JOIN players pb ON pb.id = d.b WHERE d.code = ?`).bind(code).first();
+  const duelGet = (code) => DB.prepare(`SELECT d.*, pa.name AS an, pb.name AS bn, f.side AS ff FROM duels d JOIN players pa ON pa.id = d.a LEFT JOIN players pb ON pb.id = d.b
+    LEFT JOIN duel_ff f ON f.code = d.code WHERE d.code = ?`).bind(code).first();
   const dm = /^\/api\/duel\/([A-Z0-9]{6})(\/(join|score|ready|p))?$/.exec(path);
 
   if (path === '/api/duel' && req.method === 'POST') {
@@ -267,6 +269,7 @@ async function route(req, env, cors) {
     if (!d) return err('Không có trận này', 404, cors);
     const col = d.a === me.id ? 'sa' : d.b === me.id ? 'sb' : null;
     if (!col) return err('Bạn không ở trong trận này', 403, cors);
+    if (b.forfeit) await DB.prepare('INSERT OR IGNORE INTO duel_ff (code, side) VALUES (?, ?)').bind(d.code, col === 'sa' ? 'a' : 'b').run();
     if (d.game === 'mix') {
       const n = +JSON.parse(d.opts).rounds || 3, list = mixList(d.seed, n), side = col === 'sa' ? 'a' : 'b', i = Number(b.round);
       if (!Number.isInteger(i) || i < 0 || i >= n) return err('Vòng không hợp lệ', 400, cors);
@@ -321,10 +324,12 @@ async function route(req, env, cors) {
     const ra = (await get(d.a)).r, rb = (await get(d.b)).r;
     const sa = v.winner === 'a' ? 1 : v.winner === 'draw' ? 0.5 : 0;
     let da = Math.round(32 * (sa - 1 / (1 + Math.pow(10, (rb - ra) / 400))));
-    if (ra + da < 0) da = -ra; if (rb - da < 0) da = rb;
+    let ga = da, gb = -da; // người đầu hàng bị trừ gấp đôi (người dùng 2026-12-21), người kia được cộng bình thường
+    if (d.ff === 'a') ga = 2 * da; else if (d.ff === 'b') gb = -2 * da;
+    ga = Math.max(ga, -ra); gb = Math.max(gb, -rb);
     const col = (s2) => (s2 === 1 ? 'w' : s2 === 0 ? 'l' : 'd');
     const up = (id, delta, s2) => DB.prepare(`INSERT INTO elo (player, r, ${col(s2)}) VALUES (?, ?, 1) ON CONFLICT(player) DO UPDATE SET r = r + ?, ${col(s2)} = ${col(s2)} + 1`).bind(id, 1000 + delta, delta);
-    await DB.batch([up(d.a, da, sa), up(d.b, -da, 1 - sa), DB.prepare('UPDATE duels SET da = ?, db = ? WHERE code = ?').bind(da, -da, d.code)]);
+    await DB.batch([up(d.a, ga, sa), up(d.b, gb, 1 - sa), DB.prepare('UPDATE duels SET da = ?, db = ? WHERE code = ?').bind(ga, gb, d.code)]);
   }
   if (path === '/api/elo' && req.method === 'GET') {
     const rows = (await DB.prepare('SELECT e.player, p.name, e.r, e.w, e.l, e.d FROM elo e JOIN players p ON p.id = e.player ORDER BY e.r DESC, e.w DESC, e.player ASC LIMIT 50').all()).results || [];
@@ -337,9 +342,10 @@ async function route(req, env, cors) {
     return json({ top: rows.map((r) => ({ name: r.name, r: r.r, w: r.w, l: r.l, d: r.d, me: r.player === me.id })), mine }, 200, cors);
   }
   if (path === '/api/duels' && req.method === 'GET') {
-    const rows = (await DB.prepare(`SELECT d.*, pa.name AS an, pb.name AS bn FROM duels d JOIN players pa ON pa.id = d.a LEFT JOIN players pb ON pb.id = d.b
-      WHERE d.a = ? OR d.b = ? ORDER BY d.t DESC LIMIT 20`).bind(me.id, me.id).all()).results || [];
-    const all = (await DB.prepare(`SELECT game, a, b, sa, sb FROM duels WHERE (a = ? OR b = ?) AND sa IS NOT NULL AND sb IS NOT NULL`).bind(me.id, me.id).all()).results || [];
+    const rows = (await DB.prepare(`SELECT d.*, pa.name AS an, pb.name AS bn, f.side AS ff FROM duels d JOIN players pa ON pa.id = d.a LEFT JOIN players pb ON pb.id = d.b
+      LEFT JOIN duel_ff f ON f.code = d.code WHERE d.a = ? OR d.b = ? ORDER BY d.t DESC LIMIT 20`).bind(me.id, me.id).all()).results || [];
+    const all = (await DB.prepare(`SELECT d.game, d.a, d.b, d.sa, d.sb, d.opts, f.side AS ff FROM duels d LEFT JOIN duel_ff f ON f.code = d.code
+      WHERE (d.a = ? OR d.b = ?) AND d.sa IS NOT NULL AND d.sb IS NOT NULL`).bind(me.id, me.id).all()).results || [];
     const rec = { win: 0, lose: 0, draw: 0 };
     all.forEach((d) => { const v = duelView(Object.assign({ t: now }, d)); const mine = d.a === me.id ? 'a' : 'b'; rec[v.winner === 'draw' ? 'draw' : v.winner === mine ? 'win' : 'lose']++; });
     return json({ list: rows.map((r) => duelView(r)), rec }, 200, cors);
