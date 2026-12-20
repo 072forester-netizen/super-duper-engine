@@ -53,6 +53,8 @@ Mọi phần làm mới hoặc sửa trên web, app Android và chế độ ngư
 - **Kiểu chọn chung (v3.9.4, người dùng chọn "C · Nền nhạt"):** mục đang chọn ở MỌI thanh chọn (thanh mục, thanh tab, nút bật tắt, seg, cỡ chữ) = nền `--accent-soft` + chữ `--accent` đậm, không viền nút; mục chưa chọn = chữ xám, không nền. Không dùng nền đỏ đặc cho trạng thái đang chọn.
 - **Độ mượt** (`PreBlur`): trên máy cảm ứng, ô không dùng `backdrop-filter`; ảnh nền được làm mờ sẵn một lần bằng canvas rồi đặt cố định sau ô. Máy tính giữ kính mờ thật. Thanh trên, thanh tab, mục lục vẫn kính mờ thật.
 
+- **Đồng hồ = số lật** (v5.7.0): mọi số giờ/giây đếm ngược hiển thị bằng `Flip.set(el, chuỗi)` (js/flip.js, css `.fx`). Thẻ phẳng chia đôi, chỉ chữ số đổi mới lật (scaleY, không xoay 3D), giảm chuyển động thì đổi ngay. Nền thẻ `--fx-bg`, vạch giữa `--fx-line`.
+
 ## 5. Ký hiệu
 - Chỉ dùng bộ ký hiệu riêng `ic(name)`, không dùng emoji trong giao diện.
 - **Mẹo** (`ic('hint')`) có ký hiệu riêng, giữ nguyên, không đổi sang khung thông báo.
