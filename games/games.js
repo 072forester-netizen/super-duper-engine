@@ -241,7 +241,7 @@
       if (m.code) h.Authorization = 'Bearer ' + m.code;
       const r = await fetch(API + path, { method: opt.method || 'GET', headers: h, body: opt.body ? JSON.stringify(opt.body) : undefined });
       let j = null; try { j = await r.json(); } catch (e) { /* trống */ }
-      if (!r.ok) throw new Error((j && j.error) || 'Máy chủ lỗi ' + r.status);
+      if (!r.ok) { const e = new Error((j && j.error) || 'Máy chủ lỗi ' + r.status); e.data = j; throw e; }
       return j;
     }
     let hi = null;
@@ -262,7 +262,11 @@
         const t = ticket; ticket = null;
         t.then((run) => run && call('/api/score', { method: 'POST', body: { run, game, key, score } })).then(() => setTimeout(tierCheck, 1500)).catch(() => {});
       },
-      async rename(name) { await ready(); const j = await call('/api/name', { method: 'POST', body: { name } }); const m = me(); m.name = j.name; setMe(m); return j.name; },
+      async rename(name) {
+        await ready();
+        try { const j = await call('/api/name', { method: 'POST', body: { name } }); const m = me(); m.name = j.name; m.nextRename = j.nextRename || 0; setMe(m); return j.name; }
+        catch (e) { if (e.data && e.data.nextRename) { const m = me(); m.nextRename = e.data.nextRename; setMe(m); } throw e; }
+      },
       async restore(code) {
         const c = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
         const r = await fetch(API + '/api/me', { headers: { Authorization: 'Bearer ' + c } });
@@ -1286,6 +1290,7 @@
       <div class="card gm-sform"><h3 class="gm-side-h">Tên hiện trên bảng xếp hạng</h3>
         <p class="note">Chỉ là biệt danh. Đừng dùng tên thật, số điện thoại hay email.</p>
         <div class="gm-srow"><input id="sy-name" maxlength="16" value="${esc(m.name)}" autocomplete="off"><button class="btn primary" id="sy-save">Lưu tên</button></div>
+        <p class="note" id="sy-rn">Mỗi tháng chỉ đổi tên được 1 lần.</p>
         <p class="note" id="sy-nmsg"></p></div>
       <div class="card gm-sform"><h3 class="gm-side-h">Mã khôi phục</h3>
         ${!on ? '<p class="note">Máy chủ chưa được nối nên tiến trình chỉ lưu trên máy này.</p>'
@@ -1308,12 +1313,22 @@
       $('#em-try').addEventListener('click', (e) => { e.preventDefault(); promo(G.tier && G.tier !== 'r1' ? G.tier : 'r2'); });
     }
     const nmsg = $('#sy-nmsg'), msg = $('#sy-msg');
+    /* đổi tên 1 lần / 30 ngày (người dùng 2026-12-21): máy chủ quyết định, máy chỉ hiện ngày đổi được tiếp */
+    const rnPaint = () => {
+      const nx = Rank.me().nextRename || 0, lock = on && nx > Date.now(), el = $('#sy-rn'); if (!el) return;
+      $('#sy-name').disabled = lock; $('#sy-save').disabled = lock;
+      if (lock) { const d = new Date(nx); el.textContent = `Bạn vừa đổi tên. Đổi tiếp được từ ngày ${d.getDate()}/${d.getMonth() + 1}/${d.getFullYear()}.`; }
+      else el.textContent = 'Mỗi tháng chỉ đổi tên được 1 lần.';
+    };
+    rnPaint();
+    if (on && m.code) Rank.call('/api/me').then((j) => { const mm = Rank.me(); mm.nextRename = j.nextRename || 0; if (j.name) mm.name = j.name; Rank.setMe(mm); rnPaint(); }).catch(() => {});
     $('#sy-save').addEventListener('click', async () => {
       const v = $('#sy-name').value.trim().replace(/\s+/g, ' ');
       if (v.length < 2) { nmsg.textContent = 'Tên cần ít nhất 2 ký tự.'; return; }
       if (!on) { const mm = Rank.me(); mm.name = v; Rank.setMe(mm); nmsg.textContent = 'Đã lưu.'; return; }
       nmsg.textContent = 'Đang lưu…';
-      try { const n = await Rank.rename(v); $('#sy-name').value = n; nmsg.textContent = 'Đã lưu.'; } catch (e) { nmsg.textContent = e.message; }
+      try { const n = await Rank.rename(v); $('#sy-name').value = n; nmsg.textContent = 'Đã lưu.'; } catch (e) { nmsg.textContent = e.message + '.'; }
+      rnPaint();
     });
     const cEl = $('#sy-code');
     if (cEl) {
