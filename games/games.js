@@ -855,8 +855,8 @@
   const RK = { g: 'overall', sel: {}, p: 'week' };
   /* Xếp hạng tổng thể (v5.10.0, người dùng 2026-12-20 "xếp hạng tính tổng thể như game chuyên nghiệp"):
      máy chủ cộng điểm mọi bảng (đầu bảng 1000 × hệ số cấp, người khác theo tỉ lệ) → bậc hạng theo ngưỡng; 3 người đầu là Thách đấu. */
-  const TIERS = [[0, 'Đồng', 'r1'], [2000, 'Bạc', 'r2'], [5000, 'Vàng', 'r3'], [10000, 'Bạch kim', 'r4'], [20000, 'Kim cương', 'r5'], [35000, 'Cao thủ', 'r6']];
-  const tierOf = (pts, rank) => (rank && rank <= 3 && pts > 0 ? [Infinity, 'Thách đấu', 'r7'] : TIERS.filter((t) => pts >= t[0]).pop());
+  const TIERS = [[0, 'Đồng', 'r1'], [2000, 'Bạc', 'r2'], [5000, 'Vàng', 'r3'], [10000, 'Bạch kim', 'r4'], [20000, 'Kim cương', 'r5'], [35000, 'Cao thủ', 'r6'], [50000, 'Đại Cao thủ', 'r7']];
+  const tierOf = (pts, rank) => (rank && rank <= 3 && pts > 0 ? [Infinity, 'Thách đấu', 'r8'] : TIERS.filter((t) => pts >= t[0]).pop());
   const tierTag = (pts, rank) => { const t = tierOf(pts, rank); return `<span class="gm-tier ${t[2]}">${t[1]}</span>`; };
   const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const fmtScore = (g, v) => (g === 'pairs' ? fmtT(v) : String(v));
@@ -914,7 +914,7 @@
         mb.hidden = false;
         if (!m) { mb.innerHTML = '<p class="note">Bạn chưa có điểm xếp hạng. Chơi bất kỳ trò nào để vào bảng.</p>'; return; }
         const t = tierOf(m.pts, m.rank), nx = TIERS.find((x) => x[0] > m.pts);
-        mb.innerHTML = `<div class="gm-mrow"><span class="gm-tier big ${t[2]}">${t[1]}</span><div><b>Hạng ${m.rank}</b> · ${fmtN(m.pts)} điểm<div class="note">${t[2] === 'r7' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
+        mb.innerHTML = `<div class="gm-mrow"><span class="gm-tier big ${t[2]}">${t[1]}</span><div><b>Hạng ${m.rank}</b> · ${fmtN(m.pts)} điểm<div class="note">${t[2] === 'r8' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
       }
     }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
   }

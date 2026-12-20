@@ -783,6 +783,6 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-tier { display: inline-block; margin-left: 4px; padding: 0 8px; border: 1px solid currentColor; border-radius: 999px; font-size: var(--fs-4); font-weight: 700; line-height: 1.6; vertical-align: middle; }
 .gm-tier.big { margin: 0; padding: 4px 12px; font-size: var(--fs-3); }
 .gm-tier.r1 { color: #d9935f; } .gm-tier.r2 { color: #cfd6e2; } .gm-tier.r3 { color: var(--g-gold); }
-.gm-tier.r4 { color: #7fe3cf; } .gm-tier.r5 { color: var(--g-sky); } .gm-tier.r6 { color: #c9a2ff; } .gm-tier.r7 { color: var(--g-red); }
+.gm-tier.r4 { color: #7fe3cf; } .gm-tier.r5 { color: var(--g-sky); } .gm-tier.r6 { color: #c9a2ff; } .gm-tier.r7 { color: #ff8fc7; } .gm-tier.r8 { color: var(--g-red); }
 .gm-mine { width: 100%; text-align: left; }
 .gm-mrow { display: flex; gap: 12px; align-items: center; }
