@@ -1145,9 +1145,10 @@
   };
   const RK = { g: 'overall', sel: {}, p: 'week' };
   /* Xếp hạng tổng thể (v5.10.0, người dùng 2026-12-20 "xếp hạng tính tổng thể như game chuyên nghiệp"):
-     máy chủ cộng điểm mọi bảng (đầu bảng 1000 × hệ số cấp, người khác theo tỉ lệ) → bậc hạng theo ngưỡng; 3 người đầu là Thách đấu. */
+     máy chủ cộng điểm mọi bảng (đầu bảng 1000 × hệ số cấp, người khác theo tỉ lệ) → bậc hạng theo ngưỡng; Thách đấu = 3 người đầu đã ở Đại Cao thủ. */
   const TIERS = [[0, 'Đồng', 'r1'], [2000, 'Bạc', 'r2'], [5000, 'Vàng', 'r3'], [10000, 'Bạch kim', 'r4'], [20000, 'Kim cương', 'r5'], [35000, 'Cao thủ', 'r6'], [50000, 'Đại Cao thủ', 'r7']];
-  const tierOf = (pts, rank) => (rank && rank <= 3 && pts > 0 ? [Infinity, 'Thách đấu', 'r8'] : TIERS.filter((t) => pts >= t[0]).pop());
+  // Thách đấu = 3 người đầu bảng tổng thể VÀ đã ở Đại Cao thủ (người dùng 2026-12-21)
+  const tierOf = (pts, rank) => (rank && rank <= 3 && pts >= TIERS[TIERS.length - 1][0] ? [Infinity, 'Thách đấu', 'r8'] : TIERS.filter((t) => pts >= t[0]).pop());
   const tierTag = (pts, rank) => { const t = tierOf(pts, rank); return `<span class="gm-tier ${t[2]}">${t[1]}</span>`; };
   /* Huy hiệu hạng (v5.11.0, /choi; người dùng 2026-12-21): hình nền là huy hiệu bậc của mình (G.bgEm: 'me' | 'off' | 'rN' đã đạt),
      và màn THĂNG HẠNG toàn màn hình khi bậc tổng thể (Mọi lúc) tăng. Hình vẽ ở games/emblem.js. */
@@ -1227,7 +1228,7 @@
       <div class="card gm-board" id="rk-list"><p class="note">${Rank.on() ? 'Đang tải…' : ''}</p></div>
       ${g === 'overall' || g === 'solo' ? '<div class="card gm-mine" id="rk-mine" hidden></div>' : ''}
       <p class="note">${g === 'solo' ? 'Điểm solo kiểu Elo: ai cũng bắt đầu 1.000. Thắng được cộng, thua bị trừ đúng số đó; thắng người mạnh hơn được nhiều hơn (tối đa 32). Chơi ở trang Đấu trực tiếp.' : RK.p === 'week' ? 'Bảng tuần tính lại từ 0 giờ sáng thứ Hai (giờ Đài Loan).' : 'Điểm cao nhất từ trước tới nay.'} ${g === 'pairs' ? 'Lật cặp: thời gian ít hơn đứng trên.' : ''}</p>
-      ${g === 'overall' ? `<details class="gm-how"><summary>Cách tính điểm tổng</summary><p class="note gm-note">Mỗi trò, mỗi cấp là một bảng. Người đứng đầu bảng được 1.000 điểm, người khác được theo tỉ lệ so với người đầu (Lật cặp: so thời gian). Cấp càng cao càng nhân nhiều: A1 ×1, A2 ×1,2, B1 ×1,4, B2 ×1,6, C1 ×1,8, C2 ×2, C2+ ×2,2; Trộn và Ghép bộ thủ ×1,3. Cộng mọi bảng là điểm xếp hạng. Bậc: ${TIERS.map((t) => t[1] + ' ' + fmtN(t[0])).join(' · ')} · 3 người đầu là Thách đấu.</p></details>` : ''}</div>`;
+      ${g === 'overall' ? `<details class="gm-how"><summary>Cách tính điểm tổng</summary><p class="note gm-note">Mỗi trò, mỗi cấp là một bảng. Người đứng đầu bảng được 1.000 điểm, người khác được theo tỉ lệ so với người đầu (Lật cặp: so thời gian). Cấp càng cao càng nhân nhiều: A1 ×1, A2 ×1,2, B1 ×1,4, B2 ×1,6, C1 ×1,8, C2 ×2, C2+ ×2,2; Trộn và Ghép bộ thủ ×1,3. Cộng mọi bảng là điểm xếp hạng. Bậc: ${TIERS.map((t) => t[1] + ' ' + fmtN(t[0])).join(' · ')} · Thách đấu: 3 người đầu trong số các Đại Cao thủ.</p></details>` : ''}</div>`;
     const pick = (box, fn) => box && box.addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (b) { sfx('tap'); fn(b.dataset.v); viewRank(); } });
     pick($('#rk-g'), (v) => { RK.g = v; });
     pick($('#rk-p'), (v) => { RK.p = v; });
