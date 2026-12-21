@@ -1,36 +1,15 @@
 <!DOCTYPE html>
-<html lang="vi" data-bg="off" data-theme="dark">
+<html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#120f2e" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#120f2e" media="(prefers-color-scheme: dark)">
-  <title>華語遊戲 · Chơi tiếng Trung</title>
-  <link rel="icon" href="../icon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="../img/icon-180.png">
-  <link rel="stylesheet" href="../css/fonts.css?v=5.14.5">
-  <link rel="preload" href="../fonts/NotoSerifTC-500-a.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=5.14.5">
-  <link rel="stylesheet" href="../css/reward.css?v=5.14.5">
-  <link rel="stylesheet" href="games.css?v=5.14.5">
-  <link rel="stylesheet" href="scenes.css?v=5.14.5">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>華語遊戲 · đã chuyển</title>
+  <!-- v5.15.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): trang trò chơi trong web học đã bỏ, chuyển sang web trò chơi riêng /choi.
+       Mã trò chơi (games.js, games.css, data/) vẫn ở thư mục này vì /choi nạp từ đây. Lần đầu mở /choi tự gộp tiến trình cũ ('tocfl.games'). -->
+  <meta http-equiv="refresh" content="0; url=../choi/">
+  <script>location.replace('../choi/' + location.hash);</script>
 </head>
-<body class="gm">
-  <header class="topbar">
-    <a href="#/" class="brand"><span class="brand-zh">華語</span>遊戲</a>
-    <time class="gm-now" id="gm-now" aria-live="off"></time>
-    <div class="top-actions">
-      <button id="btn-clock" class="chip pc-only" type="button" aria-pressed="true" title="Bật/tắt ngày giờ">時</button>
-      <button id="btn-music" class="chip" type="button" aria-pressed="true" title="Bật/tắt nhạc nền">樂</button>
-      <button id="btn-sound" class="chip" type="button" aria-pressed="true" title="Bật/tắt âm thanh">音</button>
-      <button id="btn-pinyin" class="chip" type="button" aria-pressed="true" title="Bật/tắt pinyin">拼音</button>
-      <a class="chip gm-home" href="../" title="Về web học">學</a>
-    </div>
-  </header>
-  <main id="app" tabindex="-1"><p class="loading">Đang tải trò chơi…</p></main>
-  <script src="../js/reward.js?v=5.14.5"></script>
-  <script src="../js/native.js?v=5.14.5"></script>
-  <script src="../js/flip.js?v=5.14.5"></script>
-  <script src="games.js?v=5.14.5"></script>
+<body style="background:#120f2e;color:#eee;font-family:sans-serif;padding:24px">
+  <p>Trang trò chơi đã chuyển sang <a href="../choi/" style="color:#f5c24c">華語遊戲</a>.</p>
 </body>
 </html>
