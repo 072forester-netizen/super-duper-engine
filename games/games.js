@@ -1287,8 +1287,8 @@
     const poly = st.map(([, , v], i) => pt(i, (R * Math.max(4, v)) / 100).map((x) => x.toFixed(1)).join(',')).join(' ');
     const lab = st.map(([zh, name, v], i) => {
       const [x, y] = pt(i, R + 26), anc = Math.abs(x - cx) < 8 ? 'middle' : x > cx ? 'start' : 'end';
-      return `<text x="${x.toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="${anc}" class="rd-l" font-size="12"><tspan class="zh" font-size="14">${zh}</tspan> ${esc(name)}</text>
-        <text x="${x.toFixed(1)}" y="${(y + 13).toFixed(1)}" text-anchor="${anc}" class="rd-v" font-size="15">${v}</text>`;
+      return `<text x="${x.toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="${anc}" class="rd-l" font-size="13"><tspan class="zh" font-size="15">${zh}</tspan> ${esc(name)}</text>
+        <text x="${x.toFixed(1)}" y="${(y + 16).toFixed(1)}" text-anchor="${anc}" class="rd-v" font-size="18">${v}</text>`;
     }).join('');
     return `<svg class="rd-svg" viewBox="-38 0 376 262" role="img" aria-label="${esc(st.map(([, n2, v]) => n2 + ' ' + v).join(', '))}">
       ${[1, 2, 3, 4, 5].map((k) => `<polygon points="${ring(k)}" class="rd-ring${k === 5 ? ' out' : ''}"/>`).join('')}

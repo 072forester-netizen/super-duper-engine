@@ -1145,3 +1145,12 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
 #lb-top { padding: 0 16px 12px; }
 #lb-top .gm-brow { padding: 8px 0; }
 @media (min-width: 1100px) { .lb-rk { margin: 0; } }
+/* Chỉ số: số liệu quan trọng sáng màu (người dùng 2026-12-22): điểm kỹ năng, Nghe/Đọc, Sức mạnh, dòng mạnh nhất/cần luyện */
+.rd-l { fill: var(--text); font-weight: 600; }
+.rd-v { fill: var(--tier-hi, var(--g-gold)); font-weight: 900; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--tier-gm, var(--g-gold)) 70%, transparent)); }
+.rd-dot { filter: drop-shadow(0 0 4px var(--tier-hi, #fff)); }
+.lb-toc { color: var(--text); font-size: var(--fs-3); }
+.lb-toc b { color: var(--tier-hi, var(--g-gold)); font-size: var(--fs-2); }
+.lb-pow b { color: var(--tier-hi, var(--g-gold)); filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tier-gm, var(--g-gold)) 75%, transparent)); }
+.lb-tip { color: var(--text); }
+.lb-tip b { color: var(--tier-hi, var(--g-gold)); }
