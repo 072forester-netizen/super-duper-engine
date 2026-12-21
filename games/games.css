@@ -1037,4 +1037,34 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
 .tk-opts { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 0; }
 .tk-o { display: grid; gap: 2px; justify-items: start; text-align: left; min-height: 56px; padding: 12px 16px; }
 .tk-o .zh { font-size: var(--zh-s); }
-#tk-out .or-out { margin-top: 12px; }
+/* v5.14.5 (người dùng: "chat tự nhiên, tự động cuộn câu trả lời lên"): đầu cảnh mỏng · khung chat cuộn riêng ở giữa ·
+   ô trả lời cố định ở dưới. Tin mới trượt lên, người kia "đang gõ…" trước khi nói, câu mình chọn hiện thành tin nhắn. */
+.tk-full .gm-arena { flex: 1 1 auto; min-height: 0; }
+.tk-full .ga-in { overflow: hidden; gap: 8px; }
+.tk-full #tk-head { flex: none; }
+.tk-full .tk-chat { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; margin: 0; padding: 8px 4px; align-content: start; gap: 8px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 16px); mask-image: linear-gradient(to bottom, transparent 0, #000 16px); }
+.tk-full #tk-ask { flex: none; max-height: 52%; overflow-y: auto; padding-bottom: 8px; }
+.tk-full .tk-ctx { justify-self: center; max-width: 92%; margin: 0 0 4px; padding: 4px 12px; border-radius: 999px; text-align: center; background: rgba(255, 255, 255, .06); }
+.tk-full .tp-b { padding: 8px 12px; border-radius: var(--r-l); box-shadow: 0 4px 12px rgba(0, 0, 0, .25); }
+.tk-full .tp-b.npc { border-bottom-left-radius: var(--r-s); border-top-left-radius: var(--r-l); }
+.tk-full .tp-b.me { border-bottom-right-radius: var(--r-s); border-top-right-radius: var(--r-l); }
+.tk-full .tp-b.me.ok { background: rgba(47, 193, 146, .22); }
+.tk-full .tp-b.me.bad { background: rgba(232, 71, 60, .2); }
+.tk-full .tp-b.me.bad .exr-zh { text-decoration: line-through; text-decoration-color: rgba(232, 71, 60, .8); }
+.tk-full .tp-b .exr-zh { font-size: var(--zh-s); }
+.tk-full .tp-b .say { width: 32px; height: 32px; }
+.tk-full .tp-who { margin-bottom: 0; }
+.tk-full .tp-vi summary { font-size: var(--fs-5); }
+.tk-new { animation: tk-in .32s cubic-bezier(.2, .8, .25, 1); }
+@keyframes tk-in { from { transform: translateY(16px) scale(.97); opacity: 0; } to { transform: none; opacity: 1; } }
+.tk-typing { display: inline-flex; gap: 4px; padding: 12px 16px; }
+.tk-typing i { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); animation: tk-dot 1s ease-in-out infinite; }
+.tk-typing i:nth-child(2) { animation-delay: .15s; }
+.tk-typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes tk-dot { 0%, 60%, 100% { transform: none; opacity: .4; } 30% { transform: translateY(-4px); opacity: 1; } }
+.tk-full .tk-q { margin: 4px 0; }
+.tk-full .tk-opts { gap: 8px; }
+.tk-full .tk-o { min-height: 48px; padding: 8px 16px; }
+.tk-fb { margin: 0; }
+@media (prefers-reduced-motion: reduce) { .tk-new, .tk-typing i { animation: none; } }
