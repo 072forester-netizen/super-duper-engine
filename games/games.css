@@ -545,11 +545,24 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 /* số giây còn lại cạnh thanh giờ, cùng màu với thanh */
 .gm-clockrow { flex: none; display: flex; align-items: center; gap: 8px; }
 .gm-clockrow .gm-clock { flex: 1 1 auto; }
-/* v5.14.3 (người dùng 2026-12-21): thanh giờ ghim ở đầu vùng chơi, cuộn nội dung không che mất nó */
-.ga-in .gm-clockrow { position: sticky; top: -12px; z-index: 3; margin: -8px -12px 0; padding: 8px 12px; background: rgba(18, 15, 46, .82); backdrop-filter: blur(6px); border-radius: 0 0 var(--r-m) var(--r-m); }
+/* v5.14.3: thanh giờ ghim ở đầu vùng chơi khi cuộn. v5.14.4 (người dùng: "chuyên nghiệp, đẹp hơn"): viên kính nổi,
+   rãnh lõm, vạch sáng có quầng cùng màu, số giây trong ô tròn cùng màu; đổi màu xanh → vàng → đỏ như cũ, giây cuối nhịp đập. */
+.ga-in .gm-clockrow { position: sticky; top: -4px; z-index: 3; gap: 12px; padding: 8px 8px 8px 16px; border-radius: 999px;
+  background: rgba(14, 11, 36, .72); backdrop-filter: blur(12px) saturate(1.3); -webkit-backdrop-filter: blur(12px) saturate(1.3);
+  border: 1px solid rgba(255, 255, 255, .1); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08), 0 8px 24px rgba(0, 0, 0, .35); }
+.ga-in .gm-clockrow .fl-time { height: 8px; border-radius: 999px; overflow: visible; background: rgba(0, 0, 0, .45); box-shadow: inset 0 1px 2px rgba(0, 0, 0, .6), 0 1px 0 rgba(255, 255, 255, .06); }
+.ga-in .gm-clockrow .gm-clock i { border-radius: 999px; background: linear-gradient(90deg, var(--g-jade-d), var(--g-jade) 70%, #b8f5dd); box-shadow: 0 0 12px rgba(47, 193, 146, .55); }
+.ga-in .gm-clockrow .gm-clock.mid i { background: linear-gradient(90deg, var(--g-gold-d), var(--g-gold) 70%, #fff0c2); box-shadow: 0 0 12px rgba(245, 194, 76, .55); }
+.ga-in .gm-clockrow .gm-clock.low i { background: linear-gradient(90deg, var(--g-red-d), var(--g-red) 70%, #ffc2b8); box-shadow: 0 0 14px rgba(232, 71, 60, .7); }
 .gm-sec { min-width: 32px; text-align: right; font-size: var(--fs-3); font-variant-numeric: tabular-nums; color: var(--g-jade); line-height: 1; }
 .gm-clock.mid + .gm-sec { color: var(--g-gold); }
 .gm-clock.low + .gm-sec { color: var(--g-red); }
+.ga-in .gm-clockrow .gm-sec { display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; min-width: 40px; height: 32px; padding: 0 8px; text-align: center; border-radius: 999px; font-weight: 800;
+  background: rgba(47, 193, 146, .14); box-shadow: inset 0 0 0 1px rgba(47, 193, 146, .45); transition: color .3s, background-color .3s, box-shadow .3s; }
+.ga-in .gm-clockrow .gm-clock.mid + .gm-sec { background: rgba(245, 194, 76, .14); box-shadow: inset 0 0 0 1px rgba(245, 194, 76, .5); }
+.ga-in .gm-clockrow .gm-clock.low + .gm-sec { background: rgba(232, 71, 60, .18); box-shadow: inset 0 0 0 1px rgba(232, 71, 60, .6), 0 0 12px rgba(232, 71, 60, .45); animation: gm-beat 1s ease-in-out infinite; }
+@keyframes gm-beat { 0%, 100% { transform: none; } 15% { transform: scale(1.12); } 30% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ga-in .gm-clockrow .gm-clock.low + .gm-sec { animation: none; } }
 #tp-ask .gm-clockrow { margin-bottom: 8px; }
 /* v4.8.1 · Lượng từ: danh từ 3–4 chữ nhỏ một cỡ để không bị khung cắt */
 .ms-word.long .ms-np .zh { font-size: var(--zh-m); }
