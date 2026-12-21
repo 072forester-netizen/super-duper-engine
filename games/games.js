@@ -223,7 +223,6 @@
     if (!G.week || G.week.w !== w) G.week = { w, b: {} };
     const k = game + '|' + key;
     if (better(game, score, G.week.b[k])) G.week.b[k] = score;
-    RK.g = game; RK.sel[game] = null; // mở Xếp hạng sau ván là thấy ngay trò và cấp vừa chơi
     Rank.submit(game, String(key), score);
   }
   const ANIMALS = ['Gấu trúc', 'Hổ', 'Rồng', 'Phượng', 'Sếu', 'Cá chép', 'Thỏ', 'Mèo', 'Khỉ', 'Ngựa', 'Hạc', 'Sóc', 'Cáo', 'Rùa', 'Chim sẻ', 'Gấu'];
@@ -1096,7 +1095,7 @@
       ${SITE.solo ? `<section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
       <div class="lb-acts">
         ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
-        <a class="card lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Tổng thể, từng trò, solo</small></a>
+        <a class="card lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
       </div>
       <h2 class="lb-h">Chọn trò</h2>`
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
@@ -1211,7 +1210,8 @@
   const fmtN = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
   const fmtScore = (g, v) => (g === 'pairs' ? fmtT(v) : String(v));
   function viewRank() {
-    const list = RANKS(), def = list.find((x) => x[0] === RK.g) || list[0];
+    // người dùng 2026-12-21: "xếp hạng chỉ nên tính tổng thể các điểm của các trò chơi" → trang chỉ còn Tổng thể (và Solo); bảng từng trò vẫn được máy chủ giữ để tính tổng
+    const list = RANKS().filter((x) => x[0] === 'overall' || x[0] === 'solo'), def = list.find((x) => x[0] === RK.g) || list[0];
     const [g, , name, dims] = def;
     // mặc định: mục bạn đang chọn ở màn bắt đầu của trò đó
     const S = G[g] || {}, CUR = { tones: [S.lv], order: [S.lv], pairs: [S.mode, S.lv], parts: [S.mode], nums: [S.kind, S.lv], opp: [S.kind, S.lv] }[g] || [S.lv];
