@@ -26,14 +26,14 @@ const WEEK = (t) => Math.floor((t + 8 * 3600e3 - 4 * 864e5) / (7 * 864e5)); // t
 
 /* Trò được xếp hạng: khóa hợp lệ, điểm thấp hơn là tốt hơn (low), và giới hạn hợp lý theo thời gian ván.
    max(score, sec): điểm cao nhất có thể đạt sau sec giây chơi (rộng tay, chỉ để chặn điểm vô lý). */
-const LV7 = '[1-7]', AB = '(A1|A2|B1|B2|all)';
+const LV7 = '[1-7]', AB = '(A1|A2|B1|B2|C1|C2|C2\\+|all)';
 const GAMES = {
   tones:   { key: new RegExp('^' + LV7 + '$'), max: (sec) => 200 + sec * 60 },               // 1 từ ≤ 160 điểm, rơi ≥ 2 giây
   order:   { key: new RegExp('^' + AB + '$'), max: (sec) => 1 + sec / 4 },                   // số câu đúng, mỗi câu ≥ 4 giây
   pairs:   { key: /^(vi|py)[1-7]$/, low: true, min: 8000 },                                   // thời gian (ms), ≥ 8 giây và ≤ thời gian ván
   listen:  { key: new RegExp('^' + LV7 + '$'), max: (sec) => 25 + sec * 13 },                // mỗi câu ≤ 25 điểm, ≥ 2 giây
   parts:   { key: /^(build|fam|sound)$/, max: (sec) => 1 + sec / 2 },                        // số chữ đúng
-  measure: { key: /^[1-4]$/, max: (sec) => 100 + sec * 25 },                                  // mỗi từ ≤ 40 điểm
+  measure: { key: /^[1-7]$/, max: (sec) => 100 + sec * 25 },                                  // mỗi từ ≤ 40 điểm
   fill:    { key: new RegExp('^' + AB + '$'), max: (sec) => 20 + sec * 11 },                 // mỗi câu ≤ 20 điểm
   chain:   { key: new RegExp('^' + LV7 + '$'), max: (sec) => 2 + sec },                      // số từ nối được
   nums:    { key: /^(price|time|date|phone|order|item|serial|model|plate|mix)[1-4]$/, max: (sec) => 25 + sec * 13 },
@@ -50,8 +50,9 @@ function mixList(seed, n) {
   for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; }
   return x.slice(0, n);
 }
-// hệ số cấp cho điểm tổng: A1 ×1 … C2+ ×2,2 (khóa kết thúc bằng số cấp 1–7); Xếp câu/Điền A1–B2 theo tên cấp; còn lại (Trộn, Ghép bộ thủ) ×1,3
+// hệ số cấp cho điểm tổng: A1 ×1 … C2+ ×2,2 (khóa kết thúc bằng số cấp 1–7); Xếp câu/Điền/Giao tiếp theo tên cấp A1…C2+ (cùng hệ số); còn lại (Trộn, Ghép bộ thủ) ×1,3
 const WEIGHT = `CASE WHEN key = 'A1' THEN 1.0 WHEN key = 'A2' THEN 1.2 WHEN key = 'B1' THEN 1.4 WHEN key = 'B2' THEN 1.6
+  WHEN key = 'C1' THEN 1.8 WHEN key = 'C2' THEN 2.0 WHEN key = 'C2+' THEN 2.2
   WHEN key GLOB '*[1-7]' THEN 1.0 + 0.2 * (CAST(substr(key, -1) AS INTEGER) - 1) ELSE 1.3 END`;
 const BAD = ['địt', 'đụ', 'lồn', 'cặc', 'buồi', 'đéo', 'fuck', 'shit', 'bitch', 'cunt', 'nigg', '幹你', '操你', '屄', '雞巴', 'admin', 'claude'];
 

@@ -10,6 +10,10 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from grammar_c import C_SENTS, GT_C  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
@@ -154,8 +158,12 @@ PUNCT = "，。？！、：；「」『』…—,.?!:;\"“”（）() "
 def build_sentences():
     gr = json.loads((D / "grammar.json").read_text(encoding="utf-8"))
     out, skip = [], 0
-    for g in gr["points"]:
-        for ex in g.get("examples", []):
+    # v5.14.0: thêm câu cấp C (C1–C2+) soạn riêng trong grammar_c.py, cùng cách cắt mảnh
+    srcs = [(g, ex) for g in gr["points"] for ex in g.get("examples", [])]
+    for lv, gid, zh, py, vi in C_SENTS:
+        srcs.append(({"id": gid, "level": lv, "pattern": GT_C[gid][1].split(": ", 1)[1], "title_vi": GT_C[gid][1]}, {"zh": zh, "pinyin": py, "vi": vi}))
+    for g, ex in srcs:
+        if True:
             zh, py = ex["zh"], ex["pinyin"]
             core = "".join(c for c in zh if c not in PUNCT)
             if "「" in zh:  # lời dẫn trực tiếp: dấu ngoặc làm mảnh ghép rối, bỏ khỏi trò
