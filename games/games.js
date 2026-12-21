@@ -2465,7 +2465,7 @@
         const r = b.getBoundingClientRect();
         to.push(from.splice(idx, 1)[0]); draw(); fly(b.dataset.i, r, up); sfx('tap');
       };
-      /* v5.14.4 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
+      /* v5.14.5 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
          (bấm nhẹ vẫn trả gạch xuống như cũ); gạch khác dạt ra nhường chỗ; thả ra ngoài khung, xuống đống mảnh = trả gạch về. */
       $('#or-well').addEventListener('pointerdown', (e) => {
         const el = e.target.closest('.or-tile'); if (!el || done || e.button > 0) return;
@@ -2555,7 +2555,7 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.14.4, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.14.5, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
@@ -2606,55 +2606,66 @@
       <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l[0])}</div><div class="py-line">${esc(l[1])}</div>
       <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${spk(l[0]) ? sayBtn(spk(l[0])) : ''}</div></div>`;
     const spk = (z) => z.replace(/（[^）]*）/g, '').trim();   // （…）= lời dẫn cảnh, không đọc
-    const down = () => { const el = chat.lastElementChild; if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+    // v5.14.5 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
+    const down = () => requestAnimationFrame(() => chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }));
+    const say = (html) => { chat.insertAdjacentHTML('beforeend', html); const el = chat.lastElementChild; if (el) el.classList.add('tk-new'); down(); };
     function scene() {
       const sc = order[si], t = TH[sc.th];
       chat.innerHTML = '';
       $('#tk-head').innerHTML = `<div class="tk-sc"><span class="gm-em c${si % 4}">${esc(sc.pl)}</span><span class="tk-t"><b><span class="zh no-tone">${esc(sc.zh)}</span> · ${esc(sc.vi)}</b>
-        <span class="note">${lvTag(sc.lv)}${esc(t[1] + ' ' + t[2])} · cảnh ${si + 1}</span></span></div><p class="note tk-ctx">${esc(sc.ctx)} Bạn nói chuyện với <span class="zh no-tone">${esc(sc.who)}</span>.</p>`;
+        <span class="note">${lvTag(sc.lv)}${esc(t[1] + ' ' + t[2])} · cảnh ${si + 1}</span></span></div>`;
+      say(`<p class="note tk-ctx">${esc(sc.ctx)} Bạn nói chuyện với <span class="zh no-tone">${esc(sc.who)}</span>.</p>`);
       ti = 0; turn();
     }
     function turn() {
       const sc = order[si], tu = sc.turns[ti], key = sc.id + ':' + ti;
       const npc = pick1(tu.n), good = pick1(tu.o), bad = shuffle(tu.x).slice(0, 2);
       const opts = shuffle([good].concat(bad));
-      chat.insertAdjacentHTML('beforeend', bubble(sc.who, npc, 'npc'));
-      if (spk(npc[0])) speak(spk(npc[0]));
-      $('#tk-acts').innerHTML = '';
-      $('#tk-ask').innerHTML = `${timeBar('tk-clock')}<p class="note tk-q">Bạn trả lời (${ti + 1}/${sc.turns.length}):</p>
-        <div class="ls-opts tk-opts" id="tk-opts">${opts.map((o, k) => `<button class="ls-opt tk-o" data-k="${k}"><span class="zh no-tone">${esc(o[0])}</span><span class="ls-py py-line">${esc(o[1])}</span></button>`).join('')}</div>
-        <div id="tk-out"></div>`;
-      down();
-      let lock = false;
-      const t0 = Date.now(), T = TIME.taipei(sc.lv);
-      const ck = clock('tk-clock', T, () => pick(-1));
-      $('#tk-opts').addEventListener('click', (e) => { const b = e.target.closest('.tk-o'); if (b) pick(+b.dataset.k); });
-      keyT = (e) => { const k = optIdx(e, 3); if (k >= 0) pick(k); };
-      function pick(k) {
-        if (lock) return; lock = true; ck.stop(); keyT = null;
-        const o = k >= 0 ? opts[k] : null, ok = o === good, left = Math.max(0, 1 - (Date.now() - t0) / (T * 1000));
-        $$('#tk-opts .tk-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === good ? 'hit' : 'off'));
-        if (o && !ok) $(`#tk-opts .tk-o[data-k="${k}"]`).classList.add('wrong');
-        mark('talk', key, ok);
-        deskPush(good[0], good[2], ok);
-        if (ok) { const g = 10 + Math.round(left * 10); score += g; right++; streak++; sfx('ok'); }
-        else { streak = 0; lives--; lifeUI(lives, L0); sfx('bad'); wrong.push([sc, npc, good, o]); }
-        $('#tk-s').textContent = score; $('#tk-c').textContent = streak;
-        const sk = $('#tk-ck'); if (sk) sk.classList.toggle('hot', streak >= 3);
-        $('#tk-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Hay lắm!' : o ? 'Chưa hợp.' : 'Hết giờ.'}</b>${o && !ok ? ' ' + esc(o[3]) : ''}
-          ${ok ? '' : `<p>Nên nói: <span class="zh no-tone">${esc(good[0])}</span></p>`}<p class="note">${esc(tu.tip)}</p><p class="note">${esc(good[2])}</p></div>`;
-        showIn($('#tk-out'));
-        sayAns(good[0]);
-        const more = ti + 1 < sc.turns.length || si + 1 < order.length, go = lives > 0 && more;
-        $('#tk-acts').innerHTML = endBtn('tk-next', go, true, ti + 1 < sc.turns.length ? 'Câu tiếp' : 'Cảnh tiếp');
-        $('#tk-next').addEventListener('click', () => {
-          if (!go) { finish(); return; }
-          chat.insertAdjacentHTML('beforeend', bubble('Bạn', good, 'me'));
-          ti++;
-          if (ti < sc.turns.length) turn();
-          else { done++; si++; sfx('win'); scene(); }
-        });
-        autoNext('#tk-next', go);
+      $('#tk-acts').innerHTML = ''; $('#tk-ask').innerHTML = '';
+      // người kia "đang gõ…" một chút rồi tin nhắn mới hiện ra
+      say(`<div class="tp-b npc tk-typing" aria-label="${esc(sc.who)} đang trả lời"><i></i><i></i><i></i></div>`);
+      setTimeout(() => {
+        if (!chat.isConnected) return;
+        const ty = chat.querySelector('.tk-typing'); if (ty) ty.remove();
+        say(bubble(sc.who, npc, 'npc'));
+        if (spk(npc[0])) speak(spk(npc[0]));
+        ask();
+      }, ti || chat.children.length > 2 ? 750 : 450);
+      function ask() {
+        $('#tk-ask').innerHTML = `${timeBar('tk-clock')}<p class="note tk-q">Bạn trả lời (${ti + 1}/${sc.turns.length}):</p>
+          <div class="ls-opts tk-opts" id="tk-opts">${opts.map((o, k) => `<button class="ls-opt tk-o" data-k="${k}"><span class="zh no-tone">${esc(o[0])}</span><span class="ls-py py-line">${esc(o[1])}</span></button>`).join('')}</div>
+          `;
+        let lock = false;
+        const t0 = Date.now(), T = TIME.taipei(sc.lv);
+        const ck = clock('tk-clock', T, () => pick(-1));
+        $('#tk-opts').addEventListener('click', (e) => { const b = e.target.closest('.tk-o'); if (b) pick(+b.dataset.k); });
+        keyT = (e) => { const k = optIdx(e, 3); if (k >= 0) pick(k); };
+        function pick(k) {
+          if (lock) return; lock = true; ck.stop(); keyT = null;
+          const o = k >= 0 ? opts[k] : null, ok = o === good, left = Math.max(0, 1 - (Date.now() - t0) / (T * 1000));
+          $$('#tk-opts .tk-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === good ? 'hit' : 'off'));
+          if (o && !ok) $(`#tk-opts .tk-o[data-k="${k}"]`).classList.add('wrong');
+          mark('talk', key, ok);
+          deskPush(good[0], good[2], ok);
+          if (ok) { const g = 10 + Math.round(left * 10); score += g; right++; streak++; sfx('ok'); }
+          else { streak = 0; lives--; lifeUI(lives, L0); sfx('bad'); wrong.push([sc, npc, good, o]); }
+          $('#tk-s').textContent = score; $('#tk-c').textContent = streak;
+          const sk = $('#tk-ck'); if (sk) sk.classList.toggle('hot', streak >= 3);
+          say(o ? bubble('Bạn', o, 'me ' + (ok ? 'ok' : 'bad')) : `<p class="note tk-ctx">Hết giờ, bạn chưa trả lời.</p>`);
+          $('#tk-ask').innerHTML = `<div class="card or-out tk-fb ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Hay lắm!' : o ? 'Chưa hợp.' : 'Hết giờ.'}</b>${o && !ok ? ' ' + esc(o[3]) : ''}
+            ${ok ? '' : `<p>Nên nói: <span class="zh no-tone">${esc(good[0])}</span></p>`}<p class="note">${esc(tu.tip)}</p><p class="note">${esc(good[2])}</p></div>`;
+          sayAns(good[0]);
+          const more = ti + 1 < sc.turns.length || si + 1 < order.length, go = lives > 0 && more;
+          $('#tk-acts').innerHTML = endBtn('tk-next', go, true, ti + 1 < sc.turns.length ? 'Câu tiếp' : 'Cảnh tiếp');
+          $('#tk-next').addEventListener('click', () => {
+            if (!go) { finish(); return; }
+            if (!ok) say(bubble('Bạn · nói lại', good, 'me'));   // sửa lại câu đúng để cuộc trò chuyện đi tiếp tự nhiên
+            ti++;
+            if (ti < sc.turns.length) turn();
+            else { done++; si++; sfx('win'); scene(); }
+          });
+          autoNext('#tk-next', go);
+        }
       }
     }
     function finish() {
@@ -2857,7 +2868,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.4)
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.5)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào
