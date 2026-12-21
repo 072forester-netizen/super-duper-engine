@@ -28,7 +28,8 @@ def mark(s, t):
     i = max(base.rfind(v) for v in 'iouü')
     return base[:i] + marks[base[i]][t - 1] + base[i + 1:]
 
-FIX = {'睡覺': 'shuì jiào', '銀行': 'yín háng', '長的': 'cháng de', '處理': 'chǔ lǐ', '得到': 'dé dào', '記得': 'jì de', '覺得': 'jué de'}
+FIX = {'睡覺': 'shuì jiào', '銀行': 'yín háng', '長的': 'cháng de', '處理': 'chǔ lǐ', '得到': 'dé dào', '記得': 'jì de', '覺得': 'jué de',
+       '東西': 'dōng xi', '乾杯': 'gān bēi', '乾淨': 'gān jìng', '得知': 'dé zhī', '得跟': 'děi gēn', '不得不': 'bù dé bù', '跟著': 'gēn zhe', '壓著': 'yā zhe', '市長': 'shì zhǎng', '長期': 'cháng qī', '延長': 'yán cháng', '全部還我': 'quán bù huán wǒ', '還給您': 'huán gěi nín', '還本': 'huán běn', '攤還': 'tān huán', '還完': 'huán wán', '不用還': 'bú yòng huán', '一萬一': 'yí wàn yī', '一萬零一': 'yí wàn líng yī', '為由': 'wéi yóu', '此為': 'cǐ wéi', '延長為': 'yán cháng wéi', '成為': 'chéng wéi', '以為繼': 'yǐ wéi jì', '認為': 'rèn wéi', '分析': 'fēn xī', '重入國': 'chóng rù guó', '盡興': 'jìn xìng', '調整': 'tiáo zhěng', '調幅': 'tiáo fú', '調漲': 'tiáo zhǎng', '調薪': 'tiáo xīn', '調一': 'tiáo yí', '調多少': 'tiáo duō shǎo', '調百': 'tiáo bǎi', '阮先生': 'Ruǎn xiān shēng', '阿明': 'Ā Míng'}  # v5.14.0: thêm từ đa âm gặp ở cảnh cấp C
 
 def py(zh):
     chars = list(zh)
@@ -48,7 +49,8 @@ def py(zh):
         elif c == '個' and prev and (prev in '一兩三四五六七八九十幾這那每哪半整' or prev.isdigit()): s = 'ge'
         elif c == '子' and prev and re.match(r'[\u4e00-\u9fff]', prev) and prev not in '孩男女電種': s = 'zi'
         elif c == '一':
-            if nx and not (prev and prev in '第十'):
+            if prev == '零' or (prev == '萬' and zh[i + 1:i + 2] not in '千百'): s = 'yī'   # 萬一 wàn yī, 一萬一 yí wàn yī, 零一 líng yī
+            elif nx and not (prev and prev in '第十'):
                 s = 'yí' if tone(nx) == 4 else 'yì'
             else: s = 'yī'
         elif c == '不' and nx and tone(nx) == 4: s = 'bú'
@@ -79,7 +81,7 @@ ids = set(); out = []
 for s in talk_lib.SITS:
     assert s['id'] not in ids, s['id']; ids.add(s['id'])
     assert s['th'] in [t[0] for t in THEMES], s['th']
-    assert s['lv'] in ('A1', 'A2', 'B1', 'B2'), s['lv']
+    assert s['lv'] in ('A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'), s['lv']
     turns = []
     for t in s['turns']:
         assert t['n'] and t['o'] and len(t['x']) >= 2, (s['id'], t)

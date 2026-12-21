@@ -985,10 +985,11 @@
   const LV4 = [1, 2, 3, 4].map((n) => [n, TOC[n]]);            // trò có dữ liệu riêng chỉ tới B2
   const lvTag = (lv) => { const t = typeof lv === 'number' ? TOC[lv] : lv; return TOC.includes(t) && t ? `<span class="gm-lv lv-${t.replace('+', 'p')}">${t}</span>` : ''; };
   const endBtn = (id, ok, more, label) => `<button class="btn primary" id="${id}">${ok && more ? label || 'Câu tiếp' : 'Xem kết quả'}</button>`;
+  const OTIME = { A1: 4, A2: 5, B1: 5, B2: 6, C1: 6, C2: 7, 'C2+': 7 };   // Xếp câu: giây mỗi mảnh theo cấp (C dài, chữ khó → thêm giờ)
   const TIME = {
     bonus: { chain: 3, pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
-    order: (lv, tiles) => tiles * ({ A1: 4, A2: 5, B1: 5, B2: 6 }[lv] || 5) + 8,          // mỗi câu, theo số mảnh
-    fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0),
+    order: (lv, tiles) => tiles * (OTIME[lv] || 5) + 8,          // mỗi câu, theo số mảnh
+    fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20, C1: 22, C2: 24, 'C2+': 26 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0),
     listen: (lv, show) => ({ 1: 12, 2: 10, 3: 9, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 10) + (show === 'py' ? 0 : 2), // hiện pinyin thì dễ hơn → ít giờ hơn
     pairs: (lv, mode) => ({ 1: 75, 2: 90, 3: 105, 4: 120, 5: 130, 6: 140, 7: 150 }[lv] || 90) + (mode === 'py' ? 15 : 0), // cả ván
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
@@ -996,7 +997,7 @@
     chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50, 5: 60, 6: 60, 7: 60 }[lv] || 75),                             // cả ván
     nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + ({ phone: 4, order: 6, serial: 6, item: 4, model: 4, plate: 2 }[k] || 0),   // số, mã dài hơn thì thêm giờ
     opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
-    taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22 }[lv] || 28)                          // mỗi lượt thoại
+    taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22, C1: 24, C2: 26, 'C2+': 28 }[lv] || 28)                          // mỗi lượt thoại
   };
   // màu thanh giờ (người dùng 2026-12-18): xanh → còn một nửa thì vàng → 10 giây cuối thì đỏ.
   // Giờ ngắn (≤ 20 giây) thì đỏ ở 1/4 cuối, để thanh không đỏ ngay từ đầu.
@@ -1160,12 +1161,12 @@
   // trò được xếp hạng: chiều chọn (mỗi chiều [giá trị, nhãn]) → khóa = các giá trị nối liền, khớp khóa kỷ lục trong G
   const RANKS = () => {
     const L7 = LV7.map(([v, l]) => [String(v), l]), L4 = LV4.map(([v, l]) => [String(v), l]);
-    const AB = [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['all', 'Trộn']];
+    const AB = [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['C2', 'C2'], ['C2+', 'C2+'], ['all', 'Trộn']];
     return [
       ['overall', '總', 'Tổng thể', []], ['solo', '鬥', 'Solo', []],
-      ['tones', '聲', 'Bắt thanh điệu', [L7]], ['order', '句', 'Xếp câu', [[['all', 'Tất cả']].concat(AB.slice(0, 4))]],
+      ['tones', '聲', 'Bắt thanh điệu', [L7]], ['order', '句', 'Xếp câu', [[['all', 'Tất cả']].concat(AB.slice(0, 7))]],
       ['pairs', '對', 'Lật cặp', [[['vi', 'Nghĩa'], ['py', 'Pinyin']], L7]], ['listen', '聽', 'Nghe chọn chữ', [L7]],
-      ['parts', '部', 'Ghép bộ thủ', [Object.entries(PMODE)]], ['measure', '量', 'Lượng từ', [L4]],
+      ['parts', '部', 'Ghép bộ thủ', [Object.entries(PMODE)]], ['measure', '量', 'Lượng từ', [L7]],
       ['fill', '填', 'Điền ngữ pháp', [AB]], ['chain', '接', 'Nối chữ', [L7]],
       ['nums', '數', 'Nghe số', [Object.entries(NUM_KIND), [['1', 'Dễ'], ['2', 'Vừa'], ['3', 'Khó'], ['4', 'Rất khó']]]],
       ['opp', '反', 'Trái nghĩa', [Object.entries(OPP_KIND), L7]],
@@ -1211,14 +1212,14 @@
   /* Biểu đồ mạng nhện 6 kỹ năng (người dùng 2026-12-21 "phân tích mạng nhện có ghi chỉ số, điểm như game").
      Tính từ kỷ lục trên máy: mỗi trò ra 0–100 (điểm kỷ lục so với mốc, nhân theo cấp đã chơi: cấp thấp nhất ×0,55 … cao nhất ×1),
      mỗi kỹ năng là trung bình các trò của nó; trò chưa chơi tính 0. */
-  const MAXLV = { tones: 7, opp: 7, listen: 7, chain: 7, pairs: 7, measure: 4, nums: 4, parts: 4 };
+  const MAXLV = { tones: 7, opp: 7, listen: 7, chain: 7, pairs: 7, measure: 7, nums: 4, parts: 7 };
   const SKILLS = [['聽', 'Nghe', ['listen', 'nums']], ['聲', 'Thanh điệu', ['tones']], ['詞', 'Từ vựng', ['opp', 'pairs', 'chain', 'measure']],
     ['法', 'Ngữ pháp', ['fill', 'order']], ['字', 'Chữ Hán', ['parts', 'rad']], ['話', 'Giao tiếp', ['talk']]];
   function lvFrac(game, key) {
-    const m = /(A1|A2|B1|B2|all|\d+)$/.exec(String(key == null ? '' : key)); if (!m) return 0.5;
+    const m = /(A1|A2|B1|B2|C1|C2\+|C2|all|\d+)$/.exec(String(key == null ? '' : key)); if (!m) return 0.5;
     const v = m[1];
-    if (v === 'all') return 0.8;
-    if (/^[AB]/.test(v)) return ['A1', 'A2', 'B1', 'B2'].indexOf(v) / 3;
+    if (v === 'all') return 0.6;
+    if (/^[ABC]/.test(v)) return (TOC.indexOf(v) - 1) / 6;   // A1 … C2+ = 1 … 7, cùng thang với trò cấp số
     const mx = MAXLV[game] || 7; return Math.max(0, Math.min(1, (+v - 1) / (mx - 1)));
   }
   function gameRating(g) {
@@ -1452,7 +1453,7 @@
     const b = G.measure.best[G.measure.lv];
     startScreen({
       life: 'measure', zh: '量', c: 1, title: 'Lượng từ', desc: 'Danh từ rơi xuống. Chạm đúng lượng từ (本, 張, 件, 條…) trước khi chữ chạm vạch đỏ.',
-      opts: [{ id: 'lv', label: 'Cấp TOCFL', items: LV4, cur: G.measure.lv || 2, set: (v) => { G.measure.lv = +v; } }],
+      opts: [{ id: 'lv', label: 'Cấp TOCFL', items: LV7, cur: G.measure.lv || 2, set: (v) => { G.measure.lv = +v; } }],
       best: b ? `Kỷ lục ${TOC[G.measure.lv] || ''}: <b>${b}</b> điểm` : '',
       time: () => "Giờ = tốc độ rơi: cấp càng cao chữ rơi càng nhanh, và nhanh dần trong ván",
       note: 'Danh từ theo cấp từ TOCFL; cấp cao có cả danh từ cấp thấp hơn. Một danh từ có thể đi với nhiều lượng từ (一支/一部手機), trò chỉ cho một lựa chọn đúng trong 4 viên. Chuỗi 5 câu đúng thì điểm nhân lên. Máy tính: phím 1–4.',
@@ -1463,7 +1464,8 @@
   function playMeasure(lv) {
     const L = DATA.drill.liang, CL = {};
     L.cls.forEach((c) => { CL[c.m] = c; });
-    let pool = fresh('measure', L.nouns.filter((x) => x.lv <= lv), (x) => x.hz);
+    // cấp C (5–7): chỉ hỏi danh từ + lượng từ cấp C tới cấp đã chọn; A1–B2 gồm cả cấp thấp hơn
+    let pool = fresh('measure', L.nouns.filter((x) => x.lv <= lv && (lv < 5 || x.lv >= 5)), (x) => x.k || x.hz);
     let i = 0, score = 0, combo = 0, lives = livesOf('measure'), L0 = lives, done = 0, cur = null, pos = 0, last = 0, raf = 0, over = false, pause = 0;
     const missed = [];
     music('measure');
@@ -1503,7 +1505,7 @@
     function loseLife(why) {
       lives--; combo = 0; lifeHTML(); $('#ms-combo').textContent = 0;
       const n = cur.n;
-      mark('measure', n.hz, false);
+      mark('measure', n.k || n.hz, false);
       if (!missed.includes(n)) { missed.push(n); }
       $('#ms-gap').textContent = cur.ans; $('#ms-gap').className = 'ms-gap zh bad';
       $$('#ms-opts .ms-o').forEach((x) => { const m = opts[+x.dataset.k]; x.classList.add(m === cur.ans ? 'hit' : 'off'); });
@@ -1516,7 +1518,7 @@
       if (!cur || pause > 0 || over) return;
       const m = opts[k], b = $(`#ms-opts [data-k="${k}"]`);
       if (m !== cur.ans) { sfx('bad'); if (b) b.classList.add('wrong'); loseLife('Bạn chọn ' + m + (CL[m] ? ' (' + CL[m].vi + ')' : '') + '.'); return; }
-      combo++; done++; mark('measure', cur.n.hz, true);
+      combo++; done++; mark('measure', cur.n.k || cur.n.hz, true);
       const gain = 10 * Math.min(1 + Math.floor(combo / 5), 4);
       score += gain;
       $('#ms-score').textContent = score; $('#ms-combo').textContent = combo;
@@ -1586,11 +1588,11 @@
     startScreen({
       life: 'fill', zh: '填', c: 2, title: 'Điền ngữ pháp', desc: 'Câu có một chỗ trống. Chọn nhanh từ đúng: 了, 過, 把, 被, 才, 就, 雖然, 但是…',
       opts: [
-        { id: 'lv', label: 'Cấp TOCFL', items: [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['all', 'Trộn']], cur: G.fill.lv || 'A2', set: (v) => { G.fill.lv = v; } },
+        { id: 'lv', label: 'Cấp TOCFL', items: [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['C2', 'C2'], ['C2+', 'C2+'], ['all', 'Trộn']], cur: G.fill.lv || 'A2', set: (v) => { G.fill.lv = v; } },
         { id: 'src', label: 'Loại câu', items: [['all', 'Tất cả'], ['g', 'Ngữ pháp'], ['c', 'Liên từ']], cur: G.fill.src || 'all', set: (v) => { G.fill.src = v; } }
       ],
       best: b ? `Kỷ lục ${G.fill.lv === 'all' ? 'Trộn' : G.fill.lv}: <b>${b}</b> điểm` : '',
-      time: () => (G.fill.lv === 'all' ? 'Mỗi câu 12–20 giây tùy cấp của câu' : `Mỗi câu <b>${TIME.fill(G.fill.lv, { zh: '', a: '' })} giây</b>`) + ' · câu liên từ hai chỗ trống thêm 4 giây',
+      time: () => (G.fill.lv === 'all' ? 'Mỗi câu 12–26 giây tùy cấp của câu' : `Mỗi câu <b>${TIME.fill(G.fill.lv, { zh: '', a: '' })} giây</b>`) + ' · câu liên từ hai chỗ trống thêm 4 giây',
       note: 'Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván. Đúng được 10 điểm, cộng thêm điểm theo thời gian còn lại (tối đa +10). Câu sai gặp lại ở ván sau. Máy tính: phím 1–4.',
       duel: 'fill',
       go: () => playFill(G.fill.lv || 'A2', G.fill.src || 'all')
@@ -2392,14 +2394,14 @@
      8 câu mỗi lượt, lấy từ câu ví dụ của các điểm ngữ pháp. Bấm mảnh để đưa lên dòng trả lời, bấm lại để gỡ.
      Sai → hiện câu đúng, câu đó gặp lại ở ván sau.
      ===================================================================== */
-  const LVS = ['A1', 'A2', 'B1', 'B2'];
+  const LVS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'];
   function viewOrder() {
     startScreen({
       life: 'order', zh: '句', c: 1, title: 'Xếp câu', desc: 'Bấm mảnh từ để bắn gạch lên, xếp thành câu đúng nghĩa. Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván.',
       opts: [{ id: 'lv', label: 'Cấp ngữ pháp', items: [['all', 'Tất cả']].concat(LVS.map((x) => [x, x])), cur: G.order.lv || 'all', set: (v) => { G.order.lv = v; } },
         { id: 'color', label: 'Màu gạch', items: [['multi', 'Nhiều màu'], ['c0', 'Đỏ'], ['c1', 'Ngọc'], ['c2', 'Vàng'], ['c3', 'Lam']], cur: G.order.color || 'multi', set: (v) => { G.order.color = v; } }],
       best: G.order.best ? `Kỷ lục: <b>${G.order.best}</b> câu` : '',
-      time: () => `Giờ mỗi câu theo số mảnh: <b>${{ A1: 4, A2: 5, B1: 5, B2: 6 }[G.order.lv] || 5} giây</b> mỗi mảnh + 8 giây`,
+      time: () => `Giờ mỗi câu theo số mảnh: <b>${OTIME[G.order.lv] || 5} giây</b> mỗi mảnh + 8 giây`,
       note: `${DATA.sents.length} câu từ ${new Set(DATA.sents.map((s) => s.g)).size} điểm ngữ pháp. Câu sai sẽ gặp lại ở ván sau.`,
       duel: 'order',
       go: () => playOrder(G.order.lv || 'all')
@@ -2504,12 +2506,12 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.13.0, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.14.0, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
      ===================================================================== */
-  const TALK_LV = [['all', 'Tất cả'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2']];
+  const TALK_LV = [['all', 'Tất cả'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['C2', 'C2'], ['C2+', 'C2+']];
   function viewTaipei() {
     G.talk = G.talk || { th: 'all', lv: 'all', best: {} }; G.talk.best = G.talk.best || {};
     const T = DATA.talk, b = G.talk.best[G.talk.lv];
@@ -2529,6 +2531,7 @@
   function playTalk(th, lv) {
     const T = DATA.talk, TH = Object.fromEntries(T.themes.map((t) => [t[0], t]));
     let pool = T.sits.filter((s) => (th === 'all' || s.th === th) && (lv === 'all' || s.lv === lv));
+    if (!pool.length) pool = T.sits.filter((s) => lv === 'all' || s.lv === lv);   // chủ đề chưa có cảnh ở cấp này → giữ cấp, đổi chủ đề
     if (!pool.length) pool = T.sits.filter((s) => th === 'all' || s.th === th);
     // cảnh có lượt sai trước, rồi cảnh chưa gặp, rồi cảnh đã gặp lâu nhất
     const S = seenOf('talk');
@@ -2552,7 +2555,8 @@
     const chat = $('#tk-chat');
     const bubble = (who, l, cls) => `<div class="tp-b ${cls}"><div class="tp-who">${esc(who)}</div>
       <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l[0])}</div><div class="py-line">${esc(l[1])}</div>
-      <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${sayBtn(l[0])}</div></div>`;
+      <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${spk(l[0]) ? sayBtn(spk(l[0])) : ''}</div></div>`;
+    const spk = (z) => z.replace(/（[^）]*）/g, '').trim();   // （…）= lời dẫn cảnh, không đọc
     const down = () => { const el = chat.lastElementChild; if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
     function scene() {
       const sc = order[si], t = TH[sc.th];
@@ -2566,7 +2570,7 @@
       const npc = pick1(tu.n), good = pick1(tu.o), bad = shuffle(tu.x).slice(0, 2);
       const opts = shuffle([good].concat(bad));
       chat.insertAdjacentHTML('beforeend', bubble(sc.who, npc, 'npc'));
-      speak(npc[0]);
+      if (spk(npc[0])) speak(spk(npc[0]));
       $('#tk-acts').innerHTML = '';
       $('#tk-ask').innerHTML = `${timeBar('tk-clock')}<p class="note tk-q">Bạn trả lời (${ti + 1}/${sc.turns.length}):</p>
         <div class="ls-opts tk-opts" id="tk-opts">${opts.map((o, k) => `<button class="ls-opt tk-o" data-k="${k}"><span class="zh no-tone">${esc(o[0])}</span><span class="ls-py py-line">${esc(o[1])}</span></button>`).join('')}</div>
@@ -2804,7 +2808,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 4) === +lv;
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.0)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào
@@ -2823,7 +2827,7 @@
       opts: [
         { id: 'mode', label: 'Chế độ', items: Object.entries(PMODE), cur: m, set: (v) => { G.parts.mode = v; saveG(); viewParts(); } },
         { id: 'src', label: 'Nguồn chữ', items: [['all', 'Tất cả'], ['mine', 'Chữ của tôi']], cur: src, set: (v) => { G.parts.src = v; } },
-        { id: 'lv', label: 'Cấp chữ', items: [['all', 'Tất cả']].concat(LV4), cur: G.parts.lv || 'all', set: (v) => { G.parts.lv = v; } },
+        { id: 'lv', label: 'Cấp chữ', items: [['all', 'Tất cả']].concat(LV7), cur: G.parts.lv || 'all', set: (v) => { G.parts.lv = v; } },
         // chỉ hiện tùy chọn có tác dụng với chế độ đang chọn: Cấu tạo chỉ dùng cho Ghép chữ
         m === 'build' ? { id: 'cx', label: 'Cấu tạo', items: [['all', 'Tất cả']].concat(Object.entries(PCX)), cur: G.parts.cx || 'all', set: (v) => { G.parts.cx = v; } } : null,
         { id: 'hard', label: 'Độ khó', items: [[0, 'Dễ'], [1, HARD[m]]], cur: G.parts.hard ? 1 : 0, set: (v) => { G.parts.hard = +v; } }

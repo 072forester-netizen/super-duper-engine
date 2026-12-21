@@ -744,6 +744,121 @@ CH = """
 緒|xù|糹+者|lr|1|đầu mối (情緒)
 鍵|jiàn|釒+建|lr|1|phím, then
 霜|shuāng|雨+相|tb|1|sương giá
+慰|wèi|尉+心|tb|0|an ủi
+伴|bàn|亻+半|lr|1|bạn đồng hành
+侶|lǚ|亻+呂|lr|1|bạn đời (伴侶)
+綁|bǎng|糸+邦|lr|1|buộc, trói lại
+傍|bàng|亻+旁|lr|1|gần, sát (傍晚 chiều tối)
+爆|bào|火+暴|lr|1|nổ tung
+悲|bēi|非+心|tb|-|buồn đau
+閉|bì|門+才|out|-|đóng lại
+補|bǔ|衤+甫|lr|1|bù đắp, vá lại
+捕|bǔ|扌+甫|lr|1|bắt giữ
+妨|fáng|女+方|lr|1|cản trở
+踩|cǎi|足+采|lr|1|giẫm lên
+殘|cán|歹+戔|lr|-|tàn, còn sót lại
+插|chā|扌+臿|lr|-|cắm vào
+抄|chāo|扌+少|lr|-|chép lại
+鈔|chāo|金+少|lr|-|tiền giấy
+誠|chéng|言+成|lr|1|thành thật
+翅|chì|支+羽|lr|-|cánh (chim, côn trùng)
+膀|bǎng|月+旁|lr|1|vai, cánh tay (肩膀)
+寵|chǒng|宀+龍|tb|1|cưng chiều
+催|cuī|亻+崔|lr|1|thúc giục
+脆|cuì|月+危|lr|-|giòn tan
+誕|dàn|言+延|lr|-|ra đời (誕生)
+擋|dǎng|扌+當|lr|1|chặn, che chắn
+盜|dào|次+皿|tb|-|trộm cắp
+滴|dī|氵+啇|lr|1|giọt, nhỏ giọt
+抵|dǐ|扌+氐|lr|1|chống lại; tới nơi
+跌|diē|足+失|lr|-|ngã, té xuống
+盯|dīng|目+丁|lr|1|nhìn chằm chằm
+凍|dòng|冫+東|lr|1|đông lạnh
+抖|dǒu|扌+斗|lr|1|run rẩy
+揮|huī|扌+軍|lr|-|vung, vẫy tay
+紛|fēn|糸+分|lr|1|rối rít, lộn xộn
+憤|fèn|忄+賁|lr|-|phẫn nộ
+蜂|fēng|虫+夆|lr|1|con ong
+扶|fú|扌+夫|lr|1|đỡ, dìu
+腹|fù|月+复|lr|1|cái bụng
+肝|gān|月+干|lr|1|lá gan
+攻|gōng|工+攵|lr|0|tấn công
+股|gǔ|月+殳|lr|-|cổ phần; bắp đùi
+估|gū|亻+古|lr|1|ước lượng
+跪|guì|足+危|lr|-|quỳ gối
+滾|gǔn|氵+袞|lr|1|lăn; sôi sùng sục
+棍|gùn|木+昆|lr|1|cây gậy
+悔|huǐ|忄+每|lr|-|hối hận
+緩|huǎn|糸+爰|lr|-|chậm rãi
+混|hùn|氵+昆|lr|1|trộn lẫn
+獲|huò|犭+蒦|lr|1|thu được
+肩|jiān|戶+月|tb|-|bờ vai
+撿|jiǎn|扌+僉|lr|-|nhặt lên
+駕|jià|加+馬|tb|0|lái (xe)
+箭|jiàn|竹+前|tb|1|mũi tên
+撫|fǔ|扌+無|lr|-|vỗ về
+仇|chóu|亻+九|lr|-|thù hận
+酬|chóu|酉+州|lr|1|thù lao
+躁|zào|足+喿|lr|1|nóng nảy
+崩|bēng|山+朋|tb|1|sụp đổ
+爐|lú|火+盧|lr|1|cái lò
+擬|nǐ|扌+疑|lr|-|soạn thảo, mô phỏng
+柄|bǐng|木+丙|lr|1|cán, chuôi
+剝|bō|彔+刂|lr|-|bóc, lột
+搏|bó|扌+尃|lr|-|vật lộn
+削|xuē|肖+刂|lr|-|gọt, cắt giảm
+償|cháng|亻+賞|lr|1|bồi thường
+勁|jìn|巠+力|lr|-|sức mạnh
+欄|lán|木+闌|lr|1|lan can; cột mục
+稿|gǎo|禾+高|lr|1|bản thảo
+促|cù|亻+足|lr|-|thúc đẩy
+側|cè|亻+則|lr|-|bên cạnh
+塵|chén|鹿+土|tb|-|bụi bặm
+秤|chèng|禾+平|lr|-|cái cân
+塘|táng|土+唐|lr|1|cái ao
+愁|chóu|秋+心|tb|-|buồn rầu
+籌|chóu|竹+壽|tb|-|trù tính
+捶|chuí|扌+垂|lr|1|đấm, đập
+慈|cí|茲+心|tb|0|nhân từ
+摧|cuī|扌+崔|lr|1|phá hủy
+燥|zào|火+喿|lr|1|khô ráo
+缸|gāng|缶+工|lr|1|cái chum
+耕|gēng|耒+井|lr|-|cày ruộng
+鳴|míng|口+鳥|lr|-|kêu, hót
+鉤|gōu|金+句|lr|-|cái móc
+僱|gù|亻+雇|lr|1|thuê mướn
+灌|guàn|氵+雚|lr|1|tưới nước
+棺|guān|木+官|lr|1|quan tài
+輝|huī|光+軍|lr|-|rực rỡ
+闊|kuò|門+活|out|1|rộng rãi
+蓄|xù|艹+畜|tb|1|tích trữ
+晰|xī|日+析|lr|1|rõ ràng
+悼|dào|忄+卓|lr|-|thương tiếc người đã mất
+跋|bá|足+犮|lr|1|trèo đèo lội suối
+扒|bā|扌+八|lr|1|bới, cào
+竿|gān|竹+干|tb|1|cây sào
+彬|bīn|林+彡|lr|-|nho nhã
+倚|yǐ|亻+奇|lr|-|dựa vào
+哺|bǔ|口+甫|lr|1|cho bú, nuôi nấng
+稠|chóu|禾+周|lr|-|đặc sệt
+綢|chóu|糸+周|lr|-|tơ lụa (綢緞)
+翠|cuì|羽+卒|tb|-|xanh biếc
+稻|dào|禾+舀|lr|-|cây lúa
+杜|dù|木+土|lr|-|ngăn chặn (杜絕)
+芬|fēn|艹+分|tb|1|thơm ngát
+俯|fǔ|亻+府|lr|1|cúi xuống
+桂|guì|木+圭|lr|-|cây quế
+虹|hóng|虫+工|lr|-|cầu vồng
+浩|hào|氵+告|lr|-|mênh mông
+狐|hú|犭+瓜|lr|-|con cáo
+錦|jǐn|金+帛|lr|-|gấm vóc
+暮|mù|莫+日|tb|0|chiều tà
+棚|péng|木+朋|lr|1|cái lều, mái che
+袍|páo|衤+包|lr|1|áo choàng
+溶|róng|氵+容|lr|1|hòa tan
+紗|shā|糸+少|lr|-|vải sợi mỏng
+梧|wú|木+吾|lr|1|cây ngô đồng
+艇|tǐng|舟+廷|lr|1|thuyền nhỏ
 """
 
 # Bộ thủ chỉ nghĩa: âm Hán Việt và nghĩa ngắn
@@ -906,6 +1021,13 @@ BS = {
 }
 # Bộ phận gợi âm và bộ phận khác chưa có nghĩa (v5.8.0, người dùng 2026-12-20: mọi bộ phận ghi đủ nghĩa và pinyin)
 BS2 = {
+ '井': ('tỉnh', 'cái giếng'), '光': ('quang', 'ánh sáng'), '危': ('nguy', 'nguy hiểm'), '呂': ('lữ', 'họ Lữ; âm luật'), '壽': ('thọ', 'sống lâu'),
+ '夆': ('phong', 'gặp, chạm nhau'), '失': ('thất', 'mất, đánh mất'), '容': ('dung', 'chứa đựng; dáng vẻ'), '尉': ('úy', 'chức quan úy'),
+ '崔': ('thôi', 'núi cao (họ Thôi)'), '平': ('bình', 'bằng phẳng'), '延': ('diên', 'kéo dài'), '旁': ('bàng', 'bên cạnh'), '昆': ('côn', 'anh; đông đúc'),
+ '暴': ('bạo', 'hung bạo; phơi nắng'), '朋': ('bằng', 'bạn bè'), '析': ('tích', 'chẻ ra, phân tích'), '活': ('hoạt', 'sống, linh hoạt'), '無': ('vô', 'không có'),
+ '甫': ('phủ', 'mới, vừa'), '畜': ('súc', 'gia súc'), '當': ('đương', 'đảm đương; nên'), '疑': ('nghi', 'nghi ngờ'), '盧': ('lư', 'cái lò (họ Lư)'),
+ '秋': ('thu', 'mùa thu'), '臿': ('tráp', 'cái chày giã'), '舀': ('yểu', 'múc (nước)'), '茲': ('tư', 'này; cỏ mọc nhiều'), '莫': ('mạc', 'chớ, đừng; chiều tối'),
+ '袞': ('cổn', 'áo lễ của vua'), '賁': ('bí', 'trang sức rực rỡ'), '賞': ('thưởng', 'ban thưởng'), '邦': ('bang', 'nước, quốc gia'), '闌': ('lan', 'chắn ngang; muộn'),
  '丁': ('đinh', 'cái đinh; người (nhân đinh)'), '丌': ('cơ', 'cái kệ, giá đỡ'), '不': ('bất', 'không (phủ định)'), '丙': ('bính', 'can Bính (thứ ba)'),
  '丩': ('củ', 'dây quấn vào nhau'), '乃': ('nãi', 'bèn, là'), '乇': ('thác', 'mầm cỏ nhú lên'), '乎': ('hồ', 'trợ từ hỏi, cảm thán'),
  '乘': ('thừa', 'cưỡi, đi (xe)'), '九': ('cửu', 'số chín'), '乞': ('khất', 'xin, ăn xin'), '予': ('dư', 'cho, trao'),
@@ -1213,9 +1335,10 @@ for ln in open(os.path.join(UNI, 'Unihan_IRGSources.txt'), encoding='utf-8'):
     elif f == 'kTotalStrokes':
         stc[chr(int(cp[2:], 16))] = int(v.split()[0])
 tb = json.load(open(os.path.join(root, 'data/tbcl.json'), encoding='utf-8'))
-tb['words'] = [w for w in tb['words'] if w[3] <= 4]  # tbcl.json có cả cấp 5–7 từ v5.4.0; bộ thủ giữ cấp 1–4
+tb_all = tb['words']
+tb['words'] = [w for w in tb['words'] if w[3] <= 4]  # tbcl.json có cả cấp 5–7 từ v5.4.0; từ ví dụ giữ cấp 1–4
 clv = {}
-for seq, w, wpy, lv, star in tb['words']:
+for seq, w, wpy, lv, star in tb_all:   # cấp chữ: 1–7 (C1–C2+ từ v5.14.0)
     for ch in re.sub(r'[^\u3400-\u9fff]', '', w.split('／')[0]):
         clv[ch] = min(clv.get(ch, 9), lv)
 for r in out:

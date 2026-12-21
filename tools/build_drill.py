@@ -55,6 +55,59 @@ LIANG = [
     ('節', 'jié', 'tiết học', '課'),
     ('套', 'tào', 'bộ', '衣服 西裝 書'),
 ]
+# cấp C1–C2+ (v5.14.0, người dùng 2026-12-21 "thêm cấp C1, C2, C2+"): lượng từ khó hơn, mỗi cặp danh từ + lượng từ là một câu riêng
+LIANG_C = [
+    ('艘', 'sōu', 'tàu thuyền', 5, '船 輪船 漁船 遊艇 軍艦'),
+    ('匹', 'pǐ', 'ngựa', 5, '馬 野馬'),
+    ('頭', 'tóu', 'gia súc lớn', 5, '牛 豬 大象 獅子 鯨魚'),
+    ('棵', 'kē', 'cây', 5, '樹 白菜 聖誕樹 椰子樹'),
+    ('盞', 'zhǎn', 'đèn', 5, '燈 檯燈 路燈 燈籠'),
+    ('幅', 'fú', 'tranh, vải', 5, '畫 油畫 地圖 海報 作品'),
+    ('篇', 'piān', 'bài viết', 5, '文章 論文 報導 作文 日記'),
+    ('項', 'xiàng', 'hạng mục, việc', 5, '計畫 任務 研究 政策 規定 技術 活動'),
+    ('則', 'zé', 'mẩu tin, đoạn', 5, '新聞 廣告 消息 故事 笑話'),
+    ('枚', 'méi', 'vật nhỏ dẹt, huy chương', 5, '硬幣 戒指 郵票 獎牌 金牌'),
+    ('粒', 'lì', 'hạt nhỏ', 5, '米 種子 沙子 藥丸'),
+    ('扇', 'shàn', 'cánh (cửa)', 5, '窗戶 窗 大門 屏風'),
+    ('片', 'piàn', 'lát, mảnh, vùng', 5, '葉子 土地 森林 草地 吐司 海'),
+    ('串', 'chuàn', 'chùm, xâu', 5, '葡萄 鑰匙 珍珠 香蕉 烤肉'),
+    ('束', 'shù', 'bó', 5, '鮮花 玫瑰 光'),
+    ('堆', 'duī', 'đống', 5, '垃圾 衣服 落葉 文件'),
+    ('陣', 'zhèn', 'trận, cơn', 5, '風 掌聲 笑聲 大雨'),
+    ('所', 'suǒ', 'trường, cơ sở', 5, '學校 大學 醫院 小學 研究所'),
+    ('副', 'fù', 'bộ, cặp đồ dùng', 5, '眼鏡 手套 耳機 撲克牌 太陽眼鏡'),
+    ('群', 'qún', 'đàn, nhóm', 5, '羊 鴿子 觀眾 遊客 螞蟻'),
+    ('筆', 'bǐ', 'khoản (tiền)', 5, '錢 生意 收入 費用 存款 交易'),
+    ('屆', 'jiè', 'khóa, kỳ', 6, '畢業生 奧運 會議 總統 冠軍'),
+    ('樁', 'zhuāng', 'chuyện, vụ', 6, '婚事 心事 買賣 案子'),
+    ('起', 'qǐ', 'vụ (sự cố)', 6, '事故 車禍 火災 案件 地震'),
+    ('批', 'pī', 'lô, đợt', 6, '貨 商品 新生 訂單 疫苗'),
+    ('株', 'zhū', 'gốc cây', 6, '植物 盆栽 蘭花'),
+    ('尾', 'wěi', 'con cá (văn viết)', 6, '鯉魚 石斑魚 金魚'),
+    ('口', 'kǒu', 'miệng giếng, nhân khẩu', 6, '井 水缸 鍋'),
+    ('番', 'fān', 'phen, lượt (lời)', 6, '話 道理 努力 心血'),
+    ('宗', 'zōng', 'vụ, khoản lớn', 7, '交易 案件 罪案'),
+    ('尊', 'zūn', 'tượng', 7, '佛像 雕像 神像'),
+    ('柄', 'bǐng', 'vật có cán', 7, '劍 寶劍 扇子'),
+    ('方', 'fāng', 'vật vuông', 7, '印章 手帕 硯台'),
+    ('帖', 'tiě', 'thang thuốc', 7, '中藥 藥方'),
+    ('襲', 'xí', 'bộ (áo dài)', 7, '長袍 婚紗'),
+]
+# danh từ cấp C chưa có trong bộ từ TBCL (pinyin, nghĩa, cấp)
+EXTRA_C = {
+    '野馬': ('yěmǎ', 'ngựa hoang', 6), '大象': ('dàxiàng', 'con voi', 5), '獅子': ('shīzi', 'sư tử', 5), '鯨魚': ('jīngyú', 'cá voi', 6),
+    '白菜': ('báicài', 'cải thảo', 5), '聖誕樹': ('shèngdànshù', 'cây thông Noel', 5), '椰子樹': ('yēzishù', 'cây dừa', 6),
+    '檯燈': ('táidēng', 'đèn bàn', 5), '路燈': ('lùdēng', 'đèn đường', 5), '作品': ('zuòpǐn', 'tác phẩm', 5), '獎牌': ('jiǎngpái', 'huy chương', 5),
+    '藥丸': ('yàowán', 'viên thuốc', 6), '屏風': ('píngfēng', 'tấm bình phong', 7), '吐司': ('tǔsī', 'bánh mì gối (lát)', 5),
+    '烤肉': ('kǎoròu', 'thịt nướng (xiên)', 5), '鮮花': ('xiānhuā', 'hoa tươi', 5), '玫瑰': ('méiguī', 'hoa hồng', 5), '落葉': ('luòyè', 'lá rụng', 6),
+    '笑聲': ('xiàoshēng', 'tiếng cười', 5), '大雨': ('dàyǔ', 'mưa lớn', 5), '太陽眼鏡': ('tàiyáng yǎnjìng', 'kính râm', 5), '鴿子': ('gēzi', 'chim bồ câu', 5),
+    '遊客': ('yóukè', 'du khách', 5), '螞蟻': ('mǎyǐ', 'con kiến', 5), '畢業生': ('bìyèshēng', 'sinh viên tốt nghiệp', 6), '奧運': ('àoyùn', 'Thế vận hội', 6),
+    '商品': ('shāngpǐn', 'hàng hóa', 5), '新生': ('xīnshēng', 'tân sinh viên', 6), '盆栽': ('pénzāi', 'cây cảnh trồng chậu', 6), '蘭花': ('lánhuā', 'hoa lan', 6),
+    '鯉魚': ('lǐyú', 'cá chép', 6), '石斑魚': ('shíbānyú', 'cá mú', 7), '金魚': ('jīnyú', 'cá vàng', 6), '水缸': ('shuǐgāng', 'chum nước', 7),
+    '罪案': ('zuì\'àn', 'vụ án hình sự', 7), '佛像': ('fóxiàng', 'tượng Phật', 7), '神像': ('shénxiàng', 'tượng thần', 7), '寶劍': ('bǎojiàn', 'bảo kiếm', 7),
+    '扇子': ('shànzi', 'cái quạt tay', 6), '硯台': ('yàntái', 'nghiên mực', 7), '藥方': ('yàofāng', 'đơn thuốc', 7), '長袍': ('chángpáo', 'áo choàng dài', 7),
+    '婚紗': ('hūnshā', 'váy cưới', 6),
+}
 # danh từ đi được với lượng từ khác nữa (khẩu ngữ Đài Loan): thêm vào để không bao giờ thành nhiễu
 ALSO = {
     '台': '手機 車 汽車 機車 腳踏車 公車 計程車', '部': '電腦 電視 相機 小說', '隻': '魚', '片': '雲',
@@ -342,15 +395,23 @@ for m, *_rest in LIANG:
     for n in _rest[2].split():
         valid.setdefault(n, []).append(m)
 main = {n: list(ms) for n, ms in valid.items()}
+for m, _py, _v, _cl, ns in LIANG_C:
+    for n in ns.split():
+        if m not in valid.setdefault(n, []): valid[n].append(m)
 for m, ns in ALSO.items():
     for n in ns.split():
         if n in valid and m not in valid[n]:
             valid[n].append(m)  # chỉ để loại khỏi nhiễu; câu hỏi vẫn hỏi theo bảng LIANG
 nouns, miss = [], []
 for n, ms in valid.items():
+    if n not in main: continue
     if n not in W:
         miss.append(n); continue
     nouns.append({'hz': n, 'py': W[n]['py'], 'vi': W[n]['vi'], 'lv': min(W[n]['lv'], 4), 'a': main[n], 'ok': ms})
+for m, _py, _v, cl, ns in LIANG_C:
+    for n in ns.split():
+        w = W7.get(n) or dict(zip(('py', 'vi', 'lv'), EXTRA_C[n]))
+        nouns.append({'hz': n, 'k': n + '|' + m, 'py': w['py'], 'vi': w['vi'] or EXTRA_C.get(n, ('', '', 0))[1], 'lv': max(min(w['lv'], 7), cl), 'a': [m], 'ok': valid[n]})
 cls = [{'m': m, 'py': py, 'vi': v} for m, py, v, _ in LIANG]
 cls_lv = {}
 for x in nouns:
@@ -358,7 +419,67 @@ for x in nouns:
         cls_lv[m] = min(cls_lv.get(m, 9), x['lv'])
 for c in cls:
     c['lv'] = cls_lv.get(c['m'], 4)
+have = {c['m'] for c in cls}
+for m, py, v, cl, ns in LIANG_C:
+    if m not in have: cls.append({'m': m, 'py': py, 'vi': v, 'lv': cl}); have.add(m)
 
+# Điền ngữ pháp cấp C (v5.14.0, Claude soạn 2026-12-21): (cấp, mã mẫu, câu có ＿, đáp án, nhiễu, nghĩa). Mẫu câu trong GT_C.
+from grammar_c import GT_C  # noqa: E402  (dùng chung với Xếp câu)
+FILL_C = [
+    ('C1', 'c1a', '大家都以為他會遲到，沒想到他＿第一個到。', '竟然', '果然 依然 當然', 'Ai cũng tưởng anh ấy sẽ muộn, không ngờ anh ấy lại tới đầu tiên.'),
+    ('C1', 'c1a', '天氣預報說今天會下雨，下午＿下起了大雨。', '果然', '竟然 反而 偏偏', 'Dự báo nói hôm nay mưa, chiều quả nhiên mưa to.'),
+    ('C1', 'c1a', '吃了藥以後，他的病不但沒好，＿更嚴重了。', '反而', '果然 而且 竟然', 'Uống thuốc xong, bệnh anh ấy không những không đỡ mà ngược lại còn nặng hơn.'),
+    ('C1', 'c1a', '我今天沒帶傘，＿就下雨了。', '偏偏', '果然 反而 總算', 'Hôm nay tôi không mang ô, thế mà lại đúng lúc mưa.'),
+    ('C1', 'c1a', '這麼簡單的問題，他＿答錯了。', '居然', '果然 終於 依然', 'Câu hỏi dễ thế mà anh ấy lại trả lời sai.'),
+    ('C1', 'c1b', '貴的東西＿比較好，還是要看品質。', '未必', '必然 難免 未免', 'Đồ đắt chưa chắc đã tốt hơn, vẫn phải xem chất lượng.'),
+    ('C1', 'c1b', '第一次上台演講，緊張是＿的。', '難免', '未必 不見得 何必', 'Lần đầu lên bục diễn thuyết, căng thẳng là khó tránh.'),
+    ('C1', 'c1b', '你這樣說＿太過分了吧？', '未免', '未必 難免 何必', 'Bạn nói vậy chẳng phải hơi quá đáng sao?'),
+    ('C1', 'c1b', '他只是感冒，＿要住院吧。', '不至於', '未免 免不了 不得不', 'Anh ấy chỉ cảm thôi, đâu đến mức phải nằm viện.'),
+    ('C1', 'c1b', '有錢的人＿比較快樂。', '不見得', '不至於 不得不 難免', 'Người có tiền chưa hẳn đã vui hơn.'),
+    ('C1', 'c1c', '這個字連老師都不會念，＿是我們呢？', '何況', '甚至 況且 從而', 'Chữ này đến thầy còn không đọc được, huống hồ là chúng ta?'),
+    ('C1', 'c1c', '他忙得不得了，＿連吃飯的時間都沒有。', '甚至', '何況 以便 從而', 'Anh ấy bận khủng khiếp, thậm chí không có thời gian ăn cơm.'),
+    ('C1', 'c1c', '這家店太遠了，＿價錢也不便宜，我們換一家吧。', '況且', '甚至 從而 以便', 'Quán này xa quá, hơn nữa giá cũng không rẻ, mình đổi quán khác đi.'),
+    ('C1', 'c1c', '政府提高了補助，＿減輕了家庭的負擔。', '從而', '況且 何況 以免', 'Chính phủ tăng trợ cấp, nhờ đó giảm gánh nặng cho các gia đình.'),
+    ('C1', 'c1c', '先了解客戶的需要，＿提出合適的方案。', '進而', '何況 況且 反而', 'Trước tìm hiểu nhu cầu khách hàng, từ đó đưa ra phương án phù hợp.'),
+    ('C1', 'c1d', '請留下電話，＿我們跟您聯絡。', '以便', '以免 以至於 何況', 'Xin để lại số điện thoại để chúng tôi tiện liên lạc với quý vị.'),
+    ('C1', 'c1d', '出門前再檢查一次，＿忘了帶東西。', '以免', '以便 以至於 從而', 'Trước khi ra ngoài kiểm tra lại, kẻo quên mang đồ.'),
+    ('C1', 'c1d', '他太緊張了，＿連自己的名字都說錯了。', '以至於', '以免 以便 何況', 'Anh ấy căng thẳng quá, đến mức nói sai cả tên mình.'),
+    ('C1', 'c1d', '＿養成習慣，就很難改了。', '一旦', '一向 一再 以便', 'Một khi đã thành thói quen thì rất khó sửa.'),
+    ('C1', 'c1e', '對學生＿，最重要的是培養學習的興趣。', '而言', '以為 看來 而已', 'Đối với học sinh, quan trọng nhất là nuôi dưỡng hứng thú học tập.'),
+    ('C1', 'c1e', '旅行的計畫大家都同意了，＿費用，我們下次再討論。', '至於', '由於 甚至 以便', 'Kế hoạch du lịch mọi người đều đồng ý rồi, còn về chi phí, lần sau bàn tiếp.'),
+    ('C1', 'c1e', '＿安全考量，這條路晚上暫時封閉。', '基於', '至於 以便 甚至', 'Vì lý do an toàn, con đường này tạm đóng vào ban đêm.'),
+    ('C2', 'c2a', '他之所以成功，＿他從來不放棄。', '是因為', '所以 因此 於是', 'Anh ấy thành công là vì không bao giờ bỏ cuộc.'),
+    ('C2', 'c2a', '這個方法＿有效，但成本太高。', '固然', '既然 果然 居然', 'Phương pháp này hiệu quả thì có, nhưng chi phí quá cao.'),
+    ('C2', 'c2a', '＿困難再多，我們也要把工作完成。', '即便', '既然 只要 因為', 'Cho dù khó khăn nhiều đến đâu, chúng ta cũng phải hoàn thành công việc.'),
+    ('C2', 'c2a', '＿全世界都反對，他也不會改變主意。', '縱使', '既然 只要 由於', 'Dẫu cả thế giới phản đối, anh ấy cũng không đổi ý.'),
+    ('C2', 'c2b', '對於違規的行為，公司將＿處罰。', '予以', '加上 有所 不乏', 'Đối với hành vi vi phạm, công ty sẽ xử phạt.'),
+    ('C2', 'c2b', '這些資料還需要＿整理才能發表。', '加以', '予以 有所 加上', 'Những tài liệu này còn cần chỉnh lý thêm mới công bố được.'),
+    ('C2', 'c2b', '經過一年的努力，他的中文＿進步。', '有所', '加以 予以 不乏', 'Qua một năm nỗ lực, tiếng Trung của anh ấy đã có tiến bộ.'),
+    ('C2', 'c2b', '參加比賽的人當中，＿專業的選手。', '不乏', '無從 有所 不免', 'Trong số người dự thi có không ít tuyển thủ chuyên nghiệp.'),
+    ('C2', 'c2b', '資料都不見了，我們＿查起。', '無從', '不乏 有所 無非', 'Tài liệu mất hết rồi, chúng ta không có cách nào tra cứu.'),
+    ('C2', 'c2c', '人生最大的快樂，＿和家人在一起。', '莫過於', '不亞於 無異於 不至於', 'Niềm vui lớn nhất đời người không gì bằng được ở bên gia đình.'),
+    ('C2', 'c2c', '她的廚藝＿專業的廚師。', '不亞於', '莫過於 無異於 不至於', 'Tay nghề nấu ăn của cô ấy không thua gì đầu bếp chuyên nghiệp.'),
+    ('C2', 'c2c', '酒後開車＿拿自己的生命開玩笑。', '無異於', '莫過於 不亞於 何況', 'Lái xe sau khi uống rượu chẳng khác gì đùa với tính mạng mình.'),
+    ('C2', 'c2c', '新手剛開始工作，犯錯是＿的。', '在所難免', '莫過於 無異於 不亞於', 'Người mới bắt đầu làm việc, mắc lỗi là khó tránh khỏi.'),
+    ('C2', 'c2d', '這位作家的作品深受讀者喜愛，＿許多人所熟知。', '為', '把 讓 給', 'Tác phẩm của nhà văn này được độc giả yêu thích, được nhiều người biết đến.'),
+    ('C2', 'c2d', '他的建議並沒有被主管＿採納。', '所', '的 之 地', 'Đề xuất của anh ấy không được cấp trên chấp nhận.'),
+    ('C2', 'c2d', '年輕人的消費習慣很容易＿廣告影響。', '受', '使 讓 令', 'Thói quen tiêu dùng của người trẻ dễ bị quảng cáo ảnh hưởng.'),
+    ('C2+', 'c3a', '學習＿道，在於持之以恆。', '之', '其 乃 則', 'Đạo của việc học nằm ở sự bền bỉ.'),
+    ('C2+', 'c3a', '此人身材高大，＿貌不揚。', '其', '之 乃 亦', 'Người này cao lớn, nhưng diện mạo không ưa nhìn.'),
+    ('C2+', 'c3a', '失敗＿成功之母。', '乃', '則 亦 之', 'Thất bại là mẹ thành công.'),
+    ('C2+', 'c3a', '欲速＿不達。', '則', '乃 亦 皆', 'Muốn nhanh thì lại không tới (dục tốc bất đạt).'),
+    ('C2+', 'c3a', '你不去，我＿不去。', '亦', '則 皆 乃', 'Bạn không đi thì tôi cũng không đi.'),
+    ('C2+', 'c3a', '參加會議的人＿已到齊。', '皆', '亦 則 其', 'Người dự họp đều đã tới đủ.'),
+    ('C2+', 'c3b', '＿有任何問題，歡迎隨時與我們聯絡。', '倘若', '然而 故 遂', 'Nếu có bất kỳ vấn đề gì, xin cứ liên lạc với chúng tôi.'),
+    ('C2+', 'c3b', '雙方談判失敗，＿決定訴諸法律。', '遂', '倘若 抑或 然而', 'Hai bên đàm phán thất bại, bèn quyết định đưa ra pháp luật.'),
+    ('C2+', 'c3b', '本店今日公休，＿暫停營業一天。', '故', '倘若 抑或 然而', 'Hôm nay cửa hàng nghỉ, vì vậy tạm ngừng kinh doanh một ngày.'),
+    ('C2+', 'c3b', '計畫看起來很完美，＿執行起來困難重重。', '然而', '倘若 故 遂', 'Kế hoạch trông rất hoàn hảo, tuy nhiên thực hiện thì đầy khó khăn.'),
+    ('C2+', 'c3b', '您要搭高鐵，＿坐飛機？', '抑或', '然而 遂 故', 'Ông muốn đi tàu cao tốc hay là đi máy bay?'),
+    ('C2+', 'c3c', '這件事的重要性＿置疑。', '毋庸', '殊不知 不得而知 由此可見', 'Tầm quan trọng của việc này không cần phải nghi ngờ.'),
+    ('C2+', 'c3c', '他以為沒人發現，＿大家早就知道了。', '殊不知', '毋庸 由此可見 不得而知', 'Anh ta tưởng không ai phát hiện, nào ngờ mọi người biết từ lâu.'),
+    ('C2+', 'c3c', '事故的真正原因，至今仍＿。', '不得而知', '殊不知 毋庸 由此可見', 'Nguyên nhân thực sự của sự cố đến nay vẫn chưa ai biết.'),
+    ('C2+', 'c3c', '他每天練習五個小時，＿他對音樂的熱愛。', '由此可見', '殊不知 毋庸 不得而知', 'Mỗi ngày anh ấy luyện năm tiếng, qua đó thấy được tình yêu âm nhạc của anh ấy.'),
+]
 # --- 填 ---
 gp = {p['id']: p for p in json.loads((D / 'grammar.json').read_text(encoding='utf-8'))['points']}
 fill = []
@@ -395,6 +516,13 @@ for p in cj['pairs']:
                      'd': d, 'vi': f['vi'], 't': p['pair']})
         nc += 1
 gt = {g: {'t': gp[g]['title_vi'], 'lv': gp[g]['level']} for g in {f['g'] for f in fill if 'g' in f}}
+for lv, gid, zh, ans, dis, v in FILL_C:
+    assert zh.count('＿') == 1 and gid in GT_C and GT_C[gid][0] == lv, zh
+    d = dis.split()
+    assert ans not in d and len(d) == 3, zh
+    fill.append({'lv': lv, 'g': gid, 'zh': zh, 'a': ans, 'd': d, 'vi': v})
+for g, (lv, t) in GT_C.items():
+    gt[g] = {'t': t, 'lv': lv}
 
 out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'gt': gt, 'fan': {'pairs': fan, 'w': fwords}}
 dst = ROOT / 'games/data/drill.json'
