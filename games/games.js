@@ -1145,11 +1145,10 @@
     const lb = Math.max(0, ...Object.values(G.listen.best));
     app.innerHTML = `
       ${SITE.solo ? `<div class="lb-home"><aside class="lb-side"><section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
+      ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
       ${statsCard()}</aside>
-      <div class="lb-rail"><div class="lb-acts">
-        ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
-        <a class="card lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
-      </div>${Rank.on() ? '<section class="card lb-top pc-only"><h2 class="lb-h">Top tuần</h2><div id="lb-top"><p class="note">Đang tải…</p></div><a class="note" href="#/rank">Xem bảng đầy đủ</a></section>' : ''}</div>
+      <div class="lb-rail"><section class="card lb-rk"><a class="lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
+        ${Rank.on() ? `<button class="lb-tt" id="lb-tt" aria-expanded="${!!G.homeTop}">Top tuần <span aria-hidden="true">${G.homeTop ? '▴' : '▾'}</span></button><div id="lb-top"${G.homeTop ? '' : ' hidden'}><p class="note">Đang tải…</p></div>` : ''}</section></div>
       <div class="lb-main"><h2 class="lb-h">Chọn trò</h2>`
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
@@ -1224,9 +1223,14 @@
     if (r) document.body.insertAdjacentHTML('afterbegin', Emblem.bg(r));
   }
   /* Sảnh trên máy tính (người dùng 2026-12-22 "tối ưu không gian, màn hình chính riêng cho máy tính"): ba cột,
-     trái = thẻ người chơi + chỉ số, giữa = các trò, phải = Đấu, Xếp hạng và Top tuần (chỉ máy tính). */
+     trái = thẻ người chơi, Đấu trực tiếp, chỉ số; giữa = các trò; phải = Xếp hạng, Top tuần chỉ hiện khi bấm (G.homeTop). Người dùng 2026-12-22. */
   function homeTop() {
-    const box = $('#lb-top'); if (!box || !DESK.matches) return;
+    const tt = $('#lb-tt');
+    if (tt) tt.addEventListener('click', () => { sfx('tap'); G.homeTop = !G.homeTop; saveG(); tt.setAttribute('aria-expanded', String(G.homeTop)); tt.lastElementChild.textContent = G.homeTop ? '▴' : '▾'; $('#lb-top').hidden = !G.homeTop; if (G.homeTop) loadTop(); });
+    if (G.homeTop) loadTop();
+  }
+  function loadTop() {
+    const box = $('#lb-top'); if (!box) return;
     Rank.overall('week').then((j) => {
       const el = $('#lb-top'); if (!el) return;
       const rows = (j.top || []).slice(0, 8);

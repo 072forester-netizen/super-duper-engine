@@ -1106,7 +1106,6 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
 /* ---------- Sảnh trên máy tính (v5.16.0, người dùng 2026-12-22 "tối ưu không gian, màn hình chính riêng cho máy tính") ----------
    Điện thoại giữ thứ tự cũ: thẻ người chơi, chỉ số, Đấu/Xếp hạng, các trò.
    Từ 1100px: ba cột vừa một màn hình. Trái = người chơi + chỉ số (đứng yên), giữa = lưới trò, phải = Đấu, Xếp hạng, Top tuần (đứng yên). */
-.lb-top { display: none; }
 @media (min-width: 1100px) {
   main:has(> .lb-home) { max-width: 1680px; padding: 24px clamp(24px, 2.5vw, 48px) 32px; }
   .lb-home { display: grid; gap: 24px; align-items: start;
@@ -1120,12 +1119,7 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
   .lb-side .lb-name { font-size: var(--fs-2); }
   .lb-side .lb-rd, .lb-side .rd-svg { max-width: 300px; }
   .lb-side .lb-toc { gap: 12px; }
-  .lb-rail .lb-acts { grid-template-columns: 1fr; margin: 0; }
-  .lb-rail .lb-act { min-height: 96px; }
-  .lb-top { display: grid; gap: 8px; padding: 16px; margin: 0; }
-  .lb-top .lb-h { margin: 0 0 4px; }
-  .lb-top .gm-brow { padding: 8px 0; }
-  .lb-top > a { justify-self: end; color: var(--tier-lt); }
+  .lb-side > .lb-act { min-height: 88px; margin: 0; }
   .lb-main > .lb-h { margin-top: 4px; }
   .lb-grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
   .lb-tile { min-height: 148px; align-content: start; }
@@ -1141,3 +1135,13 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
   .lb-tile small.desc { display: none; }
   .lb-tile:has(small.desc) b { grid-row: 1 / 3; align-self: center; }
 }
+/* Đấu trực tiếp nằm trong cột trái, giữa thẻ người chơi và Chỉ số */
+.lb-side > .lb-act { margin: 0 0 16px; }
+/* thẻ Xếp hạng: bấm tên để mở bảng, nút Top tuần mở/đóng danh sách ngay trong thẻ */
+.lb-rk { display: grid; padding: 0; margin: 0 0 24px; overflow: hidden; }
+.lb-rk > .lb-act { border-radius: 0; background: none; box-shadow: none; }
+.lb-tt { display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 8px 16px; border: 0; border-top: 1px solid var(--line);
+  background: none; color: var(--tier-lt); font: inherit; font-size: var(--fs-4); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+#lb-top { padding: 0 16px 12px; }
+#lb-top .gm-brow { padding: 8px 0; }
+@media (min-width: 1100px) { .lb-rk { margin: 0; } }
