@@ -513,7 +513,11 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .fl-q { text-align: center; }
 .fl-zh { margin: 8px 0; font-size: var(--zh-m); font-weight: 700; line-height: 1.8; }
 .fl-gap { display: inline-block; min-width: 2.2em; margin: 0 4px; padding: 0 8px; border-bottom: 3px solid var(--g-gold); color: var(--g-gold); }
-.fl-gap.ok { border-radius: var(--r-s); border-bottom: 0; background: var(--k-gold); color: var(--g-ink-gold); box-shadow: var(--k-hi), 0 4px 0 var(--g-gold-d); }
+.fl-gap.ok { border-bottom-color: var(--g-jade); color: var(--g-jade); }
+/* đáp án ghép lên gạch ngang: chữ phẳng rơi xuống đậu trên gạch, không khối nổi (người dùng 2026-12-21) */
+.fl-gap.ok, .fl-gap.bad { animation: fl-set .35s cubic-bezier(.2,.8,.25,1); }
+@keyframes fl-set { from { transform: translateY(-14px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .fl-gap.ok, .fl-gap.bad { animation: none; } }
 .fl-gap.bad { border-bottom-color: var(--bad); color: var(--g-gold); }
 .fl-vi { min-height: 24px; }
 .fl-opts { margin-top: auto; }

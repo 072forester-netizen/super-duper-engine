@@ -759,8 +759,11 @@
   let voices = [];
   const loadVoices = () => { voices = window.speechSynthesis ? speechSynthesis.getVoices() : []; };
   if (window.speechSynthesis) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
-  function speak(text, rate) {
-    if (!window.speechSynthesis) return;
+  function speak(text, rate, done) {
+    let fin = false;
+    const end = () => { if (fin) return; fin = true; if (done) done(); };
+    if (!window.speechSynthesis) { end(); return; }
+    if (done) setTimeout(end, 2600); // máy không báo onend thì vẫn đi tiếp
     /* Chrome Android hay nuốt mất câu nếu speak() chạy ngay sau cancel(): chỉ cancel khi đang đọc, rồi đọc sau 80 ms. */
     const busy = speechSynthesis.speaking || speechSynthesis.pending;
     if (busy) speechSynthesis.cancel();
@@ -769,10 +772,29 @@
     const v = voices.find((x) => n(x) === 'zh-tw') || voices.find((x) => n(x).startsWith('zh-hant')) || voices.find((x) => n(x).startsWith('zh')) || null;
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = rate || SET.rate || 0.85;
-    Music.duck(true); u.onend = u.onerror = () => Music.duck(false);
+    Music.duck(true); u.onend = u.onerror = () => { Music.duck(false); end(); };
     if (busy) setTimeout(() => speechSynthesis.speak(u), 80); else speechSynthesis.speak(u);
   }
   app.addEventListener('click', (e) => { const b = e.target.closest('[data-say]'); if (b) speak(b.dataset.say); });
+  /* Người dùng 2026-12-21: ra câu thì đọc "第N題"; xong câu thì đọc chữ/câu đáp án, 5 giây sau mới tự sang câu tiếp
+     (nút Câu tiếp vẫn bấm sớm được). Hai giọng đọc này tắt theo nút 音; câu hỏi nghe (Nghe chọn chữ, Nghe số) vẫn đọc. */
+  const voiceOn = () => G.sound !== false, NEXT_MS = 5000;
+  let nxT = 0;
+  function sayNo(n, then) {
+    clearTimeout(nxT);
+    if (voiceOn()) speak(`第${n}題`, 0.95, then && (() => setTimeout(then, 150)));
+    else if (then) setTimeout(then, 0);
+  }
+  const sayAns = (text) => { if (voiceOn() && text) speak(text); };
+  function autoNext(sel, go, wait) {
+    clearTimeout(nxT);
+    if (!go) return;
+    Promise.resolve(wait).then(() => {
+      const b = $(sel); if (!b) return;
+      clearTimeout(nxT);
+      nxT = setTimeout(() => { if (b.isConnected) b.click(); }, NEXT_MS);
+    });
+  }
 
   /* ---------- dữ liệu ---------- */
   const DATA = {};
@@ -797,7 +819,7 @@
   let cleanup = null;
   function route() {
     if (cleanup) { cleanup(); cleanup = null; }
-    keyCapture = null; deskHist = [];
+    keyCapture = null; deskHist = []; clearTimeout(nxT);
     if (DUEL.on) duelQuit(false); // rời trận giữa chừng = đầu hàng
     vsStop();
     if (window.speechSynthesis) speechSynthesis.cancel();
@@ -1002,14 +1024,19 @@
       const p = document.createElement('span'); p.className = 'gm-plus'; p.textContent = '+' + s2 + ' giây';
       row.appendChild(p); setTimeout(() => p.remove(), 1200);
     };
-    tm = setInterval(() => {
+    const run = () => setInterval(() => {
       if (!el || !el.isConnected) { stop(); return; }
       const l = left();
       bar.style.transform = `scaleX(${l.toFixed(3)})`;
       clockTint(el, l, sec); secLeft(el, l, sec);
       if (l <= 0) { stop(); onEnd(); }
     }, 100);
-    return { stop, left, add };
+    tm = run();
+    // dừng đồng hồ cả ván trong lúc đọc đáp án và chờ sang câu (Nối chữ)
+    let rest = 0;
+    const pause = () => { if (!tm) return; rest = tEnd - performance.now(); stop(); };
+    const resume = () => { if (tm || !rest) return; tEnd = performance.now() + rest; rest = 0; tm = run(); };
+    return { stop, left, add, pause, resume };
   }
   const secTxt = (s) => (s >= 60 ? `${Math.floor(s / 60)} phút${s % 60 ? ' ' + (s % 60) + ' giây' : ''}` : `${s} giây`);
 
@@ -1594,6 +1621,7 @@
       $('#fl-stop').addEventListener('click', () => { clearInterval(timer); finish(); });
       t0 = performance.now();
       const bar = $('#fl-clock i'); secLeft(bar.parentNode, 1, T / 1000);
+      sayNo(n + 1);
       clearInterval(timer);
       timer = setInterval(() => {
         const left = Math.max(0, 1 - (performance.now() - t0) / T);
@@ -1613,7 +1641,8 @@
           const gain = 10 + Math.round(left * 10);
           score += gain; right++; streak++; sfx('ok');
           $('#fl-out').innerHTML = `<div class="card or-out ok"><b>Đúng rồi! +${gain}</b><p class="note">${esc(tag)}</p></div>`;
-          setTimeout(() => { if ($('#fl-acts')) next(); }, 1300);
+          $('#fl-acts').innerHTML = endBtn('fl-next', true, n + 1 < qs.length);
+          $('#fl-next').addEventListener('click', next);
         } else {
           streak = 0; sfx('bad'); lives--; lifeUI(lives, L0);
           if (!wrong.includes(q)) { wrong.push(q); }
@@ -1622,6 +1651,8 @@
           $('#fl-next').addEventListener('click', lives > 0 ? next : finish);
           showIn($('#fl-out'));
         }
+        sayAns(fillSent(q, (p) => p, true));
+        autoNext('#fl-next', lives > 0 && n + 1 < qs.length);
       }
       $('#fl-opts').addEventListener('click', (e) => { const b = e.target.closest('.fl-o'); if (b) answer(+b.dataset.k); });
       onKeyFill = (e) => { const k = optIdx(e, opts.length); if (k >= 0) answer(k); };
@@ -1675,7 +1706,7 @@
     const nexts = (w, used) => (byFirst[w.hz[w.hz.length - 1]] || []).filter((x) => x !== w && !used.has(x.hz));
     const starts = pool.filter((w) => nexts(w, new Set()).length);
     const used = new Set();
-    let cur = shuffle(starts)[0], score = 0, chain = 0, longest = 0, over = false, lock = false, opts = [], ans = null, keyH = null;
+    let qn = 0, cur = shuffle(starts)[0], score = 0, chain = 0, longest = 0, over = false, lock = false, opts = [], ans = null, keyH = null;
     const wrong = [], trail = [cur];
     used.add(cur.hz);
     music('chain');
@@ -1686,6 +1717,7 @@
         <div class="ch-cur" id="ch-cur"></div>
         <p class="note ch-ask" id="ch-ask"></p>
         <div class="ls-opts" id="ch-opts"></div>`)}
+      <div class="or-acts" id="ch-acts"></div>
     </div>`;
     fitFull();
     /* Sông đèn hoa đăng (người dùng 2026-12-19: nền động theo lúc chơi, có hiệu ứng nối tiếp):
@@ -1741,7 +1773,7 @@
       add(notStart.filter((w) => w.hz[0] === cur.hz[0]).slice(0, 40));                // cùng chữ đầu với từ đang có (dễ nhầm hướng nối)
       add(notStart);
       opts = shuffle([ans].concat(pick.slice(0, 3)));
-      drawCur();
+      drawCur(); $('#ch-acts').innerHTML = ''; qn++; sayNo(qn);
       $('#ch-opts').innerHTML = opts.map((o, k) => `<button class="ls-opt ch-o" data-k="${k}"><span class="zh no-tone">${esc(o.hz)}</span><span class="ls-py py-line">${esc(o.py)}</span></button>`).join('');
       lock = false;
     }
@@ -1756,12 +1788,15 @@
         $(`#ch-opts .ch-o[data-k="${k}"]`).classList.add('wrong');
         if (!wrong.includes(ans)) { wrong.push(ans); }
       }
-      speak(ans.hz);
+      sayAns(ans.hz);
       $('#ch-s').textContent = score; $('#ch-c').textContent = chain; $('#ch-l').textContent = longest;
       const sk = $('#ch-ck'); if (sk) sk.classList.toggle('hot', chain >= 3);
       lamps();
       cur = ans; used.add(cur.hz); trail.push(cur);
-      setTimeout(() => { if (!over && $('#ch-opts')) ask(); }, ok ? 650 : 1400);
+      ck.pause();
+      $('#ch-acts').innerHTML = '<button class="btn primary" id="ch-next">Câu tiếp</button>';
+      $('#ch-next').addEventListener('click', () => { if (over || !$('#ch-opts')) return; ck.resume(); ask(); });
+      autoNext('#ch-next', true);
     }
     $('#ch-opts').addEventListener('click', (e) => { const b = e.target.closest('.ch-o'); if (b) answer(+b.dataset.k); });
     keyH = (e) => { const k = optIdx(e, 4); if (k >= 0) answer(k); };
@@ -2029,7 +2064,7 @@
       const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(accent(q.zh), rate || q.rate); };
       $('#nm-play').addEventListener('click', () => play());
       $('#nm-slow').addEventListener('click', () => play(0.55));
-      setTimeout(() => { if (!$('#nm-clock')) return; play(); t0 = Date.now(); ck = clock('nm-clock', TIME.nums(lv, q.k), () => pick(null)); }, 350);
+      setTimeout(() => sayNo(n + 1, () => { if (!$('#nm-clock') || ck) return; play(); t0 = Date.now(); ck = clock('nm-clock', TIME.nums(lv, q.k), () => pick(null)); }), 350);
       $('#nm-opts').addEventListener('click', (e) => { const el = e.target.closest('.nm-o'); if (el && t0) pick(el); });
       function pick(el) {
         if (done) return; done = true; if (ck) ck.stop();
@@ -2044,6 +2079,7 @@
         const go = lives > 0;
         $('#nm-acts').innerHTML = endBtn('nm-next', go, true);
         $('#nm-next').addEventListener('click', () => { if (go) { n++; show(); } else finish(); });
+        sayAns(accent(q.zh)); autoNext('#nm-next', go);
       }
     }
     /* Bảng giờ lật số ở sân ga (người dùng 2026-12-19: nền động theo lúc chơi): vào câu mới các ô số lật rào rào rồi dừng
@@ -2178,6 +2214,7 @@
       $('#op-stop').addEventListener('click', viewOpp);
       const t0 = Date.now();
       const ck = clock('op-clock', TIME.opp(lv, kind), () => pick2(-1));
+      sayNo(n + 1);
       function pick2(i) {
         if (done) return; done = true; ck.stop();
         const o = i >= 0 ? opts[i] : null, good = ok.includes(o), fast = Date.now() - t0 < 4000;
@@ -2191,10 +2228,11 @@
         $('#op-out').innerHTML = `<div class="card or-out ${good ? 'ok' : 'bad'}"><b>${good ? 'Đúng rồi!' : o ? 'Chưa đúng.' : 'Hết giờ.'}</b>${trap}
           <div class="op-pair"><span class="zh no-tone">${esc(q.w)}</span><span class="op-sym">${q.k === 't' ? '↔' : '≈'}</span><span class="zh no-tone">${esc(a)}</span></div>
           <p class="note">${lvTag(W0.lv)}${esc(q.w)}: ${esc(W0.vi)}</p><p class="note">${lvTag(Wd[a].lv)}${esc(a)}: ${esc(Wd[a].vi)}</p></div>`;
-        speak(q.w + '，' + a);
+        sayAns(q.w + '，' + a);
         const go = lives > 0 && n + 1 < qs.length;
         $('#op-acts').innerHTML = endBtn('op-next', go, true);
         $('#op-next').addEventListener('click', go ? next : finish);
+        autoNext('#op-next', go);
         showIn($('#op-out'));
       }
       $('#op-opts').addEventListener('click', (e) => { const b = e.target.closest('.op-o'); if (b) pick2(+b.dataset.i); });
@@ -2426,6 +2464,7 @@
       $('#or-bag').addEventListener('click', move);
       $('#or-clear').addEventListener('click', () => { if (done) return; while (ans.length) bag.push(ans.shift()); draw(); });
       const ck = clock('or-clock', TIME.order(lv === 'all' ? s.lv : lv, s.tiles.length), () => check(true));
+      sayNo(n + 1);
       $('#or-check').addEventListener('click', () => check(false));
       function check(late) {
         if (done) return; done = true; ck.stop();
@@ -2441,8 +2480,9 @@
           <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(s.zh)}</div><div class="py-line">${esc(s.tiles.map((t) => t[1]).filter(Boolean).join(' '))}</div><div class="note">${esc(s.t)}</div></div>${sayBtn(s.zh)}</div></div>`;
         const go = lives > 0 && n + 1 < qs.length;
         $('#or-acts').innerHTML = endBtn('or-next', go, true);
-        if (ok) speak(s.zh);
+        sayAns(s.zh);
         $('#or-next').addEventListener('click', () => { if (go) { n++; show(); } else finish(); });
+        autoNext('#or-next', go);
       }
     }
     function finish() {
@@ -2776,7 +2816,7 @@
     let lives = livesOf('parts');
     const L0 = lives;
     const hud = () => hudBar('pt-stop', [['Mạng', hearts(lives, L0)], ['Đúng', `<b id="pt-r">${right}</b>`], ['Chuỗi', `<b>${streak}</b>`, 'pt-sk', 'pt-streak' + (streak >= 3 ? ' hot' : '')]]);
-    const after = (ok, qList) => {
+    const after = (ok, qList, wait) => {
       sfx(ok ? 'ok' : 'bad');
       if (ok) { right++; streak++; bestStreak = Math.max(bestStreak, streak); } else { streak = 0; lives--; lifeUI(lives, L0); }
       const r = $('#pt-r'); if (r) r.textContent = right;
@@ -2786,10 +2826,11 @@
       const go = lives > 0 && n + 1 < qs.length;
       $('#pt-acts').innerHTML = endBtn('pt-next', go, true);
       $('#pt-next').addEventListener('click', () => { if (go) { n++; show(); } else finish(); });
+      autoNext('#pt-next', go, wait);
     };
     const bind = () => { fitFull(); $('#pt-stop').addEventListener('click', viewParts); };
 
-    function show() { if (mode === 'build') loadStrokes().then(() => showBuild(qs[n])); else ({ fam: showFam, sound: showSound })[mode](qs[n]); }
+    function show() { sayNo(n + 1); if (mode === 'build') loadStrokes().then(() => showBuild(qs[n])); else ({ fam: showFam, sound: showSound })[mode](qs[n]); }
 
     /* --- 拼 Ghép chữ: chạm đúng bộ phận → nét của bộ đó viết dần trên ô ly; đủ bộ → cả chữ viết lại đúng thứ tự nét --- */
     function showBuild(q) {
@@ -2895,12 +2936,14 @@
         done = true; ck.stop();
         const f = $('#pt-frame');
         $$('.pt-piece').forEach((el) => { el.disabled = true; });
-        if (D) { write([...Array(NS).keys()]); rewrite().then(() => f && f.classList.add('merge', ok ? 'ok' : 'bad')); }
-        else { $('#pt-res').textContent = q.hz; f.classList.add('merge', ok ? 'ok' : 'bad'); }
-        speak(q.hz);
+        // ghép xong (viết lại cả chữ) rồi mới đọc chữ, 5 giây sau sang câu
+        let wrote;
+        if (D) { write([...Array(NS).keys()]); wrote = rewrite().then(() => { if (f) f.classList.add('merge', ok ? 'ok' : 'bad'); }); }
+        else { $('#pt-res').textContent = q.hz; f.classList.add('merge', ok ? 'ok' : 'bad'); wrote = Promise.resolve(); }
+        wrote = wrote.then(() => sayAns(q.hz));
         $('#pt-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (hinted ? 'Đúng (có gợi ý)' : 'Đúng rồi!') : late ? 'Hết giờ. Chữ đúng là:' : 'Chữ đúng là:'}</b>${explain(q)}</div>`;
         showIn($('.ga-in .or-out'));
-        after(ok && !hinted, [[q, ok && !hinted]]);
+        after(ok && !hinted, [[q, ok && !hinted]], wrote);
       }
       $('#pt-skip').addEventListener('click', () => { if (!done) finish(false); });
       $('#pt-hint').addEventListener('click', (e) => {
@@ -2978,7 +3021,7 @@
         if (!ok && el) el.classList.add('wrong');
         $('.sd-py').classList.remove('hide');
         $$('.sd-p .pt-ppy').forEach((x) => x.classList.remove('hide'));
-        speak(q.hz);
+        sayAns(q.hz);
         $('#sd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : el ? 'Chưa đúng.' : 'Hết giờ.'}</b>${explain(q)}</div>`; showIn($('#sd-out'));
         after(ok, [[q, ok]]);
       }
@@ -3102,6 +3145,7 @@
       $('#rd-stop').addEventListener('click', viewRad);
       let done = false;
       const ck = clock('rd-clock', TIME.rad(ask), () => pick(null));
+      sayNo(n + 1);
       $('#rd-opts').addEventListener('click', (e) => { const b = e.target.closest('.rd-o'); if (b) pick(b); });
       function pick(b) {
         if (done) return; done = true; ck.stop();
@@ -3116,6 +3160,7 @@
         $('#rd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : b ? 'Chưa đúng.' : 'Hết giờ.'}</b>${radCard(q)}</div>`;
         $('#rd-acts').innerHTML = `<button class="btn primary" id="rd-next">${n + 1 < qs.length ? 'Thẻ tiếp' : 'Xem kết quả'}</button>`;
         $('#rd-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
+        sayAns(/[\u4e00-\u9fff]/.test(radMain(q)) ? radMain(q) : ''); autoNext('#rd-next', n + 1 < qs.length);
       }
     }
     function finish() {
@@ -3191,7 +3236,7 @@
       $('#ls-play').addEventListener('click', () => play());
       $('#ls-slow').addEventListener('click', () => play(0.55));
       let ck = null;
-      setTimeout(() => { if (!$('#ls-clock')) return; play(); t0 = Date.now(); ck = clock('ls-clock', TIME.listen(lv, show), () => pick(null)); }, 350);
+      setTimeout(() => sayNo(n + 1, () => { if (!$('#ls-clock') || ck) return; play(); t0 = Date.now(); ck = clock('ls-clock', TIME.listen(lv, show), () => pick(null)); }), 350);
       $('#ls-opts').addEventListener('click', (e) => { const el = e.target.closest('.ls-opt'); if (el && t0) pick(el); });
       function pick(el) {
         if (done) return; done = true; if (ck) ck.stop();
@@ -3207,6 +3252,7 @@
         const go = lives > 0 && n + 1 < N;
         $('#ls-acts').innerHTML = endBtn('ls-next', go, true, 'Từ tiếp');
         $('#ls-next').addEventListener('click', () => { if (go) { n++; showQ(); } else finish(); });
+        sayAns(w.hz); autoNext('#ls-next', go);
       }
     }
     function finish() {
