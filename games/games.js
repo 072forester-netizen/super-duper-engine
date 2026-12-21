@@ -2506,7 +2506,7 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.14.0, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.14.1, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
@@ -2808,7 +2808,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.0)
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.1)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào

@@ -15,6 +15,7 @@ body.gm {
   --k-gold: linear-gradient(170deg, #ffdc7d, var(--g-gold)); --k-sky: linear-gradient(170deg, #7cc0ff, var(--g-sky));
   --k-paper: linear-gradient(170deg, #fffaf0, #e2d6b8); --k-ok: linear-gradient(170deg, #c9f7e4, #6fd9b0);
   --k-night: linear-gradient(170deg, #3b3466, #262049); --k-violet: linear-gradient(170deg, #5a4fa3, #3a3178);
+  --k-royal: linear-gradient(120deg, #fff0b8, #ffc94d 40%, #f08a3c 75%, #d9483a); /* C2+ (v5.14.1): vàng sang cam son, như ngự ấn */
   --k-paper-sky: linear-gradient(170deg, #e6f2ff, #bcd8f5); --k-paper-gold: linear-gradient(170deg, #fff4d6, #f3d99a);
   --g-paper-d: #9e8f6a; --g-night-d: #14102e; --g-violet-d: #1d1747; --g-psky-d: #6f8fb3; --g-pgold-d: #b08a3a; --g-ink-gold: #3d2400; --g-ink-red: #2d0502; --g-ink-jade: #03301f; --g-ink-sky: #04264d; --g-ink-violet: #e9e4ff; --g-ink-2: #5b4a2c;
   --k-hi: inset 0 1px 0 rgba(255, 255, 255, .45); --k-drop: 0 10px 14px rgba(0, 0, 0, .4); --k-drop-l: 0 16px 24px rgba(0, 0, 0, .5);
@@ -402,7 +403,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-lv.lv-B2 { background: var(--k-red); color: var(--g-ink-red); }
 .gm-lv.lv-C1 { background: var(--k-violet); color: var(--g-ink-violet); }
 .gm-lv.lv-C2 { background: var(--k-paper); color: var(--g-ink-2); }
-.gm-lv.lv-C2p { background: var(--k-night); color: var(--g-ink-gold); box-shadow: var(--k-ring-sel); }
+.gm-lv.lv-C2p { background: var(--k-royal); color: var(--g-ink-red); box-shadow: var(--k-hi), var(--k-glow-gold); }
 .pt-node { font-size: var(--zh-m); font-weight: 700; color: var(--g-gold); }
 .pt-dict { margin-top: 4px; }
 /* thẻ giải thích dài: cho cuộn trong màn chơi để luôn bấm được "Câu tiếp" */
