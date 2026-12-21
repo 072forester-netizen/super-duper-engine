@@ -981,3 +981,7 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
 .lb-tip { text-align: center; margin: 4px 0 0; }
 @keyframes rd-in { from { transform: scale(.2); opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .rd-area { animation: none; } }
+/* Sức mạnh theo thang TOCFL: tổng /160, Nghe /80 + Đọc /80 */
+.lb-pow b small { font-size: var(--fs-4); color: var(--muted); font-weight: 600; margin-left: 2px; }
+.lb-toc { display: flex; justify-content: center; gap: 16px; margin-top: 8px; color: var(--muted); font-size: var(--fs-4); }
+.lb-toc b { color: var(--text); font-size: var(--fs-3); }
