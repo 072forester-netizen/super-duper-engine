@@ -1149,8 +1149,7 @@
       <div class="lb-rail"><div class="lb-acts">
         ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
         <a class="card lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
-      </div>${Rank.on() ? '<section class="card lb-top pc-only"><h2 class="lb-h">Top tuần</h2><div id="lb-top"><p class="note">Đang tải…</p></div><a class="note" href="#/rank">Xem bảng đầy đủ</a></section>' : ''}
-      <section class="card lb-rec pc-only"><h2 class="lb-h">Kỷ lục</h2>${[['聲', 'Thanh điệu', G.tones.best || 0], ['句', 'Xếp câu', G.order.best || 0], ['聽', 'Nghe chọn chữ', lb], ['話', 'Giao tiếp', tb], ['部', 'Chữ đã thuộc', nkAll]].map(([z, l, v]) => `<div class="lb-rrow"><span class="zh">${z}</span><span>${l}</span><b>${v}</b></div>`).join('')}</section></div>
+      </div>${Rank.on() ? '<section class="card lb-top pc-only"><h2 class="lb-h">Top tuần</h2><div id="lb-top"><p class="note">Đang tải…</p></div><a class="note" href="#/rank">Xem bảng đầy đủ</a></section>' : ''}</div>
       <div class="lb-main"><h2 class="lb-h">Chọn trò</h2>`
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
@@ -1484,7 +1483,7 @@
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? `<a class="card lb-tile" href="${href}"><span class="gm-em c${c}">${zh}</span><b>${esc(name)}</b><small>${esc(badge || desc)}</small></a>`
+    ? `<a class="card lb-tile" href="${href}" title="${esc(desc)}"><span class="gm-em c${c}">${zh}</span><b>${esc(name)}</b><small class="${badge ? 'rec' : 'desc'}">${esc(badge || desc)}</small></a>`
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
