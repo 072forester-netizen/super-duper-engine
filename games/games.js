@@ -1144,13 +1144,14 @@
     const nkAll = DATA.bj.filter((c) => known(c.hz)).length;
     const lb = Math.max(0, ...Object.values(G.listen.best));
     app.innerHTML = `
-      ${SITE.solo ? `<section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
-      ${statsCard()}
-      <div class="lb-acts">
+      ${SITE.solo ? `<div class="lb-home"><aside class="lb-side"><section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
+      ${statsCard()}</aside>
+      <div class="lb-rail"><div class="lb-acts">
         ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
         <a class="card lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
-      </div>
-      <h2 class="lb-h">Chọn trò</h2>`
+      </div>${Rank.on() ? '<section class="card lb-top pc-only"><h2 class="lb-h">Top tuần</h2><div id="lb-top"><p class="note">Đang tải…</p></div><a class="note" href="#/rank">Xem bảng đầy đủ</a></section>' : ''}
+      <section class="card lb-rec pc-only"><h2 class="lb-h">Kỷ lục</h2>${[['聲', 'Thanh điệu', G.tones.best || 0], ['句', 'Xếp câu', G.order.best || 0], ['聽', 'Nghe chọn chữ', lb], ['話', 'Giao tiếp', tb], ['部', 'Chữ đã thuộc', nkAll]].map(([z, l, v]) => `<div class="lb-rrow"><span class="zh">${z}</span><span>${l}</span><b>${v}</b></div>`).join('')}</section></div>
+      <div class="lb-main"><h2 class="lb-h">Chọn trò</h2>`
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
@@ -1166,7 +1167,7 @@
         ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
         ${SITE.solo ? '' : card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
         ${card('#/taipei', '話', 'Giao tiếp', 'Trò chuyện liền mạch trong 12 chủ đề đời sống, A1 → B2, mỗi ván một khác', tb ? 'Kỷ lục ' + tb : '', 3)}
-      </div>
+      </div>${SITE.solo ? '</div></div>' : ''}
       <div class="gm-stats"${SITE.solo ? ' hidden' : ''}>
         <div><b>${G.tones.best || 0}</b><span>Kỷ lục thanh điệu</span></div>
         <div><b>${G.order.best || 0}</b><span>Kỷ lục xếp câu</span></div>
@@ -1178,6 +1179,7 @@
       ${false ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
       ${false ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
+    homeTop();
     footNote();
   }
   /* ---------- Bảng xếp hạng & Đồng bộ (chỉ web /choi) ---------- */
@@ -1221,6 +1223,19 @@
     if (r === emNow) return;
     emNow = r; const old = $('.em-bg'); if (old) old.remove();
     if (r) document.body.insertAdjacentHTML('afterbegin', Emblem.bg(r));
+  }
+  /* Sảnh trên máy tính (người dùng 2026-12-22 "tối ưu không gian, màn hình chính riêng cho máy tính"): ba cột,
+     trái = thẻ người chơi + chỉ số, giữa = các trò, phải = Đấu, Xếp hạng và Top tuần (chỉ máy tính). */
+  function homeTop() {
+    const box = $('#lb-top'); if (!box || !DESK.matches) return;
+    Rank.overall('week').then((j) => {
+      const el = $('#lb-top'); if (!el) return;
+      const rows = (j.top || []).slice(0, 8);
+      const row = (r, i) => `<div class="gm-brow gm-orow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)}</span><b class="gm-bs">${fmtN(r.pts)}</b></div>`;
+      let h = rows.map((r, i) => row(r, i + 1)).join('');
+      if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, pts: j.mine.pts, me: true }, j.mine.rank)}`;
+      el.innerHTML = h || '<p class="note">Tuần này chưa ai có điểm. Chơi một ván để đứng đầu!</p>';
+    }).catch(() => { const el = $('#lb-top'); if (el) el.innerHTML = '<p class="note">Chưa tải được bảng.</p>'; });
   }
   function heroHtml() {
     const r = G.tier || 'r1', me = Rank.me(), pts = G.tierPts || 0, nx = TIERS.find((x) => x[0] > pts), cur = TIERS.filter((x) => pts >= x[0]).pop();
@@ -2496,7 +2511,7 @@
         const r = b.getBoundingClientRect();
         to.push(from.splice(idx, 1)[0]); draw(); fly(b.dataset.i, r, up); sfx('tap');
       };
-      /* v5.15.2 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
+      /* v5.16.0 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
          (bấm nhẹ vẫn trả gạch xuống như cũ); gạch khác dạt ra nhường chỗ; thả ra ngoài khung, xuống đống mảnh = trả gạch về. */
       $('#or-well').addEventListener('pointerdown', (e) => {
         const el = e.target.closest('.or-tile'); if (!el || done || e.button > 0) return;
@@ -2586,7 +2601,7 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.15.2, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.16.0, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
@@ -2637,7 +2652,7 @@
       <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l[0])}</div><div class="py-line">${esc(l[1])}</div>
       <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${spk(l[0]) ? sayBtn(spk(l[0])) : ''}</div></div>`;
     const spk = (z) => z.replace(/（[^）]*）/g, '').trim();   // （…）= lời dẫn cảnh, không đọc
-    // v5.15.2 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
+    // v5.16.0 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
     const down = () => requestAnimationFrame(() => chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }));
     const say = (html) => { chat.insertAdjacentHTML('beforeend', html); const el = chat.lastElementChild; if (el) el.classList.add('tk-new'); down(); };
     function scene() {
@@ -2700,7 +2715,7 @@
             $('#tk-ask').innerHTML = fb + (ok ? '' : `<p class="note">Nên nói: <span class="zh no-tone">${esc(good[0])}</span> · ${esc(good[2])}</p>`);
             sayAns(good[0]); next(); return;
           }
-          /* v5.15.2 (người dùng 2026-12-21): sai thì phải tự bấm "nói lại" câu đúng, cuộc trò chuyện mới đi tiếp (không tự sang câu). */
+          /* v5.16.0 (người dùng 2026-12-21): sai thì phải tự bấm "nói lại" câu đúng, cuộc trò chuyện mới đi tiếp (không tự sang câu). */
           $('#tk-ask').innerHTML = `${fb}<p class="note tk-q">Bấm để nói lại cho đúng:</p>
             <div class="ls-opts tk-opts"><button class="ls-opt tk-o tk-redo" id="tk-redo"><span class="zh no-tone">${esc(good[0])}</span><span class="ls-py py-line">${esc(good[1])}</span><span class="note">${esc(good[2])}</span></button></div>`;
           $('#tk-acts').innerHTML = '';
@@ -2916,7 +2931,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.15.2)
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.16.0)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào
@@ -3433,7 +3448,7 @@
   }
 
   /* ---------- khởi động ---------- */
-  /* v5.15.2 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
+  /* v5.16.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
      Lần đầu mở /choi, gộp kỷ lục + câu đã gặp của trang /games cũ (cùng tên miền nên đọc được 'tocfl.games') để không mất tiến trình. */
   if (SITE.solo && !ls.get('choi.fromGames')) {
     try { const old = readJSON('tocfl.games', null); if (old) { mergeGames(old); ls.set(GKEY, JSON.stringify(G)); } } catch (e) { /* bỏ qua */ }
