@@ -29,8 +29,12 @@ jobs:
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$D1_DATABASE_ID" ]; then
             echo "Chưa có đủ 3 secret, bỏ qua bước nạp." ; echo "ok=0" >> "$GITHUB_OUTPUT"
           else echo "ok=1" >> "$GITHUB_OUTPUT"; fi
-      - uses: actions/checkout@v4
+      # repo dùng mã băm SHA-256: actions/checkout lấy theo mã băm bị lỗi, nên tự clone (git tự nhận kiểu mã băm)
+      - name: Lấy mã nguồn
         if: steps.chk.outputs.ok == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone --depth 1 --branch "${GITHUB_REF_NAME}" "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
       - uses: actions/setup-node@v4
         if: steps.chk.outputs.ok == '1'
         with:
