@@ -1146,7 +1146,8 @@
   const RK = { g: 'overall', sel: {}, p: 'week' };
   /* Xếp hạng tổng thể (v5.10.0, người dùng 2026-12-20 "xếp hạng tính tổng thể như game chuyên nghiệp"):
      máy chủ cộng điểm mọi bảng (đầu bảng 1000 × hệ số cấp, người khác theo tỉ lệ) → bậc hạng theo ngưỡng; Thách đấu = 3 người đầu đã ở Đại Cao thủ. */
-  const TIERS = [[0, 'Đồng', 'r1'], [2000, 'Bạc', 'r2'], [5000, 'Vàng', 'r3'], [10000, 'Bạch kim', 'r4'], [20000, 'Kim cương', 'r5'], [35000, 'Cao thủ', 'r6'], [50000, 'Đại Cao thủ', 'r7']];
+  // người dùng 2026-12-21 "tăng điểm tối thiểu với độ khó cao nhất": Đại Cao thủ ≈ đứng đầu phần lớn ~100 bảng
+  const TIERS = [[0, 'Đồng', 'r1'], [5000, 'Bạc', 'r2'], [12000, 'Vàng', 'r3'], [25000, 'Bạch kim', 'r4'], [45000, 'Kim cương', 'r5'], [70000, 'Cao thủ', 'r6'], [100000, 'Đại Cao thủ', 'r7']];
   // Thách đấu = 3 người đầu bảng tổng thể VÀ đã ở Đại Cao thủ (người dùng 2026-12-21)
   const tierOf = (pts, rank) => (rank && rank <= 3 && pts >= TIERS[TIERS.length - 1][0] ? [Infinity, 'Thách đấu', 'r8'] : TIERS.filter((t) => pts >= t[0]).pop());
   const tierTag = (pts, rank) => { const t = tierOf(pts, rank); return `<span class="gm-tier ${t[2]}">${t[1]}</span>`; };
