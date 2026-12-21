@@ -1102,3 +1102,55 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
 .tk-redo .note { color: var(--g-ink-2); }
 @keyframes tk-nudge { 0%, 100% { transform: none; } 50% { transform: translateY(-3px); } }
 @media (prefers-reduced-motion: reduce) { .tk-redo { animation: none; } }
+
+/* ---------- Sảnh trên máy tính (v5.16.0, người dùng 2026-12-22 "tối ưu không gian, màn hình chính riêng cho máy tính") ----------
+   Điện thoại giữ thứ tự cũ: thẻ người chơi, chỉ số, Đấu/Xếp hạng, các trò.
+   Từ 1100px: ba cột vừa một màn hình. Trái = người chơi + chỉ số (đứng yên), giữa = lưới trò, phải = Đấu, Xếp hạng, Top tuần (đứng yên). */
+@media (min-width: 1100px) {
+  main:has(> .lb-home) { max-width: 1680px; padding: 24px clamp(24px, 2.5vw, 48px) 32px; }
+  .lb-home { display: grid; gap: 24px; align-items: start;
+    grid-template-columns: clamp(300px, 23vw, 380px) minmax(0, 1fr) clamp(260px, 19vw, 320px); grid-template-areas: "side main rail"; }
+  .lb-side { grid-area: side; position: sticky; top: calc(var(--tb-h, 64px) + 16px); display: grid; gap: 16px; }
+  .lb-main { grid-area: main; min-width: 0; }
+  .lb-rail { grid-area: rail; position: sticky; top: calc(var(--tb-h, 64px) + 16px); display: grid; gap: 16px; }
+  .lb-side .lb-hero, .lb-side .lb-stats { margin: 0; }
+  .lb-side .lb-hero { grid-template-columns: 88px 1fr auto; gap: 12px; padding: 16px; }
+  .lb-side .lb-em { width: 88px; }
+  .lb-side .lb-name { font-size: var(--fs-2); }
+  .lb-side .lb-rd, .lb-side .rd-svg { max-width: 300px; }
+  .lb-side .lb-toc { gap: 12px; }
+  .lb-side > .lb-act { min-height: 88px; margin: 0; }
+  .lb-main > .lb-h { margin-top: 4px; }
+  .lb-grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 16px; }
+  .lb-tile { min-height: 148px; align-content: start; }
+}
+.gm-stats[hidden] { display: none; }
+/* máy tính: ô trò gọn một hàng (biểu tượng · tên · kỷ lục), bỏ dòng mô tả cho đỡ rối mắt; mô tả vẫn ở title khi rê chuột */
+@media (min-width: 1100px) {
+  .lb-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .lb-tile { min-height: 0; grid-template-columns: 48px 1fr; grid-template-rows: auto auto; align-content: center; column-gap: 16px; row-gap: 2px; padding: 16px; }
+  .lb-tile .gm-em { grid-row: 1 / 3; width: 48px; height: 48px; font-size: var(--fs-1); }
+  .lb-tile b { align-self: end; }
+  .lb-tile small { align-self: start; -webkit-line-clamp: 1; }
+  .lb-tile small.desc { display: none; }
+  .lb-tile:has(small.desc) b { grid-row: 1 / 3; align-self: center; }
+}
+/* Đấu trực tiếp nằm trong cột trái, giữa thẻ người chơi và Chỉ số */
+.lb-side > .lb-act { margin: 0 0 16px; }
+/* thẻ Xếp hạng: bấm tên để mở bảng, nút Top tuần mở/đóng danh sách ngay trong thẻ */
+.lb-rk { display: grid; padding: 0; margin: 0 0 24px; overflow: hidden; }
+.lb-rk > .lb-act { border-radius: 0; background: none; box-shadow: none; }
+.lb-tt { display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 8px 16px; border: 0; border-top: 1px solid var(--line);
+  background: none; color: var(--tier-lt); font: inherit; font-size: var(--fs-4); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; }
+#lb-top { padding: 0 16px 12px; }
+#lb-top .gm-brow { padding: 8px 0; }
+@media (min-width: 1100px) { .lb-rk { margin: 0; } }
+/* Chỉ số: số liệu quan trọng sáng màu (người dùng 2026-12-22): điểm kỹ năng, Nghe/Đọc, Sức mạnh, dòng mạnh nhất/cần luyện */
+.rd-l { fill: var(--text); font-weight: 600; }
+.rd-v { fill: var(--tier-hi, var(--g-gold)); font-weight: 900; filter: drop-shadow(0 0 6px color-mix(in srgb, var(--tier-gm, var(--g-gold)) 70%, transparent)); }
+.rd-dot { filter: drop-shadow(0 0 4px var(--tier-hi, #fff)); }
+.lb-toc { color: var(--text); font-size: var(--fs-3); }
+.lb-toc b { color: var(--tier-hi, var(--g-gold)); font-size: var(--fs-2); }
+.lb-pow b { color: var(--tier-hi, var(--g-gold)); filter: drop-shadow(0 0 10px color-mix(in srgb, var(--tier-gm, var(--g-gold)) 75%, transparent)); }
+.lb-tip { color: var(--text); }
+.lb-tip b { color: var(--tier-hi, var(--g-gold)); }
