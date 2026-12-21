@@ -136,13 +136,32 @@ body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var
 .gm-val { display: inline-flex; align-items: baseline; gap: 2px; min-height: 24px; }
 .gm-hud b { color: var(--g-gold); font-size: var(--fs-2); font-variant-numeric: tabular-nums; }
 .gm-hud .btn.small { min-height: 32px; }
-.gm-lives { display: inline-flex; gap: 4px; }
-.gm-lives i { width: 16px; height: 20px; border-radius: 999px; border: 1.5px solid var(--g-red); }
-.gm-lives i.on { background: radial-gradient(circle at 40% 35%, #ff9a8e, var(--g-red) 60%, var(--g-red-d)); box-shadow: 0 0 12px rgba(232, 71, 60, .6); }
-/* mạng vừa mất: chớp đỏ rồi tắt (v5.2.0) */
-.gm-lives i.lost { animation: gm-lost .7s ease-out; }
-@keyframes gm-lost { 0% { transform: scale(1.35); background: var(--g-red); } 100% { transform: scale(1); } }
-@media (prefers-reduced-motion: reduce) { .gm-lives i.lost { animation: none; } }
+/* Mạng (v5.15.2, người dùng 2026-12-21): 4 mẫu chọn ở #/sync, G.lifeIcon: lf-lantern đèn lồng · lf-heart tim · lf-knot nút thắt · lf-peach đào.
+   Mạng còn: phát sáng nhẹ; mạng vừa mất: mỗi mẫu một hiệu ứng riêng (đèn tắt + khói, tim rơi, nút tuột, đào héo). */
+.gm-lives { display: inline-flex; align-items: flex-end; gap: 4px; }
+.gm-lives i { position: relative; display: block; line-height: 0; }
+.gm-lives svg { display: block; width: auto; height: 22px; }
+.gm-lives.lf-heart svg, .gm-lives.lf-peach svg { height: 18px; }
+.gm-lives i.on svg { filter: drop-shadow(0 0 4px rgba(255, 110, 80, .6)); }
+.gm-lives.lf-peach i.on svg { filter: drop-shadow(0 0 4px rgba(255, 170, 140, .55)); }
+.gm-lives i.lost svg { animation: lf-out .9s ease-out; }
+.gm-lives.lf-lantern i.lost::after { content: ""; position: absolute; left: 50%; top: 0; width: 10px; height: 10px; margin-left: -5px; border-radius: 999px;
+  background: radial-gradient(circle, rgba(200, 195, 230, .7), rgba(200, 195, 230, 0) 70%); animation: lf-smoke 1.1s ease-out forwards; pointer-events: none; }
+.gm-lives.lf-heart i.lost svg { animation: lf-drop .8s cubic-bezier(.5, 0, .7, .4); }
+.gm-lives.lf-knot i.lost svg { animation: lf-untie .9s ease-in-out; }
+.gm-lives.lf-peach i.lost svg { animation: lf-wither 1s ease-out; }
+@keyframes lf-out { 0% { filter: brightness(2.2) drop-shadow(0 0 10px rgba(255, 190, 90, .9)); transform: scale(1.25); } 60% { filter: brightness(.7); } 100% { transform: scale(1); } }
+@keyframes lf-smoke { 0% { opacity: 0; transform: translateY(0) scale(.6); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(-22px) scale(2); } }
+@keyframes lf-drop { 0% { transform: scale(1.3); filter: brightness(1.8); } 25% { transform: rotate(-12deg); } 45% { transform: rotate(10deg) translateY(2px); } 70% { transform: translateY(8px); opacity: .4; } 100% { transform: none; opacity: 1; } }
+@keyframes lf-untie { 0% { transform: scale(1.2); filter: brightness(1.8); } 30% { transform: scaleX(1.35) rotate(8deg); } 60% { transform: scaleX(.75) rotate(-6deg); opacity: .5; } 100% { transform: none; opacity: 1; } }
+@keyframes lf-wither { 0% { transform: scale(1.25); filter: brightness(1.6); } 50% { transform: scale(.8) rotate(-10deg); filter: saturate(0) brightness(.7); } 100% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .gm-lives i.lost svg, .gm-lives i.lost::after { animation: none; } }
+/* chọn mẫu mạng ở #/sync */
+.lf-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; }
+.lf-pick button { display: grid; justify-items: center; gap: 8px; padding: 12px 8px; border-radius: var(--r-m); border: 1.5px solid var(--line);
+  background: rgba(11, 9, 32, .55); color: inherit; font: inherit; font-size: var(--fs-4); cursor: pointer; }
+.lf-pick button .gm-lives { min-height: 24px; }
+.lf-pick button.on { border-color: var(--g-gold); box-shadow: 0 0 0 1px var(--g-gold), 0 0 16px rgba(245, 194, 76, .3); }
 
 /* ---------- 聲調 Bắt thanh điệu ---------- */
 .tn-stage { position: relative; flex: 1; min-height: 200px; overflow: hidden; border-radius: var(--r-l); border: 1px solid var(--line);
