@@ -1229,7 +1229,11 @@
   }
   function statsCard() {
     const st = skillStats(), avg = Math.round(st.reduce((a, x) => a + x[2], 0) / st.length), top = st.slice().sort((a, b) => b[2] - a[2]), low = top[top.length - 1];
-    return `<section class="card lb-stats"><div class="lb-sh"><h2 class="lb-h">Chỉ số</h2><div class="lb-pow"><small>Sức mạnh</small><b>${avg}</b></div></div>
+    /* Sức mạnh theo thang tổng điểm TOCFL (người dùng 2026-12-21): Nghe 0–80 + Đọc 0–80 = 0–160.
+       Nghe = kỹ năng Nghe + Thanh điệu; Đọc = Từ vựng, Ngữ pháp, Chữ Hán, Giao tiếp. Chỉ là ước lượng từ trò chơi, không phải điểm thi. */
+    const v = (k) => st[k][2], lis = Math.round(((v(0) + v(1)) / 2) * 0.8), rea = Math.round(((v(2) + v(3) + v(4) + v(5)) / 4) * 0.8);
+    return `<section class="card lb-stats"><div class="lb-sh"><h2 class="lb-h">Chỉ số</h2><div class="lb-pow"><small>Sức mạnh</small><b>${lis + rea}<small>/160</small></b></div></div>
+      <div class="lb-toc"><span>聽 Nghe <b>${lis}</b>/80</span><span>讀 Đọc <b>${rea}</b>/80</span></div>
       ${radarSvg(st)}
       <p class="note lb-tip">${avg ? `Mạnh nhất: <b>${esc(top[0][1])}</b> ${top[0][2]} · Cần luyện: <b>${esc(low[1])}</b> ${low[2]}` : 'Chơi vài ván để biểu đồ hiện chỉ số của bạn.'}</p></section>`;
   }
