@@ -976,7 +976,30 @@
   const LIFE = { 1: 5, 2: 3, 3: 1 };
   const lifeOpt = (g) => ({ id: 'life', label: 'Mức chơi', items: [[1, 'Dễ · 5 mạng'], [2, 'Trung bình · 3 mạng'], [3, 'Khó · 1 mạng']], cur: G[g].life || 2, set: (v) => { G[g].life = +v; } });
   const livesOf = (g) => LIFE[G[g].life] || 3;
-  const hearts = (n, max) => `<span class="gm-lives">${Array.from({ length: max }, (_, k) => `<i class="${k < n ? 'on' : ''}"></i>`).join('')}</span>`;
+  /* Biểu tượng mạng chọn được (người dùng 2026-12-21 "Đưa vào cài đặt, có thể tùy chọn"): G.lifeIcon, mặc định đèn lồng.
+     Mỗi mẫu [sáng, tắt]; hiệu ứng mất mạng riêng từng mẫu ở games.css (.gm-lives.lf-*). */
+  const LIFE_ICON = {
+    lantern: ['<svg width="26" height="36" viewBox="0 0 26 36"><defs><radialGradient id="lf-la" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#ffd27a"/><stop offset=".35" stop-color="#ff6a4d"/><stop offset="1" stop-color="#b3221a"/></radialGradient></defs> <line x1="13" y1="0" x2="13" y2="4" stroke="#f5c24c" stroke-width="1.5"/><rect x="7" y="3.5" width="12" height="3.5" rx="1" fill="#f5c24c"/> <ellipse cx="13" cy="17" rx="11" ry="10.5" fill="url(#lf-la)"/> <path d="M13 6.6v20.8M7.5 7.8q-3.5 9 0 18.4M18.5 7.8q3.5 9 0 18.4" stroke="#8f1f19" stroke-width=".9" fill="none" opacity=".55"/> <rect x="7" y="26.5" width="12" height="3.5" rx="1" fill="#f5c24c"/><path d="M13 30v6M11 30.5l-.6 5M15 30.5l.6 5" stroke="#e8473c" stroke-width="1.3" stroke-linecap="round"/></svg>',
+      '<svg width="26" height="36" viewBox="0 0 26 36"><line x1="13" y1="0" x2="13" y2="4" stroke="#6b6390" stroke-width="1.5"/><rect x="7" y="3.5" width="12" height="3.5" rx="1" fill="#4a4370"/> <ellipse cx="13" cy="17" rx="11" ry="10.5" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><path d="M13 6.6v20.8M7.5 7.8q-3.5 9 0 18.4M18.5 7.8q3.5 9 0 18.4" stroke="#4a4370" stroke-width=".9" fill="none"/> <rect x="7" y="26.5" width="12" height="3.5" rx="1" fill="#4a4370"/><path d="M13 30v6" stroke="#4a4370" stroke-width="1.3"/></svg>'],
+    heart: ['<svg width="30" height="28" viewBox="0 0 30 28"><defs><linearGradient id="lf-hb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a7a"/><stop offset=".6" stop-color="#e8473c"/><stop offset="1" stop-color="#9b1f17"/></linearGradient></defs> <path d="M15 26 3.2 14.2a7 7 0 0 1 9.9-9.9L15 6.2l1.9-1.9a7 7 0 0 1 9.9 9.9z" fill="url(#lf-hb)" stroke="#f5c24c" stroke-width="1.6"/> <path d="M7.5 9.5q1.5-3 4.5-2.6" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".7"/></svg>',
+      '<svg width="30" height="28" viewBox="0 0 30 28"><path d="M15 26 3.2 14.2a7 7 0 0 1 9.9-9.9L15 6.2l1.9-1.9a7 7 0 0 1 9.9 9.9z" fill="#2a2450" stroke="#4a4370" stroke-width="1.6"/><path d="M15 6.5l-2 6 3 3-2 5" stroke="#4a4370" stroke-width="1.2" fill="none"/></svg>'],
+    knot: ['<svg width="26" height="36" viewBox="0 0 26 36"><g><path d="M13 1v4" stroke="#e8473c" stroke-width="2"/> <rect x="5" y="5" width="16" height="16" rx="3" transform="rotate(45 13 13)" fill="none" stroke="#e8473c" stroke-width="3.2"/><rect x="9" y="9" width="8" height="8" rx="1.5" transform="rotate(45 13 13)" fill="none" stroke="#ff8a7a" stroke-width="2"/> <circle cx="13" cy="13" r="1.8" fill="#f5c24c"/><rect x="11" y="24" width="4" height="3" rx="1" fill="#f5c24c"/><path d="M13 27v8M11.5 27.5l-1 7M14.5 27.5l1 7" stroke="#e8473c" stroke-width="1.4" stroke-linecap="round"/></g></svg>',
+      '<svg width="26" height="36" viewBox="0 0 26 36"><path d="M13 1v4" stroke="#4a4370" stroke-width="2"/><rect x="5" y="5" width="16" height="16" rx="3" transform="rotate(45 13 13)" fill="none" stroke="#4a4370" stroke-width="3.2"/> <rect x="11" y="24" width="4" height="3" rx="1" fill="#4a4370"/><path d="M13 27v8" stroke="#4a4370" stroke-width="1.4"/></svg>'],
+    peach: ['<svg width="30" height="30" viewBox="0 0 30 30"><defs><radialGradient id="lf-pd" cx="40%" cy="60%" r="65%"><stop offset="0" stop-color="#ffe0c2"/><stop offset=".45" stop-color="#ff9f8a"/><stop offset="1" stop-color="#d9483a"/></radialGradient></defs> <path d="M15 6c6 0 11 5 11 11s-5 11-11 11S4 23 4 17 9 6 15 6z" transform="rotate(-8 15 17)" fill="url(#lf-pd)"/> <path d="M15 8q-1 9 2 19" stroke="#c23a2e" stroke-width="1" fill="none" opacity=".6"/><path d="M15 7q4-6 10-4-3 5-10 4z" fill="#2fc192"/><path d="M15 7q-5-4-9-2 3 4 9 2z" fill="#157257"/></svg>',
+      '<svg width="30" height="30" viewBox="0 0 30 30"><path d="M15 6c6 0 11 5 11 11s-5 11-11 11S4 23 4 17 9 6 15 6z" transform="rotate(-8 15 17)" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><path d="M15 7q4-6 10-4-3 5-10 4z" fill="#4a4370"/></svg>'],
+    /* kiểu đấu giải (người dùng 2026-12-22 "ngầu ngầu như giải đấu") */
+    shield: ['<svg width="26" height="30" viewBox="0 0 26 30"><defs><linearGradient id="lf-sh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".5" stop-color="#f5c24c"/><stop offset="1" stop-color="#9a6a12"/></linearGradient><linearGradient id="lf-sc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ff3ff"/><stop offset="1" stop-color="#1f6fd1"/></linearGradient></defs><path d="M13 1 24 5v8c0 7.5-4.6 13-11 16C6.6 26 2 20.5 2 13V5z" fill="url(#lf-sh)"/><path d="M13 4.2 21 7.2v6c0 5.6-3.3 9.9-8 12.3-4.7-2.4-8-6.7-8-12.3v-6z" fill="#14123a"/><path d="M13 6.5 18.6 8.6v4.6c0 4-2.2 7.2-5.6 9.2-3.4-2-5.6-5.2-5.6-9.2V8.6z" fill="url(#lf-sc)"/><path d="M13 9l1.6 3.4 3.6.4-2.7 2.4.8 3.6-3.3-1.9-3.3 1.9.8-3.6-2.7-2.4 3.6-.4z" fill="#eaffff"/></svg>',
+      '<svg width="26" height="30" viewBox="0 0 26 30"><path d="M13 1 24 5v8c0 7.5-4.6 13-11 16C6.6 26 2 20.5 2 13V5z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><path d="M13 4.5l-2 6 3.5 4-2.5 5.5 1.5 5" stroke="#4a4370" stroke-width="1.2" fill="none"/></svg>'],
+    flame: ['<svg width="24" height="32" viewBox="0 0 24 32"><defs><linearGradient id="lf-fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff3d1f"/><stop offset=".55" stop-color="#ff8a1f"/><stop offset="1" stop-color="#ffd84a"/></linearGradient></defs><path d="M12 1c1 5 7 8.5 7.6 15.5C20.3 24 16.6 31 12 31S3.7 27 3.7 20.5c0-4.6 2.6-6.8 4-9.2.4 2.6 1.2 4 2.4 4.6C10.4 10.6 9.4 6 12 1z" fill="url(#lf-fl)"/><path d="M12 14c.6 3.2 4.2 5.2 4.2 9.2 0 3.6-2 6.2-4.2 6.2s-4.2-2.2-4.2-5.4c0-2.4 1.4-3.6 2.2-5 .3 1.4.8 2.2 1.4 2.4.2-2.4-.3-5 .6-7.4z" fill="#fff2b0"/></svg>',
+      '<svg width="24" height="32" viewBox="0 0 24 32"><path d="M12 1c1 5 7 8.5 7.6 15.5C20.3 24 16.6 31 12 31S3.7 27 3.7 20.5c0-4.6 2.6-6.8 4-9.2.4 2.6 1.2 4 2.4 4.6C10.4 10.6 9.4 6 12 1z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><circle cx="12" cy="25" r="1.6" fill="#8f1f19"/></svg>'],
+    crystal: ['<svg width="22" height="32" viewBox="0 0 22 32"><defs><linearGradient id="lf-cr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c9f7ff"/><stop offset=".5" stop-color="#5ad1ff"/><stop offset="1" stop-color="#6a3df0"/></linearGradient></defs><path d="M11 1 20 11 11 31 2 11z" fill="url(#lf-cr)"/><path d="M11 1 14 11 11 31 8 11zM2 11h18" stroke="#eaffff" stroke-width=".8" fill="none" opacity=".75"/><path d="M11 1 2 11h6z" fill="#fff" opacity=".45"/></svg>',
+      '<svg width="22" height="32" viewBox="0 0 22 32"><path d="M11 1 20 11 11 31 2 11z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><path d="M2 11h18M9 4l4 7-3 6 2 6" stroke="#4a4370" stroke-width="1" fill="none"/></svg>'],
+    sword: ['<svg width="20" height="34" viewBox="0 0 20 34"><defs><linearGradient id="lf-sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9f6ff"/><stop offset=".5" stop-color="#9fd8ff"/><stop offset="1" stop-color="#4a7fb8"/></linearGradient></defs><path d="M10 1 13 6v16H7V6z" fill="url(#lf-sw)"/><path d="M10 2v20" stroke="#fff" stroke-width=".8" opacity=".8"/><path d="M2 22h16l-1.5 2.6h-13z" fill="#f5c24c"/><rect x="8.5" y="24.6" width="3" height="6" fill="#8f1f19"/><circle cx="10" cy="31.8" r="2" fill="#f5c24c"/><circle cx="10" cy="23.3" r="1.2" fill="#e8473c"/></svg>',
+      '<svg width="20" height="34" viewBox="0 0 20 34"><path d="M7 13l6-2v11H7z" fill="#2a2450" stroke="#4a4370" stroke-width="1"/><path d="M2 22h16l-1.5 2.6h-13z" fill="#4a4370"/><rect x="8.5" y="24.6" width="3" height="6" fill="#2a2450" stroke="#4a4370" stroke-width=".8"/><circle cx="10" cy="31.8" r="2" fill="#4a4370"/></svg>'],
+  };
+  const LIFE_NAMES = [['lantern', '燈 Đèn lồng'], ['heart', '心 Trái tim'], ['knot', '結 Nút thắt'], ['peach', '桃 Đào tiên'], ['shield', '盾 Khiên'], ['flame', '炎 Ngọn lửa'], ['crystal', '晶 Pha lê'], ['sword', '劍 Kiếm']];
+  const lifeIco = () => (LIFE_ICON[G.lifeIcon] ? G.lifeIcon : 'lantern');
+  const hearts = (n, max) => { const f = lifeIco(), I = LIFE_ICON[f]; return `<span class="gm-lives lf-${f}">${Array.from({ length: max }, (_, k) => `<i class="${k < n ? 'on' : ''}">${k < n ? I[0] : I[1]}</i>`).join('')}</span>`; };
   const lifeUI = (n, max) => { if (max) Music.tense(max === 1 ? 0.9 : 1 - n / max * 0.75); const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
   /* Nhãn cấp TOCFL (người dùng 2026-12-19: làm nổi bật cấp độ): mỗi cấp một màu, A1 ngọc · A2 lam · B1 vàng · B2 đỏ. */
   // nhãn cấp TOCFL; nhận 'A1'…'C2+' hoặc số cấp TBCL 1–7 (v5.4.0: từ vựng đủ 7 cấp)
@@ -1390,12 +1413,20 @@
         ${on ? `<h3 class="gm-side-h">Dùng tiến trình từ máy khác</h3><p class="note">Nhập mã khôi phục của máy kia. Tiến trình của hai máy sẽ được gộp lại.</p>
           <div class="gm-srow"><input id="sy-in" maxlength="11" placeholder="ABCDE-FGHJK" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="sy-go">Dùng mã này</button></div>` : ''}
         <p class="note" id="sy-msg"><span id="gm-sync"></span></p></div>
+      <div class="card gm-sform"><h3 class="gm-side-h">Biểu tượng mạng</h3>
+        <p class="note">Hình hiện ở ô Mạng khi chơi.</p>
+        <div class="lf-pick" id="lf-pick">${LIFE_NAMES.map(([v, l]) => `<button data-v="${v}" class="${lifeIco() === v ? 'on' : ''}" aria-pressed="${lifeIco() === v}"><span class="gm-lives lf-${v}"><i class="on">${LIFE_ICON[v][0]}</i><i class="on">${LIFE_ICON[v][0]}</i><i>${LIFE_ICON[v][1]}</i></span><span>${l}</span></button>`).join('')}</div></div>
       ${window.Emblem ? `<div class="card gm-sform"><h3 class="gm-side-h">Hình nền huy hiệu hạng</h3>
         <p class="note">Bậc của bạn: <span class="gm-tier ${G.tier || 'r1'}">${esc(tName(G.tier || 'r1'))}</span>. Bậc càng cao, huy hiệu càng nhiều chi tiết và hiệu ứng. Chọn được các bậc đã đạt.</p>
         <div class="gm-picks" id="em-mode">${[['me', 'Theo bậc của tôi'], ['off', 'Tắt']].map(([v, l]) => `<button class="gm-pick${(G.bgEm || 'me') === v ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>
         <div class="em-pick" id="em-pick">${TIER_ALL.map((t) => `<button data-v="${t[2]}"${tLv(t[2]) > tLv(G.tier) ? ' disabled' : ''} class="${G.bgEm === t[2] ? 'on' : ''}">${Emblem.svg(t[2], { id: 'k' })}<span>${esc(t[1])}</span></button>`).join('')}</div>
         <p class="note"><a href="#/sync" id="em-try">Xem thử màn thăng hạng</a></p></div>` : ''}</div>`;
     footNote();
+    $('#lf-pick').addEventListener('click', (e) => {
+      const x = e.target.closest('[data-v]'); if (!x) return; sfx('tap'); G.lifeIcon = x.dataset.v; saveG();
+      document.querySelectorAll('#lf-pick button').forEach((b) => { const on = b === x; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+      const l = x.querySelectorAll('.gm-lives i')[1]; if (l) { l.classList.remove('lost'); void l.offsetWidth; l.classList.add('lost'); }   // xem thử hiệu ứng mất mạng
+    });
     if ($('#em-pick')) {
       const setEm = (v) => { G.bgEm = v; saveG(); emPaint(); document.querySelectorAll('#em-mode .gm-pick, #em-pick button').forEach((x) => x.classList.toggle('on', x.dataset.v === v)); };
       $('#em-mode').addEventListener('click', (e) => { const x = e.target.closest('[data-v]'); if (x) { sfx('tap'); setEm(x.dataset.v); } });
@@ -2465,7 +2496,7 @@
         const r = b.getBoundingClientRect();
         to.push(from.splice(idx, 1)[0]); draw(); fly(b.dataset.i, r, up); sfx('tap');
       };
-      /* v5.15.1 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
+      /* v5.15.2 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
          (bấm nhẹ vẫn trả gạch xuống như cũ); gạch khác dạt ra nhường chỗ; thả ra ngoài khung, xuống đống mảnh = trả gạch về. */
       $('#or-well').addEventListener('pointerdown', (e) => {
         const el = e.target.closest('.or-tile'); if (!el || done || e.button > 0) return;
@@ -2555,7 +2586,7 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.15.1, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.15.2, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
@@ -2606,7 +2637,7 @@
       <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l[0])}</div><div class="py-line">${esc(l[1])}</div>
       <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${spk(l[0]) ? sayBtn(spk(l[0])) : ''}</div></div>`;
     const spk = (z) => z.replace(/（[^）]*）/g, '').trim();   // （…）= lời dẫn cảnh, không đọc
-    // v5.15.1 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
+    // v5.15.2 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
     const down = () => requestAnimationFrame(() => chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }));
     const say = (html) => { chat.insertAdjacentHTML('beforeend', html); const el = chat.lastElementChild; if (el) el.classList.add('tk-new'); down(); };
     function scene() {
@@ -2669,7 +2700,7 @@
             $('#tk-ask').innerHTML = fb + (ok ? '' : `<p class="note">Nên nói: <span class="zh no-tone">${esc(good[0])}</span> · ${esc(good[2])}</p>`);
             sayAns(good[0]); next(); return;
           }
-          /* v5.15.1 (người dùng 2026-12-21): sai thì phải tự bấm "nói lại" câu đúng, cuộc trò chuyện mới đi tiếp (không tự sang câu). */
+          /* v5.15.2 (người dùng 2026-12-21): sai thì phải tự bấm "nói lại" câu đúng, cuộc trò chuyện mới đi tiếp (không tự sang câu). */
           $('#tk-ask').innerHTML = `${fb}<p class="note tk-q">Bấm để nói lại cho đúng:</p>
             <div class="ls-opts tk-opts"><button class="ls-opt tk-o tk-redo" id="tk-redo"><span class="zh no-tone">${esc(good[0])}</span><span class="ls-py py-line">${esc(good[1])}</span><span class="note">${esc(good[2])}</span></button></div>`;
           $('#tk-acts').innerHTML = '';
@@ -2885,7 +2916,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.15.1)
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.15.2)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào
@@ -3402,7 +3433,7 @@
   }
 
   /* ---------- khởi động ---------- */
-  /* v5.15.1 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
+  /* v5.15.2 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
      Lần đầu mở /choi, gộp kỷ lục + câu đã gặp của trang /games cũ (cùng tên miền nên đọc được 'tocfl.games') để không mất tiến trình. */
   if (SITE.solo && !ls.get('choi.fromGames')) {
     try { const old = readJSON('tocfl.games', null); if (old) { mergeGames(old); ls.set(GKEY, JSON.stringify(G)); } } catch (e) { /* bỏ qua */ }
