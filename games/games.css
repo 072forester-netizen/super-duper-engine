@@ -910,17 +910,19 @@ html.solo body.gm { background: radial-gradient(120% 60% at 50% -10%, color-mix(
 html.solo .topbar { background: rgba(9, 7, 22, .62); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid transparent;
   border-image: linear-gradient(90deg, transparent, var(--tier-md), var(--tier-gm), var(--tier-md), transparent) 1; }
 .lb-brand { display: inline-flex; align-items: center; gap: 8px; position: relative; }
-/* v5.12.7 hào quang logo 霸 (v5.12.9 chậm lại): tia sáng vàng xoay chậm (::before) + quầng sáng thở (::after), con dấu đứng yên */
-.lb-brand img { width: 32px; height: 32px; position: relative; z-index: 1; animation: lb-seal 5.5s ease-in-out infinite; }
-.lb-brand::before, .lb-brand::after { content: ''; position: absolute; left: 16px; top: 50%; pointer-events: none; border-radius: 50%; }
-.lb-brand::before { width: 64px; height: 64px; margin: -32px 0 0 -32px;
-  background: repeating-conic-gradient(from 0deg, rgba(255, 214, 110, .55) 0deg 5deg, transparent 5deg 22.5deg);
-  -webkit-mask: radial-gradient(circle, #000 18%, rgba(0,0,0,.6) 38%, transparent 70%); mask: radial-gradient(circle, #000 18%, rgba(0,0,0,.6) 38%, transparent 70%);
-  animation: lb-rays 40s linear infinite; }
-.lb-brand::after { width: 48px; height: 48px; margin: -24px 0 0 -24px; background: radial-gradient(circle, rgba(255, 200, 80, .75) 0%, rgba(232, 71, 60, .35) 45%, transparent 72%); animation: lb-aura 5.5s ease-in-out infinite; }
-@keyframes lb-rays { to { transform: rotate(360deg); } }
-@keyframes lb-aura { 0%, 100% { opacity: .6; transform: scale(.95); } 50% { opacity: .95; transform: scale(1.06); } }
-@keyframes lb-seal { 0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 200, 80, .6)); } 50% { filter: drop-shadow(0 0 9px rgba(255, 214, 110, .95)); } }
+/* v5.13.0 logo 霸 khung vát dày (nền đen chữ đỏ): ánh kim lướt chéo trong con dấu (::before, mặt nạ logo) + sao lấp lánh góc trên phải (::after) ngay sau đó; chu kỳ 6 s; người dùng chê quầng/tia "phèn" */
+.lb-brand img { width: 32px; height: 32px; position: relative; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, .6)); }
+.lb-brand::before, .lb-brand::after { content: ''; position: absolute; pointer-events: none; z-index: 1; }
+.lb-brand::before { left: 0; top: 50%; width: 32px; height: 32px; margin-top: -16px;
+  -webkit-mask: url(../choi/logo.svg) center / 100% 100%; mask: url(../choi/logo.svg) center / 100% 100%;
+  background: linear-gradient(115deg, transparent 44%, rgba(255, 248, 225, .55) 50%, transparent 56%) no-repeat; background-size: 400% 100%; background-position: 100% 0;
+  animation: lb-sheen 6s cubic-bezier(.4, 0, .2, 1) infinite; }
+.lb-brand::after { left: 25px; top: 50%; width: 12px; height: 12px; margin-top: -22px; opacity: 0; transform: scale(0);
+  background: radial-gradient(circle, #fff 0 12%, transparent 13%), linear-gradient(#fff, #fff) center / 2px 100% no-repeat, linear-gradient(#fff, #fff) center / 100% 2px no-repeat;
+  -webkit-mask: radial-gradient(circle, #000 20%, rgba(0, 0, 0, .4) 50%, transparent 70%); mask: radial-gradient(circle, #000 20%, rgba(0, 0, 0, .4) 50%, transparent 70%);
+  filter: drop-shadow(0 0 3px #ffe39a); animation: lb-glint 6s ease-in-out infinite; }
+@keyframes lb-sheen { 0% { background-position: 100% 0; } 35%, 100% { background-position: 0 0; } }
+@keyframes lb-glint { 0%, 30% { opacity: 0; transform: scale(0) rotate(0); } 38% { opacity: 1; transform: scale(1) rotate(45deg); } 48%, 100% { opacity: 0; transform: scale(0) rotate(90deg); } }
 @media (prefers-reduced-motion: reduce) { .lb-brand::before, .lb-brand::after, .lb-brand img { animation: none; } }
 /* v5.12.8 chữ 華語遊戲: luồng sáng chạy từ trái sang phải, từng chữ sáng dần rồi tắt dần (lớp trên), nền vàng đứng yên (lớp dưới) */
 .lb-word { font-family: var(--zh); font-weight: 700; letter-spacing: 2px;
