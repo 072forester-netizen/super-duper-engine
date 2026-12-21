@@ -155,7 +155,17 @@ body.gm .btn.primary:disabled { background: rgba(255, 255, 255, .12); color: var
 @keyframes lf-drop { 0% { transform: scale(1.3); filter: brightness(1.8); } 25% { transform: rotate(-12deg); } 45% { transform: rotate(10deg) translateY(2px); } 70% { transform: translateY(8px); opacity: .4; } 100% { transform: none; opacity: 1; } }
 @keyframes lf-untie { 0% { transform: scale(1.2); filter: brightness(1.8); } 30% { transform: scaleX(1.35) rotate(8deg); } 60% { transform: scaleX(.75) rotate(-6deg); opacity: .5; } 100% { transform: none; opacity: 1; } }
 @keyframes lf-wither { 0% { transform: scale(1.25); filter: brightness(1.6); } 50% { transform: scale(.8) rotate(-10deg); filter: saturate(0) brightness(.7); } 100% { transform: none; } }
-@media (prefers-reduced-motion: reduce) { .gm-lives i.lost svg, .gm-lives i.lost::after { animation: none; } }
+/* kiểu đấu giải: quầng lam neon (khiên, pha lê, kiếm), lửa cam; mất mạng: khiên/pha lê vỡ chớp trắng, lửa lụi, kiếm gãy */
+.gm-lives.lf-shield i.on svg, .gm-lives.lf-crystal i.on svg, .gm-lives.lf-sword i.on svg { filter: drop-shadow(0 0 5px rgba(90, 209, 255, .7)); }
+.gm-lives.lf-flame i.on svg { filter: drop-shadow(0 0 6px rgba(255, 120, 30, .75)); animation: lf-flick 1.6s ease-in-out infinite; transform-origin: 50% 100%; }
+.gm-lives.lf-shield i.lost svg, .gm-lives.lf-crystal i.lost svg { animation: lf-shatter .8s ease-out; }
+.gm-lives.lf-flame i.lost svg { animation: lf-snuff .9s ease-out; transform-origin: 50% 100%; }
+.gm-lives.lf-sword i.lost svg { animation: lf-snap .8s ease-out; }
+@keyframes lf-flick { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(.94, 1.06); } }
+@keyframes lf-shatter { 0% { filter: brightness(3) drop-shadow(0 0 12px rgba(200, 245, 255, .95)); transform: scale(1.3); } 20% { transform: translateX(-3px) rotate(-6deg); } 40% { transform: translateX(3px) rotate(6deg); } 100% { transform: none; } }
+@keyframes lf-snuff { 0% { transform: scale(1.3); filter: brightness(1.8); } 60% { transform: scale(.4, .3); opacity: .5; } 100% { transform: none; opacity: 1; } }
+@keyframes lf-snap { 0% { transform: scale(1.25); filter: brightness(2.4); } 30% { transform: rotate(-18deg) translateY(-3px); } 60% { transform: rotate(8deg) translateY(4px); opacity: .6; } 100% { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .gm-lives i.lost svg, .gm-lives i.lost::after, .gm-lives.lf-flame i.on svg { animation: none; } }
 /* chọn mẫu mạng ở #/sync */
 .lf-pick { display: grid; grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 8px; }
 .lf-pick button { display: grid; justify-items: center; gap: 8px; padding: 12px 8px; border-radius: var(--r-m); border: 1.5px solid var(--line);
