@@ -1,4 +1,4 @@
-# Chỉ cần khi cài bằng dòng lệnh (npx wrangler deploy). Cài bằng trang web Cloudflare thì không dùng file này.
+# Dùng khi cài bằng dòng lệnh (npx wrangler deploy) và cho GitHub Actions tự nạp (.github/workflows/deploy-server.yml điền database_id từ secret).
 name = "hoa-ngu-xep-hang"
 main = "worker.js"
 compatibility_date = "2026-12-01"

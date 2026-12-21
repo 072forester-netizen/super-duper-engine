@@ -1,0 +1,49 @@
+# Tự nạp máy chủ xếp hạng (Cloudflare Worker + D1) mỗi khi thư mục server/ trên main thay đổi (người dùng 2026-12-21: "bạn tự nạp được không").
+# Cần 3 secret trong Settings → Secrets and variables → Actions của repo:
+#   CLOUDFLARE_API_TOKEN  – token có quyền Workers Scripts: Edit và D1: Edit
+#   CLOUDFLARE_ACCOUNT_ID – Account ID của tài khoản Cloudflare
+#   D1_DATABASE_ID        – ID của cơ sở dữ liệu D1 "hoa-ngu-xep-hang"
+# Thiếu secret thì bước nạp tự bỏ qua, web vẫn chạy như cũ.
+name: Nạp máy chủ xếp hạng
+on:
+  push:
+    branches: [main]
+    paths: ['server/**', '.github/workflows/deploy-server.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: deploy-server
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      D1_DATABASE_ID: ${{ secrets.D1_DATABASE_ID }}
+    steps:
+      - name: Kiểm tra secret
+        id: chk
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ] || [ -z "$D1_DATABASE_ID" ]; then
+            echo "Chưa có đủ 3 secret, bỏ qua bước nạp." ; echo "ok=0" >> "$GITHUB_OUTPUT"
+          else echo "ok=1" >> "$GITHUB_OUTPUT"; fi
+      - uses: actions/checkout@v4
+        if: steps.chk.outputs.ok == '1'
+      - uses: actions/setup-node@v4
+        if: steps.chk.outputs.ok == '1'
+        with:
+          node-version: 22
+      - name: Điền ID cơ sở dữ liệu
+        if: steps.chk.outputs.ok == '1'
+        working-directory: server
+        run: sed -i "s/DIEN_ID_SAU_KHI_TAO/$D1_DATABASE_ID/" wrangler.toml
+      - name: Cập nhật bảng (schema.sql chỉ tạo bảng còn thiếu, không xóa dữ liệu)
+        if: steps.chk.outputs.ok == '1'
+        working-directory: server
+        run: npx --yes wrangler@4 d1 execute hoa-ngu-xep-hang --remote --file schema.sql
+      - name: Nạp worker.js
+        if: steps.chk.outputs.ok == '1'
+        working-directory: server
+        run: npx --yes wrangler@4 deploy
