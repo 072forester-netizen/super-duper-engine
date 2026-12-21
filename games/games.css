@@ -1068,3 +1068,8 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
 .tk-full .tk-o { min-height: 48px; padding: 8px 16px; }
 .tk-fb { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .tk-new, .tk-typing i { animation: none; } }
+/* v5.15.1: câu đúng chờ người chơi bấm "nói lại" sau khi sai */
+.tk-redo { outline: 2px solid var(--g-gold); outline-offset: 3px; animation: tk-nudge 1.8s ease-in-out infinite; }
+.tk-redo .note { color: var(--g-ink-2); }
+@keyframes tk-nudge { 0%, 100% { transform: none; } 50% { transform: translateY(-3px); } }
+@media (prefers-reduced-motion: reduce) { .tk-redo { animation: none; } }

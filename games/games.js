@@ -2465,7 +2465,7 @@
         const r = b.getBoundingClientRect();
         to.push(from.splice(idx, 1)[0]); draw(); fly(b.dataset.i, r, up); sfx('tap');
       };
-      /* v5.15.0 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
+      /* v5.15.1 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
          (bấm nhẹ vẫn trả gạch xuống như cũ); gạch khác dạt ra nhường chỗ; thả ra ngoài khung, xuống đống mảnh = trả gạch về. */
       $('#or-well').addEventListener('pointerdown', (e) => {
         const el = e.target.closest('.or-tile'); if (!el || done || e.button > 0) return;
@@ -2555,7 +2555,7 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.15.0, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.15.1, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
@@ -2606,7 +2606,7 @@
       <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l[0])}</div><div class="py-line">${esc(l[1])}</div>
       <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${spk(l[0]) ? sayBtn(spk(l[0])) : ''}</div></div>`;
     const spk = (z) => z.replace(/（[^）]*）/g, '').trim();   // （…）= lời dẫn cảnh, không đọc
-    // v5.15.0 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
+    // v5.15.1 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
     const down = () => requestAnimationFrame(() => chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }));
     const say = (html) => { chat.insertAdjacentHTML('beforeend', html); const el = chat.lastElementChild; if (el) el.classList.add('tk-new'); down(); };
     function scene() {
@@ -2652,19 +2652,36 @@
           $('#tk-s').textContent = score; $('#tk-c').textContent = streak;
           const sk = $('#tk-ck'); if (sk) sk.classList.toggle('hot', streak >= 3);
           say(o ? bubble('Bạn', o, 'me ' + (ok ? 'ok' : 'bad')) : `<p class="note tk-ctx">Hết giờ, bạn chưa trả lời.</p>`);
-          $('#tk-ask').innerHTML = `<div class="card or-out tk-fb ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Hay lắm!' : o ? 'Chưa hợp.' : 'Hết giờ.'}</b>${o && !ok ? ' ' + esc(o[3]) : ''}
-            ${ok ? '' : `<p>Nên nói: <span class="zh no-tone">${esc(good[0])}</span></p>`}<p class="note">${esc(tu.tip)}</p><p class="note">${esc(good[2])}</p></div>`;
-          sayAns(good[0]);
           const more = ti + 1 < sc.turns.length || si + 1 < order.length, go = lives > 0 && more;
-          $('#tk-acts').innerHTML = endBtn('tk-next', go, true, ti + 1 < sc.turns.length ? 'Câu tiếp' : 'Cảnh tiếp');
-          $('#tk-next').addEventListener('click', () => {
-            if (!go) { finish(); return; }
-            if (!ok) say(bubble('Bạn · nói lại', good, 'me'));   // sửa lại câu đúng để cuộc trò chuyện đi tiếp tự nhiên
-            ti++;
-            if (ti < sc.turns.length) turn();
-            else { done++; si++; sfx('win'); scene(); }
-          });
-          autoNext('#tk-next', go);
+          const next = () => {
+            $('#tk-acts').innerHTML = endBtn('tk-next', go, true, ti + 1 < sc.turns.length ? 'Câu tiếp' : 'Cảnh tiếp');
+            $('#tk-next').addEventListener('click', () => {
+              if (!go) { finish(); return; }
+              ti++;
+              if (ti < sc.turns.length) turn();
+              else { done++; si++; sfx('win'); scene(); }
+            });
+            autoNext('#tk-next', go);
+          };
+          const fb = `<div class="card or-out tk-fb ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Hay lắm!' : o ? 'Chưa hợp.' : 'Hết giờ.'}</b>${o && !ok ? ' ' + esc(o[3]) : ''}
+            <p class="note">${esc(tu.tip)}</p>${ok ? `<p class="note">${esc(good[2])}</p>` : ''}</div>`;
+          if (ok || !go) {   // đúng, hoặc hết mạng: như cũ
+            $('#tk-ask').innerHTML = fb + (ok ? '' : `<p class="note">Nên nói: <span class="zh no-tone">${esc(good[0])}</span> · ${esc(good[2])}</p>`);
+            sayAns(good[0]); next(); return;
+          }
+          /* v5.15.1 (người dùng 2026-12-21): sai thì phải tự bấm "nói lại" câu đúng, cuộc trò chuyện mới đi tiếp (không tự sang câu). */
+          $('#tk-ask').innerHTML = `${fb}<p class="note tk-q">Bấm để nói lại cho đúng:</p>
+            <div class="ls-opts tk-opts"><button class="ls-opt tk-o tk-redo" id="tk-redo"><span class="zh no-tone">${esc(good[0])}</span><span class="ls-py py-line">${esc(good[1])}</span><span class="note">${esc(good[2])}</span></button></div>`;
+          $('#tk-acts').innerHTML = '';
+          const redo = () => {
+            keyT = null;
+            say(bubble('Bạn · nói lại', good, 'me ok'));
+            speak(good[0]); sfx('tap');
+            $('#tk-ask').innerHTML = fb;
+            next();
+          };
+          $('#tk-redo').addEventListener('click', redo, { once: true });
+          keyT = (e) => { if (optIdx(e, 1) === 0 || e.key === 'Enter') { e.preventDefault(); redo(); } };
         }
       }
     }
@@ -2868,7 +2885,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.15.0)
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.15.1)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào
@@ -3385,7 +3402,7 @@
   }
 
   /* ---------- khởi động ---------- */
-  /* v5.15.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
+  /* v5.15.1 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
      Lần đầu mở /choi, gộp kỷ lục + câu đã gặp của trang /games cũ (cùng tên miền nên đọc được 'tocfl.games') để không mất tiến trình. */
   if (SITE.solo && !ls.get('choi.fromGames')) {
     try { const old = readJSON('tocfl.games', null); if (old) { mergeGames(old); ls.set(GKEY, JSON.stringify(G)); } } catch (e) { /* bỏ qua */ }
