@@ -62,6 +62,7 @@
   G.tones = G.tones || { best: 0, lv: 2 };
   G.order = G.order || { best: 0, lv: 'all', done: 0 };
   G.taipei = G.taipei || { stars: {} };
+  G.talk = G.talk || { th: 'all', lv: 'all', best: {} };
   G.pairs = G.pairs || { lv: 2, mode: 'vi', best: {} };
   G.parts = G.parts || { lay: 'all', best: 0 };
   G.listen = G.listen || { lv: 2, show: 'hz', best: {} };
@@ -87,7 +88,7 @@
     if (G.pairs) o.pairs = { best: G.pairs.best || {} };
     if (G.parts) o.parts = { best: G.parts.best || 0, bm: G.parts.bm || {}, k: G.parts.k || {} };
     if (G.rad) o.rad = { k: G.rad.k || {} };
-    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
+    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
     if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;
     if (G.seen) o.seen = G.seen;
     if (G.week) o.week = G.week;
@@ -104,7 +105,7 @@
     if (R.tones) { max(sec('tones'), 'best', R.tones.best); max(sec('tones'), 'runs', R.tones.runs); }
     if (R.order) { max(sec('order'), 'best', R.order.best); max(sec('order'), 'done', R.order.done); }
     if (R.taipei) maxMap(sec('taipei'), 'stars', R.taipei.stars);
-    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
+    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
     // câu đã gặp: mỗi khóa giữ bản ghi có ngày mới hơn (cùng ngày: lần sai thắng, để câu đó còn gặp lại)
     Object.entries(R.seen || {}).forEach(([gm, m]) => {
       const S = seenOf(gm);
@@ -803,12 +804,12 @@
   const loadStrokes = () => stkP || (stkP = fetch(SITE.base + 'data/strokes.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((d) => { STK = d; return d; }));
   async function load() {
     const get = (u) => fetch(SITE.base + u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
-    const [g, t, bj, dr] = await Promise.all([get('data/games.json'), get('data/taipei.json'), get('data/bujian.json'), get('data/drill.json')]);
+    const [g, t, bj, dr] = await Promise.all([get('data/games.json'), get('data/talk.json'), get('data/bujian.json'), get('data/drill.json')]);
     DATA.drill = dr;
     DATA.bj = bj.chars; DATA.bjBs = bj.bs || {}; DATA.bjPy = bj.py || {}; DATA.bjLike = bj.like || []; DATA.bjSub = bj.sub || {}; DATA.bjRad = bj.rad || {};
     DATA.tones = g.tones.map(([hz, py, tn, lv, vi]) => ({ hz, py, tn, lv, vi }));
     DATA.sents = g.sentences;
-    DATA.scenes = t.scenes;
+    DATA.talk = t;
   }
 
   /* Màn chơi toàn màn hình (gm-full) bắt đầu ngay dưới thanh trên cùng. */
@@ -868,7 +869,7 @@
     if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.isContentEditable)) return;
     const vis = (el) => el && !el.disabled && el.offsetParent !== null;
     const press = (sel) => { const el = $$(sel).find(vis); if (el) { e.preventDefault(); el.click(); } return !!el; };
-    if (hitKey(e, 'g.go')) { press('#gm-go, #gm-again, .or-acts .btn.primary, #tp-next, #rd-next'); return; }
+    if (hitKey(e, 'g.go')) { press('#gm-go, #gm-again, .or-acts .btn.primary, #rd-next'); return; }
     if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play'); return; }
     if (hitKey(e, 'g.clear')) { press('#or-clear'); return; }
     if (hitKey(e, 'g.stop')) { press('.gm-hud [id$="-stop"]'); return; }
@@ -1115,7 +1116,7 @@
 
   /* ---------- trang chủ ---------- */
   function viewHome() {
-    const st = Object.values(G.taipei.stars).reduce((a, b) => a + b, 0);
+    const tb = Math.max(0, ...Object.values(G.talk.best || {}));
     const nkAll = DATA.bj.filter((c) => known(c.hz)).length;
     const lb = Math.max(0, ...Object.values(G.listen.best));
     app.innerHTML = `
@@ -1140,7 +1141,7 @@
         ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Giá, giờ, ngày, số điện thoại, mã đơn hàng, mã hàng, số seri, biển số kiểu Đài Loan, đề tự sinh', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
         ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
         ${SITE.solo ? '' : card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
-        ${card('#/taipei', '台', 'Một ngày ở Đài Bắc', 'Chọn câu trả lời hợp trong 6 tình huống đời thường', st ? st + '/' + DATA.scenes.length * 3 + ' sao' : '', 3)}
+        ${card('#/taipei', '話', 'Giao tiếp', 'Trò chuyện liền mạch trong 12 chủ đề đời sống, A1 → B2, mỗi ván một khác', tb ? 'Kỷ lục ' + tb : '', 3)}
       </div>
       <div class="gm-stats"${SITE.solo ? ' hidden' : ''}>
         <div><b>${G.tones.best || 0}</b><span>Kỷ lục thanh điệu</span></div>
@@ -1148,7 +1149,7 @@
         <div><b>${lb}</b><span>Điểm nghe cao nhất</span></div>
         <div><b>${nkAll}</b><span>Chữ đã thuộc</span></div>
         <div><b>${G.parts.best || 0}/10</b><span>Ghép chữ tốt nhất</span></div>
-        <div><b>${st}</b><span>Sao Đài Bắc</span></div>
+        <div><b>${tb}</b><span>Kỷ lục giao tiếp</span></div>
       </div>
       ${false ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
       ${false ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
@@ -1167,7 +1168,8 @@
       ['parts', '部', 'Ghép bộ thủ', [Object.entries(PMODE)]], ['measure', '量', 'Lượng từ', [L4]],
       ['fill', '填', 'Điền ngữ pháp', [AB]], ['chain', '接', 'Nối chữ', [L7]],
       ['nums', '數', 'Nghe số', [Object.entries(NUM_KIND), [['1', 'Dễ'], ['2', 'Vừa'], ['3', 'Khó'], ['4', 'Rất khó']]]],
-      ['opp', '反', 'Trái nghĩa', [Object.entries(OPP_KIND), L7]]
+      ['opp', '反', 'Trái nghĩa', [Object.entries(OPP_KIND), L7]],
+      ['talk', '話', 'Giao tiếp', [AB]]
     ];
   };
   const RK = { g: 'overall', sel: {}, p: 'week' };
@@ -1211,7 +1213,7 @@
      mỗi kỹ năng là trung bình các trò của nó; trò chưa chơi tính 0. */
   const MAXLV = { tones: 7, opp: 7, listen: 7, chain: 7, pairs: 7, measure: 4, nums: 4, parts: 4 };
   const SKILLS = [['聽', 'Nghe', ['listen', 'nums']], ['聲', 'Thanh điệu', ['tones']], ['詞', 'Từ vựng', ['opp', 'pairs', 'chain', 'measure']],
-    ['法', 'Ngữ pháp', ['fill', 'order']], ['字', 'Chữ Hán', ['parts', 'rad']], ['話', 'Giao tiếp', ['taipei']]];
+    ['法', 'Ngữ pháp', ['fill', 'order']], ['字', 'Chữ Hán', ['parts', 'rad']], ['話', 'Giao tiếp', ['talk']]];
   function lvFrac(game, key) {
     const m = /(A1|A2|B1|B2|all|\d+)$/.exec(String(key == null ? '' : key)); if (!m) return 0.5;
     const v = m[1];
@@ -1233,7 +1235,6 @@
       case 'parts': return C(Math.max(((S.best || 0) / 15) * 100, bestOf(S.bm, 15)));
       case 'pairs': return C(bestOf(S.best, 40000, true));
       case 'rad': return C((radKnown(radList('all')) / 214) * 100);
-      case 'taipei': return C((Object.values((G.taipei || {}).stars || {}).reduce((a, b) => a + b, 0) / (DATA.scenes.length * 3)) * 100);
       default: return C(bestOf(S.best, 350));
     }
   }
@@ -2503,74 +2504,123 @@
   }
 
   /* =====================================================================
-     6 · 台北一日 Một ngày ở Đài Bắc
-     6 tình huống từ sáng tới tối. Mỗi lượt chọn 1 trong 3 câu trả lời; sai thì xem giải thích rồi đi tiếp.
-     Sao: 0 lỗi = 3 sao, 1 lỗi = 2 sao, từ 2 lỗi = 1 sao.
+     話 Giao tiếp (v5.13.0, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
+     mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
+     chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
      ===================================================================== */
-  function viewTaipei(id) {
-    const sc = DATA.scenes.find((s) => s.id === id);
-    if (sc) return playScene(sc);
-    app.innerHTML = `${back('#/', 'Trò chơi')}<h1><span class="gm-h">台北一日</span> Một ngày ở Đài Bắc</h1>
-      <p class="sub">Sáu tình huống từ sáng tới tối. Chọn câu trả lời tự nhiên nhất. Mỗi lượt thoại có giờ: A1 30 · A2 28 · B1 25 · B2 22 giây.</p>
-      <div class="tp-day">${DATA.scenes.map((s) => {
-        const st = G.taipei.stars[s.id] || 0;
-        return `<a class="card tp-stop" href="#/taipei/${s.id}"><span class="tp-time">${esc(s.time)}</span><span class="gm-em c${DATA.scenes.indexOf(s) % 4}">${esc(s.place)}</span>
-          <span class="gm-txt"><b><span class="zh">${esc(s.zh)}</span> · ${esc(s.vi)}</b><span class="note">${lvTag(s.lv)}${s.turns.length} lượt thoại</span></span>
-          <span class="tp-stars" aria-label="${st} sao">${[1, 2, 3].map((k) => `<i class="${k <= st ? 'on' : ''}"></i>`).join('')}</span></a>`;
-      }).join('')}</div>`;
+  const TALK_LV = [['all', 'Tất cả'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2']];
+  function viewTaipei() {
+    G.talk = G.talk || { th: 'all', lv: 'all', best: {} }; G.talk.best = G.talk.best || {};
+    const T = DATA.talk, b = G.talk.best[G.talk.lv];
+    startScreen({
+      life: 'talk', zh: '話', c: 3, title: 'Giao tiếp', desc: 'Trò chuyện với người Đài Loan trong đời sống hằng ngày: gọi món, thuê nhà, đi khám, ngân hàng, công việc… Chọn câu đáp hợp nhất để cuộc trò chuyện đi tiếp.',
+      opts: [
+        { id: 'th', label: 'Chủ đề', items: [['all', 'Tất cả']].concat(T.themes.map(([k, zh, vi]) => [k, zh + ' ' + vi])), cur: G.talk.th || 'all', set: (v) => { G.talk.th = v; } },
+        { id: 'lv', label: 'Cấp TOCFL', items: TALK_LV, cur: G.talk.lv || 'all', set: (v) => { G.talk.lv = v; } }
+      ],
+      time: () => (G.talk.lv === 'all' ? 'Mỗi lượt 22–30 giây tùy cấp của cảnh' : `Mỗi lượt <b>${TIME.taipei(G.talk.lv)} giây</b>`),
+      best: b ? `Kỷ lục ${G.talk.lv === 'all' ? 'Tất cả' : G.talk.lv}: <b>${b}</b> điểm` : '',
+      note: `${T.sits.length} cuộc trò chuyện, ${T.sits.reduce((a, s) => a + s.turns.length, 0)} lượt. Mỗi ván người kia hỏi theo cách khác, câu đáp và câu nhiễu cũng đổi. Hết một cảnh thì sang cảnh mới, chơi tới khi hết mạng. Đúng được 10 điểm, cộng thêm theo thời gian còn lại (tối đa +10). Câu sai gặp lại ở ván sau. Máy tính: phím 1–3.`,
+      go: () => playTalk(G.talk.th || 'all', G.talk.lv || 'all')
+    });
   }
 
-  function playScene(sc) {
+  function playTalk(th, lv) {
+    const T = DATA.talk, TH = Object.fromEntries(T.themes.map((t) => [t[0], t]));
+    let pool = T.sits.filter((s) => (th === 'all' || s.th === th) && (lv === 'all' || s.lv === lv));
+    if (!pool.length) pool = T.sits.filter((s) => th === 'all' || s.th === th);
+    // cảnh có lượt sai trước, rồi cảnh chưa gặp, rồi cảnh đã gặp lâu nhất
+    const S = seenOf('talk');
+    const rank = (s) => { const v = s.turns.map((t, i) => S[s.id + ':' + i]); return v.some((x) => x && !x[1]) ? 0 : v.every((x) => !x) ? 1 : 2; };
+    const last = (s) => Math.max(0, ...s.turns.map((t, i) => (S[s.id + ':' + i] || [0])[0]));
+    const order = shuffle(pool).sort((a, b) => rank(a) - rank(b) || last(a) - last(b));
+    let si = 0, ti = 0, score = 0, right = 0, streak = 0, done = 0, lives = livesOf('talk'), keyT = null;
+    const L0 = lives, wrong = [];
     music('taipei');
-    let t = 0, errs = 0;
-    app.innerHTML = `${back('#/taipei', 'Một ngày ở Đài Bắc')}<h1><span class="gm-h">${esc(sc.place)}</span> ${esc(sc.vi)}</h1>
-      <p class="sub"><span class="zh">${esc(sc.zh)}</span> · ${esc(sc.time)} · nói chuyện với ${esc(sc.who)}</p>
-      ${arena('taipei', '<div class="tp-chat" id="tp-chat"></div><div id="tp-ask"></div>', 'tp-arena')}`;
-    const chat = $('#tp-chat');
+    const pick1 = (a) => a[Math.floor(Math.random() * a.length)];
+    app.innerHTML = `<div class="gm-full ls-full tk-full">
+      ${hudBar('tk-stop', [['Mạng', hearts(lives, L0)], ['Điểm', '<b id="tk-s">0</b>'], ['Chuỗi', '<b id="tk-c">0</b>', 'tk-ck', 'pt-streak']])}
+      ${arena('taipei', `<div class="tk-head" id="tk-head"></div><div class="tp-chat tk-chat" id="tk-chat"></div><div id="tk-ask"></div>`)}
+      <div class="or-acts" id="tk-acts"></div>
+    </div>`;
+    fitFull();
+    $('#tk-stop').addEventListener('click', finish);
+    const keyH = (e) => { if (keyT) keyT(e); };
+    document.addEventListener('keydown', keyH);
+    cleanup = () => document.removeEventListener('keydown', keyH);
+    const chat = $('#tk-chat');
     const bubble = (who, l, cls) => `<div class="tp-b ${cls}"><div class="tp-who">${esc(who)}</div>
-      <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l.zh)}</div><div class="py-line">${esc(l.py)}</div>
-      <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l.vi)}</div></details></div>${sayBtn(l.zh)}</div></div>`;
+      <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l[0])}</div><div class="py-line">${esc(l[1])}</div>
+      <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${sayBtn(l[0])}</div></div>`;
+    const down = () => { const el = chat.lastElementChild; if (el) el.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); };
+    function scene() {
+      const sc = order[si], t = TH[sc.th];
+      chat.innerHTML = '';
+      $('#tk-head').innerHTML = `<div class="tk-sc"><span class="gm-em c${si % 4}">${esc(sc.pl)}</span><span class="tk-t"><b><span class="zh no-tone">${esc(sc.zh)}</span> · ${esc(sc.vi)}</b>
+        <span class="note">${lvTag(sc.lv)}${esc(t[1] + ' ' + t[2])} · cảnh ${si + 1}</span></span></div><p class="note tk-ctx">${esc(sc.ctx)} Bạn nói chuyện với <span class="zh no-tone">${esc(sc.who)}</span>.</p>`;
+      ti = 0; turn();
+    }
     function turn() {
-      const tu = sc.turns[t];
-      chat.insertAdjacentHTML('beforeend', bubble(sc.who, tu.npc, 'npc'));
-      speak(tu.npc.zh);
-      const opts = shuffle(tu.opts);
-      $('#tp-ask').innerHTML = `${timeBar('tp-clock')}<p class="note">Bạn trả lời (${t + 1}/${sc.turns.length}):</p><div class="opts">${opts.map((o, k) => `<button class="opt tp-opt" data-k="${k}"><span class="zh">${esc(o.zh)}</span><span class="py-line">${esc(o.py)}</span></button>`).join('')}</div>`;
+      const sc = order[si], tu = sc.turns[ti], key = sc.id + ':' + ti;
+      const npc = pick1(tu.n), good = pick1(tu.o), bad = shuffle(tu.x).slice(0, 2);
+      const opts = shuffle([good].concat(bad));
+      chat.insertAdjacentHTML('beforeend', bubble(sc.who, npc, 'npc'));
+      speak(npc[0]);
+      $('#tk-acts').innerHTML = '';
+      $('#tk-ask').innerHTML = `${timeBar('tk-clock')}<p class="note tk-q">Bạn trả lời (${ti + 1}/${sc.turns.length}):</p>
+        <div class="ls-opts tk-opts" id="tk-opts">${opts.map((o, k) => `<button class="ls-opt tk-o" data-k="${k}"><span class="zh no-tone">${esc(o[0])}</span><span class="ls-py py-line">${esc(o[1])}</span></button>`).join('')}</div>
+        <div id="tk-out"></div>`;
+      down();
       let lock = false;
-      const ck = clock('tp-clock', TIME.taipei(sc.lv), () => pick(null));
-      $$('#tp-ask .opt').forEach((b) => b.addEventListener('click', () => pick(b)));
-      function pick(b) {
-        if (lock) return; lock = true; ck.stop();
-        const good = opts.find((x) => x.ok);
-        const o = b ? opts[+b.dataset.k] : { ok: false, why: '' };
-        if (b) b.classList.add(o.ok ? 'right' : 'wrong');
-        sfx(o.ok ? 'ok' : 'bad');
-        if (!o.ok) { errs++; $$('#tp-ask .opt').find((x) => opts[+x.dataset.k].ok).classList.add('right'); }
-        $('#tp-ask').insertAdjacentHTML('beforeend', `<div class="card tp-why ${o.ok ? 'ok' : 'bad'}"><b>${o.ok ? 'Hay lắm!' : b ? 'Chưa hợp.' : 'Hết giờ.'}</b> ${esc(o.why)}
-          ${o.ok ? '' : `<p class="note">Nên nói: <span class="zh">${esc(good.zh)}</span>. ${esc(good.why)}</p>`}
-          <div class="btns"><button class="btn primary" id="tp-next">${t + 1 < sc.turns.length ? 'Tiếp' : 'Xong'}</button></div></div>`);
-        $('#tp-next').addEventListener('click', () => {
+      const t0 = Date.now(), T = TIME.taipei(sc.lv);
+      const ck = clock('tk-clock', T, () => pick(-1));
+      $('#tk-opts').addEventListener('click', (e) => { const b = e.target.closest('.tk-o'); if (b) pick(+b.dataset.k); });
+      keyT = (e) => { const k = optIdx(e, 3); if (k >= 0) pick(k); };
+      function pick(k) {
+        if (lock) return; lock = true; ck.stop(); keyT = null;
+        const o = k >= 0 ? opts[k] : null, ok = o === good, left = Math.max(0, 1 - (Date.now() - t0) / (T * 1000));
+        $$('#tk-opts .tk-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === good ? 'hit' : 'off'));
+        if (o && !ok) $(`#tk-opts .tk-o[data-k="${k}"]`).classList.add('wrong');
+        mark('talk', key, ok);
+        deskPush(good[0], good[2], ok);
+        if (ok) { const g = 10 + Math.round(left * 10); score += g; right++; streak++; sfx('ok'); }
+        else { streak = 0; lives--; lifeUI(lives, L0); sfx('bad'); wrong.push([sc, npc, good, o]); }
+        $('#tk-s').textContent = score; $('#tk-c').textContent = streak;
+        const sk = $('#tk-ck'); if (sk) sk.classList.toggle('hot', streak >= 3);
+        $('#tk-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Hay lắm!' : o ? 'Chưa hợp.' : 'Hết giờ.'}</b>${o && !ok ? ' ' + esc(o[3]) : ''}
+          ${ok ? '' : `<p>Nên nói: <span class="zh no-tone">${esc(good[0])}</span></p>`}<p class="note">${esc(tu.tip)}</p><p class="note">${esc(good[2])}</p></div>`;
+        showIn($('#tk-out'));
+        sayAns(good[0]);
+        const more = ti + 1 < sc.turns.length || si + 1 < order.length, go = lives > 0 && more;
+        $('#tk-acts').innerHTML = endBtn('tk-next', go, true, ti + 1 < sc.turns.length ? 'Câu tiếp' : 'Cảnh tiếp');
+        $('#tk-next').addEventListener('click', () => {
+          if (!go) { finish(); return; }
           chat.insertAdjacentHTML('beforeend', bubble('Bạn', good, 'me'));
-          t++;
-          if (t < sc.turns.length) turn(); else finish();
-          const last = chat.lastElementChild; if (last) last.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+          ti++;
+          if (ti < sc.turns.length) turn();
+          else { done++; si++; sfx('win'); scene(); }
         });
-        $('#tp-next').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        autoNext('#tk-next', go);
       }
     }
     function finish() {
-      const stars = errs === 0 ? 3 : errs === 1 ? 2 : 1;
-      const prev = G.taipei.stars[sc.id] || 0;
-      if (stars > prev) G.taipei.stars[sc.id] = stars;
-      saveG();
-      const i = DATA.scenes.indexOf(sc), nx = DATA.scenes[i + 1];
-      $('#tp-ask').innerHTML = `<div class="card ta-c"><div class="tp-stars big">${[1, 2, 3].map((k) => `<i class="${k <= stars ? 'on' : ''}"></i>`).join('')}</div>
-        <p class="note">${errs ? errs + ' câu chưa hợp. Chơi lại để lấy đủ 3 sao.' : 'Không sai câu nào!'}</p>
-        <div class="btns">${nx ? `<a class="btn primary" href="#/taipei/${nx.id}">Tiếp: ${esc(nx.vi)}</a>` : ''}<a class="btn" href="#/taipei">Cả ngày</a></div></div>`;
-      sfx(stars === 3 ? 'win' : 'ok');
-      if (stars === 3 && window.RW) RW.celebrate(sc.turns.length, sc.turns.length, '好棒!', 'Trọn vẹn ' + sc.vi.toLowerCase() + '.');
+      if (!cleanup) return;
+      cleanup(); cleanup = null; keyT = null; lastSong = null; Music.stop();
+      const prev = G.talk.best[lv] || 0, rec = score > prev;
+      if (rec) G.talk.best[lv] = score;
+      scoreRun('talk', lv, score); saveG();
+      resultScreen({
+        zh: '話', c: 3, big: String(score), win: rec, stars: starsN(right),
+        sub: `Đúng ${right} lượt · xong ${done} cảnh · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
+        again: () => playTalk(th, lv), home: '#/taipei', homeLabel: 'Đổi chủ đề',
+        listTitle: 'Câu cần ôn', listNote: wrong.length ? 'Ván sau sẽ gặp lại các lượt này trước.' : 'Không sai lượt nào.',
+        list: wrong.map(([sc, npc, good, o]) => `<div class="exr"><div class="exr-t"><div class="note">${esc(sc.zh)} · <span class="zh no-tone">${esc(npc[0])}</span></div>
+          <div class="zh exr-zh">${esc(good[0])}</div><div class="py-line">${esc(good[1])}</div><div class="note">${esc(good[2])}</div></div>${sayBtn(good[0])}</div>`).join('')
+      });
     }
-    turn();
+    if (!order.length) { finish(); return; }
+    scene();
   }
 
   /* =====================================================================
