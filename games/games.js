@@ -1093,6 +1093,7 @@
     const lb = Math.max(0, ...Object.values(G.listen.best));
     app.innerHTML = `
       ${SITE.solo ? `<section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
+      ${statsCard()}
       <div class="lb-acts">
         ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
         <a class="card lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
@@ -1176,6 +1177,60 @@
         <div class="lb-bar" role="progressbar" aria-valuenow="${pc}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>
         <span class="note">${!Rank.on() ? 'Chưa nối máy chủ xếp hạng' : `${fmtN(pts)} điểm${r === 'r8' ? ' · nhóm 3 người đầu' : nx ? ` · còn ${fmtN(nx[0] - pts)} lên ${esc(nx[1])}` : ' · vào top 3 để Thách đấu'}`}</span></div>
       <a class="lb-edit" href="#/sync" aria-label="Hồ sơ và đồng bộ">${ic('next')}</a>`;
+  }
+  /* Biểu đồ mạng nhện 6 kỹ năng (người dùng 2026-12-21 "phân tích mạng nhện có ghi chỉ số, điểm như game").
+     Tính từ kỷ lục trên máy: mỗi trò ra 0–100 (điểm kỷ lục so với mốc, nhân theo cấp đã chơi: cấp thấp nhất ×0,55 … cao nhất ×1),
+     mỗi kỹ năng là trung bình các trò của nó; trò chưa chơi tính 0. */
+  const MAXLV = { tones: 7, opp: 7, listen: 7, chain: 7, pairs: 7, measure: 4, nums: 4, parts: 4 };
+  const SKILLS = [['聽', 'Nghe', ['listen', 'nums']], ['聲', 'Thanh điệu', ['tones']], ['詞', 'Từ vựng', ['opp', 'pairs', 'chain', 'measure']],
+    ['法', 'Ngữ pháp', ['fill', 'order']], ['字', 'Chữ Hán', ['parts', 'rad']], ['話', 'Giao tiếp', ['taipei']]];
+  function lvFrac(game, key) {
+    const m = /(A1|A2|B1|B2|all|\d+)$/.exec(String(key == null ? '' : key)); if (!m) return 0.5;
+    const v = m[1];
+    if (v === 'all') return 0.8;
+    if (/^[AB]/.test(v)) return ['A1', 'A2', 'B1', 'B2'].indexOf(v) / 3;
+    const mx = MAXLV[game] || 7; return Math.max(0, Math.min(1, (+v - 1) / (mx - 1)));
+  }
+  function gameRating(g) {
+    const C = (x) => Math.max(0, Math.min(100, Math.round(x)));
+    const bestOf = (obj, target, low) => Math.max(0, ...Object.entries(obj || {}).map(([k, v]) => {
+      if (!(v > 0)) return 0;
+      const raw = low ? (target / v) * 100 : (v / target) * 100;
+      return Math.min(100, raw) * (0.55 + 0.45 * lvFrac(g, k));
+    }));
+    const S = G[g] || {};
+    switch (g) {
+      case 'tones': return C(Math.min(100, ((S.best || 0) / 400) * 100) * (0.55 + 0.45 * lvFrac(g, S.lv)));
+      case 'order': return C(((S.best || 0) / 20) * 100 * (0.55 + 0.45 * lvFrac(g, S.lv)));
+      case 'parts': return C(Math.max(((S.best || 0) / 15) * 100, bestOf(S.bm, 15)));
+      case 'pairs': return C(bestOf(S.best, 40000, true));
+      case 'rad': return C((radKnown(radList('all')) / 214) * 100);
+      case 'taipei': return C((Object.values((G.taipei || {}).stars || {}).reduce((a, b) => a + b, 0) / (DATA.scenes.length * 3)) * 100);
+      default: return C(bestOf(S.best, 350));
+    }
+  }
+  function skillStats() { return SKILLS.map(([zh, name, gs]) => [zh, name, Math.round(gs.reduce((a, g) => a + gameRating(g), 0) / gs.length)]); }
+  function radarSvg(st) {
+    const n = st.length, R = 86, cx = 150, cy = 128, pt = (i, r) => { const a = -Math.PI / 2 + (i / n) * Math.PI * 2; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; };
+    const ring = (k) => st.map((_, i) => pt(i, (R * k) / 5).map((v) => v.toFixed(1)).join(',')).join(' ');
+    const poly = st.map(([, , v], i) => pt(i, (R * Math.max(4, v)) / 100).map((x) => x.toFixed(1)).join(',')).join(' ');
+    const lab = st.map(([zh, name, v], i) => {
+      const [x, y] = pt(i, R + 26), anc = Math.abs(x - cx) < 8 ? 'middle' : x > cx ? 'start' : 'end';
+      return `<text x="${x.toFixed(1)}" y="${(y - 4).toFixed(1)}" text-anchor="${anc}" class="rd-l" font-size="12"><tspan class="zh" font-size="14">${zh}</tspan> ${esc(name)}</text>
+        <text x="${x.toFixed(1)}" y="${(y + 13).toFixed(1)}" text-anchor="${anc}" class="rd-v" font-size="15">${v}</text>`;
+    }).join('');
+    return `<svg class="rd-svg" viewBox="-38 0 376 262" role="img" aria-label="${esc(st.map(([, n2, v]) => n2 + ' ' + v).join(', '))}">
+      ${[1, 2, 3, 4, 5].map((k) => `<polygon points="${ring(k)}" class="rd-ring${k === 5 ? ' out' : ''}"/>`).join('')}
+      ${st.map((_, i) => { const [x, y] = pt(i, R); return `<line x1="${cx}" y1="${cy}" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" class="rd-axis"/>`; }).join('')}
+      <polygon points="${poly}" class="rd-area"/>
+      ${st.map(([, , v], i) => { const [x, y] = pt(i, (R * Math.max(4, v)) / 100); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.5" class="rd-dot"/>`; }).join('')}
+      ${lab}</svg>`;
+  }
+  function statsCard() {
+    const st = skillStats(), avg = Math.round(st.reduce((a, x) => a + x[2], 0) / st.length), top = st.slice().sort((a, b) => b[2] - a[2]), low = top[top.length - 1];
+    return `<section class="card lb-stats"><div class="lb-sh"><h2 class="lb-h">Chỉ số</h2><div class="lb-pow"><small>Sức mạnh</small><b>${avg}</b></div></div>
+      ${radarSvg(st)}
+      <p class="note lb-tip">${avg ? `Mạnh nhất: <b>${esc(top[0][1])}</b> ${top[0][2]} · Cần luyện: <b>${esc(low[1])}</b> ${low[2]}` : 'Chơi vài ván để biểu đồ hiện chỉ số của bạn.'}</p></section>`;
   }
   function paintHero() { const el = $('#lb-hero'); if (el) el.innerHTML = heroHtml(); }
   function tierSet(m) {
