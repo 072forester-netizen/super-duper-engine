@@ -2465,7 +2465,7 @@
         const r = b.getBoundingClientRect();
         to.push(from.splice(idx, 1)[0]); draw(); fly(b.dataset.i, r, up); sfx('tap');
       };
-      /* v5.14.5 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
+      /* v5.15.0 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
          (bấm nhẹ vẫn trả gạch xuống như cũ); gạch khác dạt ra nhường chỗ; thả ra ngoài khung, xuống đống mảnh = trả gạch về. */
       $('#or-well').addEventListener('pointerdown', (e) => {
         const el = e.target.closest('.or-tile'); if (!el || done || e.button > 0) return;
@@ -2555,7 +2555,7 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.14.5, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.15.0, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
@@ -2606,7 +2606,7 @@
       <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(l[0])}</div><div class="py-line">${esc(l[1])}</div>
       <details class="tp-vi"><summary class="note">Nghĩa</summary><div class="note">${esc(l[2])}</div></details></div>${spk(l[0]) ? sayBtn(spk(l[0])) : ''}</div></div>`;
     const spk = (z) => z.replace(/（[^）]*）/g, '').trim();   // （…）= lời dẫn cảnh, không đọc
-    // v5.14.5 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
+    // v5.15.0 (người dùng: "chat tự nhiên, tự cuộn câu trả lời lên"): khung chat cuộn riêng như app nhắn tin, tin mới trượt lên đáy
     const down = () => requestAnimationFrame(() => chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }));
     const say = (html) => { chat.insertAdjacentHTML('beforeend', html); const el = chat.lastElementChild; if (el) el.classList.add('tk-new'); down(); };
     function scene() {
@@ -2868,7 +2868,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.5)
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.15.0)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào
@@ -3385,6 +3385,12 @@
   }
 
   /* ---------- khởi động ---------- */
+  /* v5.15.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
+     Lần đầu mở /choi, gộp kỷ lục + câu đã gặp của trang /games cũ (cùng tên miền nên đọc được 'tocfl.games') để không mất tiến trình. */
+  if (SITE.solo && !ls.get('choi.fromGames')) {
+    try { const old = readJSON('tocfl.games', null); if (old) { mergeGames(old); ls.set(GKEY, JSON.stringify(G)); } } catch (e) { /* bỏ qua */ }
+    ls.set('choi.fromGames', '1');
+  }
   applySettings();
   window.addEventListener('hashchange', route);
   load().then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
