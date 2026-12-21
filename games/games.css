@@ -922,7 +922,13 @@ html.solo .topbar { background: rgba(9, 7, 22, .62); -webkit-backdrop-filter: bl
 @keyframes lb-aura { 0%, 100% { opacity: .55; transform: scale(.9); } 50% { opacity: 1; transform: scale(1.12); } }
 @keyframes lb-seal { 0%, 100% { filter: drop-shadow(0 0 3px rgba(255, 200, 80, .6)); } 50% { filter: drop-shadow(0 0 9px rgba(255, 214, 110, .95)); } }
 @media (prefers-reduced-motion: reduce) { .lb-brand::before, .lb-brand::after, .lb-brand img { animation: none; } }
-.lb-word { font-family: var(--zh); font-weight: 700; letter-spacing: 2px; background: linear-gradient(180deg, var(--g-gold) 0%, var(--g-gold-d) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* v5.12.8 chữ 華語遊戲: luồng sáng chạy từ trái sang phải, từng chữ sáng dần rồi tắt dần (lớp trên), nền vàng đứng yên (lớp dưới) */
+.lb-word { font-family: var(--zh); font-weight: 700; letter-spacing: 2px;
+  background: linear-gradient(100deg, transparent 0%, transparent 40%, rgba(255, 246, 210, .7) 45%, #fffbea 50%, rgba(255, 246, 210, .7) 55%, transparent 60%, transparent 100%) no-repeat, linear-gradient(180deg, var(--g-gold) 0%, var(--g-gold-d) 100%);
+  background-size: 250% 100%, 100% 100%; background-position: 100% 0, 0 0;
+  -webkit-background-clip: text; background-clip: text; color: transparent; animation: lb-shine 3.6s cubic-bezier(.45, 0, .25, 1) infinite; }
+@keyframes lb-shine { 0% { background-position: 100% 0, 0 0; } 60%, 100% { background-position: 0% 0, 0 0; } }
+@media (prefers-reduced-motion: reduce) { .lb-word { animation: none; } }
 /* thẻ kính viền kim loại: lớp trong là kính, lớp ngoài là dải màu bậc chạy chéo */
 html.solo .card { border: 1px solid transparent; -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
   background: linear-gradient(160deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02)) padding-box, linear-gradient(rgba(12, 10, 30, .62), rgba(12, 10, 30, .62)) padding-box,
