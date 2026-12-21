@@ -2439,7 +2439,7 @@
         ? `<button class="or-tile ${G.order.color && G.order.color !== 'multi' ? G.order.color : 'c' + (t.k % 4)}" data-i="${t.k}" data-w="${where}"><span class="zh">${esc(t.zh)}</span><span class="py-line">${esc(t.py)}</span></button>`
         : `<button class="or-tile pu" data-i="${t.k}" data-w="${where}" aria-label="Dấu ${esc(t.zh)}"><span class="zh">${esc(t.zh)}</span></button>`; // gạch dấu câu
       function draw() {
-        $('#or-well').innerHTML = ans.length ? ans.map((t) => tile(t, 'a')).join('') : '<span class="or-hint">Bấm mảnh bên dưới, gạch sẽ bắn lên và xếp theo thứ tự câu. Dấu câu cũng là một gạch.</span>';
+        $('#or-well').innerHTML = ans.length ? ans.map((t) => tile(t, 'a')).join('') : '<span class="or-hint">Bấm mảnh bên dưới, gạch sẽ bắn lên và xếp theo thứ tự câu. Dấu câu cũng là một gạch. Kéo gạch đã xếp để đổi chỗ.</span>';
         $('#or-bag').innerHTML = bag.map((t) => tile(t, 'b')).join('');
         $('#or-check').disabled = bag.length > 0;
       }
@@ -2455,14 +2455,63 @@
         { duration: up ? 380 : 280, easing: 'cubic-bezier(.2,.8,.25,1)' });
         if (up) setTimeout(() => { sfx('land'); const w = $('#or-well'); if (w) { w.classList.remove('thud'); void w.offsetWidth; w.classList.add('thud'); } }, 300);
       }
+      let dragged = 0;   // vừa kéo xong thì bỏ qua cú click đi kèm
       const move = (e) => {
         const b = e.target.closest('.or-tile'); if (!b || done) return;
+        if (Date.now() - dragged < 350) return;
         const up = b.dataset.w === 'b';
         const from = up ? bag : ans, to = up ? ans : bag;
         const idx = from.findIndex((t) => String(t.k) === b.dataset.i);
         const r = b.getBoundingClientRect();
         to.push(from.splice(idx, 1)[0]); draw(); fly(b.dataset.i, r, up); sfx('tap');
       };
+      /* v5.14.2 (người dùng 2026-12-21): gạch đã xếp trong khung kéo thả được để đổi chỗ. Kéo quá 8 px mới tính là kéo
+         (bấm nhẹ vẫn trả gạch xuống như cũ); gạch khác dạt ra nhường chỗ; thả ra ngoài khung, xuống đống mảnh = trả gạch về. */
+      $('#or-well').addEventListener('pointerdown', (e) => {
+        const el = e.target.closest('.or-tile'); if (!el || done || e.button > 0) return;
+        const well = $('#or-well'), x0 = e.clientX, y0 = e.clientY;
+        let on = false, gx = 0, gy = 0, ghost = null;
+        const flip = (fn) => {   // các gạch khác trượt mượt sang chỗ mới
+          const others = [...well.querySelectorAll('.or-tile')].filter((t) => t !== el);
+          const before = new Map(others.map((t) => [t, t.getBoundingClientRect()]));
+          fn();
+          others.forEach((t) => { const a = before.get(t), b = t.getBoundingClientRect(), dx = a.left - b.left, dy = a.top - b.top;
+            if ((dx || dy) && t.animate) t.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: 'none' }], { duration: 180, easing: 'cubic-bezier(.2,.8,.25,1)' }); });
+        };
+        // gạch "ma" nổi trên cả trang theo ngón tay (không bị khung cắt); gạch thật mờ đi, giữ chỗ trong khung
+        const place = (x, y) => { ghost.style.transform = `translate(${x - gx}px,${y - gy}px) scale(1.08)`; };
+        const mv = (ev) => {
+          if (!on) {
+            if (Math.hypot(ev.clientX - x0, ev.clientY - y0) < 8) return;
+            on = true; const r = el.getBoundingClientRect(); gx = x0 - r.left; gy = y0 - r.top;
+            ghost = el.cloneNode(true); ghost.classList.add('drag'); ghost.style.width = r.width + 'px'; ghost.style.height = r.height + 'px';
+            document.body.appendChild(ghost); el.classList.add('ph');
+          }
+          ev.preventDefault();
+          place(ev.clientX, ev.clientY);
+          // chỗ chèn: gạch đầu tiên (theo thứ tự đọc) có tâm nằm sau ngón tay
+          const others = [...well.querySelectorAll('.or-tile')].filter((t) => t !== el);
+          const tgt = others.find((t) => { const r = t.getBoundingClientRect(), cy = r.top + r.height / 2;
+            return ev.clientY < r.top ? true : ev.clientY <= r.bottom && ev.clientX < r.left + r.width / 2 && Math.abs(ev.clientY - cy) < r.height; });
+          const next = tgt || null;
+          if (el.nextElementSibling !== next && next !== el) flip(() => well.insertBefore(el, next));
+        };
+        const up = (ev) => {
+          document.removeEventListener('pointermove', mv); document.removeEventListener('pointerup', up); document.removeEventListener('pointercancel', up);
+          if (!on) return;
+          dragged = Date.now();
+          const from = ghost.getBoundingClientRect(); ghost.remove();
+          const wr = well.getBoundingClientRect(), out = ev.type === 'pointerup' && (ev.clientY > wr.bottom + 12 || ev.clientY < wr.top - 40);
+          const order = [...well.querySelectorAll('.or-tile')].map((t) => t.dataset.i);
+          ans.sort((a, b) => order.indexOf(String(a.k)) - order.indexOf(String(b.k)));
+          if (out) { const i = ans.findIndex((t) => String(t.k) === el.dataset.i); bag.push(ans.splice(i, 1)[0]); }
+          draw();
+          const nel = $(`.or-tile[data-i="${el.dataset.i}"]`);
+          if (nel && nel.animate) { const r = nel.getBoundingClientRect(); nel.animate([{ transform: `translate(${from.left - r.left}px,${from.top - r.top}px) scale(1.08)` }, { transform: 'none' }], { duration: 200, easing: 'cubic-bezier(.2,.8,.25,1)' }); }
+          sfx(out ? 'tap' : 'land');
+        };
+        document.addEventListener('pointermove', mv, { passive: false }); document.addEventListener('pointerup', up); document.addEventListener('pointercancel', up);
+      });
       $('#or-well').addEventListener('click', move);
       $('#or-bag').addEventListener('click', move);
       $('#or-clear').addEventListener('click', () => { if (done) return; while (ans.length) bag.push(ans.shift()); draw(); });
@@ -2506,7 +2555,7 @@
   }
 
   /* =====================================================================
-     話 Giao tiếp (v5.14.1, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
+     話 Giao tiếp (v5.14.2, thay 台北一日; người dùng 2026-12-21: chuyển thành giao tiếp, câu nối liền mạch, xáo trộn, phạm vi rộng)
      12 chủ đề đời sống, A1–B2 (games/data/talk.json, sinh bằng tools/build_talk.py). Mỗi cảnh là một cuộc trò chuyện liền mạch;
      mỗi ván bốc cách nói của người kia, câu đúng và hai câu nhiễu khác nhau, thứ tự đáp án xáo. Hết cảnh thì sang cảnh khác,
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
@@ -2808,7 +2857,7 @@
     return MINE;
   }
   const isMine = (c) => !!MINE && MINE.set.has(c.hz);
-  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.1)
+  const inLv = (c, lv) => lv === 'all' || Math.min(c.lv, 7) === +lv;   // cấp chữ 1–7 (C1–C2+ từ v5.14.2)
   const inCx = (c, cx) => cx === 'all' || c.cx === +cx;
 
   // nhãn mức Khó theo từng chế độ, nói rõ khó ở chỗ nào
