@@ -52,7 +52,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-prog { position: absolute; left: 16px; right: 16px; bottom: 0; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(255, 255, 255, .2); }
 .tw-prog i { display: block; height: 100%; background: var(--lit); transform: scaleX(0); transform-origin: 0 0; transition: transform .8s var(--out); }
 .tw-who, .tw-ppl { display: none; }
-.tw-log { overflow: hidden auto; overscroll-behavior: contain; display: flex; flex-direction: column; padding: 0 12px calc(16px + var(--sp, 0px)); margin-bottom: calc(-1 * var(--sp, 0px)); outline: 0; scrollbar-width: none; --fade: linear-gradient(transparent, #000 40px calc(100% - 12px), transparent); -webkit-mask: var(--fade); mask: var(--fade); }
+.tw-log { overflow: hidden auto; overscroll-behavior: contain; display: flex; flex-direction: column; padding: 0 12px calc(max(16px, env(safe-area-inset-bottom)) + var(--sp, 0px)); margin-bottom: calc(-1 * var(--sp, 0px)); outline: 0; scrollbar-width: none; --fade: linear-gradient(transparent, #000 40px calc(100% - 12px), transparent); -webkit-mask: var(--fade); mask: var(--fade); }
 .tw-list { will-change: transform; margin-top: auto; padding-top: 48px; display: flex; flex-direction: column; gap: 12px; }
 .tw-title { text-align: center; padding-bottom: 12px; text-shadow: 0 2px 12px rgba(4, 10, 24, .7); } .tw-title small { font-size: var(--fs-4); } .tw-title h2 { font-size: var(--fs-1); } .tw-title p { margin-top: 4px; font-size: var(--fs-4); }
 .tw-at { align-self: center; margin-top: 8px; padding: 4px 16px; border-radius: 999px; background: rgba(8, 16, 32, .72); font-size: var(--fs-4); text-align: center; }
@@ -100,6 +100,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-ask { display: grid; align-content: start; gap: 8px; max-height: min(62dvh, 600px); overflow: hidden auto; overscroll-behavior: contain; will-change: transform; } /* không có nền: chat và cảnh chiếm hết màn hình */
 .tw-ask:empty { min-height: max(4px, env(safe-area-inset-bottom)); } .tw > .tw-ghost { position: fixed; z-index: 2; margin: 0; min-height: 0; max-height: none; pointer-events: none; } .tw-ghost, .tw-ghost * { animation: none !important; }
 .tw-ask.on { padding: 12px 12px max(12px, env(safe-area-inset-bottom)); }
+.tw-ask.flow { flex: none; max-height: none; overflow: visible; } .tw-ask.flow:empty { min-height: 0; } .tw-ask.flow.on { padding: 12px 0 0; }
 .tw-goal { justify-self: end; padding: 4px 12px; border-radius: var(--r-s); background: rgba(8, 16, 32, .72); font-size: var(--fs-3); font-weight: 600; text-wrap: pretty; }
 .tw-ask.more { -webkit-mask-image: linear-gradient(black calc(100% - 48px), transparent); mask-image: linear-gradient(black calc(100% - 48px), transparent); }
 .tw-goal small { margin-left: 4px; font: 500 var(--fs-5) var(--disp); color: var(--muted); white-space: nowrap; }

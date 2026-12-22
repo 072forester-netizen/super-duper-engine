@@ -8,7 +8,7 @@ window.Talk = (() => {
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const OUT = 'cubic-bezier(.22, 1, .36, 1)', EASE = 'cubic-bezier(.32, .1, .14, 1)', MOVE = 640, PACE = 3000, SLOW = 5000, BREATH = 1200; // SLOW: người kia nói xong 5 giây thì câu đáp đầu tiên vào, rồi mỗi câu cách nhau 5 giây (người dùng 2026-12-22 22:07); PACE: mỗi câu cách câu trước 3 giây (người dùng 2026-12-22, "để tránh bị ngợp"); BREATH: nghỉ rồi mới hiện "đang gõ"; MOVE, khung chat: tin nhắn, khung đáy, câu đang bay cùng một nhịp, chuyển động này xong mới tới chuyển động sau
+  const OUT = 'cubic-bezier(.22, 1, .36, 1)', EASE = 'cubic-bezier(.32, .1, .14, 1)', MOVE = 640, PACE = 3000, SLOW = 3000, BREATH = 1200; // SLOW: người kia nói xong 3 giây thì câu đáp đầu tiên vào, rồi mỗi câu cách nhau 3 giây (người dùng 2026-12-22 22:24, trước đó thử 5 giây); PACE: mỗi câu cách câu trước 3 giây (người dùng 2026-12-22, "để tránh bị ngợp"); BREATH: nghỉ rồi mới hiện "đang gõ"; MOVE, khung chat: tin nhắn, khung đáy, câu đang bay cùng một nhịp, chuyển động này xong mới tới chuyển động sau
   let C, W, P, ST, LONG, ONE; // C: những thứ games.js đưa sang; W, P, ST: thế giới, nhân vật, truyện; LONG: vai nhiều chương, là thẻ chọn; ONE: vai một chương, vào thẳng truyện
 
   /* SV.flags: điều đã xảy ra ở mọi vai, mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. run: ván đang dở.
@@ -217,7 +217,7 @@ window.Talk = (() => {
   function play(run, from) {
     const ND = ST[run.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = happened, first = ND[run.id], role = roleOf(run.k);
     meRole = role.id; run.met = run.met || Object.keys(run.rel);
-    let place = '', shown = null, lastWho = null, my = 0, lastAt = -1e9, early = false, slide = null, log, list, ask;
+    let place = '', shown = null, lastWho = null, my = 0, lastAt = -1e9, early = false, held = false, slide = null, log, list, ask;
     const nodePlace = (N) => N.pl || W.place[N.bg] || '';
     const draw = () => {
       screen('tw-play', run.min || (first.at ? first.at[1] : 1200), kindOf(nodePlace(first)), `<header class="gm-hud tw-hd"><div class="tw-now"><b id="tw-time"></b><span id="tw-place"></span></div><button class="btn small" id="tw-stop">Dừng</button><div class="tw-prog"><i></i></div></header>
@@ -225,14 +225,20 @@ window.Talk = (() => {
       my = gen; log = $('#tw-log'); list = $('.tw-list'); ask = $('#tw-ask');
       $('#tw-stop').addEventListener('click', () => { C.sfx('close'); SV.role = role.id; morph(bigSky, home, cardSky(run.k)); });
       ask.addEventListener('scroll', more, { passive: true });
-      [log, ask].forEach((x) => x.addEventListener('click', (e) => { if (e.target.closest('button')) return; if (rush) rush(); else if (!$('.btn', ask)) early = true; }));
+      $('.tw').addEventListener('click', (e) => { if (e.target.closest('button')) return; if (rush) rush(); else if (!$('.btn', ask)) early = true; });
+      ['touchstart', 'touchend', 'touchcancel'].forEach((t) => log.addEventListener(t, (e) => { held = e.touches.length > 0; }, { passive: true }));
+      // điện thoại dọc: câu đáp nằm trong dòng chat, vuốt lên xuống cùng tin nhắn; máy tính và điện thoại xoay ngang có chỗ riêng cho câu đáp
+      const wide = matchMedia('(min-width: 960px), (max-height: 500px) and (min-width: 560px)'), dock = () => { if (gen !== my) return wide.removeEventListener('change', dock); ask.classList.toggle('flow', !wide.matches); (wide.matches ? $('.tw') : log).append(ask); };
+      dock(); wide.addEventListener('change', dock);
     };
     /* Mọi thay đổi trong khung chat đi qua settle: tin cũ trượt tới chỗ mới thay vì nhảy, khung đáy cao thấp thế nào cũng vậy. */
-    function settle(change, el = list.lastElementChild) {
-      const y = el.getBoundingClientRect().top; if (slide) slide.cancel(); log.style.removeProperty('--sp'); change(); log.scrollTop = log.scrollHeight;
+    // Người chơi đang vuốt hoặc đang đọc lại ở trên thì đứng yên cho họ đọc; ở cuối dòng chat (hoặc vừa tự chọn câu: force) thì mới cuộn theo tin mới.
+    function settle(change, el = list.lastElementChild, force = false) {
+      const y = el.getBoundingClientRect().top; if (slide) slide.cancel(); log.style.removeProperty('--sp');
+      const stick = force || (!held && log.scrollHeight - log.clientHeight - log.scrollTop < 48); change(); if (stick) log.scrollTop = log.scrollHeight;
       const d = y - el.getBoundingClientRect().top;
       slide = Math.abs(d) > 1 && !still() ? list.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: MOVE, easing: EASE }) : null;
-      if (slide && d > 0) { // khung chat vừa thấp đi: cho nó tràn xuống dưới cho tới khi trượt xong, tin nhắn khỏi bị cắt mép dưới
+      if (slide && d > 0 && !ask.classList.contains('flow')) { // khung chat vừa thấp đi: cho nó tràn xuống dưới cho tới khi trượt xong, tin nhắn khỏi bị cắt mép dưới
         const a = slide; log.style.setProperty('--sp', d + 'px'); a.onfinish = () => { if (slide === a) log.style.removeProperty('--sp'); };
       }
       return slide ? d : 0;
@@ -248,17 +254,17 @@ window.Talk = (() => {
     }
     // cất khung đáy: chat dùng hết màn hình (người dùng 2026-12-22: "tắt cái ô đen… nó làm hẹp đi khung chat"). Bản sao mờ đi tại chỗ, tin cũ trượt xuống chỗ vừa trống.
     function clear(change = () => {}) {
-      if (!ask.classList.contains('on')) return settle(change);
+      if (!ask.classList.contains('on')) return settle(change, undefined, true);
       const r = ask.getBoundingClientRect(), top = ask.scrollTop, g = ask.cloneNode(true);
       return settle(() => {
         if (!still()) {
           [g, ...$$('[id]', g)].forEach((x) => x.removeAttribute('id')); g.classList.add('tw-ghost'); g.setAttribute('aria-hidden', 'true'); g.inert = true;
-          Object.assign(g.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px' });
+          Object.assign(g.style, { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', clipPath: `inset(${Math.max(0, log.getBoundingClientRect().top - r.top)}px 0 0)` });
           $('.tw').append(g); g.scrollTop = top; const done = () => g.remove();
           g.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 280, easing: 'ease-out', fill: 'forwards' }).finished.then(done, done);
         }
         ask.classList.remove('on', 'more'); ask.innerHTML = ''; change();
-      });
+      }, undefined, true);
     }
     // wait: chờ ms. tap: chạm màn hình thì thôi chờ; trả về true nếu vừa bị chạm.
     const wait = (ms, tap) => new Promise((ok, no) => {
