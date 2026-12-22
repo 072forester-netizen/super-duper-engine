@@ -1,0 +1,252 @@
+# c1-01 C1 d
+m 董事會對這次併購案的態度，好像不如當初那麼積極了。=Thái độ của hội đồng quản trị với vụ sáp nhập này hình như không còn tích cực như ban đầu.
+f 對方的財報漏洞百出，換成是你，你敢貿然點頭嗎？=Báo cáo tài chính bên kia đầy lỗ hổng, đổi là anh, anh có dám gật bừa không?
+? 董事會為什麼變得保留？=Vì sao hội đồng trở nên dè dặt?
+* 對方的財務資料有問題=Số liệu tài chính bên kia có vấn đề
+- 併購的價錢談得太高=Giá sáp nhập quá cao
+- 公司內部的意見不合=Nội bộ công ty bất đồng
+- 已經找到更好的合作對象=Đã tìm được đối tác tốt hơn
+! 漏洞百出 = đầy sơ hở; 貿然點頭 = gật đầu thiếu suy xét.
+# c1-02 C1 d
+f 他在記者會上道歉了，你怎麼看起來還是不以為然？=Ông ấy xin lỗi ở họp báo rồi, sao trông anh vẫn không phục?
+m 從頭到尾只說「造成誤會」，連自己做錯什麼都避而不談，這算哪門子道歉？=Từ đầu tới cuối chỉ nói "gây hiểu lầm", đến mình sai gì cũng né, thế mà gọi là xin lỗi à?
+? 這位先生對這次道歉有什麼看法？=Anh ấy nghĩ gì về lời xin lỗi này?
+* 缺乏誠意=Thiếu thành ý
+- 來得太晚=Đến quá muộn
+- 十分感人=Rất cảm động
+- 沒有必要=Không cần thiết
+! 避而不談 = né không nói; 哪門子道歉 = xin lỗi kiểu gì, ý chê.
+# c1-03 C1 d
+m 妳那本小說不是早就寫完了，怎麼遲遲不出版？=Tiểu thuyết của chị viết xong lâu rồi mà, sao mãi chưa xuất bản?
+f 編輯希望我把結局改得圓滿一點，說這樣才有市場，我實在過不了自己這一關。=Biên tập muốn tôi sửa kết thúc cho có hậu, bảo thế mới bán được, tôi thật không vượt qua nổi chính mình.
+? 這位小姐為什麼還沒出書？=Sao cô ấy chưa ra sách?
+* 不願意為了市場改變作品=Không muốn sửa tác phẩm vì thị trường
+- 還沒有想出滿意的結局=Chưa nghĩ ra kết thúc vừa ý
+- 編輯認為她寫得不好=Biên tập thấy cô viết dở
+- 找不到願意合作的出版社=Không tìm được nhà xuất bản
+! 過不了自己這一關 = lương tâm mình không cho phép.
+# c1-04 C1 d
+f 聽說你們部門要導入新的系統，同事的反應怎麼樣？=Nghe nói bộ phận anh sắp đưa hệ thống mới vào, đồng nghiệp phản ứng sao?
+m 表面上配合，私底下怨聲載道，畢竟要把用了十幾年的習慣全部打掉重來。=Ngoài mặt thì phối hợp, sau lưng thì than vãn đầy trời, dù sao cũng phải đập bỏ thói quen mười mấy năm làm lại từ đầu.
+? 同事對新系統的真正態度是什麼？=Thái độ thật của đồng nghiệp với hệ thống mới?
+* 心裡很不滿=Trong lòng rất bất mãn
+- 非常支持=Rất ủng hộ
+- 沒有意見=Không ý kiến
+- 公開反對=Công khai phản đối
+! 表面上配合，私底下怨聲載道: bất mãn nhưng không công khai.
+# c1-05 C1 d
+m 政府補助電動車，總該算是好政策吧？=Chính phủ trợ giá xe điện, ít ra cũng là chính sách tốt chứ?
+f 立意是好的，但要是發電還是靠燒煤，說穿了只是把汙染從路上搬到電廠罷了。=Ý định thì tốt, nhưng nếu phát điện vẫn dựa vào đốt than, nói trắng ra chỉ là dời ô nhiễm từ đường phố sang nhà máy điện thôi.
+? 這位小姐對這個政策有什麼意見？=Cô ấy có ý kiến gì về chính sách này?
+* 沒有解決汙染的根本原因=Chưa giải quyết gốc rễ ô nhiễm
+- 補助的金額應該再提高=Nên tăng mức trợ giá
+- 電動車的技術還不夠成熟穩定=Công nghệ xe điện chưa đủ chín và ổn định
+- 政府不應該管交通問題=Chính phủ không nên quản giao thông
+! 說穿了 = nói trắng ra: ô nhiễm chỉ đổi chỗ, chưa mất.
+# c1-06 C1 d
+f 你當主管這麼多年，最怕遇到什麼樣的部屬？=Làm quản lý bao năm, anh sợ nhất gặp cấp dưới kiểu gì?
+m 不怕能力差的，怕的是報喜不報憂的，等到紙包不住火，往往已經來不及了。=Không sợ người kém năng lực, chỉ sợ người báo tin vui mà giấu tin xấu, tới khi giấy không gói được lửa thì thường đã muộn.
+? 這位先生最怕哪一種部屬？=Anh ấy sợ kiểu cấp dưới nào nhất?
+* 有問題卻不說的人=Có vấn đề mà không nói
+- 工作能力不足的人=Thiếu năng lực làm việc
+- 做事速度太慢的人=Làm việc quá chậm
+- 常常抱怨工作的人=Hay than vãn công việc
+! 報喜不報憂 = chỉ báo tin tốt; 紙包不住火 = không giấu được nữa.
+# c1-07 C1 d
+m 這幅畫放在拍賣會上，竟然以估價的三倍成交。=Bức tranh này lên sàn đấu giá, không ngờ chốt gấp ba giá ước tính.
+f 收藏圈本來就是這樣，買的與其說是畫，不如說是畫家的名氣。=Giới sưu tầm vốn thế, cái họ mua, nói là tranh thì chi bằng nói là danh tiếng họa sĩ.
+? 這位小姐認為這幅畫為什麼這麼貴？=Cô ấy cho rằng vì sao bức tranh đắt thế?
+* 畫家很有名=Họa sĩ nổi tiếng
+- 畫得非常好=Vẽ rất đẹp
+- 年代很久遠=Niên đại rất lâu
+- 估價估錯了=Ước giá sai
+! 與其說是A，不如說是B: nghiêng về B = 畫家的名氣.
+# c1-08 C1 d
+f 這幾年回鄉種田的年輕人越來越多，你也心動了嗎？=Mấy năm nay người trẻ về quê làm nông ngày càng nhiều, anh cũng xiêu lòng rồi à?
+m 媒體報的都是成功的例子，那些賠光積蓄、默默回到城市的，誰會去採訪？=Báo chí toàn đăng chuyện thành công, còn những người mất sạch tiền dành dụm rồi lặng lẽ quay lại thành phố, ai đi phỏng vấn?
+? 這位先生想說的是什麼？=Anh ấy muốn nói điều gì?
+* 報導沒有呈現完整的情況=Tin tức không phản ánh đủ sự thật
+- 年輕人不應該隨便離開城市=Người trẻ không nên tùy tiện rời thành phố
+- 種田比在城市工作容易=Làm nông dễ hơn làm ở thành phố
+- 他曾經回鄉種田失敗過=Anh từng về quê làm nông thất bại
+! 誰會去採訪: câu hỏi tu từ, người thất bại không được nhắc tới.
+# c1-09 C1 d
+m 妳跟妳先生意見不同的時候，都怎麼處理？=Lúc chị và chồng bất đồng thì xử lý thế nào?
+f 年輕的時候非爭個輸贏不可，現在懂了，很多事睜一隻眼閉一隻眼，日子反而好過。=Hồi trẻ thì nhất định phải tranh thắng thua, giờ hiểu rồi, nhiều chuyện mắt nhắm mắt mở, sống lại dễ chịu hơn.
+? 這位小姐現在的做法是什麼？=Bây giờ cô ấy làm thế nào?
+* 小事不跟先生計較=Không chấp chồng chuyện nhỏ
+- 一定要說服她先生=Nhất định thuyết phục chồng
+- 請別人來判斷對錯=Nhờ người khác phân xử
+- 不再跟先生說話=Không nói chuyện với chồng nữa
+! 睜一隻眼閉一隻眼 = bỏ qua, không xét nét.
+# c1-10 C1 d
+f 這次校慶的經費被砍了一半，節目是不是也得跟著縮水？=Kinh phí lễ kỷ niệm trường bị cắt một nửa, tiết mục chắc cũng phải teo lại?
+m 錢少有錢少的辦法，學生自己做的佈景，說不定比花錢租來的更有味道。=Ít tiền có cách của ít tiền, phông cảnh học sinh tự làm biết đâu còn có hồn hơn đồ thuê.
+? 這位先生的態度怎麼樣？=Thái độ của anh ấy thế nào?
+* 樂觀面對=Lạc quan đối mặt
+- 強烈抗議=Phản đối gay gắt
+- 打算取消=Định hủy
+- 感到絕望=Tuyệt vọng
+! 錢少有錢少的辦法: tìm cách khác, nhìn theo hướng tốt.
+# c1-11 C1 d
+m 我們把試用期從三個月延長到半年，是不是比較保險？=Mình kéo thời gian thử việc từ ba tháng lên nửa năm, có phải chắc ăn hơn không?
+f 對公司是保險，可是好的人才手上往往不只一個機會，你確定人家願意等？=Với công ty thì chắc, nhưng nhân tài giỏi thường có không chỉ một cơ hội, anh chắc người ta chịu đợi không?
+m 那不然，三個月後先調一次薪，讓人家看到誠意。=Hay là sau ba tháng tăng lương một lần, cho người ta thấy thành ý.
+f 這還差不多，不過標準要先寫清楚，別到時候各說各話。=Thế còn tạm được, nhưng tiêu chuẩn phải ghi rõ trước, đừng để đến lúc đó mỗi người nói một kiểu.
+? 這位小姐一開始擔心什麼？=Ban đầu cô ấy lo gì?
+* 優秀的人會去別的公司=Người giỏi sẽ sang công ty khác
+- 公司要付更多的薪水=Công ty phải trả thêm lương
+- 半年還看不出能力=Nửa năm chưa thấy được năng lực
+- 員工會故意偷懶=Nhân viên cố tình lười
+! 手上不只一個機會，你確定人家願意等.
+? 對於三個月後調薪，這位小姐提出什麼要求？=Về việc tăng lương sau ba tháng, cô yêu cầu gì?
+* 事先說明評估的標準=Nói rõ tiêu chuẩn trước
+- 金額不能超過預算=Không vượt ngân sách
+- 要由她親自決定=Do chính cô quyết định
+- 只給少數人調薪=Chỉ tăng cho số ít
+! 標準要先寫清楚，別到時候各說各話.
+# c1-12 C1 d
+f 老師，我的論文題目改了三次，指導教授還是說太大。=Thầy ơi, đề tài luận văn em sửa ba lần rồi, giáo sư hướng dẫn vẫn nói quá rộng.
+m 「台灣年輕人的消費習慣」，光是「年輕人」三個字，就夠妳寫十本了。=“Thói quen tiêu dùng của giới trẻ Đài Loan”, riêng hai chữ “giới trẻ” đã đủ cho em viết mười cuốn.
+f 那如果只看大學生用手機買咖啡的情形呢？=Vậy nếu chỉ xét việc sinh viên mua cà phê bằng điện thoại thì sao?
+m 範圍是清楚了，但妳得先回答自己，知道了這件事，對別人有什麼意義。=Phạm vi thì rõ rồi, nhưng em phải tự trả lời trước: biết được chuyện này thì có ý nghĩa gì với người khác.
+? 原來的論文題目有什麼問題？=Đề tài ban đầu có vấn đề gì?
+* 範圍太廣=Phạm vi quá rộng
+- 資料太少=Tài liệu quá ít
+- 已經有人寫過=Đã có người viết
+- 跟專業沒有關係=Không liên quan chuyên ngành
+! 太大, 夠妳寫十本了 = quá rộng.
+? 老師認為學生還需要想清楚什麼？=Thầy cho rằng em còn phải nghĩ rõ điều gì?
+* 研究的價值=Giá trị của nghiên cứu
+- 調查的時間=Thời gian khảo sát
+- 使用的工具=Công cụ sử dụng
+- 論文的長度=Độ dài luận văn
+! 對別人有什麼意義 = nghiên cứu có giá trị gì.
+# c1-13 C1 d
+m 最近有個業者找我代言減肥食品，開的價碼滿高的。=Gần đây có hãng mời tôi quảng cáo thực phẩm giảm cân, giá khá cao.
+f 你是營養師，這種東西有沒有效，你比誰都清楚吧？=Anh là chuyên gia dinh dưỡng, thứ này có hiệu quả không, anh rõ hơn ai hết chứ?
+m 所以我才頭痛啊。接了，等於砸自己的招牌；不接，又有點可惜。=Thế nên tôi mới đau đầu. Nhận thì khác gì tự đập biển hiệu của mình; không nhận thì hơi tiếc.
+f 招牌砸了，以後就算有再多錢，也掛不回去了。=Biển hiệu đập rồi thì sau này có bao nhiêu tiền cũng không treo lại được đâu.
+? 這位先生為什麼猶豫？=Sao anh ấy do dự?
+* 怕影響自己的專業名聲=Sợ hại uy tín nghề nghiệp
+- 覺得對方給的錢太少=Thấy tiền trả ít quá
+- 不清楚產品的使用方法=Không rõ cách dùng sản phẩm
+- 最近工作實在太忙=Dạo này quá bận
+! 砸自己的招牌 = tự hủy danh tiếng của mình.
+? 這位小姐的建議是什麼？=Lời khuyên của cô ấy là gì?
+* 不要接這個代言=Đừng nhận hợp đồng này
+- 要求更高的價碼=Đòi giá cao hơn
+- 先自己試吃看看=Tự ăn thử trước
+- 換一個新的招牌=Đổi biển hiệu mới
+! 招牌砸了…掛不回去: mất uy tín thì tiền không mua lại được.
+# c1-14 C1 p 廣播節目
+f 我們常把「同理心」掛在嘴邊，可是朋友難過的時候，很多人第一句話就是「你要往好處想」。這句話聽起來像安慰，其實是在催促對方趕快好起來，好讓自己不必面對那個尷尬的場面。真正的陪伴，有時候只是安靜地坐在旁邊，什麼都不說。=Chúng ta hay nói tới "sự đồng cảm", nhưng khi bạn buồn, câu đầu tiên của nhiều người là "hãy nghĩ tích cực lên". Câu ấy nghe như an ủi, thật ra là giục người ta mau ổn lại, để mình khỏi đối mặt tình huống khó xử. Đồng hành thật sự đôi khi chỉ là ngồi yên bên cạnh, không nói gì.
+? 說話的人怎麼看「你要往好處想」這句話？=Người nói nghĩ gì về câu "hãy nghĩ tích cực"?
+* 說的人其實是為了自己=Người nói thật ra vì chính mình
+- 是最有效的安慰方法=Là cách an ủi hiệu quả nhất
+- 只能對好朋友說=Chỉ nên nói với bạn thân
+- 能讓人很快好起來=Giúp người ta mau ổn
+! 好讓自己不必面對那個尷尬的場面 = để bản thân khỏi khó xử.
+? 她認為真正的陪伴是什麼？=Theo cô, đồng hành thật sự là gì?
+* 不一定要說話=Không nhất thiết phải nói
+- 幫對方解決問題=Giải quyết vấn đề giúp
+- 多說鼓勵的話=Nói nhiều lời động viên
+- 帶對方出去玩=Đưa đi chơi
+! 安靜地坐在旁邊，什麼都不說.
+# c1-15 C1 p 新聞評論
+m 少子化造成學校招不到學生，有人主張把規模太小的學校全部合併，理由是節省經費。帳面上確實省了錢，但對偏遠地區的孩子來說，學校一關，每天上學可能要多花兩個小時；對村子來說，少了學校，年輕家庭更不會留下來。省下來的錢，恐怕遠遠比不上失去的。=Sinh ít khiến trường không tuyển được học sinh, có người chủ trương sáp nhập hết các trường quá nhỏ để tiết kiệm kinh phí. Trên sổ sách đúng là tiết kiệm, nhưng với trẻ vùng xa, trường đóng cửa thì mỗi ngày đi học có thể mất thêm hai tiếng; với làng quê, mất trường thì các gia đình trẻ càng không ở lại. Tiền tiết kiệm được e rằng kém xa thứ mất đi.
+? 說話的人對合併學校的態度是什麼？=Thái độ của người nói với việc sáp nhập trường?
+* 不贊成=Không tán thành
+- 完全支持=Hoàn toàn ủng hộ
+- 覺得太慢=Thấy quá chậm
+- 沒有立場=Không có lập trường
+! 省下來的錢…遠遠比不上失去的 = được ít mất nhiều.
+? 根據這段話，學校關了以後可能會怎麼樣？=Theo đoạn này, trường đóng cửa thì có thể xảy ra gì?
+* 村子的人口會更少=Dân làng càng ít
+- 學校的經費會增加=Kinh phí trường tăng
+- 孩子上學比較方便=Trẻ đi học tiện hơn
+- 老師會搬到村子裡=Giáo viên dọn về làng
+! 年輕家庭更不會留下來.
+# c1-16 C1 p 演講
+f 大家都羨慕那些「一夜成名」的人。我訪問過三十幾位這樣的藝人，發現所謂的「一夜」，平均是十一年。有人在餐廳端了八年盤子，有人配音配到沒有人知道他長什麼樣子。機會來的那一天看起來像運氣，可是沒有前面那十一年，運氣來敲門，你也開不了門。=Ai cũng ngưỡng mộ người "nổi tiếng sau một đêm". Tôi đã phỏng vấn hơn ba mươi nghệ sĩ như vậy, và thấy cái gọi là "một đêm" trung bình là mười một năm. Có người bưng bê ở nhà hàng tám năm, có người lồng tiếng tới mức không ai biết mặt mũi ra sao. Ngày cơ hội đến trông như may mắn, nhưng không có mười một năm trước đó thì may mắn gõ cửa bạn cũng chẳng mở được.
+? 說話的人想表達什麼？=Người nói muốn truyền đạt điều gì?
+* 成名靠的是長期的準備=Nổi tiếng nhờ chuẩn bị lâu dài
+- 運氣比努力更重要=May mắn quan trọng hơn cố gắng
+- 每個人都有機會一夜成名=Ai cũng có cơ hội nổi sau một đêm
+- 藝人的收入不穩定=Thu nhập nghệ sĩ bấp bênh
+! 所謂的「一夜」，平均是十一年.
+? 「開不了門」是什麼意思？="Không mở được cửa" nghĩa là gì?
+* 沒有能力把握機會=Không đủ sức nắm cơ hội
+- 不知道機會在哪裡=Không biết cơ hội ở đâu
+- 不想要出名=Không muốn nổi tiếng
+- 忘了帶鑰匙出門=Quên mang chìa khóa
+! 門 là hình ảnh ẩn dụ cho cơ hội; thiếu chuẩn bị thì không nắm được.
+# c1-17 C1 p 說明會
+m 關於停車位的分配，過去採先到先得，結果有人一占就是好幾年，新搬來的住戶怨言不斷。經過三次協調，委員會決定改為每年抽籤一次，行動不便的住戶則保留固定車位，不列入抽籤。新辦法從明年一月起試行半年，再視情況檢討。=Về việc phân chỗ đậu xe, trước đây ai đến trước được trước, kết quả có người chiếm mấy năm liền, hộ mới dọn tới than phiền không ngớt. Qua ba lần bàn bạc, ban quản trị quyết định mỗi năm bốc thăm một lần, hộ đi lại khó khăn thì giữ chỗ cố định, không phải bốc thăm. Cách mới thử nửa năm từ tháng Một sang năm, rồi xem xét tùy tình hình.
+? 為什麼要改變分配的方式？=Vì sao phải đổi cách phân chia?
+* 原來的方式不公平=Cách cũ không công bằng
+- 停車位增加了很多=Chỗ đậu tăng nhiều
+- 停車的費用太高=Phí đậu xe quá cao
+- 沒有人想要停車位=Không ai muốn chỗ đậu
+! 有人一占就是好幾年, người mới 怨言不斷.
+? 關於新的辦法，哪一個是對的？=Câu nào đúng về cách mới?
+* 行動不便的人不用抽籤=Người đi lại khó khăn khỏi bốc thăm
+- 每半年抽籤一次=Nửa năm bốc thăm một lần
+- 今年就開始實施=Bắt đầu ngay năm nay
+- 先到的人可以先選自己的車位=Ai đến trước được chọn chỗ trước
+! 保留固定車位，不列入抽籤. Nửa năm là thời gian thử, còn bốc thăm mỗi năm một lần.
+# c1-18 C1 p 一段話
+f 搬到鄉下以後，朋友最常問我的是：「不會無聊嗎？」老實說，頭兩個月，我確實悶得發慌。後來我才慢慢發現，以前在城市裡，我不是不無聊，而是忙得沒空發現自己無聊。現在時間慢了下來，我反而第一次認真地想，自己到底喜歡什麼。=Từ khi chuyển về quê, câu bạn bè hỏi tôi nhiều nhất là: "Không chán à?" Nói thật, hai tháng đầu đúng là buồn đến phát cuồng. Sau tôi mới dần nhận ra, hồi ở thành phố không phải tôi không chán, mà là bận tới mức không rảnh để nhận ra mình chán. Giờ thời gian chậm lại, tôi mới lần đầu nghiêm túc nghĩ mình rốt cuộc thích gì.
+? 說話的人對以前的城市生活有什麼新的想法？=Người nói có suy nghĩ mới gì về đời sống thành phố trước đây?
+* 忙碌讓她忽略了自己的感覺=Bận rộn làm cô bỏ quên cảm xúc
+- 城市的生活比鄉下有趣得多了=Sống ở thành phố thú vị hơn quê nhiều
+- 她在城市裡從來不忙=Ở thành phố cô chưa từng bận
+- 城市的朋友不關心她=Bạn ở thành phố không quan tâm
+! 忙得沒空發現自己無聊.
+? 搬到鄉下對她有什麼影響？=Chuyển về quê ảnh hưởng thế nào tới cô?
+* 開始了解自己=Bắt đầu hiểu bản thân
+- 變得更忙碌=Bận hơn
+- 失去了朋友=Mất bạn bè
+- 一直覺得無聊=Luôn thấy chán
+! 第一次認真地想，自己到底喜歡什麼.
+# c1-19 C1 d
+f 聽說你退出那個專案了？當初不是你一手拉起來的嗎？=Nghe nói anh rút khỏi dự án rồi? Hồi đầu chẳng phải một tay anh gây dựng sao?
+m 該交接的都交接了。功勞是誰的無所謂，我只是不想看著它一步步走樣。=Cái gì cần bàn giao đã bàn giao. Công của ai cũng được, tôi chỉ không muốn nhìn nó từng bước biến dạng.
+? 這位先生為什麼退出？=Sao anh ấy rút lui?
+* 專案的方向跟他的理想不同了=Hướng đi dự án khác lý tưởng của anh
+- 別人搶走了他的功勞=Người khác cướp công anh
+- 他沒有把工作交接好=Anh bàn giao không tốt
+- 專案已經順利完成，該休息了=Dự án xong rồi, nên nghỉ ngơi
+! 走樣 = biến dạng, lệch khỏi ban đầu. 功勞 thì anh nói 無所謂.
+# c1-20 C1 d
+m 妳對孩子的成績好像不太在意？=Hình như chị không để tâm điểm số của con lắm?
+f 不是不在意，而是我寧可他考六十分，知道自己錯在哪裡，也不要他背了一百分，一轉頭就忘光。=Không phải không để tâm, mà tôi thà nó được sáu mươi điểm mà biết mình sai ở đâu, còn hơn học vẹt được một trăm rồi quay đi là quên sạch.
+? 這位小姐重視的是什麼？=Cô ấy coi trọng điều gì?
+* 真正的理解=Hiểu thật sự
+- 考試的名次=Thứ hạng thi
+- 背書的能力=Khả năng học thuộc
+- 讀書的時間=Thời gian học
+! 寧可A也不要B: chọn A = biết mình sai ở đâu.
+# c1-21 C1 p 新聞
+f 市府昨天宣布，明年起全面禁止夜市使用一次性餐具，改由業者提供可重複清洗的碗盤。攤商反應兩極，有人認為能提升形象，也有人擔心攤位小、沒有地方洗。對此，環保局回應，將設置集中清洗中心，並補助第一年一半的費用。=Hôm qua chính quyền thành phố công bố từ năm sau cấm hoàn toàn đồ ăn dùng một lần ở chợ đêm, đổi sang chủ sạp cung cấp bát đĩa rửa dùng lại được. Phản ứng của các sạp chia hai cực, người cho là nâng hình ảnh, người lo sạp nhỏ không có chỗ rửa. Sở Môi trường đáp sẽ lập trung tâm rửa tập trung và trợ cấp một nửa chi phí năm đầu.
+? 攤商對新規定的反應怎麼樣？=Các sạp phản ứng thế nào với quy định mới?
+* 有人贊成，有人擔心=Người tán thành, người lo
+- 全部都反對=Tất cả đều phản đối
+- 全部都贊成=Tất cả đều tán thành
+- 完全不關心=Hoàn toàn không quan tâm
+! 反應兩極 = phản ứng chia hai cực.
+? 環保局怎麼解決沒有地方洗碗的問題？=Sở Môi trường giải quyết việc thiếu chỗ rửa thế nào?
+* 設立統一洗碗的地方=Lập nơi rửa bát chung
+- 發給每個攤位一台洗碗機=Phát mỗi sạp một máy rửa
+- 允許小攤位用免洗餐具=Cho sạp nhỏ dùng đồ một lần
+- 把小攤位換到大的地方=Chuyển sạp nhỏ sang chỗ lớn
+! 將設置集中清洗中心. Phần trợ cấp chỉ là một nửa chi phí năm đầu.
+# c1-22 C1 d
+f 這份市場調查，樣本才兩百人，而且全是在我們自己的門市填的。=Khảo sát thị trường này mẫu mới hai trăm người, lại toàn điền ở cửa hàng của mình.
+m 難怪滿意度高達九成五。拿這種數字去跟總公司報告，等於自己騙自己。=Thảo nào độ hài lòng tới 95 phần trăm. Đem số này báo tổng công ty khác gì tự lừa mình.
+? 他們認為這份調查有什麼問題？=Họ cho rằng khảo sát này có vấn đề gì?
+* 調查的對象不夠客觀=Đối tượng khảo sát thiếu khách quan
+- 顧客的滿意度太低=Độ hài lòng quá thấp
+- 花的時間太長=Mất quá nhiều thời gian
+- 總公司不想看報告=Tổng công ty không muốn xem
+! 全是在自己的門市填的: người đã tới cửa hàng vốn dễ hài lòng, mẫu lệch.

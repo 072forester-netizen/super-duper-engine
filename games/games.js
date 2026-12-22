@@ -71,6 +71,7 @@
   G.chain = G.chain || { lv: 2, best: {} };
   G.nums = G.nums || { lv: 2, kind: 'mix', best: {} };
   G.opp = G.opp || { lv: 2, kind: 't', best: {} };
+  G.conv = G.conv || { len: 20, best: {} };
   let syncLater = () => {};
   const saveG = () => { ls.set(GKEY, JSON.stringify(G)); syncLater(); };
 
@@ -120,7 +121,8 @@
     if (G.pairs) o.pairs = { best: G.pairs.best || {} };
     if (G.parts) o.parts = { best: G.parts.best || 0, bm: G.parts.bm || {}, k: G.parts.k || {} };
     if (G.rad) o.rad = { k: G.rad.k || {} };
-    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
+    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk', 'conv'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
+    if (G.conv.last) o.conv.last = G.conv.last;
     if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;
     if (G.seen) o.seen = G.seen;
     if (G.week) o.week = G.week;
@@ -138,7 +140,8 @@
     if (R.tones) { max(sec('tones'), 'best', R.tones.best); max(sec('tones'), 'runs', R.tones.runs); }
     if (R.order) { max(sec('order'), 'best', R.order.best); max(sec('order'), 'done', R.order.done); }
     if (R.taipei) maxMap(sec('taipei'), 'stars', R.taipei.stars);
-    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
+    ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk', 'conv'].forEach((k) => { if (R[k]) maxMap(sec(k), 'best', R[k].best); });
+    if (R.conv && R.conv.last && (!G.conv.last || R.conv.last.t > G.conv.last.t)) G.conv.last = R.conv.last;   // Nghe hội thoại: điểm TOCFL của ván gần nhất
     // câu đã gặp: mỗi khóa giữ bản ghi có ngày mới hơn (cùng ngày: lần sai thắng, để câu đó còn gặp lại)
     Object.entries(R.seen || {}).forEach(([gm, m]) => {
       const S = seenOf(gm);
@@ -673,6 +676,10 @@
     // 河燈 Hoa đăng trên sông: Nối chữ
     chain: { bpm: 132, kick: true,
       lead: [[7, -1, 9, -1, 11, 9, 7, -1, 4, -1, 7, -1, 9, -1, -1, -1, 7, -1, 9, -1, 11, -1, 12, 11, 9, -1, 7, -1, 4, -1, -1, -1]] },
+    // 電台 Đài phát thanh: Nghe hội thoại
+    conv: { bpm: 68,
+      lead: [[4, -1, -1, -1, -1, -1, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1, 9, -1, -1, -1, -1, -1, 7, -1, -1, -1, -1, -1, -1, -1, -1, -1],
+        [11, -1, -1, -1, -1, -1, 9, -1, -1, -1, 7, -1, -1, -1, -1, -1, 4, -1, -1, -1, -1, -1, -1, -1, 2, -1, -1, -1, -1, -1, -1, -1]] },
     // 月台 Sân ga: Nghe số, giá, giờ
     nums: { bpm: 104, kick: true,
       lead: [[4, -1, 4, -1, 7, -1, -1, -1, 5, -1, 5, -1, 9, -1, -1, -1, 4, -1, 7, -1, 9, -1, 7, -1, 5, -1, 4, -1, 2, -1, -1, -1]] },
@@ -688,7 +695,7 @@
       lead: [[_, _, 9, _, _, 7, _, _, 8, _, _, _, 7, _, 5, _, _, _, 7, _, _, 9, _, 10, 9, _, _, _, _, _, _, _],
         [_, _, 10, _, _, 9, _, 7, _, _, 9, _, 7, _, _, _, _, _, 5, _, 7, _, 8, _, 7, _, _, _, _, _, _, _]] }
   };
-  ['listen', 'nums', 'taipei', 'tones'].forEach((k) => { SONGS[k].quiet = true; });
+  ['listen', 'nums', 'taipei', 'tones', 'conv'].forEach((k) => { SONGS[k].quiet = true; });
   /* Hòa âm "phía trước" (người dùng 2026-12-22 "cảm giác tương lai tươi sáng đang chờ phía trước"): Rê trưởng, tám ô nhịp, bè trầm bước lên G–A–B–D,
      nốt cao nhất của dải âm cũng đi lên từng bậc rồi mở ra ở chủ âm. Chỉ dùng nốt ngũ cung nên giai điệu đàn tranh trò nào cũng hợp. */
   const CINE = [[31, 55, 59, 62], [33, 57, 59, 64], [35, 59, 62, 66], [38, 57, 66, 69], [31, 59, 66, 69], [33, 64, 69, 71], [38, 62, 69, 74], [38, 62, 66, 69]]; // nốt trầm + ba nốt dải âm (số MIDI)
@@ -865,7 +872,7 @@
     // nhạc sảnh chơi liền qua các trang ngoài ván; vào hoặc rời ván thì đổi bản
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
     else { v(arg); window.scrollTo(0, 0); }
   }
@@ -909,7 +916,7 @@
     const vis = (el) => el && !el.disabled && el.offsetParent !== null;
     const press = (sel) => { const el = $$(sel).find(vis); if (el) { e.preventDefault(); el.click(); } return !!el; };
     if (hitKey(e, 'g.go')) { press('#gm-go, #gm-again, .or-acts .btn.primary, #rd-next'); return; }
-    if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play'); return; }
+    if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play, #cv-say'); return; }
     if (hitKey(e, 'g.clear')) { press('#or-clear'); return; }
     if (hitKey(e, 'g.stop')) { press('.gm-hud [id$="-stop"]'); return; }
     // trò không tự bắt phím: Nghe chọn chữ, Nghe số, Học bộ thủ (các trò khác tự bắt g.o1–g.o5)
@@ -1070,6 +1077,7 @@
     pairs: (lv, mode) => ({ 1: 75, 2: 90, 3: 105, 4: 120, 5: 130, 6: 140, 7: 150 }[lv] || 90) + (mode === 'py' ? 15 : 0), // cả ván
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
     rad: (ask) => (ask === 'zh' ? 12 : 10),
+    conv: 10,                                               // như đề TOCFL trên máy tính: nghe xong câu hỏi có 10 giây
     chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50, 5: 60, 6: 60, 7: 60 }[lv] || 75),                             // cả ván
     chainAdd: (n) => Math.max(1, 3 - Math.floor(n / 12)),   // Nối chữ: giây cộng mỗi từ, càng về sau càng ít để ván có hồi kết
     chainGoal: (g) => Math.max(4, 12 - g * 2),              // tới đích lần 1 được 10 giây, rồi 8, 6, 4
@@ -1173,7 +1181,7 @@
         <div class="gm-em xl c${o.c}">${esc(o.zh)}</div>
         ${o.stars != null ? `<div class="tp-stars big">${[1, 2, 3].map((k) => `<i class="${k <= o.stars ? 'on' : ''}"></i>`).join('')}</div>` : ''}
         <div class="gm-big">${esc(o.big)}</div>
-        <p class="gm-desc">${o.sub}</p>
+        <p class="gm-desc">${o.sub}</p>${o.extra || ''}
         <button class="btn primary gm-go" id="gm-again">${esc(o.againLabel || 'Chơi lại')}</button>
         <a class="btn gm-go2" href="${o.home || '#/'}">${esc(o.homeLabel || 'Trò khác')}</a>
         ${SITE.solo && o.big ? '<a class="btn gm-go2" href="#/rank">Xem xếp hạng</a>' : ''}
@@ -1210,6 +1218,7 @@
       <div class="lb-main">`
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
+        ${card('#/conv', '播', 'Nghe hội thoại', 'Nghe đoạn hội thoại, thông báo như đề thi, chọn đáp án trong 10 giây, hết ván tính điểm TOCFL', G.conv.last ? `TOCFL ${G.conv.last.s} · ${cvLevel(G.conv.last.s)}` : '', 1)}
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
         ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Kỷ lục ' + G.order.best + ' câu' : '', 1)}
         ${card('#/pairs', '對', 'Lật cặp', 'Lật thẻ tìm cặp chữ Hán với nghĩa hoặc pinyin', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
@@ -1272,7 +1281,7 @@
       ['fill', '填', 'Điền từ', [AB]], ['chain', '接', 'Nối chữ', [L7]],
       ['nums', '數', 'Nghe số', [Object.entries(NUM_KIND), [['1', 'Dễ'], ['2', 'Vừa'], ['3', 'Khó'], ['4', 'Rất khó']]]],
       ['opp', '反', 'Trái nghĩa', [Object.entries(OPP_KIND), L7]],
-      ['talk', '話', 'Giao tiếp', [AB]]
+      ['talk', '話', 'Giao tiếp', [AB]], ['conv', '播', 'Nghe hội thoại', []]
     ];
   };
   const RK = { g: 'overall', sel: {}, p: 'week' };
@@ -1338,7 +1347,7 @@
      Tính từ kỷ lục trên máy: mỗi trò ra 0–100 (điểm kỷ lục so với mốc, nhân theo cấp đã chơi: cấp thấp nhất ×0,55 … cao nhất ×1),
      mỗi kỹ năng là trung bình các trò của nó; trò chưa chơi tính 0. */
   const MAXLV = { tones: 7, opp: 7, listen: 7, chain: 7, pairs: 7, measure: 7, nums: 4, parts: 7 };
-  const SKILLS = [['聽', 'Nghe', ['listen', 'nums']], ['聲', 'Thanh điệu', ['tones']], ['詞', 'Từ vựng', ['opp', 'pairs', 'chain', 'measure']],
+  const SKILLS = [['聽', 'Nghe', ['listen', 'nums', 'conv']], ['聲', 'Thanh điệu', ['tones']], ['詞', 'Từ vựng', ['opp', 'pairs', 'chain', 'measure']],
     ['法', 'Ngữ pháp', ['fill', 'order']], ['字', 'Chữ Hán', ['parts', 'rad']], ['話', 'Giao tiếp', ['talk']]];
   function lvFrac(game, key) {
     const m = /(A1|A2|B1|B2|C1|C2\+|C2|all|\d+)$/.exec(String(key == null ? '' : key)); if (!m) return 0.5;
@@ -1360,11 +1369,14 @@
       case 'order': return C(((S.best || 0) / 20) * 100 * (0.55 + 0.45 * lvFrac(g, S.lv)));
       case 'parts': return C(Math.max(((S.best || 0) / 15) * 100, bestOf(S.bm, 15)));
       case 'pairs': return C(bestOf(S.best, 40000, true));
+      case 'conv': return C((((S.best || {}).all || 190) - 190) / (655 - 190) * 100);   // C2 của phần nghe là 655
       case 'rad': return C((radKnown(radList('all')) / 214) * 100);
       default: return C(bestOf(S.best, 350));
     }
   }
-  function skillStats() { return SKILLS.map(([zh, name, gs]) => [zh, name, Math.round(gs.reduce((a, g) => a + gameRating(g), 0) / gs.length)]); }
+  // Nghe hội thoại chỉ góp vào kỹ năng Nghe khi đã chơi, để chỉ số đang có không tụt vì có trò mới
+  const played = (g) => g !== 'conv' || (G.conv.best || {}).all;
+  function skillStats() { return SKILLS.map(([zh, name, all]) => { const gs = all.filter(played); return [zh, name, Math.round(gs.reduce((a, g) => a + gameRating(g), 0) / gs.length)]; }); }
   function radarSvg(st) {
     const n = st.length, R = 86, cx = 150, cy = 128, pt = (i, r) => { const a = -Math.PI / 2 + (i / n) * Math.PI * 2; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; };
     const ring = (k) => st.map((_, i) => pt(i, (R * k) / 5).map((v) => v.toFixed(1)).join(',')).join(' ');
@@ -1600,9 +1612,9 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     });
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
-  const LB = [], GL = SITE.solo ? { tones: '聲', order: '句', pairs: '對', listen: '聽', parts: '部', measure: '量', fill: '填', chain: '接', nums: '數', opp: '反' } : {}; // các trò trên sảnh, theo thứ tự ô
+  const LB = [], GL = SITE.solo ? { tones: '聲', order: '句', pairs: '對', listen: '聽', parts: '部', measure: '量', fill: '填', chain: '接', nums: '數', opp: '反', conv: '播' } : {}; // các trò trên sảnh, theo thứ tự ô
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
+    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile${href === '#/conv' ? ' wide' : ''}" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
@@ -3672,6 +3684,240 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       });
     }
     showQ();
+  }
+
+  /* =====================================================================
+     播 Nghe hội thoại (2.13.0; người dùng 2026-12-22 "Trò mới: nghe đoạn hội thoại hoặc thông báo rồi chọn đáp án trong 10 giây",
+     "Trò này không phân biệt cấp độ, nếu khó thì tăng lên, sau khi kết thúc tính điểm tocfl")
+     Theo đề nghe TOCFL trên máy tính: bài đọc một lần, đọc câu hỏi, rồi có 10 giây; không nghe lại, không quay lại câu trước.
+     Không có nút chọn cấp. Mỗi câu trả lời làm máy ước lại sức nghe và chọn bài khó hơn hoặc dễ hơn; hết ván đổi ra thang điểm nghe 0–700 của TOCFL.
+     Bài ở games/data/conv.json, sinh bằng tools/build_conv.py từ tools/conv/*.txt.
+     ===================================================================== */
+  // điểm tối thiểu từng cấp của phần nghe (tocfl.edu.tw, bài thi thích ứng trên máy tính)
+  const CV_CUT = [[355, 'A1', '入門級'], [435, 'A2', '基礎級'], [480, 'B1', '進階級'], [555, 'B2', '高階級'], [600, 'C1', '流利級'], [655, 'C2', '精通級']];
+  const CV_HARD = [0, 325, 405, 455, 525, 580, 635], CV_MIN = 8;   // độ khó của bài từng cấp trên cùng thang điểm; ít nhất 8 câu mới tính điểm
+  const CV_KIND = { 廣播: 'Thông báo', 校園廣播: 'Thông báo ở trường', 留言: 'Lời nhắn', 新聞: 'Tin tức', 新聞分析: 'Phân tích tin tức', 新聞評論: 'Bình luận tin tức', 評論: 'Bình luận', 天氣報告: 'Dự báo thời tiết',
+    廣播節目: 'Chương trình phát thanh', 演講: 'Bài nói chuyện', 說明會: 'Buổi giải thích', 介紹: 'Bài giới thiệu', 導覽: 'Hướng dẫn tham quan', 廣告: 'Quảng cáo', 訪談: 'Phỏng vấn', 一段話: 'Một người kể' };
+  const cvRow = (s) => CV_CUT.filter((c) => s >= c[0]).pop();
+  const cvLevel = (s) => (cvRow(s) || [0, 'dưới A1'])[1];
+  let cvP = null;
+  const cvLoad = () => cvP || (cvP = fetch(dataUrl('data/conv.json'), SITE.ver ? {} : { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error('conv'); return r.json(); })
+    .then((d) => { DATA.conv = d.units; }).catch((e) => { cvP = null; throw e; }));
+  /* Ước sức nghe từ các câu đã trả lời: mỗi câu là [độ khó, đúng 1 | sai 0]. Đoán mò trúng 1/4 đã tính vào.
+     Trả về [điểm, sai số]; chưa có câu nào thì là khoảng giữa thang. */
+  function cvEst(ans) {
+    let w = 0, m = 0, v = 0; const P = [];
+    for (let t = 150; t <= 720; t += 5) {
+      let p = Math.exp(-((t - 440) ** 2) / (2 * 120 ** 2));
+      for (const [b, ok] of ans) { const c = 0.22 + 0.78 / (1 + Math.exp((b - t) / 50)); p *= ok ? c : 1 - c; }
+      P.push([t, p]); w += p; m += t * p;
+    }
+    m /= w; P.forEach(([t, p]) => { v += (t - m) ** 2 * p; });
+    return [Math.max(190, Math.min(700, Math.round(m))), Math.sqrt(v / w)];
+  }
+  /* Đọc nhiều câu nối nhau, vai nam giọng nam, vai nữ giọng nữ (cùng cách chọn giọng với khung chat Giao tiếp, games/talk.js).
+     Câu dài cắt theo dấu câu: Chrome tự ngắt giọng Google khi một lần đọc quá 15 giây.
+     lines: [{ t, man, rate }]; at(i) lúc bắt đầu câu i; end() khi đọc hết; dead() khi máy không đọc được. */
+  const Cast = (() => {
+    const MALE = /ct[de]-|zhiwei|yunjhe|eddy|reed|rocko|grandpa/i;
+    let turn = 0, hold = null; // hold: giữ câu đang đọc, không thì Chrome có thể dọn mất và không báo đọc xong
+    function voiceFor(man) {
+      const n = (v) => v.lang.replace('_', '-').toLowerCase();
+      const tw = ['zh-tw', 'zh-hant', 'cmn-hant', 'cmn-tw', 'zh'].map((c) => voices.filter((v) => n(v).startsWith(c))).find((l) => l.length) || [];
+      const same = tw.filter((v) => MALE.test(v.name + v.voiceURI) === man), of = (l) => l.find((v) => /google/i.test(v.name)) || l[0];
+      return [of(same) || of(tw), same.length > 0];
+    }
+    function chop(t) {
+      const out = [];
+      for (const s of t.match(/[^。！？；]+[。！？；]*[」』]*/g) || [t]) for (const x of s.length > 48 ? s.match(/.{1,40}(?:，|、|：|$)|.{1,40}/g) : [s]) {
+        if (out.length && out[out.length - 1].length + x.length <= 36) out[out.length - 1] += x; else out.push(x);
+      }
+      return out;
+    }
+    const stop = () => { turn++; hold = null; if (window.speechSynthesis) speechSynthesis.cancel(); Music.duck(false); };
+    function run(lines, { at, end, dead } = {}) {
+      stop();
+      const me = turn, SS = window.speechSynthesis, list = lines.flatMap((l, i) => chop(l.t).map((t, k) => ({ t, i, first: !k, man: !!l.man, rate: l.rate || 1 })));
+      const fail = () => { if (me !== turn) return; stop(); if (dead) dead(); };
+      if (!SS) { setTimeout(fail, 0); return; }
+      Music.duck(true);
+      const next = (k) => {
+        if (me !== turn) return;
+        if (k >= list.length) { stop(); if (end) end(); return; }
+        const p = list[k], [v, real] = voiceFor(p.man), u = hold = new SpeechSynthesisUtterance(p.t.replace(/……/g, '，'));
+        u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = p.rate; u.pitch = p.man && !real ? 0.6 : 1;
+        let begun = 0, over = false; const t0 = performance.now();
+        const done = () => { if (over || me !== turn) return; over = true; clearTimeout(tm); const more = list[k + 1]; setTimeout(next, more && more.first ? 420 : 60, k + 1); };
+        u.onstart = () => { begun = 1; };
+        u.onend = () => { if (!begun && p.t.length > 3 && performance.now() - t0 < 200) { fail(); return; } done(); };   // báo xong ngay mà chưa đọc: máy không có giọng
+        u.onerror = (e) => { if (over || me !== turn) return; if (e && /interrupted|canceled/.test(e.error)) return; fail(); };
+        const tm = setTimeout(() => { if (over || me !== turn) return; if (!begun) { fail(); return; } SS.cancel(); done(); }, 4500 + p.t.length * 420 / p.rate); // có máy không báo đọc xong
+        if (p.first && at) at(p.i);
+        if (SS.paused) SS.resume();
+        SS.speak(u);
+      };
+      setTimeout(next, 90, 0); // Chrome Android nuốt câu nếu đọc ngay sau cancel
+    }
+    return { run, stop };
+  })();
+
+  // thang điểm: vạch của từng cấp và chỗ mình đang đứng
+  function cvScale(s) {
+    const lo = 300, hi = 700, x = (v) => ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * 100).toFixed(1), now = cvLevel(s);
+    return `<div class="cv-scale" role="img" aria-label="${s} trên 700, cấp ${now}"><div class="cv-bar"><i style="--x:${x(s)}%"></i>${CV_CUT.map((c) => `<u style="--x:${x(c[0])}%"></u>`).join('')}</div>
+      <div class="cv-marks">${CV_CUT.map((c, i) => `<span class="${c[1] === now ? 'on' : ''}" style="--x:${x((c[0] + (CV_CUT[i + 1] || [hi])[0]) / 2)}%"><b>${c[1]}</b><small>${c[0]}</small></span>`).join('')}</div></div>`;
+  }
+
+  function viewConv() {
+    const L = G.conv.last;
+    cvLoad().catch(() => {});
+    startScreen({
+      zh: '播', c: 1, title: 'Nghe hội thoại', desc: 'Nghe hội thoại, thông báo, tin tức như đề TOCFL rồi chọn đáp án. Không cần chọn cấp: đúng thì bài sau khó hơn, sai thì dễ lại. Hết ván máy tính điểm nghe TOCFL và báo bạn đang ở cấp nào.',
+      opts: [{ id: 'len', label: 'Độ dài', items: [[12, '12 câu'], [20, '20 câu'], [35, '35 câu, như thi']], cur: G.conv.len || 20, set: (v) => { G.conv.len = +v; } }],
+      best: L ? `Lần gần nhất: <b>${L.s}</b>/700 (${esc(cvLevel(L.s))}) · Cao nhất: <b>${G.conv.best.all || L.s}</b>` : '',
+      time: () => `Mỗi câu <b>${TIME.conv} giây</b> sau khi đọc xong câu hỏi, cả ván khoảng ${{ 12: 7, 20: 12, 35: 20 }[G.conv.len] || 12} phút`,
+      note: window.speechSynthesis ? 'Bật âm lượng. Bài chỉ đọc một lần, bốn đáp án hiện sẵn để đọc trước. Trả lời xong mới xem được lời thoại, pinyin, nghĩa và nghe lại từng câu. Càng nhiều câu thì điểm càng sát. Bài làm sai sẽ gặp lại ở ván sau.' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được.',
+      go: () => cvLoad().then(() => playConv(G.conv.len || 20), () => { app.innerHTML = '<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Bài Nghe.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>'; })
+    });
+  }
+
+  function playConv(LEN) {
+    const U = DATA.conv, used = new Set(), ans = [], wrong = [], S = seenOf('conv');
+    let n = 0, right = 0, streak = 0, ck = null, tmr = 0, ended = false;
+    // ván đầu bắt đầu quanh A2; ván sau bắt đầu thấp hơn điểm lần trước một chút
+    let aim = G.conv.last ? Math.max(330, Math.min(600, G.conv.last.s - 35)) : 405, u = null, kinds = [];
+    music('conv');
+    const meter = () => `<span class="cv-lv" role="img" aria-label="Độ khó ${Math.round(hard() * 100)} phần trăm"><i style="--v:${hard().toFixed(3)}"></i></span>`;
+    const hard = () => Math.max(0.06, Math.min(1, (aim - 310) / (640 - 310)));
+    const RATE = [0, 0.82, 0.88, 0.94, 1, 1, 1];
+    function pick() {
+      const left = LEN - n, d = today();
+      const cost = (x) => {
+        const r = S[x.id];
+        return Math.abs(CV_HARD[x.lv] + (x.k === 'p' ? 8 : x.k === 'r' ? -8 : 0) - aim) + Math.random() * 14 + (r ? (r[1] ? (d - r[0] < 7 ? 45 : 10) : -14) : 0) + (kinds[0] === x.k && kinds[1] === x.k ? 16 : 0);
+      };
+      const list = U.filter((x) => !used.has(x.id) && x.q.length <= left);
+      return list.map((x) => [cost(x), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1])[0];
+    }
+    const quit = () => { clearTimeout(tmr); if (ck) ck.stop(); Cast.stop(); document.removeEventListener('keydown', onKey); cleanup = null; };
+    let answer = null;
+    const onKey = (e) => { if (e.ctrlKey || e.metaKey || e.altKey) return; const i = optIdx(e, 4); if (i >= 0 && answer) { e.preventDefault(); answer(i); } };
+    document.addEventListener('keydown', onKey);
+    cleanup = quit;
+    const nextUnit = () => { u = pick(); if (n >= LEN || !u) { finish(); return; } used.add(u.id); kinds = [u.k, kinds[0]]; show(); };
+
+    function show() {
+      const Q = u.q, from = n + 1, talk = u.s.map((l) => ({ t: l[1], man: l[0] === 'm', rate: RATE[u.lv] })), who = [...new Set(u.s.map((l) => l[0]))];
+      const res = []; let opts = [], heard = false;
+      cleanup = quit;
+      app.innerHTML = `<div class="gm-full ls-full v2 cv-full">
+        ${hudBar('cv-stop', [['Câu', '', 'cv-n'], ['Đúng', '', 'cv-ok'], ['Độ khó', meter(), 'cv-hard']])}
+        ${arena('conv', `${Scene.html('conv', Scene.lit(streak))}${timeBar('cv-clock')}
+        <div class="cv-stage" id="cv-stage"><div class="cv-who">${who.map((g) => `<span class="cv-p" data-g="${g}"><b class="zh no-tone">${g === 'm' ? '男' : '女'}</b></span>`).join('')}</div>
+          <p class="cv-st" id="cv-st" aria-live="polite"></p><p class="cv-q zh no-tone" id="cv-q"></p></div>
+        <div id="cv-out"></div>
+        <div class="ls-opts one cv-opts" id="cv-opts"></div>`)}
+        <div class="or-acts" id="cv-acts"></div>
+      </div>`;
+      fitFull(); Scene.at($('#cv-opts'), 0, -60);
+      $('#cv-stop').addEventListener('click', finish);
+      $('#cv-opts').addEventListener('click', (e) => { const b = e.target.closest('.cv-o'); if (b && answer) answer(+b.dataset.i); });
+      const st = (t) => { const el = $('#cv-st'); if (el) el.textContent = t; };
+      const light = (g) => $$('.cv-p').forEach((x) => x.classList.toggle('on', x.dataset.g === g));
+      const hud = () => { $('#cv-n .gm-val').innerHTML = `<b>${Math.min(n + 1, LEN)}</b><small>/${LEN}</small>`; $('#cv-ok .gm-val').innerHTML = `<b>${right}</b>`; const m = $('#cv-hard i'); if (m) m.style.setProperty('--v', hard().toFixed(3)); };
+      const dead = () => {
+        answer = null; if (ck) ck.stop(); light('');
+        $('#cv-out').innerHTML = '<div class="card or-out bad"><b>Máy chưa đọc được tiếng Trung.</b><p class="note">Hãy bật âm lượng và mở trang này bằng Chrome. Nếu vẫn im, vào Cài đặt của máy, tìm "Chuyển văn bản thành giọng nói", chọn Google và tải giọng tiếng Trung (Đài Loan). Câu này không tính điểm.</p></div>';
+        $('#cv-acts').innerHTML = '<button class="btn primary" id="cv-retry">Đọc lại</button>'; $('#cv-retry').addEventListener('click', show); showIn($('#cv-out'));
+      };
+      const layOpts = (k) => {
+        opts = shuffle(Q[k].o.map((o, i) => ({ o, ok: !i })));
+        $('#cv-opts').className = 'ls-opts one cv-opts wait';
+        $('#cv-opts').innerHTML = opts.map((x, i) => `<button class="ls-opt cv-o" data-i="${i}" style="--len:${x.o[0].length}"><span class="zh no-tone">${esc(x.o[0])}</span></button>`).join('');
+        $('#cv-q').textContent = '';
+        const bar = $('#cv-clock'); bar.classList.remove('mid', 'low'); $('i', bar).style.transform = ''; Flip.set($('#cv-clock-s'), TIME.conv);
+      };
+      function ask(k) {
+        const q = Q[k]; let done = false;
+        const open = () => { $('#cv-opts').classList.remove('wait'); answer = give; $('#cv-q').textContent = q.q ? q.q[0] : '請選出最合適的回答。'; };
+        const go = () => { light(''); st('Chọn đáp án'); if (!done) ck = clock('cv-clock', TIME.conv, () => give(-1)); };
+        light(''); st('Câu hỏi');
+        open();
+        if (q.q) Cast.run([{ t: q.q[0], man: false, rate: 0.95 }], { end: go, dead }); else go();
+        function give(i) {
+          if (done) return; done = true; answer = null; if (ck) ck.stop(); Cast.stop(); light('');
+          const x = i >= 0 ? opts[i] : null, ok = !!(x && x.ok);
+          $$('.cv-o').forEach((b, j) => b.classList.add(opts[j].ok ? 'hit' : j === i ? 'wrong' : 'off'));
+          $('#cv-opts').classList.add('done'); sfx(ok ? 'ok' : 'bad');
+          res.push({ q, x, ok }); ans.push([CV_HARD[u.lv], ok ? 1 : 0]); n++;
+          if (ok) { right++; streak++; } else streak = 0;
+          // đúng thì bài sau luôn khó hơn, sai thì luôn dễ lại
+          const est = cvEst(ans)[0], was = aim; aim = Math.max(320, Math.min(640, ok ? Math.max(aim + 12, est) : Math.min(aim - 12, est)));
+          Scene.light(streak); hud0();
+          $('#cv-stage').classList.add(ok ? 'ok' : 'bad');
+          st(`${ok ? 'Đúng' : i < 0 ? 'Hết giờ' : 'Chưa đúng'}${n < LEN && aim !== was ? (aim > was ? ', bài sau khó hơn' : ', bài sau dễ hơn') : ''}`);
+          deskPush(q.o[0][0], q.o[0][2], ok);
+          if (k + 1 < Q.length) tmr = setTimeout(() => { $('#cv-stage').classList.remove('ok', 'bad'); layOpts(k + 1); hud(); tmr = setTimeout(ask, 700, k + 1); }, 1900);
+          else reveal();
+        }
+      }
+      // giữ số câu vừa làm trên thanh số liệu, chỉ đổi số đúng và độ khó
+      const hud0 = () => { $('#cv-ok .gm-val').innerHTML = `<b>${right}</b>`; $('#cv-hard i').style.setProperty('--v', hard().toFixed(3)); };
+      const lineHtml = (l, i) => `<div class="cv-l"><b class="cv-g zh no-tone ${l[0]}">${l[0] === 'm' ? '男' : '女'}</b><div><div class="zh cv-z">${esc(l[1])}</div><div class="py-line">${esc(l[2])}</div><div class="note">${esc(l[3])}</div></div><button class="say" data-cv="${i}" aria-label="Nghe câu này">${ic('vol')}</button></div>`;
+      const ansHtml = ({ q, x, ok }) => `<div class="cv-a ${ok ? 'ok' : 'bad'}">${q.q ? `<div class="zh cv-z">${esc(q.q[0])}</div><div class="note">${esc(q.q[2])}</div>` : ''}
+        <div class="cv-k"><span class="zh">${esc(q.o[0][0])}</span> <span class="py-line">${esc(q.o[0][1])}</span></div><div class="note">${esc(q.o[0][2])}</div>
+        ${ok ? '' : `<div class="note">${x ? `Bạn chọn <span class="zh no-tone">${esc(x.o[0])}</span>: ${esc(x.o[2])}` : 'Bạn chưa kịp chọn.'}</div>`}<p class="cv-why">${esc(q.why)}</p></div>`;
+      function reveal() {
+        const all = res.every((r) => r.ok), more = n < LEN;
+        S[u.id] = [today(), all ? 1 : 0]; saveG();
+        if (!all) wrong.push({ u, res });
+        $('.cv-full').classList.add('told');
+        $('#cv-out').innerHTML = `<div class="card or-out cv-card ${all ? 'ok' : 'bad'}">${lvTag(u.lv)}<div class="cv-as">${res.map(ansHtml).join('')}</div><div class="cv-t"><h3 class="gm-side-h">Lời thoại</h3>${u.s.map(lineHtml).join('')}</div></div>`;
+        $('#cv-acts').innerHTML = `<button class="btn" id="cv-say">Nghe lại</button>${endBtn('cv-next', true, more)}`;
+        $('#cv-next').addEventListener('click', () => { quitCast(); nextUnit(); });
+        const stay = () => clearTimeout(nxT); // đang đọc hoặc nghe lại thì không tự sang câu
+        const card = $('.cv-card'), play = (ls, base) => { stay(); Cast.run(ls, { at: (i) => { $$('.cv-l', card).forEach((x, j) => x.classList.toggle('on', j === base + i)); }, end: () => $$('.cv-l', card).forEach((x) => x.classList.remove('on')) }); };
+        $('#cv-say').addEventListener('click', () => play(talk, 0));
+        card.addEventListener('click', (e) => { stay(); const b = e.target.closest('[data-cv]'); if (b) play([talk[+b.dataset.cv]], +b.dataset.cv); });
+        ['wheel', 'touchmove', 'pointerdown'].forEach((ev) => card.addEventListener(ev, stay, { passive: true }));
+        const box = card.closest('.ga-in'); if (box) box.scrollTop = 0;
+        autoNext('#cv-next', all);
+      }
+      const quitCast = () => { clearTimeout(nxT); Cast.stop(); };
+
+      // vào bài: số câu, lời dẫn, bài nghe, rồi tới câu hỏi
+      layOpts(0); hud();
+      const word = u.k === 'p' ? (u.t === '一段話' ? '段話' : `段${(u.t || '話').replace('說明會', '說明')}`) : u.s.length > 1 ? '段對話' : '句話', num = Q.length > 1 ? `第${from}題到第${from + Q.length - 1}題` : `第${from}題`;
+      const lead = Q.length > 1 ? `${num}。請聽這${word}，然後回答${['', '', '兩', '三'][Q.length]}個問題。` : u.k === 'p' ? `${num}。請聽這${word}。` : `${num}。`;
+      const about = u.k === 'p' ? CV_KIND[u.t] || 'Đoạn nói' : u.k === 'r' ? 'Chọn câu đáp hợp nhất' : 'Hội thoại';
+      st(`${about}${Q.length > 1 ? `, ${Q.length} câu hỏi` : ''}`);
+      tmr = setTimeout(() => {
+        if (heard) return; heard = true;
+        Cast.run([{ t: lead, man: false, rate: 1 }].concat(talk), {
+          at: (i) => { if (!i) return; if (i === 1) st('Nghe kỹ, chỉ đọc một lần'); light(u.s[i - 1][0]); },
+          end: () => { light(''); st(''); tmr = setTimeout(ask, 500, 0); }, dead
+        });
+      }, 500);
+    }
+
+    function finish() {
+      if (ended) return; ended = true;
+      quit(); clearTimeout(nxT); lastSong = null; Music.stop();
+      const enough = n >= CV_MIN, [s, sd] = cvEst(ans), row = cvRow(s), up = CV_CUT.find((c) => c[0] > s), prev = G.conv.best.all || 0, rec = enough && s > prev;
+      if (enough) { G.conv.last = { s, t: Date.now(), n, r: right }; if (rec) G.conv.best.all = s; scoreRun('conv', 'all', s); }
+      saveG();
+      const err = Math.max(10, Math.round(sd / 5) * 5);
+      resultScreen({
+        zh: '播', c: 1, big: enough ? String(s) : `${right}/${n}`, win: rec && prev > 0,
+        sub: enough ? `<b class="cv-rank">${row ? `TOCFL ${row[1]} <span class="zh no-tone">${row[2]}</span>` : 'Chưa tới A1'}</b><br>Điểm nghe ước tính trên thang 700, sai số khoảng ±${err}`
+          : `Cần trả lời ít nhất ${CV_MIN} câu để tính điểm TOCFL.`,
+        extra: enough ? `${cvScale(s)}<p class="note cv-foot">Đúng ${right}/${n} câu. ${up ? `Còn ${up[0] - s} điểm nữa là tới ${up[1]}.` : 'Bạn đã ở cấp cao nhất.'} ${rec ? (prev ? `Cao hơn lần tốt nhất trước (${prev}).` : '') : `Cao nhất: ${prev}.`} Đây là điểm máy ước từ trò chơi, không phải điểm thi thật.</p>` : '',
+        again: () => playConv(LEN), home: '#/conv', homeLabel: 'Đổi độ dài',
+        listTitle: 'Bài cần nghe lại', listNote: wrong.length ? 'Ván sau sẽ gặp lại các bài này khi hợp độ khó.' : 'Không sai bài nào.',
+        list: n ? wrong.map(({ u: w, res }) => `<div class="exr"><div class="exr-t"><div class="note">${lvTag(w.lv)}</div>${w.s.map((l) => `<div class="zh exr-zh no-tone">${l[0] === 'm' ? '男' : '女'}：${esc(l[1])}</div>`).join('')}${res.filter((r) => !r.ok).map((r) => `<div class="cv-k"><span class="zh no-tone">${r.q.q ? esc(r.q.q[0]) + ' ' : ''}<b>${esc(r.q.o[0][0])}</b></span></div><div class="note">${esc(r.q.o[0][2])}</div>`).join('')}</div>${sayBtn(w.s.map((l) => l[1]).join(''))}</div>`).join('') || ' ' : ''
+      });
+    }
+    nextUnit();
   }
 
   /* ---------- khởi động ---------- */

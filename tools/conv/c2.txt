@@ -1,0 +1,141 @@
+# c2-01 C2 d
+m 他這番話說得冠冕堂皇，妳難道聽不出弦外之音？=Lời ông ấy đường hoàng là thế, chẳng lẽ chị không nghe ra ẩn ý?
+f 怎麼會聽不出來？只是大家心照不宣，不想當場撕破臉罷了。=Sao lại không? Chỉ là ai cũng ngầm hiểu, không muốn trở mặt ngay tại chỗ thôi.
+? 這位小姐為什麼沒有說破？=Sao cô ấy không nói toạc ra?
+* 不想讓場面難看=Không muốn tình huống khó coi
+- 沒有聽懂對方的意思=Không hiểu ý người kia
+- 完全同意對方的說法=Hoàn toàn đồng ý
+- 覺得那些話不重要=Thấy lời đó không quan trọng
+! 心照不宣 = hiểu ngầm mà không nói; 撕破臉 = trở mặt.
+# c2-02 C2 d
+f 這位作家早期的文字鋒芒畢露，近幾年倒是越寫越淡了。=Văn chương thời đầu của nhà văn này sắc bén lộ liễu, mấy năm nay lại càng viết càng nhạt.
+m 淡歸淡，後勁卻更強，讀完好幾天還在心裡繞。=Nhạt thì nhạt, dư vị lại mạnh hơn, đọc xong mấy ngày vẫn còn lởn vởn trong lòng.
+? 這位先生怎麼評價作家近年的作品？=Anh ấy đánh giá tác phẩm gần đây thế nào?
+* 平淡卻耐人尋味=Bình dị mà nhiều dư vị
+- 不如早期那麼深刻=Không sâu sắc bằng thời đầu
+- 文字華麗，內容空洞=Văn hoa mỹ, nội dung rỗng
+- 越來越難以理解=Ngày càng khó hiểu
+! 淡歸淡，後勁卻更強: thừa nhận nhạt, nhưng khen dư vị.
+# c2-03 C2 d
+m 新法上路才一個月，業者就已經找到鑽漏洞的辦法了。=Luật mới có hiệu lực mới một tháng, doanh nghiệp đã tìm ra cách lách.
+f 上有政策，下有對策。條文訂得再細，執行的人若是敷衍了事，終究形同虛設。=Trên có chính sách, dưới có đối sách. Điều khoản chi li tới đâu mà người thực thi làm qua loa thì rốt cuộc cũng như không.
+? 這位小姐認為關鍵在哪裡？=Cô ấy cho rằng mấu chốt ở đâu?
+* 執法是否確實=Thực thi có nghiêm không
+- 條文是否夠細=Điều khoản có đủ chi tiết không
+- 處罰是否夠重=Hình phạt có đủ nặng không
+- 業者是否支持=Doanh nghiệp có ủng hộ không
+! 執行的人若是敷衍了事，終究形同虛設 = làm qua loa thì luật chỉ có trên giấy.
+# c2-04 C2 d
+f 兩家纏訟了五年，最後竟然握手言和，真是始料未及。=Hai bên kiện nhau năm năm, cuối cùng lại bắt tay làm hòa, thật không ngờ.
+m 說穿了，不過是再耗下去誰也占不到便宜，各退一步，總比兩敗俱傷來得划算。=Nói trắng ra, chỉ là kéo dài nữa chẳng ai được lợi, mỗi bên lùi một bước vẫn hơn cả hai cùng thiệt.
+? 這位先生認為雙方為什麼和解？=Anh ấy cho rằng vì sao hai bên hòa giải?
+* 為了各自的利益=Vì lợi ích của mỗi bên
+- 終於互相諒解了=Cuối cùng đã hiểu cho nhau
+- 法院要求他們和解=Tòa yêu cầu hòa giải
+- 其中一方認錯了=Một bên nhận sai
+! 誰也占不到便宜, 划算: tính toán lợi hại, không phải tình cảm.
+# c2-05 C2 d
+m 有人批評您的建築過於樸素，放在鬧區裡毫不起眼。=Có người chê kiến trúc của bà quá mộc mạc, đặt giữa khu sầm uất chẳng ai để ý.
+f 那正合我意。建築是給人住的，不是給人拍照的。要是路過的人第一眼就注意到它，我反倒要檢討自己是不是喧賓奪主了。=Thế lại đúng ý tôi. Nhà là để người ở, không phải để chụp ảnh. Nếu người đi qua để ý nó ngay cái nhìn đầu, tôi lại phải xem mình có lấn át cảnh chung không.
+m 可是業主難道不希望自己的房子受人矚目？=Nhưng chủ đầu tư chẳng lẽ không muốn nhà mình được chú ý?
+f 所以我接案之前，總要先跟業主喝上幾次茶。道不同，不如不要開始。=Thế nên trước khi nhận việc, tôi luôn uống trà với chủ nhà vài bữa. Không cùng quan điểm thì thà đừng bắt đầu.
+? 這位建築師的設計理念是什麼？=Quan niệm thiết kế của kiến trúc sư là gì?
+* 以居住的人為主=Lấy người ở làm trọng
+- 追求獨特的外觀=Theo đuổi vẻ ngoài độc đáo
+- 盡量降低成本=Giảm chi phí tối đa
+- 配合業主的喜好=Chiều theo sở thích chủ nhà
+! 建築是給人住的，不是給人拍照的.
+? 她為什麼先跟業主喝茶？=Sao bà uống trà với chủ nhà trước?
+* 確認彼此的理念是否相合=Xem quan điểm có hợp nhau không
+- 爭取比較高的設計費用=Giành phí thiết kế cao hơn
+- 介紹自己過去的作品=Giới thiệu tác phẩm cũ
+- 說服業主改變預算=Thuyết phục đổi ngân sách
+! 道不同，不如不要開始: không cùng lý tưởng thì không nhận.
+# c2-06 C2 p 評論
+f 網路時代，人人都能發聲，照理說應該更容易聽見不同的意見，事實卻恰恰相反。演算法投其所好，把我們愛看的內容一再推到眼前，久而久之，我們便誤以為全世界都這麼想。一旦遇上異議，不是驚訝，就是憤怒。與其說科技拉近了人的距離，倒不如說它替每個人蓋了一間回音室。=Thời đại mạng, ai cũng lên tiếng được, lẽ ra phải dễ nghe ý kiến khác hơn, sự thật lại ngược hẳn. Thuật toán chiều theo sở thích, đẩy mãi nội dung ta thích ra trước mắt, lâu dần ta tưởng cả thế giới đều nghĩ vậy. Gặp ý trái chiều thì không ngạc nhiên cũng nổi giận. Nói công nghệ kéo con người lại gần, chi bằng nói nó xây cho mỗi người một căn phòng vọng âm.
+? 「回音室」比喻的是什麼？="Phòng vọng âm" ví với điều gì?
+* 只聽得到相同意見的環境=Môi trường chỉ nghe ý kiến giống mình
+- 可以自由發表意見的地方=Nơi tự do nêu ý kiến
+- 安靜不受打擾的空間=Không gian yên tĩnh
+- 聲音傳得很遠的科技=Công nghệ truyền âm đi xa
+! Tiếng vọng là tiếng của chính mình: chỉ nghe ý kiến giống mình.
+? 說話的人對演算法的看法是什麼？=Người nói nghĩ gì về thuật toán?
+* 讓人的視野變得狹窄=Làm tầm nhìn hẹp lại
+- 幫助人們互相了解=Giúp người ta hiểu nhau
+- 減少了網路上的爭吵=Giảm cãi vã trên mạng
+- 推薦的內容不夠準確=Gợi ý chưa đủ chính xác
+! 誤以為全世界都這麼想.
+# c2-07 C2 p 演講
+m 修復古畫，最難的不是把破洞補起來，而是知道什麼時候該停手。年輕的修復師往往技癢，總想讓畫面煥然一新，殊不知那些斑駁本身就是歷史。我師父有一句話，我記了四十年：「修到別人看不出你來過，才算本事。」=Phục chế tranh cổ, khó nhất không phải vá lỗ thủng mà là biết khi nào nên dừng tay. Thợ trẻ thường ngứa nghề, cứ muốn bức tranh mới tinh, đâu biết những vết loang lổ ấy chính là lịch sử. Sư phụ tôi có câu tôi nhớ bốn mươi năm: "Sửa tới mức người ta không nhận ra anh từng đụng tay vào, mới gọi là tài."
+? 說話的人認為修復古畫最需要什麼？=Theo người nói, phục chế tranh cổ cần nhất điều gì?
+* 懂得克制=Biết tiết chế
+- 大膽創新=Mạnh dạn đổi mới
+- 速度要快=Phải nhanh
+- 顏色鮮豔=Màu sắc tươi
+! 知道什麼時候該停手 = biết dừng đúng lúc.
+? 師父那句話的意思是什麼？=Câu của sư phụ nghĩa là gì?
+* 不應該留下修復的痕跡=Không nên để lại dấu vết phục chế
+- 修復時不能讓別人看=Khi phục chế không cho ai xem
+- 要在畫上簽自己的名字=Phải ký tên mình lên tranh
+- 修復師應該到處學習=Thợ nên đi học khắp nơi
+! 看不出你來過 = không thấy dấu tay người phục chế.
+# c2-08 C2 p 新聞分析
+f 央行連續第三季按兵不動，外界原本預期的升息再度落空。分析師指出，通膨雖略有回落，但房市餘溫未退，貿然鬆綁恐怕前功盡棄；反之，若再緊縮，又可能重創已經疲弱的出口。換言之，央行眼下是進退維谷，只能以時間換取空間。=Ngân hàng trung ương quý thứ ba liên tiếp án binh bất động, kỳ vọng tăng lãi suất lại hụt. Chuyên gia chỉ ra lạm phát tuy giảm nhẹ nhưng thị trường nhà đất vẫn còn nóng, nới lỏng vội e công cốc; ngược lại, thắt thêm thì có thể đánh nặng vào xuất khẩu vốn đã yếu. Nói cách khác, ngân hàng trung ương đang tiến thoái lưỡng nan, chỉ có thể lấy thời gian đổi không gian.
+? 央行這一次做了什麼決定？=Lần này ngân hàng trung ương quyết định gì?
+* 維持利率不變=Giữ nguyên lãi suất
+- 提高利率=Tăng lãi suất
+- 降低利率=Giảm lãi suất
+- 限制出口=Hạn chế xuất khẩu
+! 按兵不動 = đứng yên; 升息再度落空 = không tăng.
+? 根據這段話，央行現在的處境怎麼樣？=Theo đoạn này, tình thế của ngân hàng trung ương ra sao?
+* 左右為難=Khó xử đôi đường
+- 勝券在握=Nắm chắc phần thắng
+- 毫無壓力=Không chút áp lực
+- 後悔莫及=Hối không kịp
+! 進退維谷 = tiến thoái lưỡng nan, đồng nghĩa 左右為難.
+# c2-09 C2 d
+f 你明知道他是在利用你，為什麼還一再替他說話？=Rõ ràng anh biết ông ta lợi dụng anh, sao cứ hết lần này tới lần khác nói đỡ?
+m 當年我走投無路的時候，是他拉了我一把。就當是還這份人情，還完了，也就兩不相欠。=Năm xưa lúc tôi cùng đường, chính ông ấy kéo tôi lên. Cứ coi như trả món ân tình này, trả xong thì không ai nợ ai.
+? 這位先生為什麼幫那個人說話？=Sao anh ấy nói đỡ cho người kia?
+* 為了報答過去的恩情=Để đền ơn xưa
+- 不知道自己被利用=Không biết mình bị lợi dụng
+- 希望得到更多好處=Muốn được lợi thêm
+- 害怕對方找他麻煩=Sợ bị gây khó dễ
+! 還這份人情 = trả ơn; 兩不相欠 = không ai nợ ai.
+# c2-10 C2 p 一段話
+m 母親晚年記性大不如前，常常把我認成舅舅。起初我急著糾正，她便一臉惶恐，像做錯事的孩子。後來我索性將錯就錯，陪她聊起舅舅小時候的事，她笑得前仰後合。我這才明白，她忘了的是名字，可沒忘了要疼的人。=Mẹ tôi về già trí nhớ kém xa trước, hay nhận nhầm tôi thành cậu. Lúc đầu tôi vội sửa, bà liền hoảng hốt như đứa trẻ làm sai. Sau tôi dứt khoát thuận theo cái sai, cùng bà kể chuyện cậu hồi nhỏ, bà cười nghiêng ngả. Khi ấy tôi mới hiểu, bà quên là quên cái tên, chứ không quên người mình thương.
+? 說話的人後來怎麼做？=Về sau người nói làm thế nào?
+* 假裝自己是舅舅=Giả làm cậu
+- 請舅舅來陪母親=Mời cậu tới với mẹ
+- 每次都糾正母親=Lần nào cũng sửa cho mẹ
+- 帶母親去看醫生=Đưa mẹ đi khám
+! 將錯就錯 = đã sai thì thuận theo luôn.
+? 他最後體會到什麼？=Cuối cùng ông nhận ra điều gì?
+* 母親的愛並沒有改變=Tình thương của mẹ không đổi
+- 母親比較喜歡舅舅=Mẹ thương cậu hơn
+- 母親的病會好起來=Bệnh của mẹ sẽ khỏi
+- 應該早點告訴母親真相=Nên nói thật với mẹ sớm hơn
+! 忘了的是名字，可沒忘了要疼的人.
+# c2-11 C2 d
+m 這個獎頒給新人，評審的眼光倒是令人刮目相看。=Giải này trao cho người mới, con mắt của ban giám khảo quả khiến người ta phải nhìn lại.
+f 先別急著捧。去年得獎的那位，如今安在？獎項這東西，錦上添花容易，雪中送炭難。=Khoan vội tâng bốc. Người được giải năm ngoái giờ ở đâu? Giải thưởng ấy mà, thêm hoa trên gấm thì dễ, đưa than ngày tuyết mới khó.
+? 這位小姐想說的是什麼？=Cô ấy muốn nói điều gì?
+* 得獎以後往往缺乏長期的支持=Sau giải thường thiếu hỗ trợ lâu dài
+- 這位新人不應該得獎=Người mới này không đáng được giải
+- 去年的得獎者更優秀=Người năm ngoái giỏi hơn
+- 評審的標準越來越高=Tiêu chuẩn giám khảo ngày càng cao
+! 雪中送炭難 = giúp lúc khó khăn mới khó; 如今安在 = giờ chẳng thấy đâu.
+# c2-12 C2 p 訪談
+f 很多人問我，開了三十年的書店，在這個沒有人買書的年代，憑什麼撐下來。我總是說，我賣的從來不是書，而是一個讓人可以什麼都不做、卻不覺得愧疚的下午。書不過是個藉口。只要還有人需要這樣的藉口，這盞燈就會繼續亮著。=Nhiều người hỏi tôi, hiệu sách mở ba mươi năm, thời buổi chẳng ai mua sách, dựa vào đâu mà trụ được. Tôi luôn nói thứ tôi bán chưa bao giờ là sách, mà là một buổi chiều người ta có thể chẳng làm gì mà không thấy áy náy. Sách chỉ là cái cớ. Chừng nào còn người cần cái cớ ấy, ngọn đèn này còn sáng.
+? 說話的人認為書店提供的是什麼？=Người nói cho rằng hiệu sách mang lại điều gì?
+* 讓人安心休息的空間=Chốn nghỉ ngơi yên lòng
+- 價錢便宜的書籍=Sách giá rẻ
+- 認識朋友的機會=Cơ hội kết bạn
+- 專業的閱讀課程=Khóa đọc chuyên nghiệp
+! 可以什麼都不做、卻不覺得愧疚的下午.
+? 「這盞燈就會繼續亮著」是什麼意思？="Ngọn đèn này còn sáng" nghĩa là gì?
+* 書店會繼續經營=Hiệu sách tiếp tục hoạt động
+- 書店晚上不關燈=Hiệu sách không tắt đèn đêm
+- 書店要換新的燈=Hiệu sách thay đèn mới
+- 店裡需要更亮的燈=Trong tiệm cần đèn sáng hơn
+! Ngọn đèn là hình ảnh của hiệu sách còn mở cửa.

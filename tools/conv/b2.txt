@@ -1,0 +1,427 @@
+# b2-01 B2 d
+m 這次的企劃案，客戶居然一個字都沒改就通過了。=Bản kế hoạch lần này, khách duyệt luôn mà không sửa một chữ.
+f 還不是因為你熬了三個晚上，不然哪有這麼順利？=Chẳng phải vì anh thức trắng ba đêm sao, không thì đâu có suôn sẻ vậy?
+? 這位小姐認為企劃案為什麼會通過？=Cô ấy cho rằng vì sao bản kế hoạch được duyệt?
+* 這位先生很努力=Vì anh ấy rất cố gắng
+- 客戶沒有仔細看=Khách không xem kỹ
+- 只是運氣好=Chỉ là may mắn
+- 內容改過很多次=Nội dung sửa nhiều lần
+! 還不是因為… = chẳng phải vì… sao. Cô khen công anh thức ba đêm.
+# b2-02 B2 d
+f 這家公司開的條件這麼好，你還在猶豫什麼？=Công ty này đưa điều kiện tốt thế, anh còn do dự gì?
+m 就是因為好得不像真的，我才想多打聽一下。=Chính vì tốt đến khó tin nên tôi mới muốn hỏi thăm thêm.
+? 這位先生的態度怎麼樣？=Thái độ của anh ấy thế nào?
+* 有點懷疑=Hơi nghi ngờ
+- 十分期待=Rất mong chờ
+- 毫不在乎=Chẳng quan tâm
+- 非常後悔=Rất hối hận
+! 好得不像真的 = tốt đến mức không giống thật, nên nghi ngờ.
+# b2-03 B2 d
+m 妳不是說要把那個包包退掉嗎？=Không phải em bảo trả lại cái túi đó à?
+f 吊牌一不小心就被我剪掉了，只好認了。=Em lỡ tay cắt mất mác rồi, đành chịu vậy.
+? 那個包包後來怎麼樣？=Cái túi sau đó thế nào?
+* 她只好留著=Cô đành giữ lại
+- 她拿去退了=Cô đã trả lại
+- 她換成別的=Cô đổi cái khác
+- 她送給別人=Cô tặng người khác
+! 認了 = đành chấp nhận. Cắt mác rồi thì không trả được.
+# b2-04 B2 d
+f 你對新來的主任有什麼看法？=Anh thấy trưởng phòng mới thế nào?
+m 能力是有，就是太愛管小事，連影印紙用幾張都要問。=Năng lực thì có, chỉ là hay quản chuyện vặt, đến dùng mấy tờ giấy in cũng hỏi.
+? 這位先生覺得新主任怎麼樣？=Anh ấy thấy trưởng phòng mới ra sao?
+* 管得太細=Quản quá chi li
+- 能力不夠=Năng lực kém
+- 對人不關心=Không quan tâm ai
+- 很少說話=Ít nói
+! 能力是有，就是…: thừa nhận có năng lực, rồi chê 太愛管小事.
+# b2-05 B2 d
+m 網路上都說這部電影很感人，結果我看到一半就睡著了。=Trên mạng ai cũng bảo phim này cảm động, thế mà tôi xem nửa chừng đã ngủ.
+f 我倒覺得是你沒看懂，它的重點在最後十分鐘。=Tôi lại thấy là anh chưa hiểu, điểm chính nằm ở mười phút cuối.
+? 這位小姐對這部電影的看法是什麼？=Cô ấy nghĩ gì về bộ phim?
+* 看完才知道好在哪裡=Xem hết mới biết hay ở đâu
+- 前面演得比後面精彩多了=Đoạn đầu diễn hay hơn đoạn sau nhiều
+- 網友說得不對=Dân mạng nói sai
+- 電影的時間太長=Phim quá dài
+! 倒覺得 đưa ý trái lại; 重點在最後十分鐘 nên phải xem tới cuối.
+# b2-06 B2 d
+f 下禮拜的登山活動，萬一下雨怎麼辦？=Buổi leo núi tuần sau, lỡ mưa thì sao?
+m 除非是颱風，要不然我們照常出發。=Trừ phi có bão, còn không thì vẫn đi như thường.
+? 什麼情況下活動會取消？=Trường hợp nào thì hủy hoạt động?
+* 颱風來的時候=Khi có bão
+- 下小雨的時候=Khi mưa nhỏ
+- 參加的人太少=Khi ít người tham gia
+- 天氣太冷=Khi trời quá lạnh
+! 除非A，要不然B: chỉ khi có A (bão) mới không đi.
+# b2-07 B2 d
+m 房價漲成這樣，我看我這輩子是別想買房子了。=Giá nhà tăng thế này, tôi thấy đời này khỏi mơ mua nhà.
+f 租房子有什麼不好？想搬就搬，壓力也小。=Thuê nhà có gì không tốt? Muốn dọn là dọn, áp lực cũng nhỏ.
+? 這位小姐的看法是什麼？=Quan điểm của cô ấy là gì?
+* 租房子也有好處=Thuê nhà cũng có cái lợi
+- 應該趕快買房子=Nên mua nhà ngay
+- 房價很快會下降=Giá nhà sắp giảm
+- 常常搬家很麻煩=Hay chuyển nhà rất phiền
+! 有什麼不好 là câu hỏi tu từ = không có gì không tốt.
+# b2-08 B2 d
+f 你跟小陳不是好朋友嗎？怎麼最近都沒看到他？=Anh với Tiểu Trần là bạn thân mà? Sao dạo này không thấy cậu ấy?
+m 自從合夥做生意以後，我們就只剩下帳要算了。=Từ khi hùn vốn làm ăn, giữa chúng tôi chỉ còn chuyện sổ sách.
+? 這位先生和小陳的關係現在怎麼樣？=Quan hệ giữa anh ấy và Tiểu Trần giờ thế nào?
+* 因為生意變差了=Xấu đi vì chuyện làm ăn
+- 比以前更好=Tốt hơn trước
+- 一起賺了很多錢=Cùng kiếm được nhiều tiền
+- 已經不認識了=Coi như không quen
+! 只剩下帳要算 = chỉ còn chuyện tiền bạc, tình bạn nhạt đi.
+# b2-09 B2 d
+m 為了健康，我決定從明天開始跑步。=Vì sức khỏe, tôi quyết định từ mai chạy bộ.
+f 你這句話我從去年聽到現在。=Câu này của anh tôi nghe từ năm ngoái tới giờ.
+? 這位小姐的意思是什麼？=Ý cô ấy là gì?
+* 他總是說了不做=Anh ấy toàn nói mà không làm
+- 他跑步跑了一年=Anh ấy chạy bộ được một năm
+- 她想跟他一起跑=Cô muốn chạy cùng
+- 她聽不清楚他的話=Cô nghe không rõ
+! Nghe từ năm ngoái tới giờ, tức là nói mãi mà chưa làm.
+# b2-10 B2 d
+f 這份合約你仔細看過了嗎？=Hợp đồng này anh xem kỹ chưa?
+m 大致上沒問題，只有第五條關於違約金的部分，我覺得還有商量的空間。=Đại thể không vấn đề, chỉ có điều 5 về tiền phạt vi phạm, tôi thấy còn thương lượng được.
+? 這位先生想怎麼做？=Anh ấy muốn làm gì?
+* 討論違約金的條件=Bàn lại điều kiện tiền phạt
+- 馬上簽合約=Ký ngay
+- 不簽這份合約=Không ký hợp đồng này
+- 請對方重新寫一份合約=Yêu cầu bên kia viết lại hợp đồng
+! 還有商量的空間 = còn chỗ để thương lượng, chỉ ở điều 5.
+# b2-11 B2 d
+m 妳女兒在國外念書，妳不擔心嗎？=Con gái chị học ở nước ngoài, chị không lo à?
+f 說不擔心是騙人的，但是總不能把她綁在身邊一輩子吧。=Nói không lo là nói dối, nhưng cũng không thể giữ nó bên mình cả đời được.
+? 這位小姐的心情是什麼？=Tâm trạng cô ấy thế nào?
+* 雖然擔心，還是願意放手=Tuy lo vẫn chịu buông tay
+- 一點也不擔心=Không lo chút nào
+- 很後悔讓女兒一個人出國=Hối hận đã để con ra nước ngoài một mình
+- 覺得女兒騙了她=Thấy con lừa mình
+! 說不擔心是騙人的 = thật ra có lo; 總不能… = không thể cứ giữ mãi.
+# b2-12 B2 d
+f 這家店的東西又不是最便宜，怎麼天天有人排隊？=Đồ quán này đâu phải rẻ nhất, sao ngày nào cũng có người xếp hàng?
+m 老闆記得每個客人的名字和口味，這可不是花錢就買得到的。=Ông chủ nhớ tên và khẩu vị từng khách, cái đó đâu phải bỏ tiền là mua được.
+? 這位先生認為店裡生意好的原因是什麼？=Anh ấy cho rằng quán đông khách vì sao?
+* 老闆對客人很用心=Chủ quán để tâm tới khách
+- 價錢比別家便宜=Giá rẻ hơn chỗ khác
+- 東西花錢也買不到=Đồ có tiền cũng không mua được
+- 老闆認識很多名人=Chủ quán quen nhiều người nổi tiếng
+! Điều không mua được bằng tiền là sự quan tâm: nhớ tên và khẩu vị.
+# b2-13 B2 d
+m 妳明明有理，剛才開會怎麼不說話？=Rõ ràng em có lý, sao nãy họp không nói?
+f 在那麼多人面前爭，就算贏了，以後還要不要一起做事？=Tranh cãi trước bao người, dù thắng thì sau này còn làm việc chung không?
+? 這位小姐為什麼不說話？=Sao cô ấy không nói?
+* 不想傷了同事的感情=Không muốn mất lòng đồng nghiệp
+- 覺得自己沒有道理=Thấy mình không có lý
+- 不敢在很多人面前說話=Không dám nói trước đông người
+- 沒聽懂大家的問題=Không hiểu câu hỏi
+! 就算贏了，以後還要不要一起做事: thắng lý mà mất tình đồng nghiệp.
+# b2-14 B2 d
+f 醫生怎麼說？要開刀嗎？=Bác sĩ nói sao? Phải mổ không?
+m 他說暫時不用，先做三個月的物理治療，看看恢復的情形再決定。=Ông ấy bảo tạm thời chưa cần, vật lý trị liệu ba tháng trước, xem hồi phục rồi quyết định.
+? 醫生的意思是什麼？=Ý bác sĩ là gì?
+* 先治療，之後再看要不要開刀=Điều trị trước, sau mới xét mổ
+- 三個月以後一定要開刀=Ba tháng sau chắc chắn mổ
+- 休息就會好，不必特別治療=Nghỉ ngơi là khỏi, không cần chữa
+- 馬上安排開刀=Sắp xếp mổ ngay
+! 暫時不用…再決定: chưa chốt, tùy tình hình hồi phục.
+# b2-15 B2 d
+m 公司要派我去越南工作兩年，薪水多三成。=Công ty muốn cử anh sang Việt Nam làm hai năm, lương thêm ba phần mười.
+f 錢是其次，你有沒有想過孩子轉學的問題？=Tiền là thứ yếu, anh đã nghĩ chuyện con chuyển trường chưa?
+? 這位小姐最在意什麼？=Cô ấy để tâm nhất điều gì?
+* 孩子的教育=Việc học của con
+- 薪水的多少=Lương nhiều ít
+- 工作的內容=Nội dung công việc
+- 當地的天氣=Khí hậu nơi đó
+! 錢是其次 = tiền là thứ yếu. Cô lo 孩子轉學.
+# b2-16 B2 d
+f 垃圾分類分得這麼細，真的有用嗎？=Phân loại rác kỹ thế có ích thật không?
+m 光靠一個人當然看不出來，但要是每個人都這麼想，就真的沒用了。=Chỉ một người thì đương nhiên không thấy gì, nhưng nếu ai cũng nghĩ vậy thì đúng là vô ích thật.
+? 這位先生的意思是什麼？=Ý anh ấy là gì?
+* 每個人都應該做=Ai cũng nên làm
+- 分類其實沒有用=Phân loại thật ra vô ích
+- 只要一個人做就夠了=Một người làm là đủ
+- 應該分得簡單一點=Nên phân loại đơn giản hơn
+! 要是每個人都這麼想，就真的沒用了: phản đối thái độ "một mình tôi làm có ích gì".
+# b2-17 B2 d
+m 妳的攝影作品得獎了，怎麼看起來不太高興？=Tác phẩm ảnh của bạn được giải, sao trông không vui?
+f 得獎的那張是我隨手拍的，花了半年拍的反而沒人注意。=Tấm được giải là tôi chụp bừa, còn tấm bỏ nửa năm chụp lại chẳng ai để ý.
+? 這位小姐為什麼不太高興？=Sao cô ấy không vui lắm?
+* 用心的作品沒有受到重視=Tác phẩm tâm huyết không được chú ý
+- 她沒有得到第一名=Không được giải nhất
+- 得獎的照片其實不是她拍的=Ảnh được giải thật ra không phải cô chụp
+- 比賽花了太多錢=Tốn quá nhiều tiền dự thi
+! 反而 (ngược lại): tấm chụp nửa năm không ai để ý.
+# b2-18 B2 d
+f 我們要不要跟隔壁說一聲？他們家的狗每天早上都叫。=Mình có nên nói với nhà bên một tiếng không? Chó nhà họ sáng nào cũng sủa.
+m 說是要說，不過得找個適當的時機，別讓人家覺得我們是去吵架的。=Nói thì phải nói, nhưng phải lựa lúc thích hợp, đừng để người ta tưởng mình sang cãi nhau.
+? 這位先生覺得應該怎麼做？=Anh ấy thấy nên làm thế nào?
+* 找機會客氣地說=Tìm dịp nói lịch sự
+- 不要告訴鄰居=Đừng nói với hàng xóm
+- 現在就去說清楚=Sang nói rõ ngay
+- 請別人去說=Nhờ người khác nói
+! 說是要說，不過… = đồng ý sẽ nói, nhưng cần 適當的時機.
+# b2-19 B2 d
+m 這篇報導說喝咖啡對心臟好，上個月不是才說不好嗎？=Bài báo này bảo cà phê tốt cho tim, tháng trước chẳng phải vừa nói không tốt sao?
+f 所以啊，看這種新聞，得先看研究是誰出錢做的。=Thế nên đọc tin kiểu này phải xem nghiên cứu do ai bỏ tiền làm.
+? 這位小姐的意思是什麼？=Ý cô ấy là gì?
+* 研究的結果不一定客觀=Kết quả nghiên cứu chưa chắc khách quan
+- 喝咖啡一定對身體好=Uống cà phê chắc chắn tốt
+- 做這種研究需要花很多錢=Làm nghiên cứu kiểu này tốn nhiều tiền
+- 上個月的報導是錯的=Bài tháng trước sai
+! 誰出錢做的: người tài trợ có thể ảnh hưởng tới kết quả.
+# b2-20 B2 d
+f 聽說你把股票全部賣掉了？=Nghe nói anh bán hết cổ phiếu rồi?
+m 每天看著數字上上下下，飯都吃不好，不如早點賣掉，晚上還睡得著。=Ngày nào cũng nhìn con số lên xuống, ăn chẳng ngon, chi bằng bán sớm, tối còn ngủ được.
+? 這位先生為什麼賣掉股票？=Sao anh ấy bán cổ phiếu?
+* 心理壓力太大=Áp lực tâm lý quá lớn
+- 已經賺夠錢了=Đã kiếm đủ tiền
+- 需要錢買房子=Cần tiền mua nhà
+- 聽了朋友的建議=Nghe lời bạn khuyên
+! 飯都吃不好, 睡得著: vì căng thẳng, không phải vì lãi lỗ.
+# b2-21 B2 d
+m 妳怎麼把工作辭了去開咖啡店？風險很大耶。=Sao bạn bỏ việc đi mở quán cà phê? Rủi ro lắm đấy.
+f 與其老了以後後悔沒試過，不如趁現在還輸得起的時候拚一次。=Thà bây giờ còn thua được thì liều một phen, còn hơn già rồi hối hận vì chưa thử.
+? 這位小姐為什麼選擇現在開店？=Sao cô ấy chọn mở quán lúc này?
+* 還年輕，失敗了也沒關係=Còn trẻ, thất bại cũng không sao
+- 現在開店風險很小=Mở quán bây giờ ít rủi ro
+- 她跟原來的老闆處得不好=Cô không hợp với sếp cũ
+- 她已經存夠了錢=Đã để dành đủ tiền
+! 與其A不如B = thà B còn hơn A. 輸得起 = thua cũng chịu được.
+# b2-22 B2 d
+f 這個問題我昨天就提醒過你了吧？=Vấn đề này hôm qua em nhắc anh rồi phải không?
+m 是，都怪我沒把妳的話放在心上。=Ừ, tại anh không để tâm lời em nói.
+? 這位先生在做什麼？=Anh ấy đang làm gì?
+* 承認自己的錯誤=Thừa nhận lỗi của mình
+- 怪她沒有說清楚=Trách cô không nói rõ
+- 感謝她的幫忙=Cảm ơn cô giúp đỡ
+- 解釋問題的原因=Giải thích nguyên nhân vấn đề
+! 都怪我 = tại tôi cả. 沒放在心上 = không để tâm.
+# b2-23 B2 d
+m 這裡的夜市以前很熱鬧，現在怎麼剩沒幾攤？=Chợ đêm ở đây trước đông vui lắm, giờ sao còn có mấy sạp?
+f 附近開了大型商場，年輕人都往那裡跑，老攤販又找不到人接手。=Gần đây mở trung tâm thương mại lớn, người trẻ đổ hết qua đó, các sạp cũ lại không tìm được người nối nghiệp.
+? 夜市變冷清的原因是什麼？=Vì sao chợ đêm vắng đi?
+* 客人減少，又沒有人接班=Khách giảm, lại không ai nối nghiệp
+- 政府不准在路邊擺攤了=Chính phủ không cho bày sạp ven đường nữa
+- 東西越賣越貴=Đồ bán ngày càng đắt
+- 攤販都搬去商場=Các sạp dời hết vào trung tâm
+! Hai lý do: 年輕人都往商場跑 và 找不到人接手.
+# b2-24 B2 d
+f 你覺得我該不該接受這個採訪？=Anh thấy em có nên nhận buổi phỏng vấn này không?
+m 換作是我，我會先要求看訪問的題目，免得被人斷章取義。=Là tôi thì tôi sẽ yêu cầu xem câu hỏi trước, kẻo bị người ta cắt câu lấy nghĩa.
+? 這位先生擔心什麼？=Anh ấy lo điều gì?
+* 說的話被人誤用=Lời nói bị người ta dùng sai ý
+- 題目太難回答=Câu hỏi khó trả lời
+- 採訪時間太長=Phỏng vấn quá dài
+- 沒有人看報導=Không ai đọc bài
+! 斷章取義 = trích một đoạn rồi hiểu sai ý cả bài.
+# b2-25 B2 d
+m 妳們部門最近不是在徵人嗎？我有個學弟很優秀。=Bộ phận bạn đang tuyển người phải không? Tôi có cậu đàn em rất giỏi.
+f 履歷可以先寄來，不過醜話說在前面，能不能錄取，得看他自己的本事。=Cứ gửi hồ sơ trước, nhưng nói trước mất lòng trước, có được nhận hay không là do năng lực cậu ấy.
+? 這位小姐的意思是什麼？=Ý cô ấy là gì?
+* 她不會給特別的幫忙=Cô sẽ không ưu ái đặc biệt
+- 她一定會錄取學弟=Chắc chắn nhận cậu đàn em
+- 他們已經找到人了=Họ tìm được người rồi
+- 學弟的能力不好=Năng lực cậu đàn em kém
+! 醜話說在前面 = nói trước điều khó nghe: phải dựa vào 自己的本事.
+# b2-26 B2 d
+f 這次的展覽你花了一年準備，現在延期，心裡一定不好受吧？=Triển lãm này anh chuẩn bị cả năm, giờ hoãn lại, chắc buồn lắm?
+m 一開始是很失落，後來想想，多出來的時間剛好可以把作品改得更好。=Ban đầu hụt hẫng thật, sau nghĩ lại, thời gian dư ra vừa hay để sửa tác phẩm tốt hơn.
+? 這位先生現在怎麼看展覽延期這件事？=Giờ anh ấy nhìn việc hoãn triển lãm thế nào?
+* 覺得是改進的機會=Là cơ hội để cải thiện
+- 還是非常失望=Vẫn rất thất vọng
+- 打算不再展覽了=Định không triển lãm nữa
+- 認為主辦單位不負責=Cho rằng ban tổ chức vô trách nhiệm
+! 一開始…後來想想…: thái độ đã đổi sang tích cực.
+# b2-27 B2 d
+m 房東說下個月開始電費要另外算，一度六塊半。=Chủ nhà bảo từ tháng sau tiền điện tính riêng, 6,5 đồng một số.
+f 合約上不是寫房租包含水電嗎？=Hợp đồng chẳng phải ghi tiền nhà gồm cả điện nước sao?
+m 對啊，所以我打算把合約影印一份給他看，要是他還堅持，就請房屋糾紛的單位來調解。=Đúng thế, nên tôi định photo hợp đồng cho ông ấy xem, nếu vẫn khăng khăng thì nhờ cơ quan hòa giải tranh chấp nhà đất.
+f 先好好說，說不定他只是記錯了。=Cứ nói nhẹ nhàng trước đã, biết đâu ông ấy chỉ nhớ nhầm.
+? 這位先生跟房東之間有什麼問題？=Giữa anh ấy và chủ nhà có vấn đề gì?
+* 房東要多收電費=Chủ nhà muốn thu thêm tiền điện
+- 房租下個月要漲=Tiền nhà tháng sau tăng
+- 合約已經到期了=Hợp đồng hết hạn
+- 房間的電燈壞了=Đèn phòng hỏng
+! 電費要另外算, trong khi hợp đồng ghi 包含水電.
+? 這位小姐建議怎麼做？=Cô ấy khuyên làm gì?
+* 先客氣地溝通=Trao đổi lịch sự trước
+- 馬上找單位調解=Nhờ hòa giải ngay
+- 趕快找新房子=Tìm nhà mới ngay
+- 直接付電費=Trả luôn tiền điện
+! 先好好說 = nói chuyện tử tế trước đã. Nhờ hòa giải là ý anh kia.
+# b2-28 B2 d
+f 我們社區想把那塊空地改成菜園，你覺得呢？=Khu mình muốn đổi bãi đất trống thành vườn rau, anh thấy sao?
+m 想法很好，但是誰來澆水、誰來管理？去年種的花，不到兩個月就全死了。=Ý hay đấy, nhưng ai tưới, ai quản lý? Hoa trồng năm ngoái chưa đầy hai tháng chết hết.
+f 所以這次我們打算讓住戶認養，一家負責一小塊，收成也歸自己。=Thế nên lần này định cho các hộ nhận chăm, mỗi nhà một khoảnh, thu hoạch cũng thuộc về mình.
+m 這樣就不一樣了，有好處大家才會用心。=Vậy thì khác, có lợi thì mọi người mới để tâm.
+? 這位先生一開始擔心什麼？=Ban đầu anh ấy lo gì?
+* 沒有人負責照顧=Không ai chịu chăm sóc
+- 空地的面積太小=Bãi đất quá nhỏ
+- 種菜要花很多錢=Trồng rau tốn tiền
+- 住戶不喜歡吃菜=Cư dân không thích ăn rau
+! 誰來澆水、誰來管理, kèm ví dụ hoa chết năm ngoái.
+? 為什麼他後來覺得可以？=Vì sao sau đó anh thấy được?
+* 住戶能得到自己種的菜=Cư dân được hưởng rau mình trồng
+- 社區會請人來管理=Khu sẽ thuê người quản lý
+- 菜園比花園便宜=Vườn rau rẻ hơn vườn hoa
+- 去年種的花今年又長出來了=Hoa trồng năm ngoái năm nay mọc lại
+! 收成也歸自己: 有好處大家才會用心.
+# b2-29 B2 d
+m 我看妳每天都帶便當，是為了省錢嗎？=Thấy ngày nào em cũng mang cơm, để tiết kiệm à?
+f 省錢只是順便，主要是我對花生過敏，外面的菜常常不知道加了什麼。=Tiết kiệm chỉ là tiện thể, chủ yếu là em dị ứng đậu phộng, đồ ngoài nhiều khi không biết họ cho gì.
+m 難怪上次聚餐妳一直問服務生。那下次部門吃飯，我先幫妳跟餐廳確認。=Thảo nào lần liên hoan trước em cứ hỏi phục vụ. Vậy lần tới bộ phận đi ăn, anh hỏi nhà hàng trước cho em.
+f 真的嗎？那太好了，每次問東問西，我都覺得很不好意思。=Thật ạ? Thế thì tốt quá, lần nào cũng hỏi này hỏi nọ em ngại lắm.
+? 這位小姐帶便當的主要原因是什麼？=Lý do chính cô ấy mang cơm là gì?
+* 怕吃到會過敏的東西=Sợ ăn phải thứ gây dị ứng
+- 想要多存一點錢=Muốn để dành tiền
+- 覺得外面的菜又油又鹹=Thấy đồ ngoài vừa dầu vừa mặn
+- 不喜歡跟同事吃飯=Không thích ăn với đồng nghiệp
+! 省錢只是順便，主要是我對花生過敏.
+? 這位先生願意幫什麼忙？=Anh ấy sẵn lòng giúp gì?
+* 先問餐廳用了什麼材料=Hỏi trước nhà hàng dùng nguyên liệu gì
+- 替她準備便當=Chuẩn bị cơm hộp cho cô
+- 幫她付餐費=Trả tiền ăn giúp cô
+- 帶她去看醫生=Đưa cô đi khám
+! 我先幫妳跟餐廳確認 = xác nhận trước với nhà hàng.
+# b2-30 B2 p 廣播
+f 親愛的旅客您好，歡迎搭乘本班飛機。由於目的地上空天候不佳，機場目前暫停起降，我們將在空中等待約二十分鐘。若情況沒有改善，將改降高雄機場，並安排接駁車送各位前往台北。請您留在座位上，繫好安全帶。=Kính chào quý khách đã đáp chuyến bay này. Do thời tiết xấu trên không phận điểm đến, sân bay hiện tạm dừng cất hạ cánh, chúng ta sẽ bay chờ khoảng 20 phút. Nếu không cải thiện, sẽ chuyển hạ cánh ở Cao Hùng và bố trí xe đưa quý khách về Đài Bắc. Xin ngồi yên tại chỗ và thắt dây an toàn.
+? 飛機為什麼還不能降落？=Sao máy bay chưa hạ cánh được?
+* 天氣不好=Thời tiết xấu
+- 飛機出了問題=Máy bay trục trặc
+- 機場的飛機太多=Sân bay quá đông máy bay
+- 有旅客不舒服=Có khách không khỏe
+! 天候不佳 = thời tiết không tốt (cách nói trang trọng).
+? 如果天氣一直沒有變好，旅客會怎麼到台北？=Nếu thời tiết mãi không tốt lên, khách sẽ về Đài Bắc thế nào?
+* 從高雄坐接駁車=Đi xe đưa đón từ Cao Hùng
+- 換坐另一班飛機=Đổi chuyến bay khác
+- 在空中一直等=Cứ chờ trên không
+- 自己想辦法過去=Tự tìm cách đi
+! 改降高雄機場，並安排接駁車送各位前往台北.
+# b2-31 B2 p 新聞
+m 根據最新調查，國內有超過六成的上班族會在下班以後繼續回覆工作訊息，其中近一半的人表示「不回會覺得不安」。專家指出，長期處在這種狀態，即使人在家裡，大腦也得不到真正的休息，建議公司明定下班後的聯絡規則。=Theo khảo sát mới nhất, hơn sáu phần mười người đi làm trong nước vẫn trả lời tin nhắn công việc sau giờ làm, trong đó gần một nửa nói "không trả lời thì bất an". Chuyên gia chỉ ra rằng sống mãi trong trạng thái này thì dù ở nhà não cũng không thật sự nghỉ, và khuyên công ty quy định rõ việc liên lạc sau giờ làm.
+? 這段新聞主要在說什麼？=Bản tin chủ yếu nói về điều gì?
+* 上班族下班後仍無法放鬆=Người đi làm tan ca vẫn không thư giãn được
+- 上班族加班的薪水太低=Lương tăng ca quá thấp
+- 在家工作的人越來越多了=Người làm việc ở nhà ngày càng nhiều
+- 手機對眼睛的傷害=Tác hại của điện thoại với mắt
+! Tan làm vẫn trả lời tin nhắn, 大腦得不到真正的休息.
+? 專家有什麼建議？=Chuyên gia khuyên gì?
+* 公司要訂清楚的規則=Công ty nên đặt quy tắc rõ ràng
+- 員工下班後要關手機=Nhân viên nên tắt máy sau giờ làm
+- 公司應該多請一些人=Công ty nên thuê thêm người
+- 員工要更快回覆訊息=Nhân viên nên trả lời nhanh hơn
+! 建議公司明定下班後的聯絡規則: lời khuyên dành cho công ty, không phải nhân viên.
+# b2-32 B2 p 一段話
+f 我剛當老師的時候，學生一吵，我就提高聲音，結果全班越來越吵，我的喉嚨也壞了。有一位老前輩告訴我，學生吵的時候，你反而要把聲音放小。我半信半疑地試了一次，沒想到學生為了聽清楚，自己就安靜下來了。=Hồi mới làm giáo viên, học sinh ồn là tôi nói to lên, kết quả cả lớp càng ồn, cổ họng tôi cũng hỏng. Một bậc đàn anh bảo tôi: lúc học sinh ồn, cô phải nói nhỏ lại. Tôi nửa tin nửa ngờ thử một lần, không ngờ học sinh vì muốn nghe rõ mà tự im lặng.
+? 老前輩建議她怎麼做？=Người đi trước khuyên cô làm gì?
+* 說話小聲一點=Nói nhỏ lại
+- 說話大聲一點=Nói to lên
+- 請學生出去=Mời học sinh ra ngoài
+- 停下來不說話=Dừng lại không nói
+! 反而要把聲音放小 = ngược lại phải hạ giọng.
+? 她一開始對這個建議覺得怎麼樣？=Ban đầu cô thấy lời khuyên thế nào?
+* 不太相信=Không tin lắm
+- 非常有道理=Rất có lý
+- 十分生氣=Rất tức giận
+- 覺得很好笑=Thấy buồn cười
+! 半信半疑 = nửa tin nửa ngờ.
+# b2-33 B2 p 一段話
+m 很多人以為學外語一定要有環境，所以花大錢出國。其實我認識不少在國外住了好幾年的人，每天只跟同鄉來往，話還是說不好；反過來，也有人沒出過國，靠著每天跟自己說話、錄下來聽，就說得很流利。環境當然有幫助，但真正重要的是你願不願意開口。=Nhiều người tưởng học ngoại ngữ nhất định phải có môi trường nên bỏ nhiều tiền ra nước ngoài. Thật ra tôi biết không ít người ở nước ngoài mấy năm, ngày nào cũng chỉ chơi với đồng hương nên vẫn nói không tốt; ngược lại có người chưa từng xuất ngoại, nhờ mỗi ngày tự nói với mình, ghi âm nghe lại mà nói rất trôi chảy. Môi trường dĩ nhiên có ích, nhưng quan trọng thật sự là bạn có chịu mở miệng không.
+? 有些人住在國外很久，為什麼外語還是不好？=Vì sao có người ở nước ngoài lâu mà ngoại ngữ vẫn kém?
+* 只跟自己國家的人來往=Chỉ chơi với người nước mình
+- 沒有錢上語言課=Không có tiền học tiếng
+- 每天都對自己說話=Ngày nào cũng tự nói với mình
+- 當地人說話太快=Người bản địa nói quá nhanh
+! 每天只跟同鄉來往: 同鄉 = đồng hương.
+? 說話的人認為學外語最重要的是什麼？=Người nói cho rằng điều quan trọng nhất là gì?
+* 主動練習說話=Chủ động luyện nói
+- 有好的語言環境=Có môi trường tốt
+- 找到好的老師=Tìm được thầy giỏi
+- 花錢出國念書=Bỏ tiền du học
+! 真正重要的是你願不願意開口 = có chịu mở miệng nói hay không.
+# b2-34 B2 p 導覽
+f 各位現在看到的這棟紅磚建築，原本是日治時期的酒廠，民國七十幾年停工以後，荒廢了十幾年。當時差一點就要拆掉蓋停車場，後來是一群藝術工作者在這裡演出，引起大家的注意，才保留下來，變成今天的文化園區。=Tòa nhà gạch đỏ quý vị đang thấy vốn là xưởng rượu thời Nhật trị, sau khi ngừng hoạt động vào những năm 1980 thì bỏ hoang hơn mười năm. Lúc ấy suýt bị phá để xây bãi đỗ xe, sau nhờ một nhóm nghệ sĩ biểu diễn ở đây gây chú ý nên mới được giữ lại, thành khu văn hóa hôm nay.
+? 這棟建築最早是做什麼用的？=Ban đầu tòa nhà dùng làm gì?
+* 做酒的地方=Nơi làm rượu
+- 停車的地方=Bãi đỗ xe
+- 表演的地方=Nơi biểu diễn
+- 藝術家的家=Nhà của nghệ sĩ
+! 原本是…酒廠 = vốn là xưởng rượu.
+? 這棟建築為什麼沒有被拆掉？=Sao tòa nhà không bị phá?
+* 藝術家的表演讓人注意到它=Nghệ sĩ biểu diễn làm người ta chú ý
+- 酒廠的老闆決定重新開工生產=Chủ nhà máy rượu quyết định sản xuất lại
+- 沒有錢蓋停車場=Không có tiền xây bãi xe
+- 附近的居民買了下來=Cư dân gần đó mua lại
+! 藝術工作者在這裡演出，引起大家的注意，才保留下來.
+# b2-35 B2 p 演講
+m 大家常說「失敗是成功之母」，但是如果只是一直失敗，卻從來不檢討原因，那失敗就只是失敗而已。我的習慣是，每次做錯事，就花十分鐘寫下三個問題：哪裡錯了、為什麼會錯、下次怎麼做。十年下來，這本筆記比任何一本書對我都更有用。=Người ta hay nói "thất bại là mẹ thành công", nhưng nếu cứ thất bại mà không bao giờ xem lại nguyên nhân thì thất bại chỉ là thất bại. Thói quen của tôi là mỗi lần làm sai, dành mười phút viết ba câu hỏi: sai ở đâu, sao lại sai, lần sau làm thế nào. Mười năm qua, cuốn sổ này có ích với tôi hơn bất kỳ cuốn sách nào.
+? 說話的人認為失敗以後應該怎麼做？=Người nói cho rằng sau thất bại nên làm gì?
+* 找出原因=Tìm ra nguyên nhân
+- 趕快忘記=Quên đi thật nhanh
+- 多看幾本書=Đọc thêm sách
+- 請別人幫忙=Nhờ người khác giúp
+! 檢討原因 = xem lại nguyên nhân.
+? 他的筆記寫的是什麼？=Sổ của ông ghi gì?
+* 自己犯過的錯=Những lỗi mình từng mắc
+- 每天讀的書=Sách đọc mỗi ngày
+- 成功的方法=Phương pháp thành công
+- 別人的意見=Ý kiến người khác
+! 每次做錯事，就…寫下三個問題.
+# b2-36 B2 d
+f 你的網路商店開得怎麼樣了？=Shop online của anh thế nào rồi?
+m 訂單是越來越多，可是退貨也多，算一算根本沒賺什麼。=Đơn thì ngày càng nhiều, nhưng trả hàng cũng nhiều, tính ra chẳng lời bao nhiêu.
+f 會不會是照片跟實際的東西差太多？=Có khi nào ảnh khác hàng thật nhiều quá không?
+m 有可能，我當初為了好看，每張都修得很亮。=Có thể, hồi đầu cho đẹp nên tấm nào tôi cũng chỉnh sáng lên.
+? 這位先生的網路商店有什麼問題？=Shop của anh ấy gặp vấn đề gì?
+* 退貨的客人太多=Khách trả hàng quá nhiều
+- 沒有人下訂單=Không ai đặt hàng
+- 東西賣得太貴=Bán quá đắt
+- 照片拍得不夠好看=Ảnh chụp chưa đủ đẹp
+! 訂單越來越多，可是退貨也多.
+? 客人退貨可能是因為什麼？=Khách trả hàng có thể vì sao?
+* 東西跟照片不一樣=Hàng không giống ảnh
+- 商品送得太慢=Giao quá chậm
+- 商品的顏色太亮=Màu hàng quá sáng
+- 付錢不方便=Thanh toán bất tiện
+! Ảnh được chỉnh sáng nên khác hàng thật; bản thân hàng không quá sáng.
+# b2-37 B2 d
+m 這次選班長，妳為什麼不出來選？大家都很支持妳。=Lần bầu lớp trưởng này sao bạn không ra ứng cử? Mọi người ủng hộ bạn lắm.
+f 我這個人，做事可以，要我站在前面指揮大家，還是算了吧。=Tôi ấy à, làm việc thì được, chứ bắt đứng trước chỉ huy mọi người thì thôi vậy.
+? 這位小姐為什麼不想當班長？=Sao cô ấy không muốn làm lớp trưởng?
+* 覺得自己不適合領導別人=Thấy mình không hợp lãnh đạo
+- 覺得沒有人支持她=Thấy không ai ủng hộ
+- 不喜歡幫大家做事=Không thích làm việc cho mọi người
+- 功課太忙沒有時間=Bài vở bận quá
+! 還是算了吧 = thôi bỏ đi. Cô ngại 指揮大家, không ngại làm việc.
+# b2-38 B2 d
+f 我們把婚禮辦得簡單一點，只請家人就好，你說呢？=Mình làm đám cưới đơn giản thôi, chỉ mời người nhà, anh thấy sao?
+m 我當然沒意見，問題是我媽那一關恐怕過不了。=Anh thì đương nhiên không ý kiến, vấn đề là cửa ải mẹ anh e là khó qua.
+? 這位先生的意思是什麼？=Ý anh ấy là gì?
+* 他媽媽可能不同意=Mẹ anh có thể không đồng ý
+- 他不想結婚=Anh không muốn cưới
+- 他想辦大一點的婚禮=Anh muốn làm đám cưới lớn hơn
+- 他媽媽不能參加=Mẹ anh không dự được
+! 那一關過不了 = không qua được cửa ải đó, tức mẹ khó đồng ý.
+# b2-39 B2 d
+m 這家新創公司去年還差點倒閉，今年怎麼突然賺錢了？=Công ty khởi nghiệp này năm ngoái suýt phá sản, sao năm nay tự nhiên có lãi?
+f 他們放棄了原來的產品，把客服用的那套軟體拿出來賣，沒想到大受歡迎。=Họ bỏ sản phẩm cũ, đem phần mềm dùng cho chăm sóc khách hàng ra bán, không ngờ được ưa chuộng.
+? 這家公司為什麼開始賺錢？=Vì sao công ty bắt đầu có lãi?
+* 改賣自己用的軟體=Chuyển sang bán phần mềm mình dùng
+- 原來的產品終於紅了=Sản phẩm cũ cuối cùng nổi tiếng
+- 請了更好的客服人員=Thuê chăm sóc khách hàng giỏi hơn
+- 有人投資了很多錢=Có người đầu tư nhiều tiền
+! 放棄原來的產品, bán 客服用的那套軟體.
+# b2-40 B2 p 廣播節目
+f 聽眾朋友，最近流行「斷捨離」，很多人一口氣丟掉半個家的東西，過了幾個月，又買回來一大堆。我的建議是，丟東西以前，先問問自己當初為什麼買。如果沒有改變買東西的習慣，丟得再多，家裡遲早還是會滿出來。=Các bạn thính giả, gần đây thịnh hành lối sống "dọn bỏ bớt đồ", nhiều người một hơi vứt nửa nhà đồ, vài tháng sau lại mua về cả đống. Tôi khuyên trước khi vứt hãy hỏi mình hồi đó mua vì sao. Nếu không đổi thói quen mua sắm thì vứt bao nhiêu nhà cũng sớm muộn đầy lại.
+? 說話的人認為真正的問題是什麼？=Người nói cho rằng vấn đề thật sự là gì?
+* 買東西的習慣=Thói quen mua sắm
+- 東西丟得不夠多=Vứt chưa đủ nhiều
+- 房子的空間太小=Nhà quá chật
+- 東西的品質不好=Chất lượng đồ kém
+! 如果沒有改變買東西的習慣，丟得再多…還是會滿.
+? 她建議丟東西以前做什麼？=Cô khuyên làm gì trước khi vứt đồ?
+* 想一想買的理由=Nghĩ lại lý do đã mua
+- 把東西送給朋友=Tặng đồ cho bạn
+- 先買新的東西=Mua đồ mới trước
+- 把家裡打掃乾淨=Dọn nhà sạch
+! 先問問自己當初為什麼買.
