@@ -4,7 +4,7 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
   /* flags: điều đã xảy ra (cờ, nút đã qua) của mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. */
-  const SV = { py: true, snd: true, flags: {}, rels: {}, ends: {}, last: {}, run: null };
+  const SV = { py: true, vi: true, snd: true, flags: {}, rels: {}, ends: {}, last: {}, run: null };
   try { Object.assign(SV, JSON.parse(localStorage.getItem('choi.world2') || '{}')); } catch (e) { /* không lưu được thì vẫn chơi */ }
   const save = () => { try { localStorage.setItem('choi.world2', JSON.stringify(SV)); } catch (e) { /* như trên */ } };
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -57,11 +57,13 @@ u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
   const hush = () => { turn++; talking = false; au.pause(); if (SS) SS.cancel(); };
   const sayB = (t, w, c = 'tool') => `<button class="${c}" data-say="${esc(t)}" data-w="${w || ''}" aria-label="Nghe">${SPK}</button>`;
   const setPy = () => { document.body.classList.toggle('nopy', !SV.py); const b = $('#t-py'); if (b) b.setAttribute('aria-pressed', SV.py); };
+  const setVi = () => { document.body.classList.toggle('novi', !SV.vi); const b = $('#t-vi'); if (b) b.setAttribute('aria-pressed', SV.vi); };   // nghĩa tiếng Việt dưới câu chọn
   document.addEventListener('click', (e) => {
     const s = e.target.closest('[data-say]'), v = e.target.closest('[data-vi]');
     if (s) { if (SS || clip(s.dataset.say, s.dataset.w)) speak(s.dataset.say, s.dataset.w); else noVoice(s); }
     if (v) { const x = $('.vi', v.closest('.bb')); x.hidden = !x.hidden; v.setAttribute('aria-expanded', !x.hidden); if (!x.hidden) x.scrollIntoView({ block: 'nearest' }); }
     if (e.target.closest('#t-py')) { SV.py = !SV.py; save(); setPy(); }
+    if (e.target.closest('#t-vi')) { SV.vi = !SV.vi; save(); setVi(); }
     if (e.target.closest('#t-snd')) { SV.snd = !SV.snd; save(); e.target.closest('#t-snd').setAttribute('aria-pressed', SV.snd); if (!SV.snd) hush(); }
   });
   let keyFn = null, gen = 0;   // gen: đổi màn thì các tin đang chờ hiện bị bỏ
@@ -90,9 +92,9 @@ u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
   /* ---- khung chat ---- */
   function play(R) {
     leave(); role = roleOf(R.k).id; voices4(R.k); const my = gen, ND = STORY[R.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
-    app.innerHTML = `<div class="play"><div class="bar"><button class="tool" id="quit">Thoát</button><div class="t"><b>${esc(W.chs[R.k][0])}</b><small id="pl"></small></div><button class="tool" id="t-py" aria-pressed="${SV.py}">拼音</button><button class="tool" id="t-snd" aria-pressed="${SV.snd}" aria-label="Tự đọc câu thoại">${SPK}</button></div>
+    app.innerHTML = `<div class="play"><div class="bar"><button class="tool" id="quit">Thoát</button><div class="t"><b>${esc(W.chs[R.k][0])}</b><small id="pl"></small></div><button class="tool" id="t-py" aria-pressed="${SV.py}">拼音</button><button class="tool" id="t-vi" aria-pressed="${SV.vi}" aria-label="Nghĩa tiếng Việt của câu trả lời">Việt</button><button class="tool" id="t-snd" aria-pressed="${SV.snd}" aria-label="Tự đọc câu thoại">${SPK}</button></div>
       <div class="prog"><i style="width:0"></i></div><div class="chat" id="chat" role="log"></div><div class="ask" id="ask"></div></div>`;
-    setPy(); $('#quit').addEventListener('click', home);
+    setPy(); setVi(); $('#quit').addEventListener('click', home);
     const chat = $('#chat'), ask = $('#ask'); let lastWho = null, place = '', shown = null;
     const now = () => { $('#pl').textContent = `${DAY[R.day][0]} ${clock(R.min)} · ${place}`; }, stamp = () => `<time class="tm">${clock(R.min)}</time>`;
     const down = () => { chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }); };
@@ -125,7 +127,7 @@ u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
       await says(q.who, q.l); let opts = shuffle(q.o), first = true;
       while (true) {
         const o = await new Promise((ok) => {
-          ask.innerHTML = `<p class="goal">Trả lời ${P[q.who].zh}.</p>${opts.map((x, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span class="zh">${esc(x.l[0])}</span><span class="py">${esc(x.l[1])}</span></button>`).join('')}`;
+          ask.innerHTML = `<p class="goal">Trả lời ${P[q.who].zh}.</p>${opts.map((x, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span class="zh">${esc(x.l[0])}</span><span class="py">${esc(x.l[1])}</span><span class="vi">${esc(x.l[2])}</span></button>`).join('')}`;
           ask.scrollTop = 0; down();
           ask.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => ok(opts[+b.dataset.i])));
           keyFn = (e) => { const x = opts[+e.key - 1]; if (x) ok(x); };
@@ -159,7 +161,7 @@ u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
       choose(N, l, shuffle(N.o.filter((o) => !o.need || has(o.need))), true);
     }
     function choose(N, l, opts, first) {
-      ask.innerHTML = `<p class="goal">${esc(N.g)}</p>${opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd>${o.by ? `<em>${esc(o.by)}</em>` : ''}<span class="zh">${esc(o.l[0])}</span><span class="py">${esc(o.l[1])}</span></button>`).join('')}`;
+      ask.innerHTML = `<p class="goal">${esc(N.g)}</p>${opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd>${o.by ? `<em>${esc(o.by)}</em>` : ''}<span class="zh">${esc(o.l[0])}</span><span class="py">${esc(o.l[1])}</span><span class="vi">${esc(o.l[2])}</span></button>`).join('')}`;
       ask.scrollTop = 0; down(); requestAnimationFrame(down);
       let lock = false;
       const pick = async (o) => {

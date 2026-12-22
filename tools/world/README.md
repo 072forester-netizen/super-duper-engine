@@ -19,6 +19,7 @@ Câu đáp: `t` (ok hợp, off hơi lệch, bad sai nghĩa), `l`, `r` lời ngư
 ## Khung chat phải giữ
 - Cờ dùng chung mọi vai và mọi chương; đi qua nút hay tới kết nào cũng bật cờ mang tên nút đó. Chơi lại chương thì xóa cờ của chương ấy. Tên nút không trùng giữa các chương.
 - Giờ ảo: vào nút có `at` thì đồng hồ nhảy tới giờ đó nếu muộn hơn; mỗi câu người chơi nhắn cộng một phút. Lời thoại có nhắc giờ nên không đổi quy tắc này.
+- Dưới mỗi câu đáp có nghĩa tiếng Việt (`l[2]`), nút "Việt" bật tắt, mặc định bật (người dùng yêu cầu 2026-12-23).
 - Sai thì phải nói được câu hợp mới đi tiếp. Tối đa 4 câu đáp một lượt.
 - Cuối chương: câu cần sửa, người Đài Loan hay nói, từ trong chương. Có sổ tay nhân vật.
 - Lưu ở localStorage `choi.world2`.
