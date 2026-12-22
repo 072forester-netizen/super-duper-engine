@@ -5,12 +5,13 @@ window.Lobby = (() => {
   'use strict';
   const $ = (s, el = document) => el.querySelector(s);
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const snd = (k) => { if (window.Lobby.sfx) window.Lobby.sfx(k); };
   const EASE = 'cubic-bezier(.22, 1, .36, 1)';
   const move = (el, frames, ms, easing = EASE) => (still() ? Promise.resolve() : el.animate(frames, { duration: ms, easing, fill: 'both' }).finished.catch(() => {}));
 
   /* ---------- Trò nổi bật ---------- */
   let STROKES = null;
-  const load = (base) => fetch(base + 'data/lobby.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((d) => { STROKES = d; });
+  const load = (url) => fetch(url).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((d) => { STROKES = d; });
 
   function glyph(zh) {
     const ss = (STROKES || {})[zh];
@@ -43,7 +44,7 @@ window.Lobby = (() => {
     async function show(i, dir = 0, from = 0) {
       i = (i + list.length) % list.length;
       if (i === cur) return;
-      const me = ++turn; cur = i;
+      const me = ++turn; cur = i; if (dir) snd('swipe');
       body.getAnimations().forEach((a) => a.cancel());
       if (dir) await move(body, [{ transform: `translateX(${from}px)`, opacity: 1 - Math.min(.5, Math.abs(from) / 400) }, { transform: `translateX(${-dir * 120}px)`, opacity: 0 }], 120, 'ease-in');
       if (me !== turn || !root.isConnected) return;
@@ -90,7 +91,7 @@ window.Lobby = (() => {
   }
 
   /* ---------- Màn bắt đầu mở đè lên sảnh ---------- */
-  let opener = null, closing = null, viaLobby = false;
+  let opened = false, opener = null, closing = null, viaLobby = false;
   const sheetEl = () => $('#gsheet');
   function openSheet(app, html) {
     const old = sheetEl();
@@ -105,6 +106,7 @@ window.Lobby = (() => {
     const el = sheetEl(), pane = $('.sh-p', el), bg = $('.sh-bg', el), box = $('.sh-in', el);
     pane.setAttribute('aria-label', ($('h1', pane) || {}).textContent || '');
     const phone = matchMedia('(max-width: 699px)').matches;
+    if (last != null && lobby && opened) snd('open'); opened = true;
     move(bg, [{ opacity: 0 }, { opacity: 1 }], 240, 'ease-out');
     move(pane, phone ? [{ transform: 'translateY(100%)' }, { transform: 'none' }] : [{ transform: 'translateY(32px) scale(.97)', opacity: 0 }, { transform: 'none', opacity: 1 }], phone ? 380 : 260)
       .then(() => pane.getAnimations().forEach((a) => a.cancel()));
@@ -134,7 +136,7 @@ window.Lobby = (() => {
     const el = sheetEl(); if (!el || closing) return;
     const pane = $('.sh-p', el), bg = $('.sh-bg', el), lobby = $('.lb-home');
     const phone = matchMedia('(max-width: 699px)').matches;
-    closing = el; el.classList.add('out');
+    closing = el; el.classList.add('out'); snd('close');
     if (lobby) lobby.inert = false;
     if (opener && opener.isConnected) opener.focus({ preventScroll: true });
     const at = pane.style.transform || 'none', op = bg.style.opacity || 1;
@@ -156,7 +158,7 @@ window.Lobby = (() => {
     const from = last, home = $('.lb-home'), y = window.scrollY; last = name;
     if (from === '' && home) homeY = y;
     viaLobby = from === '' && !!home;
-    mark(name);
+    mark(name); opened = opened || from != null;
     if (name === '' && home && sheetEl()) { closeSheet(); return; }
     const a = TABS.indexOf(from), b = TABS.indexOf(name);
     const draw = () => { run(); window.scrollTo(0, name === '' ? homeY : 0); };

@@ -24,7 +24,7 @@ css.replace(/([^{}]+)\{([^{}]*)\}/g, (m, sel, body) => {
   }
   return m;
 });
-for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js']) {
+for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js', 'games/audio.js']) {
   const src = fs.readFileSync(path.join(root, f), 'utf8');
   src.split('\n').forEach((l, i) => {
     for (const mm of l.matchAll(/style="([^"]*)"/g)) {
@@ -48,6 +48,11 @@ for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js'
     }
     return m;
   });
+}
+// /choi đánh số bản riêng: index.html, GAME_SITE.ver và choi/sw.js phải cùng một số
+{
+  const h = fs.readFileSync(path.join(root, 'choi/index.html'), 'utf8'), v = (/const V = '([\d.]+)'/.exec(fs.readFileSync(path.join(root, 'choi/sw.js'), 'utf8')) || [])[1];
+  for (const m of h.matchAll(/(?:\?v=|ver: ')([\d.]+)/g)) if (m[1] !== v) errs.push(`choi/index.html số bản ${m[1]} khác choi/sw.js ${v}`);
 }
 if (errs.length) { console.log(errs.join('\n')); console.log(`\n${errs.length} chỗ lệch luật thiết kế.`); process.exit(1); }
 console.log('Thiết kế: không có chỗ lệch luật.');

@@ -580,35 +580,21 @@
   const sayBtn = (text) => `<button class="say" data-say="${esc(text)}" aria-label="Nghe">${ic('vol')}</button>`;
   /* Âm thanh ngắn tự tạo bằng WebAudio (không tải file): đúng, sai, bấm, gạch đáp, hoàn thành. Tắt/bật bằng nút 音. */
   let actx = null;
+  /* Tiếng và bộ nhạc cụ của bản 2.0 nằm ở games/audio.js; ở đây chỉ còn bật/tắt và bản nhạc từng trò. */
   function sfx(kind) {
     if (G.sound === false) return;
-    try {
-      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
-      const t0 = actx.currentTime;
-      const note = (f, at, dur, type, vol) => {
-        const o = actx.createOscillator(), g = actx.createGain();
-        o.type = type || 'triangle'; o.frequency.setValueAtTime(f, t0 + at);
-        g.gain.setValueAtTime(0.0001, t0 + at); g.gain.exponentialRampToValueAtTime(vol || 0.18, t0 + at + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t0 + at + dur);
-        o.connect(g).connect(actx.destination); o.start(t0 + at); o.stop(t0 + at + dur + 0.02);
-      };
-      if (kind === 'ok') { note(660, 0, .12); note(990, .08, .18); }
-      else if (kind === 'bad') { note(180, 0, .22, 'sawtooth', .08); note(140, .1, .25, 'sawtooth', .07); }
-      else if (kind === 'tap') note(520, 0, .06, 'square', .05);
-      else if (kind === 'land') { note(220, 0, .09, 'triangle', .2); note(110, .02, .12, 'sine', .2); }
-      else if (kind === 'win') { [523, 659, 784, 1046].forEach((f, i) => note(f, i * .09, .22)); }
-      else if (kind === 'promo') { // thăng hạng: chuỗi nốt đi lên rồi hợp âm lớn ngân dài, lấp lánh ở trên
-        [262, 330, 392, 523, 659, 784].forEach((f, i) => note(f, i * .07, .3, 'triangle', .14));
-        [523, 659, 784, 1046].forEach((f) => { note(f, .5, 1.8, 'sawtooth', .035); note(f, .5, 1.8, 'triangle', .1); });
-        [2093, 2637, 3136, 2637, 3520].forEach((f, i) => note(f, .6 + i * .12, .25, 'sine', .05));
-        note(65, .5, 1.6, 'sine', .3);
-      }
-    } catch (e) { /* máy không có âm thanh: bỏ qua */ }
+    try { actx = Sound.ctx(); Sound.fx(kind); } catch (e) { /* máy không có âm thanh: bỏ qua */ }
   }
   /* Nhạc nền v4.1.1: mỗi trò một bản lặp ngắn, ngũ cung Rê (D E F# A B) kiểu Á Đông, tự tạo bằng WebAudio (không tải file, không bản quyền).
      Bộ đếm 16 nốt/ô nhịp, lên lịch trước 0,15 giây. Tắt/bật bằng nút 樂; tạm dừng khi rời trang. */
   const P = [50, 52, 54, 57, 59, 62, 64, 66, 69, 71, 74, 76, 78, 81]; // bậc ngũ cung, số MIDI
   const _ = -1;
   const SONGS = {
+    // Nhạc sảnh (2.0): thưa và chậm, chừa chỗ cho tiếng đọc
+    lobby: { bpm: 66, decay: 1.8, pluck: true, hat: 0, kick: false, pad: [[0, 2, 4], [3, 5, 7], [1, 3, 5], [0, 2, 4]],
+      lead: [[9, _, _, _, _, _, 7, _, _, _, _, _, _, _, _, _, 5, _, _, _, 7, _, _, _, _, _, _, _, _, _, _, _],
+        [10, _, _, _, _, _, 12, _, _, _, 9, _, _, _, _, _, 7, _, _, _, _, _, _, _, _, _, 5, _, _, _, _, _]],
+      bass: [0, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _] },
     tones: { bpm: 124, wave: 'square', lv: .05, decay: .16, hat: .03, kick: true,
       lead: [[7, _, 9, _, 10, 9, 7, _, 5, _, 7, _, 9, _, _, _, 7, _, 9, _, 10, _, 12, _, 11, 10, 9, _, 7, _, _, _],
         [9, _, 10, 12, _, 10, 9, _, 7, _, 9, _, 7, 5, _, _, 5, _, 7, _, 9, _, 10, _, 9, 7, 5, _, 7, _, _, _]],
@@ -652,9 +638,9 @@
       bass: [0, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, 1, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _] }
   };
   const Music = (() => {
-    let song = null, timer = 0, step = 0, nextT = 0, loop = 0, bus = null;
+    let song = null, timer = 0, step = 0, nextT = 0, loop = 0, bus = null, vol = .9;
     const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
-    function ctx() { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); if (actx.state === 'suspended') actx.resume(); return actx; }
+    function ctx() { actx = Sound.ctx(); return actx; }
     function tone(f, t, dur, type, vol, pluck) {
       const o = actx.createOscillator(), g = actx.createGain();
       o.type = type; o.frequency.setValueAtTime(f * (pluck ? 1.012 : 1), t);
@@ -717,11 +703,12 @@
       const sp = 60 / song.bpm / 4; // một nốt móc kép
       while (nextT < actx.currentTime + 0.15) {
         const i = step % 32, lead = song.lead[loop % song.lead.length][i], bs = song.bass[i];
-        if (lead >= 0) tone(hz(P[lead]), nextT, song.decay, song.wave, song.lv, song.pluck);
-        if (bs >= 0) tone(hz(P[bs] - 12), nextT, sp * 3.5, 'triangle', 0.11);
-        if (song.pad && i % 8 === 0) song.pad[((i / 8) | 0) % song.pad.length].forEach((k) => tone(hz(P[k]), nextT, sp * 7.5, 'sine', 0.035));
-        if (song.hat && i % 2 === 1) noise(nextT, song.hat);
-        if (song.kick && i % 8 === 0) kick(nextT);
+        const I = Sound.play;
+        if (lead >= 0) (song.pluck ? I.zither : I.glass)(hz(P[lead]), nextT, Math.max(song.decay, .35), song.pluck ? .15 : .1, bus);
+        if (bs >= 0) I.bass(hz(P[bs] - 12), nextT, sp * 3.5, .16, bus);
+        if (i % 16 === 0) { const c = song.pad ? song.pad[((i / 16) | 0) % song.pad.length] : [0, 2, 4]; I.pad(c.map((k) => hz(P[k])), nextT, sp * 17, .03, bus); }
+        if (song.hat && i % 2 === 1) I.tick(nextT, song.hat * (i % 4 === 3 ? 1.2 : .7), bus);
+        if (song.kick && i % 8 === 0) I.kick(nextT, .3, bus);
         nextT += sp; step++;
         if (step % 32 === 0) loop++;
       }
@@ -732,7 +719,7 @@
         if (song === SONGS[name] && timer) return;
         this.stop();
         try { ctx(); } catch (e) { return; }
-        bus = actx.createGain(); bus.gain.value = 0.9; bus.connect(actx.destination);
+        bus = actx.createGain(); vol = name === 'lobby' ? .5 : .9; bus.gain.value = vol; bus.connect(Sound.music);
         song = SONGS[name]; step = 0; loop = 0; nextT = actx.currentTime + 0.05; tension = 0; t0 = actx.currentTime;
         timer = setInterval(tick, 30); tick();
       },
@@ -744,7 +731,7 @@
       // nhanh dần theo trò (Bắt thanh điệu: chữ rơi nhanh hơn thì nhạc cũng nhanh hơn)
       tempo(k) { if (song) song.bpm = Math.round(SONGS.tones.base * k); },
       tense(x) { if (song && song.epic) tension = Math.max(tension, Math.min(1, x)); },
-      duck(d) { if (bus) bus.gain.setTargetAtTime(d ? 0.25 : 0.9, actx.currentTime, 0.1); }, // nhỏ nhạc khi đang đọc tiếng Trung
+      duck(d) { if (bus) bus.gain.setTargetAtTime(d ? vol * .28 : vol, actx.currentTime, 0.1); }, // nhỏ nhạc khi đang đọc tiếng Trung
       get on() { return !!timer; }
     };
   })();
@@ -799,11 +786,13 @@
 
   /* ---------- dữ liệu ---------- */
   const DATA = {};
+  // địa chỉ có số bản: bản mới tải dữ liệu mới, cùng bản thì lấy ngay từ máy
+  const dataUrl = (u) => SITE.base + u + (SITE.ver ? '?v=' + SITE.ver : '');
   // nét chữ cho Ghép chữ (2 MB) chỉ tải khi chơi chế độ này
   let STK = null, stkP = null;
-  const loadStrokes = () => stkP || (stkP = fetch(SITE.base + 'data/strokes.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((d) => { STK = d; return d; }));
+  const loadStrokes = () => stkP || (stkP = fetch(dataUrl('data/strokes.json'), SITE.ver ? {} : { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((d) => { STK = d; return d; }));
   async function load() {
-    const get = (u) => fetch(SITE.base + u, { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
+    const get = (u) => fetch(dataUrl(u), SITE.ver ? {} : { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error(u); return r.json(); });
     const [g, t, bj, dr] = await Promise.all([get('data/games.json'), get('data/talk.json'), get('data/bujian.json'), get('data/drill.json')]);
     DATA.drill = dr;
     DATA.bj = bj.chars; DATA.bjBs = bj.bs || {}; DATA.bjPy = bj.py || {}; DATA.bjLike = bj.like || []; DATA.bjSub = bj.sub || {}; DATA.bjRad = bj.rad || {};
@@ -824,7 +813,8 @@
     if (DUEL.on) duelQuit(false); // rời trận giữa chừng = đầu hàng
     vsStop();
     if (window.speechSynthesis) speechSynthesis.cancel();
-    lastSong = null; Music.stop();
+    // nhạc sảnh chơi liền qua các trang ngoài ván; vào hoặc rời ván thì đổi bản
+    if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
     const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
@@ -927,7 +917,7 @@
   let viMap = null;
   // Từ cấp 5–7 (C1–C2+) ở file riêng, chỉ tải khi người chơi chọn cấp cao (v5.4.0, người dùng 2026-12-20: "đồng bộ hết")
   let wcP = null;
-  const needLv = (lv) => (+lv < 5 ? Promise.resolve() : wcP || (wcP = fetch(SITE.base + 'data/words-c.json', { cache: 'no-cache' })
+  const needLv = (lv) => (+lv < 5 ? Promise.resolve() : wcP || (wcP = fetch(dataUrl('data/words-c.json'), SITE.ver ? {} : { cache: 'no-cache' })
     .then((r) => { if (!r.ok) throw new Error('words-c'); return r.json(); })
     .then((d) => { DATA.tones.push(...d.tones.map(([hz, py, tn, lv2, vi]) => ({ hz, py, tn, lv: lv2, vi }))); viMap = null; })
     .catch((e) => { wcP = null; throw e; })));
@@ -1090,7 +1080,7 @@
       o.opts.find((x) => x.id === box.dataset.op).set(b.dataset.v); saveG();
       const tm = $('#gm-time'); if (tm && o.time) tm.innerHTML = o.time();
     }));
-    $('#gm-go').addEventListener('click', () => { sfx('tap'); if (DUEL.on) duelOff(); Rank.begin(); o.go(); });
+    $('#gm-go').addEventListener('click', () => { Sound.fresh(); sfx('go'); if (DUEL.on) duelOff(); Rank.begin(); o.go(); });
     const vsb = $('#gm-vsgo');
     if (vsb) vsb.addEventListener('click', () => {
       sfx('tap');
@@ -1183,7 +1173,27 @@
     if (SITE.solo) Lobby.stage($('.st'), LB, '#/' + (G.last || 'tones'), (g) => { G.last = g.href.slice(2); saveG(); });
     homeTop();
     footNote();
+    if (SITE.solo && !DUEL.pend) music('lobby');
   }
+  /* ---------- Cài như ứng dụng (2.0): mở toàn màn hình từ màn hình chính, chơi được khi mất mạng ---------- */
+  const App = (() => {
+    let ask = null;
+    const inApp = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ask = e; paint(); });
+    addEventListener('appinstalled', () => { ask = null; paint(); });
+    function paint() {
+      const el = $('#ap-in'); if (!el) return;
+      el.innerHTML = inApp() ? '<p class="note">Bạn đang chơi trong ứng dụng.</p>'
+        : ask ? '<button class="btn primary" id="ap-go">Cài ứng dụng</button>'
+          : `<p class="note">${ios ? 'Trong Safari, bấm nút Chia sẻ rồi chọn "Thêm vào MH chính".' : 'Mở trình đơn của trình duyệt rồi chọn "Cài đặt ứng dụng" hoặc "Thêm vào màn hình chính".'}</p>`;
+      const b = $('#ap-go'); if (b) b.addEventListener('click', () => { const a = ask; ask = null; a.prompt(); a.userChoice.then(paint, paint); });
+    }
+    return { card(box) {
+      box.insertAdjacentHTML('beforeend', `<div class="card gm-sform"><h3 class="gm-side-h">Cài ứng dụng</h3><p class="note">Mở thẳng từ màn hình chính, chạy toàn màn hình. Sau lần mở đầu có mạng, chơi một mình được cả khi mất mạng.</p><div id="ap-in"></div></div><p class="note">Bản ${esc(SITE.ver)}</p>`);
+      paint();
+    } };
+  })();
   /* ---------- Bảng xếp hạng & Đồng bộ (chỉ web /choi) ---------- */
   // trò được xếp hạng: chiều chọn (mỗi chiều [giá trị, nhãn]) → khóa = các giá trị nối liền, khớp khóa kỷ lục trong G
   const RANKS = () => {
@@ -1456,6 +1466,7 @@
       $('#em-pick').addEventListener('click', (e) => { const x = e.target.closest('[data-v]'); if (x && !x.disabled) { sfx('tap'); setEm(x.dataset.v); } });
       $('#em-try').addEventListener('click', (e) => { e.preventDefault(); promo(G.tier && G.tier !== 'r1' ? G.tier : 'r2'); });
     }
+    if (SITE.solo) App.card($('.gm-syncp'));
     const nmsg = $('#sy-nmsg'), msg = $('#sy-msg');
     /* đổi tên 1 lần / 30 ngày (người dùng 2026-12-21): máy chủ quyết định, máy chỉ hiện ngày đổi được tiếp */
     const rnPaint = () => {
@@ -3464,8 +3475,13 @@
     ls.set('choi.fromGames', '1');
   }
   applySettings();
+  if (SITE.solo) {
+    Lobby.sfx = sfx;
+    // trình duyệt chỉ cho phát tiếng sau lần chạm đầu tiên
+    ['pointerup', 'keydown'].forEach((ev) => addEventListener(ev, () => { if (G.sound !== false || G.music !== false) try { Sound.ctx(); } catch (e) { /* bỏ qua */ } }, { once: true }));
+  }
   window.addEventListener('hashchange', route);
-  Promise.all([load(), SITE.solo && Lobby.load(SITE.base)]).then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
+  Promise.all([load(), SITE.solo && Lobby.load(dataUrl('data/lobby.json'))]).then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
     app.innerHTML = `<div class="card"><p><b>LỖI:</b> Không Tải Được Trò Chơi.</p><p class="note">Kiểm tra mạng rồi tải lại trang. (${esc(e.message)})</p></div>`;
   });
 })();

@@ -35,6 +35,14 @@ html.solo .gm-pick.on { background: var(--lit); color: var(--tier-deep); border-
 html.solo :is(.lb-h, .gm-opt-l, .gm-side-h, .lb-who small, .lb-tt) { text-transform: none; letter-spacing: 0; font-size: var(--fs-4); }
 html.solo .lb-h::after { display: none; }
 
+/* logo 中 quỹ đạo (2.0): màu theo bậc hạng; biểu tượng ứng dụng giữ màu ngọc */
+.lg { width: 32px; height: 32px; flex: none; overflow: visible; }
+html.solo .lb-brand::before, html.solo .lb-brand::after { display: none; }
+html.solo .lb-word { background: none; color: var(--text); animation: none; }
+.boot { min-height: 60vh; display: grid; place-content: center; justify-items: center; gap: 16px; color: var(--muted); font-size: var(--fs-4); }
+.boot .lg { width: 96px; height: 96px; animation: boot 1.6s ease-in-out infinite alternate; }
+@keyframes boot { from { opacity: .45; } }
+
 /* đóng mở: mọi mục gập trượt mở theo đúng chiều cao nội dung */
 html.solo details::details-content { height: 0; overflow: clip; opacity: 0; transition: height .28s var(--out), opacity .2s, content-visibility .28s allow-discrete; }
 html.solo details[open]::details-content { height: auto; opacity: 1; }
@@ -193,6 +201,6 @@ html[data-vt="prev"] { --vx: -1; }
 @keyframes vt-in { from { opacity: 0; transform: translateX(calc(var(--vx, 1) * 48px)); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .st-ink { animation: none; }
+  .st-ink, .boot .lg { animation: none; }
   .dock, .dock::before, .lb-fold, .lb-tt .ic, html.solo details::details-content { transition: none; }
 }
