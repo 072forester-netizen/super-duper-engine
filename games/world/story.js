@@ -9276,6 +9276,2264 @@ window.STORY = {
     "B1"
    ]
   ]
+ },
+ "song1": {
+  "start": "k1",
+  "nodes": {
+   "k1": {
+    "bg": "quan",
+    "who": "lin",
+    "mood": "calm",
+    "l": [
+     "哎唷，都九點了，你怎麼還在睡？臉這麼紅，是不是發燒了啊？",
+     "Āi yō, dōu jiǔ diǎn le, nǐ zěn me hái zài shuì? Liǎn zhè me hóng, shì bú shì fā shāo le a?",
+     "Ối dào, chín giờ rồi, sao cháu còn ngủ? Mặt đỏ thế kia, có phải sốt rồi không?"
+    ],
+    "g": "Nói cho cô biết bạn thấy thế nào.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我頭很痛，喉嚨也不舒服。",
+       "Wǒ tóu hěn tòng, hóu lóng yě bù shū fú.",
+       "Cháu đau đầu lắm, họng cũng khó chịu."
+      ],
+      "rel": 2,
+      "go": "k2",
+      "r": [
+       "哎唷，一定是感冒了啦！",
+       "Āi yō, yí dìng shì gǎn mào le la!",
+       "Ối dào, chắc chắn là cảm rồi!"
+      ],
+      "nat": [
+       "頭好痛，喉嚨也怪怪的。",
+       "Tóu hǎo tòng, hóu lóng yě guài guài de.",
+       "怪怪的: thấy \"sao sao ấy\", cách tả cơ thể khó chịu rất hay dùng."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "好像有一點發燒，全身沒有力氣。",
+       "Hǎo xiàng yǒu yì diǎn fā shāo, quán shēn méi yǒu lì qì.",
+       "Hình như cháu hơi sốt, cả người không có sức."
+      ],
+      "rel": 1,
+      "go": "k2",
+      "r": [
+       "發燒還不說！阿姨去拿體溫計！",
+       "Fā shāo hái bù shuō! Ā yí qù ná tǐ wēn jì!",
+       "Sốt mà không nói! Cô đi lấy nhiệt kế!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我的頭很大。",
+       "Wǒ de tóu hěn dà.",
+       "Đầu cháu to lắm."
+      ],
+      "rel": 0,
+      "r": [
+       "哎唷，頭大？是頭痛吧？",
+       "Āi yō, tóu dà? Shì tóu tòng ba?",
+       "Ối dào, đầu to? Là đau đầu chứ?"
+      ],
+      "why": "頭很大 là đầu to, hoặc bóng gió \"nhức đầu vì chuyện rắc rối\". Đau đầu là 頭痛."
+     }
+    ],
+    "nar": "Sáng thứ Hai. Bạn tỉnh dậy và thấy trần nhà đang quay.",
+    "pl": "Nhà trọ",
+    "at": [
+     1,
+     540
+    ]
+   },
+   "k2": {
+    "bg": "quan",
+    "who": "lin",
+    "mood": "calm",
+    "l": [
+     "三十八度半！要去看醫生啦。巷口那家診所很不錯，要不要阿姨陪你去？",
+     "Sān shí bā dù bàn! Yào qù kàn yī shēng la. Xiàng kǒu nà jiā zhěn suǒ hěn bú cuò, yào bú yào ā yí péi nǐ qù?",
+     "Ba mươi tám độ rưỡi! Phải đi khám thôi. Phòng khám đầu hẻm tốt lắm, có cần cô đi cùng không?"
+    ],
+    "g": "Nhận lời hoặc từ chối khéo.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "謝謝阿姨，我可以自己去，您不用擔心。",
+       "Xiè xie ā yí, wǒ kě yǐ zì jǐ qù, nín bú yòng dān xīn.",
+       "Cảm ơn cô, cháu tự đi được, cô đừng lo ạ."
+      ],
+      "rel": 1,
+      "go": "k3",
+      "r": [
+       "那外套穿好，看完打電話給阿姨喔！",
+       "Nà wài tào chuān hǎo, kàn wán dǎ diàn huà gěi ā yí o!",
+       "Thế mặc áo khoác vào, khám xong gọi cho cô nhé!"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "那就麻煩阿姨了，我怕聽不懂醫生說的話。",
+       "Nà jiù má fan ā yí le, wǒ pà tīng bù dǒng yī shēng shuō de huà.",
+       "Vậy phiền cô ạ, cháu sợ nghe không hiểu bác sĩ nói."
+      ],
+      "rel": 2,
+      "go": "k3",
+      "r": [
+       "走走走！不懂就問，醫生人很好啦！",
+       "Zǒu zǒu zǒu! Bù dǒng jiù wèn, yī shēng rén hěn hǎo la!",
+       "Đi đi đi! Không hiểu thì hỏi, bác sĩ tốt lắm!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我不要看醫生，醫生不好看。",
+       "Wǒ bú yào kàn yī shēng, yī shēng bù hǎo kàn.",
+       "Cháu không muốn ngắm bác sĩ, bác sĩ không đẹp."
+      ],
+      "rel": 0,
+      "r": [
+       "哎唷，不是叫你看他帥不帥啦！",
+       "Āi yō, bú shì jiào nǐ kàn tā shuài bú shuài la!",
+       "Ối dào, có bảo cháu xem ông ấy đẹp trai không đâu!"
+      ],
+      "why": "看醫生 là đi khám bệnh, không phải ngắm bác sĩ."
+     }
+    ],
+    "pl": "Nhà trọ"
+   },
+   "k3": {
+    "bg": "quan",
+    "who": "hu",
+    "mood": "calm",
+    "l": [
+     "您好，掛號嗎？第一次來？",
+     "Nín hǎo, guà hào ma? Dì yī cì lái?",
+     "Chào bạn, đăng ký khám à? Lần đầu tới phải không?"
+    ],
+    "g": "Đăng ký ở quầy.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "對，第一次來，我想看感冒。",
+       "Duì, dì yī cì lái, wǒ xiǎng kàn gǎn mào.",
+       "Vâng, lần đầu ạ, tôi muốn khám cảm."
+      ],
+      "rel": 1,
+      "go": "k4",
+      "r": [
+       "好，這張初診單麻煩填一下。",
+       "Hǎo, zhè zhāng chū zhěn dān má fan tián yí xià.",
+       "Vâng, phiền bạn điền tờ khám lần đầu này."
+      ],
+      "nat": [
+       "對，初診，看感冒。",
+       "Duì, chū zhěn, kàn gǎn mào.",
+       "初診: khám lần đầu. Nói vậy là quầy hiểu ngay."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "對，請問需要什麼證件？",
+       "Duì, qǐng wèn xū yào shén me zhèng jiàn?",
+       "Vâng, cho hỏi cần giấy tờ gì ạ?"
+      ],
+      "rel": 1,
+      "go": "k4",
+      "r": [
+       "健保卡，或是居留證、護照都可以。",
+       "Jiàn bǎo kǎ, huò shì jū liú zhèng, hù zhào dōu kě yǐ.",
+       "Thẻ bảo hiểm y tế, hoặc thẻ cư trú, hộ chiếu đều được."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我沒有掛，我站著。",
+       "Wǒ méi yǒu guà, wǒ zhàn zhe.",
+       "Tôi có treo đâu, tôi đang đứng."
+      ],
+      "rel": 0,
+      "r": [
+       "呵呵，「掛號」就是登記看醫生的意思。",
+       "Hē hē, “guà hào” jiù shì dēng jì kàn yī shēng de yì si.",
+       "Hì hì, \"quải hiệu\" nghĩa là đăng ký khám bệnh ấy."
+      ],
+      "why": "掛 là treo, nhưng 掛號 là đăng ký khám hoặc gửi thư bảo đảm."
+     }
+    ],
+    "pl": "Phòng khám",
+    "at": [
+     1,
+     580
+    ]
+   },
+   "k4": {
+    "bg": "quan",
+    "who": "hu",
+    "mood": "calm",
+    "l": [
+     "有帶健保卡嗎？",
+     "Yǒu dài jiàn bǎo kǎ ma?",
+     "Bạn có mang thẻ bảo hiểm không?"
+    ],
+    "g": "Bạn mới tới Đài Loan, chưa có bảo hiểm.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我還沒有健保，可以自費嗎？",
+       "Wǒ hái méi yǒu jiàn bǎo, kě yǐ zì fèi ma?",
+       "Tôi chưa có bảo hiểm, tự trả tiền được không ạ?"
+      ],
+      "rel": 1,
+      "go": "k5",
+      "r": [
+       "可以，自費大概六百塊，先給您這張號碼牌。",
+       "Kě yǐ, zì fèi dà gài liù bǎi kuài, xiān gěi nín zhè zhāng hào mǎ pái.",
+       "Được, tự trả khoảng sáu trăm tệ, bạn cầm số thứ tự này nhé."
+      ],
+      "set": "tuphi"
+     },
+     {
+      "t": "ok",
+      "l": [
+       "沒有，我剛來台灣，請問大概要多少錢？",
+       "Méi yǒu, wǒ gāng lái Tái Wān, qǐng wèn dà gài yào duō shǎo qián?",
+       "Không ạ, tôi mới tới Đài Loan, cho hỏi khoảng bao nhiêu tiền?"
+      ],
+      "rel": 1,
+      "go": "k5",
+      "r": [
+       "大概六百塊，含藥。您先坐，叫到號碼再進去。",
+       "Dà gài liù bǎi kuài, hán yào. Nín xiān zuò, jiào dào hào mǎ zài jìn qù.",
+       "Khoảng sáu trăm, gồm cả thuốc. Bạn ngồi đợi, gọi tới số thì vào."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "有，我有很多卡片。",
+       "Yǒu, wǒ yǒu hěn duō kǎ piàn.",
+       "Có, tôi có nhiều thiệp lắm."
+      ],
+      "rel": 0,
+      "r": [
+       "不是喔，是健康保險的那張卡。",
+       "Bú shì o, shì jiàn kāng bǎo xiǎn de nà zhāng kǎ.",
+       "Không phải, là tấm thẻ bảo hiểm sức khỏe cơ."
+      ],
+      "why": "健保卡 là thẻ bảo hiểm y tế. 卡片 nói chung là thẻ hoặc tấm thiệp."
+     }
+    ],
+    "pl": "Phòng khám"
+   },
+   "k5": {
+    "bg": "quan",
+    "who": "yi",
+    "mood": "calm",
+    "l": [
+     "請坐。哪裡不舒服？多久了？",
+     "Qǐng zuò. Nǎ lǐ bù shū fú? Duō jiǔ le?",
+     "Mời ngồi. Khó chịu ở đâu? Bao lâu rồi?"
+    ],
+    "g": "Trả lời cả hai câu hỏi.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "頭痛、喉嚨痛，從昨天晚上開始的。",
+       "Tóu tòng, hóu lóng tòng, cóng zuó tiān wǎn shàng kāi shǐ de.",
+       "Đau đầu, đau họng, bắt đầu từ tối qua ạ."
+      ],
+      "rel": 1,
+      "go": "k6",
+      "r": [
+       "昨天晚上。好，嘴巴張開，啊——",
+       "Zuó tiān wǎn shàng. Hǎo, zuǐ bā zhāng kāi, a —",
+       "Tối qua. Được, há miệng ra, a…"
+      ],
+      "nat": [
+       "昨晚開始頭痛，喉嚨也痛。",
+       "Zuó wǎn kāi shǐ tóu tòng, hóu lóng yě tòng.",
+       "昨晚 là cách nói gọn của 昨天晚上."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "發燒，還有一直咳嗽，大概兩天了。",
+       "Fā shāo, hái yǒu yì zhí ké sòu, dà gài liǎng tiān le.",
+       "Sốt, lại ho suốt, khoảng hai ngày rồi ạ."
+      ],
+      "rel": 1,
+      "go": "k6",
+      "r": [
+       "兩天。有痰嗎？好，我聽一下。",
+       "Liǎng tiān. Yǒu tán ma? Hǎo, wǒ tīng yí xià.",
+       "Hai ngày. Có đờm không? Được, để tôi nghe phổi."
+      ]
+     },
+     {
+      "t": "off",
+      "l": [
+       "全部都不舒服。",
+       "Quán bù dōu bù shū fú.",
+       "Chỗ nào cũng khó chịu."
+      ],
+      "rel": 0,
+      "r": [
+       "全部？一個一個說，先說最不舒服的。",
+       "Quán bù? Yí ge yí ge shuō, xiān shuō zuì bù shū fú de.",
+       "Tất cả? Nói từng cái một, cái khó chịu nhất trước."
+      ],
+      "why": "Bác sĩ cần chỗ đau và thời gian: 喉嚨痛, 從昨天開始. Nói chung chung thì khó chẩn đoán."
+     }
+    ],
+    "pl": "Phòng khám",
+    "at": [
+     1,
+     605
+    ]
+   },
+   "k6": {
+    "bg": "quan",
+    "who": "yi",
+    "mood": "calm",
+    "l": [
+     "是感冒，不嚴重。對什麼藥過敏嗎？",
+     "Shì gǎn mào, bù yán zhòng. Duì shén me yào guò mǐn ma?",
+     "Cảm thôi, không nặng. Có dị ứng thuốc gì không?"
+    ],
+    "g": "Trả lời về dị ứng.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "沒有，我對藥不過敏。",
+       "Méi yǒu, wǒ duì yào bú guò mǐn.",
+       "Không ạ, tôi không dị ứng thuốc."
+      ],
+      "rel": 1,
+      "go": "k7",
+      "r": [
+       "好。開三天的藥，多喝水，多休息。",
+       "Hǎo. Kāi sān tiān de yào, duō hē shuǐ, duō xiū xī.",
+       "Tốt. Tôi kê thuốc ba ngày, uống nhiều nước, nghỉ nhiều vào."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "不好意思，「過敏」是什麼意思？",
+       "Bù hǎo yì si, “guò mǐn” shì shén me yì si?",
+       "Xin lỗi, \"quá mẫn\" nghĩa là gì ạ?"
+      ],
+      "rel": 2,
+      "go": "k7",
+      "r": [
+       "就是吃了會癢、會喘。沒有？好，那開三天的藥。",
+       "Jiù shì chī le huì yǎng, huì chuǎn. Méi yǒu? Hǎo, nà kāi sān tiān de yào.",
+       "Là ăn vào thì ngứa, khó thở. Không có? Được, vậy tôi kê thuốc ba ngày."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "有，我對藥很有興趣。",
+       "Yǒu, wǒ duì yào hěn yǒu xìng qù.",
+       "Có, tôi rất hứng thú với thuốc."
+      ],
+      "rel": 0,
+      "r": [
+       "興趣？我問的是過敏。這很重要，想清楚。",
+       "Xìng qù? Wǒ wèn de shì guò mǐn. Zhè hěn zhòng yào, xiǎng qīng chu.",
+       "Hứng thú? Tôi hỏi dị ứng. Quan trọng đấy, nghĩ cho kỹ."
+      ],
+      "why": "對……過敏 là dị ứng với. Không hiểu từ y tế thì phải hỏi lại, đừng đoán."
+     }
+    ],
+    "pl": "Phòng khám"
+   },
+   "k7": {
+    "bg": "quan",
+    "who": "hu",
+    "mood": "calm",
+    "l": [
+     "這是您的藥，三餐飯後吃，睡前再吃一包。這樣清楚嗎？",
+     "Zhè shì nín de yào, sān cān fàn hòu chī, shuì qián zài chī yì bāo. Zhè yàng qīng chu ma?",
+     "Đây là thuốc của bạn, uống sau ba bữa ăn, trước khi ngủ uống thêm một gói. Rõ chưa ạ?"
+    ],
+    "g": "Nhắc lại để chắc chắn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "一天四次，三餐飯後跟睡前，對嗎？",
+       "Yì tiān sì cì, sān cān fàn hòu gēn shuì qián, duì ma?",
+       "Một ngày bốn lần, sau ba bữa và trước khi ngủ, đúng không ạ?"
+      ],
+      "rel": 2,
+      "go": "k8",
+      "r": [
+       "對，完全正確。",
+       "Duì, wán quán zhèng què.",
+       "Đúng, hoàn toàn chính xác."
+      ],
+      "nat": [
+       "所以是三餐飯後加睡前，一天四包？",
+       "Suǒ yǐ shì sān cān fàn hòu jiā shuì qián, yì tiān sì bāo?",
+       "所以是……？ là cách nhắc lại để xác nhận rất tự nhiên."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "請問吃了藥會想睡覺嗎？",
+       "Qǐng wèn chī le yào huì xiǎng shuì jué ma?",
+       "Cho hỏi uống thuốc có buồn ngủ không ạ?"
+      ],
+      "rel": 1,
+      "go": "k8",
+      "r": [
+       "會喔，所以吃藥以後不要騎車。",
+       "Huì o, suǒ yǐ chī yào yǐ hòu bú yào qí chē.",
+       "Có đấy, nên uống thuốc xong đừng chạy xe."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "一天三包，吃飯以前吃，對嗎？",
+       "Yì tiān sān bāo, chī fàn yǐ qián chī, duì ma?",
+       "Một ngày ba gói, uống trước bữa ăn, đúng không ạ?"
+      ],
+      "rel": 0,
+      "r": [
+       "不對喔，是飯後，而且睡前還有一包。",
+       "Bú duì o, shì fàn hòu, ér qiě shuì qián hái yǒu yì bāo.",
+       "Không đúng, là sau bữa ăn, với lại trước khi ngủ còn một gói."
+      ],
+      "why": "飯後 là sau bữa ăn, 飯前 là trước bữa ăn. Tính cả 睡前 là bốn gói."
+     }
+    ],
+    "pl": "Phòng khám",
+    "at": [
+     1,
+     620
+    ]
+   },
+   "k8": {
+    "bg": "quan",
+    "who": "xiang",
+    "mood": "calm",
+    "l": [
+     "欸，你今天怎麼沒來上課？還好嗎？",
+     "Èi, nǐ jīn tiān zěn me méi lái shàng kè? Hái hǎo ma?",
+     "Ê, sao hôm nay bạn không đi học? Ổn không đấy?"
+    ],
+    "g": "Báo cho bạn học.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我感冒了，可以幫我跟老師請假嗎？",
+       "Wǒ gǎn mào le, kě yǐ bāng wǒ gēn lǎo shī qǐng jiǎ ma?",
+       "Mình bị cảm, xin phép cô giúp mình được không?"
+      ],
+      "rel": 2,
+      "go": "fA",
+      "r": [
+       "沒問題！筆記我也幫你抄，超完整的！",
+       "Méi wèn tí! Bǐ jì wǒ yě bāng nǐ chāo, chāo wán zhěng de!",
+       "Không vấn đề! Mình chép bài cho bạn luôn, siêu đầy đủ!"
+      ],
+      "nat": [
+       "我感冒了，幫我請個假，拜託！",
+       "Wǒ gǎn mào le, bāng wǒ qǐng ge jiǎ, bài tuō!",
+       "請個假: thêm 個 cho nhẹ câu, thân mật."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "發燒了，不過看過醫生，好多了。",
+       "Fā shāo le, bú guò kàn guò yī shēng, hǎo duō le.",
+       "Mình bị sốt, nhưng khám rồi, đỡ nhiều rồi."
+      ],
+      "rel": 1,
+      "go": "fB",
+      "r": [
+       "太好了！晚上帶粥去看你！",
+       "Tài hǎo le! Wǎn shàng dài zhōu qù kàn nǐ!",
+       "Tốt quá! Tối mình mang cháo qua thăm!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "老師生病了，所以我沒去。",
+       "Lǎo shī shēng bìng le, suǒ yǐ wǒ méi qù.",
+       "Cô giáo ốm nên mình không đi."
+      ],
+      "rel": 0,
+      "r": [
+       "蛤？老師今天在啊，還問你去哪裡了耶。",
+       "Há? Lǎo shī jīn tiān zài a, hái wèn nǐ qù nǎ lǐ le ye.",
+       "Hả? Hôm nay cô có mà, còn hỏi bạn đi đâu đấy."
+      ],
+      "why": "Câu này nói người ốm là cô giáo. Phải là 我生病了，所以沒去."
+     }
+    ],
+    "pl": "Tin nhắn",
+    "at": [
+     1,
+     735
+    ]
+   },
+   "fA": {
+    "bg": "quan",
+    "who": "wang",
+    "mood": "calm",
+    "l": [
+     "明安同學，請好好休息。功課不急，身體最重要。",
+     "Míng Ān tóng xué, qǐng hǎo hǎo xiū xī. Gōng kè bù jí, shēn tǐ zuì zhòng yào.",
+     "Em Minh An, em nghỉ ngơi cho tốt nhé. Bài tập không vội, sức khỏe quan trọng nhất."
+    ],
+    "end": [
+     "Một ngày nghỉ có phép",
+     "Bên dưới tin nhắn của cô là 23 cái nhãn dán của cả lớp. Bạn nhận ra mình không còn là \"học viên mới\" nữa."
+    ],
+    "pl": "Tin nhắn"
+   },
+   "fB": {
+    "bg": "quan",
+    "who": "xiang",
+    "mood": "calm",
+    "l": [
+     "欸，粥來了！阿姨煮的比我買的還多，也太誇張了吧！",
+     "Èi, zhōu lái le! Ā yí zhǔ de bǐ wǒ mǎi de hái duō, yě tài kuā zhāng le ba!",
+     "Ê, cháo tới đây! Cô nấu còn nhiều hơn mình mua, quá trời luôn!"
+    ],
+    "end": [
+     "Hai tô cháo",
+     "Trên bàn có hai tô cháo, một của cô Lâm, một của Vũ Tường. Hai người tranh nhau xem bạn ăn tô nào trước."
+    ],
+    "pl": "Nhà trọ",
+    "at": [
+     1,
+     1120
+    ]
+   }
+  },
+  "voc": [
+   [
+    "感冒",
+    "gǎn mào",
+    "cảm",
+    "A1"
+   ],
+   [
+    "發燒",
+    "fā shāo",
+    "sốt",
+    "B1"
+   ],
+   [
+    "喉嚨",
+    "hóu lóng",
+    "cổ họng",
+    "B2"
+   ],
+   [
+    "咳嗽",
+    "ké sòu",
+    "ho",
+    "B1"
+   ],
+   [
+    "掛號",
+    "guà hào",
+    "đăng ký khám",
+    "B2"
+   ],
+   [
+    "過敏",
+    "guò mǐn",
+    "dị ứng",
+    "B2"
+   ],
+   [
+    "藥",
+    "yào",
+    "thuốc",
+    "A1"
+   ],
+   [
+    "請假",
+    "qǐng jiǎ",
+    "xin nghỉ",
+    "B2"
+   ]
+  ]
+ },
+ "song2": {
+  "start": "l1",
+  "nodes": {
+   "l1": {
+    "bg": "quan",
+    "who": "guard2",
+    "mood": "calm",
+    "l": [
+     "您好，請問要辦什麼？先抽號碼牌喔。",
+     "Nín hǎo, qǐng wèn yào bàn shén me? Xiān chōu hào mǎ pái o.",
+     "Chào bạn, bạn cần làm gì? Lấy số thứ tự trước nhé."
+    ],
+    "g": "Nói việc bạn cần làm.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我想開戶，請問要抽哪一個？",
+       "Wǒ xiǎng kāi hù, qǐng wèn yào chōu nǎ yí ge?",
+       "Tôi muốn mở tài khoản, lấy số nào ạ?"
+      ],
+      "rel": 1,
+      "go": "l2",
+      "r": [
+       "開戶按這個，在二樓，前面還有五個人。",
+       "Kāi hù àn zhè ge, zài èr lóu, qián miàn hái yǒu wǔ ge rén.",
+       "Mở tài khoản bấm nút này, ở tầng hai, phía trước còn năm người."
+      ],
+      "nat": [
+       "您好，我要開戶。",
+       "Nín hǎo, wǒ yào kāi hù.",
+       "我要…… ở quầy dịch vụ là bình thường, không hề cộc."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我是留學生，第一次來開戶。",
+       "Wǒ shì liú xué shēng, dì yī cì lái kāi hù.",
+       "Tôi là du học sinh, lần đầu tới mở tài khoản."
+      ],
+      "rel": 2,
+      "go": "l2",
+      "r": [
+       "來來來，我幫你按，二樓喔。",
+       "Lái lái lái, wǒ bāng nǐ àn, èr lóu o.",
+       "Lại đây, tôi bấm giúp, tầng hai nhé."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我要打開窗戶。",
+       "Wǒ yào dǎ kāi chuāng hù.",
+       "Tôi muốn mở cửa sổ."
+      ],
+      "rel": 0,
+      "r": [
+       "窗戶？冷氣開著呢，不能開喔。",
+       "Chuāng hù? Lěng qì kāi zhe ne, bù néng kāi o.",
+       "Cửa sổ? Đang bật máy lạnh, không mở được đâu."
+      ],
+      "why": "開戶 là mở tài khoản. 開窗戶 mới là mở cửa sổ."
+     }
+    ],
+    "nar": "Thứ Tư. Bạn cần tài khoản để nhận học bổng.",
+    "pl": "Ngân hàng",
+    "at": [
+     3,
+     810
+    ]
+   },
+   "l2": {
+    "bg": "quan",
+    "who": "hang",
+    "mood": "calm",
+    "l": [
+     "您好，六十八號。請給我您的居留證和護照。",
+     "Nín hǎo, liù shí bā hào. Qǐng gěi wǒ nín de jū liú zhèng hé hù zhào.",
+     "Chào quý khách số sáu mươi tám. Xin cho tôi thẻ cư trú và hộ chiếu."
+    ],
+    "g": "Đưa giấy tờ.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "在這裡。請問需要印章嗎？",
+       "Zài zhè lǐ. Qǐng wèn xū yào yìn zhāng ma?",
+       "Đây ạ. Có cần con dấu không ạ?"
+      ],
+      "rel": 2,
+      "go": "l3",
+      "r": [
+       "有印章最好，沒有的話，簽名也可以。",
+       "Yǒu yìn zhāng zuì hǎo, méi yǒu de huà, qiān míng yě kě yǐ.",
+       "Có con dấu thì tốt nhất, không có thì ký tên cũng được."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "這是居留證，護照我也帶了。",
+       "Zhè shì jū liú zhèng, hù zhào wǒ yě dài le.",
+       "Đây là thẻ cư trú, hộ chiếu tôi cũng mang."
+      ],
+      "rel": 1,
+      "go": "l3",
+      "r": [
+       "好的，我影印一下，馬上還給您。",
+       "Hǎo de, wǒ yǐng yìn yí xià, mǎ shàng huán gěi nín.",
+       "Vâng, tôi photo một chút rồi trả lại ngay."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "護照不能給您，我要回國。",
+       "Hù zhào bù néng gěi nín, wǒ yào huí guó.",
+       "Hộ chiếu không đưa cho chị được, tôi còn phải về nước."
+      ],
+      "rel": 0,
+      "r": [
+       "您放心，只是看一下，會馬上還給您。",
+       "Nín fàng xīn, zhǐ shì kàn yí xià, huì mǎ shàng huán gěi nín.",
+       "Quý khách yên tâm, chỉ xem một chút rồi trả ngay."
+      ],
+      "why": "請給我看 trong thủ tục là \"cho tôi xem\", họ sẽ trả lại ngay."
+     }
+    ],
+    "pl": "Ngân hàng",
+    "at": [
+     3,
+     835
+    ]
+   },
+   "l3": {
+    "bg": "quan",
+    "who": "hang",
+    "mood": "calm",
+    "l": [
+     "請問您開戶的目的是什麼？",
+     "Qǐng wèn nín kāi hù de mù dì shì shén me?",
+     "Xin hỏi quý khách mở tài khoản để làm gì?"
+    ],
+    "g": "Nêu mục đích.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "學校要把獎學金匯給我。",
+       "Xué xiào yào bǎ jiǎng xué jīn huì gěi wǒ.",
+       "Trường sẽ chuyển học bổng cho tôi."
+      ],
+      "rel": 1,
+      "go": "l4",
+      "r": [
+       "好的，那我幫您勾「學費與生活費」。",
+       "Hǎo de, nà wǒ bāng nín gōu “xué fèi yǔ shēng huó fèi”.",
+       "Vâng, vậy tôi đánh dấu mục \"học phí và sinh hoạt phí\"."
+      ],
+      "nat": [
+       "主要是領獎學金跟付房租。",
+       "Zhǔ yào shì lǐng jiǎng xué jīn gēn fù fáng zū.",
+       "主要是……跟……: \"chủ yếu là… và…\", gọn và rõ."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我想存錢，也要付房租。",
+       "Wǒ xiǎng cún qián, yě yào fù fáng zū.",
+       "Tôi muốn gửi tiền, và trả tiền thuê nhà."
+      ],
+      "rel": 1,
+      "go": "l4",
+      "r": [
+       "了解。這裡請填地址，還有電話號碼。",
+       "Liǎo jiě. Zhè lǐ qǐng tián dì zhǐ, hái yǒu diàn huà hào mǎ.",
+       "Tôi hiểu. Chỗ này xin điền địa chỉ và số điện thoại."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "因為我很有錢。",
+       "Yīn wèi wǒ hěn yǒu qián.",
+       "Vì tôi giàu lắm."
+      ],
+      "rel": 0,
+      "r": [
+       "呃……請問，是哪一方面的用途呢？",
+       "È… qǐng wèn, shì nǎ yì fāng miàn de yòng tú ne?",
+       "Ờ… xin hỏi, dùng vào việc gì ạ?"
+      ],
+      "why": "目的 là mục đích. Hãy nói bạn sẽ dùng tài khoản để làm gì."
+     }
+    ],
+    "pl": "Ngân hàng"
+   },
+   "l4": {
+    "bg": "quan",
+    "who": "hang",
+    "mood": "calm",
+    "l": [
+     "請問要不要辦提款卡？也可以開通網路銀行。",
+     "Qǐng wèn yào bú yào bàn tí kuǎn kǎ? Yě kě yǐ kāi tōng wǎng lù yín háng.",
+     "Quý khách có làm thẻ rút tiền không? Cũng có thể mở ngân hàng trực tuyến."
+    ],
+    "g": "Chọn dịch vụ.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "都要，謝謝。提款要手續費嗎？",
+       "Dōu yào, xiè xie. Tí kuǎn yào shǒu xù fèi ma?",
+       "Lấy cả hai, cảm ơn. Rút tiền có mất phí không ạ?"
+      ],
+      "rel": 2,
+      "go": "l5",
+      "r": [
+       "本行不用，在別家銀行提款，一次五塊。",
+       "Běn háng bú yòng, zài bié jiā yín háng tí kuǎn, yí cì wǔ kuài.",
+       "Rút ở ngân hàng chúng tôi thì không, rút ở ngân hàng khác mỗi lần năm tệ."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "先辦提款卡就好，網路銀行以後再說。",
+       "Xiān bàn tí kuǎn kǎ jiù hǎo, wǎng lù yín háng yǐ hòu zài shuō.",
+       "Làm thẻ rút tiền trước thôi, ngân hàng trực tuyến để sau."
+      ],
+      "rel": 1,
+      "go": "l5",
+      "r": [
+       "好的，那密碼請您自己設定，六位數。",
+       "Hǎo de, nà mì mǎ qǐng nín zì jǐ shè dìng, liù wèi shù.",
+       "Vâng, mật khẩu mời quý khách tự đặt, sáu chữ số."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "不要，我會自己提，不重。",
+       "Bú yào, wǒ huì zì jǐ tí, bú zhòng.",
+       "Không cần, tôi tự xách được, không nặng."
+      ],
+      "rel": 0,
+      "r": [
+       "呵呵，提款是領錢，不是提東西。",
+       "Hē hē, tí kuǎn shì lǐng qián, bú shì tí dōng xi.",
+       "Hì hì, \"đề khoản\" là rút tiền, không phải xách đồ."
+      ],
+      "why": "提 là xách, nhưng 提款 là rút tiền."
+     }
+    ],
+    "pl": "Ngân hàng"
+   },
+   "l5": {
+    "bg": "quan",
+    "who": "hang",
+    "mood": "calm",
+    "l": [
+     "提醒您，密碼不要告訴別人，帳戶也不能借給別人喔。",
+     "Tí xǐng nín, mì mǎ bú yào gào sù bié rén, zhàng hù yě bù néng jiè gěi bié rén o.",
+     "Xin nhắc quý khách, đừng cho ai biết mật khẩu, cũng không được cho người khác mượn tài khoản."
+    ],
+    "g": "Hỏi lại cho rõ.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "為什麼不能借給別人？",
+       "Wèi shén me bù néng jiè gěi bié rén?",
+       "Sao lại không cho mượn được ạ?"
+      ],
+      "rel": 2,
+      "go": "l6",
+      "r": [
+       "因為可能被拿去詐騙，您也會有法律責任。",
+       "Yīn wèi kě néng bèi ná qù zhà piàn, nín yě huì yǒu fǎ lǜ zé rèn.",
+       "Vì có thể bị dùng để lừa đảo, quý khách cũng phải chịu trách nhiệm pháp lý."
+      ],
+      "set": "lua"
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我知道了，我會小心。",
+       "Wǒ zhī dào le, wǒ huì xiǎo xīn.",
+       "Tôi hiểu rồi, tôi sẽ cẩn thận."
+      ],
+      "rel": 1,
+      "go": "l6",
+      "r": [
+       "有問題可以打一六五，是反詐騙專線。",
+       "Yǒu wèn tí kě yǐ dǎ yī liù wǔ, shì fǎn zhà piàn zhuān xiàn.",
+       "Có vấn đề thì gọi 165, đường dây chống lừa đảo."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "好，我的密碼是一二三四五六。",
+       "Hǎo, wǒ de mì mǎ shì yī èr sān sì wǔ liù.",
+       "Vâng, mật khẩu của tôi là 123456."
+      ],
+      "rel": 0,
+      "r": [
+       "請不要說出來！而且，這個太簡單了！",
+       "Qǐng bú yào shuō chū lái! Ér qiě, zhè ge tài jiǎn dān le!",
+       "Xin đừng nói ra! Mà mật khẩu này dễ quá!"
+      ],
+      "why": "Không đọc mật khẩu cho bất kỳ ai, kể cả nhân viên ngân hàng."
+     }
+    ],
+    "pl": "Ngân hàng"
+   },
+   "l6": {
+    "bg": "quan",
+    "who": "lua",
+    "mood": "calm",
+    "l": [
+     "您好，這裡是銀行客服。您的帳戶有問題，請馬上去提款機操作。",
+     "Nín hǎo, zhè lǐ shì yín háng kè fú. Nín de zhàng hù yǒu wèn tí, qǐng mǎ shàng qù tí kuǎn jī cāo zuò.",
+     "Xin chào, đây là chăm sóc khách hàng ngân hàng. Tài khoản của quý khách có vấn đề, hãy ra ngay máy rút tiền thao tác."
+    ],
+    "g": "Cuộc gọi này lạ lắm. Bạn trả lời sao?",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "真正的銀行不會叫我去操作提款機。",
+       "Zhēn zhèng de yín háng bú huì jiào wǒ qù cāo zuò tí kuǎn jī.",
+       "Ngân hàng thật sẽ không bảo tôi ra thao tác máy rút tiền."
+      ],
+      "rel": 0,
+      "go": "l7",
+      "r": [
+       "呃……小姐、先生，您誤會了，請先不要掛——",
+       "È… xiǎo jiě, xiān shēng, nín wù huì le, qǐng xiān bú yào guà —",
+       "Ờ… thưa anh chị, anh chị hiểu lầm rồi, xin đừng cúp…"
+      ],
+      "need": "lua",
+      "by": "Nhờ bạn đã hỏi kỹ ở ngân hàng"
+     },
+     {
+      "t": "ok",
+      "l": [
+       "請問是哪一家分行？我自己打回去問。",
+       "Qǐng wèn shì nǎ yì jiā fēn háng? Wǒ zì jǐ dǎ huí qù wèn.",
+       "Xin hỏi là chi nhánh nào? Tôi sẽ tự gọi lại hỏi."
+      ],
+      "rel": 0,
+      "go": "l7",
+      "r": [
+       "不用打回來！現在馬上去，不然錢會不見！",
+       "Bú yòng dǎ huí lái! Xiàn zài mǎ shàng qù, bù rán qián huì bú jiàn!",
+       "Không cần gọi lại! Đi ngay bây giờ, không thì mất tiền!"
+      ],
+      "nat": [
+       "我自己打去銀行確認，再見。",
+       "Wǒ zì jǐ dǎ qù yín háng què rèn, zài jiàn.",
+       "Ngắn, lịch sự, rồi cúp máy. 確認 là xác nhận."
+      ]
+     },
+     {
+      "t": "off",
+      "l": [
+       "好，我馬上去，要按什麼？",
+       "Hǎo, wǒ mǎ shàng qù, yào àn shén me?",
+       "Vâng, tôi đi ngay, phải bấm gì ạ?"
+      ],
+      "rel": 0,
+      "r": [
+       "很好，先告訴我您的密碼。",
+       "Hěn hǎo, xiān gào sù wǒ nín de mì mǎ.",
+       "Tốt lắm, trước hết cho tôi biết mật khẩu."
+      ],
+      "why": "Đây là kịch bản lừa đảo rất phổ biến. Bị giục ra máy rút tiền thì cúp máy và gọi 165."
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你們銀行有問題，我沒有問題。",
+       "Nǐ mén yín háng yǒu wèn tí, wǒ méi yǒu wèn tí.",
+       "Ngân hàng các anh có vấn đề, tôi không có vấn đề."
+      ],
+      "rel": 0,
+      "r": [
+       "對對對，所以請您快去提款機！",
+       "Duì duì duì, suǒ yǐ qǐng nín kuài qù tí kuǎn jī!",
+       "Đúng đúng đúng, nên mời anh chị ra máy rút tiền nhanh lên!"
+      ],
+      "why": "Đùa cũng không đuổi được kẻ gian. Hỏi chi nhánh, tự gọi lại, hoặc cúp máy."
+     }
+    ],
+    "nar": "Hai ngày sau, một số lạ gọi tới.",
+    "pl": "Điện thoại",
+    "at": [
+     5,
+     970
+    ]
+   },
+   "l7": {
+    "bg": "quan",
+    "who": "lin",
+    "mood": "calm",
+    "l": [
+     "剛剛誰打來的啊？你臉色怎麼那麼難看？",
+     "Gāng gāng shuí dǎ lái de a? Nǐ liǎn sè zěn me nà me nán kàn?",
+     "Vừa nãy ai gọi thế? Sao sắc mặt cháu khó coi vậy?"
+    ],
+    "g": "Kể lại cho cô nghe.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "是詐騙電話，叫我去操作提款機。",
+       "Shì zhà piàn diàn huà, jiào wǒ qù cāo zuò tí kuǎn jī.",
+       "Là điện thoại lừa đảo, bảo cháu ra thao tác máy rút tiền."
+      ],
+      "rel": 2,
+      "go": "fC",
+      "r": [
+       "哎唷，又是他們！上次說阿姨的兒子被抓了，阿姨根本沒有兒子！",
+       "Āi yō, yòu shì tā mén! Shàng cì shuō ā yí de ér zi bèi zhuā le, ā yí gēn běn méi yǒu ér zi!",
+       "Ối dào, lại bọn đó! Lần trước nó bảo con trai cô bị bắt, cô làm gì có con trai!"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "有人說我的帳戶有問題，我覺得怪怪的。",
+       "Yǒu rén shuō wǒ de zhàng hù yǒu wèn tí, wǒ jué de guài guài de.",
+       "Có người nói tài khoản cháu có vấn đề, cháu thấy sao sao ấy."
+      ],
+      "rel": 2,
+      "go": "fD",
+      "r": [
+       "怪就對了！來，阿姨陪你打一六五。",
+       "Guài jiù duì le! Lái, ā yí péi nǐ dǎ yī liù wǔ.",
+       "Thấy lạ là đúng rồi! Nào, cô gọi 165 cùng cháu."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我的臉本來就這樣。",
+       "Wǒ de liǎn běn lái jiù zhè yàng.",
+       "Mặt cháu vốn thế mà."
+      ],
+      "rel": 0,
+      "r": [
+       "哎唷，阿姨是問你怎麼了啦！",
+       "Āi yō, ā yí shì wèn nǐ zěn me le la!",
+       "Ối dào, cô hỏi cháu bị làm sao ấy!"
+      ],
+      "why": "臉色難看 là trông nhợt nhạt, lo lắng, không phải chê xấu."
+     }
+    ],
+    "pl": "Nhà trọ",
+    "at": [
+     5,
+     980
+    ]
+   },
+   "fC": {
+    "bg": "quan",
+    "who": "lin",
+    "mood": "calm",
+    "l": [
+     "你很聰明，沒被騙！晚上阿姨煮麵給你吃啦！",
+     "Nǐ hěn cōng míng, méi bèi piàn! Wǎn shàng ā yí zhǔ miàn gěi nǐ chī la!",
+     "Cháu thông minh lắm, không bị lừa! Tối cô nấu mì cho cháu ăn!"
+    ],
+    "end": [
+     "Cúp máy đúng lúc",
+     "Bạn chặn số đó, rồi viết \"165\" lên giấy dán tường. Cô Lâm bảo chụp lại gửi cho cả phố."
+    ],
+    "pl": "Nhà trọ"
+   },
+   "fD": {
+    "bg": "quan",
+    "who": "lin",
+    "mood": "calm",
+    "l": [
+     "喂，一六五嗎？我們要檢舉！對，現在！……來，你自己說。",
+     "Wéi, yī liù wǔ ma? Wǒ mén yào jiǎn jǔ! Duì, xiàn zài!… lái, nǐ zì jǐ shuō.",
+     "A lô, 165 à? Chúng tôi muốn tố giác! Đúng, ngay bây giờ!… Nào, cháu tự nói đi."
+    ],
+    "end": [
+     "Cuộc gọi tới 165",
+     "Bạn kể lại toàn bộ bằng tiếng Trung, từng câu một. Người ở đầu dây bên kia nói: \"您說得很清楚。\""
+    ],
+    "pl": "Nhà trọ"
+   }
+  },
+  "voc": [
+   [
+    "開戶",
+    "kāi hù",
+    "mở tài khoản",
+    "C1"
+   ],
+   [
+    "證件",
+    "zhèng jiàn",
+    "giấy tờ tùy thân",
+    "C1"
+   ],
+   [
+    "印章",
+    "yìn zhāng",
+    "con dấu",
+    "C1"
+   ],
+   [
+    "目的",
+    "mù dì",
+    "mục đích",
+    "B1"
+   ],
+   [
+    "提款",
+    "tí kuǎn",
+    "rút tiền",
+    ""
+   ],
+   [
+    "密碼",
+    "mì mǎ",
+    "mật khẩu",
+    "B2"
+   ],
+   [
+    "詐騙",
+    "zhà piàn",
+    "lừa đảo",
+    "C1"
+   ],
+   [
+    "確認",
+    "què rèn",
+    "xác nhận",
+    "C1"
+   ]
+  ]
+ },
+ "song3": {
+  "start": "m1",
+  "nodes": {
+   "m1": {
+    "bg": "quan",
+    "who": "xiang",
+    "mood": "calm",
+    "l": [
+     "欸，第一次來夜市喔？今天我帶路，保證你吃到走不動！",
+     "Èi, dì yī cì lái yè shì o? Jīn tiān wǒ dài lù, bǎo zhèng nǐ chī dào zǒu bú dòng!",
+     "Ê, lần đầu đi chợ đêm hả? Hôm nay mình dẫn đường, đảm bảo bạn ăn tới đi không nổi!"
+    ],
+    "g": "Bạn muốn bắt đầu từ đâu?",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "太好了！你最推薦哪一攤？",
+       "Tài hǎo le! Nǐ zuì tuī jiàn nǎ yì tān?",
+       "Hay quá! Bạn gợi ý sạp nào nhất?"
+      ],
+      "rel": 1,
+      "go": "m2",
+      "r": [
+       "當然是前面那攤臭豆腐啊！超臭，超讚！",
+       "Dāng rán shì qián miàn nà tān chòu dòu fǔ a! Chāo chòu, chāo zàn!",
+       "Đương nhiên là sạp đậu phụ thối phía trước! Siêu thối, siêu ngon!"
+      ],
+      "nat": [
+       "好耶！你最推哪一攤？",
+       "Hǎo ye! Nǐ zuì tuī nǎ yì tān?",
+       "推 là cách người trẻ nói tắt của 推薦."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我不太能吃辣，有不辣的嗎？",
+       "Wǒ bú tài néng chī là, yǒu bú là de ma?",
+       "Mình không ăn cay được lắm, có món nào không cay không?"
+      ],
+      "rel": 1,
+      "go": "m2",
+      "r": [
+       "有啊，跟老闆說「不要辣」就好。",
+       "Yǒu a, gēn lǎo bǎn shuō “bú yào là” jiù hǎo.",
+       "Có chứ, bảo chủ sạp \"đừng cho cay\" là được."
+      ],
+      "set": "cay"
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我走不動，你背我。",
+       "Wǒ zǒu bú dòng, nǐ bēi wǒ.",
+       "Mình đi không nổi, cõng mình đi."
+      ],
+      "rel": 0,
+      "r": [
+       "哈哈，還沒開始吃耶！",
+       "Hā hā, hái méi kāi shǐ chī ye!",
+       "Ha ha, đã bắt đầu ăn đâu!"
+      ],
+      "why": "吃到走不動 là ăn no tới mức đi không nổi, nói quá cho vui."
+     }
+    ],
+    "nar": "Tối thứ Bảy. Đèn, khói, và tiếng rao trộn vào nhau.",
+    "pl": "Chợ đêm",
+    "at": [
+     6,
+     1140
+    ]
+   },
+   "m2": {
+    "bg": "quan",
+    "who": "tan",
+    "mood": "calm",
+    "l": [
+     "來喔來喔！臭豆腐！帥哥美女，要幾份？要不要辣？",
+     "Lái o lái o! Chòu dòu fǔ! Shuài gē měi nǚ, yào jǐ fèn? Yào bú yào là?",
+     "Lại đây lại đây! Đậu phụ thối! Anh đẹp trai chị xinh gái, mấy phần? Có cay không?"
+    ],
+    "g": "Gọi món.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "一份，小辣就好，泡菜多一點，謝謝。",
+       "Yí fèn, xiǎo là jiù hǎo, pào cài duō yì diǎn, xiè xie.",
+       "Một phần, cay ít thôi, cho nhiều dưa chua, cảm ơn."
+      ],
+      "rel": 2,
+      "go": "m3",
+      "r": [
+       "內行喔！泡菜給你加好加滿！",
+       "Nèi xíng o! Pào cài gěi nǐ jiā hǎo jiā mǎn!",
+       "Sành ăn ghê! Dưa chua cho đầy luôn!"
+      ],
+      "nat": [
+       "一份小辣，泡菜多一點！",
+       "Yí fèn xiǎo là, pào cài duō yì diǎn!",
+       "Ở chợ đêm, gọi món càng ngắn càng tốt."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "兩份，都不要辣，謝謝。",
+       "Liǎng fèn, dōu bú yào là, xiè xie.",
+       "Hai phần, đều không cay, cảm ơn."
+      ],
+      "rel": 1,
+      "go": "m3",
+      "r": [
+       "兩份不辣！馬上好！",
+       "Liǎng fèn bú là! Mǎ shàng hǎo!",
+       "Hai phần không cay! Xong ngay!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你的豆腐壞掉了，好臭。",
+       "Nǐ de dòu fǔ huài diào le, hǎo chòu.",
+       "Đậu phụ của anh hỏng rồi, thối quá."
+      ],
+      "rel": 0,
+      "r": [
+       "哈哈哈！不臭的，我還不敢賣給你咧！",
+       "Hā hā hā! Bú chòu de, wǒ hái bù gǎn mài gěi nǐ lie!",
+       "Ha ha ha! Không thối tôi còn chẳng dám bán ấy!"
+      ],
+      "why": "臭豆腐 càng thối càng ngon. Chê \"hỏng\" thì hơi oan cho người bán."
+     }
+    ],
+    "pl": "Chợ đêm"
+   },
+   "m3": {
+    "bg": "quan",
+    "who": "xiang",
+    "mood": "calm",
+    "l": [
+     "怎麼樣？敢吃嗎？味道如何？",
+     "Zěn me yàng? Gǎn chī ma? Wèi dào rú hé?",
+     "Sao rồi? Dám ăn không? Vị thế nào?"
+    ],
+    "g": "Tả món ăn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "聞起來很臭，可是吃起來很香！",
+       "Wén qǐ lái hěn chòu, kě shì chī qǐ lái hěn xiāng!",
+       "Ngửi thì thối, nhưng ăn thì rất thơm!"
+      ],
+      "rel": 2,
+      "go": "m4",
+      "r": [
+       "對吧對吧！你是台灣人了啦！",
+       "Duì ba duì ba! Nǐ shì Tái Wān rén le la!",
+       "Đúng chưa đúng chưa! Bạn thành người Đài Loan rồi!"
+      ],
+      "nat": [
+       "聞起來臭，吃起來超香！",
+       "Wén qǐ lái chòu, chī qǐ lái chāo xiāng!",
+       "Cặp 聞起來……，吃起來…… là mẫu tả món ăn rất hay."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "外面脆脆的，裡面軟軟的，好吃！",
+       "Wài miàn cuì cuì de, lǐ miàn ruǎn ruǎn de, hǎo chī!",
+       "Bên ngoài giòn giòn, bên trong mềm mềm, ngon!"
+      ],
+      "rel": 2,
+      "go": "m4",
+      "r": [
+       "你可以去當美食主播了吧！",
+       "Nǐ kě yǐ qù dāng měi shí zhǔ bō le ba!",
+       "Bạn đi làm người dẫn chương trình ẩm thực được đấy!"
+      ]
+     },
+     {
+      "t": "off",
+      "l": [
+       "還可以，沒有我媽媽做的好。",
+       "Hái kě yǐ, méi yǒu wǒ mā mā zuò de hǎo.",
+       "Cũng được, không ngon bằng mẹ mình làm."
+      ],
+      "rel": 0,
+      "r": [
+       "哇，你媽媽會做臭豆腐喔？",
+       "Wā, nǐ mā mā huì zuò chòu dòu fǔ o?",
+       "Oa, mẹ bạn biết làm đậu phụ thối hả?"
+      ],
+      "why": "Người ta háo hức mời, hãy khen một điểm trước rồi hẵng so sánh."
+     }
+    ],
+    "pl": "Chợ đêm"
+   },
+   "m4": {
+    "bg": "quan",
+    "who": "tan2",
+    "mood": "calm",
+    "l": [
+     "小姐先生看一下喔！這個包包八百，很便宜啦！",
+     "Xiǎo jiě xiān shēng kàn yí xià o! Zhè ge bāo bāo bā bǎi, hěn pián yi la!",
+     "Anh chị xem đi nào! Cái túi này tám trăm, rẻ lắm!"
+    ],
+    "g": "Trả giá cho khéo.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "買兩個的話，可以算便宜一點嗎？",
+       "Mǎi liǎng ge de huà, kě yǐ suàn pián yi yì diǎn ma?",
+       "Nếu mua hai cái thì tính rẻ hơn chút được không?"
+      ],
+      "rel": 2,
+      "go": "m5",
+      "r": [
+       "兩個喔……好啦，一千四，不能再少了！",
+       "Liǎng ge o… hǎo la, yì qiān sì, bù néng zài shǎo le!",
+       "Hai cái à… thôi được, một nghìn tư, không bớt nữa đâu!"
+      ],
+      "nat": [
+       "老闆，算便宜一點啦！",
+       "Lǎo bǎn, suàn pián yi yì diǎn la!",
+       "算便宜一點啦: nài giá thân thiện, thường kèm nụ cười."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "有一點貴，六百可以嗎？",
+       "Yǒu yì diǎn guì, liù bǎi kě yǐ ma?",
+       "Hơi đắt, sáu trăm được không?"
+      ],
+      "rel": 1,
+      "go": "m5",
+      "r": [
+       "六百？我會賠錢啦！七百，交個朋友！",
+       "Liù bǎi? Wǒ huì péi qián la! Qī bǎi, jiāo ge péng you!",
+       "Sáu trăm? Tôi lỗ mất! Bảy trăm, coi như kết bạn!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "太貴了，你騙人！",
+       "Tài guì le, nǐ piàn rén!",
+       "Đắt quá, chị lừa người ta!"
+      ],
+      "rel": 0,
+      "r": [
+       "喂喂，不買沒關係，不要亂說話喔！",
+       "Wéi wéi, bù mǎi méi guān xi, bú yào luàn shuō huà o!",
+       "Này này, không mua không sao, đừng nói bậy nhé!"
+      ],
+      "why": "Trả giá mà nói 騙人 (lừa đảo) là gây sự. Dùng 可以算便宜一點嗎？"
+     }
+    ],
+    "pl": "Chợ đêm",
+    "at": [
+     6,
+     1180
+    ]
+   },
+   "m5": {
+    "bg": "quan",
+    "who": "xiang",
+    "mood": "calm",
+    "l": [
+     "欸，等等……我的錢包呢？剛剛還在啊！",
+     "Èi, děng děng… wǒ de qián bāo ne? Gāng gāng hái zài a!",
+     "Ê, khoan… ví mình đâu? Vừa nãy còn mà!"
+    ],
+    "g": "Giúp bạn ấy.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "你先別慌，想想看最後在哪裡用過。",
+       "Nǐ xiān bié huāng, xiǎng xiǎng kàn zuì hòu zài nǎ lǐ yòng guò.",
+       "Bạn đừng cuống, thử nhớ xem lần cuối dùng ở đâu."
+      ],
+      "rel": 2,
+      "go": "m6",
+      "r": [
+       "最後……臭豆腐！我在那裡付錢的！",
+       "Zuì hòu… chòu dòu fǔ! Wǒ zài nà lǐ fù qián de!",
+       "Lần cuối… đậu phụ thối! Mình trả tiền ở đó!"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我們走回去，一攤一攤問。",
+       "Wǒ mén zǒu huí qù, yì tān yì tān wèn.",
+       "Mình quay lại, hỏi từng sạp một."
+      ],
+      "rel": 1,
+      "go": "m6",
+      "r": [
+       "好，走！拜託不要被人拿走啊！",
+       "Hǎo, zǒu! Bài tuō bú yào bèi rén ná zǒu a!",
+       "Được, đi! Mong là đừng bị ai lấy mất!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "那今天你請客。",
+       "Nà jīn tiān nǐ qǐng kè.",
+       "Vậy hôm nay bạn bao nhé."
+      ],
+      "rel": 0,
+      "r": [
+       "我沒有錢包，怎麼請啦！",
+       "Wǒ méi yǒu qián bāo, zěn me qǐng la!",
+       "Mình có ví đâu mà bao!"
+      ],
+      "why": "請客 là đãi. Người vừa mất ví thì không đãi được, và cũng không vui nổi."
+     }
+    ],
+    "pl": "Chợ đêm",
+    "at": [
+     6,
+     1205
+    ]
+   },
+   "m6": {
+    "bg": "quan",
+    "who": "tan",
+    "mood": "calm",
+    "l": [
+     "又來了？臭豆腐吃不夠喔？",
+     "Yòu lái le? Chòu dòu fǔ chī bú gòu o?",
+     "Lại tới à? Ăn đậu phụ thối chưa đã hả?"
+    ],
+    "g": "Hỏi về chiếc ví.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "請問您有沒有看到一個黑色的錢包？",
+       "Qǐng wèn nín yǒu méi yǒu kàn dào yí ge hēi sè de qián bāo?",
+       "Cho hỏi anh có thấy một cái ví màu đen không ạ?"
+      ],
+      "rel": 1,
+      "go": "m7",
+      "r": [
+       "黑色的？裡面有什麼？你說說看。",
+       "Hēi sè de? Lǐ miàn yǒu shén me? Nǐ shuō shuō kàn.",
+       "Màu đen? Bên trong có gì? Nói thử xem."
+      ],
+      "nat": [
+       "老闆，有沒有撿到黑色的錢包？",
+       "Lǎo bǎn, yǒu méi yǒu jiǎn dào hēi sè de qián bāo?",
+       "撿到 là nhặt được, từ khóa khi đi tìm đồ rơi."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我朋友的錢包不見了，可能掉在這裡。",
+       "Wǒ péng you de qián bāo bú jiàn le, kě néng diào zài zhè lǐ.",
+       "Ví của bạn tôi mất rồi, có thể rơi ở đây."
+      ],
+      "rel": 1,
+      "go": "m7",
+      "r": [
+       "喔，有啊！不過我要先問，裡面有什麼？",
+       "O, yǒu a! Bú guò wǒ yào xiān wèn, lǐ miàn yǒu shén me?",
+       "Ồ, có! Nhưng tôi phải hỏi trước, bên trong có gì?"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你偷了我們的錢包嗎？",
+       "Nǐ tōu le wǒ mén de qián bāo ma?",
+       "Anh trộm ví của bọn tôi à?"
+      ],
+      "rel": 0,
+      "r": [
+       "喂！我好心幫你收著，你說我偷？",
+       "Wéi! Wǒ hǎo xīn bāng nǐ shōu zhe, nǐ shuō wǒ tōu?",
+       "Này! Tôi tốt bụng giữ hộ, bạn lại bảo tôi trộm?"
+      ],
+      "why": "Chưa rõ thì đừng buộc tội. Hỏi trung tính: 有沒有看到……？"
+     }
+    ],
+    "pl": "Chợ đêm",
+    "at": [
+     6,
+     1215
+    ]
+   },
+   "m7": {
+    "bg": "quan",
+    "who": "tan",
+    "mood": "calm",
+    "l": [
+     "裡面有什麼證件？說對了，就還你們。",
+     "Lǐ miàn yǒu shén me zhèng jiàn? Shuō duì le, jiù huán nǐ mén.",
+     "Bên trong có giấy tờ gì? Nói đúng thì trả các bạn."
+    ],
+    "g": "Tả những thứ trong ví.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "有學生證，還有一張悠遊卡，名字是宇翔。",
+       "Yǒu xué shēng zhèng, hái yǒu yì zhāng yōu yóu kǎ, míng zì shì Yǔ Xiáng.",
+       "Có thẻ sinh viên, và một thẻ EasyCard, tên là Vũ Tường."
+      ],
+      "rel": 2,
+      "go": "fE",
+      "r": [
+       "答對了！下次小心一點，錢包比臭豆腐重要啦！",
+       "Dá duì le! Xià cì xiǎo xīn yì diǎn, qián bāo bǐ chòu dòu fǔ zhòng yào la!",
+       "Đúng rồi! Lần sau cẩn thận nhé, ví quan trọng hơn đậu phụ thối đấy!"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "有大概五百塊，跟一張他的照片。",
+       "Yǒu dà gài wǔ bǎi kuài, gēn yì zhāng tā de zhào piān.",
+       "Có khoảng năm trăm tệ, và một tấm ảnh của bạn ấy."
+      ],
+      "rel": 2,
+      "go": "fF",
+      "r": [
+       "哈哈，那張照片很好笑！來，拿去！",
+       "Hā hā, nà zhāng zhào piān hěn hǎo xiào! Lái, ná qù!",
+       "Ha ha, tấm ảnh đó buồn cười lắm! Đây, cầm lấy!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "有一個人。",
+       "Yǒu yí ge rén.",
+       "Có một người."
+      ],
+      "rel": 0,
+      "r": [
+       "一個人？錢包裡面住人喔？",
+       "Yí ge rén? Qián bāo lǐ miàn zhù rén o?",
+       "Một người? Trong ví có người ở hả?"
+      ],
+      "why": "證件 là giấy tờ tùy thân: 身分證, 學生證, 居留證."
+     }
+    ],
+    "pl": "Chợ đêm"
+   },
+   "fE": {
+    "bg": "quan",
+    "who": "xiang",
+    "mood": "calm",
+    "l": [
+     "欸，你剛剛超冷靜的！走，珍珠奶茶，我請客！",
+     "Èi, nǐ gāng gāng chāo lěng jìng de! Zǒu, zhēn zhū nǎi chá, wǒ qǐng kè!",
+     "Ê, lúc nãy bạn siêu bình tĩnh luôn! Đi, trà sữa trân châu, mình bao!"
+    ],
+    "end": [
+     "Ví về, bạn ở lại",
+     "Hai người ngồi bên lề đường uống trà sữa. Vũ Tường nói: lần đầu có người ngoài lớp học dẫn mình đi tìm đồ bằng tiếng Trung."
+    ],
+    "pl": "Chợ đêm"
+   },
+   "fF": {
+    "bg": "quan",
+    "who": "tan",
+    "mood": "calm",
+    "l": [
+     "這份臭豆腐送你們！有緣啦，下次再來！",
+     "Zhè fèn chòu dòu fǔ sòng nǐ mén! Yǒu yuán la, xià cì zài lái!",
+     "Phần đậu phụ này tặng các bạn! Có duyên mà, lần sau lại tới!"
+    ],
+    "end": [
+     "Phần đậu phụ có duyên",
+     "Từ hôm đó, mỗi lần bạn đi ngang, ông chủ sạp đều gọi to: \"小辣，泡菜多一點！\" Cả dãy sạp quay lại nhìn."
+    ],
+    "pl": "Chợ đêm"
+   }
+  },
+  "voc": [
+   [
+    "夜市",
+    "yè shì",
+    "chợ đêm",
+    "A2"
+   ],
+   [
+    "辣",
+    "là",
+    "cay",
+    "A2"
+   ],
+   [
+    "推薦",
+    "tuī jiàn",
+    "gợi ý, giới thiệu",
+    "B2"
+   ],
+   [
+    "聞",
+    "wén",
+    "ngửi",
+    "B1"
+   ],
+   [
+    "脆",
+    "cuì",
+    "giòn",
+    "C2"
+   ],
+   [
+    "軟",
+    "ruǎn",
+    "mềm",
+    "B2"
+   ],
+   [
+    "便宜",
+    "pián yi",
+    "rẻ",
+    "A1"
+   ],
+   [
+    "錢包",
+    "qián bāo",
+    "ví tiền",
+    "A2"
+   ]
+  ]
+ },
+ "song4": {
+  "start": "n1",
+  "nodes": {
+   "n1": {
+    "bg": "quan",
+    "who": "jie",
+    "mood": "calm",
+    "l": [
+     "嘿，你是來面試的吧？別緊張，經理今天心情不錯，他早上笑了一下！",
+     "Hēi, nǐ shì lái miàn shì de ba? Bié jǐn zhāng, jīng lǐ jīn tiān xīn qíng bú cuò, tā zǎo shàng xiào le yí xià!",
+     "Hê, bạn tới phỏng vấn phải không? Đừng căng thẳng, trưởng phòng hôm nay tâm trạng tốt, sáng nay ông ấy cười một cái!"
+    ],
+    "g": "Chào và hỏi thêm.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "謝謝，我是明安，約了十點面試。",
+       "Xiè xie, wǒ shì Míng Ān, yuē le shí diǎn miàn shì.",
+       "Cảm ơn, mình là Minh An, hẹn phỏng vấn lúc mười giờ."
+      ],
+      "rel": 1,
+      "go": "n2",
+      "r": [
+       "收到！這邊請，椅子不要坐那張，會搖！",
+       "Shōu dào! Zhè biān qǐng, yǐ zi bú yào zuò nà zhāng, huì yáo!",
+       "Đã rõ! Mời đi lối này, đừng ngồi cái ghế đó, nó lung lay đấy!"
+      ],
+      "nat": [
+       "你好，我十點面試，我叫明安。",
+       "Nǐ hǎo, wǒ shí diǎn miàn shì, wǒ jiào Míng Ān.",
+       "Tới nơi thì nói giờ hẹn và tên, vậy là đủ."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "謝謝，請問有什麼要注意的嗎？",
+       "Xiè xie, qǐng wèn yǒu shén me yào zhù yì de ma?",
+       "Cảm ơn, có gì mình cần lưu ý không?"
+      ],
+      "rel": 2,
+      "go": "n2",
+      "r": [
+       "有！說重點，還有，千萬不要遲到。你沒遲到，過關！",
+       "Yǒu! Shuō zhòng diǎn, hái yǒu, qiān wàn bú yào chí dào. Nǐ méi chí dào, guò guān!",
+       "Có! Nói vào trọng tâm, và tuyệt đối đừng tới muộn. Bạn không muộn, qua ải!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我是來面的，牛肉麵。",
+       "Wǒ shì lái miàn de, niú ròu miàn.",
+       "Mình tới ăn mì, mì bò."
+      ],
+      "rel": 0,
+      "r": [
+       "哈哈哈，救命，你比我還餓！",
+       "Hā hā hā, jiù mìng, nǐ bǐ wǒ hái è!",
+       "Ha ha ha, cứu với, bạn còn đói hơn cả mình!"
+      ],
+      "why": "面試 là phỏng vấn (面 là mặt, gặp mặt). 麵 trong 牛肉麵 là mì, chữ khác."
+     }
+    ],
+    "nar": "Kế hoạch giữ phố Nguyệt Hà cần một người làm thêm, biết nhiều thứ tiếng. Bạn nộp đơn.",
+    "pl": "Công ty Thần Quang",
+    "at": [
+     2,
+     590
+    ]
+   },
+   "n2": {
+    "bg": "quan",
+    "who": "chen",
+    "mood": "calm",
+    "l": [
+     "請坐。先請你用一分鐘介紹自己，請說重點。",
+     "Qǐng zuò. Xiān qǐng nǐ yòng yì fēn zhōng jiè shào zì jǐ, qǐng shuō zhòng diǎn.",
+     "Mời ngồi. Trước hết mời bạn giới thiệu bản thân trong một phút, nói vào trọng tâm."
+    ],
+    "g": "Tự giới thiệu khi phỏng vấn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我是明安，從越南來，會說越南文、中文和英文。",
+       "Wǒ shì Míng Ān, cóng Yuè Nán lái, huì shuō Yuè Nán wén, zhōng wén hé yīng wén.",
+       "Tôi là Minh An, đến từ Việt Nam, nói được tiếng Việt, tiếng Trung và tiếng Anh."
+      ],
+      "rel": 1,
+      "go": "n3",
+      "r": [
+       "三種語言。很好，請繼續。",
+       "Sān zhǒng yǔ yán. Hěn hǎo, qǐng jì xù.",
+       "Ba ngôn ngữ. Tốt, mời tiếp tục."
+      ],
+      "nat": [
+       "我叫明安，越南人，中文、英文都可以溝通。",
+       "Wǒ jiào Míng Ān, Yuè Nán rén, zhōng wén, yīng wén dōu kě yǐ gōu tōng.",
+       "都可以溝通: \"đều giao tiếp được\", vừa tự tin vừa khiêm tốn."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我住在月河街，對這條街的人和故事都很熟。",
+       "Wǒ zhù zài Yuè Hé jiē, duì zhè tiáo jiē de rén hé gù shì dōu hěn shú.",
+       "Tôi sống ở phố Nguyệt Hà, rất quen người và chuyện của con phố này."
+      ],
+      "rel": 2,
+      "go": "n3",
+      "r": [
+       "你住在那裡？……這一點，履歷上沒有寫。",
+       "Nǐ zhù zài nà lǐ?… zhè yì diǎn, lǚ lì shàng méi yǒu xiě.",
+       "Bạn sống ở đó?… Điểm này trong hồ sơ không ghi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我喜歡睡覺，也喜歡吃臭豆腐。",
+       "Wǒ xǐ huān shuì jué, yě xǐ huān chī chòu dòu fǔ.",
+       "Tôi thích ngủ, cũng thích ăn đậu phụ thối."
+      ],
+      "rel": 0,
+      "r": [
+       "……請說跟工作有關的事。",
+       "… qǐng shuō gēn gōng zuò yǒu guān de shì.",
+       "…Xin nói những gì liên quan tới công việc."
+      ],
+      "why": "Giới thiệu khi phỏng vấn: tên, năng lực, điều liên quan tới công việc. Sở thích để sau."
+     }
+    ],
+    "alt": {
+     "need": "v7",
+     "l": [
+      "請坐。……我好像在月河之夜見過你。請你用一分鐘介紹自己。",
+      "Qǐng zuò.… wǒ hǎo xiàng zài Yuè Hé zhī yè jiàn guò nǐ. Qǐng nǐ yòng yì fēn zhōng jiè shào zì jǐ.",
+      "Mời ngồi. …Hình như tôi từng gặp bạn ở Đêm Nguyệt Hà. Mời bạn giới thiệu bản thân trong một phút."
+     ]
+    },
+    "pl": "Công ty Thần Quang",
+    "at": [
+     2,
+     600
+    ]
+   },
+   "n3": {
+    "bg": "quan",
+    "who": "chen",
+    "mood": "calm",
+    "l": [
+     "你為什麼想做這份工作？",
+     "Nǐ wèi shén me xiǎng zuò zhè fèn gōng zuò?",
+     "Vì sao bạn muốn làm công việc này?"
+    ],
+    "g": "Nêu lý do thuyết phục.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "因為我想幫不會說中文的居民表達意見。",
+       "Yīn wèi wǒ xiǎng bāng bú huì shuō zhōng wén de jū mín biǎo dá yì jiàn.",
+       "Vì tôi muốn giúp những người dân không nói được tiếng Trung bày tỏ ý kiến."
+      ],
+      "rel": 3,
+      "go": "n4",
+      "r": [
+       "這條街，確實有很多外國店家。想得很周到。",
+       "Zhè tiáo jiē, què shí yǒu hěn duō wài guó diàn jiā. Xiǎng de hěn zhōu dào.",
+       "Con phố này đúng là có nhiều cửa hàng của người nước ngoài. Suy nghĩ chu đáo."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "這份工作可以用到我的語言能力，也能學習溝通。",
+       "Zhè fèn gōng zuò kě yǐ yòng dào wǒ de yǔ yán néng lì, yě néng xué xí gōu tōng.",
+       "Công việc này dùng được khả năng ngôn ngữ của tôi, và giúp tôi học cách trao đổi."
+      ],
+      "rel": 1,
+      "go": "n4",
+      "r": [
+       "合理。那麼，談談你的經驗。",
+       "Hé lǐ. Nà me, tán tan nǐ de jīng yàn.",
+       "Hợp lý. Vậy nói về kinh nghiệm của bạn."
+      ]
+     },
+     {
+      "t": "off",
+      "l": [
+       "因為薪水很高。",
+       "Yīn wèi xīn shuǐ hěn gāo.",
+       "Vì lương cao."
+      ],
+      "rel": 0,
+      "r": [
+       "薪水的部分，最後會談。還有別的理由嗎？",
+       "Xīn shuǐ de bù fèn, zuì hòu huì tán. Hái yǒu bié de lǐ yóu ma?",
+       "Phần lương cuối buổi sẽ bàn. Còn lý do nào khác không?"
+      ],
+      "why": "Lương là lý do thật, nhưng nên hỏi ở cuối. Trước hết nêu điều bạn đóng góp được."
+     }
+    ],
+    "pl": "Công ty Thần Quang"
+   },
+   "n4": {
+    "bg": "quan",
+    "who": "chen",
+    "mood": "calm",
+    "l": [
+     "請舉一個例子，說明你怎麼解決問題。",
+     "Qǐng jǔ yí ge lì zi, shuō míng nǐ zěn me jiě jué wèn tí.",
+     "Hãy nêu một ví dụ, cho thấy bạn giải quyết vấn đề thế nào."
+    ],
+    "g": "Kể một chuyện có thật của bạn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我找到一本舊筆記本，後來幫主人跟家人見了面。",
+       "Wǒ zhǎo dào yì běn jiù bǐ jì běn, hòu lái bāng zhǔ rén gēn jiā rén jiàn le miàn.",
+       "Tôi tìm thấy một cuốn sổ cũ, rồi giúp chủ nhân của nó gặp lại người nhà."
+      ],
+      "rel": 3,
+      "go": "n5",
+      "r": [
+       "……是何先生的那件事？原來是你。",
+       "… shì Hé xiān shēng de nà jiàn shì? Yuán lái shì nǐ.",
+       "…Là chuyện của ông Hà? Hóa ra là bạn."
+      ],
+      "need": "t7",
+      "by": "Nhờ bạn đã đưa 小蓮 về gặp bố"
+     },
+     {
+      "t": "ok",
+      "l": [
+       "有一次朋友掉了錢包，我陪他一攤一攤問，最後找到了。",
+       "Yǒu yí cì péng you diào le qián bāo, wǒ péi tā yì tān yì tān wèn, zuì hòu zhǎo dào le.",
+       "Có lần bạn tôi rơi ví, tôi cùng bạn hỏi từng sạp, cuối cùng tìm được."
+      ],
+      "rel": 2,
+      "go": "n5",
+      "r": [
+       "有耐心，也不慌張。可以。",
+       "Yǒu nài xīn, yě bù huāng zhāng. Kě yǐ.",
+       "Kiên nhẫn, lại không hoảng. Được."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我接過詐騙電話，我先確認，沒有被騙。",
+       "Wǒ jiē guò zhà piàn diàn huà, wǒ xiān què rèn, méi yǒu bèi piàn.",
+       "Tôi từng nhận điện thoại lừa đảo, tôi xác minh trước nên không bị lừa."
+      ],
+      "rel": 1,
+      "go": "n5",
+      "r": [
+       "先確認，再行動。很好的習慣。",
+       "Xiān què rèn, zài xíng dòng. Hěn hǎo de xí guàn.",
+       "Xác minh trước, hành động sau. Thói quen rất tốt."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我沒有問題，我很健康。",
+       "Wǒ méi yǒu wèn tí, wǒ hěn jiàn kāng.",
+       "Tôi không có vấn đề gì, tôi khỏe lắm."
+      ],
+      "rel": 0,
+      "r": [
+       "我問的是工作上的能力，不是身體。",
+       "Wǒ wèn de shì gōng zuò shàng de néng lì, bú shì shēn tǐ.",
+       "Tôi hỏi năng lực làm việc, không phải sức khỏe."
+      ],
+      "why": "解決問題 là giải quyết vấn đề. Trả lời theo thứ tự: chuyện gì, bạn làm gì, kết quả."
+     }
+    ],
+    "pl": "Công ty Thần Quang"
+   },
+   "n5": {
+    "bg": "quan",
+    "who": "chen",
+    "mood": "calm",
+    "l": [
+     "你的缺點是什麼？",
+     "Nǐ de quē diǎn shì shén me?",
+     "Nhược điểm của bạn là gì?"
+    ],
+    "g": "Trả lời khôn khéo mà thật.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我的中文還不夠好，所以我每天都練習。",
+       "Wǒ de zhōng wén hái bú gòu hǎo, suǒ yǐ wǒ měi tiān dōu liàn xí.",
+       "Tiếng Trung của tôi chưa đủ tốt, nên ngày nào tôi cũng luyện."
+      ],
+      "rel": 2,
+      "go": "n6",
+      "r": [
+       "你剛剛說的每一句，我都聽得懂。",
+       "Nǐ gāng gāng shuō de měi yí jù, wǒ dōu tīng de dǒng.",
+       "Từng câu bạn vừa nói, tôi đều nghe hiểu."
+      ],
+      "nat": [
+       "我比較急，不過我會先列清單再動手。",
+       "Wǒ bǐ jiào jí, bú guò wǒ huì xiān liè qīng dān zài dòng shǒu.",
+       "列清單: lập danh sách. 動手: bắt tay vào làm."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我有時候太急，現在會先寫下來再做。",
+       "Wǒ yǒu shí hòu tài jí, xiàn zài huì xiān xiě xià lái zài zuò.",
+       "Đôi khi tôi hơi vội, giờ tôi viết ra trước rồi mới làm."
+      ],
+      "rel": 1,
+      "go": "n6",
+      "r": [
+       "知道問題，也有方法。很好。",
+       "Zhī dào wèn tí, yě yǒu fāng fǎ. Hěn hǎo.",
+       "Biết vấn đề, lại có cách. Rất tốt."
+      ]
+     },
+     {
+      "t": "off",
+      "l": [
+       "我沒有缺點。",
+       "Wǒ méi yǒu quē diǎn.",
+       "Tôi không có nhược điểm."
+      ],
+      "rel": 0,
+      "r": [
+       "每個人都有。請再想一想。",
+       "Měi ge rén dōu yǒu. Qǐng zài xiǎng yì xiǎng.",
+       "Ai cũng có. Xin nghĩ lại."
+      ],
+      "why": "Nói không có nhược điểm nghe thiếu thật. Nêu một điểm nhỏ và cách bạn đang sửa."
+     }
+    ],
+    "pl": "Công ty Thần Quang"
+   },
+   "n6": {
+    "bg": "quan",
+    "who": "chen",
+    "mood": "calm",
+    "l": [
+     "時薪兩百二，每星期最多二十個小時。你有什麼問題要問嗎？",
+     "Shí xīn liǎng bǎi èr, měi xīng qí zuì duō èr shí ge xiǎo shí. Nǐ yǒu shén me wèn tí yào wèn ma?",
+     "Lương hai trăm hai một giờ, mỗi tuần tối đa hai mươi tiếng. Bạn có câu hỏi gì không?"
+    ],
+    "g": "Hỏi một câu hay ở cuối buổi.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "請問我需要先申請工作證嗎？",
+       "Qǐng wèn wǒ xū yào xiān shēn qǐng gōng zuò zhèng ma?",
+       "Cho hỏi tôi có cần xin giấy phép lao động trước không ạ?"
+      ],
+      "rel": 2,
+      "go": "n7",
+      "r": [
+       "當然。留學生要有工作證才能打工，公司會協助你。",
+       "Dāng rán. Liú xué shēng yào yǒu gōng zuò zhèng cái néng dǎ gōng, gōng sī huì xié zhù nǐ.",
+       "Đương nhiên. Du học sinh phải có giấy phép mới được làm thêm, công ty sẽ hỗ trợ bạn."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "請問第一個月的工作內容是什麼？",
+       "Qǐng wèn dì yī ge yuè de gōng zuò nèi róng shì shén me?",
+       "Cho hỏi công việc tháng đầu tiên gồm những gì ạ?"
+      ],
+      "rel": 2,
+      "go": "n7",
+      "r": [
+       "拜訪店家，記錄意見，每星期交一份報告。",
+       "Bài fǎng diàn jiā, jì lù yì jiàn, měi xīng qí jiāo yí fèn bào gào.",
+       "Đi thăm các cửa hàng, ghi lại ý kiến, mỗi tuần nộp một báo cáo."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒有問題，再見！",
+       "Méi yǒu wèn tí, zài jiàn!",
+       "Không có câu hỏi, tạm biệt!"
+      ],
+      "rel": 0,
+      "r": [
+       "等一下。面試還沒結束。",
+       "Děng yí xià. Miàn shì hái méi jié shù.",
+       "Khoan. Buổi phỏng vấn chưa kết thúc."
+      ],
+      "why": "Khi được hỏi \"có câu hỏi gì không\", hãy hỏi một câu về công việc để tỏ ra quan tâm."
+     }
+    ],
+    "pl": "Công ty Thần Quang"
+   },
+   "n7": {
+    "bg": "quan",
+    "who": "chen",
+    "mood": "calm",
+    "l": [
+     "今天就到這裡。結果，星期五以前通知你。",
+     "Jīn tiān jiù dào zhè lǐ. Jié guǒ, xīng qí wǔ yǐ qián tōng zhī nǐ.",
+     "Hôm nay tới đây thôi. Kết quả sẽ báo cho bạn trước thứ Sáu."
+    ],
+    "g": "Chào ra về.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "謝謝您給我這個機會，我等您的好消息。",
+       "Xiè xie nín gěi wǒ zhè ge jī huì, wǒ děng nín de hǎo xiāo xī.",
+       "Cảm ơn ông đã cho tôi cơ hội này, tôi chờ tin tốt của ông."
+      ],
+      "rel": 2,
+      "go": "fG",
+      "r": [
+       "嗯。路上小心。",
+       "Ēn. Lù shàng xiǎo xīn.",
+       "Ừm. Đi đường cẩn thận."
+      ],
+      "nat": [
+       "謝謝您今天的時間，期待您的通知。",
+       "Xiè xie nín jīn tiān de shí jiān, qí dài nín de tōng zhī.",
+       "期待您的通知: câu kết phỏng vấn trang trọng và rất chuẩn."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "謝謝經理，不管結果怎麼樣，我都學到很多。",
+       "Xiè xie jīng lǐ, bù guǎn jié guǒ zěn me yàng, wǒ dōu xué dào hěn duō.",
+       "Cảm ơn trưởng phòng, dù kết quả thế nào tôi cũng học được nhiều."
+      ],
+      "rel": 2,
+      "go": "fH",
+      "r": [
+       "……這句話，我記住了。",
+       "… zhè jù huà, wǒ jì zhù le.",
+       "…Câu này tôi nhớ rồi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "如果不要我，您會後悔。",
+       "Rú guǒ bú yào wǒ, nín huì hòu huǐ.",
+       "Nếu không nhận tôi, ông sẽ hối hận."
+      ],
+      "rel": 0,
+      "r": [
+       "我做決定，不靠威脅。",
+       "Wǒ zuò jué dìng, bú kào wēi xié.",
+       "Tôi quyết định không dựa vào lời đe dọa."
+      ],
+      "why": "Câu này nghe như đe dọa. Kết thúc bằng 謝謝您給我這個機會."
+     }
+    ],
+    "pl": "Công ty Thần Quang"
+   },
+   "fG": {
+    "bg": "quan",
+    "who": "chen",
+    "mood": "calm",
+    "l": [
+     "恭喜。下星期一，早上九點，請準時。",
+     "Gōng xǐ. Xià xīng qí yī, zǎo shàng jiǔ diǎn, qǐng zhǔn shí.",
+     "Chúc mừng. Thứ Hai tuần sau, chín giờ sáng, xin đúng giờ."
+    ],
+    "end": [
+     "Cuộc gọi sớm hơn hẹn",
+     "Ông gọi ngay chiều thứ Tư, sớm hai ngày. Tiểu Kiệt kể lại: hôm đó ông Trần cười lần thứ hai."
+    ],
+    "pl": "Điện thoại",
+    "at": [
+     3,
+     930
+    ]
+   },
+   "fH": {
+    "bg": "quan",
+    "who": "jie",
+    "mood": "calm",
+    "l": [
+     "嘿，偷偷告訴你，你上了！不要說是我說的，不然我會沒命！",
+     "Hēi, tōu tōu gào sù nǐ, nǐ shàng le! Bú yào shuō shì wǒ shuō de, bù rán wǒ huì méi mìng!",
+     "Hê, nói nhỏ cho bạn biết, bạn đậu rồi! Đừng bảo là mình nói nhé, không là mình mất mạng!"
+    ],
+    "end": [
+     "Tin mật từ tầng năm",
+     "Hai phút sau, ông Trần gửi thư báo chính thức. Dòng cuối ghi: \"請轉告小傑，我知道了。\""
+    ],
+    "pl": "Tin nhắn",
+    "at": [
+     3,
+     930
+    ]
+   }
+  },
+  "voc": [
+   [
+    "面試",
+    "miàn shì",
+    "phỏng vấn",
+    "B2"
+   ],
+   [
+    "履歷",
+    "lǚ lì",
+    "hồ sơ xin việc",
+    "C2+"
+   ],
+   [
+    "經驗",
+    "jīng yàn",
+    "kinh nghiệm",
+    "A2"
+   ],
+   [
+    "薪水",
+    "xīn shuǐ",
+    "lương",
+    "B2"
+   ],
+   [
+    "解決",
+    "jiě jué",
+    "giải quyết",
+    "B2"
+   ],
+   [
+    "缺點",
+    "quē diǎn",
+    "nhược điểm",
+    "B2"
+   ],
+   [
+    "申請",
+    "shēn qǐng",
+    "xin, nộp đơn",
+    "B2"
+   ],
+   [
+    "機會",
+    "jī huì",
+    "cơ hội",
+    "A2"
+   ]
+  ]
  }
 };
 window.WORLD = {
@@ -9518,6 +11776,97 @@ window.WORLD = {
     0.86
    ],
    "say": "Hỏi ngắn và sắc: 然後呢？ 怎麼解決？ Bắt lấy từng chữ của bạn."
+  },
+  "hu": {
+   "zh": "護理師",
+   "py": "hù lǐ shī",
+   "vi": "y tá phòng khám",
+   "ch": "護",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.18,
+    0.94
+   ],
+   "say": "Nhẹ nhàng, hay hỏi lại: 這樣清楚嗎？ 麻煩填一下."
+  },
+  "yi": {
+   "zh": "醫師",
+   "py": "yī shī",
+   "vi": "bác sĩ",
+   "ch": "醫",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.74,
+    0.98
+   ],
+   "say": "Hỏi nhanh, nhắc lại từng chữ của bệnh nhân rồi mới kết luận."
+  },
+  "guard2": {
+   "zh": "保全",
+   "py": "bǎo quán",
+   "vi": "bảo vệ ngân hàng",
+   "ch": "保",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.84,
+    0.9
+   ],
+   "say": "Đứng cửa chỉ đường, câu nào cũng có 喔."
+  },
+  "hang": {
+   "zh": "行員",
+   "py": "háng yuán",
+   "vi": "nhân viên ngân hàng",
+   "ch": "行",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.05,
+    0.9
+   ],
+   "say": "Chuẩn mực, theo thủ tục: 請問, 提醒您, 了解."
+  },
+  "lua": {
+   "zh": "不明來電",
+   "py": "bù míng lái diàn",
+   "vi": "số lạ",
+   "ch": "？",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.9,
+    1.18
+   ],
+   "say": "Giả giọng tổng đài, luôn giục 馬上, 不然錢會不見."
+  },
+  "tan": {
+   "zh": "臭豆腐老闆",
+   "py": "chòu dòu fǔ lǎo bǎn",
+   "vi": "chủ sạp đậu phụ thối",
+   "ch": "臭",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.7,
+    1.12
+   ],
+   "say": "Rao to, vui tính: 來喔來喔, 加好加滿, 有緣啦."
+  },
+  "tan2": {
+   "zh": "包包攤老闆娘",
+   "py": "bāo bāo tān lǎo bǎn niáng",
+   "vi": "chủ sạp túi",
+   "ch": "包",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.0,
+    1.14
+   ],
+   "say": "Dẻo miệng: 很便宜啦, 交個朋友, 不能再少了."
   }
  },
  "roles": [
@@ -9564,6 +11913,18 @@ window.WORLD = {
    "chs": [
     "giao",
     "giao2"
+   ]
+  },
+  {
+   "id": "song",
+   "zh": "生活篇 · 明安",
+   "vi": "Đời sống ở Đài Loan",
+   "ds": "Minh An tự lo mọi việc: đi khám, ra ngân hàng, đi chợ đêm, xin việc.",
+   "chs": [
+    "song1",
+    "song2",
+    "song3",
+    "song4"
    ]
   }
  ],
@@ -9619,6 +11980,22 @@ window.WORLD = {
   "giao2": [
    "Đơn hàng quan trọng nhất",
    "B1"
+  ],
+  "song1": [
+   "Ba mươi tám độ rưỡi",
+   "A2–B1"
+  ],
+  "song2": [
+   "Mở tài khoản",
+   "B1"
+  ],
+  "song3": [
+   "Chợ đêm và chiếc ví",
+   "A2–B1"
+  ],
+  "song4": [
+   "Phỏng vấn",
+   "B1–B2"
   ]
  },
  "facts": [
@@ -9896,6 +12273,81 @@ window.WORLD = {
    "r2",
    "zhan",
    "Bán vé ở ga Đài Bắc."
+  ],
+  [
+   "k2",
+   "lin",
+   "Có nhiệt kế sẵn cho cả khu trọ."
+  ],
+  [
+   "l7",
+   "lin",
+   "Từng bị gọi báo \"con trai bị bắt\", dù cô không có con trai."
+  ],
+  [
+   "k8",
+   "xiang",
+   "Chép bài hộ khi bạn ốm."
+  ],
+  [
+   "m5",
+   "xiang",
+   "Hay để quên ví."
+  ],
+  [
+   "k3",
+   "hu",
+   "Người chỉ bạn cách đăng ký khám."
+  ],
+  [
+   "k5",
+   "yi",
+   "Khám ở phòng khám đầu hẻm."
+  ],
+  [
+   "l1",
+   "guard2",
+   "Bấm số thứ tự giúp người mới tới."
+  ],
+  [
+   "l5",
+   "hang",
+   "Dặn bạn gọi 165 khi nghi bị lừa."
+  ],
+  [
+   "l6",
+   "lua",
+   "Kẻ lừa đảo. Đừng bao giờ làm theo."
+  ],
+  [
+   "m2",
+   "tan",
+   "Nhớ khẩu vị từng khách."
+  ],
+  [
+   "m6",
+   "tan",
+   "Nhặt được ví thì giữ lại chờ người mất."
+  ],
+  [
+   "m4",
+   "tan2",
+   "Giá đầu tiên không bao giờ là giá cuối."
+  ],
+  [
+   "n1",
+   "jie",
+   "Đếm số lần trưởng phòng cười."
+  ],
+  [
+   "n6",
+   "chen",
+   "Nhắc du học sinh phải có giấy phép mới được làm thêm."
+  ],
+  [
+   "fG",
+   "chen",
+   "Báo tin tốt sớm hơn lời hẹn."
   ]
  ]
 };

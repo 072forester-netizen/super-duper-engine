@@ -1,6 +1,6 @@
 # Truyện Giao tiếp nhập vai "Phố Nguyệt Hà"
 
-Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`. Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
+Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
 Khung chat mẫu: `games/world/chat.html`, `chat.js`, `chat.css`. Bản 3D (`index.html`, `world.*`, `img/`, `ch.py`, `bg.py`) đang cất, dùng lại sau.
 
 ## window.WORLD
