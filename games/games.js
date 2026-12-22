@@ -957,7 +957,12 @@
       const keyRow = (ids, label) => { const ks = ids.map((id) => keysOf(id)[0]).filter(Boolean); return ks.length ? `<div><span>${ks.map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('')}</span><span>${label}</span></div>` : ''; };
       // cột trái là MỘT khung cao hết màn: thanh số liệu + bảng phím (dời .gm-hud vào, id nút Dừng giữ nguyên)
       full.insertAdjacentHTML('afterbegin', `<aside class="gm-left"><div class="gm-keyhelp"><h3 class="gm-side-h">Phím tắt</h3>${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'], 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div></aside>`);
-      if (hud) full.querySelector(':scope > .gm-left').prepend(hud);
+      const left = full.querySelector(':scope > .gm-left');
+      if (full.classList.contains('v2')) { // 2.0: bảng phím gập vào một nút, cảnh không bị che
+        left.insertAdjacentHTML('afterbegin', '<button class="btn small gm-kb" aria-expanded="false">Phím tắt</button>');
+        const kb = left.firstChild; kb.addEventListener('click', () => { sfx('tap'); kb.setAttribute('aria-expanded', String(kb.getAttribute('aria-expanded') !== 'true')); kb.blur(); });
+      }
+      if (hud) left.prepend(hud);
     }
     const out = full.querySelector('.gm-arena [id$="-out"]');
     if (out) { full._out = document.createComment(''); out.before(full._out); side.querySelector('.gm-side-out').appendChild(out); }
@@ -1179,7 +1184,7 @@
         ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Giá, giờ, ngày, số điện thoại, mã đơn hàng, mã hàng, số seri, biển số kiểu Đài Loan, đề tự sinh', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
         ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
         ${SITE.solo ? '' : card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
-        ${card('#/taipei', '話', 'Giao tiếp', 'Trò chuyện liền mạch trong 12 chủ đề đời sống, A1 → B2, mỗi ván một khác', tb ? 'Kỷ lục ' + tb : '', 3)}
+        ${card('#/taipei', '話', 'Giao tiếp', SITE.talk2 ? 'Sống trong phố Nguyệt Hà: chọn vai, nhắn tin với mọi người, câu đáp làm truyện rẽ nhánh' : 'Trò chuyện liền mạch trong 12 chủ đề đời sống, A1 → B2, mỗi ván một khác', tb ? 'Kỷ lục ' + tb : '', 3)}
       </div>${SITE.solo ? '</div></div>' : ''}
       <div class="gm-stats"${SITE.solo ? ' hidden' : ''}>
         <div><b>${G.tones.best || 0}</b><span>Kỷ lục thanh điệu</span></div>
@@ -2661,7 +2666,22 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
      chơi tới khi hết mạng. Câu sai gặp lại ở ván sau (fresh/mark theo từng lượt).
      ===================================================================== */
   const TALK_LV = [['all', 'Tất cả'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['C2', 'C2'], ['C2+', 'C2+']];
-  function viewTaipei() {
+  /* v2.2: truyện nhập vai "Phố Nguyệt Hà" (games/talk.js) là trang đầu của Giao tiếp; bản 12 chủ đề tính giờ ở #/taipei/luyen.
+     Bật bằng GAME_SITE.talk2; truyện nặng nên chỉ tải khi mở trò. */
+  let talkP = null;
+  const talkLoad = () => talkP || (talkP = Promise.all(['world/story.js', 'talk.js', 'talk.css'].map((u) => new Promise((ok, no) => {
+    const css = u.endsWith('.css'), el = document.createElement(css ? 'link' : 'script');
+    if (css) { el.rel = 'stylesheet'; el.href = dataUrl(u); } else { el.async = false; el.src = dataUrl(u); }
+    el.onload = ok; el.onerror = () => no(new Error(u)); document.head.append(el);
+  }))).catch((e) => { talkP = null; throw e; }));
+  function viewStory() {
+    let on = true, open = false; cleanup = () => { on = false; if (open) Talk.close(); };
+    app.innerHTML = '<div class="boot" role="status"><span>Đang mở phố Nguyệt Hà…</span></div>';
+    talkLoad().then(() => { if (!on) return; open = true; Talk.open({ app, G, music, sfx, lvTag, duck: (d) => Music.duck(d), opt: optIdx, key: (i) => kName(keysOf('g.o' + (i + 1))[0] || String(i + 1)) }); },
+      () => { if (on) app.innerHTML = '<div class="card"><p>Chưa tải được truyện. Kiểm tra mạng rồi mở lại.</p><a class="btn" href="#/">Về sảnh</a></div>'; });
+  }
+  function viewTaipei(arg) {
+    if (SITE.talk2 && arg !== 'luyen' && !DUEL.pend) { viewStory(); return; }
     G.talk = G.talk || { th: 'all', lv: 'all', best: {} }; G.talk.best = G.talk.best || {};
     const T = DATA.talk, b = G.talk.best[G.talk.lv];
     startScreen({
@@ -2794,7 +2814,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       resultScreen({
         zh: '話', c: 3, big: String(score), win: rec, stars: starsN(right),
         sub: `Đúng ${right} lượt · xong ${done} cảnh · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
-        again: () => playTalk(th, lv), home: '#/taipei', homeLabel: 'Đổi chủ đề',
+        again: () => playTalk(th, lv), home: SITE.talk2 ? '#/taipei/luyen' : '#/taipei', homeLabel: 'Đổi chủ đề',
         listTitle: 'Câu cần ôn', listNote: wrong.length ? 'Ván sau sẽ gặp lại các lượt này trước.' : 'Không sai lượt nào.',
         list: wrong.map(([sc, npc, good, o]) => `<div class="exr"><div class="exr-t"><div class="note">${esc(sc.zh)} · <span class="zh no-tone">${esc(npc[0])}</span></div>
           <div class="zh exr-zh">${esc(good[0])}</div><div class="py-line">${esc(good[1])}</div><div class="note">${esc(good[2])}</div></div>${sayBtn(good[0])}</div>`).join('')
