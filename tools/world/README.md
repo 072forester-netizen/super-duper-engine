@@ -1,10 +1,10 @@
 # Truyện Giao tiếp nhập vai "Phố Nguyệt Hà"
 
-Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống), `story5.py` (mạch người thuê nhà), `story6.py` (mỗi vai một tình huống mới). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
+Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống), `story5.py` (mạch người thuê nhà), `story6.py` (mỗi vai một tình huống mới), `story7.py` (mười vai mới, mỗi vai một chương; lời thoại ở `story7a.txt`, `story7b.txt`, cả ba bộ câu cạnh nhau, cách viết ở đầu `story7.py`). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
 Khung chat mẫu: `games/world/chat.html`, `chat.js`, `chat.css`. Bản 3D (`index.html`, `world.*`, `img/`, `ch.py`, `bg.py`) đang cất, dùng lại sau.
 
 ## window.WORLD
-- `roles[]`: `{id, zh, vi, ds, chs[]}`. Chương sau mở khi xong chương trước trong cùng vai.
+- `roles[]`: `{id, zh, vi, ds, chs[], g}`; `g` (m, f) là giọng câu người chơi, chỉ mười vai của `story7.py` có. Chương sau mở khi xong chương trước trong cùng vai.
 - `chs{id: [tên, mức]}`, `place{bg: tên nơi}` (dùng khi nút không có `pl`).
 - `people{id}`: `zh, py, vi, ch` (chữ trên ảnh đại diện), `col` (r g b y o v), `g` (giọng: m, f hoặc rỗng), `tone` [độ cao, tốc độ], `say` (tả cách nói, hiện trong sổ tay).
 - `facts[]`: `[cờ hoặc tên nút, người, điều biết được]`, chỉ hiện khi cờ đã có.
@@ -38,10 +38,10 @@ Khung chat gọi `window.AGAIN` (trong `story.js`):
 - `AGAIN.next(sv, run, id)`: trước khi hiện nút `id`. Trả về `null` hoặc tin `{id, name, note, who, l, o: [{t, l, r}]}`; `run.id` phải được lưu là `id` trước đó để tải lại trang vẫn ra đúng tin. Khung tự xáo câu đáp.
 - `AGAIN.done(sv, run, id, ok)`: một lần, cho câu đáp đầu tiên. Chọn sai thì hiện `r`, `note`, rồi cho chọn lại tới khi đúng.
 - `AGAIN.summary(sv, run)`: `{got, miss, wait}` cho màn cuối chương.
-Lưu ở `sv.rv` (`{c, m, ok}`, cần đồng bộ giữa các máy) và `run.rv`. Không đổi id cặp đã phát hành. Không có tiếng đúng sai.
+Lưu ở `sv.rv` (`{c, m, ok}`, cần đồng bộ giữa các máy) và `run.rv`. Không đổi id cặp đã phát hành. Mười vai của `story7.py` chưa có cặp ôn (mỗi vai mới một chương nên chưa có người quen để nhắn lại). Khung web thêm `sv.rv.t`, giữ nguyên. Không có tiếng đúng sai.
 
 ## Giọng đọc
-Dùng giọng Google của máy (speechSynthesis, zh-TW), chỉ hai giọng: nhân vật nam giọng nam, nhân vật nữ giọng nữ, theo `people[].g`. Câu của người chơi đọc theo vai: 阿海, 阿寶, 阿德 là nam; 明安 không nêu giới tính thì dùng giọng nữ mặc định. Máy không cho chọn giọng nam thì hạ độ cao. `tone` không còn dùng.
+Dùng giọng Google của máy (speechSynthesis, zh-TW), chỉ hai giọng: nhân vật nam giọng nam, nhân vật nữ giọng nữ, theo `people[].g`. Câu của người chơi đọc theo vai: 阿海, 阿寶, 阿德, 小武 (tien), 阿強 (xuong), 阿福 (bep), 阿山 (tra), 阿龍 (phim) là nam; 阿梅, 阿蘭 (cham), 小春 (thuy), 阿玉 (dan), 小雪 (sach), 阿月 (banh) là nữ; 明安 không nêu giới tính thì dùng giọng nữ mặc định. Máy không cho chọn giọng nam thì hạ độ cao. `tone` không còn dùng.
 
 ## Giọng thu sẵn (tạm cất 2026-12-22)
 Người dùng bảo tạm ngưng thu giọng từng người. Gói 9 chương đã thu: thư mục dự án `tocfl-content/games/giong-thu-san/`. Cách dùng khi bật lại:

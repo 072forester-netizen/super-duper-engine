@@ -16,7 +16,7 @@
   /* Hai giọng: nam đọc nhân vật nam, nữ đọc nhân vật nữ (người dùng chọn 2026-12-22). Ưu tiên giọng Google Đài Loan; máy không cho giọng nam thì hạ độ cao của giọng đang có. */
   const MALE = /ct[de]-|zhiwei|yunjhe|eddy|reed|rocko|grandpa/i, ME = { hai: 'hai', bao: 'bao', giao: 'de' };   // ME: vai nào thì câu người chơi đọc bằng giọng của người đó
   let role = '';
-  const man = (who) => { const p = P[who || ME[role]]; return !!p && p.g === 'm'; };
+  const man = (who) => { const p = P[who || ME[role]] || W.roles.find((r) => r.id === role); return !!p && p.g === 'm'; };
   function voiceFor(who) {
     const n = (v) => v.lang.replace('_', '-').toLowerCase();
     const tw = ['zh-tw', 'zh-hant', 'cmn-hant', 'cmn-tw', 'zh'].map((c) => voices.filter((v) => n(v).startsWith(c))).find((l) => l.length) || [];
