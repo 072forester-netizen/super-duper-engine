@@ -884,7 +884,7 @@
   const KEYDEF = [
     ['g.o1', 'Chọn ô 1 · thanh 1', ['1', 'a']], ['g.o2', 'Chọn ô 2 · thanh 2', ['2', 'b']],
     ['g.o3', 'Chọn ô 3 · thanh 3', ['3', 'c']], ['g.o4', 'Chọn ô 4 · thanh 4', ['4', 'd']],
-    ['g.o5', 'Thanh nhẹ 輕', ['5']], ['g.go', 'Bắt đầu · Kiểm tra · Câu tiếp', ['Enter']],
+    ['g.o5', 'Chọn ô 5 · thanh nhẹ 輕', ['5']], ['g.o6', 'Chọn ô 6 (Nối chữ)', ['6']], ['g.go', 'Bắt đầu · Kiểm tra · Câu tiếp', ['Enter']],
     ['g.say', 'Nghe lại', [' ']], ['g.clear', 'Xóa hết (Xếp câu)', ['Backspace']], ['g.stop', 'Dừng', ['Escape']]
   ];
   const keysRaw = () => { try { const m = JSON.parse(localStorage.getItem(KS)); return m && typeof m === 'object' ? m : {}; } catch (e) { return {}; } };
@@ -991,7 +991,7 @@
       const hud = full.querySelector(':scope > .gm-hud');
       const keyRow = (ids, label) => { const ks = ids.map((id) => keysOf(id)[0]).filter(Boolean); return ks.length ? `<div><span>${ks.map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('')}</span><span>${label}</span></div>` : ''; };
       // cột trái là MỘT khung cao hết màn: thanh số liệu + bảng phím (dời .gm-hud vào, id nút Dừng giữ nguyên)
-      full.insertAdjacentHTML('afterbegin', `<aside class="gm-left"><div class="gm-keyhelp"><h3 class="gm-side-h">Phím tắt</h3>${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'], 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div></aside>`);
+      full.insertAdjacentHTML('afterbegin', `<aside class="gm-left"><div class="gm-keyhelp"><h3 class="gm-side-h">Phím tắt</h3>${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'].concat(full.querySelector('.ch-six') ? ['g.o5', 'g.o6'] : []), 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div></aside>`);
       const left = full.querySelector(':scope > .gm-left');
       if (full.classList.contains('v2')) { // 2.0: bảng phím gập vào một nút, cảnh không bị che
         left.insertAdjacentHTML('afterbegin', '<button class="btn small gm-kb" aria-expanded="false">Phím tắt</button>');
@@ -1008,7 +1008,7 @@
       hl.innerHTML = deskHist.length ? deskHist.map((h) => `<li class="${h.ok ? 'ok' : 'bad'}"><i></i><span><span class="zh no-tone">${esc(h.t)}</span>${h.vi ? `<br><span class="note">${esc(h.vi)}</span>` : ''}</span></li>`).join('') : '<li class="note">Chưa có câu nào.</li>';
     }
     // nhãn phím trên nút (chỉ hiện ở bản máy tính)
-    $$('.ls-opts', full).forEach((box) => $$(':scope > button', box).forEach((b, i) => { if (!b.dataset.kh && i < 4) b.dataset.kh = kName(keysOf('g.o' + (i + 1))[0] || ''); }));
+    $$('.ls-opts', full).forEach((box) => $$(':scope > button', box).forEach((b, i) => { if (!b.dataset.kh && i < 6) b.dataset.kh = kName(keysOf('g.o' + (i + 1))[0] || ''); }));
     $$('#tn-pad [data-t]', full).forEach((b) => { if (!b.dataset.kh) b.dataset.kh = kName(keysOf('g.o' + b.dataset.t)[0] || ''); });
     const go = full.querySelector('.or-acts .btn.primary');
     if (go && !go.dataset.kh) go.dataset.kh = kName(keysOf('g.go')[0] || '');
@@ -1062,7 +1062,7 @@
   const endBtn = (id, ok, more, label) => `<button class="btn primary" id="${id}">${ok && more ? label || 'Câu tiếp' : 'Xem kết quả'}</button>`;
   const OTIME = { A1: 4, A2: 5, B1: 5, B2: 6, C1: 6, C2: 7, 'C2+': 7 };   // Xếp câu: giây mỗi mảnh theo cấp (C dài, chữ khó → thêm giờ)
   const TIME = {
-    bonus: { chain: 3, pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
+    bonus: { pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
     order: (lv, tiles) => tiles * (OTIME[lv] || 5) + 8,          // mỗi câu, theo số mảnh
     fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20, C1: 22, C2: 24, 'C2+': 26 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0)
       + (q.p ? (q.i ? 6 : Math.ceil(q.zh.length / ({ A1: 2.5, A2: 3 }[q.lv] || 4))) : 0),   // đoạn văn: chỗ đầu có thêm giờ đọc cả đoạn
@@ -1071,6 +1071,8 @@
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
     rad: (ask) => (ask === 'zh' ? 12 : 10),
     chain: (lv) => ({ 1: 90, 2: 75, 3: 60, 4: 50, 5: 60, 6: 60, 7: 60 }[lv] || 75),                             // cả ván
+    chainAdd: (n) => Math.max(1, 3 - Math.floor(n / 12)),   // Nối chữ: giây cộng mỗi từ, càng về sau càng ít để ván có hồi kết
+    chainGoal: (g) => Math.max(4, 12 - g * 2),              // tới đích lần 1 được 10 giây, rồi 8, 6, 4
     nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + ({ phone: 4, order: 6, serial: 6, item: 4, model: 4, plate: 2 }[k] || 0),   // số, mã dài hơn thì thêm giờ
     opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
     taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22, C1: 24, C2: 26, 'C2+': 28 }[lv] || 28)                          // mỗi lượt thoại
@@ -1099,7 +1101,7 @@
       if (!tm) return;
       tEnd = Math.min(performance.now() + T, tEnd + s2 * 1000);
       const row = el && el.parentNode; if (!row) return;
-      const p = document.createElement('span'); p.className = 'gm-plus'; p.textContent = '+' + s2 + ' giây';
+      const p = document.createElement('span'); p.className = 'gm-plus' + (s2 < 0 ? ' cut' : ''); p.textContent = (s2 < 0 ? '−' : '+') + Math.abs(s2) + ' giây';
       row.appendChild(p); setTimeout(() => p.remove(), 1200);
     };
     const run = () => setInterval(() => {
@@ -1216,7 +1218,7 @@
         ${card('#/radicals', '首', 'Học bộ thủ', 'Nhớ 214 bộ thủ: hình, âm Hán Việt, nghĩa, chữ hay gặp', radKnown(radList('all')) ? 'Nhớ ' + radKnown(radList('all')) + '/214' : '', 2)}
         ${card('#/measure', '量', 'Lượng từ', 'Danh từ rơi xuống, chạm đúng lượng từ: 本, 張, 件, 條…', G.measure.best[G.measure.lv] ? 'Kỷ lục ' + G.measure.best[G.measure.lv] : '', 1)}
         ${card('#/fill', '填', 'Điền từ', 'Chọn từ đúng cho chỗ trống: từ vựng, ngữ pháp, đoạn văn kiểu đề TOCFL', G.fill.best[G.fill.lv] ? 'Kỷ lục ' + G.fill.best[G.fill.lv] : '', 2)}
-        ${card('#/chain', '接', 'Nối chữ', 'Chữ cuối từ trước là chữ đầu từ sau: 學生 → 生日 → 日本', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
+        ${card('#/chain', '接', 'Nối chữ', 'Ghép chữ thành từ, tìm đường tới chữ Đích', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
         ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Giá, giờ, ngày, số điện thoại, mã đơn hàng, mã hàng, số seri, biển số kiểu Đài Loan, đề tự sinh', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
         ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
         ${SITE.solo ? '' : card('../canh/', '景', 'Khung cảnh 3D', 'Đi trong phố Đài Bắc, chạm đồ vật để học chữ, đi làm 店員', '', 2)}
@@ -1886,47 +1888,56 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   }
 
   /* =====================================================================
-     接 Nối chữ (v4.9.0)
-     Chữ cuối của từ trước là chữ đầu của từ sau (學生 → 生日 → 日本). Chọn đúng từ nối tiếp trong 4 thẻ.
-     Đồng hồ chạy cả ván; chọn sai thì đứt chuỗi (chuỗi về 0) và từ đúng vẫn được nối để chơi tiếp.
+     接 Nối chữ (v4.9.0; làm lại ở 2.11.0, người dùng 2026-12-22 "Trò nối chữ hơi chán")
+     Bản cũ: bốn từ, chỉ một từ bắt đầu bằng đúng chữ, nên nhìn chữ là ra, rồi phải chờ sang câu.
+     Bản này: có một chữ, chọn ô ghép với nó thành từ có thật (đứng trước hay đứng sau đều được). Chữ vừa chọn thành chữ kế tiếp.
+     Mỗi lượt có nhiều ô đúng, mỗi ô là một đường đi khác; đi tới chữ Đích thì được thêm nhiều giờ. Không có nút Câu tiếp.
+     Ô nhiễu được tra với games/data/chain.json nên không bao giờ là một từ đúng.
      ===================================================================== */
+  let chP = null;
+  const chLoad = () => chP || (chP = fetch(dataUrl('data/chain.json'), SITE.ver ? {} : { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error('chain'); return r.json(); })
+    .then((d) => { DATA.chain = { real: d.real, one: new Set(d.one) }; }).catch((e) => { chP = null; throw e; }));
+  // chữ quá dễ ghép (số, trợ từ, tiền tố, hậu tố): không làm ô nhiễu
+  const CH_STOP = new Set('的了著過們者性化第不無沒有是很最太大小多少好老新家人子兒頭學生式型率度感力法品員長區市國語店費機室線車水山上下中前後裡外內全總每各這那哪幾一二三四五六七八九十百千萬兩半年月日天點分次個');
   function viewChain() {
     G.chain = G.chain || { lv: 2, best: {} }; G.chain.best = G.chain.best || {};
     const b = G.chain.best[G.chain.lv];
     startScreen({
-      zh: '接', c: 0, title: 'Nối chữ', desc: 'Chữ cuối của từ trước là chữ đầu của từ sau: 學生 → 生日 → 日本. Nối càng dài càng tốt trước khi hết giờ.',
+      zh: '接', c: 0, title: 'Nối chữ', desc: 'Chọn ô ghép được với chữ ở giữa thành một từ. Chữ vừa chọn lại thành chữ kế tiếp: 生 → 日 → 本. Tìm đường tới chữ Đích để được thêm giờ.',
       opts: [{ id: 'lv', label: 'Cấp TOCFL', items: LV7, cur: G.chain.lv || 2, set: (v) => { G.chain.lv = +v; } }],
-      time: () => `Cả ván <b>${secTxt(TIME.chain(G.chain.lv || 2))}</b>`,
+      time: () => `Bắt đầu với <b>${secTxt(TIME.chain(G.chain.lv || 2))}</b>, nối đúng thì được thêm giờ`,
       best: b ? `Kỷ lục ${TOC[G.chain.lv] || ''}: <b>${b}</b> từ` : '',
-      note: 'Từ lấy theo danh sách TOCFL đến cấp đã chọn. Thẻ nhiễu có chữ đó ở vị trí khác hoặc nối ngược chiều, phải nhìn đúng chữ đầu. Từ cuối không còn từ nào nối tiếp thì đổi sang từ mới. Từ chọn sai gặp lại ở ván sau. Máy tính: phím 1–4.',
+      note: 'Chữ bạn chọn có thể đứng trước hoặc đứng sau chữ ở giữa. Mỗi lượt có nhiều ô đúng, mỗi ô dẫn sang một đường khác. Số bước cạnh chữ Đích cho biết bạn đang tới gần hay đi xa. Nối đúng được cộng giờ, càng về sau cộng càng ít; tới Đích được cộng nhiều. Chọn sai mất 3 giây và đứt chuỗi, sai hai lần thì xem đáp án rồi đi tiếp. Mỗi từ chỉ dùng một lần. Cấp A1 đến B1 có mượn vài từ của cấp kế trên để đường đi không bị cụt. Từ chọn sai gặp lại ở ván sau. Máy tính: phím 1–6.',
       duel: 'chain',
-      go: () => needLv(G.chain.lv || 2).then(() => playChain(G.chain.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
+      go: () => Promise.all([needLv(G.chain.lv || 2), chLoad()]).then(() => playChain(G.chain.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Dữ Liệu Nối Chữ.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
 
   function playChain(lv) {
-    const pool = DATA.tones.filter((w) => w.lv <= lv && w.vi && w.hz.length >= 2 && w.hz.length <= 3);
-    const byFirst = {};
-    pool.forEach((w) => { (byFirst[w.hz[0]] = byFirst[w.hz[0]] || []).push(w); });
-    const nexts = (w, used) => (byFirst[w.hz[w.hz.length - 1]] || []).filter((x) => x !== w && !used.has(x.hz));
-    const starts = pool.filter((w) => nexts(w, new Set()).length);
-    const used = new Set();
-    let qn = 0, cur = shuffle(starts)[0], score = 0, chain = 0, longest = 0, over = false, lock = false, opts = [], ans = null, keyH = null;
-    const wrong = [], trail = [cur];
-    used.add(cur.hz);
+    const N = 6, top = lv < 4 ? lv + 1 : lv;
+    const pool = DATA.tones.filter((w) => w.lv <= top && w.vi && /^[\u4e00-\u9fff]{2}$/.test(w.hz) && w.hz[0] !== w.hz[1]);
+    const adj = new Map(), chars = new Set();          // chữ → (chữ ghép được → các từ)
+    const put = (a, b, w) => { let m = adj.get(a); if (!m) adj.set(a, m = new Map()); const l = m.get(b); if (l) l.push(w); else m.set(b, [w]); };
+    pool.forEach((w) => { const [a, b] = w.hz; put(a, b, w); put(b, a, w); if (w.lv <= lv) { chars.add(a); chars.add(b); } });
+    const { real, one } = DATA.chain, isReal = (a, b) => (real[a] || '').includes(b) || (real[b] || '').includes(a);
+    const used = new Set(), seen = new Set();
+    // từ còn dùng được từ chữ c: [{ ch, w }]; lim = cấp cao nhất
+    const links = (c, lim) => { const o = []; (adj.get(c) || new Map()).forEach((ws, ch) => { const l = ws.filter((w) => w.lv <= lim && !used.has(w.hz)); if (l.length) o.push({ ch, w: l.length > 1 ? fresh('chain', l, (x) => x.hz)[0] : l[0] }); }); return o; };
+    const reach = (c, lim) => { const d = new Map([[c, 0]]), q = [c]; for (let i = 0; i < q.length; i++) (adj.get(q[i]) || new Map()).forEach((ws, ch) => { if (!d.has(ch) && ws.some((w) => w.lv <= lim && !used.has(w.hz))) { d.set(ch, d.get(q[i]) + 1); q.push(ch); } }); return d; };
+    const road = top;                                   // đường tới đích được mượn từ cấp kế trên (A1–B1 ít từ)
+    let cur = '', goal = '', dist = new Map(), goals = 0, score = 0, chain = 0, longest = 0, over = false, lock = false, opts = [], ans = null, miss = 0, tm = 0;
+    const wrong = [], trail = [];
     music('chain');
     app.innerHTML = `<div class="gm-full ls-full v2">
-      ${hudBar('ch-stop', [['Nối', '<b id="ch-s">0</b>'], ['Chuỗi', '<b id="ch-c">0</b>', 'ch-ck', 'pt-streak'], ['Dài nhất', '<b id="ch-l">0</b>']])}
+      ${hudBar('ch-stop', [['Nối', '<b id="ch-s">0</b>'], ['Chuỗi', '<b id="ch-c">0</b>', 'ch-ck', 'pt-streak'], ['Tới đích', '<b id="ch-l">0</b>']])}
       ${arena('chain', `${timeBar('ch-clock')}
-        <div class="ch-trail" id="ch-trail"></div>
-        <div class="ch-cur" id="ch-cur"></div>
-        <p class="note ch-ask" id="ch-ask"></p>
-        <div class="ls-opts" id="ch-opts"></div>`)}
-      <div class="or-acts" id="ch-acts"></div>
+        <div class="ch-goal" id="ch-goal"></div>
+        <div class="ch-cur"><div class="ch-row" id="ch-row"></div><p class="ch-last" id="ch-last" aria-live="polite"></p></div>
+        <div class="ls-opts ch-six" id="ch-opts"></div>`)}
     </div>`;
     fitFull();
     /* Sông đèn hoa đăng (người dùng 2026-12-19: nền động theo lúc chơi, có hiệu ứng nối tiếp):
-       mỗi từ nối đúng thả thêm một đèn từ mép trái, các đèn trôi nối đuôi nhau thành chuỗi; sai thì cả chuỗi tắt và chìm. */
+       mỗi từ nối đúng thả thêm một đèn mang chữ vừa nối, các đèn trôi nối đuôi nhau thành chuỗi; sai thì cả chuỗi tắt và chìm. */
     $('.gm-arena').insertAdjacentHTML('afterbegin', '<div class="ch-river" id="ch-river" aria-hidden="true"></div>');
     const LAMP = '<svg viewBox="0 0 48 40"><ellipse cx="24" cy="34" rx="20" ry="5" class="lw"/><path d="M8 30 Q4 18 14 14 Q16 24 24 30z M40 30 Q44 18 34 14 Q32 24 24 30z" class="lp2"/>'
       + '<path d="M14 30 Q12 14 24 6 Q36 14 34 30z" class="lp"/><path d="M24 30 Q18 20 24 10 Q30 20 24 30z" class="lp3"/><ellipse cx="24" cy="12" rx="3" ry="5" class="lf"/></svg>';
@@ -1934,9 +1945,11 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     function lamps() {
       const rv = $('#ch-river'); if (!rv) return;
       const live = $$('.ch-lamp:not(.out)', rv), MAX = 7;
+      // đèn trôi ở khoảng nước giữa chữ và hàng ô; điện thoại xoay ngang không có khoảng đó thì trôi sát đáy
+      const a = $('#ch-last').getBoundingClientRect().bottom, z = $('#ch-opts').getBoundingClientRect().top, mid = (z > a ? (a + z) / 2 : innerHeight - 24) / rv.offsetHeight * 100;
       const place = () => $$('.ch-lamp:not(.out)', rv).forEach((el, i, all) => {
         const j = all.length - 1 - i;                       // đèn mới nhất ở gần mép trái
-        const x = 14 + j * 12, y = 62 + Math.sin(j * 0.9) * 3 - j * 1.4;
+        const x = 14 + j * 12, y = mid + Math.sin(j * 0.9) * 2;
         el.style.left = x + '%'; el.style.top = y + '%';
         el.classList.toggle('far', j >= MAX - 1);
       });
@@ -1945,8 +1958,8 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         return;
       }
       const el = document.createElement('i');
-      el.className = 'ch-lamp new'; el.innerHTML = LAMP + '<b class="ch-ref"></b>';
-      el.style.left = "-12%"; el.style.top = "64%";
+      el.className = 'ch-lamp new'; el.innerHTML = LAMP + `<b class="ch-ref"></b><em class="zh no-tone">${esc(cur)}</em>`;
+      el.style.left = "-12%"; el.style.top = mid + '%';
       el.firstChild.style.animationDelay = (-Math.random() * 3).toFixed(2) + 's';
       rv.appendChild(el);
       $$('.ch-lamp:not(.out)', rv).slice(0, -MAX).forEach((o) => { o.classList.add('gone'); setTimeout(() => o.remove(), 1200); });
@@ -1955,73 +1968,110 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     }
     $('#ch-stop').addEventListener('click', () => { over = true; finish(); });
     const ck = clock('ch-clock', TIME.chain(lv), () => { over = true; finish(); });
-    function drawCur() {
-      const last = cur.hz[cur.hz.length - 1];
-      $('#ch-cur').innerHTML = `<div class="ch-word"><span class="zh no-tone">${esc(cur.hz.slice(0, -1))}<b class="ch-end">${esc(last)}</b></span></div>
-        <div class="py-line ch-py">${esc(cur.py)}</div><div class="note">${lvTag(cur.lv)}${esc(cur.vi)}</div>`;
-      $('#ch-ask').innerHTML = `Từ nào bắt đầu bằng <b class="zh no-tone">${esc(last)}</b>?`;
-      $('#ch-trail').innerHTML = trail.slice(-5).map((w) => `<span class="ch-chip zh no-tone">${esc(w.hz)}</span>`).join('<span class="ch-arr">→</span>');
+    const later = (ms, f) => { clearTimeout(tm); tm = setTimeout(() => { if (!over) f(); }, ms); };
+    const say = (html, bad) => { const el = $('#ch-last'); el.className = 'ch-last' + (bad ? ' bad' : ''); el.innerHTML = html; };
+    const told = (w) => `<b class="zh no-tone">${esc(w.hz)}</b> <span class="py-line">${esc(w.py)}</span><span class="note">${lvTag(w.lv)}${esc(w.vi)}</span>`;
+    // chữ bắt đầu, hoặc chữ mới khi hết đường: phải có ít nhất ba lối ra
+    function start() {
+      const l = [...chars].filter((c) => !seen.has(c)), n = (c) => links(c, road).length;
+      cur = shuffle(l.filter((c) => n(c) >= 3))[0] || l.sort((a, b) => n(b) - n(a))[0]; seen.add(cur);
+    }
+    // đích càng về sau càng xa: 2, 2, 3, 3, 4, 4, 5 bước
+    function aim() {
+      const d = reach(cur, road);
+      for (let k = Math.min(5, 2 + (goals >> 1)); k > 1; k--) {
+        const l = [...d.keys()].filter((c) => d.get(c) === k && chars.has(c) && !seen.has(c));
+        if (l.length) { goal = shuffle(l)[0]; dist = reach(goal, road); return; }
+      }
+      goal = ''; dist = new Map();
+    }
+    function drawGoal() {
+      const el = $('#ch-goal'), n = dist.get(cur);
+      el.className = 'ch-goal' + (n === 1 ? ' near' : '');
+      el.innerHTML = goal ? `<span>Đích</span><b class="zh no-tone">${esc(goal)}</b><span>${n === 1 ? 'ngay bước này' : `còn ${n} bước`}</span>` : '';
+    }
+    const drawRow = () => { $('#ch-row').innerHTML = `<i class="ch-slot"></i><b class="zh no-tone">${esc(cur)}</b><i class="ch-slot"></i>`; };
+    function traps(good, need) {
+      const no = new Set(good.map((x) => x.ch)), out = [], solo = one.has(cur);
+      const add = (list, max) => { for (const c of shuffle(list)) { if (out.length >= max) return; if (c === cur || c === goal || no.has(c) || CH_STOP.has(c) || (solo && one.has(c)) || isReal(cur, c)) continue; no.add(c); out.push(c); } };
+      add(good.flatMap((x) => [...(adj.get(x.ch) || new Map()).keys()].filter((c) => chars.has(c))), Math.min(2, need));   // chữ đi được với ô đúng: gần nghĩa nên dễ nhầm
+      add([...chars], need);
+      return out.map((ch) => ({ ch, w: null }));
     }
     function ask() {
-      let cand = nexts(cur, used);
-      if (!cand.length) { // hết đường: đổi sang từ mới còn nối được
-        const fresh = starts.filter((w) => !used.has(w.hz) && nexts(w, used).length);
-        cur = shuffle(fresh.length ? fresh : starts)[0]; used.add(cur.hz); trail.push(cur);
-        cand = nexts(cur, used);
-      }
-      const last = cur.hz[cur.hz.length - 1];
-      ans = fresh('chain', cand, (w) => w.hz)[0];
-      const notStart = pool.filter((w) => w.hz[0] !== last && w !== cur);
-      const pick = [];
-      const add = (list) => { for (const x of shuffle(list)) { if (pick.length >= 3) break; if (!pick.includes(x) && x.hz[0] !== last) pick.push(x); } };
-      add(notStart.filter((w) => w.hz.includes(last)).slice(0, 40));                 // có chữ đó nhưng ở chỗ khác
-      add(notStart.filter((w) => w.hz[0] === cur.hz[0]).slice(0, 40));                // cùng chữ đầu với từ đang có (dễ nhầm hướng nối)
-      add(notStart);
-      opts = shuffle([ans].concat(pick.slice(0, 3)));
-      drawCur(); $('#ch-acts').innerHTML = ''; qn++; sayNo(qn);
-      $('#ch-opts').innerHTML = opts.map((o, k) => `<button class="ls-opt ch-o" data-k="${k}" style="--len:${o.hz.length}"><span class="zh no-tone">${esc(o.hz)}</span><span class="ls-py py-line">${esc(o.py)}</span></button>`).join('');
+      let l = links(cur, lv); if (!l.length) l = links(cur, top);
+      if (!l.length) { say(`${told(trail[trail.length - 1])}<span class="note">Chữ ${esc(cur)} hết đường, sang chữ mới.</span>`); start(); goal = ''; l = links(cur, road); }
+      if (!l.length) { over = true; finish(); return; }     // đã dùng hết từ của cấp này
+      dist = goal ? reach(goal, road) : dist;
+      if (!goal || !(dist.get(cur) <= 6)) aim();            // đích hết đường tới, hoặc đã đi quá xa: đổi đích
+      // một ô chắc chắn đi về phía đích; các ô đúng còn lại ưu tiên từ cần gặp lại và chữ còn lối ra
+      const near = dist.get(cur), go = goal ? links(cur, road).filter((x) => dist.get(x.ch) === near - 1) : [], key = (x) => x.w.hz;
+      const good = go.length ? [fresh('chain', go, key)[0]] : [], rest = fresh('chain', l, key).filter((x) => !good.some((g) => g.ch === x.ch));
+      const exits = (x) => links(x.ch, top).some((y) => y.ch !== cur), want = lv < 3 || Math.random() < 0.35 ? 3 : 2;
+      good.push(...rest.filter(exits).concat(rest.filter((x) => !exits(x))).slice(0, want - good.length));
+      ans = good[0]; miss = 0;
+      opts = shuffle(good.concat(traps(good, N - good.length)));
+      drawGoal(); drawRow();
+      $('#ch-opts').innerHTML = opts.map((o, k) => `<button class="ls-opt ch-o" data-k="${k}"><span class="zh no-tone">${esc(o.ch)}</span></button>`).join('');
       lock = false;
     }
-    function answer(k) {
-      if (lock || over) return; lock = true;
-      const o = opts[k], ok = o === ans;
-      $$('#ch-opts .ch-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === ans ? 'hit' : 'off'));
-      mark('chain', ans.hz, ok);
-      if (ok) { score++; chain++; longest = Math.max(longest, chain); sfx('ok'); ck.add(TIME.bonus.chain); }
-      else {
-        chain = 0; sfx('bad');
-        $(`#ch-opts .ch-o[data-k="${k}"]`).classList.add('wrong');
-        if (!wrong.includes(ans)) { wrong.push(ans); }
+    const nums = () => { $('#ch-s').textContent = score; $('#ch-c').textContent = chain; $('#ch-l').textContent = goals; $('#ch-ck').classList.toggle('hot', chain >= 3); };
+    // chữ bay vào chỗ trống bên cạnh, cả từ trượt đi để chữ mới đứng vào giữa
+    async function step(o, btn, shown) {
+      const { w, ch } = o, left = w.hz[0] === ch, row = $('#ch-row'), slot = $$('.ch-slot', row)[left ? 0 : 1];
+      used.add(w.hz); trail.push(w); seen.add(ch); say(told(w)); sayAns(w.hz);
+      await Motion.fly($('.zh', btn), slot);
+      if (over) return;
+      slot.className = 'zh no-tone ch-in'; slot.textContent = ch;
+      cur = ch; lamps();
+      const hit = ch === goal && !shown;                     // đáp án được chỉ thì không tính là tới đích
+      if (ch === goal && shown) goal = '';
+      if (hit) {
+        goals++; nums(); const s = TIME.chainGoal(goals); ck.resume(); ck.add(s); ck.pause(); sfx('win');
+        const el = $('#ch-goal'); el.className = 'ch-goal won'; el.innerHTML = `<b class="zh no-tone">${esc(goal)}</b><span>Tới đích! Thêm ${s} giây</span>`; goal = '';
       }
-      sayAns(ans.hz);
-      $('#ch-s').textContent = score; $('#ch-c').textContent = chain; $('#ch-l').textContent = longest;
-      const sk = $('#ch-ck'); if (sk) sk.classList.toggle('hot', chain >= 3);
-      lamps();
-      cur = ans; used.add(cur.hz); trail.push(cur);
-      ck.pause();
-      $('#ch-acts').innerHTML = '<button class="btn primary" id="ch-next">Câu tiếp</button>';
-      $('#ch-next').addEventListener('click', () => { if (over || !$('#ch-opts')) return; ck.resume(); ask(); });
-      autoNext('#ch-next', true);
+      later(hit ? 900 : 260, async () => {
+        await Motion.shift(row, slot, $('b', row));
+        if (over) return; ck.resume(); ask();
+      });
+    }
+    function answer(k) {
+      if (lock || over) return;
+      const o = opts[k], b = $(`#ch-opts [data-k="${k}"]`); if (!o || !b || b.disabled) return;
+      if (o.w) {
+        lock = true; b.classList.add('hit'); $$('#ch-opts .ch-o').forEach((x) => { if (x !== b) x.classList.add('off'); });
+        score++; chain++; longest = Math.max(longest, chain); sfx('ok'); nums();
+        if (miss && o === ans) { deskPush(o.w.hz, o.w.vi, true); duelTick(true); } else mark('chain', o.w.hz, true);   // vừa sai ở từ này thì ván sau vẫn hỏi lại
+        ck.add(TIME.chainAdd(score)); ck.pause(); step(o, b); return;
+      }
+      miss++; chain = 0; sfx('bad'); nums(); lamps(); ck.add(-3);
+      b.classList.add('wrong'); b.disabled = true;
+      if (miss === 1) { mark('chain', ans.w.hz, false); if (!wrong.includes(ans.w)) wrong.push(ans.w); }
+      say(`<b class="zh no-tone">${esc(cur + o.ch)}</b> và <b class="zh no-tone">${esc(o.ch + cur)}</b> đều không phải là từ.`, true);
+      if (miss < 2) return;
+      lock = true; ck.pause();
+      opts.forEach((x, i) => $(`#ch-opts [data-k="${i}"]`).classList.add(x.w ? 'hit' : 'off'));
+      later(700, () => step(ans, $(`#ch-opts [data-k="${opts.indexOf(ans)}"]`), true));
     }
     $('#ch-opts').addEventListener('click', (e) => { const b = e.target.closest('.ch-o'); if (b) answer(+b.dataset.k); });
-    keyH = (e) => { const k = optIdx(e, 4); if (k >= 0) answer(k); };
+    const keyH = (e) => { const k = optIdx(e, N); if (k >= 0) answer(k); };
     document.addEventListener('keydown', keyH);
-    cleanup = () => { over = true; ck.stop(); document.removeEventListener('keydown', keyH); };
+    cleanup = () => { over = true; clearTimeout(tm); ck.stop(); document.removeEventListener('keydown', keyH); };
     function finish() {
       if (lock === 'end') return; lock = 'end';
-      ck.stop(); document.removeEventListener('keydown', keyH); cleanup = null; lastSong = null; Music.stop();
+      clearTimeout(tm); ck.stop(); document.removeEventListener('keydown', keyH); cleanup = null; lastSong = null; Music.stop();
       const prev = G.chain.best[lv] || 0, rec = score > prev;
       if (rec) G.chain.best[lv] = score; scoreRun('chain', lv, score); saveG();
       resultScreen({
-        zh: '接', c: 0, big: String(score), win: rec, stars: longest >= 10 ? 3 : longest >= 5 ? 2 : score ? 1 : 0,
-        sub: `Nối được ${score} từ · chuỗi dài nhất ${longest} · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
+        zh: '接', c: 0, big: String(score), win: rec, stars: starsN(score),
+        sub: `Nối được ${score} từ · tới đích ${goals} lần · chuỗi dài nhất ${longest} · ${rec ? (prev ? 'Kỷ lục mới!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
         again: () => playChain(lv), home: '#/chain', homeLabel: 'Đổi cấp',
         listTitle: 'Chuỗi vừa nối', listNote: wrong.length ? 'Ván sau sẽ hỏi lại các từ chọn sai trước.' : 'Không chọn sai từ nào.',
         list: `<p class="zh no-tone ch-all">${trail.map((w) => (wrong.includes(w) ? `<b class="fl-ans">${esc(w.hz)}</b>` : esc(w.hz))).join(' → ')}</p>`
           + wrong.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(w.hz)}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
       });
     }
-    ask();
+    start(); ask();
   }
 
   /* =====================================================================

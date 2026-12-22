@@ -139,7 +139,7 @@ html.solo body.gm .v2 .or-q { padding: 8px 4px 0; border: 0; background: none; b
 .v2 .or-vi { font-size: var(--fs-2); line-height: 1.35; text-wrap: balance; }
 .v2 :is(.or-q, .ch-cur, .fm-head, .sd-q, .tn-word) { text-shadow: 0 0 12px var(--g-night), 0 0 4px var(--g-night); }
 .v2 .pt-step { background: color-mix(in srgb, var(--lit) 22%, var(--g-night)); color: var(--tier-hi); text-shadow: none; }
-.v2 .pt-py, .v2 .pt-exp-py, .v2 .pt-hint-t, .v2 .fl-ans, .v2 .ch-ask b, .v2 .op-sym { color: var(--sunlit); }
+.v2 .pt-py, .v2 .pt-exp-py, .v2 .pt-hint-t, .v2 .fl-ans, .v2 .op-sym { color: var(--sunlit); }
 /* thẻ đáp án: mặt kính tối, một vạch màu đúng/sai */
 html.solo body.gm .v2 .or-out { border: 0; border-radius: var(--r-l); background: color-mix(in srgb, var(--g-night) 84%, transparent); box-shadow: inset 0 2px 0 var(--v2-ok); animation: v2-in .4s var(--out) backwards; }
 html.solo body.gm .v2 .or-out.bad { box-shadow: inset 0 2px 0 var(--v2-bad); }
@@ -153,10 +153,16 @@ html.solo body.gm .v2 .or-out.bad { box-shadow: inset 0 2px 0 var(--v2-bad); }
 .v2 #fl-out { margin-top: auto; } .v2 .fl-opts { margin-top: 0; }
 .v2 .fl-opts .ls-opt { min-height: 76px; } .v2 .fl-opts .ls-opt .zh { font-size: min(var(--zh-m), calc(88cqi / var(--len, 2))); }
 
-/* 接 */
-.v2 .ch-chip { background: color-mix(in srgb, var(--g-night) 60%, transparent); color: var(--tier-hi); } .v2 .ch-arr { color: var(--sunlit); }
-.v2 .ch-word { padding: 0; margin: 0; background: none; box-shadow: none; } .v2 .ch-word .zh { font-size: calc(var(--zh-l) * 1.25); color: var(--text); }
-.v2 .ch-end { background: none; box-shadow: inset 0 -4px 0 var(--sunlit); border-radius: 0; color: var(--sunlit); }
+/* 接: chữ sáng trên sông đèn, chữ Đích là đốm nắng, càng gần càng rõ */
+.v2 .ch-goal { color: var(--text); text-shadow: 0 0 8px var(--g-night), 0 0 2px var(--g-night); } .v2 .ch-goal b { color: var(--sunlit); }
+.v2 .ch-goal.near b, .v2 .ch-goal.won b { text-shadow: 0 0 20px var(--sunlit); } .v2 .ch-goal.won { color: var(--sunlit); animation: v2-in .32s var(--out); }
+.v2 .ch-row b { color: var(--text); } .v2 .ch-slot { color: var(--sunlit); } .v2 .ch-in { color: var(--sunlit); }
+.v2 .ch-last .py-line { color: var(--tier-hi); } .v2 .ch-last .note { color: var(--text); } .v2 .ch-last.bad { color: var(--v2-bad); }
+.v2 .ch-six .ls-opt { min-height: 88px; } .v2 .ch-six .ls-opt:disabled { pointer-events: none; }
+.v2 .ch-six .ls-opt:nth-child(5) { animation-delay: .16s; } .v2 .ch-six .ls-opt:nth-child(6) { animation-delay: .2s; }
+@media (max-height: 740px) and (max-width: 959px) { .v2 .ch-six .ls-opt { min-height: 68px; } .v2 .ch-goal { min-height: 36px; } .v2 .ch-row { font-size: calc(var(--zh-l) * 1.2); } }
+
+.v2 .sc-chain .gm-plus { top: 32px; }
 
 /* 數: đèn sân ga là nút nghe */
 .v2.nm-full .ls-stage { --hz: 42%; min-height: 168px; }
