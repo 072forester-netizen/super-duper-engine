@@ -170,7 +170,7 @@
 我的[行李]太重了，超過二十公斤。|鑰匙 護照 眼鏡|Hành lý của tôi nặng quá, vượt hai mươi cân.
 我在機場[接]朋友，他坐的飛機五點到。|送 寄 搬|Tôi đón bạn ở sân bay, máy bay cậu ấy năm giờ tới.
 我開車[送]你回家吧，已經沒有公車了。|接 寄 拿|Tôi lái xe đưa bạn về nhé, hết xe buýt rồi.
-這封信要[寄]到越南，多少錢？|接 搬 帶|Lá thư này gửi đi Việt Nam, bao nhiêu tiền?
+這封信要[寄]到越南，多少錢？|接 搬 掛|Lá thư này gửi đi Việt Nam, bao nhiêu tiền?
 書桌太重了，你可以幫我[搬]嗎？|寄 戴 接|Bàn học nặng quá, bạn khiêng giúp tôi được không?
 天氣冷，出門要[戴]手套。|拿 搬 寄|Trời lạnh, ra ngoài phải đeo găng tay.
 我把舊衣服都[丟]了。|吃 念 騎|Tôi vứt hết quần áo cũ rồi.
@@ -245,3 +245,63 @@
 @g11|這家的麵真好吃，我想[再]來一碗。|又 才 也|Mì quán này ngon thật, tôi muốn thêm một bát nữa.
 @g11|昨天下雨，今天[又]下雨。|再 才 還是|Hôm qua mưa, hôm nay lại mưa.
 @g62|他走路怪怪的，[好像]腳受傷了。|一樣 最 比較|Anh ấy đi lạ lắm, hình như chân bị thương.
+
+# a2-thue-nha|Thuê nhà
+我最近在找房子。昨天我看了一[間/本 條 把]學校附近的房間，房租一個月七千塊，水電另外[付/借 賣 寄]。房間不大，可是很[乾淨/生氣 用功 聰明]，窗戶外面還可以看到公園。[房東/司機 醫生 店員]是一位老太太，她說不能養貓狗，也不能在房間裡[抽菸/睡覺 念書 喝水]。我覺得很合適，[決定/忘記 參加 介紹]下星期搬進去。
+Dạo này tôi đang tìm nhà. Hôm qua tôi xem một phòng gần trường, tiền thuê bảy nghìn một tháng, điện nước trả riêng. Phòng không lớn nhưng sạch, ngoài cửa sổ còn nhìn thấy công viên. Chủ nhà là một bà cụ, bà nói không được nuôi chó mèo, cũng không được hút thuốc trong phòng. Tôi thấy rất hợp, quyết định tuần sau dọn vào.
+
+# a2-cho-dem|Đi chợ đêm
+星期五晚上，我跟同學去[逛/開 搬 騎]夜市。夜市裡人很多，非常[熱鬧/安靜 無聊 涼快]。我們先吃了蚵仔煎，[然後/因為 雖然 如果]又喝了珍珠奶茶。我第一次吃臭豆腐，聞起來很臭，可是[味道/顏色 聲音 風景]很好！我們還玩了遊戲，我的朋友拿到一個小熊，她很[開心/難過 小心 生氣]。
+Tối thứ Sáu tôi cùng bạn đi dạo chợ đêm. Chợ đêm đông người, rất náo nhiệt. Chúng tôi ăn trứng chiên hàu trước, sau đó uống trà sữa trân châu. Lần đầu tôi ăn đậu phụ thối, ngửi rất thối nhưng vị rất ngon! Chúng tôi còn chơi trò chơi, bạn tôi được một con gấu nhỏ, bạn ấy rất vui.
+
+# a2-email-thay|Thư xin nghỉ học
+王老師：您好！我是您中文課的學生陳明。我從昨天晚上開始[發燒/畢業 搬家 打折]，喉嚨也很痛。醫生說我需要在家[休息/練習 旅行 參加]兩天，所以明天[不能/應該 已經 必須]去上課。功課我會請同學[告訴/認識 離開 覺得]我，寫完以後再用電子郵件[寄/搬 掛 接]給您。謝謝老師！學生 陳明
+Thầy Vương kính mến! Em là Trần Minh, học sinh lớp tiếng Trung của thầy. Từ tối qua em bị sốt, họng cũng đau. Bác sĩ nói em cần nghỉ ở nhà hai ngày nên mai em không đến lớp được. Bài tập em sẽ nhờ bạn nói lại, làm xong em gửi thầy qua email. Em cảm ơn thầy! Học sinh Trần Minh
+
+# a2-kham-benh|Khám bệnh
+「你哪裡不[舒服/客氣 方便 聰明]？」「我肚子痛，從早上[到/離 比 對]現在一直想吐。」「昨天吃了什麼？」「我吃了生魚片。」「可能是魚不[新鮮/漂亮 年輕 便宜]。我給你開三天的藥，一天吃三次，[飯後/以前 剛才 將來]吃。這幾天不要吃冰的，也不要吃太[辣/輕 近 新]的東西。」「好，謝謝醫生。」
+"Anh khó chịu ở đâu?" "Tôi đau bụng, từ sáng đến giờ cứ muốn nôn." "Hôm qua ăn gì?" "Tôi ăn cá sống." "Có thể cá không tươi. Tôi kê thuốc ba ngày, mỗi ngày uống ba lần, uống sau bữa ăn. Mấy ngày này đừng ăn đồ lạnh, cũng đừng ăn đồ quá cay." "Vâng, cảm ơn bác sĩ."
+
+# a2-thong-bao-thang-may|Thông báo thang máy
+各位住戶：本大樓的[電梯/飛機 冰箱 廚房]明天上午九點到下午五點要檢查，[不能/應該 已經 好像]使用。這段時間請大家走[樓梯/馬路 地鐵 橋]。如果家裡有老人或小孩需要[幫忙/旅行 考試 搬家]，請打電話到一樓的辦公室。不方便的地方，請大家[原諒/介紹 參加 歡迎]。
+Kính gửi cư dân: Thang máy tòa nhà sẽ được kiểm tra từ chín giờ sáng đến năm giờ chiều mai, không sử dụng được. Thời gian này xin mọi người đi cầu thang bộ. Nếu nhà có người già hoặc trẻ em cần giúp, xin gọi văn phòng tầng một. Mong mọi người thông cảm vì sự bất tiện.
+
+# a2-tap-the-duc|Chạy bộ buổi sáng
+以前我很少[運動/睡覺 吃飯 上網]，所以常常感冒。去年醫生[建議/參加 忘記 離開]我每天跑步。一開始我只能跑十分鐘，跑完非常累。現在我每天早上可以跑一個小時，身體也[變/換 送 借]好了。跑步不用花錢，只[需要/喜歡 知道 害怕]一雙好的鞋子。你要不要跟我一起[試試/問問 等等 寫寫]？
+Trước kia tôi rất ít vận động nên hay cảm. Năm ngoái bác sĩ khuyên tôi chạy bộ hằng ngày. Ban đầu tôi chỉ chạy được mười phút, chạy xong mệt lắm. Giờ mỗi sáng tôi chạy được một tiếng, người cũng khỏe lên. Chạy bộ không tốn tiền, chỉ cần một đôi giày tốt. Bạn có muốn thử cùng tôi không?
+
+# a2-mua-ve-tau|Mua vé tàu
+「您好，我要買兩張[到/離 比 對]臺南的火車票。」「請問要什麼時候的？」「這個星期六早上，[最好/一共 從來 剛才]是九點以前。」「八點二十分有一班，但是沒有[座位/電梯 行李 地圖]了，要站著。九點十分那班還有。」「那我買九點十分的。大概幾點會[到/開 走 停]？」「下午一點。兩張[一共/一起 一樣 一直]一千四百塊。」
+"Chào chị, tôi mua hai vé tàu đi Đài Nam." "Anh đi khi nào ạ?" "Sáng thứ Bảy này, tốt nhất là trước chín giờ." "Có chuyến tám giờ hai mươi nhưng hết chỗ ngồi rồi, phải đứng. Chuyến chín giờ mười vẫn còn." "Vậy tôi mua chuyến chín giờ mười. Khoảng mấy giờ tới?" "Một giờ chiều. Hai vé tổng cộng một nghìn bốn trăm đồng."
+
+# a2-ngay-dau-di-lam|Ngày đầu đi làm
+今天是我第一天上班，心裡很[緊張/便宜 新鮮 安靜]。我七點半就[出門/睡覺 下班 放假]了，八點半到公司。經理先帶我認識辦公室的[同事/房東 鄰居 客人]，再告訴我要做什麼。中午大家一起去吃飯，他們問我很多問題，[對/離 比 從]我很好。下班的時候，我覺得很累，可是我[相信/忘記 害怕 決定]我會喜歡這個工作。
+Hôm nay là ngày đầu tôi đi làm, trong lòng rất hồi hộp. Bảy rưỡi tôi đã ra khỏi nhà, tám rưỡi tới công ty. Giám đốc dẫn tôi làm quen đồng nghiệp trong văn phòng trước, rồi nói cho tôi biết phải làm gì. Buổi trưa mọi người cùng đi ăn, họ hỏi tôi nhiều câu, đối với tôi rất tốt. Lúc tan làm tôi thấy mệt, nhưng tôi tin mình sẽ thích công việc này.
+
+# a2-mat-vi|Mất ví
+昨天我坐公車的時候，錢包[不見/看見 打開 買到]了。裡面有兩千塊、學生證和信用卡。我很[著急/開心 客氣 有名]，馬上打電話給公車公司。他們說，有一位小姐把錢包[交給/借給 賣給 寄給]司機了。我去公司拿的時候，錢包裡的東西都[還/再 就 才]在！我想[感謝/介紹 離開 忘記]那位小姐，可是不知道她是誰。臺灣人真好！
+Hôm qua khi đi xe buýt, tôi mất ví. Trong đó có hai nghìn đồng, thẻ sinh viên và thẻ tín dụng. Tôi rất lo, gọi ngay cho công ty xe buýt. Họ nói có một cô đã đưa ví cho tài xế. Khi tôi đến công ty lấy, đồ trong ví vẫn còn nguyên! Tôi muốn cảm ơn cô ấy nhưng không biết cô là ai. Người Đài Loan tốt thật!
+
+# a2-tet|Đón năm mới
+過年是臺灣最[重要/無聊 簡單 辛苦]的節日。過年以前，大家會把家裡[打掃/打破 打折 打包]乾淨，再去買很多吃的。除夕那天，全家人[一起/一樣 一共 一直]吃晚飯，吃完飯，爸爸媽媽會給小孩[紅包/作業 報紙 藥]。小孩可以很晚才睡。過年的時候不能說不好的話，[見面/開車 睡覺 洗澡]要說「新年快樂」。
+Tết là ngày lễ quan trọng nhất ở Đài Loan. Trước Tết mọi người dọn nhà sạch sẽ rồi đi mua nhiều đồ ăn. Đêm giao thừa cả nhà cùng ăn cơm tối, ăn xong bố mẹ lì xì cho con. Trẻ con được thức khuya. Tết không được nói lời không hay, gặp nhau phải nói "chúc mừng năm mới".
+
+# a2-hoc-nau-an|Học nấu ăn
+來臺灣以前，我不會[做菜/睡覺 走路 說話]，都是媽媽做給我吃。現在我一個人住，天天在外面吃太[貴/輕 近 早]了，也不健康。[所以/但是 雖然 如果]我開始在網路上學做菜。上個星期我做了番茄炒蛋，放了太多鹽，很[鹹/酸 甜 苦]。這個星期我又做了一次，室友吃了以後說：「很好吃！」我聽了非常[高興/難過 生氣 無聊]。
+Trước khi đến Đài Loan tôi không biết nấu ăn, toàn mẹ nấu cho. Giờ tôi ở một mình, ngày nào cũng ăn ngoài thì đắt quá, lại không tốt cho sức khỏe. Vì vậy tôi bắt đầu học nấu trên mạng. Tuần trước tôi làm trứng xào cà chua, cho nhiều muối quá, mặn lắm. Tuần này tôi làm lại, bạn cùng phòng ăn xong nói: "Ngon lắm!" Tôi nghe mà rất vui.
+
+# a2-bien-lop|Nội quy thư viện
+圖書館開放時間：星期二到星期日，早上九點到晚上九點，星期一[休息/開學 運動 旅行]。借書要用[學生證/信用卡 菜單 車票]，一次可以借十本，可以借三個星期。如果太晚[還/買 賣 送]書，一天要付五塊錢。館內請保持[安靜/熱鬧 緊張 辛苦]，不可以吃東西。[手機/椅子 眼鏡 雜誌]請關靜音。
+Giờ mở cửa thư viện: thứ Ba đến Chủ nhật, chín giờ sáng đến chín giờ tối, thứ Hai nghỉ. Mượn sách phải dùng thẻ sinh viên, mỗi lần mượn được mười quyển, trong ba tuần. Trả sách muộn thì mỗi ngày trả năm đồng. Trong thư viện xin giữ yên lặng, không được ăn. Điện thoại xin để chế độ im lặng.
+
+# a2-ban-moi|Hẹn đi xem phim
+「小美，星期六晚上你有[空/錢 名 用]嗎？」「有啊，什麼事？」「有一部新電影，聽說很[好看/難過 新鮮 年輕]，要不要一起去看？」「好啊！幾點的？」「七點半。我們先吃飯[再/又 才 也]去看，好不好？」「好。那我們六點在捷運站門口[見面/回家 上課 睡覺]。」「沒問題！我先在網路上[訂/借 搬 還]票。」
+"Tiểu Mỹ, tối thứ Bảy bạn rảnh không?" "Rảnh, có gì thế?" "Có phim mới, nghe nói hay lắm, đi xem cùng không?" "Được! Mấy giờ?" "Bảy rưỡi. Mình ăn cơm trước rồi đi xem nhé?" "Được. Vậy sáu giờ gặp nhau ở cửa ga tàu điện." "Không thành vấn đề! Mình đặt vé trên mạng trước."
+
+# a2-hoc-tieng|Cách học tiếng Trung
+很多人問我怎麼學中文。我的方法很[簡單/奇怪 重要 緊張]：每天聽、每天說。早上我一邊吃早餐一邊[聽/吃 寫 拿]中文新聞。上課的時候，不懂就問老師，不要[怕/想 愛 要]說錯。晚上我會把新學的字寫五次。週末我跟語言[交換/搬家 比賽 打折]的朋友聊天，我教他越南文，他教我中文。[只要/雖然 因為 除了]每天練習，中文就會越來越好。
+Nhiều người hỏi tôi học tiếng Trung thế nào. Cách của tôi rất đơn giản: nghe mỗi ngày, nói mỗi ngày. Buổi sáng tôi vừa ăn sáng vừa nghe tin tức tiếng Trung. Trong lớp không hiểu thì hỏi thầy, đừng sợ nói sai. Buổi tối tôi viết chữ mới học năm lần. Cuối tuần tôi nói chuyện với bạn trao đổi ngôn ngữ, tôi dạy bạn ấy tiếng Việt, bạn ấy dạy tôi tiếng Trung. Chỉ cần luyện mỗi ngày, tiếng Trung sẽ ngày càng tốt.
+
+# a2-bao-bao|Tin bão
+[颱風/春天 太陽 朋友]明天晚上會到臺灣，風和雨都會很[大/高 貴 重]。請大家不要去海邊，也不要去爬山，在外面非常[危險/安靜 輕鬆 熱鬧]。今天請先準備好水和[食物/作業 禮物 功課]，把門和窗戶[關好/打開 洗好 賣完]。後天要不要上班上課，今天晚上八點會在電視上[告訴/認識 歡迎 決定]大家。
+Tối mai bão sẽ tới Đài Loan, gió mưa đều rất lớn. Xin mọi người đừng ra biển, cũng đừng leo núi, ở ngoài trời rất nguy hiểm. Hôm nay hãy chuẩn bị sẵn nước và thức ăn, đóng kỹ cửa và cửa sổ. Ngày kia có đi làm đi học hay không, tám giờ tối nay sẽ thông báo trên tivi.
