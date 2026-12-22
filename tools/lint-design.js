@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const root = path.join(__dirname, '..');
-const css = fs.readFileSync(path.join(root, 'css/style.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/games.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/lobby.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/play.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/ship.css'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'css/style.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/games.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/lobby.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/play.css'), 'utf8');
 const errs = [];
 // cỡ chữ cố định (px) chỉ được dùng cho ký hiệu / logo, không cho chữ đọc
 const FS_OK = ['html', '.tabbar', '.top-actions', '.go', '.sheet-x', '.empty .big', '.pk-seal', '.tabbar .ic', '.brand', '.credit', '.txt-', '.secnav'];

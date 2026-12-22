@@ -1154,8 +1154,8 @@
     app.innerHTML = `
       ${SITE.solo ? `<div class="lb-home">${Lobby.dawn('home')}<section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
       ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
-      ${statsCard()}${overview()}
-      <section class="st" aria-label="Trò nổi bật"><div class="st-body"></div></section>
+      ${statsCard()}
+      <section class="st" aria-label="Trò nổi bật"><div class="st-body"></div><div class="st-dots" aria-hidden="true"></div></section>
       <section class="card lb-rk"><a class="lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
         ${Rank.on() ? `<button class="lb-tt" id="lb-tt" aria-expanded="${!!G.homeTop}" aria-controls="lb-fold">Top tuần ${ic('next')}</button><div class="lb-fold" id="lb-fold"${G.homeTop ? '' : ' inert'}><div id="lb-top"><p class="note">Đang tải…</p></div></div>` : ''}</section>
       <div class="lb-main">`
@@ -1332,17 +1332,11 @@
       ${st.map(([, , v], i) => { const [x, y] = pt(i, (R * Math.max(4, v)) / 100); return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="3.5" class="rd-dot"/>`; }).join('')}
       ${lab}</svg>`;
   }
-  /* Sức mạnh theo thang tổng điểm TOCFL (người dùng 2026-12-21): Nghe 0–80 + Đọc 0–80 = 0–160.
-     Nghe = kỹ năng Nghe + Thanh điệu; Đọc = Từ vựng, Ngữ pháp, Chữ Hán, Giao tiếp. Chỉ là ước lượng từ trò chơi, không phải điểm thi. */
-  const power = (st) => { const v = (k) => st[k][2]; return [Math.round(((v(0) + v(1)) / 2) * 0.8), Math.round(((v(2) + v(3) + v(4) + v(5)) / 4) * 0.8)]; };
-  // điện thoại: ba số tổng ngay dưới tên (người dùng 2026-12-22 "sảnh như màn điều khiển, thông tin tổng là được"); mạng nhện ở trang Tôi
-  function overview() {
-    const [lis, rea] = power(skillStats()), cell = (l, n, max) => `<div><small>${l}</small><b>${n}<small>/${max}</small></b><i style="--pc:${Math.round((n / max) * 100)}%"></i></div>`;
-    return `<section class="lb-ov" aria-label="Chỉ số tổng">${cell('Sức mạnh', lis + rea, 160)}${cell('聽 Nghe', lis, 80)}${cell('讀 Đọc', rea, 80)}</section>`;
-  }
   function statsCard() {
     const st = skillStats(), avg = Math.round(st.reduce((a, x) => a + x[2], 0) / st.length), top = st.slice().sort((a, b) => b[2] - a[2]), low = top[top.length - 1];
-    const [lis, rea] = power(st);
+    /* Sức mạnh theo thang tổng điểm TOCFL (người dùng 2026-12-21): Nghe 0–80 + Đọc 0–80 = 0–160.
+       Nghe = kỹ năng Nghe + Thanh điệu; Đọc = Từ vựng, Ngữ pháp, Chữ Hán, Giao tiếp. Chỉ là ước lượng từ trò chơi, không phải điểm thi. */
+    const v = (k) => st[k][2], lis = Math.round(((v(0) + v(1)) / 2) * 0.8), rea = Math.round(((v(2) + v(3) + v(4) + v(5)) / 4) * 0.8);
     return `<section class="card lb-stats"><div class="lb-sh"><h2 class="lb-h">Chỉ số</h2><div class="lb-pow"><small>Sức mạnh</small><b>${lis + rea}<small>/160</small></b></div></div>
       <div class="lb-toc"><span>聽 Nghe <b>${lis}</b>/80</span><span>讀 Đọc <b>${rea}</b>/80</span></div>
       ${radarSvg(st)}
@@ -1464,7 +1458,6 @@
         <div class="gm-srow"><input id="sy-name" maxlength="16" value="${esc(m.name)}" autocomplete="off"><button class="btn primary" id="sy-save">Lưu tên</button></div>
         <p class="note" id="sy-rn">Mỗi tháng chỉ đổi tên được 1 lần.</p>
         <p class="note" id="sy-nmsg"></p></div>
-      <div class="sy-stats">${statsCard()}</div>
       <div class="card gm-sform"><h3 class="gm-side-h">Mã khôi phục</h3>
         ${!on ? '<p class="note">Máy chủ chưa được nối nên tiến trình chỉ lưu trên máy này.</p>'
           : code ? `<p class="note">Giữ mã này để mở lại tiến trình và điểm xếp hạng trên máy khác. Ai có mã là dùng được tên của bạn, nên đừng chia sẻ.</p>
@@ -1530,10 +1523,8 @@
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const LB = []; // các trò trên sảnh, theo thứ tự ô
-  // phím trên bàn điều khiển chỉ đủ chỗ cho tên ngắn; tên đầy đủ, mô tả và kỷ lục hiện ở trò nổi bật
-  const KEYN = { '聲': 'Thanh điệu', '聽': 'Nghe chữ', '部': 'Ghép bộ', '首': 'Bộ thủ', '填': 'Ngữ pháp', '數': 'Nghe số', '反': 'Trái nghĩa' };
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile" href="${href}" aria-label="${esc(name)}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(KEYN[zh] || name)}</b></a>`)
+    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
@@ -3457,7 +3448,7 @@
         <div id="ls-out"></div>`)}
         <div class="or-acts" id="ls-acts"><button class="btn" id="ls-slow">Nghe chậm</button></div>
       </div>`;
-      fitFull(); Lobby.sky($('#ls-play')); if (window.Ship) Ship.step(right);
+      fitFull(); Lobby.sky($('#ls-play'));
       $('#ls-stop').addEventListener('click', viewListen);
       const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(w.hz, rate); };
       $('#ls-play').addEventListener('click', () => play());
@@ -3510,12 +3501,12 @@
   }
   applySettings();
   if (SITE.solo) {
-    Lobby.sfx = sfx; if (window.Ship) Ship.start();
+    Lobby.sfx = sfx;
     // trình duyệt chỉ cho phát tiếng sau lần chạm đầu tiên
     ['pointerup', 'keydown'].forEach((ev) => addEventListener(ev, () => { if (G.sound !== false || G.music !== false) try { Sound.ctx(); } catch (e) { /* bỏ qua */ } }, { once: true }));
   }
   window.addEventListener('hashchange', route);
-  load().then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
+  Promise.all([load(), SITE.solo && Lobby.load(dataUrl('data/lobby.json'))]).then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
     app.innerHTML = `<div class="card"><p><b>LỖI:</b> Không Tải Được Trò Chơi.</p><p class="note">Kiểm tra mạng rồi tải lại trang. (${esc(e.message)})</p></div>`;
   });
 })();
