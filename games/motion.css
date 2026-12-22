@@ -4,6 +4,7 @@
 /* ---------- 1. Hiệu ứng ---------- */
 .mo-win { position: fixed; z-index: 0; transform-origin: 0 0; border-radius: var(--r-l); background: var(--sf); pointer-events: none; will-change: transform, opacity; }
 body > .mo-win { z-index: 8; }
+.mo-fly { position: fixed; z-index: 60; margin: 0; display: block; text-align: center; white-space: nowrap; pointer-events: none; color: var(--sunlit); font-weight: 600; }
 .mo-fx { position: fixed; left: 0; top: 0; z-index: 9; pointer-events: none; }
 .mo-fx b { position: absolute; width: 180px; height: 180px; margin: -90px; border-radius: 50%; border: 2px solid var(--v2-ok); }
 .mo-fx i { position: absolute; width: 12px; height: 12px; margin: -6px; border-radius: 50%; background: radial-gradient(circle, white 20%, var(--sunlit) 45%, transparent 70%); }

@@ -103,6 +103,22 @@ window.Motion = (() => {
     }
   }
 
+  /* Nối chữ: chữ bay từ ô vừa chọn vào chỗ trống; rồi cả từ trượt đi để chữ mới (el) đứng vào chỗ của chữ cũ (at) */
+  function fly(el, to) {
+    if (still()) return Promise.resolve();
+    const a = el.getBoundingClientRect(), b = to.getBoundingClientRect(), g = el.cloneNode(true), k = parseFloat(getComputedStyle(to).fontSize) / parseFloat(getComputedStyle(el).fontSize);
+    g.className += ' mo-fly'; g.style.cssText = `left:${a.left}px;top:${a.top}px;width:${a.width}px;height:${a.height}px;line-height:${a.height}px;font-size:${getComputedStyle(el).fontSize}`;
+    document.body.append(g);
+    const dx = b.left + b.width / 2 - a.left - a.width / 2, dy = b.top + b.height / 2 - a.top - a.height / 2;
+    return run(g, [{ transform: 'none' }, { transform: `translate(${dx}px, ${dy}px) scale(${k})` }], 340).then(() => g.remove());
+  }
+  function shift(row, el, at) {
+    if (still()) return Promise.resolve();
+    const dx = at.getBoundingClientRect().left - el.getBoundingClientRect().left;
+    [...row.children].forEach((x) => { if (x !== el) run(x, [{ opacity: 1 }, { opacity: 0 }], 200); });
+    return run(row, [{ transform: 'none' }, { transform: `translateX(${dx}px)` }], 280).then(() => row.getAnimations().forEach((x) => x.cancel()));
+  }
+
   /* ---------- Theo dõi màn hình đang vẽ ---------- */
   new MutationObserver((list) => {
     for (const m of list) for (const n of m.addedNodes) {
@@ -134,5 +150,5 @@ window.Motion = (() => {
     fs.addEventListener('click', () => (D.fullscreenElement ? D.exitFullscreen() : D.documentElement.requestFullscreen({ navigationUI: 'hide' })).catch(() => {}));
     D.addEventListener('fullscreenchange', paint); paint();
   }
-  return { openWin, closeWin, start, stop, beat };
+  return { openWin, closeWin, start, stop, beat, fly, shift };
 })();
