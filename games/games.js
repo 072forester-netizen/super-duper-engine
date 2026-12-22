@@ -562,18 +562,19 @@
     $('#btn-clock').setAttribute('aria-pressed', String(G.clock !== false));
     h.classList.toggle('no-now', G.clock === false);
   }
-  /* Ngày tháng năm + đồng hồ bên trái thanh trên (người dùng 2026-12-19), chỉ bản máy tính, nút 時 bật/tắt (G.clock). */
-  const THU = ['Chủ nhật', 'Thứ Hai', 'Thứ Ba', 'Thứ Tư', 'Thứ Năm', 'Thứ Sáu', 'Thứ Bảy'];
+  /* Ngày tháng năm + đồng hồ giữa thanh trên (người dùng 2026-12-19), chỉ bản máy tính, nút 時 bật/tắt (G.clock).
+     Viết bằng tiếng Trung kiểu Đài Loan (người dùng 2026-12-22): dòng trên 2026年12月22日, dòng dưới 週二 下午 05:54:10; ngày trên, giờ dưới, cùng cỡ chữ, dài bằng nhau. */
+  const ZHOU = ['日', '一', '二', '三', '四', '五', '六'];
   const p2 = (x) => String(x).padStart(2, '0');
   function tickNow() {
     const el = $('#gm-now'); if (!el) return;
-    const d = new Date();
+    const d = new Date(), h = d.getHours();
     el.dateTime = d.toISOString();
-    // ngày là chữ thường, giờ là số lật (v5.7.2): dựng một lần, sau đó chỉ cập nhật chữ số đổi
-    if (!el.firstChild) el.innerHTML = '<span></span><b></b>';
-    const day = `${THU[d.getDay()]}, ${p2(d.getDate())}/${p2(d.getMonth() + 1)}/${d.getFullYear()}`;
-    if (el.firstChild.textContent !== day) el.firstChild.textContent = day;
-    Flip.set(el.lastChild, `${p2(d.getHours())}:${p2(d.getMinutes())}:${p2(d.getSeconds())}`);
+    // ngày là chữ thường, số giờ cuộn (v5.7.2): dựng một lần, sau đó chỉ cập nhật chữ số đổi
+    if (!el.firstChild) el.innerHTML = '<span lang="zh-Hant"></span><b lang="zh-Hant"></b>';
+    const day = `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日`;
+    if (el.firstChild.textContent !== day) el.firstChild.innerHTML = [...day].map((c) => `<i>${c}</i>`).join('');   // từng chữ một ô để giãn đều
+    Flip.set(el.lastChild, `週${ZHOU[d.getDay()]} ${h < 12 ? '上午' : '下午'} ${p2(h % 12 || 12)}:${p2(d.getMinutes())}:${p2(d.getSeconds())}`);
   }
   tickNow(); setInterval(tickNow, 1000);
   $('#btn-clock').addEventListener('click', () => { G.clock = G.clock === false; saveG(); applySettings(); });
