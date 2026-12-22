@@ -247,6 +247,11 @@ html.solo body.gm .v2 .or-out.bad { box-shadow: inset 0 2px 0 var(--v2-bad); }
   .v2 .fl-ps { line-height: 1.75; } .v2 .ga-in:has(.fl-ps) .fl-opts .ls-opt { min-height: 60px; }
   .v2 .ga-in:has(.fl-ps) .fl-opts:has(.hit) .off:not(.wrong) { display: none; }
 }
+/* đoạn dài trên điện thoại dọc: chỉ phần chữ cuộn, bốn ô chọn luôn nằm trong màn hình */
+@media (max-width: 959px) and (orientation: portrait) {
+  .v2 .ga-in:not(:has(.hit)) > .fl-pq { flex: 0 1 auto; min-height: 120px; overflow-y: auto; overscroll-behavior: contain; }
+  .v2 .ga-in:has(.fl-ps):not(:has(.hit)) #fl-out { display: none; }
+}
 @media (max-height: 740px) and (max-width: 959px) { .v2 .fl-ps { font-size: var(--fs-2); line-height: 1.6; } .v2 .fl-clue { margin: 4px 0; font-size: var(--fs-4); } .v2 .fl-gl { font-size: var(--fs-5); } }
 @media (min-width: 960px) { .v2.desk .fl-ps { font-size: clamp(1.25rem, min(1.6vw, 3dvh), 2.4rem); } .v2.desk .fl-gl { grid-template-columns: 1fr; } }
 
