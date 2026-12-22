@@ -23,6 +23,7 @@ body:has(.tw) .dock { transform: translate(-50%, 160%); visibility: hidden; }
 .tw-town .t3 { fill: color-mix(in srgb, var(--s2) 12%, #081020); }
 .tw-town .w { fill: #ffd68a; opacity: calc(.14 + .86 * var(--nt)); } .tw-town .dm { opacity: calc(.08 + .3 * var(--nt)); } .tw-town .ar { fill: #ffb865; opacity: calc(.1 + .42 * var(--nt)); }
 .tw-town .sg { fill: #c9574b; opacity: calc(.6 + .4 * var(--nt)); } .tw-town .sg.b { fill: #3e9c8a; }
+.tw-town .tx { fill: color-mix(in srgb, var(--s3) 18%, #e2a92f); } .tw-town .fg { fill: color-mix(in srgb, var(--s3) 60%, #dfe8f0); opacity: .34; } .tw-town .gr { fill: color-mix(in srgb, var(--s2) 30%, #3c7a52); }
 .tw-town .tn { fill: color-mix(in srgb, var(--s3) 46%, #8ea6b8); } .tw-town .st { fill: #fff6e0; opacity: calc(.95 * var(--nt)); } .tw-town .bd { fill: #eef3f8; opacity: calc(.9 - .5 * var(--nt)); } .tw-town svg:is([data-k="roof"], [data-k="rail"]) { overflow: visible; }
 .tw-town .lp { fill: #ff7a4d; opacity: calc(.6 + .4 * var(--nt)); }
 .tw-town .tr { fill: none; stroke: color-mix(in srgb, var(--s2) 40%, #0f2c26); stroke-width: 3; }
