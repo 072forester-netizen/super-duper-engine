@@ -16,7 +16,8 @@ html.solo body.gm {
 html.solo body.gm::after { display: none; }
 html.solo .em-bg { transition: opacity .4s; }
 html.solo body:has(main .dawn) .em-bg { opacity: .14; }
-html.solo :is(h1, h2, .lb-name, .lb-pow b, .lb-toc b, .gm-big, .gm-tier, .btn, .lb-tile b, .lb-act b, .gm-bs, .gm-now b) { font-family: var(--disp); }
+html.solo :is(h1, h2, .lb-name, .lb-pow b, .lb-toc b, .gm-big, .gm-tier, .btn, .lb-tile b, .lb-act b, .gm-bs) { font-family: var(--disp); }
+html.solo .gm-now { font-family: "Saira", "Noto Serif TC W", serif; }
 html.solo :focus-visible { outline: 2px solid var(--lit); outline-offset: 2px; }
 
 /* ---------- Thanh trên, thẻ, nút: phẳng ---------- */
