@@ -1,0 +1,149 @@
+/* Trò Giao tiếp nhập vai, khung chat. Truyện: story.js, sinh bởi tools/world/story.py. */
+(() => {
+  const $ = (q, r = document) => r.querySelector(q), app = $('#app'), W = window.WORLD, P = W.people;
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
+  /* flags: điều đã xảy ra (cờ, nút đã qua) của mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. */
+  const SV = { py: true, snd: true, flags: {}, rels: {}, ends: {}, last: {}, run: null };
+  try { Object.assign(SV, JSON.parse(localStorage.getItem('choi.world2') || '{}')); } catch (e) { /* không lưu được thì vẫn chơi */ }
+  const save = () => { try { localStorage.setItem('choi.world2', JSON.stringify(SV)); } catch (e) { /* như trên */ } };
+  const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const roleOf = (k) => W.roles.find((r) => r.chs.includes(k));
+  const av = (w) => `<span class="av ${P[w].col}" aria-hidden="true">${P[w].ch}</span>`;
+
+  let voices = []; const SS = window.speechSynthesis;
+  if (SS) { const f = () => { voices = SS.getVoices(); }; f(); if (SS.addEventListener) SS.addEventListener('voiceschanged', f); }
+  function speak(t, who) {
+    if (!SS) return;
+    const busy = SS.speaking || SS.pending; if (busy) SS.cancel();
+    const n = (v) => v.lang.replace('_', '-').toLowerCase(), u = new SpeechSynthesisUtterance(t.replace(/……/g, '，'));
+    const v = voices.find((x) => n(x) === 'zh-tw') || voices.find((x) => n(x).startsWith('zh-hant')) || voices.find((x) => n(x).startsWith('zh'));
+    u.lang = 'zh-TW'; if (v) u.voice = v; const p = P[who]; u.pitch = p ? p.tone[0] : 1; u.rate = p ? p.tone[1] : .88;
+    setTimeout(() => SS.speak(u), busy ? 80 : 0);
+  }
+  const hush = () => { if (SS) SS.cancel(); };
+  const sayB = (t, w, c = 'tool') => `<button class="${c}" data-say="${esc(t)}" data-w="${w || ''}" aria-label="Nghe">${SPK}</button>`;
+  const setPy = () => { document.body.classList.toggle('nopy', !SV.py); const b = $('#t-py'); if (b) b.setAttribute('aria-pressed', SV.py); };
+  document.addEventListener('click', (e) => {
+    const s = e.target.closest('[data-say]'), v = e.target.closest('[data-vi]');
+    if (s) speak(s.dataset.say, s.dataset.w);
+    if (v) { const x = $('.vi', v.closest('.bb')); x.hidden = !x.hidden; v.setAttribute('aria-expanded', !x.hidden); if (!x.hidden) x.scrollIntoView({ block: 'nearest' }); }
+    if (e.target.closest('#t-py')) { SV.py = !SV.py; save(); setPy(); }
+    if (e.target.closest('#t-snd')) { SV.snd = !SV.snd; save(); e.target.closest('#t-snd').setAttribute('aria-pressed', SV.snd); if (!SV.snd) hush(); }
+  });
+  let keyFn = null, gen = 0;   // gen: đổi màn thì các tin đang chờ hiện bị bỏ
+  document.addEventListener('keydown', (e) => { if (keyFn && !e.ctrlKey && !e.metaKey && !e.altKey) keyFn(e); });
+  const leave = () => { gen++; keyFn = null; hush(); scrollTo(0, 0); };
+
+  /* ---- chọn vai, chọn chương ---- */
+  function home() {
+    leave();
+    const r = SV.run, ok = r && STORY[r.k] && STORY[r.k].nodes[r.id];
+    app.innerHTML = `<div class="home"><header><h1>Phố Nguyệt Hà</h1><p>Một con phố nhỏ ở Đài Bắc, một cuốn sổ bị bỏ lại, và một ông cụ chờ ai đó mỗi thứ Sáu. Chọn một vai rồi nhắn chuyện bằng tiếng Trung. Mọi người nhớ những gì bạn đã nói.</p></header>
+      <div class="top">${ok ? `<button class="btn go" id="cont">Chơi tiếp: ${esc(W.chs[r.k][0])}</button>` : ''}<button class="btn" id="book">Sổ tay nhân vật</button></div>
+      <div class="roles">${W.roles.map((o) => `<section class="panel role"><h2>${o.vi}</h2><div class="zh">${o.zh}</div><p>${o.ds}</p>
+        ${o.chs.map((k, i) => { const open = !i || SV.last[o.chs[i - 1]], n = (SV.ends[k] || []).length; return `<button class="ch" data-k="${k}" ${open ? '' : 'disabled'}><b>${i + 1}. ${W.chs[k][0]}</b><small>${open ? W.chs[k][1] : `Mở sau khi xong chương ${i}`}</small>${n ? `<em>${n}/2 kết</em>` : ''}</button>`; }).join('')}</section>`).join('')}</div></div>`;
+    app.querySelectorAll('.ch:not(:disabled)').forEach((b) => b.addEventListener('click', () => begin(b.dataset.k)));
+    $('#book').addEventListener('click', () => book(home));
+    if (ok) $('#cont').addEventListener('click', () => play(r));
+  }
+  function begin(k) {
+    // chơi lại chương nào thì quên điều đã xảy ra ở chương đó
+    const N = STORY[k].nodes; Object.keys(N).forEach((i) => { delete SV.flags[i]; (N[i].o || []).forEach((o) => { if (o.set) delete SV.flags[o.set]; }); });
+    play({ k, id: STORY[k].start, rel: {}, log: [] });
+  }
+
+  /* ---- khung chat ---- */
+  function play(R) {
+    leave(); const my = gen, ND = STORY[R.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
+    app.innerHTML = `<div class="play"><div class="bar"><button class="tool" id="quit">Thoát</button><div class="t"><b>${esc(W.chs[R.k][0])}</b><small id="pl"></small></div><button class="tool" id="t-py" aria-pressed="${SV.py}">拼音</button><button class="tool" id="t-snd" aria-pressed="${SV.snd}" aria-label="Tự đọc câu thoại">${SPK}</button></div>
+      <div class="prog"><i style="width:0"></i></div><div class="chat" id="chat" role="log"></div><div class="ask" id="ask"></div></div>`;
+    setPy(); $('#quit').addEventListener('click', home);
+    const chat = $('#chat'), ask = $('#ask'); let lastWho = null, place = '';
+    const down = () => { chat.scrollTo({ top: chat.scrollHeight, behavior: 'smooth' }); };
+    function add(h, who = null) { chat.insertAdjacentHTML('beforeend', h); chat.lastElementChild.classList.add('new'); lastWho = who; down(); }
+    const bubble = (who, l) => who
+      ? `<div class="msg ${lastWho === who ? 'same' : ''}"><div class="who"><span class="zh">${P[who].zh}</span></div>${av(who)}<div class="bb"><div class="zh">${esc(l[0])}</div><div class="py">${esc(l[1])}</div><div class="vi" hidden>${esc(l[2])}</div><div class="row"><button class="ic" data-vi aria-expanded="false">Nghĩa</button>${sayB(l[0], who, 'ic')}</div></div></div>`
+      : `<div class="msg paper"><div class="who">Trong cuốn sổ</div><span class="av y" aria-hidden="true">筆</span><div class="bb"><div class="zh">${esc(l[0])}</div><div class="py">${esc(l[1])}</div><div class="vi" hidden>${esc(l[2])}</div><div class="row"><button class="ic" data-vi aria-expanded="false">Nghĩa</button>${sayB(l[0], '', 'ic')}</div></div></div>`;
+    const wait = (ms) => new Promise((ok, no) => setTimeout(() => (gen === my ? ok() : no(0)), ms));
+    async function says(who, l) {   // "đang gõ…" rồi tin nhắn hiện ra
+      if (who) { add(`<div class="msg ${lastWho === who ? 'same' : ''}"><div class="who"><span class="zh">${P[who].zh}</span></div>${av(who)}<div class="bb typing"><i></i><i></i><i></i></div></div>`, lastWho); await wait(Math.min(1100, 350 + l[0].length * 22)); chat.lastElementChild.remove(); }
+      add(bubble(who, l), who); if (SV.snd) speak(l[0], who);
+    }
+    const reading = (l) => (SV.snd && SS && voices.length ? 500 + l[0].length * 210 : 450 + l[0].length * 45);   // chờ đọc xong tin trước
+    function relShow(who, d) {
+      if (!who || !d) return; R.rel[who] = (R.rel[who] || 0) + d; SV.rels[R.k] = R.rel;
+      if (d < 0 || d > 1) add(`<p class="sys ${d < 0 ? 'dn' : ''}">${P[who].zh} ${d < 0 ? 'hơi phật ý' : d > 2 ? 'rất cảm động' : 'thấy quý bạn hơn'}</p>`);
+    }
+    function button(label, fn) { ask.innerHTML = `<button class="btn go" id="nx">${label}</button>`; $('#nx').addEventListener('click', fn); keyFn = (e) => { if (e.key === 'Enter') { e.preventDefault(); fn(); } }; down(); }
+
+    async function node(id) {
+      const N = ND[id], l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = N.pl || W.place[N.bg];
+      R.id = id; SV.run = N.end ? null : R; SV.flags[id] = 1; save(); keyFn = null; ask.innerHTML = '<p class="vi">…</p>';
+      $('.prog i').style.width = (N.end ? 100 : ids.indexOf(id) / ids.length * 100) + '%';
+      const pn = pl.split(' · ')[0];
+      if (pn !== place) { add(`<div class="place">${esc(pl)}</div>`); place = pn; } $('#pl').textContent = pl;
+      if (N.nar) { add(`<p class="nar">${esc(N.nar)}</p>`); await wait(500); }
+      for (const m of N.pre || []) { await says(m.who, m.l); await wait(reading(m.l)); }
+      await says(N.who, l);
+      if (N.end) {
+        const e = SV.ends[R.k] = SV.ends[R.k] || []; if (!e.includes(id)) e.push(id);
+        SV.last[R.k] = id; save(); button('Xem kết chương', () => finish(R, N)); return;
+      }
+      choose(N, l, shuffle(N.o.filter((o) => !o.need || has(o.need))));
+    }
+    function choose(N, l, opts) {
+      ask.innerHTML = `<p class="goal">${esc(N.g)}</p>${opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd>${o.by ? `<em>${esc(o.by)}</em>` : ''}<span class="zh">${esc(o.l[0])}</span><span class="py">${esc(o.l[1])}</span></button>`).join('')}`;
+      ask.scrollTop = 0; down(); requestAnimationFrame(down);
+      let lock = false;
+      const pick = async (o) => {
+        if (lock) return; lock = true; keyFn = null; hush(); ask.innerHTML = '<p class="vi">…</p>';
+        const ok = o.t === 'ok';
+        add(`<div class="me ${ok ? '' : 'x'}"><div class="zh">${esc(o.l[0])}</div><div class="py">${esc(o.l[1])}</div></div>`);
+        if (o.set) SV.flags[o.set] = 1;
+        if (!ok) R.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
+        else if (o.nat) R.log.push({ me: o.l, nat: o.nat });
+        await wait(350);
+        if (o.r) { if (N.who) { await says(N.who, o.r); } else add(`<p class="nar">${esc(o.r[2])}</p>`); }
+        relShow(N.who, o.rel);
+        if (o.why) add(`<p class="why">${esc(o.why)}</p>`);
+        save();
+        if (!o.go) { choose(N, l, opts.filter((x) => x !== o)); return; }
+        if (!ok) { button('Tiếp tục', () => node(o.go).catch(() => {})); return; }   // có lời giải thích: chờ đọc xong
+        if (o.r) await wait(reading(o.r));
+        await node(o.go);
+      };
+      const run = (o) => pick(o).catch((e) => { if (e) throw e; });
+      ask.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => run(opts[+b.dataset.i])));
+      keyFn = (e) => { const i = ['1', '2', '3', '4'].indexOf(e.key); if (i >= 0 && opts[i]) run(opts[i]); else if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); speak(l[0], N.who); } };
+    }
+    node(R.id).catch((e) => { if (e) throw e; });
+  }
+
+  const mood = (v) => (v >= 4 ? 'Rất tin bạn' : v > 0 ? 'Có thiện cảm' : v === 0 ? 'Còn dè dặt' : 'Hơi phật ý');
+  /* ---- sổ tay: chỉ hiện người đã gặp và điều đã biết ---- */
+  function book(back) {
+    leave();
+    const rel = {}; Object.values(SV.rels).forEach((r) => Object.keys(r).forEach((w) => { rel[w] = (rel[w] || 0) + r[w]; }));   // cộng lượt chơi gần nhất của từng chương
+    const known = Object.keys(P).map((w) => [w, [...new Set(W.facts.filter((f) => f[1] === w && SV.flags[f[0]]).map((f) => f[2]))]]).filter(([w, f]) => f.length || w in rel);
+    app.innerHTML = `<div class="home"><header><h1>Sổ tay nhân vật</h1><p>${known.length ? 'Những người bạn đã gặp và điều bạn biết về họ, gộp từ mọi vai.' : 'Bạn chưa gặp ai. Chơi một chương rồi quay lại đây.'}</p></header><div class="top"><button class="btn go" id="bk">Quay lại</button></div>
+      <div class="book">${known.map(([w, f]) => `<section class="panel"><div class="hd">${av(w)}<div><b class="zh">${P[w].zh}</b> <span class="py">${P[w].py}</span><div class="vi">${P[w].vi}${w in rel ? ' · ' + mood(rel[w]).toLowerCase() : ''}</div></div></div><ul>${f.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></section>`).join('')}</div></div>`;
+    $('#bk').addEventListener('click', back);
+  }
+
+  /* ---- xem lại cuối chương ---- */
+  function finish(R, N) {
+    leave();
+    const bad = R.log.filter((x) => x.why), nat = R.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(R.k), nx = role.chs[role.chs.indexOf(R.k) + 1];
+    app.innerHTML = `<div class="done"><section class="panel"><h1>${esc(N.end[0])}</h1><p class="lead">${esc(N.end[1])}</p><p class="vi" style="margin-top:10px">Bạn đã xem ${SV.ends[R.k].length} trên 2 kết của chương này.</p>
+        <div class="ppl">${Object.keys(R.rel).map((w) => `<div>${av(w)}<span><b class="zh">${P[w].zh}</b><small>${mood(R.rel[w])}</small></span></div>`).join('')}</div></section>
+      <div class="top">${nx ? `<button class="btn go" id="nxt">Chương sau: ${esc(W.chs[nx][0])}</button>` : ''}<button class="btn ${nx ? '' : 'go'}" id="again">Chơi lại, chọn khác đi</button><button class="btn" id="bk2">Sổ tay nhân vật</button><button class="btn" id="hm">Chọn vai khác</button></div>
+      <section class="panel"><h2>Câu cần sửa</h2>${bad.length ? bad.map((x) => `<div class="it"><s class="zh">${esc(x.me[0])}</s><p class="vi">${esc(x.why)}</p><div class="rw"><div><div class="lb">Nên nói</div><div class="zh">${esc(x.better[0])}</div><div class="py">${esc(x.better[1])}</div><div class="vi">${esc(x.better[2])}</div></div>${sayB(x.better[0])}</div></div>`).join('') : '<p class="vi">Không có câu nào lệch. Mọi người đều hiểu bạn ngay.</p>'}</section>
+      ${nat.length ? `<section class="panel"><h2>Người Đài Loan hay nói</h2><p class="vi">Câu của bạn đã đúng. Đây là cách nói đời thường hơn.</p>${nat.map((x) => `<div class="it"><div class="vi">Bạn nói: <span class="zh" style="font-size:16px">${esc(x.me[0])}</span></div><div class="rw"><div><div class="zh">${esc(x.nat[0])}</div><div class="py">${esc(x.nat[1])}</div><div class="vi">${esc(x.nat[2])}</div></div>${sayB(x.nat[0])}</div></div>`).join('')}</section>` : ''}
+      <section class="panel"><h2>Từ trong chương</h2><div class="voc">${STORY[R.k].voc.map((v) => `<div class="it"><div class="rw"><div><span class="zh">${v[0]}</span> <span class="lb">${v[3]}</span><div class="py">${v[1]}</div><div class="vi">${v[2]}</div></div>${sayB(v[0])}</div></div>`).join('')}</div></section></div>`;
+    const back = () => finish(R, N);
+    if (nx) $('#nxt').addEventListener('click', () => begin(nx));
+    $('#again').addEventListener('click', () => begin(R.k)); $('#bk2').addEventListener('click', () => book(back)); $('#hm').addEventListener('click', home);
+  }
+  setPy(); home();
+})();

@@ -11,25 +11,36 @@ load_phrases_dict({'星期五': [['xīng'], ['qí'], ['wǔ']], '星期': [['xīn
   '沒關係': [['méi'], ['guān'], ['xi']], '塞車': [['sāi'], ['chē']], '喔': [['o']], '啦': [['la']], '耶': [['ye']], '還給': [['huán'], ['gěi']], '還回去': [['huán'], ['huí'], ['qù']], '還沒': [['hái'], ['méi']], '拿到的': [['ná'], ['dào'], ['de']],
   '謝謝': [['xiè'], ['xie']], '爺爺': [['yé'], ['ye']], '何爺爺': [['hé'], ['yé'], ['ye']], '先生': [['xiān'], ['shēng']], '老先生': [['lǎo'], ['xiān'], ['shēng']], '杯子': [['bēi'], ['zi']], '空杯子': [['kōng'], ['bēi'], ['zi']], '空的': [['kōng'], ['de']], '房子': [['fáng'], ['zi']], '桌子': [['zhuō'], ['zi']], '孩子': [['hái'], ['zi']], '樣子': [['yàng'], ['zi']], '位子': [['wèi'], ['zi']], '老樣子': [['lǎo'], ['yàng'], ['zi']],
   '東西': [['dōng'], ['xi']], '晚上': [['wǎn'], ['shàng']], '時候': [['shí'], ['hòu']], '明白了': [['míng'], ['bái'], ['le']], '關心': [['guān'], ['xīn']], '好像': [['hǎo'], ['xiàng']], '不好意思': [['bù'], ['hǎo'], ['yì'], ['si']], '為什麼': [['wèi'], ['shén'], ['me']], '說話': [['shuō'], ['huà']], '樓下的': [['lóu'], ['xià'], ['de']], '剛搬來': [['gāng'], ['bān'], ['lái']],
-  '另外算': [['lìng'], ['wài'], ['suàn']], '行李': [['xíng'], ['lǐ']], '那怎麼行': [['nà'], ['zěn'], ['me'], ['xíng']], '重點': [['zhòng'], ['diǎn']], '這不是重點': [['zhè'], ['bú'], ['shì'], ['zhòng'], ['diǎn']], '帶著': [['dài'], ['zhe']], '聽得': [['tīng'], ['de']], '學得': [['xué'], ['de']], '每個': [['měi'], ['ge']], '這個': [['zhè'], ['ge']], '那個': [['nà'], ['ge']], '看看': [['kàn'], ['kan']], '問問': [['wèn'], ['wen']], '清楚': [['qīng'], ['chu']], '麻煩': [['má'], ['fan']], '哎': [['āi']], '嗯': [['ēn']]})
+  '另外算': [['lìng'], ['wài'], ['suàn']], '行李': [['xíng'], ['lǐ']], '那怎麼行': [['nà'], ['zěn'], ['me'], ['xíng']], '重點': [['zhòng'], ['diǎn']], '這不是重點': [['zhè'], ['bú'], ['shì'], ['zhòng'], ['diǎn']], '帶著': [['dài'], ['zhe']], '聽得': [['tīng'], ['de']], '學得': [['xué'], ['de']], '每個': [['měi'], ['ge']], '這個': [['zhè'], ['ge']], '那個': [['nà'], ['ge']], '看看': [['kàn'], ['kan']], '問問': [['wèn'], ['wen']], '清楚': [['qīng'], ['chu']], '麻煩': [['má'], ['fan']], '哎': [['āi']], '下個月': [['xià'], ['ge'], ['yuè']], '查查看': [['chá'], ['chá'], ['kàn']], '教我': [['jiāo'], ['wǒ']], '要教我': [['yào'], ['jiāo'], ['wǒ']], '爸爸': [['bà'], ['ba']], '談談': [['tán'], ['tan']], '的確': [['dí'], ['què']], '垃圾': [['lè'], ['sè']], '專用垃圾袋': [['zhuān'], ['yòng'], ['lè'], ['sè'], ['dài']], '說得': [['shuō'], ['de']], '差得遠': [['chà'], ['de'], ['yuǎn']], '寫得': [['xiě'], ['de']], '做得': [['zuò'], ['de']], '覺得': [['jué'], ['de']], '記得': [['jì'], ['de']], '忙不過來': [['máng'], ['bú'], ['guò'], ['lái']], '為難': [['wéi'], ['nán']], '為了': [['wèi'], ['le']], '漲': [['zhǎng']], '拿著': [['ná'], ['zhe']], '寫著': [['xiě'], ['zhe']], '便當': [['biàn'], ['dāng']], '排骨': [['pái'], ['gǔ']], '方便': [['fāng'], ['biàn']], '聊聊': [['liáo'], ['liao']], '聽聽': [['tīng'], ['ting']], '看看': [['kàn'], ['kan']], '呢': [['ne']], '嗎': [['ma']], '吧': [['ba']], '啊': [['a']], '呃': [['è']], '咦': [['yí']], '喂': [['wéi']], '處理': [['chǔ'], ['lǐ']], '重要': [['zhòng'], ['yào']], '銀行': [['yín'], ['háng']], '朋友': [['péng'], ['you']], '老闆答應': [['lǎo'], ['bǎn'], ['dā'], ['yìng']], '答應': [['dā'], ['yìng']], '答應了': [['dā'], ['yìng'], ['le']], '嗯': [['ēn']]})
+def tone(x):
+    for i, cs in enumerate(('āēīōūǖ', 'áéíóúǘ', 'ǎěǐǒǔǚ', 'àèìòùǜ')):
+        if any(c in x for c in cs): return i + 1
+    return 0
 def py(z):
-    s = ' '.join(x.strip() for x in lazy_pinyin(z, style=Style.TONE) if x.strip())
-    s = re.sub(r'\s+([，。？！、；：」』])', r'\1', s); s = re.sub(r'([「『])\s*', r'\1', s)
+    p = lazy_pinyin(z, style=Style.TONE, errors=lambda x: list(x)); assert len(p) == len(z), z
+    for i, c in enumerate(z[:-1]):   # biến điệu của 一 và 不 theo âm sau
+        t, han = tone(p[i + 1]), '\u4e00' <= z[i + 1] <= '\u9fff'
+        if c == '不' and han: p[i] = 'bú' if t == 4 else 'bù'
+        if c == '一' and han and (i == 0 or z[i - 1] not in '第十星期') and z[i + 1] not in '二三四五六七八九月號': p[i] = 'yí' if t == 4 or z[i + 1] == '個' else 'yì'
+        if c == '一' and i and z[i - 1] in '第十期': p[i] = 'yī'
+    s = ' '.join(x.strip() for x in p if x.strip())
+    s = re.sub(r'\s+([，。？！、；：」』])', r'\1', s); s = re.sub(r'([「『])\s*', r'\1', s); s = re.sub(r'… …', '……', s)
     for a, b in {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '……': '… ', '…': '…', '、': ', ', '「': '“', '」': '”', '『': '‘', '』': '’', '：': ': '}.items(): s = s.replace(a, b)
     s = re.sub(r'\s+', ' ', s).strip()
     s = re.sub(r'\s+([,.?!…”’])', r'\1', s)
-    for a in ('míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán'): s = s.replace(a, a.title())
-    s = s.replace('xìng hé', 'xìng Hé').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye')
+    for a in ('ā bǎo', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán'): s = s.replace(a, a.title())
+    s = s.replace('xìng hé', 'xìng Hé').replace('hé xiǎo lián', 'Hé Xiǎo Lián').replace('hé Xiǎo', 'Hé Xiǎo').replace('xìng chén', 'xìng Chén').replace('chén jīng', 'Chén jīng').replace('chén xiān', 'Chén xiān').replace('xìng ruǎn', 'xìng Ruǎn').replace('wáng lǎo', 'Wáng lǎo').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye')
     return re.sub(r'(^|[.?!] ?[”’]?\s?|: “)([a-zāáǎàēéěèōóǒòêü])', lambda m: m[1] + m[2].upper(), s)
 def L(z, v): return [z, py(z), v]
-def O(t, z, v, go=None, r=None, why=None, rel=0, mood=None, set=None, need=None, by=None):
+def O(t, z, v, go=None, r=None, why=None, rel=None, mood=None, set=None, need=None, by=None):
+    if rel is None: rel = 1 if t == 'ok' else -1 if go else 0
     d = dict(t=t, l=L(z, v), rel=rel)
     if go: d['go'] = go
     if r: d['r'] = L(*r)
     for k, x in (('why', why), ('mood', mood), ('set', set), ('need', need), ('by', by)):
         if x: d[k] = x
     return d
-def N(bg, who, mood, z, v, g=None, o=None, nar=None, nat=None, alt=None, end=None):
+def N(bg, who, mood, z, v, g=None, o=None, nar=None, nat=None, alt=None, end=None, pl=None, pre=None):
     d = dict(bg=bg, who=who, mood=mood, l=L(z, v))
     if g: d['g'] = g
     if o: d['o'] = o
@@ -39,6 +50,8 @@ def N(bg, who, mood, z, v, g=None, o=None, nar=None, nat=None, alt=None, end=Non
         o[i]['nat'] = L(nat[0], nat[1])
     if alt: d['alt'] = dict(need=alt[0], l=L(alt[1], alt[2]))
     if end: d['end'] = end
+    if pl: d['pl'] = pl
+    if pre: d['pre'] = [dict(who=w, l=L(z, v)) for w, z, v in pre]
     return d
 
 CH = {}
@@ -159,6 +172,8 @@ CH['hai'] = dict(start='w1', nodes=dict(
 VOC = {'an': [('搬', 'chuyển, dọn (nhà)'), ('房租', 'tiền thuê nhà'), ('另外', 'riêng, ngoài ra'), ('安靜', 'yên lặng'), ('毛巾', 'khăn'), ('推薦', 'gợi ý, giới thiệu')],
        'hai': [('遲到', 'đến muộn'), ('塞車', 'kẹt xe'), ('冰箱', 'tủ lạnh'), ('平常', 'bình thường, mọi khi'), ('馬上', 'ngay lập tức'), ('決定', 'quyết định')]}
 if __name__ == '__main__':
+    import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    ns = dict(L=L, O=O, N=N, CH=CH, VOC=VOC); exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'story2.py'), encoding='utf-8').read(), ns)
     R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
     tb = json.load(open(os.path.join(R, 'data', 'tbcl.json'), encoding='utf-8'))
     rows = next(v for v in tb.values() if isinstance(v, list) and v and isinstance(v[0], list))
@@ -174,7 +189,7 @@ if __name__ == '__main__':
                 assert o['t'] == 'ok' or 'why' in o
             assert 'end' in x or any('go' in o and 'need' not in o for o in x['o'])
         c['voc'] = [[w, py(w).lower(), v, LV.get(w, '')] for w, v in VOC[k]]
-    open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\n')
+    open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\nwindow.WORLD = ' + json.dumps(ns['WORLD'], ensure_ascii=False, indent=1) + ';\n')
     for c in CH.values():
         for i, x in c['nodes'].items():
-            for l in [x['l']] + ([x['alt']['l']] if 'alt' in x else []) + [q for o in x.get('o', []) for q in ([o['l']] + ([o['r']] if 'r' in o else []))]: print(l[0], '|', l[1])
+            for l in [x['l']] + [y['l'] for y in x.get('pre', [])] + ([x['alt']['l']] if 'alt' in x else []) + [q for o in x.get('o', []) for q in ([o['l']] + ([o['nat']] if 'nat' in o else []) + ([o['r']] if 'r' in o else []))]: print(l[0], '|', l[1])
