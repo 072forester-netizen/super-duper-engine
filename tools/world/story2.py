@@ -118,7 +118,7 @@ CH['hai2'] = dict(start='q1', nodes=dict(
    nar='Quán đóng cửa. Ông Chu lau đi lau lại một chiếc tách đã sạch.', nat=('別擔心啦，我們一起想辦法。', '一起想辦法 (cùng nghĩ cách) cho thấy bạn đứng cùng phía.')),
  q10=T('qing', 'Tin nhắn', '欸欸，聽說陳先生又來了？我朋友阿寶在他們公司上班耶！', 'Này này, nghe nói ông Trần lại tới à? Bạn mình là A Bảo làm ở công ty đó đấy!', 'Tận dụng tin này.', [
    O('ok', '真的？你可以幫我們約他出來聊聊嗎？', 'Thật à? Bạn hẹn cậu ấy ra nói chuyện giúp bọn mình được không?', 'q11', r=('可以啊！他人超好的！', 'Được chứ! Cậu ấy siêu tốt luôn!')),
-   O('ok', '他知道這家店的事嗎？', 'Cậu ấy có biết chuyện quán này không?', 'q11', r=('嗯……應該還不知道耶，他是新來的。', 'Ừm… chắc chưa biết đâu, cậu ấy mới vào mà.')),
+   O('ok', '他知道這家店的事嗎？', 'Cậu ấy có biết chuyện quán này không?', 'q11', r=('知道啊！他前幾天還來過耶。', 'Biết chứ! Mấy hôm trước cậu ấy còn ghé mà.')),
    O('bad', '阿寶多少錢？', 'A Bảo bao nhiêu tiền?', r=('哈哈哈，他是人，不是東西啦！', 'Ha ha ha, cậu ấy là người, có phải đồ vật đâu!'), why='阿 + tên là cách gọi thân mật tên người: 阿寶, 阿海.')],
    nat=('真假？可以幫我們約他嗎？', '真假？(thật hay đùa?) là tiếng lóng người trẻ Đài Loan rất hay nhắn.')),
  q11=T('zhou', TOI, '快十點了。今天，辛苦了。第一步，你覺得要做什麼？', 'Gần mười giờ rồi. Hôm nay, vất vả rồi. Bước đầu tiên, cháu nghĩ nên làm gì?', 'Quyết định của bạn.', [

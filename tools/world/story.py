@@ -23,12 +23,21 @@ def py(z):
         if c == '不' and han: p[i] = 'bú' if t == 4 else 'bù'
         if c == '一' and han and (i == 0 or z[i - 1] not in '第十星期') and z[i + 1] not in '二三四五六七八九月號': p[i] = 'yí' if t == 4 or z[i + 1] == '個' else 'yì'
         if c == '一' and i and z[i - 1] in '第十期': p[i] = 'yī'
+    for i, c in enumerate(z):   # chữ nhiều âm, đọc theo cách Đài Loan
+        a, b = z[i - 1] if i else '', z[i + 1:i + 2]
+        if c == '著' and a != '睡': p[i] = 'zhe'
+        if c == '得' and a: p[i] = 'dé' if a in '值不' or b == '到' and a != '聽' and a != '做' else 'de'
+        if c == '個' and z[i - 1:i + 2] != '我個人': p[i] = 'ge'
+        if c == '期': p[i] = 'qí'
+        if c == '倒' and b == '是': p[i] = 'dào'
+        if c == '楚': p[i] = 'chu'
+        if c == '還' and (b == '了' or z[i - 1:i + 2] == '不還？' or b == '給'): p[i] = 'huán'
     s = ' '.join(x.strip() for x in p if x.strip())
     s = re.sub(r'\s+([，。？！、；：」』])', r'\1', s); s = re.sub(r'([「『])\s*', r'\1', s); s = re.sub(r'… …', '……', s)
     for a, b in {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '……': '… ', '…': '…', '、': ', ', '「': '“', '」': '”', '『': '‘', '』': '’', '：': ': '}.items(): s = s.replace(a, b)
     s = re.sub(r'\s+', ' ', s).strip()
     s = re.sub(r'\s+([,.?!…”’])', r'\1', s)
-    for a in ('ā bǎo', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán', 'nán mén', 'kǒng miào'): s = s.replace(a, a.title())
+    for a in ('ā bǎo', 'ā hǎi', 'ā dé', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán', 'nán mén', 'kǒng miào'): s = s.replace(a, a.title())
     s = s.replace('xìng hé', 'xìng Hé').replace('hé xiǎo lián', 'Hé Xiǎo Lián').replace('hé Xiǎo', 'Hé Xiǎo').replace('xìng chén', 'xìng Chén').replace('chén jīng', 'Chén jīng').replace('chén xiān', 'Chén xiān').replace('lín ā', 'Lín ā').replace(' ～', '').replace('O K', 'OK').replace('xìng ruǎn', 'xìng Ruǎn').replace('wáng lǎo', 'Wáng lǎo').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye')
     return re.sub(r'(^|[.?!] ?[”’]?\s?|: “)([a-zāáǎàēéěèōóǒòêü])', lambda m: m[1] + m[2].upper(), s)
 def L(z, v): return [z, py(z), v]
@@ -173,7 +182,9 @@ VOC = {'an': [('搬', 'chuyển, dọn (nhà)'), ('房租', 'tiền thuê nhà')
        'hai': [('遲到', 'đến muộn'), ('塞車', 'kẹt xe'), ('冰箱', 'tủ lạnh'), ('平常', 'bình thường, mọi khi'), ('馬上', 'ngay lập tức'), ('決定', 'quyết định')]}
 if __name__ == '__main__':
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    ns = dict(L=L, O=O, N=N, CH=CH, VOC=VOC); exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'story2.py'), encoding='utf-8').read(), ns)
+    ns = dict(L=L, O=O, N=N, CH=CH, VOC=VOC)
+    for f in ('story2.py', 'story3.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), ns)
+    ids = [i for c in CH.values() for i in c['nodes']]; assert len(ids) == len(set(ids)), 'tên nút trùng'
     R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
     tb = json.load(open(os.path.join(R, 'data', 'tbcl.json'), encoding='utf-8'))
     rows = next(v for v in tb.values() if isinstance(v, list) and v and isinstance(v[0], list))
@@ -187,6 +198,7 @@ if __name__ == '__main__':
                 assert 'go' not in o or o['go'] in n, (i, o)
                 assert 'go' in o or ('why' in o and 'r' in o), (i, o)
                 assert o['t'] == 'ok' or 'why' in o
+            assert x['who'] is None or x['who'] in ns['WORLD']['people'], i
             assert 'end' in x or any('go' in o and 'need' not in o for o in x['o'])
         c['voc'] = [[w, py(w).lower(), v, LV.get(w, '')] for w, v in VOC[k]]
     open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\nwindow.WORLD = ' + json.dumps(ns['WORLD'], ensure_ascii=False, indent=1) + ';\n')
