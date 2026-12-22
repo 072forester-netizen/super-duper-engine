@@ -582,6 +582,7 @@
   let actx = null;
   /* Tiếng và bộ nhạc cụ của bản 2.0 nằm ở games/audio.js; ở đây chỉ còn bật/tắt và bản nhạc từng trò. */
   function sfx(kind) {
+    if (SITE.solo) Motion.beat(kind);
     if (G.sound === false) return;
     try { actx = Sound.ctx(); Sound.fx(kind); } catch (e) { /* máy không có âm thanh: bỏ qua */ }
   }
@@ -819,7 +820,7 @@
 
   /* Màn chơi toàn màn hình (gm-full) bắt đầu ngay dưới thanh trên cùng. */
   function fitFull() { const t = $('.topbar'); document.body.style.setProperty('--tb', (t ? t.offsetHeight : 61) + 'px'); }
-  window.addEventListener('resize', fitFull);
+  if (!SITE.solo) window.addEventListener('resize', fitFull); // /choi: Motion theo dõi thanh trên
 
   /* ---------- điều hướng ---------- */
   let cleanup = null;
@@ -962,7 +963,7 @@
       if (hud) full.querySelector(':scope > .gm-left').prepend(hud);
     }
     const out = full.querySelector('.gm-arena [id$="-out"]');
-    if (out) side.querySelector('.gm-side-out').appendChild(out);
+    if (out) { full._out = document.createComment(''); out.before(full._out); side.querySelector('.gm-side-out').appendChild(out); }
     const hl = side.querySelector('.gm-hist');
     const top = (deskHist[0] || {}).t || '';
     if (hl.dataset.n !== String(deskHist.length) || hl.dataset.t !== top) {
@@ -976,7 +977,15 @@
     if (go && !go.dataset.kh) go.dataset.kh = kName(keysOf('g.go')[0] || '');
   }
   new MutationObserver(() => desk()).observe(app, { childList: true, subtree: true });
-  DESK.addEventListener('change', () => route());
+  // kéo cửa sổ hoặc xoay máy qua mốc ba cột: xếp lại tại chỗ, ván đang chơi giữ nguyên (2.0)
+  DESK.addEventListener('change', () => {
+    const f = $('.gm-full'); if (!f) { route(); return; }
+    if (DESK.matches) { desk(); return; }
+    const out = f.querySelector('.gm-side-out [id$="-out"]'), hud = f.querySelector('.gm-left > .gm-hud');
+    if (out && f._out) f._out.replaceWith(out);
+    if (hud) f.prepend(hud);
+    f.querySelectorAll(':scope > .gm-left, :scope > .gm-side').forEach((x) => x.remove()); f.classList.remove('desk');
+  });
   /* Mạng theo mức chơi (người dùng 2026-12-19): Dễ 5 mạng, Trung bình 3, Khó 1. Sai hoặc hết giờ mất một mạng, hết mạng là hết ván.
      Áp cho mọi trò hỏi từng câu và hai trò chữ rơi; mỗi trò nhớ mức riêng ở G[trò].life (mặc định Trung bình). */
   const LIFE = { 1: 5, 2: 3, 3: 1 };
@@ -1088,7 +1097,7 @@
         ${o.best ? `<p class="gm-best">${o.best}</p>` : ''}
         ${o.note ? `<details class="gm-how"><summary>Cách chơi</summary><p class="note gm-note">${esc(o.note)}</p></details>` : ''}
       </div>`;
-    if (SITE.solo) { if (!$('.lb-home')) viewHome(); Lobby.openSheet(app, html); } else app.innerHTML = html;
+    if (SITE.solo) { Motion.stop(); if (!$('.lb-home')) viewHome(); Lobby.openSheet(app, html); } else app.innerHTML = html;
     $$('.gm-picks').forEach((box) => box.addEventListener('click', (e) => {
       const b = e.target.closest('.gm-pick'); if (!b) return;
       sfx('tap');
@@ -1096,7 +1105,7 @@
       o.opts.find((x) => x.id === box.dataset.op).set(b.dataset.v); saveG();
       const tm = $('#gm-time'); if (tm && o.time) tm.innerHTML = o.time();
     }));
-    $('#gm-go').addEventListener('click', () => { Sound.fresh(); sfx('go'); if (DUEL.on) duelOff(); Rank.begin(); o.go(); });
+    $('#gm-go').addEventListener('click', () => { Sound.fresh(); sfx('go'); if (DUEL.on) duelOff(); if (SITE.solo) Motion.start(); Rank.begin(); o.go(); });
     const vsb = $('#gm-vsgo');
     if (vsb) vsb.addEventListener('click', () => {
       sfx('tap');
@@ -2616,6 +2625,7 @@
           <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(s.zh)}</div><div class="py-line">${esc(s.tiles.map((t) => t[1]).filter(Boolean).join(' '))}</div><div class="note">${esc(s.t)}</div></div>${sayBtn(s.zh)}</div></div>`;
         const go = lives > 0 && n + 1 < qs.length;
         $('#or-acts').innerHTML = endBtn('or-next', go, true);
+        const box = $('.or-full .ga-in'); if (box.scrollHeight > box.clientHeight + 2) box.scrollTo({ top: box.scrollHeight, behavior: 'smooth' }); // máy nhỏ, câu dài: cuộn tới đáp án
         sayAns(s.zh);
         $('#or-next').addEventListener('click', () => { if (go) { n++; show(); } else finish(); });
         autoNext('#or-next', go);

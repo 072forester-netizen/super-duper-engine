@@ -107,7 +107,11 @@ window.Scene = (() => {
   // chân trời nằm ở tỉ lệ y của phần tử at (1 = mép dưới), cộng thêm dy điểm, theo khi đổi cỡ màn hình
   function at(node, y = 1, dy = 0) {
     const d = el(); if (!d || !node) return;
-    const put = () => { const r = node.getBoundingClientRect(); d.style.setProperty('--hx', r.left + r.width / 2 + 'px'); d.style.setProperty('--hy', r.top + r.height * y + dy + 'px'); };
+    const put = () => {
+      // điện thoại xoay ngang: cảnh nằm nửa trái, chân trời dưới câu hỏi
+      if (innerHeight <= 500 && innerWidth >= 560) { d.style.setProperty('--hx', innerWidth * .27 + 'px'); d.style.setProperty('--hy', innerHeight * .74 + 'px'); return; }
+      const r = node.getBoundingClientRect(); d.style.setProperty('--hx', r.left + r.width / 2 + 'px'); d.style.setProperty('--hy', r.top + r.height * y + dy + 'px');
+    };
     put(); const ro = new ResizeObserver(() => (d.isConnected && node.isConnected ? put() : ro.disconnect())); ro.observe(node); ro.observe(document.body);
   }
   return { html, lit, light, at };

@@ -17,6 +17,7 @@
   <link rel="stylesheet" href="../games/scenes.css?v=2.0.0">
   <link rel="stylesheet" href="../games/lobby.css?v=2.0.0">
   <link rel="stylesheet" href="../games/play.css?v=2.0.0">
+  <link rel="stylesheet" href="../games/motion.css?v=2.0.0">
   <script>
     /* Web CHỈ có trò chơi (bản 2.0, đánh số riêng với web học). Dùng chung mã với /games nhưng lưu riêng ('choi.*'), không nối sang web học.
        api: địa chỉ Cloudflare Worker xếp hạng + đồng bộ (server/README.md). Để trống = chỉ lưu trên máy. */
@@ -30,6 +31,7 @@
     <div class="top-actions">
       <a class="chip gm-home" href="#/rank" title="Bảng xếp hạng">榜</a>
       <button id="btn-clock" class="chip pc-only" type="button" aria-pressed="true" title="Bật/tắt ngày giờ">時</button>
+      <button id="btn-full" class="chip" type="button" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
       <button id="btn-music" class="chip" type="button" aria-pressed="true" title="Bật/tắt nhạc nền">樂</button>
       <button id="btn-sound" class="chip" type="button" aria-pressed="true" title="Bật/tắt âm thanh">音</button>
       <button id="btn-pinyin" class="chip" type="button" aria-pressed="true" title="Bật/tắt pinyin">拼音</button>
@@ -46,6 +48,7 @@
   <script src="../js/native.js?v=2.0.0"></script>
   <script src="../js/flip.js?v=2.0.0"></script>
   <script src="../games/emblem.js?v=2.0.0"></script>
+  <script src="../games/motion.js?v=2.0.0"></script>
   <script src="../games/lobby.js?v=2.0.0"></script>
   <script src="../games/scene.js?v=2.0.0"></script>
   <script src="../games/audio.js?v=2.0.0"></script>

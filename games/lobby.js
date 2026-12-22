@@ -115,7 +115,7 @@ window.Lobby = (() => {
   }
 
   /* ---------- Màn bắt đầu mở đè lên sảnh ---------- */
-  let opened = false, opener = null, closing = null, viaLobby = false;
+  let opened = false, opener = null, closing = null, viaLobby = false, forGame = '';
   const sheetEl = () => $('#gsheet');
   function openSheet(app, html) {
     const old = sheetEl();
@@ -128,12 +128,15 @@ window.Lobby = (() => {
       <div class="sh-top"><i class="sh-grab"></i><button class="sh-x" type="button" aria-label="Đóng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button></div><div class="sh-in">${html}</div></section></div>`);
     if (lobby) lobby.inert = true;
     const el = sheetEl(), pane = $('.sh-p', el), bg = $('.sh-bg', el), box = $('.sh-in', el);
+    forGame = location.hash;
     pane.setAttribute('aria-label', ($('h1', pane) || {}).textContent || '');
     const phone = matchMedia('(max-width: 699px)').matches;
     if (last != null && lobby && opened) snd('open'); opened = true;
-    move(bg, [{ opacity: 0 }, { opacity: 1 }], 240, 'ease-out');
-    move(pane, phone ? [{ transform: 'translateY(100%)' }, { transform: 'none' }] : [{ transform: 'translateY(32px) scale(.97)', opacity: 0 }, { transform: 'none', opacity: 1 }], phone ? 380 : 260)
-      .then(() => pane.getAnimations().forEach((a) => a.cancel()));
+    if (!(last != null && lobby && Motion.openWin(el, pane, forGame))) {
+      move(bg, [{ opacity: 0 }, { opacity: 1 }], 240, 'ease-out');
+      move(pane, phone ? [{ transform: 'translateY(100%)' }, { transform: 'none' }] : [{ transform: 'translateY(32px) scale(.97)', opacity: 0 }, { transform: 'none', opacity: 1 }], phone ? 380 : 260)
+        .then(() => pane.getAnimations().forEach((a) => a.cancel()));
+    }
     pane.focus({ preventScroll: true });
     $('.sh-x', el).addEventListener('click', leave); bg.addEventListener('click', leave);
     // kéo xuống để đóng: chỉ khi đang ở đầu nội dung, để cuộn và đóng không giành nhau
@@ -164,8 +167,8 @@ window.Lobby = (() => {
     if (lobby) lobby.inert = false;
     if (opener && opener.isConnected) opener.focus({ preventScroll: true });
     const at = pane.style.transform || 'none', op = bg.style.opacity || 1;
-    Promise.all([move(bg, [{ opacity: op }, { opacity: 0 }], 220, 'ease-out'),
-      move(pane, phone ? [{ transform: at }, { transform: 'translateY(100%)' }] : [{ transform: 'none', opacity: 1 }, { transform: 'translateY(16px) scale(.98)', opacity: 0 }], phone ? 260 : 160, 'cubic-bezier(.4, 0, .8, .4)')])
+    (Motion.closeWin(el, pane, forGame) || Promise.all([move(bg, [{ opacity: op }, { opacity: 0 }], 220, 'ease-out'),
+      move(pane, phone ? [{ transform: at }, { transform: 'translateY(100%)' }] : [{ transform: 'none', opacity: 1 }, { transform: 'translateY(16px) scale(.98)', opacity: 0 }], phone ? 260 : 160, 'cubic-bezier(.4, 0, .8, .4)')]))
       .then(() => { el.remove(); if (closing === el) closing = null; });
   }
 
