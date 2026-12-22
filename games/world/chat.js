@@ -13,17 +13,17 @@
 
   let voices = []; const SS = window.speechSynthesis;
   if (SS) { const f = () => { voices = SS.getVoices(); }; f(); if (SS.addEventListener) SS.addEventListener('voiceschanged', f); }
-  /* Mỗi người một giọng: khác độ cao, tốc độ, và khác hẳn giọng nếu máy có nhiều giọng Đài Loan. */
-  const MALE = /zhiwei|yunjhe|eddy|reed|rocko|grandpa/i;
+  /* Hai giọng: nam đọc nhân vật nam, nữ đọc nhân vật nữ (người dùng chọn 2026-12-22). Ưu tiên giọng Google Đài Loan; máy không cho giọng nam thì hạ độ cao của giọng đang có. */
+  const MALE = /ct[de]-|zhiwei|yunjhe|eddy|reed|rocko|grandpa/i, ME = { hai: 'hai', bao: 'bao', giao: 'de' };   // ME: vai nào thì câu người chơi đọc bằng giọng của người đó
+  let role = '';
+  const man = (who) => { const p = P[who || ME[role]]; return !!p && p.g === 'm'; };
   function voiceFor(who) {
-    const n = (v) => v.lang.replace('_', '-').toLowerCase(), p = P[who];
-    const tw = ['zh-tw', 'zh-hant', 'cmn-hant', 'zh'].map((c) => voices.filter((v) => n(v).startsWith(c))).find((l) => l.length) || [];
-    if (!p) return [tw[0]];
-    const same = tw.filter((v) => MALE.test(v.name) === (p.g === 'm')), pool = same.length ? same : tw;
-    const i = Object.keys(P).filter((k) => P[k].g === p.g).indexOf(who);
-    return [pool[i % pool.length], p.g === 'm' && same.length > 0];
+    const n = (v) => v.lang.replace('_', '-').toLowerCase();
+    const tw = ['zh-tw', 'zh-hant', 'cmn-hant', 'cmn-tw', 'zh'].map((c) => voices.filter((v) => n(v).startsWith(c))).find((l) => l.length) || [];
+    const same = tw.filter((v) => MALE.test(v.name + v.voiceURI) === man(who));
+    return [same.find((v) => /google/i.test(v.name)) || same[0] || tw.find((v) => /google/i.test(v.name)) || tw[0], same.length > 0];
   }
-  /* Giọng thu sẵn (voice.js + voice/<chương>.mp3, sinh bởi tools/world/voice.py) nghe được ở mọi nơi; câu chưa thu thì dùng giọng của máy. */
+  /* Giọng thu sẵn đang tạm cất (tools/world/README.md). Có voice.js thì tự dùng, không có thì dùng giọng của máy. */
   let VC = {}, pack = null, talking = false, turn = 0;   // VC: bảng câu của chương đang mở; pack: cả tệp âm thanh của chương
   const clip = (t, who) => VC[(who || '') + '|' + t], canSay = (t, who) => !!clip(t, who) || !!(SS && voices.length);
   function voices4(k) { VC = (window.VOICE || {})[k] || {}; pack = VC && window.VOICE && window.VOICE[k] ? fetch(`voice/${k}.mp3`).then((r) => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { VC = {}; return null; }) : null; }
@@ -39,9 +39,9 @@
     }
     if (!SS) return;
     const busy = SS.speaking || SS.pending; if (busy) SS.cancel();
-    const u = new SpeechSynthesisUtterance(t.replace(/……/g, '，')), [v, man] = voiceFor(who), p = P[who];
+    const u = new SpeechSynthesisUtterance(t.replace(/……/g, '，')), [v, real] = voiceFor(who);
     u.lang = 'zh-TW'; if (v) u.voice = v;
-    u.pitch = p ? p.tone[0] + (man ? .25 : 0) : 1; u.rate = p ? p.tone[1] : .88;   // giọng nam thật thì không cần hạ sâu
+u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
     setTimeout(() => SS.speak(u), busy ? 80 : 0);
   }
   /* Khung web trong app Android không có giọng đọc: bấm loa thì nói rõ, không im lặng. */
@@ -89,7 +89,7 @@
 
   /* ---- khung chat ---- */
   function play(R) {
-    leave(); voices4(R.k); const my = gen, ND = STORY[R.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
+    leave(); role = roleOf(R.k).id; voices4(R.k); const my = gen, ND = STORY[R.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
     app.innerHTML = `<div class="play"><div class="bar"><button class="tool" id="quit">Thoát</button><div class="t"><b>${esc(W.chs[R.k][0])}</b><small id="pl"></small></div><button class="tool" id="t-py" aria-pressed="${SV.py}">拼音</button><button class="tool" id="t-snd" aria-pressed="${SV.snd}" aria-label="Tự đọc câu thoại">${SPK}</button></div>
       <div class="prog"><i style="width:0"></i></div><div class="chat" id="chat" role="log"></div><div class="ask" id="ask"></div></div>`;
     setPy(); $('#quit').addEventListener('click', home);
@@ -107,7 +107,7 @@
     }
     async function heard(l, who) {   // chờ nghe hoặc đọc xong tin trước
       if (!SV.snd || !canSay(l[0], who)) return wait(450 + l[0].length * 45);
-      if (!clip(l[0], who)) return wait(500 + l[0].length * 200 / ((P[who] || { tone: [1, .88] }).tone[1]));
+      if (!clip(l[0], who)) return wait(500 + l[0].length * 220);
       const end = Date.now() + 2500 + l[0].length * 420;
       do await wait(150); while (SV.snd && talking && Date.now() < end);
       return wait(250);

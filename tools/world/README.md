@@ -31,6 +31,10 @@ Khung chat dùng `window.TALK` (trong `story.js`), không gọi `storyAt` nữa:
 - `TALK.level(sv)`: `A1`, `A2`, `B1`, `B2`, hoặc rỗng khi chưa đủ 6 lượt. `run.by`: `[[đúng, tổng], …]` theo dễ, vừa, khó. Là ước tính trong trò, không phải điểm thi.
 - Nút có `tie`: phải cùng bộ câu với nút đó vì lời thoại nhắc lại chi tiết.
 
-## Giọng thu sẵn
+## Giọng đọc
+Dùng giọng Google của máy (speechSynthesis, zh-TW), chỉ hai giọng: nhân vật nam giọng nam, nhân vật nữ giọng nữ, theo `people[].g`. Câu của người chơi đọc theo vai: 阿海, 阿寶, 阿德 là nam; 明安 không nêu giới tính thì dùng giọng nữ mặc định. Máy không cho chọn giọng nam thì hạ độ cao. `tone` không còn dùng.
+
+## Giọng thu sẵn (tạm cất 2026-12-22)
+Người dùng bảo tạm ngưng thu giọng từng người. Gói 9 chương đã thu: thư mục dự án `tocfl-content/games/giong-thu-san/`. Cách dùng khi bật lại:
 `python tools/world/voice.py THƯ_MỤC_MÔ_HÌNH [chương ...]` thu cả chương thành `games/world/voice/<chương>.mp3` và ghi bảng tra `games/world/voice.js`: `window.VOICE[chương]["người|câu chữ Hán"] = [byte đầu, số byte, mã]` (người chơi, chữ trong sổ, từ vựng: người là chuỗi rỗng). Cắt đúng đoạn byte đó ra Blob `audio/mpeg` là phát được. Khung chat tìm trong bảng này trước, không có mới dùng giọng của máy. App Claude trên Android và WebView không có giọng của máy.
 Giọng từng người ở `CAST`. Mô hình Kokoro v1.1-zh, giấy phép Apache 2.0.
