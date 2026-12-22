@@ -151,6 +151,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-home { --hy: 252px; } .tw-home > .tw-sky { --sx: 82% !important; } .tw-home .tw-top p { max-width: min(34rem, 100% - 48px); } .tw-home .tw-top { min-height: calc(var(--hy) - 8px); }
 .tw-x { position: absolute; right: 12px; top: 16px; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: rgba(8, 16, 32, .6); color: var(--text); cursor: pointer; }
 .tw-tabs { display: flex; gap: 8px; margin: 0 -16px; padding: 0 16px; overflow: auto hidden; scrollbar-width: none; }
+@media (hover: hover) and (pointer: fine) { .tw-tabs { flex-wrap: wrap; } } /* chuột không vuốt ngang được: nhiều vai thì xuống dòng */
 .tw-tabs button { flex: none; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; border: 0; border-radius: var(--r-m); background: var(--sf-2); color: var(--text); font: 600 var(--fs-4) var(--disp); cursor: pointer; transition: background-color .2s, color .2s, transform .12s; }
 .tw-tabs button .zh { font-size: var(--fs-2); } .tw-tabs button[aria-selected="true"] { background: var(--lit); color: var(--tier-deep); } .tw-tabs button:active { transform: scale(.97); }
 .tw-ds { margin-bottom: 12px !important; color: #d6e2f0; }

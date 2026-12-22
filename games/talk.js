@@ -1,7 +1,7 @@
 /* 話 Giao tiếp nhập vai "Phố Nguyệt Hà": khung chat bản 2.x (người dùng 2026-12-22: luồng web thiết kế khung chat, luồng nội dung viết truyện).
    Trời phía sau chạy theo đồng hồ trong truyện: mặt trời, mặt trăng, màu trời, đèn cửa sổ và dãy phố đổi theo giờ và nơi chốn của từng cảnh.
    Truyện nằm ở games/world/story.js, sinh bởi tools/world; luật dữ liệu ở tools/world/README.md. Không sửa tay ở đây.
-   games.js nạp tệp này khi mở trò, rồi gọi Talk.open(ctx). Tiến độ lưu ở localStorage 'choi.world2'. Luật giao diện: DESIGN.md §9 "Khung chat". */
+   games.js nạp tệp này khi mở trò, rồi gọi Talk.open(ctx). Tiến độ (SV) do games.js giữ và đồng bộ giữa các máy. Luật giao diện: DESIGN.md §9 "Khung chat". */
 window.Talk = (() => {
   'use strict';
   const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
@@ -11,10 +11,10 @@ window.Talk = (() => {
   const OUT = 'cubic-bezier(.22, 1, .36, 1)';
   let C, W, P, ST; // C: những thứ games.js đưa sang; W, P, ST: thế giới, nhân vật, truyện
 
-  /* flags: điều đã xảy ra ở mọi vai, mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. run: ván đang dở. */
-  const SV = { flags: {}, rels: {}, ends: {}, last: {}, run: null, role: '' };
-  try { Object.assign(SV, JSON.parse(localStorage.getItem('choi.world2') || '{}')); } catch (e) { /* không đọc được thì chơi từ đầu */ }
-  const save = () => { try { localStorage.setItem('choi.world2', JSON.stringify(SV)); } catch (e) { /* không lưu được thì vẫn chơi */ } };
+  /* SV.flags: điều đã xảy ra ở mọi vai, mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. run: ván đang dở.
+     Máy khác có thể gộp vào SV bất cứ lúc nào, nên quên một điều là ghi số âm chứ không xóa (xem mergeStory trong games.js). */
+  let SV, save, inHome = false;
+  const sec = () => Math.floor(Date.now() / 1000), happened = (x) => SV.flags[x] > 0;
   const roleOf = (k) => W.roles.find((r) => r.chs.includes(k));
   const endsOf = (k) => Object.values(ST[k].nodes).filter((n) => n.end).length;
 
@@ -122,7 +122,7 @@ window.Talk = (() => {
   const sunOf = (v) => `<i class="tw-mood" style="--m:${Math.max(0, Math.min(1, (v + 1) / 6)).toFixed(2)}"></i>`;
   const lines = (l, vi = '') => `<div class="zh">${esc(l[0])}</div><div class="py">${esc(l[1])}</div>${vi === null ? '' : `<div class="vi"${vi}>${esc(l[2])}</div>`}`;
   const relAll = () => { const o = {}; Object.values(SV.rels).forEach((r) => Object.keys(r).forEach((w) => { o[w] = (o[w] || 0) + r[w]; })); return o; };
-  const factsOf = (w) => [...new Set(W.facts.filter((x) => x[1] === w && SV.flags[x[0]]).map((x) => x[2]))];
+  const factsOf = (w) => [...new Set(W.facts.filter((x) => x[1] === w && happened(x[0])).map((x) => x[2]))];
   // cấp do máy ước tính (người dùng 2026-12-22: "người chơi không cần lựa chọn cấp độ, chơi xong máy sẽ tính"): mặt trời đứng trên thang A1 → B2
   const LVS = ['A1', 'A2', 'B1', 'B2'];
   const lvScale = (lv) => `<div class="tw-lv" style="--l:${LVS.indexOf(lv)}" aria-hidden="true"><i></i>${LVS.map((x) => `<span${x === lv ? ' class="on"' : ''}>${x}</span>`).join('')}</div>`;
@@ -130,7 +130,7 @@ window.Talk = (() => {
 
   let gen = 0, keyFn = null, rush = null; // gen: đổi màn thì các tin đang chờ bị bỏ; rush: bỏ qua thời gian chờ
   function screen(cls, m, kind, html) {
-    gen++; keyFn = null; rush = null; hush();
+    gen++; keyFn = null; rush = null; inHome = cls === 'tw-home'; hush();
     C.app.innerHTML = `<div class="tw ${cls}">${skyHtml(m, kind)}${html}</div>`;
   }
   // mở chương: ô cảnh của chương phóng ra thành cả màn chơi; về phố thì cảnh thu lại
@@ -157,7 +157,7 @@ window.Talk = (() => {
     </div></div><button class="tw-x" id="tw-out" type="button" aria-label="Về sảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>`);
     C.music('lobby');
     const show = (o, dir = 0) => {
-      SV.role = o.id; save();
+      SV.role = o.id; C.keep();
       $$('.tw-tabs button').forEach((b) => { const on = b.dataset.r === o.id; b.setAttribute('aria-selected', on); if (on) b.parentElement.scrollTo({ left: b.offsetLeft - (b.parentElement.clientWidth - b.offsetWidth) / 2, behavior: dir ? 'smooth' : 'auto' }); });
       $('#tw-role').innerHTML = `<p class="tw-ds">${esc(o.ds)}</p><div class="tw-chs">${o.chs.map((k, i) => {
         const open = !i || SV.last[o.chs[i - 1]], n = (SV.ends[k] || []).length, [m, kd] = startAt(k);
@@ -174,13 +174,14 @@ window.Talk = (() => {
     keyFn = (e) => { const i = idx(); if (e.key === 'Escape') location.hash = '#/'; else if (e.key === 'ArrowRight' && W.roles[i + 1]) show(W.roles[i + 1], 1); else if (e.key === 'ArrowLeft' && i) show(W.roles[i - 1], -1); };
   }
   function begin(k, from) { // chơi lại chương nào thì quên điều đã xảy ra ở chương đó
-    const N = ST[k].nodes; Object.keys(N).forEach((i) => { delete SV.flags[i]; (N[i].o || []).forEach((o) => { if (o.set) delete SV.flags[o.set]; }); });
+    const N = ST[k].nodes; const forget = (x) => { if (happened(x)) SV.flags[x] = -sec(); };
+    Object.keys(N).forEach((i) => { forget(i); (N[i].o || []).forEach((o) => { if (o.set) forget(o.set); }); });
     play({ k, id: ST[k].start, rel: {}, log: [], met: [] }, from);
   }
 
   /* ---------- Khung chat ---------- */
   function play(run, from) {
-    const ND = ST[run.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (x) => !!SV.flags[x], first = ND[run.id], role = roleOf(run.k);
+    const ND = ST[run.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = happened, first = ND[run.id], role = roleOf(run.k);
     meRole = role.id; run.met = run.met || Object.keys(run.rel);
     let place = '', shown = null, lastWho = null, my = 0, log, list, ask;
     const nodePlace = (N) => N.pl || W.place[N.bg] || '';
@@ -236,7 +237,7 @@ window.Talk = (() => {
 
     async function node(id) {
       const N = TALK.node(SV, run, id), l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = nodePlace(N);
-      run.id = id; SV.run = N.end ? null : run; SV.flags[id] = 1; save(); keyFn = null; if (ask.innerHTML) tray('');
+      run.id = id; SV.run = N.end ? null : run; SV.flags[id] = SV.rt = SV.at[run.k] = sec(); save(); keyFn = null; if (ask.innerHTML) tray('');
       $('.tw-prog i').style.transform = `scaleX(${N.end ? 1 : ids.indexOf(id) / ids.length})`;
       const at = N.at || (run.day ? null : [5, 1200]);
       if (at && (at[0] !== run.day || at[1] > run.min)) [run.day, run.min] = at;
@@ -265,7 +266,7 @@ window.Talk = (() => {
         add(`<div class="tw-m me${ok ? '' : ' x'}"><div class="tw-c"><div class="tw-b">${lines(o.l, null)}${stamp()}</div></div></div>`);
         const el = list.lastElementChild, b = $('.tw-b', el).getBoundingClientRect(); el.classList.remove('in');
         if (!still()) $('.tw-b', el).animate([{ transform: `translate(${a.left + (a.width - b.width) / 2 - b.left}px, ${a.top - b.top}px)` }, { transform: 'none' }], { duration: 480, easing: OUT });
-        if (o.set) SV.flags[o.set] = 1;
+        if (o.set) SV.flags[o.set] = sec();
         if (!ok) run.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) run.log.push({ me: o.l, nat: o.nat });
         await wait(350);
@@ -324,10 +325,14 @@ window.Talk = (() => {
   }
   const onKey = (e) => { if (keyFn && !e.defaultPrevented && !e.ctrlKey && !e.metaKey && !e.altKey) keyFn(e); };
   function open(ctx) {
-    C = ctx; W = window.WORLD; P = W.people; ST = window.STORY;
+    C = ctx; SV = C.SV; save = C.save; W = window.WORLD; P = W.people; ST = window.STORY;
     document.addEventListener('click', onClick); document.addEventListener('keydown', onKey);
     home();
   }
-  function close() { gen++; keyFn = null; hush(); document.removeEventListener('click', onClick); document.removeEventListener('keydown', onKey); if (SV.run) save(); }
-  return { open, close };
+  function close() { gen++; keyFn = null; inHome = false; hush(); document.removeEventListener('click', onClick); document.removeEventListener('keydown', onKey); if (SV.run) save(); }
+  function refresh() { // tiến độ từ máy khác vừa về: chỉ vẽ lại trang phố, không chen ngang lúc đang chơi
+    if (!inHome) return;
+    const y = $('.tw-scroll').scrollTop; home(); $('.tw-scroll').scrollTop = y;
+  }
+  return { open, close, refresh };
 })();
