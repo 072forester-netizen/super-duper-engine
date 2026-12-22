@@ -9,6 +9,24 @@ window.Lobby = (() => {
   const EASE = 'cubic-bezier(.22, 1, .36, 1)';
   const move = (el, frames, ms, easing = EASE) => (still() ? Promise.resolve() : el.animate(frames, { duration: ms, easing, fill: 'both' }).finished.catch(() => {}));
 
+  /* ---------- Chân trời ----------
+     Người dùng 2026-12-22: "cảm giác tương lai tươi sáng đang chờ phía trước". Đường chân trời lúc bình minh nằm dưới chữ của trò nổi bật,
+     càng gần bậc kế (--sun 0–1) càng sáng; màn kết quả và thăng hạng dùng lại, đặt thấp (low) và sáng hẳn. */
+  const dawn = (kind, lit = 1) => `<div class="dawn ${kind}" style="--sun:${lit}" aria-hidden="true"><i></i><b></b></div>`;
+  const sun = (pc) => { const el = $('.dawn.home'); if (el) el.style.setProperty('--sun', pc / 100); };
+  function horizon(root) {
+    const el = $('.dawn.home'); if (!el) return;
+    const put = () => {
+      const g = $('.st-glyph', root); if (!g || !g.offsetWidth) return;
+      const home = el.parentElement.getBoundingClientRect(), up = home.top + scrollY;
+      el.style.left = -home.left + 'px'; el.style.top = -up + 'px'; el.style.width = document.documentElement.clientWidth + 'px';
+      // offset* bỏ qua dịch chuyển lúc đang vuốt
+      let x = g.offsetWidth / 2, y = g.offsetHeight; for (let n = g; n && n !== document.body; n = n.offsetParent) { x += n.offsetLeft; y += n.offsetTop; }
+      el.style.setProperty('--hx', x + 'px'); el.style.setProperty('--hy', y + 10 + 'px');
+    };
+    put(); const ro = new ResizeObserver(() => (el.isConnected ? put() : ro.disconnect())); ro.observe(el.parentElement); ro.observe(root);
+  }
+
   /* ---------- Trò nổi bật ---------- */
   let STROKES = null;
   const load = (url) => fetch(url).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((d) => { STROKES = d; });
@@ -53,7 +71,7 @@ window.Lobby = (() => {
       if (dir) await move(body, [{ transform: `translateX(${dir * 72}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], 320);
       if (me === turn) body.getAnimations().filter((a) => !(a instanceof CSSAnimation)).forEach((a) => a.cancel());
     }
-    paint();
+    paint(); horizon(root);
     // vuốt ngang: nội dung theo ngón tay, thả tay thì sang trò kế hoặc trở lại chỗ cũ
     let p = null, dragged = false;
     root.addEventListener('dragstart', (e) => e.preventDefault());
@@ -178,5 +196,5 @@ window.Lobby = (() => {
     if (sheetEl()) { if (e.key === 'Escape' && !closing) { e.preventDefault(); leave(); } return; }
     const st = $('.st'); if (st && st._step && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); st._step(e.key === 'ArrowRight' ? 1 : -1); }
   });
-  return { load, stage, openSheet, go };
+  return { load, stage, openSheet, go, dawn, sun };
 })();

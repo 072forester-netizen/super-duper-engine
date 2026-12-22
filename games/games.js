@@ -627,7 +627,9 @@
         [_, _, 10, _, _, 9, _, 7, _, _, 9, _, 7, _, _, _, _, _, 5, _, 7, _, 8, _, 7, _, _, _, _, _, _, _]] }
   };
   ['listen', 'nums', 'taipei', 'tones'].forEach((k) => { SONGS[k].quiet = true; });
-  const CINE = [[35, 59, 62, 66], [31, 59, 62, 67], [38, 57, 62, 66], [33, 57, 62, 64]]; // nốt trầm + ba nốt dải âm (số MIDI)
+  /* Hòa âm "phía trước" (người dùng 2026-12-22 "cảm giác tương lai tươi sáng đang chờ phía trước"): Rê trưởng, tám ô nhịp, bè trầm bước lên G–A–B–D,
+     nốt cao nhất của dải âm cũng đi lên từng bậc rồi mở ra ở chủ âm. Chỉ dùng nốt ngũ cung nên giai điệu đàn tranh trò nào cũng hợp. */
+  const CINE = [[31, 55, 59, 62], [33, 57, 59, 64], [35, 59, 62, 66], [38, 57, 66, 69], [31, 59, 66, 69], [33, 64, 69, 71], [38, 62, 69, 74], [38, 62, 66, 69]]; // nốt trầm + ba nốt dải âm (số MIDI)
   const Music = (() => {
     let song = null, timer = 0, step = 0, nextT = 0, loop = 0, bus = null, vol = .9;
     const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
@@ -691,18 +693,18 @@
     }
     function tick() {
       if (song && song.epic) { epicTick(); return; }
-      /* Hòa âm phim (người dùng 2026-12-22 "tương lai, điện ảnh mà vẫn phù hợp với học tiếng Trung"): Bm–G–D–A, mỗi ô nhịp một hợp âm.
-         Giai điệu ngũ cung Rê của từng trò hợp với cả bốn, nên giữ được chất Á Đông. Lớp nhạc vào dần: nền trầm → dải âm rộng → mạch đập → đàn tranh.
+      /* Nhạc phim (người dùng 2026-12-22 "tương lai, điện ảnh mà vẫn phù hợp với học tiếng Trung"), mỗi ô nhịp một hợp âm CINE. Lớp nhạc vào dần: nền trầm → dải âm rộng → mạch đập → đàn tranh.
          Trò phải nghe (quiet) không có giai điệu, để tai chỉ theo tiếng Trung. Mất mạng, sắp hết giờ (tension) thì mạch dày và sáng hơn. */
       const sp = 60 / song.bpm / 4, I = Sound.play, T = tension; // sp = một nốt móc kép
       while (nextT < actx.currentTime + 0.15) {
-        const i = step % 32, b16 = step % 16, bar = (step / 16) | 0, ch = CINE[bar % 4], drive = !!song.kick;
+        const i = step % 32, b16 = step % 16, bar = (step / 16) | 0, ch = CINE[bar % 8], drive = !!song.kick, open = !song.quiet && bar % 8 >= 4; // open: nửa sau của câu, trời sáng dần
         if (b16 === 0) {
           I.drone(hz(ch[0]), nextT, sp * 17.5, .17, bus);
-          I.pad(ch.slice(1).map((n) => hz(n)), nextT, sp * 19, song.quiet ? .02 : .026, bus, (song.quiet ? 700 : 1300) + T * 900);
-          if (bar % 4 === 0 && bar) I.boom(nextT, drive ? .34 : .2, bus);
-          if (!song.quiet && bar % 2) I.glass(hz(ch[2] + 24), nextT + sp * 6, 2.6, .022, bus); // đốm sáng xa
-          if (bar % 8 === 7) I.rise(nextT, sp * 16, .035, bus);
+          I.pad(ch.slice(1).map((n) => hz(n)), nextT, sp * 19, song.quiet ? .02 : .026, bus, (song.quiet ? 800 : open ? 2400 : 1500) + T * 900);
+          if (bar % 8 === 6) { I.boom(nextT, drive ? .3 : .16, bus); if (!song.quiet) I.choir(ch.slice(1).map((n) => hz(n)), nextT, sp * 32, .02, bus); }
+          // đốm sáng xa: ba tiếng thủy tinh bước lên
+          if (!song.quiet && bar % 2) ch.slice(1).forEach((n, k) => I.glass(hz(n + 12), nextT + sp * (6 + k * 2), 2.2, open ? .03 : .018, bus));
+          if (bar % 8 === 5) I.rise(nextT, sp * 16, .035, bus);
         }
         if (bar >= 1 && drive) {
           if (i % 2 === 0) I.pulse(hz(ch[1 + [0, 2, 1, 2][(i >> 1) % 4]] - (b16 === 0 ? 12 : 0)), nextT, sp * 1.8, .075 + T * .035, bus, 520 + 380 * Math.sin(step / 40) + T * 1400);
@@ -1106,7 +1108,7 @@
     }
   }
   function resultScreen(o) {
-    app.innerHTML = `<div class="gm-start gm-res">
+    app.innerHTML = `${SITE.solo ? Lobby.dawn('low', o.stars == null ? 1 : o.stars / 3) : ''}<div class="gm-start gm-res">
         <div class="gm-em xl c${o.c}">${esc(o.zh)}</div>
         ${o.stars != null ? `<div class="tp-stars big">${[1, 2, 3].map((k) => `<i class="${k <= o.stars ? 'on' : ''}"></i>`).join('')}</div>` : ''}
         <div class="gm-big">${esc(o.big)}</div>
@@ -1138,7 +1140,7 @@
     const lb = Math.max(0, ...Object.values(G.listen.best));
     LB.length = 0;
     app.innerHTML = `
-      ${SITE.solo ? `<div class="lb-home"><section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
+      ${SITE.solo ? `<div class="lb-home">${Lobby.dawn('home')}<section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
       ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
       ${statsCard()}
       <section class="st" aria-label="Trò nổi bật"><div class="st-body"></div><div class="st-dots" aria-hidden="true"></div></section>
@@ -1172,7 +1174,7 @@
       ${false ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
       ${false ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
-    if (SITE.solo) Lobby.stage($('.st'), LB, '#/' + (G.last || 'tones'), (g) => { G.last = g.href.slice(2); saveG(); });
+    if (SITE.solo) Lobby.sun(tierPc()), Lobby.stage($('.st'), LB, '#/' + (G.last || 'tones'), (g) => { G.last = g.href.slice(2); saveG(); });
     homeTop();
     footNote();
     if (SITE.solo && !DUEL.pend) music('lobby');
@@ -1257,13 +1259,17 @@
       el.innerHTML = h || '<p class="note">Tuần này chưa ai có điểm. Chơi một ván để đứng đầu!</p>';
     }).catch(() => { const el = $('#lb-top'); if (el) el.innerHTML = '<p class="note">Chưa tải được bảng.</p>'; });
   }
+  // phần đường đã đi tới bậc kế, 0–100; chân trời ở sảnh sáng theo số này
+  function tierPc() {
+    const pts = G.tierPts || 0, nx = TIERS.find((x) => x[0] > pts), cur = TIERS.filter((x) => pts >= x[0]).pop();
+    return G.tier === 'r8' || !nx ? 100 : Math.round(((pts - cur[0]) / (nx[0] - cur[0])) * 100);
+  }
   function heroHtml() {
-    const r = G.tier || 'r1', me = Rank.me(), pts = G.tierPts || 0, nx = TIERS.find((x) => x[0] > pts), cur = TIERS.filter((x) => pts >= x[0]).pop();
-    const pc = r === 'r8' || !nx ? 100 : Math.round(((pts - cur[0]) / (nx[0] - cur[0])) * 100);
+    const r = G.tier || 'r1', me = Rank.me(), pts = G.tierPts || 0, nx = TIERS.find((x) => x[0] > pts), pc = tierPc();
     return `<div class="lb-em">${window.Emblem ? Emblem.svg(r, { id: 'hero' }) : ''}</div>
       <div class="lb-who"><small>Người chơi</small><b class="lb-name">${esc(me.name || 'Khách')}</b>
         <div class="lb-tierrow"><span class="gm-tier ${r}">${esc(tName(r))}</span>${G.tierRank ? `<span class="note">Hạng ${G.tierRank}</span>` : ''}</div>
-        <div class="lb-bar" role="progressbar" aria-valuenow="${pc}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>
+        <div class="lb-bar" role="progressbar" aria-label="Đường lên bậc kế" aria-valuenow="${pc}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pc}%"></i></div>
         <span class="note">${!Rank.on() ? 'Chưa nối máy chủ xếp hạng' : `${fmtN(pts)} điểm${r === 'r8' ? ' · nhóm 3 người đầu' : nx ? ` · còn ${fmtN(nx[0] - pts)} lên ${esc(nx[1])}` : ' · vào top 3 để Thách đấu'}`}</span></div>
       <a class="lb-edit" href="#/sync" aria-label="Hồ sơ và đồng bộ">${ic('next')}</a>`;
   }
@@ -1324,7 +1330,7 @@
       ${radarSvg(st)}
       <p class="note lb-tip">${avg ? `Mạnh nhất: <b>${esc(top[0][1])}</b> ${top[0][2]} · Cần luyện: <b>${esc(low[1])}</b> ${low[2]}` : 'Chơi vài ván để biểu đồ hiện chỉ số của bạn.'}</p></section>`;
   }
-  function paintHero() { const el = $('#lb-hero'); if (el) el.innerHTML = heroHtml(); }
+  function paintHero() { const el = $('#lb-hero'); if (el) { el.innerHTML = heroHtml(); Lobby.sun(tierPc()); } }
   function tierSet(m) {
     if (!m) return;
     const t = tierOf(m.pts, m.rank)[2], was = G.tier;
@@ -1344,7 +1350,7 @@
     const old = $('#em-promo'); if (old) old.remove();
     const from = was && tLv(was) < tLv(r) ? was : 'r' + Math.max(1, tLv(r) - 1);
     document.body.insertAdjacentHTML('beforeend', `<div class="em-promo ${r}" id="em-promo" role="dialog" aria-label="Thăng hạng ${esc(tName(r))}">
-      <div class="em-pr-rays"></div><div class="em-pr-flash"></div>
+      ${SITE.solo ? Lobby.dawn('low') : ''}<div class="em-pr-rays"></div><div class="em-pr-flash"></div>
       <div class="em-pr-old">${Emblem.svg(from, { id: 'po' })}</div>
       <div class="em-pr-new">${Emblem.svg(r, { id: 'pn' })}</div>
       <div class="em-pr-txt"><small>THĂNG HẠNG</small><b class="gm-tier big ${r}">${esc(tName(r))}</b></div>

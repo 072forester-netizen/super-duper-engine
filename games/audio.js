@@ -8,7 +8,7 @@ window.Sound = (() => {
   const D5 = 587.33, STEP = [0, 2, 4, 7, 9, 12, 14, 16]; // ngũ cung trưởng, tính bằng nửa cung
   const up = (n) => D5 * Math.pow(2, n / 12);
 
-  const OPEN = 7000, SPEECH = 520; // màn lọc nhạc: lúc thường / lúc có tiếng đọc
+  const OPEN = 9000, SPEECH = 520; // màn lọc nhạc: lúc thường / lúc có tiếng đọc
   function build(a) {
     const out = a.createDynamicsCompressor(); out.threshold.value = -14; out.ratio.value = 5; out.attack.value = .004; out.release.value = .16;
     out.connect(a.destination);
@@ -105,15 +105,15 @@ window.Sound = (() => {
     go: (t) => { noise(t, .42, .1, 'bandpass', 240, 3400, fxBus, .38); play.boom(t + .4, .5, fxBus); [-12, -5, 0].forEach((n, i) => play.glass(up(n), t + .4 + i * .05, 1.4, .09, fxBus)); play.pad([146.8, 220, 293.7], t + .3, 2, .03, fxBus, 1500); },
     win: (t) => {
       noise(t, .5, .08, 'bandpass', 260, 3000, fxBus, .45); play.boom(t + .48, .5, fxBus);
-      play.pad([123.5, 185, 246.9], t, 1.1, .035, fxBus, 1500); play.pad([146.8, 220, 293.7, 370], t + .48, 3.2, .04, fxBus, 2200); play.choir([293.7, 370, 440], t + .5, 2.8, .05, fxBus);
-      [-12, -5, 0, 4, 7].forEach((n, i) => play.glass(up(n), t + .5 + i * .11, 1.5, .08, fxBus));
+      play.pad([110, 164.8, 246.9], t, 1.1, .035, fxBus, 1800); play.pad([146.8, 220, 293.7, 370], t + .48, 3.2, .04, fxBus, 2200); play.choir([293.7, 370, 440], t + .5, 2.8, .05, fxBus);
+      [-12, -8, -5, 0, 4, 7, 12].forEach((n, i) => play.glass(up(n), t + .5 + i * .1, 1.6, .07, fxBus));
     },
-    promo: (t) => { // thăng hạng: Bm → G → D như cao trào phim
+    promo: (t) => { // thăng hạng: G → A → D, bè trầm bước lên rồi trời sáng
       const hit = (at, bass, fs, v) => { play.boom(t + at, v, fxBus); play.taiko(t + at, v * .7, fxBus); play.drone(bass, t + at, 1.5, .24, fxBus); play.pad(fs, t + at - .04, 1.7, .042, fxBus, 1800); };
       noise(t, .6, .09, 'bandpass', 200, 3600, fxBus, .55);
-      hit(.6, 61.7, [185, 246.9, 293.7], .45); [0, 1, 2].forEach((k) => play.taiko(t + 1.15 + k * .13, .16 + k * .05, fxBus));
-      hit(1.6, 49, [196, 246.9, 293.7], .5); noise(t + 1.9, .7, .1, 'bandpass', 260, 4200, fxBus, .64);
-      play.boom(t + 2.6, .7, fxBus); play.drone(73.4, t + 2.6, 3.4, .3, fxBus); play.pad([146.8, 220, 293.7, 370, 440], t + 2.55, 3.8, .042, fxBus, 2800); play.choir([293.7, 370, 440, 587.3], t + 2.6, 3.6, .065, fxBus);
+      hit(.6, 49, [196, 246.9, 293.7], .4); [0, 1, 2].forEach((k) => play.taiko(t + 1.15 + k * .13, .16 + k * .05, fxBus));
+      hit(1.6, 55, [220, 246.9, 329.6], .45); noise(t + 1.9, .7, .1, 'bandpass', 260, 4200, fxBus, .64);
+      play.boom(t + 2.6, .7, fxBus); play.drone(73.4, t + 2.6, 3.4, .3, fxBus); play.pad([146.8, 220, 370, 440, 587.3], t + 2.55, 3.8, .042, fxBus, 3600); play.choir([293.7, 370, 440, 587.3], t + 2.6, 3.6, .065, fxBus);
       [0, 2, 4, 7, 9, 12].forEach((n, i) => play.zither(up(n - 12), t + 2.65 + i * .1, 1.6, .12, fxBus, i % 2 ? .5 : -.5));
     }
   };

@@ -1,5 +1,5 @@
 /* Web trò chơi /choi (v5.17.0): lớp giao diện "Chữ ánh sáng". Chỉ /choi nạp file này, sau games.css và scenes.css.
-   Nền phẳng, tối và lạnh; màu bậc hạng (--tier-*) là nguồn sáng duy nhất, chỉ đặt ở chữ đang viết, thứ đang chọn, nút chính và số liệu.
+   Nền là trời trước bình minh. Hai nguồn sáng: màu bậc hạng (--tier-*) ở chữ đang viết, thứ đang chọn, nút chính, số liệu; và nắng sớm (--sunlit) chỉ ở đường chân trời.
    Sân chơi (khối, cảnh nền từng trò) giữ nguyên theo DESIGN.md §9. */
 @font-face { font-family: "Saira"; font-weight: 500 700; font-display: swap; src: url("../fonts/Saira-600-vi.woff2") format("woff2");
   unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB; }
@@ -8,19 +8,19 @@
 
 html.solo { interpolate-size: allow-keywords; }
 html.solo body.gm {
-  --g-night: #070b14; --g-plum: #0d1522; --sf: #101826; --sf-2: #182335; --surface: rgba(190, 215, 245, .07); --surface-2: rgba(190, 215, 245, .12);
+  --g-night: #081020; --g-plum: #0e1a2e; --sf: #111d31; --sf-2: #1a2a44; --sunlit: #ffcf8f; --ember: #ff9f5a; --surface: rgba(190, 215, 245, .07); --surface-2: rgba(190, 215, 245, .12);
   --text: #f1f6fc; --muted: #a3b2c6; --line: rgba(190, 215, 245, .14);
   --lit: var(--tier-lt); --disp: "Saira", "Be Vietnam Pro", sans-serif; --out: cubic-bezier(.22, 1, .36, 1);
   background: var(--g-night);
 }
 html.solo body.gm::after { display: none; }
 html.solo .em-bg { transition: opacity .4s; }
-html.solo body:has(.lb-home) .em-bg { opacity: .22; }
+html.solo body:has(main .dawn) .em-bg { opacity: .14; }
 html.solo :is(h1, h2, .lb-name, .lb-pow b, .lb-toc b, .gm-big, .gm-tier, .btn, .lb-tile b, .lb-act b, .gm-bs, .gm-now b) { font-family: var(--disp); }
 html.solo :focus-visible { outline: 2px solid var(--lit); outline-offset: 2px; }
 
 /* ---------- Thanh trên, thẻ, nút: phẳng ---------- */
-html.solo body.gm .topbar { background: rgba(7, 11, 20, .86); border-image: none; border-bottom: 1px solid var(--line); }
+html.solo body.gm .topbar { background: rgba(8, 16, 32, .72); border-image: none; border-bottom: 1px solid var(--line); }
 html.solo body.gm .chip { background: transparent; border-color: transparent; color: var(--muted); transition: color .2s, background-color .2s, transform .12s; }
 html.solo body.gm .chip[aria-pressed="true"] { background: var(--surface-2); border-color: transparent; color: var(--text); }
 html.solo body.gm .chip:active { transform: scale(.94); }
@@ -67,13 +67,40 @@ html.solo .lb-bar i { background: var(--lit); box-shadow: none; }
 html.solo .lb-edit { border: 0; color: var(--muted); }
 html.solo .lb-tierrow .gm-tier { white-space: nowrap; }
 
+/* ---------- Chân trời bình minh ----------
+   i = trời sáng, b = mặt đất cong có viền nắng. Tâm (--hx, --hy) đặt dưới chữ của trò nổi bật; --sun 0–1 = đường đã đi tới bậc kế. */
+.lb-home { position: relative; isolation: isolate; }
+.dawn { --hx: 50%; --hy: 50%; --sun: 1; --w: clamp(560px, 64vw, 1040px); position: absolute; z-index: -1; pointer-events: none; overflow: hidden;
+  -webkit-mask: linear-gradient(#000 calc(100% - 160px), transparent); mask: linear-gradient(#000 calc(100% - 160px), transparent); }
+.dawn.home { left: 0; top: 0; width: 100%; height: calc(var(--hy) + 320px); }
+.dawn.low { position: fixed; inset: 0; --hy: 72vh; }
+.dawn i, .dawn b { position: absolute; display: block; }
+.dawn i { inset: 0; opacity: calc(.78 + .22 * var(--sun)); animation: sunrise 2.4s var(--out) both; background:
+  radial-gradient(calc(var(--w) * .3) 44px at var(--hx) var(--hy), color-mix(in srgb, var(--sunlit) 20%, white), color-mix(in srgb, var(--sunlit) 70%, transparent) 45%, transparent),
+  radial-gradient(calc(var(--w) * .62) calc(120px + 80px * var(--sun)) at var(--hx) var(--hy), color-mix(in srgb, var(--sunlit) 85%, transparent), color-mix(in srgb, var(--ember) 34%, transparent) 45%, transparent),
+  radial-gradient(calc(var(--w) * 1.15) calc(340px + 160px * var(--sun)) at var(--hx) var(--hy), color-mix(in srgb, var(--tier-gm) 62%, transparent), color-mix(in srgb, var(--tier-gm) 22%, transparent) 50%, transparent); }
+.dawn b { --r: max(1500px, 130vw); left: calc(var(--hx) - var(--r)); top: var(--hy); width: calc(var(--r) * 2); height: calc(var(--r) * 2); border-radius: 50%;
+  background: radial-gradient(calc(var(--w) * .6) 88px at 50% 0, color-mix(in srgb, var(--tier-gm) 26%, var(--g-night)), var(--g-night)); }
+.dawn b::before { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid color-mix(in srgb, var(--sunlit) 40%, white);
+  -webkit-mask: radial-gradient(calc(var(--w) * .8) 240px at 50% 0, #000, transparent); mask: radial-gradient(calc(var(--w) * .8) 240px at 50% 0, #000, transparent); }
+@keyframes sunrise { from { opacity: 0; transform: translateY(64px); } }
+main > .dawn.low:has(+ .gm-res) { --hy: 80vh; }
+html.solo .gm-res .gm-go2 { background: var(--sf-2); }
+/* thăng hạng: tên bậc mới đứng trên chân trời, tia sáng mọc từ sau mặt đất */
+html.solo .em-promo { background: var(--g-night); isolation: isolate; }
+.em-promo .dawn { --hy: calc(44vh + min(35vw, 25vh, 210px) + 128px); -webkit-mask: none; mask: none; }
+html.solo .em-pr-txt .gm-tier { background: var(--g-night); }
+.em-promo .dawn i { animation-delay: .8s; }
+html.solo .em-pr-rays { z-index: -2; }
+html.solo .em-pr-go { bottom: 7%; }
+
 /* trò nổi bật: chữ viết bằng ánh sáng trên ô 米 */
 .st { position: relative; overflow: hidden; touch-action: pan-y; user-select: none; -webkit-user-select: none; cursor: grab; padding: 8px 0 0; }
 .st:active { cursor: grabbing; }
-.st-body { display: grid; justify-items: center; gap: 16px; text-align: center; will-change: transform; }
+.st-body { display: grid; justify-items: center; gap: 32px; text-align: center; will-change: transform; }
 .st-glyph { position: relative; width: min(56vw, 224px); aspect-ratio: 1; display: grid; place-items: center; }
 .st-glyph::before { content: ""; position: absolute; inset: -14%; border-radius: 50%; pointer-events: none;
-  background: radial-gradient(closest-side, color-mix(in srgb, var(--tier-gm) 26%, transparent), transparent); }
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--tier-gm) 14%, transparent), transparent); }
 .st-glyph svg { position: relative; width: 100%; height: 100%; overflow: visible; }
 .st-zh { position: relative; font-size: var(--zh-l); line-height: 1; color: var(--tier-hi); }
 .st-grid { fill: none; stroke: var(--lit); stroke-width: 3; stroke-dasharray: 14 14; opacity: .22; }
@@ -201,6 +228,6 @@ html[data-vt="prev"] { --vx: -1; }
 @keyframes vt-in { from { opacity: 0; transform: translateX(calc(var(--vx, 1) * 48px)); } }
 
 @media (prefers-reduced-motion: reduce) {
-  .st-ink, .boot .lg { animation: none; }
+  .st-ink, .boot .lg, .dawn i { animation: none; }
   .dock, .dock::before, .lb-fold, .lb-tt .ic, html.solo details::details-content { transition: none; }
 }
