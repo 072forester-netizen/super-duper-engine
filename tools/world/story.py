@@ -35,6 +35,13 @@ def py(z):
         if c == '教' and a not in ('指', '受', '請') and (b and b in '你我大教過' or a == '難'): p[i] = 'jiāo'
         if c == '覺' and (a in ('睡', '午') or z[i - 2:i] == '睡一'): p[i] = 'jiào'
         if c == '著' and z[i - 2:i] == '睡得': p[i] = 'zháo'
+        if c == '姊': p[i] = 'jiě' if a != '姊' else 'jie'
+        if c == '盛' and b in ('了', '。', '飯'): p[i] = 'chéng'
+        if c == '數' and b == '盤': p[i] = 'shǔ'
+        if c == '當' and b == '帽': p[i] = 'dàng'
+        if c == '長' and (b in ('袖', '度') or z[i - 1:i + 2] in ('像長了', '太長了')): p[i] = 'cháng'
+        if c == '還' and (b == '盒' or z[i - 1:i + 2] == '要還，'): p[i] = 'huán'
+        if c == '得' and z[i - 1:i + 2] == '那得買': p[i] = 'děi'
         if c == '期': p[i] = 'qí'
         if c == '乾' and b != '坤': p[i] = 'gān'
         if c == '倒' and b == '是': p[i] = 'dào'
@@ -320,6 +327,7 @@ if __name__ == '__main__':
     LV = {}
     for r in rows:
         for w in re.split(r'[/／]', re.sub(r'[（(].*?[)）]', '', r[1])): LV.setdefault(w.strip(), ['', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'][int(r[3])])
+    MISS = []
     for k, c in CH.items():
         n = c['nodes']
         for i, x in n.items():
@@ -331,9 +339,10 @@ if __name__ == '__main__':
             assert 'end' in x or any('go' in o and 'need' not in o for o in x['o'])
         c['voc'] = [[w, py(w).lower(), v, LV.get(w, '')] for w, v in VOC[k]]
         if k in ns['GRAM']:   # chương viết từ story8.py: từ và ví dụ ngữ pháp phải có thật trong lời thoại
-            txt = json.dumps(n, ensure_ascii=False); miss = [w for w, _ in VOC[k] if w not in txt] + [g[2] for g in ns['GRAM'][k] if g[2] not in txt]; assert not miss, (k, miss)
+            txt = json.dumps(n, ensure_ascii=False); miss = [w for w, _ in VOC[k] if w not in txt] + [g[2] for g in ns['GRAM'][k] if g[2] not in txt]; MISS += [(k, miss)] if miss else []
             c['gram'] = [[g[0], g[1], L(g[2], g[3])] for g in ns['GRAM'][k]]
             if ns['UP'][k]: c['up'] = ns['UP'][k]
+    assert not MISS, ('từ hoặc ví dụ không có trong lời thoại', MISS)
     open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\n' + AT_LV + 'window.WORLD = ' + json.dumps(ns['WORLD'], ensure_ascii=False, indent=1) + ';\n' + 'window.AGAIN_DATA = ' + json.dumps(RV, ensure_ascii=False, indent=1) + ';\n' + AGAIN)
     for c in CH.values():
         for i, x in c['nodes'].items():

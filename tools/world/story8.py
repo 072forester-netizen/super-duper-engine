@@ -16,3 +16,12 @@ P('jin2', '靳小姐', 'Jìn xiǎo jiě', 'cô Cận, quầy dịch vụ', '靳'
 vai('tau', 'm', 'A', '背包客 · 阿明', 'Người đi du lịch bụi', 'Minh lần đầu một mình đi tàu về miền đông, và chỗ của Minh đã có người ngồi.', 'tau1 tau2')
 vai('qua', 'f', 'A', '打工族 · 小玲', 'Cô gái đi mua quà', 'Linh có hai nghìn đồng, một người mẹ không bao giờ nói mình thích gì, và bảy ngày để đổi hàng.', 'qua1 qua2')
 W['facts'] += [['qa5', 'jia', 'Tháng nào cũng đi thăm em gái, ba mươi năm rồi.'], ['qb1', 'lan2', 'Con chó của anh tên là 沒關係.'], ['qb4', 'du2', 'Trông sạp giúp mẹ, sợ nhất môn Toán.'], ['qcA', 'mama', 'Cất tấm thiệp ở chỗ không ai được đụng tới.'], ['qdB', 'pai', 'Từng định chen hàng, giờ thì không.'], ['qd4', 'jin2', 'Mẹ cô cũng tiếc không dám dùng phiếu quà tặng.']]
+P('chun', '阿純學姊', 'Ā Chún xué jiě', 'chị Thuần, đàn chị câu lạc bộ guitar', '純', 'r', 'f', [1.2, 1.22], 'Sôi nổi, gọi liên tục: 學弟學弟!')
+P('ling', '凌同學', 'Líng tóng xué', 'bạn Lăng, chủ nhiệm câu lạc bộ ngắm sao', '凌', 'v', 'f', [1.06, .84], 'Nói nhỏ, ngập ngừng, chỉ hăng lên khi nhắc tới sao.')
+P('gao', '高先生', 'Gāo xiān shēng', 'chú Cao tầng dưới', '高', 'b', 'm', [.8, .92], 'Khó tính, câu nào cũng như trách, mà tay thì đưa thịt.')
+P('yuan', '圓圓', 'Yuán Yuan', 'bé Tròn, năm tuổi', '圓', 'y', 'f', [1.55, 1.04], 'Nghĩ gì nói nấy, tin là mặt trăng nghe được.')
+P('jia2', '佳佳', 'Jiā Jia', 'bạn học trao đổi ngôn ngữ', '佳', 'o', 'f', [1.22, 1.12], 'Hỏi lại cho chắc: 真的嗎? 對嗎? Cười chuyện mình nói sai.')
+vai('hoi', 'm', 'A', '大一新生 · 阿樂', 'Sinh viên năm nhất', 'Lạc tìm câu lạc bộ, và gặp một câu lạc bộ chỉ có đúng một người.', 'hoi1')
+vai('nuong', 'f', 'A', '新鄰居 · 阿芳', 'Hàng xóm mới', 'Phương mua quá nhiều thịt cho một đêm Trung thu, trong tòa nhà chưa ai biết tên ai.', 'nuong1')
+vai('nguyu', 'm', 'A', '語言交換 · 阿南', 'Người dạy tiếng Việt', 'Nam đổi tiếng Việt lấy tiếng Trung, và đọc được câu nói của một người bà.', 'nguyu1')
+W['facts'] += [['qe2', 'ling', 'Câu lạc bộ ngắm sao từng chỉ có một mình bạn ấy.'], ['qeA', 'chun', 'Mang guitar lên sân thượng chơi cho sao Thổ nghe.'], ['qf5', 'gao', 'Trung thu này là lần đầu chú không có vợ bên cạnh.'], ['qf2', 'yuan', 'Tên là Tròn, nên tự nhận là mặt trăng.'], ['qg4', 'jia2', 'Bà ngoại là người Việt, dạo này chỉ nói tiếng Việt.']]

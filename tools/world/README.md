@@ -1,16 +1,16 @@
 # Truyện Giao tiếp nhập vai "Phố Nguyệt Hà"
 
-Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống), `story5.py` (mạch người thuê nhà), `story6.py` (mỗi vai một tình huống mới), `story7.py` (mười vai mới, mỗi vai một chương; lời thoại ở `story7a.txt`, `story7b.txt`, cả ba bộ câu cạnh nhau, cách viết ở đầu `story7.py`). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
+Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống), `story5.py` (mạch người thuê nhà), `story6.py` (mỗi vai một tình huống mới), `story7.py` (mười vai mới, mỗi vai một chương; lời thoại ở `story7a.txt`, `story7b.txt`, cả ba bộ câu cạnh nhau, cách viết ở đầu `story7.py`), `story8.py` (đợt 25 truyện trải band A, B, C; lời thoại ở `story8a.txt`, `story8b.txt`, `story8c.txt`). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
 Khung chat mẫu: `games/world/chat.html`, `chat.js`, `chat.css`. Bản 3D (`index.html`, `world.*`, `img/`, `ch.py`, `bg.py`) đang cất, dùng lại sau.
 
 ## window.WORLD
-- `roles[]`: `{id, zh, vi, ds, chs[], g}`; `g` (m, f) là giọng câu người chơi, chỉ mười vai của `story7.py` có. Chương sau mở khi xong chương trước trong cùng vai.
+- `roles[]`: `{id, zh, vi, ds, chs[], g, band}`; `g` (m, f) là giọng câu người chơi, có từ `story7.py` trở đi; `band` (A, B, C) chỉ truyện của `story8.py` có, hiện ở thẻ vai. Chương sau mở khi xong chương trước trong cùng vai.
 - `chs{id: [tên, mức]}`, `place{bg: tên nơi}` (dùng khi nút không có `pl`).
 - `people{id}`: `zh, py, vi, ch` (chữ trên ảnh đại diện), `col` (r g b y o v), `g` (giọng: m, f hoặc rỗng), `tone` [độ cao, tốc độ], `say` (tả cách nói, hiện trong sổ tay).
 - `facts[]`: `[cờ hoặc tên nút, người, điều biết được]`, chỉ hiện khi cờ đã có.
 
 ## window.STORY
-`STORY[chương] = {start, nodes, voc: [[chữ, pinyin, nghĩa, cấp]]}`. Mỗi câu là `[chữ, pinyin, nghĩa]`.
+`STORY[chương] = {start, nodes, voc: [[chữ, pinyin, nghĩa, cấp]], gram, up}`. `gram: [[mẫu, giải thích, [ví dụ, pinyin, nghĩa]]]` là ngữ pháp trong chương, hiện ở màn kết (chỉ truyện `story8.py` có). `up`: -1 với chương band A, 1 với band C, để `TALK` tính đúng độ khó. Mỗi câu là `[chữ, pinyin, nghĩa]`.
 
 Nút: `who` (rỗng = chữ trong cuốn sổ), `l` câu nói, `pre[]` các câu nói trước đó `{who, l}`, `alt {need, l}` câu thay khi đã có cờ, `nar` lời dẫn, `pl` nơi chốn, `at` [thứ 1–7, phút trong ngày], `wx` thời tiết ("mua": mưa từ nút này, "": tạnh; không có: giữ như trước), `g` việc cần làm, `o[]` câu đáp, `end` [tên kết, lời kết].
 
