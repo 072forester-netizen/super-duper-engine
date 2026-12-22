@@ -111,6 +111,14 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
 
 - **Xếp hạng tổng thể, đấu trực tiếp** (v5.11.0, /choi): bậc hạng là viên chữ màu viền mảnh `.gm-tier.r1–r8` (không dùng tên lớp t1…, trùng màu thanh điệu). Trò mới có `go:` trong startScreen thì thêm `duel: 'id'` để có nút Đấu với bạn; mỗi câu gọi `mark()` để đối thủ thấy tiến độ. Viên đối thủ `.gm-vs` nằm sát đáy, không bấm được. Trong trận (lớp `html.duel`): nút Dừng hiện "Đầu hàng" (thua ngay, trừ gấp đôi điểm solo; rời trận cũng tính đầu hàng) và không có nút Nghe chậm. Huy hiệu hạng (games/emblem.js, chỉ /choi): hình nền `.em-bg.rN` sau mọi trang (trong ván, cảnh của trò che lên), bậc càng cao càng nhiều lớp hiệu ứng; màn Thăng hạng `.em-promo` khi bậc tổng thể Mọi lúc tăng, chạm là đóng. Sảnh /choi (v5.12.0): thẻ người chơi có huy hiệu + thanh tiến độ, hai nút lớn Đấu trực tiếp / Xếp hạng, lưới ô trò; thẻ kính viền kim loại, nút chính, chip, thanh tiến độ lấy màu theo bậc (`--tier-*` trên `html.solo`). Logo `choi/logo.svg` sinh từ `Emblem.logo()`.
 
+- **Giao diện "Chữ ánh sáng" của /choi** (v5.17.0, người dùng 2026-12-22: "hiện đại, tương lai", "đóng mở, vuốt chạm mượt mà, logic"): `games/lobby.css` (nạp sau cùng, mọi luật dưới `html.solo`) + `games/lobby.js`. Sân chơi giữ nguyên các luật trên.
+  - Nền phẳng lạnh `--g-night`, thẻ `--sf`; **màu bậc hạng `--lit` là nguồn sáng duy nhất**: chữ đang viết, thứ đang chọn, nút chính, số liệu. Không chuyển màu trên thẻ, không kính mờ, không quầng quanh nút. Ngoài sân chơi, "đang chọn" = nền `--lit` chữ `--tier-deep` (thay cho vàng).
+  - Tiêu đề, nút, con số dùng phông Saira (`--disp`); chữ đọc vẫn Be Vietnam Pro. Nhãn viết thường, không giãn chữ.
+  - **Trò nổi bật** (`.st`): chữ của trò viết dần theo đúng thứ tự nét trên ô 米, nét từ `games/data/lobby.json` (sinh bởi `tools/build_lobby.py`). Điện thoại vuốt ngang để đổi; máy tính rê chuột vào ô hoặc phím ← →. Trò mới: thêm chữ vào CHARS trong tool đó rồi chạy lại.
+  - **Màn bắt đầu là tấm mở đè lên sảnh** (`Lobby.openSheet`), sảnh phía sau không vẽ lại và giữ chỗ cuộn. Đóng bằng: kéo xuống (điện thoại), bấm ra ngoài, nút ✕, Esc, nút Back; tất cả đi qua `leave()`.
+  - **Thanh dưới** (`.dock`, dưới 1100px): Chơi, Đấu, Hạng, Tôi; trang trượt theo đúng chiều của thanh; ẩn khi đang chơi hoặc đang mở tấm.
+  - Mục gập (`details`, Top tuần) mở theo chiều cao thật. Mọi cử chỉ kéo phải theo ngón tay 1:1 và quay lại được khi thả sớm.
+
 ## 10. 景 Khung cảnh (/canh, v5.1.0)
 
 - Trò nhập vai 3D riêng, dùng three.js r170 để sẵn trong `canh/vendor/` (giấy phép MIT kèm theo, không gọi CDN).

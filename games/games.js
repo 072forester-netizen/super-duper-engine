@@ -827,8 +827,8 @@
     lastSong = null; Music.stop();
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
     const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, nums: viewNums, opp: viewOpp, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
-    v(arg);
-    window.scrollTo(0, 0);
+    if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
+    else { v(arg); window.scrollTo(0, 0); }
   }
 
   /* ---------- đồng hồ đếm ngược dùng chung (v4.8.0) ----------
@@ -1070,7 +1070,7 @@
   function startScreen(o) {
     if (DUEL.on) duelQuit(); // bấm Dừng giữa trận đấu = bỏ cuộc (Hỗn hợp: mọi vòng còn lại 0 điểm)
     if (o.life) o.opts = o.opts.concat([lifeOpt(o.life)]);
-    app.innerHTML = `${back(o.back || '#/', 'Trò chơi')}
+    const html = `${SITE.solo ? '' : back(o.back || '#/', 'Trò chơi')}
       <div class="gm-start">
         <div class="gm-em xl c${o.c}">${esc(o.zh)}</div>
         <h1>${esc(o.title)}</h1>
@@ -1082,6 +1082,7 @@
         ${o.best ? `<p class="gm-best">${o.best}</p>` : ''}
         ${o.note ? `<details class="gm-how"><summary>Cách chơi</summary><p class="note gm-note">${esc(o.note)}</p></details>` : ''}
       </div>`;
+    if (SITE.solo) { if (!$('.lb-home')) viewHome(); Lobby.openSheet(app, html); } else app.innerHTML = html;
     $$('.gm-picks').forEach((box) => box.addEventListener('click', (e) => {
       const b = e.target.closest('.gm-pick'); if (!b) return;
       sfx('tap');
@@ -1143,13 +1144,15 @@
     const tb = Math.max(0, ...Object.values(G.talk.best || {}));
     const nkAll = DATA.bj.filter((c) => known(c.hz)).length;
     const lb = Math.max(0, ...Object.values(G.listen.best));
+    LB.length = 0;
     app.innerHTML = `
-      ${SITE.solo ? `<div class="lb-home"><aside class="lb-side"><section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
+      ${SITE.solo ? `<div class="lb-home"><section class="card lb-hero" id="lb-hero">${heroHtml()}</section>
       ${Rank.on() ? `<a class="card lb-act main" href="#/duel"><span class="zh">鬥</span><b>Đấu trực tiếp</b><small>Solo một trò hoặc Hỗn hợp</small></a>` : ''}
-      ${statsCard()}</aside>
-      <div class="lb-rail"><section class="card lb-rk"><a class="lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
-        ${Rank.on() ? `<button class="lb-tt" id="lb-tt" aria-expanded="${!!G.homeTop}">Top tuần <span aria-hidden="true">${G.homeTop ? '▴' : '▾'}</span></button><div id="lb-top"${G.homeTop ? '' : ' hidden'}><p class="note">Đang tải…</p></div>` : ''}</section></div>
-      <div class="lb-main"><h2 class="lb-h">Chọn trò</h2>`
+      ${statsCard()}
+      <section class="st" aria-label="Trò nổi bật"><div class="st-body"></div><div class="st-dots" aria-hidden="true"></div></section>
+      <section class="card lb-rk"><a class="lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
+        ${Rank.on() ? `<button class="lb-tt" id="lb-tt" aria-expanded="${!!G.homeTop}" aria-controls="lb-fold">Top tuần ${ic('next')}</button><div class="lb-fold" id="lb-fold"${G.homeTop ? '' : ' inert'}><div id="lb-top"><p class="note">Đang tải…</p></div></div>` : ''}</section>
+      <div class="lb-main">`
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
@@ -1177,6 +1180,7 @@
       ${false ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
       ${false ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
+    if (SITE.solo) Lobby.stage($('.st'), LB, '#/' + (G.last || 'tones'), (g) => { G.last = g.href.slice(2); saveG(); });
     homeTop();
     footNote();
   }
@@ -1223,10 +1227,11 @@
     if (r) document.body.insertAdjacentHTML('afterbegin', Emblem.bg(r));
   }
   /* Sảnh trên máy tính (người dùng 2026-12-22 "tối ưu không gian, màn hình chính riêng cho máy tính"): ba cột,
-     trái = thẻ người chơi, Đấu trực tiếp, chỉ số; giữa = các trò; phải = Xếp hạng, Top tuần chỉ hiện khi bấm (G.homeTop). Người dùng 2026-12-22. */
+     trái = thẻ người chơi, Đấu trực tiếp, chỉ số; giữa = trò nổi bật + các trò; phải = Xếp hạng, Top tuần chỉ hiện khi bấm (G.homeTop).
+     v5.17.0: trò nổi bật, tấm màn bắt đầu, chuyển trang ở games/lobby.js. */
   function homeTop() {
     const tt = $('#lb-tt');
-    if (tt) tt.addEventListener('click', () => { sfx('tap'); G.homeTop = !G.homeTop; saveG(); tt.setAttribute('aria-expanded', String(G.homeTop)); tt.lastElementChild.textContent = G.homeTop ? '▴' : '▾'; $('#lb-top').hidden = !G.homeTop; if (G.homeTop) loadTop(); });
+    if (tt) tt.addEventListener('click', () => { sfx('tap'); G.homeTop = !G.homeTop; saveG(); tt.setAttribute('aria-expanded', String(G.homeTop)); $('#lb-fold').inert = !G.homeTop; if (G.homeTop) loadTop(); });
     if (G.homeTop) loadTop();
   }
   function loadTop() {
@@ -1486,8 +1491,9 @@
     });
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
+  const LB = []; // các trò trên sảnh, theo thứ tự ô
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? `<a class="card lb-tile" href="${href}" title="${esc(desc)}"><span class="gm-em c${c}">${zh}</span><b>${esc(name)}</b><small class="${badge ? 'rec' : 'desc'}">${esc(badge || desc)}</small></a>`
+    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
@@ -3459,7 +3465,7 @@
   }
   applySettings();
   window.addEventListener('hashchange', route);
-  load().then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
+  Promise.all([load(), SITE.solo && Lobby.load(SITE.base)]).then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
     app.innerHTML = `<div class="card"><p><b>LỖI:</b> Không Tải Được Trò Chơi.</p><p class="note">Kiểm tra mạng rồi tải lại trang. (${esc(e.message)})</p></div>`;
   });
 })();
