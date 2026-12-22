@@ -1,0 +1,180 @@
+"""Truyện nhập vai của trò Giao tiếp: sinh games/world/story.js (cần pypinyin).
+Chạy: python tools/world/story.py
+Nút N(...): g = việc cần làm; o = các câu đáp; go = nút kế. Câu đáp không có go thì người kia hỏi lại và chọn tiếp.
+t: ok = hợp, off = hơi lệch, bad = sai nghĩa. nat = cách người Đài Loan hay nói."""
+import json, re, os
+from pypinyin import lazy_pinyin, Style, load_phrases_dict
+load_phrases_dict({'星期五': [['xīng'], ['qí'], ['wǔ']], '星期': [['xīng'], ['qí']], '下星期五': [['xià'], ['xīng'], ['qí'], ['wǔ']],
+  '一家': [['yì'], ['jiā']], '一杯': [['yì'], ['bēi']], '一條': [['yì'], ['tiáo']], '一碗': [['yì'], ['wǎn']], '一位': [['yí'], ['wèi']], '一個月': [['yí'], ['ge'], ['yuè']], '一個': [['yí'], ['ge']],
+  '一度': [['yí'], ['dù']], '一起': [['yì'], ['qǐ']], '一點': [['yì'], ['diǎn']], '一次': [['yí'], ['cì']], '一樣': [['yí'], ['yàng']], '一層': [['yì'], ['céng']], '一句': [['yí'], ['jù']], '第一句': [['dì'], ['yī'], ['jù']], '擦一擦': [['cā'], ['yì'], ['cā']],
+  '一下': [['yí'], ['xià']], '等一下': [['děng'], ['yí'], ['xià']], '兩個': [['liǎng'], ['ge']], '不是': [['bú'], ['shì']], '不錯': [['bú'], ['cuò']], '不要': [['bú'], ['yào']], '要不要': [['yào'], ['bú'], ['yào']], '不賣': [['bú'], ['mài']], '不對': [['bú'], ['duì']], '不用': [['bú'], ['yòng']], '不認識': [['bú'], ['rèn'], ['shì']], '認不認識': [['rèn'], ['bú'], ['rèn'], ['shì']], '認識': [['rèn'], ['shì']], '不過': [['bú'], ['guò']], '是不是': [['shì'], ['bú'], ['shì']], '對不對': [['duì'], ['bú'], ['duì']], '不確定': [['bú'], ['què'], ['dìng']], '包水不包電': [['bāo'], ['shuǐ'], ['bù'], ['bāo'], ['diàn']],
+  '沒關係': [['méi'], ['guān'], ['xi']], '塞車': [['sāi'], ['chē']], '喔': [['o']], '啦': [['la']], '耶': [['ye']], '還給': [['huán'], ['gěi']], '還回去': [['huán'], ['huí'], ['qù']], '還沒': [['hái'], ['méi']], '拿到的': [['ná'], ['dào'], ['de']],
+  '謝謝': [['xiè'], ['xie']], '爺爺': [['yé'], ['ye']], '何爺爺': [['hé'], ['yé'], ['ye']], '先生': [['xiān'], ['shēng']], '老先生': [['lǎo'], ['xiān'], ['shēng']], '杯子': [['bēi'], ['zi']], '空杯子': [['kōng'], ['bēi'], ['zi']], '空的': [['kōng'], ['de']], '房子': [['fáng'], ['zi']], '桌子': [['zhuō'], ['zi']], '孩子': [['hái'], ['zi']], '樣子': [['yàng'], ['zi']], '位子': [['wèi'], ['zi']], '老樣子': [['lǎo'], ['yàng'], ['zi']],
+  '東西': [['dōng'], ['xi']], '晚上': [['wǎn'], ['shàng']], '時候': [['shí'], ['hòu']], '明白了': [['míng'], ['bái'], ['le']], '關心': [['guān'], ['xīn']], '好像': [['hǎo'], ['xiàng']], '不好意思': [['bù'], ['hǎo'], ['yì'], ['si']], '為什麼': [['wèi'], ['shén'], ['me']], '說話': [['shuō'], ['huà']], '樓下的': [['lóu'], ['xià'], ['de']], '剛搬來': [['gāng'], ['bān'], ['lái']],
+  '另外算': [['lìng'], ['wài'], ['suàn']], '行李': [['xíng'], ['lǐ']], '那怎麼行': [['nà'], ['zěn'], ['me'], ['xíng']], '重點': [['zhòng'], ['diǎn']], '這不是重點': [['zhè'], ['bú'], ['shì'], ['zhòng'], ['diǎn']], '帶著': [['dài'], ['zhe']], '聽得': [['tīng'], ['de']], '學得': [['xué'], ['de']], '每個': [['měi'], ['ge']], '這個': [['zhè'], ['ge']], '那個': [['nà'], ['ge']], '看看': [['kàn'], ['kan']], '問問': [['wèn'], ['wen']], '清楚': [['qīng'], ['chu']], '麻煩': [['má'], ['fan']], '哎': [['āi']], '嗯': [['ēn']]})
+def py(z):
+    s = ' '.join(x.strip() for x in lazy_pinyin(z, style=Style.TONE) if x.strip())
+    s = re.sub(r'\s+([，。？！、；：」』])', r'\1', s); s = re.sub(r'([「『])\s*', r'\1', s)
+    for a, b in {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '……': '… ', '…': '…', '、': ', ', '「': '“', '」': '”', '『': '‘', '』': '’', '：': ': '}.items(): s = s.replace(a, b)
+    s = re.sub(r'\s+', ' ', s).strip()
+    s = re.sub(r'\s+([,.?!…”’])', r'\1', s)
+    for a in ('míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán'): s = s.replace(a, a.title())
+    s = s.replace('xìng hé', 'xìng Hé').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye')
+    return re.sub(r'(^|[.?!] ?[”’]?\s?|: “)([a-zāáǎàēéěèōóǒòêü])', lambda m: m[1] + m[2].upper(), s)
+def L(z, v): return [z, py(z), v]
+def O(t, z, v, go=None, r=None, why=None, rel=0, mood=None, set=None, need=None, by=None):
+    d = dict(t=t, l=L(z, v), rel=rel)
+    if go: d['go'] = go
+    if r: d['r'] = L(*r)
+    for k, x in (('why', why), ('mood', mood), ('set', set), ('need', need), ('by', by)):
+        if x: d[k] = x
+    return d
+def N(bg, who, mood, z, v, g=None, o=None, nar=None, nat=None, alt=None, end=None):
+    d = dict(bg=bg, who=who, mood=mood, l=L(z, v))
+    if g: d['g'] = g
+    if o: d['o'] = o
+    if nar: d['nar'] = nar
+    if nat:   # gắn vào câu đáp mà nó diễn đạt lại (mặc định: câu hợp đầu tiên; nat[2] = số thứ tự khác)
+        i = nat[2] if len(nat) > 2 else next(i for i, x in enumerate(o) if x['t'] == 'ok' and 'need' not in x)
+        o[i]['nat'] = L(nat[0], nat[1])
+    if alt: d['alt'] = dict(need=alt[0], l=L(alt[1], alt[2]))
+    if end: d['end'] = end
+    return d
+
+CH = {}
+CH['an'] = dict(start='s1', nodes=dict(
+ s1=N('hem', 'lin', 'calm', '你好，你找誰？', 'Chào cháu, cháu tìm ai?', 'Cho cô biết bạn là ai và tới đây làm gì.', [
+   O('ok', '阿姨您好，我是明安，今天要搬進來。', 'Cháu chào cô, cháu là Minh An, hôm nay cháu dọn vào.', 's2', rel=2),
+   O('off', '我是明安。房間在哪裡？', 'Tôi là Minh An. Phòng ở đâu?', r=('哎，先別急。你有什麼事？', 'Ấy, từ từ đã. Cháu có việc gì?'), why='Đúng ngữ pháp nhưng cộc. Gặp người lớn lần đầu nên chào 您好 và nói lý do mình tới trước khi hỏi.', rel=-1, mood='worry'),
+   O('bad', '我要買你的房子。', 'Tôi muốn mua nhà của cô.', r=('買？我的房子不賣喔！', 'Mua? Nhà cô không bán đâu nhé!'), why='買 là mua. Thuê nhà là 租房子, dọn vào ở là 搬進來.', rel=-1, mood='worry')],
+   nar='Tám giờ tối, trời mưa. Bạn là Minh An, vừa xuống máy bay, kéo vali tới phố Nguyệt Hà. Một cô mở cửa nhà trọ.', nat=('阿姨好，我是明安，今天搬進來。', '阿姨好 gọn hơn 阿姨您好 mà vẫn lễ phép.')),
+ s2=N('hem', 'lin', 'happy', '喔，明安！我等你很久了。你吃飽了嗎？', 'Ồ, Minh An! Cô chờ cháu lâu rồi. Cháu ăn cơm chưa?', 'Đáp lại lời hỏi thăm của cô.', [
+   O('ok', '還沒，我剛下飛機。', 'Dạ chưa, cháu vừa xuống máy bay.', 's4', r=('那怎麼行！巷口的咖啡館有熱湯，等一下快去吃。', 'Thế sao được! Quán cà phê đầu hẻm có súp nóng, lát nữa đi ăn ngay nhé.'), rel=1, set='doi'),
+   O('ok', '吃飽了，謝謝阿姨關心。', 'Cháu ăn rồi, cảm ơn cô quan tâm.', 's4', r=('那就好。想喝熱的，巷口有一家咖啡館，老闆人很好。', 'Vậy thì tốt. Muốn uống gì nóng thì đầu hẻm có quán cà phê, ông chủ tốt lắm.'), rel=1),
+   O('off', '你為什麼問我吃飯？', 'Sao cô lại hỏi cháu chuyện ăn cơm?', r=('沒有啦，阿姨只是關心你。', 'Có gì đâu, cô chỉ quan tâm cháu thôi mà.'), why='你吃飽了嗎 là lời hỏi thăm thân mật của người Đài Loan, không phải tra hỏi. Chỉ cần đáp 吃飽了 hoặc 還沒.', rel=-1, mood='worry')],
+   nat=('還沒耶，剛下飛機。', 'Thêm 耶 ở cuối câu nghe mềm và gần gũi hơn.')),
+ s4=N('hem', 'lin', 'calm', '房租一個月八千五，水費包在裡面，電費另外算。', 'Tiền nhà một tháng 8.500, đã gồm tiền nước, tiền điện tính riêng.', 'Bạn chưa rõ tiền điện. Hỏi lại cho chắc.', [
+   O('ok', '請問電費怎麼算？', 'Cho cháu hỏi tiền điện tính thế nào ạ?', 's5', rel=1),
+   O('off', '電費是什麼？', 'Tiền điện là gì?', r=('就是你開燈、吹冷氣要付的錢啊。', 'Là tiền cháu trả khi bật đèn, bật máy lạnh đó.'), why='Câu này hỏi "tiền điện là cái gì". Muốn hỏi cách tính thì dùng 怎麼算.', mood='worry'),
+   O('bad', '所以電費也包在裡面，對嗎？', 'Vậy tiền điện cũng gồm trong đó rồi, đúng không ạ?', r=('不是喔，包水不包電。', 'Không đâu, gồm nước chứ không gồm điện.'), why='另外算 nghĩa là tính riêng. Cô nói tiền nước gồm trong tiền nhà (包在裡面), còn tiền điện thì không.', mood='worry')],
+   nat=('那電費怎麼算？', 'Đang nói chuyện liền mạch thì mở đầu bằng 那 (vậy thì) là tự nhiên nhất.')),
+ s5=N('hem', 'lin', 'calm', '看電表，一度五塊。還有，晚上十一點以後請小聲一點，樓下的爺爺很早睡。', 'Xem đồng hồ điện, một số năm đồng. Còn nữa, sau 11 giờ đêm nhớ nhỏ tiếng, ông cụ ở tầng dưới ngủ sớm.', 'Cho cô biết bạn đã hiểu.', [
+   O('ok', '好，十一點以後我會安靜一點。', 'Dạ, sau 11 giờ cháu sẽ giữ yên lặng.', 's6', rel=1),
+   O('off', '我十一點睡覺。', 'Cháu ngủ lúc 11 giờ.', r=('你幾點睡都可以，小聲就好。', 'Cháu ngủ mấy giờ cũng được, nhỏ tiếng là được.'), why='Cô không hỏi giờ ngủ của bạn. Cô nhờ bạn giữ yên lặng, nên đáp là mình sẽ làm theo.'),
+   O('bad', '爺爺為什麼不晚一點睡？', 'Sao ông không ngủ muộn hơn?', r=('明安，不可以這樣說喔。', 'Minh An, không nên nói thế nhé.'), why='Câu này nghe như đòi người lớn tuổi phải đổi vì mình, khá vô lễ.', rel=-2, mood='worry')],
+   nat=('好，我會小聲一點。', 'Lặp lại đúng chữ cô vừa dùng (小聲一點) là cách xác nhận gọn nhất.')),
+ s6=N('phong', None, None, '星期五晚上，我在月河咖啡館等你。', 'Tối thứ Sáu, tôi chờ ở quán cà phê Nguyệt Hà.', 'Hôm nay đúng là thứ Sáu. Bạn làm gì?', [
+   O('ok', '去問阿姨：「這本筆記本是誰的？」', 'Đi hỏi cô Lâm: "Cuốn sổ này của ai ạ?"', 's7'),
+   O('ok', '帶著筆記本，先去咖啡館看看。', 'Mang cuốn sổ, sang quán cà phê xem trước đã.', 's8'),
+   O('off', '把筆記本丟掉。', 'Vứt cuốn sổ đi.', r=('……好像有人還在等。', '…Hình như vẫn còn người đang chờ.'), why='把 + đồ vật + 丟掉 là câu đúng. Nhưng bạn cầm sổ lên rồi lại đặt xuống: có người đang chờ ai đó trong dòng chữ này.')],
+   nar='Cô Lâm đưa bạn lên phòng 302 rồi xuống nhà. Trên bàn có một cuốn sổ cũ bìa nâu. Trang cuối viết:'),
+ s7=N('phong', 'lin', 'worry', '啊，那是以前的房客留下來的。她姓何，五年前搬走了。', 'À, của người thuê trước để lại đấy. Cô ấy họ Hà, dọn đi năm năm trước rồi.', 'Hỏi thêm hoặc ngỏ ý giúp.', [
+   O('ok', '她有沒有說要去哪裡？', 'Cô ấy có nói là đi đâu không ạ?', 's8', r=('她說想去南部，後來就沒有消息了。你去問問咖啡館的周老闆吧。', 'Cô ấy nói muốn vào miền Nam, sau đó thì bặt tin. Cháu thử hỏi ông chủ Chu ở quán cà phê xem.'), rel=1, set='ho'),
+   O('ok', '我想把筆記本還給她，可以嗎？', 'Cháu muốn trả cuốn sổ cho cô ấy, được không ạ?', 's8', r=('你真熱心！去問問咖啡館的周老闆吧，他認識很多人。', 'Cháu tốt bụng quá! Đi hỏi ông chủ Chu ở quán cà phê nhé, ông ấy quen nhiều người.'), rel=2, set='ho', mood='happy'),
+   O('off', '她姓什麼？', 'Cô ấy họ gì ạ?', r=('我剛剛說了，她姓何啊。', 'Cô vừa nói rồi mà, cô ấy họ Hà.'), why='Cô đã nói 她姓何. Nếu nghe không kịp, hãy nói 不好意思，可以再說一次嗎？')],
+   nar='Cô Lâm nhìn cuốn sổ, giọng nhỏ lại.', nat=('那她有說要去哪裡嗎？', 'Người Đài Loan hay dùng 有 + động từ để hỏi chuyện đã xảy ra, thay cho 有沒有.')),
+ s8=N('quan', 'qing', 'calm', '歡迎光臨！哇，你全身都濕了！要不要先擦一擦？', 'Chào mừng quý khách! Ôi, bạn ướt hết rồi! Có muốn lau khô trước không?', 'Nhận lời giúp.', [
+   O('ok', '好，謝謝。可以借我一條毛巾嗎？', 'Vâng, cảm ơn. Cho mình mượn một cái khăn được không?', 's9', rel=2),
+   O('off', '不要，我要咖啡。', 'Không, tôi muốn cà phê.', 's9', r=('喔……好，我知道了。', 'Ồ… vâng, mình biết rồi.'), why='Từ chối bằng 不要 nghe gắt. Khi người ta có ý tốt, nên nói 不用了，謝謝.', rel=-2, mood='worry'),
+   O('bad', '好，我想洗澡。', 'Được, tôi muốn tắm.', r=('洗澡？我們這裡是咖啡館耶！', 'Tắm á? Ở đây là quán cà phê mà!'), why='擦 là lau, 洗澡 là tắm. Tiểu Tình chỉ hỏi bạn có muốn lau khô người không.', mood='worry')],
+   nar='Bạn ôm cuốn sổ chạy qua cơn mưa tới quán cà phê đầu hẻm. Một bạn nhân viên tròn mắt nhìn bạn.', nat=('可以跟你借一條毛巾嗎？', 'Mượn đồ của ai: 跟 + người + 借 + đồ. Nghe tự nhiên hơn 借我.')),
+ s9=N('quan', 'qing', 'happy', '今天很冷，我推薦熱薑茶。你想喝什麼？', 'Hôm nay lạnh, mình gợi ý trà gừng nóng. Bạn muốn uống gì?', 'Gọi đồ uống.', [
+   O('ok', '那我要一杯熱薑茶，謝謝。', 'Vậy cho mình một ly trà gừng nóng, cảm ơn.', 's10', rel=1),
+   O('ok', '薑茶可以做無糖的嗎？', 'Trà gừng làm không đường được không?', 's10', r=('可以啊！那我幫你做無糖的。', 'Được chứ! Vậy mình làm không đường cho bạn.'), rel=1),
+   O('bad', '給我一個熱。', 'Cho tôi một cái nóng.', r=('一個熱……什麼？', 'Một cái nóng… gì cơ?'), why='熱 là tính từ, phải có tên món đi sau. Đồ uống đếm bằng 杯: 一杯熱薑茶.', mood='worry')],
+   nat=('一杯熱薑茶，內用，謝謝。', 'Gọi món ở quán có thể bỏ 我要, và báo luôn 內用 (uống tại quán) hay 外帶 (mang đi).'),
+   alt=('doi', '林阿姨打電話來，說你還沒吃飯，我留了一碗熱湯給你。你想喝什麼？', 'Cô Lâm vừa gọi, bảo bạn chưa ăn, nên mình để phần bạn một bát súp nóng rồi. Bạn muốn uống gì?')),
+ s10=N('quan', 'zhou', 'worry', '這本筆記本……你從哪裡拿到的？', 'Cuốn sổ này… cháu lấy ở đâu ra?', 'Giải thích vì sao bạn có cuốn sổ.', [
+   O('ok', '在我房間的桌子上。我今天剛搬來。', 'Ở trên bàn trong phòng cháu. Hôm nay cháu mới dọn tới.', 's11', rel=2),
+   O('off', '這是我的筆記本。', 'Đây là sổ của cháu.', r=('是嗎？可是上面寫的不是你的名字。', 'Vậy à? Nhưng tên ghi trên đó không phải tên cháu.'), why='Ông hỏi 從哪裡 (từ đâu). Nói dối ở đây làm ông mất lòng tin.', rel=-2),
+   O('bad', '我從越南來的。', 'Cháu từ Việt Nam tới.', r=('我不是問你，我是問這本筆記本。', 'Chú không hỏi cháu, chú hỏi cuốn sổ này.'), why='從哪裡來 hỏi người, còn 從哪裡拿到 hỏi đồ vật lấy ở đâu.')],
+   nar='Ông chủ mang trà ra, thấy cuốn sổ trên bàn thì khựng lại.', nat=('在我房間桌上，我今天剛搬來。', 'Nói nhanh thường gọn 桌子上 thành 桌上.')),
+ s11=N('quan', 'zhou', 'calm', '這是小蓮的字。每個星期五，都有一位老先生坐在窗邊等她。', 'Đây là chữ của Tiểu Liên. Thứ Sáu nào cũng có một ông cụ ngồi bên cửa sổ chờ cô ấy.', 'Hỏi tiếp để hiểu câu chuyện.', [
+   O('ok', '她是不是姓何？房東說她五年前搬走了。', 'Có phải cô ấy họ Hà không ạ? Chủ nhà nói cô ấy dọn đi năm năm trước.', 's12', r=('對！你怎麼知道？……那位老先生也姓何。', 'Đúng! Sao cháu biết?… Ông cụ ấy cũng họ Hà.'), rel=3, need='ho', set='manh', by='Nhờ bạn đã hỏi cô Lâm'),
+   O('ok', '那位老先生今天也來了嗎？', 'Hôm nay ông cụ ấy có tới không ạ?', 's12', rel=1),
+   O('off', '老先生很老嗎？', 'Ông cụ có già lắm không ạ?', r=('……他在等人，這才是重點。', '…Ông ấy đang chờ người, đó mới là điều quan trọng.'), why='老先生 đã có nghĩa là ông cụ. Câu hỏi này lạc khỏi chuyện chính: ai chờ ai, chờ vì sao.', rel=-1, mood='worry')],
+   nat=('那他今天有來嗎？', '有 + động từ (有來嗎) là cách hỏi rất Đài Loan.')),
+ s12=N('quan', 'he', 'calm', '年輕人，你剛剛說……小蓮？', 'Bạn trẻ, cháu vừa nói… Tiểu Liên?', 'Quyết định của bạn.', [
+   O('ok', '爺爺，這本筆記本可能是小蓮留給您的。', 'Ông ơi, cuốn sổ này có lẽ là Tiểu Liên để lại cho ông.', 'eA', rel=3),
+   O('ok', '不好意思，我還不確定，我想先問清楚。', 'Xin lỗi ông, cháu chưa chắc, cháu muốn hỏi cho rõ trước đã.', 'eB', rel=1),
+   O('off', '你認錯人了。', 'Ông nhận nhầm người rồi.', r=('是嗎？可是我聽得很清楚。', 'Vậy à? Nhưng ông nghe rất rõ mà.'), why='認錯人 là nhận nhầm người. Ông không nhầm bạn với ai, ông nghe thấy một cái tên. Với người lớn tuổi nên dùng 您.', rel=-1)],
+   nar='Bên cửa sổ, một ông cụ đội mũ ngẩng lên. Trên bàn ông có hai chiếc tách, một tách trống.', nat=('爺爺，這本好像是小蓮要給您的。', '好像 (hình như) nhẹ hơn 可能 khi bạn chưa chắc.')),
+ eA=N('quan', 'he', 'happy', '五年了……謝謝你，孩子。下星期五，你願意再來嗎？', 'Năm năm rồi… Cảm ơn cháu. Thứ Sáu tuần sau, cháu lại tới nhé?', end=['Cuốn sổ về với ông Hà', 'Ông lật tới trang cuối rồi im lặng rất lâu. Tiểu Liên cũng từng ngồi đây chờ ông, vào một tối thứ Sáu khác.']),
+ eB=N('quan', 'he', 'calm', '沒關係，慢慢來。我每個星期五都在這裡。', 'Không sao, cứ từ từ. Thứ Sáu nào ông cũng ở đây.', end=['Bạn giữ cuốn sổ thêm một tuần', 'Về phòng, bạn mở sổ ra lần nữa. Kẹp giữa hai trang là một vé tàu đi Đài Nam, chưa bấm lỗ.'])))
+
+CH['hai'] = dict(start='w1', nodes=dict(
+ w1=N('quan', 'zhou', 'worry', '你遲到了五分鐘。', 'Cháu tới muộn năm phút.', 'Xin lỗi ông chủ.', [
+   O('ok', '不好意思，路上塞車。我下次會早一點出門。', 'Xin lỗi chú, đường kẹt xe. Lần sau cháu sẽ ra khỏi nhà sớm hơn.', 'w2', rel=2),
+   O('off', '才五分鐘而已。', 'Có năm phút thôi mà.', r=('五分鐘也是遲到。', 'Năm phút cũng là muộn.'), why='才……而已 (chỉ… thôi) làm lỗi nghe nhỏ đi, giống như bạn không thấy mình sai.', rel=-2),
+   O('bad', '沒關係。', 'Không sao đâu.', r=('……「沒關係」應該是我說的吧？', '…"Không sao" phải là chú nói chứ?'), why='沒關係 là lời của người tha lỗi. Người có lỗi nói 不好意思 hoặc 對不起.', rel=-1)],
+   nar='Sáu giờ tối, trời bắt đầu mưa. Bạn là 阿海, hôm nay đi làm buổi đầu ở quán cà phê Nguyệt Hà. Ông chủ khoanh tay nhìn bạn.', nat=('不好意思，路上塞車，我下次早點出門。', 'Lỗi nhỏ thì người Đài Loan dùng 不好意思 nhiều hơn 對不起.')),
+ w2=N('quan', 'zhou', 'calm', '好。客人進來的時候，第一句要說什麼？', 'Được. Khi khách bước vào, câu đầu tiên phải nói gì?', 'Trả lời ông chủ.', [
+   O('ok', '歡迎光臨！', 'Chào mừng quý khách!', 'w3', rel=1),
+   O('off', '你好，你是誰？', 'Xin chào, bạn là ai?', r=('你是店員，不是警察。', 'Cháu là nhân viên quán, không phải cảnh sát.'), why='你是誰 nghe như tra hỏi. Nhân viên chào khách bằng 歡迎光臨.', mood='worry'),
+   O('bad', '謝謝，慢走！', 'Cảm ơn, quý khách đi thong thả!', r=('客人才剛進來，你就要他走？', 'Khách vừa vào mà cháu đã đuổi à?'), why='慢走 là lời tiễn khách khi họ ra về.', mood='worry')],
+   nat=('歡迎光臨，內用還是外帶？', 'Ở quán thật, câu chào thường nối luôn với câu hỏi uống tại quán hay mang đi.')),
+ w3=N('quan', 'qing', 'happy', '嗨，我是小晴！杯子在上面那一層，牛奶在冰箱裡。先幫我拿兩個杯子，好嗎？', 'Chào, mình là Tiểu Tình! Tách ở ngăn trên, sữa ở trong tủ lạnh. Lấy giúp mình hai cái tách trước nhé?', 'Nhận việc. Nghe chưa kịp thì hỏi lại.', [
+   O('ok', '好，在上面那一層，對嗎？', 'Được, ở ngăn trên đúng không?', 'w4', r=('對！你學得很快。', 'Đúng rồi! Bạn học nhanh ghê.'), rel=1),
+   O('ok', '不好意思，可以再說一次嗎？', 'Xin lỗi, nói lại một lần được không?', 'w4', r=('沒問題。兩個杯子，在上面。', 'Không vấn đề gì. Hai cái tách, ở phía trên.'), rel=1),
+   O('off', '好，我去拿牛奶。', 'Được, để mình đi lấy sữa.', r=('不是牛奶，是杯子喔。', 'Không phải sữa, là tách nha.'), why='Cô ấy nhắc tới sữa, nhưng việc nhờ nằm sau chữ 幫我: 幫我拿兩個杯子.', mood='worry')],
+   nat=('好喔，上面那層對不對？', '好喔 thân thiện hơn 好, hay dùng với đồng nghiệp ngang tuổi.')),
+ w4=N('quan', 'he', 'calm', '老樣子，麻煩你了。', 'Như mọi khi nhé, phiền cháu.', 'Ông là khách quen, còn bạn là người mới. Xử lý thế nào?', [
+   O('ok', '不好意思，我是新來的。請問您平常喝什麼？', 'Xin lỗi ông, cháu mới vào làm. Bình thường ông uống gì ạ?', 'w5', rel=2),
+   O('ok', '好的，請稍等。', 'Vâng, ông chờ một chút ạ.', 'w5b', rel=1),
+   O('bad', '我們沒有賣「老樣子」。', 'Quán cháu không bán món "như mọi khi".', r=('哈哈，老樣子就是「跟平常一樣」的意思。', 'Ha ha, "lão dạng tử" nghĩa là "giống mọi khi" đó.'), why='老樣子 không phải tên món. Khách quen nói vậy để gọi đúng món vẫn uống.', mood='happy')],
+   nar='Cửa mở. Một ông cụ đội mũ bước vào, ngồi xuống chiếc bàn cạnh cửa sổ.', nat=('不好意思，我新來的，您平常都喝什麼？', '平常都 + động từ để hỏi thói quen.')),
+ w5=N('quan', 'he', 'happy', '一杯熱美式，再給我一個空杯子。', 'Một ly Americano nóng, và cho ông thêm một cái tách không.', 'Xác nhận món.', [
+   O('ok', '好，一杯熱美式、一個空杯子，馬上來。', 'Vâng, một Americano nóng, một tách không, có ngay ạ.', 'w6', rel=1),
+   O('ok', '好的。請問空杯子是給誰的？', 'Vâng ạ. Cho cháu hỏi tách không dành cho ai ạ?', 'w6', r=('給我在等的人。等了五年了。', 'Cho người ông đang chờ. Chờ năm năm rồi.'), rel=1, set='cho', mood='calm'),
+   O('bad', '好，兩杯熱美式。', 'Vâng, hai ly Americano nóng.', r=('不是兩杯，是一杯，還有一個空的杯子。', 'Không phải hai ly, một ly thôi, và một cái tách không.'), why='空杯子 là tách không có gì bên trong. 一杯 đếm lượng nước uống, 一個杯子 đếm cái tách.')],
+   nat=('好，一杯熱美，馬上來。', '熱美 là cách gọi tắt của 熱美式, nghe hằng ngày ở quán cà phê Đài Loan.')),
+ w5b=N('quan', 'qing', 'calm', '何爺爺的老樣子是一杯熱美式，再放一個空杯子。', '"Như mọi khi" của ông Hà là một ly Americano nóng, đặt thêm một cái tách không.', 'Bạn hỏi nhỏ Tiểu Tình. Đáp lại cô ấy.', [
+   O('ok', '空杯子是給誰的？', 'Tách không để cho ai vậy?', 'w6', r=('給他在等的人。他每個星期五都來，等了五年了。', 'Cho người ông ấy đang chờ. Thứ Sáu nào ông cũng tới, chờ năm năm rồi.'), rel=1, set='cho'),
+   O('ok', '好，我馬上送過去。', 'Được, mình mang ra ngay.', 'w6', rel=1),
+   O('bad', '熱美式是冰的嗎？', 'Americano nóng là đồ lạnh à?', r=('「熱」美式當然是熱的啊！', 'Americano "nóng" thì đương nhiên là nóng rồi!'), why='熱 đứng trước tên món là bản nóng, 冰 là bản lạnh: 冰美式.', mood='happy')],
+   nat=('好，我拿過去。', 'Với đồng nghiệp, 拿過去 tự nhiên hơn 送過去.', 1)),
+ w6=N('quan', 'an', 'worry', '不好意思，我可以進來躲雨嗎？', 'Xin lỗi, mình vào trú mưa được không?', 'Đón vị khách ướt sũng.', [
+   O('ok', '當然可以！你先坐，我去拿毛巾。', 'Tất nhiên rồi! Bạn ngồi đi, mình đi lấy khăn.', 'w7', rel=2),
+   O('off', '可以，但是你要先點東西。', 'Được, nhưng bạn phải gọi món trước.', 'w7', r=('喔……好，那我點一杯熱薑茶。', 'Ồ… vâng, vậy cho mình một trà gừng nóng.'), why='Không sai, nhưng lạnh lùng với người đang ướt mưa. Mềm hơn: 可以啊，想喝點什麼嗎？', rel=-1),
+   O('bad', '你不可以下雨。', 'Bạn không được mưa.', r=('下雨的不是我，是天空啊。', 'Trời mưa chứ có phải mình mưa đâu.'), why='下雨 là trời mưa, người không làm chủ ngữ được. Trú mưa là 躲雨.')],
+   nar='Tám giờ rưỡi, mưa to hơn. Một bạn áo vàng chạy vào, ôm trong ngực một cuốn sổ cũ.', nat=('可以啊，你先坐，我拿毛巾給你。', '可以啊 nghe nhẹ và niềm nở.')),
+ w7=N('quan', 'an', 'calm', '謝謝，我叫明安。我在房間裡找到這本筆記本，你認識「小蓮」嗎？', 'Cảm ơn, mình tên Minh An. Mình tìm thấy cuốn sổ này trong phòng, bạn có quen "Tiểu Liên" không?', 'Giúp Minh An.', [
+   O('ok', '不認識，可是那位爺爺每個星期五都在等一個人。', 'Không quen, nhưng ông cụ kia thứ Sáu nào cũng chờ một người.', 'w8', r=('真的嗎？說不定就是她！', 'Thật à? Biết đâu chính là cô ấy!'), rel=3, need='cho', set='manh', mood='happy', by='Nhờ bạn đã hỏi về chiếc tách không'),
+   O('ok', '我不認識，不過老闆可能知道，我幫你問。', 'Mình không quen, nhưng ông chủ có thể biết, để mình hỏi giúp.', 'w8', rel=1),
+   O('off', '你好，我很好。', 'Chào bạn, mình khỏe.', r=('嗯？我是問你認不認識小蓮。', 'Hả? Mình hỏi bạn có quen Tiểu Liên không mà.'), why='Câu hỏi 你認識……嗎 thì đáp 認識 hoặc 不認識.', mood='worry')],
+   nat=('我不認識耶，我幫你問一下老闆。', '一下 làm lời đề nghị nhẹ nhàng hơn.')),
+ w8=N('quan', 'zhou', 'worry', '小聲一點。何爺爺等了五年，我怕他太激動。', 'Nhỏ tiếng thôi. Ông Hà chờ năm năm rồi, chú sợ ông xúc động quá.', 'Đáp lời ông chủ.', [
+   O('ok', '我明白了。那我們應該怎麼跟他說？', 'Cháu hiểu rồi. Vậy mình nên nói với ông thế nào ạ?', 'w9', rel=2),
+   O('off', '為什麼不告訴他？', 'Sao lại không nói cho ông ấy biết?', r=('我不是不說，是要好好說。', 'Không phải chú không nói, mà là phải nói cho khéo.'), why='Ông chủ không bảo giấu. 我怕…… (tôi lo rằng…) là lo cho ông cụ. Nên tỏ ý đã hiểu rồi hỏi cách làm.', rel=-1),
+   O('bad', '好，我現在大聲告訴他！', 'Vâng, cháu nói to cho ông ấy biết ngay!', r=('我說「小聲」一點！', 'Chú bảo "nhỏ tiếng" thôi mà!'), why='小聲 là nhỏ tiếng, 大聲 là to tiếng.', rel=-1)],
+   nat=('了解，那我們要怎麼跟他說？', '了解 là câu đáp quen thuộc ở nơi làm việc tại Đài Loan.')),
+ w9=N('quan', 'zhou', 'calm', '你今天表現不錯。這次，你來決定吧。', 'Hôm nay cháu làm khá lắm. Lần này, để cháu quyết định.', 'Quyết định của bạn.', [
+   O('ok', '我陪明安一起過去，慢慢跟爺爺說。', 'Cháu đi cùng Minh An ra đó, từ từ nói với ông.', 'eC', rel=2),
+   O('ok', '先讓爺爺喝完咖啡，我們下星期五再說。', 'Để ông uống xong cà phê đã, thứ Sáu tuần sau mình hãy nói.', 'eD', rel=1),
+   O('bad', '我決定下班了。', 'Cháu quyết định tan làm.', r=('還有一個小時才下班！', 'Còn một tiếng nữa mới hết ca!'), why='下班 là tan làm. Ông đang hỏi nên nói với ông Hà thế nào.', rel=-1, mood='worry')],
+   nat=('我陪明安過去跟爺爺說好了。', '好了 ở cuối câu: "thế này đi", dùng khi chốt một đề nghị.')),
+ eC=N('quan', 'he', 'happy', '這是小蓮的字……來，坐下來，這個杯子給你們用。', 'Đây là chữ của Tiểu Liên… Lại đây, ngồi xuống đi, tách này để các cháu dùng.', end=['Chiếc tách không còn trống', 'Lần đầu sau năm năm, có người ngồi vào chiếc ghế đối diện ông Hà. Ông chủ tắt bớt đèn ngoài cửa, không ai giục ai về.']),
+ eD=N('quan', 'he', 'calm', '下星期五見，年輕人。幫我留那個位子。', 'Thứ Sáu tuần sau gặp lại, bạn trẻ. Giữ chỗ ấy cho ông nhé.', end=['Chỗ ngồi bên cửa sổ', 'Ông Hà đội mũ, đi vào màn mưa. Dưới đáy chiếc tách trống có một mẩu giấy gấp nhỏ: một địa chỉ ở Đài Nam.'])))
+
+VOC = {'an': [('搬', 'chuyển, dọn (nhà)'), ('房租', 'tiền thuê nhà'), ('另外', 'riêng, ngoài ra'), ('安靜', 'yên lặng'), ('毛巾', 'khăn'), ('推薦', 'gợi ý, giới thiệu')],
+       'hai': [('遲到', 'đến muộn'), ('塞車', 'kẹt xe'), ('冰箱', 'tủ lạnh'), ('平常', 'bình thường, mọi khi'), ('馬上', 'ngay lập tức'), ('決定', 'quyết định')]}
+if __name__ == '__main__':
+    R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+    tb = json.load(open(os.path.join(R, 'data', 'tbcl.json'), encoding='utf-8'))
+    rows = next(v for v in tb.values() if isinstance(v, list) and v and isinstance(v[0], list))
+    LV = {}
+    for r in rows:
+        for w in re.split(r'[/／]', re.sub(r'[（(].*?[)）]', '', r[1])): LV.setdefault(w.strip(), ['', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'][int(r[3])])
+    for k, c in CH.items():
+        n = c['nodes']
+        for i, x in n.items():
+            for o in x.get('o', []):
+                assert 'go' not in o or o['go'] in n, (i, o)
+                assert 'go' in o or ('why' in o and 'r' in o), (i, o)
+                assert o['t'] == 'ok' or 'why' in o
+            assert 'end' in x or any('go' in o and 'need' not in o for o in x['o'])
+        c['voc'] = [[w, py(w).lower(), v, LV.get(w, '')] for w, v in VOC[k]]
+    open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\n')
+    for c in CH.values():
+        for i, x in c['nodes'].items():
+            for l in [x['l']] + ([x['alt']['l']] if 'alt' in x else []) + [q for o in x.get('o', []) for q in ([o['l']] + ([o['r']] if 'r' in o else []))]: print(l[0], '|', l[1])
