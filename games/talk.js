@@ -220,10 +220,13 @@ window.Talk = (() => {
     let place = '', shown = null, lastWho = null, my = 0, lastAt = -1e9, early = false, held = false, slide = null, log, list, ask;
     const nodePlace = (N) => N.pl || W.place[N.bg] || '';
     const draw = () => {
-      screen('tw-play', run.min || (first.at ? first.at[1] : 1200), kindOf(nodePlace(first)), `<header class="gm-hud tw-hd"><div class="tw-now"><b id="tw-time"></b><span id="tw-place"></span></div><button class="btn small" id="tw-stop">Dừng</button><div class="tw-prog"><i></i></div></header>
+      screen('tw-play', run.min || (first.at ? first.at[1] : 1200), kindOf(nodePlace(first)), `<header class="gm-hud tw-hd"><div class="tw-now"><b id="tw-time"></b><span id="tw-place"></span></div><button class="btn small" id="tw-vi" type="button" aria-label="Nghĩa tiếng Việt của câu trả lời">Việt</button><button class="btn small" id="tw-stop">Dừng</button><div class="tw-prog"><i></i></div></header>
         <aside class="tw-who" id="tw-who"></aside><div class="tw-log" id="tw-log" role="log" tabindex="-1"><div class="tw-list"><div class="tw-title"><small>${label(run.k)}</small><h2>${esc(W.chs[run.k][0])}</h2><p>Chạm màn hình để hiện câu tiếp ngay.</p></div></div></div><aside class="tw-ppl" id="tw-ppl"></aside><div class="tw-ask" id="tw-ask"></div>`);
       my = gen; log = $('#tw-log'); list = $('.tw-list'); ask = $('#tw-ask');
       $('#tw-stop').addEventListener('click', () => { C.sfx('close'); SV.role = role.id; morph(bigSky, home, cardSky(run.k)); });
+      // nghĩa tiếng Việt dưới câu chọn (người dùng 2026-12-23), mặc định bật; máy chưa có SV.vi thì coi là bật
+      const viBtn = $('#tw-vi'), setVi = () => { $('.tw').classList.toggle('novi', SV.vi === false); viBtn.setAttribute('aria-pressed', String(SV.vi !== false)); };
+      setVi(); viBtn.addEventListener('click', () => { C.sfx('tap'); SV.vi = SV.vi === false; C.keep(); settle(setVi); more(); });
       ask.addEventListener('scroll', more, { passive: true });
       $('.tw').addEventListener('click', (e) => { if (e.target.closest('button')) return; if (rush) rush(); else if (!$('.btn', ask)) early = true; });
       ['touchstart', 'touchend', 'touchcancel'].forEach((t) => log.addEventListener(t, (e) => { held = e.touches.length > 0; }, { passive: true }));
@@ -361,7 +364,7 @@ window.Talk = (() => {
             ask.innerHTML = `<p class="tw-goal"><span>${goal}</span> <small></small></p><div class="tw-opts" style="--n:${opts.length}"></div>`; box = $('.tw-opts', ask);
             box.addEventListener('click', (e) => { const b = e.target.closest('.tw-o'); if (b) go(+b.dataset.i); });
           }
-          box.insertAdjacentHTML('beforeend', `<button class="tw-o" type="button" data-i="${n}"><kbd>${esc(C.key(n))}</kbd><span>${lines(o.l, null)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`);
+          box.insertAdjacentHTML('beforeend', `<button class="tw-o" type="button" data-i="${n}"><kbd>${esc(C.key(n))}</kbd><span>${lines(o.l)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`);
           $('.tw-goal small', ask).textContent = `${++n}/${opts.length}`;
           return box.lastElementChild;
         });
@@ -380,7 +383,7 @@ window.Talk = (() => {
     const hearing = (l, who) => () => speak(l[0], who, $$('.tw-m.npc').pop());
     // câu vừa chọn bay từ khung đáy lên thành tin nhắn
     async function send(o, a) {
-      const html = `<div class="tw-m me${o.t === 'ok' ? '' : ' x'}"><div class="tw-c"><div class="tw-b">${lines(o.l, null)}${stamp()}</div></div></div>`, d = clear(() => list.insertAdjacentHTML('beforeend', html)), el = list.lastElementChild; lastWho = null; mark();
+      const html = `<div class="tw-m me${o.t === 'ok' ? '' : ' x'}"><div class="tw-c"><div class="tw-b">${lines(o.l)}${stamp()}</div></div></div>`, d = clear(() => list.insertAdjacentHTML('beforeend', html)), el = list.lastElementChild; lastWho = null; mark();
       if (!still()) fly(el, a, d);
       if (soundOn()) say(o.l[0], '', el);
       await wait(MOVE);

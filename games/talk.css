@@ -48,7 +48,7 @@ body:has(.tw) .dock { transform: translate(-50%, 160%); visibility: hidden; }
 .tw-hd { display: flex; align-items: center; gap: 12px; padding: 12px 16px 8px; background: none; border-radius: 0; animation: tw-fade .4s; }
 .tw-now { flex: 1; min-width: 0; display: grid; text-shadow: 0 1px 4px rgba(4, 10, 24, .55); } .tw-now b { font: 600 var(--fs-2)/1.3 var(--disp); }
 .tw-now b .zh { font-weight: 700; } .tw-now > span { color: var(--text); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-size: var(--fs-4); }
-html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
+html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); } html.solo body.gm #tw-vi { min-width: 0; color: var(--muted); } html.solo body.gm #tw-vi[aria-pressed="true"] { color: var(--lit); }
 .tw-prog { position: absolute; left: 16px; right: 16px; bottom: 0; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(255, 255, 255, .2); }
 .tw-prog i { display: block; height: 100%; background: var(--lit); transform: scaleX(0); transform-origin: 0 0; transition: transform .8s var(--out); }
 .tw-who, .tw-ppl { display: none; }
@@ -74,7 +74,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-ic svg, .tw-x svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .tw-mean[aria-expanded="true"] { background: var(--surface-2); }
 .tw-m.paper .tw-b { background: #efe4cb; color: #2b2219; border-radius: 2px; } .tw-m.paper .tw-b :is(.py, .vi, time) { color: #6b5842; } .tw-m.paper :is(.tw-ic, .tw-mean) { color: #7a3f1d; }
-.tw-m.me { align-self: flex-end; padding: 0 0 0 48px; } .me .tw-b { padding-bottom: 12px; border-radius: var(--r-l) 2px var(--r-l) var(--r-l); background: var(--lit); color: var(--tier-deep); } .me .tw-b :is(.py, time) { color: inherit; opacity: .78; } .me time { display: block; text-align: right; margin-bottom: -4px; }
+.tw-m.me { align-self: flex-end; padding: 0 0 0 48px; } .me .tw-b { padding-bottom: 12px; border-radius: var(--r-l) 2px var(--r-l) var(--r-l); background: var(--lit); color: var(--tier-deep); } .me .tw-b :is(.py, .vi, time) { color: inherit; } .me .tw-b :is(.py, time) { opacity: .78; } .me time { display: block; text-align: right; margin-bottom: -4px; }
 .me.x .tw-b { background: #ffb3a6; color: #45110a; }
 .tw-why { align-self: flex-end; max-width: 30rem; margin-left: 48px; padding: 12px 16px; border-radius: var(--r-l); background: color-mix(in srgb, #ff8574 18%, var(--sf)); font-size: var(--fs-3); line-height: 1.5; }
 .tw-list > .in { animation: tw-in .64s var(--ease); } .tw-list > .pop .tw-b > * { animation: tw-fade .46s .14s ease-out backwards; } .tw-list > .me, .tw-list > .in.tw-why { transform-origin: 100% 0; }
@@ -108,6 +108,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-o { display: flex; justify-self: end; max-width: min(34rem, 100% - 40px); min-width: 50%; padding: 8px 16px 12px; border: 0; border-radius: var(--r-l) 2px var(--r-l) var(--r-l); background: var(--sf-2); box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--lit) 46%, var(--sf-2)); color: var(--text); text-align: left; cursor: pointer;
   transition: background-color .2s, box-shadow .2s; }
 .tw-o:active { transform: translateY(4px); box-shadow: inset 0 0 0 var(--lit); }
+.tw-o .vi { margin-top: 2px; line-height: 1.4; color: color-mix(in srgb, var(--text) 80%, var(--lit)); } .novi :is(.tw-o, .me) .vi { display: none; }   /* nghĩa của câu chọn: sáng hơn pinyin, nút Việt bật tắt */
 .tw-o kbd { display: none; } .tw-o em { display: block; margin-top: 4px; font-style: normal; font-size: var(--fs-4); color: var(--sunlit); }
 .tw-ask > .btn { width: 100%; min-height: 52px; animation: tw-fade .64s ease-out; }
 @media (hover: hover) { .tw-o:hover { background: color-mix(in srgb, var(--lit) 16%, var(--sf-2)); } .tw-ic:hover, .tw-mean:hover { background: var(--surface-2); } }
@@ -116,6 +117,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 @media (max-height: 500px) and (min-width: 560px) and (max-width: 959px) {
   .tw { --hy: 144px; } .tw-play { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); } .tw-hd { grid-column: 1 / -1; }
   .tw-ask { max-height: none; align-content: safe end; } .tw-ask.on { padding: 8px 12px; }
+  .tw-opts { gap: 4px; } .tw-o { max-width: 100%; padding: 4px 12px 8px; } .tw-o .zh { line-height: 1.35; } .tw-o :is(.py, .vi) { margin: 0; line-height: 1.3; }
 }
 /* máy tính bảng */
 @media (min-width: 700px) and (min-height: 501px) { .tw { --hy: 34dvh; } .tw-log { padding-inline: max(24px, 50vw - var(--col)); } .tw-ask.on { padding: 16px max(24px, 50vw - var(--col)) 24px; } }
@@ -139,6 +141,10 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
   .tw-o { position: relative; justify-self: stretch; max-width: none; border-radius: var(--r-l); min-height: clamp(104px, 17dvh, 196px); padding: 32px 24px 16px; align-items: center; justify-content: center; text-align: center; } .tw-o .zh { font-size: clamp(1.25rem, 1.4vw, 2rem); }
   .tw-o kbd { display: block; position: absolute; left: 8px; top: 8px; min-width: 24px; padding: 0 8px; border: 1px solid var(--line); border-radius: var(--r-s); background: rgba(8, 16, 32, .5); font: 600 var(--fs-5)/1.6 var(--disp); color: var(--muted); text-align: center; }
   .tw-ask > .btn { justify-self: center; align-self: center; width: min(100%, 440px); min-height: 56px; }
+}
+/* cửa sổ thấp hoặc đang phóng to: ô câu chọn gọn lại để ba câu kèm nghĩa vẫn nằm trọn */
+@media (min-width: 960px) and (max-height: 700px) {
+  .tw-ask.on { max-height: 56dvh; padding: 4px 0 12px; } .tw-opts { gap: 12px; } .tw-o { min-height: 88px; padding: 12px 16px 12px 40px; justify-content: start; text-align: left; } .tw-o .zh { font-size: var(--zh-s); line-height: 1.35; } .tw-o :is(.py, .vi) { line-height: 1.35; }
 }
 @media (min-width: 1900px) and (min-height: 1200px) { .tw .tw-b .zh { font-size: var(--zh-m); } .tw .tw-b .py, .tw-b .vi { font-size: var(--fs-3); } .tw-log { --col: 440px; } .tw-m { max-width: 44rem; } }
 
