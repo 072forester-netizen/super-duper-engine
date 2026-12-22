@@ -48,7 +48,7 @@
   /* Khung web trong app Android không có giọng đọc: bấm loa thì nói rõ, không im lặng. */
   function noVoice(at) {
     const old = $('#novoice'); if (old) old.remove();
-    at.closest('.bb, .it, .bar').insertAdjacentHTML('afterend', '<p class="sys" id="novoice" role="status">Trong app này không có giọng đọc. Mở trang bằng Chrome để nghe.</p>');
+    at.closest('.msg, .it').insertAdjacentHTML('afterend', '<p class="sys" id="novoice" role="status">Trong app này không có giọng đọc. Mở trang bằng Chrome để nghe.</p>');
     $('#novoice').scrollIntoView({ block: 'nearest' });
   }
   /* ---- giờ ảo ---- */
