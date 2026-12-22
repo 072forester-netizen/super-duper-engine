@@ -585,58 +585,49 @@
     if (G.sound === false) return;
     try { actx = Sound.ctx(); Sound.fx(kind); } catch (e) { /* máy không có âm thanh: bỏ qua */ }
   }
-  /* Nhạc nền v4.1.1: mỗi trò một bản lặp ngắn, ngũ cung Rê (D E F# A B) kiểu Á Đông, tự tạo bằng WebAudio (không tải file, không bản quyền).
+  /* Nhạc nền: mỗi trò một giai điệu đàn tranh ngũ cung Rê (D E F# A B) và nhịp riêng, tự tạo bằng WebAudio (không tải file, không bản quyền).
+     lead = giai điệu, kick = trò cần nhanh tay (có trống, mạch đập); hòa âm và lớp nhạc nằm ở Music.tick.
      Bộ đếm 16 nốt/ô nhịp, lên lịch trước 0,15 giây. Tắt/bật bằng nút 樂; tạm dừng khi rời trang. */
   const P = [50, 52, 54, 57, 59, 62, 64, 66, 69, 71, 74, 76, 78, 81]; // bậc ngũ cung, số MIDI
   const _ = -1;
   const SONGS = {
     // Nhạc sảnh (2.0): thưa và chậm, chừa chỗ cho tiếng đọc
-    lobby: { bpm: 66, decay: 1.8, pluck: true, hat: 0, kick: false, pad: [[0, 2, 4], [3, 5, 7], [1, 3, 5], [0, 2, 4]],
+    lobby: { bpm: 66,
       lead: [[9, _, _, _, _, _, 7, _, _, _, _, _, _, _, _, _, 5, _, _, _, 7, _, _, _, _, _, _, _, _, _, _, _],
-        [10, _, _, _, _, _, 12, _, _, _, 9, _, _, _, _, _, 7, _, _, _, _, _, _, _, _, _, 5, _, _, _, _, _]],
-      bass: [0, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _] },
-    tones: { bpm: 124, wave: 'square', lv: .05, decay: .16, hat: .03, kick: true,
+        [10, _, _, _, _, _, 12, _, _, _, 9, _, _, _, _, _, 7, _, _, _, _, _, _, _, _, _, 5, _, _, _, _, _]] },
+    tones: { bpm: 124, kick: true,
       lead: [[7, _, 9, _, 10, 9, 7, _, 5, _, 7, _, 9, _, _, _, 7, _, 9, _, 10, _, 12, _, 11, 10, 9, _, 7, _, _, _],
-        [9, _, 10, 12, _, 10, 9, _, 7, _, 9, _, 7, 5, _, _, 5, _, 7, _, 9, _, 10, _, 9, 7, 5, _, 7, _, _, _]],
-      bass: [0, _, _, _, 0, _, 5, _, 0, _, _, _, 0, _, 5, _, 3, _, _, _, 3, _, 8, _, 1, _, _, _, 3, _, 5, _] },
-    order: { bpm: 84, wave: 'triangle', lv: .09, decay: .9, pluck: true, hat: 0, kick: false,
+        [9, _, 10, 12, _, 10, 9, _, 7, _, 9, _, 7, 5, _, _, 5, _, 7, _, 9, _, 10, _, 9, 7, 5, _, 7, _, _, _]] },
+    order: { bpm: 84,
       lead: [[5, _, 7, _, 9, _, _, _, 10, _, 9, _, 7, _, _, _, 6, _, 7, _, 5, _, _, _, 3, _, 5, _, _, _, _, _],
-        [7, _, 9, _, 10, _, 12, _, 10, _, _, _, 9, _, 7, _, 5, _, 7, _, 6, _, 5, _, 3, _, _, _, 5, _, _, _]],
-      bass: [0, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, 1, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _] },
-    pairs: { bpm: 104, wave: 'triangle', lv: .08, decay: .22, hat: .018, kick: true,
+        [7, _, 9, _, 10, _, 12, _, 10, _, _, _, 9, _, 7, _, 5, _, 7, _, 6, _, 5, _, 3, _, _, _, 5, _, _, _]] },
+    pairs: { bpm: 104, kick: true,
       lead: [[5, 7, _, 9, _, 7, 5, _, 9, _, 10, _, 9, 7, _, _, 7, 9, _, 10, _, 12, 10, _, 9, _, 7, _, 5, _, _, _],
-        [10, _, 9, _, 7, 9, _, 7, 5, _, 4, _, 5, _, _, _, 7, _, 9, 10, _, 9, 7, _, 5, _, 7, _, 5, _, _, _]],
-      bass: [0, _, _, 0, _, _, 5, _, 3, _, _, 3, _, _, 8, _, 1, _, _, 1, _, _, 5, _, 3, _, _, 3, _, _, 5, _] },
-    parts: { bpm: 76, wave: 'sine', lv: .1, decay: 1.1, pluck: true, hat: 0, kick: false, pad: [[0, 2, 4], [1, 3, 5], [3, 5, 7], [0, 2, 4]],
+        [10, _, 9, _, 7, 9, _, 7, 5, _, 4, _, 5, _, _, _, 7, _, 9, 10, _, 9, 7, _, 5, _, 7, _, 5, _, _, _]] },
+    parts: { bpm: 76,
       lead: [[9, _, _, _, 7, _, _, _, 5, _, 7, _, _, _, _, _, 10, _, _, _, 9, _, 7, _, 9, _, _, _, _, _, _, _],
-        [12, _, _, _, 10, _, 9, _, 7, _, _, _, 9, _, _, _, 7, _, 5, _, _, _, 4, _, 5, _, _, _, _, _, _, _]],
-      bass: [0, _, _, _, _, _, _, _, 1, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, 0, _, _, _, _, _, _, _] },
-    listen: { bpm: 70, wave: 'sine', lv: .06, decay: 1.4, pluck: true, hat: 0, kick: false, pad: [[0, 2, 4], [3, 5, 7], [1, 3, 5], [0, 2, 4]],
+        [12, _, _, _, 10, _, 9, _, 7, _, _, _, 9, _, _, _, 7, _, 5, _, _, _, 4, _, 5, _, _, _, _, _, _, _]] },
+    listen: { bpm: 70,
       lead: [[7, _, _, _, _, _, 9, _, _, _, _, _, _, _, _, _, 5, _, _, _, _, _, 4, _, _, _, _, _, _, _, _, _],
-        [9, _, _, _, _, _, 10, _, _, _, 9, _, _, _, _, _, 7, _, _, _, _, _, _, _, 5, _, _, _, _, _, _, _]],
-      bass: [0, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _] },
-    measure: { bpm: 112, wave: 'square', lv: .045, decay: .18, hat: .025, kick: true,
+        [9, _, _, _, _, _, 10, _, _, _, 9, _, _, _, _, _, 7, _, _, _, _, _, _, _, 5, _, _, _, _, _, _, _]] },
+    measure: { bpm: 112, kick: true,
       lead: [[5, _, 7, _, 9, _, 7, 5, _, _, 9, _, 10, _, 9, _, 7, _, 9, _, 12, _, 10, 9, _, _, 7, _, 5, _, _, _],
-        [9, _, 10, _, 12, _, 10, 9, _, _, 7, _, 9, _, 7, _, 5, _, 4, _, 5, _, 7, 9, _, _, 7, _, 5, _, _, _]],
-      bass: [0, _, _, _, 0, _, 3, _, 0, _, _, _, 5, _, 3, _, 1, _, _, _, 1, _, 5, _, 3, _, _, _, 3, _, 5, _] },
-    chain: { bpm: 132, wave: 'square', lv: .04, decay: .14, hat: .03, kick: true, pad: [[0, 2, 4], [3, 5, 7]],
-      lead: [[7, -1, 9, -1, 11, 9, 7, -1, 4, -1, 7, -1, 9, -1, -1, -1, 7, -1, 9, -1, 11, -1, 12, 11, 9, -1, 7, -1, 4, -1, -1, -1]],
-      bass: [0, -1, -1, -1, 0, -1, -1, -1, 3, -1, -1, -1, 3, -1, -1, -1, 4, -1, -1, -1, 4, -1, -1, -1, 0, -1, -1, -1, 0, -1, -1, -1] },
-    nums: { bpm: 104, wave: 'triangle', lv: .07, decay: .3, pluck: true, hat: .02, kick: true,
-      lead: [[4, -1, 4, -1, 7, -1, -1, -1, 5, -1, 5, -1, 9, -1, -1, -1, 4, -1, 7, -1, 9, -1, 7, -1, 5, -1, 4, -1, 2, -1, -1, -1]],
-      bass: [0, -1, -1, -1, -1, -1, 0, -1, 2, -1, -1, -1, -1, -1, 2, -1, 3, -1, -1, -1, -1, -1, 3, -1, 4, -1, -1, -1, 4, -1, -1, -1] },
-    opp: { bpm: 90, wave: 'sine', lv: .09, decay: .6, pluck: true, hat: .01, kick: false, pad: [[0, 2, 4], [5, 7, 9]],
-      lead: [[9, -1, -1, 7, -1, -1, 4, -1, 2, -1, -1, 4, -1, -1, 7, -1, 9, -1, -1, 11, -1, -1, 9, -1, 7, -1, -1, -1, -1, -1, -1, -1]],
-      bass: [0, -1, -1, -1, -1, -1, -1, -1, 5, -1, -1, -1, -1, -1, -1, -1, 3, -1, -1, -1, -1, -1, -1, -1, 4, -1, -1, -1, -1, -1, -1, -1] },
-    fill: { bpm: 96, wave: 'triangle', lv: .08, decay: .5, pluck: true, hat: .012, kick: false, pad: [[0, 2, 4], [1, 3, 5], [3, 5, 7], [0, 2, 4]],
+        [9, _, 10, _, 12, _, 10, 9, _, _, 7, _, 9, _, 7, _, 5, _, 4, _, 5, _, 7, 9, _, _, 7, _, 5, _, _, _]] },
+    chain: { bpm: 132, kick: true,
+      lead: [[7, -1, 9, -1, 11, 9, 7, -1, 4, -1, 7, -1, 9, -1, -1, -1, 7, -1, 9, -1, 11, -1, 12, 11, 9, -1, 7, -1, 4, -1, -1, -1]] },
+    nums: { bpm: 104, kick: true,
+      lead: [[4, -1, 4, -1, 7, -1, -1, -1, 5, -1, 5, -1, 9, -1, -1, -1, 4, -1, 7, -1, 9, -1, 7, -1, 5, -1, 4, -1, 2, -1, -1, -1]] },
+    opp: { bpm: 90,
+      lead: [[9, -1, -1, 7, -1, -1, 4, -1, 2, -1, -1, 4, -1, -1, 7, -1, 9, -1, -1, 11, -1, -1, 9, -1, 7, -1, -1, -1, -1, -1, -1, -1]] },
+    fill: { bpm: 96,
       lead: [[7, _, _, 9, _, _, 10, _, 9, _, 7, _, _, _, _, _, 5, _, _, 7, _, _, 9, _, 7, _, 5, _, _, _, _, _],
-        [10, _, _, 12, _, _, 10, _, 9, _, _, _, 7, _, _, _, 9, _, 7, _, 5, _, 4, _, 5, _, _, _, _, _, _, _]],
-      bass: [0, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, 1, _, _, _, _, _, _, _, 0, _, _, _, _, _, _, _] },
-    taipei: { bpm: 90, wave: 'sine', lv: .08, decay: .5, hat: .012, kick: true, pad: [[0, 2, 4], [3, 5, 7], [1, 3, 5], [3, 5, 8]],
+        [10, _, _, 12, _, _, 10, _, 9, _, _, _, 7, _, _, _, 9, _, 7, _, 5, _, 4, _, 5, _, _, _, _, _, _, _]] },
+    taipei: { bpm: 90, kick: true,
       lead: [[_, _, 9, _, _, 7, _, _, 8, _, _, _, 7, _, 5, _, _, _, 7, _, _, 9, _, 10, 9, _, _, _, _, _, _, _],
-        [_, _, 10, _, _, 9, _, 7, _, _, 9, _, 7, _, _, _, _, _, 5, _, 7, _, 8, _, 7, _, _, _, _, _, _, _]],
-      bass: [0, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _, 1, _, _, _, _, _, _, _, 3, _, _, _, _, _, _, _] }
+        [_, _, 10, _, _, 9, _, 7, _, _, 9, _, 7, _, _, _, _, _, 5, _, 7, _, 8, _, 7, _, _, _, _, _, _, _]] }
   };
+  ['listen', 'nums', 'taipei', 'tones'].forEach((k) => { SONGS[k].quiet = true; });
+  const CINE = [[35, 59, 62, 66], [31, 59, 62, 67], [38, 57, 62, 66], [33, 57, 62, 64]]; // nốt trầm + ba nốt dải âm (số MIDI)
   const Music = (() => {
     let song = null, timer = 0, step = 0, nextT = 0, loop = 0, bus = null, vol = .9;
     const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
@@ -700,15 +691,26 @@
     }
     function tick() {
       if (song && song.epic) { epicTick(); return; }
-      const sp = 60 / song.bpm / 4; // một nốt móc kép
+      /* Hòa âm phim (người dùng 2026-12-22 "tương lai, điện ảnh mà vẫn phù hợp với học tiếng Trung"): Bm–G–D–A, mỗi ô nhịp một hợp âm.
+         Giai điệu ngũ cung Rê của từng trò hợp với cả bốn, nên giữ được chất Á Đông. Lớp nhạc vào dần: nền trầm → dải âm rộng → mạch đập → đàn tranh.
+         Trò phải nghe (quiet) không có giai điệu, để tai chỉ theo tiếng Trung. Mất mạng, sắp hết giờ (tension) thì mạch dày và sáng hơn. */
+      const sp = 60 / song.bpm / 4, I = Sound.play, T = tension; // sp = một nốt móc kép
       while (nextT < actx.currentTime + 0.15) {
-        const i = step % 32, lead = song.lead[loop % song.lead.length][i], bs = song.bass[i];
-        const I = Sound.play;
-        if (lead >= 0) (song.pluck ? I.zither : I.glass)(hz(P[lead]), nextT, Math.max(song.decay, .35), song.pluck ? .15 : .1, bus);
-        if (bs >= 0) I.bass(hz(P[bs] - 12), nextT, sp * 3.5, .16, bus);
-        if (i % 16 === 0) { const c = song.pad ? song.pad[((i / 16) | 0) % song.pad.length] : [0, 2, 4]; I.pad(c.map((k) => hz(P[k])), nextT, sp * 17, .03, bus); }
-        if (song.hat && i % 2 === 1) I.tick(nextT, song.hat * (i % 4 === 3 ? 1.2 : .7), bus);
-        if (song.kick && i % 8 === 0) I.kick(nextT, .3, bus);
+        const i = step % 32, b16 = step % 16, bar = (step / 16) | 0, ch = CINE[bar % 4], drive = !!song.kick;
+        if (b16 === 0) {
+          I.drone(hz(ch[0]), nextT, sp * 17.5, .17, bus);
+          I.pad(ch.slice(1).map((n) => hz(n)), nextT, sp * 19, song.quiet ? .02 : .026, bus, (song.quiet ? 700 : 1300) + T * 900);
+          if (bar % 4 === 0 && bar) I.boom(nextT, drive ? .34 : .2, bus);
+          if (!song.quiet && bar % 2) I.glass(hz(ch[2] + 24), nextT + sp * 6, 2.6, .022, bus); // đốm sáng xa
+          if (bar % 8 === 7) I.rise(nextT, sp * 16, .035, bus);
+        }
+        if (bar >= 1 && drive) {
+          if (i % 2 === 0) I.pulse(hz(ch[1 + [0, 2, 1, 2][(i >> 1) % 4]] - (b16 === 0 ? 12 : 0)), nextT, sp * 1.8, .075 + T * .035, bus, 520 + 380 * Math.sin(step / 40) + T * 1400);
+          if ([0, 6, 10].includes(b16) || (T > .6 && b16 === 14)) I.taiko(nextT, b16 ? .16 : .3, bus);
+        } else if (bar >= 2 && i % 4 === 0) I.pulse(hz(ch[1 + (i >> 2) % 3]), nextT, sp * 3, .034 + T * .02, bus, 480 + T * 900);
+        const lead = song.lead[loop % song.lead.length][i];
+        // đàn tranh điểm xuyết: chơi hai câu, nghỉ hai câu, chỉ giữ nốt rơi vào phách
+        if (!song.quiet && lead >= 0 && i % 2 === 0 && bar >= 2 && ((bar >> 2) % 2 === 0 || !drive)) I.zither(hz(P[lead]), nextT, 1.5, drive ? .16 : .2, bus, i % 8 < 4 ? -.35 : .35);
         nextT += sp; step++;
         if (step % 32 === 0) loop++;
       }
@@ -719,19 +721,19 @@
         if (song === SONGS[name] && timer) return;
         this.stop();
         try { ctx(); } catch (e) { return; }
-        bus = actx.createGain(); vol = name === 'lobby' ? .5 : .9; bus.gain.value = vol; bus.connect(Sound.music);
+        bus = actx.createGain(); vol = name === 'lobby' ? .7 : .9; bus.gain.setValueAtTime(.0001, actx.currentTime); bus.gain.linearRampToValueAtTime(vol, actx.currentTime + 1.2); bus.connect(Sound.music);
         song = SONGS[name]; step = 0; loop = 0; nextT = actx.currentTime + 0.05; tension = 0; t0 = actx.currentTime;
         timer = setInterval(tick, 30); tick();
       },
       stop() {
         clearInterval(timer); timer = 0;
-        if (bus) { const b = bus; b.gain.setTargetAtTime(0.0001, actx.currentTime, 0.08); setTimeout(() => b.disconnect(), 400); bus = null; }
+        if (bus) { const b = bus; b.gain.setTargetAtTime(0.0001, actx.currentTime, 0.22); setTimeout(() => b.disconnect(), 1400); bus = null; }
         song = null;
       },
       // nhanh dần theo trò (Bắt thanh điệu: chữ rơi nhanh hơn thì nhạc cũng nhanh hơn)
       tempo(k) { if (song) song.bpm = Math.round(SONGS.tones.base * k); },
-      tense(x) { if (song && song.epic) tension = Math.max(tension, Math.min(1, x)); },
-      duck(d) { if (bus) bus.gain.setTargetAtTime(d ? vol * .28 : vol, actx.currentTime, 0.1); }, // nhỏ nhạc khi đang đọc tiếng Trung
+      tense(x) { if (song) tension = Math.max(tension, Math.min(1, x)); },
+      duck(d) { Sound.focus(d); if (bus) bus.gain.setTargetAtTime(d ? vol * .4 : vol, actx.currentTime, d ? 0.06 : 0.35); }, // nhỏ nhạc khi đang đọc tiếng Trung
       get on() { return !!timer; }
     };
   })();

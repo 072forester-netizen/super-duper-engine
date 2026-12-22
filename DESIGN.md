@@ -120,7 +120,7 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
   - Mục gập (`details`, Top tuần) mở theo chiều cao thật. Mọi cử chỉ kéo phải theo ngón tay 1:1 và quay lại được khi thả sớm.
   - **Số bản riêng**: /choi đánh số 2.x, tách với web học. Mỗi lần phát hành đổi cùng lúc `?v=` trong `choi/index.html`, `GAME_SITE.ver` và `V` trong `choi/sw.js` (lint kiểm khớp). Dữ liệu tải qua `dataUrl()` để có số bản.
   - **Nền tảng**: `choi/sw.js` lưu sẵn mọi thứ để chơi khi mất mạng (kho `choi-…`; web học chỉ dọn kho `tocfl-…`). File mới mà trò cần thì thêm vào CORE hoặc LATER.
-  - **Âm thanh** (`games/audio.js`): một chất liệu thủy tinh + đàn tranh trong một phòng vang, mọi tiếng nằm trên ngũ cung Rê. Tiếng mới thêm vào `FX`, gọi `sfx(tên)`. Đúng liên tiếp thì cao dần, sai thì về đầu. Nhạc từng trò vẫn ở `SONGS`, nhạc sảnh là `SONGS.lobby`.
+  - **Âm thanh** (`games/audio.js`): tương lai, điện ảnh, nhưng nhường chỗ cho tiếng Trung. Nền trầm và dải âm rộng, thủy tinh, đàn tranh ngũ cung Rê, trong một không gian lớn; hòa âm Bm–G–D–A (`CINE`) cho mọi trò. Khi có tiếng đọc, `Music.duck` hạ nhạc và `Sound.focus` khép màn lọc xuống 520 Hz để phụ âm và thanh điệu nghe rõ. Trò phải nghe (`quiet` trong `SONGS`) không có giai điệu. Đúng liên tiếp thì cao dần, sai là một cú rơi trầm, không chói. Không để nhạc chỉ có âm dưới 150 Hz: loa điện thoại không phát được.
   - **Logo**: mặt trời kiểu chữ cổ (vòng tròn có chấm) và vầng trăng ghép thành 明, chữ có trong 文明 (văn minh) và 明天 (ngày mai); người dùng chọn 2026-12-22. Trong trang lấy màu bậc hạng (`.lg`), biểu tượng ứng dụng giữ màu ngọc.
 
 ## 10. 景 Khung cảnh (/canh, v5.1.0)
