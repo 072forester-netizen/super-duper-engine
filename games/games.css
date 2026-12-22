@@ -564,6 +564,10 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .fl-opts .ls-opt .zh { font-size: var(--zh-m); }
 .fl-opts.two { grid-template-columns: 1fr 1fr; }
 .fl-ans { color: var(--g-gold); }
+.or-out > .fl-key { font-size: var(--zh-s); }
+.fl-use { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 8px 0 0; font-size: var(--fs-3); line-height: 1.5; text-align: left; }
+.fl-use dt { color: var(--muted); white-space: nowrap; }
+.fl-use dd { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .fl-time i { transition: none; } }
 /* Lượng từ: khung đáp án nằm dưới, không che chữ đang rơi */
 #ms-flash { top: auto; bottom: 24px; }

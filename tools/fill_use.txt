@@ -1,0 +1,178 @@
+# Giải thích sau khi trả lời ở trò 填 Điền ngữ pháp. Mỗi dòng: mã:đáp án | cách dùng | dùng khi nào.
+# mã = mã ngữ pháp (g46, c1a…), hoặc c cho câu liên từ. build_drill.py báo lỗi nếu thiếu dòng cho một đáp án.
+g46:沒|沒 + động từ, cuối câu không thêm 了.|Nói việc đã không xảy ra hoặc chưa xảy ra.
+g46:不|不 + động từ hoặc tính từ.|Phủ định ý muốn, thói quen, tính chất hoặc việc sắp tới.
+g27:嗎|Câu kể + 嗎？|Hỏi có hay không. Câu đã có 什麼, 誰, 哪裡 thì không thêm 嗎.
+g30:呢|Người hoặc vật + 呢？|Hỏi lại đúng câu vừa nói cho người khác: "còn… thì sao?".
+g37:吧|Câu + 吧, đặt ở cuối.|Rủ rê, đề nghị nhẹ nhàng, hoặc đoán "chắc là… nhỉ?".
+g04:兩|兩 + lượng từ + danh từ.|Đếm số lượng "hai cái": 兩杯, 兩個, 兩本.
+g04:二|Đứng trong số, thứ tự, ngày tháng.|Đọc số, số thứ tự, ngày tháng: 十二, 第二, 二月.
+g33:都|Chủ ngữ số nhiều + 都 + động từ.|Nói tất cả đều như vậy.
+g33:也|Chủ ngữ + 也 + động từ.|Nói người hoặc việc này cũng giống cái vừa nêu.
+g34:很|Chủ ngữ + 很 + tính từ, không thêm 是.|Tả tính chất của người, vật trong câu khẳng định.
+g38:了|太 + tính từ + 了.|Than phiền hoặc cảm thán là "quá…".
+g32:在|Chủ ngữ + 在 + nơi chốn + động từ.|Nói làm việc gì ở đâu. Nơi chốn đứng trước động từ.
+g31:有|Nơi chốn + 有 + vật.|Nói ở một nơi có cái gì. Phủ định là 沒有.
+g39:在|(正)在 + động từ.|Nói việc đang diễn ra ngay lúc này.
+g43:給|給 + người + động từ.|Nói làm gì cho ai, hướng tới ai: 給媽媽打電話.
+g44:跟|跟 + người + 一起 + động từ.|Nói làm việc gì cùng với ai.
+g36:會|會 + động từ.|Nói biết làm nhờ đã học: ngôn ngữ, bơi, lái xe.
+g36:可|可不可以 + động từ？|Hỏi xin phép: có được làm không.
+g42:一下|Động từ + 一下.|Làm nhanh, làm thử, hoặc nhờ ai cho nhẹ nhàng, lịch sự.
+g01:的|Cụm bổ nghĩa + 的 + danh từ.|Nói rõ đó là cái nào, của ai. Phần tả đứng trước danh từ.
+g29:什麼|Đặt 什麼 đúng chỗ của câu trả lời.|Hỏi "cái gì". Không đảo lên đầu câu.
+g29:幾|幾 + lượng từ + danh từ？|Hỏi số lượng nhỏ, thường dưới 10. Số lớn dùng 多少.
+g41:這|這 + lượng từ + danh từ.|Chỉ vật ở gần: "cái này". Bắt buộc có lượng từ.
+g03:過|Động từ + 過 + 了.|Nói việc thường làm đã làm xong: 吃過飯了, 洗過澡了.
+g25:過|Động từ + 過. Phủ định: 沒 + động từ + 過.|Nói đã từng trải qua, ít nhất một lần.
+g09:得|Động từ + 得 + (很/太) + tính từ.|Nhận xét ai làm việc đó như thế nào: giỏi, nhanh, chậm.
+g07:比|A 比 B + tính từ, không thêm 很.|So sánh A hơn B.
+g07:一點|A 比 B + tính từ + 一點.|Nói chỉ hơn một chút. Hơn nhiều thì dùng 多了.
+g59:有一點|有一點 + tính từ.|Nói "hơi…", thường là điều không vừa ý.
+g11:再|再 + động từ.|Lặp lại ở tương lai, việc chưa xảy ra.
+g11:又|又 + động từ + 了.|Việc đã lặp lại rồi, thường là không hài lòng.
+g12:的|是 + cách, lúc hoặc nơi + động từ + 的.|Hỏi hoặc nhấn mạnh việc đã xảy ra bằng cách nào, khi nào, ở đâu.
+g05:為了|為了 + mục đích, đặt ở vế đầu câu.|Nêu mục đích trước, rồi mới nói hành động.
+g47:了|(快)要 + động từ + 了.|Báo việc sắp xảy ra.
+g48:已經|已經 + động từ + 了.|Nói việc đã xong hoặc đã đạt tới.
+g49:一樣|A 跟 B 一樣 (+ tính từ).|Nói hai thứ giống nhau hoặc bằng nhau.
+g50:那麼|A 沒有 B 那麼 + tính từ.|Nói A không bằng B.
+g54:從|從 A 到 B.|Nêu điểm bắt đầu và kết thúc của quãng đường, thời gian.
+g55:離|A 離 B + 很近 / 很遠.|Nói khoảng cách giữa hai nơi. Không dùng 從.
+g56:對|對 + người + tính từ.|Nói thái độ hoặc tác động tới ai, cái gì.
+g57:時候|Việc + 的時候, đặt cuối vế đầu.|Nói "khi, lúc" đang làm việc gì.
+g60:應該|應該 + động từ.|Khuyên nên làm, hoặc đoán "chắc là".
+g62:好像|好像 + động từ hoặc câu.|Đoán theo điều mình thấy: "hình như".
+g63:也|一點也 + 不/沒 + tính từ hoặc động từ.|Phủ định hoàn toàn: "chẳng… chút nào".
+g65:叫|A 叫 B + động từ.|A bảo B làm việc gì.
+g67:多|多 + tính từ？ (高, 大, 久, 遠)|Hỏi mức độ: cao, lâu, xa bao nhiêu.
+g68:最|最 + tính từ.|Nói đứng nhất trong cả nhóm.
+g14:但是|雖然 A，但是 B.|Vế sau trái với điều người ta đoán từ vế trước.
+g21:完|Động từ + 完 (+ 了).|Nói đã làm hết, làm xong.
+g51:去|上/下/進/出/回 + 去.|Di chuyển ra xa người nói. Về phía người nói thì dùng 來.
+g06:把|把 + vật + động từ + kết quả.|Nói mình làm gì với một vật cụ thể khiến nó thay đổi.
+g20:被|Vật + 被 (+ người) + động từ + 了.|Nói bị làm gì, thường là chuyện không may.
+g10:就|Thời gian + 就 + động từ (+ 了).|Người nói thấy việc xảy ra sớm hoặc nhanh.
+g10:才|Thời gian + 才 + động từ, không thêm 了.|Người nói thấy việc xảy ra muộn hoặc chậm.
+g15:而且|不但 A，而且 B.|Thêm một ý nữa, thường mạnh hơn ý trước.
+g16:就|一 + động từ 1 + 就 + động từ 2.|Việc sau xảy ra ngay khi việc trước vừa xong.
+g17:越|越來越 + tính từ, không thêm 很.|Nói mức độ tăng dần theo thời gian.
+g18:除了|除了 A 以外，也/還 B.|Đã có A, còn thêm B. Đi với 都 thì nghĩa là trừ A ra.
+g19:都|連 + ví dụ bất ngờ + 都 + động từ.|Nhấn mạnh "đến cả… cũng…".
+g22:清楚|Động từ + 不 + 清楚.|Nói muốn nhưng không làm rõ được. Làm được thì dùng 得.
+g23:就|只要 A，就 B.|Chỉ cần đủ điều kiện A là có B.
+g23:才|只有 A，才 B.|A là điều kiện bắt buộc, thiếu A thì không có B.
+g24:著|Động từ + 著.|Tả trạng thái đang giữ nguyên: 開著, 坐著, 掛著.
+g70:起來|看/聽/吃 + 起來 + tính từ.|Nhận xét qua cảm giác: trông, nghe, ăn có vẻ…
+g75:下去|Động từ + 下去.|Bảo tiếp tục việc đang làm, đừng dừng.
+g76:出來|看/聽/想 + 出來.|Nhận ra hoặc nghĩ ra nhờ nhìn, nghe, suy nghĩ.
+g77:來說|對 + người + 來說，…|Nêu ý kiến theo góc nhìn của ai.
+g79:就|差一點就 + động từ (+ 了).|Việc suýt xảy ra nhưng không xảy ra.
+g80:就|不是 A，就是 B.|Chỉ có hai khả năng, không cái này thì cái kia.
+g84:又|又 A 又 B.|Nêu hai tính chất cùng có một lúc: "vừa… vừa…".
+g86:容易|好不容易才 + động từ.|Nói vất vả mãi mới làm được.
+g89:剛|剛 + động từ.|Việc vừa mới xảy ra. 剛才 thì nghĩa là "lúc nãy".
+g90:也|再 + tính từ + 也 + động từ.|Nói dù đến mức nào thì kết quả vẫn thế.
+g92:只好|Lý do，chủ ngữ + 只好 + động từ.|Đành phải làm vì không còn cách khác.
+g73:嗎|不是…嗎？|Hỏi lại điều mình tin là đúng: "chẳng phải… sao?".
+g74:都|什麼 + 都 + 不/沒 + động từ.|Phủ định tất cả: "gì cũng không".
+g118:也|一 + lượng từ + danh từ + 也 + 不/沒.|Nhấn mạnh không có lấy một người, một cái.
+g93:嗎|難道 + câu + 嗎？|Hỏi vặn, ý là điều ngược lại mới đúng: "lẽ nào…?".
+g94:隨著|隨著 + sự thay đổi，kết quả.|Một thay đổi kéo theo thay đổi khác.
+g95:趁|趁 + thời cơ，việc cần làm.|Khuyên tranh thủ khi còn điều kiện tốt.
+g96:何況|A 都…，何況 B？|Trường hợp dễ còn vậy, trường hợp khó càng như vậy.
+g98:不|非 + động từ + 不可.|Nhấn mạnh nhất định phải, không thể khác.
+g99:不|不得不 + động từ.|Buộc phải làm dù không muốn.
+g101:關於|關於 + chủ đề，…|Nêu chủ đề sắp nói tới: "về…".
+g102:令|A 令 B + cảm xúc.|Nói điều gì khiến người ta thấy thế nào, dùng trong văn viết.
+g103:至於|…，至於 + chủ đề mới，…|Chuyển sang một việc liên quan: "còn về…".
+g104:由|Việc + 由 + người + động từ.|Nói rõ ai chịu trách nhiệm làm việc đó.
+g106:沒|從來沒 + động từ + 過.|Nói từ trước đến nay chưa từng làm.
+g107:卻|Chủ ngữ + 卻 + động từ.|Nêu điều trái với vế trước. 卻 đứng sau chủ ngữ.
+g109:是|之所以 + kết quả，是因為 + lý do.|Nêu kết quả trước để nhấn mạnh lý do.
+g110:果然|果然 + động từ hoặc câu.|Việc xảy ra đúng như dự đoán.
+g111:也|再也不 + động từ + 了.|Quyết tâm không bao giờ làm nữa.
+g112:極|Tính từ + 極了.|Khen hoặc nói mức độ rất cao, đặt sau tính từ.
+g113:都|每 + lượng từ/thời gian + 都 + động từ.|Nói lần nào, ngày nào, ai cũng vậy.
+g114:所|Chủ ngữ + 所 + động từ + 的.|Nói "điều mà ai làm, biết", dùng trong văn viết.
+g116:就|動不動就 + động từ.|Chê ai hơi một tí là làm việc gì.
+g117:相比|跟 + mốc so sánh + 相比，…|So sánh với một mốc rồi nêu điểm khác.
+c1a:竟然|Chủ ngữ + 竟然 + động từ.|Kết quả trái hẳn điều mọi người nghĩ.
+c1a:居然|Chủ ngữ + 居然 + động từ.|Ngạc nhiên vì khó tin. Gần giống 竟然, hay dùng khi nói.
+c1a:果然|果然 + động từ.|Việc xảy ra đúng như dự đoán.
+c1a:反而|不但沒 A，反而 B.|Kết quả ngược với điều đáng lẽ phải có.
+c1a:偏偏|偏偏 hoặc 偏偏就 + động từ.|Than việc xảy ra đúng lúc không mong muốn.
+c1b:未必|未必 + động từ hoặc tính từ.|Nói chưa chắc đã đúng, không hẳn như vậy.
+c1b:不見得|不見得 + động từ hoặc tính từ.|Phản bác nhẹ: "chưa hẳn". Hay dùng khi nói.
+c1b:難免|難免 + việc, hoặc 是難免的.|Việc không hay nhưng khó tránh, thường để an ủi.
+c1b:未免|未免 + 太 + tính từ.|Chê nhẹ là hơi quá mức.
+c1b:不至於|不至於 + động từ.|Nói chưa đến mức nghiêm trọng như vậy.
+c1c:何況|連 A 都…，何況 B？|A còn không được, B lại càng không.
+c1c:甚至|…，甚至 + 連 + ví dụ cao nhất.|Đưa ra mức cao nhất, bất ngờ nhất.
+c1c:況且|Lý do 1，況且 + lý do 2.|Thêm một lý do để thuyết phục.
+c1c:從而|Hành động，從而 + kết quả.|Nhờ việc trước mà có kết quả sau, văn viết.
+c1c:進而|Bước 1，進而 + bước 2.|Tiến thêm một bước dựa trên bước trước.
+c1d:以便|Hành động，以便 + mục đích.|Làm trước để việc sau được thuận tiện.
+c1d:以免|Hành động，以免 + điều xấu.|Làm trước để tránh điều không hay.
+c1d:以至於|Nguyên nhân，以至於 + hậu quả.|Mức độ cao tới nỗi gây ra hậu quả.
+c1d:一旦|一旦 A，就 B.|Nói một khi A xảy ra thì chắc chắn có B.
+c1e:而言|對 + người/vật + 而言，…|Nêu góc nhìn, trang trọng hơn 來說.
+c1e:至於|…，至於 + chủ đề mới，…|Nói xong ý này, chuyển sang việc liên quan.
+c1e:基於|基於 + lý do, nguyên tắc，…|Nêu căn cứ của một quyết định, giọng trang trọng.
+c2a:是因為|之所以 + kết quả，是因為 + lý do.|Nêu kết quả trước để nhấn mạnh lý do.
+c2a:固然|A 固然…，但 B.|Thừa nhận A đúng, nhưng B quan trọng hơn.
+c2a:即便|即便 A，也 B.|Giả sử A có xảy ra, B vẫn không đổi.
+c2a:縱使|縱使 A，也 B.|Giả sử điều cực đoan, kết quả vẫn thế. Văn viết.
+c2b:予以|予以 + động từ hai chữ.|Thông báo, quy định: "tiến hành xử lý, khen thưởng".
+c2b:加以|加以 + động từ hai chữ.|Tác động thêm lên thứ đã nêu trước đó: 加以整理.
+c2b:有所|有所 + động từ hai chữ.|Nói có thay đổi ở một mức nào đó: 有所進步.
+c2b:不乏|不乏 + danh từ.|Nói có không ít người hoặc vật như vậy.
+c2b:無從|無從 + động từ.|Muốn làm nhưng không biết bắt đầu từ đâu.
+c2c:莫過於|Tính từ + 的，莫過於 + điều nhất.|Nói không gì hơn được điều này.
+c2c:不亞於|A 不亞於 B.|Khen A không thua kém B.
+c2c:無異於|Hành động + 無異於 + điều tương đương.|Nói làm vậy chẳng khác gì, thường để cảnh báo.
+c2c:在所難免|Việc + 是在所難免的.|Nói lỗi hoặc rủi ro là khó tránh khỏi.
+c2d:為|為 + người + 所 + động từ.|Bị động trong văn viết: "được, bị ai…".
+c2d:所|被/為 + người + 所 + động từ.|Bị động trong văn viết. 所 đứng ngay trước động từ.
+c2d:受|受 + nguồn + 影響.|Nói chịu tác động từ người hoặc việc khác.
+c3a:之|A + 之 + B, nghĩa như 的.|Nối phần bổ nghĩa với danh từ trong văn viết cổ.
+c3a:其|其 + danh từ.|Thay cho "của người đó, của nó" trong văn viết.
+c3a:乃|A 乃 B, nghĩa như 是.|Khẳng định A chính là B, giọng văn cổ.
+c3a:則|A 則 B, nghĩa như 就.|Có A thì dẫn tới B, giọng văn cổ.
+c3a:亦|Chủ ngữ + 亦 + động từ, nghĩa như 也.|Nói "cũng" trong văn viết.
+c3a:皆|Chủ ngữ + 皆 + động từ, nghĩa như 都.|Nói "tất cả đều" trong văn viết.
+c3b:倘若|倘若 A，(就) B, nghĩa như 如果.|Nêu giả thiết trong văn viết, thông báo.
+c3b:遂|Việc trước，遂 + động từ, nghĩa như 於是.|Kể việc sau xảy ra do việc trước, văn viết.
+c3b:故|Lý do，故 + kết quả, nghĩa như 所以.|Nêu kết quả trong thông báo, văn viết.
+c3b:然而|Câu 1，然而 + câu 2, nghĩa như 但是.|Chuyển ý trái ngược trong văn viết.
+c3b:抑或|A，抑或 B？, nghĩa như 還是.|Đưa hai lựa chọn, giọng trang trọng.
+c3c:毋庸|毋庸 + động từ, nghĩa như 不用.|Nói không cần bàn hay nghi ngờ thêm: 毋庸置疑.
+c3c:殊不知|Điều lầm tưởng，殊不知 + sự thật.|Chỉ ra sự thật mà người đó không biết.
+c3c:不得而知|Sự việc + 不得而知, đặt cuối câu.|Nói chưa ai biết được câu trả lời.
+c3c:由此可見|Bằng chứng，由此可見 + kết luận.|Rút ra kết luận từ điều vừa nêu.
+c:還是|A 還是 B？|Hỏi chọn một trong hai. Câu kể thì dùng 或者.
+c:或者|A 或者 B.|Nêu lựa chọn trong câu kể. Câu hỏi thì dùng 還是.
+c:和|Danh từ + 和 + danh từ.|Nối hai người hoặc vật. Không dùng để nối hai câu.
+c:可是|Câu 1，可是 + câu 2.|Nói điều trái với vế trước, giọng thân mật.
+c:然後|Việc 1，然後 + việc 2.|Kể hoặc hướng dẫn theo thứ tự: "sau đó".
+c:因為…所以|因為 + lý do，所以 + kết quả.|Giải thích vì sao. Lý do luôn nói trước.
+c:雖然…但是|雖然 A，但是 B.|Thừa nhận A, nhưng B lại trái với điều dễ đoán.
+c:如果…就|如果 A，(chủ ngữ) 就 B.|Nêu giả thiết và việc sẽ làm. 就 đứng sau chủ ngữ.
+c:一邊…一邊|一邊 + động từ 1，一邊 + động từ 2.|Một người làm hai việc cùng lúc.
+c:不但…而且|不但 A，而且 B.|Nêu một ý rồi thêm ý nữa cùng chiều khen hoặc chê.
+c:一…就|一 + động từ 1 + 就 + động từ 2.|Việc sau xảy ra ngay sau việc trước, hoặc "hễ… là…" lần nào cũng vậy.
+c:除了…以外|除了 A 以外，都… hoặc 也/還…|Có 都: trừ A ra. Có 也/還: ngoài A còn thêm.
+c:只要…就|只要 A，就 B.|Điều kiện dễ: chỉ cần có A là được B.
+c:只有…才|只有 A，才 B.|Điều kiện bắt buộc: không có A thì không có B.
+c:即使…也|即使 A，也 B.|Giả sử A có xảy ra, B vẫn không đổi.
+c:不管…都|不管 + từ để hỏi hoặc A 不 A，都 B.|Trường hợp nào thì kết quả cũng như nhau.
+c:既然…就|既然 + sự thật đã rõ，就 + đề nghị.|Dựa vào điều đã biết để khuyên hoặc quyết định.
+c:不是…而是|不是 A，而是 B.|Bác bỏ A và nói lại cho đúng là B.
+c:由於…因此|由於 + lý do，因此 + kết quả.|Nêu nguyên nhân, kết quả trong văn viết, thông báo.
+c:與其…不如|與其 A，不如 B.|So hai cách và khuyên chọn B.
+c:寧可…也不|寧可 A，也不 B.|Thà chịu A chứ nhất định không làm B.
+c:儘管…還是|儘管 A，還是 B.|A là sự thật, nhưng B vẫn xảy ra.
+c:一方面…另一方面|一方面 A，另一方面 B.|Nêu hai mặt hoặc hai lý do của cùng một việc.
+c:否則|Việc cần làm，否則 + hậu quả.|Cảnh báo: không làm thì sẽ có chuyện xấu.
+c:以免|Hành động，以免 + điều xấu.|Làm trước để tránh điều không hay.
+c:甚至|…，甚至 + mức cao hơn.|Đưa thêm ví dụ mạnh nhất, gây bất ngờ.

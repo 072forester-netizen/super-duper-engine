@@ -524,7 +524,17 @@ for lv, gid, zh, ans, dis, v in FILL_C:
 for g, (lv, t) in GT_C.items():
     gt[g] = {'t': t, 'lv': lv}
 
-out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'gt': gt, 'fan': {'pairs': fan, 'w': fwords}}
+# giải thích ngắn sau khi trả lời: cách dùng + dùng khi nào, riêng cho từng đáp án (tools/fill_use.txt)
+use = {}
+for ln in (ROOT / 'tools/fill_use.txt').read_text(encoding='utf-8').splitlines():
+    if ln.strip() and not ln.startswith('#'):
+        k, how, when = ln.split('|')
+        assert k not in use, k
+        use[k] = [how, when]
+need = {(f.get('g') or 'c') + ':' + f['a'] for f in fill}
+assert need == set(use), f'fill_use.txt thiếu {sorted(need - set(use))}, thừa {sorted(set(use) - need)}'
+
+out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'gt': gt, 'use': use, 'fan': {'pairs': fan, 'w': fwords}}
 dst = ROOT / 'games/data/drill.json'
 dst.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'drill.json {dst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'

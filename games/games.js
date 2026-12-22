@@ -1737,6 +1737,12 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     const n = q.zh.split('＿').length - 1, p = q.a.split('…');
     return n > 1 && p.length === n ? p : [q.a];
   }
+  /* Thẻ giải thích sau khi trả lời (người dùng 2026-12-22: màu ở ô đáp án đã báo đúng/sai, chỗ này dành cho cách dùng). */
+  function fillUse(q, tag) {
+    const u = (DATA.drill.use || {})[(q.g || 'c') + ':' + q.a];
+    if (!u) return `<p class="note">${esc(tag)}</p>`;
+    return `<dl class="fl-use"><dt>Cách dùng</dt><dd class="no-tone">${esc(u[0])}</dd><dt>Dùng khi</dt><dd class="no-tone">${esc(u[1])}</dd></dl>`;
+  }
   function fillSent(q, f, raw) {
     const parts = fillParts(q); let i = 0;
     return q.zh.split('＿').map((s, k) => (raw ? s : esc(s)) + (k < q.zh.split('＿').length - 1 ? f(parts[i] !== undefined ? parts[i] : '', i++) : '')).join('');
@@ -1802,19 +1808,19 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         if (ok) {
           const gain = 10 + Math.round(left * 10);
           score += gain; right++; streak++; sfx('ok'); $('.gm-arena').classList.add('done-ok');
-          $('#fl-out').innerHTML = `<div class="card or-out ok"><b>Đúng rồi! +${gain}</b><p class="note">${esc(tag)}</p></div>`;
+          $('#fl-out').innerHTML = `<div class="card or-out ok"><b class="fl-key zh no-tone">${esc(q.a)}</b> <span class="note">+${gain} điểm</span>${fillUse(q, tag)}</div>`;
           $('#fl-acts').innerHTML = endBtn('fl-next', true, n + 1 < qs.length);
           $('#fl-next').addEventListener('click', next);
         } else {
           streak = 0; sfx('bad'); lives--; lifeUI(lives, L0);
           if (!wrong.includes(q)) { wrong.push(q); }
-          $('#fl-out').innerHTML = `<div class="card or-out bad"><b>${pick ? 'Chưa đúng.' : 'Hết giờ.'}</b> Đáp án: <b class="zh no-tone">${esc(q.a)}</b>${pick ? ` · bạn chọn <span class="zh no-tone">${esc(pick)}</span>` : ''}<p class="note">${esc(tag)}</p></div>`;
+          $('#fl-out').innerHTML = `<div class="card or-out ok"><b class="fl-key zh no-tone">${esc(q.a)}</b>${pick ? '' : ' <span class="note">Hết giờ</span>'}${fillUse(q, tag)}</div>`;
           $('#fl-acts').innerHTML = endBtn('fl-next', lives > 0, n + 1 < qs.length);
           $('#fl-next').addEventListener('click', lives > 0 ? next : finish);
           showIn($('#fl-out'));
         }
         Scene.light(streak); sayAns(fillSent(q, (p) => p, true));
-        autoNext('#fl-next', lives > 0 && n + 1 < qs.length);
+        autoNext('#fl-next', ok && n + 1 < qs.length);   // sai thì đứng lại cho đọc, bấm Câu tiếp mới đi
       }
       $('#fl-opts').addEventListener('click', (e) => { const b = e.target.closest('.fl-o'); if (b) answer(+b.dataset.k); });
       onKeyFill = (e) => { const k = optIdx(e, opts.length); if (k >= 0) answer(k); };
