@@ -74,6 +74,31 @@
   let syncLater = () => {};
   const saveG = () => { ls.set(GKEY, JSON.stringify(G)); syncLater(); };
 
+  /* ---------- Tiến độ truyện Giao tiếp (v2.2.1) ----------
+     Lưu ở 'choi.world2', đồng bộ cùng tiến trình trò chơi. games.js giữ bản duy nhất, đưa sang Talk.open.
+     flags: điều đã xảy ra, giá trị là lúc xảy ra (giây), số âm là lúc bị quên vì chơi lại chương; bản cũ ghi 1.
+     at: lúc chơi gần nhất của từng chương; rt: lúc ván đang dở (run) đổi gần nhất. */
+  const SV = Object.assign({ flags: {}, rels: {}, ends: {}, last: {}, at: {}, run: null, rt: 0, role: '' }, readJSON('choi.world2', {}));
+  const storyKeep = () => ls.set('choi.world2', JSON.stringify(SV));
+  const storySave = () => { storyKeep(); syncLater(); };
+  function storyOut() { const o = Object.assign({}, SV); delete o.role; return o; } // vai đang mở là của từng máy
+  function mergeStory(R) {
+    if (!R || typeof R !== 'object') return;
+    const each = (m, fn) => Object.entries(m || {}).forEach(([k, v]) => fn(k, v)), newer = (R.rt || 0) > (SV.rt || 0);
+    each(R.flags, (k, v) => { const l = SV.flags[k] || 0, d = Math.abs(v) - Math.abs(l); if (d > 0 || (!d && v > l)) SV.flags[k] = v; });
+    each(R.ends, (k, l) => { SV.ends[k] = [...new Set((SV.ends[k] || []).concat(l))]; });
+    // thiện cảm và kết gần nhất của một chương: theo máy chơi chương đó sau
+    ['rels', 'last'].forEach((m) => each(R[m], (k, v) => { if (!(k in SV[m]) || ((R.at || {})[k] || 0) > (SV.at[k] || 0)) SV[m][k] = v; }));
+    each(R.at, (k, v) => { if (v > (SV.at[k] || 0)) SV.at[k] = v; });
+    // sức người chơi: theo máy đã trả lời nhiều lượt hơn; câu đã gặp: lấy số lớn hơn
+    if (R.est && (!SV.est || R.est.n > SV.est.n || (R.est.n === SV.est.n && R.est.t > SV.est.t))) SV.est = R.est;
+    if (R.seen) { SV.seen = SV.seen || {}; each(R.seen, (k, v) => { const l = SV.seen[k]; SV.seen[k] = l ? l.map((n, i) => Math.max(n, v[i] || 0)) : v; }); }
+    if (R.tie) SV.tie = newer ? Object.assign({}, SV.tie, R.tie) : Object.assign({}, R.tie, SV.tie);
+    // ván đang dở: theo máy chơi sau; mở đúng vai của ván đó
+    if (newer || (!SV.rt && !SV.run && R.run)) { SV.run = R.run || null; SV.rt = R.rt || 0; if (SV.run) SV.role = ''; }
+    storyKeep();
+  }
+
   /* ---------- Đồng bộ tiến trình trò chơi giữa các máy (v5.6.0, người dùng 2026-12-20) ----------
      Dùng chung gist riêng tư và mã token mà web học đã bật ở Cài đặt > Đồng bộ (localStorage 'tocfl.sync').
      Trang trò chơi tự đọc và ghi file riêng 'tocfl-games.json' trong gist đó, mỗi lần mở trang, sau mỗi câu (gom 6 giây)
@@ -94,6 +119,7 @@
     if (G.week) o.week = G.week;
     const C = SITE.solo ? null : readJSON('tocfl.canh', null);   // 景 Khung cảnh 3D: cả bản tiến độ, bản nào lưu sau (t) thì thắng
     if (C && C.t) o.canh = C;
+    if (SITE.talk2) o.story = storyOut();
     return o;
   }
   function mergeGames(R) {
@@ -129,6 +155,7 @@
       Object.entries(R.rad.k || {}).forEach(([n, r]) => { const l = D.k[n]; if (Array.isArray(r) && (!l || r[1] > l[1])) D.k[n] = r; });
     }
     if (!SITE.solo && R.canh && R.canh.t && R.canh.t > ((readJSON('tocfl.canh', null) || {}).t || 0)) ls.set('tocfl.canh', JSON.stringify(R.canh));
+    if (SITE.talk2) mergeStory(R.story);
     const changed = JSON.stringify(gamesOut()) !== before;
     if (R.week) mergeWeek(R.week);
     if (changed) ls.set(GKEY, JSON.stringify(G));
@@ -308,7 +335,7 @@
         if (!on() || this.started) return;
         this.started = true;
         syncLater = () => this.later();
-        const refresh = (c) => { if (c && !location.hash.replace(/^#\/?/, '')) route(); };
+        const refresh = (c) => { if (!c) return; if (!location.hash.replace(/^#\/?/, '')) route(); else if (window.Talk) Talk.refresh(); };
         now().then(refresh);
         document.addEventListener('visibilitychange', () => {
           if (document.visibilityState === 'hidden') { if (timer) { clearTimeout(timer); timer = null; now(); } }
@@ -1483,7 +1510,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
           : code ? `<p class="note">Giữ mã này để mở lại tiến trình và điểm xếp hạng trên máy khác. Ai có mã là dùng được tên của bạn, nên đừng chia sẻ.</p>
             <div class="gm-srow"><code class="gm-code" id="sy-code" data-c="${esc(code)}">•••••-•••••</code><button class="btn" id="sy-show">Hiện</button><button class="btn" id="sy-copy">Chép</button></div>`
             : '<p class="note">Máy này chưa có mã. Mã sẽ được tạo khi bạn chơi ván đầu tiên.</p>'}
-        ${on ? `<h3 class="gm-side-h">Dùng tiến trình từ máy khác</h3><p class="note">Nhập mã khôi phục của máy kia. Tiến trình của hai máy sẽ được gộp lại.</p>
+        ${on ? `<h3 class="gm-side-h">Dùng tiến trình từ máy khác</h3><p class="note">Nhập mã khôi phục của máy kia. Kỷ lục và truyện Giao tiếp của hai máy sẽ được gộp lại.</p>
           <div class="gm-srow"><input id="sy-in" maxlength="11" placeholder="ABCDE-FGHJK" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="sy-go">Dùng mã này</button></div>` : ''}
         <p class="note" id="sy-msg"><span id="gm-sync"></span></p></div>
       <div class="card gm-sform"><h3 class="gm-side-h">Biểu tượng mạng</h3>
@@ -2677,7 +2704,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   function viewStory() {
     let on = true, open = false; cleanup = () => { on = false; if (open) Talk.close(); };
     app.innerHTML = '<div class="boot" role="status"><span>Đang mở phố Nguyệt Hà…</span></div>';
-    talkLoad().then(() => { if (!on) return; open = true; Talk.open({ app, G, music, sfx, lvTag, duck: (d) => Music.duck(d), opt: optIdx, key: (i) => kName(keysOf('g.o' + (i + 1))[0] || String(i + 1)) }); },
+    talkLoad().then(() => { if (!on) return; open = true; Talk.open({ app, G, SV, save: storySave, keep: storyKeep, music, sfx, lvTag, duck: (d) => Music.duck(d), opt: optIdx, key: (i) => kName(keysOf('g.o' + (i + 1))[0] || String(i + 1)) }); },
       () => { if (on) app.innerHTML = '<div class="card"><p>Chưa tải được truyện. Kiểm tra mạng rồi mở lại.</p><a class="btn" href="#/">Về sảnh</a></div>'; });
   }
   function viewTaipei(arg) {
