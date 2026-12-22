@@ -1,7 +1,7 @@
 /* 話 Khung chat trò Giao tiếp nhập vai (games/talk.js; luật ở DESIGN.md §9 "Khung chat"). Trời, mặt trời, mặt trăng, đèn phố chạy theo giờ trong truyện.
    Biến của trời (talk.js đặt): --s1 đỉnh trời, --s2 giữa trời, --s3 chân trời, --sx chỗ của mặt trời theo chiều ngang, --sh độ cao 0–1, --nt đêm 0–1. */
 
-.tw { position: fixed; inset: var(--tb, 61px) 0 0; overflow: hidden; color: var(--text); --hy: 208px; --col: 360px; --bub: #16243c; }
+.tw { position: fixed; inset: var(--tb, 61px) 0 0; overflow: hidden; color: var(--text); --hy: 208px; --col: 360px; --bub: #16243c; --ease: cubic-bezier(.32, .1, .14, 1); }
 .tw .zh { font-family: var(--zh); }
 .tw :is(h1, h2, h3, p, ul) { margin: 0; }
 html.solo body:has(.tw) .em-bg { display: none; }
@@ -50,7 +50,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-prog i { display: block; height: 100%; background: var(--lit); transform: scaleX(0); transform-origin: 0 0; transition: transform .8s var(--out); }
 .tw-who, .tw-ppl { display: none; }
 .tw-log { overflow: hidden auto; overscroll-behavior: contain; display: flex; flex-direction: column; padding: 0 12px 12px; outline: 0; scrollbar-width: none; -webkit-mask: linear-gradient(transparent, #000 40px); mask: linear-gradient(transparent, #000 40px); }
-.tw-list { margin-top: auto; padding-top: 48px; display: flex; flex-direction: column; gap: 12px; }
+.tw-list { will-change: transform; margin-top: auto; padding-top: 48px; display: flex; flex-direction: column; gap: 12px; }
 .tw-title { text-align: center; padding-bottom: 12px; text-shadow: 0 2px 12px rgba(4, 10, 24, .7); } .tw-title small { font-size: var(--fs-4); } .tw-title h2 { font-size: var(--fs-1); }
 .tw-at { align-self: center; margin-top: 8px; padding: 4px 16px; border-radius: 999px; background: rgba(8, 16, 32, .72); font-size: var(--fs-4); text-align: center; }
 .tw-at b { margin-right: 8px; color: var(--sunlit); font-family: var(--disp); } .tw-at .zh { font-weight: 700; }
@@ -74,8 +74,8 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-m.me { align-self: flex-end; padding: 0 0 0 48px; } .me .tw-b { padding-bottom: 12px; border-radius: var(--r-l) 2px var(--r-l) var(--r-l); background: var(--lit); color: var(--tier-deep); } .me .tw-b :is(.py, time) { color: inherit; opacity: .78; } .me time { display: block; text-align: right; margin-bottom: -4px; }
 .me.x .tw-b { background: #ffb3a6; color: #45110a; }
 .tw-why { align-self: flex-end; max-width: 30rem; margin-left: 48px; padding: 12px 16px; border-radius: var(--r-l); background: color-mix(in srgb, #ff8574 18%, var(--sf)); font-size: var(--fs-3); line-height: 1.5; }
-.tw-list > .in { animation: tw-in .38s var(--out); } .tw-list > .pop .tw-b { transform-origin: 0 0; animation: tw-pop .26s var(--out); } .tw-list > .me, .tw-list > .in.tw-why { transform-origin: 100% 0; }
-@keyframes tw-in { from { opacity: 0; transform: translateY(12px) scale(.97); } } @keyframes tw-fade { from { opacity: 0; } } @keyframes tw-pop { from { opacity: .4; transform: scale(.94); } }
+.tw-list > .in { animation: tw-in .52s var(--ease); } .tw-list > .pop .tw-b > * { animation: tw-fade .46s .14s ease-out backwards; } .tw-list > .me, .tw-list > .in.tw-why { transform-origin: 100% 0; }
+@keyframes tw-in { from { opacity: 0; transform: translateY(16px); } } @keyframes tw-fade { from { opacity: 0; } }
 .tw > .tw-fly { position: fixed; z-index: 3; margin: 0; padding: 0; max-width: none; pointer-events: none; will-change: transform; } .tw-fly > .tw-c { flex: 1; }
 .typing { display: flex; gap: 4px; padding: 16px; } .typing i { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); animation: tw-dot 1.2s ease-in-out infinite; } .typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
 @keyframes tw-dot { 0%, 60%, 100% { opacity: .35; transform: none; } 30% { opacity: 1; transform: translateY(-4px); } }
@@ -94,15 +94,16 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-mood::after { content: ""; position: absolute; inset: 72% 0 0; background: #0a1424; }
 
 /* khung đáy: việc cần làm và các câu đáp */
-.tw-ask { display: grid; align-content: start; gap: 8px; max-height: min(54dvh, 480px); overflow: hidden auto; overscroll-behavior: contain; background: rgba(10, 18, 34, .94); }
-.tw-ask.on { padding: 12px 12px max(12px, env(safe-area-inset-bottom)); border-radius: var(--r-l) var(--r-l) 0 0; animation: tw-tray .32s var(--out); }
+.tw-ask { display: grid; align-content: start; gap: 8px; max-height: min(54dvh, 480px); overflow: hidden auto; overscroll-behavior: contain; background: rgba(10, 18, 34, .94); will-change: transform; --skirt: rgba(10, 18, 34, .94);
+  box-shadow: 0 60px 0 var(--skirt), 0 120px 0 var(--skirt), 0 180px 0 var(--skirt), 0 240px 0 var(--skirt), 0 320px 0 var(--skirt); /* vạt dưới, để khung thấp xuống từ từ mà không hở nền */ }
+.tw-ask.on { padding: 12px 12px max(12px, env(safe-area-inset-bottom)); border-radius: var(--r-l) var(--r-l) 0 0; animation: tw-tray .52s var(--ease); }
 @keyframes tw-tray { from { transform: translateY(24px); opacity: 0; } }
-.tw-ask.gone > * { opacity: 0; transition: opacity .16s; } .tw-wait { align-self: center; padding: 12px; font-size: var(--fs-4); color: var(--muted); text-align: center; animation: tw-fade .4s .5s backwards; }
+.tw-ask.gone > * { opacity: 0; transition: opacity .28s ease-out; } .tw-wait { align-self: center; padding: 12px; font-size: var(--fs-4); color: var(--muted); text-align: center; animation: tw-fade .4s .5s backwards; }
 .tw-goal { padding: 0 4px; font-size: var(--fs-3); font-weight: 600; text-wrap: pretty; }
 .tw-ask.more { -webkit-mask-image: linear-gradient(black calc(100% - 48px), transparent); mask-image: linear-gradient(black calc(100% - 48px), transparent); }
 .tw-opts { display: grid; gap: 8px; }
 .tw-o { display: flex; width: 100%; padding: 8px 16px 12px; border: 0; border-radius: var(--r-l); background: var(--sf-2); box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--lit) 46%, var(--sf-2)); color: var(--text); text-align: left; cursor: pointer;
-  transition: transform .12s, background-color .2s, box-shadow .2s; animation: tw-in .32s var(--out) backwards; animation-delay: calc(var(--i) * 40ms); }
+  transition: transform .12s, background-color .2s, box-shadow .2s; animation: tw-in .52s var(--ease) backwards; animation-delay: calc(80ms + var(--i) * 80ms); }
 .tw-o:active { transform: translateY(4px); box-shadow: inset 0 0 0 var(--lit); }
 .tw-o kbd { display: none; } .tw-o em { display: block; margin-top: 4px; font-style: normal; font-size: var(--fs-4); color: var(--sunlit); }
 .tw-ask > .btn { width: 100%; min-height: 52px; }
@@ -111,7 +112,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 /* điện thoại xoay ngang: chat bên trái, câu đáp bên phải */
 @media (max-height: 500px) and (min-width: 560px) and (max-width: 959px) {
   .tw { --hy: 144px; } .tw-play { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); } .tw-hd { grid-column: 1 / -1; }
-  .tw-ask { max-height: none; border-radius: 0; align-content: safe end; background: none; } .tw-ask.on { padding: 8px 12px; border-radius: 0; }
+  .tw-ask { max-height: none; border-radius: 0; align-content: safe end; background: none; --skirt: transparent; } .tw-ask.on { padding: 8px 12px; border-radius: 0; }
   .tw-goal { padding: 4px 12px; border-radius: var(--r-s); background: rgba(8, 16, 32, .72); }
 }
 /* máy tính bảng */
@@ -130,7 +131,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
   .tw-who ul { margin-top: 16px; padding: 12px 16px; list-style: none; border-radius: var(--r-l); background: rgba(8, 16, 32, .72); text-shadow: none; font-size: var(--fs-4); line-height: 1.5; } .tw-who li + li { margin-top: 8px; }
   .tw-av.xl { width: 72px; height: 72px; font-size: var(--zh-m); }
   .tw-play > .tw-ppl { grid-area: 2 / 3; justify-self: end; } .tw-play .tw-ppl > div { padding: 4px 16px 4px 8px; border-radius: var(--r-m); background: rgba(8, 16, 32, .6); text-shadow: none; } .tw-play .tw-ppl > div + div { margin-top: 8px; }
-  .tw-ask, .tw-ask.on { grid-column: 1 / -1; min-height: calc(clamp(104px, 17dvh, 196px) + 60px); max-height: 46dvh; padding: 8px 0 24px; border-radius: 0; background: none; }
+  .tw-ask, .tw-ask.on { grid-column: 1 / -1; min-height: calc(clamp(104px, 17dvh, 196px) + 60px); max-height: 46dvh; padding: 8px 0 24px; border-radius: 0; background: none; --skirt: transparent; }
   .tw-goal { justify-self: center; padding: 4px 16px; border-radius: 999px; background: rgba(8, 16, 32, .72); }
   .tw-opts { grid-template-columns: repeat(var(--n), minmax(0, max(440px, 22vw))); justify-content: center; gap: 16px; }
   .tw-o { position: relative; min-height: clamp(104px, 17dvh, 196px); padding: 32px 24px 16px; align-items: center; justify-content: center; text-align: center; } .tw-o .zh { font-size: clamp(1.25rem, 1.4vw, 2rem); }
