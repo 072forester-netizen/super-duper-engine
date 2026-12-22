@@ -92,22 +92,23 @@ AT_LV = '''window.storyAt = (k, lv) => {
 window.TALK = (() => {
   const LV = ['A2', 'B1', 'B2'], memo = {}, at = (k, lv) => memo[k + lv] || (memo[k + lv] = window.storyAt(k, lv).nodes);
   // t: sức người chơi trên thang 0 (A2), 1 (B1), 2 (B2); t = d nghĩa là hiểu chắc một nửa số câu bộ d, t = d + 1 là khoảng chín phần mười
-  const est = (sv) => sv.est || (sv.est = { t: 1.3, n: 0 }), name = (t) => (t < .5 ? 'A1' : t < 1.45 ? 'A2' : t < 2.4 ? 'B1' : 'B2');
+  const est = (sv) => sv.est || (sv.est = { t: 1.3, n: 0 }), name = (t) => (t < .5 ? 'A1' : t < 1.45 ? 'A2' : t < 2.4 ? 'B1' : t < 3.4 ? 'B2' : 'C1');
+  const up = (k) => window.STORY[k].up || 0;   // chương band A dễ hơn ba bộ thường một bậc (-1), band C khó hơn một bậc (1)
   return {
     node(sv, run, id) {   // nút của lượt này; gọi lại cùng ván thì vẫn ra đúng bộ câu cũ
       const x = window.STORY[run.k].nodes[id]; run.lv = run.lv || {}; sv.seen = sv.seen || {};
       if (!(id in run.lv)) {
-        const s = sv.seen[id] = sv.seen[id] || [0, 0, 0], t = est(sv).t + .25 * Math.min(3, sv.est.s || 0), cost = (i) => s[i] * 2.2 + Math.abs(i + .5 - t), tie = x.tie && sv.tie && sv.tie[x.tie];
+        const s = sv.seen[id] = sv.seen[id] || [0, 0, 0], t = est(sv).t + .25 * Math.min(3, sv.est.s || 0), cost = (i) => s[i] * 2.2 + Math.abs(i + up(run.k) + .5 - t), tie = x.tie && sv.tie && sv.tie[x.tie];
         const i = !x.lv ? 1 : tie !== undefined ? tie : [1, 0, 2].reduce((a, b) => (cost(b) < cost(a) ? b : a));
         run.lv[id] = i; s[i]++; (sv.tie = sv.tie || {})[id] = i;
       }
       return at(run.k, LV[run.lv[id]])[id];
     },
     mark(sv, run, id, ok, opts) {   // chỉ gọi cho câu đáp đầu tiên của mỗi lượt; opts: các câu đáp đang hiện
-      const e = est(sv), d = run.lv[id], c = opts.filter((o) => o.t === 'ok').length / opts.length, p = c + (1 - c) / (1 + Math.exp(2.2 * (d - e.t)));
-      e.t = Math.max(-.8, Math.min(3.2, e.t + (e.n < 25 ? .7 : .4) * ((ok ? 1 : 0) - p))); e.n++; e.s = ok ? (e.s || 0) + 1 : 0;   // s: số lượt đúng liền nhau, càng dài càng thử câu khó hơn
+      const e = est(sv), g = run.lv[id], d = g + up(run.k), top = Math.max(3.2 + Math.max(0, up(run.k)), e.t), c = opts.filter((o) => o.t === 'ok').length / opts.length, p = c + (1 - c) / (1 + Math.exp(2.2 * (d - e.t)));
+      e.t = Math.max(-.8, Math.min(top, e.t + (e.n < 25 ? .7 : .4) * ((ok ? 1 : 0) - p))); e.n++; e.s = ok ? (e.s || 0) + 1 : 0;   // s: số lượt đúng liền nhau, càng dài càng thử câu khó hơn
      
-      const b = (run.by = run.by || [[0, 0], [0, 0], [0, 0]])[d]; b[1]++; if (ok) b[0]++;
+      const b = (run.by = run.by || [[0, 0], [0, 0], [0, 0]])[g]; b[1]++; if (ok) b[0]++;
     },
     level(sv) { return sv.est && sv.est.n >= 6 ? name(sv.est.t) : ''; },   // rỗng: chưa đủ câu để ước tính
   };
@@ -286,7 +287,7 @@ VOC = {'an': [('搬', 'chuyển, dọn (nhà)'), ('房租', 'tiền thuê nhà')
 if __name__ == '__main__':
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     ns = dict(L=L, O=O, N=N, CH=CH, VOC=VOC, HERE=os.path.dirname(os.path.abspath(__file__)))
-    for f in ('story2.py', 'story3.py', 'story4.py', 'story5.py', 'story6.py', 'story7.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), ns)
+    for f in ('story2.py', 'story3.py', 'story4.py', 'story5.py', 'story6.py', 'story7.py', 'story8.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), ns)
     BY = {i: x for c in CH.values() for i, x in c['nodes'].items()}
     def V(i, lv, l=None, o=(), alt=None, pre=None):   # câu của nút i ở cấp lv; xem level4.py
         x, d = BY[i], {}; assert lv not in x.get('lv', {}) and len(o) == len(x.get('o', [])), (i, lv, len(o))
@@ -297,7 +298,7 @@ if __name__ == '__main__':
         for q, b in zip(o, x.get('o', [])): assert q is None or len(q) < 5 or 'why' in b, (i, lv, q)
         assert not ('alt' in x and not alt), (i, lv, 'thiếu alt'); x.setdefault('lv', {})[lv] = d
     for f in ('level4.py', 'level_an.py', 'level_hai.py', 'level_bao.py', 'level_giao.py', 'level_thue.py', 'level6.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), dict(V=V))
-    for i, lv, l, o in ns['LV7']: V(i, lv, l, o)   # story7.py viết cả ba bộ câu một chỗ
+    for i, lv, l, o, a in ns['LV7']: V(i, lv, l, o, alt=a)   # story7.py viết cả ba bộ câu một chỗ
     RV, hero = [], {'an': 'an', 'hai': 'hai', 'bao': 'bao', 'giao': 'de', 'song': 'an'}
     def R(i, name, refs, note, *q):   # cặp dễ nhầm; xem review.py
         on, roles = set(), set()
@@ -329,6 +330,10 @@ if __name__ == '__main__':
             assert x['who'] is None or x['who'] in ns['WORLD']['people'], i
             assert 'end' in x or any('go' in o and 'need' not in o for o in x['o'])
         c['voc'] = [[w, py(w).lower(), v, LV.get(w, '')] for w, v in VOC[k]]
+        if k in ns['GRAM']:   # chương viết từ story8.py: từ và ví dụ ngữ pháp phải có thật trong lời thoại
+            txt = json.dumps(n, ensure_ascii=False); miss = [w for w, _ in VOC[k] if w not in txt] + [g[2] for g in ns['GRAM'][k] if g[2] not in txt]; assert not miss, (k, miss)
+            c['gram'] = [[g[0], g[1], L(g[2], g[3])] for g in ns['GRAM'][k]]
+            if ns['UP'][k]: c['up'] = ns['UP'][k]
     open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\n' + AT_LV + 'window.WORLD = ' + json.dumps(ns['WORLD'], ensure_ascii=False, indent=1) + ';\n' + 'window.AGAIN_DATA = ' + json.dumps(RV, ensure_ascii=False, indent=1) + ';\n' + AGAIN)
     for c in CH.values():
         for i, x in c['nodes'].items():

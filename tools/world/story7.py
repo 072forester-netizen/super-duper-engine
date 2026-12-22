@@ -3,8 +3,13 @@
 @nút người | nơi | việc cần làm | loại>nút kế của từng câu đáp (ok>nb2, ok>nb3+2 là cộng 2 thiện cảm, off, bad)
 @nút người | nơi | tên kết | lời kết        nút kết, không có câu đáp
 ~ lời dẫn        ^ thứ giờ:phút (giờ ảo)        * câu người Đài Loan hay nói | ghi chú (cho câu đáp đầu tiên)
-1, 2, 3 câu của người kia: bộ vừa (B1), dễ (A2), khó (B2). Dưới mỗi câu, mỗi dòng - là một câu đáp: câu | nghĩa | lời đáp lại | nghĩa | vì sao lệch"""
+1, 2, 3 câu của người kia: bộ vừa (B1), dễ (A2), khó (B2). Dưới mỗi câu, mỗi dòng - là một câu đáp: câu | nghĩa | lời đáp lại | nghĩa | vì sao lệch
+= cờ | câu | nghĩa: câu nói thay khi đã có cờ (thường là tên nút kết của chương trước); đã có ở một bộ thì phải có ở cả ba
+% chương tiền-tố-nút | tên | mức | lệch: mở chương mới; lệch -1 (band A), 0 (band B), 1 (band C) là độ khó so với ba bộ thường
++ từ | nghĩa: từ trong chương        ! mẫu | giải thích | ví dụ | nghĩa: ngữ pháp trong chương; từ và ví dụ phải có trong lời thoại"""
 import os, re
+GRAM, UP = {}, {}
+MA = dict(na='tien', nb='cham', nc='xuong', nd='bep', ne='thuy', nf='dan', ng='tra', nh='sach', ni='phim', nj='banh')
 LV7 = []   # (nút, cấp, câu, câu đáp): story.py gọi V sau khi dựng xong mọi nút
 def doc(tep):
     ds = []
@@ -13,12 +18,16 @@ def doc(tep):
         if not s or s[0] == '#': continue
         k, c = s[0], [x.strip() for x in s[1:].split('|')]
         if k == '@':
-            i, w = c[0].split(); x = dict(i=i, who=w, pl=c[1], h=c[2:], nar=None, at=None, nat=None, b={}); ds.append(x)
+            i, w = c[0].split(); x = dict(i=i, who=w, pl=c[1], h=c[2:], nar=None, at=None, nat=None, b={}, alt={}); ds.append(x)
+        elif k == '%': c0 = c[0].split(); MA[c0[1]] = c0[0]; W['chs'][c0[0]] = [c[1], c[2]]; VOC[c0[0]] = []; GRAM[c0[0]] = []; UP[c0[0]] = int(c[3]); chg = c0[0]
+        elif k == '+': VOC[chg].append(tuple(c))
+        elif k == '!': assert len(c) == 4, s; GRAM[chg].append(c)
+        elif k == '=': x['alt'][b] = c
         elif k == '~': x['nar'] = c[0]
         elif k == '^': x['at'] = c[0]
         elif k == '*': x['nat'] = tuple(c)
-        elif k in '123': x['b'][k] = (c[0], c[1], []); b = x['b'][k][2]
-        elif k == '-': assert len(c) in (4, 5), s; b.append(c)
+        elif k in '123': x['b'][k] = (c[0], c[1], []); b = k
+        elif k == '-': assert len(c) in (4, 5), s; x['b'][b][2].append(c)
         else: raise ValueError(s)
     return ds
 def dung(tep):
@@ -34,10 +43,10 @@ def dung(tep):
                 r.append(O(t, q[0], q[1], go or None, r=(q[2], q[3]), why=q[4] if len(q) > 4 else None, rel=int(rel) if rel else None))
             n = T(x['who'], x['pl'], z, v, x['h'][0], r, nar=x['nar'], nat=x['nat'])
         if x['nar'] and not o: n['nar'] = x['nar']
+        if x['alt']: a = x['alt']; assert set(a) == set('123') and len({q[0] for q in a.values()}) == 1, i; n['alt'] = dict(need=a['1'][0], l=L(*a['1'][1:]))
         if x['at']: d, h, m = re.split('[ :]', x['at']); n['at'] = [int(d), int(h) * 60 + int(m)]
         c['nodes'][i] = n
-        for b, lv in (('2', 'A2'), ('3', 'B2')): z, v, o = x['b'][b]; LV7.append((i, lv, (z, v), [tuple(q) for q in o]))
-MA = dict(na='tien', nb='cham', nc='xuong', nd='bep', ne='thuy', nf='dan', ng='tra', nh='sach', ni='phim', nj='banh')
+        for b, lv in (('2', 'A2'), ('3', 'B2')): z, v, o = x['b'][b]; LV7.append((i, lv, (z, v), [tuple(q) for q in o], tuple(x['alt'][b][1:]) if x['alt'] else None))
 dung('story7a.txt'); dung('story7b.txt')
 
 P('mi', '米店長', 'Mǐ diàn zhǎng', 'chị Mễ, cửa hàng trưởng', '米', 'g', 'f', [1.1, 1.1], 'Dặn việc theo thứ tự: 第一, 第二, 第三. Không bao giờ quên khoản nào.')
