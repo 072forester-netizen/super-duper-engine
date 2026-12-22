@@ -24,7 +24,10 @@ body:has(.tw) .dock { transform: translate(-50%, 160%); visibility: hidden; }
 .tw-town .w { fill: #ffd68a; opacity: calc(.14 + .86 * var(--nt)); } .tw-town .dm { opacity: calc(.08 + .3 * var(--nt)); } .tw-town .ar { fill: #ffb865; opacity: calc(.1 + .42 * var(--nt)); }
 .tw-town .sg { fill: #c9574b; opacity: calc(.6 + .4 * var(--nt)); } .tw-town .sg.b { fill: #3e9c8a; }
 .tw-town .lp { fill: #ff7a4d; opacity: calc(.6 + .4 * var(--nt)); }
+.tw-town .tr { fill: none; stroke: color-mix(in srgb, var(--s2) 40%, #0f2c26); stroke-width: 3; }
 .tw-town .ln { fill: none; stroke: color-mix(in srgb, var(--s2) 12%, #081020); stroke-width: 2.5; }
+/* trong truyện, mặt trời mặt trăng không lên tới hàng giờ và nơi chốn */
+.tw-play > .tw-sky > .tw-orb { top: calc(var(--hy) - var(--sh) * (var(--hy) - 104px)); } .low > .tw-sky > .tw-orb { opacity: .12; } :is(.tw-home, .tw-end) > .tw-sky > .tw-orb { transition: opacity .4s; }
 /* mưa: hai lớp sợi thẳng trên một khung nghiêng, mỗi lớp rơi đúng một ô nền rồi lặp nên không thấy chỗ nối. Chỉ đổi transform. */
 .tw-rain { position: absolute; inset: -12% -24%; overflow: hidden; pointer-events: none; rotate: 8deg; opacity: 0; visibility: hidden; transition: opacity 1.6s, visibility 1.6s; } .rain > .tw-rain { opacity: 1; visibility: visible; }
 .rain > .tw-sky > .tw-star { opacity: 0; } .rain > .tw-sky > .tw-orb { opacity: .35; }
@@ -155,7 +158,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 @media (hover: hover) and (pointer: fine) { .tw-tabs { flex-wrap: wrap; } } /* chuột không vuốt ngang được: nhiều vai thì xuống dòng */
 .tw-tabs button { flex: none; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px; border: 0; border-radius: var(--r-m); background: var(--sf-2); color: var(--text); font: 600 var(--fs-4) var(--disp); cursor: pointer; transition: background-color .2s, color .2s, transform .12s; }
 .tw-tabs button .zh { font-size: var(--fs-2); } .tw-tabs button[aria-selected="true"] { background: var(--lit); color: var(--tier-deep); } .tw-tabs button:active { transform: scale(.97); }
-.tw-ds { margin-bottom: 12px !important; color: #d6e2f0; }
+.tw-ds { margin-bottom: 12px !important; color: #d6e2f0; } .tw-one h2 { margin-bottom: 4px; font-size: var(--fs-1); } .tw-one .tw-ch { content-visibility: auto; }
 .tw-chs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 248px), 1fr)); gap: 12px; }
 .tw-ch { position: relative; height: 136px; padding: 0; overflow: hidden; border: 0; border-radius: var(--r-l); background: var(--sf); color: var(--text); text-align: left; cursor: pointer; transition: transform .2s var(--out); }
 .tw-ch .tw-sky { --hy: 80px; border-radius: var(--r-l); } .tw-ch .tw-town { width: 420px; } .tw-ch .tw-orb { --d: 24px; top: calc(var(--hy) - var(--sh) * 56px); box-shadow: 0 0 16px 4px rgba(255, 230, 180, .35); } .tw-ch .tw-riv::before { height: 48px; width: 40px; left: calc(var(--sx) - 20px); opacity: .3; }
