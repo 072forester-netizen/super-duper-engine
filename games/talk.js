@@ -9,7 +9,7 @@ window.Talk = (() => {
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const OUT = 'cubic-bezier(.22, 1, .36, 1)', EASE = 'cubic-bezier(.32, .1, .14, 1)', MOVE = 640, PACE = 3000, SLOW = 3000, BREATH = 1200; // SLOW: người kia nói xong 3 giây thì câu đáp đầu tiên vào, rồi mỗi câu cách nhau 3 giây (người dùng 2026-12-22 22:24, trước đó thử 5 giây); PACE: mỗi câu cách câu trước 3 giây (người dùng 2026-12-22, "để tránh bị ngợp"); BREATH: nghỉ rồi mới hiện "đang gõ"; MOVE, khung chat: tin nhắn, khung đáy, câu đang bay cùng một nhịp, chuyển động này xong mới tới chuyển động sau
-  let C, W, P, ST, LONG, ONE; // C: những thứ games.js đưa sang; W, P, ST: thế giới, nhân vật, truyện; LONG: vai nhiều chương, là thẻ chọn; ONE: vai một chương, vào thẳng truyện
+  let C, W, P, ST, LONG, ONE, BAND; // C: những thứ games.js đưa sang; W, P, ST: thế giới, nhân vật, truyện; LONG: vai nhiều chương, là thẻ chọn; ONE: vai một chương, vào thẳng truyện
 
   /* SV.flags: điều đã xảy ra ở mọi vai, mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. run: ván đang dở.
      Máy khác có thể gộp vào SV bất cứ lúc nào, nên quên một điều là ghi số âm chứ không xóa (xem mergeStory trong games.js). */
@@ -30,7 +30,7 @@ window.Talk = (() => {
     m = ((m % 1440) + 1440) % 1440;
     let i = 1; while (SKY[i][0] < m) i++;
     const a = SKY[i - 1], b = SKY[i], t = (m - a[0]) / (b[0] - a[0]), mix = (k) => `rgb(${rgb(a[k]).map((v, j) => Math.round(v + (rgb(b[k])[j] - v) * t)).join(' ')})`;
-    const day = (m - 330) / 780, isDay = day > 0 && day < 1, q = isDay ? day : (((m - 1110 + 1440) % 1440) / 660);
+    const day = (m - 330) / 780, isDay = day >= 0 && day < 1, q = isDay ? day : (((m - 1110 + 1440) % 1440) / 660);
     const night = m < 300 || m > 1170 ? 1 : m < 400 ? (400 - m) / 100 : m > 1050 ? (m - 1050) / 120 : 0;
     return { '--s1': mix(1), '--s2': mix(2), '--s3': mix(3), '--sx': (12 + 76 * q).toFixed(1) + '%', '--sh': Math.sin(Math.PI * Math.min(1, Math.max(0, q))).toFixed(3), '--nt': night.toFixed(2), day: isDay };
   }
@@ -49,7 +49,7 @@ window.Talk = (() => {
 
   /* ---------- Dãy phố ----------
      Khung 1200 × 240, mặt đất ở y = 240; điện thoại chỉ thấy khoảng x 340–860 nên nhà chính nằm giữa. */
-  const PLACE = [[/Thư viện|^Phòng nhỏ/, 'library'], [/^Phim|^Rạp|^Góc nghỉ/, 'film'], [/Cửu Phần|phố cổ|quán trà|[Nn]hà đá/, 'hill'], [/trà|cụ Hứa/, 'tea'], [/^Bờ biển/, 'sea'], [/^Xưởng/, 'factory'], [/tiện lợi/, 'shop'], [/bánh hành/, 'market'], [/Bếp/, 'cafe'],
+  const PLACE = [[/^Sân thượng/, 'roof'], [/^Trên tàu, toa/, 'station'], [/^Trên tàu/, 'rail'], [/^Đường ra biển/, 'field'], [/gần biển/, 'sea'], [/bách hóa|^Quầy (dịch vụ|thu ngân)|^Phòng thử đồ/, 'store'], [/^Quán cà phê/, 'cafe'], [/Thư viện|^Phòng nhỏ/, 'library'], [/^Phim|^Rạp|^Góc nghỉ/, 'film'], [/Cửu Phần|phố cổ|quán trà|[Nn]hà đá/, 'hill'], [/trà|cụ Hứa/, 'tea'], [/^Bờ biển/, 'sea'], [/^Xưởng/, 'factory'], [/tiện lợi/, 'shop'], [/bánh hành/, 'market'], [/Bếp/, 'cafe'],
     [/Lớp|trường/i, 'school'], [/Công ty/, 'city'], [/^Ga/, 'station'], [/Hiệu sách|Đài Nam$/, 'temple'], [/khám|viện/i, 'clinic'], [/Ngân hàng/, 'bank'], [/Chợ/, 'market'], [/Quán/, 'cafe']];
   const kindOf = (pl) => (PLACE.find(([r]) => r.test(pl)) || [0, 'street'])[1];
   const rng = (s) => () => { s = (s * 16807) % 2147483647; return s / 2147483647; }, f = (n) => +n.toFixed(1);
@@ -93,6 +93,18 @@ window.Talk = (() => {
     library: () => towers(31, 50) + shops(67, 420, 780) + R('t3', 436, 130, 328, 10) + R('t2', 448, 140, 304, 100) + Array.from({ length: 7 }, (_, i) => (i === 3 ? '' : `<path class="${i % 3 === 1 ? 'w dm' : 'w'}" d="M${462 + i * 41} 218V166q15 -16 30 0V218Z"/>` + R('t2', 462 + i * 41, 188, 30, 3))).join('') + '<path class="t3" d="M580 240V160q20 -20 40 0V240Z"/>' + R('ar', 586, 178, 28, 62) + R('t3', 436, 230, 328, 10) + [400, 800].map((x) => `<path class="t3" d="M${x} 240v-40"/>${R('t3', x - 3, 196, 6, 44)}<circle class="t3" cx="${x}" cy="180" r="28"/><circle class="t3" cx="${x + 18}" cy="196" r="18"/>`).join(''),
     // phim trường và rạp: bảng đèn, hai chân đèn chiếu
     film: () => towers(11, 70) + shops(89, 470, 730) + R('t2', 476, 120, 248, 120) + '<path class="t3" d="M470 120L600 92L730 120Z"/>' + R('sg', 492, 134, 216, 30) + Array.from({ length: 12 }, (_, i) => `<circle class="w" cx="${501 + i * 18}" cy="170" r="3"/>`).join('') + [0, 1, 2].map((i) => R('w dm', 500 + i * 28, 144, 18, 10) + R('w dm', 620 + i * 28, 144, 18, 10)).join('') + R('w', 498, 184, 34, 44) + R('w', 668, 184, 34, 44) + R('ar', 552, 184, 96, 56) + R('t3', 598, 184, 4, 56) + [430, 770].map((x) => `<path class="ln" d="M${x} 240V176M${x} 206l-16 34M${x} 206l16 34"/><path class="t3" d="M${x - 14} 160h28v18h-28Z"/>${R('w', x + (x < 600 ? 14 : -18), 163, 4, 12)}`).join(''),
+    // tàu bờ đông: vách núi sát biển, cầu cạn, đoàn tàu sáng đèn, đảo Rùa ngoài khơi
+    rail: () => '<path class="t1" d="M452 240q20 -22 34 -44q10 -18 24 -28q14 -8 26 6q14 20 32 28q30 4 56 24q14 8 40 14Z"/><path class="t1" d="M740 240Q820 150 870 96T980 40Q1060 10 1200 -30V240Z"/><path class="t2" d="M690 240Q790 214 850 158T960 92Q1050 60 1200 40V240Z"/>' + Array.from({ length: 16 }, (_, i) => `<path class="t3" d="M${i * 62 - 10} 240V218H${i * 62 + 52}V240H${i * 62 + 46}q0 -15 -25 -15t-25 15Z"/>`).join('') + R('t3', -20, 213, 1000, 7) + '<path class="t3" d="M930 240V213Q1000 186 1200 178V240Z"/><path class="tn" d="M364 212V189q0 -6 6 -6H764q24 0 38 20l4 9Z"/>' + R('sg', 364, 205, 439, 3) + Array.from({ length: 13 }, (_, i) => (i % 4 === 3 ? R('t3', 376 + i * 30, 184, 2, 28) : R('t3', 371 + i * 30, 189, 23, 12) + R('w', 372 + i * 30, 190, 21, 10))).join('') + '<path class="t3" d="M768 189q14 2 22 13h-22Z"/>' + Array.from({ length: 9 }, (_, i) => `<path class="ln" d="M${40 + i * 110} 213v-44h16"/>`).join('') + '<path class="ln" d="M40 171H930"/>',
+    // sân thượng: thành phố ở dưới thấp, lan can, bồn nước, dây đèn, sao lớn trên đầu
+    roof: () => { const r = rng(211); let s = ''; for (let i = 0; i < 34; i++) s += `<circle class="st" cx="${f(r() * 1200)}" cy="${f(-190 + r() * 290)}" r="${f(1 + r() * 1.8)}"/>`;
+      for (let x = -10; x < 1210;) { const w = 26 + r() * 34, h = 46 + r() * 62; s += R('t1', x, 240 - h, w, h); for (let y = 248 - h; y < 200; y += 12) for (let q = x + 6; q < x + w - 8; q += 11) if (r() > .55) s += R(r() > .5 ? 'w' : 'w dm', q, y, 5, 5); x += w + 1 + r() * 8; }
+      s += R('t3', 0, 206, 1200, 5) + Array.from({ length: 61 }, (_, i) => R('t3', i * 20, 206, 3, 26)).join('') + R('t3', 0, 230, 1200, 10);
+      s += [[396, 0], [448, 8]].map(([x, d]) => `<path class="t3" d="M${x} ${150 + d}h40v44h-40ZM${x + 4} ${150 + d}q16 -14 32 0Z"/>${R('t3', x + 4, 190 + d, 4, 40)}${R('t3', x + 32, 190 + d, 4, 40)}`).join('') + '<path class="t3" d="M770 232V148h72v84Z"/>' + R('ar', 788, 170, 30, 62) + R('t3', 762, 142, 88, 8);
+      s += '<path class="ln" d="M500 232V132M720 232V132M500 134q110 52 220 0M500 134Q400 168 300 150M720 134q24 18 48 12"/>'; for (let i = 1; i < 10; i++) { const t = i / 10; s += `<circle class="w" cx="${f(500 + 220 * t)}" cy="${f(138 + 104 * t * (1 - t))}" r="4"/>`; } return s; },
+    // đường ruộng ra biển: núi xa, ruộng lúa từng thửa, con đường nhỏ, hàng cột điện, cò trắng
+    field: () => ridge('t1', 150, 96, 220, 1.6) + ridge('t2', 196, 40, 260, 2.1) + '<path class="t3" d="M0 240V210H1200V240Z"/><path class="ar" d="M560 240L596 211H606L664 240Z"/>' + [0, 1, 2, 3].map((i) => `<path class="tr" d="M0 ${214 + i * 7}H${584 - i * 9}M${614 + i * 12} ${214 + i * 7}H1200"/>`).join('') + [-3, -2, -1, 1, 2, 3].map((i) => `<path class="tr" d="M${596 + i * 60 + (i > 0 ? 24 : 0)} 212L${590 + i * 150 + (i > 0 ? 60 : 0)} 240"/>`).join('') + '<path class="t3" d="M716 212V180H796V212ZM704 182l22 -22h60l22 22Z"/>' + R('w', 728, 188, 14, 12) + R('w dm', 768, 188, 14, 12) + '<path class="t3" d="M824 212q-14 -30 6 -46q22 -12 32 10q10 20 -8 36Z"/>' + [340, 420, 492, 548].map((x, i) => `<path class="ln" d="M${x} 212V${130 + i * 20}M${x - 12 + i * 2} ${138 + i * 19}h${24 - i * 4}"/>`).join('') + '<path class="ln" d="M328 138Q380 172 410 157T482 176T540 195"/>' + [[470, 214], [680, 218], [506, 222]].map(([x, y]) => `<path class="bd" d="M${x} ${y}q-10 -2 -12 -9q8 1 13 1q0 -8 5 -9q3 1 1 4q0 8 -4 13l-1 7h-1Z"/>`).join(''),
+    // cửa hàng bách hóa: khối nhà lớn, tủ kính, biển đèn dọc
+    store: () => towers(11, 100) + shops(89, 440, 760) + R('t2', 450, 74, 300, 166) + R('t3', 438, 66, 324, 10) + '<path class="t2" d="M520 66q80 -34 160 0Z"/>' + R('sg', 466, 90, 22, 92) + R('sg b', 712, 90, 22, 92) + [0, 1, 2].map((i) => R('w dm', 471, 98 + i * 28, 12, 18) + R('w dm', 717, 98 + i * 28, 12, 18)).join('') + [0, 1, 2, 3].map((j) => Array.from({ length: 7 }, (_, i) => R((i + j) % 3 ? 'w' : 'w dm', 502 + i * 29, 88 + j * 24, 22, 14)).join('')).join('') + R('t3', 450, 188, 300, 52) + R('sg', 444, 184, 312, 6) + R('w', 460, 196, 84, 38) + R('w', 656, 196, 84, 38) + [482, 516, 678, 712].map((x) => `<path class="t3" d="M${x} 234v-16l-6 -10h4a5 5 0 1 1 6 0h4l-6 10v16Z"/>`).join('') + R('ar', 560, 196, 80, 44) + R('t3', 598, 196, 4, 44) + pole(420) + pole(792),
     street: () => towers(7, 60) + shops(23) + pole(470) + pole(742),
     cafe: () => towers(7, 60) + shops(23, 520, 690) + `<path class="t2" d="M524 240V176H686V240Z"/><path class="t2" d="M516 178l14 -26h150l14 26Z"/><path class="sg" d="M530 190h150l6 14H524Z"/>${R('w', 538, 208, 44, 32)}${R('w', 628, 208, 44, 32)}${R('t3', 592, 206, 26, 34)}<circle class="w" cx="605" cy="166" r="8"/><path class="ln" d="M520 204v8M690 204v8"/><ellipse class="lp" cx="520" cy="219" rx="6" ry="7"/><ellipse class="lp" cx="690" cy="219" rx="6" ry="7"/>` + pole(470) + pole(742),
     school: () => towers(31, 44) + `<path class="t2" d="M380 240V152H820V240ZM566 152v-34l34 -20 34 20v34Z"/><circle class="w" cx="600" cy="126" r="9"/>` + Array.from({ length: 14 }, (_, i) => (Math.abs(i - 6.5) < 1 ? '' : R(i % 3 ? 'w' : 'w dm', 394 + i * 30, 166, 18, 16) + R(i % 4 ? 'w dm' : 'w', 394 + i * 30, 196, 18, 16))).join('') + R('t3', 584, 196, 32, 44) + [330, 356, 846, 874, 220, 980].map((x, i) => palm(x, 74 + (i % 3) * 12)).join('') + R('t3', -20, 224, 380, 16) + R('t3', 840, 224, 400, 16),
@@ -151,7 +163,7 @@ window.Talk = (() => {
   const relAll = () => { const o = {}; Object.values(SV.rels).forEach((r) => Object.keys(r).forEach((w) => { o[w] = (o[w] || 0) + r[w]; })); return o; };
   const factsOf = (w) => [...new Set(W.facts.filter((x) => x[1] === w && happened(x[0])).map((x) => x[2]))];
   // cấp do máy ước tính (người dùng 2026-12-22: "người chơi không cần lựa chọn cấp độ, chơi xong máy sẽ tính"): mặt trời đứng trên thang A1 → B2
-  const LVS = ['A1', 'A2', 'B1', 'B2'];
+  const LVS = ['A1', 'A2', 'B1', 'B2', 'C1'];
   const lvScale = (lv) => `<div class="tw-lv" style="--l:${LVS.indexOf(lv)}" aria-hidden="true"><i></i>${LVS.map((x) => `<span${x === lv ? ' class="on"' : ''}>${x}</span>`).join('')}</div>`;
   const startAt = (k) => { const n = ST[k].nodes[ST[k].start]; return [n.at ? n.at[1] : 1200, kindOf(n.pl || W.place[n.bg] || '')]; };
 
@@ -178,29 +190,36 @@ window.Talk = (() => {
     const n = (SV.ends[k] || []).length, [m, kd] = startAt(k);
     return `<button class="tw-ch" data-k="${k}"${open ? '' : ' disabled'}>${skyHtml(m, kd, 'mini')}<span class="tw-cht"><b>${esc(W.chs[k][0])}</b><small>${esc(sub)}${open && n ? `, đã xem ${n}/${endsOf(k)} kết` : ''}</small></span></button>`;
   }
+  // truyện theo band (WORLD.roles[].band, truyện viết từ 2026-12-23): mỗi band một ngăn, mở sẵn ngăn vừa chơi hoặc ngăn gần cấp ước tính
+  const bandOf = (lv) => (/^C/.test(lv) ? 'C' : /^B/.test(lv) ? 'B' : 'A');
+  let bandAt = '';
+  const chain = (o) => o.chs.map((k, i) => { const open = !i || SV.last[o.chs[i - 1]]; return card(k, open, open ? o.vi + (o.chs.length > 1 ? `, chương ${i + 1}` : '') : `Mở khi xong chương ${i}`); }).join('');
   function home() {
     const r = SV.run, ok = r && ST[r.k] && ST[r.k].nodes[r.id], d = new Date(), all = relAll(), lv = TALK.level(SV);
-    const last = W.roles.find((x) => x.id === SV.role) || (ok && roleOf(r.k)) || LONG[0], role = LONG.includes(last) ? last : LONG[0], met = Object.keys(P).filter((w) => w in all || factsOf(w).length).length;
+    const last = W.roles.find((x) => x.id === SV.role) || (ok && roleOf(r.k)) || LONG[0], role = LONG.includes(last) ? last : LONG[0], met = Object.keys(P).filter((w) => w in all || factsOf(w).length).length, bands = ['A', 'B', 'C'].filter((b) => BAND.some((o) => o.band === b));
     screen('tw-home', d.getHours() * 60 + d.getMinutes(), 'street', `<div class="tw-scroll"><div class="tw-page">
       <header class="tw-top"><h1>Phố Nguyệt Hà<span class="zh no-tone">月河街</span></h1><p>Một con phố nhỏ ở Đài Bắc, một cuốn sổ bị bỏ lại, và một ông cụ chờ ai đó mỗi thứ Sáu.</p>
         ${lv ? `<p class="tw-sub">Tiếng Trung của bạn trong trò này: khoảng <b>${lv}</b></p>` : ''}${ok ? `<button class="btn primary" id="tw-cont">Chơi tiếp: ${esc(W.chs[r.k][0])}</button>` : ''}</header>
       <div class="tw-tabs" role="tablist" aria-label="Vai của bạn">${LONG.map((o) => `<button role="tab" data-r="${o.id}" aria-selected="${o === role}"><span class="zh no-tone">${esc(o.zh.split('·')[0].trim())}</span>${esc(o.vi)}</button>`).join('')}</div>
       <div id="tw-role"></div>
+      ${bands.length ? `<section class="tw-one tw-band"><h2>Truyện theo trình độ</h2><p class="tw-ds">Truyện nào cũng vào chơi được ngay. Band A dễ nhất.</p>${bands.length > 1 ? `<div class="tw-tabs" role="tablist" aria-label="Trình độ">${bands.map((b) => `<button role="tab" data-b="${b}">Band ${b}</button>`).join('')}</div>` : ''}<div id="tw-bd"></div></section>` : ''}
       ${ONE.length ? `<section class="tw-one"><h2>Mỗi người một chuyện</h2><p class="tw-ds">Các vai chơi trọn trong một chương. Thích chuyện nào thì vào thẳng chuyện đó.</p><div class="tw-chs">${ONE.map((o) => card(o.chs[0], true, o.vi)).join('')}</div></section>` : ''}
       <div class="tw-more"><button class="tw-link" id="tw-book"><b>Sổ tay nhân vật</b><span>${met ? `Đã gặp ${met}/${Object.keys(P).length} người` : 'Bạn chưa gặp ai'}</span></button><a class="tw-link" href="#/taipei/luyen"><b>Luyện hội thoại tính giờ</b><span>12 chủ đề, có mạng và điểm xếp hạng</span></a></div>
     </div></div><button class="tw-x" id="tw-out" type="button" aria-label="Về sảnh"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6 18 18M18 6 6 18"/></svg></button>`);
     C.music('lobby');
     const show = (o, dir = 0) => {
       if (dir) { SV.role = o.id; C.keep(); }
-      $$('.tw-tabs button').forEach((b) => { const on = b.dataset.r === o.id; b.setAttribute('aria-selected', on); if (on) b.parentElement.scrollTo({ left: b.offsetLeft - (b.parentElement.clientWidth - b.offsetWidth) / 2, behavior: dir ? 'smooth' : 'auto' }); });
+      $$('.tw-tabs [data-r]').forEach((b) => { const on = b.dataset.r === o.id; b.setAttribute('aria-selected', on); if (on) b.parentElement.scrollTo({ left: b.offsetLeft - (b.parentElement.clientWidth - b.offsetWidth) / 2, behavior: dir ? 'smooth' : 'auto' }); });
       $('#tw-role').innerHTML = `<p class="tw-ds">${esc(o.ds)}</p><div class="tw-chs">${o.chs.map((k, i) => {
         const open = !i || SV.last[o.chs[i - 1]]; return card(k, open, open ? `Chương ${i + 1}` : `Mở khi xong chương ${i}`); }).join('')}</div>`;
       if (dir && !still()) $('#tw-role').animate([{ transform: `translateX(${dir * 32}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, easing: OUT });
     };
     show(role);
-    if (ONE.includes(last) && inHome) $(`.tw-ch[data-k="${last.chs[0]}"]`).scrollIntoView({ block: 'center' }); // vừa chơi xong một chuyện thì về đúng chỗ của nó
-    const idx = () => LONG.findIndex((x) => x.id === $('.tw-tabs [aria-selected="true"]').dataset.r);
-    $('.tw-tabs').addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const j = LONG.findIndex((x) => x.id === b.dataset.r), i = idx(); if (i !== j) { C.sfx('tap'); show(LONG[j], j > i ? 1 : -1); } });
+    const showBand = (b, tap) => { bandAt = b; $$('.tw-tabs [data-b]').forEach((x) => x.setAttribute('aria-selected', x.dataset.b === b)); $('#tw-bd').innerHTML = `${bands.length > 1 ? '' : `<p class="tw-sub">Band ${b}</p>`}<div class="tw-chs">${BAND.filter((o) => o.band === b).map(chain).join('')}</div>`; if (tap && !still()) $('#tw-bd').animate([{ opacity: 0 }, { opacity: 1 }], { duration: 320, easing: OUT }); };
+    if (bands.length) showBand([last.band, bandAt, bandOf(lv || 'A')].find((b) => bands.includes(b)) || bands[0]);
+    if (!LONG.includes(last) && inHome) $(`.tw-ch[data-k="${last.chs[0]}"]`).scrollIntoView({ block: 'center' }); // vừa chơi xong một chuyện thì về đúng chỗ của nó
+    const idx = () => LONG.findIndex((x) => x.id === $('.tw-tabs [data-r][aria-selected="true"]').dataset.r);
+    $('.tw-page').addEventListener('click', (e) => { const g = e.target.closest('[data-b]'); if (g && g.dataset.b !== bandAt) { C.sfx('tap'); showBand(g.dataset.b, true); } const b = e.target.closest('[data-r]'); if (!b) return; const j = LONG.findIndex((x) => x.id === b.dataset.r), i = idx(); if (i !== j) { C.sfx('tap'); show(LONG[j], j > i ? 1 : -1); } });
     $('.tw-home .tw-page').addEventListener('click', (e) => { const b = e.target.closest('.tw-ch'); if (b) { C.sfx('open'); begin(b.dataset.k, cardSky(b.dataset.k)); } });
     if (ok) $('#tw-cont').addEventListener('click', () => { C.sfx('open'); play(r, cardSky(r.k)); });
     $('#tw-book').addEventListener('click', () => { C.sfx('tap'); book(home); });
@@ -440,7 +459,7 @@ window.Talk = (() => {
 
   /* ---------- Kết chương và xem lại ---------- */
   function finish(run, N) {
-    const bad = run.log.filter((x) => x.why), nat = run.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(run.k), lv = TALK.level(SV), by = run.by || [], more = role.chs[role.chs.indexOf(run.k) + 1], nx = more || (ONE.includes(role) && (ONE.find((o) => !SV.last[o.chs[0]]) || { chs: [] }).chs[0]);
+    const bad = run.log.filter((x) => x.why), nat = run.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(run.k), lv = TALK.level(SV), by = run.by || [], more = role.chs[role.chs.indexOf(run.k) + 1], mates = ONE.includes(role) ? ONE : role.band ? BAND.filter((o) => o.band === role.band) : [], nx = more || (mates.find((o) => !SV.last[o.chs[0]]) || { chs: [] }).chs[0];
     const rv = AGAIN.summary(SV, run), pairs = (l, t) => l.map((x) => `<div class="tw-it"><p class="vi">${t}</p><p>${hz(x)}</p></div>`).join('');
     const row = (l, extra = '') => `<div class="tw-row"><div>${extra}${lines(l)}</div>${sayBtn(l[0])}</div>`;
     screen('tw-end', run.min, kindOf(N.pl || W.place[N.bg] || ''), `<div class="tw-scroll"><div class="tw-page"><header class="tw-top"><h1>${esc(N.end[0])}</h1><p>${esc(N.end[1])}</p><p class="tw-sub">Bạn đã xem ${SV.ends[run.k].length}/${endsOf(run.k)} kết của chương này.</p></header>
@@ -449,7 +468,7 @@ window.Talk = (() => {
       <div class="tw-ppl">${Object.keys(run.rel).map((w) => `<div>${sunOf(run.rel[w])}<span><b class="zh no-tone">${esc(P[w].zh)}</b><small>${mood(run.rel[w])}</small></span></div>`).join('')}</div>
       <div class="tw-rev">${rv.got.length || rv.miss.length || rv.wait ? `<section class="tw-card"><h2>Chỗ từng nhầm</h2>${pairs(rv.got, 'Lần này đúng')}${pairs(rv.miss, 'Còn nhầm')}<p class="vi">${rv.wait ? `Còn ${rv.wait} cặp dễ nhầm. Người quen sẽ nhắn hỏi lại trong các chương sau.` : 'Không còn cặp nào chờ gặp lại.'}</p></section>` : ''}<section class="tw-card"><h2>Câu cần sửa</h2>${bad.length ? bad.map((x) => `<div class="tw-it"><p class="zh was">${esc(x.me[0])}</p><p class="vi">${esc(x.why)}</p>${row(x.better, '<small>Nên nói</small>')}</div>`).join('') : '<p class="vi">Không có câu nào lệch. Mọi người đều hiểu bạn ngay.</p>'}</section>
       ${nat.length ? `<section class="tw-card"><h2>Người Đài Loan hay nói</h2><p class="vi">Câu của bạn đã đúng. Đây là cách nói đời thường hơn.</p>${nat.map((x) => `<div class="tw-it"><p class="vi">Bạn nói: <span class="zh">${esc(x.me[0])}</span></p>${row(x.nat)}</div>`).join('')}</section>` : ''}
-      <section class="tw-card"><h2>Từ trong chương</h2><div class="tw-voc">${ST[run.k].voc.map((v) => `<div class="tw-it">${row(v, C.lvTag(v[3]))}</div>`).join('')}</div></section></div></div></div>`);
+      <section class="tw-card wide"><h2>Từ trong chương</h2><div class="tw-voc">${ST[run.k].voc.map((v) => `<div class="tw-it">${row(v, C.lvTag(v[3]))}</div>`).join('')}</div></section>${(ST[run.k].gram || []).length ? `<section class="tw-card wide"><h2>Ngữ pháp trong chương</h2><div class="tw-voc tw-gr">${ST[run.k].gram.map(([m, x, l]) => `<div class="tw-it"><h3>${hz(m)}</h3><p class="vi">${hz(x)}</p>${row(l)}</div>`).join('')}</div></section>` : ''}</div></div></div>`);
     C.music('lobby'); C.sfx('win');
     if (nx) $('#tw-nxt').addEventListener('click', () => begin(nx, bigSky));
     $('#tw-again').addEventListener('click', () => begin(run.k, bigSky)); $('#tw-hm').addEventListener('click', () => { SV.role = role.id; home(); });
@@ -468,7 +487,7 @@ window.Talk = (() => {
   }
   const onKey = (e) => { if (keyFn && !e.defaultPrevented && !e.ctrlKey && !e.metaKey && !e.altKey) keyFn(e); };
   function open(ctx) {
-    C = ctx; SV = C.SV; save = C.save; W = window.WORLD; P = W.people; ST = window.STORY; LONG = W.roles.filter((o) => o.chs.length > 1); ONE = W.roles.filter((o) => o.chs.length < 2);
+    C = ctx; SV = C.SV; save = C.save; W = window.WORLD; P = W.people; ST = window.STORY; BAND = W.roles.filter((o) => o.band); LONG = W.roles.filter((o) => !o.band && o.chs.length > 1); ONE = W.roles.filter((o) => !o.band && o.chs.length < 2);
     document.addEventListener('click', onClick); document.addEventListener('keydown', onKey);
     home();
   }
