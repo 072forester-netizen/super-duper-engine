@@ -135,6 +135,16 @@ void main(){ if (S > ink) discard; vec3 n = normalize(N), v = normalize(vec3(-P.
     }
     t.push(...ix); return t;
   }
+  // cạnh vát: thu đường viền vào trong, chỗ nét mảnh thì thu ít lại để hai bên không lấn nhau (chữ phải đúng hình)
+  function bevel(p, nr, B) {
+    const n = p.length;
+    return p.map((q, i) => {
+      const dx = -nr[i][0], dy = -nr[i][1]; let w = 1e9;
+      for (let j = 0; j < n; j++) { const k = (j + 1) % n; if (j === i || k === i) continue; const a = p[j], ex = p[k][0] - a[0], ey = p[k][1] - a[1], m = dx * ey - dy * ex; if (Math.abs(m) < 1e-6) continue;
+        const t = ((a[0] - q[0]) * ey - (a[1] - q[1]) * ex) / m, u = ((a[0] - q[0]) * dy - (a[1] - q[1]) * dx) / m; if (t > 1e-3 && t < w && u >= 0 && u <= 1) w = t; }
+      const b = Math.min(B, w * .36); return [q[0] + dx * b, q[1] + dy * b];
+    });
+  }
   function build(strokes) {
     const V = [], N = strokes.length, D = 62, B = 13, k = 1 / 512;
     strokes.forEach(([o, m], si) => {
@@ -142,9 +152,10 @@ void main(){ if (S > ink) discard; vec3 n = normalize(N), v = normalize(vec3(-P.
       const len = [0]; for (let i = 1; i < md.length; i++) len.push(len[i - 1] + Math.hypot(md[i][0] - md[i - 1][0], md[i][1] - md[i - 1][1]));
       const along = (q) => { let b = 1e9, r = 0; for (let i = 1; i < md.length; i++) { const a = md[i - 1], c = md[i], l = len[i] - len[i - 1] || 1, u = Math.max(0, Math.min(1, ((q[0] - a[0]) * (c[0] - a[0]) + (q[1] - a[1]) * (c[1] - a[1])) / (l * l))), e = Math.hypot(q[0] - a[0] - u * (c[0] - a[0]), q[1] - a[1] - u * (c[1] - a[1])); if (e < b) { b = e; r = len[i - 1] + u * l; } } return r / (len[len.length - 1] || 1); };
       const nr = p.map((q, i) => { const a = p[(i || n) - 1], c = p[(i + 1) % n], u = Math.hypot(q[0] - a[0], q[1] - a[1]) || 1, v = Math.hypot(c[0] - q[0], c[1] - q[1]) || 1; const x = (q[1] - a[1]) / u + (c[1] - q[1]) / v, y = -(q[0] - a[0]) / u - (c[0] - q[0]) / v, l = Math.hypot(x, y) || 1; return [x / l, y / l]; });
-      const inn = p.map((q, i) => [q[0] - nr[i][0] * B, q[1] - nr[i][1] * B]), S = p.map((q) => (si + along(q) * .98) / N);
+      const inn = bevel(p, nr, B), S = p.map((q) => (si + along(q) * .98) / N);
       const put = (q, z, nx, ny, nz, i) => V.push((q[0] - 512) * k, (q[1] - 388) * k, z * k, nx, ny, nz, S[i]);
-      const tri = ears(inn); for (let i = 0; i < tri.length; i++) put(inn[tri[i]], D, 0, 0, 1, tri[i]);
+      const tri = ears(p); // cắt theo đường viền gốc: đường đã thu vào có thể tự cắt ở đầu nét nhọn
+      for (let i = 0; i < tri.length; i++) put(inn[tri[i]], D, 0, 0, 1, tri[i]);
       for (let i = 0; i < n; i++) { const j = (i + 1) % n, a = nr[i], b = nr[j], r = .72;
         const ring = (P1, z1, w1, P2, z2, w2) => { const e = (Q, z, q, i_, w) => put(Q[i_], z, q[0] * (1 - w), q[1] * (1 - w), w, i_); e(P1, z1, a, i, w1); e(P1, z1, b, j, w1); e(P2, z2, b, j, w2); e(P1, z1, a, i, w1); e(P2, z2, b, j, w2); e(P2, z2, a, i, w2); };
         ring(p, D - B, .3, inn, D, r); ring(p, -D, 0, p, D - B, 0); }
