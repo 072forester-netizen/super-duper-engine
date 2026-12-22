@@ -379,3 +379,14 @@ Tôi thích nhất là phở Việt Nam. Nước phở nóng, trong có thịt b
 # a1-que-toi|Quê tôi
 我的[國家/房間 學校 公司]在臺灣的南邊，坐飛機要三個小時。那裡一年都很熱，沒有[冬天/夏天 晚上 早上]。我家在一個小地方，附近有山[也/都 就 太]有河。那裡的東西很[便宜/生病 高興 認真]，一碗麵只要四十塊。我很想家，每個星期都打[電話/漢字 桌子 功課]給爸爸媽媽。
 Nước tôi ở phía nam Đài Loan, đi máy bay mất ba tiếng. Ở đó nóng quanh năm, không có mùa đông. Nhà tôi ở một nơi nhỏ, gần đó có núi cũng có sông. Đồ ở đó rất rẻ, một bát mì chỉ bốn mươi đồng. Tôi nhớ nhà lắm, tuần nào cũng gọi điện cho bố mẹ.
+
+我早上喝[牛奶]。|麵包 蘋果 雞蛋|Buổi sáng tôi uống sữa.
+他是我的[老師]，他教我中文。|學生 妹妹 醫生|Ông ấy là thầy của tôi, dạy tôi tiếng Trung.
+今天是星期一，明天是星期[二]。|三 五 日|Hôm nay thứ hai, ngày mai thứ ba.
+我[有]兩個妹妹。|是 在 叫|Tôi có hai em gái.
+你[叫]什麼名字？|有 在 說|Bạn tên là gì?
+書[在]桌子上。|有 是 去|Sách ở trên bàn.
+這杯水很[熱]，等一下再喝。|冷 大 小|Cốc nước này nóng lắm, lát nữa hãy uống.
+現在三[點]，我們四點下課。|天 年 個|Bây giờ ba giờ, chúng ta tan học lúc bốn giờ.
+他家有五個[人]：爸爸、媽媽、哥哥、姐姐和他。|書 狗 車|Nhà anh ấy có năm người: bố, mẹ, anh, chị và anh ấy.
+我[不]是學生，我在公司工作。|很 也 都|Tôi không phải học sinh, tôi làm ở công ty.

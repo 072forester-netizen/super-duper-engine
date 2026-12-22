@@ -254,3 +254,42 @@ Mạng khiến tin tức lan nhanh hơn nhưng cũng làm tin giả dễ xuất 
 # b2-xe-dap-cong-cong|Xe đạp công cộng
 為了減少交通[擁擠/順暢 方便 安全]和空氣汙染，臺北市政府從二〇〇九年開始[推動/停止 反對 破壞]公共自行車。民眾只要用悠遊卡，就可以在任何一個站[租借/購買 贈送 修理]，騎到目的地附近的站歸還，前三十分鐘的費用非常[便宜/昂貴 浪費 沉重]。剛開始使用的人不多，[直到/關於 除了 為了]站點增加，才受到歡迎。不過問題也跟著來了：有人在人行道上騎得太快，[威脅/保障 改善 提供]到行人的安全。因此，市政府也開始[加強/放棄 減少 忽略]宣導正確的騎車觀念。
 Để giảm ùn tắc giao thông và ô nhiễm không khí, chính quyền Đài Bắc từ năm 2009 bắt đầu triển khai xe đạp công cộng. Người dân chỉ cần dùng thẻ EasyCard là thuê được ở bất kỳ trạm nào, đạp tới trạm gần điểm đến rồi trả, ba mươi phút đầu phí rất rẻ. Lúc đầu ít người dùng, mãi đến khi tăng số trạm mới được ưa chuộng. Nhưng vấn đề cũng theo tới: có người đạp quá nhanh trên vỉa hè, đe dọa an toàn người đi bộ. Vì vậy thành phố cũng bắt đầu tăng cường tuyên truyền cách đi xe đúng.
+
+這家公司的福利很好，員工[流動]率很低。|流行 流利 流露|Phúc lợi công ty này tốt, tỷ lệ nhân viên nghỉ việc rất thấp.
+他說得一口[流利]的法語。|流行 流動 順利|Anh ấy nói tiếng Pháp lưu loát.
+開車時請保持安全[距離]。|程度 溫度 角度|Khi lái xe xin giữ khoảng cách an toàn.
+他的中文[程度]比我高得多。|距離 態度 溫度|Trình độ tiếng Trung của anh ấy cao hơn tôi nhiều.
+房東說下個月要[調整]房租。|調查 整理 安排|Chủ nhà nói tháng sau sẽ điều chỉnh tiền thuê.
+警察正在[調查]這起車禍的原因。|調整 整理 布置|Cảnh sát đang điều tra nguyên nhân vụ tai nạn xe này.
+老闆請我[負責]新產品的宣傳。|負擔 責任 責怪|Sếp nhờ tôi phụ trách quảng bá sản phẩm mới.
+學費太貴，他的父母[負擔]不起。|負責 擔任 責備|Học phí quá đắt, cha mẹ anh ấy không kham nổi.
+她在這家銀行[擔任]經理已經五年了。|擔心 負擔 責備|Cô ấy làm giám đốc ngân hàng này đã năm năm.
+這個字我不會念，你可以[示範]一次嗎？|示威 指示 暗示|Chữ này tôi không biết đọc, bạn làm mẫu một lần được không?
+工人走上街頭[示威]，要求提高工資。|示範 演講 表演|Công nhân xuống đường biểu tình, đòi tăng lương.
+請依照號碼[順序]進場。|秩序 程序 次數|Xin vào theo thứ tự số.
+排隊時請遵守[秩序]，不要插隊。|順序 程度 規模|Khi xếp hàng xin giữ trật tự, đừng chen ngang.
+這場演唱會的[規模]很大，有五萬人參加。|規則 規定 程度|Quy mô buổi hòa nhạc này rất lớn, có năm vạn người tham dự.
+玩遊戲以前，先把[規則]說清楚。|規模 規律 結果|Trước khi chơi trò chơi, hãy nói rõ luật.
+他的生活很有[規律]，每天十點就睡覺。|規模 規定 規格|Cuộc sống anh ấy rất điều độ, mỗi ngày mười giờ là ngủ.
+這次比賽由三所學校[共同]舉辦。|共有 總共 相同|Cuộc thi lần này do ba trường cùng tổ chức.
+兩個人的興趣[相同]，所以很談得來。|共同 相反 不同|Sở thích hai người giống nhau nên nói chuyện rất hợp.
+情況跟我們想的完全[相反]。|反對 反應 反而|Tình hình hoàn toàn ngược với điều chúng tôi nghĩ.
+大部分的居民都[反對]蓋垃圾場。|相反 反應 反而|Phần lớn cư dân phản đối xây bãi rác.
+吃了藥以後，如果有不良[反應]，要馬上停藥。|反對 反映 反省|Uống thuốc xong nếu có phản ứng xấu thì ngưng ngay.
+這部小說[反映]了當時的社會問題。|反應 反對 反省|Tiểu thuyết này phản ánh vấn đề xã hội thời đó.
+他一個人坐在房間裡[反省]自己的錯誤。|反映 反應 反對|Anh ấy ngồi một mình trong phòng tự kiểm điểm lỗi của mình.
+請把垃圾[分類]以後再丟。|分手 分配 分享|Hãy phân loại rác rồi hãy vứt.
+經理把工作[分配]給每個人。|分類 分手 分別|Giám đốc phân công việc cho từng người.
+他們交往三年，上個月[分手]了。|分配 分類 分享|Họ quen nhau ba năm, tháng trước chia tay.
+她常在網路上[分享]旅行的照片。|分配 分手 享受|Cô ấy hay chia sẻ ảnh du lịch lên mạng.
+週末我喜歡在家[享受]安靜的時光。|分享 忍受 難受|Cuối tuần tôi thích ở nhà tận hưởng thời gian yên tĩnh.
+樓上的噪音讓我無法[忍受]。|享受 接受 感受|Tiếng ồn trên lầu khiến tôi không chịu nổi.
+這種布摸起來很[柔軟]，適合做嬰兒的衣服。|粗 硬 刺|Loại vải này sờ rất mềm, hợp làm quần áo em bé.
+
+# b2-hoc-nau-an|Lớp nấu ăn của ông nội
+爺爺退休以前從來沒進過廚房，奶奶過世後，他才[不得不/捨不得 怪不得 說不得]自己做飯。剛開始，他不是把菜燒焦，就是忘了[放/擺 掛 貼]鹽。後來他在社區報名了一個專門為男性開的烹飪班，認識了幾個[情況/情緒 情節 情感]差不多的朋友。他們一邊切菜一邊聊天，心情也[開朗/開放 開通 公開]了許多。上個月是我的生日，爺爺第一次為全家做了一桌菜，[味道/味精 氣味 道理]竟然跟奶奶做的很像。爸爸吃著吃著，眼睛就[紅/黑 白 藍]了。
+Ông nội trước khi nghỉ hưu chưa từng vào bếp, bà mất rồi ông mới buộc phải tự nấu. Lúc đầu không cháy đồ ăn thì cũng quên bỏ muối. Sau ông đăng ký lớp nấu ăn dành riêng cho nam ở khu phố, quen vài người bạn hoàn cảnh giống mình. Họ vừa thái rau vừa trò chuyện, tâm trạng cũng tươi vui hơn nhiều. Tháng trước là sinh nhật tôi, ông lần đầu nấu cả bàn món cho gia đình, vị lại rất giống bà nấu. Bố ăn một hồi, mắt đỏ hoe.
+
+# b2-thu-vien-do-choi|Thư viện đồ chơi
+孩子的玩具常常玩幾天就[膩/餓 懂 忙]了，丟掉又很浪費。為了解決這個問題，我們社區成立了一個「玩具圖書館」。家長只要[繳/賺 省 騙]一百元的年費，就可以像借書一樣把玩具借回家，兩個星期以後再[歸還/回答 還價 歸納]。如果弄壞了，不必賠錢，但是要來當半天的志工，幫忙[修理/理解 處理 修改]玩具。這個辦法不但替父母省了錢，也讓孩子[學會/社會 開會 約會]珍惜東西。現在，附近幾個社區也開始[模仿/防止 阻止 禁止]我們的做法了。
+Đồ chơi của trẻ thường chơi vài ngày là chán, vứt thì phí. Để giải quyết, khu chúng tôi lập "thư viện đồ chơi". Phụ huynh chỉ cần đóng phí năm một trăm đồng là có thể mượn đồ chơi về như mượn sách, hai tuần sau trả lại. Nếu làm hỏng thì không phải đền tiền, nhưng phải đến làm tình nguyện nửa ngày, giúp sửa đồ chơi. Cách này không chỉ tiết kiệm cho cha mẹ mà còn dạy trẻ biết quý đồ vật. Nay vài khu gần đó cũng bắt đầu bắt chước cách làm của chúng tôi.
