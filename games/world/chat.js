@@ -31,20 +31,6 @@
     u.pitch = p ? p.tone[0] + (man ? .25 : 0) : 1; u.rate = p ? p.tone[1] : .88;   // giọng nam thật thì không cần hạ sâu
     setTimeout(() => SS.speak(u), busy ? 80 : 0);
   }
-  /* Tiếng đúng, sai tự tạo bằng WebAudio: vẫn kêu ở nơi không có giọng đọc. */
-  let ac = null;
-  function sfx(ok) {
-    if (!SV.snd) return;
-    try {
-      ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume();
-      (ok ? [[660, 0, .14], [990, .09, .24]] : [[220, 0, .18], [175, .12, .28]]).forEach(([f, at, d]) => {
-        const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + at;
-        o.type = 'triangle'; o.frequency.value = f;
-        g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.2, t + .01); g.gain.exponentialRampToValueAtTime(.0001, t + d);
-        o.connect(g).connect(ac.destination); o.start(t); o.stop(t + d + .02);
-      });
-    } catch (e) { /* máy không có âm thanh */ }
-  }
   /* Khung web trong app Android không có giọng đọc: bấm loa thì nói rõ, không im lặng. */
   function noVoice(at) {
     const old = $('#novoice'); if (old) old.remove();
@@ -141,7 +127,7 @@
         if (o.set) SV.flags[o.set] = 1;
         if (!ok) R.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) R.log.push({ me: o.l, nat: o.nat });
-        sfx(ok); await wait(350);
+        await wait(350);
         if (SV.snd && SS && voices.length) { speak(o.l[0], ''); await wait(reading(o.l, '')); }   // đọc câu của người chơi trước khi người kia đáp
         if (o.r) { if (N.who) { await says(N.who, o.r); } else add(`<p class="nar">${esc(o.r[2])}</p>`); }
         relShow(N.who, o.rel);
