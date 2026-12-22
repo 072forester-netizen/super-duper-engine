@@ -22,3 +22,7 @@ Câu đáp: `t` (ok hợp, off hơi lệch, bad sai nghĩa), `l`, `r` lời ngư
 - Sai thì phải nói được câu hợp mới đi tiếp. Tối đa 4 câu đáp một lượt.
 - Cuối chương: câu cần sửa, người Đài Loan hay nói, từ trong chương. Có sổ tay nhân vật.
 - Lưu ở localStorage `choi.world2`.
+
+## Giọng thu sẵn
+`python tools/world/voice.py THƯ_MỤC_MÔ_HÌNH [chương ...]` thu mỗi câu thành `games/world/voice/<mã>.mp3` và ghi bảng tra `games/world/voice.js`: `window.VOICE["người|câu chữ Hán"] = mã` (người chơi, chữ trong sổ, từ vựng: người là chuỗi rỗng). Khung chat tìm trong bảng này trước, không có mới dùng giọng của máy. App Claude trên Android và WebView không có giọng của máy.
+Giọng từng người ở `CAST`. Mô hình Kokoro v1.1-zh, giấy phép Apache 2.0.

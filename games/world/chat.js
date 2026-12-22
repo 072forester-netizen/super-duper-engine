@@ -23,7 +23,13 @@
     const i = Object.keys(P).filter((k) => P[k].g === p.g).indexOf(who);
     return [pool[i % pool.length], p.g === 'm' && same.length > 0];
   }
+  /* Giọng thu sẵn (voice.js, sinh bởi tools/world/voice.py) nghe được ở mọi nơi; câu chưa thu thì dùng giọng của máy. */
+  const V = window.VOICE || {}, clip = (t, who) => V[(who || '') + '|' + t], canSay = (t, who) => !!clip(t, who) || !!(SS && voices.length);
+  const au = new Audio(); au.preload = 'auto';
+  document.addEventListener('click', () => { au.src = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA=='; au.play().catch(() => {}); }, { capture: true, once: true });   // có máy chỉ cho phát tiếng sau khi chạm
   function speak(t, who) {
+    const h = clip(t, who);
+    if (h) { hush(); au.src = `voice/${h}.mp3`; au.play().catch(() => {}); return; }
     if (!SS) return;
     const busy = SS.speaking || SS.pending; if (busy) SS.cancel();
     const u = new SpeechSynthesisUtterance(t.replace(/……/g, '，')), [v, man] = voiceFor(who), p = P[who];
@@ -41,12 +47,12 @@
   const DAY = [['', ''], ['星期一', 'xīng qí yī'], ['星期二', 'xīng qí èr'], ['星期三', 'xīng qí sān'], ['星期四', 'xīng qí sì'], ['星期五', 'xīng qí wǔ'], ['星期六', 'xīng qí liù'], ['星期日', 'xīng qí rì']];
   const part = (m) => (m < 720 ? ['上午', 'shàng wǔ'] : m < 780 ? ['中午', 'zhōng wǔ'] : m < 1080 ? ['下午', 'xià wǔ'] : ['晚上', 'wǎn shàng']);
   const hm = (m) => `${Math.floor(m / 60) % 12 || 12}:${String(m % 60).padStart(2, '0')}`, clock = (m) => part(m)[0] + ' ' + hm(m);
-  const hush = () => { if (SS) SS.cancel(); };
+  const hush = () => { au.pause(); if (SS) SS.cancel(); };
   const sayB = (t, w, c = 'tool') => `<button class="${c}" data-say="${esc(t)}" data-w="${w || ''}" aria-label="Nghe">${SPK}</button>`;
   const setPy = () => { document.body.classList.toggle('nopy', !SV.py); const b = $('#t-py'); if (b) b.setAttribute('aria-pressed', SV.py); };
   document.addEventListener('click', (e) => {
     const s = e.target.closest('[data-say]'), v = e.target.closest('[data-vi]');
-    if (s) { if (SS) speak(s.dataset.say, s.dataset.w); else noVoice(s); }
+    if (s) { if (SS || clip(s.dataset.say, s.dataset.w)) speak(s.dataset.say, s.dataset.w); else noVoice(s); }
     if (v) { const x = $('.vi', v.closest('.bb')); x.hidden = !x.hidden; v.setAttribute('aria-expanded', !x.hidden); if (!x.hidden) x.scrollIntoView({ block: 'nearest' }); }
     if (e.target.closest('#t-py')) { SV.py = !SV.py; save(); setPy(); }
     if (e.target.closest('#t-snd')) { SV.snd = !SV.snd; save(); e.target.closest('#t-snd').setAttribute('aria-pressed', SV.snd); if (!SV.snd) hush(); }
@@ -91,7 +97,13 @@
       if (who) { add(`<div class="msg ${lastWho === who ? 'same' : ''}"><div class="who"><span class="zh">${P[who].zh}</span></div>${av(who)}<div class="bb typing"><i></i><i></i><i></i></div></div>`, lastWho); await wait(Math.min(1100, 350 + l[0].length * 22)); chat.lastElementChild.remove(); }
       add(bubble(who, l), who); if (SV.snd) speak(l[0], who);
     }
-    const reading = (l, who) => (SV.snd && SS && voices.length ? 500 + l[0].length * 200 / ((P[who] || { tone: [1, .88] }).tone[1]) : 450 + l[0].length * 45);   // chờ đọc xong tin trước
+    async function heard(l, who) {   // chờ nghe hoặc đọc xong tin trước
+      if (!SV.snd || !canSay(l[0], who)) return wait(450 + l[0].length * 45);
+      if (!clip(l[0], who)) return wait(500 + l[0].length * 200 / ((P[who] || { tone: [1, .88] }).tone[1]));
+      const end = Date.now() + 2500 + l[0].length * 420;
+      do await wait(150); while (SV.snd && !au.ended && !au.error && Date.now() < end && !(au.paused && au.currentTime > 0));
+      return wait(250);
+    }
     function relShow(who, d) {
       if (!who || !d) return; R.rel[who] = (R.rel[who] || 0) + d; SV.rels[R.k] = R.rel;
       if (d < 0 || d > 1) add(`<p class="sys ${d < 0 ? 'dn' : ''}">${P[who].zh} ${d < 0 ? 'hơi phật ý' : d > 2 ? 'rất cảm động' : 'thấy quý bạn hơn'}</p>`);
@@ -108,7 +120,7 @@
       if (pl !== place || t - shown >= 15) { place = pl; add(`<div class="place">${esc(pl)}<b class="zh">${DAY[R.day][0]} ${clock(R.min)}</b><span class="py">${DAY[R.day][1]}, ${part(R.min)[1]}</span></div>`); }
       shown = t; now(); save();
       if (N.nar) { add(`<p class="nar">${esc(N.nar)}</p>`); await wait(500); }
-      for (const m of N.pre || []) { await says(m.who, m.l); await wait(reading(m.l, m.who)); }
+      for (const m of N.pre || []) { await says(m.who, m.l); await heard(m.l, m.who); }
       await says(N.who, l);
       if (N.end) {
         const e = SV.ends[R.k] = SV.ends[R.k] || []; if (!e.includes(id)) e.push(id);
@@ -128,14 +140,14 @@
         if (!ok) R.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) R.log.push({ me: o.l, nat: o.nat });
         await wait(350);
-        if (SV.snd && SS && voices.length) { speak(o.l[0], ''); await wait(reading(o.l, '')); }   // đọc câu của người chơi trước khi người kia đáp
+        if (SV.snd && canSay(o.l[0], '')) { speak(o.l[0], ''); await heard(o.l, ''); }   // đọc câu của người chơi trước khi người kia đáp
         if (o.r) { if (N.who) { await says(N.who, o.r); } else add(`<p class="nar">${esc(o.r[2])}</p>`); }
         relShow(N.who, o.rel);
         if (o.why) add(`<p class="why">${esc(o.why)}</p>`);
         save();
         if (!o.go) { choose(N, l, opts.filter((x) => x !== o)); return; }
         if (!ok) { button('Tiếp tục', () => node(o.go).catch(() => {})); return; }   // có lời giải thích: chờ đọc xong
-        if (o.r) await wait(reading(o.r, N.who));
+        if (o.r) await heard(o.r, N.who);
         await node(o.go);
       };
       const run = (o) => pick(o).catch((e) => { if (e) throw e; });

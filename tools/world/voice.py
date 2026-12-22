@@ -1,0 +1,59 @@
+"""Thu sẵn giọng đọc của truyện: mỗi câu một tệp games/world/voice/<mã>.mp3 và bảng tra games/world/voice.js.
+Chạy: python tools/world/voice.py THƯ_MỤC_MÔ_HÌNH [chương ...]   (cần sherpa-onnx, opencc-python-reimplemented, numpy, ffmpeg)
+Mô hình: kokoro-multi-lang-v1_1 (Apache 2.0), tải ở github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models.
+Câu đã thu mà không đổi thì giữ nguyên, câu không còn trong truyện thì xóa tệp."""
+import sys, os, re, json, hashlib, subprocess, tempfile
+import numpy as np, sherpa_onnx, opencc
+
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'games', 'world')
+OUT = os.path.join(R, 'voice')
+# người: (số giọng, tốc độ). '' là người chơi và chữ trong sổ. Chọn theo độ cao đo được, không ai trùng ai.
+CAST = {'': (21, .95), 'an': (75, .92), 'lin': (13, 1.0), 'qing': (36, 1.08), 'zhou': (68, .88), 'he': (63, .74), 'xiang': (77, 1.1), 'wang': (10, .88), 'shu': (44, 1.0), 'lian': (57, .8),
+        'ke': (12, 1.2), 'chen': (101, .95), 'jie': (87, 1.14), 'hai': (98, 1.03), 'bao': (81, .92), 'de': (69, 1.1), 'zhan': (20, .95), 'guard': (60, .88), 'gm': (29, .88), 'hu': (27, .95),
+        'yi': (58, 1.0), 'guard2': (95, .92), 'hang': (14, .92), 'lua': (89, 1.16), 'tan': (71, 1.12), 'tan2': (22, 1.14)}
+def load():
+    s = open(os.path.join(R, 'story.js'), encoding='utf-8').read()
+    a, b = s.split('window.STORY = ')[1].split(';\nwindow.WORLD = ')
+    return json.loads(a), json.loads(b.rstrip().rstrip(';'))
+def lines(ch):   # (người, câu) của một chương, đúng như khung chat gọi
+    for x in ch['nodes'].values():
+        yield x['who'] or '', x['l'][0]
+        if 'alt' in x: yield x['who'] or '', x['alt']['l'][0]
+        for p in x.get('pre', []): yield p['who'] or '', p['l'][0]
+        for o in x.get('o', []):
+            yield '', o['l'][0]
+            if 'nat' in o: yield '', o['nat'][0]
+            if 'r' in o and x['who']: yield x['who'], o['r'][0]
+    for v in ch['voc']: yield '', v[0]
+def lexicon(D):   # đọc theo cách Đài Loan
+    f = tempfile.NamedTemporaryFile('w', suffix='.txt', delete=False, encoding='utf-8')
+    for l in open(D + 'lexicon-zh.txt', encoding='utf-8'):
+        w = l.split(' ')[0]
+        if '期' in w: l = l.replace('ㄑ ㄧ 1', 'ㄑ ㄧ 2')
+        if w == '欸': l = '欸 ㄟ 4\n'
+        f.write(l)
+    f.close(); return f.name
+def main(D, chs):
+    D = D.rstrip('/') + '/'; S, W = load(); os.makedirs(OUT, exist_ok=True)
+    assert not set(W['people']) - set(CAST), set(W['people']) - set(CAST)
+    cfg = sherpa_onnx.OfflineTtsConfig(model=sherpa_onnx.OfflineTtsModelConfig(kokoro=sherpa_onnx.OfflineTtsKokoroModelConfig(
+        model=D + 'model.onnx', voices=D + 'voices.bin', tokens=D + 'tokens.txt', data_dir=D + 'espeak-ng-data',
+        lexicon=D + 'lexicon-us-en.txt,' + lexicon(D), lang='zh'), num_threads=4), rule_fsts=','.join(D + x for x in ('phone-zh.fst', 'date-zh.fst', 'number-zh.fst')))
+    t = sherpa_onnx.OfflineTts(cfg); cc = opencc.OpenCC('t2s')
+    J = os.path.join(R, 'voice.js'); m = {}
+    if os.path.exists(J): m = json.loads(open(J, encoding='utf-8').read().split('window.VOICE = ')[1].rstrip().rstrip(';'))
+    every = {(w, z) for c in S.values() for w, z in lines(c)}
+    m = {k: v for k, v in m.items() if tuple(k.split('|', 1)) in every}
+    for c in chs or S:
+        for w, z in lines(S[c]):
+            sid, sp = CAST[w]; h = hashlib.sha1(f'{sid}|{sp}|{z}'.encode()).hexdigest()[:10]; p = os.path.join(OUT, h + '.mp3'); m[f'{w}|{z}'] = h
+            if os.path.exists(p): continue
+            x = re.sub(r'[「」『』]', '', cc.convert(z)).replace('～', '').replace('——', '，').replace('……', '，').strip('，')
+            a = np.array(t.generate(x, sid=sid, speed=sp).samples, dtype=np.float32); a = a / max(1e-3, np.abs(a).max()) * .85
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'f32le', '-ar', str(t.sample_rate), '-ac', '1', '-i', '-', '-b:a', '40k', p], input=a.tobytes(), check=True)
+    keep = set(m.values())
+    for f in os.listdir(OUT):
+        if f[:-4] not in keep: os.remove(os.path.join(OUT, f))
+    open(J, 'w', encoding='utf-8').write('/* Sinh bởi tools/world/voice.py. "người|câu" → tên tệp trong voice/. */\nwindow.VOICE = ' + json.dumps(m, ensure_ascii=False, indent=0) + ';\n')
+    print(len(m), 'câu', sum(os.path.getsize(os.path.join(OUT, f)) for f in os.listdir(OUT)) // 1024, 'KB')
+if __name__ == '__main__': main(sys.argv[1], sys.argv[2:])
