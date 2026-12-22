@@ -1,6 +1,6 @@
 # Truyện Giao tiếp nhập vai "Phố Nguyệt Hà"
 
-Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống), `story5.py` (mạch người thuê nhà), `story6.py` (mỗi vai một tình huống mới), `story7.py` (mười vai mới, mỗi vai một chương; lời thoại ở `story7a.txt`, `story7b.txt`, cả ba bộ câu cạnh nhau, cách viết ở đầu `story7.py`), `story8.py` (đợt 25 truyện trải band A, B, C; lời thoại ở `story8a.txt`, `story8b.txt`, `story8c.txt`). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
+Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống), `story5.py` (mạch người thuê nhà), `story6.py` (mỗi vai một tình huống mới), `story7.py` (mười vai mới, mỗi vai một chương; lời thoại ở `story7a.txt`, `story7b.txt`, cả ba bộ câu cạnh nhau, cách viết ở đầu `story7.py`), `story8.py` (đợt 25 truyện trải band A, B, C; lời thoại ở `story8a.txt`, `story8b.txt`, `story8c.txt`), `story9.py` (chương sau của sáu truyện dài; lời thoại ở `story9a.txt`). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
 Khung chat mẫu: `games/world/chat.html`, `chat.js`, `chat.css`. Bản 3D (`index.html`, `world.*`, `img/`, `ch.py`, `bg.py`) đang cất, dùng lại sau.
 
 ## window.WORLD
