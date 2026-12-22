@@ -35,7 +35,7 @@ html.solo .gm-pick.on { background: var(--lit); color: var(--tier-deep); border-
 html.solo :is(.lb-h, .gm-opt-l, .gm-side-h, .lb-who small, .lb-tt) { text-transform: none; letter-spacing: 0; font-size: var(--fs-4); }
 html.solo .lb-h::after { display: none; }
 
-/* logo 中 quỹ đạo (2.0): màu theo bậc hạng; biểu tượng ứng dụng giữ màu ngọc */
+/* logo 明 mặt trời và trăng (2.0): màu theo bậc hạng; biểu tượng ứng dụng giữ màu ngọc */
 .lg { width: 32px; height: 32px; flex: none; overflow: visible; }
 html.solo .lb-brand::before, html.solo .lb-brand::after { display: none; }
 html.solo .lb-word { background: none; color: var(--text); animation: none; }

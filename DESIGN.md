@@ -121,7 +121,7 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên t
   - **Số bản riêng**: /choi đánh số 2.x, tách với web học. Mỗi lần phát hành đổi cùng lúc `?v=` trong `choi/index.html`, `GAME_SITE.ver` và `V` trong `choi/sw.js` (lint kiểm khớp). Dữ liệu tải qua `dataUrl()` để có số bản.
   - **Nền tảng**: `choi/sw.js` lưu sẵn mọi thứ để chơi khi mất mạng (kho `choi-…`; web học chỉ dọn kho `tocfl-…`). File mới mà trò cần thì thêm vào CORE hoặc LATER.
   - **Âm thanh** (`games/audio.js`): một chất liệu thủy tinh + đàn tranh trong một phòng vang, mọi tiếng nằm trên ngũ cung Rê. Tiếng mới thêm vào `FX`, gọi `sfx(tên)`. Đúng liên tiếp thì cao dần, sai thì về đầu. Nhạc từng trò vẫn ở `SONGS`, nhạc sảnh là `SONGS.lobby`.
-  - **Logo**: trục sáng xuyên vòng quỹ đạo thành chữ 中. Trong trang lấy màu bậc hạng (`.lg`), biểu tượng ứng dụng giữ màu ngọc.
+  - **Logo**: mặt trời kiểu chữ cổ (vòng tròn có chấm) và vầng trăng ghép thành 明, chữ có trong 文明 (văn minh) và 明天 (ngày mai); người dùng chọn 2026-12-22. Trong trang lấy màu bậc hạng (`.lg`), biểu tượng ứng dụng giữ màu ngọc.
 
 ## 10. 景 Khung cảnh (/canh, v5.1.0)
 
