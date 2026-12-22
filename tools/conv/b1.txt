@@ -1,0 +1,420 @@
+# b1-01 B1 d
+m 聽說妳要搬家了？=Nghe nói bạn sắp chuyển nhà?
+f 本來是這樣打算，後來房東答應不漲房租，我就決定再住一年。=Vốn định vậy, sau chủ nhà đồng ý không tăng tiền nhà nên tôi quyết định ở thêm một năm.
+? 這位小姐最後怎麼決定？=Cuối cùng cô ấy quyết định thế nào?
+* 繼續住在原來的地方=Ở tiếp chỗ cũ
+- 下個月就搬家=Tháng sau chuyển nhà
+- 跟房東一起住=Ở cùng chủ nhà
+- 找更便宜的房子=Tìm nhà rẻ hơn
+! 本來…後來… cho biết ý định đã đổi: 決定再住一年 = ở tiếp.
+# b1-02 B1 d
+f 這家餐廳的菜怎麼樣？=Món ở quán này thế nào?
+m 味道還可以，可是等了快一個小時才上菜，下次我不會再來了。=Vị cũng được, nhưng đợi gần một tiếng mới lên món, lần sau tôi không tới nữa.
+? 這位先生對什麼不滿意？=Anh ấy không hài lòng về điều gì?
+* 上菜太慢=Lên món quá chậm
+- 菜不好吃=Món dở
+- 價錢太高=Giá quá cao
+- 服務生不禮貌=Phục vụ bất lịch sự
+! 味道還可以 nghĩa là vị ổn; điều khó chịu là 等了快一個小時.
+# b1-03 B1 d
+m 妳的報告寫完了沒有？明天就要交了。=Bạn viết xong báo cáo chưa? Mai phải nộp rồi.
+f 別提了，昨天電腦突然壞掉，我只好從頭再寫一次。=Đừng nhắc nữa, hôm qua máy tính tự nhiên hỏng, tôi đành viết lại từ đầu.
+? 這位小姐的報告怎麼了？=Báo cáo của cô ấy thế nào rồi?
+* 得重新寫=Phải viết lại
+- 已經交了=Nộp rồi
+- 不用交了=Không cần nộp nữa
+- 寫錯題目了=Viết sai đề
+! 別提了 báo có chuyện không vui; 從頭再寫一次 = viết lại từ đầu.
+# b1-04 B1 d
+f 你怎麼又買新手機了？舊的不是還能用嗎？=Sao anh lại mua điện thoại mới? Cái cũ vẫn dùng được mà?
+m 這是送給我爸的，他那支已經用了八年了。=Cái này tặng bố anh, cái của ông dùng tám năm rồi.
+? 這支新手機是誰要用的？=Điện thoại mới là để ai dùng?
+* 這位先生的爸爸=Bố anh ấy
+- 這位先生自己=Chính anh ấy
+- 這位小姐=Cô ấy
+- 這位小姐的爸爸=Bố cô ấy
+! 這是送給我爸的 = cái này tặng bố tôi.
+# b1-05 B1 d
+m 今天的會議改到幾點？=Cuộc họp hôm nay đổi sang mấy giờ?
+f 本來是兩點，因為經理的飛機晚到，所以往後延一個半小時。=Vốn là 2 giờ, vì máy bay của giám đốc tới trễ nên lùi lại một tiếng rưỡi.
+? 會議幾點開始？=Cuộc họp mấy giờ bắt đầu?
+* 三點半=3 giờ 30
+- 兩點=2 giờ
+- 兩點半=2 giờ 30
+- 一點半=1 giờ 30
+! 兩點 + 一個半小時 = 三點半. 往後延 = lùi muộn lại.
+# b1-06 B1 d
+f 你不是說要減肥嗎？怎麼又在喝珍珠奶茶？=Không phải anh nói giảm cân à? Sao lại uống trà sữa trân châu?
+m 我今天走了一萬步，喝一杯應該不會怎麼樣吧。=Hôm nay anh đi một vạn bước rồi, uống một ly chắc không sao đâu.
+? 這位先生的意思是什麼？=Ý anh ấy là gì?
+* 運動過了，喝一杯沒關係=Đã vận động, uống một ly không sao
+- 喝奶茶可以減肥=Uống trà sữa giúp giảm cân
+- 他不想減肥了=Không muốn giảm cân nữa
+- 他走路去買奶茶=Đi bộ đi mua trà sữa
+! 不會怎麼樣 = không sao đâu. Anh ấy lấy cớ đã đi bộ nhiều.
+# b1-07 B1 d
+m 妳覺得我應該選哪一份工作？=Bạn thấy tôi nên chọn việc nào?
+f 薪水差不多的話，我會選離家近的那一份，每天可以多睡一個小時呢。=Nếu lương ngang nhau thì tôi chọn chỗ gần nhà, mỗi ngày ngủ thêm được một tiếng cơ mà.
+? 這位小姐認為選工作應該考慮什麼？=Cô ấy cho rằng chọn việc nên cân nhắc điều gì?
+* 上班的距離=Khoảng cách đi làm
+- 公司的大小=Quy mô công ty
+- 同事好不好=Đồng nghiệp tốt không
+- 能不能升職=Có thăng chức được không
+! Lương như nhau thì chọn 離家近 = gần nhà.
+# b1-08 B1 d
+f 怎麼辦，我把鑰匙忘在公司了！=Làm sao đây, em để quên chìa khóa ở công ty rồi!
+m 別緊張，我已經在路上了，再十分鐘就到家。=Đừng cuống, anh đang trên đường, mười phút nữa về tới nhà.
+? 這位先生的意思是什麼？=Ý anh ấy là gì?
+* 他馬上回來開門=Anh sắp về mở cửa
+- 他要去公司拿鑰匙=Anh đến công ty lấy chìa
+- 他也忘了帶鑰匙=Anh cũng quên chìa
+- 他叫她回公司=Bảo cô quay lại công ty
+! 再十分鐘就到家: anh sắp về, cô không cần quay lại lấy chìa.
+# b1-09 B1 d
+m 小姐，這件外套我昨天才買的，回家發現有一個地方破了。=Chị ơi, áo khoác này tôi mới mua hôm qua, về nhà thấy có chỗ bị rách.
+f 真不好意思，請問您有帶收據嗎？我們馬上幫您換一件新的。=Thật xin lỗi, anh có mang hóa đơn không? Chúng tôi đổi cái mới cho anh ngay.
+? 這位先生為什麼去這家店？=Sao anh ấy đến cửa hàng này?
+* 衣服有問題=Áo có vấn đề
+- 想多買一件=Muốn mua thêm một cái
+- 衣服太小了=Áo chật quá
+- 收據不見了=Mất hóa đơn
+! 有一個地方破了 = có chỗ rách. Hóa đơn chỉ là thứ nhân viên cần xem.
+# b1-10 B1 d
+f 你跟新室友處得怎麼樣？=Bạn với bạn cùng phòng mới thế nào?
+m 他人很客氣，只是常常半夜還在打電話，我都睡不好。=Cậu ấy lịch sự lắm, chỉ là hay gọi điện lúc nửa đêm, tôi ngủ không ngon.
+? 新室友讓這位先生覺得怎麼樣？=Bạn cùng phòng mới khiến anh ấy thấy thế nào?
+* 晚上太吵=Buổi tối quá ồn
+- 不太禮貌=Không lịch sự lắm
+- 不愛說話=Ít nói
+- 太早起床=Dậy quá sớm
+! 人很客氣 là lời khen; 半夜還在打電話 mới là điều phiền.
+# b1-11 B1 d
+m 這次的旅行妳玩得開心嗎？=Chuyến đi lần này vui không?
+f 風景真的沒話說，可惜天天下雨，有一半的地方沒去成。=Phong cảnh thì khỏi chê, tiếc là ngày nào cũng mưa, một nửa số nơi không đi được.
+? 這位小姐覺得這次旅行怎麼樣？=Cô ấy thấy chuyến đi thế nào?
+* 風景很美，但是天氣不好=Cảnh đẹp nhưng thời tiết xấu
+- 風景普通，天氣很好=Cảnh bình thường, thời tiết tốt
+- 每個地方都去了=Nơi nào cũng đã đi
+- 沒有什麼可以說的=Không có gì để kể
+! 沒話說 ở đây là khen hết lời (không chê được), 沒去成 = không đi được.
+# b1-12 B1 d
+f 你怎麼不接我電話？我打了五通！=Sao anh không nghe máy? Em gọi năm cuộc!
+m 我在圖書館，手機關靜音，剛剛才看到。=Anh ở thư viện, điện thoại để im lặng, vừa mới thấy.
+? 這位先生為什麼沒接電話？=Sao anh ấy không nghe máy?
+* 他沒聽到手機響=Không nghe thấy chuông
+- 他的手機壞了=Điện thoại hỏng
+- 他不想跟她說話=Không muốn nói chuyện với cô
+- 他忘了帶手機=Quên mang điện thoại
+! 關靜音 = để chế độ im lặng nên không nghe thấy.
+# b1-13 B1 d
+m 醫生，我這個感冒怎麼一直好不了？=Bác sĩ ơi, sao cảm của tôi mãi không khỏi?
+f 藥要按時吃，你好一點就停，當然容易再發作。=Thuốc phải uống đúng giờ, anh cứ đỡ là ngưng, đương nhiên dễ bị lại.
+? 醫生認為問題在哪裡？=Bác sĩ cho rằng vấn đề ở đâu?
+* 他沒有把藥吃完=Anh ấy không uống hết thuốc
+- 藥吃得太多=Uống quá nhiều thuốc
+- 工作太累=Làm việc quá mệt
+- 看錯了醫生=Khám nhầm bác sĩ
+! 你好一點就停 = vừa đỡ là ngưng thuốc.
+# b1-14 B1 d
+f 下個月的婚禮，你要包多少紅包？=Đám cưới tháng sau anh định mừng bao nhiêu?
+m 我也不知道，問問看其他同事好了，免得太多或太少。=Tôi cũng không biết, hỏi đồng nghiệp khác xem, kẻo nhiều quá hoặc ít quá.
+? 這位先生打算怎麼做？=Anh ấy định làm gì?
+* 先問別人再決定=Hỏi người khác rồi quyết định
+- 不參加婚禮=Không dự đám cưới
+- 包得比別人多=Mừng nhiều hơn người khác
+- 跟這位小姐一起包=Mừng chung với cô ấy
+! 免得 = để khỏi, kẻo. Anh ấy hỏi đồng nghiệp trước.
+# b1-15 B1 d
+m 妳不是不吃早餐的嗎？=Không phải bạn không ăn sáng à?
+f 自從上次在捷運上昏倒以後，我再也不敢不吃了。=Từ lần ngất trên tàu điện, tôi không dám bỏ bữa nữa.
+? 這位小姐現在怎麼樣？=Bây giờ cô ấy thế nào?
+* 每天都吃早餐=Ngày nào cũng ăn sáng
+- 還是不吃早餐=Vẫn không ăn sáng
+- 不敢坐捷運=Không dám đi tàu điện
+- 常常昏倒=Hay bị ngất
+! 再也不敢不吃 có hai chữ phủ định = nhất định ăn.
+# b1-16 B1 d
+f 這台洗衣機修好要多少錢？=Sửa cái máy giặt này hết bao nhiêu?
+m 大概要四千。老實說，加一點錢就能買新的了。=Khoảng 4.000. Nói thật, thêm chút tiền là mua được cái mới rồi.
+? 這位先生的建議是什麼？=Lời khuyên của anh ấy là gì?
+* 買一台新的=Mua cái mới
+- 趕快修理=Sửa ngay
+- 去別家店修=Sang tiệm khác sửa
+- 買一台舊的=Mua máy cũ
+! 加一點錢就能買新的了: ngụ ý sửa không đáng, nên mua mới.
+# b1-17 B1 d
+m 妳弟弟考上大學了吧？=Em trai bạn đỗ đại học rồi chứ?
+f 差一點！就少了兩分，他決定明年再考一次。=Suýt đỗ! Thiếu đúng hai điểm, nó quyết định sang năm thi lại.
+? 弟弟今年考試的結果怎麼樣？=Kết quả thi năm nay của em trai thế nào?
+* 沒考上=Không đỗ
+- 考上了=Đỗ rồi
+- 還不知道=Chưa biết
+- 沒有去考=Không đi thi
+! 差一點 = suýt nữa. Thiếu hai điểm nên không đỗ.
+# b1-18 B1 d
+f 你怎麼知道這家店今天休息？=Sao anh biết hôm nay quán này nghỉ?
+m 我出門以前上網查了一下，不然就白跑一趟了。=Trước khi ra khỏi nhà tôi tra mạng rồi, không thì mất công đi rồi.
+? 根據對話，哪一個是對的？=Theo hội thoại, câu nào đúng?
+* 他們沒有去那家店=Họ không đến quán đó
+- 他們走錯路了=Họ đi nhầm đường
+- 店裡沒有網路=Quán không có mạng
+- 他們在店裡等了很久=Họ đợi rất lâu trong quán
+! 不然就白跑一趟了: nhờ tra trước nên đã không đi uổng công.
+# b1-19 B1 d
+m 妳跳舞跳得這麼好，學了多久？=Bạn nhảy đẹp thế, học bao lâu rồi?
+f 我是看影片自己練的，連一堂課都沒上過。=Tôi tự tập theo video, chưa học buổi nào cả.
+? 這位小姐怎麼學跳舞？=Cô ấy học nhảy thế nào?
+* 自己看影片練習=Tự tập theo video
+- 跟老師上課=Học với giáo viên
+- 跟朋友一起學=Học cùng bạn
+- 小時候在學校學的=Học ở trường hồi nhỏ
+! 連一堂課都沒上過 = đến một buổi học cũng chưa từng.
+# b1-20 B1 d
+f 你怎麼站在這裡？不進去嗎？=Sao anh đứng đây? Không vào à?
+m 裡面冷氣太強了，我出來曬一下太陽。=Trong đó điều hòa mạnh quá, tôi ra phơi nắng chút.
+? 這位先生為什麼在外面？=Sao anh ấy ở bên ngoài?
+* 裡面太冷=Bên trong quá lạnh
+- 裡面太熱=Bên trong quá nóng
+- 他在等人=Đang đợi người
+- 裡面人太多=Bên trong đông quá
+! 冷氣太強 = điều hòa quá mạnh, nên bên trong lạnh.
+# b1-21 B1 d
+m 為了省錢，我這個月都自己煮飯。=Để tiết kiệm, tháng này tôi toàn tự nấu.
+f 結果呢？=Kết quả sao?
+m 菜錢加上買鍋子的錢，花得比以前還多。=Tiền đi chợ cộng tiền mua nồi, tốn hơn cả trước.
+? 這位先生自己煮飯的結果是什麼？=Kết quả việc anh ấy tự nấu là gì?
+* 沒有省到錢=Không tiết kiệm được
+- 省了很多錢=Tiết kiệm được nhiều
+- 身體變好了=Khỏe hơn
+- 做的菜不好吃=Nấu không ngon
+! 花得比以前還多 = tốn hơn trước, nên không tiết kiệm được.
+# b1-22 B1 d
+f 我明天要去面試，好緊張喔。=Mai em đi phỏng vấn, hồi hộp quá.
+m 妳準備得這麼充分，要是妳不行，還有誰行？=Em chuẩn bị kỹ thế, em mà không được thì còn ai được?
+? 這位先生的意思是什麼？=Ý anh ấy là gì?
+* 他覺得她一定可以=Tin là cô nhất định được
+- 他覺得她準備得不夠=Thấy cô chuẩn bị chưa đủ
+- 他想知道誰也要面試=Muốn biết ai cũng đi phỏng vấn
+- 他覺得這個工作很難=Thấy việc này khó
+! 還有誰行 là câu hỏi tu từ: không ai hơn cô ấy, tức là động viên.
+# b1-23 B1 d
+m 請問還有兩點那場的票嗎？=Cho hỏi còn vé suất 2 giờ không?
+f 只剩下第一排的，四點那場倒是還有很多好位子。=Chỉ còn hàng đầu, suất 4 giờ thì còn nhiều chỗ đẹp.
+m 第一排脖子會很痠，那我晚一點看好了。=Hàng đầu mỏi cổ lắm, vậy tôi xem muộn hơn vậy.
+? 這位先生最後決定怎麼做？=Cuối cùng anh ấy quyết định thế nào?
+* 看四點的電影=Xem suất 4 giờ
+- 看兩點的電影=Xem suất 2 giờ
+- 坐第一排=Ngồi hàng đầu
+- 今天不看了=Hôm nay không xem nữa
+! 那我晚一點看好了 = chọn suất muộn hơn, tức 4 giờ.
+# b1-24 B1 d
+f 你女兒越來越像你了。=Con gái anh càng ngày càng giống anh.
+m 長得像我，脾氣可是跟她媽媽一模一樣。=Mặt mũi giống tôi, chứ tính thì y hệt mẹ nó.
+? 女兒什麼地方像媽媽？=Con gái giống mẹ ở điểm nào?
+* 個性=Tính cách
+- 長相=Ngoại hình
+- 興趣=Sở thích
+- 聲音=Giọng nói
+! 長得 nói ngoại hình (giống bố), 脾氣 nói tính nết (giống mẹ).
+# b1-25 B1 d
+m 奇怪，我明明把資料放在桌上，怎麼不見了？=Lạ thật, rõ ràng tôi để tài liệu trên bàn, sao mất rồi?
+f 剛才小張拿去影印了，他說印完就還你。=Lúc nãy Tiểu Trương lấy đi photo rồi, cậu ấy bảo in xong trả anh.
+? 資料現在在哪裡？=Tài liệu hiện ở đâu?
+* 在小張那裡=Ở chỗ Tiểu Trương
+- 在桌上=Trên bàn
+- 在這位小姐那裡=Ở chỗ cô ấy
+- 已經丟掉了=Bị vứt rồi
+! 小張拿去影印了 = Tiểu Trương cầm đi photo.
+# b1-26 B1 d
+f 您好，我想請問一下，健身房的會費怎麼算？=Chào anh, tôi muốn hỏi phí hội viên phòng tập tính thế nào?
+m 一個月一千二，一次交半年的話，只收五個月的錢。=Một tháng 1.200, đóng một lần nửa năm thì chỉ thu tiền năm tháng.
+f 那我還是先試一個月好了，不習慣再說。=Vậy tôi cứ thử một tháng đã, không quen thì tính sau.
+? 一次交半年要付多少錢？=Đóng một lần nửa năm phải trả bao nhiêu?
+* 六千塊=6.000 đồng
+- 七千二百塊=7.200 đồng
+- 一千二百塊=1.200 đồng
+- 五千塊=5.000 đồng
+! Thu tiền năm tháng: 1.200 × 5 = 6.000.
+? 這位小姐決定怎麼做？=Cô ấy quyết định thế nào?
+* 先付一個月=Trả trước một tháng
+- 一次付半年=Trả một lần nửa năm
+- 去別家看看=Sang chỗ khác xem
+- 先不要參加=Tạm chưa tham gia
+! 先試一個月好了 = thử một tháng trước đã.
+# b1-27 B1 d
+m 妳怎麼買這麼多蔬菜？=Sao bạn mua nhiều rau thế?
+f 颱風後天就要來了，到時候菜價一定會漲，還不一定買得到。=Ngày kia bão tới rồi, lúc đó giá rau chắc chắn tăng, lại chưa chắc mua được.
+m 有道理，那我也去買一點好了。=Có lý, vậy tôi cũng đi mua một ít.
+? 這位小姐為什麼買很多蔬菜？=Sao cô ấy mua nhiều rau?
+* 怕颱風來了菜會變貴=Sợ bão tới rau đắt lên
+- 今天蔬菜在打折=Hôm nay rau giảm giá
+- 她想請朋友吃飯=Muốn mời bạn ăn cơm
+- 她開始吃素了=Bắt đầu ăn chay
+! 菜價一定會漲 = giá rau chắc chắn tăng sau bão.
+? 這位先生接下來會做什麼？=Tiếp theo anh ấy sẽ làm gì?
+* 去買菜=Đi mua rau
+- 回家煮飯=Về nhà nấu cơm
+- 去看颱風的消息=Xem tin bão
+- 幫她拿東西=Xách đồ giúp cô
+! 那我也去買一點好了 = vậy tôi cũng đi mua ít.
+# b1-28 B1 d
+f 你昨天去看的那間房子怎麼樣？=Căn nhà hôm qua anh đi xem thế nào?
+m 採光很好，離捷運站也近，可是在五樓，沒有電梯。=Nhiều ánh sáng, cũng gần ga tàu điện, nhưng ở tầng năm, không thang máy.
+f 年輕人爬樓梯沒什麼吧？=Người trẻ leo cầu thang có gì đâu?
+m 我是沒關係，可是我爸媽常來，他們的腿不好。=Tôi thì không sao, nhưng bố mẹ tôi hay sang, chân ông bà không tốt.
+? 這位先生擔心什麼？=Anh ấy lo điều gì?
+* 父母爬樓梯不方便=Bố mẹ leo cầu thang bất tiện
+- 房子太暗=Nhà quá tối
+- 離車站太遠=Xa ga quá
+- 自己的腿不好=Chân mình không tốt
+! 我是沒關係，可是我爸媽…腿不好: lo cho bố mẹ, không phải cho mình.
+# b1-29 B1 p 廣播
+f 各位旅客請注意，往台南的一二三次列車，因為前面的車站發生事故，預計晚三十分鐘到達。趕時間的旅客，可以到售票口辦理退票，不收手續費。=Quý khách chú ý, chuyến tàu 123 đi Đài Nam, do ga phía trước xảy ra sự cố, dự kiến tới muộn 30 phút. Khách vội có thể tới quầy vé trả vé, không thu phí.
+? 往台南的火車怎麼了？=Chuyến tàu đi Đài Nam bị sao?
+* 會晚到=Sẽ tới muộn
+- 不開了=Không chạy nữa
+- 已經開走了=Đã chạy rồi
+- 換了月台=Đổi sân ga
+! 晚三十分鐘到達 = tới muộn 30 phút.
+? 趕時間的旅客可以怎麼做？=Khách đang vội có thể làm gì?
+* 免費退票=Trả vé miễn phí
+- 換坐公車=Đổi sang xe buýt
+- 付手續費換票=Trả phí để đổi vé
+- 打電話給車站=Gọi điện cho nhà ga
+! 辦理退票，不收手續費 = trả vé không mất phí.
+# b1-30 B1 p 留言
+m 王小姐您好，這裡是大安書局。您上個月訂的那本書已經到了，請您在這個星期日以前來拿，過了時間我們就會退回去。如果沒辦法親自來，也可以請別人帶您的身分證來領。=Chào cô Vương, đây là hiệu sách Đại An. Cuốn sách cô đặt tháng trước đã về, mời cô tới lấy trước Chủ nhật này, quá hạn chúng tôi sẽ trả lại. Nếu không tự tới được, có thể nhờ người khác mang căn cước của cô tới nhận.
+? 書局為什麼打電話給王小姐？=Sao hiệu sách gọi cho cô Vương?
+* 請她來拿書=Mời cô tới lấy sách
+- 告訴她書賣完了=Báo sách đã bán hết
+- 請她把書還回來=Nhờ cô trả sách
+- 告訴她書晚一點到=Báo sách về muộn
+! 訂的那本書已經到了，請您…來拿.
+? 要是王小姐請朋友去，朋友要帶什麼？=Nếu cô Vương nhờ bạn đi, bạn phải mang gì?
+* 王小姐的身分證=Căn cước của cô Vương
+- 朋友自己的身分證=Căn cước của chính người bạn
+- 買書的收據=Hóa đơn mua sách
+- 書局的會員卡=Thẻ hội viên hiệu sách
+! 帶您的身分證: 您 là cô Vương.
+# b1-31 B1 p 一段話
+f 我以前每天滑手機滑到半夜，第二天總是沒精神。後來我把手機放在客廳，睡覺以前改看紙本書，常常看不到十頁就睡著了。現在我每天六點就能自己醒來，連鬧鐘都不需要。=Trước kia đêm nào tôi cũng lướt điện thoại tới nửa đêm, hôm sau luôn mệt mỏi. Sau tôi để điện thoại ở phòng khách, trước khi ngủ đổi sang đọc sách giấy, thường chưa tới mười trang đã ngủ. Giờ mỗi ngày 6 giờ tôi tự tỉnh, chẳng cần đồng hồ báo thức.
+? 說話的人為什麼把手機放在客廳？=Sao người nói để điện thoại ở phòng khách?
+* 為了早一點睡=Để ngủ sớm hơn
+- 為了充電=Để sạc pin
+- 怕吵到別人=Sợ làm ồn người khác
+- 為了當鬧鐘=Để làm đồng hồ báo thức
+! Trước đây thức khuya vì điện thoại, nên cất ra phòng khách.
+? 她現在早上怎麼樣？=Buổi sáng bây giờ cô ấy thế nào?
+* 不用鬧鐘就會醒=Tự tỉnh không cần báo thức
+- 常常沒有精神=Hay mệt mỏi
+- 六點還在看書=6 giờ vẫn đọc sách
+- 起不來=Không dậy nổi
+! 連鬧鐘都不需要 = đến đồng hồ báo thức cũng không cần.
+# b1-32 B1 p 廣告
+m 天氣越來越熱，您家的冷氣多久沒洗了？冷氣太髒，不但不涼，還更花電。現在打電話來預約，第二台半價，活動只到月底。=Trời ngày càng nóng, điều hòa nhà bạn bao lâu chưa vệ sinh? Điều hòa bẩn chẳng những không mát mà còn tốn điện hơn. Gọi đặt lịch ngay, máy thứ hai nửa giá, ưu đãi chỉ tới cuối tháng.
+? 這是什麼廣告？=Đây là quảng cáo gì?
+* 洗冷氣的服務=Dịch vụ vệ sinh điều hòa
+- 賣新的冷氣=Bán điều hòa mới
+- 修理電話=Sửa điện thoại
+- 省電的燈=Đèn tiết kiệm điện
+! 多久沒洗了, 預約: dịch vụ vệ sinh, không bán máy. 第二台半價 là giá rửa máy thứ hai.
+# b1-33 B1 p 新聞
+f 受到大雨影響，山區有兩條路目前無法通行。氣象專家表示，這波雨會一直下到星期四，提醒民眾這幾天不要到山上或河邊活動。=Do mưa lớn, hai tuyến đường vùng núi hiện không đi được. Chuyên gia khí tượng cho biết đợt mưa kéo dài tới thứ Năm, nhắc người dân mấy ngày này đừng lên núi hay ra bờ sông.
+? 這段新聞提醒大家什麼？=Bản tin nhắc mọi người điều gì?
+* 最近不要去山上=Dạo này đừng lên núi
+- 星期四會開始下雨=Thứ Năm bắt đầu mưa
+- 上山要早一點出發=Lên núi nên đi sớm
+- 開車要注意河水=Lái xe chú ý nước sông
+! 不要到山上或河邊活動. Mưa kéo dài tới thứ Năm chứ không phải bắt đầu từ thứ Năm.
+# b1-34 B1 d
+m 妳會不會覺得我們老闆最近怪怪的？=Bạn có thấy sếp mình dạo này lạ lạ không?
+f 有啊，以前遲到一分鐘就罵人，昨天我晚了半小時，他居然還對我笑。=Có chứ, trước trễ một phút là mắng, hôm qua tôi muộn nửa tiếng mà ông ấy còn cười với tôi.
+? 老闆有什麼改變？=Sếp thay đổi thế nào?
+* 變得比較不嚴格=Bớt nghiêm khắc
+- 變得愛生氣=Hay cáu hơn
+- 常常遲到=Hay đi muộn
+- 不喜歡說話=Không thích nói chuyện
+! 居然 (không ngờ) còn cười: trước nghiêm, nay dễ hơn.
+# b1-35 B1 d
+f 你怎麼不把話說清楚呢？她一定誤會你了。=Sao anh không nói rõ ra? Chắc chắn cô ấy hiểu lầm anh rồi.
+m 我也想解釋，但是她根本不給我機會。=Tôi cũng muốn giải thích, nhưng cô ấy hoàn toàn không cho tôi cơ hội.
+? 這位先生遇到什麼問題？=Anh ấy gặp chuyện gì?
+* 沒辦法跟她解釋=Không thể giải thích với cô kia
+- 不想跟她說話=Không muốn nói với cô kia
+- 不知道自己錯在哪裡=Không biết mình sai ở đâu
+- 說話說得太快=Nói quá nhanh
+! 根本不給我機會 = hoàn toàn không cho cơ hội giải thích.
+# b1-36 B1 d
+m 我們要不要叫外送？外面雨下得好大。=Mình gọi đồ ăn giao tới không? Ngoài mưa to lắm.
+f 雨這麼大，外送員多危險啊！冰箱裡還有水餃，我來煮。=Mưa to thế, shipper nguy hiểm lắm! Tủ lạnh còn sủi cảo, để em nấu.
+? 他們晚餐會怎麼解決？=Bữa tối họ sẽ giải quyết thế nào?
+* 在家煮水餃=Nấu sủi cảo ở nhà
+- 叫外送=Gọi giao đồ ăn
+- 出去吃飯=Ra ngoài ăn
+- 等雨停再說=Đợi mưa tạnh tính sau
+! Cô ấy lo cho shipper, đề nghị tự nấu 水餃.
+# b1-37 B1 d
+f 你的腳怎麼了？走路一跛一跛的。=Chân anh sao thế? Đi cà nhắc kìa.
+m 昨天打球的時候被人踩到，不過醫生說休息幾天就好，不用擔心。=Hôm qua đánh bóng bị người ta giẫm phải, nhưng bác sĩ nói nghỉ vài ngày là khỏi, đừng lo.
+? 這位先生的腳怎麼受傷的？=Chân anh ấy bị thương thế nào?
+* 打球時被踩到=Bị giẫm khi chơi bóng
+- 走路時跌倒=Ngã khi đi bộ
+- 被車子撞到=Bị xe đâm
+- 鞋子不合腳=Giày không vừa chân
+! 被人踩到 = bị người ta giẫm lên.
+# b1-38 B1 d
+m 聽說妳辭職了？那份工作不是很多人想要嗎？=Nghe nói bạn nghỉ việc rồi? Việc đó bao người muốn mà?
+f 薪水是很高，可是我每天加班到十點，連跟家人吃頓飯的時間都沒有。=Lương thì cao thật, nhưng ngày nào tôi cũng tăng ca tới 10 giờ, đến bữa cơm với gia đình cũng không có thời gian.
+? 這位小姐為什麼辭職？=Sao cô ấy nghỉ việc?
+* 工作時間太長=Giờ làm quá dài
+- 薪水太低=Lương thấp quá
+- 跟同事處不好=Không hợp đồng nghiệp
+- 找到更好的工作=Tìm được việc tốt hơn
+! 薪水是很高，可是…: 是…可是 thừa nhận rồi nêu lý do thật: 加班.
+# b1-39 B1 d
+f 這道題目我想了半天還是不會。=Bài này em nghĩ mãi vẫn không ra.
+m 妳換個方向想，先從答案往回推，就簡單多了。=Em thử nghĩ hướng khác, suy ngược từ đáp án là dễ hơn nhiều.
+? 這位先生在做什麼？=Anh ấy đang làm gì?
+* 教她解題的方法=Chỉ cách giải bài
+- 直接告訴她答案=Nói thẳng đáp án
+- 幫她檢查答案=Kiểm tra đáp án giúp
+- 跟她一起想很久=Cùng cô nghĩ rất lâu
+! 換個方向想，從答案往回推 là gợi ý cách làm, không đưa đáp án.
+# b1-40 B1 p 一段話
+m 很多人說養狗麻煩，天天都要出門散步。可是對我來說，這正好是養狗最大的好處。以前我下班就坐在沙發上，現在為了牠，每天至少走三十分鐘，還認識了不少鄰居。=Nhiều người nói nuôi chó phiền, ngày nào cũng phải dắt đi dạo. Nhưng với tôi, đó lại là cái lợi lớn nhất. Trước tan làm là tôi ngồi sofa, giờ vì nó mỗi ngày đi ít nhất 30 phút, còn quen thêm không ít hàng xóm.
+? 說話的人覺得每天帶狗散步怎麼樣？=Người nói thấy việc ngày nào cũng dắt chó đi dạo thế nào?
+* 對自己有好處=Có lợi cho bản thân
+- 非常麻煩=Rất phiền
+- 很浪費時間=Tốn thời gian
+- 應該請鄰居幫忙=Nên nhờ hàng xóm giúp
+! 這正好是…最大的好處: người khác thấy phiền, anh lại thấy có lợi.
+? 養狗以前，他下班以後常做什麼？=Trước khi nuôi chó, tan làm anh thường làm gì?
+* 坐在沙發上=Ngồi sofa
+- 跟鄰居聊天=Tán gẫu với hàng xóm
+- 出門散步=Ra ngoài đi dạo
+- 去運動=Đi tập thể dục
+! 以前我下班就坐在沙發上.
+# b1-41 B1 d
+f 請問我的居留證什麼時候可以拿？=Cho hỏi khi nào tôi lấy được thẻ cư trú?
+m 大約要十個工作天，週末不算。您可以自己來拿，也可以付郵資寄到家裡。=Khoảng 10 ngày làm việc, không tính cuối tuần. Chị có thể tự tới lấy, hoặc trả cước để gửi về nhà.
+f 那麻煩幫我寄，我平常沒辦法請假。=Vậy phiền anh gửi giúp, ngày thường tôi không xin nghỉ được.
+? 這位小姐要怎麼拿到居留證？=Cô ấy sẽ nhận thẻ cư trú bằng cách nào?
+* 請他們寄到家裡=Nhờ gửi về nhà
+- 週末自己來拿=Cuối tuần tự tới lấy
+- 請假來拿=Xin nghỉ tới lấy
+- 請朋友來拿=Nhờ bạn tới lấy
+! 麻煩幫我寄 = nhờ gửi giúp.
+? 為什麼她不自己來？=Sao cô không tự tới?
+* 平常要上班=Ngày thường phải đi làm
+- 住得太遠=Ở quá xa
+- 不知道怎麼走=Không biết đường
+- 不想付錢=Không muốn trả tiền
+! 平常沒辦法請假 = ngày thường không xin nghỉ được.
+# b1-42 B1 p 校園廣播
+f 各位同學，下週一開始圖書館要整修，一直到下個月十號。整修的時候，二樓和三樓不開放，要借書的同學請先上網預約，再到一樓櫃台拿書。=Các em học sinh, từ thứ Hai tuần sau thư viện sửa chữa, tới ngày 10 tháng sau. Trong thời gian sửa, tầng hai và ba không mở, em nào muốn mượn sách hãy đặt trước trên mạng rồi tới quầy tầng một lấy.
+? 整修的時候，學生要怎麼借書？=Lúc sửa chữa, học sinh mượn sách thế nào?
+* 先上網預約=Đặt trước trên mạng
+- 直接去二樓找=Lên thẳng tầng hai tìm
+- 等到下個月=Đợi tới tháng sau
+- 打電話給老師=Gọi cho giáo viên
+! 先上網預約，再到一樓櫃台拿書.

@@ -1,0 +1,220 @@
+# a2-01 A2 r
+f 不好意思，這個位子有人坐嗎？=Xin lỗi, chỗ này có ai ngồi chưa?
+* 沒有，請坐。=Chưa, mời ngồi.
+- 我坐捷運來的。=Tôi đi tàu điện tới.
+- 那個人很高。=Người đó rất cao.
+- 對，他坐了很久。=Đúng, anh ấy ngồi lâu rồi.
+! 有人坐嗎 là hỏi chỗ còn trống không. 請坐 mời người ta ngồi.
+# a2-02 A2 r
+m 你的中文說得真好！=Bạn nói tiếng Trung giỏi thật!
+* 哪裡，還差得遠呢。=Đâu có, còn kém lắm.
+- 我在學校那裡。=Tôi ở chỗ trường học.
+- 中文課在三樓。=Lớp tiếng Trung ở tầng ba.
+- 對，你說得很快。=Đúng, bạn nói rất nhanh.
+! 哪裡 ở đây là lời khiêm tốn khi được khen, không hỏi nơi chốn.
+# a2-03 A2 r
+f 你感冒好一點了嗎？=Bạn đỡ cảm chưa?
+* 好多了，謝謝你的關心。=Đỡ nhiều rồi, cảm ơn bạn quan tâm.
+- 天氣越來越冷了。=Trời càng ngày càng lạnh.
+- 一點就可以了。=Một chút là được.
+- 醫院在學校旁邊。=Bệnh viện cạnh trường.
+! 好一點了嗎 hỏi thăm sức khỏe. 好多了 = khá hơn nhiều.
+# a2-04 A2 r
+m 我可以用信用卡付錢嗎？=Tôi trả bằng thẻ tín dụng được không?
+* 抱歉，我們只收現金。=Xin lỗi, chúng tôi chỉ nhận tiền mặt.
+- 這張卡片真漂亮。=Tấm thiệp này đẹp thật.
+- 一共八百塊。=Tổng cộng 800 đồng.
+- 我忘了帶錢。=Tôi quên mang tiền.
+! Hỏi 可以…嗎 thì đáp được hay không. 只收現金 = không nhận thẻ.
+# a2-05 A2 r
+f 你等很久了吧？對不起，路上塞車。=Bạn đợi lâu rồi nhỉ? Xin lỗi, đường kẹt xe.
+* 沒關係，我也剛到。=Không sao, tôi cũng vừa đến.
+- 不客氣，慢走。=Không có gì, đi cẩn thận.
+- 我的車在樓下。=Xe tôi ở dưới lầu.
+- 我不想開車。=Tôi không muốn lái xe.
+! Người kia xin lỗi vì đến muộn, đáp 沒關係. 不客氣 dùng khi được cảm ơn.
+# a2-06 A2 d
+m 妳怎麼沒來上課？=Sao bạn không đi học?
+f 我早上起來頭很痛，去看醫生了。=Sáng dậy tôi đau đầu quá nên đi khám.
+? 這位小姐為什麼沒去上課？=Sao cô ấy không đi học?
+* 她不舒服=Cô ấy không khỏe
+- 她起得太晚=Dậy quá muộn
+- 她忘了時間=Quên giờ
+- 她要去看朋友=Phải đi thăm bạn
+! 頭很痛，去看醫生 = không khỏe (不舒服).
+# a2-07 A2 d
+f 這雙鞋有三十八號的嗎？=Đôi này có cỡ 38 không?
+m 三十八號賣完了，三十九號要不要試試看？=Cỡ 38 bán hết rồi, chị thử cỡ 39 nhé?
+? 這家店現在怎麼樣？=Cửa hàng hiện thế nào?
+* 沒有三十八號的鞋=Không còn cỡ 38
+- 沒有三十九號的鞋=Không còn cỡ 39
+- 鞋子都賣完了=Giày bán hết sạch
+- 不能試穿鞋子=Không được thử giày
+! 賣完了 = bán hết. Chỉ cỡ 38 hết, cỡ 39 vẫn còn.
+# a2-08 A2 d
+m 我想去火車站，坐幾號公車？=Tôi muốn ra ga, đi xe buýt số mấy?
+f 火車站很近，走路十分鐘就到了，不用坐車。=Ga gần lắm, đi bộ 10 phút là tới, khỏi đi xe.
+? 這位小姐覺得應該怎麼去火車站？=Cô ấy thấy nên ra ga bằng cách nào?
+* 走路去=Đi bộ
+- 坐公車去=Đi xe buýt
+- 坐計程車去=Đi taxi
+- 騎車去=Đi xe máy, xe đạp
+! 走路十分鐘就到了，不用坐車.
+# a2-09 A2 d
+f 你週末要跟我們去爬山嗎？=Cuối tuần đi leo núi với bọn mình không?
+m 我很想去，可是下星期一要考試。=Muốn đi lắm, nhưng thứ Hai tuần sau thi rồi.
+? 這位先生週末可能會做什麼？=Cuối tuần anh ấy có thể sẽ làm gì?
+* 在家念書=Ở nhà học bài
+- 跟朋友爬山=Leo núi với bạn
+- 去學校考試=Đến trường thi
+- 出去旅行=Đi du lịch
+! 很想去，可是… là lời từ chối. Sắp thi nên sẽ học bài; thi là thứ Hai, không phải cuối tuần.
+# a2-10 A2 d
+m 這碗牛肉麵有點辣，妳可以嗎？=Tô mì bò này hơi cay, bạn ăn được không?
+f 沒問題，越辣越好！=Không thành vấn đề, càng cay càng ngon!
+? 這位小姐的意思是什麼？=Ý cô ấy là gì?
+* 她很喜歡吃辣=Cô rất thích ăn cay
+- 她不能吃辣=Cô không ăn được cay
+- 麵太辣了=Mì cay quá
+- 她想換別的麵=Muốn đổi mì khác
+! 越…越… = càng… càng…. 越辣越好 = thích cay.
+# a2-11 A2 d
+f 你的房間怎麼這麼亂？=Phòng con sao bừa thế này?
+m 我等一下就整理，先讓我把功課寫完。=Lát con dọn, cho con làm xong bài tập đã.
+? 這位先生現在在做什麼？=Bây giờ cậu ấy đang làm gì?
+* 寫功課=Làm bài tập
+- 整理房間=Dọn phòng
+- 休息=Nghỉ ngơi
+- 找東西=Tìm đồ
+! 先讓我把功課寫完: đang làm bài, 等一下 (lát nữa) mới dọn phòng.
+# a2-12 A2 d
+m 請問這個包裹寄到高雄要幾天？=Cho hỏi gói này gửi tới Cao Hùng mất mấy ngày?
+f 平信三天，快一點的明天就到，不過比較貴。=Gửi thường ba ngày, gửi nhanh thì mai tới, nhưng đắt hơn.
+? 這段對話可能在哪裡？=Cuộc nói chuyện này có thể ở đâu?
+* 郵局=Bưu điện
+- 銀行=Ngân hàng
+- 車站=Nhà ga
+- 書店=Hiệu sách
+! 包裹 (bưu kiện), 寄 (gửi), 平信 (gửi thường) đều là chuyện ở bưu điện.
+# a2-13 A2 d
+f 我昨天買的牛奶呢？=Sữa tôi mua hôm qua đâu rồi?
+m 啊，我以為是我的，早上喝掉了。我再去買一瓶給妳。=Á, tôi tưởng của tôi, sáng uống mất rồi. Để tôi đi mua chai khác cho bạn.
+? 牛奶怎麼了？=Chai sữa thế nào rồi?
+* 被這位先生喝完了=Bị anh ấy uống hết
+- 被這位小姐喝完了=Bị cô ấy uống hết
+- 還在冰箱裡=Vẫn trong tủ lạnh
+- 昨天忘了買=Hôm qua quên mua
+! 我以為是我的 = tôi tưởng nhầm là của tôi; 喝掉了 = uống hết rồi.
+# a2-14 A2 d
+m 妳弟弟比妳高很多耶！=Em trai bạn cao hơn bạn nhiều nhỉ!
+f 對啊，他才十五歲，已經一百八十公分了。=Ừ, nó mới 15 tuổi mà đã 1 mét 80 rồi.
+? 關於弟弟，哪一個是對的？=Câu nào đúng về em trai?
+* 他長得很高=Cậu ấy rất cao
+- 他十八歲=Cậu ấy 18 tuổi
+- 他比姊姊矮=Cậu ấy thấp hơn chị
+- 他不喜歡運動=Cậu ấy không thích thể thao
+! 才十五歲 (mới 15 tuổi), 一百八十公分 là chiều cao, đừng nhầm số.
+# a2-15 A2 d
+f 這附近有沒有便宜一點的旅館？=Gần đây có khách sạn nào rẻ hơn không?
+m 車站後面有一家，又便宜又乾淨，就是房間小了一點。=Sau ga có một nhà, vừa rẻ vừa sạch, chỉ là phòng hơi nhỏ.
+? 那家旅館有什麼缺點？=Khách sạn đó có điểm gì chưa tốt?
+* 房間不大=Phòng không lớn
+- 不太乾淨=Không sạch lắm
+- 離車站很遠=Xa ga
+- 價錢太貴=Giá quá đắt
+! 就是… ở đây nêu một điểm trừ: 房間小了一點.
+# a2-16 A2 d
+m 妳要去哪裡？我開車送妳。=Bạn đi đâu? Tôi lái xe đưa bạn đi.
+f 不用麻煩了，我朋友已經在樓下等我了。=Khỏi phiền anh, bạn tôi đang đợi dưới lầu rồi.
+? 這位小姐會怎麼做？=Cô ấy sẽ làm thế nào?
+* 跟朋友一起走=Đi cùng bạn mình
+- 讓這位先生送她=Để anh ấy đưa đi
+- 自己開車去=Tự lái xe đi
+- 在樓上等朋友=Đợi bạn ở trên lầu
+! 不用麻煩了 là từ chối lịch sự; bạn cô ấy đang chờ dưới lầu.
+# a2-17 A2 d
+f 你看，我買了三件衣服，才花了五百塊！=Xem này, mua ba cái áo mà mới hết 500 đồng!
+m 真的嗎？在哪裡買的？我也想去看看。=Thật à? Mua ở đâu thế? Tôi cũng muốn đi xem.
+? 這位先生覺得這些衣服怎麼樣？=Anh ấy thấy mấy cái áo này thế nào?
+* 很便宜=Rất rẻ
+- 太貴了=Quá đắt
+- 不好看=Không đẹp
+- 太多了=Nhiều quá
+! 才花了五百塊 cho thấy rẻ, nên anh ấy cũng muốn đi mua.
+# a2-18 A2 d
+m 喂，請問陳經理在嗎？=A lô, cho hỏi giám đốc Trần có đó không?
+f 他正在開會，要不要請他回電話給您？=Ông ấy đang họp, có cần nhờ ông ấy gọi lại cho anh không?
+? 陳經理為什麼不能接電話？=Sao giám đốc Trần không nghe máy được?
+* 他在開會=Đang họp
+- 他下班了=Tan làm rồi
+- 他出國了=Ra nước ngoài rồi
+- 他在打電話=Đang gọi điện
+! 正在開會 = đang họp. 回電話 = gọi lại sau.
+# a2-19 A2 d
+f 垃圾車幾點來？=Mấy giờ xe rác tới?
+m 平常是七點，可是今天是星期三，不收垃圾。=Bình thường 7 giờ, nhưng hôm nay thứ Tư, không thu rác.
+? 今天垃圾車幾點來？=Hôm nay mấy giờ xe rác tới?
+* 今天不會來=Hôm nay không tới
+- 七點=7 giờ
+- 三點=3 giờ
+- 十點=10 giờ
+! 星期三不收垃圾, nên hôm nay xe không tới. 七點 là ngày thường.
+# a2-20 A2 d
+m 妳為什麼不坐電梯？=Sao bạn không đi thang máy?
+f 我每天坐在辦公室，走樓梯就當作運動。=Ngày nào tôi cũng ngồi văn phòng, đi thang bộ coi như tập thể dục.
+? 這位小姐為什麼走樓梯？=Sao cô ấy đi thang bộ?
+* 她想多運動=Muốn vận động thêm
+- 電梯壞了=Thang máy hỏng
+- 電梯人太多=Thang máy đông quá
+- 她怕坐電梯=Sợ đi thang máy
+! 當作運動 = coi như là tập thể dục.
+# a2-21 A2 d
+f 你畢業以後想做什麼？=Tốt nghiệp xong bạn muốn làm gì?
+m 我想先工作兩年，存一點錢，再去國外念書。=Tôi muốn đi làm hai năm, để dành ít tiền rồi ra nước ngoài học.
+? 這位先生畢業以後先做什麼？=Tốt nghiệp xong anh ấy làm gì trước?
+* 工作存錢=Đi làm để dành tiền
+- 出國念書=Ra nước ngoài học
+- 出國旅行=Đi du lịch nước ngoài
+- 休息兩年=Nghỉ hai năm
+! 先… 再…: việc trước là đi làm, việc sau mới là du học.
+# a2-22 A2 p 廣播
+f 各位客人您好，本店將在十分鐘以後關門，還沒結帳的客人，請到一樓櫃台結帳，謝謝。=Kính chào quý khách, cửa hàng sẽ đóng cửa sau 10 phút nữa, quý khách chưa thanh toán xin tới quầy tầng một, xin cảm ơn.
+? 這段廣播要告訴客人什麼？=Thông báo này muốn nói gì với khách?
+* 商店快要關門了=Cửa hàng sắp đóng cửa
+- 一樓正在打折=Tầng một đang giảm giá
+- 櫃台現在沒有人=Quầy hiện không có người
+- 商店十點開門=Cửa hàng mở lúc 10 giờ
+! 十分鐘以後關門 = sắp đóng cửa. 十分鐘 là mười phút, không phải mười giờ.
+# a2-23 A2 p 留言
+m 小林，我是大偉。明天的籃球比賽改到下午四點了，地方一樣，在學校體育館。記得帶水！=Tiểu Lâm, Đại Vỹ đây. Trận bóng rổ ngày mai đổi sang 4 giờ chiều, chỗ vẫn vậy, ở nhà thi đấu của trường. Nhớ mang nước nhé!
+? 明天的比賽有什麼改變？=Trận đấu ngày mai thay đổi gì?
+* 時間=Thời gian
+- 地點=Địa điểm
+- 隊員=Cầu thủ
+- 比賽的球場=Sân đấu
+! 改到下午四點 = đổi giờ; 地方一樣 = địa điểm không đổi.
+# a2-24 A2 p 天氣報告
+f 明天早上北部會下雨，出門的時候別忘了帶傘。下午雨會停，但是晚上會比今天冷，請多穿一件衣服。=Sáng mai miền Bắc có mưa, ra ngoài đừng quên mang ô. Chiều mưa tạnh, nhưng tối sẽ lạnh hơn hôm nay, xin mặc thêm áo.
+? 明天晚上的天氣怎麼樣？=Tối mai thời tiết thế nào?
+* 比今天晚上冷=Lạnh hơn tối nay
+- 會下大雨=Mưa to
+- 跟今天一樣=Giống hôm nay
+- 比早上熱=Nóng hơn buổi sáng
+! Mưa buổi sáng, tạnh buổi chiều; tối thì 比今天冷.
+# a2-25 A2 p 介紹
+f 我叫阿芳，來台灣兩年了。我白天在餐廳工作，晚上去學校學中文。雖然很累，但是我覺得每天都很有意思。=Tôi tên Phương, tới Đài Loan hai năm rồi. Ban ngày tôi làm ở nhà hàng, tối đi học tiếng Trung. Tuy mệt nhưng tôi thấy ngày nào cũng thú vị.
+? 阿芳晚上做什麼？=Buổi tối Phương làm gì?
+* 上中文課=Học tiếng Trung
+- 在餐廳工作=Làm ở nhà hàng
+- 在家休息=Nghỉ ở nhà
+- 教別人中文=Dạy tiếng Trung
+! 白天 làm ở nhà hàng, 晚上去學校學中文.
+# a2-26 A2 d
+m 小姐，妳的錢包掉了！=Chị ơi, rơi ví kìa!
+f 啊！真的耶，太謝謝你了，裡面有我全部的證件。=Á! Đúng thật, cảm ơn anh nhiều quá, trong đó có toàn bộ giấy tờ của tôi.
+? 這位先生做了什麼？=Anh ấy đã làm gì?
+* 告訴她錢包掉了=Báo cho cô ví bị rơi
+- 向她借錢=Vay tiền cô ấy
+- 幫她買錢包=Mua ví giúp cô
+- 找到自己的證件=Tìm thấy giấy tờ của mình
+! 妳的錢包掉了 = ví của chị rơi rồi.

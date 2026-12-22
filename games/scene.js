@@ -98,7 +98,21 @@ window.Scene = (() => {
     return range(8, 356, 150, 200, 'a') + range(33, 362, 74, 140, 'b') + [[380, 330, 1.1], [620, 344, 1.3], [820, 326, .9], [120, 336, 1.3], [1000, 340, 1.4], [500, 372, 1.6], [760, 378, 1.5], [260, 380, 1.4], [980, 388, 1.5]].map(([x, y, z], i) => cloud(x, y, z, i < 5 ? 'cl' : 'cl n')).join('') + '<path class="cl n" d="M-200 404H1400V900H-200Z"/>' + bird(470, 190, .95, 0) + bird(640, 96, .72, 4);
   }
 
-  const DRAW = { order: city, measure: market, tones: voice, parts: ink, rad: tree, fill: bridge, pairs: cranes }, memo = {};
+  /* 播 Nghe hội thoại: đài phát thanh trên đồi, sóng lan từ đỉnh tháp, đèn làng dưới chân đồi sáng dần khi nghe đúng */
+  function radio() {
+    const r = rng(29), X = 772, top = 92, base = 306; let tower = '', dots = '', waves = '', town = '';
+    const half = (y) => 5 + (y - top) / (base - top) * 23; // nửa bề rộng tháp ở độ cao y
+    for (let i = 0; i < 8; i++) { const y = top + i * (base - top) / 8, z = top + (i + 1) * (base - top) / 8, a = half(y), b = half(z); tower += `<path class="s2" d="M${f(X - a)} ${f(y)}L${f(X + b)} ${f(z)}M${f(X + a)} ${f(y)}L${f(X - b)} ${f(z)}M${f(X - b)} ${f(z)}H${f(X + b)}"/>`; }
+    tower += `<path class="s2" d="M${X - 5} ${top}L${X - 28} ${base}M${X + 5} ${top}L${X + 28} ${base}M${X} ${top}V${top - 46}"/><path class="c" d="M${X - 9} ${top - 4}h18v7h-18ZM${X - 22} ${top + 78}q-13 9 0 18ZM${X + 23} ${top + 104}q13 9 0 18Z"/>`;
+    for (let i = 0; i < 3; i++) dots += lamp(X, top - 46 + i * 66, i ? 3.5 : 5, i ? i * 2 : 0);
+    for (let i = 0; i < 4; i++) { const q = 34 + i * 30; for (const d of [1, -1]) waves += `<path class="e rw" style="--w:${i}" d="M${f(X + d * q * .8)} ${f(top - 46 - q * .6)}A${q} ${q} 0 0 ${d > 0 ? 1 : 0} ${f(X + d * q * .8)} ${f(top - 46 + q * .6)}"/>`; }
+    const hill = '<path class="c" d="M470 376C560 372 640 330 706 310Q772 292 838 310C920 334 1040 366 1210 376Z"/>';
+    const house = `<path class="c" d="M${X + 44} 316v-30l26 -14 26 14v34Z"/><rect class="l on" x="${X + 56}" y="292" width="10" height="9"/><rect class="l" style="--k:1" x="${X + 74}" y="292" width="10" height="9"/>`;
+    for (let x = 20; x < 640; x += 30 + r() * 16) { const w = 22 + r() * 16, h = 16 + r() * 20, y = 366 - h; town += `<path class="b" d="M${f(x)} 376V${f(y)}l${f(w / 2)} ${f(-7 - r() * 6)} ${f(w / 2)} ${f(7 + r() * 4)}V376Z"/>` + (r() > .3 ? `<rect class="l" style="--k:${Math.floor(r() * 6)}" x="${f(x + w * .3)}" y="${f(y + 8)}" width="6" height="7"/>` : ''); }
+    return range(14, 360, 130, 170, 'a') + range(52, 366, 50, 130, 'b') + town + hill + house + waves + tower + dots;
+  }
+
+  const DRAW = { conv: radio, order: city, measure: market, tones: voice, parts: ink, rad: tree, fill: bridge, pairs: cranes }, memo = {};
   const html = (k, sun = 0) => Lobby.dawn('play', sun).replace('class="dawn play"', `class="dawn play p-${k}"`).replace('</div>', `<svg class="sn" viewBox="0 0 1200 480"><circle class="su" cx="600" cy="336" r="30"/>${memo[k] = memo[k] || DRAW[k]()}</svg></div>`);
   const el = () => document.querySelector('.gm-arena .dawn.play');
   // đúng liên tiếp n câu: 6 câu là sáng hẳn

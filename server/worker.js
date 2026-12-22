@@ -39,6 +39,7 @@ const GAMES = {
   nums:    { key: /^(price|time|date|phone|order|item|serial|model|plate|mix)[1-4]$/, max: (sec) => 25 + sec * 13 },
   opp:     { key: /^(t|g|mix)[1-7]$/, max: (sec) => 25 + sec * 13 },
   talk:    { key: new RegExp('^' + AB + '$'), max: (sec) => 20 + sec * 10 },                // Giao tiếp: mỗi lượt ≤ 20 điểm, ≥ 2 giây
+  conv:    { key: /^all$/, max: (sec) => Math.min(700, 190 + sec * 6) },                    // Nghe hội thoại: điểm nghe TOCFL ước tính 190–700, ít nhất 8 câu
   mix:     { key: /(?!)/, max: () => 0 }   // solo Hỗn hợp: không có bảng riêng; điểm trận = số vòng thắng
 };
 /* Solo Hỗn hợp: danh sách trò của các vòng sinh từ hạt giống của phòng. games.js có hàm y hệt (mixList), hai bên phải khớp. */
