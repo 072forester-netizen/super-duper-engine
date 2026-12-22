@@ -548,13 +548,46 @@ for b in FT.PASS.strip().split('\n\n'):
     assert zh.count('＿') == len(bl) and pid not in {p['id'] for p in fpass}, head
     q = [{'a': a, 'd': add_opts(a, dis, pid), 'e': e} for a, dis, e in rows('\n'.join(bl))]
     fpass.append({'id': pid, 'lv': lv, 't': title, 'zh': zh, 'vi': v, 'q': q})
-assert len({f['zh'] + f['a'] for f in fill}) == len(fill), 'câu điền trùng'
+# --- kho lớn theo cấp (2.20.0): tools/fill/*.txt, cách viết ở README.md trong đó ---
+GAP = re.compile(r'\[([^\]/]+)(?:/([^\]]+))?\]')
+use_keys = {ln.split('|')[0] for ln in (ROOT / 'tools/fill_use.txt').read_text(encoding='utf-8').splitlines()}
+for lv, fn in zip(['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'C2+'], ['a1', 'a2', 'b1', 'b2', 'c1', 'c2', 'c3']):
+    f = ROOT / f'tools/fill/{fn}.txt'
+    lines = [x for x in f.read_text(encoding='utf-8').split('\n') if x.strip()] if f.exists() else []
+    i = 0
+    while i < len(lines):
+        ln = lines[i]
+        if ln.startswith('# '):
+            pid, title = ln[2:].split('|')
+            zh, v = lines[i + 1], lines[i + 2]
+            assert '|' not in zh + v and '[' not in v, pid
+            i += 3
+            q = [{'a': m[1], 'd': add_opts(m[1], m[2], pid), 'e': ''} for m in GAP.finditer(zh)]
+            assert 4 <= len(q) <= 7 and pid not in {p['id'] for p in fpass}, pid
+            fpass.append({'id': pid, 'lv': lv, 't': title, 'zh': GAP.sub('＿', zh), 'vi': v, 'q': q})
+            continue
+        i += 1
+        gid = None
+        if ln[0] == '@':
+            gid, ln = ln[1:].split('|', 1)
+        zh, dis, v, *e = ln.split('|')
+        m = GAP.findall(zh)
+        assert len(m) == 1 and len(e) < 2, ln
+        ans, zh = m[0][0], GAP.sub('＿', zh)
+        if gid:
+            assert gt[gid]['lv'] == lv and f'{gid}:{ans}' in use_keys and len({ans, *dis.split()}) == 4, ln
+            fill.append({'lv': lv, 'g': gid, 'zh': zh, 'a': ans, 'd': dis.split(), 'vi': v})
+        else:
+            fill.append({'lv': lv, 'w': 1, 'zh': zh, 'a': ans, 'd': add_opts(ans, dis, zh), 'vi': v, 'e': e[0] if e else ''})
+assert len({f['zh'] + f['a'] for f in fill}) == len(fill), [x for x in {f['zh'] + f['a'] for f in fill} if [f['zh'] + f['a'] for f in fill].count(x) > 1]
 # pinyin + nghĩa của mọi lựa chọn, hiện trong thẻ giải thích
 fgl = {w: [py, v] for w, py, v in rows(FT.GLOSS)}
+fgl.update({w: [py, v] for w, py, v in rows((ROOT / 'tools/fill/gloss.txt').read_text(encoding='utf-8'))})
 tvi = json.loads((D / 'tbcl_vi.json').read_text(encoding='utf-8'))['meanings']
 for seq, hz, py, *_ in json.loads((D / 'tbcl.json').read_text(encoding='utf-8'))['words']:
-    for x in re.split('[/（(]', hz):
+    for x in re.split('[/／（()）]', hz):
         x = re.sub(r'[\d*]', '', x)
+        x = x.replace('台', '臺') if x.replace('台', '臺') in fw else x
         if x in fw and x not in fgl and tvi.get(str(seq)):
             alt = re.search(r'\(變\) (.+)', py)
             fgl[x] = [alt[1] if alt else py.split(' / ')[0], '; '.join(tvi[str(seq)].split('; ')[:2])]
