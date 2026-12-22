@@ -62,6 +62,7 @@ window.Lobby = (() => {
         <div class="st-row"><a class="btn primary st-go" href="${g.href}">Chơi</a>${g.badge ? `<b class="st-rec">${g.badge}</b>` : ''}</div></div>`;
       tiles.forEach((t, i) => t && t.classList.toggle('on', i === cur));
       [...dots.children].forEach((d, i) => d.classList.toggle('on', i === cur));
+      if (window.Ship) window.Ship.glyph((STROKES || {})[g.zh]);
       onPick(g);
     };
     // dir: 1 = sang trò sau, -1 = trò trước, 0 = đổi tại chỗ; from: đang kéo tới đâu

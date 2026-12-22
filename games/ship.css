@@ -1,0 +1,95 @@
+/* Bố cục khoang lái của /choi 2.0 (người dùng 2026-12-22: "không bị gò bó, không gian hẹp", "siêu máy tính có bảng điều khiển", "màn hình tổng").
+   Nạp sau lobby.css và play.css. Cảnh 3D vẽ ở games/ship.js; file này xếp chữ và nút lên cảnh đó:
+   cửa kính = chữ của trò nổi bật; bàn điều khiển = 12 phím trò; hai màn hình bên = người chơi, chỉ số, đấu, xếp hạng.
+   Không thẻ, không khung trong sảnh: chỉ có mặt kính mờ dần ra mép và một vạch sáng theo màu bậc. */
+#ship { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none; }
+html.ship body.gm { background: none; } html.ship { background: #050a16; }
+html.ship body.gm::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: 176px; z-index: -1; pointer-events: none; background: linear-gradient(rgba(5, 10, 22, .78), rgba(5, 10, 22, .5) 40%, transparent); }
+html.ship :is(.em-bg, .dawn.home, .dawn.low, main > .dawn) { display: none; }
+html.ship body.gm .topbar { background: none; border-bottom: 0; -webkit-backdrop-filter: none; backdrop-filter: none; }
+html.ship body.gm .chip[aria-pressed="true"] { background: rgba(8, 16, 32, .6); }
+
+/* ---------- Sảnh: một màn hình, không phải cuộn ---------- */
+html.solo body.gm:has(.lb-home) { padding-bottom: 0; }
+.lb-home { min-height: calc(100dvh - 61px - 104px); grid-template-rows: auto minmax(0, 1fr) auto; }
+html.solo .lb-home > .lb-stats { display: none; }
+html.solo body.gm .lb-home > .card { background: none; border: 0; border-radius: 0; }
+html.solo .lb-home > .lb-hero { margin: 0; padding: 0; grid-template-columns: 48px 1fr 44px; }
+html.solo .lb-em { width: 48px; } .lb-tierrow > * { white-space: nowrap; }
+html.solo .lb-home .lb-bar { margin: 4px 0; }
+.st { display: grid; align-items: center; padding: 0; }
+.st-body { gap: 16px; }
+.st-glyph { width: min(46vw, 27vh, 224px); }
+.st-txt { text-shadow: 0 0 16px #050a16, 0 0 4px #050a16; }
+.st-txt p { color: var(--text); } .st-txt .btn { text-shadow: none; }
+.st-dots { display: none; }
+html.ship .st-glyph > *, html.ship .st-glyph::before { visibility: hidden; }
+
+/* phím trò trên mặt bàn điều khiển */
+html.solo .lb-grid { grid-template-columns: repeat(4, 1fr); gap: 8px; }
+html.solo .lb-tile { min-height: 64px; gap: 0; padding: 4px; border: 0; border-radius: var(--r-m); background: rgba(12, 24, 46, .66); box-shadow: inset 0 1px 0 rgba(200, 225, 255, .22); }
+html.solo .lb-tile b { font-size: var(--fs-5); color: color-mix(in srgb, var(--text) 80%, var(--muted)); white-space: nowrap; }
+html.solo .lb-tile.on { background: color-mix(in srgb, var(--lit) 30%, rgba(12, 24, 46, .8)); box-shadow: inset 0 -2px 0 var(--lit); }
+html.solo .lb-tile.on b { color: var(--text); }
+@media (hover: hover) { html.solo .lb-tile:hover { background: rgba(40, 66, 108, .72); } html.solo .lb-tile.on:hover { background: color-mix(in srgb, var(--lit) 38%, rgba(12, 24, 46, .8)); } }
+html.solo .gm-foot { display: none; }
+.sy-stats { width: 100%; }
+@media (max-width: 1099px) {
+  html.ship .dock { background: rgba(10, 19, 36, .88); box-shadow: inset 0 1px 0 rgba(200, 225, 255, .16); }
+  html.solo main:has(> .lb-home) { padding-top: 8px; padding-bottom: 96px; }
+  html.solo .lb-who { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0 12px; } .lb-who .lb-bar { grid-column: 1 / -1; } .lb-who .note { display: none; }
+}
+@media (max-width: 1099px) and (max-height: 700px) { .st-txt p { display: none; } .st-row { margin-top: 8px; } html.solo .lb-tile { min-height: 56px; } .st-body { gap: 4px; } .lb-home { gap: 8px; } .st-glyph { width: 18vh; } }
+
+/* máy tính bảng và máy tính: chữ giữa cửa kính */
+@media (min-width: 700px) {
+  .st-body { display: grid; grid-template-columns: none; justify-items: center; text-align: center; gap: 24px; padding: 0; }
+  .st-glyph { grid-column: auto; grid-row: auto; width: min(32vh, 336px); }
+  .st-txt { grid-column: auto; grid-row: auto; } .st-txt p { margin: 8px auto 0; } .st-row { justify-content: center; margin-top: 16px; }
+  html.solo .lb-grid { grid-template-columns: repeat(6, 1fr); max-width: 760px; margin-inline: auto; }
+}
+@media (min-width: 1100px) {
+  html.solo main:has(> .lb-home) { max-width: none; padding: 0 32px 24px; }
+  .lb-home { min-height: calc(100dvh - 64px - 24px); gap: 0 24px; grid-template-columns: clamp(264px, 21vw, 328px) minmax(0, 1fr) clamp(264px, 21vw, 328px);
+    grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "hero stage duel" "stats stage rank" "main main main"; perspective: 1400px; }
+  html.solo .lb-home > .lb-stats { display: block; }
+  /* màn hình bên: kính cong về phía người ngồi, mờ dần về giữa */
+  html.solo .lb-home > .card { padding: 16px 24px; }
+  html.solo body.gm .lb-home > :is(.lb-hero, .lb-stats) { transform-origin: 0 50%; transform: rotateY(13deg); background: linear-gradient(90deg, rgba(8, 17, 34, .84) 45%, rgba(8, 17, 34, 0)); box-shadow: inset 2px 0 0 var(--lit); }
+  html.solo body.gm .lb-home > :is(.lb-act, .lb-rk) { transform-origin: 100% 50%; transform: rotateY(-13deg); background: linear-gradient(270deg, rgba(8, 17, 34, .84) 45%, rgba(8, 17, 34, 0)); box-shadow: inset -2px 0 0 var(--lit); }
+  html.solo .lb-home > .lb-hero { grid-template-columns: 72px 1fr 44px; margin-top: 16px; } html.solo .lb-em { width: 72px; } html.solo .lb-tierrow { flex-wrap: wrap; }
+  html.solo .lb-home > .lb-act { margin-top: 16px; align-content: center; }
+  html.solo .lb-home .lb-act .zh { top: 50%; right: 24px; transform: translateY(-50%); }
+  html.solo .lb-home > :is(.lb-stats, .lb-rk) { align-self: start; }
+  html.solo .lb-rk > .lb-act { padding: 0; min-height: 72px; align-content: center; }
+  .st { padding-bottom: 32px; }
+  .lb-main { padding-top: 0; }
+  /* 12 phím nằm cong theo mặt bàn: phím càng xa giữa càng thấp */
+  html.solo .lb-main { height: auto; } html.solo .lb-grid { height: auto; grid-auto-rows: 84px; max-width: 880px; gap: 8px 12px; }
+  html.solo .lb-tile:is(:nth-child(6n + 1), :nth-child(6n)) { translate: 0 14px; } html.solo .lb-tile:is(:nth-child(6n + 2), :nth-child(6n + 5)) { translate: 0 5px; }
+  html.solo .lb-tile b { font-size: var(--fs-4); }
+}
+@media (min-width: 1100px) and (max-height: 760px) { html.solo .lb-grid { grid-auto-rows: 68px; } .st-glyph { width: min(26vh, 200px); } .st-body { gap: 12px; } .lb-stats .lb-tip { display: none; } }
+
+/* ---------- Tấm chọn cấp: màn hình nổi giữa khoang ---------- */
+html.ship .sh-bg { background: rgba(3, 7, 16, .5); }
+html.ship .sh-p { background: rgba(10, 20, 38, .94); box-shadow: inset 0 2px 0 var(--lit); }
+html.ship .lb-home[inert] { opacity: 0; transition: opacity .2s; } html.ship .lb-home { transition: opacity .35s; }
+
+/* ---------- Các trang và kết quả ---------- */
+html.ship body.gm main > .card, html.ship body.gm .gm-start .card { background: rgba(10, 20, 38, .8); }
+
+/* ---------- Trong ván: đã bay ra ngoài khoang, không còn khung nào ---------- */
+html.ship .v2 .gm-arena::before { display: none; }
+html.ship .dawn.play { overflow: visible; }
+html.ship .dawn.play i, html.ship .dawn.play b::before, html.ship .dawn.play b::after { display: none; }
+html.ship .dawn.play b { background: none; overflow: visible; }
+html.ship .v2 .ls-opt { background: rgba(20, 36, 64, .78); }
+html.ship .v2 .ls-opt.hit { background: var(--v2-ok); } html.ship .v2 .ls-opt.wrong { background: var(--v2-bad); }
+html.ship .v2 .ls-ans { text-shadow: 0 0 16px #050a16, 0 0 4px #050a16; } html.ship .v2 .ls-ans .gm-lv { text-shadow: none; }
+@media (min-width: 960px) {
+  html.ship .gm-full.v2.desk { perspective: 1400px; }
+  html.ship .gm-full.v2.desk > .gm-left { transform-origin: 0 50%; transform: rotateY(9deg); border: 0; border-radius: 0; background: linear-gradient(90deg, rgba(8, 17, 34, .8) 45%, rgba(8, 17, 34, 0)); box-shadow: inset 2px 0 0 var(--lit); }
+  html.ship .gm-full.v2.desk > .gm-side { transform-origin: 100% 50%; transform: rotateY(-9deg); border: 0; border-radius: 0; background: linear-gradient(270deg, rgba(8, 17, 34, .8) 45%, rgba(8, 17, 34, 0)); box-shadow: inset -2px 0 0 var(--lit); }
+}
+@media (min-width: 1100px) { .sy-stats { display: none; } }

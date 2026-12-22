@@ -1458,6 +1458,7 @@
         <div class="gm-srow"><input id="sy-name" maxlength="16" value="${esc(m.name)}" autocomplete="off"><button class="btn primary" id="sy-save">Lưu tên</button></div>
         <p class="note" id="sy-rn">Mỗi tháng chỉ đổi tên được 1 lần.</p>
         <p class="note" id="sy-nmsg"></p></div>
+      <div class="sy-stats">${statsCard()}</div>
       <div class="card gm-sform"><h3 class="gm-side-h">Mã khôi phục</h3>
         ${!on ? '<p class="note">Máy chủ chưa được nối nên tiến trình chỉ lưu trên máy này.</p>'
           : code ? `<p class="note">Giữ mã này để mở lại tiến trình và điểm xếp hạng trên máy khác. Ai có mã là dùng được tên của bạn, nên đừng chia sẻ.</p>
@@ -1523,8 +1524,10 @@
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const LB = []; // các trò trên sảnh, theo thứ tự ô
+  // phím trên bàn điều khiển chỉ đủ chỗ cho tên ngắn; tên đầy đủ, mô tả và kỷ lục hiện ở trò nổi bật
+  const KEYN = { '聲': 'Thanh điệu', '聽': 'Nghe chữ', '部': 'Ghép bộ', '首': 'Bộ thủ', '填': 'Ngữ pháp', '數': 'Nghe số', '反': 'Trái nghĩa' };
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
+    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile" href="${href}" aria-label="${esc(name)}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(KEYN[zh] || name)}</b></a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
@@ -3444,11 +3447,11 @@
         ${hudBar('ls-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         ${arena('listen', `${Lobby.dawn('play', light())}${timeBar('ls-clock')}
         <div class="ls-stage"><button class="ls-ear" id="ls-play" aria-label="Nghe lại">${ic('vol')}</button><div class="ls-ans" id="ls-ans" aria-live="polite"><span class="zh no-tone">第${n + 1}題</span></div></div>
-        <div class="ls-opts" id="ls-opts">${os.map((o, i) => `<button class="ls-opt" data-i="${i}"><span class="zh no-tone">${esc(o.hz)}</span>${show === 'py' ? `<span class="ls-py">${esc(o.py)}</span>` : ''}</button>`).join('')}</div>
+        <div class="ls-opts" id="ls-opts">${os.map((o, i) => `<button class="ls-opt" data-i="${i}" style="--len:${o.hz.length}"><span class="zh no-tone">${esc(o.hz)}</span>${show === 'py' ? `<span class="ls-py">${esc(o.py)}</span>` : ''}</button>`).join('')}</div>
         <div id="ls-out"></div>`)}
         <div class="or-acts" id="ls-acts"><button class="btn" id="ls-slow">Nghe chậm</button></div>
       </div>`;
-      fitFull(); Lobby.sky($('#ls-play'));
+      fitFull(); Lobby.sky($('#ls-play')); if (window.Ship) Ship.step(right);
       $('#ls-stop').addEventListener('click', viewListen);
       const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(w.hz, rate); };
       $('#ls-play').addEventListener('click', () => play());
@@ -3501,7 +3504,7 @@
   }
   applySettings();
   if (SITE.solo) {
-    Lobby.sfx = sfx;
+    Lobby.sfx = sfx; if (window.Ship) Ship.start();
     // trình duyệt chỉ cho phát tiếng sau lần chạm đầu tiên
     ['pointerup', 'keydown'].forEach((ev) => addEventListener(ev, () => { if (G.sound !== false || G.music !== false) try { Sound.ctx(); } catch (e) { /* bỏ qua */ } }, { once: true }));
   }
