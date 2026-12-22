@@ -524,6 +524,43 @@ for lv, gid, zh, ans, dis, v in FILL_C:
 for g, (lv, t) in GT_C.items():
     gt[g] = {'t': t, 'lv': lv}
 
+# --- 填 theo dạng đề TOCFL (2.10.0): câu từ vựng 'w', đoạn văn 'p' (tools/fill_tocfl.py) ---
+import fill_tocfl as FT  # noqa: E402
+rows = lambda t: [x.split('|') for x in t.strip().split('\n')]  # noqa: E731
+def add_opts(ans, dis, where):
+    d = dis.split()
+    assert len({ans, *d}) == 4, (where, ans, d)
+    fw.update([ans, *d])
+    return d
+fw = set()
+for lv, gid, zh, ans, dis, v in rows(FT.GRAM):
+    assert zh.count('＿') == 1 and gid in gt, zh
+    d = dis.split()
+    assert len({ans, *d}) == 4, zh
+    fill.append({'lv': lv, 'g': gid, 'zh': zh, 'a': ans, 'd': d, 'vi': v})
+for lv, zh, ans, dis, v, e in rows(FT.WORD):
+    assert zh.count('＿') == 1, zh
+    fill.append({'lv': lv, 'w': 1, 'zh': zh, 'a': ans, 'd': add_opts(ans, dis, zh), 'vi': v, 'e': e})
+fpass = []
+for b in FT.PASS.strip().split('\n\n'):
+    head, zh, v, *bl = b.split('\n')
+    lv, pid, title = head[2:].split('|')
+    assert zh.count('＿') == len(bl) and pid not in {p['id'] for p in fpass}, head
+    q = [{'a': a, 'd': add_opts(a, dis, pid), 'e': e} for a, dis, e in rows('\n'.join(bl))]
+    fpass.append({'id': pid, 'lv': lv, 't': title, 'zh': zh, 'vi': v, 'q': q})
+assert len({f['zh'] + f['a'] for f in fill}) == len(fill), 'câu điền trùng'
+# pinyin + nghĩa của mọi lựa chọn, hiện trong thẻ giải thích
+fgl = {w: [py, v] for w, py, v in rows(FT.GLOSS)}
+tvi = json.loads((D / 'tbcl_vi.json').read_text(encoding='utf-8'))['meanings']
+for seq, hz, py, *_ in json.loads((D / 'tbcl.json').read_text(encoding='utf-8'))['words']:
+    for x in re.split('[/（(]', hz):
+        x = re.sub(r'[\d*]', '', x)
+        if x in fw and x not in fgl and tvi.get(str(seq)):
+            alt = re.search(r'\(變\) (.+)', py)
+            fgl[x] = [alt[1] if alt else py.split(' / ')[0], '; '.join(tvi[str(seq)].split('; ')[:2])]
+assert not fw - set(fgl), f'thiếu nghĩa: {sorted(fw - set(fgl))}'
+fgl = {w: fgl[w] for w in sorted(fw)}
+
 # giải thích ngắn sau khi trả lời: cách dùng + dùng khi nào, riêng cho từng đáp án (tools/fill_use.txt)
 use = {}
 for ln in (ROOT / 'tools/fill_use.txt').read_text(encoding='utf-8').splitlines():
@@ -531,12 +568,12 @@ for ln in (ROOT / 'tools/fill_use.txt').read_text(encoding='utf-8').splitlines()
         k, how, when = ln.split('|')
         assert k not in use, k
         use[k] = [how, when]
-need = {(f.get('g') or 'c') + ':' + f['a'] for f in fill}
+need = {(f.get('g') or 'c') + ':' + f['a'] for f in fill if 'w' not in f}
 assert need == set(use), f'fill_use.txt thiếu {sorted(need - set(use))}, thừa {sorted(set(use) - need)}'
 
-out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'gt': gt, 'use': use, 'fan': {'pairs': fan, 'w': fwords}}
+out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'fpass': fpass, 'fw': fgl, 'gt': gt, 'use': use, 'fan': {'pairs': fan, 'w': fwords}}
 dst = ROOT / 'games/data/drill.json'
 dst.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'drill.json {dst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'
-      f' · {len(fill)} câu điền ({nc} câu liên từ)'
+      f' · {len(fill)} câu điền ({nc} câu liên từ), {len(fpass)} đoạn văn {sum(len(p["q"]) for p in fpass)} chỗ trống'
       f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp đồng nghĩa, {nauto} cặp tự sinh (thiếu: {" ".join(fmiss) or "-"})')

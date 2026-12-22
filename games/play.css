@@ -234,3 +234,12 @@ html.solo body.gm .v2 .or-out.bad { box-shadow: inset 0 2px 0 var(--v2-bad); }
 /* 填: thẻ giải thích cách dùng */
 @media (max-height: 740px) and (max-width: 959px) { .v2 #fl-out .or-out { padding: 8px 16px; } .v2 .fl-use { margin-top: 4px; font-size: var(--fs-4); line-height: 1.4; } }
 @media (min-width: 960px) { .v2.desk .fl-use { grid-template-columns: 1fr; gap: 0; } .v2.desk .fl-use dd + dt { margin-top: 8px; } }
+/* 填 đoạn văn: đang hỏi cùng một đoạn thì chữ đứng yên, chỉ ô chọn đổi */
+.v2 .fl-q.same, .v2 .fl-q.same * { animation: none; }
+.v2 .fl-done, .v2 .fl-gl .on b { color: var(--v2-ok); } .v2 .fl-gl .no b { color: var(--v2-bad); } .v2 .fl-all summary { color: var(--sunlit); }
+@media (max-width: 959px) {
+  .v2 .fl-ps { line-height: 1.75; } .v2 .ga-in:has(.fl-ps) .fl-opts .ls-opt { min-height: 60px; }
+  .v2 .ga-in:has(.fl-ps) .fl-opts:has(.hit) .off:not(.wrong) { display: none; }
+}
+@media (max-height: 740px) and (max-width: 959px) { .v2 .fl-ps { font-size: var(--fs-2); line-height: 1.6; } .v2 .fl-clue { margin: 4px 0; font-size: var(--fs-4); } .v2 .fl-gl { font-size: var(--fs-5); } }
+@media (min-width: 960px) { .v2.desk .fl-ps { font-size: clamp(1.25rem, min(1.6vw, 3dvh), 2.4rem); } .v2.desk .fl-gl { grid-template-columns: 1fr; } }

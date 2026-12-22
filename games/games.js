@@ -356,7 +356,7 @@
   /* ---------- Solo đấu trực tiếp: phòng, đối thủ đang chơi, kết quả (v5.11.0, người dùng 2026-12-20 chọn "Đấu trực tiếp cùng lúc") ----------
      Máy chủ (server/worker.js /api/duel…) giữ phòng 6 ký tự. Hai người bấm Sẵn sàng → máy chủ đặt giờ bắt đầu chung →
      cùng đếm ngược rồi vào trò với cùng hạt giống. Lúc chơi mỗi câu gửi tiến độ (số câu đúng/đã trả lời), mỗi 1,5 giây hỏi tiến độ đối thủ. */
-  const VS_GAMES = { tones: 'Bắt thanh điệu', order: 'Xếp câu', pairs: 'Lật cặp', listen: 'Nghe chọn chữ', parts: 'Ghép bộ thủ', measure: 'Lượng từ', fill: 'Điền ngữ pháp', chain: 'Nối chữ', nums: 'Nghe số', opp: 'Trái nghĩa, đồng nghĩa' };
+  const VS_GAMES = { tones: 'Bắt thanh điệu', order: 'Xếp câu', pairs: 'Lật cặp', listen: 'Nghe chọn chữ', parts: 'Ghép bộ thủ', measure: 'Lượng từ', fill: 'Điền từ', chain: 'Nối chữ', nums: 'Nghe số', opp: 'Trái nghĩa, đồng nghĩa' };
   const VS_LOW = { pairs: 1 };
   VS_GAMES.mix = 'Hỗn hợp';
   /* Solo Hỗn hợp (người dùng 2026-12-20): 3 hoặc 5 vòng, mỗi vòng một trò bốc từ hạt giống phòng; thắng nhiều vòng hơn thì thắng trận.
@@ -679,7 +679,7 @@
     // 日月 Mặt trời và mặt trăng: Trái nghĩa, đồng nghĩa
     opp: { bpm: 90,
       lead: [[9, -1, -1, 7, -1, -1, 4, -1, 2, -1, -1, 4, -1, -1, 7, -1, 9, -1, -1, 11, -1, -1, 9, -1, 7, -1, -1, -1, -1, -1, -1, -1]] },
-    // 黑板 Bảng đen: Điền ngữ pháp
+    // 黑板 Bảng đen: Điền từ
     fill: { bpm: 96,
       lead: [[7, _, _, 9, _, _, 10, _, 9, _, 7, _, _, _, _, _, 5, _, _, 7, _, _, 9, _, 7, _, 5, _, _, _, _, _],
         [10, _, _, 12, _, _, 10, _, 9, _, _, _, 7, _, _, _, 9, _, 7, _, 5, _, 4, _, 5, _, _, _, _, _, _, _]] },
@@ -1064,7 +1064,8 @@
   const TIME = {
     bonus: { chain: 3, pairs: 2 },   // giây cộng thêm mỗi lần đúng, chỉ trò tính giờ cả lượt
     order: (lv, tiles) => tiles * (OTIME[lv] || 5) + 8,          // mỗi câu, theo số mảnh
-    fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20, C1: 22, C2: 24, 'C2+': 26 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0),
+    fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20, C1: 22, C2: 24, 'C2+': 26 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0)
+      + (q.p ? (q.i ? 6 : Math.ceil(q.zh.length / ({ A1: 2.5, A2: 3 }[q.lv] || 4))) : 0),   // đoạn văn: chỗ đầu có thêm giờ đọc cả đoạn
     listen: (lv, show) => ({ 1: 12, 2: 10, 3: 9, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 10) + (show === 'py' ? 0 : 2), // hiện pinyin thì dễ hơn → ít giờ hơn
     pairs: (lv, mode) => ({ 1: 75, 2: 90, 3: 105, 4: 120, 5: 130, 6: 140, 7: 150 }[lv] || 90) + (mode === 'py' ? 15 : 0), // cả ván
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
@@ -1214,7 +1215,7 @@
         ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ từ bộ phận, tìm họ chữ, tìm bộ gợi âm', nkAll ? 'Thuộc ' + nkAll : '', 0)}
         ${card('#/radicals', '首', 'Học bộ thủ', 'Nhớ 214 bộ thủ: hình, âm Hán Việt, nghĩa, chữ hay gặp', radKnown(radList('all')) ? 'Nhớ ' + radKnown(radList('all')) + '/214' : '', 2)}
         ${card('#/measure', '量', 'Lượng từ', 'Danh từ rơi xuống, chạm đúng lượng từ: 本, 張, 件, 條…', G.measure.best[G.measure.lv] ? 'Kỷ lục ' + G.measure.best[G.measure.lv] : '', 1)}
-        ${card('#/fill', '填', 'Điền ngữ pháp', 'Chọn nhanh từ đúng cho chỗ trống: 了, 把, 才, 就, 雖然…', G.fill.best[G.fill.lv] ? 'Kỷ lục ' + G.fill.best[G.fill.lv] : '', 2)}
+        ${card('#/fill', '填', 'Điền từ', 'Chọn từ đúng cho chỗ trống: từ vựng, ngữ pháp, đoạn văn kiểu đề TOCFL', G.fill.best[G.fill.lv] ? 'Kỷ lục ' + G.fill.best[G.fill.lv] : '', 2)}
         ${card('#/chain', '接', 'Nối chữ', 'Chữ cuối từ trước là chữ đầu từ sau: 學生 → 生日 → 日本', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
         ${card('#/nums', '數', 'Nghe số, giá, giờ', 'Giá, giờ, ngày, số điện thoại, mã đơn hàng, mã hàng, số seri, biển số kiểu Đài Loan, đề tự sinh', G.nums.best[G.nums.kind + G.nums.lv] ? 'Kỷ lục ' + G.nums.best[G.nums.kind + G.nums.lv] : '', 3)}
         ${card('#/opp', '反', 'Trái nghĩa, đồng nghĩa', 'Chọn từ trái nghĩa 大 → 小 hoặc đồng nghĩa 高興 → 快樂', G.opp.best[G.opp.kind + G.opp.lv] ? 'Kỷ lục ' + G.opp.best[G.opp.kind + G.opp.lv] : '', 1)}
@@ -1266,7 +1267,7 @@
       ['tones', '聲', 'Bắt thanh điệu', [L7]], ['order', '句', 'Xếp câu', [[['all', 'Tất cả']].concat(AB.slice(0, 7))]],
       ['pairs', '對', 'Lật cặp', [[['vi', 'Nghĩa'], ['py', 'Pinyin']], L7]], ['listen', '聽', 'Nghe chọn chữ', [L7]],
       ['parts', '部', 'Ghép bộ thủ', [Object.entries(PMODE)]], ['measure', '量', 'Lượng từ', [L7]],
-      ['fill', '填', 'Điền ngữ pháp', [AB]], ['chain', '接', 'Nối chữ', [L7]],
+      ['fill', '填', 'Điền từ', [AB]], ['chain', '接', 'Nối chữ', [L7]],
       ['nums', '數', 'Nghe số', [Object.entries(NUM_KIND), [['1', 'Dễ'], ['2', 'Vừa'], ['3', 'Khó'], ['4', 'Rất khó']]]],
       ['opp', '反', 'Trái nghĩa', [Object.entries(OPP_KIND), L7]],
       ['talk', '話', 'Giao tiếp', [AB]]
@@ -1726,22 +1727,39 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   }
 
   /* =====================================================================
-     填 Điền ngữ pháp (v4.7.0)
-     12 câu mỗi lượt. Câu có một chỗ trống, chọn từ đúng trong các viên bên dưới.
-     Trả lời nhanh được thêm điểm (thanh thời gian 15 giây). Sai → hiện đáp án + điểm ngữ pháp, câu đó gặp lại ở ván sau.
-     Câu do Claude soạn theo 118 điểm ngữ pháp + câu điền liên từ của web học (tools/build_drill.py).
+     填 Điền từ (v4.7.0)
+     Chọn từ đúng cho chỗ trống tới khi hết mạng. Trả lời nhanh được thêm điểm; câu sai gặp lại ở ván sau.
+     Bốn loại câu (tools/build_drill.py, tools/fill_tocfl.py): g ngữ pháp, c liên từ, w từ vựng theo ngữ cảnh, p đoạn văn 4–6 chỗ trống.
      ===================================================================== */
 
   // Câu có 2 chỗ trống (如果…就): mỗi vế vào một chỗ; còn lại cả đáp án vào chỗ trống đầu.
   function fillParts(q) {
+    if (q.p) return [q.a];   // đoạn văn: mỗi lượt chỉ hỏi một chỗ
     const n = q.zh.split('＿').length - 1, p = q.a.split('…');
     return n > 1 && p.length === n ? p : [q.a];
   }
   /* Thẻ giải thích sau khi trả lời (người dùng 2026-12-22: màu ở ô đáp án đã báo đúng/sai, chỗ này dành cho cách dùng). */
-  function fillUse(q, tag) {
+  function fillUse(q, tag, pick) {
+    if (q.e) {   // từ vựng, đoạn văn: manh mối trong câu + nghĩa cả bốn lựa chọn
+      const W = DATA.drill.fw || {};
+      return `<p class="fl-clue no-tone">${esc(q.e)}</p><ul class="fl-gl">${[q.a].concat(q.d).map((w) => `<li${w === q.a ? ' class="on"' : w === pick ? ' class="no"' : ''}><b class="zh no-tone">${esc(w)}</b> <span>${esc((W[w] || [])[0] || '')}</span> ${esc((W[w] || [])[1] || '')}</li>`).join('')}</ul>`
+        + (q.p && q.i === q.p.q.length - 1 ? `<details class="fl-all"><summary>Nghĩa cả đoạn</summary><p class="no-tone">${esc(q.p.vi)}</p></details>` : '');
+    }
     const u = (DATA.drill.use || {})[(q.g || 'c') + ':' + q.a];
     if (!u) return `<p class="note">${esc(tag)}</p>`;
     return `<dl class="fl-use"><dt>Cách dùng</dt><dd class="no-tone">${esc(u[0])}</dd><dt>Dùng khi</dt><dd class="no-tone">${esc(u[1])}</dd></dl>`;
+  }
+  /* Đoạn văn (2.10.0, người dùng 2026-12-22 "nội dung phong phú và đa dạng hơn, sát với TOCFL"): như phần đầu đề đọc Band B,
+     một đoạn có 4–6 chỗ trống, hỏi lần lượt từng chỗ, chỗ đã trả lời thì điền sẵn đáp án. */
+  const fillPass = (p) => p.q.map((b, i) => ({ p, i, lv: p.lv, zh: p.zh, a: b.a, d: b.d, e: b.e, vi: b.e }));
+  const fillPassHtml = (q) => q.p.zh.split('＿').map((s, k) => esc(s) + (k < q.p.q.length
+    ? (k < q.i ? `<b class="fl-done">${esc(q.p.q[k].a)}</b>` : k === q.i ? `<span class="fl-gap" data-i="0">${k + 1}</span>` : `<span class="fl-wait">${k + 1}</span>`) : '')).join('');
+  // câu chứa chỗ trống đang hỏi, các chỗ khác đã điền: dùng để đọc và để ôn. playing: còn trong đoạn thì chỗ chưa hỏi để … (không lộ đáp án)
+  function fillLine(q, f, raw, playing) {
+    if (!q.p) return fillSent(q, f, raw);
+    const full = q.p.zh.split('＿').map((s, k) => s + (k < q.p.q.length ? (k === q.i ? '＿' : playing && k > q.i ? '…' : q.p.q[k].a) : '')).join('');
+    const line = (full.match(/[^。！？]+[。！？]?[」）]*/g) || [full]).find((x) => x.includes('＿')) || full;
+    return line.split('＿').map((s) => (raw ? s : esc(s))).join(f(q.a, 0));
   }
   function fillSent(q, f, raw) {
     const parts = fillParts(q); let i = 0;
@@ -1751,41 +1769,55 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     G.fill = G.fill || { lv: 'A2', src: 'all', best: {} };
     const b = G.fill.best[G.fill.lv];
     startScreen({
-      life: 'fill', zh: '填', c: 2, title: 'Điền ngữ pháp', desc: 'Câu có một chỗ trống. Chọn nhanh từ đúng: 了, 過, 把, 被, 才, 就, 雖然, 但是…',
+      life: 'fill', zh: '填', c: 2, title: 'Điền từ', desc: 'Chọn từ đúng cho chỗ trống, trong câu lẻ và trong đoạn văn nhiều chỗ trống như phần đọc của đề TOCFL Band B.',
       opts: [
         { id: 'lv', label: 'Cấp TOCFL', items: [['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1'], ['C2', 'C2'], ['C2+', 'C2+'], ['all', 'Trộn']], cur: G.fill.lv || 'A2', set: (v) => { G.fill.lv = v; } },
-        { id: 'src', label: 'Loại câu', items: [['all', 'Tất cả'], ['g', 'Ngữ pháp'], ['c', 'Liên từ']], cur: G.fill.src || 'all', set: (v) => { G.fill.src = v; } }
+        { id: 'src', label: 'Loại câu', items: [['all', 'Tất cả'], ['p', 'Đoạn văn'], ['w', 'Từ vựng'], ['g', 'Ngữ pháp'], ['c', 'Liên từ']], cur: G.fill.src || 'all', set: (v) => { G.fill.src = v; } }
       ],
       best: b ? `Kỷ lục ${G.fill.lv === 'all' ? 'Trộn' : G.fill.lv}: <b>${b}</b> điểm` : '',
-      time: () => (G.fill.lv === 'all' ? 'Mỗi câu 12–26 giây tùy cấp của câu' : `Mỗi câu <b>${TIME.fill(G.fill.lv, { zh: '', a: '' })} giây</b>`) + ' · câu liên từ hai chỗ trống thêm 4 giây',
+      time: () => (G.fill.lv === 'all' ? 'Mỗi câu 12–26 giây tùy cấp của câu' : `Mỗi câu <b>${TIME.fill(G.fill.lv, { zh: '', a: '' })} giây</b>`) + ' · đoạn văn có thêm giờ đọc',
       note: 'Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván. Đúng được 10 điểm, cộng thêm điểm theo thời gian còn lại (tối đa +10). Câu sai gặp lại ở ván sau. Máy tính: phím 1–4.',
       duel: 'fill',
       go: () => playFill(G.fill.lv || 'A2', G.fill.src || 'all')
     });
   }
   function playFill(lv, src) {
-    const F = DATA.drill.fill, GT = DATA.drill.gt, N = 12;
-    let pool = F.filter((f) => (lv === 'all' || f.lv === lv) && (src === 'all' || (src === 'g' ? f.g : f.c)));
-    if (pool.length < N) pool = pool.concat(F.filter((f) => !pool.includes(f) && (src === 'all' || (src === 'g' ? f.g : f.c))));
+    const F = DATA.drill.fill, FP = DATA.drill.fpass || [], GT = DATA.drill.gt, N = 12;
+    const kind = (f) => src === 'all' || !!f[src];
+    let pool = F.filter((f) => (lv === 'all' || f.lv === lv) && kind(f));
+    if (pool.length < N) pool = pool.concat(F.filter((f) => !pool.includes(f) && kind(f)));
     const fk = (q) => q.zh + '|' + q.a;
-    const qs = fresh('fill', pool, fk);
+    const pk = (p) => 'p:' + p.id, singles = src === 'p' ? [] : fresh('fill', pool, fk);
+    let pass = src === 'p' || src === 'all' ? fresh('fill', FP.filter((p) => lv === 'all' || p.lv === lv), pk) : [];
+    if (src === 'p' && lv !== 'all') {   // hết đoạn của cấp này thì sang cấp gần nhất
+      const far = (p) => Math.abs(TOC.indexOf(p.lv) - TOC.indexOf(lv));
+      pass = pass.concat(fresh('fill', FP.filter((p) => p.lv !== lv), pk).sort((a, b) => far(a) - far(b)));
+    }
+    // Tất cả: cứ 4 câu lẻ thì tới một đoạn văn
+    const qs = [];
+    for (let i = 0, k = 0; i < singles.length || k < pass.length;) {
+      for (let j = 0; j < 4 && i < singles.length; j++) qs.push(singles[i++]);
+      if (k < pass.length) qs.push(...fillPass(pass[k++]));
+    }
     let n = 0, score = 0, right = 0, streak = 0, timer = 0, t0 = 0, lives = livesOf('fill');
     const L0 = lives;
-    const wrong = [];
+    const wrong = [], failed = new Set();
     music('fill');
     function show() {
       const q = qs[n], opts = shuffle([q.a].concat(q.d)), T = TIME.fill(lv === 'all' ? '' : lv, q) * 1000;
-      const tag = q.g ? (GT[q.g] ? GT[q.g].t : '') : q.t;
+      const tag = q.g ? (GT[q.g] ? GT[q.g].t : '') : q.t || '';
+      const info = q.p ? `${lvTag(q.lv)}<span class="fl-kind">${esc(q.p.t)} · chỗ ${q.i + 1}/${q.p.q.length}</span>` : lvTag(q.lv);
       let done = false;
       app.innerHTML = `<div class="gm-full ls-full v2">
         ${hudBar('fl-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         ${arena('fill', `${Scene.html('fill', Scene.lit(streak))}${timeBar('fl-clock')}
-        <div class="card or-q fl-q"><p class="fl-zh zh no-tone">${fillSent(q, (p, i) => `<span class="fl-gap" data-i="${i}"></span>`)}</p><p class="note fl-vi" id="fl-vi">${lvTag(q.lv)}</p></div>
+        <div class="card or-q fl-q${q.p ? ' fl-pq' + (q.i ? ' same' : '') : ''}"><p class="${q.p ? 'fl-ps' : 'fl-zh'} zh no-tone">${q.p ? fillPassHtml(q) : fillSent(q, (p, i) => `<span class="fl-gap" data-i="${i}"></span>`)}</p><p class="note fl-vi" id="fl-vi">${info}</p></div>
         <div id="fl-out"></div>
         <div class="ls-opts fl-opts${opts.length === 2 ? ' two' : ''}" id="fl-opts">${opts.map((o, k) => `<button class="ls-opt fl-o" data-k="${k}" style="--len:${o.length}"><span class="zh no-tone">${esc(o)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="fl-acts"></div>
       </div>`;
       fitFull(); Scene.at($('#fl-opts'), 0, -120);
+      if (q.p) showIn($('.fl-gap'));
       $('#fl-stop').addEventListener('click', () => { clearInterval(timer); finish(); });
       t0 = performance.now();
       const bar = $('#fl-clock i'); secLeft(bar.parentNode, 1, T / 1000);
@@ -1803,23 +1835,28 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         const left = Math.max(0, 1 - (performance.now() - t0) / T);
         const parts = fillParts(q); document.querySelectorAll('.fl-gap').forEach((gap) => { gap.textContent = parts[+gap.dataset.i] || ''; gap.classList.add(ok ? 'ok' : 'bad'); });
         $$('#fl-opts .fl-o').forEach((x) => { const o = opts[+x.dataset.k]; x.classList.add(o === q.a ? 'hit' : (o === pick ? 'wrong' : 'off')); });
-        $('#fl-vi').innerHTML = `${lvTag(q.lv)}${esc(q.vi)}`;
-        mark('fill', fk(q), ok);
+        if (!q.p) { $('#fl-vi').innerHTML = `${lvTag(q.lv)}${esc(q.vi)}`; mark('fill', fk(q), ok); } else {
+          // đoạn văn: cả đoạn là một mục trong sổ; sai một chỗ thì ván sau gặp lại cả đoạn
+          if (!ok) failed.add(q.p.id);
+          if (!ok || q.i === q.p.q.length - 1) { seenOf('fill')[pk(q.p)] = [today(), failed.has(q.p.id) ? 0 : 1]; saveG(); }
+          deskPush(fillLine(q, (p) => p, true, true), '', ok); duelTick(ok);
+        }
         if (ok) {
           const gain = 10 + Math.round(left * 10);
           score += gain; right++; streak++; sfx('ok'); $('.gm-arena').classList.add('done-ok');
-          $('#fl-out').innerHTML = `<div class="card or-out ok"><b class="fl-key zh no-tone">${esc(q.a)}</b> <span class="note">+${gain} điểm</span>${fillUse(q, tag)}</div>`;
+          $('#fl-out').innerHTML = `<div class="card or-out ok"><b class="fl-key zh no-tone">${esc(q.a)}</b> <span class="note">+${gain} điểm</span>${fillUse(q, tag, pick)}</div>`;
           $('#fl-acts').innerHTML = endBtn('fl-next', true, n + 1 < qs.length);
           $('#fl-next').addEventListener('click', next);
         } else {
           streak = 0; sfx('bad'); lives--; lifeUI(lives, L0);
           if (!wrong.includes(q)) { wrong.push(q); }
-          $('#fl-out').innerHTML = `<div class="card or-out ok"><b class="fl-key zh no-tone">${esc(q.a)}</b>${pick ? '' : ' <span class="note">Hết giờ</span>'}${fillUse(q, tag)}</div>`;
+          $('#fl-out').innerHTML = `<div class="card or-out ok"><b class="fl-key zh no-tone">${esc(q.a)}</b>${pick ? '' : ' <span class="note">Hết giờ</span>'}${fillUse(q, tag, pick)}</div>`;
           $('#fl-acts').innerHTML = endBtn('fl-next', lives > 0, n + 1 < qs.length);
           $('#fl-next').addEventListener('click', lives > 0 ? next : finish);
           showIn($('#fl-out'));
         }
-        Scene.light(streak); sayAns(fillSent(q, (p) => p, true));
+        const all = $('.fl-all'); if (all) all.addEventListener('toggle', () => clearTimeout(nxT));   // mở nghĩa cả đoạn ra đọc thì không tự sang câu
+        Scene.light(streak); sayAns(fillLine(q, (p) => p, true, true));
         autoNext('#fl-next', ok && n + 1 < qs.length);   // sai thì đứng lại cho đọc, bấm Câu tiếp mới đi
       }
       $('#fl-opts').addEventListener('click', (e) => { const b = e.target.closest('.fl-o'); if (b) answer(+b.dataset.k); });
@@ -1842,7 +1879,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         sub: `Đúng ${right} câu · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + prev}`,
         again: () => playFill(lv, src),
         listTitle: 'Câu cần ôn', listNote: 'Ván sau sẽ hỏi lại các câu này trước.',
-        list: wrong.map((q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${fillSent(q, (p) => `<b class="fl-ans">${esc(p)}</b>`)}</div><div class="note">${esc(q.vi)}</div><div class="note">${esc(q.g ? (GT[q.g] ? GT[q.g].t : '') : q.t)}</div></div>${sayBtn(fillSent(q, (p) => p, true))}</div>`).join('')
+        list: wrong.map((q) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh no-tone">${fillLine(q, (p) => `<b class="fl-ans">${esc(p)}</b>`)}</div><div class="note">${esc(q.vi)}</div><div class="note">${esc(q.p ? 'Đoạn văn: ' + q.p.t : q.g ? (GT[q.g] ? GT[q.g].t : '') : q.t || q.e)}</div></div>${sayBtn(fillLine(q, (p) => p, true))}</div>`).join('')
       });
     }
     show();

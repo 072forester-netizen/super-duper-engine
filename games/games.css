@@ -546,7 +546,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .ms-word.hit .ms-np { animation: tn-shake .4s; }
 .ms-opts { grid-template-columns: repeat(4, 1fr); gap: 8px; padding-bottom: 0; }
 .ms-opts .ls-opt { min-height: 88px; }
-/* v4.7.0 · 填 Điền ngữ pháp */
+/* v4.7.0 · 填 Điền từ */
 .fl-time { height: 6px; border-radius: var(--r-s); background: rgba(255, 255, 255, .08); overflow: hidden; }
 .fl-time i { display: block; height: 100%; background: var(--k-gold); transform-origin: left; transition: transform .1s linear; }
 .fl-q { text-align: center; }
@@ -568,6 +568,20 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .fl-use { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 8px 0 0; font-size: var(--fs-3); line-height: 1.5; text-align: left; }
 .fl-use dt { color: var(--muted); white-space: nowrap; }
 .fl-use dd { margin: 0; }
+/* 填 đoạn văn + từ vựng (web trò chơi 2.10.0) */
+.fl-ps { margin: 8px 0 4px; font-size: var(--zh-s); font-weight: 500; line-height: 1.85; text-align: left; text-wrap: pretty; }
+.fl-ps .fl-gap { min-width: 2.6em; padding: 0 4px; text-align: center; font-weight: 700; }
+.fl-wait { display: inline-block; min-width: 2em; margin: 0 4px; border-bottom: 1px dashed var(--muted); color: var(--muted); font-size: .8em; text-align: center; }
+.fl-done { color: var(--g-jade); font-weight: 600; }
+.fl-kind { margin-left: 8px; }
+.fl-clue { margin: 8px 0; font-size: var(--fs-3); line-height: 1.5; text-align: left; }
+.fl-gl { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; margin: 0; padding: 0; list-style: none; font-size: var(--fs-4); line-height: 1.4; text-align: left; color: var(--muted); }
+.fl-gl b { font-size: var(--fs-3); font-weight: 600; color: var(--text); }
+.fl-gl .on b { color: var(--g-jade); }
+.fl-gl .no b { color: var(--bad); }
+.fl-all { margin-top: 8px; font-size: var(--fs-4); text-align: left; }
+.fl-all summary { padding: 8px 0; cursor: pointer; color: var(--g-gold); }
+.fl-all p { margin: 0; line-height: 1.5; }
 @media (prefers-reduced-motion: reduce) { .fl-time i { transition: none; } }
 /* Lượng từ: khung đáp án nằm dưới, không che chữ đang rơi */
 #ms-flash { top: auto; bottom: 24px; }
@@ -867,7 +881,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .gm-mixr { display: grid; }
 /* Solo Hỗn hợp (người dùng 2026-12-21): tắt nghĩa tiếng Việt và pinyin trong sân chơi (pinyin tắt qua html.no-pinyin) */
 html.duel-mix .gm-full .note, html.duel-mix .gm-full .or-vi, html.duel-mix .gm-full #fl-vi, html.duel-mix .gm-full .tn-py,
-html.duel-mix .gm-full .pt-py, html.duel-mix .gm-full .ls-py, html.duel-mix .gm-full .sd-py, html.duel-mix .gm-full .fm-vi, html.duel-mix .gm-full .pt-exp { display: none !important; }
+html.duel-mix .gm-full .pt-py, html.duel-mix .gm-full .ls-py, html.duel-mix .gm-full .sd-py, html.duel-mix .gm-full .fm-vi, html.duel-mix .gm-full .pt-exp, html.duel-mix .gm-full :is(.fl-clue, .fl-gl, .fl-all) { display: none !important; }
 /* v5.11.0: trong trận solo, nút Dừng là "Đầu hàng" (người dùng 2026-12-21); không có nút Nghe chậm */
 html.duel .gm-hud [id$="-stop"] { font-size: 0; }
 html.duel .gm-hud [id$="-stop"]::after { content: 'Đầu hàng'; font-size: var(--fs-4); }
