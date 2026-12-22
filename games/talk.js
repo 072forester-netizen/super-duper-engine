@@ -190,6 +190,7 @@ window.Talk = (() => {
         <aside class="tw-who" id="tw-who"></aside><div class="tw-log" id="tw-log" role="log" tabindex="-1"><div class="tw-list"><div class="tw-title"><small>${esc(role.vi)}, chương ${role.chs.indexOf(run.k) + 1}</small><h2>${esc(W.chs[run.k][0])}</h2></div></div></div><aside class="tw-ppl" id="tw-ppl"></aside><div class="tw-ask" id="tw-ask"></div>`);
       my = gen; log = $('#tw-log'); list = $('.tw-list'); ask = $('#tw-ask');
       $('#tw-stop').addEventListener('click', () => { C.sfx('close'); SV.role = role.id; morph(bigSky, home, cardSky(run.k)); });
+      ask.addEventListener('scroll', more, { passive: true });
       log.addEventListener('click', (e) => { if (rush && !e.target.closest('button, .tw-b')) rush(); });
     };
     /* Mọi thay đổi trong khung chat đi qua settle: tin cũ trượt tới chỗ mới thay vì nhảy, khung đáy cao thấp thế nào cũng vậy. */
@@ -200,7 +201,8 @@ window.Talk = (() => {
       return d;
     }
     const add = (html, who = null) => { const d = settle(() => list.insertAdjacentHTML('beforeend', html)); lastWho = who; list.lastElementChild.classList.add('in'); return d; };
-    const tray = (html) => settle(() => { ask.innerHTML = html; ask.scrollTop = 0; ask.classList.toggle('on', !!html); });
+    const more = () => ask.classList.toggle('more', ask.scrollHeight - ask.clientHeight - ask.scrollTop > 8); // còn câu đáp bên dưới: mép dưới mờ dần
+    const tray = (html) => { settle(() => { ask.innerHTML = html; ask.scrollTop = 0; ask.classList.toggle('on', !!html); }); more(); };
     const wait = (ms) => new Promise((ok, no) => { const t = setTimeout(go, ms); function go() { clearTimeout(t); rush = null; if (gen === my) ok(); else no(0); } rush = go; });
     const head = (who) => `<div class="tw-m npc${who ? '' : ' paper'}${lastWho === (who || 'book') ? ' same' : ''}">${av(who)}<div class="tw-c"><span class="tw-n">${who ? `<span class="zh no-tone">${esc(P[who].zh)}</span>` : 'Trong cuốn sổ'}</span>`;
     const stamp = () => `<time>${hm(run.min)}</time>`;
@@ -262,7 +264,7 @@ window.Talk = (() => {
         const o = opts[i], ok = o.t === 'ok', a = $(`.tw-o[data-i="${i}"]`).getBoundingClientRect(); run.min += 1; now();
         if (id && !(run.mk = run.mk || []).includes(id)) { run.mk.push(id); TALK.mark(SV, run, id, ok, opts); }
         // câu vừa chọn bay từ khung đáy lên thành tin nhắn
-        ask.innerHTML = ''; ask.classList.remove('on');
+        ask.innerHTML = ''; ask.classList.remove('on', 'more');
         add(`<div class="tw-m me${ok ? '' : ' x'}"><div class="tw-c"><div class="tw-b">${lines(o.l, null)}${stamp()}</div></div></div>`);
         const el = list.lastElementChild, b = $('.tw-b', el).getBoundingClientRect(); el.classList.remove('in');
         if (!still()) $('.tw-b', el).animate([{ transform: `translate(${a.left + (a.width - b.width) / 2 - b.left}px, ${a.top - b.top}px)` }, { transform: 'none' }], { duration: 480, easing: OUT });
