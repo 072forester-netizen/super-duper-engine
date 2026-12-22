@@ -1555,17 +1555,15 @@
     let i = 0, score = 0, combo = 0, lives = livesOf('measure'), L0 = lives, done = 0, cur = null, pos = 0, last = 0, raf = 0, over = false, pause = 0;
     const missed = [];
     music('measure');
-    app.innerHTML = `<div class="gm-full tn-full">
-      ${hudBar('ms-stop', [['Mạng', '<span class="gm-lives" id="ms-lives"></span>'], ['Điểm', '<b id="ms-score">0</b>'], ['Chuỗi', '<b id="ms-combo">0</b>']])}
-      ${arena('measure', `<div class="tn-stage" id="ms-stage"><div class="tn-line"></div>
+    app.innerHTML = `<div class="gm-full tn-full v2">
+      ${hudBar('ms-stop', [['Mạng', hearts(lives, L0)], ['Điểm', '<b id="ms-score">0</b>'], ['Chuỗi', '<b id="ms-combo">0</b>']])}
+      ${arena('measure', `${Scene.html('measure')}<div class="tn-stage" id="ms-stage"><div class="tn-line"></div>
         <div class="tn-word ms-word" id="ms-word"><div class="ms-np"><span class="ms-one zh">一</span><span class="ms-gap zh" id="ms-gap">＿</span><span class="ms-n zh no-tone" id="ms-n"></span></div><div class="ms-py py-line" id="ms-py"></div></div>
         <div class="tn-flash" id="ms-flash"></div></div>
       <div class="ls-opts ms-opts" id="ms-opts"></div>`)}
     </div>`;
     fitFull();
-    const stage = $('#ms-stage'), word = $('#ms-word');
-    const lifeHTML = () => { $('#ms-lives').innerHTML = Array.from({ length: L0 }, (_, k) => `<i class="${k < lives ? 'on' : ''}"></i>`).join(''); };
-    lifeHTML();
+    const stage = $('#ms-stage'), word = $('#ms-word'); Scene.at(stage);
     const speed = () => 0.011 + Math.min(done, 40) * 0.00028 + (lv - 1) * 0.0008;
     let opts = [];
     function next() {
@@ -1589,7 +1587,7 @@
     function flash(html) { const f = $('#ms-flash'); f.className = 'tn-flash show'; f.innerHTML = html; }
     const line = (n, m) => `<span class="zh">一${esc(m)}${esc(n.hz)}</span> <span class="tn-py">yì ${esc(CL[m] ? CL[m].py : '')} ${esc(n.py)}</span><span class="note">${esc(n.vi)}${CL[m] ? ' · ' + esc(m) + ': ' + esc(CL[m].vi) : ''}</span>`;
     function loseLife(why) {
-      lives--; combo = 0; lifeHTML(); $('#ms-combo').textContent = 0;
+      lives--; combo = 0; lifeUI(lives, L0); $('#ms-combo').textContent = 0; Scene.light(0);
       const n = cur.n;
       mark('measure', n.k || n.hz, false);
       if (!missed.includes(n)) { missed.push(n); }
@@ -1607,7 +1605,7 @@
       combo++; done++; mark('measure', cur.n.k || cur.n.hz, true);
       const gain = 10 * Math.min(1 + Math.floor(combo / 5), 4);
       score += gain;
-      $('#ms-score').textContent = score; $('#ms-combo').textContent = combo;
+      $('#ms-score').textContent = score; $('#ms-combo').textContent = combo; Scene.light(combo);
       $('#ms-gap').textContent = m; $('#ms-gap').className = 'ms-gap zh ok';
       if (b) b.classList.add('hit');
       word.classList.add('pop'); sfx('ok');
@@ -1698,15 +1696,15 @@
       const q = qs[n], opts = shuffle([q.a].concat(q.d)), T = TIME.fill(lv === 'all' ? '' : lv, q) * 1000;
       const tag = q.g ? (GT[q.g] ? GT[q.g].t : '') : q.t;
       let done = false;
-      app.innerHTML = `<div class="gm-full ls-full">
+      app.innerHTML = `<div class="gm-full ls-full v2">
         ${hudBar('fl-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
-        ${arena('fill', `${timeBar('fl-clock')}
+        ${arena('fill', `${Scene.html('fill', Scene.lit(streak))}${timeBar('fl-clock')}
         <div class="card or-q fl-q"><p class="fl-zh zh no-tone">${fillSent(q, (p, i) => `<span class="fl-gap" data-i="${i}"></span>`)}</p><p class="note fl-vi" id="fl-vi">${lvTag(q.lv)}</p></div>
         <div id="fl-out"></div>
-        <div class="ls-opts fl-opts${opts.length === 2 ? ' two' : ''}" id="fl-opts">${opts.map((o, k) => `<button class="ls-opt fl-o" data-k="${k}"><span class="zh no-tone">${esc(o)}</span></button>`).join('')}</div>`)}
+        <div class="ls-opts fl-opts${opts.length === 2 ? ' two' : ''}" id="fl-opts">${opts.map((o, k) => `<button class="ls-opt fl-o" data-k="${k}" style="--len:${o.length}"><span class="zh no-tone">${esc(o)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="fl-acts"></div>
       </div>`;
-      fitFull();
+      fitFull(); Scene.at($('#fl-opts'), 0, -120);
       $('#fl-stop').addEventListener('click', () => { clearInterval(timer); finish(); });
       t0 = performance.now();
       const bar = $('#fl-clock i'); secLeft(bar.parentNode, 1, T / 1000);
@@ -1728,7 +1726,7 @@
         mark('fill', fk(q), ok);
         if (ok) {
           const gain = 10 + Math.round(left * 10);
-          score += gain; right++; streak++; sfx('ok');
+          score += gain; right++; streak++; sfx('ok'); $('.gm-arena').classList.add('done-ok');
           $('#fl-out').innerHTML = `<div class="card or-out ok"><b>Đúng rồi! +${gain}</b><p class="note">${esc(tag)}</p></div>`;
           $('#fl-acts').innerHTML = endBtn('fl-next', true, n + 1 < qs.length);
           $('#fl-next').addEventListener('click', next);
@@ -1740,7 +1738,7 @@
           $('#fl-next').addEventListener('click', lives > 0 ? next : finish);
           showIn($('#fl-out'));
         }
-        sayAns(fillSent(q, (p) => p, true));
+        Scene.light(streak); sayAns(fillSent(q, (p) => p, true));
         autoNext('#fl-next', lives > 0 && n + 1 < qs.length);
       }
       $('#fl-opts').addEventListener('click', (e) => { const b = e.target.closest('.fl-o'); if (b) answer(+b.dataset.k); });
@@ -1799,7 +1797,7 @@
     const wrong = [], trail = [cur];
     used.add(cur.hz);
     music('chain');
-    app.innerHTML = `<div class="gm-full ls-full">
+    app.innerHTML = `<div class="gm-full ls-full v2">
       ${hudBar('ch-stop', [['Nối', '<b id="ch-s">0</b>'], ['Chuỗi', '<b id="ch-c">0</b>', 'ch-ck', 'pt-streak'], ['Dài nhất', '<b id="ch-l">0</b>']])}
       ${arena('chain', `${timeBar('ch-clock')}
         <div class="ch-trail" id="ch-trail"></div>
@@ -1863,7 +1861,7 @@
       add(notStart);
       opts = shuffle([ans].concat(pick.slice(0, 3)));
       drawCur(); $('#ch-acts').innerHTML = ''; qn++; sayNo(qn);
-      $('#ch-opts').innerHTML = opts.map((o, k) => `<button class="ls-opt ch-o" data-k="${k}"><span class="zh no-tone">${esc(o.hz)}</span><span class="ls-py py-line">${esc(o.py)}</span></button>`).join('');
+      $('#ch-opts').innerHTML = opts.map((o, k) => `<button class="ls-opt ch-o" data-k="${k}" style="--len:${o.hz.length}"><span class="zh no-tone">${esc(o.hz)}</span><span class="ls-py py-line">${esc(o.py)}</span></button>`).join('');
       lock = false;
     }
     function answer(k) {
@@ -2138,14 +2136,13 @@
       const q = qs[n], opts = shuffle([q.a].concat(q.d));
       const vw = (o) => o.length + (o.match(/[\u3000-\u9fff\uff00-\uffef]/g) || []).length;   // chữ Hán, ngoặc （） rộng gấp đôi
       let done = false, t0 = 0, ck = null;
-      app.innerHTML = `<div class="gm-full ls-full nm-full">
+      app.innerHTML = `<div class="gm-full ls-full nm-full v2">
         ${hudBar('nm-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
-        ${arena('nums', `${timeBar('nm-clock')}<div class="ls-stage"><button class="ls-ear" id="nm-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button>
-          <button class="btn small" id="nm-slow">Nghe chậm</button><span class="pt-step nm-kind">${esc(NUM_KIND[q.k])} · <span class="zh">${NUM_ZH[q.k]}</span>${q.redo ? ' · gặp lại' : ''}</span></div>
+        ${arena('nums', `${timeBar('nm-clock')}<div class="ls-stage"><button class="ls-ear" id="nm-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button><span class="pt-step nm-kind">${esc(NUM_KIND[q.k])} · <span class="zh">${NUM_ZH[q.k]}</span>${q.redo ? ' · gặp lại' : ''}</span></div>
         <div class="nm-board" id="nm-board" aria-hidden="true"></div>
         <div class="ls-opts nm-opts${opts.some((o) => vw(o) > 16) ? ' one' : ''}" id="nm-opts">${opts.map((o, i) => `<button class="ls-opt nm-o" data-i="${i}"><span class="nm-v${vw(o) > 12 ? ' xl' : vw(o) > 7 ? ' long' : ''}">${esc(o)}</span></button>`).join('')}</div>
         `)}
-        <div class="or-acts" id="nm-acts"></div>
+        <div class="or-acts" id="nm-acts"><button class="btn" id="nm-slow">Nghe chậm</button></div>
       </div>`;
       fitFull();
       board(q.a, false);
@@ -2289,13 +2286,13 @@
       for (const src of [shuffle(sameLen), shuffle(all)]) for (const h of src) { if (pick.length >= 3) break; if (!pick.includes(h)) pick.push(h); }
       const opts = shuffle([a].concat(pick));
       let done = false;
-      app.innerHTML = `<div class="gm-full ls-full">
+      app.innerHTML = `<div class="gm-full ls-full v2">
         ${hudBar('op-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
         ${arena('opp', `${timeBar('op-clock')}
-          <div class="op-q"><span class="pt-step">${esc(OPP_KIND[q.k])}</span>${lvTag(W0.lv)}<div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
+          <div class="op-q"><div class="op-k"><span class="pt-step">${esc(OPP_KIND[q.k])}</span>${lvTag(W0.lv)}</div><div class="op-word"><span class="zh no-tone">${esc(q.w)}</span></div>
           <div class="py-line">${esc(W0.py)}</div><div class="note">${esc(W0.vi)}</div></div>
           <div id="op-out"></div>
-          <div class="ls-opts" id="op-opts">${opts.map((o, i) => `<button class="ls-opt op-o" data-i="${i}"><span class="zh no-tone">${esc(o)}</span><span class="ls-py py-line">${esc(Wd[o].py)}</span></button>`).join('')}</div>`)}
+          <div class="ls-opts" id="op-opts">${opts.map((o, i) => `<button class="ls-opt op-o" data-i="${i}" style="--len:${o.length}"><span class="zh no-tone">${esc(o)}</span><span class="ls-py py-line">${esc(Wd[o].py)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="op-acts"></div>
       </div>`;
       fitFull();
@@ -2379,16 +2376,14 @@
     let i = 0, score = 0, combo = 0, lives = livesOf('tones'), L0 = lives, done = 0, cur = null, pos = 0, last = 0, raf = 0, over = false, pause = 0;
     const missed = [];
     SONGS.tones.bpm = SONGS.tones.base; music('tones');
-    app.innerHTML = `<div class="gm-full tn-full">
-      ${hudBar('tn-stop', [['Mạng', '<span class="gm-lives" id="tn-lives"></span>'], ['Điểm', '<b id="tn-score">0</b>'], ['Chuỗi', '<b id="tn-combo">0</b>']])}
-      ${arena('tones', `<div class="tn-stage" id="tn-stage"><div class="tn-floor3d"></div><div class="tn-line"></div>
+    app.innerHTML = `<div class="gm-full tn-full v2">
+      ${hudBar('tn-stop', [['Mạng', hearts(lives, L0)], ['Điểm', '<b id="tn-score">0</b>'], ['Chuỗi', '<b id="tn-combo">0</b>']])}
+      ${arena('tones', `${Scene.html('tones')}<div class="tn-stage" id="tn-stage"><div class="tn-line"></div>
         <div class="tn-word" id="tn-word"><div class="tn-hz" id="tn-hz"></div><div class="tn-slots" id="tn-slots"></div></div><div class="tn-flash" id="tn-flash"></div></div>
       <div class="tn-pad" id="tn-pad">${[1, 2, 5, 3, 4].map((t) => `<button class="tn-key k${t} t${t}" data-t="${t}" aria-label="${t === 5 ? 'Thanh nhẹ' : 'Thanh ' + t}">${keyFace(t)}</button>`).join('')}</div>`)}
     </div>`;
     fitFull();
-    const stage = $('#tn-stage'), word = $('#tn-word');
-    const lifeHTML = () => { $('#tn-lives').innerHTML = Array.from({ length: L0 }, (_, k) => `<i class="${k < lives ? 'on' : ''}"></i>`).join(''); };
-    lifeHTML();
+    const stage = $('#tn-stage'), word = $('#tn-word'); Scene.at(stage);
     const speed = () => 0.012 + Math.min(done, 40) * 0.0003 + (Math.min(lv, 4) - 1) * 0.001; // % chiều cao mỗi ms: lúc đầu ~8 giây mới chạm đáy, sau 40 từ còn ~4 giây
     function next() {
       if (i >= pool.length) i = 0;
@@ -2407,7 +2402,7 @@
     const TN = { 1: 'thanh 1', 2: 'thanh 2', 3: 'thanh 3', 4: 'thanh 4', 5: 'thanh nhẹ' };
     const why = (t, want) => 'Bạn chọn ' + TN[t] + ', đúng là ' + TN[want] + '.';
     function loseLife(why) {
-      lives--; combo = 0; lifeHTML(); $('#tn-combo').textContent = 0;
+      lives--; combo = 0; lifeUI(lives, L0); $('#tn-combo').textContent = 0; Scene.light(0);
       const w = cur.w;
       mark('tones', w.hz, false);
       if (!missed.find((m) => m.hz === w.hz)) { missed.push(w); }
@@ -2431,7 +2426,7 @@
         const gain = 10 * cur.w.hz.length * Math.min(1 + Math.floor(combo / 5), 4);
         score += gain;
         Music.tempo(1 + Math.min(done, 40) * 0.006); // tới 40 từ thì nhạc nhanh hơn ~24%
-        $('#tn-score').textContent = score; $('#tn-combo').textContent = combo;
+        $('#tn-score').textContent = score; $('#tn-combo').textContent = combo; Scene.light(combo);
         reveal(); word.classList.add('pop'); sfx('ok');
         flash(`<span class="tn-fl"><span class="zh">${toneHz(cur.w)}</span><span class="tn-ms">${toneMarks(cur.w)}</span></span><span class="tn-py">${esc(cur.w.py)}</span><span class="note">${esc(cur.w.vi || '')} · +${gain}</span>`);
         if (combo % 5 === 0 && combo) stage.classList.add('fire'); else stage.classList.remove('fire');
@@ -2511,14 +2506,14 @@
       if (bag.map((t) => t.zh).join('') === s.tiles.map((t) => t[0]).join('') && bag.length > 1) bag.push(bag.shift());
       const ans = [];
       let done = false;
-      app.innerHTML = `<div class="gm-full or-full">
+      app.innerHTML = `<div class="gm-full or-full v2">
         ${hudBar('or-stop', [['Mạng', hearts(lives, L0)], ['Câu', `<b>${n + 1}</b>`], ['Đúng', `<b id="pt-r">${right}</b>`]])}
-        ${arena('order', `${timeBar('or-clock')}<div class="card or-q" id="or-q"><p class="or-vi">${esc(s.vi)}</p><p class="note or-pat">${lvTag(s.lv)}${esc(s.pat)}</p></div>
+        ${arena('order', `${Scene.html('order', Scene.lit(right))}${timeBar('or-clock')}<div class="card or-q" id="or-q"><p class="or-vi">${esc(s.vi)}</p><p class="note or-pat">${lvTag(s.lv)}${esc(s.pat)}</p></div>
         <div class="or-well" id="or-well"></div>
         <div class="or-bag" id="or-bag"></div>`)}
         <div class="or-acts" id="or-acts"><button class="btn" id="or-clear">Xóa hết</button><button class="btn primary" id="or-check" disabled>Kiểm tra</button></div>
       </div>`;
-      fitFull();
+      fitFull(); Scene.at($('#or-well'));
       $('#or-stop').addEventListener('click', viewOrder);
       // màu gạch cố định theo mảnh (không theo chỗ đứng) để gạch giữ màu khi bay lên/rơi xuống
       const tile = (t, where) => t.py
@@ -2530,6 +2525,8 @@
         $('#or-check').disabled = bag.length > 0;
       }
       draw();
+      // giữ chỗ cho đống mảnh từ đầu để khung xếp và chân trời đứng yên cả câu (máy thấp thì để khung xếp nở ra)
+      if (innerHeight > 740) $('#or-bag').style.minHeight = $('#or-bag').offsetHeight + 'px';
       /* Gạch bay: nhớ chỗ cũ, vẽ lại, rồi cho gạch ở chỗ mới bay từ chỗ cũ tới (bắn lên thì vượt quá một chút rồi đáp xuống). */
       function fly(id, from, up) {
         const el = $(`.or-tile[data-i="${id}"]`); if (!el || !el.animate) return;
@@ -2614,7 +2611,8 @@
         if (ok) { right++; $('#pt-r').textContent = right; } else { lives--; lifeUI(lives, L0); wrong.push(s); }
         $('#or-well').classList.add(ok ? 'right' : 'wrong');
         // khung đáp án thay chỗ đống mảnh, nút "Câu tiếp" vẫn ở dưới cùng
-        $('#or-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : late ? 'Hết giờ. Câu đúng là:' : 'Chưa đúng. Câu đúng là:'}</b>
+        Scene.light(right); const bh = $('#or-bag').offsetHeight;
+        $('#or-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}" style="min-height:${bh}px"><b>${ok ? 'Đúng rồi!' : late ? 'Hết giờ. Câu đúng là:' : 'Chưa đúng. Câu đúng là:'}</b>
           <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(s.zh)}</div><div class="py-line">${esc(s.tiles.map((t) => t[1]).filter(Boolean).join(' '))}</div><div class="note">${esc(s.t)}</div></div>${sayBtn(s.zh)}</div></div>`;
         const go = lives > 0 && n + 1 < qs.length;
         $('#or-acts').innerHTML = endBtn('or-next', go, true);
@@ -2821,14 +2819,14 @@
     let prCk = null;
     const wrongBy = {};
     music('pairs');
-    app.innerHTML = `<div class="gm-full pr-full">
+    app.innerHTML = `<div class="gm-full pr-full v2">
       ${hudBar('pr-stop', [['Cặp', '<b id="pr-f">0</b>/8'], ['Lượt', '<b id="pr-m">0</b>'], ['Còn', `<b id="pr-t">${fmtT(LIM)}</b>`]])}
-      ${arena('pairs', `${timeBar('pr-clock')}<div class="pr-grid" id="pr-grid">${cards.map((c, i) => `<button class="pr-card" data-i="${i}" aria-label="Thẻ ${i + 1}"><span class="pr-in">
+      ${arena('pairs', `${Scene.html('pairs')}${timeBar('pr-clock')}<div class="pr-grid" id="pr-grid">${cards.map((c, i) => `<button class="pr-card" data-i="${i}" aria-label="Thẻ ${i + 1}"><span class="pr-in">
         <span class="pr-face pr-back"><span>對</span></span>
         <span class="pr-face pr-front ${c.side}">${c.side === 'hz' ? `<span class="zh">${esc(c.w.hz)}</span>` : c.side === 'py' ? `<span class="pr-py">${esc(c.w.py)}</span>` : `<span class="pr-vi">${esc(c.w.vi)}</span>`}</span>
       </span></button>`).join('')}</div>`)}
     </div>`;
-    fitFull();
+    fitFull(); Scene.at($('#pr-grid'), .62);
     $('#pr-stop').addEventListener('click', viewPairs);
     cleanup = () => clearInterval(tick);
     $('#pr-grid').addEventListener('click', (e) => {
@@ -2846,7 +2844,7 @@
       moves++; $('#pr-m').textContent = moves;
       const [x, y] = open.map((el) => cards[+el.dataset.i]); const pair = open; open = [];
       if (x.p === y.p) {
-        found++; $('#pr-f').textContent = found; sfx('ok'); if (prCk && found < 8) prCk.add(TIME.bonus.pairs);
+        found++; $('#pr-f').textContent = found; sfx('ok'); Scene.light(found); if (prCk && found < 8) prCk.add(TIME.bonus.pairs);
         setTimeout(() => pair.forEach((el) => el.classList.add('got')), 250);
         if (found === 8) setTimeout(finish, 700);
       } else {
@@ -3037,7 +3035,7 @@
       sfx(ok ? 'ok' : 'bad');
       if (ok) { right++; streak++; bestStreak = Math.max(bestStreak, streak); } else { streak = 0; lives--; lifeUI(lives, L0); }
       const r = $('#pt-r'); if (r) r.textContent = right;
-      const sk = $('#pt-sk'); if (sk) { sk.querySelector('b').textContent = streak; sk.classList.toggle('hot', streak >= 3); }
+      const sk = $('#pt-sk'); if (sk) { sk.querySelector('b').textContent = streak; sk.classList.toggle('hot', streak >= 3); } Scene.light(streak);
       qList.forEach(([q, good]) => { markK(q.hz, good); mark('parts', q.hz, good); if (!good && !wrong.includes(q)) { wrong.push(q); } });
       saveG();
       const go = lives > 0 && n + 1 < qs.length;
@@ -3045,7 +3043,7 @@
       $('#pt-next').addEventListener('click', () => { if (go) { n++; show(); } else finish(); });
       autoNext('#pt-next', go, wait);
     };
-    const bind = () => { fitFull(); $('#pt-stop').addEventListener('click', viewParts); };
+    const bind = (at, y) => { fitFull(); Scene.at($(at), y); $('#pt-stop').addEventListener('click', viewParts); };
 
     function show() { sayNo(n + 1); if (mode === 'build') loadStrokes().then(() => showBuild(qs[n])); else ({ fam: showFam, sound: showSound })[mode](qs[n]); }
 
@@ -3080,13 +3078,13 @@
           <g transform="translate(0 900) scale(1 -1)">${D.s.map((d, i) => `<clipPath id="${uid}-${i}"><path d="${d}"/></clipPath>`).join('')}
           ${D.m.map((m, i) => `<path class="sk" data-i="${i}" clip-path="url(#${uid}-${i})" d="M${m.map((p) => p.join(' ')).join('L')}"/>`).join('')}</g></svg>`
         : `<svg class="pt-oly-svg" viewBox="0 0 1024 1024" aria-hidden="true"><g class="pt-grid"><rect x="16" y="16" width="992" height="992"/><path d="M512 16V1008M16 512H1008M16 16L1008 1008M1008 16L16 1008"/></g></svg>`;
-      app.innerHTML = `<div class="gm-full pt-full">${hud()}
-        ${arena('parts', `${timeBar('pt-clock')}<div class="card or-q" id="pt-ask"></div>
+      app.innerHTML = `<div class="gm-full pt-full v2">${hud()}
+        ${arena('parts', `${Scene.html('parts', Scene.lit(streak))}${timeBar('pt-clock')}<div class="card or-q" id="pt-ask"></div>
         <div class="pt-stage"><div class="pt-frame pt-oly" id="pt-frame">${svg}<span class="pt-res zh" id="pt-res"></span></div></div>
         <div class="pt-bag" id="pt-bag"></div>`)}
         <div class="or-acts" id="pt-acts"><button class="btn" id="pt-hint">Gợi ý</button><button class="btn" id="pt-skip">Bỏ qua</button></div>
       </div>`;
-      bind();
+      bind('#pt-frame', .92);
       const skEl = $$('#pt-frame .sk');
       const len = skEl.map((el, i) => D.m[i].reduce((a, p, j, m) => a + (j ? Math.hypot(p[0] - m[j - 1][0], p[1] - m[j - 1][1]) : 0), 0) + 120);
       skEl.forEach((el, i) => { el.style.strokeDasharray = len[i]; el.style.strokeDashoffset = len[i]; });
@@ -3188,12 +3186,12 @@
       const no = trap.slice(0, 3).concat(noAll.filter((c) => !trap.includes(c))).slice(0, 9 - yes.length);
       const grid = shuffle(yes.concat(no));
       let done = false;
-      app.innerHTML = `<div class="gm-full pt-full">${hud()}
-        ${arena('parts', `${timeBar('pt-clock')}<div class="fm-head"><span class="fm-rad zh no-tone">${esc(shapes[shapes.length - 1] || R.zh)}</span><div><b>Bộ ${esc(R.zh)} · <span class="pt-py">${esc(R.py || '')}</span> · ${esc(R.hv)}</b><p class="note">${esc(R.vi)} · chạm mọi chữ tra từ điển thuộc bộ này</p></div></div>
+      app.innerHTML = `<div class="gm-full pt-full v2">${hud()}
+        ${arena('parts', `${Scene.html('parts', Scene.lit(streak))}${timeBar('pt-clock')}<div class="fm-head"><span class="fm-rad zh no-tone">${esc(shapes[shapes.length - 1] || R.zh)}</span><div><b>Bộ ${esc(R.zh)} · <span class="pt-py">${esc(R.py || '')}</span> · ${esc(R.hv)}</b><p class="note">${esc(R.vi)} · chạm mọi chữ tra từ điển thuộc bộ này</p></div></div>
         <div class="fm-grid" id="fm-grid">${grid.map((c, i) => `<button class="fm-ch" data-i="${i}"><span class="zh no-tone">${esc(c.hz)}</span><span class="fm-vi"><b>${esc(c.py)}</b><br>${esc(c.vi)}</span></button>`).join('')}</div>`)}
         <div class="or-acts" id="pt-acts"><button class="btn primary" id="fm-ok">Xong</button></div>
       </div>`;
-      bind();
+      bind('#fm-grid', 1.05);
       $('#fm-grid').addEventListener('click', (e) => {
         const el = e.target.closest('.fm-ch'); if (!el || done) return;
         sfx('tap'); el.classList.toggle('sel');
@@ -3221,14 +3219,14 @@
     /* --- 聲 Tìm bộ gợi âm --- */
     function showSound(q) {
       let done = false;
-      app.innerHTML = `<div class="gm-full pt-full">${hud()}
-        ${arena('parts', `${timeBar('pt-clock')}<div class="sd-q"><span class="sd-hz zh no-tone">${esc(q.hz)}</span><span class="sd-py${hard ? ' hide' : ''}">${esc(q.py)}</span><span class="note">${esc(q.vi)}</span></div>
+      app.innerHTML = `<div class="gm-full pt-full v2">${hud()}
+        ${arena('parts', `${Scene.html('parts', Scene.lit(streak))}${timeBar('pt-clock')}<div class="sd-q"><span class="sd-hz zh no-tone">${esc(q.hz)}</span><span class="sd-py${hard ? ' hide' : ''}">${esc(q.py)}</span><span class="note">${esc(q.vi)}</span></div>
         <p class="sd-ask">Bộ phận nào <b>gợi âm đọc</b>? <span class="note">(thứ tự viên được xáo)</span></p>
         <div class="sd-opts" id="sd-opts">${shuffle([0, 1]).map((i) => `<button class="pt-piece sd-p" data-i="${i}">${pieceIn(q.parts[i], true)}</button>`).join('')}</div>
         <div id="sd-out"></div>`)}
         <div class="or-acts" id="pt-acts"></div>
       </div>`;
-      bind();
+      bind('.sd-hz', .9);
       const ck = clock('pt-clock', TIME.parts('sound', hard), () => pick(null));
       $('#sd-opts').addEventListener('click', (e) => { const el = e.target.closest('.sd-p'); if (el) pick(el); });
       function pick(el) {
@@ -3353,12 +3351,12 @@
       const head = ask === 'zh'
         ? `<div class="rd-q zh no-tone">${esc(radMain(q))}</div><p class="note">${st}${radPy(R)}${radAlt(q) ? 'Dạng bộ phận: <span class="zh no-tone">' + esc(radAlt(q)) + '</span> · ' : ''}${R.st} nét</p>`
         : `<p class="or-vi">${esc(radMean(R))}</p><p class="note">${st}${radPy(R)}Chọn hình bộ thủ</p>`;
-      app.innerHTML = `<div class="gm-full pt-full">${hudBar('rd-stop', [['Thẻ', `<b>${n + 1}</b>/${qs.length}`], ['Đúng', `<b>${right}</b>`], ['Sai', `<b>${n - right}</b>`]])}
-        ${arena('rad', `${timeBar('rd-clock')}<div class="card or-q rd-qc">${head}</div>
+      app.innerHTML = `<div class="gm-full pt-full v2">${hudBar('rd-stop', [['Thẻ', `<b>${n + 1}</b>/${qs.length}`], ['Đúng', `<b>${right}</b>`], ['Sai', `<b>${n - right}</b>`]])}
+        ${arena('rad', `${Scene.html('rad', Scene.lit(right))}${timeBar('rd-clock')}<div class="card or-q rd-qc">${head}</div>
         <div id="rd-out"></div>
         <div class="ls-opts rd-opts${ask === 'zh' ? ' txt' : ''}" id="rd-opts">${opts.map((x) => `<button class="ls-opt rd-o${ask === 'vi' ? ' zh no-tone gl' : ''}" data-n="${x}">${esc(ask === 'zh' ? radMean(DATA.bjRad[x]) : radMain(x))}</button>`).join('')}</div>`)}
         <div class="or-acts" id="rd-acts"></div></div>`;
-      fitFull();
+      fitFull(); Scene.at($('.gm-arena'), .58);
       $('#rd-stop').addEventListener('click', viewRad);
       let done = false;
       const ck = clock('rd-clock', TIME.rad(ask), () => pick(null));
@@ -3373,7 +3371,7 @@
         const r = k[q] || [0, 0];
         if (ok) { right++; r[1] = dayNo() + RAD_GAP[Math.min(r[0], RAD_GAP.length - 1)]; r[0]++; } else { r[0] = 0; r[1] = dayNo(); if (!wrong.includes(q)) wrong.push(q); }
         k[q] = r; saveG();
-        deskPush(radMain(q), 'Bộ ' + q + ' · ' + radMean(R), ok);
+        Scene.light(right); deskPush(radMain(q), 'Bộ ' + q + ' · ' + radMean(R), ok);
         $('#rd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : b ? 'Chưa đúng.' : 'Hết giờ.'}</b>${radCard(q)}</div>`;
         $('#rd-acts').innerHTML = `<button class="btn primary" id="rd-next">${n + 1 < qs.length ? 'Thẻ tiếp' : 'Xem kết quả'}</button>`;
         $('#rd-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
