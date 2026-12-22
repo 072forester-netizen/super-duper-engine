@@ -31,6 +31,26 @@
     u.pitch = p ? p.tone[0] + (man ? .25 : 0) : 1; u.rate = p ? p.tone[1] : .88;   // giọng nam thật thì không cần hạ sâu
     setTimeout(() => SS.speak(u), busy ? 80 : 0);
   }
+  /* Tiếng đúng, sai tự tạo bằng WebAudio: vẫn kêu ở nơi không có giọng đọc. */
+  let ac = null;
+  function sfx(ok) {
+    if (!SV.snd) return;
+    try {
+      ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume();
+      (ok ? [[660, 0, .14], [990, .09, .24]] : [[220, 0, .18], [175, .12, .28]]).forEach(([f, at, d]) => {
+        const o = ac.createOscillator(), g = ac.createGain(), t = ac.currentTime + at;
+        o.type = 'triangle'; o.frequency.value = f;
+        g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.2, t + .01); g.gain.exponentialRampToValueAtTime(.0001, t + d);
+        o.connect(g).connect(ac.destination); o.start(t); o.stop(t + d + .02);
+      });
+    } catch (e) { /* máy không có âm thanh */ }
+  }
+  /* Khung web trong app Android không có giọng đọc: bấm loa thì nói rõ, không im lặng. */
+  function noVoice(at) {
+    const old = $('#novoice'); if (old) old.remove();
+    at.closest('.bb, .it, .bar').insertAdjacentHTML('afterend', '<p class="sys" id="novoice" role="status">Trong app này không có giọng đọc. Mở trang bằng Chrome để nghe.</p>');
+    $('#novoice').scrollIntoView({ block: 'nearest' });
+  }
   /* ---- giờ ảo ---- */
   const DAY = [['', ''], ['星期一', 'xīng qí yī'], ['星期二', 'xīng qí èr'], ['星期三', 'xīng qí sān'], ['星期四', 'xīng qí sì'], ['星期五', 'xīng qí wǔ'], ['星期六', 'xīng qí liù'], ['星期日', 'xīng qí rì']];
   const part = (m) => (m < 720 ? ['上午', 'shàng wǔ'] : m < 780 ? ['中午', 'zhōng wǔ'] : m < 1080 ? ['下午', 'xià wǔ'] : ['晚上', 'wǎn shàng']);
@@ -40,7 +60,7 @@
   const setPy = () => { document.body.classList.toggle('nopy', !SV.py); const b = $('#t-py'); if (b) b.setAttribute('aria-pressed', SV.py); };
   document.addEventListener('click', (e) => {
     const s = e.target.closest('[data-say]'), v = e.target.closest('[data-vi]');
-    if (s) speak(s.dataset.say, s.dataset.w);
+    if (s) { if (SS) speak(s.dataset.say, s.dataset.w); else noVoice(s); }
     if (v) { const x = $('.vi', v.closest('.bb')); x.hidden = !x.hidden; v.setAttribute('aria-expanded', !x.hidden); if (!x.hidden) x.scrollIntoView({ block: 'nearest' }); }
     if (e.target.closest('#t-py')) { SV.py = !SV.py; save(); setPy(); }
     if (e.target.closest('#t-snd')) { SV.snd = !SV.snd; save(); e.target.closest('#t-snd').setAttribute('aria-pressed', SV.snd); if (!SV.snd) hush(); }
@@ -121,7 +141,8 @@
         if (o.set) SV.flags[o.set] = 1;
         if (!ok) R.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) R.log.push({ me: o.l, nat: o.nat });
-        await wait(350);
+        sfx(ok); await wait(350);
+        if (SV.snd && SS && voices.length) { speak(o.l[0], ''); await wait(reading(o.l, '')); }   // đọc câu của người chơi trước khi người kia đáp
         if (o.r) { if (N.who) { await says(N.who, o.r); } else add(`<p class="nar">${esc(o.r[2])}</p>`); }
         relShow(N.who, o.rel);
         if (o.why) add(`<p class="why">${esc(o.why)}</p>`);
