@@ -2669,7 +2669,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   /* v2.2: truyện nhập vai "Phố Nguyệt Hà" (games/talk.js) là trang đầu của Giao tiếp; bản 12 chủ đề tính giờ ở #/taipei/luyen.
      Bật bằng GAME_SITE.talk2; truyện nặng nên chỉ tải khi mở trò. */
   let talkP = null;
-  const talkLoad = () => talkP || (talkP = Promise.all(['world/story.js', 'world/voice.js', 'talk.js', 'talk.css'].map((u) => new Promise((ok, no) => {
+  const talkLoad = () => talkP || (talkP = Promise.all(['world/story.js', 'talk.js', 'talk.css'].map((u) => new Promise((ok, no) => {
     const css = u.endsWith('.css'), el = document.createElement(css ? 'link' : 'script');
     if (css) { el.rel = 'stylesheet'; el.href = dataUrl(u); } else { el.async = false; el.src = dataUrl(u); }
     el.onload = ok; el.onerror = () => no(new Error(u)); document.head.append(el);
@@ -2677,7 +2677,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   function viewStory() {
     let on = true, open = false; cleanup = () => { on = false; if (open) Talk.close(); };
     app.innerHTML = '<div class="boot" role="status"><span>Đang mở phố Nguyệt Hà…</span></div>';
-    talkLoad().then(() => { if (!on) return; open = true; Talk.open({ app, G, url: dataUrl, music, sfx, lvTag, duck: (d) => Music.duck(d), opt: optIdx, key: (i) => kName(keysOf('g.o' + (i + 1))[0] || String(i + 1)) }); },
+    talkLoad().then(() => { if (!on) return; open = true; Talk.open({ app, G, music, sfx, lvTag, duck: (d) => Music.duck(d), opt: optIdx, key: (i) => kName(keysOf('g.o' + (i + 1))[0] || String(i + 1)) }); },
       () => { if (on) app.innerHTML = '<div class="card"><p>Chưa tải được truyện. Kiểm tra mạng rồi mở lại.</p><a class="btn" href="#/">Về sảnh</a></div>'; });
   }
   function viewTaipei(arg) {

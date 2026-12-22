@@ -1,6 +1,6 @@
 /* 話 Giao tiếp nhập vai "Phố Nguyệt Hà": khung chat bản 2.x (người dùng 2026-12-22: luồng web thiết kế khung chat, luồng nội dung viết truyện).
    Trời phía sau chạy theo đồng hồ trong truyện: mặt trời, mặt trăng, màu trời, đèn cửa sổ và dãy phố đổi theo giờ và nơi chốn của từng cảnh.
-   Truyện và giọng thu sẵn nằm ở games/world/ (story.js, voice.js, voice/*.mp3), sinh bởi tools/world; luật dữ liệu ở tools/world/README.md. Không sửa tay ở đây.
+   Truyện nằm ở games/world/story.js, sinh bởi tools/world; luật dữ liệu ở tools/world/README.md. Không sửa tay ở đây.
    games.js nạp tệp này khi mở trò, rồi gọi Talk.open(ctx). Tiến độ lưu ở localStorage 'choi.world2'. Luật giao diện: DESIGN.md §9 "Khung chat". */
 window.Talk = (() => {
   'use strict';
@@ -87,54 +87,28 @@ window.Talk = (() => {
   const town = (k) => memo[k] || (memo[k] = `<svg viewBox="0 0 1200 240" preserveAspectRatio="xMidYMax meet" data-k="${k}">${(DRAW[k] || DRAW.street)()}</svg>`);
 
   /* ---------- Giọng nói ----------
-     Mỗi người một giọng. Có giọng thu sẵn thì cắt đúng đoạn của câu trong tệp âm thanh của chương; chưa thu thì dùng giọng của máy. */
+     Hai giọng của máy, ưu tiên giọng Google Đài Loan: nam đọc nhân vật nam, nữ đọc nhân vật nữ (người dùng 2026-12-22, tạm ngưng giọng thu sẵn từng người).
+     Máy không có giọng nam tiếng Trung thì hạ độ cao của giọng đang có. Câu người chơi đọc theo vai đang chơi. */
   const SS = window.speechSynthesis, SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
-  const MALE = /zhiwei|yunjhe|eddy|reed|rocko|grandpa/i;
-  let voices = [], VC = {}, pack = {}, talking = false, turn = 0, url = '';
+  const MALE = /ct[de]-|zhiwei|yunjhe|eddy|reed|rocko|grandpa/i, GG = /google/i, ME = { hai: 'hai', bao: 'bao', giao: 'de' }; // Android: ctc là nữ, ctd và cte là nam
+  let voices = [], talking = false, turn = 0, meRole = '', saying = null; // saying: giữ câu đang đọc, không thì Chrome có thể dọn mất và không báo đọc xong
   if (SS) { const g = () => { voices = SS.getVoices(); }; g(); if (SS.addEventListener) SS.addEventListener('voiceschanged', g); }
-  const au = new Audio();
   const quiet = () => { talking = false; if (C) C.duck(false); $$('.tw .talk').forEach((x) => x.classList.remove('talk')); };
-  ['ended', 'error', 'pause'].forEach((e) => au.addEventListener(e, quiet));
-  const soundOn = () => C.G.sound !== false;
-  const clip = (t, who) => VC[(who || '') + '|' + t], canSay = (t, who) => !!clip(t, who) || !!(SS && voices.length);
-  /* Tệp giọng cả chương nặng vài MB nên chỉ xin đúng đoạn byte của câu sắp nói; nơi nào không cho xin từng đoạn (trả 200) thì dùng luôn cả tệp vừa nhận. */
-  function loadVoice(k) { VC = (window.VOICE || {})[k] || {}; pack = { url: C.url(`world/voice/${k}.mp3`), got: {}, first: null, whole: null }; }
-  function grab(h) {
-    const pk = pack, key = h[0], cut = () => pk.whole.slice(h[0], h[0] + h[1]);
-    if (pk.whole) return Promise.resolve(cut());
-    if (pk.got[key]) return pk.got[key];
-    const ask = () => fetch(pk.url, { headers: { Range: `bytes=${h[0]}-${h[0] + h[1] - 1}` } }).then((r) => { if (!r.ok) throw 0; return r.arrayBuffer().then((b) => { if (r.status === 206) return b; pk.whole = b; return cut(); }); });
-    const p = pk.first ? pk.first.then(() => (pk.whole ? cut() : ask())) : ask(); // câu đầu cho biết máy chủ có trả từng đoạn không
-    if (!pk.first) pk.first = p.catch(() => {});
-    pk.got[key] = p; p.catch(() => { delete pk.got[key]; });
-    return p;
-  }
-  const ready = (l, who) => { const h = l && soundOn() && clip(l[0], who); if (h) grab(h).catch(() => {}); };
-  const hush = () => { turn++; au.pause(); if (SS) SS.cancel(); quiet(); };
-  function voiceFor(who) {
-    const n = (v) => v.lang.replace('_', '-').toLowerCase(), p = P[who];
-    const tw = ['zh-tw', 'zh-hant', 'cmn-hant', 'zh'].map((c) => voices.filter((v) => n(v).startsWith(c))).find((l) => l.length) || [];
-    if (!p) return [tw[0]];
-    const same = tw.filter((v) => MALE.test(v.name) === (p.g === 'm')), pool = same.length ? same : tw;
-    return [pool[Object.keys(P).filter((k) => P[k].g === p.g).indexOf(who) % pool.length], p.g === 'm' && same.length > 0];
+  const soundOn = () => C.G.sound !== false, canSay = () => !!(SS && voices.length);
+  const hush = () => { turn++; if (SS) SS.cancel(); quiet(); };
+  const isMan = (who) => { const p = P[who || ME[meRole]]; return !!p && p.g === 'm'; };
+  function voiceFor(man) {
+    const n = (v) => v.lang.replace('_', '-').toLowerCase();
+    const tw = ['zh-tw', 'zh-hant', 'cmn-hant', 'cmn-tw', 'zh'].map((c) => voices.filter((v) => n(v).startsWith(c))).find((l) => l.length) || [];
+    const same = tw.filter((v) => MALE.test(v.name + v.voiceURI) === man), of = (l) => l.find((v) => GG.test(v.name)) || l[0];
+    return [of(same) || of(tw), same.length > 0];
   }
   function speak(t, who, from) {
-    hush(); const me = turn, h = clip(t, who), on = () => { C.duck(true); if (from) from.classList.add('talk'); };
-    if (h) {
-      talking = true;
-      grab(h).then((b) => {
-        if (me !== turn) return;
-        URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' }));
-        au.src = url; talking = true; on(); return au.play();
-      }).catch(() => { if (me === turn) quiet(); });
-      return;
-    }
-    if (!SS || !voices.length) return;
-    const u = new SpeechSynthesisUtterance(t.replace(/……/g, '，')), [v, man] = voiceFor(who), p = P[who];
-    u.lang = 'zh-TW'; if (v) u.voice = v;
-    u.pitch = p ? p.tone[0] + (man ? .25 : 0) : 1; u.rate = p ? p.tone[1] : .88; // giọng nam thật thì không cần hạ sâu
+    hush(); if (!canSay()) return;
+    const me = turn, man = isMan(who), [v, real] = voiceFor(man), u = saying = new SpeechSynthesisUtterance(t.replace(/……/g, '，'));
+    u.lang = 'zh-TW'; if (v) u.voice = v; u.pitch = man && !real ? .6 : 1; u.rate = .92;
     u.onend = u.onerror = () => { if (me === turn) quiet(); };
-    setTimeout(() => { if (me === turn) { on(); SS.speak(u); } }, 80);
+    talking = true; setTimeout(() => { if (me === turn) { C.duck(true); if (from) from.classList.add('talk'); SS.speak(u); } }, 80); // Chrome Android nuốt câu nếu đọc ngay sau cancel
   }
   const sayBtn = (t, w = '') => `<button class="tw-ic" type="button" data-tsay="${esc(t)}" data-w="${w}" aria-label="Nghe">${SPK}</button>`;
 
@@ -207,8 +181,7 @@ window.Talk = (() => {
   /* ---------- Khung chat ---------- */
   function play(run, from) {
     const ND = ST[run.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (x) => !!SV.flags[x], first = ND[run.id], role = roleOf(run.k);
-    run.met = run.met || Object.keys(run.rel);
-    loadVoice(run.k);
+    meRole = role.id; run.met = run.met || Object.keys(run.rel);
     let place = '', shown = null, lastWho = null, my = 0, log, list, ask;
     const nodePlace = (N) => N.pl || W.place[N.bg] || '';
     const draw = () => {
@@ -231,19 +204,17 @@ window.Talk = (() => {
     const head = (who) => `<div class="tw-m npc${who ? '' : ' paper'}${lastWho === (who || 'book') ? ' same' : ''}">${av(who)}<div class="tw-c"><span class="tw-n">${who ? `<span class="zh no-tone">${esc(P[who].zh)}</span>` : 'Trong cuốn sổ'}</span>`;
     const stamp = () => `<time>${hm(run.min)}</time>`;
     async function says(who, l) { // "đang gõ…" rồi tin hiện ra
-      ready(l, who);
       if (who) {
         if (!run.met.includes(who)) run.met.push(who);
         speaker(who); add(`${head(who)}<div class="tw-b typing" aria-label="đang nhắn"><i></i><i></i><i></i></div></div></div>`, lastWho);
         await wait(Math.min(1100, 350 + l[0].length * 22)); list.lastElementChild.remove();
       }
       add(`${head(who)}<div class="tw-b">${lines(l, ' hidden')}<div class="tw-r">${sayBtn(l[0], who)}<button class="tw-mean" type="button" aria-expanded="false">Nghĩa</button>${stamp()}</div></div></div></div>`, who || 'book');
-      if (soundOn() && canSay(l[0], who)) speak(l[0], who, list.lastElementChild);
+      if (soundOn() && canSay()) speak(l[0], who, list.lastElementChild);
     }
-    async function heard(l, who) { // chờ nghe hoặc đọc xong tin trước; chạm vào nền thì đi tiếp luôn
-      if (!soundOn() || !canSay(l[0], who)) return wait(450 + l[0].length * 45);
-      if (!clip(l[0], who)) return wait(500 + l[0].length * 200 / ((P[who] || { tone: [1, .88] }).tone[1]));
-      const end = Date.now() + 2500 + l[0].length * 420; let skip = false;
+    async function heard(l) { // chờ nghe hoặc đọc xong tin trước; chạm vào nền thì đi tiếp luôn
+      if (!soundOn() || !canSay()) return wait(450 + l[0].length * 45);
+      const end = Date.now() + 1800 + l[0].length * 340; let skip = false;
       while (!skip && soundOn() && talking && Date.now() < end) { const t0 = Date.now(); await wait(150); skip = Date.now() - t0 < 120; }
       return skip ? undefined : wait(250);
     }
@@ -274,7 +245,7 @@ window.Talk = (() => {
       if ('wx' in N) run.wx = N.wx; bigSky().classList.toggle('rain', run.wx === 'mua'); // trời mưa kéo dài tới khi truyện đổi thời tiết
       shown = t; now(); save();
       if (N.nar) { add(`<p class="tw-nar">${esc(N.nar)}</p>`); await wait(500); }
-      for (const m of N.pre || []) { await says(m.who, m.l); await heard(m.l, m.who); }
+      for (const m of N.pre || []) { await says(m.who, m.l); await heard(m.l); }
       await says(N.who, l);
       if (N.end) {
         const e = SV.ends[run.k] = SV.ends[run.k] || []; if (!e.includes(id)) e.push(id);
@@ -297,15 +268,15 @@ window.Talk = (() => {
         if (o.set) SV.flags[o.set] = 1;
         if (!ok) run.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) run.log.push({ me: o.l, nat: o.nat });
-        ready(o.l, ''); ready(o.r, N.who); await wait(350);
-        if (soundOn() && canSay(o.l[0], '')) { speak(o.l[0], ''); await heard(o.l, ''); } // đọc câu của người chơi trước khi người kia đáp
+        await wait(350);
+        if (soundOn() && canSay()) { speak(o.l[0], ''); await heard(o.l); } // đọc câu của người chơi trước khi người kia đáp
         if (o.r) { if (N.who) await says(N.who, o.r); else add(`<p class="tw-nar">${esc(o.r[2])}</p>`); }
         relShow(N.who, o.rel);
         if (o.why) add(`<p class="tw-why">${esc(o.why)}</p>`);
         save();
         if (!o.go) { choose(N, l, opts.filter((x) => x !== o)); return; }
         if (!ok) { button('Tiếp tục', () => node(o.go).catch(() => {})); return; } // có lời giải thích: chờ đọc xong
-        if (o.r) await heard(o.r, N.who);
+        if (o.r) await heard(o.r);
         await node(o.go);
       };
       const go = (i) => pick(i).catch((e) => { if (e) throw e; });
@@ -345,18 +316,16 @@ window.Talk = (() => {
   function onClick(e) {
     const s = e.target.closest('[data-tsay]'), v = e.target.closest('.tw-mean');
     if (s) {
-      if (clip(s.dataset.tsay, s.dataset.w) || (SS && voices.length)) speak(s.dataset.tsay, s.dataset.w, s.closest('.tw-m') || s);
+      if (canSay()) speak(s.dataset.tsay, s.dataset.w, s.closest('.tw-m') || s);
       else { $$('.tw-novoice').forEach((x) => x.remove()); (s.closest('.tw-m, .tw-row') || s).insertAdjacentHTML('afterend', '<p class="tw-sys tw-novoice" role="status">Máy này không có giọng đọc tiếng Trung. Mở web bằng Chrome để nghe.</p>'); }
     }
     if (v) { const x = $('.vi', v.closest('.tw-b')); x.hidden = !x.hidden; v.setAttribute('aria-expanded', !x.hidden); if (!x.hidden) v.closest('.tw-m').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }
     if (e.target.closest('#btn-sound') && !soundOn()) hush();
   }
   const onKey = (e) => { if (keyFn && !e.defaultPrevented && !e.ctrlKey && !e.metaKey && !e.altKey) keyFn(e); };
-  // có máy chỉ cho phát tiếng sau khi người dùng chạm
-  const unlock = () => { au.src = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA=='; au.play().catch(() => {}); };
   function open(ctx) {
     C = ctx; W = window.WORLD; P = W.people; ST = window.STORY;
-    document.addEventListener('click', onClick); document.addEventListener('keydown', onKey); document.addEventListener('click', unlock, { capture: true, once: true });
+    document.addEventListener('click', onClick); document.addEventListener('keydown', onKey);
     home();
   }
   function close() { gen++; keyFn = null; hush(); document.removeEventListener('click', onClick); document.removeEventListener('keydown', onKey); if (SV.run) save(); }
