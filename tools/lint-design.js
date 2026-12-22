@@ -54,5 +54,7 @@ for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js'
   const h = fs.readFileSync(path.join(root, 'choi/index.html'), 'utf8'), v = (/const V = '([\d.]+)'/.exec(fs.readFileSync(path.join(root, 'choi/sw.js'), 'utf8')) || [])[1];
   for (const m of h.matchAll(/(?:\?v=|ver: ')([\d.]+)/g)) if (m[1] !== v) errs.push(`choi/index.html số bản ${m[1]} khác choi/sw.js ${v}`);
 }
+// truyện Giao tiếp đã tách phải khớp story.js
+try { require('child_process').execFileSync(process.execPath, [path.join(__dirname, 'split-story.js'), '--check']); } catch (e) { errs.push(String(e.stdout || e.message).trim()); }
 if (errs.length) { console.log(errs.join('\n')); console.log(`\n${errs.length} chỗ lệch luật thiết kế.`); process.exit(1); }
 console.log('Thiết kế: không có chỗ lệch luật.');
