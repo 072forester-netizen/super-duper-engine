@@ -1,7 +1,7 @@
 """Chương sau của sáu truyện dài (trinh thám, xuyên không, khởi nghiệp, tình cảm, sinh tồn, tòa soạn). Được story.py nạp sau story8.py.
-Lời thoại ở story9a.txt (chương 2), story9b.txt và story9c.txt (chương 3); cách viết: xem đầu story7.py. them(vai, chương) nối chương vào cuối vai."""
+Lời thoại ở story9a.txt (chương 2), story9b.txt và story9c.txt (chương 3), story9d.txt và story9e.txt (chương 4); cách viết: xem đầu story7.py. them(vai, chương) nối chương vào cuối vai."""
 def them(id, chs): next(r for r in W['roles'] if r['id'] == id)['chs'].extend(chs.split())
-dung('story9a.txt'); dung('story9b.txt'); dung('story9c.txt')
+dung('story9a.txt'); dung('story9b.txt'); dung('story9c.txt'); dung('story9d.txt'); dung('story9e.txt')
 P('qin', '秦先生', 'Qín xiān shēng', 'ông Tần, người có con thỏ thứ hai', '秦', 'v', 'm', [.8, .84], 'Điềm đạm, úp mở, tìm người suốt hai mươi năm.')
 P('yushi', '老玉匠', 'lǎo yù jiàng', 'người thợ ngọc già', '匠', 'o', 'm', [.7, .88], 'Gắt gỏng, nói tới cha thì dịu hẳn.')
 P('paimai', '拍賣員', 'pāi mài yuán', 'nhân viên nhà đấu giá', '拍', 'b', 'f', [1.04, .98], 'Lịch sự lạnh lùng, hé lộ đúng nửa câu.')
@@ -22,3 +22,14 @@ P('linma', '林媽媽', 'Lín mā ma', 'mẹ của Tiểu Lâm', '林', 'v', 'f'
 P('shezhang', '社長', 'shè zhǎng', 'chủ báo', '社', 'o', 'm', [.72, .82], 'Mệt mỏi, thẳng thắn, không xin nương tay.')
 them('trinh', 'trinh3'); them('xuyen', 'xuyen3'); them('mo', 'mo3'); them('yeu', 'yeu3'); them('nui', 'nui3'); them('toa', 'toa3')
 W['facts'] += [['tg3', 'qin', 'Muốn làm anh họ hơn làm người buôn đồ cổ.'], ['tg4', 'zhao', 'Ba mươi năm nghe vợ nói mơ mà không dám kể.'], ['th3', 'linjing', 'Hai mươi năm mới dám trả lại một tấm danh thiếp.'], ['th5', 'xiubiao', 'Nhớ cho phần của hai người.'], ['ti2', 'ouyang', 'Thua vì gồng một mình, không phải vì giá.'], ['ti4', 'dianzhang', 'Nghỉ việc vì không chịu chụp ghế trống.'], ['tj2', 'qiaoma', 'Sợ nhất nghe hai chữ "không sao".'], ['tj5', 'qiao', 'Che hai cái ô giữa trời nắng để bạn dễ tìm.'], ['tk2', 'linma', 'Hai mươi năm đứng ở phía bên kia cánh cửa.'], ['tk4', 'guan', 'Câu cuối của Tiểu Lâm là về những ngôi sao.'], ['tl4', 'shezhang', 'Lập tờ báo vì cha mất trong một hầm mỏ không ai đưa tin.']]
+
+P('waipo', '外婆', 'wài pó', 'bà ngoại Tú Cầm, sáu mươi sáu tuổi', '婆', 'r', 'f', [.92, .86], 'Vừa bóc đậu vừa kể, hay tự cười mình.')
+P('xiubiao2', '老修錶師傅', 'lǎo xiū biǎo shī fu', 'người thợ đồng hồ, bốn mươi sáu năm sau', '錶', 'g', 'm', [.68, .76], 'Trách yêu, đếm thời gian chính xác tới từng ngày.')
+P('xiaoyuma', '小宇媽媽', 'Xiǎo Yǔ mā ma', 'mẹ của Tiểu Vũ', '媽', 'o', 'f', [1.0, .96], 'Hỏi thẳng, để ý từng thay đổi nhỏ của con.')
+P('luyin2', '唱片行老闆', 'chàng piàn háng lǎo bǎn', 'cô chủ tiệm đĩa cũ', '唱', 'v', 'f', [.98, .88], 'Buồn ngủ như bố, giữ lời hứa rất chặt.')
+P('weisheng', '衛生局人員', 'wèi shēng jú rén yuán', 'nhân viên Sở Y tế', '衛', 'g', 'f', [.96, 1.0], 'Khô khan, tin giấy hơn tin lời, công bằng.')
+P('xiama', '小夏媽媽', 'Xiǎo Xià mā ma', 'mẹ của Tiểu Hạ', '夏', 'y', 'f', [1.02, 1.16], 'Hỏi ba câu một lúc, vừa nói vừa phơi quần áo.')
+P('shenqing', '國家公園人員', 'guó jiā gōng yuán rén yuán', 'nhân viên vườn quốc gia', '園', 'g', 'f', [1.0, .92], 'Đúng quy định từng chữ, tốt bụng ở ô ghi chú.')
+P('gongren2', '工廠工人', 'gōng chǎng gōng rén', 'người công nhân có con học trường làng', '工', 'b', 'm', [.8, .9], 'Cộc lốc, mệt, giấu một bí mật trong túi áo.')
+them('trinh', 'trinh4'); them('xuyen', 'xuyen4'); them('mo', 'mo4'); them('yeu', 'yeu4'); them('nui', 'nui4'); them('toa', 'toa4')
+W['facts'] += [['tm2', 'yushi', 'Bốn mươi năm hận một cái tủ, nhưng năm nào cũng thay vải che.'], ['tm3', 'paimai', 'Từng ghi lùi ngày ba hôm để cứu một cái tủ.'], ['tn1', 'waipo', 'Có một khuôn mặt nghĩ thế nào cũng không nhớ ra.'], ['tn2', 'xiubiao2', 'Chờ bốn mươi sáu năm, không dám đi du lịch.'], ['to2', 'weisheng', 'Nghĩ rằng quán để tâm là quán hỏi chỗ nào làm tốt hơn.'], ['to3', 'aman', 'Sợ hơn khi bạn không nói rằng bạn cũng sợ.'], ['tp2', 'xiama', 'Không cần con "tốt lắm", chỉ cần biết có ai ở bên con.'], ['tp3', 'wenmao', 'Hồi trẻ từng bỏ lỡ cơ hội sang Nhật vì sợ.'], ['tq3', 'linma', 'Để ý thấy đầu gối anh Quan đau.'], ['tr3', 'gongren2', 'Chính tay nối cái ống xả.'], ['tr5', 'laojizhe', 'Con số viết sai làm một gia đình mất nhà.']]
