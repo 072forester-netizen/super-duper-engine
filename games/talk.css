@@ -37,7 +37,7 @@ body:has(.tw) .dock { transform: translate(-50%, 160%); visibility: hidden; }
 .rain > .tw-rain::before { animation: tw-rain .5s linear infinite; } .rain > .tw-rain::after { animation: tw-rain .46s linear infinite; }
 @keyframes tw-rain { to { transform: translateY(var(--t)); } }
 /* sông Nguyệt Hà: vệt mặt trời, mặt trăng vỡ thành vạch trên mặt nước */
-.tw-riv { position: absolute; inset: var(--hy) 0 0; background: linear-gradient(color-mix(in srgb, var(--s3) 34%, transparent), transparent 40px), linear-gradient(transparent, var(--g-night) min(70%, 320px)); }
+.tw-riv { position: absolute; inset: var(--hy) 0 0; background: linear-gradient(color-mix(in srgb, var(--s3) 34%, transparent), transparent 40px), linear-gradient(transparent, color-mix(in srgb, var(--s2) 20%, #081020) min(100%, 560px)); }
 .tw-riv::before { content: ""; position: absolute; left: calc(var(--sx) - 40px); top: 2px; width: 80px; height: 180px; opacity: .55; clip-path: polygon(36% 0, 64% 0, 100% 100%, 0 100%);
   background: repeating-linear-gradient(#dfe8ff 0 2px, transparent 2px 11px); -webkit-mask: linear-gradient(#000, transparent); mask: linear-gradient(#000, transparent); }
 .day > .tw-riv::before { background: repeating-linear-gradient(#ffdca4 0 2px, transparent 2px 11px); }
@@ -52,9 +52,9 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-prog { position: absolute; left: 16px; right: 16px; bottom: 0; height: 2px; border-radius: 2px; overflow: hidden; background: rgba(255, 255, 255, .2); }
 .tw-prog i { display: block; height: 100%; background: var(--lit); transform: scaleX(0); transform-origin: 0 0; transition: transform .8s var(--out); }
 .tw-who, .tw-ppl { display: none; }
-.tw-log { overflow: hidden auto; overscroll-behavior: contain; display: flex; flex-direction: column; padding: 0 12px 12px; outline: 0; scrollbar-width: none; -webkit-mask: linear-gradient(transparent, #000 40px); mask: linear-gradient(transparent, #000 40px); }
+.tw-log { overflow: hidden auto; overscroll-behavior: contain; display: flex; flex-direction: column; padding: 0 12px 16px; outline: 0; scrollbar-width: none; --fade: linear-gradient(transparent, #000 40px calc(100% - 12px), transparent); -webkit-mask: var(--fade); mask: var(--fade); }
 .tw-list { will-change: transform; margin-top: auto; padding-top: 48px; display: flex; flex-direction: column; gap: 12px; }
-.tw-title { text-align: center; padding-bottom: 12px; text-shadow: 0 2px 12px rgba(4, 10, 24, .7); } .tw-title small { font-size: var(--fs-4); } .tw-title h2 { font-size: var(--fs-1); }
+.tw-title { text-align: center; padding-bottom: 12px; text-shadow: 0 2px 12px rgba(4, 10, 24, .7); } .tw-title small { font-size: var(--fs-4); } .tw-title h2 { font-size: var(--fs-1); } .tw-title p { margin-top: 4px; font-size: var(--fs-4); }
 .tw-at { align-self: center; margin-top: 8px; padding: 4px 16px; border-radius: 999px; background: rgba(8, 16, 32, .72); font-size: var(--fs-4); text-align: center; }
 .tw-at b { margin-right: 8px; color: var(--sunlit); font-family: var(--disp); } .tw-at .zh { font-weight: 700; }
 .tw-nar { align-self: center; max-width: 36rem; padding: 8px 16px; border-radius: var(--r-l); background: rgba(8, 16, 32, .72); font-size: var(--fs-3); line-height: 1.55; text-align: center; text-wrap: pretty; }
@@ -77,7 +77,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-m.me { align-self: flex-end; padding: 0 0 0 48px; } .me .tw-b { padding-bottom: 12px; border-radius: var(--r-l) 2px var(--r-l) var(--r-l); background: var(--lit); color: var(--tier-deep); } .me .tw-b :is(.py, time) { color: inherit; opacity: .78; } .me time { display: block; text-align: right; margin-bottom: -4px; }
 .me.x .tw-b { background: #ffb3a6; color: #45110a; }
 .tw-why { align-self: flex-end; max-width: 30rem; margin-left: 48px; padding: 12px 16px; border-radius: var(--r-l); background: color-mix(in srgb, #ff8574 18%, var(--sf)); font-size: var(--fs-3); line-height: 1.5; }
-.tw-list > .in { animation: tw-in .52s var(--ease); } .tw-list > .pop .tw-b > * { animation: tw-fade .46s .14s ease-out backwards; } .tw-list > .me, .tw-list > .in.tw-why { transform-origin: 100% 0; }
+.tw-list > .in { animation: tw-in .64s var(--ease); } .tw-list > .pop .tw-b > * { animation: tw-fade .46s .14s ease-out backwards; } .tw-list > .me, .tw-list > .in.tw-why { transform-origin: 100% 0; }
 @keyframes tw-in { from { opacity: 0; transform: translateY(16px); } } @keyframes tw-fade { from { opacity: 0; } }
 .tw > .tw-fly { position: fixed; z-index: 3; margin: 0; padding: 0; max-width: none; pointer-events: none; will-change: transform; } .tw-fly > .tw-c { flex: 1; }
 .typing { display: flex; gap: 4px; padding: 16px; } .typing i { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); animation: tw-dot 1.2s ease-in-out infinite; } .typing i:nth-child(2) { animation-delay: .15s; } .typing i:nth-child(3) { animation-delay: .3s; }
@@ -97,16 +97,15 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 .tw-mood::after { content: ""; position: absolute; inset: 72% 0 0; background: #0a1424; }
 
 /* khung đáy: việc cần làm và các câu đáp */
-.tw-ask { display: grid; align-content: start; gap: 8px; max-height: min(54dvh, 480px); overflow: hidden auto; overscroll-behavior: contain; background: rgba(10, 18, 34, .94); will-change: transform; --skirt: rgba(10, 18, 34, .94);
-  box-shadow: 0 60px 0 var(--skirt), 0 120px 0 var(--skirt), 0 180px 0 var(--skirt), 0 240px 0 var(--skirt), 0 320px 0 var(--skirt); /* vạt dưới, để khung thấp xuống từ từ mà không hở nền */ }
-.tw-ask.on { padding: 12px 12px max(12px, env(safe-area-inset-bottom)); border-radius: var(--r-l) var(--r-l) 0 0; animation: tw-tray .52s var(--ease); }
+.tw-ask { display: grid; align-content: start; gap: 8px; max-height: min(54dvh, 480px); overflow: hidden auto; overscroll-behavior: contain; will-change: transform; } /* không có nền: chat và cảnh chiếm hết màn hình */
+.tw-ask:empty { min-height: max(4px, env(safe-area-inset-bottom)); } .tw > .tw-ghost { position: fixed; z-index: 2; margin: 0; min-height: 0; max-height: none; pointer-events: none; } .tw-ghost, .tw-ghost * { animation: none !important; }
+.tw-ask.on { padding: 12px 12px max(12px, env(safe-area-inset-bottom)); animation: tw-tray .64s var(--ease); }
 @keyframes tw-tray { from { transform: translateY(24px); opacity: 0; } }
-.tw-ask.gone > * { opacity: 0; transition: opacity .28s ease-out; } .tw-wait { align-self: center; padding: 12px; font-size: var(--fs-4); color: var(--muted); text-align: center; animation: tw-fade .4s .5s backwards; }
-.tw-goal { padding: 0 4px; font-size: var(--fs-3); font-weight: 600; text-wrap: pretty; }
+.tw-goal { justify-self: start; padding: 4px 12px; border-radius: var(--r-s); background: rgba(8, 16, 32, .72); font-size: var(--fs-3); font-weight: 600; text-wrap: pretty; }
 .tw-ask.more { -webkit-mask-image: linear-gradient(black calc(100% - 48px), transparent); mask-image: linear-gradient(black calc(100% - 48px), transparent); }
 .tw-opts { display: grid; gap: 8px; }
 .tw-o { display: flex; width: 100%; padding: 8px 16px 12px; border: 0; border-radius: var(--r-l); background: var(--sf-2); box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--lit) 46%, var(--sf-2)); color: var(--text); text-align: left; cursor: pointer;
-  transition: transform .12s, background-color .2s, box-shadow .2s; animation: tw-in .52s var(--ease) backwards; animation-delay: calc(80ms + var(--i) * 80ms); }
+  transition: transform .12s, background-color .2s, box-shadow .2s; animation: tw-in .64s var(--ease) backwards; animation-delay: calc(80ms + var(--i) * 80ms); }
 .tw-o:active { transform: translateY(4px); box-shadow: inset 0 0 0 var(--lit); }
 .tw-o kbd { display: none; } .tw-o em { display: block; margin-top: 4px; font-style: normal; font-size: var(--fs-4); color: var(--sunlit); }
 .tw-ask > .btn { width: 100%; min-height: 52px; }
@@ -115,8 +114,7 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 /* điện thoại xoay ngang: chat bên trái, câu đáp bên phải */
 @media (max-height: 500px) and (min-width: 560px) and (max-width: 959px) {
   .tw { --hy: 144px; } .tw-play { grid-template: auto minmax(0, 1fr) / minmax(0, 1fr) minmax(0, 1fr); } .tw-hd { grid-column: 1 / -1; }
-  .tw-ask { max-height: none; border-radius: 0; align-content: safe end; background: none; --skirt: transparent; } .tw-ask.on { padding: 8px 12px; border-radius: 0; }
-  .tw-goal { padding: 4px 12px; border-radius: var(--r-s); background: rgba(8, 16, 32, .72); }
+  .tw-ask { max-height: none; align-content: safe end; } .tw-ask.on { padding: 8px 12px; }
 }
 /* máy tính bảng */
 @media (min-width: 700px) and (min-height: 501px) { .tw { --hy: 34dvh; } .tw-log { padding-inline: max(24px, 50vw - var(--col)); } .tw-ask.on { padding: 16px max(24px, 50vw - var(--col)) 24px; } }
@@ -134,8 +132,8 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
   .tw-who ul { margin-top: 16px; padding: 12px 16px; list-style: none; border-radius: var(--r-l); background: rgba(8, 16, 32, .72); text-shadow: none; font-size: var(--fs-4); line-height: 1.5; } .tw-who li + li { margin-top: 8px; }
   .tw-av.xl { width: 72px; height: 72px; font-size: var(--zh-m); }
   .tw-play > .tw-ppl { grid-area: 2 / 3; justify-self: end; } .tw-play .tw-ppl > div { padding: 4px 16px 4px 8px; border-radius: var(--r-m); background: rgba(8, 16, 32, .6); text-shadow: none; } .tw-play .tw-ppl > div + div { margin-top: 8px; }
-  .tw-ask, .tw-ask.on { grid-column: 1 / -1; min-height: calc(clamp(104px, 17dvh, 196px) + 60px); max-height: 46dvh; padding: 8px 0 24px; border-radius: 0; background: none; --skirt: transparent; }
-  .tw-goal { justify-self: center; padding: 4px 16px; border-radius: 999px; background: rgba(8, 16, 32, .72); }
+  .tw-ask, .tw-ask.on { grid-column: 1 / -1; min-height: calc(clamp(104px, 17dvh, 196px) + 60px); max-height: 46dvh; padding: 8px 0 24px; }
+  .tw-goal { justify-self: center; padding: 4px 16px; border-radius: 999px; }
   .tw-opts { grid-template-columns: repeat(var(--n), minmax(0, max(440px, 22vw))); justify-content: center; gap: 16px; }
   .tw-o { position: relative; min-height: clamp(104px, 17dvh, 196px); padding: 32px 24px 16px; align-items: center; justify-content: center; text-align: center; } .tw-o .zh { font-size: clamp(1.25rem, 1.4vw, 2rem); }
   .tw-o kbd { display: block; position: absolute; left: 8px; top: 8px; min-width: 24px; padding: 0 8px; border: 1px solid var(--line); border-radius: var(--r-s); background: rgba(8, 16, 32, .5); font: 600 var(--fs-5)/1.6 var(--disp); color: var(--muted); text-align: center; }
@@ -182,6 +180,6 @@ html.solo body.gm .tw-hd .btn { background: rgba(8, 16, 32, .6); }
 @media (min-width: 960px) { .tw-page { padding: 32px 24px 48px; } .tw-home, .tw-book { --hy: 296px; } .tw-end { --hy: 344px; } .tw-top h1 { font-size: 2.75rem; } .tw-ch { height: 176px; } .tw-ch .tw-sky { --hy: 112px; } .tw-ch .tw-town { width: 560px; } .tw-ch .tw-orb { --d: 32px; top: calc(var(--hy) - var(--sh) * 80px); }
   .tw-rev { grid-template-columns: 1fr 1fr; align-items: start; } .tw-rev > :last-child { grid-column: 1 / -1; } .tw-rev > :first-child:nth-last-child(2) { grid-column: 1 / -1; } .tw-voc { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 0 24px; } }
 
-::view-transition-group(tw-scene) { animation-duration: .52s; animation-timing-function: cubic-bezier(.22, 1, .36, 1); border-radius: var(--r-l); overflow: clip; }
+::view-transition-group(tw-scene) { animation-duration: .64s; animation-timing-function: cubic-bezier(.22, 1, .36, 1); border-radius: var(--r-l); overflow: clip; }
 ::view-transition-old(tw-scene), ::view-transition-new(tw-scene) { height: 100%; object-fit: cover; }
 @media (prefers-reduced-motion: reduce) { .tw *, .tw *::before { animation: none !important; transition: none !important; } }
