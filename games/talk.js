@@ -8,7 +8,7 @@ window.Talk = (() => {
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const OUT = 'cubic-bezier(.22, 1, .36, 1)';
+  const OUT = 'cubic-bezier(.22, 1, .36, 1)', MOVE = 380; // tin nhắn, khung đáy, câu đang bay cùng một nhịp
   let C, W, P, ST; // C: những thứ games.js đưa sang; W, P, ST: thế giới, nhân vật, truyện
 
   /* SV.flags: điều đã xảy ra ở mọi vai, mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. run: ván đang dở.
@@ -32,16 +32,16 @@ window.Talk = (() => {
     return { '--s1': mix(1), '--s2': mix(2), '--s3': mix(3), '--sx': (12 + 76 * q).toFixed(1) + '%', '--sh': Math.sin(Math.PI * Math.min(1, Math.max(0, q))).toFixed(3), '--nt': night.toFixed(2), day: isDay };
   }
   const css = (s) => Object.entries(s).filter(([k]) => k !== 'day').map(([k, v]) => `${k}:${v}`).join(';');
-  const skyHtml = (m, kind, cls = '') => { const s = skyAt(m); return `<div class="tw-sky ${cls}${s.day ? ' day' : ''}" style="${css(s)}" aria-hidden="true"><i class="tw-star"></i><i class="tw-orb"></i><div class="tw-town">${town(kind)}</div><b class="tw-riv"></b>${cls ? '' : '<u class="tw-rain"></u>'}</div>`; };
+  const skyHtml = (m, kind, cls = '') => { const s = skyAt(m); return `<div class="tw-sky ${cls}${s.day ? ' day' : ''}" data-k="${kind}" data-m="${m}" style="${css(s)}" aria-hidden="true"><i class="tw-star"></i><i class="tw-orb"></i><div class="tw-town">${town(kind)}</div><b class="tw-riv"></b></div>${cls ? '' : '<u class="tw-rain" aria-hidden="true"></u>'}`; };
+  /* Trời là tranh tĩnh. Giờ hoặc nơi đổi đủ nhiều thì vẽ tranh mới rồi cho hiện dần đè lên, chỉ đổi opacity:
+     vẽ lại cả bầu trời ở từng khung hình làm điện thoại giật đúng lúc tin nhắn đang trượt (video người dùng 2026-12-22). */
   function setSky(m, kind) {
-    const el = $('.tw > .tw-sky'), s = skyAt(m); if (!el) return;
-    el.classList.toggle('day', s.day);
-    Object.entries(s).forEach(([k, v]) => { if (k !== 'day') el.style.setProperty(k, v); });
-    const t = $('.tw-town', el), svg = $('svg', t);
-    if (svg.dataset.k === kind) return;
-    // đổi nơi: phố cũ chìm xuống sau chân trời, phố mới nhô lên
-    const put = () => { t.innerHTML = town(kind); if (!still()) t.animate([{ transform: 'translateY(100%)' }, { transform: 'none' }], { duration: 900, easing: OUT }); };
-    if (still()) put(); else t.animate([{ transform: 'none' }, { transform: 'translateY(100%)' }], { duration: 420, easing: 'ease-in' }).finished.then(put, put);
+    const el = bigSky(); if (!el) return;
+    if (el.dataset.k === kind && Math.abs(m - el.dataset.m) < 12) return;
+    const t = document.createElement('template'); t.innerHTML = skyHtml(m, kind, 'new'); const nw = t.content.firstChild;
+    nw.classList.remove('new'); el.after(nw);
+    const old = $$('.tw > .tw-sky').slice(0, -1), drop = () => old.forEach((x) => x.remove());
+    if (still()) drop(); else nw.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 1600, easing: 'ease-in-out' }).finished.then(drop, drop);
   }
 
   /* ---------- Dãy phố ----------
@@ -95,7 +95,8 @@ window.Talk = (() => {
   if (SS) { const g = () => { voices = SS.getVoices(); }; g(); if (SS.addEventListener) SS.addEventListener('voiceschanged', g); }
   const quiet = () => { talking = false; if (C) C.duck(false); $$('.tw .talk').forEach((x) => x.classList.remove('talk')); };
   const soundOn = () => C.G.sound !== false, canSay = () => !!(SS && voices.length);
-  const hush = () => { turn++; if (SS) SS.cancel(); quiet(); };
+  let line = []; // các câu chờ đọc: chữ hiện theo nhịp nhắn tin, giọng đọc lần lượt theo sau, không ai chờ ai
+  const hush = () => { turn++; line = []; if (SS) SS.cancel(); quiet(); };
   const isMan = (who) => { const p = P[who || ME[meRole]]; return !!p && p.g === 'm'; };
   function voiceFor(man) {
     const n = (v) => v.lang.replace('_', '-').toLowerCase();
@@ -103,12 +104,16 @@ window.Talk = (() => {
     const same = tw.filter((v) => MALE.test(v.name + v.voiceURI) === man), of = (l) => l.find((v) => GG.test(v.name)) || l[0];
     return [of(same) || of(tw), same.length > 0];
   }
-  function speak(t, who, from) {
-    hush(); if (!canSay()) return;
-    const me = turn, man = isMan(who), [v, real] = voiceFor(man), u = saying = new SpeechSynthesisUtterance(t.replace(/……/g, '，'));
+  function speak(t, who, from) { hush(); say(t, who, from); }
+  function say(t, who, from) { if (canSay()) { line.push([t, who, from]); if (!talking) next(); } }
+  function next() {
+    const [t, who, from] = line.shift(), me = ++turn, man = isMan(who), [v, real] = voiceFor(man), u = saying = new SpeechSynthesisUtterance(t.replace(/……/g, '，'));
     u.lang = 'zh-TW'; if (v) u.voice = v; u.pitch = man && !real ? .6 : 1; u.rate = .92;
-    u.onend = u.onerror = () => { if (me === turn) quiet(); };
-    talking = true; setTimeout(() => { if (me === turn) { C.duck(true); if (from) from.classList.add('talk'); SS.speak(u); } }, 80); // Chrome Android nuốt câu nếu đọc ngay sau cancel
+    const end = () => { if (me !== turn) return; turn++; quiet(); if (line.length) next(); };
+    u.onend = u.onerror = end;
+    talking = true;
+    setTimeout(() => { if (me === turn) { C.duck(true); if (from) from.classList.add('talk'); SS.speak(u); } }, 80); // Chrome Android nuốt câu nếu đọc ngay sau cancel
+    setTimeout(() => { if (me === turn) { SS.cancel(); end(); } }, 2500 + t.length * 400); // có máy không báo đọc xong
   }
   const sayBtn = (t, w = '') => `<button class="tw-ic" type="button" data-tsay="${esc(t)}" data-w="${w}" aria-label="Nghe">${SPK}</button>`;
 
@@ -128,7 +133,7 @@ window.Talk = (() => {
   const lvScale = (lv) => `<div class="tw-lv" style="--l:${LVS.indexOf(lv)}" aria-hidden="true"><i></i>${LVS.map((x) => `<span${x === lv ? ' class="on"' : ''}>${x}</span>`).join('')}</div>`;
   const startAt = (k) => { const n = ST[k].nodes[ST[k].start]; return [n.at ? n.at[1] : 1200, kindOf(n.pl || W.place[n.bg] || '')]; };
 
-  let gen = 0, keyFn = null, rush = null; // gen: đổi màn thì các tin đang chờ bị bỏ; rush: bỏ qua thời gian chờ
+  let gen = 0, keyFn = null, rush = null; // gen: đổi màn thì các tin đang chờ bị bỏ; rush: bỏ qua thời gian chờ tới lượt chọn
   function screen(cls, m, kind, html) {
     gen++; keyFn = null; rush = null; inHome = cls === 'tw-home'; hush();
     C.app.innerHTML = `<div class="tw ${cls}">${skyHtml(m, kind)}${html}</div>`;
@@ -142,7 +147,7 @@ window.Talk = (() => {
     t.ready.catch(() => {});
     return t.finished.catch(() => {}).then(() => { const b = to(); if (b) b.style.viewTransitionName = ''; });
   }
-  const bigSky = () => $('.tw > .tw-sky'), cardSky = (k) => () => $(`.tw-ch[data-k="${k}"] .tw-sky`);
+  const bigSky = () => $$('.tw > .tw-sky').pop(), cardSky = (k) => () => $(`.tw-ch[data-k="${k}"] .tw-sky`);
 
   /* ---------- Phố: chọn vai, chọn chương ---------- */
   function home() {
@@ -183,7 +188,7 @@ window.Talk = (() => {
   function play(run, from) {
     const ND = ST[run.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = happened, first = ND[run.id], role = roleOf(run.k);
     meRole = role.id; run.met = run.met || Object.keys(run.rel);
-    let place = '', shown = null, lastWho = null, my = 0, log, list, ask;
+    let place = '', shown = null, lastWho = null, my = 0, hurry = false, slide = null, log, list, ask;
     const nodePlace = (N) => N.pl || W.place[N.bg] || '';
     const draw = () => {
       screen('tw-play', run.min || (first.at ? first.at[1] : 1200), kindOf(nodePlace(first)), `<header class="gm-hud tw-hd"><div class="tw-now"><b id="tw-time"></b><span id="tw-place"></span></div><button class="btn small" id="tw-stop">Dừng</button><div class="tw-prog"><i></i></div></header>
@@ -191,36 +196,43 @@ window.Talk = (() => {
       my = gen; log = $('#tw-log'); list = $('.tw-list'); ask = $('#tw-ask');
       $('#tw-stop').addEventListener('click', () => { C.sfx('close'); SV.role = role.id; morph(bigSky, home, cardSky(run.k)); });
       ask.addEventListener('scroll', more, { passive: true });
-      log.addEventListener('click', (e) => { if (rush && !e.target.closest('button, .tw-b')) rush(); });
+      [log, ask].forEach((x) => x.addEventListener('click', (e) => { if (rush && !e.target.closest('button, .tw-b')) { hurry = true; rush(); } }));
     };
     /* Mọi thay đổi trong khung chat đi qua settle: tin cũ trượt tới chỗ mới thay vì nhảy, khung đáy cao thấp thế nào cũng vậy. */
-    function settle(change) {
-      const el = list.lastElementChild, y = el.getBoundingClientRect().top; change(); log.scrollTop = log.scrollHeight;
+    function settle(change, el = list.lastElementChild) {
+      const y = el.getBoundingClientRect().top; if (slide) slide.cancel(); change(); log.scrollTop = log.scrollHeight;
       const d = y - el.getBoundingClientRect().top;
-      if (Math.abs(d) > 1 && !still()) list.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: 360, easing: OUT });
-      return d;
+      slide = Math.abs(d) > 1 && !still() ? list.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: MOVE, easing: OUT }) : null;
+      return slide ? d : 0;
     }
     const add = (html, who = null) => { const d = settle(() => list.insertAdjacentHTML('beforeend', html)); lastWho = who; list.lastElementChild.classList.add('in'); return d; };
     const more = () => ask.classList.toggle('more', ask.scrollHeight - ask.clientHeight - ask.scrollTop > 8); // còn câu đáp bên dưới: mép dưới mờ dần
-    const tray = (html) => { settle(() => { ask.innerHTML = html; ask.scrollTop = 0; ask.classList.toggle('on', !!html); }); more(); };
-    const wait = (ms) => new Promise((ok, no) => { const t = setTimeout(go, ms); function go() { clearTimeout(t); rush = null; if (gen === my) ok(); else no(0); } rush = go; });
+    function tray(html) {
+      const h = ask.offsetHeight;
+      settle(() => { ask.style.minHeight = ''; ask.innerHTML = html; ask.scrollTop = 0; ask.classList.add('on'); }); more(); hurry = false;
+      const d = ask.offsetHeight - h; // khung cao lên thì trượt lên cùng nhịp với tin nhắn
+      if (d > 1 && !still()) ask.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: MOVE, easing: OUT });
+    }
+    // người kia đang trả lời: khung đáy giữ nguyên chiều cao, nên tin nhắn chỉ trượt lên, không nhảy xuống rồi lại nhảy lên
+    function idle(who) {
+      if (!ask.classList.contains('on')) return;
+      ask.style.minHeight = ask.offsetHeight + 'px'; ask.classList.remove('more');
+      ask.innerHTML = `<p class="tw-wait">${who ? `<span class="zh no-tone">${esc(P[who].zh)}</span> đang trả lời. ` : ''}Chạm để hiện nhanh.</p>`;
+    }
+    const wait = (ms) => new Promise((ok, no) => { const t = setTimeout(go, hurry ? 0 : ms); function go() { clearTimeout(t); rush = null; if (gen === my) ok(); else no(0); } rush = go; });
     const head = (who) => `<div class="tw-m npc${who ? '' : ' paper'}${lastWho === (who || 'book') ? ' same' : ''}">${av(who)}<div class="tw-c"><span class="tw-n">${who ? `<span class="zh no-tone">${esc(P[who].zh)}</span>` : 'Trong cuốn sổ'}</span>`;
     const stamp = () => `<time>${hm(run.min)}</time>`;
-    async function says(who, l) { // "đang gõ…" rồi tin hiện ra
+    async function says(who, l) { // "đang gõ…" rồi chính bong bóng đó thành tin
+      const same = lastWho, msg = () => `${head(who)}<div class="tw-b">${lines(l, ' hidden')}<div class="tw-r">${sayBtn(l[0], who)}<button class="tw-mean" type="button" aria-expanded="false">Nghĩa</button>${stamp()}</div></div></div></div>`;
       if (who) {
         if (!run.met.includes(who)) run.met.push(who);
         speaker(who); add(`${head(who)}<div class="tw-b typing" aria-label="đang nhắn"><i></i><i></i><i></i></div></div></div>`, lastWho);
-        await wait(Math.min(1100, 350 + l[0].length * 22)); list.lastElementChild.remove();
-      }
-      add(`${head(who)}<div class="tw-b">${lines(l, ' hidden')}<div class="tw-r">${sayBtn(l[0], who)}<button class="tw-mean" type="button" aria-expanded="false">Nghĩa</button>${stamp()}</div></div></div></div>`, who || 'book');
-      if (soundOn() && canSay()) speak(l[0], who, list.lastElementChild);
+        const t = list.lastElementChild; await wait(Math.min(900, 320 + l[0].length * 16));
+        lastWho = same; settle(() => { t.outerHTML = msg(); }, t.previousElementSibling); lastWho = who; list.lastElementChild.classList.add('pop');
+      } else add(msg(), 'book');
+      if (soundOn()) say(l[0], who, list.lastElementChild);
     }
-    async function heard(l) { // chờ nghe hoặc đọc xong tin trước; chạm vào nền thì đi tiếp luôn
-      if (!soundOn() || !canSay()) return wait(450 + l[0].length * 45);
-      const end = Date.now() + 1800 + l[0].length * 340; let skip = false;
-      while (!skip && soundOn() && talking && Date.now() < end) { const t0 = Date.now(); await wait(150); skip = Date.now() - t0 < 120; }
-      return skip ? undefined : wait(250);
-    }
+    const read = (l) => wait(Math.min(1300, 300 + l[0].length * 36)); // đủ để liếc qua tin này trước khi tin sau tới
     function relShow(who, d) {
       if (!who || !d) return; run.rel[who] = (run.rel[who] || 0) + d; SV.rels[run.k] = run.rel; people();
       if (d < 0 || d > 1) add(`<p class="tw-sys${d < 0 ? ' dn' : ''}"><span class="zh no-tone">${esc(P[who].zh)}</span> ${d < 0 ? 'hơi phật ý' : d > 2 ? 'rất cảm động' : 'thấy quý bạn hơn'}</p>`);
@@ -239,22 +251,29 @@ window.Talk = (() => {
 
     async function node(id) {
       const N = TALK.node(SV, run, id), l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = nodePlace(N);
-      run.id = id; SV.run = N.end ? null : run; SV.flags[id] = SV.rt = SV.at[run.k] = sec(); save(); keyFn = null; if (ask.innerHTML) tray('');
+      run.id = id; SV.run = N.end ? null : run; SV.flags[id] = SV.rt = SV.at[run.k] = sec(); save(); keyFn = null; idle(N.who);
       $('.tw-prog i').style.transform = `scaleX(${N.end ? 1 : ids.indexOf(id) / ids.length})`;
       const at = N.at || (run.day ? null : [5, 1200]);
       if (at && (at[0] !== run.day || at[1] > run.min)) [run.day, run.min] = at;
       const t = run.day * 1440 + run.min; // đổi nơi hoặc cách tin trước từ 15 phút thì có vạch giờ mới
       if (pl !== place || t - shown >= 15) { place = pl; add(`<div class="tw-at"><b>${time(run.min)}</b><span>${THU[run.day]}, ${esc(pl)}</span></div>`); }
-      if ('wx' in N) run.wx = N.wx; bigSky().classList.toggle('rain', run.wx === 'mua'); // trời mưa kéo dài tới khi truyện đổi thời tiết
+      if ('wx' in N) run.wx = N.wx; $('.tw').classList.toggle('rain', run.wx === 'mua'); // trời mưa kéo dài tới khi truyện đổi thời tiết
       shown = t; now(); save();
       if (N.nar) { add(`<p class="tw-nar">${esc(N.nar)}</p>`); await wait(500); }
-      for (const m of N.pre || []) { await says(m.who, m.l); await heard(m.l); }
+      for (const m of N.pre || []) { await says(m.who, m.l); await read(m.l); }
       await says(N.who, l);
       if (N.end) {
         const e = SV.ends[run.k] = SV.ends[run.k] || []; if (!e.includes(id)) e.push(id);
         SV.last[run.k] = id; save(); button('Xem kết chương', () => finish(run, N)); return;
       }
       choose(N, l, shuffle(N.o.filter((o) => !o.need || has(o.need))), id);
+    }
+    function fly(el, a, d) { // bản sao bay trên cùng, vì tin thật nằm trong khung cuộn nên bị cắt ở mép
+      const b = $('.tw-b', el), r = b.getBoundingClientRect(), c = el.cloneNode(true);
+      Object.assign(c.style, { left: r.left + 'px', top: r.top - d + 'px', width: r.width + 'px' }); c.classList.add('tw-fly'); c.setAttribute('aria-hidden', 'true');
+      $('.tw').append(c); b.style.visibility = 'hidden';
+      const done = () => { c.remove(); b.style.visibility = ''; };
+      c.animate([{ opacity: 0, transform: `translate(${a.left + (a.width - r.width) / 2 - r.left}px, ${a.top - r.top + d}px)` }, { opacity: 1, offset: .3 }, { opacity: 1, transform: 'none' }], { duration: MOVE, easing: OUT }).finished.then(done, done);
     }
     function choose(N, l, opts, id) { // id: lượt này, chỉ có ở lần chọn đầu để máy tính cấp
       tray(`<p class="tw-goal">${esc(N.g)}</p><div class="tw-opts" style="--n:${opts.length}">${opts.map((o, i) => `<button class="tw-o" type="button" data-i="${i}" style="--i:${i}"><kbd>${esc(C.key(i))}</kbd><span>${lines(o.l, null)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`).join('')}</div>`);
@@ -264,22 +283,21 @@ window.Talk = (() => {
         const o = opts[i], ok = o.t === 'ok', a = $(`.tw-o[data-i="${i}"]`).getBoundingClientRect(); run.min += 1; now();
         if (id && !(run.mk = run.mk || []).includes(id)) { run.mk.push(id); TALK.mark(SV, run, id, ok, opts); }
         // câu vừa chọn bay từ khung đáy lên thành tin nhắn
-        ask.innerHTML = ''; ask.classList.remove('on', 'more');
-        add(`<div class="tw-m me${ok ? '' : ' x'}"><div class="tw-c"><div class="tw-b">${lines(o.l, null)}${stamp()}</div></div></div>`);
-        const el = list.lastElementChild, b = $('.tw-b', el).getBoundingClientRect(); el.classList.remove('in');
-        if (!still()) $('.tw-b', el).animate([{ transform: `translate(${a.left + (a.width - b.width) / 2 - b.left}px, ${a.top - b.top}px)` }, { transform: 'none' }], { duration: 480, easing: OUT });
+        ask.classList.add('gone');
+        const d = add(`<div class="tw-m me${ok ? '' : ' x'}"><div class="tw-c"><div class="tw-b">${lines(o.l, null)}${stamp()}</div></div></div>`), el = list.lastElementChild; el.classList.remove('in');
+        if (!still()) fly(el, a, d);
         if (o.set) SV.flags[o.set] = sec();
         if (!ok) run.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) run.log.push({ me: o.l, nat: o.nat });
-        await wait(350);
-        if (soundOn() && canSay()) { speak(o.l[0], ''); await heard(o.l); } // đọc câu của người chơi trước khi người kia đáp
+        if (soundOn()) say(o.l[0], '', el);
+        await wait(MOVE); ask.classList.remove('gone'); idle(o.r || o.go ? N.who : null);
         if (o.r) { if (N.who) await says(N.who, o.r); else add(`<p class="tw-nar">${esc(o.r[2])}</p>`); }
         relShow(N.who, o.rel);
         if (o.why) add(`<p class="tw-why">${esc(o.why)}</p>`);
         save();
         if (!o.go) { choose(N, l, opts.filter((x) => x !== o)); return; }
         if (!ok) { button('Tiếp tục', () => node(o.go).catch(() => {})); return; } // có lời giải thích: chờ đọc xong
-        if (o.r) await heard(o.r);
+        if (o.r) await read(o.r);
         await node(o.go);
       };
       const go = (i) => pick(i).catch((e) => { if (e) throw e; });
