@@ -141,3 +141,39 @@
 排出|páichū|thải ra
 環島|huándǎo|đi vòng quanh đảo
 越來越|yuè lái yuè|ngày càng
+失言|shīyán|lỡ lời
+推開|tuīkāi|đẩy ra
+絕不|juébù|tuyệt đối không
+保固|bǎogù|bảo hành
+判|pàn|xử, phán
+商業|shāngyè|thương nghiệp
+工業|gōngyè|công nghiệp
+農業|nóngyè|nông nghiệp
+漁業|yúyè|ngư nghiệp
+工|gōng|công (công nghiệp)
+農|nóng|nông (nông nghiệp)
+礦|kuàng|khoáng sản
+放走|fàngzǒu|thả đi
+氣人|qìrén|làm người ta bực
+燒焦|shāojiāo|cháy khét
+生鏽|shēngxiù|gỉ sét
+看望|kànwàng|thăm hỏi
+長度|chángdù|chiều dài
+隨和|suíhé|dễ tính, hòa nhã
+代表性|dàibiǎoxìng|tính tiêu biểu
+傳染性|chuánrǎnxìng|tính lây nhiễm
+危險性|wéixiǎnxìng|tính nguy hiểm
+可能性|kěnéngxìng|khả năng
+刪掉|shāndiào|xóa đi
+擠滿|jǐmǎn|chen kín
+收回|shōuhuí|thu lại
+既|jì|đã; vừa
+若|ruò|nếu
+真假|zhēnjiǎ|thật giả
+高低|gāodī|cao thấp
+租借|zūjiè|thuê
+買不起|mǎi bù qǐ|không đủ tiền mua
+買得到|mǎi de dào|mua được
+趕走|gǎnzǒu|đuổi đi
+送走|sòngzǒu|tiễn đi, đưa đi
+轉傳|zhuǎnchuán|chuyển tiếp (tin)
