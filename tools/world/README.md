@@ -24,5 +24,5 @@ Câu đáp: `t` (ok hợp, off hơi lệch, bad sai nghĩa), `l`, `r` lời ngư
 - Lưu ở localStorage `choi.world2`.
 
 ## Giọng thu sẵn
-`python tools/world/voice.py THƯ_MỤC_MÔ_HÌNH [chương ...]` thu mỗi câu thành `games/world/voice/<mã>.mp3` và ghi bảng tra `games/world/voice.js`: `window.VOICE["người|câu chữ Hán"] = mã` (người chơi, chữ trong sổ, từ vựng: người là chuỗi rỗng). Khung chat tìm trong bảng này trước, không có mới dùng giọng của máy. App Claude trên Android và WebView không có giọng của máy.
+`python tools/world/voice.py THƯ_MỤC_MÔ_HÌNH [chương ...]` thu cả chương thành `games/world/voice/<chương>.mp3` và ghi bảng tra `games/world/voice.js`: `window.VOICE[chương]["người|câu chữ Hán"] = [byte đầu, số byte, mã]` (người chơi, chữ trong sổ, từ vựng: người là chuỗi rỗng). Cắt đúng đoạn byte đó ra Blob `audio/mpeg` là phát được. Khung chat tìm trong bảng này trước, không có mới dùng giọng của máy. App Claude trên Android và WebView không có giọng của máy.
 Giọng từng người ở `CAST`. Mô hình Kokoro v1.1-zh, giấy phép Apache 2.0.

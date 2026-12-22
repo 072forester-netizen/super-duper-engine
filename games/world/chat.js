@@ -23,13 +23,20 @@
     const i = Object.keys(P).filter((k) => P[k].g === p.g).indexOf(who);
     return [pool[i % pool.length], p.g === 'm' && same.length > 0];
   }
-  /* Giọng thu sẵn (voice.js, sinh bởi tools/world/voice.py) nghe được ở mọi nơi; câu chưa thu thì dùng giọng của máy. */
-  const V = window.VOICE || {}, clip = (t, who) => V[(who || '') + '|' + t], canSay = (t, who) => !!clip(t, who) || !!(SS && voices.length);
-  const au = new Audio(); au.preload = 'auto';
+  /* Giọng thu sẵn (voice.js + voice/<chương>.mp3, sinh bởi tools/world/voice.py) nghe được ở mọi nơi; câu chưa thu thì dùng giọng của máy. */
+  let VC = {}, pack = null, talking = false, turn = 0;   // VC: bảng câu của chương đang mở; pack: cả tệp âm thanh của chương
+  const clip = (t, who) => VC[(who || '') + '|' + t], canSay = (t, who) => !!clip(t, who) || !!(SS && voices.length);
+  function voices4(k) { VC = (window.VOICE || {})[k] || {}; pack = VC && window.VOICE && window.VOICE[k] ? fetch(`voice/${k}.mp3`).then((r) => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { VC = {}; return null; }) : null; }
+  const au = new Audio(); let url = '';
+  ['ended', 'error', 'pause'].forEach((e) => au.addEventListener(e, () => { talking = false; }));
   document.addEventListener('click', () => { au.src = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YQIAAACAgA=='; au.play().catch(() => {}); }, { capture: true, once: true });   // có máy chỉ cho phát tiếng sau khi chạm
   function speak(t, who) {
     const h = clip(t, who);
-    if (h) { hush(); au.src = `voice/${h}.mp3`; au.play().catch(() => {}); return; }
+    if (h) {
+      hush(); const me = turn; talking = true;
+      pack.then((b) => { if (me !== turn || !b) { if (me === turn) talking = false; return; } URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob([b.slice(h[0], h[0] + h[1])], { type: 'audio/mpeg' })); au.src = url; talking = true; au.play().catch(() => { if (me === turn) talking = false; }); });
+      return;
+    }
     if (!SS) return;
     const busy = SS.speaking || SS.pending; if (busy) SS.cancel();
     const u = new SpeechSynthesisUtterance(t.replace(/……/g, '，')), [v, man] = voiceFor(who), p = P[who];
@@ -47,7 +54,7 @@
   const DAY = [['', ''], ['星期一', 'xīng qí yī'], ['星期二', 'xīng qí èr'], ['星期三', 'xīng qí sān'], ['星期四', 'xīng qí sì'], ['星期五', 'xīng qí wǔ'], ['星期六', 'xīng qí liù'], ['星期日', 'xīng qí rì']];
   const part = (m) => (m < 720 ? ['上午', 'shàng wǔ'] : m < 780 ? ['中午', 'zhōng wǔ'] : m < 1080 ? ['下午', 'xià wǔ'] : ['晚上', 'wǎn shàng']);
   const hm = (m) => `${Math.floor(m / 60) % 12 || 12}:${String(m % 60).padStart(2, '0')}`, clock = (m) => part(m)[0] + ' ' + hm(m);
-  const hush = () => { au.pause(); if (SS) SS.cancel(); };
+  const hush = () => { turn++; talking = false; au.pause(); if (SS) SS.cancel(); };
   const sayB = (t, w, c = 'tool') => `<button class="${c}" data-say="${esc(t)}" data-w="${w || ''}" aria-label="Nghe">${SPK}</button>`;
   const setPy = () => { document.body.classList.toggle('nopy', !SV.py); const b = $('#t-py'); if (b) b.setAttribute('aria-pressed', SV.py); };
   document.addEventListener('click', (e) => {
@@ -81,7 +88,7 @@
 
   /* ---- khung chat ---- */
   function play(R) {
-    leave(); const my = gen, ND = STORY[R.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
+    leave(); voices4(R.k); const my = gen, ND = STORY[R.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
     app.innerHTML = `<div class="play"><div class="bar"><button class="tool" id="quit">Thoát</button><div class="t"><b>${esc(W.chs[R.k][0])}</b><small id="pl"></small></div><button class="tool" id="t-py" aria-pressed="${SV.py}">拼音</button><button class="tool" id="t-snd" aria-pressed="${SV.snd}" aria-label="Tự đọc câu thoại">${SPK}</button></div>
       <div class="prog"><i style="width:0"></i></div><div class="chat" id="chat" role="log"></div><div class="ask" id="ask"></div></div>`;
     setPy(); $('#quit').addEventListener('click', home);
@@ -101,7 +108,7 @@
       if (!SV.snd || !canSay(l[0], who)) return wait(450 + l[0].length * 45);
       if (!clip(l[0], who)) return wait(500 + l[0].length * 200 / ((P[who] || { tone: [1, .88] }).tone[1]));
       const end = Date.now() + 2500 + l[0].length * 420;
-      do await wait(150); while (SV.snd && !au.ended && !au.error && Date.now() < end && !(au.paused && au.currentTime > 0));
+      do await wait(150); while (SV.snd && talking && Date.now() < end);
       return wait(250);
     }
     function relShow(who, d) {
