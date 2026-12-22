@@ -15024,7 +15024,7 @@ window.STORY = {
       "go": "v7",
       "r": [
        "謝謝。我會仔細聽。",
-       "Xiè xie. Wǒ huì zǎi xì tīng.",
+       "Xiè xie. Wǒ huì zǐ xì tīng.",
        "Cảm ơn. Tôi sẽ nghe kỹ."
       ]
      },
@@ -15471,7 +15471,7 @@ window.STORY = {
        {
         "l": [
          "請大家先把杯子放下，仔細聽阿姨說。",
-         "Qǐng dà jiā xiān bǎ bēi zi fàng xià, zǎi xì tīng ā yí shuō.",
+         "Qǐng dà jiā xiān bǎ bēi zi fàng xià, zǐ xì tīng ā yí shuō.",
          "Mời mọi người đặt tách xuống, lắng nghe cô nói ạ."
         ],
         "r": [
@@ -29078,7 +29078,7 @@ window.STORY = {
         ],
         "r": [
          "……你查得很仔細。好，以帳單為準。",
-         "… nǐ chá de hěn zǎi xì. Hǎo, yǐ zhàng dān wèi zhǔn.",
+         "… nǐ chá de hěn zǐ xì. Hǎo, yǐ zhàng dān wèi zhǔn.",
          "…Cô tra kỹ đấy. Được, lấy hóa đơn làm chuẩn."
         ]
        },
@@ -30763,7 +30763,7 @@ window.STORY = {
     "mood": "calm",
     "l": [
      "不然今天晚上你仔細聽，看聲音是從哪裡來的。",
-     "Bù rán jīn tiān wǎn shàng nǐ zǎi xì tīng, kàn shēng yīn shì cóng nǎ lǐ lái de.",
+     "Bù rán jīn tiān wǎn shàng nǐ zǐ xì tīng, kàn shēng yīn shì cóng nǎ lǐ lái de.",
      "Hay là tối nay bạn nghe kỹ xem tiếng đó từ đâu tới."
     ],
     "g": "Nhận lời làm thám tử.",
@@ -31625,7 +31625,7 @@ window.STORY = {
    ],
    [
     "仔細",
-    "zǎi xì",
+    "zǐ xì",
     "kỹ, cẩn thận",
     "B2"
    ],
@@ -33672,7 +33672,7 @@ window.STORY = {
        {
         "l": [
          "你瘋了嗎？颱風天去海邊會被罰錢，還會連累救難人員。",
-         "Nǐ fēng le ma? Tái fēng tiān qù hǎi biān huì bèi fá qián, hái huì lián lèi jiù nán rén yuán.",
+         "Nǐ fēng le ma? Tái fēng tiān qù hǎi biān huì bèi fá qián, hái huì lián lèi jiù nàn rén yuán.",
          "Bạn điên à? Trời bão ra biển là bị phạt tiền, còn làm khổ cả đội cứu hộ."
         ],
         "r": [
@@ -36876,7 +36876,7 @@ window.STORY = {
      "B2": {
       "l": [
        "抽出來了！各位手上的號碼看仔細，幸運兒到底是幾號？",
-       "Chōu chū lái le! Gè wèi shǒu shàng de hào mǎ kàn zǎi xì, xìng yùn ér dào dǐ shì jǐ hào?",
+       "Chōu chū lái le! Gè wèi shǒu shàng de hào mǎ kàn zǐ xì, xìng yùn ér dào dǐ shì jǐ hào?",
        "Bốc ra rồi! Mọi người nhìn kỹ con số trên tay, người may mắn rốt cuộc là số mấy?"
       ],
       "o": [
@@ -47500,7 +47500,7 @@ window.STORY = {
        {
         "l": [
          "您觀察得真仔細。上面的老房子往哪裡走？",
-         "Nín guān chá de zhēn zǎi xì. Shàng miàn de lǎo fáng zi wǎng nǎ lǐ zǒu?",
+         "Nín guān chá de zhēn zǐ xì. Shàng miàn de lǎo fáng zi wǎng nǎ lǐ zǒu?",
          "Chị quan sát kỹ thật. Mấy căn nhà cũ phía trên đi lối nào ạ?"
         ],
         "r": [
@@ -59804,7 +59804,7 @@ window.STORY = {
         ],
         "r": [
          "……做得比我公司的人還仔細。好，談錢吧。",
-         "… zuò de bǐ wǒ gōng sī de rén hái zǎi xì. Hǎo, tán qián ba.",
+         "… zuò de bǐ wǒ gōng sī de rén hái zǐ xì. Hǎo, tán qián ba.",
          "…Làm kỹ hơn cả người công ty bố. Được, nói chuyện tiền đi."
         ]
        },
@@ -60794,7 +60794,7 @@ window.STORY = {
       "go": "rb4",
       "r": [
        "我種了三年。如果變成停車場，它們就沒了。",
-       "Wǒ zhǒng le sān nián. Rú guǒ biàn chéng tíng chē chǎng, tā mén jiù méi le.",
+       "Wǒ zhòng le sān nián. Rú guǒ biàn chéng tíng chē chǎng, tā mén jiù méi le.",
        "Tôi trồng ba năm rồi. Nếu thành bãi đỗ xe là chúng mất hết."
       ]
      },
@@ -68554,7 +68554,7 @@ window.STORY = {
        {
         "l": [
          "打給你媽媽，跟她多聊一下，救難隊明天再打也可以。",
-         "Dǎ gěi nǐ mā mā, gēn tā duō liáo yí xià, jiù nán duì míng tiān zài dǎ yě kě yǐ.",
+         "Dǎ gěi nǐ mā mā, gēn tā duō liáo yí xià, jiù nàn duì míng tiān zài dǎ yě kě yǐ.",
          "Gọi cho mẹ đi, đội cứu hộ mai gọi cũng được."
         ],
         "r": [
@@ -78296,6 +78296,5768 @@ window.STORY = {
    ]
   ],
   "up": 1
+ },
+ "trinh2": {
+  "start": "ta1",
+  "nodes": {
+   "ta1": {
+    "bg": "quan",
+    "who": "qin",
+    "mood": "calm",
+    "l": [
+     "你終於來了，偵探小姐。我等了一個禮拜。趙太太的那隻刻著「三之一」，我這隻刻著「三之二」。難道你不好奇嗎？",
+     "Nǐ zhōng yú lái le, zhēn tàn xiǎo jiě. Wǒ děng le yí ge lǐ bài. Zhào tài tài de nà zhī kè zhe “sān zhī yī”, wǒ zhè zhī kè zhe “sān zhī èr”. Nán dào nǐ bù hǎo qí ma?",
+     "Cuối cùng cô cũng tới, cô thám tử. Tôi đợi một tuần rồi. Con của bà Triệu khắc \"một trong ba\", con của tôi khắc \"hai trong ba\". Lẽ nào cô không tò mò sao?"
+    ],
+    "g": "Gặp người mua bí ẩn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我很好奇。不過，我更好奇您為什麼不寫名字。",
+       "Wǒ hěn hào qí. Bú guò, wǒ gèng hào qí nín wèi shén me bù xiě míng zì.",
+       "Tôi rất tò mò. Nhưng tôi tò mò hơn là vì sao ông không ghi tên."
+      ],
+      "rel": 1,
+      "go": "ta2",
+      "r": [
+       "哈哈！因為有名字的人，別人會先查名字，不會先看兔子。我姓秦。",
+       "Hā hā! Yīn wèi yǒu míng zì de rén, bié rén huì xiān chá míng zì, bú huì xiān kàn tù zi. Wǒ xìng qín.",
+       "Ha ha! Vì có tên thì người ta sẽ tra tên trước, chứ không nhìn con thỏ trước. Tôi họ Tần."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我可以拿起來看嗎？我想看看它的左耳。",
+       "Wǒ kě yǐ ná qǐ lái kàn ma? Wǒ xiǎng kàn kan tā de zuǒ ěr.",
+       "Tôi cầm lên xem được không? Tôi muốn xem tai trái của nó."
+      ],
+      "rel": 1,
+      "go": "ta3",
+      "r": [
+       "請。……沒有裂痕，對不對？可是牠的右腳，少了一小塊。",
+       "Qǐng.… méi yǒu liè hén, duì bú duì? Kě shì tā de yòu jiǎo, shǎo le yì xiǎo kuài.",
+       "Mời. …Không có vết nứt, đúng không? Nhưng chân phải thiếu mất một mẩu nhỏ."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我不好奇，我只是口渴了，想上來喝一杯茶。",
+       "Wǒ bù hǎo qí, wǒ zhǐ shì kǒu kě le, xiǎng shàng lái hē yì bēi chá.",
+       "Tôi không tò mò, tôi chỉ khát nước, lên uống chén trà thôi."
+      ],
+      "rel": 0,
+      "r": [
+       "……那你喝完就走吧。我以為你是偵探。",
+       "… nà nǐ hē wán jiù zǒu ba. Wǒ yǐ wéi nǐ shì zhēn tàn.",
+       "…Vậy uống xong thì về đi. Tôi tưởng cô là thám tử."
+      ],
+      "why": "Manh mối ở ngay trước mắt, đừng bỏ qua."
+     }
+    ],
+    "nar": "Một tuần sau. Dưới khe cửa văn phòng của bạn có một tấm danh thiếp: không tên, không số điện thoại, chỉ có hình một con thỏ và một địa chỉ. Bạn leo lên gác một phòng trà. Một người đàn ông tóc bạc đã rót sẵn hai chén.",
+    "pl": "Phòng trà trên gác",
+    "alt": {
+     "need": "rfB",
+     "l": [
+      "你終於來了，偵探小姐。我說過，第二隻我已經有了。你看，「三之二」。難道你不好奇嗎？",
+      "Nǐ zhōng yú lái le, zhēn tàn xiǎo jiě. Wǒ shuō guò, dì èr zhī wǒ yǐ jīng yǒu le. Nǐ kàn, “sān zhī èr”. Nán dào nǐ bù hǎo qí ma?",
+      "Cuối cùng cô cũng tới, cô thám tử. Tôi đã nói con thứ hai thì tôi có rồi. Cô xem, \"hai trong ba\". Lẽ nào cô không tò mò sao?"
+     ]
+    },
+    "at": [
+     1,
+     900
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你好。你看，我也有一隻玉兔，跟趙太太的一樣！",
+       "Nǐ hǎo. Nǐ kàn, wǒ yě yǒu yì zhī yù tù, gēn zhào tài tài de yí yàng!",
+       "Chào cô. Cô xem, tôi cũng có một con thỏ ngọc, giống con của bà Triệu!"
+      ],
+      "alt": [
+       "你好，又見面了。我說過，我有第二隻玉兔。你看！",
+       "Nǐ hǎo, yòu jiàn miàn le. Wǒ shuō guò, wǒ yǒu dì èr zhī yù tù. Nǐ kàn!",
+       "Chào cô, lại gặp rồi. Tôi từng nói tôi có con thỏ thứ hai. Cô xem!"
+      ],
+      "o": [
+       {
+        "l": [
+         "您是從哪裡買來的？",
+         "Nín shì cóng nǎ lǐ mǎi lái de?",
+         "Ông mua nó ở đâu?"
+        ],
+        "r": [
+         "不是買的，是我奶奶給我的。",
+         "Bú shì mǎi de, shì wǒ nǎi nǎi gěi wǒ de.",
+         "Không phải mua, bà nội tôi cho."
+        ]
+       },
+       {
+        "l": [
+         "下面寫著什麼字？",
+         "Xià miàn xiě zhe shén me zì?",
+         "Bên dưới viết chữ gì ạ?"
+        ],
+        "r": [
+         "「三之二」。所以，還有一隻。",
+         "“Sān zhī èr”. Suǒ yǐ, hái yǒu yì zhī.",
+         "\"Hai trong ba\". Vậy là còn một con nữa."
+        ]
+       },
+       {
+        "l": [
+         "我也有一隻兔子，牠會吃草。",
+         "Wǒ yě yǒu yì zhī tù zi, tā huì chī cǎo.",
+         "Tôi cũng có một con thỏ, nó biết ăn cỏ."
+        ],
+        "r": [
+         "我說的是玉兔，不是真的兔子。",
+         "Wǒ shuō de shì yù tù, bú shì zhēn de tù zi.",
+         "Tôi nói thỏ ngọc, không phải thỏ thật."
+        ],
+        "why": "Ông đang nói về món đồ bằng ngọc."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我花了二十年找第一隻，竟然就在兩條街外的櫃子裡。你說，這是運氣，還是有人不想讓我找到？",
+       "Wǒ huā le èr shí nián zhǎo dì yī zhī, jìng rán jiù zài liǎng tiáo jiē wài de guì zi lǐ. Nǐ shuō, zhè shì yùn qì, hái shì yǒu rén bù xiǎng ràng wǒ zhǎo dào?",
+       "Tôi mất hai mươi năm tìm con thứ nhất, thế mà nó ở ngay trong cái tủ cách đây hai con phố. Cô nói xem, là do may rủi hay có người không muốn tôi tìm thấy?"
+      ],
+      "alt": [
+       "那天我走得很乾脆，因為我看到趙老闆的臉就知道，那隻兔子本來就不該賣。你說，是誰把三隻兔子分開的？",
+       "Nà tiān wǒ zǒu de hěn gān cuì, yīn wèi wǒ kàn dào zhào lǎo bǎn de liǎn jiù zhī dào, nà zhī tù zi běn lái jiù bù gāi mài. Nǐ shuō, shì shuí bǎ sān zhī tù zi fēn kāi de?",
+       "Hôm đó tôi bỏ đi dứt khoát, vì nhìn mặt ông Triệu là biết con thỏ ấy vốn không nên bán. Cô nói xem, ai đã chia ba con thỏ ra?"
+      ],
+      "o": [
+       {
+        "l": [
+         "要先知道是誰雕刻的，才知道是誰分開的。您有線索嗎？",
+         "Yào xiān zhī dào shì shuí diāo kè de, cái zhī dào shì shuí fēn kāi de. Nín yǒu xiàn suǒ ma?",
+         "Phải biết ai chạm khắc trước rồi mới biết ai chia ra. Ông có manh mối không?"
+        ],
+        "r": [
+         "有一個老師傅還活著。不過，他不喜歡客人，尤其是我。",
+         "Yǒu yí ge lǎo shī fù hái huó zhe. Bú guò, tā bù xǐ huān kè rén, yóu qí shì wǒ.",
+         "Có một ông thợ già còn sống. Nhưng ông ấy không ưa khách, nhất là tôi."
+        ]
+       },
+       {
+        "l": [
+         "您找了二十年，要找的真的只是兔子嗎？",
+         "Nín zhǎo le èr shí nián, yào zhǎo de zhēn de zhǐ shì tù zi ma?",
+         "Ông tìm hai mươi năm, thứ ông tìm thật sự chỉ là con thỏ thôi sao?"
+        ],
+        "r": [
+         "……你比我想的年輕，也比我想的可怕。是找人。",
+         "… nǐ bǐ wǒ xiǎng de nián qīng, yě bǐ wǒ xiǎng de kě pà. Shì zhǎo rén.",
+         "…Cô trẻ hơn tôi nghĩ, và cũng đáng sợ hơn tôi nghĩ. Tôi tìm người."
+        ]
+       },
+       {
+        "l": [
+         "運氣不好的話，您可以去廟裡拜一拜，很有用的。",
+         "Yùn qì bù hǎo de huà, nín kě yǐ qù miào lǐ bài yí bài, hěn yǒu yòng de.",
+         "Nếu vận không tốt thì ông đi chùa khấn xem, linh lắm."
+        ],
+        "r": [
+         "我去過了。神明叫我來找你。",
+         "Wǒ qù guò le. Shén míng jiào wǒ lái zhǎo nǐ.",
+         "Tôi đi rồi. Thần bảo tôi tới tìm cô."
+        ],
+        "why": "Ông hỏi giả thuyết của bạn. Hãy suy luận."
+       }
+      ]
+     }
+    }
+   },
+   "ta2": {
+    "bg": "quan",
+    "who": "yushi",
+    "mood": "calm",
+    "l": [
+     "我不做生意了，走吧。……等一下，你手上的照片，再給我看一次。那隻左耳，是我爸爸刻的。",
+     "Wǒ bú zuò shēng yì le, zǒu ba.… děng yí xià, nǐ shǒu shàng de zhào piàn, zài gěi wǒ kàn yí cì. Nà zhī zuǒ ěr, shì wǒ bà ba kè de.",
+     "Tôi không làm ăn nữa, về đi. …Khoan, tấm ảnh trên tay cô, cho tôi xem lại. Tai trái đó là cha tôi khắc."
+    ],
+    "g": "Người thợ già không muốn mở cửa.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "您怎麼看得出來？在我看來，三隻都差不多。",
+       "Nín zěn me kàn de chū lái? Zài wǒ kàn lái, sān zhī dōu chà bù duō.",
+       "Sao bác nhìn ra được? Với cháu thì ba con đều như nhau."
+      ],
+      "rel": 1,
+      "go": "ta4",
+      "r": [
+       "差很多！他左手受過傷，刻左邊的時候，刀會抖一下。",
+       "Chà hěn duō! Tā zuǒ shǒu shòu guò shāng, kè zuǒ biān de shí hòu, dāo huì dǒu yí xià.",
+       "Khác xa! Tay trái ông từng bị thương, lúc khắc bên trái dao hay run một cái."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "您父親為什麼刻了三隻？是給誰的？",
+       "Nín fù qīn wèi shén me kè le sān zhī? Shì gěi shuí de?",
+       "Vì sao cha bác khắc ba con? Cho ai ạ?"
+      ],
+      "rel": 1,
+      "go": "ta4",
+      "r": [
+       "給三個姊妹。……你坐吧，這個故事很長。",
+       "Gěi sān ge jiě mèi.… nǐ zuò ba, zhè ge gù shì hěn cháng.",
+       "Cho ba chị em gái. …Cô ngồi đi, chuyện này dài lắm."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "那這張照片賣給您，一張五百塊，很便宜。",
+       "Nà zhè zhāng zhào piàn mài gěi nín, yì zhāng wǔ bǎi kuài, hěn pián yi.",
+       "Vậy tấm ảnh này bán cho bác, năm trăm một tấm, rẻ mà."
+      ],
+      "rel": 0,
+      "r": [
+       "出去！你跟那個姓秦的一樣，只會談錢！",
+       "Chū qù! Nǐ gēn nà ge xìng qín de yí yàng, zhǐ huì tán qián!",
+       "Ra ngoài! Cô giống hệt cái ông họ Tần, chỉ biết nói tiền!"
+      ],
+      "why": "Ông ấy vừa xúc động nhận ra tay nghề của cha. Đừng nói chuyện tiền."
+     }
+    ],
+    "nar": "Cánh cửa gỗ mở ra đúng một gang tay. Bên trong tối, có tiếng nước nhỏ đều xuống đá mài.",
+    "pl": "Xưởng ngọc trong hẻm sâu",
+    "at": [
+     2,
+     570
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我不賣東西了。……咦？這隻兔子，你在哪裡看到的？",
+       "Wǒ bú mài dōng xi le.… yí? Zhè zhī tù zi, nǐ zài nǎ lǐ kàn dào de?",
+       "Tôi không bán gì nữa. …Ơ? Con thỏ này cô thấy ở đâu?"
+      ],
+      "o": [
+       {
+        "l": [
+         "在趙太太的家。您認識這隻兔子嗎？",
+         "Zài zhào tài tài de jiā. Nín rèn shì zhè zhī tù zi ma?",
+         "Ở nhà bà Triệu ạ. Bác biết con thỏ này không?"
+        ],
+        "r": [
+         "認識。這是我爸爸做的。",
+         "Rèn shì. Zhè shì wǒ bà ba zuò de.",
+         "Biết. Cha tôi làm đấy."
+        ]
+       },
+       {
+        "l": [
+         "有兩個人都有。一共有幾隻？",
+         "Yǒu liǎng ge rén dōu yǒu. Yí gòng yǒu jǐ zhī?",
+         "Hai người đều có. Tất cả có mấy con ạ?"
+        ],
+        "r": [
+         "三隻。三個姊姊，一人一隻。",
+         "Sān zhī. Sān ge jiě jie, yì rén yì zhī.",
+         "Ba con. Ba chị em, mỗi người một con."
+        ]
+       },
+       {
+        "l": [
+         "在動物園，那裡有很多兔子。",
+         "Zài dòng wù yuán, nà lǐ yǒu hěn duō tù zi.",
+         "Ở sở thú, ở đó có nhiều thỏ lắm."
+        ],
+        "r": [
+         "我問的是玉的！不是動物園的！",
+         "Wǒ wèn de shì yù de! Bú shì dòng wù yuán de!",
+         "Tôi hỏi con bằng ngọc! Không phải ở sở thú!"
+        ],
+        "why": "Trong ảnh là thỏ ngọc. Hãy nói nơi bạn thấy nó."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我爸爸臨走前說：「三隻在一起的時候，才看得到字。」我一直以為他在說夢話。你為什麼現在才來？",
+       "Wǒ bà ba lín zǒu qián shuō: “Sān zhī zài yì qǐ de shí hòu, cái kàn de dào zì.” Wǒ yì zhí yǐ wéi tā zài shuō mèng huà. Nǐ wèi shén me xiàn zài cái lái?",
+       "Trước khi mất cha tôi nói: \"Ba con ở cạnh nhau mới thấy được chữ.\" Tôi cứ tưởng ông nói mơ. Sao giờ cô mới tới?"
+      ],
+      "o": [
+       {
+        "l": [
+         "因為我十八天以前才開始當偵探。對不起，來晚了。",
+         "Yīn wèi wǒ shí bā tiān yǐ qián cái kāi shǐ dāng zhēn tàn. Duì bù qǐ, lái wǎn le.",
+         "Vì mười tám ngày trước cháu mới làm thám tử. Xin lỗi bác, cháu tới muộn."
+        ],
+        "r": [
+         "……哈。我爸爸會喜歡你的。進來，把門關上。",
+         "… hā. Wǒ bà ba huì xǐ huān nǐ de. Jìn lái, bǎ mén guān shàng.",
+         "…Ha. Cha tôi sẽ thích cô đấy. Vào đi, đóng cửa lại."
+        ]
+       },
+       {
+        "l": [
+         "看得到字？是把底下拼在一起，還是要用光照？",
+         "Kàn de dào zì? Shì bǎ dǐ xià pīn zài yì qǐ, hái shì yào yòng guāng zhào?",
+         "Thấy được chữ? Là ghép phần đế lại, hay phải soi đèn ạ?"
+        ],
+        "r": [
+         "用光照……我怎麼沒想過！玉是會透光的啊！",
+         "Yòng guāng zhào… wǒ zěn me méi xiǎng guò! Yù shì huì tòu guāng de a!",
+         "Soi đèn… sao tôi không nghĩ ra! Ngọc cho ánh sáng đi qua mà!"
+        ]
+       },
+       {
+        "l": [
+         "我路上塞車，而且您的地址寫得很不清楚。",
+         "Wǒ lù shàng sāi chē, ér qiě nín de dì zhǐ xiě de hěn bù qīng chu.",
+         "Đường kẹt xe, với lại địa chỉ của bác ghi khó đọc quá."
+        ],
+        "r": [
+         "我說的是四十年，不是四十分鐘。",
+         "Wǒ shuō de shì sì shí nián, bú shì sì shí fēn zhōng.",
+         "Tôi nói bốn mươi năm, không phải bốn mươi phút."
+        ],
+        "why": "Ông trách vì đã chờ rất lâu, không phải vì bạn trễ giờ."
+       }
+      ]
+     }
+    }
+   },
+   "ta3": {
+    "bg": "quan",
+    "who": "paimai",
+    "mood": "calm",
+    "l": [
+     "您好，第三十三號拍賣品，賣家要求保密。我們不是不想說，是不能說。請問您有邀請卡嗎？",
+     "Nín hǎo, dì sān shí sān hào pāi mài pǐn, mài jiā yāo qiú bǎo mì. Wǒ mén bú shì bù xiǎng shuō, shì bù néng shuō. Qǐng wèn nín yǒu yāo qǐng kǎ ma?",
+     "Chào cô, món đấu giá số ba mươi ba người bán yêu cầu giữ kín. Không phải chúng tôi không muốn nói, mà là không được nói. Xin hỏi cô có thiệp mời không?"
+    ],
+    "g": "Danh mục đấu giá tối nay.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我沒有邀請卡，我有這張名片。您看過這隻兔子嗎？",
+       "Wǒ méi yǒu yāo qǐng kǎ, wǒ yǒu zhè zhāng míng piàn. Nín kàn guò zhè zhī tù zi ma?",
+       "Tôi không có thiệp mời, tôi có danh thiếp này. Cô thấy con thỏ này bao giờ chưa?"
+      ],
+      "rel": 1,
+      "go": "ta4",
+      "r": [
+       "……這個圖案。請您等一下，不要坐在有攝影機的地方。",
+       "… zhè ge tú àn. Qǐng nín děng yí xià, bú yào zuò zài yǒu shè yǐng jī de dì fāng.",
+       "…Hình này. Xin cô đợi chút, đừng ngồi chỗ có máy quay."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我不問賣家是誰。我只想知道，東西是哪一天送來的。",
+       "Wǒ bú wèn mài jiā shì shuí. Wǒ zhǐ xiǎng zhī dào, dōng xi shì nǎ yì tiān sòng lái de.",
+       "Tôi không hỏi người bán là ai. Tôi chỉ muốn biết món đồ được gửi tới hôm nào."
+      ],
+      "rel": 1,
+      "go": "ta5",
+      "r": [
+       "日期……這個可以說。上個星期三。",
+       "Rì qí… zhè ge kě yǐ shuō. Shàng ge xīng qí sān.",
+       "Ngày thì… nói được. Thứ Tư tuần trước."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "有啊，我的邀請卡忘在家裡了，請您先讓我進去再說。",
+       "Yǒu a, wǒ de yāo qǐng kǎ wàng zài jiā lǐ le, qǐng nín xiān ràng wǒ jìn qù zài shuō.",
+       "Có chứ, thiệp mời tôi để quên ở nhà, cô cứ cho tôi vào trước rồi nói."
+      ],
+      "rel": 0,
+      "r": [
+       "那麼，請您先回家拿。我們晚上七點開始。",
+       "Nà me, qǐng nín xiān huí jiā ná. Wǒ mén wǎn shàng qī diǎn kāi shǐ.",
+       "Vậy mời cô về nhà lấy trước. Bảy giờ tối chúng tôi bắt đầu."
+      ],
+      "why": "Lời nói dối vụng về chỉ làm người ta cảnh giác."
+     }
+    ],
+    "nar": "Sảnh nhà đấu giá lạnh và thơm mùi gỗ. Trên bảng danh mục tối thứ Năm, món thứ ba mươi ba chỉ có một ô trống.",
+    "pl": "Nhà đấu giá Kim Hồ",
+    "at": [
+     2,
+     600
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "歡迎！請問您想看哪一個東西？",
+       "Huān yíng! Qǐng wèn nín xiǎng kàn nǎ yí ge dōng xi?",
+       "Chào mừng cô! Cô muốn xem món nào ạ?"
+      ],
+      "o": [
+       {
+        "l": [
+         "第三十三號。為什麼沒有照片？",
+         "Dì sān shí sān hào. Wèi shén me méi yǒu zhào piàn?",
+         "Số ba mươi ba. Sao không có ảnh ạ?"
+        ],
+        "r": [
+         "因為賣的人說，不要讓別人知道。",
+         "Yīn wèi mài de rén shuō, bú yào ràng bié rén zhī dào.",
+         "Vì người bán bảo đừng để người khác biết."
+        ]
+       },
+       {
+        "l": [
+         "這裡有沒有賣玉兔？",
+         "Zhè lǐ yǒu méi yǒu mài yù tù?",
+         "Ở đây có bán thỏ ngọc không ạ?"
+        ],
+        "r": [
+         "玉兔？……您怎麼知道的？",
+         "Yù tù?… nín zěn me zhī dào de?",
+         "Thỏ ngọc? …Sao cô biết?"
+        ]
+       },
+       {
+        "l": [
+         "我想看洗手間，謝謝。",
+         "Wǒ xiǎng kàn xǐ shǒu jiān, xiè xie.",
+         "Tôi muốn xem nhà vệ sinh, cảm ơn."
+        ],
+        "r": [
+         "洗手間在那邊，不過，那個不賣喔。",
+         "Xǐ shǒu jiān zài nà biān, bú guò, nà ge bú mài o.",
+         "Nhà vệ sinh đằng kia, nhưng cái đó không bán đâu ạ."
+        ],
+        "why": "Bạn tới để tìm con thỏ thứ ba."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "做我們這一行，最值錢的不是東西，是「不知道」三個字。不過，您是這個星期第二個拿兔子來找我的人。",
+       "Zuò wǒ mén zhè yì xíng, zuì zhí qián de bú shì dōng xi, shì “bù zhī dào” sān ge zì. Bú guò, nín shì zhè ge xīng qí dì èr ge ná tù zi lái zhǎo wǒ de rén.",
+       "Nghề chúng tôi, thứ đáng giá nhất không phải món đồ mà là ba chữ \"tôi không biết\". Nhưng cô là người thứ hai tuần này mang hình con thỏ tới tìm tôi."
+      ],
+      "o": [
+       {
+        "l": [
+         "第一個人，是不是一頭白髮，喝茶從來不加糖？",
+         "Dì yī ge rén, shì bú shì yì tóu bái fà, hē chá cóng lái bù jiā táng?",
+         "Người thứ nhất có phải tóc bạc trắng, uống trà không bao giờ bỏ đường?"
+        ],
+        "r": [
+         "不是。是一位年輕的小姐，手上都是麵粉。",
+         "Bú shì. Shì yí wèi nián qīng de xiǎo jiě, shǒu shàng dōu shì miàn fěn.",
+         "Không. Là một cô gái trẻ, tay toàn bột mì."
+        ]
+       },
+       {
+        "l": [
+         "我也有三個字想還給您：「我保密。」",
+         "Wǒ yě yǒu sān ge zì xiǎng huán gěi nín: “Wǒ bǎo mì.”",
+         "Tôi cũng có một câu đáp lại cô: \"Tôi giữ kín.\""
+        ],
+        "r": [
+         "……好吧。七點半，後門。別說是我說的。",
+         "… hǎo ba. Qī diǎn bàn, hòu mén. Bié shuō shì wǒ shuō de.",
+         "…Thôi được. Bảy rưỡi, cửa sau. Đừng nói là tôi bảo."
+        ]
+       },
+       {
+        "l": [
+         "那我也不知道，您不知道，大家都不知道，再見。",
+         "Nà wǒ yě bù zhī dào, nín bù zhī dào, dà jiā dōu bù zhī dào, zài jiàn.",
+         "Vậy tôi cũng không biết, cô không biết, ai cũng không biết, tạm biệt."
+        ],
+        "r": [
+         "……您走反了，門在那邊。",
+         "… nín zǒu fǎn le, mén zài nà biān.",
+         "…Cô đi ngược rồi, cửa ở kia."
+        ],
+        "why": "Cô ấy đang hé lộ một manh mối, đừng bỏ đi."
+       }
+      ]
+     }
+    }
+   },
+   "ta4": {
+    "bg": "quan",
+    "who": "zhaot",
+    "mood": "calm",
+    "l": [
+     "三個姊妹……我媽媽從來沒說過她有姊妹。你是說，她騙了我一輩子？",
+     "Sān ge jiě mèi… wǒ mā mā cóng lái méi shuō guò tā yǒu jiě mèi. Nǐ shì shuō, tā piàn le wǒ yí bèi zi?",
+     "Ba chị em… mẹ tôi chưa từng nói bà có chị em. Ý cô là mẹ lừa tôi cả đời?"
+    ],
+    "g": "Kể lại cho bà Triệu.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "她把「三之一」留給您，也許就是想告訴您。",
+       "Tā bǎ “sān zhī yī” liú gěi nín, yě xǔ jiù shì xiǎng gào sù nín.",
+       "Bà để lại cho bà con \"một trong ba\", có lẽ chính là muốn nói với bà."
+      ],
+      "rel": 1,
+      "go": "ta5",
+      "r": [
+       "……我每天擦它，卻從來沒有翻過來看。",
+       "… wǒ měi tiān cā tā, què cóng lái méi yǒu fān guò lái kàn.",
+       "…Ngày nào tôi cũng lau nó, vậy mà chưa từng lật lên xem."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我還不知道真相。不過，秦先生可能是您的表哥。",
+       "Wǒ hái bù zhī dào zhēn xiàng. Bú guò, qín xiān shēng kě néng shì nín de biǎo gē.",
+       "Cháu chưa biết sự thật. Nhưng ông Tần có thể là anh họ của bà."
+      ],
+      "rel": 1,
+      "go": "ta5",
+      "r": [
+       "表哥？那個想買兔子的人？……怪不得，他的眉毛像我媽媽。",
+       "Biǎo gē? Nà ge xiǎng mǎi tù zi de rén?… guài bù dé, tā de méi máo xiàng wǒ mā mā.",
+       "Anh họ? Cái người muốn mua con thỏ ấy? …Thảo nào lông mày ông ta giống mẹ tôi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "對，她騙了您這麼多年，您以後不要再想她了。",
+       "Duì, tā piàn le nín zhè me duō nián, nín yǐ hòu bú yào zài xiǎng tā le.",
+       "Đúng, bà ấy lừa bà ngần ấy năm, từ nay bà đừng nghĩ tới bà ấy nữa."
+      ],
+      "rel": 0,
+      "r": [
+       "……請你出去。你不懂她。",
+       "… qǐng nǐ chū qù. Nǐ bù dǒng tā.",
+       "…Mời cô ra ngoài. Cô không hiểu mẹ tôi."
+      ],
+      "why": "Chưa biết sự thật thì đừng kết tội người đã khuất."
+     }
+    ],
+    "pl": "Tầng hai, nhà họ Triệu",
+    "at": [
+     3,
+     840
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我媽媽有姊妹？她沒有告訴過我！",
+       "Wǒ mā mā yǒu jiě mèi? Tā méi yǒu gào sù guò wǒ!",
+       "Mẹ tôi có chị em? Bà chưa từng nói với tôi!"
+      ],
+      "o": [
+       {
+        "l": [
+         "也許她很難過，所以沒有說。",
+         "Yě xǔ tā hěn nán guò, suǒ yǐ méi yǒu shuō.",
+         "Có lẽ vì bà ấy buồn nên không nói."
+        ],
+        "r": [
+         "對……她看著兔子的時候，常常哭。",
+         "Duì… tā kàn zhe tù zi de shí hòu, cháng cháng kū.",
+         "Ừ… lúc nhìn con thỏ mẹ hay khóc lắm."
+        ]
+       },
+       {
+        "l": [
+         "您有她以前的照片嗎？",
+         "Nín yǒu tā yǐ qián de zhào piàn ma?",
+         "Bà có ảnh ngày xưa của mẹ không ạ?"
+        ],
+        "r": [
+         "有一張。你看，旁邊這兩個人是誰？",
+         "Yǒu yì zhāng. Nǐ kàn, páng biān zhè liǎng ge rén shì shuí?",
+         "Có một tấm. Cô xem, hai người bên cạnh này là ai?"
+        ]
+       },
+       {
+        "l": [
+         "您可以現在打電話問她。",
+         "Nín kě yǐ xiàn zài dǎ diàn huà wèn tā.",
+         "Bà gọi điện hỏi mẹ ngay bây giờ đi."
+        ],
+        "r": [
+         "她已經走了十二年了。",
+         "Tā yǐ jīng zǒu le shí èr nián le.",
+         "Mẹ tôi mất mười hai năm rồi."
+        ],
+        "why": "Mẹ bà đã mất, nên con thỏ mới là di vật."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "每年中秋，她都會多擺兩副碗筷。我問她是給誰的，她說：「給月亮上的人。」我竟然相信了四十年。",
+       "Měi nián zhōng qiū, tā dōu huì duō bǎi liǎng fù wǎn kuài. Wǒ wèn tā shì gěi shuí de, tā shuō: “Gěi yuè liàng shàng de rén.” Wǒ jìng rán xiāng xìn le sì shí nián.",
+       "Trung thu nào mẹ cũng bày thêm hai bộ bát đũa. Tôi hỏi cho ai, bà nói: \"Cho người trên cung trăng.\" Thế mà tôi tin suốt bốn mươi năm."
+      ],
+      "o": [
+       {
+        "l": [
+         "她沒有說謊。她只是說得很遠。",
+         "Tā méi yǒu shuō huǎng. Tā zhǐ shì shuō de hěn yuǎn.",
+         "Bà ấy không nói dối. Bà chỉ nói rất xa thôi."
+        ],
+        "r": [
+         "……說得很遠。今年中秋，我想把那兩個位子坐滿。",
+         "… shuō de hěn yuǎn. Jīn nián zhōng qiū, wǒ xiǎng bǎ nà liǎng ge wèi zi zuò mǎn.",
+         "…Nói rất xa. Trung thu năm nay, tôi muốn hai chỗ đó có người ngồi."
+        ]
+       },
+       {
+        "l": [
+         "兩副碗筷，兩個姊妹。她一直在等她們回來。",
+         "Liǎng fù wǎn kuài, liǎng ge jiě mèi. Tā yì zhí zài děng tā mén huí lái.",
+         "Hai bộ bát đũa, hai chị em. Bà vẫn luôn đợi họ về."
+        ],
+        "r": [
+         "幫我找到她們。……不，找到她們的孩子也可以。",
+         "Bāng wǒ zhǎo dào tā mén.… bù, zhǎo dào tā mén de hái zi yě kě yǐ.",
+         "Giúp tôi tìm họ. …Không, tìm được con cháu họ cũng được."
+        ]
+       },
+       {
+        "l": [
+         "月亮上沒有人，科學家早就去看過了。",
+         "Yuè liàng shàng méi yǒu rén, kē xué jiā zǎo jiù qù kàn guò le.",
+         "Trên trăng không có người, các nhà khoa học lên xem lâu rồi."
+        ],
+        "r": [
+         "偵探小姐，有時候，你真的很年輕。",
+         "Zhēn tàn xiǎo jiě, yǒu shí hòu, nǐ zhēn de hěn nián qīng.",
+         "Cô thám tử, có lúc cô trẻ con thật đấy."
+        ],
+        "why": "\"Người trên cung trăng\" là cách bà giấu nỗi nhớ chị em."
+       }
+      ]
+     }
+    }
+   },
+   "ta5": {
+    "bg": "quan",
+    "who": "bing",
+    "mood": "calm",
+    "l": [
+     "……又是你。我早就知道，你不是在麵包店裡，就是在來麵包店的路上。別說話，聽我說完：第三隻，在我這裡。",
+     "… yòu shì nǐ. Wǒ zǎo jiù zhī dào, nǐ bú shì zài miàn bāo diàn lǐ, jiù shì zài lái miàn bāo diàn de lù shàng. Bié shuō huà, tīng wǒ shuō wán: dì sān zhī, zài wǒ zhè lǐ.",
+     "…Lại là cô. Tôi biết ngay, cô không ở tiệm bánh thì cũng đang trên đường tới tiệm bánh. Đừng nói gì, nghe tôi nói hết: con thứ ba ở chỗ tôi."
+    ],
+    "g": "Người thứ ba.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "所以那天半夜，趙太太去找您，不只是為了喝茶。",
+       "Suǒ yǐ nà tiān bàn yè, zhào tài tài qù zhǎo nín, bù zhǐ shì wèi le hē chá.",
+       "Vậy đêm hôm đó bà Triệu tới tìm cô không chỉ để uống trà."
+      ],
+      "rel": 2,
+      "go": "taA",
+      "r": [
+       "她不知道！她只說捨不得。是我看到兔子，才認出來的。",
+       "Tā bù zhī dào! Tā zhǐ shuō shě bù de. Shì wǒ kàn dào tù zi, cái rèn chū lái de.",
+       "Bà ấy không biết! Bà chỉ bảo không nỡ. Là tôi nhìn con thỏ rồi mới nhận ra."
+      ],
+      "nat": [
+       "你不用現在就告訴我，我可以等。",
+       "Nǐ bú yòng xiàn zài jiù gào sù wǒ, wǒ kě yǐ děng.",
+       "Câu nói khi người kia chưa sẵn sàng kể."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "您本來想賣掉它。為什麼現在抱著它站在這裡？",
+       "Nín běn lái xiǎng mài diào tā. Wèi shén me xiàn zài bào zhe tā zhàn zài zhè lǐ?",
+       "Cô vốn định bán nó. Sao giờ lại ôm nó đứng đây?"
+      ],
+      "rel": 1,
+      "go": "taB",
+      "r": [
+       "烤箱壞了，我需要錢。可是走到門口，我的腳不動了。",
+       "Kǎo xiāng huài le, wǒ xū yào qián. Kě shì zǒu dào mén kǒu, wǒ de jiǎo bú dòng le.",
+       "Lò nướng hỏng, tôi cần tiền. Nhưng tới cửa thì chân tôi không bước nổi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "太好了，三隻都有了，我們一起賣，賺很多錢！",
+       "Tài hǎo le, sān zhī dōu yǒu le, wǒ mén yì qǐ mài, zhuàn hěn duō qián!",
+       "Tốt quá, đủ ba con rồi, mình bán chung, lãi to!"
+      ],
+      "rel": 0,
+      "r": [
+       "……我還以為，你會是那個勸我不要賣的人。",
+       "… wǒ hái yǐ wéi, nǐ huì shì nà ge quàn wǒ bú yào mài de rén.",
+       "…Tôi cứ tưởng cô sẽ là người khuyên tôi đừng bán."
+      ],
+      "why": "Cô ấy đang do dự vì tình cảm. Nói tới tiền là đẩy cô ấy đi sai hướng."
+     }
+    ],
+    "nar": "Bảy giờ rưỡi tối. Trong hẻm sau, một người đứng quay lưng lại, ôm cái hộp gỗ. Mùi bánh mì mới nướng.",
+    "pl": "Cửa sau nhà đấu giá",
+    "at": [
+     4,
+     1170
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "是你啊……對，我有第三隻玉兔。這是我奶奶的。",
+       "Shì nǐ a… duì, wǒ yǒu dì sān zhī yù tù. Zhè shì wǒ nǎi nǎi de.",
+       "Là cô à… ừ, tôi có con thỏ ngọc thứ ba. Của bà nội tôi."
+      ],
+      "o": [
+       {
+        "l": [
+         "您為什麼要賣掉它？",
+         "Nín wèi shén me yào mài diào tā?",
+         "Sao cô lại muốn bán nó?"
+        ],
+        "r": [
+         "店裡的機器壞了，我沒有錢修。",
+         "Diàn lǐ de jī qì huài le, wǒ méi yǒu qián xiū.",
+         "Máy trong tiệm hỏng, tôi không có tiền sửa."
+        ]
+       },
+       {
+        "l": [
+         "先不要賣。有人一直在找您。",
+         "Xiān bú yào mài. Yǒu rén yì zhí zài zhǎo nín.",
+         "Khoan bán đã. Có người vẫn luôn tìm cô."
+        ],
+        "r": [
+         "找我？誰會找一個做麵包的？",
+         "Zhǎo wǒ? Shuí huì zhǎo yí ge zuò miàn bāo de?",
+         "Tìm tôi? Ai lại tìm một người làm bánh?"
+        ]
+       },
+       {
+        "l": [
+         "給我吧，我幫您丟掉。",
+         "Gěi wǒ ba, wǒ bāng nín diū diào.",
+         "Đưa tôi, tôi vứt giúp cô."
+        ],
+        "r": [
+         "丟掉？你瘋了嗎？",
+         "Diū diào? Nǐ fēng le ma?",
+         "Vứt đi? Cô điên à?"
+        ],
+        "why": "Đó là di vật của bà cô ấy."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我搬到這條街十二年，每天看著對面那隻兔子，從來沒說過一句話。我怕一說出來，就會有人問：「那你們當年為什麼不來找我們？」",
+       "Wǒ bān dào zhè tiáo jiē shí èr nián, měi tiān kàn zhe duì miàn nà zhī tù zi, cóng lái méi shuō guò yí jù huà. Wǒ pà yì shuō chū lái, jiù huì yǒu rén wèn: “Nà nǐ mén dāng nián wèi shén me bù lái zhǎo wǒ mén?”",
+       "Tôi dọn tới phố này mười hai năm, ngày nào cũng nhìn con thỏ bên kia đường, chưa từng nói một câu. Tôi sợ nói ra thì có người hỏi: \"Vậy năm xưa sao các người không tìm chúng tôi?\""
+      ],
+      "o": [
+       {
+        "l": [
+         "她等了一輩子，擺了兩副碗筷。她不會問的。",
+         "Tā děng le yí bèi zi, bǎi le liǎng fù wǎn kuài. Tā bú huì wèn de.",
+         "Bà ấy chờ cả đời, bày thêm hai bộ bát đũa. Bà ấy sẽ không hỏi đâu."
+        ],
+        "r": [
+         "……兩副碗筷。一副是我奶奶的。……帶我過去，好嗎？",
+         "… liǎng fù wǎn kuài. Yí fù shì wǒ nǎi nǎi de.… dài wǒ guò qù, hǎo ma?",
+         "…Hai bộ bát đũa. Một bộ của bà nội tôi. …Đưa tôi qua đó được không?"
+        ]
+       },
+       {
+        "l": [
+         "您搬到對面，就是在找了。只是還沒有敲門。",
+         "Nín bān dào duì miàn, jiù shì zài zhǎo le. Zhǐ shì hái méi yǒu qiāo mén.",
+         "Cô dọn sang đối diện tức là đã tìm rồi. Chỉ là chưa gõ cửa thôi."
+        ],
+        "r": [
+         "還沒敲門……十二年，我的麵粉倒是先過去了。",
+         "Hái méi qiāo mén… shí èr nián, wǒ de miàn fěn dào shì xiān guò qù le.",
+         "Chưa gõ cửa… mười hai năm, bột mì của tôi lại sang trước."
+        ]
+       },
+       {
+        "l": [
+         "這個問題問得好，我也想知道，為什麼？",
+         "Zhè ge wèn tí wèn de hǎo, wǒ yě xiǎng zhī dào, wèi shén me?",
+         "Câu hỏi hay đấy, tôi cũng muốn biết, vì sao vậy?"
+        ],
+        "r": [
+         "……我就知道會這樣。我不該說的。",
+         "… wǒ jiù zhī dào huì zhè yàng. Wǒ bù gāi shuō de.",
+         "…Tôi biết sẽ thế mà. Tôi không nên nói."
+        ],
+        "why": "Cô ấy vừa nói ra nỗi sợ lớn nhất, và bạn hỏi đúng câu đó."
+       }
+      ]
+     }
+    }
+   },
+   "taA": {
+    "bg": "quan",
+    "who": "zhaot",
+    "mood": "calm",
+    "l": [
+     "你們看牆上！……這是我外婆家的地址。可是那棟房子，不是早就燒掉了嗎？",
+     "Nǐ mén kàn qiáng shàng!… zhè shì wǒ wài pó jiā de dì zhǐ. Kě shì nà dòng fáng zi, bú shì zǎo jiù shāo diào le ma?",
+     "Mọi người nhìn trên tường kìa! …Đây là địa chỉ nhà bà ngoại tôi. Nhưng căn nhà đó chẳng phải cháy từ lâu rồi sao?"
+    ],
+    "end": [
+     "Ba con thỏ dưới một ngọn đèn",
+     "Bốn người ngồi quanh bàn. Tắt đèn, bật nến. Ánh sáng xuyên qua ba con thỏ, và trên tường hiện ra sáu chữ ghép lại. Đó là một địa chỉ ở Hoa Liên."
+    ],
+    "pl": "Tầng hai, nhà họ Triệu",
+    "at": [
+     4,
+     1260
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "牆上有字！是一個地方，在花蓮！我們明天就去！",
+       "Qiáng shàng yǒu zì! Shì yí ge dì fāng, zài Huā Lián! Wǒ mén míng tiān jiù qù!",
+       "Trên tường có chữ! Là một nơi, ở Hoa Liên! Mai mình đi luôn!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "四十年來，我以為自己是獨生女的女兒。今天晚上，我多了一個表哥，一個表妹，還有一個不敢去的地方。",
+       "Sì shí nián lái, wǒ yǐ wéi zì jǐ shì dú shēng nǚ de nǚ ér. Jīn tiān wǎn shàng, wǒ duō le yí ge biǎo gē, yí ge biǎo mèi, hái yǒu yí ge bù gǎn qù de dì fāng.",
+       "Bốn mươi năm nay tôi tưởng mình là con của một người con một. Tối nay tôi có thêm một ông anh họ, một cô em họ, và một nơi không dám tới."
+      ],
+      "o": []
+     }
+    }
+   },
+   "taB": {
+    "bg": "quan",
+    "who": "qin",
+    "mood": "calm",
+    "l": [
+     "我吃了十一個麵包，才敢問她姓什麼。……她說，她奶奶每年中秋，也會多做兩個月餅。",
+     "Wǒ chī le shí yī ge miàn bāo, cái gǎn wèn tā xìng shén me.… tā shuō, tā nǎi nǎi měi nián zhōng qiū, yě huì duō zuò liǎng ge yuè bǐng.",
+     "Tôi ăn mười một cái bánh mì mới dám hỏi cô ấy họ gì. …Cô ấy bảo, Trung thu năm nào bà nội cô ấy cũng làm dư hai cái bánh trung thu."
+    ],
+    "end": [
+     "Con thỏ thứ ba không bán",
+     "Ô số ba mươi ba để trống mãi mãi. Người thợ bánh đã về, ôm theo cái hộp. Hôm sau ông Tần tới tiệm bánh, mua hết bánh trong lò, và đứng ăn đến trưa."
+    ],
+    "pl": "Phòng trà trên gác",
+    "at": [
+     5,
+     720
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我找到她了。她是我的表妹！麵包也很好吃。",
+       "Wǒ zhǎo dào tā le. Tā shì wǒ de biǎo mèi! Miàn bāo yě hěn hǎo chī.",
+       "Tôi tìm được cô ấy rồi. Cô ấy là em họ tôi! Bánh mì cũng ngon."
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "我找了二十年的秘密，原來每天早上三點起來揉麵。偵探小姐，還有一件事：昨晚有人在後門拍了照片，不是你，也不是我。",
+       "Wǒ zhǎo le èr shí nián de mì mì, yuán lái měi tiān zǎo shàng sān diǎn qǐ lái róu miàn. Zhēn tàn xiǎo jiě, hái yǒu yí jiàn shì: zuó wǎn yǒu rén zài hòu mén pāi le zhào piàn, bú shì nǐ, yě bú shì wǒ.",
+       "Bí mật tôi tìm hai mươi năm, hóa ra ba giờ sáng nào cũng dậy nhào bột. Cô thám tử, còn một chuyện: tối qua có người chụp ảnh ở cửa sau, không phải cô, cũng không phải tôi."
+      ],
+      "o": []
+     }
+    }
+   }
+  },
+  "lvs": [
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "voc": [
+   [
+    "名片",
+    "míng piàn",
+    "danh thiếp",
+    "B2"
+   ],
+   [
+    "拍賣",
+    "pāi mài",
+    "đấu giá",
+    "C2"
+   ],
+   [
+    "線索",
+    "xiàn suǒ",
+    "manh mối",
+    "C2"
+   ],
+   [
+    "真相",
+    "zhēn xiàng",
+    "sự thật",
+    "C1"
+   ],
+   [
+    "雕刻",
+    "diāo kè",
+    "chạm khắc",
+    "C2"
+   ],
+   [
+    "秘密",
+    "mì mì",
+    "bí mật",
+    ""
+   ]
+  ],
+  "gram": [
+   [
+    "難道…嗎",
+    "lẽ nào… sao",
+    [
+     "難道你不好奇嗎",
+     "Nán dào nǐ bù hǎo qí ma",
+     "lẽ nào cô không tò mò sao"
+    ]
+   ],
+   [
+    "不是…就是…",
+    "không… thì…",
+    [
+     "你不是在麵包店裡，就是在來麵包店的路上",
+     "Nǐ bú shì zài miàn bāo diàn lǐ, jiù shì zài lái miàn bāo diàn de lù shàng",
+     "cô không ở tiệm bánh thì đang trên đường tới tiệm bánh"
+    ]
+   ],
+   [
+    "竟然",
+    "thế mà, không ngờ lại",
+    [
+     "竟然就在兩條街外",
+     "Jìng rán jiù zài liǎng tiáo jiē wài",
+     "thế mà ở ngay cách hai con phố"
+    ]
+   ]
+  ]
+ },
+ "xuyen2": {
+  "start": "tb1",
+  "nodes": {
+   "tb1": {
+    "bg": "quan",
+    "who": "xiaoqin",
+    "mood": "calm",
+    "l": [
+     "小宇！快起來！今天有歌唱比賽，贏了可以上電視！我早就報名了，可是我爸不知道。你說，我會不會贏？",
+     "Xiǎo yǔ! Kuài qǐ lái! Jīn tiān yǒu gē chàng bǐ sài, yíng le kě yǐ shàng diàn shì! Wǒ zǎo jiù bào míng le, kě shì wǒ bà bù zhī dào. Nǐ shuō, wǒ huì bú huì yíng?",
+     "Tiểu Vũ! Dậy mau! Hôm nay có cuộc thi hát, thắng được lên tivi! Em đăng ký từ lâu rồi, nhưng bố em không biết. Anh nói xem em có thắng không?"
+    ],
+    "g": "Cô ấy có một câu hỏi.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我不能回答。可是我可以坐在第一排，幫你拍手。",
+       "Wǒ bù néng huí dá. Kě shì wǒ kě yǐ zuò zài dì yī pái, bāng nǐ pāi shǒu.",
+       "Anh không trả lời được. Nhưng anh có thể ngồi hàng đầu vỗ tay cho em."
+      ],
+      "rel": 1,
+      "go": "tb2",
+      "r": [
+       "不能回答？你好奇怪。……好，第一排，你說的！",
+       "Bù néng huí dá? Nǐ hǎo qí guài.… hǎo, dì yī pái, nǐ shuō de!",
+       "Không trả lời được? Anh lạ thật. …Được, hàng đầu, anh nói đấy nhé!"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "你想贏，還是想唱？這兩件事不一樣。",
+       "Nǐ xiǎng yíng, hái shì xiǎng chàng? Zhè liǎng jiàn shì bù yí yàng.",
+       "Em muốn thắng hay muốn hát? Hai chuyện này khác nhau."
+      ],
+      "rel": 1,
+      "go": "tb3",
+      "r": [
+       "……想唱。就算輸了，也不後悔。你怎麼每次都問這種問題？",
+       "… xiǎng chàng. Jiù suàn shū le, yě bú hòu huǐ. Nǐ zěn me měi cì dōu wèn zhè zhǒng wèn tí?",
+       "…Muốn hát. Dù cho thua cũng không hối hận. Sao lần nào anh cũng hỏi kiểu đó thế?"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "不會，你以後會結婚，生三個孩子，在菜市場上班。",
+       "Bú huì, nǐ yǐ hòu huì jié hūn, shēng sān ge hái zi, zài cài shì chǎng shàng bān.",
+       "Không, sau này em lấy chồng, sinh ba đứa con, làm ở chợ."
+      ],
+      "rel": 0,
+      "r": [
+       "……你說什麼？你怎麼知道？你到底是誰？",
+       "… nǐ shuō shén me? Nǐ zěn me zhī dào? Nǐ dào dǐ shì shuí?",
+       "…Anh nói gì? Sao anh biết? Rốt cuộc anh là ai?"
+      ],
+      "why": "Người thợ đã dặn: không được nói chuyện tương lai."
+     }
+    ],
+    "nar": "Chủ nhật. Bạn ngủ trong kho của tiệm tạp hóa, giữa mùi xà phòng và đường nâu. Có tiếng gõ cửa kho, rất gấp. Bạn nhớ lời dặn: không được nói chuyện tương lai.",
+    "pl": "Phố trước ga, sáng Chủ nhật",
+    "alt": {
+     "need": "rgB",
+     "l": [
+      "小宇！昨天你為什麼哭？……算了，今天有歌唱比賽！我早就報名了，可是我爸不知道。你說，我會不會贏？",
+      "Xiǎo yǔ! Zuó tiān nǐ wèi shén me kū?… suàn le, jīn tiān yǒu gē chàng bǐ sài! Wǒ zǎo jiù bào míng le, kě shì wǒ bà bù zhī dào. Nǐ shuō, wǒ huì bú huì yíng?",
+      "Tiểu Vũ! Hôm qua sao anh khóc? …Thôi, hôm nay có cuộc thi hát! Em đăng ký từ lâu rồi, nhưng bố em không biết. Anh nói xem em có thắng không?"
+     ]
+    },
+    "at": [
+     7,
+     480
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "早安！今天我要去比賽唱歌！你來看，好不好？",
+       "Zǎo ān! Jīn tiān wǒ yào qù bǐ sài chàng gē! Nǐ lái kàn, hǎo bù hǎo?",
+       "Chào buổi sáng! Hôm nay em đi thi hát! Anh tới xem nhé?"
+      ],
+      "alt": [
+       "早安！你今天好一點了嗎？我要去比賽唱歌！你來看，好不好？",
+       "Zǎo ān! Nǐ jīn tiān hǎo yì diǎn le ma? Wǒ yào qù bǐ sài chàng gē! Nǐ lái kàn, hǎo bù hǎo?",
+       "Chào buổi sáng! Hôm nay anh đỡ chưa? Em đi thi hát! Anh tới xem nhé?"
+      ],
+      "o": [
+       {
+        "l": [
+         "好！幾點開始？",
+         "Hǎo! Jǐ diǎn kāi shǐ?",
+         "Được! Mấy giờ bắt đầu?"
+        ],
+        "r": [
+         "下午兩點。你要坐在前面喔！",
+         "Xià wǔ liǎng diǎn. Nǐ yào zuò zài qián miàn o!",
+         "Hai giờ chiều. Anh phải ngồi phía trước đấy!"
+        ]
+       },
+       {
+        "l": [
+         "你爸爸知道嗎？",
+         "Nǐ bà ba zhī dào ma?",
+         "Bố em có biết không?"
+        ],
+        "r": [
+         "不知道……你不要告訴他。",
+         "Bù zhī dào… nǐ bú yào gào sù tā.",
+         "Không biết… anh đừng nói với bố em."
+        ]
+       },
+       {
+        "l": [
+         "不好，你唱歌很難聽。",
+         "Bù hǎo, nǐ chàng gē hěn nán tīng.",
+         "Không, em hát dở lắm."
+        ],
+        "r": [
+         "你昨天還說好聽！",
+         "Nǐ zuó tiān hái shuō hǎo tīng!",
+         "Hôm qua anh còn khen hay mà!"
+        ],
+        "why": "Lời chê lúc này làm cô ấy mất hết can đảm."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "你每次聽我說話，都像在聽很久以前的事。我說「以後」，你就低頭。你是不是知道什麼，又不能說？",
+       "Nǐ měi cì tīng wǒ shuō huà, dōu xiàng zài tīng hěn jiǔ yǐ qián de shì. Wǒ shuō “yǐ hòu”, nǐ jiù dī tóu. Nǐ shì bú shì zhī dào shén me, yòu bù néng shuō?",
+       "Lần nào nghe em nói, anh cũng như đang nghe chuyện từ rất lâu rồi. Em nói \"sau này\" là anh cúi đầu. Có phải anh biết gì đó mà không được nói?"
+      ],
+      "alt": [
+       "你昨天看到我的名字就哭了。我想了一個晚上：你不是難過，你是認識我。對不對？",
+       "Nǐ zuó tiān kàn dào wǒ de míng zì jiù kū le. Wǒ xiǎng le yí ge wǎn shàng: nǐ bú shì nán guò, nǐ shì rèn shì wǒ. Duì bú duì?",
+       "Hôm qua anh thấy tên em là khóc. Em nghĩ cả đêm: anh không phải buồn, mà là anh quen em. Đúng không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "我只能說一件事：你的歌聲，有人記得很久很久。",
+         "Wǒ zhǐ néng shuō yí jiàn shì: nǐ de gē shēng, yǒu rén jì de hěn jiǔ hěn jiǔ.",
+         "Anh chỉ nói được một điều: tiếng hát của em, có người nhớ rất, rất lâu."
+        ],
+        "r": [
+         "……這樣就夠了。我不問了，今天不問。",
+         "… zhè yàng jiù gòu le. Wǒ bú wèn le, jīn tiān bú wèn.",
+         "…Thế là đủ rồi. Em không hỏi nữa, hôm nay không hỏi."
+        ]
+       },
+       {
+        "l": [
+         "如果我說不能說，你會生氣嗎？",
+         "Rú guǒ wǒ shuō bù néng shuō, nǐ huì shēng qì ma?",
+         "Nếu anh bảo là không nói được, em có giận không?"
+        ],
+        "r": [
+         "不會。我爸也有很多不能說的事。你跟他，很像。",
+         "Bú huì. Wǒ bà yě yǒu hěn duō bù néng shuō de shì. Nǐ gēn tā, hěn xiàng.",
+         "Không. Bố em cũng có nhiều chuyện không nói được. Anh giống bố em lắm."
+        ]
+       },
+       {
+        "l": [
+         "我知道下一期的彩券號碼，你要不要買？",
+         "Wǒ zhī dào xià yì qí de cǎi quàn hào mǎ, nǐ yào bú yào mǎi?",
+         "Anh biết số xổ số kỳ tới, em có mua không?"
+        ],
+        "r": [
+         "彩券？……你剛剛看著我的樣子，不像在想錢。",
+         "Cǎi quàn?… nǐ gāng gāng kàn zhe wǒ de yàng zi, bú xiàng zài xiǎng qián.",
+         "Xổ số? …Lúc nãy anh nhìn em đâu giống đang nghĩ tới tiền."
+        ],
+        "why": "Đổi tương lai lấy tiền vừa trái lời dặn vừa trốn tránh câu hỏi của cô ấy."
+       }
+      ]
+     }
+    }
+   },
+   "tb2": {
+    "bg": "quan",
+    "who": "linjing",
+    "mood": "calm",
+    "l": [
+     "你就是我女兒說的那個「怪人」？身分證拿出來。……沒有？那你說說看，你叫什麼，住哪裡，來這裡做什麼。",
+     "Nǐ jiù shì wǒ nǚ ér shuō de nà ge “guài rén”? Shēn fèn zhèng ná chū lái.… méi yǒu? Nà nǐ shuō shuō kàn, nǐ jiào shén me, zhù nǎ lǐ, lái zhè lǐ zuò shén me.",
+     "Cậu là \"người kỳ quặc\" con gái tôi kể? Đưa chứng minh thư đây. …Không có? Vậy nói xem cậu tên gì, ở đâu, tới đây làm gì."
+    ],
+    "g": "Bố cô ấy chặn bạn lại.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我叫小宇，住在雜貨店，幫老闆搬貨。後天就離開。",
+       "Wǒ jiào xiǎo yǔ, zhù zài zá huò diàn, bāng lǎo bǎn bān huò. Hòu tiān jiù lí kāi.",
+       "Cháu tên Tiểu Vũ, ở tiệm tạp hóa, khuân hàng cho ông chủ. Ngày kia cháu đi ạ."
+      ],
+      "rel": 1,
+      "go": "tb4",
+      "r": [
+       "雜貨店的老闆說你老實。他看人，比我還準。……坐。",
+       "Zá huò diàn de lǎo bǎn shuō nǐ lǎo shí. Tā kàn rén, bǐ wǒ hái zhǔn.… zuò.",
+       "Ông chủ tạp hóa bảo cậu thật thà. Ông ấy nhìn người còn chuẩn hơn tôi. …Ngồi đi."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "林警官，您女兒今天下午兩點有一件很重要的事。",
+       "Lín jǐng guān, nín nǚ ér jīn tiān xià wǔ liǎng diǎn yǒu yí jiàn hěn zhòng yào de shì.",
+       "Chú Lâm, hai giờ chiều nay con gái chú có một chuyện rất quan trọng."
+      ],
+      "rel": 1,
+      "go": "tb4",
+      "r": [
+       "……她又去唱歌了？她以為我不知道。我每天都聽得到。",
+       "… tā yòu qù chàng gē le? Tā yǐ wéi wǒ bù zhī dào. Wǒ měi tiān dōu tīng de dào.",
+       "…Nó lại đi hát à? Nó tưởng tôi không biết. Ngày nào tôi chẳng nghe thấy."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我沒有身分證，因為我現在還沒有出生，您相信嗎？",
+       "Wǒ méi yǒu shēn fèn zhèng, yīn wèi wǒ xiàn zài hái méi yǒu chū shēng, nín xiāng xìn ma?",
+       "Cháu không có chứng minh thư, vì giờ cháu còn chưa sinh ra, bác tin không?"
+      ],
+      "rel": 0,
+      "r": [
+       "沒有出生？很好，那你今天晚上睡這裡，慢慢出生。",
+       "Méi yǒu chū shēng? Hěn hǎo, nà nǐ jīn tiān wǎn shàng shuì zhè lǐ, màn màn chū shēng.",
+       "Chưa ra đời? Tốt, vậy tối nay cậu ngủ ở đây, từ từ mà ra đời."
+      ],
+      "why": "Nói thật kiểu này trước cảnh sát thì chỉ có ở lại đồn."
+     }
+    ],
+    "nar": "Một bàn tay đặt lên vai bạn. Người đàn ông mặc đồng phục, ria mép cứng như bàn chải. Trên ngực áo có họ: Lâm.",
+    "pl": "Đồn cảnh sát đầu phố",
+    "at": [
+     7,
+     660
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "年輕人，你是誰？你為什麼跟我女兒在一起？",
+       "Nián qīng rén, nǐ shì shuí? Nǐ wèi shén me gēn wǒ nǚ ér zài yì qǐ?",
+       "Cậu trẻ, cậu là ai? Sao cậu lại đi cùng con gái tôi?"
+      ],
+      "o": [
+       {
+        "l": [
+         "您好，我叫小宇。我們是朋友。",
+         "Nín hǎo, wǒ jiào xiǎo yǔ. Wǒ mén shì péng you.",
+         "Chào chú, cháu tên Tiểu Vũ. Bọn cháu là bạn."
+        ],
+        "r": [
+         "朋友？才認識一天，就是朋友？",
+         "Péng you? Cái rèn shì yì tiān, jiù shì péng you?",
+         "Bạn? Mới quen một ngày đã là bạn?"
+        ]
+       },
+       {
+        "l": [
+         "我迷路了，是她幫我的。",
+         "Wǒ mí lù le, shì tā bāng wǒ de.",
+         "Cháu bị lạc đường, bạn ấy giúp cháu ạ."
+        ],
+        "r": [
+         "她總是這樣，誰都幫。",
+         "Tā zǒng shì zhè yàng, shuí dōu bāng.",
+         "Nó lúc nào cũng thế, ai cũng giúp."
+        ]
+       },
+       {
+        "l": [
+         "我不認識您的女兒，再見。",
+         "Wǒ bú rèn shì nín de nǚ ér, zài jiàn.",
+         "Cháu không quen con gái chú, tạm biệt."
+        ],
+        "r": [
+         "早上有三個人看到你們在一起！",
+         "Zǎo shàng yǒu sān ge rén kàn dào nǐ mén zài yì qǐ!",
+         "Sáng nay ba người thấy hai đứa đi với nhau!"
+        ],
+        "why": "Nói dối cảnh sát chỉ làm chuyện xấu thêm."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "她媽媽走得早。她唱的那些歌，都是她媽媽以前唱的。我不讓她唱，不是因為唱歌不好。你懂嗎？",
+       "Tā mā mā zǒu de zǎo. Tā chàng de nà xiē gē, dōu shì tā mā mā yǐ qián chàng de. Wǒ bú ràng tā chàng, bú shì yīn wèi chàng gē bù hǎo. Nǐ dǒng ma?",
+       "Mẹ nó mất sớm. Mấy bài nó hát đều là bài mẹ nó hát ngày xưa. Tôi không cho nó hát, không phải vì hát hò là xấu. Cậu hiểu không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "因為您一聽，就會想起一個人。",
+         "Yīn wèi nín yì tīng, jiù huì xiǎng qǐ yí ge rén.",
+         "Vì chú vừa nghe là nhớ tới một người."
+        ],
+        "r": [
+         "……你這個年紀，不應該懂這種事的。",
+         "… nǐ zhè ge nián jì, bù yīng gāi dǒng zhè zhǒng shì de.",
+         "…Tuổi cậu đáng lẽ không nên hiểu chuyện này."
+        ]
+       },
+       {
+        "l": [
+         "也許她唱，也是因為想她媽媽。您們可以一起聽。",
+         "Yě xǔ tā chàng, yě shì yīn wèi xiǎng tā mā mā. Nín mén kě yǐ yì qǐ tīng.",
+         "Có lẽ bạn ấy hát cũng vì nhớ mẹ. Hai người có thể cùng nghe ạ."
+        ],
+        "r": [
+         "一起聽……我們兩個，已經五年沒有一起聽過歌了。",
+         "Yì qǐ tīng… wǒ mén liǎng ge, yǐ jīng wǔ nián méi yǒu yì qǐ tīng guò gē le.",
+         "Cùng nghe… hai bố con tôi năm năm rồi chưa cùng nghe hát."
+        ]
+       },
+       {
+        "l": [
+         "那您把耳朵塞起來，她就可以唱了。",
+         "Nà nín bǎ ěr duǒ sāi qǐ lái, tā jiù kě yǐ chàng le.",
+         "Vậy chú bịt tai lại là bạn ấy hát được."
+        ],
+        "r": [
+         "小子，你是不是想在這裡吃晚飯？",
+         "Xiǎo zi, nǐ shì bú shì xiǎng zài zhè lǐ chī wǎn fàn?",
+         "Nhóc, cậu muốn ăn tối ở đây hả?"
+        ],
+        "why": "Ông ấy vừa kể nỗi đau mất vợ. Câu này thật vô ý."
+       }
+      ]
+     }
+    }
+   },
+   "tb3": {
+    "bg": "quan",
+    "who": "xiubiao",
+    "mood": "calm",
+    "l": [
+     "你的手錶，今天早上自己走了兩分鐘，又停了。你是不是跟她說了什麼？",
+     "Nǐ de shǒu biǎo, jīn tiān zǎo shàng zì jǐ zǒu le liǎng fēn zhōng, yòu tíng le. Nǐ shì bú shì gēn tā shuō le shén me?",
+     "Đồng hồ của cậu sáng nay tự chạy hai phút rồi lại dừng. Có phải cậu đã nói gì với cô ấy không?"
+    ],
+    "g": "Người thợ cảnh báo.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我沒有說未來的事。可是我差一點就說了。",
+       "Wǒ méi yǒu shuō wèi lái de shì. Kě shì wǒ chà yì diǎn jiù shuō le.",
+       "Cháu không nói chuyện tương lai. Nhưng suýt nữa thì nói."
+      ],
+      "rel": 1,
+      "go": "tb4",
+      "r": [
+       "差一點……兩分鐘，就是你的「差一點」。",
+       "Chà yì diǎn… liǎng fēn zhōng, jiù shì nǐ de “chà yì diǎn”.",
+       "Suýt nữa… hai phút đó chính là cái \"suýt nữa\" của cậu."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "如果我什麼都不做，事情就不會改變嗎？",
+       "Rú guǒ wǒ shén me dōu bú zuò, shì qíng jiù bú huì gǎi biàn ma?",
+       "Nếu cháu không làm gì cả thì mọi thứ sẽ không thay đổi ạ?"
+      ],
+      "rel": 1,
+      "go": "tb4",
+      "r": [
+       "你站在這裡，就已經改變了。問題是，你要改變多少。",
+       "Nǐ zhàn zài zhè lǐ, jiù yǐ jīng gǎi biàn le. Wèn tí shì, nǐ yào gǎi biàn duō shǎo.",
+       "Cậu đứng ở đây là đã thay đổi rồi. Vấn đề là cậu muốn thay đổi bao nhiêu."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "兩分鐘很短，您修手錶的技術是不是不太好？",
+       "Liǎng fēn zhōng hěn duǎn, nín xiū shǒu biǎo de jì shù shì bú shì bú tài hǎo?",
+       "Có hai phút thôi, hay tay nghề sửa đồng hồ của ông không được tốt?"
+      ],
+      "rel": 0,
+      "r": [
+       "我的技術很好。不好的是你的嘴巴。",
+       "Wǒ de jì shù hěn hǎo. Bù hǎo de shì nǐ de zuǐ bā.",
+       "Tay nghề tôi tốt. Cái không tốt là cái miệng cậu."
+      ],
+      "why": "Đồng hồ dừng là do lựa chọn của bạn, không phải do thợ."
+     }
+    ],
+    "pl": "Tiệm sửa đồng hồ sau ga",
+    "at": [
+     7,
+     630
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你跟那個女孩說了什麼？手錶又停了。",
+       "Nǐ gēn nà ge nǚ hái shuō le shén me? Shǒu biǎo yòu tíng le.",
+       "Cậu nói gì với cô gái đó? Đồng hồ lại dừng rồi."
+      ],
+      "o": [
+       {
+        "l": [
+         "我什麼都沒說，她今天要去唱歌。",
+         "Wǒ shén me dōu méi shuō, tā jīn tiān yào qù chàng gē.",
+         "Cháu không nói gì cả, hôm nay bạn ấy đi hát."
+        ],
+        "r": [
+         "唱歌……你要小心，不要幫太多。",
+         "Chàng gē… nǐ yào xiǎo xīn, bú yào bāng tài duō.",
+         "Đi hát… cậu phải cẩn thận, đừng giúp nhiều quá."
+        ]
+       },
+       {
+        "l": [
+         "對不起。我應該怎麼做？",
+         "Duì bù qǐ. Wǒ yīng gāi zěn me zuò?",
+         "Cháu xin lỗi. Cháu nên làm gì ạ?"
+        ],
+        "r": [
+         "聽她說，不要替她決定。",
+         "Tīng tā shuō, bú yào tì tā jué dìng.",
+         "Nghe cô ấy nói, đừng quyết định thay cô ấy."
+        ]
+       },
+       {
+        "l": [
+         "我說我是從未來來的，她很高興。",
+         "Wǒ shuō wǒ shì cóng wèi lái lái de, tā hěn gāo xìng.",
+         "Cháu bảo cháu từ tương lai tới, bạn ấy vui lắm."
+        ],
+        "r": [
+         "你、你說了？！完了！",
+         "Nǐ, nǐ shuō le?! Wán le!",
+         "Cậu, cậu nói rồi?! Hỏng rồi!"
+        ],
+        "why": "Đây chính là điều bị cấm."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我當年回答的那個問題是：「我們會在一起嗎？」我說：「會。」後來她就不努力了，反正會。結果，沒有。",
+       "Wǒ dāng nián huí dá de nà ge wèn tí shì: “Wǒ mén huì zài yì qǐ ma?” Wǒ shuō: “Huì.” Hòu lái tā jiù bù nǔ lì le, fǎn zhèng huì. Jié guǒ, méi yǒu.",
+       "Câu hỏi năm đó tôi trả lời là: \"Mình sẽ ở bên nhau chứ?\" Tôi nói: \"Có.\" Sau đó cô ấy không cố gắng nữa, đằng nào cũng sẽ có. Kết quả là không."
+      ],
+      "o": [
+       {
+        "l": [
+         "所以不是不能說，是說了，她就不用自己走了。",
+         "Suǒ yǐ bú shì bù néng shuō, shì shuō le, tā jiù bú yòng zì jǐ zǒu le.",
+         "Vậy không phải là không được nói, mà nói ra rồi thì cô ấy không tự đi nữa."
+        ],
+        "r": [
+         "……三十年了，你是第一個聽懂的。",
+         "… sān shí nián le, nǐ shì dì yī ge tīng dǒng de.",
+         "…Ba mươi năm rồi, cậu là người đầu tiên nghe hiểu."
+        ]
+       },
+       {
+        "l": [
+         "她現在在哪裡？您還有見過她嗎？",
+         "Tā xiàn zài zài nǎ lǐ? Nín hái yǒu jiàn guò tā ma?",
+         "Bà ấy giờ ở đâu ạ? Ông còn gặp lại bà không?"
+        ],
+        "r": [
+         "每個月。她拿手錶來修。她不記得我了。",
+         "Měi ge yuè. Tā ná shǒu biǎo lái xiū. Tā bú jì de wǒ le.",
+         "Tháng nào cũng gặp. Bà ấy mang đồng hồ tới sửa. Bà ấy không nhớ tôi nữa."
+        ]
+       },
+       {
+        "l": [
+         "那您當時應該說「不會」，就沒事了。",
+         "Nà nín dāng shí yīng gāi shuō “bú huì”, jiù méi shì le.",
+         "Vậy lúc đó ông nên nói \"không\", thế là ổn."
+        ],
+        "r": [
+         "你以為，說「不會」，她就不會哭嗎？",
+         "Nǐ yǐ wéi, shuō “bú huì”, tā jiù bú huì kū ma?",
+         "Cậu tưởng nói \"không\" thì cô ấy không khóc à?"
+        ],
+        "why": "Trả lời thế nào cũng là quyết định thay người khác."
+       }
+      ]
+     }
+    }
+   },
+   "tb4": {
+    "bg": "quan",
+    "who": "xiaoqin",
+    "mood": "calm",
+    "l": [
+     "我的手好冰。前面那個人唱得好好喔，還有鋼琴！我什麼都沒有。小宇，我想回家了。",
+     "Wǒ de shǒu hǎo bīng. Qián miàn nà ge rén chàng de hǎo hǎo o, hái yǒu gāng qín! Wǒ shén me dōu méi yǒu. Xiǎo yǔ, wǒ xiǎng huí jiā le.",
+     "Tay em lạnh quá. Người trước hát hay ghê, còn có cả đàn piano! Em chẳng có gì. Tiểu Vũ, em muốn về nhà."
+    ],
+    "g": "Mười phút trước khi hát.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "你有你媽媽的裙子，還有她教你的歌。這個別人沒有。",
+       "Nǐ yǒu nǐ mā mā de qún zi, hái yǒu tā jiāo nǐ de gē. Zhè ge bié rén méi yǒu.",
+       "Em có váy của mẹ, còn có bài mẹ dạy. Cái này người khác không có."
+      ],
+      "rel": 1,
+      "go": "tb5",
+      "r": [
+       "……你怎麼知道這是我媽的？……好，我不走了。",
+       "… nǐ zěn me zhī dào zhè shì wǒ mā de?… hǎo, wǒ bù zǒu le.",
+       "…Sao anh biết là váy của mẹ em? …Được, em không về nữa."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "你在巷子裡唱給我聽的時候，也什麼都沒有。那天最好聽。",
+       "Nǐ zài xiàng zi lǐ chàng gěi wǒ tīng de shí hòu, yě shén me dōu méi yǒu. Nà tiān zuì hǎo tīng.",
+       "Lúc em hát cho anh nghe trong hẻm, em cũng chẳng có gì. Hôm đó hay nhất."
+      ],
+      "rel": 1,
+      "go": "tb5",
+      "r": [
+       "那天只有你一個人聽耶。……好，我就當作只有你在。",
+       "Nà tiān zhǐ yǒu nǐ yí ge rén tīng ye.… hǎo, wǒ jiù dàng zuò zhǐ yǒu nǐ zài.",
+       "Hôm đó có mỗi anh nghe thôi mà. …Được, em coi như chỉ có mình anh."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "好，我們現在就回家吧，反正你一定唱不過前面那個人。",
+       "Hǎo, wǒ mén xiàn zài jiù huí jiā ba, fǎn zhèng nǐ yí dìng chàng bú guò qián miàn nà ge rén.",
+       "Được, mình về luôn đi, đằng nào em cũng không hát lại được người phía trước đâu."
+      ],
+      "rel": 0,
+      "r": [
+       "……連你都這樣想。",
+       "… lián nǐ dōu zhè yàng xiǎng.",
+       "…Đến anh cũng nghĩ thế."
+      ],
+      "why": "Trước giờ lên sân khấu, cô ấy cần một người tin mình."
+     }
+    ],
+    "nar": "Hậu trường nóng và chật. Tú Cầm mặc chiếc váy của mẹ, dài hơn hai gang, gấu ghim bằng kim băng.",
+    "pl": "Hậu trường hội trường",
+    "at": [
+     7,
+     830
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我好緊張！我不想唱了，怎麼辦？",
+       "Wǒ hǎo jǐn zhāng! Wǒ bù xiǎng chàng le, zěn me bàn?",
+       "Em hồi hộp quá! Em không muốn hát nữa, làm sao đây?"
+      ],
+      "o": [
+       {
+        "l": [
+         "沒關係，慢慢呼吸。我在這裡。",
+         "Méi guān xi, màn màn hū xī. Wǒ zài zhè lǐ.",
+         "Không sao, thở chậm thôi. Anh ở đây."
+        ],
+        "r": [
+         "好……一、二、三。好一點了。",
+         "Hǎo… yī, èr, sān. Hǎo yì diǎn le.",
+         "Vâng… một, hai, ba. Đỡ hơn rồi."
+        ]
+       },
+       {
+        "l": [
+         "想一想你媽媽，唱給她聽。",
+         "Xiǎng yì xiǎng nǐ mā mā, chàng gěi tā tīng.",
+         "Nghĩ tới mẹ em, hát cho mẹ nghe."
+        ],
+        "r": [
+         "媽媽……好，我唱給她聽。",
+         "Mā mā… hǎo, wǒ chàng gěi tā tīng.",
+         "Mẹ… vâng, em hát cho mẹ nghe."
+        ]
+       },
+       {
+        "l": [
+         "我也很緊張，我們一起去吃飯吧。",
+         "Wǒ yě hěn jǐn zhāng, wǒ mén yì qǐ qù chī fàn ba.",
+         "Anh cũng hồi hộp, mình đi ăn cơm đi."
+        ],
+        "r": [
+         "可是再過十分鐘就是我了！",
+         "Kě shì zài guò shí fēn zhōng jiù shì wǒ le!",
+         "Nhưng mười phút nữa là tới em rồi!"
+        ],
+        "why": "Sắp tới lượt, hãy giúp cô ấy bình tĩnh."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "如果我今天沒上去，以後老了，我會不會每天洗碗的時候，都在想這件事？",
+       "Rú guǒ wǒ jīn tiān méi shàng qù, yǐ hòu lǎo le, wǒ huì bú huì měi tiān xǐ wǎn de shí hòu, dōu zài xiǎng zhè jiàn shì?",
+       "Nếu hôm nay em không lên, sau này già rồi, có khi nào ngày nào rửa bát em cũng nghĩ tới chuyện này không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "洗碗的時候會唱歌的人，心裡一定還有一個舞台。",
+         "Xǐ wǎn de shí hòu huì chàng gē de rén, xīn lǐ yí dìng hái yǒu yí ge wǔ tái.",
+         "Người vừa rửa bát vừa hát, trong lòng chắc chắn vẫn còn một sân khấu."
+        ],
+        "r": [
+         "……你說話好像看過我老了的樣子。我上去了，幫我拿包包。",
+         "… nǐ shuō huà hǎo xiàng kàn guò wǒ lǎo le de yàng zi. Wǒ shàng qù le, bāng wǒ ná bāo bāo.",
+         "…Anh nói cứ như từng thấy em lúc già ấy. Em lên đây, cầm túi giúp em."
+        ]
+       },
+       {
+        "l": [
+         "我不知道。不過現在有十分鐘，可以先決定今天。",
+         "Wǒ bù zhī dào. Bú guò xiàn zài yǒu shí fēn zhōng, kě yǐ xiān jué dìng jīn tiān.",
+         "Anh không biết. Nhưng giờ còn mười phút, có thể quyết định hôm nay trước."
+        ],
+        "r": [
+         "先決定今天。……好。我今天想唱。",
+         "Xiān jué dìng jīn tiān.… hǎo. Wǒ jīn tiān xiǎng chàng.",
+         "Quyết định hôm nay trước. …Được. Hôm nay em muốn hát."
+        ]
+       },
+       {
+        "l": [
+         "不會，以後大家都有洗碗機，你不用自己站著洗碗。",
+         "Bú huì, yǐ hòu dà jiā dōu yǒu xǐ wǎn jī, nǐ bú yòng zì jǐ zhàn zhe xǐ wǎn.",
+         "Không đâu, sau này nhà ai cũng có máy rửa bát, em khỏi phải đứng rửa."
+        ],
+        "r": [
+         "洗碗機？那是什麼？你又來了！",
+         "Xǐ wǎn jī? Nà shì shén me? Nǐ yòu lái le!",
+         "Máy rửa bát? Là cái gì? Anh lại thế rồi!"
+        ],
+        "why": "Lỡ lời về tương lai, mà lại bỏ qua nỗi lo của cô ấy."
+       }
+      ]
+     }
+    }
+   },
+   "tb5": {
+    "bg": "quan",
+    "who": "linjing",
+    "mood": "calm",
+    "l": [
+     "我只是經過。……這首歌，她媽媽唱到第二段就會忘詞。她沒有忘。我、我該走了，我還在上班。",
+     "Wǒ zhǐ shì jīng guò.… zhè shǒu gē, tā mā mā chàng dào dì èr duàn jiù huì wàng cí. Tā méi yǒu wàng. Wǒ, wǒ gāi zǒu le, wǒ hái zài shàng bān.",
+     "Tôi chỉ đi ngang qua. …Bài này mẹ nó hát tới đoạn hai là hay quên lời. Nó không quên. Tôi, tôi phải đi đây, tôi đang trong ca trực."
+    ],
+    "g": "Người bố đứng ở cửa.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "再等一分鐘吧。她唱完，第一眼會看門口。",
+       "Zài děng yì fēn zhōng ba. Tā chàng wán, dì yī yǎn huì kàn mén kǒu.",
+       "Chú đợi thêm một phút đi ạ. Hát xong bạn ấy sẽ nhìn ra cửa đầu tiên."
+      ],
+      "rel": 1,
+      "go": "tbA",
+      "r": [
+       "她會看門口？……那，我站直一點。",
+       "Tā huì kàn mén kǒu?… nà, wǒ zhàn zhí yì diǎn.",
+       "Nó sẽ nhìn ra cửa? …Vậy để tôi đứng thẳng lên chút."
+      ],
+      "nat": [
+       "有些話，現在不說，以後就沒有機會了。",
+       "Yǒu xiē huà, xiàn zài bù shuō, yǐ hòu jiù méi yǒu jī huì le.",
+       "Câu nói để thúc ai đó đừng chần chừ."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我幫您留了一個位子，在第一排，我的旁邊。",
+       "Wǒ bāng nín liú le yí ge wèi zi, zài dì yī pái, wǒ de páng biān.",
+       "Cháu giữ cho chú một chỗ, hàng đầu, cạnh cháu."
+      ],
+      "rel": 2,
+      "go": "tbB",
+      "r": [
+       "第一排？穿這樣？……帽子，你幫我拿著。",
+       "Dì yī pái? Chuān zhè yàng?… mào zi, nǐ bāng wǒ ná zhe.",
+       "Hàng đầu? Ăn mặc thế này? …Cầm giúp tôi cái mũ."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "您快回去上班吧，她唱得很普通，應該不會贏的。",
+       "Nín kuài huí qù shàng bān ba, tā chàng de hěn pǔ tōng, yīng gāi bú huì yíng de.",
+       "Bác mau về làm việc đi, cô ấy hát bình thường thôi, chắc không thắng đâu."
+      ],
+      "rel": 0,
+      "r": [
+       "……她小時候跌倒，我也是說「我在上班」。",
+       "… tā xiǎo shí hòu diē dǎo, wǒ yě shì shuō “wǒ zài shàng bān”.",
+       "…Hồi nhỏ nó ngã, tôi cũng bảo \"bố đang làm việc\"."
+      ],
+      "why": "Ông ấy đang muốn ở lại. Hãy giúp ông một bước cuối."
+     }
+    ],
+    "nar": "Tiếng hát của cô vang lên, không nhạc đệm. Ở cửa sau, một người mặc đồng phục đứng đó, mũ cầm trong tay. Ông không vào, cũng không đi.",
+    "pl": "Hàng ghế cuối hội trường",
+    "at": [
+     7,
+     850
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "她唱得真好……可是我要回去工作了。",
+       "Tā chàng de zhēn hǎo… kě shì wǒ yào huí qù gōng zuò le.",
+       "Nó hát hay thật… nhưng tôi phải về làm việc."
+      ],
+      "o": [
+       {
+        "l": [
+         "請您留下來，她會很高興。",
+         "Qǐng nín liú xià lái, tā huì hěn gāo xìng.",
+         "Xin chú ở lại, bạn ấy sẽ vui lắm."
+        ],
+        "r": [
+         "她會高興嗎？……好，我留下來。",
+         "Tā huì gāo xìng ma?… hǎo, wǒ liú xià lái.",
+         "Nó sẽ vui à? …Được, tôi ở lại."
+        ]
+       },
+       {
+        "l": [
+         "您可以告訴她，您聽到了。",
+         "Nín kě yǐ gào sù tā, nín tīng dào le.",
+         "Chú có thể nói với bạn ấy là chú đã nghe."
+        ],
+        "r": [
+         "我不會說這種話……我試試看。",
+         "Wǒ bú huì shuō zhè zhǒng huà… wǒ shì shì kàn.",
+         "Tôi không biết nói mấy lời đó… để tôi thử."
+        ]
+       },
+       {
+        "l": [
+         "再見，工作比較重要。",
+         "Zài jiàn, gōng zuò bǐ jiào zhòng yào.",
+         "Tạm biệt chú, công việc quan trọng hơn."
+        ],
+        "r": [
+         "……是嗎？她媽媽以前也這樣問我。",
+         "… shì ma? Tā mā mā yǐ qián yě zhè yàng wèn wǒ.",
+         "…Thế à? Mẹ nó ngày trước cũng hỏi tôi như vậy."
+        ],
+        "why": "Hãy khuyến khích ông ở lại với con gái."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我當警察二十年，抓過很多騙子。你不是騙子，可是你也不屬於這裡。你走了以後，她會難過。你想好要怎麼說再見了嗎？",
+       "Wǒ dāng jǐng chá èr shí nián, zhuā guò hěn duō piàn zi. Nǐ bú shì piàn zi, kě shì nǐ yě bù shǔ yú zhè lǐ. Nǐ zǒu le yǐ hòu, tā huì nán guò. Nǐ xiǎng hǎo yào zěn me shuō zài jiàn le ma?",
+       "Tôi làm cảnh sát hai mươi năm, bắt nhiều kẻ lừa đảo. Cậu không phải kẻ lừa đảo, nhưng cậu cũng không thuộc về nơi này. Cậu đi rồi nó sẽ buồn. Cậu nghĩ ra cách nói tạm biệt chưa?"
+      ],
+      "o": [
+       {
+        "l": [
+         "才認識三天，就要說再見。我想請您，替我多聽她唱幾年。",
+         "Cái rèn shì sān tiān, jiù yào shuō zài jiàn. Wǒ xiǎng qǐng nín, tì wǒ duō tīng tā chàng jǐ nián.",
+         "Mới quen ba ngày đã phải tạm biệt. Cháu muốn nhờ chú nghe bạn ấy hát thêm nhiều năm nữa thay cháu."
+        ],
+        "r": [
+         "……這個，不用你請。不過，我答應你。",
+         "… zhè ge, bú yòng nǐ qǐng. Bú guò, wǒ dā yìng nǐ.",
+         "…Chuyện đó không cần cậu nhờ. Nhưng tôi hứa với cậu."
+        ]
+       },
+       {
+        "l": [
+         "還沒有。我怕說得太清楚，也怕說得不夠清楚。",
+         "Hái méi yǒu. Wǒ pà shuō de tài qīng chu, yě pà shuō de bú gòu qīng chu.",
+         "Chưa ạ. Cháu sợ nói rõ quá, cũng sợ nói không đủ rõ."
+        ],
+        "r": [
+         "那就別說。跟她吃一碗麵，她會懂的。",
+         "Nà jiù bié shuō. Gēn tā chī yì wǎn miàn, tā huì dǒng de.",
+         "Vậy thì đừng nói. Ăn với nó một bát mì, nó sẽ hiểu."
+        ]
+       },
+       {
+        "l": [
+         "我不打算說再見，等大家都睡了，半夜偷偷走就好了。",
+         "Wǒ bù dǎ suàn shuō zài jiàn, děng dà jiā dōu shuì le, bàn yè tōu tōu zǒu jiù hǎo le.",
+         "Cháu không định nói tạm biệt, đợi mọi người ngủ hết, nửa đêm lén đi là được."
+        ],
+        "r": [
+         "偷偷走？小子，我是警察，我最會找人。",
+         "Tōu tōu zǒu? Xiǎo zi, wǒ shì jǐng chá, wǒ zuì huì zhǎo rén.",
+         "Lén đi? Nhóc, tôi là cảnh sát, tôi tìm người giỏi nhất đấy."
+        ],
+        "why": "Bỏ đi không lời là cách làm người ở lại đau nhất."
+       }
+      ]
+     }
+    }
+   },
+   "tbA": {
+    "bg": "quan",
+    "who": "xiaoqin",
+    "mood": "calm",
+    "l": [
+     "第三名！熱水瓶！我爸說，家裡剛好缺一個。……小宇，你看我爸，他在笑，可是他自己不知道。",
+     "Dì sān míng! Rè shuǐ píng! Wǒ bà shuō, jiā lǐ gāng hǎo quē yí ge.… xiǎo yǔ, nǐ kàn wǒ bà, tā zài xiào, kě shì tā zì jǐ bù zhī dào.",
+     "Hạng ba! Phích nước! Bố em bảo nhà đang thiếu đúng một cái. …Tiểu Vũ, anh nhìn bố em kìa, ông đang cười mà không biết."
+    ],
+    "end": [
+     "Hạng ba",
+     "Cô được hạng ba, giải là một cái phích nước. Bố cô ngồi đối diện, gọi ba bát mì, và lần đầu tiên hỏi: \"Bài đó, đoạn hai hát thế nào?\""
+    ],
+    "pl": "Quán mì trước ga",
+    "at": [
+     7,
+     1020
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我得了第三名！我爸爸也來了！今天是最開心的一天！",
+       "Wǒ de le dì sān míng! Wǒ bà ba yě lái le! Jīn tiān shì zuì kāi xīn de yì tiān!",
+       "Em được hạng ba! Bố em cũng tới! Hôm nay là ngày vui nhất!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "我想好了。我不一定要當歌手，可是我一定要一直唱。這樣的夢想，會不會太小？",
+       "Wǒ xiǎng hǎo le. Wǒ bù yí dìng yào dāng gē shǒu, kě shì wǒ yí dìng yào yì zhí chàng. Zhè yàng de mèng xiǎng, huì bú huì tài xiǎo?",
+       "Em nghĩ kỹ rồi. Em không nhất định phải làm ca sĩ, nhưng em nhất định phải hát mãi. Ước mơ thế này có nhỏ quá không?"
+      ],
+      "o": []
+     }
+    }
+   },
+   "tbB": {
+    "bg": "quan",
+    "who": "linjing",
+    "mood": "calm",
+    "l": [
+     "唱片公司要她下個星期去台北試唱。……我應該讓她去嗎？你說。你好像什麼都知道。",
+     "Chàng piàn gōng sī yào tā xià ge xīng qí qù Tái Běi shì chàng.… wǒ yīng gāi ràng tā qù ma? Nǐ shuō. Nǐ hǎo xiàng shén me dōu zhī dào.",
+     "Hãng đĩa mời nó tuần sau lên Đài Bắc hát thử. …Tôi có nên cho nó đi không? Cậu nói đi. Hình như cái gì cậu cũng biết."
+    ],
+    "end": [
+     "Tấm danh thiếp của hãng đĩa",
+     "Không có giải nào cả. Nhưng một người của hãng đĩa ở Đài Bắc đưa cho cô tấm danh thiếp. Đồng hồ trên tay bạn chạy tám phút, rồi dừng."
+    ],
+    "pl": "Hội trường, sau cuộc thi",
+    "at": [
+     7,
+     960
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "有人請她去台北唱歌。我很高興，也很擔心。",
+       "Yǒu rén qǐng tā qù Tái Běi chàng gē. Wǒ hěn gāo xìng, yě hěn dān xīn.",
+       "Có người mời nó lên Đài Bắc hát. Tôi rất vui, cũng rất lo."
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "她媽媽當年也收到過一張這樣的名片。我把它收起來了，沒有告訴她。這一次，我不想再收一次。",
+       "Tā mā mā dāng nián yě shōu dào guò yì zhāng zhè yàng de míng piàn. Wǒ bǎ tā shōu qǐ lái le, méi yǒu gào sù tā. Zhè yí cì, wǒ bù xiǎng zài shōu yí cì.",
+       "Năm xưa mẹ nó cũng từng nhận một tấm danh thiếp như thế này. Tôi cất đi, không nói với bà ấy. Lần này tôi không muốn cất thêm lần nữa."
+      ],
+      "o": []
+     }
+    }
+   }
+  },
+  "lvs": [
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "voc": [
+   [
+    "比賽",
+    "bǐ sài",
+    "cuộc thi",
+    "A2"
+   ],
+   [
+    "報名",
+    "bào míng",
+    "đăng ký tham gia",
+    "B2"
+   ],
+   [
+    "歌手",
+    "gē shǒu",
+    "ca sĩ",
+    "B2"
+   ],
+   [
+    "警察",
+    "jǐng chá",
+    "cảnh sát",
+    "B2"
+   ],
+   [
+    "夢想",
+    "mèng xiǎng",
+    "ước mơ",
+    "B2"
+   ],
+   [
+    "改變",
+    "gǎi biàn",
+    "thay đổi",
+    "B2"
+   ]
+  ],
+  "gram": [
+   [
+    "就算…也…",
+    "dù cho… cũng…",
+    [
+     "就算輸了，也不後悔",
+     "Jiù suàn shū le, yě bú hòu huǐ",
+     "dù cho thua cũng không hối hận"
+    ]
+   ],
+   [
+    "早就",
+    "từ lâu đã, sớm đã",
+    [
+     "我早就報名了",
+     "Wǒ zǎo jiù bào míng le",
+     "tôi đăng ký từ lâu rồi"
+    ]
+   ],
+   [
+    "才…就…",
+    "mới… đã…",
+    [
+     "才認識三天，就要說再見",
+     "Cái rèn shì sān tiān, jiù yào shuō zài jiàn",
+     "mới quen ba ngày đã phải tạm biệt"
+    ]
+   ]
+  ]
+ },
+ "mo2": {
+  "start": "tc1",
+  "nodes": {
+   "tc1": {
+    "bg": "quan",
+    "who": "aman",
+    "mood": "calm",
+    "l": [
+     "完了完了！封口機壞了！還有一個小時就開幕，沒有封口，外帶怎麼辦？對面還在舞獅！",
+     "Wán le wán le! Fēng kǒu jī huài le! Hái yǒu yí ge xiǎo shí jiù kāi mù, méi yǒu fēng kǒu, wài dài zěn me bàn? Duì miàn hái zài wǔ shī!",
+     "Hỏng rồi hỏng rồi! Máy dán miệng cốc hỏng! Còn một tiếng nữa là khai trương, không dán được thì khách mang đi làm sao? Bên kia còn đang múa lân!"
+    ],
+    "g": "Sự cố trước giờ mở cửa.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "今天改用蓋子。跟客人說：「可以馬上喝，比較香。」",
+       "Jīn tiān gǎi yòng gài zi. Gēn kè rén shuō: “Kě yǐ mǎ shàng hē, bǐ jiào xiāng.”",
+       "Hôm nay đổi sang dùng nắp. Nói với khách: \"Uống ngay được, thơm hơn.\""
+      ],
+      "rel": 1,
+      "go": "tc2",
+      "r": [
+       "對！越香越好賣！蓋子……我去跟麵店借！",
+       "Duì! Yuè xiāng yuè hǎo mài! Gài zi… wǒ qù gēn miàn diàn jiè!",
+       "Đúng! Càng thơm càng dễ bán! Nắp… tớ sang quán mì mượn!"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "先打電話給修理師傅，我來寫「今天只能內用」的牌子。",
+       "Xiān dǎ diàn huà gěi xiū lǐ shī fù, wǒ lái xiě “jīn tiān zhǐ néng nèi yòng” de pái zi.",
+       "Gọi thợ sửa trước, tớ viết biển \"hôm nay chỉ uống tại quán\"."
+      ],
+      "rel": 1,
+      "go": "tc3",
+      "r": [
+       "內用？我們只有四張椅子耶。……好，站著喝也很帥。",
+       "Nèi yòng? Wǒ mén zhǐ yǒu sì zhāng yǐ zi ye.… hǎo, zhàn zhe hē yě hěn shuài.",
+       "Uống tại quán? Mình có bốn cái ghế thôi đấy. …Được, đứng uống cũng ngầu."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒關係，今天就不要開門了，我們也去對面看舞獅吧。",
+       "Méi guān xi, jīn tiān jiù bú yào kāi mén le, wǒ mén yě qù duì miàn kàn wǔ shī ba.",
+       "Không sao, hôm nay khỏi mở cửa, mình cũng sang bên kia xem múa lân đi."
+      ],
+      "rel": 0,
+      "r": [
+       "我們的牛奶只能放到今天啊！",
+       "Wǒ mén de niú nǎi zhǐ néng fàng dào jīn tiān a!",
+       "Sữa của mình chỉ để được tới hôm nay thôi!"
+      ],
+      "why": "Khai trương thì phải tìm cách xoay xở, không bỏ cuộc."
+     }
+    ],
+    "nar": "Chín giờ sáng thứ Bảy. Tấm biển cũ đã được lau sạch: \"Tiệm giày\". Bên kia đường, chuỗi trà sữa khổng lồ cũng khai trương đúng hôm nay, có cả múa lân.",
+    "pl": "Quán \"Tiệm giày\", sáng khai trương",
+    "at": [
+     6,
+     540
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "機器壞了！客人十點就要來了，怎麼辦？",
+       "Jī qì huài le! Kè rén shí diǎn jiù yào lái le, zěn me bàn?",
+       "Máy hỏng rồi! Mười giờ khách tới, làm sao đây?"
+      ],
+      "o": [
+       {
+        "l": [
+         "別緊張，我們先用蓋子。",
+         "Bié jǐn zhāng, wǒ mén xiān yòng gài zi.",
+         "Đừng cuống, mình dùng nắp trước."
+        ],
+        "r": [
+         "好，我去買蓋子！",
+         "Hǎo, wǒ qù mǎi gài zi!",
+         "Được, tớ đi mua nắp!"
+        ]
+       },
+       {
+        "l": [
+         "你打電話，我來準備茶。",
+         "Nǐ dǎ diàn huà, wǒ lái zhǔn bèi chá.",
+         "Cậu gọi điện, tớ chuẩn bị trà."
+        ],
+        "r": [
+         "好，師傅說中午可以來。",
+         "Hǎo, shī fù shuō zhōng wǔ kě yǐ lái.",
+         "Được, thợ bảo trưa tới được."
+        ]
+       },
+       {
+        "l": [
+         "把機器賣掉，我們就有錢了。",
+         "Bǎ jī qì mài diào, wǒ mén jiù yǒu qián le.",
+         "Bán cái máy đi là mình có tiền."
+        ],
+        "r": [
+         "壞掉的機器誰要買？",
+         "Huài diào de jī qì shuí yào mǎi?",
+         "Máy hỏng ai mua?"
+        ],
+        "why": "Hãy tìm cách thay thế để kịp mở cửa."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我昨天晚上做了一個夢：我們賣了一百杯，結果有九十九個人說不好喝。剩下那一個，是我媽。",
+       "Wǒ zuó tiān wǎn shàng zuò le yí ge mèng: wǒ mén mài le yì bǎi bēi, jié guǒ yǒu jiǔ shí jiǔ ge rén shuō bù hǎo hē. Shèng xià nà yí ge, shì wǒ mā.",
+       "Tối qua tớ nằm mơ: mình bán một trăm cốc, chín mươi chín người bảo dở. Còn lại một người là mẹ tớ."
+      ],
+      "o": [
+       {
+        "l": [
+         "那我們今天的目標很清楚：第二個說好喝的人。",
+         "Nà wǒ mén jīn tiān de mù biāo hěn qīng chu: dì èr ge shuō hǎo hē de rén.",
+         "Vậy mục tiêu hôm nay rõ rồi: người thứ hai khen ngon."
+        ],
+        "r": [
+         "哈……第二個。好，只要有一個人喜歡，就值得。",
+         "Hā… dì èr ge. Hǎo, zhǐ yào yǒu yí ge rén xǐ huān, jiù zhí dé.",
+         "Ha… người thứ hai. Được, chỉ cần có một người thích là đáng."
+        ]
+       },
+       {
+        "l": [
+         "你媽媽今天會來嗎？我想請她喝第一杯。",
+         "Nǐ mā mā jīn tiān huì lái ma? Wǒ xiǎng qǐng tā hē dì yī bēi.",
+         "Hôm nay mẹ cậu có tới không? Tớ muốn mời bác cốc đầu tiên."
+        ],
+        "r": [
+         "她已經在門口了，還帶了十二個阿姨。",
+         "Tā yǐ jīng zài mén kǒu le, hái dài le shí èr ge ā yí.",
+         "Mẹ tớ đứng ở cửa rồi, còn dẫn theo mười hai cô nữa."
+        ]
+       },
+       {
+        "l": [
+         "夢都是相反的，所以你媽媽會說不好喝。",
+         "Mèng dōu shì xiāng fǎn de, suǒ yǐ nǐ mā mā huì shuō bù hǎo hē.",
+         "Mơ thì ngược với thật, vậy là mẹ cậu sẽ bảo dở."
+        ],
+        "r": [
+         "你可不可以只說前面那一句就好？",
+         "Nǐ kě bù kě yǐ zhǐ shuō qián miàn nà yí jù jiù hǎo?",
+         "Cậu chỉ nói nửa câu đầu thôi được không?"
+        ],
+        "why": "Bạn ấy đang lo. Hãy cho bạn ấy một mục tiêu nhỏ."
+       }
+      ]
+     }
+    }
+   },
+   "tc2": {
+    "bg": "quan",
+    "who": "xuemei",
+    "mood": "calm",
+    "l": [
+     "請問……你們是賣鞋子的嗎？我的鞋帶斷了。可是裡面怎麼聞起來像咖啡？",
+     "Qǐng wèn… nǐ mén shì mài xié zi de ma? Wǒ de xié dài duàn le. Kě shì lǐ miàn zěn me wén qǐ lái xiàng kā fēi?",
+     "Cho hỏi… mình bán giày ạ? Dây giày em bị đứt. Nhưng sao bên trong có mùi như cà phê?"
+    ],
+    "g": "Khách hàng đầu tiên không quen.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我們賣奶茶，不過這裡有以前留下來的鞋帶，送你。",
+       "Wǒ mén mài nǎi chá, bú guò zhè lǐ yǒu yǐ qián liú xià lái de xié dài, sòng nǐ.",
+       "Bọn anh bán trà sữa, nhưng ở đây còn dây giày ngày trước để lại, tặng em."
+      ],
+      "rel": 1,
+      "go": "tc4",
+      "r": [
+       "真的嗎？……那我買一杯！最奇怪的那一種！",
+       "Zhēn de ma?… nà wǒ mǎi yì bēi! Zuì qí guài de nà yì zhǒng!",
+       "Thật ạ? …Vậy em mua một cốc! Loại lạ nhất ấy!"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "這裡以前是鞋店。你坐一下，先喝一口再決定。",
+       "Zhè lǐ yǐ qián shì xié diàn. Nǐ zuò yí xià, xiān hē yì kǒu zài jué dìng.",
+       "Chỗ này ngày trước là tiệm giày. Em ngồi chút, uống thử một ngụm rồi quyết."
+      ],
+      "rel": 1,
+      "go": "tc4",
+      "r": [
+       "不好喝可以不付錢嗎？……咦，等一下，這個好喝耶。",
+       "Bù hǎo hē kě yǐ bú fù qián ma?… yí, děng yí xià, zhè ge hǎo hē ye.",
+       "Dở thì không trả tiền được không ạ? …Ơ, khoan, cái này ngon này."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你看清楚一點，這裡一雙鞋子都沒有，你的眼睛怎麼了？",
+       "Nǐ kàn qīng chu yì diǎn, zhè lǐ yì shuāng xié zi dōu méi yǒu, nǐ de yǎn jīng zěn me le?",
+       "Nhìn kỹ chút đi, ở đây không có đôi giày nào, mắt em sao thế?"
+      ],
+      "rel": 0,
+      "r": [
+       "可是你們招牌寫「鞋店」啊！……算了，我去對面。",
+       "Kě shì nǐ mén zhāo pái xiě “xié diàn” a!… suàn le, wǒ qù duì miàn.",
+       "Nhưng biển ghi \"tiệm giày\" mà! …Thôi, em sang bên kia."
+      ],
+      "why": "Khách nhầm là vì tấm biển của bạn. Hãy biến nhầm lẫn thành câu chuyện."
+     }
+    ],
+    "nar": "Mười hai cô đã uống xong và về. Quán lại trống. Rồi một học sinh trường bên cạnh dừng trước cửa, nhìn tấm biển, nhìn bạn, nhìn lại tấm biển.",
+    "pl": "Quán \"Tiệm giày\", mười giờ mười",
+    "at": [
+     6,
+     640
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你好，這裡賣什麼？我看不懂招牌。",
+       "Nǐ hǎo, zhè lǐ mài shén me? Wǒ kàn bù dǒng zhāo pái.",
+       "Chào anh, ở đây bán gì ạ? Em không hiểu cái biển."
+      ],
+      "o": [
+       {
+        "l": [
+         "我們賣奶茶。你要不要喝喝看？",
+         "Wǒ mén mài nǎi chá. Nǐ yào bú yào hē hē kàn?",
+         "Bọn anh bán trà sữa. Em uống thử nhé?"
+        ],
+        "r": [
+         "好！有沒有小杯的？",
+         "Hǎo! Yǒu méi yǒu xiǎo bēi de?",
+         "Vâng! Có cốc nhỏ không ạ?"
+        ]
+       },
+       {
+        "l": [
+         "賣有咖啡的奶茶。今天有優惠，第二杯便宜十塊。",
+         "Mài yǒu kā fēi de nǎi chá. Jīn tiān yǒu yōu huì, dì èr bēi pián yi shí kuài.",
+         "Bán trà sữa có cà phê. Hôm nay có ưu đãi, cốc thứ hai rẻ hơn mười đồng."
+        ],
+        "r": [
+         "那我買兩杯，一杯給我同學。",
+         "Nà wǒ mǎi liǎng bēi, yì bēi gěi wǒ tóng xué.",
+         "Vậy em mua hai cốc, một cốc cho bạn em."
+        ]
+       },
+       {
+        "l": [
+         "我也看不懂，不是我寫的。",
+         "Wǒ yě kàn bù dǒng, bú shì wǒ xiě de.",
+         "Anh cũng không hiểu, không phải anh viết."
+        ],
+        "r": [
+         "那這是你的店嗎？",
+         "Nà zhè shì nǐ de diàn ma?",
+         "Vậy đây có phải quán của anh không?"
+        ],
+        "why": "Hãy giới thiệu quán của mình rõ ràng, vui vẻ."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "對面買一送一，還送氣球。我同學都在那邊。你給我一個理由，為什麼我要當第一個走進來的人？",
+       "Duì miàn mǎi yí sòng yī, hái sòng qì qiú. Wǒ tóng xué dōu zài nà biān. Nǐ gěi wǒ yí ge lǐ yóu, wèi shén me wǒ yào dāng dì yī ge zǒu jìn lái de rén?",
+       "Bên kia mua một tặng một, còn tặng bóng bay. Bạn em ở bên đó hết. Anh cho em một lý do vì sao em phải là người đầu tiên bước vào đây?"
+      ],
+      "o": [
+       {
+        "l": [
+         "因為第一個走進來的人，可以幫這杯飲料取名字。",
+         "Yīn wèi dì yī ge zǒu jìn lái de rén, kě yǐ bāng zhè bēi yǐn liào qǔ míng zì.",
+         "Vì người đầu tiên bước vào được đặt tên cho món này."
+        ],
+        "r": [
+         "真的？我取什麼都可以？……那叫「第七節課」！",
+         "Zhēn de? Wǒ qǔ shén me dōu kě yǐ?… nà jiào “dì qī jié kè”!",
+         "Thật ạ? Em đặt gì cũng được? …Vậy gọi là \"Tiết thứ bảy\"!"
+        ]
+       },
+       {
+        "l": [
+         "沒有氣球。可是你四點放學很累的時候，這裡有椅子。",
+         "Méi yǒu qì qiú. Kě shì nǐ sì diǎn fàng xué hěn lèi de shí hòu, zhè lǐ yǒu yǐ zi.",
+         "Không có bóng bay. Nhưng bốn giờ tan học mệt rũ thì ở đây có ghế."
+        ],
+        "r": [
+         "……你怎麼知道我最想要的是椅子？",
+         "… nǐ zěn me zhī dào wǒ zuì xiǎng yào de shì yǐ zi?",
+         "…Sao anh biết thứ em muốn nhất là cái ghế?"
+        ]
+       },
+       {
+        "l": [
+         "因為對面排隊的人實在太多了，你自己一個人擠不進去。",
+         "Yīn wèi duì miàn pái duì de rén shí zài tài duō le, nǐ zì jǐ yí ge rén jǐ bú jìn qù.",
+         "Vì bên kia người xếp hàng đông quá, một mình em chen không nổi."
+        ],
+        "r": [
+         "我擠得進去啊，我很瘦。拜拜。",
+         "Wǒ jǐ de jìn qù a, wǒ hěn shòu. Bài bài.",
+         "Em chen được mà, em gầy lắm. Tạm biệt anh."
+        ],
+        "why": "Cần cho khách thấy điểm riêng của quán, không phải chê bên kia đông."
+       }
+      ]
+     }
+    }
+   },
+   "tc3": {
+    "bg": "quan",
+    "who": "ouyang",
+    "mood": "calm",
+    "l": [
+     "早上賣了幾杯？……十九杯？對面賣了四百。年輕人，你要不要考慮也來買一送一？",
+     "Zǎo shàng mài le jǐ bēi?… shí jiǔ bēi? Duì miàn mài le sì bǎi. Nián qīng rén, nǐ yào bú yào kǎo lǜ yě lái mǎi yí sòng yī?",
+     "Sáng bán được mấy cốc? …Mười chín? Bên kia bán bốn trăm. Cậu trẻ, có tính làm mua một tặng một không?"
+    ],
+    "g": "Chủ nhà tới lấy cốc của điều tám.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "買一送一，我們一杯就賠十六塊。與別人比，不如跟自己比。",
+       "Mǎi yí sòng yī, wǒ mén yì bēi jiù péi shí liù kuài. Yǔ bié rén bǐ, bù rú gēn zì jǐ bǐ.",
+       "Mua một tặng một thì mỗi cốc bọn cháu lỗ mười sáu đồng. So với người khác, chi bằng so với chính mình."
+      ],
+      "rel": 1,
+      "go": "tc4",
+      "r": [
+       "跟自己比……那明天賣二十杯，我就請你吃飯。",
+       "Gēn zì jǐ bǐ… nà míng tiān mài èr shí bēi, wǒ jiù qǐng nǐ chī fàn.",
+       "So với chính mình… vậy mai bán hai mươi cốc thì tôi mời cậu ăn cơm."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "您以前的鞋店，第一天賣了幾雙？",
+       "Nín yǐ qián de xié diàn, dì yī tiān mài le jǐ shuāng?",
+       "Tiệm giày ngày trước của ông, ngày đầu bán được mấy đôi?"
+      ],
+      "rel": 1,
+      "go": "tc4",
+      "r": [
+       "……一雙。賣給我太太。她還跟我殺價。",
+       "… yì shuāng. Mài gěi wǒ tài tài. Tā hái gēn wǒ shā jià.",
+       "…Một đôi. Bán cho vợ tôi. Bà ấy còn mặc cả với tôi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "四百杯？那我們關門吧，把店還給您。",
+       "Sì bǎi bēi? Nà wǒ mén guān mén ba, bǎ diàn huán gěi nín.",
+       "Bốn trăm cốc? Vậy bọn cháu đóng cửa, trả tiệm cho ông."
+      ],
+      "rel": 0,
+      "r": [
+       "才開兩個小時就關門？連我都做了八年！",
+       "Cái kāi liǎng ge xiǎo shí jiù guān mén? Lián wǒ dōu zuò le bā nián!",
+       "Mới mở hai tiếng đã đóng cửa? Đến tôi còn làm được tám năm!"
+      ],
+      "why": "Mới ngày đầu, đừng bỏ cuộc vì so sánh."
+     }
+    ],
+    "pl": "Trước cửa quán, giờ trưa",
+    "at": [
+     6,
+     720
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "生意好嗎？對面有很多人排隊喔。",
+       "Shēng yì hǎo ma? Duì miàn yǒu hěn duō rén pái duì o.",
+       "Buôn bán tốt không? Bên kia nhiều người xếp hàng lắm."
+      ],
+      "o": [
+       {
+        "l": [
+         "還好。我們今天賣了十九杯。",
+         "Hái hǎo. Wǒ mén jīn tiān mài le shí jiǔ bēi.",
+         "Cũng được ạ. Hôm nay bọn cháu bán mười chín cốc."
+        ],
+        "r": [
+         "十九杯，不錯。慢慢來。",
+         "Shí jiǔ bēi, bú cuò. Màn màn lái.",
+         "Mười chín cốc, khá đấy. Từ từ thôi."
+        ]
+       },
+       {
+        "l": [
+         "您的茶好了，今天比較不甜。",
+         "Nín de chá hǎo le, jīn tiān bǐ jiào bù tián.",
+         "Trà của ông xong rồi, hôm nay ít ngọt hơn."
+        ],
+        "r": [
+         "嗯……今天剛剛好。",
+         "Ēn… jīn tiān gāng gāng hǎo.",
+         "Ừm… hôm nay vừa đúng."
+        ]
+       },
+       {
+        "l": [
+         "不好，都是因為您的店太小了。",
+         "Bù hǎo, dōu shì yīn wèi nín de diàn tài xiǎo le.",
+         "Không tốt, tại tiệm của ông nhỏ quá."
+        ],
+        "r": [
+         "我的店小？你簽約的時候沒說啊！",
+         "Wǒ de diàn xiǎo? Nǐ qiān yuē de shí hòu méi shuō a!",
+         "Tiệm tôi nhỏ? Lúc ký hợp đồng cậu có nói đâu!"
+        ],
+        "why": "Đừng đổ lỗi cho người đang ủng hộ mình."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我跟你說實話，對面的店長昨天來找過我，說只要你撐不下去，他們就要這個店面。我沒答應，也沒說不。",
+       "Wǒ gēn nǐ shuō shí huà, duì miàn de diàn zhǎng zuó tiān lái zhǎo guò wǒ, shuō zhǐ yào nǐ chēng bú xià qù, tā mén jiù yào zhè ge diàn miàn. Wǒ méi dā yìng, yě méi shuō bù.",
+       "Nói thật với cậu, hôm qua quản lý bên kia tới tìm tôi, bảo chỉ cần cậu không trụ nổi là họ lấy mặt bằng này. Tôi không đồng ý, cũng không từ chối."
+      ],
+      "o": [
+       {
+        "l": [
+         "謝謝您先告訴我。請給我三個月，再回答他們。",
+         "Xiè xie nín xiān gào sù wǒ. Qǐng gěi wǒ sān ge yuè, zài huí dá tā mén.",
+         "Cảm ơn ông báo cháu trước. Xin cho cháu ba tháng rồi hẵng trả lời họ."
+        ],
+        "r": [
+         "三個月。……好。反正第八條，我還沒喝夠。",
+         "Sān ge yuè.… hǎo. Fǎn zhèng dì bā tiáo, wǒ hái méi hē gòu.",
+         "Ba tháng. …Được. Dù sao điều tám tôi còn chưa uống đủ."
+        ]
+       },
+       {
+        "l": [
+         "他們那麼大，為什麼還想要這七平方公尺？",
+         "Tā mén nà me dà, wèi shén me hái xiǎng yào zhè qī píng fāng gōng chǐ?",
+         "Họ to thế, sao còn muốn bảy mét vuông này?"
+        ],
+        "r": [
+         "……對啊，為什麼？你這個問題，我沒想過。",
+         "… duì a, wèi shén me? Nǐ zhè ge wèn tí, wǒ méi xiǎng guò.",
+         "…Ừ nhỉ, vì sao? Câu này tôi chưa nghĩ tới."
+        ]
+       },
+       {
+        "l": [
+         "那您就答應吧，順便幫我問他們缺不缺員工。",
+         "Nà nín jiù dā yìng ba, shùn biàn bāng wǒ wèn tā mén quē bù quē yuán gōng.",
+         "Vậy ông đồng ý đi, tiện hỏi giúp cháu bên đó có thiếu nhân viên không."
+        ],
+        "r": [
+         "……你昨天的眼神，不是這樣的。",
+         "… nǐ zuó tiān de yǎn shén, bú shì zhè yàng de.",
+         "…Ánh mắt cậu hôm qua đâu có như thế."
+        ],
+        "why": "Ông ấy đang thử xem bạn có quyết tâm không."
+       }
+      ]
+     }
+    }
+   },
+   "tc4": {
+    "bg": "quan",
+    "who": "aman",
+    "mood": "calm",
+    "l": [
+     "一顆星！「等了二十分鐘，還做錯。招牌是鞋店，品質也像鞋子。」誰寫的？！我要回他！",
+     "Yì kē xīng! “děng le èr shí fēn zhōng, hái zuò cuò. Zhāo pái shì xié diàn, pǐn zhì yě xiàng xié zi.” Shuí xiě de?! Wǒ yào huí tā!",
+     "Một sao! \"Đợi hai mươi phút, còn làm sai. Biển là tiệm giày, chất lượng cũng như giày.\" Ai viết?! Tớ phải trả lời lại!"
+    ],
+    "g": "Đánh giá một sao.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "他說等了二十分鐘，是真的。我們先道歉，再請他回來。",
+       "Tā shuō děng le èr shí fēn zhōng, shì zhēn de. Wǒ mén xiān dào qiàn, zài qǐng tā huí lái.",
+       "Người ta nói đợi hai mươi phút là thật mà. Mình xin lỗi trước, rồi mời quay lại."
+      ],
+      "rel": 1,
+      "go": "tc5",
+      "r": [
+       "……好。「對不起，今天是第一天，下一杯請讓我們請客。」",
+       "… hǎo. “duì bù qǐ, jīn tiān shì dì yī tiān, xià yì bēi qǐng ràng wǒ mén qǐng kè.”",
+       "…Được. \"Xin lỗi, hôm nay là ngày đầu, cốc sau xin để bọn mình mời.\""
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "越忙越容易出錯。你收錢，我做茶，一次只做一杯。",
+       "Yuè máng yuè róng yì chū cuò. Nǐ shōu qián, wǒ zuò chá, yí cì zhǐ zuò yì bēi.",
+       "Càng bận càng dễ sai sót. Cậu thu tiền, tớ pha trà, mỗi lần chỉ làm một cốc."
+      ],
+      "rel": 1,
+      "go": "tc5",
+      "r": [
+       "一次一杯？後面還有十五個人！……好，我去跟他們聊天。",
+       "Yí cì yì bēi? Hòu miàn hái yǒu shí wǔ ge rén!… hǎo, wǒ qù gēn tā mén liáo tiān.",
+       "Mỗi lần một cốc? Sau còn mười lăm người! …Được, tớ ra nói chuyện với họ."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你就回他：「不喜歡就不要來，沒有人請你來。」這樣比較快。",
+       "Nǐ jiù huí tā: “Bù xǐ huān jiù bú yào lái, méi yǒu rén qǐng nǐ lái.” Zhè yàng bǐ jiào kuài.",
+       "Em cứ trả lời: \"Không thích thì đừng tới, có ai mời đâu.\" Thế cho nhanh."
+      ],
+      "rel": 0,
+      "r": [
+       "我氣歸氣，可是這樣寫，明天就沒有人來了。",
+       "Wǒ qì guī qì, kě shì zhè yàng xiě, míng tiān jiù méi yǒu rén lái le.",
+       "Tớ giận thì giận, nhưng viết thế thì mai chẳng ai tới."
+      ],
+      "why": "Trả lời gay gắt trên mạng làm mất nhiều khách hơn."
+     }
+    ],
+    "nar": "Bốn giờ. Tiết thứ bảy vừa tan. Hai mươi học sinh ùa vào cùng lúc. Trong lúc bận nhất, điện thoại của 阿滿 rung lên.",
+    "pl": "Quán \"Tiệm giày\", bốn giờ chiều",
+    "at": [
+     6,
+     970
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "有人說我們的茶不好，還要等很久！我好難過。",
+       "Yǒu rén shuō wǒ mén de chá bù hǎo, hái yào děng hěn jiǔ! Wǒ hǎo nán guò.",
+       "Có người bảo trà của mình dở, lại còn đợi lâu! Tớ buồn quá."
+      ],
+      "o": [
+       {
+        "l": [
+         "我們今天真的太慢了。明天要更快。",
+         "Wǒ mén jīn tiān zhēn de tài màn le. Míng tiān yào gèng kuài.",
+         "Hôm nay mình chậm thật. Mai phải nhanh hơn."
+        ],
+        "r": [
+         "對，我來想辦法。",
+         "Duì, wǒ lái xiǎng bàn fǎ.",
+         "Ừ, để tớ nghĩ cách."
+        ]
+       },
+       {
+        "l": [
+         "別難過。你看，那邊有人買第二杯了。",
+         "Bié nán guò. Nǐ kàn, nà biān yǒu rén mǎi dì èr bēi le.",
+         "Đừng buồn. Cậu nhìn kìa, có người mua cốc thứ hai rồi."
+        ],
+        "r": [
+         "真的耶！是早上那個學生！",
+         "Zhēn de ye! Shì zǎo shàng nà ge xué shēng!",
+         "Thật này! Là em học sinh hồi sáng!"
+        ]
+       },
+       {
+        "l": [
+         "那個人是誰？我去他家找他。",
+         "Nà ge rén shì shuí? Wǒ qù tā jiā zhǎo tā.",
+         "Người đó là ai? Tớ tới nhà tìm."
+        ],
+        "r": [
+         "你冷靜一點！不可以！",
+         "Nǐ lěng jìng yì diǎn! Bù kě yǐ!",
+         "Cậu bình tĩnh! Không được!"
+        ],
+        "why": "Khách góp ý thì sửa, không được đe dọa."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "你知道嗎，我氣的不是一顆星，是他說的都對。我做會計八年，從來沒有人給過我評價，好的壞的都沒有。",
+       "Nǐ zhī dào ma, wǒ qì de bú shì yì kē xīng, shì tā shuō de dōu duì. Wǒ zuò huì jì bā nián, cóng lái méi yǒu rén gěi guò wǒ píng jià, hǎo de huài de dōu méi yǒu.",
+       "Cậu biết không, tớ không giận một sao, tớ giận vì họ nói đúng cả. Tớ làm kế toán tám năm, chưa từng có ai đánh giá tớ, tốt hay xấu đều không."
+      ],
+      "o": [
+       {
+        "l": [
+         "所以這顆星，是八年來第一個認真看你的人。",
+         "Suǒ yǐ zhè kē xīng, shì bā nián lái dì yī ge rèn zhēn kàn nǐ de rén.",
+         "Vậy ngôi sao này là người đầu tiên trong tám năm nhìn cậu nghiêm túc."
+        ],
+        "r": [
+         "……我要把它印出來，貼在冰箱上。真的。",
+         "… wǒ yào bǎ tā yìn chū lái, tiē zài bīng xiāng shàng. Zhēn de.",
+         "…Tớ phải in nó ra dán lên tủ lạnh. Thật đấy."
+        ]
+       },
+       {
+        "l": [
+         "那我給你評價：沒有你，今天十點就關門了。五顆星。",
+         "Nà wǒ gěi nǐ píng jià: méi yǒu nǐ, jīn tiān shí diǎn jiù guān mén le. Wǔ kē xīng.",
+         "Vậy tớ đánh giá cậu: không có cậu thì mười giờ hôm nay đã đóng cửa. Năm sao."
+        ],
+        "r": [
+         "……你不要突然這樣啦。快去做茶！",
+         "… nǐ bú yào tū rán zhè yàng la. Kuài qù zuò chá!",
+         "…Cậu đừng tự nhiên thế chứ. Đi pha trà mau!"
+        ]
+       },
+       {
+        "l": [
+         "整整八年都沒有人評價，表示你以前的工作不太重要。",
+         "Zhěng zhěng bā nián dōu méi yǒu rén píng jià, biǎo shì nǐ yǐ qián de gōng zuò bú tài zhòng yào.",
+         "Suốt tám năm không ai đánh giá, tức là việc trước của em không quan trọng lắm."
+        ],
+        "r": [
+         "……今天的帳，你自己算。",
+         "… jīn tiān de zhàng, nǐ zì jǐ suàn.",
+         "…Sổ sách hôm nay cậu tự tính đi."
+        ],
+        "why": "Bạn ấy đang nói mình chưa từng được nhìn thấy. Câu này rất đau."
+       }
+      ]
+     }
+    }
+   },
+   "tc5": {
+    "bg": "quan",
+    "who": "dianzhang",
+    "mood": "calm",
+    "l": [
+     "別緊張，我不是來吵架的。我站了十二個小時，喝了自己家的奶茶五年，今天想喝一杯別的。還有嗎？",
+     "Bié jǐn zhāng, wǒ bú shì lái chǎo jià de. Wǒ zhàn le shí èr ge xiǎo shí, hē le zì jǐ jiā de nǎi chá wǔ nián, jīn tiān xiǎng hē yì bēi bié de. Hái yǒu ma?",
+     "Đừng căng thẳng, tôi không tới gây sự. Tôi đứng mười hai tiếng, uống trà sữa nhà mình năm năm rồi, hôm nay muốn uống thứ khác. Còn không?"
+    ],
+    "g": "Quản lý bên kia đường sang chơi.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "有，剛好是第一百杯。請坐，這杯我請你。",
+       "Yǒu, gāng hǎo shì dì yī bǎi bēi. Qǐng zuò, zhè bēi wǒ qǐng nǐ.",
+       "Còn, vừa đúng cốc thứ một trăm. Mời ngồi, cốc này tôi mời."
+      ],
+      "rel": 1,
+      "go": "tcA",
+      "r": [
+       "第一百杯？……你知道我們今天賣了幾杯嗎？我一個客人的臉都不記得。",
+       "Dì yī bǎi bēi?… nǐ zhī dào wǒ mén jīn tiān mài le jǐ bēi ma? Wǒ yí ge kè rén de liǎn dōu bú jì de.",
+       "Cốc thứ một trăm? …Anh biết hôm nay chúng tôi bán bao nhiêu không? Tôi chẳng nhớ mặt vị khách nào."
+      ],
+      "nat": [
+       "歡迎光臨，今天想喝點什麼？",
+       "Huān yíng guāng lín, jīn tiān xiǎng hē diǎn shén me?",
+       "Câu chào khách ở mọi quán đồ uống."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "有。不過我想先問你，為什麼你們要這個店面？",
+       "Yǒu. Bú guò wǒ xiǎng xiān wèn nǐ, wèi shén me nǐ mén yào zhè ge diàn miàn?",
+       "Còn. Nhưng tôi muốn hỏi trước, vì sao bên anh muốn mặt bằng này?"
+      ],
+      "rel": 1,
+      "go": "tcB",
+      "r": [
+       "……你很直接。因為公司的規定是：旁邊不能有第二家。",
+       "… nǐ hěn zhí jiē. Yīn wèi gōng sī de guī dìng shì: páng biān bù néng yǒu dì èr jiā.",
+       "…Anh thẳng thắn đấy. Vì quy định công ty là: bên cạnh không được có quán thứ hai."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒有了，你是我們的敵人，請你回去喝自己店裡的。",
+       "Méi yǒu le, nǐ shì wǒ mén de dí rén, qǐng nǐ huí qù hē zì jǐ diàn lǐ de.",
+       "Hết rồi, anh là địch thủ của bọn tôi, mời anh về uống đồ quán mình."
+      ],
+      "rel": 0,
+      "r": [
+       "……好吧。祝你生意好，我是真心的。",
+       "… hǎo ba. Zhù nǐ shēng yì hǎo, wǒ shì zhēn xīn de.",
+       "…Thôi được. Chúc anh đông khách, tôi nói thật lòng đấy."
+      ],
+      "why": "Khách là khách. Tối nay anh ấy tới như một người mệt mỏi."
+     }
+    ],
+    "nar": "Tám giờ tối. Cốc thứ chín mươi chín vừa bán xong. Người bước vào mặc đồng phục của chuỗi trà sữa đối diện, đã cởi mũ.",
+    "pl": "Trước cửa quán, giờ đóng cửa",
+    "at": [
+     6,
+     1200
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你好，我在對面上班。可以買一杯嗎？",
+       "Nǐ hǎo, wǒ zài duì miàn shàng bān. Kě yǐ mǎi yì bēi ma?",
+       "Chào anh, tôi làm bên kia đường. Mua một cốc được không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "當然可以！你想喝甜一點的嗎？",
+         "Dāng rán kě yǐ! Nǐ xiǎng hē tián yì diǎn de ma?",
+         "Tất nhiên được! Anh muốn ngọt chút không?"
+        ],
+        "r": [
+         "不要太甜，我今天太累了。",
+         "Bú yào tài tián, wǒ jīn tiān tài lèi le.",
+         "Đừng ngọt quá, hôm nay tôi mệt lắm."
+        ]
+       },
+       {
+        "l": [
+         "請坐。你們今天很忙吧？",
+         "Qǐng zuò. Nǐ mén jīn tiān hěn máng ba?",
+         "Mời ngồi. Hôm nay bên anh bận lắm nhỉ?"
+        ],
+        "r": [
+         "很忙。我從早上到現在，還沒坐下來。",
+         "Hěn máng. Wǒ cóng zǎo shàng dào xiàn zài, hái méi zuò xià lái.",
+         "Bận lắm. Từ sáng tới giờ tôi chưa được ngồi."
+        ]
+       },
+       {
+        "l": [
+         "不可以，你會學我們的茶！",
+         "Bù kě yǐ, nǐ huì xué wǒ mén de chá!",
+         "Không được, anh sẽ học trộm trà của chúng tôi!"
+        ],
+        "r": [
+         "我只是口渴……對不起，打擾了。",
+         "Wǒ zhǐ shì kǒu kě… duì bù qǐ, dǎ rǎo le.",
+         "Tôi chỉ khát thôi… xin lỗi, làm phiền rồi."
+        ],
+        "why": "Đừng nghi ngờ vội. Hãy đón khách tử tế."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我進公司的時候，也想開一家自己的店，連名字都想好了。後來升了店長，薪水不錯，就沒再想了。……這杯，有我當年的味道。",
+       "Wǒ jìn gōng sī de shí hòu, yě xiǎng kāi yì jiā zì jǐ de diàn, lián míng zì dōu xiǎng hǎo le. Hòu lái shēng le diàn zhǎng, xīn shuǐ bú cuò, jiù méi zài xiǎng le.… zhè bēi, yǒu wǒ dāng nián de wèi dào.",
+       "Lúc vào công ty tôi cũng muốn mở quán của mình, đến tên cũng nghĩ xong rồi. Sau lên quản lý, lương khá, thế là không nghĩ nữa. …Cốc này có vị của tôi ngày đó."
+      ],
+      "o": [
+       {
+        "l": [
+         "你當年想的名字是什麼？我想聽。",
+         "Nǐ dāng nián xiǎng de míng zì shì shén me? Wǒ xiǎng tīng.",
+         "Tên anh nghĩ ngày đó là gì? Tôi muốn nghe."
+        ],
+        "r": [
+         "……「等一下」。因為我媽總是跟我說：「等一下就好。」",
+         "… “děng yí xià”. Yīn wèi wǒ mā zǒng shì gēn wǒ shuō: “Děng yí xià jiù hǎo.”",
+         "…\"Đợi một chút\". Vì mẹ tôi luôn bảo: \"Đợi một chút là được.\""
+        ]
+       },
+       {
+        "l": [
+         "我們缺一個知道怎麼同時做四百杯的人。",
+         "Wǒ mén quē yí ge zhī dào zěn me tóng shí zuò sì bǎi bēi de rén.",
+         "Chúng tôi thiếu một người biết cách làm bốn trăm cốc cùng lúc."
+        ],
+        "r": [
+         "你在挖角？第一天開店就挖對面的店長？……薪水呢？",
+         "Nǐ zài wā jiǎo? Dì yī tiān kāi diàn jiù wā duì miàn de diàn zhǎng?… xīn shuǐ ne?",
+         "Anh lôi kéo người à? Mới mở ngày đầu đã lôi kéo quản lý bên kia? …Lương thì sao?"
+        ]
+       },
+       {
+        "l": [
+         "薪水不錯就好了，開店很累，你不要想太多。",
+         "Xīn shuǐ bú cuò jiù hǎo le, kāi diàn hěn lèi, nǐ bú yào xiǎng tài duō.",
+         "Lương khá là tốt rồi, mở quán mệt lắm, anh đừng nghĩ nhiều."
+        ],
+        "r": [
+         "嗯，大家都這樣說。所以我才在這裡喝別人的茶。",
+         "Ēn, dà jiā dōu zhè yàng shuō. Suǒ yǐ wǒ cái zài zhè lǐ hē bié rén de chá.",
+         "Ừ, ai cũng nói thế. Nên tôi mới ngồi đây uống trà của người khác."
+        ],
+        "why": "Anh ấy đang nhớ lại giấc mơ cũ. Hãy hỏi thêm thay vì dập tắt."
+       }
+      ]
+     }
+    }
+   },
+   "tcA": {
+    "bg": "quan",
+    "who": "aman",
+    "mood": "calm",
+    "l": [
+     "今天的收入，扣掉成本，三百四十塊。我們兩個站了十三個小時。……欸，你在笑什麼？我也在笑嗎？",
+     "Jīn tiān de shōu rù, kòu diào chéng běn, sān bǎi sì shí kuài. Wǒ mén liǎng ge zhàn le shí sān ge xiǎo shí.… èi, nǐ zài xiào shén me? Wǒ yě zài xiào ma?",
+     "Doanh thu hôm nay, trừ chi phí, còn ba trăm bốn mươi đồng. Hai đứa mình đứng mười ba tiếng. …Này, cậu cười gì? Tớ cũng đang cười à?"
+    ],
+    "end": [
+     "Tờ giấy trên tủ lạnh",
+     "Một trăm cốc. Trừ hết chi phí, lãi ba trăm bốn mươi đồng. Trên tủ lạnh, cạnh đánh giá một sao, có thêm một dòng mới: \"Cảm ơn vì cái ghế. Năm sao.\""
+    ],
+    "pl": "Quán \"Tiệm giày\", sau giờ đóng cửa",
+    "at": [
+     6,
+     1260
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我們賣了一百杯！賺了三百四十塊！",
+       "Wǒ mén mài le yì bǎi bēi! Zhuàn le sān bǎi sì shí kuài!",
+       "Mình bán được một trăm cốc! Lãi ba trăm bốn mươi đồng!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "我算過了，照這個速度，三個月後我們會剩下兩萬塊，或者，一家店。我把這兩個答案都寫下來了。",
+       "Wǒ suàn guò le, zhào zhè ge sù dù, sān ge yuè hòu wǒ mén huì shèng xià liǎng wàn kuài, huò zhě, yì jiā diàn. Wǒ bǎ zhè liǎng ge dá àn dōu xiě xià lái le.",
+       "Tớ tính rồi, cứ tốc độ này, ba tháng sau mình còn lại hai mươi nghìn đồng, hoặc là một cái quán. Tớ ghi cả hai đáp án ra rồi."
+      ],
+      "o": []
+     }
+    }
+   },
+   "tcB": {
+    "bg": "quan",
+    "who": "dianzhang",
+    "mood": "calm",
+    "l": [
+     "謝謝你的茶。杯子底下，你等一下再看。我什麼都沒說喔。",
+     "Xiè xie nǐ de chá. Bēi zi dǐ xià, nǐ děng yí xià zài kàn. Wǒ shén me dōu méi shuō o.",
+     "Cảm ơn cốc trà. Dưới đáy cốc, lát nữa hẵng xem nhé. Tôi chưa nói gì đâu đấy."
+    ],
+    "end": [
+     "Lời nhắn dưới đáy cốc",
+     "Anh quản lý để lại cái cốc rỗng. Dưới đáy có viết bằng bút lông một ngày tháng: ngày công ty anh sẽ giảm giá toàn hệ thống còn hai mươi đồng một cốc."
+    ],
+    "pl": "Trước cửa quán, giờ đóng cửa",
+    "at": [
+     6,
+     1230
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "很好喝。請你看一下杯子的下面。再見！",
+       "Hěn hǎo hē. Qǐng nǐ kàn yí xià bēi zi de xià miàn. Zài jiàn!",
+       "Ngon lắm. Anh xem dưới đáy cốc nhé. Tạm biệt!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "我不是幫你，我是幫五年前的我。下個月會很難，你要先想好，你賣的到底是便宜，還是椅子。",
+       "Wǒ bú shì bāng nǐ, wǒ shì bāng wǔ nián qián de wǒ. Xià ge yuè huì hěn nán, nǐ yào xiān xiǎng hǎo, nǐ mài de dào dǐ shì pián yi, hái shì yǐ zi.",
+       "Tôi không giúp anh, tôi giúp tôi của năm năm trước. Tháng sau sẽ khó đấy, anh phải nghĩ trước xem rốt cuộc anh bán sự rẻ hay bán cái ghế."
+      ],
+      "o": []
+     }
+    }
+   }
+  },
+  "lvs": [
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "voc": [
+   [
+    "開幕",
+    "kāi mù",
+    "khai trương",
+    "C2"
+   ],
+   [
+    "優惠",
+    "yōu huì",
+    "ưu đãi",
+    "C2"
+   ],
+   [
+    "評價",
+    "píng jià",
+    "đánh giá",
+    "C1"
+   ],
+   [
+    "員工",
+    "yuán gōng",
+    "nhân viên",
+    "B2"
+   ],
+   [
+    "收入",
+    "shōu rù",
+    "thu nhập, doanh thu",
+    "B2"
+   ],
+   [
+    "品質",
+    "pǐn zhì",
+    "chất lượng",
+    "B2"
+   ]
+  ],
+  "gram": [
+   [
+    "越…越…",
+    "càng… càng…",
+    [
+     "越忙越容易出錯",
+     "Yuè máng yuè róng yì chū cuò",
+     "càng bận càng dễ sai sót"
+    ]
+   ],
+   [
+    "只要…就…",
+    "chỉ cần… là…",
+    [
+     "只要有一個人喜歡，就值得",
+     "Zhǐ yào yǒu yí ge rén xǐ huān, jiù zhí dé",
+     "chỉ cần có một người thích là đáng"
+    ]
+   ],
+   [
+    "不如",
+    "không bằng, chi bằng",
+    [
+     "與別人比，不如跟自己比",
+     "Yǔ bié rén bǐ, bù rú gēn zì jǐ bǐ",
+     "so với người khác, chi bằng so với chính mình"
+    ]
+   ]
+  ]
+ },
+ "yeu2": {
+  "start": "td1",
+  "nodes": {
+   "td1": {
+    "bg": "quan",
+    "who": "qiao",
+    "mood": "calm",
+    "l": [
+     "嗨。我練習了一路，現在一句都想不起來。……我比面試還緊張。你、你比較喜歡坐窗邊，還是貓的旁邊？",
+     "Hāi. Wǒ liàn xí le yí lù, xiàn zài yí jù dōu xiǎng bù qǐ lái.… wǒ bǐ miàn shì hái jǐn zhāng. Nǐ, nǐ bǐ jiào xǐ huān zuò chuāng biān, hái shì māo de páng biān?",
+     "Chào bạn. Mình tập nói cả đường, giờ không nhớ nổi câu nào. …Mình còn hồi hộp hơn cả phỏng vấn. Bạn, bạn thích ngồi cạnh cửa sổ hay cạnh con mèo?"
+    ],
+    "g": "Gặp nhau ngoài đời.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "貓的旁邊。這樣我們不知道說什麼的時候，可以說牠。",
+       "Māo de páng biān. Zhè yàng wǒ mén bù zhī dào shuō shén me de shí hòu, kě yǐ shuō tā.",
+       "Cạnh con mèo. Để lúc không biết nói gì thì mình nói về nó."
+      ],
+      "rel": 1,
+      "go": "td2",
+      "r": [
+       "你好聰明。……牠現在在看我，我是不是該先跟牠自我介紹？",
+       "Nǐ hǎo cōng míng.… tā xiàn zài zài kàn wǒ, wǒ shì bú shì gāi xiān gēn tā zì wǒ jiè shào?",
+       "Bạn thông minh ghê. …Nó đang nhìn mình, mình có nên tự giới thiệu với nó trước không?"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我也很緊張。你的傘是乾的，為什麼頭髮是濕的？",
+       "Wǒ yě hěn jǐn zhāng. Nǐ de sǎn shì gān de, wèi shén me tóu fà shì shī de?",
+       "Mình cũng hồi hộp. Ô của bạn khô mà sao tóc lại ướt?"
+      ],
+      "rel": 1,
+      "go": "td3",
+      "r": [
+       "路上有一位老太太沒有傘，她走了我才發現，我有兩把。",
+       "Lù shàng yǒu yí wèi lǎo tài tài méi yǒu sǎn, tā zǒu le wǒ cái fā xiàn, wǒ yǒu liǎng bǎ.",
+       "Trên đường có một bà cụ không có ô, bà đi rồi mình mới phát hiện mình có hai cái."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你跟我想的不一樣，我一直以為你會比現在高很多。",
+       "Nǐ gēn wǒ xiǎng de bù yí yàng, wǒ yì zhí yǐ wéi nǐ huì bǐ xiàn zài gāo hěn duō.",
+       "Bạn khác mình tưởng tượng, mình cứ tưởng bạn phải cao hơn thế này nhiều."
+      ],
+      "rel": 0,
+      "r": [
+       "喔……對不起。我可以站直一點。",
+       "O… duì bù qǐ. Wǒ kě yǐ zhàn zhí yì diǎn.",
+       "Ồ… xin lỗi. Mình đứng thẳng lên được mà."
+      ],
+      "why": "Lần đầu gặp mà chê ngoại hình thì rất ngại ngùng."
+     }
+    ],
+    "nar": "Chiều thứ Tư, trời đổ mưa. Bạn đứng giữa hai giá sách. Anh ấy bước vào, tóc ướt, tay cầm một chiếc ô khô nguyên. Con mèo Duyên Phận nhìn cả hai rồi ngáp.",
+    "pl": "Hiệu sách cũ, cơn mưa đầu tiên",
+    "alt": {
+     "need": "riB",
+     "l": [
+      "嗨。我說過，下一次下雨，我會在這裡。……我比面試還緊張。你、你比較喜歡坐窗邊，還是貓的旁邊？",
+      "Hāi. Wǒ shuō guò, xià yí cì xià yǔ, wǒ huì zài zhè lǐ.… wǒ bǐ miàn shì hái jǐn zhāng. Nǐ, nǐ bǐ jiào xǐ huān zuò chuāng biān, hái shì māo de páng biān?",
+      "Chào bạn. Mình đã nói lần mưa tới mình sẽ ở đây. …Mình còn hồi hộp hơn cả phỏng vấn. Bạn, bạn thích ngồi cạnh cửa sổ hay cạnh con mèo?"
+     ]
+    },
+    "at": [
+     3,
+     1050
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你好……是我。我有一點緊張。我們坐哪裡？",
+       "Nǐ hǎo… shì wǒ. Wǒ yǒu yì diǎn jǐn zhāng. Wǒ mén zuò nǎ lǐ?",
+       "Chào bạn… mình đây. Mình hơi hồi hộp. Mình ngồi đâu?"
+      ],
+      "alt": [
+       "你好，下雨了，所以我來了。我們坐哪裡？",
+       "Nǐ hǎo, xià yǔ le, suǒ yǐ wǒ lái le. Wǒ mén zuò nǎ lǐ?",
+       "Chào bạn, mưa rồi nên mình tới. Mình ngồi đâu?"
+      ],
+      "o": [
+       {
+        "l": [
+         "坐窗邊吧，可以看下雨。",
+         "Zuò chuāng biān ba, kě yǐ kàn xià yǔ.",
+         "Ngồi cạnh cửa sổ đi, xem mưa được."
+        ],
+        "r": [
+         "好。我們都喜歡下雨天。",
+         "Hǎo. Wǒ mén dōu xǐ huān xià yǔ tiān.",
+         "Được. Hai đứa mình đều thích ngày mưa."
+        ]
+       },
+       {
+        "l": [
+         "坐貓的旁邊，好不好？",
+         "Zuò māo de páng biān, hǎo bù hǎo?",
+         "Ngồi cạnh con mèo nhé?"
+        ],
+        "r": [
+         "好！牠好像很喜歡你。",
+         "Hǎo! Tā hǎo xiàng hěn xǐ huān nǐ.",
+         "Được! Hình như nó thích bạn lắm."
+        ]
+       },
+       {
+        "l": [
+         "你坐這裡，我坐外面。",
+         "Nǐ zuò zhè lǐ, wǒ zuò wài miàn.",
+         "Bạn ngồi đây, mình ngồi ngoài kia."
+        ],
+        "r": [
+         "外面在下雨啊！你不想看到我嗎？",
+         "Wài miàn zài xià yǔ a! Nǐ bù xiǎng kàn dào wǒ ma?",
+         "Ngoài kia đang mưa mà! Bạn không muốn thấy mình à?"
+        ],
+        "why": "Vừa gặp đã đòi ngồi riêng thì người ta sẽ buồn."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "真奇怪，我知道你怕什麼、想什麼，卻不知道你喝咖啡加不加糖。這種熟悉，跟一般的熟悉，順序好像反了。",
+       "Zhēn qí guài, wǒ zhī dào nǐ pà shén me, xiǎng shén me, què bù zhī dào nǐ hē kā fēi jiā bù jiā táng. Zhè zhǒng shú xī, gēn yì bān de shú xī, shùn xù hǎo xiàng fǎn le.",
+       "Lạ thật, mình biết bạn sợ gì, nghĩ gì, vậy mà không biết bạn uống cà phê có bỏ đường không. Kiểu quen thuộc này hình như ngược thứ tự với bình thường."
+      ],
+      "alt": [
+       "那張紙條，我寫了七次。第八次才決定只寫一句。你看，我們連見面都要先寫字。順序好像反了。",
+       "Nà zhāng zhǐ tiáo, wǒ xiě le qī cì. Dì bā cì cái jué dìng zhǐ xiě yí jù. Nǐ kàn, wǒ mén lián jiàn miàn dōu yào xiān xiě zì. Shùn xù hǎo xiàng fǎn le.",
+       "Mẩu giấy đó mình viết bảy lần. Lần thứ tám mới quyết chỉ viết một câu. Bạn xem, đến gặp nhau mình cũng phải viết chữ trước. Hình như ngược thứ tự rồi."
+      ],
+      "o": [
+       {
+        "l": [
+         "那我們從頭來：我叫小夏，不加糖。你呢？",
+         "Nà wǒ mén cóng tóu lái: wǒ jiào xiǎo xià, bù jiā táng. Nǐ ne?",
+         "Vậy mình làm lại từ đầu: mình tên Tiểu Hạ, không đường. Còn bạn?"
+        ],
+        "r": [
+         "我叫……阿晴。晴天的晴。喜歡雨天的人，叫這個名字，很好笑吧？",
+         "Wǒ jiào… ā qíng. Qíng tiān de qíng. Xǐ huān yǔ tiān de rén, jiào zhè ge míng zì, hěn hǎo xiào ba?",
+         "Mình tên… 阿晴. Chữ \"tình\" trong trời nắng. Người thích ngày mưa mà tên thế này, buồn cười nhỉ?"
+        ]
+       },
+       {
+        "l": [
+         "反過來也好。先認識裡面，外面就不會騙人了。",
+         "Fǎn guò lái yě hǎo. Xiān rèn shì lǐ miàn, wài miàn jiù bú huì piàn rén le.",
+         "Ngược cũng hay. Quen bên trong trước thì bên ngoài không lừa được mình."
+        ],
+        "r": [
+         "你講話還是這樣，一句話讓我想三天。",
+         "Nǐ jiǎng huà hái shì zhè yàng, yí jù huà ràng wǒ xiǎng sān tiān.",
+         "Bạn vẫn nói chuyện như thế, một câu làm mình nghĩ ba ngày."
+        ]
+       },
+       {
+        "l": [
+         "我加兩匙糖，這個可以寫在你的筆記本裡。",
+         "Wǒ jiā liǎng shi táng, zhè ge kě yǐ xiě zài nǐ de bǐ jì běn lǐ.",
+         "Mình bỏ hai thìa đường, bạn ghi vào sổ đi."
+        ],
+        "r": [
+         "嗯，記下來了。……我剛剛說的，好像不是這個意思。",
+         "Ēn, jì xià lái le.… wǒ gāng gāng shuō de, hǎo xiàng bú shì zhè ge yì si.",
+         "Ừ, ghi rồi. …Hình như ý mình vừa nói không phải thế."
+        ],
+        "why": "Anh ấy đang nói về sự thân quen kỳ lạ, không chỉ chuyện đường."
+       }
+      ]
+     }
+    }
+   },
+   "td2": {
+    "bg": "quan",
+    "who": "wenmao",
+    "mood": "calm",
+    "l": [
+     "他去接電話了，臉色不太好。孩子，我多嘴一句：他剛剛看你的樣子，好像認識很久似的。你呢？你怎麼看他？",
+     "Tā qù jiē diàn huà le, liǎn sè bú tài hǎo. Hái zi, wǒ duō zuǐ yí jù: tā gāng gāng kàn nǐ de yàng zi, hǎo xiàng rèn shì hěn jiǔ shì de. Nǐ ne? Nǐ zěn me kàn tā?",
+     "Cậu ấy ra nghe điện thoại rồi, sắc mặt không tốt lắm. Cháu à, bà lắm lời một câu: lúc nãy cậu ấy nhìn cháu cứ như là quen lâu lắm rồi. Còn cháu? Cháu thấy cậu ấy thế nào?"
+    ],
+    "g": "Bà chủ hiệu sách kéo bạn lại.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "他跟我想的一樣，又有一點不一樣。我想慢慢認識。",
+       "Tā gēn wǒ xiǎng de yí yàng, yòu yǒu yì diǎn bù yí yàng. Wǒ xiǎng màn màn rèn shì.",
+       "Anh ấy giống cháu tưởng tượng, mà lại hơi khác. Cháu muốn quen từ từ."
+      ],
+      "rel": 1,
+      "go": "td4",
+      "r": [
+       "慢慢的好。書也是，跳著看，會漏掉最好的那一頁。",
+       "Màn màn de hǎo. Shū yě shì, tiào zhe kàn, huì lòu diào zuì hǎo de nà yí yè.",
+       "Từ từ là tốt. Sách cũng thế, đọc nhảy là sót mất trang hay nhất."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我有點擔心他。電話是不是不好的消息？",
+       "Wǒ yǒu diǎn dān xīn tā. Diàn huà shì bú shì bù hǎo de xiāo xī?",
+       "Cháu hơi lo cho anh ấy. Có phải tin không vui không ạ?"
+      ],
+      "rel": 1,
+      "go": "td4",
+      "r": [
+       "你先擔心他，再擔心自己。……這樣的人不多了。",
+       "Nǐ xiān dān xīn tā, zài dān xīn zì jǐ.… zhè yàng de rén bù duō le.",
+       "Cháu lo cho cậu ấy trước rồi mới lo cho mình. …Người như thế không nhiều đâu."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "您誤會了，他只是我的客戶，我們今天是在談生意。",
+       "Nín wù huì le, tā zhǐ shì wǒ de kè hù, wǒ mén jīn tiān shì zài tán shēng yì.",
+       "Bà hiểu lầm rồi, anh ấy chỉ là khách hàng, hôm nay bọn cháu bàn làm ăn."
+      ],
+      "rel": 0,
+      "r": [
+       "談生意會臉紅嗎？我看不是。",
+       "Tán shēng yì huì liǎn hóng ma? Wǒ kàn bú shì.",
+       "Bàn làm ăn mà đỏ mặt à? Bà thấy không phải."
+      ],
+      "why": "Bà đã nhìn ra rồi, không cần giấu."
+     }
+    ],
+    "pl": "Hiệu sách cũ, quầy trà",
+    "at": [
+     3,
+     1100
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你喜歡他嗎？奶奶看得出來喔！",
+       "Nǐ xǐ huān tā ma? Nǎi nǎi kàn de chū lái o!",
+       "Cháu thích cậu ấy à? Bà nhìn ra đấy nhé!"
+      ],
+      "o": [
+       {
+        "l": [
+         "有一點。我們今天第一次見面。",
+         "Yǒu yì diǎn. Wǒ mén jīn tiān dì yī cì jiàn miàn.",
+         "Một chút ạ. Hôm nay bọn cháu gặp lần đầu."
+        ],
+        "r": [
+         "第一次？不像！",
+         "Dì yī cì? Bú xiàng!",
+         "Lần đầu? Không giống!"
+        ]
+       },
+       {
+        "l": [
+         "我還不知道。可是我很開心。",
+         "Wǒ hái bù zhī dào. Kě shì wǒ hěn kāi xīn.",
+         "Cháu chưa biết ạ. Nhưng cháu rất vui."
+        ],
+        "r": [
+         "開心就好。喝茶吧。",
+         "Kāi xīn jiù hǎo. Hē chá ba.",
+         "Vui là được. Uống trà đi."
+        ]
+       },
+       {
+        "l": [
+         "不喜歡，我是為了那隻貓才來的。",
+         "Bù xǐ huān, wǒ shì wèi le nà zhī māo cái lái de.",
+         "Không ạ, cháu tới vì con mèo kia thôi."
+        ],
+        "r": [
+         "真的嗎？他就站在你後面。",
+         "Zhēn de ma? Tā jiù zhàn zài nǐ hòu miàn.",
+         "Thật à? Cậu ấy đứng ngay sau cháu đấy."
+        ],
+        "why": "Nói dối vì ngại có thể làm người kia nghe thấy và buồn."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我跟我先生寫了兩年的信才見面。第一次約會，尷尬得不得了，兩個人看了三個小時的書，一句話都沒說。回家以後，他又寫了一封信來。",
+       "Wǒ gēn wǒ xiān shēng xiě le liǎng nián de xìn cái jiàn miàn. Dì yī cì yuē huì, gān gà de bù dé le, liǎng ge rén kàn le sān ge xiǎo shí de shū, yí jù huà dōu méi shuō. Huí jiā yǐ hòu, tā yòu xiě le yì fēng xìn lái.",
+       "Bà với ông nhà bà viết thư hai năm mới gặp. Lần hẹn hò đầu tiên ngại kinh khủng, hai người ngồi đọc sách ba tiếng, không nói câu nào. Về nhà, ông ấy lại viết một lá thư gửi tới."
+      ],
+      "o": [
+       {
+        "l": [
+         "信上寫了什麼？",
+         "Xìn shàng xiě le shén me?",
+         "Trong thư viết gì ạ?"
+        ],
+        "r": [
+         "「今天是我這輩子最安靜、最熱鬧的一天。」",
+         "“Jīn tiān shì wǒ zhè bèi zi zuì ān jìng, zuì rè nào de yì tiān.”",
+         "\"Hôm nay là ngày yên lặng nhất, và náo nhiệt nhất đời tôi.\""
+        ]
+       },
+       {
+        "l": [
+         "那我今天說了十一句話，已經比您進步了。",
+         "Nà wǒ jīn tiān shuō le shí yī jù huà, yǐ jīng bǐ nín jìn bù le.",
+         "Vậy hôm nay cháu nói mười một câu, tiến bộ hơn bà rồi."
+        ],
+        "r": [
+         "哈哈，十一句！年輕人就是快。",
+         "Hā hā, shí yī jù! Nián qīng rén jiù shì kuài.",
+         "Ha ha, mười một câu! Thanh niên nhanh thật."
+        ]
+       },
+       {
+        "l": [
+         "三個小時沒說話？那你們為什麼還要結婚？",
+         "Sān ge xiǎo shí méi shuō huà? Nà nǐ mén wèi shén me hái yào jié hūn?",
+         "Ba tiếng không nói gì? Vậy sao hai người còn cưới nhau?"
+        ],
+        "r": [
+         "你慢慢坐，等他回來，你就懂了。",
+         "Nǐ màn màn zuò, děng tā huí lái, nǐ jiù dǒng le.",
+         "Cháu cứ ngồi đi, đợi cậu ấy quay lại rồi cháu sẽ hiểu."
+        ],
+        "why": "Bà đang kể sự im lặng cũng có thể ấm áp."
+       }
+      ]
+     }
+    }
+   },
+   "td3": {
+    "bg": "quan",
+    "who": "qiao",
+    "mood": "calm",
+    "l": [
+     "雨越下越大了。我只有這一把傘……另外一把剛剛有人說沒帶，我只好把傘給她了。我送你到公車站，好嗎？",
+     "Yǔ yuè xià yuè dà le. Wǒ zhǐ yǒu zhè yì bǎ sǎn… lìng wài yì bǎ gāng gāng yǒu rén shuō méi dài, wǒ zhǐ hǎo bǎ sǎn gěi tā le. Wǒ sòng nǐ dào gōng chē zhàn, hǎo ma?",
+     "Mưa càng lúc càng to. Mình chỉ còn cái ô này… cái kia vừa có người bảo không mang ô, mình đành đưa ô cho cô ấy rồi. Mình đưa bạn ra bến xe buýt nhé?"
+    ],
+    "g": "Đi chung một chiếc ô.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "好。不過你的肩膀會濕，靠過來一點吧。",
+       "Hǎo. Bú guò nǐ de jiān bǎng huì shī, kào guò lái yì diǎn ba.",
+       "Được. Nhưng vai bạn sẽ ướt đấy, đứng sát vào chút đi."
+      ],
+      "rel": 1,
+      "go": "td4",
+      "r": [
+       "……好。這是我第一次希望公車站遠一點。",
+       "… hǎo. Zhè shì wǒ dì yī cì xī wàng gōng chē zhàn yuǎn yì diǎn.",
+       "…Ừ. Lần đầu tiên mình mong bến xe xa hơn một chút."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "不用送，我住樓上。可是，我們可以走一圈再回來。",
+       "Bú yòng sòng, wǒ zhù lóu shàng. Kě shì, wǒ mén kě yǐ zǒu yì quān zài huí lái.",
+       "Không cần đưa đâu, mình ở trên lầu. Nhưng mình đi một vòng rồi về cũng được."
+      ],
+      "rel": 1,
+      "go": "td4",
+      "r": [
+       "樓上？！……對喔，三樓。你說過，我還叫你不要告訴別人。",
+       "Lóu shàng?!… duì o, sān lóu. Nǐ shuō guò, wǒ hái jiào nǐ bú yào gào sù bié rén.",
+       "Trên lầu?! …Ừ nhỉ, tầng ba. Bạn nói rồi, mình còn dặn đừng nói với người khác."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "好啊，那你撐傘，我用跑的，看誰比較快。",
+       "Hǎo a, nà nǐ chēng sǎn, wǒ yòng pǎo de, kàn shuí bǐ jiào kuài.",
+       "Được, vậy bạn che ô, mình chạy, xem ai nhanh hơn."
+      ],
+      "rel": 0,
+      "r": [
+       "等等！你會感冒的！",
+       "Děng děng! Nǐ huì gǎn mào de!",
+       "Khoan! Bạn cảm lạnh đấy!"
+      ],
+      "why": "Anh ấy muốn đi cùng bạn, chứ không thi chạy."
+     }
+    ],
+    "pl": "Mái hiên hiệu sách",
+    "at": [
+     3,
+     1110
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "雨很大！我有傘，我們一起走，好不好？",
+       "Yǔ hěn dà! Wǒ yǒu sǎn, wǒ mén yì qǐ zǒu, hǎo bù hǎo?",
+       "Mưa to quá! Mình có ô, mình đi chung nhé?"
+      ],
+      "o": [
+       {
+        "l": [
+         "好，謝謝你！",
+         "Hǎo, xiè xie nǐ!",
+         "Được, cảm ơn bạn!"
+        ],
+        "r": [
+         "小心，這裡有水。",
+         "Xiǎo xīn, zhè lǐ yǒu shuǐ.",
+         "Cẩn thận, chỗ này có nước."
+        ]
+       },
+       {
+        "l": [
+         "等雨小一點，我們再走吧。",
+         "Děng yǔ xiǎo yì diǎn, wǒ mén zài zǒu ba.",
+         "Đợi mưa nhỏ chút rồi mình đi."
+        ],
+        "r": [
+         "好，我們再喝一杯茶。",
+         "Hǎo, wǒ mén zài hē yì bēi chá.",
+         "Được, mình uống thêm chén trà."
+        ]
+       },
+       {
+        "l": [
+         "不用，你自己走，我不怕下雨。",
+         "Bú yòng, nǐ zì jǐ zǒu, wǒ bú pà xià yǔ.",
+         "Không cần, bạn tự đi đi, mình không sợ mưa."
+        ],
+        "r": [
+         "喔……好吧。那你小心一點。",
+         "O… hǎo ba. Nà nǐ xiǎo xīn yì diǎn.",
+         "Ồ… được rồi. Vậy bạn cẩn thận nhé."
+        ],
+        "why": "Từ chối cộc lốc làm người ta tưởng bạn không muốn đi cùng."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我媽說，跟一個人撐同一把傘，看他的肩膀就知道他是什麼樣的人。……你不要看我的肩膀，我現在很刻意。",
+       "Wǒ mā shuō, gēn yí ge rén chēng tóng yì bǎ sǎn, kàn tā de jiān bǎng jiù zhī dào tā shì shén me yàng de rén.… nǐ bú yào kàn wǒ de jiān bǎng, wǒ xiàn zài hěn kè yì.",
+       "Mẹ mình bảo, che chung ô với một người, nhìn vai họ là biết họ thế nào. …Bạn đừng nhìn vai mình, mình đang cố tình đấy."
+      ],
+      "o": [
+       {
+        "l": [
+         "我看到了。左邊全濕，右邊是乾的。你媽媽說得真準。",
+         "Wǒ kàn dào le. Zuǒ biān quán shī, yòu biān shì gān de. Nǐ mā mā shuō de zhēn zhǔn.",
+         "Mình thấy rồi. Bên trái ướt hết, bên phải khô. Mẹ bạn nói chuẩn thật."
+        ],
+        "r": [
+         "被你發現了。……她如果知道有人記得她的藥，會很高興。",
+         "Bèi nǐ fā xiàn le.… tā rú guǒ zhī dào yǒu rén jì de tā de yào, huì hěn gāo xìng.",
+         "Bị bạn phát hiện rồi. …Mẹ mà biết có người còn nhớ thuốc của mẹ thì vui lắm."
+        ]
+       },
+       {
+        "l": [
+         "刻意也是一種坦白。至少你告訴我了。",
+         "Kè yì yě shì yì zhǒng tǎn bái. Zhì shǎo nǐ gào sù wǒ le.",
+         "Cố tình cũng là một kiểu thú thật. Ít nhất bạn đã nói với mình."
+        ],
+        "r": [
+         "坦白……我還有一件事沒坦白。等一下告訴你。",
+         "Tǎn bái… wǒ hái yǒu yí jiàn shì méi tǎn bái. Děng yí xià gào sù nǐ.",
+         "Thú thật… mình còn một chuyện chưa thú thật. Lát nữa mình kể."
+        ]
+       },
+       {
+        "l": [
+         "肩膀不重要，我比較注意別人的鞋子。",
+         "Jiān bǎng bú zhòng yào, wǒ bǐ jiào zhù yì bié rén de xié zi.",
+         "Vai không quan trọng, mình để ý giày hơn."
+        ],
+        "r": [
+         "鞋子？……糟糕，我今天穿了兩隻不一樣的。",
+         "Xié zi?… zāo gāo, wǒ jīn tiān chuān le liǎng zhī bù yí yàng de.",
+         "Giày á? …Chết rồi, hôm nay mình đi hai chiếc khác nhau."
+        ],
+        "why": "Anh ấy đang nói về sự quan tâm. Hãy đáp lại điều đó."
+       }
+      ]
+     }
+    }
+   },
+   "td4": {
+    "bg": "quan",
+    "who": "qiao",
+    "mood": "calm",
+    "l": [
+     "剛才那通電話，是公司打來的。我錄取了。可是……不是那家咖啡館旁邊的，是高雄的分公司。下個月就要去。我不知道該怎麼面對你。",
+     "Gāng cái nà tōng diàn huà, shì gōng sī dǎ lái de. Wǒ lù qǔ le. Kě shì… bú shì nà jiā kā fēi guǎn páng biān de, shì Gāo Xióng de fēn gōng sī. Xià ge yuè jiù yào qù. Wǒ bù zhī dào gāi zěn me miàn duì nǐ.",
+     "Cuộc điện thoại vừa rồi là của công ty. Mình trúng tuyển rồi. Nhưng… không phải chỗ cạnh quán cà phê, mà là chi nhánh Cao Hùng. Tháng sau phải đi. Mình không biết đối mặt với bạn thế nào."
+    ],
+    "g": "Điều anh ấy chưa thú thật.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "恭喜你！我是真的替你高興，也是真的有一點難過。",
+       "Gōng xǐ nǐ! Wǒ shì zhēn de tì nǐ gāo xìng, yě shì zhēn de yǒu yì diǎn nán guò.",
+       "Chúc mừng bạn! Mình thật lòng mừng cho bạn, và cũng thật lòng hơi buồn."
+      ],
+      "rel": 1,
+      "go": "td5",
+      "r": [
+       "兩個都是真的……你連這種時候，都說得這麼清楚。",
+       "Liǎng ge dōu shì zhēn de… nǐ lián zhè zhǒng shí hòu, dōu shuō de zhè me qīng chu.",
+       "Cả hai đều thật… đến lúc thế này bạn vẫn nói rõ ràng như vậy."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "謝謝你今天就告訴我，沒有等到最後一天。",
+       "Xiè xie nǐ jīn tiān jiù gào sù wǒ, méi yǒu děng dào zuì hòu yì tiān.",
+       "Cảm ơn bạn đã nói với mình ngay hôm nay, không đợi tới ngày cuối."
+      ],
+      "rel": 1,
+      "go": "td5",
+      "r": [
+       "我怕你誤會，以為我來見你，是來說再見的。不是。",
+       "Wǒ pà nǐ wù huì, yǐ wéi wǒ lái jiàn nǐ, shì lái shuō zài jiàn de. Bú shì.",
+       "Mình sợ bạn hiểu lầm, tưởng mình tới gặp để nói tạm biệt. Không phải đâu."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "高雄每天都很熱，那你以後出門就不用帶傘了吧。",
+       "Gāo Xióng měi tiān dōu hěn rè, nà nǐ yǐ hòu chū mén jiù bú yòng dài sǎn le ba.",
+       "Cao Hùng ngày nào cũng nóng, vậy từ nay bạn ra ngoài khỏi mang ô nhỉ."
+      ],
+      "rel": 0,
+      "r": [
+       "……嗯。也是。車來了。",
+       "… ēn. Yě shì. Chē lái le.",
+       "…Ừ. Cũng phải. Xe tới rồi."
+      ],
+      "why": "Anh ấy vừa nói một điều rất khó nói. Hãy đáp lại cảm xúc ấy."
+     }
+    ],
+    "nar": "Đèn xe buýt nhòe trong mưa. Anh ấy mở điện thoại, rồi tắt, rồi mở lại.",
+    "pl": "Trạm xe buýt trong mưa",
+    "at": [
+     3,
+     1140
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我找到工作了，可是在高雄，很遠。你覺得呢？",
+       "Wǒ zhǎo dào gōng zuò le, kě shì zài Gāo Xióng, hěn yuǎn. Nǐ jué de ne?",
+       "Mình tìm được việc rồi, nhưng ở Cao Hùng, xa lắm. Bạn thấy sao?"
+      ],
+      "o": [
+       {
+        "l": [
+         "恭喜！我們還是可以每天傳簡訊。",
+         "Gōng xǐ! Wǒ mén hái shì kě yǐ měi tiān chuán jiǎn xùn.",
+         "Chúc mừng! Mình vẫn nhắn tin mỗi ngày được mà."
+        ],
+        "r": [
+         "對，我們本來就是這樣認識的。",
+         "Duì, wǒ mén běn lái jiù shì zhè yàng rèn shì de.",
+         "Ừ, vốn dĩ mình quen nhau như thế mà."
+        ]
+       },
+       {
+        "l": [
+         "我有一點難過，可是你應該去。",
+         "Wǒ yǒu yì diǎn nán guò, kě shì nǐ yīng gāi qù.",
+         "Mình hơi buồn, nhưng bạn nên đi."
+        ],
+        "r": [
+         "你這樣說，我更不想走了。",
+         "Nǐ zhè yàng shuō, wǒ gèng bù xiǎng zǒu le.",
+         "Bạn nói thế mình lại càng không muốn đi."
+        ]
+       },
+       {
+        "l": [
+         "高雄在哪裡？我好像從來沒聽過這個地方。",
+         "Gāo Xióng zài nǎ lǐ? Wǒ hǎo xiàng cóng lái méi tīng guò zhè ge dì fāng.",
+         "Cao Hùng ở đâu? Hình như mình chưa nghe chỗ này bao giờ."
+        ],
+        "r": [
+         "你住在台灣，沒聽過高雄嗎？",
+         "Nǐ zhù zài Tái Wān, méi tīng guò Gāo Xióng ma?",
+         "Bạn sống ở Đài Loan mà chưa nghe Cao Hùng à?"
+        ],
+        "why": "Đừng né chuyện buồn bằng câu vô lý."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我可以不去。只要你說一句，我就打電話回絕。……可是我又怕你真的說，因為那樣，我就把決定丟給你了。",
+       "Wǒ kě yǐ bú qù. Zhǐ yào nǐ shuō yí jù, wǒ jiù dǎ diàn huà huí jué.… kě shì wǒ yòu pà nǐ zhēn de shuō, yīn wèi nà yàng, wǒ jiù bǎ jué dìng diū gěi nǐ le.",
+       "Mình có thể không đi. Chỉ cần bạn nói một câu, mình gọi điện từ chối ngay. …Nhưng mình lại sợ bạn nói thật, vì thế là mình ném quyết định cho bạn."
+      ],
+      "o": [
+       {
+        "l": [
+         "所以我不說那一句。我說另一句：高雄也會下雨。",
+         "Suǒ yǐ wǒ bù shuō nà yí jù. Wǒ shuō lìng yí jù: Gāo Xióng yě huì xià yǔ.",
+         "Vậy mình không nói câu đó. Mình nói câu khác: Cao Hùng cũng có mưa."
+        ],
+        "r": [
+         "……高雄也會下雨。對。那我去的時候，會帶兩把傘。",
+         "… Gāo Xióng yě huì xià yǔ. Duì. Nà wǒ qù de shí hòu, huì dài liǎng bǎ sǎn.",
+         "…Cao Hùng cũng có mưa. Ừ. Vậy lúc đi mình sẽ mang hai cái ô."
+        ]
+       },
+       {
+        "l": [
+         "你自己想去嗎？先不要想我，想你藍色襯衫的袖子。",
+         "Nǐ zì jǐ xiǎng qù ma? Xiān bú yào xiǎng wǒ, xiǎng nǐ lán sè chèn shān de xiù zi.",
+         "Bản thân bạn có muốn đi không? Khoan nghĩ tới mình, nghĩ tới tay áo sơ mi xanh của bạn đi."
+        ],
+        "r": [
+         "……想。我穿著破袖子，他們還是選了我。我想去看看。",
+         "… xiǎng. Wǒ chuān zhe pò xiù zi, tā mén hái shì xuǎn le wǒ. Wǒ xiǎng qù kàn kan.",
+         "…Muốn. Mình mặc áo sờn tay mà họ vẫn chọn mình. Mình muốn đi thử."
+        ]
+       },
+       {
+        "l": [
+         "好，那我現在就說：不要去！這樣你心裡滿意了嗎？",
+         "Hǎo, nà wǒ xiàn zài jiù shuō: bú yào qù! Zhè yàng nǐ xīn lǐ mǎn yì le ma?",
+         "Được, vậy giờ mình nói đây: đừng đi! Thế bạn vừa lòng chưa?"
+        ],
+        "r": [
+         "……對不起，我不該把這個放在你手上。",
+         "… duì bù qǐ, wǒ bù gāi bǎ zhè ge fàng zài nǐ shǒu shàng.",
+         "…Xin lỗi, mình không nên đặt chuyện này vào tay bạn."
+        ],
+        "why": "Anh ấy đang thú thật nỗi sợ, đừng đáp bằng giận dỗi."
+       }
+      ]
+     }
+    }
+   },
+   "td5": {
+    "bg": "quan",
+    "who": "qiaoma",
+    "mood": "calm",
+    "l": [
+     "你就是小夏？快坐快坐！他那天晚上傳錯，我本來要罵他。結果你看，人家回得比我兒子還有禮貌！多吃一點！",
+     "Nǐ jiù shì xiǎo xià? Kuài zuò kuài zuò! Tā nà tiān wǎn shàng chuán cuò, wǒ běn lái yào mà tā. Jié guǒ nǐ kàn, rén jiā huí de bǐ wǒ ér zi hái yǒu lǐ mào! Duō chī yì diǎn!",
+     "Cháu là Tiểu Hạ à? Ngồi đi ngồi đi! Tối đó nó gửi nhầm, bác định mắng rồi. Ai ngờ cháu trả lời còn lễ phép hơn cả con trai bác! Ăn nhiều vào!"
+    ],
+    "g": "Mẹ của anh ấy.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "謝謝阿姨。您的藥，今天飯後記得吃了嗎？",
+       "Xiè xie ā yí. Nín de yào, jīn tiān fàn hòu jì de chī le ma?",
+       "Cháu cảm ơn bác. Thuốc của bác, hôm nay sau bữa ăn bác nhớ uống chưa ạ?"
+      ],
+      "rel": 2,
+      "go": "tdA",
+      "r": [
+       "哎呀！……第二個抽屜。阿晴，你看看人家！",
+       "Āi yā!… dì èr ge chōu tì. Ā qíng, nǐ kàn kan rén jiā!",
+       "Ôi chao! …Ngăn kéo thứ hai. 阿晴, con nhìn người ta kìa!"
+      ],
+      "nat": [
+       "阿姨，我來幫您洗碗吧。",
+       "Ā yí, wǒ lái bāng nín xǐ wǎn ba.",
+       "Câu ghi điểm tuyệt đối khi tới nhà người khác ăn cơm."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "這碗麵，就是那天晚上的那一碗嗎？",
+       "Zhè wǎn miàn, jiù shì nà tiān wǎn shàng de nà yì wǎn ma?",
+       "Bát mì này có phải là bát tối hôm đó không ạ?"
+      ],
+      "rel": 1,
+      "go": "tdB",
+      "r": [
+       "對！他說鹹，可是他吃完了。你吃吃看，今天鹽放一半。",
+       "Duì! Tā shuō xián, kě shì tā chī wán le. Nǐ chī chī kàn, jīn tiān yán fàng yí bàn.",
+       "Đúng! Nó chê mặn mà vẫn ăn hết. Cháu ăn thử đi, hôm nay bác bỏ nửa phần muối thôi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "阿姨，七道菜太多了，吃不完很浪費。",
+       "Ā yí, qī dào cài tài duō le, chī bù wán hěn làng fèi.",
+       "Bác ơi, bảy món nhiều quá, ăn không hết phí lắm."
+      ],
+      "rel": 0,
+      "r": [
+       "……喔。我不知道你喜歡吃什麼，就都做了。",
+       "… o. Wǒ bù zhī dào nǐ xǐ huān chī shén me, jiù dōu zuò le.",
+       "…Ồ. Bác không biết cháu thích ăn gì nên nấu hết."
+      ],
+      "why": "Bảy món là tấm lòng của bác. Đừng chê phí."
+     }
+    ],
+    "nar": "Chủ nhật. Mẹ anh nghe nói có \"người đã trả lời tin nhắn thuốc\", và nhất định mời cơm. Trên bàn có bảy món. Ngăn kéo thứ hai hơi mở.",
+    "pl": "Bếp nhà bạn trai chưa chính thức",
+    "at": [
+     7,
+     720
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "歡迎歡迎！你喜歡吃什麼？多吃一點！",
+       "Huān yíng huān yíng! Nǐ xǐ huān chī shén me? Duō chī yì diǎn!",
+       "Chào cháu, chào cháu! Cháu thích ăn gì? Ăn nhiều vào!"
+      ],
+      "o": [
+       {
+        "l": [
+         "謝謝阿姨，看起來都很好吃！",
+         "Xiè xie ā yí, kàn qǐ lái dōu hěn hǎo chī!",
+         "Cháu cảm ơn bác, món nào trông cũng ngon!"
+        ],
+        "r": [
+         "好孩子！來，吃魚。",
+         "Hǎo hái zi! Lái, chī yú.",
+         "Ngoan quá! Nào, ăn cá."
+        ]
+       },
+       {
+        "l": [
+         "阿姨，您的身體好一點了嗎？",
+         "Ā yí, nín de shēn tǐ hǎo yì diǎn le ma?",
+         "Bác ơi, bác đỡ mệt chưa ạ?"
+        ],
+        "r": [
+         "好了好了，謝謝你還記得。",
+         "Hǎo le hǎo le, xiè xie nǐ hái jì de.",
+         "Đỡ rồi đỡ rồi, cảm ơn cháu còn nhớ."
+        ]
+       },
+       {
+        "l": [
+         "我不餓，我吃過才來的。",
+         "Wǒ bú è, wǒ chī guò cái lái de.",
+         "Cháu không đói, cháu ăn rồi mới tới."
+        ],
+        "r": [
+         "吃過了？……那喝湯，喝湯好不好？",
+         "Chī guò le?… nà hē tāng, hē tāng hǎo bù hǎo?",
+         "Ăn rồi à? …Vậy uống canh, uống canh nhé?"
+        ],
+        "why": "Được mời cơm mà ăn trước rồi mới tới thì chủ nhà rất hụt hẫng."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "他說要去高雄，又說不想去。我跟他說，你爸當年為了我留下來，後悔了十年，也怪了我十年。……你不要跟他說我說了。",
+       "Tā shuō yào qù Gāo Xióng, yòu shuō bù xiǎng qù. Wǒ gēn tā shuō, nǐ bà dāng nián wèi le wǒ liú xià lái, hòu huǐ le shí nián, yě guài le wǒ shí nián.… nǐ bú yào gēn tā shuō wǒ shuō le.",
+       "Nó bảo đi Cao Hùng, rồi lại bảo không muốn đi. Bác nói với nó, ngày xưa bố con vì mẹ mà ở lại, hối hận mười năm, cũng trách mẹ mười năm. …Cháu đừng nói với nó là bác kể."
+      ],
+      "o": [
+       {
+        "l": [
+         "所以我希望他去。我可以等，也可以常常去看海。",
+         "Suǒ yǐ wǒ xī wàng tā qù. Wǒ kě yǐ děng, yě kě yǐ cháng cháng qù kàn hǎi.",
+         "Nên cháu mong anh ấy đi. Cháu đợi được, cũng có thể hay xuống đó ngắm biển."
+        ],
+        "r": [
+         "……你比我當年勇敢。來，這個盒子給你，是我們家的鹹麵。",
+         "… nǐ bǐ wǒ dāng nián yǒng gǎn. Lái, zhè ge hé zi gěi nǐ, shì wǒ mén jiā de xián miàn.",
+         "…Cháu dũng cảm hơn bác ngày xưa. Này, cho cháu cái hộp này, mì mặn nhà bác đấy."
+        ]
+       },
+       {
+        "l": [
+         "阿姨，那您呢？他走了，您會不會很寂寞？",
+         "Ā yí, nà nín ne? Tā zǒu le, nín huì bú huì hěn jì mò?",
+         "Vậy còn bác thì sao ạ? Anh ấy đi rồi bác có buồn không?"
+        ],
+        "r": [
+         "……這兩個月，沒有人問過我這一句。你有空，就來吃飯。",
+         "… zhè liǎng ge yuè, méi yǒu rén wèn guò wǒ zhè yí jù. Nǐ yǒu kòng, jiù lái chī fàn.",
+         "…Hai tháng nay chưa ai hỏi bác câu này. Lúc nào rảnh thì tới ăn cơm."
+        ]
+       },
+       {
+        "l": [
+         "十年真的太久了，那時候您應該早一點跟他離婚的。",
+         "Shí nián zhēn de tài jiǔ le, nà shí hòu nín yīng gāi zǎo yì diǎn gēn tā lí hūn de.",
+         "Mười năm lâu quá, hồi đó đáng ra bác nên ly hôn với bác trai sớm hơn."
+        ],
+        "r": [
+         "他爸爸已經過世了。……吃飯吧。",
+         "Tā bà ba yǐ jīng guò shì le.… chī fàn ba.",
+         "Bố nó mất rồi. …Ăn cơm đi."
+        ],
+        "why": "Đừng phán xét hôn nhân của người lớn, nhất là khi chưa biết chuyện."
+       }
+      ]
+     }
+    }
+   },
+   "tdA": {
+    "bg": "quan",
+    "who": "qiao",
+    "mood": "calm",
+    "l": [
+     "我不說再見。我們的規則是，一天一個問題，所以明天還有，後天也有。",
+     "Wǒ bù shuō zài jiàn. Wǒ mén de guī zé shì, yì tiān yí ge wèn tí, suǒ yǐ míng tiān hái yǒu, hòu tiān yě yǒu.",
+     "Mình không nói tạm biệt đâu. Luật của mình là mỗi ngày một câu hỏi, nên mai còn, ngày kia cũng còn."
+    ],
+    "end": [
+     "Hai chiếc ô",
+     "Anh ấy lên tàu với hai chiếc ô. Tàu vừa rời ga, điện thoại bạn sáng lên: \"Câu hỏi của ngày thứ nhất: nơi đầu tiên bạn muốn mình đưa bạn đi ở Cao Hùng là đâu?\""
+    ],
+    "pl": "Ga cao tốc, một tháng sau",
+    "at": [
+     6,
+     540
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我到了會傳簡訊給你。這次，不會傳錯！",
+       "Wǒ dào le huì chuán jiǎn xùn gěi nǐ. Zhè cì, bú huì chuán cuò!",
+       "Tới nơi mình sẽ nhắn cho bạn. Lần này không gửi nhầm đâu!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "我以前覺得距離是用公里算的。現在我知道，是用「多久沒回」算的。所以，我們很近。",
+       "Wǒ yǐ qián jué de jù lí shì yòng gōng lǐ suàn de. Xiàn zài wǒ zhī dào, shì yòng “duō jiǔ méi huí” suàn de. Suǒ yǐ, wǒ mén hěn jìn.",
+       "Trước mình tưởng khoảng cách tính bằng cây số. Giờ mình biết nó tính bằng \"bao lâu chưa trả lời\". Vậy nên mình rất gần nhau."
+      ],
+      "o": []
+     }
+    }
+   },
+   "tdB": {
+    "bg": "quan",
+    "who": "qiaoma",
+    "mood": "calm",
+    "l": [
+     "他叫我不要給你看。可是他小時候叫我不要做的事，我哪一件沒做？拿去！",
+     "Tā jiào wǒ bú yào gěi nǐ kàn. Kě shì tā xiǎo shí hòu jiào wǒ bú yào zuò de shì, wǒ nǎ yí jiàn méi zuò? Ná qù!",
+     "Nó dặn bác đừng đưa cháu xem. Nhưng hồi nhỏ nó dặn bác đừng làm gì, có việc nào bác không làm đâu? Cầm lấy!"
+    ],
+    "end": [
+     "Ngăn kéo thứ hai",
+     "Chủ nhật nào bạn cũng tới ăn cơm với mẹ anh, dù anh ở cách ba trăm năm mươi cây số. Một hôm bác đưa bạn xem một thứ trong ngăn kéo: một lá thư anh viết cho bạn nhưng chưa dám gửi."
+    ],
+    "pl": "Bếp nhà anh ấy, một tháng sau",
+    "at": [
+     7,
+     750
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "這封信是他寫給你的。他不敢給你，我給你！",
+       "Zhè fēng xìn shì tā xiě gěi nǐ de. Tā bù gǎn gěi nǐ, wǒ gěi nǐ!",
+       "Lá thư này nó viết cho cháu. Nó không dám đưa, để bác đưa!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "他這封信改了十幾次，每次都放回藥的旁邊。我看，他是想讓我「不小心」發現。我這個媽媽，也不是白當的。",
+       "Tā zhè fēng xìn gǎi le shí jǐ cì, měi cì dōu fàng huí yào de páng biān. Wǒ kàn, tā shì xiǎng ràng wǒ “bù xiǎo xīn” fā xiàn. Wǒ zhè ge mā mā, yě bú shì bái dāng de.",
+       "Lá thư này nó sửa mười mấy lần, lần nào cũng để lại cạnh thuốc. Bác thấy là nó muốn bác \"vô tình\" phát hiện. Bác làm mẹ đâu phải công cốc."
+      ],
+      "o": []
+     }
+    }
+   }
+  },
+  "lvs": [
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "voc": [
+   [
+    "約會",
+    "yuē huì",
+    "hẹn hò",
+    "B1"
+   ],
+   [
+    "尷尬",
+    "gān gà",
+    "ngại ngùng, lúng túng",
+    "C1"
+   ],
+   [
+    "熟悉",
+    "shú xī",
+    "quen thuộc",
+    "B2"
+   ],
+   [
+    "誤會",
+    "wù huì",
+    "hiểu lầm",
+    "C1"
+   ],
+   [
+    "坦白",
+    "tǎn bái",
+    "thẳng thắn, thú thật",
+    "C1"
+   ],
+   [
+    "面對",
+    "miàn duì",
+    "đối mặt",
+    "B2"
+   ]
+  ],
+  "gram": [
+   [
+    "比…還…",
+    "còn… hơn cả…",
+    [
+     "比面試還緊張",
+     "Bǐ miàn shì hái jǐn zhāng",
+     "còn hồi hộp hơn cả phỏng vấn"
+    ]
+   ],
+   [
+    "好像…似的",
+    "cứ như là…",
+    [
+     "好像認識很久似的",
+     "Hǎo xiàng rèn shì hěn jiǔ shì de",
+     "cứ như là quen lâu lắm rồi"
+    ]
+   ],
+   [
+    "只好",
+    "đành phải",
+    [
+     "我只好把傘給她",
+     "Wǒ zhǐ hǎo bǎ sǎn gěi tā",
+     "mình đành đưa ô cho cô ấy"
+    ]
+   ]
+  ]
+ },
+ "nui2": {
+  "start": "te1",
+  "nodes": {
+   "te1": {
+    "bg": "quan",
+    "who": "guan",
+    "mood": "calm",
+    "l": [
+     "路斷了三十公尺。救難隊說，繞過來要兩天，所以我們不得不繞過去。地圖上沒有別的路，可是雪上有腳印。阿峰，你怎麼看？",
+     "Lù duàn le sān shí gōng chǐ. Jiù nàn duì shuō, rào guò lái yào liǎng tiān, suǒ yǐ wǒ mén bù dé bú rào guò qù. Dì tú shàng méi yǒu bié de lù, kě shì xuě shàng yǒu jiǎo yìn. Ā fēng, nǐ zěn me kàn?",
+     "Đường đứt ba mươi mét. Đội cứu hộ bảo đi vòng sang mất hai ngày, nên chúng ta buộc phải tự đi vòng. Trên bản đồ không có đường khác, nhưng trên tuyết có dấu chân. 阿峰, em thấy sao?"
+    ],
+    "g": "Chọn hướng đi.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "腳印很新，步伐很穩。這個人知道路，我們跟著他。",
+       "Jiǎo yìn hěn xīn, bù fá hěn wěn. Zhè ge rén zhī dào lù, wǒ mén gēn zhe tā.",
+       "Dấu chân còn mới, bước rất vững. Người này biết đường, mình đi theo."
+      ],
+      "rel": 1,
+      "go": "te2",
+      "r": [
+       "你看得很細。好，但是每十分鐘做一個記號，隨時可以回來。",
+       "Nǐ kàn de hěn xì. Hǎo, dàn shì měi shí fēn zhōng zuò yí ge jì hào, suí shí kě yǐ huí lái.",
+       "Em nhìn kỹ đấy. Được, nhưng cứ mười phút đánh dấu một lần, lúc nào cũng quay lại được."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "先告訴救難隊我們的方向，再決定跟不跟。",
+       "Xiān gào sù jiù nàn duì wǒ mén de fāng xiàng, zài jué dìng gēn bù gēn.",
+       "Báo hướng đi cho đội cứu hộ trước, rồi hẵng quyết có đi theo không."
+      ],
+      "rel": 1,
+      "go": "te3",
+      "r": [
+       "對，不能讓他們找錯地方。無線電還有一點電，你來說。",
+       "Duì, bù néng ràng tā mén zhǎo cuò dì fāng. Wú xiàn diàn hái yǒu yì diǎn diàn, nǐ lái shuō.",
+       "Đúng, không thể để họ tìm nhầm chỗ. Bộ đàm còn chút pin, em nói đi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "三十公尺看起來不太遠，我們用力一點，跳過去吧！",
+       "Sān shí gōng chǐ kàn qǐ lái bú tài yuǎn, wǒ mén yòng lì yì diǎn, tiào guò qù ba!",
+       "Ba mươi mét trông không xa lắm, mình cố sức chút, nhảy qua đi!"
+      ],
+      "rel": 0,
+      "r": [
+       "世界紀錄是九公尺。坐下，吃一口麵。",
+       "Shì jiè jì lù shì jiǔ gōng chǐ. Zuò xià, chī yì kǒu miàn.",
+       "Kỷ lục thế giới là chín mét. Ngồi xuống, ăn miếng mì đi."
+      ],
+      "why": "Ba mươi mét không ai nhảy nổi. Hãy bình tĩnh tính đường."
+     }
+    ],
+    "nar": "Bảy giờ sáng. Con đường cũ kết thúc ở một vách đất đỏ mới toanh. Bên dưới là mây. Đội cứu hộ ở phía bên kia, gọi được nhưng không sang được. Ba người còn hai gói mì, một chai nước, và một dấu chân lạ trên tuyết.",
+    "pl": "Trước chỗ đường sập",
+    "at": [
+     7,
+     420
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "路沒有了！可是這裡有腳印。我們要跟著走嗎？",
+       "Lù méi yǒu le! Kě shì zhè lǐ yǒu jiǎo yìn. Wǒ mén yào gēn zhe zǒu ma?",
+       "Mất đường rồi! Nhưng ở đây có dấu chân. Mình có đi theo không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "好，這個人可能知道路。",
+         "Hǎo, zhè ge rén kě néng zhī dào lù.",
+         "Vâng, người này có thể biết đường."
+        ],
+        "r": [
+         "好，我們慢慢走。",
+         "Hǎo, wǒ mén màn màn zǒu.",
+         "Được, mình đi từ từ."
+        ]
+       },
+       {
+        "l": [
+         "我們先打電話給救難隊。",
+         "Wǒ mén xiān dǎ diàn huà gěi jiù nàn duì.",
+         "Mình gọi cho đội cứu hộ trước đi."
+        ],
+        "r": [
+         "對，告訴他們我們要去哪裡。",
+         "Duì, gào sù tā mén wǒ mén yào qù nǎ lǐ.",
+         "Đúng, báo họ mình đi đâu."
+        ]
+       },
+       {
+        "l": [
+         "我想在這裡睡覺，等夏天。",
+         "Wǒ xiǎng zài zhè lǐ shuì jiào, děng xià tiān.",
+         "Em muốn ngủ ở đây, đợi tới mùa hè."
+        ],
+        "r": [
+         "夏天？現在是十二月！",
+         "Xià tiān? Xiàn zài shì shí èr yuè!",
+         "Mùa hè? Giờ là tháng Mười hai!"
+        ],
+        "why": "Thức ăn sắp hết, không thể ngồi đợi."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我當隊長的規矩是：不走沒走過的路。可是今天，走過的路已經沒有了。這種時候，經驗會變成危險。你們覺得，我還該帶路嗎？",
+       "Wǒ dāng duì zhǎng de guī jǔ shì: bù zǒu méi zǒu guò de lù. Kě shì jīn tiān, zǒu guò de lù yǐ jīng méi yǒu le. Zhè zhǒng shí hòu, jīng yàn huì biàn chéng wēi xiǎn. Nǐ mén jué de, wǒ hái gāi dài lù ma?",
+       "Quy tắc làm trưởng đoàn của anh là: không đi đường chưa từng đi. Nhưng hôm nay, đường từng đi không còn nữa. Lúc này kinh nghiệm sẽ thành nguy hiểm. Hai đứa thấy anh còn nên dẫn đường không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "您帶方向，我看地面，小可記時間。三個人一起帶。",
+         "Nín dài fāng xiàng, wǒ kàn dì miàn, xiǎo kě jì shí jiān. Sān ge rén yì qǐ dài.",
+         "Anh dẫn hướng, em nhìn mặt đất, Tiểu Khả canh giờ. Ba người cùng dẫn."
+        ],
+        "r": [
+         "三個人一起帶……二十年了，我第一次覺得肩膀比較輕。",
+         "Sān ge rén yì qǐ dài… èr shí nián le, wǒ dì yī cì jué de jiān bǎng bǐ jiào qīng.",
+         "Ba người cùng dẫn… hai mươi năm rồi, lần đầu anh thấy vai nhẹ hơn."
+        ]
+       },
+       {
+        "l": [
+         "會這樣問的人，才是我想跟的人。",
+         "Huì zhè yàng wèn de rén, cái shì wǒ xiǎng gēn de rén.",
+         "Người biết hỏi như thế mới là người em muốn đi theo."
+        ],
+        "r": [
+         "……好。那我也有條件：你覺得不對，要馬上喊停。",
+         "… hǎo. Nà wǒ yě yǒu tiáo jiàn: nǐ jué de bú duì, yào mǎ shàng hǎn tíng.",
+         "…Được. Vậy anh cũng có điều kiện: thấy không ổn là phải hô dừng ngay."
+        ]
+       },
+       {
+        "l": [
+         "不該，您昨天就帶錯了，今天換我來。",
+         "Bù gāi, nín zuó tiān jiù dài cuò le, jīn tiān huàn wǒ lái.",
+         "Không nên, hôm qua anh dẫn sai rồi, hôm nay tới em."
+        ],
+        "r": [
+         "……這是你心裡真正的話，還是你在害怕？",
+         "… zhè shì nǐ xīn lǐ zhēn zhèng de huà, hái shì nǐ zài hài pà?",
+         "…Đó là lời thật lòng của em, hay em đang sợ?"
+        ],
+        "why": "Đổ lỗi lúc nguy cấp làm nhóm tan rã."
+       }
+      ]
+     }
+    }
+   },
+   "te2": {
+    "bg": "quan",
+    "who": "lieren",
+    "mood": "calm",
+    "l": [
+     "你們走得好吵，山豬都跑光了。昨天晚上，我聽到有人唱歌，唱得真難聽。我去看了一下，三個人都還活著，就沒叫你們。",
+     "Nǐ mén zǒu de hǎo chǎo, shān zhū dōu pǎo guāng le. Zuó tiān wǎn shàng, wǒ tīng dào yǒu rén chàng gē, chàng de zhēn nán tīng. Wǒ qù kàn le yí xià, sān ge rén dōu hái huó zhe, jiù méi jiào nǐ mén.",
+     "Các cậu đi ồn quá, heo rừng chạy hết rồi. Đêm qua tôi nghe có người hát, hát dở kinh khủng. Tôi ra xem một chút, cả ba còn sống nên không gọi."
+    ],
+    "g": "Chủ nhân của dấu chân.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "原來是您的腳印！大哥，可以請您告訴我們怎麼下山嗎？",
+       "Yuán lái shì nín de jiǎo yìn! Dà gē, kě yǐ qǐng nín gào sù wǒ mén zěn me xià shān ma?",
+       "Hóa ra là dấu chân của bác! Bác ơi, bác chỉ giúp bọn cháu đường xuống núi được không ạ?"
+      ],
+      "rel": 1,
+      "go": "te4",
+      "r": [
+       "告訴你們，你們也找不到。先吃地瓜，吃完我帶你們走一段。",
+       "Gào sù nǐ mén, nǐ mén yě zhǎo bú dào. Xiān chī dì guā, chī wán wǒ dài nǐ mén zǒu yí duàn.",
+       "Chỉ thì các cậu cũng không tìm ra. Ăn khoai trước đi, ăn xong tôi dẫn đi một đoạn."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "謝謝您來看我們。您是住在山上的人嗎？",
+       "Xiè xie nín lái kàn wǒ mén. Nín shì zhù zài shān shàng de rén ma?",
+       "Cảm ơn bác đã ra xem bọn cháu. Bác là người sống trên núi ạ?"
+      ],
+      "rel": 1,
+      "go": "te4",
+      "r": [
+       "我是布農族，我爺爺的爺爺就在這裡打獵。這座山，是我家的客廳。",
+       "Wǒ shì bù nóng zú, wǒ yé ye de yé ye jiù zài zhè lǐ dǎ liè. Zhè zuò shān, shì wǒ jiā de kè tīng.",
+       "Tôi là người Bunun, ông của ông tôi đã săn ở đây. Ngọn núi này là phòng khách nhà tôi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "您看到我們快凍死了，為什麼不救我們？",
+       "Nín kàn dào wǒ mén kuài dòng sǐ le, wèi shén me bú jiù wǒ mén?",
+       "Bác thấy bọn cháu sắp chết cóng, sao không cứu?"
+      ],
+      "rel": 0,
+      "r": [
+       "你們有火嗎？沒有。有人睡著嗎？也沒有。沒睡著，就死不了。",
+       "Nǐ mén yǒu huǒ ma? Méi yǒu. Yǒu rén shuì zháo ma? Yě méi yǒu. Méi shuì zháo, jiù sǐ bù liǎo.",
+       "Các cậu có lửa không? Không. Có ai ngủ không? Cũng không. Không ngủ thì chưa chết được."
+      ],
+      "why": "Ông vừa cho bạn chút đồ ăn và sự giúp đỡ. Trách móc là vô ơn."
+     }
+    ],
+    "nar": "Dấu chân dừng ở một bếp lửa. Một người đàn ông lớn tuổi, da nâu, dao đeo bên hông, đang nướng khoai. Ông không ngạc nhiên chút nào.",
+    "pl": "Rừng thông, bếp lửa nhỏ",
+    "alt": {
+     "need": "rjA",
+     "l": [
+      "你們走得好吵，山豬都跑光了。昨天晚上，我聽到有人一直說話，說到天亮。我去看了一下，三個人都還活著，就沒叫你們。",
+      "Nǐ mén zǒu de hǎo chǎo, shān zhū dōu pǎo guāng le. Zuó tiān wǎn shàng, wǒ tīng dào yǒu rén yì zhí shuō huà, shuō dào tiān liàng. Wǒ qù kàn le yí xià, sān ge rén dōu hái huó zhe, jiù méi jiào nǐ mén.",
+      "Các cậu đi ồn quá, heo rừng chạy hết rồi. Đêm qua tôi nghe có người nói chuyện mãi tới sáng. Tôi ra xem một chút, cả ba còn sống nên không gọi."
+     ]
+    },
+    "at": [
+     7,
+     570
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你們好。冷不冷？來，坐在火的旁邊。",
+       "Nǐ mén hǎo. Lěng bù lěng? Lái, zuò zài huǒ de páng biān.",
+       "Chào các cậu. Lạnh không? Nào, ngồi cạnh lửa đi."
+      ],
+      "alt": [
+       "你們好。說了一個晚上的話，累不累？來，坐在火的旁邊。",
+       "Nǐ mén hǎo. Shuō le yí ge wǎn shàng de huà, lèi bú lèi? Lái, zuò zài huǒ de páng biān.",
+       "Chào các cậu. Nói chuyện cả đêm, có mệt không? Nào, ngồi cạnh lửa đi."
+      ],
+      "o": [
+       {
+        "l": [
+         "謝謝您！我們迷路了。",
+         "Xiè xie nín! Wǒ mén mí lù le.",
+         "Cảm ơn bác! Bọn cháu bị lạc đường."
+        ],
+        "r": [
+         "我知道。這裡的路，只有獵人知道。",
+         "Wǒ zhī dào. Zhè lǐ de lù, zhǐ yǒu liè rén zhī dào.",
+         "Tôi biết. Đường ở đây chỉ thợ săn biết."
+        ]
+       },
+       {
+        "l": [
+         "好溫暖！您在烤什麼？",
+         "Hǎo wēn nuǎn! Nín zài kǎo shén me?",
+         "Ấm quá! Bác đang nướng gì thế ạ?"
+        ],
+        "r": [
+         "地瓜。一個人一個。",
+         "Dì guā. Yí ge rén yí ge.",
+         "Khoai lang. Mỗi người một củ."
+        ]
+       },
+       {
+        "l": [
+         "這裡不可以生火，我要告訴警察。",
+         "Zhè lǐ bù kě yǐ shēng huǒ, wǒ yào gào sù jǐng chá.",
+         "Ở đây không được đốt lửa, cháu sẽ báo cảnh sát."
+        ],
+        "r": [
+         "好，你去。警察在哪個方向，你知道嗎？",
+         "Hǎo, nǐ qù. Jǐng chá zài nǎ ge fāng xiàng, nǐ zhī dào ma?",
+         "Được, đi đi. Cậu có biết cảnh sát ở hướng nào không?"
+        ],
+        "why": "Ông đang giúp bạn sưởi ấm. Đừng dọa người tốt."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "你們城裡的人上山，都說要「征服」它。昨天晚上，它有沒有讓你們征服？",
+       "Nǐ mén chéng lǐ de rén shàng shān, dōu shuō yào “zhēng fú” tā. Zuó tiān wǎn shàng, tā yǒu méi yǒu ràng nǐ mén zhēng fú?",
+       "Người thành phố các cậu lên núi cứ nói phải \"chinh phục\" nó. Đêm qua nó có để các cậu chinh phục không?"
+      ],
+      "alt": [
+       "你們昨晚說的故事，我聽到了一點。你們城裡的人上山，都說要「征服」它。它有沒有讓你們征服？",
+       "Nǐ mén zuó wǎn shuō de gù shì, wǒ tīng dào le yì diǎn. Nǐ mén chéng lǐ de rén shàng shān, dōu shuō yào “zhēng fú” tā. Tā yǒu méi yǒu ràng nǐ mén zhēng fú?",
+       "Chuyện các cậu kể đêm qua, tôi nghe được một chút. Người thành phố các cậu lên núi cứ nói phải \"chinh phục\" nó. Nó có để các cậu chinh phục không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "沒有。它讓我們活下來，已經很客氣了。",
+         "Méi yǒu. Tā ràng wǒ mén huó xià lái, yǐ jīng hěn kè qì le.",
+         "Không ạ. Nó để bọn cháu sống sót là khách sáo lắm rồi."
+        ],
+        "r": [
+         "……你可以吃兩個地瓜。",
+         "… nǐ kě yǐ chī liǎng ge dì guā.",
+         "…Cậu được ăn hai củ khoai."
+        ]
+       },
+       {
+        "l": [
+         "下次上來，我想先跟它打招呼。您可以教我嗎？",
+         "Xià cì shàng lái, wǒ xiǎng xiān gēn tā dǎ zhāo hū. Nín kě yǐ jiāo wǒ ma?",
+         "Lần sau lên, cháu muốn chào nó trước. Bác dạy cháu được không?"
+        ],
+        "r": [
+         "倒一點水在地上，說你叫什麼名字，要去哪裡。就這樣。",
+         "Dào yì diǎn shuǐ zài dì shàng, shuō nǐ jiào shén me míng zì, yào qù nǎ lǐ. Jiù zhè yàng.",
+         "Đổ chút nước xuống đất, nói cậu tên gì, muốn đi đâu. Vậy thôi."
+        ]
+       },
+       {
+        "l": [
+         "有啊，我們差一點就到山頂了，下次一定贏。",
+         "Yǒu a, wǒ mén chà yì diǎn jiù dào shān dǐng le, xià cì yí dìng yíng.",
+         "Có chứ, bọn cháu suýt tới đỉnh rồi, lần sau nhất định thắng."
+        ],
+        "r": [
+         "山沒有在跟你比賽。……地瓜涼了，快吃。",
+         "Shān méi yǒu zài gēn nǐ bǐ sài.… dì guā liáng le, kuài chī.",
+         "Núi có thi với cậu đâu. …Khoai nguội rồi, ăn đi."
+        ],
+        "why": "Ông đang phê bình chính thái độ \"chinh phục\" ấy."
+       }
+      ]
+     }
+    }
+   },
+   "te3": {
+    "bg": "quan",
+    "who": "ke",
+    "mood": "calm",
+    "l": [
+     "對不起、對不起！我只是想裝水。……腳踝好像扭到了，不能動。你們先走吧，我在這裡等救難隊，真的。",
+     "Duì bù qǐ, duì bù qǐ! Wǒ zhǐ shì xiǎng zhuāng shuǐ.… jiǎo huái hǎo xiàng niǔ dào le, bù néng dòng. Nǐ mén xiān zǒu ba, wǒ zài zhè lǐ děng jiù nàn duì, zhēn de.",
+     "Em xin lỗi, em xin lỗi! Em chỉ định lấy nước. …Cổ chân hình như bong gân rồi, không cử động được. Hai anh đi trước đi, em ở đây đợi đội cứu hộ, thật đấy."
+    ],
+    "g": "Tiểu Khả trượt chân.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "昨天說過了，山上沒有「丟下」。先別動，我看看有沒有腫。",
+       "Zuó tiān shuō guò le, shān shàng méi yǒu “diū xià”. Xiān bié dòng, wǒ kàn kan yǒu méi yǒu zhǒng.",
+       "Hôm qua nói rồi, trên núi không có chuyện \"bỏ lại\". Khoan cử động, để anh xem có sưng không."
+      ],
+      "rel": 1,
+      "go": "te4",
+      "r": [
+       "……嗯。有一點腫，可是腳趾可以動。",
+       "… ēn. Yǒu yì diǎn zhǒng, kě shì jiǎo zhǐ kě yǐ dòng.",
+       "…Vâng. Hơi sưng, nhưng ngón chân cử động được."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "用冰的溪水先冰十分鐘，再用你的圍巾綁緊。",
+       "Yòng bīng de xī shuǐ xiān bīng shí fēn zhōng, zài yòng nǐ de wéi jīn bǎng jǐn.",
+       "Ngâm nước suối lạnh mười phút trước, rồi lấy khăn quàng của em buộc chặt."
+      ],
+      "rel": 1,
+      "go": "te4",
+      "r": [
+       "好冰！……可是比較不痛了。你怎麼什麼都會？",
+       "Hǎo bīng!… kě shì bǐ jiào bú tòng le. Nǐ zěn me shén me dōu huì?",
+       "Lạnh quá! …Nhưng đỡ đau rồi. Sao cái gì anh cũng biết thế?"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "只是扭到而已，沒什麼大不了的，你站起來跳一跳就好了。",
+       "Zhǐ shì niǔ dào ér yǐ, méi shén me dà bù liǎo de, nǐ zhàn qǐ lái tiào yí tiào jiù hǎo le.",
+       "Bong gân thôi mà, có gì to tát đâu, em đứng dậy nhảy vài cái là khỏi."
+      ],
+      "rel": 0,
+      "r": [
+       "啊！好痛！……我聽到「啪」一聲。",
+       "A! Hǎo tòng!… wǒ tīng dào “pā” yì shēng.",
+       "Á! Đau quá! …Em nghe thấy tiếng \"rắc\"."
+      ],
+      "why": "Bong gân mà nhảy sẽ nặng hơn. Phải bất động và chườm lạnh."
+     }
+    ],
+    "nar": "Các bạn đi theo tiếng nước. Một tiếng \"á\" ngắn, rồi im. Tiểu Khả ngồi bệt giữa đám đá ướt, ôm cổ chân.",
+    "pl": "Bờ suối, nước chảy xiết",
+    "at": [
+     7,
+     540
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "好痛！我的腳受傷了，我不能走了。",
+       "Hǎo tòng! Wǒ de jiǎo shòu shāng le, wǒ bù néng zǒu le.",
+       "Đau quá! Chân em bị thương rồi, em không đi được nữa."
+      ],
+      "o": [
+       {
+        "l": [
+         "別怕，我來背你。",
+         "Bié pà, wǒ lái bèi nǐ.",
+         "Đừng sợ, anh cõng em."
+        ],
+        "r": [
+         "我很重喔……謝謝你。",
+         "Wǒ hěn zhòng o… xiè xie nǐ.",
+         "Em nặng lắm đấy… cảm ơn anh."
+        ]
+       },
+       {
+        "l": [
+         "先休息，把腳放在水裡。",
+         "Xiān xiū xī, bǎ jiǎo fàng zài shuǐ lǐ.",
+         "Nghỉ đã, ngâm chân vào nước đi."
+        ],
+        "r": [
+         "水好冰！可是很舒服。",
+         "Shuǐ hǎo bīng! Kě shì hěn shū fú.",
+         "Nước lạnh quá! Nhưng dễ chịu."
+        ]
+       },
+       {
+        "l": [
+         "你為什麼不小心一點？",
+         "Nǐ wèi shén me bù xiǎo xīn yì diǎn?",
+         "Sao em không cẩn thận chút đi?"
+        ],
+        "r": [
+         "對不起……我又給你們添麻煩了。",
+         "Duì bù qǐ… wǒ yòu gěi nǐ mén tiān má fan le.",
+         "Em xin lỗi… em lại làm phiền mọi người rồi."
+        ],
+        "why": "Lúc này cần giúp trước, trách sau."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我從小就是那個「等一下」的人。大家等我綁鞋帶，等我寫完考卷。我好不容易有一次沒讓人等，結果又摔了。",
+       "Wǒ cóng xiǎo jiù shì nà ge “děng yí xià” de rén. Dà jiā děng wǒ bǎng xié dài, děng wǒ xiě wán kǎo juàn. Wǒ hǎo bù róng yì yǒu yí cì méi ràng rén děng, jié guǒ yòu shuāi le.",
+       "Từ nhỏ em đã là đứa bắt người khác \"đợi chút\". Mọi người đợi em buộc dây giày, đợi em làm xong bài thi. Khó khăn lắm mới có một lần không để ai đợi, thế mà lại ngã."
+      ],
+      "o": [
+       {
+        "l": [
+         "因為等你，我們才看到這條溪。它往山下流，對不對？",
+         "Yīn wèi děng nǐ, wǒ mén cái kàn dào zhè tiáo xī. Tā wǎng shān xià liú, duì bú duì?",
+         "Vì đợi em nên mình mới thấy con suối này. Nó chảy xuống núi, đúng không?"
+        ],
+        "r": [
+         "……對耶！跟著水走，就會到低的地方！我有用了！",
+         "… duì ye! Gēn zhe shuǐ zǒu, jiù huì dào dī de dì fāng! Wǒ yǒu yòng le!",
+         "…Đúng rồi! Đi theo nước sẽ tới chỗ thấp! Em có ích rồi!"
+        ]
+       },
+       {
+        "l": [
+         "你昨天撐了一整夜，沒讓任何人等。那個人也是你。",
+         "Nǐ zuó tiān chēng le yì zhěng yè, méi ràng rèn hé rén děng. Nà ge rén yě shì nǐ.",
+         "Hôm qua em trụ cả đêm, không để ai phải đợi. Người đó cũng là em."
+        ],
+        "r": [
+         "……你不要說這種話，我會哭，哭了會更冷。",
+         "… nǐ bú yào shuō zhè zhǒng huà, wǒ huì kū, kū le huì gèng lěng.",
+         "…Anh đừng nói thế, em khóc mất, khóc là lạnh hơn."
+        ]
+       },
+       {
+        "l": [
+         "那你以後買鞋子，就買沒有鞋帶的，大家都不用等了。",
+         "Nà nǐ yǐ hòu mǎi xié zi, jiù mǎi méi yǒu xié dài de, dà jiā dōu bú yòng děng le.",
+         "Vậy từ nay em mua giày thì mua loại không dây, khỏi ai phải đợi."
+        ],
+        "r": [
+         "……我現在連鞋子都穿不進去了。",
+         "… wǒ xiàn zài lián xié zi dōu chuān bú jìn qù le.",
+         "…Giờ đến giày em còn không xỏ vào được."
+        ],
+        "why": "Bạn ấy đang tủi thân, không hỏi mẹo mua giày."
+       }
+      ]
+     }
+    }
+   },
+   "te4": {
+    "bg": "quan",
+    "who": "lieren",
+    "mood": "calm",
+    "l": [
+     "這是獵人的路，地圖上沒有。中間有一段，連腳印都看不清楚。過去以後，往低的地方走，三個小時就到部落。敢不敢？",
+     "Zhè shì liè rén de lù, dì tú shàng méi yǒu. Zhōng jiān yǒu yí duàn, lián jiǎo yìn dōu kàn bù qīng chu. Guò qù yǐ hòu, wǎng dī de dì fāng zǒu, sān ge xiǎo shí jiù dào bù luò. Gǎn bù gǎn?",
+     "Đây là đường của thợ săn, trên bản đồ không có. Có một đoạn ngay cả dấu chân cũng không nhìn rõ. Qua được rồi thì đi về phía thấp, ba tiếng là tới làng. Dám không?"
+    ],
+    "g": "Con đường của thợ săn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "敢，但是小可的腳受傷了。可以把她綁在中間嗎？",
+       "Gǎn, dàn shì xiǎo kě de jiǎo shòu shāng le. Kě yǐ bǎ tā bǎng zài zhōng jiān ma?",
+       "Dám ạ, nhưng chân Tiểu Khả bị thương. Buộc bạn ấy ở giữa được không bác?"
+      ],
+      "rel": 1,
+      "go": "te5",
+      "r": [
+       "綁在中間，前面我，後面隊長。你不是用勇氣走路，你用腦袋。好。",
+       "Bǎng zài zhōng jiān, qián miàn wǒ, hòu miàn duì zhǎng. Nǐ bú shì yòng yǒng qì zǒu lù, nǐ yòng nǎo dài. Hǎo.",
+       "Buộc ở giữa, trước là tôi, sau là trưởng đoàn. Cậu không đi bằng gan, cậu đi bằng đầu. Tốt."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "我會怕。請您告訴我，哪一步最危險？",
+       "Wǒ huì pà. Qǐng nín gào sù wǒ, nǎ yí bù zuì wēi xiǎn?",
+       "Cháu sợ. Xin bác nói cho cháu biết bước nào nguy hiểm nhất?"
+      ],
+      "rel": 1,
+      "go": "te5",
+      "r": [
+       "最後一步。大家看到路了，就不看腳了。",
+       "Zuì hòu yí bù. Dà jiā kàn dào lù le, jiù bú kàn jiǎo le.",
+       "Bước cuối cùng. Ai thấy đường rồi cũng không nhìn chân nữa."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "當然敢！我第一個跑過去，站在中間拍照給大家看！",
+       "Dāng rán gǎn! Wǒ dì yī ge pǎo guò qù, zhàn zài zhōng jiān pāi zhào gěi dà jiā kàn!",
+       "Dám chứ! Cháu chạy qua đầu tiên, đứng giữa chụp ảnh cho mọi người xem!"
+      ],
+      "rel": 0,
+      "r": [
+       "跑？那你一個人去。我們等你的照片。",
+       "Pǎo? Nà nǐ yí ge rén qù. Wǒ mén děng nǐ de zhào piàn.",
+       "Chạy? Vậy cậu đi một mình. Bọn tôi đợi ảnh của cậu."
+      ],
+      "why": "Vách đá hẹp bằng bàn chân, chạy là mất mạng."
+     }
+    ],
+    "nar": "Người thợ săn hiện ra từ trong rừng thông, không gây một tiếng động. Ông chỉ một vệt mờ bên vách đá, rộng đúng bằng một bàn chân.",
+    "pl": "Vách đá bên suối",
+    "at": [
+     7,
+     720
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "這條路很小，可是很快。你們可以慢慢走嗎？",
+       "Zhè tiáo lù hěn xiǎo, kě shì hěn kuài. Nǐ mén kě yǐ màn màn zǒu ma?",
+       "Đường này nhỏ nhưng nhanh. Các cậu đi chậm được không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "可以。我們會很小心。",
+         "Kě yǐ. Wǒ mén huì hěn xiǎo xīn.",
+         "Được ạ. Bọn cháu sẽ rất cẩn thận."
+        ],
+        "r": [
+         "好，看著我的腳。",
+         "Hǎo, kàn zhe wǒ de jiǎo.",
+         "Tốt, nhìn chân tôi mà đi."
+        ]
+       },
+       {
+        "l": [
+         "她的腳受傷了，怎麼辦？",
+         "Tā de jiǎo shòu shāng le, zěn me bàn?",
+         "Chân bạn ấy bị thương, làm sao ạ?"
+        ],
+        "r": [
+         "用繩子，我們一起拉她。",
+         "Yòng shéng zi, wǒ mén yì qǐ lā tā.",
+         "Dùng dây, mình cùng kéo cô ấy."
+        ]
+       },
+       {
+        "l": [
+         "太小了，請您把路變大一點。",
+         "Tài xiǎo le, qǐng nín bǎ lù biàn dà yì diǎn.",
+         "Nhỏ quá, bác làm đường to ra chút đi ạ."
+        ],
+        "r": [
+         "我是獵人，不是工人！",
+         "Wǒ shì liè rén, bú shì gōng rén!",
+         "Tôi là thợ săn, đâu phải thợ làm đường!"
+        ],
+        "why": "Chỉ có con đường này, phải đi cẩn thận."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "二十年前，也有一個隊長問我這條路。我說不要走，霧太大。他不聽。……你們隊長的眼睛，跟那個人一模一樣。",
+       "Èr shí nián qián, yě yǒu yí ge duì zhǎng wèn wǒ zhè tiáo lù. Wǒ shuō bú yào zǒu, wù tài dà. Tā bù tīng.… nǐ mén duì zhǎng de yǎn jīng, gēn nà ge rén yì mó yí yàng.",
+       "Hai mươi năm trước cũng có một trưởng đoàn hỏi tôi đường này. Tôi bảo đừng đi, sương dày quá. Anh ta không nghe. …Mắt trưởng đoàn các cậu giống hệt người đó."
+      ],
+      "o": [
+       {
+        "l": [
+         "……隊長，那個人，是您嗎？您不用現在回答。",
+         "… duì zhǎng, nà ge rén, shì nín ma? Nín bú yòng xiàn zài huí dá.",
+         "…Anh Quan, người đó là anh ạ? Anh không cần trả lời bây giờ đâu."
+        ],
+        "r": [
+         "（關隊長沒有說話，把帽子脫了下來）……今天沒有霧，可以走。",
+         "（ guān duì zhǎng méi yǒu shuō huà, bǎ mào zi tuō le xià lái ）… jīn tiān méi yǒu wù, kě yǐ zǒu.",
+         "(Anh Quan không nói gì, bỏ mũ xuống) …Hôm nay không có sương, đi được."
+        ]
+       },
+       {
+        "l": [
+         "那麼今天，請您說走才走，您說停就停。",
+         "Nà me jīn tiān, qǐng nín shuō zǒu cái zǒu, nín shuō tíng jiù tíng.",
+         "Vậy hôm nay bác bảo đi mới đi, bác bảo dừng là dừng."
+        ],
+        "r": [
+         "好。二十年，我等的就是這句話。",
+         "Hǎo. Èr shí nián, wǒ děng de jiù shì zhè jù huà.",
+         "Được. Hai mươi năm, tôi đợi chính câu này."
+        ]
+       },
+       {
+        "l": [
+         "眼睛像的人很多，我舅舅也長這樣。",
+         "Yǎn jīng xiàng de rén hěn duō, wǒ jiù jiù yě zhǎng zhè yàng.",
+         "Người giống mắt thì nhiều lắm, cậu cháu cũng trông thế."
+        ],
+        "r": [
+         "……你的隊長在哭，你沒看到嗎？",
+         "… nǐ de duì zhǎng zài kū, nǐ méi kàn dào ma?",
+         "…Trưởng đoàn của cậu đang khóc, cậu không thấy à?"
+        ],
+        "why": "Người thợ săn vừa chạm vào quá khứ của anh Quan."
+       }
+      ]
+     }
+    }
+   },
+   "te5": {
+    "bg": "quan",
+    "who": "guan",
+    "mood": "calm",
+    "l": [
+     "就是這裡。二十年前，小林就是在這一步……我不得不繼續帶隊，因為停下來，我就會一直看到這裡。你先過去吧。",
+     "Jiù shì zhè lǐ. Èr shí nián qián, xiǎo lín jiù shì zài zhè yí bù… wǒ bù dé bú jì xù dài duì, yīn wèi tíng xià lái, wǒ jiù huì yì zhí kàn dào zhè lǐ. Nǐ xiān guò qù ba.",
+     "Chính là chỗ này. Hai mươi năm trước, Tiểu Lâm ở đúng bước này… Anh buộc phải tiếp tục dẫn đoàn, vì hễ dừng lại là anh cứ thấy chỗ này. Em qua trước đi."
+    ],
+    "g": "Bước cuối cùng.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我們一起過去。我牽著您，小可在另一邊。",
+       "Wǒ mén yì qǐ guò qù. Wǒ qiān zhe nín, xiǎo kě zài lìng yì biān.",
+       "Mình cùng qua. Em nắm tay anh, Tiểu Khả ở bên kia."
+      ],
+      "rel": 2,
+      "go": "teA",
+      "r": [
+       "……好。關、阿峰、小可。……還有小林。走。",
+       "… hǎo. Guān, ā fēng, xiǎo kě.… hái yǒu xiǎo lín. Zǒu.",
+       "…Được. Quan, 阿峰, Tiểu Khả. …Và Tiểu Lâm. Đi."
+      ],
+      "nat": [
+       "我不能替你原諒，但是我可以陪你去。",
+       "Wǒ bù néng tì nǐ yuán liàng, dàn shì wǒ kě yǐ péi nǐ qù.",
+       "Câu nói với người đang mang nặng một lỗi cũ."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "不急。您要不要先跟他說幾句話？我們等您。",
+       "Bù jí. Nín yào bú yào xiān gēn tā shuō jǐ jù huà? Wǒ mén děng nín.",
+       "Không vội. Anh có muốn nói với anh ấy vài câu trước không? Bọn em đợi."
+      ],
+      "rel": 1,
+      "go": "teB",
+      "r": [
+       "小林，二十年了。……我今天，沒有讓她一個人走。",
+       "Xiǎo lín, èr shí nián le.… wǒ jīn tiān, méi yǒu ràng tā yí ge rén zǒu.",
+       "Tiểu Lâm, hai mươi năm rồi. …Hôm nay anh không để con bé đi một mình."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "隊長，都二十年了，忘了吧，我好餓。",
+       "Duì zhǎng, dōu èr shí nián le, wàng le ba, wǒ hǎo è.",
+       "Anh ơi, hai mươi năm rồi, quên đi, em đói quá."
+      ],
+      "rel": 0,
+      "r": [
+       "……你先去吃吧。我等一下就來。",
+       "… nǐ xiān qù chī ba. Wǒ děng yí xià jiù lái.",
+       "…Em đi ăn trước đi. Lát nữa anh tới."
+      ],
+      "why": "Nỗi đau ấy không quên được theo lệnh. Hãy ở bên anh."
+     }
+    ],
+    "nar": "Bốn mươi phút. Không ai nói. Rồi vệt đường rộng ra, có mùi khói bếp, có tiếng chó sủa. Anh Quan đứng ở bước cuối cùng và không bước.",
+    "pl": "Cuối con đường thợ săn",
+    "at": [
+     7,
+     780
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "以前，有一個朋友在這裡離開了。我不敢走。",
+       "Yǐ qián, yǒu yí ge péng you zài zhè lǐ lí kāi le. Wǒ bù gǎn zǒu.",
+       "Ngày trước có một người bạn ra đi ở đây. Anh không dám bước."
+      ],
+      "o": [
+       {
+        "l": [
+         "我陪您走，慢慢來。",
+         "Wǒ péi nín zǒu, màn màn lái.",
+         "Em đi cùng anh, từ từ thôi."
+        ],
+        "r": [
+         "謝謝你，阿峰。",
+         "Xiè xie nǐ, ā fēng.",
+         "Cảm ơn em, 阿峰."
+        ]
+       },
+       {
+        "l": [
+         "您想跟他說什麼？",
+         "Nín xiǎng gēn tā shuō shén me?",
+         "Anh muốn nói gì với anh ấy?"
+        ],
+        "r": [
+         "對不起……還有，謝謝。",
+         "Duì bù qǐ… hái yǒu, xiè xie.",
+         "Xin lỗi… và cảm ơn."
+        ]
+       },
+       {
+        "l": [
+         "那我們回山上去吧。",
+         "Nà wǒ mén huí shān shàng qù ba.",
+         "Vậy mình quay lên núi đi."
+        ],
+        "r": [
+         "回去？我們好不容易才下來的！",
+         "Huí qù? Wǒ mén hǎo bù róng yì cái xià lái de!",
+         "Quay lên? Khó khăn lắm mới xuống được đây!"
+        ],
+        "why": "Đã tới nơi an toàn, hãy giúp anh bước nốt bước cuối."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "每年我都回來，每年都說是帶隊。其實我是想看看，會不會有一天，這條路自己告訴我，我當時有沒有別的選擇。",
+       "Měi nián wǒ dōu huí lái, měi nián dōu shuō shì dài duì. Qí shí wǒ shì xiǎng kàn kan, huì bú huì yǒu yì tiān, zhè tiáo lù zì jǐ gào sù wǒ, wǒ dāng shí yǒu méi yǒu bié de xuǎn zé.",
+       "Năm nào anh cũng quay lại, năm nào cũng nói là dẫn đoàn. Thật ra anh muốn xem liệu có ngày nào con đường này tự nói cho anh biết lúc đó anh có lựa chọn khác không."
+      ],
+      "o": [
+       {
+        "l": [
+         "路不會說話，可是昨天晚上，您選了不一樣的。",
+         "Lù bú huì shuō huà, kě shì zuó tiān wǎn shàng, nín xuǎn le bù yí yàng de.",
+         "Đường không biết nói, nhưng đêm qua anh đã chọn khác đi."
+        ],
+        "r": [
+         "……把毯子給她，把故事說出來。對，那時候我都沒做。",
+         "… bǎ tǎn zi gěi tā, bǎ gù shì shuō chū lái. Duì, nà shí hòu wǒ dōu méi zuò.",
+         "…Đưa chăn cho con bé, kể chuyện ra. Đúng, hồi đó cả hai việc anh đều không làm."
+        ]
+       },
+       {
+        "l": [
+         "也許有，也許沒有。可是您不用一個人問了。",
+         "Yě xǔ yǒu, yě xǔ méi yǒu. Kě shì nín bú yòng yí ge rén wèn le.",
+         "Có lẽ có, có lẽ không. Nhưng anh không phải hỏi một mình nữa."
+        ],
+        "r": [
+         "不用一個人問……明年，你們兩個，陪我來嗎？",
+         "Bú yòng yí ge rén wèn… míng nián, nǐ mén liǎng ge, péi wǒ lái ma?",
+         "Không phải hỏi một mình… sang năm hai đứa tới cùng anh chứ?"
+        ]
+       },
+       {
+        "l": [
+         "您可以在這裡放一個牌子，寫「小心」。",
+         "Nín kě yǐ zài zhè lǐ fàng yí ge pái zi, xiě “xiǎo xīn”.",
+         "Anh đặt ở đây một cái biển ghi \"cẩn thận\" là được."
+        ],
+        "r": [
+         "牌子早就有了。是我放的。",
+         "Pái zi zǎo jiù yǒu le. Shì wǒ fàng de.",
+         "Biển có từ lâu rồi. Anh đặt đấy."
+        ],
+        "why": "Anh hỏi về lựa chọn và lỗi lầm, không hỏi về biển báo."
+       }
+      ]
+     }
+    }
+   },
+   "teA": {
+    "bg": "quan",
+    "who": "lieren",
+    "mood": "calm",
+    "l": [
+     "現在，山認識你們了。明年二月，櫻花開的時候再來。對了，那個唱歌的，先練一練。",
+     "Xiàn zài, shān rèn shì nǐ mén le. Míng nián èr yuè, yīng huā kāi de shí hòu zài lái. Duì le, nà ge chàng gē de, xiān liàn yí liàn.",
+     "Giờ núi biết các cậu rồi. Tháng Hai sang năm, lúc hoa anh đào nở thì tới nữa. À, cái cậu hay hát, tập trước đi nhé."
+    ],
+    "end": [
+     "Chén nước đổ xuống đất",
+     "Cả làng ra đón. Người thợ săn đưa anh Quan một chén nước. Anh đổ xuống đất, nói tên Tiểu Lâm, rồi nói tên từng người trong nhóm."
+    ],
+    "pl": "Làng dưới chân núi",
+    "at": [
+     7,
+     960
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你們平安下來了！晚上在我家吃飯吧！",
+       "Nǐ mén píng ān xià lái le! Wǎn shàng zài wǒ jiā chī fàn ba!",
+       "Các cậu xuống bình an rồi! Tối ăn cơm nhà tôi nhé!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "小林的媽媽，還住在下面的鎮上。她每年這一天，都會往山上看。……我把地址給你們隊長了，去不去，是他的事。",
+       "Xiǎo lín de mā mā, hái zhù zài xià miàn de zhèn shàng. Tā měi nián zhè yì tiān, dōu huì wǎng shān shàng kàn.… wǒ bǎ dì zhǐ gěi nǐ mén duì zhǎng le, qù bú qù, shì tā de shì.",
+       "Mẹ của Tiểu Lâm vẫn sống ở thị trấn bên dưới. Năm nào ngày này bà cũng nhìn lên núi. …Tôi đưa địa chỉ cho trưởng đoàn các cậu rồi, đi hay không là việc của anh ấy."
+      ],
+      "o": []
+     }
+    }
+   },
+   "teB": {
+    "bg": "quan",
+    "who": "ke",
+    "mood": "calm",
+    "l": [
+     "醫生說兩個禮拜就好了！我媽哭了，然後罵了我四十分鐘。……你們明年去，會等我嗎？",
+     "Yī shēng shuō liǎng ge lǐ bài jiù hǎo le! Wǒ mā kū le, rán hòu mà le wǒ sì shí fēn zhōng.… nǐ mén míng nián qù, huì děng wǒ ma?",
+     "Bác sĩ bảo hai tuần là khỏi! Mẹ em khóc, rồi mắng em bốn mươi phút. …Sang năm mọi người đi, có đợi em không?"
+    ],
+    "end": [
+     "Người đáng đợi",
+     "Bong gân nhẹ, nghỉ hai tuần. Tiểu Khả gọi cho mẹ, nói đủ một câu xin lỗi và mười câu khác. Rồi cô xin cuốn sổ của trưởng đoàn, đăng ký chuyến tháng Hai."
+    ],
+    "pl": "Trạm y tế trong làng",
+    "at": [
+     7,
+     1020
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我的腳沒事了！謝謝你們等我！",
+       "Wǒ de jiǎo méi shì le! Xiè xie nǐ mén děng wǒ!",
+       "Chân em không sao rồi! Cảm ơn mọi người đã đợi em!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "我查了那個獵人的話，在他們的語言裡，沒有「征服」這個詞。只有「一起走」。我想把它寫在我的背包上。",
+       "Wǒ chá le nà ge liè rén de huà, zài tā mén de yǔ yán lǐ, méi yǒu “zhēng fú” zhè ge cí. Zhǐ yǒu “yì qǐ zǒu”. Wǒ xiǎng bǎ tā xiě zài wǒ de bēi bāo shàng.",
+       "Em tra lời của bác thợ săn rồi, trong tiếng của họ không có từ \"chinh phục\". Chỉ có \"đi cùng nhau\". Em muốn viết nó lên ba lô của em."
+      ],
+      "o": []
+     }
+    }
+   }
+  },
+  "lvs": [
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "voc": [
+   [
+    "地圖",
+    "dì tú",
+    "bản đồ",
+    "A2"
+   ],
+   [
+    "方向",
+    "fāng xiàng",
+    "phương hướng",
+    "B1"
+   ],
+   [
+    "溪",
+    "xī",
+    "suối",
+    "C1"
+   ],
+   [
+    "獵人",
+    "liè rén",
+    "thợ săn",
+    ""
+   ],
+   [
+    "受傷",
+    "shòu shāng",
+    "bị thương",
+    "B2"
+   ],
+   [
+    "經驗",
+    "jīng yàn",
+    "kinh nghiệm",
+    "A2"
+   ]
+  ],
+  "gram": [
+   [
+    "往…走",
+    "đi về phía…",
+    [
+     "往低的地方走",
+     "Wǎng dī de dì fāng zǒu",
+     "đi về phía thấp"
+    ]
+   ],
+   [
+    "連…都…",
+    "ngay cả… cũng…",
+    [
+     "連腳印都看不清楚",
+     "Lián jiǎo yìn dōu kàn bù qīng chu",
+     "ngay cả dấu chân cũng không nhìn rõ"
+    ]
+   ],
+   [
+    "不得不",
+    "buộc phải",
+    [
+     "我們不得不繞過去",
+     "Wǒ mén bù dé bú rào guò qù",
+     "chúng ta buộc phải đi vòng"
+    ]
+   ]
+  ]
+ },
+ "toa2": {
+  "start": "tf1",
+  "nodes": {
+   "tf1": {
+    "bg": "quan",
+    "who": "laojizhe",
+    "mood": "calm",
+    "l": [
+     "郵戳是上游的小鎮。我們上次調查的是第一條河，第二條，流過三個村子，和一所小學。二十年前，我寫過那裡。……就是我寫錯一個數字的那一篇。",
+     "Yóu chuō shì shàng yóu de xiǎo zhèn. Wǒ mén shàng cì diào chá de shì dì yī tiáo hé, dì èr tiáo, liú guò sān ge cūn zi, hé yì suǒ xiǎo xué. Èr shí nián qián, wǒ xiě guò nà lǐ.… jiù shì wǒ xiě cuò yí ge shù zì de nà yì piān.",
+     "Dấu bưu điện ở thị trấn thượng nguồn. Lần trước mình điều tra con sông thứ nhất, con thứ hai chảy qua ba ngôi làng và một trường tiểu học. Hai mươi năm trước tôi từng viết về chỗ đó. …Chính là bài tôi viết sai một con số."
+    ],
+    "g": "Mở lá thư thứ hai.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "如果當年您沒有寫錯呢？數字是誰給您的？",
+       "Rú guǒ dāng nián nín méi yǒu xiě cuò ne? Shù zì shì shuí gěi nín de?",
+       "Nếu năm đó anh không viết sai thì sao? Con số là ai đưa cho anh?"
+      ],
+      "rel": 1,
+      "go": "tf2",
+      "r": [
+       "……是工廠給的。我查了別人的錯，從來沒查過自己的。",
+       "… shì gōng chǎng gěi de. Wǒ chá le bié rén de cuò, cóng lái méi chá guò zì jǐ de.",
+       "…Nhà máy đưa. Tôi tra lỗi của người khác, chưa bao giờ tra lỗi của mình."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "那我們一起去。這一次，每個數字都查兩遍。",
+       "Nà wǒ mén yì qǐ qù. Zhè yí cì, měi ge shù zì dōu chá liǎng biàn.",
+       "Vậy mình cùng đi. Lần này mỗi con số đều kiểm tra hai lần."
+      ],
+      "rel": 1,
+      "go": "tf3",
+      "r": [
+       "一起？我十年沒出過外勤了。……車鑰匙呢？",
+       "Yì qǐ? Wǒ shí nián méi chū guò wài qín le.… chē yào shi ne?",
+       "Cùng đi? Mười năm rồi tôi không đi hiện trường. …Chìa khóa xe đâu?"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "既然您寫錯過，這次就不要跟來，比較保險。",
+       "Jì rán nín xiě cuò guò, zhè cì jiù bú yào gēn lái, bǐ jiào bǎo xiǎn.",
+       "Anh đã từng viết sai thì lần này đừng đi theo, cho chắc ăn."
+      ],
+      "rel": 0,
+      "r": [
+       "……有道理。這句話，我對自己說了二十年。",
+       "… yǒu dào lǐ. Zhè jù huà, wǒ duì zì jǐ shuō le èr shí nián.",
+       "…Có lý. Câu này tôi tự nói với mình hai mươi năm rồi."
+      ],
+      "why": "Người từng sai và biết day dứt lại chính là người cẩn thận nhất."
+     }
+    ],
+    "nar": "Hai tuần sau bài báo đầu tiên. Lá thư thứ hai nằm trên bàn: \"Các người mới điều tra một con sông.\" Lão Hoắc soi con dấu bưu điện dưới đèn, im lặng rất lâu.",
+    "pl": "Tòa soạn, tầng hầm",
+    "alt": {
+     "need": "saB",
+     "l": [
+      "那把鑰匙和這封信，說的是同一個地方：上游的小鎮。二十年前，我寫過那裡。……就是我寫錯一個數字的那一篇。",
+      "Nà bǎ yào shi hé zhè fēng xìn, shuō de shì tóng yí ge dì fāng: shàng yóu de xiǎo zhèn. Èr shí nián qián, wǒ xiě guò nà lǐ.… jiù shì wǒ xiě cuò yí ge shù zì de nà yì piān.",
+      "Chiếc chìa khóa đó và lá thư này nói về cùng một nơi: thị trấn thượng nguồn. Hai mươi năm trước tôi từng viết về chỗ đó. …Chính là bài tôi viết sai một con số."
+     ]
+    },
+    "at": [
+     1,
+     570
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "這封信是從另一個小鎮寄來的。我以前去過那裡。",
+       "Zhè fēng xìn shì cóng lìng yí ge xiǎo zhèn jì lái de. Wǒ yǐ qián qù guò nà lǐ.",
+       "Lá thư này gửi từ một thị trấn khác. Ngày trước tôi từng tới đó."
+      ],
+      "alt": [
+       "這把鑰匙可以打開檔案室。信是從另一個小鎮寄來的。",
+       "Zhè bǎ yào shi kě yǐ dǎ kāi dǎng àn shì. Xìn shì cóng lìng yí ge xiǎo zhèn jì lái de.",
+       "Chìa khóa này mở được phòng hồ sơ. Thư gửi từ một thị trấn khác."
+      ],
+      "o": [
+       {
+        "l": [
+         "我們什麼時候可以去看看？",
+         "Wǒ mén shén me shí hòu kě yǐ qù kàn kan?",
+         "Khi nào mình đi xem được ạ?"
+        ],
+        "r": [
+         "現在就去，路很遠。",
+         "Xiàn zài jiù qù, lù hěn yuǎn.",
+         "Đi luôn bây giờ, đường xa lắm."
+        ]
+       },
+       {
+        "l": [
+         "您在那裡發生過什麼事？",
+         "Nín zài nà lǐ fā shēng guò shén me shì?",
+         "Anh từng gặp chuyện gì ở đó?"
+        ],
+        "r": [
+         "我寫錯了一個數字，有一家人搬走了。",
+         "Wǒ xiě cuò le yí ge shù zì, yǒu yì jiā rén bān zǒu le.",
+         "Tôi viết sai một con số, có một gia đình phải dọn đi."
+        ]
+       },
+       {
+        "l": [
+         "太遠了，請他們自己來報社。",
+         "Tài yuǎn le, qǐng tā mén zì jǐ lái bào shè.",
+         "Xa quá, bảo họ tự tới tòa soạn đi."
+        ],
+        "r": [
+         "他們就是因為不敢來，才寫信的。",
+         "Tā mén jiù shì yīn wèi bù gǎn lái, cái xiě xìn de.",
+         "Chính vì không dám tới nên họ mới viết thư."
+        ],
+        "why": "Phóng viên phải tới hiện trường, không chờ người ta tới."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "新聞最殘忍的地方，是它只有一天的壽命，可是留在別人身上的，是一輩子。你確定，還要再打開一次？",
+       "Xīn wén zuì cán rěn de dì fāng, shì tā zhǐ yǒu yì tiān de shòu mìng, kě shì liú zài bié rén shēn shàng de, shì yí bèi zi. Nǐ què dìng, hái yào zài dǎ kāi yí cì?",
+       "Chỗ tàn nhẫn nhất của tin tức là nó chỉ sống một ngày, nhưng thứ nó để lại trên người khác là cả đời. Cô chắc là muốn mở ra lần nữa chứ?"
+      ],
+      "alt": [
+       "有人給你一把鑰匙，不一定是要幫你，也可能是想讓你替他開門。你確定，要用嗎？",
+       "Yǒu rén gěi nǐ yì bǎ yào shi, bù yí dìng shì yào bāng nǐ, yě kě néng shì xiǎng ràng nǐ tì tā kāi mén. Nǐ què dìng, yào yòng ma?",
+       "Có người đưa cô chìa khóa, chưa chắc là để giúp cô, cũng có thể muốn cô mở cửa thay họ. Cô chắc là muốn dùng chứ?"
+      ],
+      "o": [
+       {
+        "l": [
+         "有人寄了信，表示傷口還沒有好。難道要裝作沒看見不成？",
+         "Yǒu rén jì le xìn, biǎo shì shāng kǒu hái méi yǒu hǎo. Nán dào yào zhuāng zuò méi kàn jiàn bù chéng?",
+         "Có người gửi thư, nghĩa là vết thương chưa lành. Chẳng lẽ phải vờ như không thấy hay sao?"
+        ],
+        "r": [
+         "……當年要是有人這樣問我，我就不會抽這麼多菸了。走。",
+         "… dāng nián yào shì yǒu rén zhè yàng wèn wǒ, wǒ jiù bú huì chōu zhè me duō yān le. Zǒu.",
+         "…Năm đó mà có người hỏi tôi thế thì tôi đã không hút nhiều thuốc vậy. Đi."
+        ]
+       },
+       {
+        "l": [
+         "我不確定。所以我想先問那裡的人，願不願意被打開。",
+         "Wǒ bú què dìng. Suǒ yǐ wǒ xiǎng xiān wèn nà lǐ de rén, yuàn bú yuàn yì bèi dǎ kāi.",
+         "Tôi không chắc. Nên tôi muốn hỏi người ở đó trước, họ có muốn mở ra không."
+        ],
+        "r": [
+         "先問願不願意。這一行，早就該這樣教了。",
+         "Xiān wèn yuàn bú yuàn yì. Zhè yì xíng, zǎo jiù gāi zhè yàng jiāo le.",
+         "Hỏi có muốn không trước. Nghề này đáng ra phải dạy như thế từ lâu."
+        ]
+       },
+       {
+        "l": [
+         "一輩子也沒那麼長，寫完大家很快就會忘記。",
+         "Yí bèi zi yě méi nà me zhǎng, xiě wán dà jiā hěn kuài jiù huì wàng jì.",
+         "Cả đời cũng đâu dài thế, viết xong mọi người quên nhanh thôi."
+        ],
+        "r": [
+         "忘記的是讀者。不是他們。",
+         "Wàng jì de shì dú zhě. Bú shì tā mén.",
+         "Người quên là độc giả. Không phải họ."
+        ],
+        "why": "Lão Hoắc nói về trách nhiệm lâu dài của ngòi bút."
+       }
+      ]
+     }
+    }
+   },
+   "tf2": {
+    "bg": "quan",
+    "who": "xiaozhang",
+    "mood": "calm",
+    "l": [
+     "記者小姐，請不要拍孩子，也不要拍水龍頭。上一次有人來拍，第二個學期，學生少了一半。",
+     "Jì zhě xiǎo jiě, qǐng bú yào pāi hái zi, yě bú yào pāi shuǐ lóng tóu. Shàng yí cì yǒu rén lái pāi, dì èr ge xué qí, xué shēng shǎo le yí bàn.",
+     "Cô phóng viên, xin đừng chụp bọn trẻ, cũng đừng chụp vòi nước. Lần trước có người tới chụp, học kỳ sau học sinh giảm một nửa."
+    ],
+    "g": "Hiệu trưởng đứng ở cổng.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我不拍。相機我放在車上。我只想知道，水是什麼時候不能喝的。",
+       "Wǒ bù pāi. Xiàng jī wǒ fàng zài chē shàng. Wǒ zhǐ xiǎng zhī dào, shuǐ shì shén me shí hòu bù néng hē de.",
+       "Tôi không chụp. Máy ảnh tôi để trên xe. Tôi chỉ muốn biết nước không uống được từ khi nào."
+      ],
+      "rel": 1,
+      "go": "tf4",
+      "r": [
+       "三年前的九月。我每天都寫日記。……你要看嗎？",
+       "Sān nián qián de jiǔ yuè. Wǒ měi tiān dōu xiě rì jì.… nǐ yào kàn ma?",
+       "Tháng Chín ba năm trước. Ngày nào tôi cũng viết nhật ký. …Cô có muốn xem không?"
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "您擔心的是學校會關門。那麼，寫什麼才不會傷害學校？",
+       "Nín dān xīn de shì xué xiào huì guān mén. Nà me, xiě shén me cái bú huì shāng hài xué xiào?",
+       "Điều thầy lo là trường phải đóng cửa. Vậy viết gì thì không làm hại trường ạ?"
+      ],
+      "rel": 1,
+      "go": "tf4",
+      "r": [
+       "寫我們一直在求救。寫我們寄了十四封信，沒有人回。",
+       "Xiě wǒ mén yì zhí zài qiú jiù. Xiě wǒ mén jì le shí sì fēng xìn, méi yǒu rén huí.",
+       "Viết rằng chúng tôi vẫn luôn cầu cứu. Viết rằng chúng tôi gửi mười bốn lá thư mà không ai trả lời."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒關係，我可以先把孩子們的臉都弄模糊，然後再公開照片。",
+       "Méi guān xi, wǒ kě yǐ xiān bǎ hái zi mén de liǎn dōu nòng mó hú, rán hòu zài gōng kāi zhào piàn.",
+       "Không sao, tôi có thể làm mờ hết mặt bọn trẻ rồi mới công khai ảnh."
+      ],
+      "rel": 0,
+      "r": [
+       "全校只有四十一個人。模糊了，大家還是認得出來。",
+       "Quán xiào zhǐ yǒu sì shí yī ge rén. Mó hú le, dà jiā hái shì rèn de chū lái.",
+       "Cả trường có bốn mươi mốt người. Làm mờ rồi ai cũng vẫn nhận ra."
+      ],
+      "why": "Khi cộng đồng quá nhỏ, làm mờ mặt không đủ bảo vệ các em."
+     }
+    ],
+    "nar": "Trường có bốn mươi mốt học sinh. Dưới vòi nước ngoài sân, mỗi em đặt một bình nước mang từ nhà, dán tên. Không ai uống nước ở vòi.",
+    "pl": "Trường tiểu học thượng nguồn",
+    "at": [
+     1,
+     840
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "您好，我是校長。請您不要拍照，好嗎？",
+       "Nín hǎo, wǒ shì xiào zhǎng. Qǐng nín bú yào pāi zhào, hǎo ma?",
+       "Chào cô, tôi là hiệu trưởng. Xin cô đừng chụp ảnh được không?"
+      ],
+      "o": [
+       {
+        "l": [
+         "好，我不拍。我可以跟您聊一聊嗎？",
+         "Hǎo, wǒ bù pāi. Wǒ kě yǐ gēn nín liáo yì liáo ma?",
+         "Vâng, tôi không chụp. Tôi nói chuyện với thầy được không ạ?"
+        ],
+        "r": [
+         "可以，請到辦公室。",
+         "Kě yǐ, qǐng dào bàn gōng shì.",
+         "Được, mời vào văn phòng."
+        ]
+       },
+       {
+        "l": [
+         "孩子們為什麼不喝學校的水？",
+         "Hái zi mén wèi shén me bù hē xué xiào de shuǐ?",
+         "Sao bọn trẻ không uống nước của trường ạ?"
+        ],
+        "r": [
+         "因為喝了會肚子痛。已經三年了。",
+         "Yīn wèi hē le huì dù zi tòng. Yǐ jīng sān nián le.",
+         "Vì uống vào là đau bụng. Ba năm rồi."
+        ]
+       },
+       {
+        "l": [
+         "我只拍一張，拍完馬上就走，很快的。",
+         "Wǒ zhǐ pāi yì zhāng, pāi wán mǎ shàng jiù zǒu, hěn kuài de.",
+         "Tôi chỉ chụp một tấm, chụp xong đi ngay, nhanh lắm."
+        ],
+        "r": [
+         "我說了，不要拍。請您離開。",
+         "Wǒ shuō le, bú yào pāi. Qǐng nín lí kāi.",
+         "Tôi nói rồi, đừng chụp. Mời cô về cho."
+        ],
+        "why": "Phải tôn trọng khi người ta từ chối chụp ảnh."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我教書三十年，教孩子說：「發現問題，要勇敢說出來。」然後我寫了十四封信，都沒有簽名。你說，我算什麼老師？",
+       "Wǒ jiào shū sān shí nián, jiào hái zi shuō: “Fā xiàn wèn tí, yào yǒng gǎn shuō chū lái.” Rán hòu wǒ xiě le shí sì fēng xìn, dōu méi yǒu qiān míng. Nǐ shuō, wǒ suàn shén me lǎo shī?",
+       "Tôi dạy học ba mươi năm, dạy bọn trẻ: \"Thấy vấn đề phải dũng cảm nói ra.\" Rồi tôi viết mười bốn lá thư, đều không ký tên. Cô nói xem, tôi là giáo viên kiểu gì?"
+      ],
+      "o": [
+       {
+        "l": [
+         "一位寫了十四次的老師。大部分的人，一次都沒有寫。",
+         "Yí wèi xiě le shí sì cì de lǎo shī. Dà bù fèn de rén, yí cì dōu méi yǒu xiě.",
+         "Là một giáo viên đã viết mười bốn lần. Phần lớn mọi người không viết lần nào."
+        ],
+        "r": [
+         "……第十五封，就是寄給你的那一封。",
+         "… dì shí wǔ fēng, jiù shì jì gěi nǐ de nà yì fēng.",
+         "…Lá thứ mười lăm chính là lá gửi cho cô."
+        ]
+       },
+       {
+        "l": [
+         "不簽名是為了保護四十一個孩子，不是為了自己。何必一個人承擔？",
+         "Bù qiān míng shì wèi le bǎo hù sì shí yī ge hái zi, bú shì wèi le zì jǐ. Hé bì yí ge rén chéng dān?",
+         "Không ký tên là để bảo vệ bốn mươi mốt đứa trẻ, không phải vì mình. Việc gì phải gánh một mình?"
+        ],
+        "r": [
+         "何必一個人……對。隔壁兩個村子的村長，也想說話。",
+         "Hé bì yí ge rén… duì. Gé bì liǎng ge cūn zi de cūn zhǎng, yě xiǎng shuō huà.",
+         "Việc gì phải một mình… Đúng. Trưởng hai làng bên cũng muốn lên tiếng."
+        ]
+       },
+       {
+        "l": [
+         "說真的，您應該從第一封信就簽上名字，這樣會比較有效率。",
+         "Shuō zhēn de, nín yīng gāi cóng dì yī fēng xìn jiù qiān shàng míng zì, zhè yàng huì bǐ jiào yǒu xiào lǜ.",
+         "Nói thật, đáng lẽ thầy nên ký tên ngay từ lá thư đầu tiên, như thế hiệu quả hơn."
+        ],
+        "r": [
+         "……是。你說的對。我去上課了。",
+         "… shì. Nǐ shuō de duì. Wǒ qù shàng kè le.",
+         "…Phải. Cô nói đúng. Tôi đi dạy đây."
+        ],
+        "why": "Thầy đang tự trách. Hãy nhìn thấy lòng can đảm của thầy trước."
+       }
+      ]
+     }
+    }
+   },
+   "tf3": {
+    "bg": "quan",
+    "who": "fayanren",
+    "mood": "calm",
+    "l": [
+     "我現在不是發言人了，是證人。上游那家工廠，跟這家是同一個老闆，只是換了名字。檔案在這裡，可是你們不能拿走。",
+     "Wǒ xiàn zài bú shì fā yán rén le, shì zhèng rén. Shàng yóu nà jiā gōng chǎng, gēn zhè jiā shì tóng yí ge lǎo bǎn, zhǐ shì huàn le míng zì. Dǎng àn zài zhè lǐ, kě shì nǐ mén bù néng ná zǒu.",
+     "Giờ tôi không phải người phát ngôn nữa mà là nhân chứng. Nhà máy thượng nguồn cùng một ông chủ với nhà máy này, chỉ đổi tên thôi. Hồ sơ ở đây, nhưng các cô không được lấy đi."
+    ],
+    "g": "Người phát ngôn cũ đợi bạn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我不會拿。偷來的檔案不能用，請告訴我可以去哪裡申請。",
+       "Wǒ bú huì ná. Tōu lái de dǎng àn bù néng yòng, qǐng gào sù wǒ kě yǐ qù nǎ lǐ shēn qǐng.",
+       "Tôi không lấy. Hồ sơ lấy trộm thì không dùng được, xin chị chỉ tôi xin ở đâu."
+      ],
+      "rel": 1,
+      "go": "tf4",
+      "r": [
+       "法院。只要有居民提出告訴，它就必須公開。",
+       "Fǎ yuàn. Zhǐ yào yǒu jū mín tí chū gào sù, tā jiù bì xū gōng kāi.",
+       "Tòa án. Chỉ cần có người dân khởi kiện là nó phải công khai."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "換了名字，老闆卻是同一個。登記資料查得到嗎？",
+       "Huàn le míng zì, lǎo bǎn què shì tóng yí ge. Dēng jì zī liào chá de dào ma?",
+       "Đổi tên mà ông chủ vẫn là một. Hồ sơ đăng ký có tra được không ạ?"
+      ],
+      "rel": 1,
+      "go": "tf4",
+      "r": [
+       "查得到，只是沒有人查。公司登記，網路上就有。",
+       "Chá de dào, zhǐ shì méi yǒu rén chá. Gōng sī dēng jì, wǎng lù shàng jiù yǒu.",
+       "Tra được, chỉ là không ai tra. Đăng ký công ty có ngay trên mạng."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "這裡太暗了，我們先把所有的檔案都搬到車上，回去慢慢看。",
+       "Zhè lǐ tài àn le, wǒ mén xiān bǎ suǒ yǒu de dǎng àn dōu bān dào chē shàng, huí qù màn màn kàn.",
+       "Ở đây tối quá, mình cứ khuân hết hồ sơ ra xe đã, về rồi xem từ từ."
+      ],
+      "rel": 0,
+      "r": [
+       "那叫偷竊。你要讓他們有理由告你嗎？",
+       "Nà jiào tōu qiè. Nǐ yào ràng tā mén yǒu lǐ yóu gào nǐ ma?",
+       "Đó gọi là trộm cắp. Cô muốn cho họ lý do để kiện cô à?"
+      ],
+      "why": "Chứng cứ lấy trái pháp luật sẽ phá hỏng cả cuộc điều tra."
+     }
+    ],
+    "nar": "Chín giờ tối. Cô ấy không còn mặc bộ vest công ty nữa. Đèn pin chiếu lên một dãy tủ sắt, nhãn dán theo tên các con sông.",
+    "pl": "Phòng hồ sơ nhà máy, ban đêm",
+    "at": [
+     1,
+     1260
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你來了。這裡有很多資料，可是不可以帶走。",
+       "Nǐ lái le. Zhè lǐ yǒu hěn duō zī liào, kě shì bù kě yǐ dài zǒu.",
+       "Cô tới rồi. Ở đây nhiều tài liệu lắm, nhưng không được mang đi."
+      ],
+      "o": [
+       {
+        "l": [
+         "我明白。您可以告訴我最重要的是什麼嗎？",
+         "Wǒ míng bái. Nín kě yǐ gào sù wǒ zuì zhòng yào de shì shén me ma?",
+         "Tôi hiểu. Chị cho tôi biết điều quan trọng nhất là gì được không?"
+        ],
+        "r": [
+         "兩家工廠，一個老闆。",
+         "Liǎng jiā gōng chǎng, yí ge lǎo bǎn.",
+         "Hai nhà máy, một ông chủ."
+        ]
+       },
+       {
+        "l": [
+         "您為什麼要幫我？",
+         "Nín wèi shén me yào bāng wǒ?",
+         "Sao chị lại giúp tôi?"
+        ],
+        "r": [
+         "因為我的孩子也喝這裡的水。",
+         "Yīn wèi wǒ de hái zi yě hē zhè lǐ de shuǐ.",
+         "Vì con tôi cũng uống nước ở đây."
+        ]
+       },
+       {
+        "l": [
+         "沒關係，我只帶走一點點。",
+         "Méi guān xi, wǒ zhǐ dài zǒu yì diǎn diǎn.",
+         "Không sao, tôi chỉ mang đi một chút xíu."
+        ],
+        "r": [
+         "一點點也不可以！",
+         "Yì diǎn diǎn yě bù kě yǐ!",
+         "Một chút xíu cũng không được!"
+        ],
+        "why": "Lấy hồ sơ không phép là phạm pháp."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我寫過三百篇聲明稿。你知道最難寫的是哪一種嗎？是「每一句都是真的，合起來卻是假的」那一種。",
+       "Wǒ xiě guò sān bǎi piān shēng míng gǎo. Nǐ zhī dào zuì nán xiě de shì nǎ yì zhǒng ma? Shì “měi yí jù dōu shì zhēn de, hé qǐ lái què shì jiǎ de” nà yì zhǒng.",
+       "Tôi từng viết ba trăm bản thông cáo. Cô biết loại nào khó viết nhất không? Là loại \"câu nào cũng thật, ghép lại thì thành giả\"."
+      ],
+      "o": [
+       {
+        "l": [
+         "那請您教我怎麼拆開它。我們以事實為標準，一句一句看。",
+         "Nà qǐng nín jiāo wǒ zěn me chāi kāi tā. Wǒ mén yǐ shì shí wéi biāo zhǔn, yí jù yí jù kàn.",
+         "Vậy xin chị dạy tôi cách tháo nó ra. Ta lấy sự thật làm tiêu chuẩn, xem từng câu một."
+        ],
+        "r": [
+         "拆開……好。先看日期，再看少了誰的名字。",
+         "Chāi kāi… hǎo. Xiān kàn rì qí, zài kàn shǎo le shuí de míng zì.",
+         "Tháo ra… được. Xem ngày tháng trước, rồi xem thiếu tên của ai."
+        ]
+       },
+       {
+        "l": [
+         "這三百篇，您願意公開說明嗎？用您自己的名字。",
+         "Zhè sān bǎi piān, nín yuàn yì gōng kāi shuō míng ma? Yòng nín zì jǐ de míng zì.",
+         "Ba trăm bản đó, chị có sẵn lòng công khai giải thích không? Bằng chính tên của chị."
+        ],
+        "r": [
+         "……我的名字。我已經很久沒有用它簽過東西了。好。",
+         "… wǒ de míng zì. Wǒ yǐ jīng hěn jiǔ méi yǒu yòng tā qiān guò dōng xi le. Hǎo.",
+         "…Tên của tôi. Lâu lắm rồi tôi không ký gì bằng nó. Được."
+        ]
+       },
+       {
+        "l": [
+         "每一句都是真的就好了，合起來的事讀者自己負責。",
+         "Měi yí jù dōu shì zhēn de jiù hǎo le, hé qǐ lái de shì dú zhě zì jǐ fù zé.",
+         "Câu nào cũng thật là được rồi, ghép lại thế nào thì độc giả tự chịu trách nhiệm."
+        ],
+        "r": [
+         "你剛剛說的，就是我以前跟新人說的話。",
+         "Nǐ gāng gāng shuō de, jiù shì wǒ yǐ qián gēn xīn rén shuō de huà.",
+         "Câu cô vừa nói chính là câu ngày trước tôi nói với người mới."
+        ],
+        "why": "Đó chính là cách đánh lừa mà chị ấy đang hối hận."
+       }
+      ]
+     }
+    }
+   },
+   "tf4": {
+    "bg": "quan",
+    "who": "zongbian",
+    "mood": "calm",
+    "l": [
+     "今天早上有人寄了一張照片到報社：你家的門口。沒有寫字。以柔，這是威脅。我知道你壓力很大，你現在停下來，沒有人會怪你。",
+     "Jīn tiān zǎo shàng yǒu rén jì le yì zhāng zhào piàn dào bào shè: nǐ jiā de mén kǒu. Méi yǒu xiě zì. Yǐ róu, zhè shì wēi xié. Wǒ zhī dào nǐ yā lì hěn dà, nǐ xiàn zài tíng xià lái, méi yǒu rén huì guài nǐ.",
+     "Sáng nay có người gửi một tấm ảnh tới tòa soạn: cửa nhà cô. Không viết chữ nào. 以柔, đây là lời đe dọa. Tôi biết cô chịu áp lực lớn, giờ cô dừng lại, không ai trách cô cả."
+    ],
+    "g": "Có người gửi ảnh cho tòa soạn.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我會怕。所以請先報警，然後讓我把這篇寫完。",
+       "Wǒ huì pà. Suǒ yǐ qǐng xiān bào jǐng, rán hòu ràng wǒ bǎ zhè piān xiě wán.",
+       "Tôi sợ chứ. Nên xin báo cảnh sát trước, rồi để tôi viết xong bài này."
+      ],
+      "rel": 1,
+      "go": "tf5",
+      "r": [
+       "已經報了。今天晚上你住報社，老霍睡門口。",
+       "Yǐ jīng bào le. Jīn tiān wǎn shàng nǐ zhù bào shè, lǎo huò shuì mén kǒu.",
+       "Báo rồi. Tối nay cô ở tòa soạn, lão Hoắc ngủ ở cửa."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "有人威脅，表示我們問對了問題。資料我已經備份給您了。",
+       "Yǒu rén wēi xié, biǎo shì wǒ mén wèn duì le wèn tí. Zī liào wǒ yǐ jīng bèi fèn gěi nín le.",
+       "Có người đe dọa nghĩa là mình hỏi đúng câu. Tài liệu tôi đã sao lưu gửi anh rồi."
+      ],
+      "rel": 1,
+      "go": "tf5",
+      "r": [
+       "收到了。我也傳給了另外兩家報社。他們不可能寄三張照片。",
+       "Shōu dào le. Wǒ yě chuán gěi le lìng wài liǎng jiā bào shè. Tā mén bù kě néng jì sān zhāng zhào piàn.",
+       "Nhận được rồi. Tôi cũng gửi cho hai tòa báo khác. Họ không thể gửi đủ ba tấm ảnh."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "照片拍得好看嗎？我家門口最近剛種了花。",
+       "Zhào piàn pāi de hǎo kàn ma? Wǒ jiā mén kǒu zuì jìn gāng zhòng le huā.",
+       "Ảnh chụp có đẹp không? Cửa nhà tôi vừa trồng hoa xong."
+      ],
+      "rel": 0,
+      "r": [
+       "我不是在跟你開玩笑！你現在在哪裡？",
+       "Wǒ bú shì zài gēn nǐ kāi wán xiào! Nǐ xiàn zài zài nǎ lǐ?",
+       "Tôi không đùa với cô! Giờ cô đang ở đâu?"
+      ],
+      "why": "Đe dọa phóng viên là việc nghiêm trọng, phải báo cảnh sát."
+     }
+    ],
+    "nar": "Điện thoại reo khi xe vừa ra khỏi đường núi. Giọng tổng biên tập thấp hơn bình thường.",
+    "pl": "Điện thoại, đường về thành phố",
+    "at": [
+     2,
+     480
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "有人知道你住在哪裡。我很擔心你的安全。",
+       "Yǒu rén zhī dào nǐ zhù zài nǎ lǐ. Wǒ hěn dān xīn nǐ de ān quán.",
+       "Có người biết cô sống ở đâu. Tôi lo cho an toàn của cô."
+      ],
+      "o": [
+       {
+        "l": [
+         "我會小心。請幫我告訴警察。",
+         "Wǒ huì xiǎo xīn. Qǐng bāng wǒ gào sù jǐng chá.",
+         "Tôi sẽ cẩn thận. Xin báo cảnh sát giúp tôi."
+        ],
+        "r": [
+         "好，我馬上打電話。",
+         "Hǎo, wǒ mǎ shàng dǎ diàn huà.",
+         "Được, tôi gọi ngay."
+        ]
+       },
+       {
+        "l": [
+         "我有點害怕，可是我不想停。",
+         "Wǒ yǒu diǎn hài pà, kě shì wǒ bù xiǎng tíng.",
+         "Tôi hơi sợ, nhưng tôi không muốn dừng."
+        ],
+        "r": [
+         "我知道。所以我們一起寫。",
+         "Wǒ zhī dào. Suǒ yǐ wǒ mén yì qǐ xiě.",
+         "Tôi biết. Nên mình cùng viết."
+        ]
+       },
+       {
+        "l": [
+         "沒關係，請他進來喝茶。",
+         "Méi guān xi, qǐng tā jìn lái hē chá.",
+         "Không sao, mời người đó vào uống trà."
+        ],
+        "r": [
+         "喝茶？那個人不是朋友！",
+         "Hē chá? Nà ge rén bú shì péng you!",
+         "Uống trà? Người đó không phải bạn bè!"
+        ],
+        "why": "Phải coi trọng sự an toàn của mình."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我年輕的時候，也收過這種照片。那一次，我停了。沒有人怪我。可是第二年，那件事又發生在別人身上。我不會叫你停，也不會叫你不要停。",
+       "Wǒ nián qīng de shí hòu, yě shōu guò zhè zhǒng zhào piàn. Nà yí cì, wǒ tíng le. Méi yǒu rén guài wǒ. Kě shì dì èr nián, nà jiàn shì yòu fā shēng zài bié rén shēn shàng. Wǒ bú huì jiào nǐ tíng, yě bú huì jiào nǐ bú yào tíng.",
+       "Hồi trẻ tôi cũng từng nhận loại ảnh này. Lần đó tôi dừng. Không ai trách tôi. Nhưng năm sau chuyện đó lại xảy ra với người khác. Tôi không bảo cô dừng, cũng không bảo cô đừng dừng."
+      ],
+      "o": [
+       {
+        "l": [
+         "謝謝您告訴我。那我選擇：不一個人往前走。",
+         "Xiè xie nín gào sù wǒ. Nà wǒ xuǎn zé: bù yí ge rén wǎng qián zǒu.",
+         "Cảm ơn anh đã kể. Vậy tôi chọn: không tiến lên một mình."
+        ],
+        "r": [
+         "不一個人。……這是我當年沒有的選項。我現在下樓等你。",
+         "Bù yí ge rén.… zhè shì wǒ dāng nián méi yǒu de xuǎn xiàng. Wǒ xiàn zài xià lóu děng nǐ.",
+         "Không một mình. …Đây là lựa chọn năm đó tôi không có. Tôi xuống lầu đợi cô ngay."
+        ]
+       },
+       {
+        "l": [
+         "那麼這一篇，請讓我寫上您的名字，也寫上您那一次。",
+         "Nà me zhè yì piān, qǐng ràng wǒ xiě shàng nín de míng zì, yě xiě shàng nín nà yí cì.",
+         "Vậy bài này, xin cho tôi ghi tên anh, và ghi cả lần đó của anh."
+        ],
+        "r": [
+         "……寫吧。總編輯也有責任被查證。",
+         "… xiě ba. Zǒng biān jí yě yǒu zé rèn bèi chá zhèng.",
+         "…Viết đi. Tổng biên tập cũng có trách nhiệm phải được kiểm chứng."
+        ]
+       },
+       {
+        "l": [
+         "您當年停了，現在卻要我自己決定，好不公平。",
+         "Nín dāng nián tíng le, xiàn zài què yào wǒ zì jǐ jué dìng, hǎo bù gōng píng.",
+         "Năm đó anh dừng, giờ lại bắt tôi tự quyết, thật không công bằng."
+        ],
+        "r": [
+         "是不公平。所以我才先把我的錯告訴你。",
+         "Shì bù gōng píng. Suǒ yǐ wǒ cái xiān bǎ wǒ de cuò gào sù nǐ.",
+         "Đúng là không công bằng. Nên tôi mới kể lỗi của tôi cho cô trước."
+        ],
+        "why": "Anh ấy thú nhận lỗi để bạn có đủ thông tin mà chọn."
+       }
+      ]
+     }
+    }
+   },
+   "tf5": {
+    "bg": "quan",
+    "who": "laoban2",
+    "mood": "calm",
+    "l": [
+     "你很有勇氣，我喜歡。說個數字吧。不是賄賂，是「環境教育基金」，用你們報社的名字。那三個村子也有份。",
+     "Nǐ hěn yǒu yǒng qì, wǒ xǐ huān. Shuō ge shù zì ba. Bú shì huì lù, shì “huán jìng jiào yù jī jīn”, yòng nǐ mén bào shè de míng zì. Nà sān ge cūn zi yě yǒu fèn.",
+     "Cô can đảm lắm, tôi thích. Nói một con số đi. Không phải hối lộ, là \"quỹ giáo dục môi trường\", đứng tên tòa báo của cô. Ba ngôi làng đó cũng có phần."
+    ],
+    "g": "Người đứng sau hai con sông.",
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我要的數字有三個：排放量、日期，和負責人的名字。",
+       "Wǒ yào de shù zì yǒu sān ge: pái fàng liàng, rì qí, hé fù zé rén de míng zì.",
+       "Tôi cần ba con số: lượng xả thải, ngày tháng, và tên người chịu trách nhiệm."
+      ],
+      "rel": 2,
+      "go": "tfA",
+      "r": [
+       "……你們報社，現在都教這種話嗎？我請律師跟你談。",
+       "… nǐ mén bào shè, xiàn zài dōu jiào zhè zhǒng huà ma? Wǒ qǐng lǜ shī gēn nǐ tán.",
+       "…Tòa báo các cô giờ dạy kiểu nói này à? Tôi mời luật sư nói chuyện với cô."
+      ],
+      "nat": [
+       "您不需要回答我，您需要回答他們。",
+       "Nín bù xū yào huí dá wǒ, nín xū yào huí dá tā mén.",
+       "您不需要…，您需要… là cách trả câu hỏi về đúng người."
+      ]
+     },
+     {
+      "t": "ok",
+      "l": [
+       "照片裡的那條河，您還敢下去抓魚嗎？",
+       "Zhào piàn lǐ de nà tiáo hé, nín hái gǎn xià qù zhuā yú ma?",
+       "Con sông trong ảnh, giờ ông còn dám xuống bắt cá không?"
+      ],
+      "rel": 1,
+      "go": "tfB",
+      "r": [
+       "……那是一九七九年。我母親，用那籃魚繳了我的學費。",
+       "… nà shì yī jiǔ qī jiǔ nián. Wǒ mǔ qīn, yòng nà lán yú jiǎo le wǒ de xué fèi.",
+       "…Đó là năm 1979. Mẹ tôi lấy rổ cá đó đóng học phí cho tôi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "基金聽起來不錯，請問可以先付一半嗎？",
+       "Jī jīn tīng qǐ lái bú cuò, qǐng wèn kě yǐ xiān fù yí bàn ma?",
+       "Quỹ nghe được đấy, xin hỏi trả trước một nửa được không?"
+      ],
+      "rel": 0,
+      "r": [
+       "當然。你們每個人，都有一個數字。",
+       "Dāng rán. Nǐ mén měi ge rén, dōu yǒu yí ge shù zì.",
+       "Tất nhiên. Ai trong các cô cũng có một con số."
+      ],
+      "why": "Nhận tiền, dù gọi bằng tên gì, là bán đứng độc giả."
+     }
+    ],
+    "nar": "Ông chủ nhà máy tiếp bạn trong căn phòng nhìn thấy cả hai con sông. Trên tường là ảnh ông hồi trẻ, xắn quần, đứng dưới nước với một rổ cá.",
+    "pl": "Văn phòng ông chủ, tầng cao nhất",
+    "at": [
+     3,
+     600
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "你想要什麼？錢？工作？我都可以給你。",
+       "Nǐ xiǎng yào shén me? Qián? Gōng zuò? Wǒ dōu kě yǐ gěi nǐ.",
+       "Cô muốn gì? Tiền? Việc làm? Tôi cho cô được hết."
+      ],
+      "o": [
+       {
+        "l": [
+         "我不要錢。我要知道真相。",
+         "Wǒ bú yào qián. Wǒ yào zhī dào zhēn xiàng.",
+         "Tôi không cần tiền. Tôi cần biết sự thật."
+        ],
+        "r": [
+         "真相很貴，小姐。",
+         "Zhēn xiàng hěn guì, xiǎo jiě.",
+         "Sự thật đắt lắm, cô ạ."
+        ]
+       },
+       {
+        "l": [
+         "請您去看看那所學校的水。",
+         "Qǐng nín qù kàn kan nà suǒ xué xiào de shuǐ.",
+         "Mời ông tới xem nước ở ngôi trường đó."
+        ],
+        "r": [
+         "……學校？那是我以前念的小學。",
+         "… xué xiào? Nà shì wǒ yǐ qián niàn de xiǎo xué.",
+         "…Trường? Đó là trường tiểu học ngày xưa của tôi."
+        ]
+       },
+       {
+        "l": [
+         "我想要一杯咖啡，不加糖。",
+         "Wǒ xiǎng yào yì bēi kā fēi, bù jiā táng.",
+         "Tôi muốn một ly cà phê không đường."
+        ],
+        "r": [
+         "很簡單。那就不要寫了，好嗎？",
+         "Hěn jiǎn dān. Nà jiù bú yào xiě le, hǎo ma?",
+         "Đơn giản thôi. Vậy đừng viết nữa nhé?"
+        ],
+        "why": "Đừng để ông ta lái câu chuyện. Hãy nói điều bạn thật sự cần."
+       }
+      ]
+     },
+     "B2": {
+      "l": [
+       "我給了三千個人工作，蓋了兩所醫院。你們寫的時候，這些會放在哪裡？第幾段？還是根本不寫？",
+       "Wǒ gěi le sān qiān ge rén gōng zuò, gài le liǎng suǒ yī yuàn. Nǐ mén xiě de shí hòu, zhè xiē huì fàng zài nǎ lǐ? Dì jǐ duàn? Hái shì gēn běn bù xiě?",
+       "Tôi cho ba nghìn người việc làm, xây hai bệnh viện. Lúc các cô viết, những thứ này đặt ở đâu? Đoạn thứ mấy? Hay là không viết luôn?"
+      ],
+      "o": [
+       {
+        "l": [
+         "第二段。第一段，是醫院裡住了誰。",
+         "Dì èr duàn. Dì yī duàn, shì yī yuàn lǐ zhù le shuí.",
+         "Đoạn thứ hai. Đoạn thứ nhất là ai đang nằm trong bệnh viện đó."
+        ],
+        "r": [
+         "……（他轉過身，看著窗外的河，很久沒有說話）",
+         "… （ tā zhuǎn guò shēn, kàn zhe chuāng wài de hé, hěn jiǔ méi yǒu shuō huà ）",
+         "…(Ông quay lưng, nhìn dòng sông ngoài cửa sổ, rất lâu không nói gì)"
+        ]
+       },
+       {
+        "l": [
+         "都會寫。好的不能抵掉壞的，壞的也不會抹掉好的。",
+         "Dōu huì xiě. Hǎo de bù néng dǐ diào huài de, huài de yě bú huì mǒ diào hǎo de.",
+         "Đều sẽ viết. Cái tốt không bù được cái xấu, cái xấu cũng không xóa đi cái tốt."
+        ],
+        "r": [
+         "兩邊都寫……這樣的報導，我反而不知道怎麼告你。",
+         "Liǎng biān dōu xiě… zhè yàng de bào dǎo, wǒ fǎn ér bù zhī dào zěn me gào nǐ.",
+         "Viết cả hai bên… bài báo như thế, tôi lại không biết kiện cô kiểu gì."
+        ]
+       },
+       {
+        "l": [
+         "不寫，因為我們的版面不夠，只能寫壞的。",
+         "Bù xiě, yīn wèi wǒ mén de bǎn miàn bú gòu, zhǐ néng xiě huài de.",
+         "Không viết, vì trang báo không đủ chỗ, chỉ viết cái xấu thôi."
+        ],
+        "r": [
+         "謝謝。這句話，我的律師會很喜歡。",
+         "Xiè xie. Zhè jù huà, wǒ de lǜ shī huì hěn xǐ huān.",
+         "Cảm ơn. Câu này luật sư của tôi sẽ thích lắm."
+        ],
+        "why": "Bài báo công bằng phải ghi cả hai mặt."
+       }
+      ]
+     }
+    }
+   },
+   "tfA": {
+    "bg": "quan",
+    "who": "xiaozhang",
+    "mood": "calm",
+    "l": [
+     "孩子們問我，為什麼報紙上有我的名字。我說，因為老師也在交作業，晚交了三年。",
+     "Hái zi mén wèn wǒ, wèi shén me bào zhǐ shàng yǒu wǒ de míng zì. Wǒ shuō, yīn wèi lǎo shī yě zài jiāo zuò yè, wǎn jiāo le sān nián.",
+     "Bọn trẻ hỏi tôi sao trên báo có tên tôi. Tôi bảo, vì thầy cũng đang nộp bài tập, nộp muộn ba năm."
+    ],
+    "end": [
+     "Mười lăm chữ ký",
+     "Ba tờ báo cùng đăng một ngày. Cuối bài là thư ngỏ của ba ngôi làng. Lần này lá thư có chữ ký: mười lăm cái, chữ của thầy hiệu trưởng ở trên cùng."
+    ],
+    "pl": "Trường tiểu học thượng nguồn",
+    "at": [
+     4,
+     480
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "今天早上，政府的車送乾淨的水來了。謝謝你們！",
+       "Jīn tiān zǎo shàng, zhèng fǔ de chē sòng gān jìng de shuǐ lái le. Xiè xie nǐ mén!",
+       "Sáng nay xe nhà nước chở nước sạch tới rồi. Cảm ơn các cô!"
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "老霍記者今天也來了。他站在一棟空房子前面，站了一個上午。……那家人，好像要搬回來了。",
+       "Lǎo huò jì zhě jīn tiān yě lái le. Tā zhàn zài yí dòng kōng fáng zi qián miàn, zhàn le yí ge shàng wǔ.… nà jiā rén, hǎo xiàng yào bān huí lái le.",
+       "Hôm nay phóng viên Hoắc cũng tới. Anh ấy đứng trước một căn nhà trống cả buổi sáng. …Gia đình đó hình như sắp dọn về."
+      ],
+      "o": []
+     }
+    }
+   },
+   "tfB": {
+    "bg": "quan",
+    "who": "laoban2",
+    "mood": "calm",
+    "l": [
+     "不要寫我是好人。寫日期，寫數字，寫名字。你要的三個，都在這個信封裡。",
+     "Bú yào xiě wǒ shì hǎo rén. Xiě rì qí, xiě shù zì, xiě míng zì. Nǐ yào de sān ge, dōu zài zhè ge xìn fēng lǐ.",
+     "Đừng viết tôi là người tốt. Viết ngày tháng, viết con số, viết tên. Ba thứ cô cần đều ở trong phong bì này."
+    ],
+    "end": [
+     "Ông chủ xuống nước",
+     "Trước ngày bài báo ra, ông tự lái xe tới trường cũ. Ông xắn quần, bước xuống sông, và lên bờ với đôi chân đỏ rát. Chiều hôm đó, nhà máy thượng nguồn dừng máy."
+    ],
+    "pl": "Bờ sông thượng nguồn",
+    "at": [
+     3,
+     1020
+    ],
+    "lv": {
+     "A2": {
+      "l": [
+       "我把機器停了。對不起，我應該早一點來看。",
+       "Wǒ bǎ jī qì tíng le. Duì bù qǐ, wǒ yīng gāi zǎo yì diǎn lái kàn.",
+       "Tôi cho dừng máy rồi. Xin lỗi, đáng ra tôi nên tới xem sớm hơn."
+      ],
+      "o": []
+     },
+     "B2": {
+      "l": [
+       "你問我還敢不敢下去。我下去了。……明天我的股東會要換掉我。信封最下面那個名字，你查一查，他比我怕你。",
+       "Nǐ wèn wǒ hái gǎn bù gǎn xià qù. Wǒ xià qù le.… míng tiān wǒ de gǔ dōng huì yào huàn diào wǒ. Xìn fēng zuì xià miàn nà ge míng zì, nǐ chá yì chá, tā bǐ wǒ pà nǐ.",
+       "Cô hỏi tôi còn dám xuống không. Tôi xuống rồi. …Ngày mai cổ đông sẽ thay tôi. Cái tên ở dưới cùng phong bì, cô tra đi, người đó sợ cô hơn tôi."
+      ],
+      "o": []
+     }
+    }
+   }
+  },
+  "lvs": [
+   "A2",
+   "B1",
+   "B2"
+  ],
+  "voc": [
+   [
+    "檔案",
+    "dǎng àn",
+    "hồ sơ",
+    "C1"
+   ],
+   [
+    "調查",
+    "diào chá",
+    "điều tra",
+    "B2"
+   ],
+   [
+    "壓力",
+    "yā lì",
+    "áp lực",
+    "B2"
+   ],
+   [
+    "公開",
+    "gōng kāi",
+    "công khai",
+    "B2"
+   ],
+   [
+    "責任",
+    "zé rèn",
+    "trách nhiệm",
+    "B2"
+   ],
+   [
+    "威脅",
+    "wēi xié",
+    "đe dọa",
+    "C1"
+   ]
+  ],
+  "gram": [
+   [
+    "以…為…",
+    "lấy… làm…",
+    [
+     "以事實為標準",
+     "Yǐ shì shí wéi biāo zhǔn",
+     "lấy sự thật làm tiêu chuẩn"
+    ]
+   ],
+   [
+    "難道…不成",
+    "chẳng lẽ… hay sao",
+    [
+     "難道要裝作沒看見不成",
+     "Nán dào yào zhuāng zuò méi kàn jiàn bù chéng",
+     "chẳng lẽ phải vờ như không thấy hay sao"
+    ]
+   ],
+   [
+    "何必",
+    "hà tất, việc gì phải",
+    [
+     "何必一個人承擔",
+     "Hé bì yí ge rén chéng dān",
+     "việc gì phải gánh một mình"
+    ]
+   ]
+  ],
+  "up": 1
  }
 };
 window.storyAt = (k, lv) => {
@@ -80227,6 +85989,136 @@ window.WORLD = {
     0.84
    ],
    "say": "Chậm rãi, cân từng chữ."
+  },
+  "qin": {
+   "zh": "秦先生",
+   "py": "Qín xiān shēng",
+   "vi": "ông Tần, người có con thỏ thứ hai",
+   "ch": "秦",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.84
+   ],
+   "say": "Điềm đạm, úp mở, tìm người suốt hai mươi năm."
+  },
+  "yushi": {
+   "zh": "老玉匠",
+   "py": "lǎo yù jiàng",
+   "vi": "người thợ ngọc già",
+   "ch": "匠",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.7,
+    0.88
+   ],
+   "say": "Gắt gỏng, nói tới cha thì dịu hẳn."
+  },
+  "paimai": {
+   "zh": "拍賣員",
+   "py": "pāi mài yuán",
+   "vi": "nhân viên nhà đấu giá",
+   "ch": "拍",
+   "col": "b",
+   "g": "f",
+   "tone": [
+    1.04,
+    0.98
+   ],
+   "say": "Lịch sự lạnh lùng, hé lộ đúng nửa câu."
+  },
+  "linjing": {
+   "zh": "林警官",
+   "py": "Lín jǐng guān",
+   "vi": "bố của Tú Cầm, cảnh sát Lâm",
+   "ch": "警",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.76,
+    0.94
+   ],
+   "say": "Nghiêm khắc, hỏi như thẩm vấn, thương con mà không biết nói."
+  },
+  "xuemei": {
+   "zh": "七年級學生",
+   "py": "qī nián jí xué shēng",
+   "vi": "em học sinh trường bên cạnh",
+   "ch": "七",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.32,
+    1.18
+   ],
+   "say": "Tò mò, thật thà, mê thứ lạ nhất trong quán."
+  },
+  "dianzhang": {
+   "zh": "對面店長",
+   "py": "duì miàn diàn zhǎng",
+   "vi": "quản lý quán đối diện",
+   "ch": "店",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.96,
+    0.92
+   ],
+   "say": "Mệt mỏi, tử tế, còn giữ một giấc mơ cũ."
+  },
+  "qiaoma": {
+   "zh": "阿晴媽媽",
+   "py": "Ā Qíng mā ma",
+   "vi": "mẹ của anh ấy",
+   "ch": "媽",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    0.94,
+    1.14
+   ],
+   "say": "Nói liền một hơi, gắp thức ăn không ngừng tay."
+  },
+  "lieren": {
+   "zh": "老獵人",
+   "py": "lǎo liè rén",
+   "vi": "người thợ săn Bunun",
+   "ch": "獵",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.72,
+    0.84
+   ],
+   "say": "Ít lời, hài hước khô, coi núi là phòng khách."
+  },
+  "xiaozhang": {
+   "zh": "小學校長",
+   "py": "xiǎo xué xiào zhǎng",
+   "vi": "thầy hiệu trưởng",
+   "ch": "校",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.84,
+    0.86
+   ],
+   "say": "Nhỏ nhẹ, tự trách, che chở học trò."
+  },
+  "laoban2": {
+   "zh": "工廠老闆",
+   "py": "gōng chǎng lǎo bǎn",
+   "vi": "ông chủ hai nhà máy",
+   "ch": "富",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.74,
+    0.92
+   ],
+   "say": "Quen ra giá cho mọi thứ, trừ một con sông."
   }
  },
  "roles": [
@@ -80525,7 +86417,8 @@ window.WORLD = {
    "vi": "Thám tử mới vào nghề",
    "ds": "Một con thỏ ngọc biến mất trong căn tiệm không hề bị phá khóa.",
    "chs": [
-    "trinh1"
+    "trinh1",
+    "trinh2"
    ]
   },
   {
@@ -80536,7 +86429,8 @@ window.WORLD = {
    "vi": "Người lạc về năm 1980",
    "ds": "Vũ ngủ gật trên tàu điện, tỉnh dậy trên một chuyến xe buýt của bốn mươi sáu năm trước.",
    "chs": [
-    "xuyen1"
+    "xuyen1",
+    "xuyen2"
    ]
   },
   {
@@ -80547,7 +86441,8 @@ window.WORLD = {
    "vi": "Người mở quán trà sữa",
    "ds": "Triết có bốn trăm nghìn tiền tiết kiệm, một công thức lạ, và tám đối thủ trên cùng con phố.",
    "chs": [
-    "mo1"
+    "mo1",
+    "mo2"
    ]
   },
   {
@@ -80558,7 +86453,8 @@ window.WORLD = {
    "vi": "Người nhận tin nhắn nhầm",
    "ds": "Mười một rưỡi đêm, một người lạ nhắc Hạ uống thuốc sau khi ăn.",
    "chs": [
-    "yeu1"
+    "yeu1",
+    "yeu2"
    ]
   },
   {
@@ -80569,7 +86465,8 @@ window.WORLD = {
    "vi": "Người leo núi",
    "ds": "Sương dâng ở cây số bảy của Ngọc Sơn. Ba người, một tấm chăn, tám phần trăm pin.",
    "chs": [
-    "nui1"
+    "nui1",
+    "nui2"
    ]
   },
   {
@@ -80580,7 +86477,8 @@ window.WORLD = {
    "vi": "Phóng viên mới vào nghề",
    "ds": "Một phong bì không tên, ba trang số liệu nước sông, và nhà máy nuôi nửa thành phố.",
    "chs": [
-    "toa1"
+    "toa1",
+    "toa2"
    ]
   },
   {
@@ -80939,6 +86837,30 @@ window.WORLD = {
   "luat1": [
    "Nhân chứng chắc chắn",
    "B2–C1"
+  ],
+  "trinh2": [
+   "Tấm danh thiếp không có tên",
+   "B1–B2"
+  ],
+  "xuyen2": [
+   "Ba ngày không được trả lời",
+   "B1–B2"
+  ],
+  "mo2": [
+   "Một trăm cốc đầu tiên",
+   "B1–B2"
+  ],
+  "yeu2": [
+   "Lần mưa tới",
+   "B1"
+  ],
+  "nui2": [
+   "Lối đi không có trên bản đồ",
+   "B1–B2"
+  ],
+  "toa2": [
+   "Con sông thứ hai",
+   "C1"
   ]
  },
  "facts": [
@@ -81851,6 +87773,61 @@ window.WORLD = {
    "sj3",
    "jiancha",
    "Sợ mình đang nhìn người theo \"kiểu\"."
+  ],
+  [
+   "ta1",
+   "qin",
+   "Có con thỏ ngọc thứ hai, bà nội để lại."
+  ],
+  [
+   "ta5",
+   "bing",
+   "Giữ con thỏ thứ ba, và mười hai năm không dám gõ cửa."
+  ],
+  [
+   "tb2",
+   "linjing",
+   "Vợ mất sớm, mấy bài con hát là của vợ."
+  ],
+  [
+   "tb3",
+   "xiubiao",
+   "Tháng nào cũng sửa đồng hồ cho người đã quên mình."
+  ],
+  [
+   "tc5",
+   "dianzhang",
+   "Từng định mở quán tên \"Đợi một chút\"."
+  ],
+  [
+   "td4",
+   "qiao",
+   "Trúng tuyển ở Cao Hùng."
+  ],
+  [
+   "td3",
+   "qiao",
+   "Luôn che ô nghiêng về phía người khác."
+  ],
+  [
+   "te2",
+   "lieren",
+   "Người Bunun, coi núi là phòng khách nhà mình."
+  ],
+  [
+   "te5",
+   "guan",
+   "Năm nào cũng quay lại nơi mất Tiểu Lâm."
+  ],
+  [
+   "tf2",
+   "xiaozhang",
+   "Đã viết mười lăm lá thư cầu cứu."
+  ],
+  [
+   "tf5",
+   "laoban2",
+   "Học phí ngày nhỏ là một rổ cá dưới sông."
   ]
  ]
 };

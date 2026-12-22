@@ -49,7 +49,9 @@ window.Talk = (() => {
 
   /* ---------- Dãy phố ----------
      Khung 1200 × 240, mặt đất ở y = 240; điện thoại chỉ thấy khoảng x 340–860 nên nhà chính nằm giữa. */
-  const PLACE = [[/[Tt]òa án/, 'court'], [/[Đđ]ài phát thanh|^Trường quay/, 'radio'], [/^Bến cảng/, 'port'], [/^Nhà gỗ|^Trong nhà gỗ|^Ngoài cổng, chiếc xe/, 'wood'], [/^Bảo tàng/, 'museum'], [/^Viện dưỡng|^Phòng nắng/, 'sun'], [/khí tượng/, 'radar'], [/^Khách sạn|^Hành lang, giờ giải lao/, 'hotel'],
+  const PLACE = [[/^Rừng thông|^Bờ suối|^Vách đá|^Cuối con đường thợ săn|^Bờ sông thượng nguồn/, 'pine'], [/^Trước chỗ đường sập/, 'peak'], [/^Làng dưới|^Trạm y tế trong làng/, 'field'], [/hội trường$|^Hội trường, sau cuộc/, 'film'], [/^Đồn cảnh sát|^Quán mì trước ga/, 'old'], [/nhà đấu giá/i, 'museum'],
+    [/^Phòng trà trên gác/, 'wood'], [/^Xưởng ngọc/, 'street'], [/hiệu sách/i, 'temple'], [/^Trước cửa quán/, 'cafe'], [/^Bếp nhà (bạn trai|anh ấy)/, 'flat'], [/^Phòng hồ sơ nhà máy/, 'factory'], [/^Văn phòng ông chủ/, 'city'],
+    [/[Tt]òa án/, 'court'], [/[Đđ]ài phát thanh|^Trường quay/, 'radio'], [/^Bến cảng/, 'port'], [/^Nhà gỗ|^Trong nhà gỗ|^Ngoài cổng, chiếc xe/, 'wood'], [/^Bảo tàng/, 'museum'], [/^Viện dưỡng|^Phòng nắng/, 'sun'], [/khí tượng/, 'radar'], [/^Khách sạn|^Hành lang, giờ giải lao/, 'hotel'],
     [/^Tòa soạn|^Phòng họp|^Phòng gặp luật|^Họp báo|họp báo$/, 'city'], [/^(Khu c|C)ăn hộ|^Gọi điện quốc tế/, 'flat'], [/^Nhà máy|^Bờ sông sau nhà máy|xưởng gỗ/, 'factory'],
     [/Ngọc Sơn|^Hốc đá|^Trong sương|^Sau tảng đá/, 'peak'], [/^Taxi/, 'taxi'], [/^Phố trước ga|^Chuyến xe buýt lạ|^Tiệm (băng đĩa|tạp hóa|sửa đồng hồ)/, 'old'], [/họ Phan|^Căn phòng trọ|^Điện thoại|^Nhà của/, 'flat'], [/^Sân bay/, 'air'], [/^Nhà hàng/, 'feast'], [/^Mảnh đất.*sau$/, 'lot'], [/^Mảnh đất/, 'bare'],
     [/^Tiệm đồ cổ|họ Triệu/, 'temple'], [/^Tiệm bánh đối/, 'cafe'], [/^Văn phòng,/, 'city'], [/^Hiệu thuốc/, 'clinic'],
@@ -137,6 +139,12 @@ window.Talk = (() => {
     radar: () => ridge('t1', 170, 70, 220, 1.8) + R('t2', 410, 168, 380, 72) + R('t3', 402, 162, 396, 8) + Array.from({ length: 11 }, (_, i) => R(i % 4 === 2 ? 'w dm' : 'w', 424 + i * 33, 180, 24, 16)).join('') + Array.from({ length: 11 }, (_, i) => R(i % 3 ? 'w dm' : 'w', 424 + i * 33, 208, 24, 16)).join('') + '<g transform="translate(0 32)"><path class="t2" d="M556 136L566 96H634L644 136Z"/>' + R('t3', 554, 90, 92, 8) + '<circle class="bd" cx="600" cy="58" r="37"/><path class="t3" d="M566 80h68v12h-68Z"/><path class="ln" d="M600 21V90M563 58H637M572 34L628 82M628 34L572 82" opacity=".35"/></g><path class="ln" d="M470 162V96M456 104H484M730 162V112"/><circle class="t3" cx="456" cy="104" r="5"/><circle class="t3" cx="484" cy="104" r="5"/><path class="lp" d="M730 112l30 6l-30 9Z"/><circle class="lp" cx="470" cy="94" r="3.5"/>',
     // khách sạn: tòa cao, mái đón khách, xe dừng trước sảnh
     hotel: () => towers(11, 110) + shops(89, 430, 770) + R('t2', 506, 70, 188, 170) + R('t3', 498, 64, 204, 9) + R('sg', 560, 49, 80, 15) + Array.from({ length: 4 }, (_, j) => [0, 1, 2, 3, 4].map((i) => R((i * 3 + j * 5) % 4 ? 'w' : 'w dm', 520 + i * 34, 82 + j * 23, 24, 13)).join('')).join('') + R('t2', 440, 178, 320, 62) + R('t3', 432, 173, 336, 7) + R('w', 454, 190, 84, 42) + R('w', 662, 190, 84, 42) + R('ar', 560, 190, 80, 50) + R('t3', 598, 190, 3, 50) + '<path class="t3" d="M536 186H664L676 196H524Z"/><path class="ln" d="M534 196V240M666 196V240"/>' + [[478, 1], [512, 1.1], [690, 1.1], [724, 1]].map(([x, k]) => `<path class="gr" d="M${x} 240q-12 -12 -7 ${f(-26 * k)}q7 5 7 13q2 -12 9 -14q4 16 -9 27Z"/>`).join('') + pole(408) + pole(792),
+    // rừng thông bên suối: thông già hai bờ, suối đổ qua đá, đống lửa nhỏ
+    pine: () => { const r = rng(173), tree = (c, x, h) => [0, 1, 2].map((i) => `<path class="${c}" d="M${f(x - h * (.13 + i * .05))} ${f(240 - h * (.72 - i * .26))}L${f(x)} ${f(240 - h * (1 - i * .22))}L${f(x + h * (.13 + i * .05))} ${f(240 - h * (.72 - i * .26))}Z"/>`).join('') + R('t3', x - 3, 240 - h * .24, 6, h * .24); let s = ridge('t1', 128, 90, 230, 1.8);
+      for (let x = 0; x < 1210; x += 34 + r() * 18) s += tree('t2', x, 80 + r() * 44);
+      s += '<path class="t3" d="M0 240V222Q200 208 452 220L500 240ZM1200 240V218Q960 204 742 220L690 240Z"/><path class="tn" d="M604 188q26 6 8 14q-44 8 -30 18q16 8 -34 20H690q14 -14 -34 -24q-26 -8 6 -15q20 -10 -20 -13Z"/><path class="bd" d="M596 200h18v2h-18ZM598 212h26v2h-26ZM600 226h40v2.500h-40ZM636 234h34v2.500h-34Z"/><path class="t3" d="M536 240q2 -9 12 -9q12 0 13 9ZM682 240q2 -12 16 -11q12 1 14 11ZM652 212q3 -7 10 -6q8 0 8 7Z"/>';
+      for (const [x, h] of [[330, 150], [388, 118], [444, 164], [752, 156], [806, 122], [858, 170], [250, 140], [930, 138], [170, 160], [1010, 158], [90, 132], [1100, 146]]) s += tree('t3', x, h);
+      return s + '<path class="ln" d="M470 226l30 8M500 226l-30 8"/><path class="lp" d="M485 228q-12 -8 -4 -20q3 5 5 6q0 -10 7 -14q0 9 5 14q4 8 -5 14Z"/><circle class="ar" cx="486" cy="216" r="22"/>'; },
     // sân thượng: thành phố ở dưới thấp, lan can, bồn nước, dây đèn, sao lớn trên đầu
     roof: () => { const r = rng(211); let s = ''; for (let i = 0; i < 34; i++) s += `<circle class="st" cx="${f(r() * 1200)}" cy="${f(-190 + r() * 290)}" r="${f(1 + r() * 1.8)}"/>`;
       for (let x = -10; x < 1210;) { const w = 26 + r() * 34, h = 46 + r() * 62; s += R('t1', x, 240 - h, w, h); for (let y = 248 - h; y < 200; y += 12) for (let q = x + 6; q < x + w - 8; q += 11) if (r() > .55) s += R(r() > .5 ? 'w' : 'w dm', q, y, 5, 5); x += w + 1 + r() * 8; }
@@ -287,12 +295,12 @@ window.Talk = (() => {
       $('#tw-stop').addEventListener('click', () => { C.sfx('close'); SV.role = role.id; morph(bigSky, home, cardSky(run.k)); });
       // nghĩa tiếng Việt dưới câu chọn (người dùng 2026-12-23), mặc định bật; máy chưa có SV.vi thì coi là bật
       const viBtn = $('#tw-vi'), setVi = () => { $('.tw').classList.toggle('novi', SV.vi === false); viBtn.setAttribute('aria-pressed', String(SV.vi !== false)); };
-      setVi(); viBtn.addEventListener('click', () => { C.sfx('tap'); SV.vi = SV.vi === false; C.keep(); settle(setVi); more(); });
+      setVi(); viBtn.addEventListener('click', () => { C.sfx('tap'); SV.vi = SV.vi === false; C.keep(); settle(() => { setVi(); fit(); }); more(); });
       ask.addEventListener('scroll', more, { passive: true });
       $('.tw').addEventListener('click', (e) => { if (e.target.closest('button')) return; if (rush) rush(); else if (!$('.btn', ask)) early = true; });
       ['touchstart', 'touchend', 'touchcancel'].forEach((t) => log.addEventListener(t, (e) => { held = e.touches.length > 0; }, { passive: true }));
       // điện thoại dọc: câu đáp nằm trong dòng chat, vuốt lên xuống cùng tin nhắn; máy tính và điện thoại xoay ngang có chỗ riêng cho câu đáp
-      const wide = matchMedia('(min-width: 960px), (max-height: 500px) and (min-width: 560px)'), dock = () => { if (gen !== my) return wide.removeEventListener('change', dock); ask.classList.toggle('flow', !wide.matches); (wide.matches ? $('.tw') : log).append(ask); };
+      const wide = matchMedia('(min-width: 960px), (max-height: 500px) and (min-width: 560px)'), dock = () => { if (gen !== my) return wide.removeEventListener('change', dock); ask.classList.toggle('flow', !wide.matches); (wide.matches ? $('.tw') : log).append(ask); fit(); };
       dock(); wide.addEventListener('change', dock);
     };
     /* Mọi thay đổi trong khung chat đi qua settle: tin cũ trượt tới chỗ mới thay vì nhảy, khung đáy cao thấp thế nào cũng vậy. */
@@ -310,6 +318,13 @@ window.Talk = (() => {
     const mark = () => { lastAt = performance.now(); }; // vừa có câu mới: câu sau tính giờ từ đây
     const add = (html, who = null) => { const d = settle(() => list.insertAdjacentHTML('beforeend', html)); lastWho = who; list.lastElementChild.classList.add('in'); return d; };
     const more = () => ask.classList.toggle('more', ask.scrollHeight - ask.clientHeight - ask.scrollTop > 8); // còn câu đáp bên dưới: mép dưới mờ dần
+    // điện thoại xoay ngang: chọn cỡ chữ lớn nhất mà cả ba câu còn nằm gọn trong khung. all: các câu sẽ hiện, đo trước để chữ không đổi cỡ giữa chừng.
+    function fit(all = '') {
+      const box = $('.tw-opts', ask); if (!box || ask.classList.contains('flow')) { ask.removeAttribute('data-fit'); return; }
+      const now = box.innerHTML; if (all) { box.innerHTML = all; ask.classList.add('on'); }
+      for (let i = 0; i < 3; i++) { ask.dataset.fit = i; if (ask.scrollHeight <= ask.clientHeight) break; }
+      if (all) box.innerHTML = now;
+    }
     function tray(html) {
       const h = ask.offsetHeight;
       settle(() => { ask.innerHTML = html; ask.scrollTop = 0; ask.classList.add('on'); }); more(); early = false;
@@ -416,16 +431,17 @@ window.Talk = (() => {
         pick(opts[i], $(`.tw-o[data-i="${i}"]`, box).getBoundingClientRect()).catch((e) => { if (e) throw e; });
       };
       keyFn = (e) => { const i = C.opt(e, opts.length); if (i >= 0) { e.preventDefault(); if (i < n) go(i); } else if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); hear(); } };
+      const opt = (o, i) => `<button class="tw-o" type="button" data-i="${i}"><kbd>${esc(C.key(i))}</kbd><span>${lines(o.l)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`;
       // từng câu trượt vào từ bên phải, phía chat của mình, và đẩy các câu trước lên; chọn được ngay khi câu đã hiện, không phải chờ đủ
       for (const o of opts) {
         if (n) await rest(SLOW);
         if (lock) return;
         push(() => {
           if (!box) {
-            ask.innerHTML = `<p class="tw-goal"><span>${goal}</span> <small></small></p><div class="tw-opts" style="--n:${opts.length}"></div>`; box = $('.tw-opts', ask);
+            ask.innerHTML = `<p class="tw-goal"><span>${goal}</span> <small></small></p><div class="tw-opts" style="--n:${opts.length}"></div>`; box = $('.tw-opts', ask); fit(opts.map(opt).join(''));
             box.addEventListener('click', (e) => { const b = e.target.closest('.tw-o'); if (b) go(+b.dataset.i); });
           }
-          box.insertAdjacentHTML('beforeend', `<button class="tw-o" type="button" data-i="${n}"><kbd>${esc(C.key(n))}</kbd><span>${lines(o.l)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`);
+          box.insertAdjacentHTML('beforeend', opt(o, n));
           $('.tw-goal small', ask).textContent = `${++n}/${opts.length}`;
           return box.lastElementChild;
         });
