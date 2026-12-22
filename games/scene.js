@@ -81,7 +81,7 @@ window.Scene = (() => {
     return range(19, 360, 84, 170, 'a') + range(44, 366, 30, 130, 'b') + '<g class="tr">' + root + back + wood + leaf + '</g>';
   }
 
-  /* 填 Điền ngữ pháp: cây cầu thiếu một nhịp ở giữa, điền đúng thì nhịp cầu hạ xuống khớp vào */
+  /* 填 Điền từ: cây cầu thiếu một nhịp ở giữa, điền đúng thì nhịp cầu hạ xuống khớp vào */
   function bridge() {
     const y = 292, P = [-60, 90, 240, 390, 540]; let s = range(27, 360, 120, 180, 'a') + range(63, 366, 34, 120, 'b'), span = '', lamps = '';
     for (const x of P) for (const q of [x, 1200 - x]) { const d = q < 600 ? 1 : -1; if (Math.abs(q - 600) > 61) span += `<path class="c" d="M${q - 11} ${y}h22v84h-22Z"/>`; if (Math.abs(q + 150 * d - 600) >= 60 && Math.abs(q - 600) > 61) span += `<path class="c" d="M${q} ${y}h${150 * d}v84h${-10 * d}Q${q + 140 * d} ${y + 18} ${q + 75 * d} ${y + 18}T${q + 10 * d} ${y + 84}h${-10 * d}Z"/>`; }
