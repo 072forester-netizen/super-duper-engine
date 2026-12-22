@@ -94,6 +94,13 @@
     if (R.est && (!SV.est || R.est.n > SV.est.n || (R.est.n === SV.est.n && R.est.t > SV.est.t))) SV.est = R.est;
     if (R.seen) { SV.seen = SV.seen || {}; each(R.seen, (k, v) => { const l = SV.seen[k]; SV.seen[k] = l ? l.map((n, i) => Math.max(n, v[i] || 0)) : v; }); }
     if (R.tie) SV.tie = newer ? Object.assign({}, SV.tie, R.tie) : Object.assign({}, R.tie, SV.tie);
+    // cặp dễ nhầm chờ gặp lại (AGAIN trong story.js): từng cặp theo máy đổi nó sau (t)
+    if (R.rv) {
+      const A = SV.rv = Object.assign({ c: 0, m: {}, ok: {}, t: {} }, SV.rv), T = R.rv.t || {}, late = (k) => (T[k] || 0) > (A.t[k] || 0);
+      const pick = (f) => Object.fromEntries(Object.entries(A[f]).filter(([k]) => !late(k)).concat(Object.entries(R.rv[f] || {}).filter(([k]) => late(k))));
+      const m = pick('m'), ok = pick('ok'); A.m = m; A.ok = ok; A.c = Math.max(A.c, R.rv.c || 0);
+      each(T, (k, v) => { if (late(k)) A.t[k] = v; });
+    }
     // ván đang dở: theo máy chơi sau; mở đúng vai của ván đó
     if (newer || (!SV.rt && !SV.run && R.run)) { SV.run = R.run || null; SV.rt = R.rt || 0; if (SV.run) SV.role = ''; }
     storyKeep();
