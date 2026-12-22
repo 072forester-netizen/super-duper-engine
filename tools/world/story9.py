@@ -1,7 +1,7 @@
 """Chương sau của sáu truyện dài (trinh thám, xuyên không, khởi nghiệp, tình cảm, sinh tồn, tòa soạn). Được story.py nạp sau story8.py.
-Lời thoại ở story9a.txt (chương 2), story9b.txt và story9c.txt (chương 3), story9d.txt và story9e.txt (chương 4); cách viết: xem đầu story7.py. them(vai, chương) nối chương vào cuối vai."""
+Lời thoại ở story9a.txt (chương 2), story9b.txt và story9c.txt (chương 3), story9d.txt và story9e.txt (chương 4), story9f.txt và story9g.txt (chương 5, kết); cách viết: xem đầu story7.py. them(vai, chương) nối chương vào cuối vai."""
 def them(id, chs): next(r for r in W['roles'] if r['id'] == id)['chs'].extend(chs.split())
-dung('story9a.txt'); dung('story9b.txt'); dung('story9c.txt'); dung('story9d.txt'); dung('story9e.txt')
+dung('story9a.txt'); dung('story9b.txt'); dung('story9c.txt'); dung('story9d.txt'); dung('story9e.txt'); dung('story9f.txt'); dung('story9g.txt')
 P('qin', '秦先生', 'Qín xiān shēng', 'ông Tần, người có con thỏ thứ hai', '秦', 'v', 'm', [.8, .84], 'Điềm đạm, úp mở, tìm người suốt hai mươi năm.')
 P('yushi', '老玉匠', 'lǎo yù jiàng', 'người thợ ngọc già', '匠', 'o', 'm', [.7, .88], 'Gắt gỏng, nói tới cha thì dịu hẳn.')
 P('paimai', '拍賣員', 'pāi mài yuán', 'nhân viên nhà đấu giá', '拍', 'b', 'f', [1.04, .98], 'Lịch sự lạnh lùng, hé lộ đúng nửa câu.')
@@ -33,3 +33,8 @@ P('shenqing', '國家公園人員', 'guó jiā gōng yuán rén yuán', 'nhân v
 P('gongren2', '工廠工人', 'gōng chǎng gōng rén', 'người công nhân có con học trường làng', '工', 'b', 'm', [.8, .9], 'Cộc lốc, mệt, giấu một bí mật trong túi áo.')
 them('trinh', 'trinh4'); them('xuyen', 'xuyen4'); them('mo', 'mo4'); them('yeu', 'yeu4'); them('nui', 'nui4'); them('toa', 'toa4')
 W['facts'] += [['tm2', 'yushi', 'Bốn mươi năm hận một cái tủ, nhưng năm nào cũng thay vải che.'], ['tm3', 'paimai', 'Từng ghi lùi ngày ba hôm để cứu một cái tủ.'], ['tn1', 'waipo', 'Có một khuôn mặt nghĩ thế nào cũng không nhớ ra.'], ['tn2', 'xiubiao2', 'Chờ bốn mươi sáu năm, không dám đi du lịch.'], ['to2', 'weisheng', 'Nghĩ rằng quán để tâm là quán hỏi chỗ nào làm tốt hơn.'], ['to3', 'aman', 'Sợ hơn khi bạn không nói rằng bạn cũng sợ.'], ['tp2', 'xiama', 'Không cần con "tốt lắm", chỉ cần biết có ai ở bên con.'], ['tp3', 'wenmao', 'Hồi trẻ từng bỏ lỡ cơ hội sang Nhật vì sợ.'], ['tq3', 'linma', 'Để ý thấy đầu gối anh Quan đau.'], ['tr3', 'gongren2', 'Chính tay nối cái ống xả.'], ['tr5', 'laojizhe', 'Con số viết sai làm một gia đình mất nhà.']]
+
+P('lan2x', '三樓小妹妹', 'sān lóu xiǎo mèi mei', 'cô bé hàng xóm tầng ba', '妹', 'y', 'f', [1.45, 1.02], 'Thật thà, hỏi những câu người lớn quên hỏi.')
+P('xinren', '新人記者', 'xīn rén jì zhě', 'phóng viên mới vào nghề', '新', 'g', 'm', [1.12, 1.18], 'Lắp bắp, hăng hái, việc gì cũng ghi vào sổ.')
+them('trinh', 'trinh5'); them('xuyen', 'xuyen5'); them('mo', 'mo5'); them('yeu', 'yeu5'); them('nui', 'nui5'); them('toa', 'toa5')
+W['facts'] += [['ts3', 'zhao', 'Luyện bốn mươi phút trước khi tặng vợ chiếc nhẫn.'], ['ts4', 'apo', 'Tin rằng thỏ ngọc cũng phải được ngắm trăng.'], ['tt3', 'xiubiao2', 'Vừa học được cách nói chuyện với bà ấy của hiện tại.'], ['tu2', 'dianzhang', 'Muốn mở quán để nói với mẹ: con tới rồi.'], ['tu3', 'jingli', 'Đã đóng mười chín quán, lần nào cũng đi lấy chìa khóa một mình.'], ['tv3', 'qiaoma', 'Được cầu hôn trong một đêm bão, bằng câu "em ăn no chưa".'], ['tw4', 'guan', 'Lần đầu tiên tự quyết định quay đầu.'], ['tx4', 'laojizhe', 'Giữ lại cả hai mươi bảy bài viết sai.']]
