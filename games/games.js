@@ -1173,7 +1173,7 @@
       Object.assign(DUEL, { on: true, ff: false, oppFF: false, code: P.code, game: P.game, seen: {}, ok: DUEL.mix ? DUEL.ok : 0, n: DUEL.mix ? DUEL.n : 0, vs: P.vs, round: P.round == null ? null : P.round });
       /* Hỗn hợp (người dùng 2026-12-21): tắt pinyin và nghĩa tiếng Việt, nhạc dàn nhạc gay cấn tăng dần */
       if (P.round != null) { document.documentElement.classList.add('duel-mix'); applySettings(); }
-      seedRand(P.seed); Rank.begin(); vsShow(); o.go();
+      DUEL.seed = P.seed; seedRand(P.seed); Rank.begin(); vsShow(); o.go();
     }
   }
   function resultScreen(o) {
@@ -1797,7 +1797,8 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       time: () => (G.fill.lv === 'all' ? 'Mỗi câu 12–26 giây tùy cấp của câu' : `Mỗi câu <b>${TIME.fill(G.fill.lv, { zh: '', a: '' })} giây</b>`) + ' · đoạn văn có thêm giờ đọc',
       note: 'Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván. Đúng được 10 điểm, cộng thêm điểm theo thời gian còn lại (tối đa +10). Câu sai gặp lại ở ván sau. Máy tính: phím 1–4.',
       duel: 'fill',
-      go: () => flLoad().then(() => playFill(G.fill.lv || 'A2', G.fill.src || 'all'), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Câu Điền Từ.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
+      go: () => flLoad().then(() => { if (DUEL.on) seedRand(DUEL.seed); playFill(G.fill.lv || 'A2', G.fill.src || 'all'); },   // đấu: gieo lại sau khi tải để hai máy ra cùng câu
+        () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Câu Điền Từ.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
     });
   }
   function playFill(lv, src) {
