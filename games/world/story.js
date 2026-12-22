@@ -8,9 +8,9 @@ window.STORY = {
     "who": "lin",
     "mood": "calm",
     "l": [
-     "你好，你找誰？",
-     "Nǐ hǎo, nǐ zhǎo shuí?",
-     "Chào cháu, cháu tìm ai?"
+     "哎唷，都八點了，還下這麼大的雨！你找誰啊？",
+     "Āi yō, dōu bā diǎn le, hái xià zhè me dà de yǔ! Nǐ zhǎo shuí a?",
+     "Ối dào, tám giờ rồi mà còn mưa to thế này! Cháu tìm ai đấy?"
     ],
     "g": "Cho cô biết bạn là ai và tới đây làm gì.",
     "o": [
@@ -38,9 +38,9 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "哎，先別急。你有什麼事？",
-       "Āi, xiān bié jí. Nǐ yǒu shén me shì?",
-       "Ấy, từ từ đã. Cháu có việc gì?"
+       "哎唷，先別急啦。你有什麼事啊？",
+       "Āi yō, xiān bié jí la. Nǐ yǒu shén me shì a?",
+       "Ối dào, từ từ đã nào. Cháu có việc gì thế?"
       ],
       "why": "Đúng ngữ pháp nhưng cộc. Gặp người lớn lần đầu nên chào 您好 và nói lý do mình tới trước khi hỏi.",
       "mood": "worry"
@@ -54,24 +54,28 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "買？我的房子不賣喔！",
-       "Mǎi? Wǒ de fáng zi bú mài o!",
-       "Mua? Nhà cô không bán đâu nhé!"
+       "買？哎唷，阿姨的房子不賣啦！",
+       "Mǎi? Āi yō, ā yí de fáng zi bú mài la!",
+       "Mua á? Ối dào, nhà cô không bán đâu!"
       ],
       "why": "買 là mua. Thuê nhà là 租房子, dọn vào ở là 搬進來.",
       "mood": "worry"
      }
     ],
-    "nar": "Tám giờ tối, trời mưa. Bạn là Minh An, vừa xuống máy bay, kéo vali tới phố Nguyệt Hà. Một cô mở cửa nhà trọ."
+    "nar": "Tám giờ tối, trời mưa. Bạn là Minh An, vừa xuống máy bay, kéo vali tới phố Nguyệt Hà. Một cô mở cửa nhà trọ.",
+    "at": [
+     5,
+     1200
+    ]
    },
    "s2": {
     "bg": "hem",
     "who": "lin",
     "mood": "happy",
     "l": [
-     "喔，明安！我等你很久了。你吃飽了嗎？",
-     "O, Míng Ān! Wǒ děng nǐ hěn jiǔ le. Nǐ chī bǎo le ma?",
-     "Ồ, Minh An! Cô chờ cháu lâu rồi. Cháu ăn cơm chưa?"
+     "哎唷，是明安啊！阿姨等你很久了。你吃飽了嗎？",
+     "Āi yō, shì Míng Ān a! Ā yí děng nǐ hěn jiǔ le. Nǐ chī bǎo le ma?",
+     "Ối dào, Minh An đấy à! Cô chờ cháu lâu lắm rồi. Cháu ăn cơm chưa?"
     ],
     "g": "Đáp lại lời hỏi thăm của cô.",
     "o": [
@@ -85,9 +89,9 @@ window.STORY = {
       "rel": 1,
       "go": "s4",
       "r": [
-       "那怎麼行！巷口的咖啡館有熱湯，等一下快去吃。",
-       "Nà zěn me xíng! Xiàng kǒu de kā fēi guǎn yǒu rè tāng, děng yí xià kuài qù chī.",
-       "Thế sao được! Quán cà phê đầu hẻm có súp nóng, lát nữa đi ăn ngay nhé."
+       "還沒吃？那怎麼行！巷口的咖啡館有熱湯，等一下快去吃，聽到沒？",
+       "Hái méi chī? Nà zěn me xíng! Xiàng kǒu de kā fēi guǎn yǒu rè tāng, děng yí xià kuài qù chī, tīng dào méi?",
+       "Chưa ăn á? Thế sao được! Quán cà phê đầu hẻm có súp nóng, lát nữa đi ăn ngay, nghe chưa?"
       ],
       "set": "doi",
       "nat": [
@@ -106,9 +110,9 @@ window.STORY = {
       "rel": 1,
       "go": "s4",
       "r": [
-       "那就好。想喝熱的，巷口有一家咖啡館，老闆人很好。",
-       "Nà jiù hǎo. Xiǎng hē rè de, xiàng kǒu yǒu yì jiā kā fēi guǎn, lǎo bǎn rén hěn hǎo.",
-       "Vậy thì tốt. Muốn uống gì nóng thì đầu hẻm có quán cà phê, ông chủ tốt lắm."
+       "那就好，那就好。想喝熱的，巷口有一家咖啡館，老闆人很好啦。",
+       "Nà jiù hǎo, nà jiù hǎo. Xiǎng hē rè de, xiàng kǒu yǒu yì jiā kā fēi guǎn, lǎo bǎn rén hěn hǎo la.",
+       "Thế thì tốt, thế thì tốt. Muốn uống gì nóng thì đầu hẻm có quán cà phê, ông chủ tốt lắm."
       ]
      },
      {
@@ -120,8 +124,8 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "沒有啦，阿姨只是關心你。",
-       "Méi yǒu la, ā yí zhǐ shì guān xīn nǐ.",
+       "沒有啦，阿姨只是關心你嘛。",
+       "Méi yǒu la, ā yí zhǐ shì guān xīn nǐ ma.",
        "Có gì đâu, cô chỉ quan tâm cháu thôi mà."
       ],
       "why": "你吃飽了嗎 là lời hỏi thăm thân mật của người Đài Loan, không phải tra hỏi. Chỉ cần đáp 吃飽了 hoặc 還沒.",
@@ -134,9 +138,9 @@ window.STORY = {
     "who": "lin",
     "mood": "calm",
     "l": [
-     "房租一個月八千五，水費包在裡面，電費另外算。",
-     "Fáng zū yí ge yuè bā qiān wǔ, shuǐ fèi bāo zài lǐ miàn, diàn fèi lìng wài suàn.",
-     "Tiền nhà một tháng 8.500, đã gồm tiền nước, tiền điện tính riêng."
+     "來來來，阿姨跟你說。房租一個月八千五，水費包在裡面，電費另外算。",
+     "Lái lái lái, ā yí gēn nǐ shuō. Fáng zū yí ge yuè bā qiān wǔ, shuǐ fèi bāo zài lǐ miàn, diàn fèi lìng wài suàn.",
+     "Nào nào, cô bảo này. Tiền nhà một tháng 8.500, đã gồm tiền nước, tiền điện tính riêng."
     ],
     "g": "Bạn chưa rõ tiền điện. Hỏi lại cho chắc.",
     "o": [
@@ -164,9 +168,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "就是你開燈、吹冷氣要付的錢啊。",
-       "Jiù shì nǐ kāi dēng, chuī lěng qì yào fù de qián a.",
-       "Là tiền cháu trả khi bật đèn, bật máy lạnh đó."
+       "哎唷，就是你開燈、吹冷氣要付的錢啊。",
+       "Āi yō, jiù shì nǐ kāi dēng, chuī lěng qì yào fù de qián a.",
+       "Ối dào, là tiền cháu trả khi bật đèn, bật máy lạnh đó."
       ],
       "why": "Câu này hỏi \"tiền điện là cái gì\". Muốn hỏi cách tính thì dùng 怎麼算.",
       "mood": "worry"
@@ -180,9 +184,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不是喔，包水不包電。",
-       "Bú shì o, bāo shuǐ bù bāo diàn.",
-       "Không đâu, gồm nước chứ không gồm điện."
+       "沒有沒有，包水不包電啦。",
+       "Méi yǒu méi yǒu, bāo shuǐ bù bāo diàn la.",
+       "Không không, gồm nước chứ không gồm điện đâu."
       ],
       "why": "另外算 nghĩa là tính riêng. Cô nói tiền nước gồm trong tiền nhà (包在裡面), còn tiền điện thì không.",
       "mood": "worry"
@@ -194,9 +198,9 @@ window.STORY = {
     "who": "lin",
     "mood": "calm",
     "l": [
-     "看電表，一度五塊。還有，晚上十一點以後請小聲一點，樓下的爺爺很早睡。",
-     "Kàn diàn biǎo, yí dù wǔ kuài. Hái yǒu, wǎn shàng shí yī diǎn yǐ hòu qǐng xiǎo shēng yì diǎn, lóu xià de yé ye hěn zǎo shuì.",
-     "Xem đồng hồ điện, một số năm đồng. Còn nữa, sau 11 giờ đêm nhớ nhỏ tiếng, ông cụ ở tầng dưới ngủ sớm."
+     "看電表，一度五塊。還有啊，晚上十一點以後要小聲一點，樓下的爺爺很早睡喔。",
+     "Kàn diàn biǎo, yí dù wǔ kuài. Hái yǒu a, wǎn shàng shí yī diǎn yǐ hòu yào xiǎo shēng yì diǎn, lóu xià de yé ye hěn zǎo shuì o.",
+     "Xem đồng hồ điện, một số năm đồng. Còn nữa này, sau 11 giờ đêm phải nhỏ tiếng, ông cụ tầng dưới ngủ sớm đấy."
     ],
     "g": "Cho cô biết bạn đã hiểu.",
     "o": [
@@ -224,9 +228,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "你幾點睡都可以，小聲就好。",
-       "Nǐ jǐ diǎn shuì dōu kě yǐ, xiǎo shēng jiù hǎo.",
-       "Cháu ngủ mấy giờ cũng được, nhỏ tiếng là được."
+       "哎唷，你幾點睡都可以，小聲就好啦。",
+       "Āi yō, nǐ jǐ diǎn shuì dōu kě yǐ, xiǎo shēng jiù hǎo la.",
+       "Ối dào, cháu ngủ mấy giờ cũng được, nhỏ tiếng là được."
       ],
       "why": "Cô không hỏi giờ ngủ của bạn. Cô nhờ bạn giữ yên lặng, nên đáp là mình sẽ làm theo."
      },
@@ -239,9 +243,9 @@ window.STORY = {
       ],
       "rel": -2,
       "r": [
-       "明安，不可以這樣說喔。",
-       "Míng Ān, bù kě yǐ zhè yàng shuō o.",
-       "Minh An, không nên nói thế nhé."
+       "明安啊，不可以這樣說話喔。",
+       "Míng Ān a, bù kě yǐ zhè yàng shuō huà o.",
+       "Minh An à, không được nói thế nhé."
       ],
       "why": "Câu này nghe như đòi người lớn tuổi phải đổi vì mình, khá vô lễ.",
       "mood": "worry"
@@ -295,16 +299,20 @@ window.STORY = {
       "why": "把 + đồ vật + 丟掉 là câu đúng. Nhưng bạn cầm sổ lên rồi lại đặt xuống: có người đang chờ ai đó trong dòng chữ này."
      }
     ],
-    "nar": "Cô Lâm đưa bạn lên phòng 302 rồi xuống nhà. Trên bàn có một cuốn sổ cũ bìa nâu. Trang cuối viết:"
+    "nar": "Cô Lâm đưa bạn lên phòng 302 rồi xuống nhà. Trên bàn có một cuốn sổ cũ bìa nâu. Trang cuối viết:",
+    "at": [
+     5,
+     1215
+    ]
    },
    "s7": {
     "bg": "phong",
     "who": "lin",
     "mood": "worry",
     "l": [
-     "啊，那是以前的房客留下來的。她姓何，五年前搬走了。",
-     "A, nà shì yǐ qián de fáng kè liú xià lái de. Tā xìng Hé, wǔ nián qián bān zǒu le.",
-     "À, của người thuê trước để lại đấy. Cô ấy họ Hà, dọn đi năm năm trước rồi."
+     "啊，那個喔！那是以前的房客留下來的啦。她姓何，五年前就搬走了。",
+     "A, nà ge o! Nà shì yǐ qián de fáng kè liú xià lái de la. Tā xìng Hé, wǔ nián qián jiù bān zǒu le.",
+     "À, cái đó hả! Của người thuê trước để lại đấy. Cô ấy họ Hà, dọn đi từ năm năm trước rồi."
     ],
     "g": "Hỏi thêm hoặc ngỏ ý giúp.",
     "o": [
@@ -318,9 +326,9 @@ window.STORY = {
       "rel": 1,
       "go": "s8",
       "r": [
-       "她說想去南部，後來就沒有消息了。你去問問咖啡館的周老闆吧。",
-       "Tā shuō xiǎng qù nán bù, hòu lái jiù méi yǒu xiāo xī le. Nǐ qù wèn wen kā fēi guǎn de Zhōu lǎo bǎn ba.",
-       "Cô ấy nói muốn vào miền Nam, sau đó thì bặt tin. Cháu thử hỏi ông chủ Chu ở quán cà phê xem."
+       "她說想去南部，後來就沒有消息了，唉。你去問問咖啡館的周老闆啦。",
+       "Tā shuō xiǎng qù nán bù, hòu lái jiù méi yǒu xiāo xī le, āi. Nǐ qù wèn wen kā fēi guǎn de Zhōu lǎo bǎn la.",
+       "Cô ấy nói muốn vào miền Nam, sau đó thì bặt tin, haizz. Cháu đi hỏi ông chủ Chu ở quán cà phê xem."
       ],
       "set": "ho",
       "nat": [
@@ -339,9 +347,9 @@ window.STORY = {
       "rel": 2,
       "go": "s8",
       "r": [
-       "你真熱心！去問問咖啡館的周老闆吧，他認識很多人。",
-       "Nǐ zhēn rè xīn! Qù wèn wen kā fēi guǎn de Zhōu lǎo bǎn ba, tā rèn shì hěn duō rén.",
-       "Cháu tốt bụng quá! Đi hỏi ông chủ Chu ở quán cà phê nhé, ông ấy quen nhiều người."
+       "哎唷，你真熱心！去問問咖啡館的周老闆啦，他認識很多人。",
+       "Āi yō, nǐ zhēn rè xīn! Qù wèn wen kā fēi guǎn de Zhōu lǎo bǎn la, tā rèn shì hěn duō rén.",
+       "Ối dào, cháu tốt bụng quá! Đi hỏi ông chủ Chu ở quán cà phê ấy, ông ấy quen nhiều người."
       ],
       "mood": "happy",
       "set": "ho"
@@ -355,9 +363,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "我剛剛說了，她姓何啊。",
-       "Wǒ gāng gāng shuō le, tā xìng Hé a.",
-       "Cô vừa nói rồi mà, cô ấy họ Hà."
+       "哎唷，阿姨剛剛說了，她姓何啊。",
+       "Āi yō, ā yí gāng gāng shuō le, tā xìng Hé a.",
+       "Ối dào, cô vừa nói rồi mà, cô ấy họ Hà."
       ],
       "why": "Cô đã nói 她姓何. Nếu nghe không kịp, hãy nói 不好意思，可以再說一次嗎？"
      }
@@ -369,9 +377,9 @@ window.STORY = {
     "who": "qing",
     "mood": "calm",
     "l": [
-     "歡迎光臨！哇，你全身都濕了！要不要先擦一擦？",
-     "Huān yíng guāng lín! Wa, nǐ quán shēn dōu shī le! Yào bú yào xiān cā yì cā?",
-     "Chào mừng quý khách! Ôi, bạn ướt hết rồi! Có muốn lau khô trước không?"
+     "歡迎光臨～！哇，你全身都濕了耶！要不要先擦一擦？",
+     "Huān yíng guāng lín! Wā, nǐ quán shēn dōu shī le ye! Yào bú yào xiān cā yì cā?",
+     "Chào mừng quý khách! Oa, bạn ướt hết cả rồi kìa! Lau khô trước đã nhé?"
     ],
     "g": "Nhận lời giúp.",
     "o": [
@@ -400,9 +408,9 @@ window.STORY = {
       "rel": -2,
       "go": "s9",
       "r": [
-       "喔……好，我知道了。",
-       "O… hǎo, wǒ zhī dào le.",
-       "Ồ… vâng, mình biết rồi."
+       "喔……好喔，那我知道了。",
+       "O… hǎo o, nà wǒ zhī dào le.",
+       "Ồ… vâng ạ, vậy mình biết rồi."
       ],
       "why": "Từ chối bằng 不要 nghe gắt. Khi người ta có ý tốt, nên nói 不用了，謝謝.",
       "mood": "worry"
@@ -416,24 +424,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "洗澡？我們這裡是咖啡館耶！",
-       "Xǐ zǎo? Wǒ mén zhè lǐ shì kā fēi guǎn ye!",
-       "Tắm á? Ở đây là quán cà phê mà!"
+       "蛤？洗澡？我們這裡是咖啡館耶！",
+       "Há? Xǐ zǎo? Wǒ mén zhè lǐ shì kā fēi guǎn ye!",
+       "Hả? Tắm á? Ở đây là quán cà phê mà!"
       ],
       "why": "擦 là lau, 洗澡 là tắm. Tiểu Tình chỉ hỏi bạn có muốn lau khô người không.",
       "mood": "worry"
      }
     ],
-    "nar": "Bạn ôm cuốn sổ chạy qua cơn mưa tới quán cà phê đầu hẻm. Một bạn nhân viên tròn mắt nhìn bạn."
+    "nar": "Bạn ôm cuốn sổ chạy qua cơn mưa tới quán cà phê đầu hẻm. Một bạn nhân viên tròn mắt nhìn bạn.",
+    "at": [
+     5,
+     1230
+    ]
    },
    "s9": {
     "bg": "quan",
     "who": "qing",
     "mood": "happy",
     "l": [
-     "今天很冷，我推薦熱薑茶。你想喝什麼？",
-     "Jīn tiān hěn lěng, wǒ tuī jiàn rè jiāng chá. Nǐ xiǎng hē shén me?",
-     "Hôm nay lạnh, mình gợi ý trà gừng nóng. Bạn muốn uống gì?"
+     "今天超冷的，我超推薦熱薑茶！你想喝什麼？",
+     "Jīn tiān chāo lěng de, wǒ chāo tuī jiàn rè jiāng chá! Nǐ xiǎng hē shén me?",
+     "Hôm nay siêu lạnh luôn, mình cực kỳ gợi ý trà gừng nóng! Bạn muốn uống gì?"
     ],
     "g": "Gọi đồ uống.",
     "o": [
@@ -462,9 +474,9 @@ window.STORY = {
       "rel": 1,
       "go": "s10",
       "r": [
-       "可以啊！那我幫你做無糖的。",
-       "Kě yǐ a! Nà wǒ bāng nǐ zuò wú táng de.",
-       "Được chứ! Vậy mình làm không đường cho bạn."
+       "可以啊！那我幫你做無糖的喔！",
+       "Kě yǐ a! Nà wǒ bāng nǐ zuò wú táng de o!",
+       "Được chứ! Vậy mình làm không đường cho bạn nha!"
       ]
      },
      {
@@ -476,9 +488,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "一個熱……什麼？",
-       "Yí ge rè… shén me?",
-       "Một cái nóng… gì cơ?"
+       "蛤？一個熱……什麼？",
+       "Há? Yí ge rè… shén me?",
+       "Hả? Một cái nóng… gì cơ?"
       ],
       "why": "熱 là tính từ, phải có tên món đi sau. Đồ uống đếm bằng 杯: 一杯熱薑茶.",
       "mood": "worry"
@@ -487,9 +499,9 @@ window.STORY = {
     "alt": {
      "need": "doi",
      "l": [
-      "林阿姨打電話來，說你還沒吃飯，我留了一碗熱湯給你。你想喝什麼？",
-      "Lín ā yí dǎ diàn huà lái, shuō nǐ hái méi chī fàn, wǒ liú le yì wǎn rè tāng gěi nǐ. Nǐ xiǎng hē shén me?",
-      "Cô Lâm vừa gọi, bảo bạn chưa ăn, nên mình để phần bạn một bát súp nóng rồi. Bạn muốn uống gì?"
+      "欸欸，林阿姨打電話來，說你還沒吃飯，我留了一碗熱湯給你喔！你想喝什麼？",
+      "Èi èi, Lín ā yí dǎ diàn huà lái, shuō nǐ hái méi chī fàn, wǒ liú le yì wǎn rè tāng gěi nǐ o! Nǐ xiǎng hē shén me?",
+      "Này này, cô Lâm vừa gọi, bảo bạn chưa ăn, mình để phần bạn một bát súp nóng rồi đó! Bạn muốn uống gì?"
      ]
     }
    },
@@ -498,9 +510,9 @@ window.STORY = {
     "who": "zhou",
     "mood": "worry",
     "l": [
-     "這本筆記本……你從哪裡拿到的？",
-     "Zhè běn bǐ jì běn… nǐ cóng nǎ lǐ ná dào de?",
-     "Cuốn sổ này… cháu lấy ở đâu ra?"
+     "……這本筆記本，你從哪裡拿到的？",
+     "… zhè běn bǐ jì běn, nǐ cóng nǎ lǐ ná dào de?",
+     "…Cuốn sổ này, cháu lấy ở đâu?"
     ],
     "g": "Giải thích vì sao bạn có cuốn sổ.",
     "o": [
@@ -528,9 +540,9 @@ window.STORY = {
       ],
       "rel": -2,
       "r": [
-       "是嗎？可是上面寫的不是你的名字。",
-       "Shì ma? Kě shì shàng miàn xiě de bú shì nǐ de míng zì.",
-       "Vậy à? Nhưng tên ghi trên đó không phải tên cháu."
+       "是嗎？上面寫的不是你的名字。",
+       "Shì ma? Shàng miàn xiě de bú shì nǐ de míng zì.",
+       "Vậy sao? Tên ghi trên đó không phải tên cháu."
       ],
       "why": "Ông hỏi 從哪裡 (từ đâu). Nói dối ở đây làm ông mất lòng tin."
      },
@@ -543,23 +555,27 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "我不是問你，我是問這本筆記本。",
-       "Wǒ bú shì wèn nǐ, wǒ shì wèn zhè běn bǐ jì běn.",
-       "Chú không hỏi cháu, chú hỏi cuốn sổ này."
+       "我沒問你。我問的是筆記本。",
+       "Wǒ méi wèn nǐ. Wǒ wèn de shì bǐ jì běn.",
+       "Chú không hỏi cháu. Chú hỏi cuốn sổ."
       ],
       "why": "從哪裡來 hỏi người, còn 從哪裡拿到 hỏi đồ vật lấy ở đâu."
      }
     ],
-    "nar": "Ông chủ mang trà ra, thấy cuốn sổ trên bàn thì khựng lại."
+    "nar": "Ông chủ mang trà ra, thấy cuốn sổ trên bàn thì khựng lại.",
+    "at": [
+     5,
+     1238
+    ]
    },
    "s11": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "這是小蓮的字。每個星期五，都有一位老先生坐在窗邊等她。",
-     "Zhè shì Xiǎo Lián de zì. Měi ge xīng qí wǔ, dōu yǒu yí wèi lǎo xiān shēng zuò zài chuāng biān děng tā.",
-     "Đây là chữ của Tiểu Liên. Thứ Sáu nào cũng có một ông cụ ngồi bên cửa sổ chờ cô ấy."
+     "小蓮的字。每個星期五，有一位老先生坐在窗邊，等她。",
+     "Xiǎo Lián de zì. Měi ge xīng qí wǔ, yǒu yí wèi lǎo xiān shēng zuò zài chuāng biān, děng tā.",
+     "Chữ của Tiểu Liên. Mỗi thứ Sáu, có một ông cụ ngồi bên cửa sổ, chờ cô ấy."
     ],
     "g": "Hỏi tiếp để hiểu câu chuyện.",
     "o": [
@@ -573,9 +589,9 @@ window.STORY = {
       "rel": 3,
       "go": "s12",
       "r": [
-       "對！你怎麼知道？……那位老先生也姓何。",
-       "Duì! Nǐ zěn me zhī dào?… nà wèi lǎo xiān shēng yě xìng Hé.",
-       "Đúng! Sao cháu biết?… Ông cụ ấy cũng họ Hà."
+       "對。你怎麼知道？……那位老先生，也姓何。",
+       "Duì. Nǐ zěn me zhī dào?… nà wèi lǎo xiān shēng, yě xìng Hé.",
+       "Đúng. Sao cháu biết?… Ông cụ ấy cũng họ Hà."
       ],
       "set": "manh",
       "need": "ho",
@@ -605,9 +621,9 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "……他在等人，這才是重點。",
-       "… tā zài děng rén, zhè cái shì zhòng diǎn.",
-       "…Ông ấy đang chờ người, đó mới là điều quan trọng."
+       "……他在等人。這才是重點。",
+       "… tā zài děng rén. Zhè cái shì zhòng diǎn.",
+       "…Ông ấy đang chờ người. Đó mới là điều quan trọng."
       ],
       "why": "老先生 đã có nghĩa là ông cụ. Câu hỏi này lạc khỏi chuyện chính: ai chờ ai, chờ vì sao.",
       "mood": "worry"
@@ -619,9 +635,9 @@ window.STORY = {
     "who": "he",
     "mood": "calm",
     "l": [
-     "年輕人，你剛剛說……小蓮？",
-     "Nián qīng rén, nǐ gāng gāng shuō… Xiǎo Lián?",
-     "Bạn trẻ, cháu vừa nói… Tiểu Liên?"
+     "年輕人啊……你剛剛說的，是小蓮嗎？",
+     "Nián qīng rén a… nǐ gāng gāng shuō de, shì Xiǎo Lián ma?",
+     "Cháu trẻ ơi… cháu vừa nói, là Tiểu Liên phải không?"
     ],
     "g": "Quyết định của bạn.",
     "o": [
@@ -659,23 +675,27 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "是嗎？可是我聽得很清楚。",
-       "Shì ma? Kě shì wǒ tīng de hěn qīng chu.",
-       "Vậy à? Nhưng ông nghe rất rõ mà."
+       "是嗎……可是啊，爺爺聽得很清楚。",
+       "Shì ma… kě shì a, yé ye tīng de hěn qīng chu.",
+       "Vậy à… nhưng mà, ông nghe rõ lắm."
       ],
       "why": "認錯人 là nhận nhầm người. Ông không nhầm bạn với ai, ông nghe thấy một cái tên. Với người lớn tuổi nên dùng 您."
      }
     ],
-    "nar": "Bên cửa sổ, một ông cụ đội mũ ngẩng lên. Trên bàn ông có hai chiếc tách, một tách trống."
+    "nar": "Bên cửa sổ, một ông cụ đội mũ ngẩng lên. Trên bàn ông có hai chiếc tách, một tách trống.",
+    "at": [
+     5,
+     1246
+    ]
    },
    "eA": {
     "bg": "quan",
     "who": "he",
     "mood": "happy",
     "l": [
-     "五年了……謝謝你，孩子。下星期五，你願意再來嗎？",
-     "Wǔ nián le… xiè xie nǐ, hái zi. Xià xīng qí wǔ, nǐ yuàn yì zài lái ma?",
-     "Năm năm rồi… Cảm ơn cháu. Thứ Sáu tuần sau, cháu lại tới nhé?"
+     "五年了啊……謝謝你，孩子。下星期五，你願意再來陪爺爺坐一坐嗎？",
+     "Wǔ nián le a… xiè xie nǐ, hái zi. Xià xīng qí wǔ, nǐ yuàn yì zài lái péi yé ye zuò yí zuò ma?",
+     "Năm năm rồi đấy… Cảm ơn cháu. Thứ Sáu tuần sau, cháu lại tới ngồi với ông một lát nhé?"
     ],
     "end": [
      "Cuốn sổ về với ông Hà",
@@ -687,9 +707,9 @@ window.STORY = {
     "who": "he",
     "mood": "calm",
     "l": [
-     "沒關係，慢慢來。我每個星期五都在這裡。",
-     "Méi guān xi, màn màn lái. Wǒ měi ge xīng qí wǔ dōu zài zhè lǐ.",
-     "Không sao, cứ từ từ. Thứ Sáu nào ông cũng ở đây."
+     "不急，不急，慢慢來。爺爺每個星期五，都在這裡。",
+     "Bù jí, bù jí, màn màn lái. Yé ye měi ge xīng qí wǔ, dōu zài zhè lǐ.",
+     "Không vội, không vội, cứ từ từ. Thứ Sáu nào ông cũng ở đây."
     ],
     "end": [
      "Bạn giữ cuốn sổ thêm một tuần",
@@ -744,9 +764,9 @@ window.STORY = {
     "who": "zhou",
     "mood": "worry",
     "l": [
-     "你遲到了五分鐘。",
-     "Nǐ chí dào le wǔ fēn zhōng.",
-     "Cháu tới muộn năm phút."
+     "現在六點零五分。你遲到了。",
+     "Xiàn zài liù diǎn líng wǔ fēn. Nǐ chí dào le.",
+     "Bây giờ là sáu giờ năm phút. Cháu đến muộn."
     ],
     "g": "Xin lỗi ông chủ.",
     "o": [
@@ -774,8 +794,8 @@ window.STORY = {
       ],
       "rel": -2,
       "r": [
-       "五分鐘也是遲到。",
-       "Wǔ fēn zhōng yě shì chí dào.",
+       "五分鐘，也是遲到。",
+       "Wǔ fēn zhōng, yě shì chí dào.",
        "Năm phút cũng là muộn."
       ],
       "why": "才……而已 (chỉ… thôi) làm lỗi nghe nhỏ đi, giống như bạn không thấy mình sai."
@@ -789,23 +809,27 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "……「沒關係」應該是我說的吧？",
-       "… “méi guān xi” yīng gāi shì wǒ shuō de ba?",
-       "…\"Không sao\" phải là chú nói chứ?"
+       "……「沒關係」是我說的，不是你說的。",
+       "… “méi guān xi” shì wǒ shuō de, bú shì nǐ shuō de.",
+       "…\"Không sao\" là để chú nói, không phải cháu."
       ],
       "why": "沒關係 là lời của người tha lỗi. Người có lỗi nói 不好意思 hoặc 對不起."
      }
     ],
-    "nar": "Sáu giờ tối, trời bắt đầu mưa. Bạn là 阿海, hôm nay đi làm buổi đầu ở quán cà phê Nguyệt Hà. Ông chủ khoanh tay nhìn bạn."
+    "nar": "Sáu giờ tối, trời bắt đầu mưa. Bạn là 阿海, hôm nay đi làm buổi đầu ở quán cà phê Nguyệt Hà. Ông chủ khoanh tay nhìn bạn.",
+    "at": [
+     5,
+     1085
+    ]
    },
    "w2": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "好。客人進來的時候，第一句要說什麼？",
-     "Hǎo. Kè rén jìn lái de shí hòu, dì yī jù yào shuō shén me?",
-     "Được. Khi khách bước vào, câu đầu tiên phải nói gì?"
+     "好。客人進來，第一句說什麼？",
+     "Hǎo. Kè rén jìn lái, dì yī jù shuō shén me?",
+     "Được. Khách bước vào, câu đầu tiên nói gì?"
     ],
     "g": "Trả lời ông chủ.",
     "o": [
@@ -849,9 +873,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "客人才剛進來，你就要他走？",
-       "Kè rén cái gāng jìn lái, nǐ jiù yào tā zǒu?",
-       "Khách vừa vào mà cháu đã đuổi à?"
+       "客人剛進來，你就要他走？",
+       "Kè rén gāng jìn lái, nǐ jiù yào tā zǒu?",
+       "Khách vừa vào, cháu đã đuổi?"
       ],
       "why": "慢走 là lời tiễn khách khi họ ra về.",
       "mood": "worry"
@@ -863,9 +887,9 @@ window.STORY = {
     "who": "qing",
     "mood": "happy",
     "l": [
-     "嗨，我是小晴！杯子在上面那一層，牛奶在冰箱裡。先幫我拿兩個杯子，好嗎？",
-     "Hāi, wǒ shì Xiǎo Qíng! Bēi zi zài shàng miàn nà yì céng, niú nǎi zài bīng xiāng lǐ. Xiān bāng wǒ ná liǎng ge bēi zi, hǎo ma?",
-     "Chào, mình là Tiểu Tình! Tách ở ngăn trên, sữa ở trong tủ lạnh. Lấy giúp mình hai cái tách trước nhé?"
+     "嗨嗨，我是小晴！杯子在上面那一層，牛奶在冰箱裡喔。先幫我拿兩個杯子，好嗎？",
+     "Hāi hāi, wǒ shì Xiǎo Qíng! Bēi zi zài shàng miàn nà yì céng, niú nǎi zài bīng xiāng lǐ o. Xiān bāng wǒ ná liǎng ge bēi zi, hǎo ma?",
+     "Hi hi, mình là Tiểu Tình! Tách ở ngăn trên, sữa trong tủ lạnh nha. Lấy giúp mình hai cái tách trước nhé?"
     ],
     "g": "Nhận việc. Nghe chưa kịp thì hỏi lại.",
     "o": [
@@ -879,9 +903,9 @@ window.STORY = {
       "rel": 1,
       "go": "w4",
       "r": [
-       "對！你學得很快。",
-       "Duì! Nǐ xué de hěn kuài.",
-       "Đúng rồi! Bạn học nhanh ghê."
+       "對對對！哇，你學得超快的！",
+       "Duì duì duì! Wā, nǐ xué de chāo kuài de!",
+       "Đúng đúng đúng! Oa, bạn học siêu nhanh luôn!"
       ],
       "nat": [
        "好喔，上面那層對不對？",
@@ -899,9 +923,9 @@ window.STORY = {
       "rel": 1,
       "go": "w4",
       "r": [
-       "沒問題。兩個杯子，在上面。",
-       "Méi wèn tí. Liǎng ge bēi zi, zài shàng miàn.",
-       "Không vấn đề gì. Hai cái tách, ở phía trên."
+       "沒問題！兩個杯子，在上面喔！",
+       "Méi wèn tí! Liǎng ge bēi zi, zài shàng miàn o!",
+       "Không thành vấn đề! Hai cái tách, ở phía trên nha!"
       ]
      },
      {
@@ -913,9 +937,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不是牛奶，是杯子喔。",
-       "Bú shì niú nǎi, shì bēi zi o.",
-       "Không phải sữa, là tách nha."
+       "啊，不是牛奶啦，是杯子喔！",
+       "A, bú shì niú nǎi la, shì bēi zi o!",
+       "A, không phải sữa đâu, là tách nha!"
       ],
       "why": "Cô ấy nhắc tới sữa, nhưng việc nhờ nằm sau chữ 幫我: 幫我拿兩個杯子.",
       "mood": "worry"
@@ -927,9 +951,9 @@ window.STORY = {
     "who": "he",
     "mood": "calm",
     "l": [
-     "老樣子，麻煩你了。",
-     "Lǎo yàng zi, má fan nǐ le.",
-     "Như mọi khi nhé, phiền cháu."
+     "六點半，剛剛好……年輕人啊，老樣子，麻煩你了。",
+     "Liù diǎn bàn, gāng gāng hǎo… nián qīng rén a, lǎo yàng zi, má fan nǐ le.",
+     "Sáu rưỡi, vừa đúng giờ… Cháu trẻ à, như mọi khi nhé, phiền cháu."
     ],
     "g": "Ông là khách quen, còn bạn là người mới. Xử lý thế nào?",
     "o": [
@@ -967,24 +991,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "哈哈，老樣子就是「跟平常一樣」的意思。",
-       "Hā hā, lǎo yàng zi jiù shì “gēn píng cháng yí yàng” de yì si.",
-       "Ha ha, \"lão dạng tử\" nghĩa là \"giống mọi khi\" đó."
+       "呵呵……老樣子啊，就是「跟平常一樣」的意思。",
+       "Hē hē… lǎo yàng zi a, jiù shì “gēn píng cháng yí yàng” de yì si.",
+       "Hà hà… \"lão dạng tử\" ấy à, nghĩa là \"giống mọi khi\"."
       ],
       "why": "老樣子 không phải tên món. Khách quen nói vậy để gọi đúng món vẫn uống.",
       "mood": "happy"
      }
     ],
-    "nar": "Cửa mở. Một ông cụ đội mũ bước vào, ngồi xuống chiếc bàn cạnh cửa sổ."
+    "nar": "Cửa mở. Một ông cụ đội mũ bước vào, ngồi xuống chiếc bàn cạnh cửa sổ.",
+    "at": [
+     5,
+     1110
+    ]
    },
    "w5": {
     "bg": "quan",
     "who": "he",
     "mood": "happy",
     "l": [
-     "一杯熱美式，再給我一個空杯子。",
-     "Yì bēi rè měi shì, zài gěi wǒ yí ge kōng bēi zi.",
-     "Một ly Americano nóng, và cho ông thêm một cái tách không."
+     "一杯熱美式……再給爺爺一個空杯子，好嗎？",
+     "Yì bēi rè měi shì… zài gěi yé ye yí ge kōng bēi zi, hǎo ma?",
+     "Một ly Americano nóng… và cho ông thêm một cái tách không, được chứ?"
     ],
     "g": "Xác nhận món.",
     "o": [
@@ -1013,9 +1041,9 @@ window.STORY = {
       "rel": 1,
       "go": "w6",
       "r": [
-       "給我在等的人。等了五年了。",
-       "Gěi wǒ zài děng de rén. Děng le wǔ nián le.",
-       "Cho người ông đang chờ. Chờ năm năm rồi."
+       "給我在等的人啊……等了五年了。",
+       "Gěi wǒ zài děng de rén a… děng le wǔ nián le.",
+       "Cho người ông đang chờ… Chờ năm năm rồi."
       ],
       "mood": "calm",
       "set": "cho"
@@ -1029,9 +1057,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不是兩杯，是一杯，還有一個空的杯子。",
-       "Bú shì liǎng bēi, shì yì bēi, hái yǒu yí ge kōng de bēi zi.",
-       "Không phải hai ly, một ly thôi, và một cái tách không."
+       "不是兩杯喔，孩子。是一杯，還有一個空的杯子。",
+       "Bú shì liǎng bēi o, hái zi. Shì yì bēi, hái yǒu yí ge kōng de bēi zi.",
+       "Không phải hai ly đâu cháu. Một ly thôi, và một cái tách không."
       ],
       "why": "空杯子 là tách không có gì bên trong. 一杯 đếm lượng nước uống, 一個杯子 đếm cái tách."
      }
@@ -1042,9 +1070,9 @@ window.STORY = {
     "who": "qing",
     "mood": "calm",
     "l": [
-     "何爺爺的老樣子是一杯熱美式，再放一個空杯子。",
-     "Hé yé ye de lǎo yàng zi shì yì bēi rè měi shì, zài fàng yí ge kōng bēi zi.",
-     "\"Như mọi khi\" của ông Hà là một ly Americano nóng, đặt thêm một cái tách không."
+     "我跟你說喔，何爺爺的老樣子就是一杯熱美式，再放一個空杯子！",
+     "Wǒ gēn nǐ shuō o, Hé yé ye de lǎo yàng zi jiù shì yì bēi rè měi shì, zài fàng yí ge kōng bēi zi!",
+     "Mình kể bạn nghe nha, \"như mọi khi\" của ông Hà là một ly Americano nóng, đặt thêm một cái tách không!"
     ],
     "g": "Bạn hỏi nhỏ Tiểu Tình. Đáp lại cô ấy.",
     "o": [
@@ -1058,9 +1086,9 @@ window.STORY = {
       "rel": 1,
       "go": "w6",
       "r": [
-       "給他在等的人。他每個星期五都來，等了五年了。",
-       "Gěi tā zài děng de rén. Tā měi ge xīng qí wǔ dōu lái, děng le wǔ nián le.",
-       "Cho người ông ấy đang chờ. Thứ Sáu nào ông cũng tới, chờ năm năm rồi."
+       "給他在等的人喔。他每個星期五都來，等了五年了耶……",
+       "Gěi tā zài děng de rén o. Tā měi ge xīng qí wǔ dōu lái, děng le wǔ nián le ye…",
+       "Cho người ông ấy đang chờ đó. Thứ Sáu nào ông cũng tới, chờ năm năm rồi đấy…"
       ],
       "set": "cho"
      },
@@ -1088,9 +1116,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "「熱」美式當然是熱的啊！",
-       "“rè” měi shì dāng rán shì rè de a!",
-       "Americano \"nóng\" thì đương nhiên là nóng rồi!"
+       "哈哈，「熱」美式當然是熱的啊！",
+       "Hā hā, “rè” měi shì dāng rán shì rè de a!",
+       "Ha ha, Americano \"nóng\" thì đương nhiên là nóng rồi!"
       ],
       "why": "熱 đứng trước tên món là bản nóng, 冰 là bản lạnh: 冰美式.",
       "mood": "happy"
@@ -1102,9 +1130,9 @@ window.STORY = {
     "who": "an",
     "mood": "worry",
     "l": [
-     "不好意思，我可以進來躲雨嗎？",
-     "Bù hǎo yì si, wǒ kě yǐ jìn lái duǒ yǔ ma?",
-     "Xin lỗi, mình vào trú mưa được không?"
+     "那個……不好意思，請問我可以進來躲雨嗎？",
+     "Nà ge… bù hǎo yì si, qǐng wèn wǒ kě yǐ jìn lái duǒ yǔ ma?",
+     "Ờm… xin lỗi, cho mình hỏi mình vào trú mưa được không ạ?"
     ],
     "g": "Đón vị khách ướt sũng.",
     "o": [
@@ -1133,9 +1161,9 @@ window.STORY = {
       "rel": -1,
       "go": "w7",
       "r": [
-       "喔……好，那我點一杯熱薑茶。",
-       "O… hǎo, nà wǒ diǎn yì bēi rè jiāng chá.",
-       "Ồ… vâng, vậy cho mình một trà gừng nóng."
+       "啊，好的……那我點一杯熱薑茶，謝謝。",
+       "A, hǎo de… nà wǒ diǎn yì bēi rè jiāng chá, xiè xie.",
+       "A, vâng… vậy cho mình một trà gừng nóng, cảm ơn bạn."
       ],
       "why": "Không sai, nhưng lạnh lùng với người đang ướt mưa. Mềm hơn: 可以啊，想喝點什麼嗎？"
      },
@@ -1148,23 +1176,27 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "下雨的不是我，是天空啊。",
-       "Xià yǔ de bú shì wǒ, shì tiān kōng a.",
-       "Trời mưa chứ có phải mình mưa đâu."
+       "那個……下雨的不是我，是天空……",
+       "Nà ge… xià yǔ de bú shì wǒ, shì tiān kōng…",
+       "Ờm… trời mưa chứ không phải mình mưa…"
       ],
       "why": "下雨 là trời mưa, người không làm chủ ngữ được. Trú mưa là 躲雨."
      }
     ],
-    "nar": "Tám giờ rưỡi, mưa to hơn. Một bạn áo vàng chạy vào, ôm trong ngực một cuốn sổ cũ."
+    "nar": "Tám giờ rưỡi, mưa to hơn. Một bạn áo vàng chạy vào, ôm trong ngực một cuốn sổ cũ.",
+    "at": [
+     5,
+     1230
+    ]
    },
    "w7": {
     "bg": "quan",
     "who": "an",
     "mood": "calm",
     "l": [
-     "謝謝，我叫明安。我在房間裡找到這本筆記本，你認識「小蓮」嗎？",
-     "Xiè xie, wǒ jiào Míng Ān. Wǒ zài fáng jiān lǐ zhǎo dào zhè běn bǐ jì běn, nǐ rèn shì “Xiǎo Lián” ma?",
-     "Cảm ơn, mình tên Minh An. Mình tìm thấy cuốn sổ này trong phòng, bạn có quen \"Tiểu Liên\" không?"
+     "謝謝你，我叫明安。那個……我在房間裡找到這本筆記本，請問你認識「小蓮」嗎？",
+     "Xiè xie nǐ, wǒ jiào Míng Ān. Nà ge… wǒ zài fáng jiān lǐ zhǎo dào zhè běn bǐ jì běn, qǐng wèn nǐ rèn shì “Xiǎo Lián” ma?",
+     "Cảm ơn bạn, mình tên Minh An. Ờm… mình tìm thấy cuốn sổ này trong phòng, cho hỏi bạn có quen \"Tiểu Liên\" không?"
     ],
     "g": "Giúp Minh An.",
     "o": [
@@ -1178,9 +1210,9 @@ window.STORY = {
       "rel": 3,
       "go": "w8",
       "r": [
-       "真的嗎？說不定就是她！",
-       "Zhēn de ma? Shuō bú dìng jiù shì tā!",
-       "Thật à? Biết đâu chính là cô ấy!"
+       "真的嗎？那個……說不定就是她！",
+       "Zhēn de ma? Nà ge… shuō bú dìng jiù shì tā!",
+       "Thật à? Ờm… biết đâu chính là cô ấy!"
       ],
       "mood": "happy",
       "set": "manh",
@@ -1211,9 +1243,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "嗯？我是問你認不認識小蓮。",
-       "Ēn? Wǒ shì wèn nǐ rèn bú rèn shì Xiǎo Lián.",
-       "Hả? Mình hỏi bạn có quen Tiểu Liên không mà."
+       "啊，不好意思，我是想問你認不認識小蓮……",
+       "A, bù hǎo yì si, wǒ shì xiǎng wèn nǐ rèn bú rèn shì Xiǎo Lián…",
+       "A, xin lỗi, ý mình là hỏi bạn có quen Tiểu Liên không…"
       ],
       "why": "Câu hỏi 你認識……嗎 thì đáp 認識 hoặc 不認識.",
       "mood": "worry"
@@ -1225,9 +1257,9 @@ window.STORY = {
     "who": "zhou",
     "mood": "worry",
     "l": [
-     "小聲一點。何爺爺等了五年，我怕他太激動。",
-     "Xiǎo shēng yì diǎn. Hé yé ye děng le wǔ nián, wǒ pà tā tài jī dòng.",
-     "Nhỏ tiếng thôi. Ông Hà chờ năm năm rồi, chú sợ ông xúc động quá."
+     "小聲。何爺爺等了五年，我怕他太激動。",
+     "Xiǎo shēng. Hé yé ye děng le wǔ nián, wǒ pà tā tài jī dòng.",
+     "Nhỏ tiếng. Ông Hà chờ năm năm rồi, chú sợ ông xúc động quá."
     ],
     "g": "Đáp lời ông chủ.",
     "o": [
@@ -1255,9 +1287,9 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "我不是不說，是要好好說。",
-       "Wǒ bú shì bù shuō, shì yào hǎo hǎo shuō.",
-       "Không phải chú không nói, mà là phải nói cho khéo."
+       "不是不說。是要好好說。",
+       "Bú shì bù shuō. Shì yào hǎo hǎo shuō.",
+       "Không phải không nói. Mà là phải nói cho khéo."
       ],
       "why": "Ông chủ không bảo giấu. 我怕…… (tôi lo rằng…) là lo cho ông cụ. Nên tỏ ý đã hiểu rồi hỏi cách làm."
      },
@@ -1270,12 +1302,16 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "我說「小聲」一點！",
-       "Wǒ shuō “xiǎo shēng” yì diǎn!",
-       "Chú bảo \"nhỏ tiếng\" thôi mà!"
+       "小聲！",
+       "Xiǎo shēng!",
+       "Nhỏ tiếng!"
       ],
       "why": "小聲 là nhỏ tiếng, 大聲 là to tiếng."
      }
+    ],
+    "at": [
+     5,
+     1240
     ]
    },
    "w9": {
@@ -1283,9 +1319,9 @@ window.STORY = {
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "你今天表現不錯。這次，你來決定吧。",
-     "Nǐ jīn tiān biǎo xiàn bú cuò. Zhè cì, nǐ lái jué dìng ba.",
-     "Hôm nay cháu làm khá lắm. Lần này, để cháu quyết định."
+     "快九點了。你今天，不錯。這次，你決定。",
+     "Kuài jiǔ diǎn le. Nǐ jīn tiān, bú cuò. Zhè cì, nǐ jué dìng.",
+     "Gần chín giờ rồi. Hôm nay cháu khá lắm. Lần này, cháu quyết định."
     ],
     "g": "Quyết định của bạn.",
     "o": [
@@ -1323,13 +1359,17 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "還有一個小時才下班！",
-       "Hái yǒu yí ge xiǎo shí cái xià bān!",
-       "Còn một tiếng nữa mới hết ca!"
+       "十點才下班。還有一個小時。",
+       "Shí diǎn cái xià bān. Hái yǒu yí ge xiǎo shí.",
+       "Mười giờ mới hết ca. Còn một tiếng nữa."
       ],
       "why": "下班 là tan làm. Ông đang hỏi nên nói với ông Hà thế nào.",
       "mood": "worry"
      }
+    ],
+    "at": [
+     5,
+     1256
     ]
    },
    "eC": {
@@ -1337,9 +1377,9 @@ window.STORY = {
     "who": "he",
     "mood": "happy",
     "l": [
-     "這是小蓮的字……來，坐下來，這個杯子給你們用。",
-     "Zhè shì Xiǎo Lián de zì… lái, zuò xià lái, zhè ge bēi zi gěi nǐ mén yòng.",
-     "Đây là chữ của Tiểu Liên… Lại đây, ngồi xuống đi, tách này để các cháu dùng."
+     "這是小蓮的字啊……來，孩子，坐下來。這個杯子，給你們用。",
+     "Zhè shì Xiǎo Lián de zì a… lái, hái zi, zuò xià lái. Zhè ge bēi zi, gěi nǐ mén yòng.",
+     "Đây là chữ của Tiểu Liên mà… Lại đây các cháu, ngồi xuống. Tách này, để các cháu dùng."
     ],
     "end": [
      "Chiếc tách không còn trống",
@@ -1351,9 +1391,9 @@ window.STORY = {
     "who": "he",
     "mood": "calm",
     "l": [
-     "下星期五見，年輕人。幫我留那個位子。",
-     "Xià xīng qí wǔ jiàn, nián qīng rén. Bāng wǒ liú nà ge wèi zi.",
-     "Thứ Sáu tuần sau gặp lại, bạn trẻ. Giữ chỗ ấy cho ông nhé."
+     "年輕人啊，下星期五見。那個位子……幫爺爺留著。",
+     "Nián qīng rén a, xià xīng qí wǔ jiàn. Nà ge wèi zi… bāng yé ye liú zhe.",
+     "Cháu trẻ à, thứ Sáu tuần sau gặp lại. Chỗ ấy… giữ cho ông nhé."
     ],
     "end": [
      "Chỗ ngồi bên cửa sổ",
@@ -1408,9 +1448,9 @@ window.STORY = {
     "who": "xiang",
     "mood": "calm",
     "l": [
-     "嗨，你是新同學嗎？這個位子沒有人坐。",
-     "Hāi, nǐ shì xīn tóng xué ma? Zhè ge wèi zi méi yǒu rén zuò.",
-     "Chào, bạn là học viên mới à? Chỗ này chưa có ai ngồi."
+     "欸，你是新同學嗎？還有十分鐘才上課，這個位子沒有人坐喔！",
+     "Èi, nǐ shì xīn tóng xué ma? Hái yǒu shí fēn zhōng cái shàng kè, zhè ge wèi zi méi yǒu rén zuò o!",
+     "Ê, bạn là học viên mới à? Còn mười phút nữa mới vào học, chỗ này chưa có ai ngồi đâu!"
     ],
     "g": "Chào lại và xin ngồi.",
     "o": [
@@ -1424,9 +1464,9 @@ window.STORY = {
       "rel": 1,
       "go": "p2",
       "r": [
-       "當然可以！我叫宇翔，是這個班的助教。",
-       "Dāng rán kě yǐ! Wǒ jiào Yǔ Xiáng, shì zhè ge bān de zhù jiào.",
-       "Tất nhiên! Mình là Vũ Tường, trợ giảng lớp này."
+       "當然OK！我叫宇翔，是這個班的助教。",
+       "Dāng rán OK! Wǒ jiào Yǔ Xiáng, shì zhè ge bān de zhù jiào.",
+       "Tất nhiên OK! Mình là Vũ Tường, trợ giảng lớp này."
       ],
       "nat": [
        "對啊，我叫明安，這邊可以坐嗎？",
@@ -1443,9 +1483,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "因為……大家還沒來啊。",
-       "Yīn wèi… dà jiā hái méi lái a.",
-       "Vì… mọi người chưa tới mà."
+       "呃，因為……大家還沒來啊。",
+       "È, yīn wèi… dà jiā hái méi lái a.",
+       "Ờ, vì… mọi người chưa tới mà."
       ],
       "why": "Bạn ấy đang mời khéo: chỗ này trống, bạn ngồi đi. Đáp lại bằng 我可以坐這裡嗎？ là đúng ý."
      },
@@ -1458,24 +1498,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "哈哈，我是問你要不要坐！",
-       "Hā hā, wǒ shì wèn nǐ yào bú yào zuò!",
-       "Ha ha, mình hỏi bạn có muốn ngồi không mà!"
+       "哈哈哈，你好好笑！我是問你要不要坐啦！",
+       "Hā hā hā, nǐ hǎo hǎo xiào! Wǒ shì wèn nǐ yào bú yào zuò la!",
+       "Ha ha ha, bạn hài ghê! Mình hỏi bạn có muốn ngồi không mà!"
       ],
       "why": "位子 là chỗ ngồi. Câu của bạn ấy hỏi 你是新同學嗎, nên đáp 對 hoặc 不是."
      }
     ],
     "nar": "Bốn ngày sau đêm mưa. Hôm nay là buổi học đầu tiên của Minh An.",
-    "pl": "Lớp tiếng Hoa · thứ Ba, 8:50"
+    "pl": "Lớp tiếng Hoa",
+    "at": [
+     2,
+     530
+    ]
    },
    "p2": {
     "bg": "quan",
     "who": "wang",
     "mood": "calm",
     "l": [
-     "明安，請你自我介紹一下。",
-     "Míng Ān, qǐng nǐ zì wǒ jiè shào yí xià.",
-     "Minh An, em giới thiệu bản thân một chút nhé."
+     "來，明安同學，請你先自我介紹一下。",
+     "Lái, Míng Ān tóng xué, qǐng nǐ xiān zì wǒ jiè shào yí xià.",
+     "Nào, em Minh An, em giới thiệu bản thân trước nhé."
     ],
     "g": "Giới thiệu trước lớp.",
     "o": [
@@ -1503,9 +1547,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "「我完了」是「糟糕了」的意思喔。說「謝謝大家」就好。",
-       "“wǒ wán le” shì “zāo gāo le” de yì si o. Shuō “xiè xie dà jiā” jiù hǎo.",
-       "\"Wǒ wán le\" nghĩa là \"mình tiêu rồi\" đó. Nói \"cảm ơn mọi người\" là được."
+       "同學們注意喔，「我完了」是「糟糕了」的意思。說「謝謝大家」就好。",
+       "Tóng xué mén zhù yì o, “wǒ wán le” shì “zāo gāo le” de yì si. Shuō “xiè xie dà jiā” jiù hǎo.",
+       "Các em chú ý nhé, \"wǒ wán le\" nghĩa là \"tôi tiêu rồi\". Nói \"cảm ơn mọi người\" là được."
       ],
       "why": "Muốn báo đã nói xong, dùng 我說完了 hoặc 謝謝大家. 我完了 là \"tôi tiêu rồi\"."
      },
@@ -1518,31 +1562,35 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不是介紹我，是介紹你自己。",
-       "Bú shì jiè shào wǒ, shì jiè shào nǐ zì jǐ.",
-       "Không phải giới thiệu cô, mà là giới thiệu bản thân em."
+       "再聽一次：不是介紹老師，是介紹你自己。",
+       "Zài tīng yí cì: bú shì jiè shào lǎo shī, shì jiè shào nǐ zì jǐ.",
+       "Nghe lại lần nữa nhé: không phải giới thiệu cô, mà là giới thiệu bản thân em."
       ],
       "why": "自我介紹 = tự giới thiệu mình. 介紹 + người khác là giới thiệu người đó."
      }
     ],
-    "pl": "Lớp tiếng Hoa · thứ Ba, 8:50",
+    "pl": "Lớp tiếng Hoa",
     "pre": [
      {
       "who": "wang",
       "l": [
-       "各位同學早安！我是王老師。",
-       "Gè wèi tóng xué zǎo ān! Wǒ shì Wáng lǎo shī.",
-       "Chào buổi sáng cả lớp! Cô là cô Vương."
+       "各位同學，早安！九點了，我們開始上課。我是王老師。",
+       "Gè wèi tóng xué, zǎo ān! Jiǔ diǎn le, wǒ mén kāi shǐ shàng kè. Wǒ shì Wáng lǎo shī.",
+       "Chào buổi sáng các em! Chín giờ rồi, chúng ta bắt đầu nhé. Cô là cô Vương."
       ]
      },
      {
       "who": "wang",
       "l": [
-       "今天有一位新同學。",
-       "Jīn tiān yǒu yí wèi xīn tóng xué.",
-       "Hôm nay lớp mình có một bạn mới."
+       "來，我們今天有一位新同學。",
+       "Lái, wǒ mén jīn tiān yǒu yí wèi xīn tóng xué.",
+       "Nào, hôm nay lớp mình có một bạn mới."
       ]
      }
+    ],
+    "at": [
+     2,
+     540
     ]
    },
    "p3": {
@@ -1550,9 +1598,9 @@ window.STORY = {
     "who": "wang",
     "mood": "calm",
     "l": [
-     "你為什麼想學中文呢？",
-     "Nǐ wèi shén me xiǎng xué zhōng wén ne?",
-     "Vì sao em muốn học tiếng Trung?"
+     "很好。那老師想問你，你為什麼想學中文呢？",
+     "Hěn hǎo. Nà lǎo shī xiǎng wèn nǐ, nǐ wèi shén me xiǎng xué zhōng wén ne?",
+     "Rất tốt. Vậy cô muốn hỏi em, vì sao em muốn học tiếng Trung?"
     ],
     "g": "Nói lý do của bạn.",
     "o": [
@@ -1566,9 +1614,9 @@ window.STORY = {
       "rel": 1,
       "go": "p4",
       "r": [
-       "很實際的目標！那我們要多練習面試的對話。",
-       "Hěn shí jì de mù biāo! Nà wǒ mén yào duō liàn xí miàn shì de duì huà.",
-       "Mục tiêu rất thực tế! Vậy mình phải luyện thêm hội thoại phỏng vấn."
+       "很好，很實際的目標！那我們要多練習面試的對話。",
+       "Hěn hǎo, hěn shí jì de mù biāo! Nà wǒ mén yào duō liàn xí miàn shì de duì huà.",
+       "Rất tốt, mục tiêu rất thực tế! Vậy mình phải luyện thêm hội thoại phỏng vấn."
       ],
       "set": "muctieu",
       "nat": [
@@ -1587,9 +1635,9 @@ window.STORY = {
       "rel": 1,
       "go": "p4",
       "r": [
-       "太好了！下個月我們會去看廟會。",
-       "Tài hǎo le! Xià ge yuè wǒ mén huì qù kàn miào huì.",
-       "Hay quá! Tháng sau lớp mình sẽ đi xem lễ hội đền."
+       "非常好！下個月，老師會帶大家去看廟會。",
+       "Fēi cháng hǎo! Xià ge yuè, lǎo shī huì dài dà jiā qù kàn miào huì.",
+       "Rất hay! Tháng sau cô sẽ dẫn cả lớp đi xem lễ hội đền."
       ]
      },
      {
@@ -1601,23 +1649,23 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "「對他有意思」是喜歡那個人的意思喔！",
-       "“duì tā yǒu yì si” shì xǐ huān nà ge rén de yì si o!",
-       "\"Có ý với ai\" là thích người đó đấy nhé!"
+       "注意喔，「對他有意思」是喜歡那個人的意思！",
+       "Zhù yì o, “duì tā yǒu yì si” shì xǐ huān nà ge rén de yì si!",
+       "Chú ý nhé, \"có ý với ai\" là thích người đó đấy!"
       ],
       "why": "Hứng thú với điều gì: 對……有興趣. Còn 對 + người + 有意思 là phải lòng người ta."
      }
     ],
-    "pl": "Lớp tiếng Hoa · thứ Ba, 8:50"
+    "pl": "Lớp tiếng Hoa"
    },
    "p4": {
     "bg": "quan",
     "who": "xiang",
     "mood": "calm",
     "l": [
-     "你中文說得很好耶！要不要一起吃午飯？",
-     "Nǐ zhōng wén shuō de hěn hǎo ye! Yào bú yào yì qǐ chī wǔ fàn?",
-     "Bạn nói tiếng Trung giỏi thật! Đi ăn trưa cùng không?"
+     "欸，十二點多了，我好餓！你中文超強的耶，要不要一起吃午飯？",
+     "Èi, shí èr diǎn duō le, wǒ hǎo è! Nǐ zhōng wén chāo qiáng de ye, yào bú yào yì qǐ chī wǔ fàn?",
+     "Ê, hơn mười hai giờ rồi, mình đói quá! Tiếng Trung của bạn đỉnh ghê, đi ăn trưa cùng không?"
     ],
     "g": "Đáp lời khen và lời mời.",
     "o": [
@@ -1631,9 +1679,9 @@ window.STORY = {
       "rel": 1,
       "go": "p5",
       "r": [
-       "走吧！學校旁邊的自助餐又便宜又好吃。",
-       "Zǒu ba! Xué xiào páng biān de zì zhù cān yòu pián yi yòu hǎo chī.",
-       "Đi thôi! Quán cơm tự chọn cạnh trường vừa rẻ vừa ngon."
+       "走走走！學校旁邊的自助餐又便宜又好吃，超讚！",
+       "Zǒu zǒu zǒu! Xué xiào páng biān de zì zhù cān yòu pián yi yòu hǎo chī, chāo zàn!",
+       "Đi đi đi! Quán cơm tự chọn cạnh trường vừa rẻ vừa ngon, tuyệt lắm!"
       ],
       "nat": [
        "沒有啦，還好而已。走啊，我也餓了。",
@@ -1651,9 +1699,9 @@ window.STORY = {
       "rel": 1,
       "go": "p5",
       "r": [
-       "沒問題，改天再約！",
-       "Méi wèn tí, gǎi tiān zài yuē!",
-       "Không sao, hôm khác hẹn lại!"
+       "OK啊，改天再約！",
+       "OK a, gǎi tiān zài yuē!",
+       "OK, hôm khác hẹn lại!"
       ]
      },
      {
@@ -1665,23 +1713,27 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "呃……你很有自信耶。",
-       "È… nǐ hěn yǒu zì xìn ye.",
-       "Ờ… bạn tự tin ghê."
+       "呃……你也太有自信了吧。",
+       "È… nǐ yě tài yǒu zì xìn le ba.",
+       "Ờ… bạn tự tin quá đi mất."
       ],
       "why": "Được khen, người Đài Loan thường đáp khiêm tốn: 沒有啦, 還差得遠, hoặc đơn giản là 謝謝."
      }
     ],
-    "pl": "Cổng trường · 12:10"
+    "pl": "Cổng trường",
+    "at": [
+     2,
+     730
+    ]
    },
    "p5": {
     "bg": "quan",
     "who": "xiang",
     "mood": "calm",
     "l": [
-     "咦，這本筆記本好舊喔。是你的嗎？",
-     "Yí, zhè běn bǐ jì běn hǎo jiù o. Shì nǐ de ma?",
-     "Ơ, cuốn sổ này cũ ghê. Của bạn à?"
+     "欸，這本筆記本也太舊了吧！是你的嗎？",
+     "Èi, zhè běn bǐ jì běn yě tài jiù le ba! Shì nǐ de ma?",
+     "Ê, cuốn sổ này cũ quá trời! Của bạn à?"
     ],
     "g": "Kể ngắn gọn chuyện cuốn sổ.",
     "o": [
@@ -1695,9 +1747,9 @@ window.STORY = {
       "rel": 1,
       "go": "p6",
       "r": [
-       "哇，好像電影喔！我幫你。",
-       "Wa, hǎo xiàng diàn yǐng o! Wǒ bāng nǐ.",
-       "Oa, như phim vậy! Để mình giúp bạn."
+       "哇塞，也太像電影了吧！我幫你！",
+       "Wā sāi, yě tài xiàng diàn yǐng le ba! Wǒ bāng nǐ!",
+       "Trời ơi, y như phim luôn! Để mình giúp bạn!"
       ],
       "nat": [
        "不是，之前的房客留的，我想還給她。",
@@ -1715,9 +1767,9 @@ window.STORY = {
       "rel": -1,
       "go": "p6",
       "r": [
-       "喔，好吧……如果需要幫忙，再跟我說。",
-       "O, hǎo ba… rú guǒ xū yào bāng máng, zài gēn wǒ shuō.",
-       "Ồ, thôi được… cần giúp thì nói mình nhé."
+       "喔，OK……需要幫忙再跟我說啊。",
+       "O, OK… xū yào bāng máng zài gēn wǒ shuō a.",
+       "Ồ, OK… cần giúp thì nói mình nhé."
       ],
       "why": "不要問 rất gắt. Chưa muốn kể thì nói 不好意思，現在不太方便說."
      },
@@ -1730,9 +1782,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "這是書嗎？我覺得比較像日記。",
-       "Zhè shì shū ma? Wǒ jué de bǐ jiào xiàng rì jì.",
-       "Đây là sách à? Mình thấy giống nhật ký hơn."
+       "這是書喔？我覺得比較像日記耶。",
+       "Zhè shì shū o? Wǒ jué de bǐ jiào xiàng rì jì ye.",
+       "Đây là sách hả? Mình thấy giống nhật ký hơn."
       ],
       "why": "書 là sách in để đọc, 筆記本 là sổ ghi chép, 日記 là nhật ký."
      }
@@ -1740,21 +1792,21 @@ window.STORY = {
     "alt": {
      "need": "eA",
      "l": [
-      "咦，你手機裡這張照片，是誰的筆記本？",
-      "Yí, nǐ shǒu jī lǐ zhè zhāng zhào piān, shì shuí de bǐ jì běn?",
-      "Ơ, tấm ảnh trong điện thoại bạn là cuốn sổ của ai thế?"
+      "欸，你手機裡這張照片，是誰的筆記本啊？",
+      "Èi, nǐ shǒu jī lǐ zhè zhāng zhào piān, shì shuí de bǐ jì běn a?",
+      "Ê, tấm ảnh trong điện thoại bạn là cuốn sổ của ai thế?"
      ]
     },
-    "pl": "Cổng trường · 12:10"
+    "pl": "Cổng trường"
    },
    "p6": {
     "bg": "quan",
     "who": "xiang",
     "mood": "calm",
     "l": [
-     "你看，這一頁寫著「台南，孔廟旁邊的書店」。",
-     "Nǐ kàn, zhè yí yè xiě zhe “Tái Nán, kǒng miào páng biān de shū diàn”.",
-     "Nhìn này, trang này ghi \"Đài Nam, hiệu sách cạnh Khổng Miếu\"."
+     "欸欸，你看！這一頁寫著「台南，孔廟旁邊的書店」！",
+     "Èi èi, nǐ kàn! Zhè yí yè xiě zhe “Tái Nán, Kǒng Miào páng biān de shū diàn”!",
+     "Ê ê, nhìn này! Trang này ghi \"Đài Nam, hiệu sách cạnh Khổng Miếu\"!"
     ],
     "g": "Bàn xem nên làm gì.",
     "o": [
@@ -1768,9 +1820,9 @@ window.STORY = {
       "rel": 1,
       "go": "p7",
       "r": [
-       "我查查看……有了！你要自己打嗎？",
-       "Wǒ chá chá kàn… yǒu le! Nǐ yào zì jǐ dǎ ma?",
-       "Để mình tra thử… có rồi! Bạn tự gọi nhé?"
+       "等我一下，我查查看……有了！你要自己打嗎？",
+       "Děng wǒ yí xià, wǒ chá chá kàn… yǒu le! Nǐ yào zì jǐ dǎ ma?",
+       "Chờ mình chút, để mình tra… có rồi! Bạn tự gọi nhé?"
       ],
       "nat": [
        "你幫我查一下電話好不好？",
@@ -1788,9 +1840,9 @@ window.STORY = {
       "rel": 1,
       "go": "p7",
       "r": [
-       "先打電話問問看，不要直接跑去。",
-       "Xiān dǎ diàn huà wèn wen kàn, bú yào zhí jiē pǎo qù.",
-       "Gọi điện hỏi thử trước, đừng chạy thẳng tới đó."
+       "欸，等等！先打電話問問看，不要直接跑去啦。",
+       "Èi, děng děng! Xiān dǎ diàn huà wèn wen kàn, bú yào zhí jiē pǎo qù la.",
+       "Ê, khoan! Gọi điện hỏi thử trước, đừng chạy thẳng tới đó."
       ]
      },
      {
@@ -1802,23 +1854,23 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "從台北坐計程車去？很貴耶！坐高鐵比較快。",
-       "Cóng Tái Běi zuò jì chéng chē qù? Hěn guì ye! Zuò gāo tiě bǐ jiào kuài.",
-       "Đi taxi từ Đài Bắc á? Đắt lắm! Đi tàu cao tốc nhanh hơn."
+       "從台北坐計程車？太貴了吧！坐高鐵比較快啦。",
+       "Cóng Tái Běi zuò jì chéng chē? Tài guì le ba! Zuò gāo tiě bǐ jiào kuài la.",
+       "Đi taxi từ Đài Bắc á? Đắt quá trời! Đi tàu cao tốc nhanh hơn."
       ],
       "why": "Câu đúng ngữ pháp, nhưng Đài Bắc cách Đài Nam khoảng 300 km. Đi xa dùng 高鐵 hoặc 火車."
      }
     ],
-    "pl": "Cổng trường · 12:10"
+    "pl": "Cổng trường"
    },
    "p7": {
     "bg": "quan",
     "who": "shu",
     "mood": "calm",
     "l": [
-     "喂，您好，南門書店。",
-     "Wéi, nín hǎo, nán mén shū diàn.",
-     "A lô, xin chào, hiệu sách Nam Môn đây ạ."
+     "南門書店您好，很高興為您服務。",
+     "Nán Mén shū diàn nín hǎo, hěn gāo xìng wèi nín fú wù.",
+     "Hiệu sách Nam Môn xin nghe, rất hân hạnh được phục vụ quý khách."
     ],
     "g": "Mở đầu cuộc gọi, xin gặp Tiểu Liên.",
     "o": [
@@ -1846,9 +1898,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "……這裡是書店，請問您找哪位？",
-       "… zhè lǐ shì shū diàn, qǐng wèn nín zhǎo nǎ wèi?",
-       "…Đây là hiệu sách, xin hỏi anh chị tìm ai ạ?"
+       "您好，這裡是書店。請問您要找哪一位呢？",
+       "Nín hǎo, zhè lǐ shì shū diàn. Qǐng wèn nín yào zhǎo nǎ yí wèi ne?",
+       "Xin chào quý khách, đây là hiệu sách. Xin hỏi quý khách cần gặp ai ạ?"
       ],
       "why": "Bạn là người gọi, nên chào và nói mình tìm ai: 請問……在嗎？"
      },
@@ -1861,24 +1913,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不好意思？您打錯了吧。",
-       "Bù hǎo yì si? Nín dǎ cuò le ba.",
-       "Gì cơ ạ? Chắc anh chị gọi nhầm rồi."
+       "不好意思，您可能打錯電話了喔。",
+       "Bù hǎo yì si, nín kě néng dǎ cuò diàn huà le o.",
+       "Xin lỗi, có lẽ quý khách gọi nhầm số rồi ạ."
       ],
       "why": "我要你 là \"tôi muốn em\". Xin gặp ai qua điện thoại: 我想找…… hoặc 請問……在嗎？"
      }
     ],
     "nar": "Bạn hít một hơi rồi bấm số.",
-    "pl": "Gọi điện tới Đài Nam · 15:00"
+    "pl": "Gọi điện tới Đài Nam",
+    "at": [
+     2,
+     900
+    ]
    },
    "p8": {
     "bg": "quan",
     "who": "shu",
     "mood": "calm",
     "l": [
-     "她今天休假。請問您哪裡找？",
-     "Tā jīn tiān xiū jià. Qǐng wèn nín nǎ lǐ zhǎo?",
-     "Hôm nay cô ấy nghỉ. Xin hỏi ai gọi ạ?"
+     "不好意思，她今天休假，明天早上十點才上班。請問您哪裡找呢？",
+     "Bù hǎo yì si, tā jīn tiān xiū jià, míng tiān zǎo shàng shí diǎn cái shàng bān. Qǐng wèn nín nǎ lǐ zhǎo ne?",
+     "Xin lỗi quý khách, hôm nay cô ấy nghỉ, mười giờ sáng mai mới đi làm. Xin hỏi ai gọi đấy ạ?"
     ],
     "g": "Cho biết bạn là ai.",
     "o": [
@@ -1906,9 +1962,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "呃，我的意思是，請問您是哪位？",
-       "È, wǒ de yì si shì, qǐng wèn nín shì nǎ wèi?",
-       "Dạ, ý tôi là, xin hỏi anh chị là ai ạ?"
+       "不好意思，我的意思是，請問您是哪一位呢？",
+       "Bù hǎo yì si, wǒ de yì si shì, qǐng wèn nín shì nǎ yí wèi ne?",
+       "Xin lỗi, ý tôi là, xin hỏi quý khách là ai ạ?"
       ],
       "why": "Trên điện thoại, 您哪裡找 nghĩa là \"ai / công ty nào gọi đấy ạ\", không hỏi bạn đang tìm ở đâu."
      },
@@ -1921,23 +1977,23 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不好意思，這個我不方便說。",
-       "Bù hǎo yì si, zhè ge wǒ bù fāng biàn shuō.",
-       "Xin lỗi, chuyện này tôi không tiện nói."
+       "非常抱歉，這個我們不方便說喔。",
+       "Fēi cháng bào qiàn, zhè ge wǒ mén bù fāng biàn shuō o.",
+       "Vô cùng xin lỗi, chuyện này chúng tôi không tiện nói ạ."
       ],
       "why": "Hỏi chuyện riêng của người lạ là bất lịch sự. 不方便說 là lời từ chối khéo."
      }
     ],
-    "pl": "Gọi điện tới Đài Nam · 15:00"
+    "pl": "Gọi điện tới Đài Nam"
    },
    "p9": {
     "bg": "quan",
     "who": "shu",
     "mood": "calm",
     "l": [
-     "好的，您要不要留話？",
-     "Hǎo de, nín yào bú yào liú huà?",
-     "Vâng, anh chị có muốn để lại lời nhắn không?"
+     "好的，沒問題。請問您需要留話嗎？",
+     "Hǎo de, méi wèn tí. Qǐng wèn nín xū yào liú huà ma?",
+     "Vâng, không vấn đề gì ạ. Quý khách có cần để lại lời nhắn không?"
     ],
     "g": "Để lại lời nhắn.",
     "o": [
@@ -1951,9 +2007,9 @@ window.STORY = {
       "rel": 1,
       "go": "p10",
       "r": [
-       "筆記本？好，我一定告訴她。",
-       "Bǐ jì běn? Hǎo, wǒ yí dìng gào sù tā.",
-       "Cuốn sổ ạ? Vâng, tôi nhất định sẽ nói lại."
+       "筆記本，是嗎？好的，我一定幫您告訴她。",
+       "Bǐ jì běn, shì ma? Hǎo de, wǒ yí dìng bāng nín gào sù tā.",
+       "Cuốn sổ, đúng không ạ? Vâng, tôi nhất định sẽ nói lại giúp quý khách."
       ],
       "set": "nhan",
       "nat": [
@@ -1972,9 +2028,9 @@ window.STORY = {
       "rel": 1,
       "go": "p10",
       "r": [
-       "好的，我會跟她說您打來過。",
-       "Hǎo de, wǒ huì gēn tā shuō nín dǎ lái guò.",
-       "Vâng, tôi sẽ báo là anh chị có gọi tới."
+       "好的，我會跟她說您來過電話。謝謝您。",
+       "Hǎo de, wǒ huì gēn tā shuō nín lái guò diàn huà. Xiè xie nín.",
+       "Vâng, tôi sẽ báo là quý khách có gọi tới. Cảm ơn quý khách."
       ]
      },
      {
@@ -1986,23 +2042,23 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "您不用留下來，留話就好。",
-       "Nín bú yòng liú xià lái, liú huà jiù hǎo.",
-       "Anh chị không cần ở lại, để lại lời nhắn là được."
+       "不好意思，您不用留下來，留話就可以了。",
+       "Bù hǎo yì si, nín bú yòng liú xià lái, liú huà jiù kě yǐ le.",
+       "Xin lỗi, quý khách không cần ở lại, để lại lời nhắn là được ạ."
       ],
       "why": "留話 là để lại lời nhắn. 留下來 là ở lại."
      }
     ],
-    "pl": "Gọi điện tới Đài Nam · 15:00"
+    "pl": "Gọi điện tới Đài Nam"
    },
    "p10": {
     "bg": "quan",
     "who": "lin",
     "mood": "calm",
     "l": [
-     "明安！垃圾車快來了，你的垃圾拿下去了沒？",
-     "Míng Ān! Lè sè chē kuài lái le, nǐ de lè sè ná xià qù le méi?",
-     "Minh An! Xe rác sắp tới rồi, cháu mang rác xuống chưa?"
+     "明安啊，七點二十五分了！垃圾車快來了，你的垃圾拿下去了沒？",
+     "Míng Ān a, qī diǎn èr shí wǔ fēn le! Lè sè chē kuài lái le, nǐ de lè sè ná xià qù le méi?",
+     "Minh An ơi, bảy giờ hai mươi lăm rồi! Xe rác sắp tới, cháu mang rác xuống chưa?"
     ],
     "g": "Trả lời cô Lâm.",
     "o": [
@@ -2016,9 +2072,9 @@ window.STORY = {
       "rel": 1,
       "go": "p11",
       "r": [
-       "七點半！還有五分鐘，快點！",
-       "Qī diǎn bàn! Hái yǒu wǔ fēn zhōng, kuài diǎn!",
-       "Bảy rưỡi! Còn năm phút, nhanh lên!"
+       "七點半啦！剩幾分鐘而已，快快快！",
+       "Qī diǎn bàn la! Shèng jǐ fēn zhōng ér yǐ, kuài kuài kuài!",
+       "Bảy rưỡi! Còn có mấy phút thôi, nhanh nhanh nhanh!"
       ],
       "nat": [
        "啊，我忘了！幾點來啊？",
@@ -2035,9 +2091,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "明天星期三，不收垃圾喔。",
-       "Míng tiān xīng qí sān, bù shōu lè sè o.",
-       "Mai là thứ Tư, không thu rác đâu."
+       "哎唷，明天星期三，不收垃圾啦。",
+       "Āi yō, míng tiān xīng qí sān, bù shōu lè sè la.",
+       "Ối dào, mai thứ Tư, có thu rác đâu."
       ],
       "why": "Câu đúng, nhưng ở Đài Bắc thứ Tư và Chủ nhật không thu rác, để lại sẽ hôi."
      },
@@ -2050,24 +2106,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "是載垃圾，不是載你！",
-       "Shì zài lè sè, bú shì zài nǐ!",
-       "Chở rác chứ không chở cháu!"
+       "哎唷，是載垃圾，不是載你啦！",
+       "Āi yō, shì zài lè sè, bú shì zài nǐ la!",
+       "Ối dào, chở rác chứ có chở cháu đâu!"
       ],
       "why": "拿下去了沒 = đã mang xuống chưa. Đáp 拿了 hoặc 還沒."
      }
     ],
     "nar": "Buổi tối. Ngoài phố vang lên bản nhạc quen thuộc của xe rác.",
-    "pl": "Nhà trọ · 19:25"
+    "pl": "Nhà trọ",
+    "at": [
+     2,
+     1165
+    ]
    },
    "p11": {
     "bg": "quan",
     "who": "lin",
     "mood": "calm",
     "l": [
-     "台北要用專用垃圾袋，回收要分開丟，知道嗎？",
-     "Tái Běi yào yòng zhuān yòng lè sè dài, huí shōu yào fēn kāi diū, zhī dào ma?",
-     "Ở Đài Bắc phải dùng túi rác chuyên dụng, đồ tái chế vứt riêng, cháu biết chưa?"
+     "阿姨跟你說喔，台北要用專用垃圾袋，回收要分開丟，知道嗎？",
+     "Ā yí gēn nǐ shuō o, Tái Běi yào yòng zhuān yòng lè sè dài, huí shōu yào fēn kāi diū, zhī dào ma?",
+     "Cô bảo này, ở Đài Bắc phải dùng túi rác chuyên dụng, đồ tái chế vứt riêng, biết chưa?"
     ],
     "g": "Hỏi hoặc xác nhận.",
     "o": [
@@ -2081,9 +2141,9 @@ window.STORY = {
       "rel": 1,
       "go": "p12",
       "r": [
-       "便利商店就有。今天阿姨先給你一個。",
-       "Biàn lì shāng diàn jiù yǒu. Jīn tiān ā yí xiān gěi nǐ yí ge.",
-       "Cửa hàng tiện lợi có bán. Hôm nay cô cho cháu một cái trước."
+       "便利商店就有啦。來，今天阿姨先給你一個。",
+       "Biàn lì shāng diàn jiù yǒu la. Lái, jīn tiān ā yí xiān gěi nǐ yí ge.",
+       "Cửa hàng tiện lợi có bán đấy. Đây, hôm nay cô cho cháu một cái trước."
       ],
       "nat": [
        "專用垃圾袋哪裡有賣？",
@@ -2101,9 +2161,9 @@ window.STORY = {
       "rel": 1,
       "go": "p12",
       "r": [
-       "很好！比以前的房客還認真。",
-       "Hěn hǎo! Bǐ yǐ qián de fáng kè hái rèn zhēn.",
-       "Tốt lắm! Còn chịu khó hơn người thuê trước."
+       "哎唷，很好很好！比以前的房客還認真。",
+       "Āi yō, hěn hǎo hěn hǎo! Bǐ yǐ qián de fáng kè hái rèn zhēn.",
+       "Ối dào, tốt lắm, tốt lắm! Còn chịu khó hơn người thuê trước."
       ]
      },
      {
@@ -2115,23 +2175,23 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不行！會被罰錢的。",
-       "Bù xíng! Huì bèi fá qián de.",
-       "Không được! Bị phạt tiền đấy."
+       "不行不行！會被罰錢的啦！",
+       "Bù xíng bù xíng! Huì bèi fá qián de la!",
+       "Không được, không được! Bị phạt tiền đấy!"
       ],
       "why": "回收要分開 là phải tách đồ tái chế. 被罰錢 = bị phạt tiền."
      }
     ],
-    "pl": "Nhà trọ · 19:25"
+    "pl": "Nhà trọ"
    },
    "p12": {
     "bg": "quan",
     "who": "lian",
     "mood": "calm",
     "l": [
-     "喂？我是何小蓮。你今天打電話找我？",
-     "Wéi? Wǒ shì Hé Xiǎo Lián. Nǐ jīn tiān dǎ diàn huà zhǎo wǒ?",
-     "A lô? Tôi là Hà Tiểu Liên. Hôm nay bạn gọi tìm tôi à?"
+     "喂？……對不起，這麼晚打給你。我是何小蓮。是你……找我嗎？",
+     "Wéi?… duì bù qǐ, zhè me wǎn dǎ gěi nǐ. Wǒ shì Hé Xiǎo Lián. Shì nǐ… zhǎo wǒ ma?",
+     "A lô?… Xin lỗi, muộn thế này còn gọi cho bạn. Tôi là Hà Tiểu Liên. Là bạn… tìm tôi à?"
     ],
     "g": "Bạn chỉ có một cơ hội để nói. Chọn điều muốn nói trước.",
     "o": [
@@ -2169,9 +2229,9 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "……對不起，這件事我不想在電話裡說。",
-       "… duì bù qǐ, zhè jiàn shì wǒ bù xiǎng zài diàn huà lǐ shuō.",
-       "…Xin lỗi, chuyện này tôi không muốn nói qua điện thoại."
+       "……對不起。這件事，我不想在電話裡說。",
+       "… duì bù qǐ. Zhè jiàn shì, wǒ bù xiǎng zài diàn huà lǐ shuō.",
+       "…Xin lỗi. Chuyện này, tôi không muốn nói qua điện thoại."
       ],
       "why": "Hỏi thẳng như trách móc khiến người ta khép lại. Hãy nói điều bạn biết, để chị ấy tự quyết định."
      }
@@ -2180,42 +2240,46 @@ window.STORY = {
     "alt": {
      "need": "nhan",
      "l": [
-      "喂？同事說……你找到了我的筆記本？",
-      "Wéi? Tóng shì shuō… nǐ zhǎo dào le wǒ de bǐ jì běn?",
-      "A lô? Đồng nghiệp nói… bạn tìm thấy cuốn sổ của tôi?"
+      "喂？……對不起，這麼晚打給你。同事說，你找到了……我的筆記本？",
+      "Wéi?… duì bù qǐ, zhè me wǎn dǎ gěi nǐ. Tóng shì shuō, nǐ zhǎo dào le… wǒ de bǐ jì běn?",
+      "A lô?… Xin lỗi, muộn thế này còn gọi cho bạn. Đồng nghiệp nói, bạn tìm thấy… cuốn sổ của tôi?"
      ]
     },
-    "pl": "Điện thoại · 23:40"
+    "pl": "Điện thoại",
+    "at": [
+     2,
+     1420
+    ]
    },
    "eE": {
     "bg": "quan",
     "who": "lian",
     "mood": "calm",
     "l": [
-     "……他還在等？我以為爸爸早就不想見我了。",
-     "… tā hái zài děng? Wǒ yǐ wèi bà ba zǎo jiù bù xiǎng jiàn wǒ le.",
-     "…Ông ấy vẫn chờ à? Tôi cứ tưởng bố đã không muốn gặp tôi từ lâu rồi."
+     "……他還在等？我以為……爸爸早就不想見我了。",
+     "… tā hái zài děng? Wǒ yǐ wéi… bà ba zǎo jiù bù xiǎng jiàn wǒ le.",
+     "…Ông ấy vẫn chờ à? Tôi cứ tưởng… bố đã không muốn gặp tôi từ lâu rồi."
     ],
     "end": [
      "Hóa ra là hai cha con",
      "Đầu dây bên kia im lặng, rồi có tiếng khóc rất nhỏ. Ngày xưa hai cha con cãi nhau, ai cũng nghĩ người kia còn giận."
     ],
-    "pl": "Điện thoại · 23:40"
+    "pl": "Điện thoại"
    },
    "eF": {
     "bg": "quan",
     "who": "lian",
     "mood": "calm",
     "l": [
-     "好。星期六下午三點，我在書店等你。",
-     "Hǎo. Xīng qí liù xià wǔ sān diǎn, wǒ zài shū diàn děng nǐ.",
-     "Được. Ba giờ chiều thứ Bảy, tôi chờ bạn ở hiệu sách."
+     "……好。星期六下午三點，我在書店……等你。",
+     "… hǎo. Xīng qí liù xià wǔ sān diǎn, wǒ zài shū diàn… děng nǐ.",
+     "…Được. Ba giờ chiều thứ Bảy, tôi ở hiệu sách… chờ bạn."
     ],
     "end": [
      "Một cuộc hẹn ở Đài Nam",
      "Bạn ghi giờ hẹn vào lòng bàn tay. Chị ấy cúp máy rất nhanh, như sợ mình sẽ đổi ý."
     ],
-    "pl": "Điện thoại · 23:40"
+    "pl": "Điện thoại"
    }
   },
   "voc": [
@@ -2277,9 +2341,9 @@ window.STORY = {
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "小晴今天請假，你一個人可以嗎？",
-     "Xiǎo Qíng jīn tiān qǐng jiǎ, nǐ yí ge rén kě yǐ ma?",
-     "Hôm nay Tiểu Tình xin nghỉ, một mình cháu làm được không?"
+     "九點半。十點開門。小晴請假，你一個人，可以嗎？",
+     "Jiǔ diǎn bàn. Shí diǎn kāi mén. Xiǎo Qíng qǐng jiǎ, nǐ yí ge rén, kě yǐ ma?",
+     "Chín rưỡi. Mười giờ mở cửa. Tiểu Tình xin nghỉ, một mình cháu, được không?"
     ],
     "g": "Trả lời ông chủ.",
     "o": [
@@ -2293,9 +2357,9 @@ window.STORY = {
       "rel": 1,
       "go": "q2",
       "r": [
-       "好，有問題就說。",
-       "Hǎo, yǒu wèn tí jiù shuō.",
-       "Được, có gì thì cứ nói."
+       "好。有問題就說。",
+       "Hǎo. Yǒu wèn tí jiù shuō.",
+       "Được. Có gì thì nói."
       ],
       "nat": [
        "應該可以，忙不過來再叫您。",
@@ -2313,9 +2377,9 @@ window.STORY = {
       "rel": 1,
       "go": "q2",
       "r": [
-       "緊張很正常，我在後面幫你。",
-       "Jǐn zhāng hěn zhèng cháng, wǒ zài hòu miàn bāng nǐ.",
-       "Run là bình thường, chú ở phía sau giúp cháu."
+       "緊張很正常。我在後面。",
+       "Jǐn zhāng hěn zhèng cháng. Wǒ zài hòu miàn.",
+       "Run là bình thường. Có chú ở phía sau."
       ]
      },
      {
@@ -2327,24 +2391,28 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "你才來一個星期就要請假？",
-       "Nǐ cái lái yí ge xīng qí jiù yào qǐng jiǎ?",
-       "Cháu mới vào có một tuần đã xin nghỉ?"
+       "來一個星期就要請假？",
+       "Lái yí ge xīng qí jiù yào qǐng jiǎ?",
+       "Mới vào một tuần đã xin nghỉ?"
       ],
       "why": "請假 là xin nghỉ. Xin nghỉ sát giờ làm mà không có lý do sẽ làm ông chủ mất lòng tin."
      }
     ],
     "nar": "Một tuần sau đêm mưa. Cuối tuần, quán chưa mở cửa đã có người đứng đợi.",
-    "pl": "Quán Nguyệt Hà · thứ Bảy, 9:30"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     6,
+     570
+    ]
    },
    "q2": {
     "bg": "quan",
     "who": "ke",
     "mood": "calm",
     "l": [
-     "我要一杯冰拿鐵，半糖少冰，外帶。",
-     "Wǒ yào yì bēi bīng ná tiě, bàn táng shǎo bīng, wài dài.",
-     "Cho tôi một latte đá, nửa đường ít đá, mang đi."
+     "冰拿鐵一杯，半糖少冰，外帶。快一點喔，我十二點要開會！",
+     "Bīng ná tiě yì bēi, bàn táng shǎo bīng, wài dài. Kuài yì diǎn o, wǒ shí èr diǎn yào kāi huì!",
+     "Một latte đá, nửa đường ít đá, mang đi. Nhanh lên nhé, mười hai giờ tôi phải họp!"
     ],
     "g": "Nhắc lại đơn cho chắc.",
     "o": [
@@ -2358,9 +2426,9 @@ window.STORY = {
       "rel": 1,
       "go": "q3",
       "r": [
-       "對，麻煩快一點。",
-       "Duì, má fan kuài yì diǎn.",
-       "Đúng, làm nhanh giúp tôi."
+       "對對對，快一點。",
+       "Duì duì duì, kuài yì diǎn.",
+       "Đúng đúng đúng, nhanh lên."
       ],
       "nat": [
        "冰拿鐵一杯，半糖少冰，外帶齁？",
@@ -2377,9 +2445,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不是，是冰的，要外帶！",
-       "Bú shì, shì bīng de, yào wài dài!",
-       "Không, đồ lạnh, mang đi!"
+       "不是！冰的！外帶！",
+       "Bú shì! Bīng de! Wài dài!",
+       "Không! Đồ lạnh! Mang đi!"
       ],
       "why": "冰 là lạnh, 外帶 là mang đi, 內用 là uống tại quán. Nhắc lại từng ý để khỏi nhầm."
      },
@@ -2392,24 +2460,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "……就是糖放一半的意思。",
-       "… jiù shì táng fàng yí bàn de yì si.",
-       "…Là cho một nửa lượng đường thôi."
+       "就是糖放一半啦！快點快點。",
+       "Jiù shì táng fàng yí bàn la! Kuài diǎn kuài diǎn.",
+       "Là cho nửa lượng đường thôi! Nhanh nhanh."
       ],
       "why": "Mức đường ở Đài Loan: 正常糖, 少糖, 半糖, 微糖, 無糖. Mức đá: 正常冰, 少冰, 微冰, 去冰."
      }
     ],
     "nar": "Gần trưa, hàng người kéo ra tới cửa. Một chị khách nhìn đồng hồ liên tục.",
-    "pl": "Quán Nguyệt Hà · 11:45"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     6,
+     705
+    ]
    },
    "q3": {
     "bg": "quan",
     "who": "ke",
     "mood": "calm",
     "l": [
-     "可以刷卡嗎？",
-     "Kě yǐ shuā kǎ ma?",
-     "Quẹt thẻ được không?"
+     "多少錢？可以刷卡嗎？",
+     "Duō shǎo qián? Kě yǐ shuā kǎ ma?",
+     "Bao nhiêu? Quẹt thẻ được không?"
     ],
     "g": "Quán chỉ nhận tiền mặt hoặc trả qua điện thoại.",
     "o": [
@@ -2423,9 +2495,9 @@ window.STORY = {
       "rel": 1,
       "go": "q4",
       "r": [
-       "好，那我用手機付。",
-       "Hǎo, nà wǒ yòng shǒu jī fù.",
-       "Được, vậy tôi trả bằng điện thoại."
+       "好，手機付。快。",
+       "Hǎo, shǒu jī fù. Kuài.",
+       "Được, trả bằng điện thoại. Nhanh nào."
       ],
       "nat": [
        "不好意思，我們只收現金跟行動支付。",
@@ -2442,9 +2514,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "那……我要怎麼付？",
-       "Nà… wǒ yào zěn me fù?",
-       "Vậy… tôi trả kiểu gì?"
+       "那我要怎麼付？快說啊。",
+       "Nà wǒ yào zěn me fù? Kuài shuō a.",
+       "Thế tôi trả kiểu gì? Nói nhanh lên."
       ],
       "why": "Từ chối cụt lủn làm khách khó xử. Nói 不好意思 rồi đưa ra cách khác."
      },
@@ -2457,23 +2529,23 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "謝謝，可是我是問能不能用卡付錢。",
-       "Xiè xie, kě shì wǒ shì wèn néng bù néng yòng kǎ fù qián.",
-       "Cảm ơn, nhưng tôi hỏi có trả bằng thẻ được không mà."
+       "謝謝，可是我是問，能不能刷卡？",
+       "Xiè xie, kě shì wǒ shì wèn, néng bù néng shuā kǎ?",
+       "Cảm ơn, nhưng tôi hỏi là quẹt thẻ được không?"
       ],
       "why": "刷卡 là quẹt thẻ để trả tiền."
      }
     ],
-    "pl": "Quán Nguyệt Hà · 11:45"
+    "pl": "Quán Nguyệt Hà"
    },
    "q4": {
     "bg": "quan",
     "who": "ke",
     "mood": "calm",
     "l": [
-     "我等了二十分鐘了！我的拿鐵呢？",
-     "Wǒ děng le èr shí fēn zhōng le! Wǒ de ná tiě ne?",
-     "Tôi đợi hai mươi phút rồi! Latte của tôi đâu?"
+     "都十二點多了！我等了二十分鐘！我的拿鐵呢？",
+     "Dōu shí èr diǎn duō le! Wǒ děng le èr shí fēn zhōng! Wǒ de ná tiě ne?",
+     "Hơn mười hai giờ rồi đấy! Tôi đợi hai mươi phút rồi! Latte của tôi đâu?"
     ],
     "g": "Khách đang giận. Xử lý.",
     "o": [
@@ -2501,9 +2573,9 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "那也不能讓我一直等啊！",
-       "Nà yě bù néng ràng wǒ yì zhí děng a!",
-       "Thế cũng không thể bắt tôi đợi mãi chứ!"
+       "忙？那我就要一直等嗎？",
+       "Máng? Nà wǒ jiù yào yì zhí děng ma?",
+       "Bận? Thế tôi phải đợi mãi à?"
       ],
       "why": "沒辦法 nghe như phủi trách nhiệm. Xin lỗi trước, nói lý do sau, rồi nói bạn sẽ làm gì."
      },
@@ -2516,23 +2588,27 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "我還要慢慢等？！",
-       "Wǒ hái yào màn màn děng?!",
-       "Tôi còn phải từ từ đợi nữa á?!"
+       "慢慢等？！我還要慢慢等？！",
+       "Màn màn děng?! Wǒ hái yào màn màn děng?!",
+       "Từ từ đợi?! Tôi còn phải từ từ đợi nữa á?!"
       ],
       "why": "慢慢 + động từ là mời ai cứ thong thả (慢慢吃). Với người đang đợi lâu thì thành trêu tức."
      }
     ],
-    "pl": "Quán Nguyệt Hà · 11:45"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     6,
+     728
+    ]
    },
    "q5": {
     "bg": "quan",
     "who": "ke",
     "mood": "calm",
     "l": [
-     "算了，我趕時間，可以退錢嗎？",
-     "Suàn le, wǒ gǎn shí jiān, kě yǐ tuì qián ma?",
-     "Thôi, tôi đang vội, trả lại tiền được không?"
+     "算了算了，我開會已經遲到了！可以退錢嗎？",
+     "Suàn le suàn le, wǒ kāi huì yǐ jīng chí dào le! Kě yǐ tuì qián ma?",
+     "Thôi thôi, tôi muộn họp rồi! Trả lại tiền được không?"
     ],
     "g": "Giữ khách hay trả tiền?",
     "o": [
@@ -2546,9 +2622,9 @@ window.STORY = {
       "rel": 3,
       "go": "q6",
       "r": [
-       "……你們的態度真好。我下次會再來。",
-       "… nǐ mén de tài dù zhēn hǎo. Wǒ xià cì huì zài lái.",
-       "…Quán các bạn dễ thương thật. Lần sau tôi sẽ quay lại."
+       "……好啦，你們態度真好。我下次再來。",
+       "… hǎo la, nǐ mén tài dù zhēn hǎo. Wǒ xià cì zài lái.",
+       "…Thôi được, thái độ của các bạn tốt thật. Lần sau tôi lại tới."
       ],
       "set": "khach",
       "nat": [
@@ -2567,8 +2643,8 @@ window.STORY = {
       "rel": 1,
       "go": "q6",
       "r": [
-       "好，謝謝。",
-       "Hǎo, xiè xie.",
+       "好，謝了。",
+       "Hǎo, xiè le.",
        "Được, cảm ơn."
       ]
      },
@@ -2581,23 +2657,23 @@ window.STORY = {
       ],
       "rel": -2,
       "r": [
-       "那請你們老闆出來！",
-       "Nà qǐng nǐ mén lǎo bǎn chū lái!",
-       "Vậy gọi ông chủ ra đây!"
+       "什麼？叫你們老闆出來！",
+       "Shén me? Jiào nǐ mén lǎo bǎn chū lái!",
+       "Cái gì? Gọi ông chủ ra đây!"
       ],
       "why": "Lỗi do quán làm chậm mà từ chối thẳng thì khách càng giận. 退錢 là trả lại tiền."
      }
     ],
-    "pl": "Quán Nguyệt Hà · 11:45"
+    "pl": "Quán Nguyệt Hà"
    },
    "q6": {
     "bg": "quan",
     "who": "chen",
     "mood": "calm",
     "l": [
-     "你好，我姓陳，這是我的名片。老闆在嗎？",
-     "Nǐ hǎo, wǒ xìng Chén, zhè shì wǒ de míng piàn. Lǎo bǎn zài ma?",
-     "Chào cậu, tôi họ Trần, đây là danh thiếp của tôi. Ông chủ có ở đây không?"
+     "您好，敝姓陳，這是我的名片。請問老闆在嗎？",
+     "Nín hǎo, bì xìng Chén, zhè shì wǒ de míng piàn. Qǐng wèn lǎo bǎn zài ma?",
+     "Xin chào, tôi họ Trần, đây là danh thiếp của tôi. Xin hỏi ông chủ có ở đây không?"
     ],
     "g": "Tiếp người lạ mặc vest.",
     "o": [
@@ -2611,9 +2687,9 @@ window.STORY = {
       "rel": 1,
       "go": "q7",
       "r": [
-       "沒有約，不過他認識我。",
-       "Méi yǒu yuē, bú guò tā rèn shì wǒ.",
-       "Không hẹn, nhưng ông ấy biết tôi."
+       "沒有約。不過，他認識我。",
+       "Méi yǒu yuē. Bú guò, tā rèn shì wǒ.",
+       "Không hẹn trước. Tuy nhiên, ông ấy biết tôi."
       ],
       "nat": [
        "陳先生您好，請問有約嗎？",
@@ -2631,9 +2707,9 @@ window.STORY = {
       "rel": 1,
       "go": "q7",
       "r": [
-       "謝謝，我等他。",
-       "Xiè xie, wǒ děng tā.",
-       "Cảm ơn, tôi đợi ông ấy."
+       "謝謝，那我在這裡等他。",
+       "Xiè xie, nà wǒ zài zhè lǐ děng tā.",
+       "Cảm ơn, vậy tôi đợi ông ấy ở đây."
       ]
      },
      {
@@ -2645,24 +2721,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "我知道，姓陳的是我。",
-       "Wǒ zhī dào, xìng Chén de shì wǒ.",
-       "Tôi biết, người họ Trần là tôi."
+       "姓陳的是我。請問老闆在嗎？",
+       "Xìng Chén de shì wǒ. Qǐng wèn lǎo bǎn zài ma?",
+       "Người họ Trần là tôi. Xin hỏi ông chủ có ở đây không?"
       ],
       "why": "我姓陳 là ông ấy tự giới thiệu. Khi nhận danh thiếp, nên nhận bằng hai tay và chào 陳先生，您好."
      }
     ],
     "nar": "Qua giờ đông khách. Một người mặc vest đặt danh thiếp lên quầy: công ty xây dựng Thần Quang.",
-    "pl": "Quán Nguyệt Hà · 14:20"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     6,
+     860
+    ]
    },
    "q7": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "他的公司想買這棟房子。你去跟他說，我不在。",
-     "Tā de gōng sī xiǎng mǎi zhè dòng fáng zi. Nǐ qù gēn tā shuō, wǒ bú zài.",
-     "Công ty ông ta muốn mua tòa nhà này. Cháu ra bảo là chú không có ở đây."
+     "他的公司想買這棟房子。去跟他說，我不在。",
+     "Tā de gōng sī xiǎng mǎi zhè dòng fáng zi. Qù gēn tā shuō, wǒ bú zài.",
+     "Công ty ông ta muốn mua tòa nhà này. Ra bảo ông ta, chú không có ở đây."
     ],
     "g": "Ông chủ nhờ nói dối. Bạn xử lý sao?",
     "o": [
@@ -2676,9 +2756,9 @@ window.STORY = {
       "rel": 2,
       "go": "q8",
       "r": [
-       "……你說得對，躲也沒有用。",
-       "… nǐ shuō de duì, duǒ yě méi yǒu yòng.",
-       "…Cháu nói đúng, trốn cũng chẳng ích gì."
+       "……你說得對。躲也沒用。",
+       "… nǐ shuō de duì. Duǒ yě méi yòng.",
+       "…Cháu nói đúng. Trốn cũng vô ích."
       ],
       "set": "thang",
       "nat": [
@@ -2697,9 +2777,9 @@ window.STORY = {
       "rel": 1,
       "go": "q8",
       "r": [
-       "好，這樣說比較好。",
-       "Hǎo, zhè yàng shuō bǐ jiào hǎo.",
-       "Ừ, nói thế hay hơn."
+       "嗯。這樣說比較好。",
+       "Ēn. Zhè yàng shuō bǐ jiào hǎo.",
+       "Ừ. Nói thế hay hơn."
       ]
      },
      {
@@ -2711,24 +2791,24 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "你這樣說，他就知道我在了！",
-       "Nǐ zhè yàng shuō, tā jiù zhī dào wǒ zài le!",
-       "Cháu nói thế thì ông ta biết chú ở đây rồi!"
+       "你這樣說，他就知道我在了。",
+       "Nǐ zhè yàng shuō, tā jiù zhī dào wǒ zài le.",
+       "Cháu nói thế, ông ta biết chú ở đây rồi."
       ],
       "why": "\"Ông chủ nói ông ấy không có đây\" tự lộ ra là ông có ở đây. Cách khéo: 老闆現在不方便."
      }
     ],
     "nar": "Bạn vào bếp báo. Ông Chu thở dài, hạ giọng.",
-    "pl": "Quán Nguyệt Hà · 14:20"
+    "pl": "Quán Nguyệt Hà"
    },
    "q8": {
     "bg": "quan",
     "who": "chen",
     "mood": "calm",
     "l": [
-     "請轉告老闆，月底以前要決定，不然房租會漲。",
-     "Qǐng zhuǎn gào lǎo bǎn, yuè dǐ yǐ qián yào jué dìng, bù rán fáng zū huì zhǎng.",
-     "Nhờ chuyển lời với ông chủ, phải quyết định trước cuối tháng, nếu không tiền thuê sẽ tăng."
+     "請轉告老闆，月底以前必須決定，不然房租會漲。",
+     "Qǐng zhuǎn gào lǎo bǎn, yuè dǐ yǐ qián bì xū jué dìng, bù rán fáng zū huì zhǎng.",
+     "Nhờ chuyển lời với ông chủ, bắt buộc phải quyết định trước cuối tháng, nếu không tiền thuê sẽ tăng."
     ],
     "g": "Xác nhận lời nhắn.",
     "o": [
@@ -2742,9 +2822,9 @@ window.STORY = {
       "rel": 1,
       "go": "q9",
       "r": [
-       "對，麻煩你了。",
-       "Duì, má fan nǐ le.",
-       "Đúng, phiền cậu."
+       "沒錯。麻煩你了。",
+       "Méi cuò. Má fan nǐ le.",
+       "Chính xác. Phiền cậu."
       ],
       "nat": [
        "好，我會轉告他，月底以前給您答覆。",
@@ -2761,9 +2841,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不一定，是沒有決定才會漲。",
-       "Bù yí dìng, shì méi yǒu jué dìng cái huì zhǎng.",
-       "Không hẳn, không quyết định thì mới tăng."
+       "不一定。沒有決定，才會漲。請聽清楚。",
+       "Bù yí dìng. Méi yǒu jué dìng, cái huì zhǎng. Qǐng tīng qīng chu.",
+       "Không hẳn. Không quyết định thì mới tăng. Xin nghe cho rõ."
       ],
       "why": "不然 = nếu không thì. Bỏ mất điều kiện là đổi hẳn nghĩa lời nhắn."
      },
@@ -2776,23 +2856,23 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "不是你決定，是請你轉告老闆。",
-       "Bú shì nǐ jué dìng, shì qǐng nǐ zhuǎn gào lǎo bǎn.",
-       "Không phải cậu quyết định, tôi nhờ cậu chuyển lời."
+       "決定的不是你。請你轉告老闆。",
+       "Jué dìng de bú shì nǐ. Qǐng nǐ zhuǎn gào lǎo bǎn.",
+       "Người quyết định không phải cậu. Nhờ cậu chuyển lời."
       ],
       "why": "轉告 = chuyển lời cho người khác."
      }
     ],
-    "pl": "Quán Nguyệt Hà · 14:20"
+    "pl": "Quán Nguyệt Hà"
    },
    "q9": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "這家店開了十五年。沒有了它，何爺爺星期五要去哪裡？",
-     "Zhè jiā diàn kāi le shí wǔ nián. Méi yǒu le tā, Hé yé ye xīng qí wǔ yào qù nǎ lǐ?",
-     "Quán này mở mười lăm năm rồi. Không còn nó, thứ Sáu ông Hà biết đi đâu?"
+     "這家店，十五年了。沒有了它，何爺爺星期五要去哪裡？",
+     "Zhè jiā diàn, shí wǔ nián le. Méi yǒu le tā, Hé yé ye xīng qí wǔ yào qù nǎ lǐ?",
+     "Quán này, mười lăm năm rồi. Không còn nó, thứ Sáu ông Hà biết đi đâu?"
     ],
     "g": "An ủi và nghĩ cách.",
     "o": [
@@ -2806,9 +2886,9 @@ window.STORY = {
       "rel": 2,
       "go": "q10",
       "r": [
-       "客人？……我從來沒想過。",
-       "Kè rén?… wǒ cóng lái méi xiǎng guò.",
-       "Khách à?… Chú chưa bao giờ nghĩ tới."
+       "客人？……我沒想過。",
+       "Kè rén?… wǒ méi xiǎng guò.",
+       "Khách à?… Chú chưa nghĩ tới."
       ],
       "set": "ykien",
       "nat": [
@@ -2827,9 +2907,9 @@ window.STORY = {
       "rel": 1,
       "go": "q10",
       "r": [
-       "希望是這樣。",
-       "Xī wàng shì zhè yàng.",
-       "Mong là vậy."
+       "……希望是這樣。",
+       "… xī wàng shì zhè yàng.",
+       "…Mong là vậy."
       ]
      },
      {
@@ -2841,24 +2921,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "這不只是一家店，是大家的回憶。",
-       "Zhè bù zhǐ shì yì jiā diàn, shì dà jiā de huí yì.",
-       "Đây không chỉ là một quán, mà là kỷ niệm của mọi người."
+       "這不只是一家店。是大家的回憶。",
+       "Zhè bù zhǐ shì yì jiā diàn. Shì dà jiā de huí yì.",
+       "Đây không chỉ là một quán. Là kỷ niệm của mọi người."
       ],
       "why": "Khi ai đang buồn, đưa giải pháp nhanh quá nghe thiếu đồng cảm. Mở lời bằng 我了解 hoặc 別擔心 trước."
      }
     ],
     "nar": "Quán đóng cửa. Ông Chu lau đi lau lại một chiếc tách đã sạch.",
-    "pl": "Quán Nguyệt Hà · 21:30"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     6,
+     1290
+    ]
    },
    "q10": {
     "bg": "quan",
     "who": "qing",
     "mood": "calm",
     "l": [
-     "聽說陳先生又來了？我朋友阿寶在他們公司上班。",
-     "Tīng shuō Chén xiān shēng yòu lái le? Wǒ péng you Ā Bǎo zài tā mén gōng sī shàng bān.",
-     "Nghe nói ông Trần lại tới à? Bạn mình là A Bảo làm ở công ty đó."
+     "欸欸，聽說陳先生又來了？我朋友阿寶在他們公司上班耶！",
+     "Èi èi, tīng shuō Chén xiān shēng yòu lái le? Wǒ péng you Ā Bǎo zài tā mén gōng sī shàng bān ye!",
+     "Này này, nghe nói ông Trần lại tới à? Bạn mình là A Bảo làm ở công ty đó đấy!"
     ],
     "g": "Tận dụng tin này.",
     "o": [
@@ -2872,9 +2956,9 @@ window.STORY = {
       "rel": 1,
       "go": "q11",
       "r": [
-       "可以啊，他人很好。",
-       "Kě yǐ a, tā rén hěn hǎo.",
-       "Được chứ, cậu ấy tốt lắm."
+       "可以啊！他人超好的！",
+       "Kě yǐ a! Tā rén chāo hǎo de!",
+       "Được chứ! Cậu ấy siêu tốt luôn!"
       ],
       "nat": [
        "真假？可以幫我們約他嗎？",
@@ -2892,9 +2976,9 @@ window.STORY = {
       "rel": 1,
       "go": "q11",
       "r": [
-       "應該還不知道，他是新來的。",
-       "Yīng gāi hái bù zhī dào, tā shì xīn lái de.",
-       "Chắc chưa biết, cậu ấy mới vào."
+       "嗯……應該還不知道耶，他是新來的。",
+       "Ēn… yīng gāi hái bù zhī dào ye, tā shì xīn lái de.",
+       "Ừm… chắc chưa biết đâu, cậu ấy mới vào mà."
       ]
      },
      {
@@ -2906,23 +2990,27 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "他是人，不是東西啦！",
-       "Tā shì rén, bú shì dōng xi la!",
-       "Cậu ấy là người, có phải đồ vật đâu!"
+       "哈哈哈，他是人，不是東西啦！",
+       "Hā hā hā, tā shì rén, bú shì dōng xi la!",
+       "Ha ha ha, cậu ấy là người, có phải đồ vật đâu!"
       ],
       "why": "阿 + tên là cách gọi thân mật tên người: 阿寶, 阿海."
      }
     ],
-    "pl": "Tin nhắn · 21:50"
+    "pl": "Tin nhắn",
+    "at": [
+     6,
+     1300
+    ]
    },
    "q11": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "今天辛苦了。你覺得我們第一步要做什麼？",
-     "Jīn tiān xīn kǔ le. Nǐ jué de wǒ mén dì yī bù yào zuò shén me?",
-     "Hôm nay vất vả rồi. Cháu nghĩ bước đầu tiên mình nên làm gì?"
+     "快十點了。今天，辛苦了。第一步，你覺得要做什麼？",
+     "Kuài shí diǎn le. Jīn tiān, xīn kǔ le. Dì yī bù, nǐ jué de yào zuò shén me?",
+     "Gần mười giờ rồi. Hôm nay, vất vả rồi. Bước đầu tiên, cháu nghĩ nên làm gì?"
     ],
     "g": "Quyết định của bạn.",
     "o": [
@@ -2960,44 +3048,48 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "哈哈，也對。可是睡覺以前，再想一想。",
-       "Hā hā, yě duì. Kě shì shuì jué yǐ qián, zài xiǎng yì xiǎng.",
-       "Ha ha, cũng đúng. Nhưng trước khi ngủ, nghĩ thêm chút đi."
+       "……也對。睡覺以前，再想一想。",
+       "… yě duì. Shuì jué yǐ qián, zài xiǎng yì xiǎng.",
+       "…Cũng đúng. Trước khi ngủ, nghĩ thêm chút đi."
       ],
       "why": "Đùa thì được, nhưng ông chủ đang hỏi thật. Trả lời bằng 先…… (trước hết…) để nêu một việc cụ thể."
      }
     ],
-    "pl": "Quán Nguyệt Hà · 21:30"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     6,
+     1312
+    ]
    },
    "eG": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "「請留下我們的咖啡館」……寫得真好。",
-     "“qǐng liú xià wǒ mén de kā fēi guǎn”… xiě de zhēn hǎo.",
-     "\"Xin hãy giữ lại quán cà phê của chúng tôi\"… viết hay lắm."
+     "「請留下我們的咖啡館」……嗯。寫得好。",
+     "“qǐng liú xià wǒ mén de kā fēi guǎn”… ēn. Xiě de hǎo.",
+     "\"Xin hãy giữ lại quán cà phê của chúng tôi\"… Ừ. Viết hay."
     ],
     "end": [
      "Lá thư trước cửa",
      "Sáng hôm sau, dưới lá thư đã có mười hai chữ ký. Chữ ký đầu tiên viết run run: 何."
     ],
-    "pl": "Quán Nguyệt Hà · 21:30"
+    "pl": "Quán Nguyệt Hà"
    },
    "eH": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "好，我明天就打電話給房東。你陪我去吧。",
-     "Hǎo, wǒ míng tiān jiù dǎ diàn huà gěi fáng dōng. Nǐ péi wǒ qù ba.",
-     "Được, mai chú gọi cho chủ nhà. Cháu đi cùng chú nhé."
+     "好。明天我打電話給房東。你陪我去。",
+     "Hǎo. Míng tiān wǒ dǎ diàn huà gěi fáng dōng. Nǐ péi wǒ qù.",
+     "Được. Mai chú gọi cho chủ nhà. Cháu đi cùng chú."
     ],
     "end": [
      "Một cuộc gọi khó",
      "Ông Chu tìm trong ngăn kéo tờ hợp đồng cũ. Người đứng tên chủ nhà mang một cái tên bạn từng nghe: 林."
     ],
-    "pl": "Quán Nguyệt Hà · 21:30"
+    "pl": "Quán Nguyệt Hà"
    }
   },
   "voc": [
@@ -3059,9 +3151,9 @@ window.STORY = {
     "who": "jie",
     "mood": "calm",
     "l": [
-     "你就是新來的阿寶吧？我是小傑，坐你隔壁。",
-     "Nǐ jiù shì xīn lái de Ā Bǎo ba? Wǒ shì Xiǎo Jié, zuò nǐ gé bì.",
-     "Cậu là A Bảo mới vào phải không? Mình là Tiểu Kiệt, ngồi cạnh cậu."
+     "嘿，你就是新來的阿寶吧？我是小傑，坐你隔壁，以後請多多照顧啦！",
+     "Hēi, nǐ jiù shì xīn lái de Ā Bǎo ba? Wǒ shì Xiǎo Jié, zuò nǐ gé bì, yǐ hòu qǐng duō duō zhào gù la!",
+     "Hê, cậu là A Bảo mới vào hả? Mình là Tiểu Kiệt, ngồi cạnh cậu, sau này nhờ cậu chiếu cố nha!"
     ],
     "g": "Chào đồng nghiệp mới.",
     "o": [
@@ -3075,9 +3167,9 @@ window.STORY = {
       "rel": 1,
       "go": "b2",
       "r": [
-       "別客氣，有問題就問我。",
-       "Bié kè qì, yǒu wèn tí jiù wèn wǒ.",
-       "Đừng khách sáo, có gì cứ hỏi mình."
+       "安啦安啦，有問題就問我！",
+       "Ān la ān la, yǒu wèn tí jiù wèn wǒ!",
+       "Yên tâm, yên tâm, có gì cứ hỏi mình!"
       ],
       "nat": [
        "你好你好，我是阿寶，再麻煩你了！",
@@ -3094,9 +3186,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "哈哈，好啊，不過先讓我喝杯咖啡。",
-       "Hā hā, hǎo a, bú guò xiān ràng wǒ hē bēi kā fēi.",
-       "Ha ha, được thôi, nhưng để mình uống ly cà phê đã."
+       "哈哈，好啊，不過先讓我喝杯咖啡，不然我會睡著。",
+       "Hā hā, hǎo a, bú guò xiān ràng wǒ hē bēi kā fēi, bù rán wǒ huì shuì zháo.",
+       "Ha ha, được thôi, nhưng để mình uống ly cà phê đã, không thì ngủ gật mất."
       ],
       "why": "你要教我 nghe như ra lệnh. Câu quen thuộc khi mới vào làm là 請多多指教."
      },
@@ -3109,24 +3201,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "隔壁就是我啊！",
-       "Gé bì jiù shì wǒ a!",
-       "Bên cạnh chính là mình đây!"
+       "拜託，隔壁就是我啊！",
+       "Bài tuō, gé bì jiù shì wǒ a!",
+       "Trời ạ, bên cạnh chính là mình đây!"
       ],
       "why": "坐你隔壁 = ngồi ngay cạnh cậu. 隔壁 là bên cạnh, sát vách."
      }
     ],
     "nar": "Bạn là 阿寶, hôm nay bắt đầu đi làm ở một công ty xây dựng tại Đài Bắc.",
-    "pl": "Công ty Thần Quang · thứ Hai, 9:00"
+    "pl": "Công ty Thần Quang",
+    "at": [
+     1,
+     540
+    ]
    },
    "b2": {
     "bg": "quan",
     "who": "jie",
     "mood": "calm",
     "l": [
-     "九點半要開會，陳經理最討厭人家遲到。",
-     "Jiǔ diǎn bàn yào kāi huì, Chén jīng lǐ zuì tǎo yàn rén jiā chí dào.",
-     "Chín rưỡi họp, trưởng phòng Trần ghét nhất ai đến muộn."
+     "跟你說個祕密：九點半要開會，只剩十分鐘了，陳經理最討厭人家遲到！",
+     "Gēn nǐ shuō ge mì mì: jiǔ diǎn bàn yào kāi huì, zhǐ shèng shí fēn zhōng le, Chén jīng lǐ zuì tǎo yàn rén jiā chí dào!",
+     "Nói cậu nghe một bí mật: chín rưỡi họp, còn có mười phút thôi, trưởng phòng Trần ghét nhất ai đến muộn!"
     ],
     "g": "Chuẩn bị cho cuộc họp.",
     "o": [
@@ -3140,9 +3236,9 @@ window.STORY = {
       "rel": 1,
       "go": "b3",
       "r": [
-       "五樓，我帶你去。",
-       "Wǔ lóu, wǒ dài nǐ qù.",
-       "Tầng năm, mình dẫn cậu đi."
+       "五樓！跟我走，不會迷路啦。",
+       "Wǔ lóu! Gēn wǒ zǒu, bú huì mí lù la.",
+       "Tầng năm! Đi theo mình, không lạc đâu."
       ],
       "nat": [
        "謝啦！會議室在哪？",
@@ -3160,9 +3256,9 @@ window.STORY = {
       "rel": 1,
       "go": "b3",
       "r": [
-       "帶筆電就好，第一次先聽。",
-       "Dài bǐ diàn jiù hǎo, dì yī cì xiān tīng.",
-       "Mang laptop là được, lần đầu cứ nghe đã."
+       "帶筆電就好。第一次嘛，先聽就對了。",
+       "Dài bǐ diàn jiù hǎo. Dì yī cì ma, xiān tīng jiù duì le.",
+       "Mang laptop là được. Lần đầu mà, cứ nghe là chuẩn rồi."
       ]
      },
      {
@@ -3174,23 +3270,27 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "噓！小聲一點，他在你後面！",
-       "Xū! Xiǎo shēng yì diǎn, tā zài nǐ hòu miàn!",
-       "Suỵt! Nhỏ thôi, ông ấy đứng sau cậu kìa!"
+       "噓！你完蛋了，他在你後面！",
+       "Xū! Nǐ wán dàn le, tā zài nǐ hòu miàn!",
+       "Suỵt! Cậu xong rồi, ông ấy đứng sau cậu kìa!"
       ],
       "why": "Câu gốc: ông Trần ghét người đến muộn (人家 = người ta), không phải mọi người ghét ông Trần."
      }
     ],
-    "pl": "Công ty Thần Quang · 9:20"
+    "pl": "Công ty Thần Quang",
+    "at": [
+     1,
+     560
+    ]
    },
    "b3": {
     "bg": "quan",
     "who": "chen",
     "mood": "calm",
     "l": [
-     "阿寶，你對這個計畫有什麼看法？",
-     "Ā Bǎo, nǐ duì zhè ge jì huà yǒu shén me kàn fǎ?",
-     "A Bảo, cậu có ý kiến gì về dự án này?"
+     "阿寶，你對這個計畫有什麼看法？請說重點。",
+     "Ā Bǎo, nǐ duì zhè ge jì huà yǒu shén me kàn fǎ? Qǐng shuō zhòng diǎn.",
+     "A Bảo, cậu có ý kiến gì về dự án này? Nói vào trọng tâm."
     ],
     "g": "Bị hỏi bất ngờ. Trả lời khéo.",
     "o": [
@@ -3204,9 +3304,9 @@ window.STORY = {
       "rel": 2,
       "go": "b4",
       "r": [
-       "很好，那這件事就交給你。",
-       "Hěn hǎo, nà zhè jiàn shì jiù jiāo gěi nǐ.",
-       "Tốt lắm, vậy giao việc này cho cậu."
+       "很好。那麼，這件事由你負責。",
+       "Hěn hǎo. Nà me, zhè jiàn shì yóu nǐ fù zé.",
+       "Tốt lắm. Vậy thì việc này do cậu phụ trách."
       ],
       "set": "hientruong",
       "nat": [
@@ -3225,9 +3325,9 @@ window.STORY = {
       "rel": 1,
       "go": "b4",
       "r": [
-       "可以，小傑會寄給你。看完去現場走一趟。",
-       "Kě yǐ, Xiǎo Jié huì jì gěi nǐ. Kàn wán qù xiàn chǎng zǒu yí tàng.",
-       "Được, Tiểu Kiệt sẽ gửi cho cậu. Xem xong thì tới tận nơi một chuyến."
+       "可以，小傑會寄給你。看完以後，請去現場走一趟。",
+       "Kě yǐ, Xiǎo Jié huì jì gěi nǐ. Kàn wán yǐ hòu, qǐng qù xiàn chǎng zǒu yí tàng.",
+       "Được, Tiểu Kiệt sẽ gửi cho cậu. Xem xong, hãy tới tận nơi một chuyến."
       ]
      },
      {
@@ -3240,31 +3340,35 @@ window.STORY = {
       "rel": -1,
       "go": "b4",
       "r": [
-       "下次開會以前，請先準備。",
-       "Xià cì kāi huì yǐ qián, qǐng xiān zhǔn bèi.",
-       "Lần sau trước khi họp, hãy chuẩn bị trước."
+       "下次開會以前，請先準備。時間很重要。",
+       "Xià cì kāi huì yǐ qián, qǐng xiān zhǔn bèi. Shí jiān hěn zhòng yào.",
+       "Lần sau trước khi họp, hãy chuẩn bị trước. Thời gian rất quan trọng."
       ],
       "why": "沒有看法 nghe như không quan tâm. Mới vào thì nói 我還不太了解，想先看看資料."
      }
     ],
-    "pl": "Công ty Thần Quang · 9:30",
+    "pl": "Công ty Thần Quang",
     "pre": [
      {
       "who": "chen",
       "l": [
-       "大家早。這是月河街的計畫。",
-       "Dà jiā zǎo. Zhè shì Yuè Hé jiē de jì huà.",
-       "Chào mọi người. Đây là dự án phố Nguyệt Hà."
+       "各位早。九點半了，準時開始。今天的重點，是月河街的計畫。",
+       "Gè wèi zǎo. Jiǔ diǎn bàn le, zhǔn shí kāi shǐ. Jīn tiān de zhòng diǎn, shì Yuè Hé jiē de jì huà.",
+       "Chào các vị. Chín rưỡi rồi, bắt đầu đúng giờ. Trọng tâm hôm nay là dự án phố Nguyệt Hà."
       ]
      },
      {
       "who": "chen",
       "l": [
-       "我們想拆掉舊房子，蓋一棟新大樓。",
-       "Wǒ mén xiǎng chāi diào jiù fáng zi, gài yí dòng xīn dà lóu.",
-       "Chúng ta muốn phá nhà cũ, xây một tòa nhà mới."
+       "公司的目標是拆掉舊房子，蓋一棟新大樓。",
+       "Gōng sī de mù biāo shì chāi diào jiù fáng zi, gài yí dòng xīn dà lóu.",
+       "Mục tiêu của công ty là phá nhà cũ, xây một tòa nhà mới."
       ]
      }
+    ],
+    "at": [
+     1,
+     570
     ]
    },
    "b4": {
@@ -3272,9 +3376,9 @@ window.STORY = {
     "who": "chen",
     "mood": "calm",
     "l": [
-     "麻煩你寫一份報告，星期五以前給我。",
-     "Má fan nǐ xiě yí fèn bào gào, xīng qí wǔ yǐ qián gěi wǒ.",
-     "Phiền cậu viết một bản báo cáo, đưa tôi trước thứ Sáu."
+     "請你寫一份報告，星期五以前交給我。",
+     "Qǐng nǐ xiě yí fèn bào gào, xīng qí wǔ yǐ qián jiāo gěi wǒ.",
+     "Cậu hãy viết một bản báo cáo, nộp cho tôi trước thứ Sáu."
     ],
     "g": "Nhận việc, chốt thời hạn.",
     "o": [
@@ -3288,9 +3392,9 @@ window.STORY = {
       "rel": 2,
       "go": "b5",
       "r": [
-       "很好，我喜歡準時的人。",
-       "Hěn hǎo, wǒ xǐ huān zhǔn shí de rén.",
-       "Tốt, tôi thích người đúng hẹn."
+       "很好。準時，是最基本的要求。",
+       "Hěn hǎo. Zhǔn shí, shì zuì jī běn de yāo qiú.",
+       "Tốt. Đúng hẹn là yêu cầu cơ bản nhất."
       ],
       "nat": [
        "沒問題，星期四下班前給您。",
@@ -3307,9 +3411,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "「盡量」是什麼時候？請給我一個確定的時間。",
-       "“jǐn liàng” shì shén me shí hòu? Qǐng gěi wǒ yí ge què dìng de shí jiān.",
-       "\"Cố\" là khi nào? Cho tôi một thời gian chắc chắn."
+       "「盡量」是什麼時候？請給我確定的時間。",
+       "“jǐn liàng” shì shén me shí hòu? Qǐng gěi wǒ què dìng de shí jiān.",
+       "\"Cố\" là khi nào? Hãy cho tôi thời gian chắc chắn."
       ],
       "why": "我盡量 (tôi cố) nghe không chắc chắn. Với cấp trên nên nói rõ ngày giờ."
      },
@@ -3322,23 +3426,27 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "星期五就要給我了！",
-       "Xīng qí wǔ jiù yào gěi wǒ le!",
-       "Thứ Sáu là phải đưa tôi rồi!"
+       "我說的是，星期五以前必須交。",
+       "Wǒ shuō de shì, xīng qí wǔ yǐ qián bì xū jiāo.",
+       "Ý tôi là, bắt buộc phải nộp trước thứ Sáu."
       ],
       "why": "星期五以前 = trước thứ Sáu, tức là hạn chót chứ không phải ngày bắt đầu."
      }
     ],
-    "pl": "Công ty Thần Quang · 10:15"
+    "pl": "Công ty Thần Quang",
+    "at": [
+     1,
+     615
+    ]
    },
    "b5": {
     "bg": "quan",
     "who": "jie",
     "mood": "calm",
     "l": [
-     "要一起訂便當嗎？排骨還是雞腿？",
-     "Yào yì qǐ dìng biàn dāng ma? Pái gǔ hái shì jī tuǐ?",
-     "Đặt cơm hộp chung không? Sườn hay đùi gà?"
+     "救命，還有二十分鐘才中午，我快餓死了！要一起訂便當嗎？排骨還是雞腿？",
+     "Jiù mìng, hái yǒu èr shí fēn zhōng cái zhōng wǔ, wǒ kuài è sǐ le! Yào yì qǐ dìng biàn dāng ma? Pái gǔ hái shì jī tuǐ?",
+     "Cứu với, còn hai mươi phút nữa mới đến trưa mà mình sắp chết đói rồi! Đặt cơm hộp chung không? Sườn hay đùi gà?"
     ],
     "g": "Đặt cơm trưa.",
     "o": [
@@ -3352,9 +3460,9 @@ window.STORY = {
       "rel": 1,
       "go": "b6",
       "r": [
-       "一百二，我先幫你付。",
-       "Yì bǎi èr, wǒ xiān bāng nǐ fù.",
-       "Một trăm hai, mình trả giúp trước."
+       "一百二，我先幫你付。別跑喔！",
+       "Yì bǎi èr, wǒ xiān bāng nǐ fù. Bié pǎo o!",
+       "Một trăm hai, mình trả giúp trước. Đừng có chạy nha!"
       ],
       "nat": [
        "雞腿好了，等等給你錢。",
@@ -3372,9 +3480,9 @@ window.STORY = {
       "rel": 1,
       "go": "b6",
       "r": [
-       "有，我幫你訂素的。",
-       "Yǒu, wǒ bāng nǐ dìng sù de.",
-       "Có, mình đặt phần chay cho cậu."
+       "安啦，有素的，我幫你訂！",
+       "Ān la, yǒu sù de, wǒ bāng nǐ dìng!",
+       "Yên tâm, có đồ chay, mình đặt cho cậu!"
       ]
      },
      {
@@ -3386,23 +3494,27 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "「還是」不能吃啦！",
-       "“hái shì” bù néng chī la!",
-       "\"Hay là\" có ăn được đâu!"
+       "拜託，「還是」不能吃啦！",
+       "Bài tuō, “hái shì” bù néng chī la!",
+       "Trời ạ, \"hay là\" có ăn được đâu!"
       ],
       "why": "A 還是 B: phải chọn A hoặc B."
      }
     ],
-    "pl": "Tin nhắn · 11:40"
+    "pl": "Tin nhắn",
+    "at": [
+     1,
+     700
+    ]
    },
    "b6": {
     "bg": "quan",
     "who": "qing",
     "mood": "calm",
     "l": [
-     "歡迎光臨！咦，阿寶？好久不見！你怎麼會來這裡？",
-     "Huān yíng guāng lín! Yí, Ā Bǎo? Hǎo jiǔ bú jiàn! Nǐ zěn me huì lái zhè lǐ?",
-     "Chào mừng quý khách! Ơ, A Bảo? Lâu rồi không gặp! Sao cậu lại tới đây?"
+     "歡迎光臨～！咦，阿寶？哇，好久不見耶！你怎麼會來這裡？",
+     "Huān yíng guāng lín! Yí, Ā Bǎo? Wā, hǎo jiǔ bú jiàn ye! Nǐ zěn me huì lái zhè lǐ?",
+     "Chào mừng quý khách! Ơ, A Bảo? Oa, lâu lắm không gặp! Sao cậu lại tới đây?"
     ],
     "g": "Gặp lại bạn cũ. Nói thật hay không?",
     "o": [
@@ -3416,9 +3528,9 @@ window.STORY = {
       "rel": 2,
       "go": "b7",
       "r": [
-       "喔……是月河街的計畫嗎？謝謝你跟我說實話。",
-       "O… shì Yuè Hé jiē de jì huà ma? Xiè xie nǐ gēn wǒ shuō shí huà.",
-       "Ồ… là dự án phố Nguyệt Hà à? Cảm ơn cậu đã nói thật."
+       "喔……是月河街的計畫喔？……謝謝你跟我說實話。",
+       "O… shì Yuè Hé jiē de jì huà o?… xiè xie nǐ gēn wǒ shuō shí huà.",
+       "Ồ… là dự án phố Nguyệt Hà à?… Cảm ơn cậu đã nói thật."
       ],
       "set": "thatlong",
       "nat": [
@@ -3437,9 +3549,9 @@ window.STORY = {
       "rel": -1,
       "go": "b7",
       "r": [
-       "是嗎？可是你手上拿著這條街的地圖耶。",
-       "Shì ma? Kě shì nǐ shǒu shàng ná zhe zhè tiáo jiē de dì tú ye.",
-       "Thế à? Nhưng tay cậu đang cầm bản đồ con phố này mà."
+       "真的嗎？可是你手上拿著這條街的地圖耶。",
+       "Zhēn de ma? Kě shì nǐ shǒu shàng ná zhe zhè tiáo jiē de dì tú ye.",
+       "Thật không? Nhưng tay cậu đang cầm bản đồ con phố này kìa."
       ],
       "why": "路過 là đi ngang qua. Câu đúng, nhưng lời nói dối bị lộ ngay, và Tiểu Tình bớt tin bạn."
      },
@@ -3452,24 +3564,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "你不是在這裡嗎？",
-       "Nǐ bú shì zài zhè lǐ ma?",
-       "Cậu đang ở đây còn gì?"
+       "蛤？你不是在這裡嗎？",
+       "Há? Nǐ bú shì zài zhè lǐ ma?",
+       "Hả? Cậu đang ở đây còn gì?"
       ],
       "why": "好久不見 là \"lâu rồi không gặp\". Còn 我不見了 là \"tôi biến mất rồi\"."
      }
     ],
     "nar": "Bạn tới phố Nguyệt Hà. Quán cà phê nhỏ nằm ngay giữa khu đất trong bản đồ.",
-    "pl": "Quán Nguyệt Hà · thứ Tư, 15:00"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     3,
+     900
+    ]
    },
    "b7": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "你是那家公司的人？不用說了，我不賣。",
-     "Nǐ shì nà jiā gōng sī de rén? Bú yòng shuō le, wǒ bú mài.",
-     "Cậu là người công ty đó? Khỏi nói, tôi không bán."
+     "那家公司的人？不用說了。不賣。",
+     "Nà jiā gōng sī de rén? Bú yòng shuō le. Bú mài.",
+     "Người công ty đó? Khỏi nói. Không bán."
     ],
     "g": "Ông chủ đang gay gắt.",
     "o": [
@@ -3483,9 +3599,9 @@ window.STORY = {
       "rel": 3,
       "go": "b8",
       "r": [
-       "……坐吧。你要喝什麼？",
-       "… zuò ba. Nǐ yào hē shén me?",
-       "…Ngồi đi. Cháu uống gì?"
+       "……坐。喝什麼？",
+       "… zuò. Hē shén me?",
+       "…Ngồi. Uống gì?"
       ],
       "nat": [
        "我今天只是想聽聽您怎麼想。",
@@ -3502,9 +3618,9 @@ window.STORY = {
       ],
       "rel": -1,
       "r": [
-       "你以為什麼都可以用錢買嗎？",
-       "Nǐ yǐ wèi shén me dōu kě yǐ yòng qián mǎi ma?",
-       "Cậu tưởng cái gì cũng mua được bằng tiền à?"
+       "你以為，什麼都能用錢買？",
+       "Nǐ yǐ wéi, shén me dōu néng yòng qián mǎi?",
+       "Cậu tưởng cái gì cũng mua được bằng tiền?"
       ],
       "why": "Người ta vừa từ chối mà nói ngay chuyện tiền sẽ làm căng thêm. Lắng nghe trước: 我想聽聽您的想法."
      },
@@ -3525,16 +3641,20 @@ window.STORY = {
      }
     ],
     "nar": "Ông chủ quán nhìn tấm thẻ nhân viên trên áo bạn.",
-    "pl": "Quán Nguyệt Hà · 15:10"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     3,
+     910
+    ]
    },
    "b8": {
     "bg": "quan",
     "who": "zhou",
     "mood": "calm",
     "l": [
-     "有位老先生，五年來每個星期五都在這裡等女兒。店拆了，他女兒要去哪裡找他？",
-     "Yǒu wèi lǎo xiān shēng, wǔ nián lái měi ge xīng qí wǔ dōu zài zhè lǐ děng nǚ ér. Diàn chāi le, tā nǚ ér yào qù nǎ lǐ zhǎo tā?",
-     "Có một ông cụ, năm năm nay thứ Sáu nào cũng ngồi đây chờ con gái. Quán bị phá, con gái biết tìm ông ở đâu?"
+     "有位老先生，五年來，每個星期五都在這裡等女兒。店拆了，他女兒去哪裡找他？",
+     "Yǒu wèi lǎo xiān shēng, wǔ nián lái, měi ge xīng qí wǔ dōu zài zhè lǐ děng nǚ ér. Diàn chāi le, tā nǚ ér qù nǎ lǐ zhǎo tā?",
+     "Có một ông cụ, năm năm nay, thứ Sáu nào cũng ngồi đây chờ con gái. Quán bị phá, con gái tìm ông ở đâu?"
     ],
     "g": "Đáp lại câu chuyện.",
     "o": [
@@ -3548,9 +3668,9 @@ window.STORY = {
       "rel": 2,
       "go": "b9",
       "r": [
-       "可以，但是請不要寫他的名字。",
-       "Kě yǐ, dàn shì qǐng bú yào xiě tā de míng zì.",
-       "Được, nhưng đừng ghi tên ông ấy."
+       "可以。不要寫他的名字。",
+       "Kě yǐ. Bú yào xiě tā de míng zì.",
+       "Được. Đừng ghi tên ông ấy."
       ],
       "set": "ghi",
       "nat": [
@@ -3569,9 +3689,9 @@ window.STORY = {
       "rel": 1,
       "go": "b9",
       "r": [
-       "現在你知道了。",
-       "Xiàn zài nǐ zhī dào le.",
-       "Giờ thì cháu biết rồi đấy."
+       "現在，你知道了。",
+       "Xiàn zài, nǐ zhī dào le.",
+       "Giờ thì cậu biết rồi."
       ]
      },
      {
@@ -3583,23 +3703,27 @@ window.STORY = {
       ],
       "rel": -2,
       "r": [
-       "他女兒只知道這一家啊。",
-       "Tā nǚ ér zhǐ zhī dào zhè yì jiā a.",
-       "Con gái ông ấy chỉ biết mỗi quán này thôi."
+       "他女兒只知道這一家。",
+       "Tā nǚ ér zhǐ zhī dào zhè yì jiā.",
+       "Con gái ông ấy chỉ biết mỗi quán này."
       ],
       "why": "換一家 = đổi quán khác. Câu đúng nhưng vô tâm, và bỏ lỡ ý chính của câu chuyện."
      }
     ],
-    "pl": "Quán Nguyệt Hà · 15:30"
+    "pl": "Quán Nguyệt Hà",
+    "at": [
+     3,
+     930
+    ]
    },
    "b9": {
     "bg": "quan",
     "who": "jie",
     "mood": "calm",
     "l": [
-     "怎麼樣？老闆答應了嗎？經理一直在問。",
-     "Zěn me yàng? Lǎo bǎn dā yìng le ma? Jīng lǐ yì zhí zài wèn.",
-     "Sao rồi? Ông chủ đồng ý chưa? Trưởng phòng hỏi suốt."
+     "嘿，都五點了，怎麼樣？老闆答應了嗎？經理一直問，我快瘋了！",
+     "Hēi, dōu wǔ diǎn le, zěn me yàng? Lǎo bǎn dā yìng le ma? Jīng lǐ yì zhí wèn, wǒ kuài fēng le!",
+     "Hê, năm giờ rồi, sao rồi? Ông chủ đồng ý chưa? Trưởng phòng hỏi suốt, mình sắp điên rồi!"
     ],
     "g": "Báo cáo tình hình cho đồng nghiệp.",
     "o": [
@@ -3613,9 +3737,9 @@ window.STORY = {
       "rel": 1,
       "go": "b10",
       "r": [
-       "這樣啊……那你回來再說。",
-       "Zhè yàng a… nà nǐ huí lái zài shuō.",
-       "Vậy à… thế về rồi nói."
+       "這樣喔……好啦，你先回來再說。",
+       "Zhè yàng o… hǎo la, nǐ xiān huí lái zài shuō.",
+       "Vậy hả… thôi được, cậu về đã rồi nói."
       ],
       "nat": [
        "還沒耶，比想像中複雜。",
@@ -3632,9 +3756,9 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "「應該」？我要跟經理說耶，到底有沒有？",
-       "“yīng gāi”? Wǒ yào gēn jīng lǐ shuō ye, dào dǐ yǒu méi yǒu?",
-       "\"Chắc là\"? Mình phải báo trưởng phòng đấy, rốt cuộc có hay không?"
+       "拜託，「應該」？我要跟經理說耶，到底有沒有？",
+       "Bài tuō, “yīng gāi”? Wǒ yào gēn jīng lǐ shuō ye, dào dǐ yǒu méi yǒu?",
+       "Trời ạ, \"chắc là\"? Mình phải báo trưởng phòng đấy, rốt cuộc có hay không?"
       ],
       "why": "Chuyện công việc mà đoán mò dễ gây rắc rối. Nói đúng tình trạng: 還沒 hoặc 他還在考慮."
      },
@@ -3647,23 +3771,27 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "我是問買房子的事！",
-       "Wǒ shì wèn mǎi fáng zi de shì!",
-       "Mình hỏi chuyện mua nhà mà!"
+       "拜託，我是問買房子的事啦！",
+       "Bài tuō, wǒ shì wèn mǎi fáng zi de shì la!",
+       "Trời ạ, mình hỏi chuyện mua nhà mà!"
       ],
       "why": "答應 = đồng ý, nhận lời. Tiểu Kiệt hỏi về việc bán quán."
      }
     ],
-    "pl": "Điện thoại · 17:00"
+    "pl": "Điện thoại",
+    "at": [
+     3,
+     1020
+    ]
    },
    "b10": {
     "bg": "quan",
     "who": "chen",
     "mood": "calm",
     "l": [
-     "你為什麼建議留下咖啡館？請說明理由。",
-     "Nǐ wèi shén me jiàn yì liú xià kā fēi guǎn? Qǐng shuō míng lǐ yóu.",
-     "Vì sao cậu đề nghị giữ quán cà phê? Hãy nêu lý do."
+     "四點整，你很準時。報告我看完了。你為什麼建議留下咖啡館？請說明理由。",
+     "Sì diǎn zhěng, nǐ hěn zhǔn shí. Bào gào wǒ kàn wán le. Nǐ wèi shén me jiàn yì liú xià kā fēi guǎn? Qǐng shuō míng lǐ yóu.",
+     "Đúng bốn giờ, cậu rất đúng giờ. Báo cáo tôi xem xong rồi. Vì sao cậu đề nghị giữ quán cà phê? Hãy nêu lý do."
     ],
     "g": "Bảo vệ ý kiến của bạn.",
     "o": [
@@ -3677,9 +3805,9 @@ window.STORY = {
       "rel": 2,
       "go": "b11",
       "r": [
-       "……這個想法我沒聽過，繼續說。",
-       "… zhè ge xiǎng fǎ wǒ méi tīng guò, jì xù shuō.",
-       "…Ý này tôi chưa nghe bao giờ, nói tiếp đi."
+       "……這個想法，我是第一次聽到。請繼續說。",
+       "… zhè ge xiǎng fǎ, wǒ shì dì yī cì tīng dào. Qǐng jì xù shuō.",
+       "…Ý này, tôi mới nghe lần đầu. Mời nói tiếp."
       ],
       "set": "yhay",
       "nat": [
@@ -3698,9 +3826,9 @@ window.STORY = {
       "rel": 1,
       "go": "b11",
       "r": [
-       "嗯，形象的確很重要。",
-       "Ēn, xíng xiàng dí què hěn zhòng yào.",
-       "Ừm, hình ảnh đúng là quan trọng."
+       "嗯，形象的確非常重要。",
+       "Ēn, xíng xiàng dí què fēi cháng zhòng yào.",
+       "Ừm, hình ảnh đúng là vô cùng quan trọng."
       ]
      },
      {
@@ -3712,24 +3840,28 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "好喝不是理由，請說重點。",
-       "Hǎo hē bú shì lǐ yóu, qǐng shuō zhòng diǎn.",
-       "Ngon không phải lý do, nói vào trọng tâm đi."
+       "好喝不是理由。請說重點。",
+       "Hǎo hē bú shì lǐ yóu. Qǐng shuō zhòng diǎn.",
+       "Ngon không phải lý do. Nói vào trọng tâm."
       ],
       "why": "Ý kiến cá nhân chưa đủ thuyết phục cấp trên. Nêu ảnh hưởng: 對……很重要, 會影響……."
      }
     ],
     "nar": "Bạn gửi báo cáo đúng hẹn. Chiều thứ Sáu, trưởng phòng gọi bạn vào.",
-    "pl": "Công ty Thần Quang · thứ Sáu, 16:00"
+    "pl": "Công ty Thần Quang",
+    "at": [
+     5,
+     960
+    ]
    },
    "b11": {
     "bg": "quan",
     "who": "chen",
     "mood": "calm",
     "l": [
-     "你知道上面的人看了可能會不高興嗎？",
-     "Nǐ zhī dào shàng miàn de rén kàn le kě néng huì bù gāo xìng ma?",
-     "Cậu có biết cấp trên xem xong có thể sẽ không vui không?"
+     "你知道嗎？上面的人看了，可能會不高興。",
+     "Nǐ zhī dào ma? Shàng miàn de rén kàn le, kě néng huì bù gāo xìng.",
+     "Cậu có biết không? Cấp trên xem xong có thể sẽ không vui."
     ],
     "g": "Quyết định của bạn.",
     "o": [
@@ -3767,44 +3899,48 @@ window.STORY = {
       ],
       "rel": 0,
       "r": [
-       "……我是說總經理。",
-       "… wǒ shì shuō zǒng jīng lǐ.",
-       "…Ý tôi là tổng giám đốc."
+       "……我指的是總經理。",
+       "… wǒ zhǐ de shì zǒng jīng lǐ.",
+       "…Người tôi nói tới là tổng giám đốc."
       ],
       "why": "上面的人 trong công ty là cấp trên, không phải người ở tầng trên."
      }
     ],
-    "pl": "Công ty Thần Quang · 16:20"
+    "pl": "Công ty Thần Quang",
+    "at": [
+     5,
+     980
+    ]
    },
    "eI": {
     "bg": "quan",
     "who": "chen",
     "mood": "calm",
     "l": [
-     "好。下個月的會議，你自己上台報告。",
-     "Hǎo. Xià ge yuè de huì yì, nǐ zì jǐ shàng tái bào gào.",
-     "Được. Cuộc họp tháng sau, cậu tự lên trình bày."
+     "很好。下個月的會議，由你上台報告。",
+     "Hěn hǎo. Xià ge yuè de huì yì, yóu nǐ shàng tái bào gào.",
+     "Rất tốt. Cuộc họp tháng sau, cậu sẽ lên trình bày."
     ],
     "end": [
      "Người dám đứng ra",
      "Trưởng phòng Trần cất bản báo cáo vào ngăn kéo, không phải thùng rác. Ông cũng từng uống cà phê ở phố Nguyệt Hà, hồi còn trẻ."
     ],
-    "pl": "Công ty Thần Quang · 16:20"
+    "pl": "Công ty Thần Quang"
    },
    "eJ": {
     "bg": "quan",
     "who": "chen",
     "mood": "calm",
     "l": [
-     "兩個方案……不錯。星期一給我看。",
-     "Liǎng ge fāng àn… bú cuò. Xīng qí yī gěi wǒ kàn.",
-     "Hai phương án… được đấy. Thứ Hai đưa tôi xem."
+     "兩個方案……可以。星期一以前交給我。",
+     "Liǎng ge fāng àn… kě yǐ. Xīng qí yī yǐ qián jiāo gěi wǒ.",
+     "Hai phương án… được. Nộp cho tôi trước thứ Hai."
     ],
     "end": [
      "Con đường ở giữa",
      "Tối đó bạn vẽ lại bản đồ. Giữa tòa nhà mới, bạn chừa một ô nhỏ có cửa sổ nhìn ra phố."
     ],
-    "pl": "Công ty Thần Quang · 16:20"
+    "pl": "Công ty Thần Quang"
    }
   },
   "voc": [
@@ -3861,9 +3997,9 @@ window.STORY = {
 };
 window.WORLD = {
  "place": {
-  "hem": "Trước nhà trọ · 20:00",
-  "phong": "Phòng 302 · 20:30",
-  "quan": "Quán Nguyệt Hà · tối thứ Sáu"
+  "hem": "Trước nhà trọ",
+  "phong": "Phòng 302",
+  "quan": "Quán Nguyệt Hà"
  },
  "people": {
   "lin": {
@@ -3872,10 +4008,12 @@ window.WORLD = {
    "vi": "cô Lâm, chủ nhà trọ",
    "ch": "林",
    "col": "r",
+   "g": "f",
    "tone": [
-    1.12,
-    0.95
-   ]
+    0.95,
+    1.0
+   ],
+   "say": "Hay than 哎唷, cuối câu có 啦, tự xưng 阿姨. Càm ràm nhưng ấm áp."
   },
   "qing": {
    "zh": "小晴",
@@ -3883,10 +4021,12 @@ window.WORLD = {
    "vi": "Tiểu Tình, nhân viên quán",
    "ch": "晴",
    "col": "g",
+   "g": "f",
    "tone": [
-    1.3,
-    0.95
-   ]
+    1.5,
+    1.08
+   ],
+   "say": "Vui và nhanh: 哇, 超……的, 耶, 喔."
   },
   "zhou": {
    "zh": "周老闆",
@@ -3894,10 +4034,12 @@ window.WORLD = {
    "vi": "ông Chu, chủ quán cà phê",
    "ch": "周",
    "col": "b",
+   "g": "m",
    "tone": [
-    0.72,
-    0.88
-   ]
+    0.5,
+    0.9
+   ],
+   "say": "Câu cụt, không thêm 啦 hay 喔. Nói ít, nghĩ nhiều."
   },
   "he": {
    "zh": "何爺爺",
@@ -3905,10 +4047,12 @@ window.WORLD = {
    "vi": "ông Hà, khách quen",
    "ch": "何",
    "col": "y",
+   "g": "m",
    "tone": [
-    0.8,
-    0.78
-   ]
+    0.72,
+    0.68
+   ],
+   "say": "Chậm, hay ngừng giữa câu. Gọi 年輕人啊, 孩子, tự xưng 爺爺."
   },
   "an": {
    "zh": "明安",
@@ -3916,10 +4060,12 @@ window.WORLD = {
    "vi": "Minh An, du học sinh",
    "ch": "安",
    "col": "o",
+   "g": "",
    "tone": [
-    1.05,
-    0.92
-   ]
+    1.2,
+    0.88
+   ],
+   "say": "Rụt rè, lịch sự: 那個……, 不好意思, 請問."
   },
   "xiang": {
    "zh": "宇翔",
@@ -3927,10 +4073,12 @@ window.WORLD = {
    "vi": "Vũ Tường, trợ giảng",
    "ch": "翔",
    "col": "b",
+   "g": "m",
    "tone": [
-    1,
-    1
-   ]
+    0.98,
+    1.1
+   ],
+   "say": "Kiểu sinh viên: 欸, 超強, 也太……了吧, OK."
   },
   "wang": {
    "zh": "王老師",
@@ -3938,10 +4086,12 @@ window.WORLD = {
    "vi": "cô Vương, giáo viên",
    "ch": "王",
    "col": "v",
+   "g": "f",
    "tone": [
     1.15,
-    0.88
-   ]
+    0.84
+   ],
+   "say": "Kiểu lớp học: 來, 很好, 注意喔. Nói rõ từng ý."
   },
   "shu": {
    "zh": "書店店員",
@@ -3949,10 +4099,12 @@ window.WORLD = {
    "vi": "nhân viên hiệu sách",
    "ch": "書",
    "col": "g",
+   "g": "f",
    "tone": [
-    1.2,
+    1.32,
     0.98
-   ]
+   ],
+   "say": "Kiểu tổng đài, rất khách sáo: 您, 請問……呢, 為您服務."
   },
   "lian": {
    "zh": "何小蓮",
@@ -3960,10 +4112,12 @@ window.WORLD = {
    "vi": "Hà Tiểu Liên",
    "ch": "蓮",
    "col": "v",
+   "g": "f",
    "tone": [
-    1.05,
-    0.82
-   ]
+    0.88,
+    0.74
+   ],
+   "say": "Nhỏ, ngập ngừng, hay bỏ lửng ……"
   },
   "ke": {
    "zh": "客人",
@@ -3971,10 +4125,12 @@ window.WORLD = {
    "vi": "chị khách vội",
    "ch": "客",
    "col": "o",
+   "g": "f",
    "tone": [
-    1.18,
-    1.05
-   ]
+    1.1,
+    1.22
+   ],
+   "say": "Gấp gáp, bỏ bớt chữ, lặp lại: 快點快點, 算了算了."
   },
   "chen": {
    "zh": "陳經理",
@@ -3982,10 +4138,12 @@ window.WORLD = {
    "vi": "trưởng phòng Trần",
    "ch": "陳",
    "col": "v",
+   "g": "m",
    "tone": [
-    0.78,
-    0.95
-   ]
+    0.6,
+    0.96
+   ],
+   "say": "Trang trọng, kiểu công văn: 請, 必須, 重點, 由你負責."
   },
   "jie": {
    "zh": "小傑",
@@ -3993,10 +4151,12 @@ window.WORLD = {
    "vi": "Tiểu Kiệt, đồng nghiệp",
    "ch": "傑",
    "col": "g",
+   "g": "m",
    "tone": [
-    0.98,
-    1.05
-   ]
+    0.86,
+    1.16
+   ],
+   "say": "Hay đùa, nói quá: 拜託, 安啦, 救命, 我快瘋了."
   }
  },
  "roles": [
