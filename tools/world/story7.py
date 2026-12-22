@@ -24,7 +24,9 @@ def doc(tep):
         elif k == '!': assert len(c) == 4, s; GRAM[chg].append(c)
         elif k == '=': x['alt'][b] = c
         elif k == '~': x['nar'] = c[0]
-        elif k == '^': x['at'] = c[0]
+        elif k == '^':
+            x['at'] = c[0]
+            assert c[0].split()[0] in '1234567', ('^ chỉ nhận thứ 1..7', c[0])
         elif k == '*': x['nat'] = tuple(c)
         elif k in '123': x['b'][k] = (c[0], c[1], []); b = k
         elif k == '-': assert len(c) in (4, 5), s; x['b'][b][2].append(c)
