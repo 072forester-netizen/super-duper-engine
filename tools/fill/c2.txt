@@ -349,3 +349,52 @@ Người du lịch một mình ngày càng nhiều, khách sạn cũng bắt đ�
 這種花只在夜間[綻放]，天亮就謝了。|凋謝 枯萎 播種|Loài hoa này chỉ nở vào ban đêm, trời sáng là tàn.
 忘了澆水，陽臺上的花都[枯萎]了。|綻放 茂盛 盛開|Quên tưới nước, hoa ngoài ban công héo hết.
 這裡雨水充足，樹木長得十分[茂盛]。|枯萎 稀疏 凋謝|Nơi đây mưa đủ, cây cối mọc rất tươi tốt.
+
+這家工廠[排放]的廢水汙染了河川。|排練 排除 排列|Nước thải nhà máy này xả ra làm ô nhiễm sông.
+演員們每天[排練]到深夜。|排放 排除 排擠|Diễn viên tập kịch mỗi ngày tới khuya.
+警方不[排除]他殺的可能性。|排放 排練 排列|Cảnh sát không loại trừ khả năng bị giết.
+書架上的書按照筆畫[排列]。|排除 排放 排練|Sách trên kệ xếp theo số nét.
+病人的情況已經[穩定]下來了。|惡化 動搖 混亂|Tình trạng bệnh nhân đã ổn định lại.
+任何困難都無法[動搖]他的決心。|堅定 穩定 增強|Không khó khăn nào lay chuyển được quyết tâm của anh.
+救護人員趕到時，傷者已經沒有[呼吸]了。|呼籲 呼喚 吸收|Khi nhân viên cấp cứu tới, người bị thương đã ngừng thở.
+環保團體[呼籲]民眾少用塑膠袋。|呼吸 呼喚 吸引|Nhóm môi trường kêu gọi người dân dùng ít túi nhựa.
+母親在門口[呼喚]孩子回家吃飯。|呼籲 呼吸 召開|Mẹ đứng ở cửa gọi con về ăn cơm.
+植物從土壤中[吸收]養分。|吸引 呼吸 回收|Cây hút dưỡng chất từ đất.
+雙方的合約即將[到期]，必須重新簽訂。|過期 定期 假期|Hợp đồng hai bên sắp đến hạn, phải ký lại.
+這盒牛奶已經[過期]了，不能喝。|到期 定期 長期|Hộp sữa này đã quá hạn, không uống được.
+車子需要[定期]保養，才不會出問題。|過期 到期 日期|Xe cần bảo dưỡng định kỳ mới không hỏng hóc.
+他的行為已經[觸犯]了法律。|冒犯 遵守 侵犯|Hành vi của anh ta đã phạm pháp.
+未經同意拆別人的信，是[侵犯]隱私的行為。|觸犯 保障 維護|Tự ý bóc thư người khác là hành vi xâm phạm riêng tư.
+她對花粉[過敏]，春天總是打噴嚏。|敏感 敏捷 靈敏|Cô ấy dị ứng phấn hoa, mùa xuân toàn hắt hơi.
+政治是個[敏感]的話題，最好別在飯桌上談。|過敏 敏捷 靈敏|Chính trị là chủ đề nhạy cảm, tốt nhất đừng bàn trên bàn ăn.
+狗的嗅覺比人類[靈敏]得多。|過敏 遲鈍 笨重|Khứu giác chó thính hơn người nhiều.
+年紀大了，反應變得比較[遲鈍]。|敏捷 靈敏 迅速|Có tuổi rồi, phản ứng trở nên chậm chạp hơn.
+那隻猴子動作[敏捷]，一下子就爬上了樹。|遲鈍 笨重 緩慢|Con khỉ đó nhanh nhẹn, thoắt cái đã leo lên cây.
+老式電視機又大又[笨重]，很難搬動。|輕巧 敏捷 輕便|Tivi đời cũ vừa to vừa nặng nề, rất khó khiêng.
+他的話中帶有[諷刺]的意味，聽了很不舒服。|讚美 感激 安慰|Lời anh ta có ý châm biếm, nghe rất khó chịu.
+醫療團隊[搶救]了三個小時，總算保住了他的命。|搶劫 搶奪 搶先|Đội ngũ y tế cấp cứu ba tiếng, cuối cùng giữ được mạng anh ấy.
+兩名男子持槍[搶劫]銀行。|搶救 搶先 搶購|Hai người đàn ông cầm súng cướp ngân hàng.
+颱風來臨前，民眾[搶購]蔬菜。|搶劫 搶救 搶先|Trước khi bão tới, người dân đổ xô mua rau.
+這位學者的[立場]十分中立，不偏向任何一方。|立法 立即 場面|Lập trường học giả này rất trung lập, không nghiêng về bên nào.
+頒獎的[場面]十分感人，許多人都哭了。|場地 場所 立場|Cảnh trao giải rất cảm động, nhiều người khóc.
+餐廳、醫院等公共[場所]禁止吸菸。|場面 立場 場次|Nơi công cộng như nhà hàng, bệnh viện cấm hút thuốc.
+
+# c2-khong-khi-trong-nha|Không gian yên tĩnh
+噪音的危害長期被[低估/高估 預估 評估]。根據世界衛生組織的資料，長年住在機場附近的居民，罹患心臟病的[機率/效率 匯率 速率]明顯高於一般人。即使在睡夢中，耳朵仍會接收聲音，使身體[處在/好在 實在 自在]緊張狀態。更不公平的是，低收入家庭往往因租金考量而[不得不/捨不得 怪不得 恨不得]住在高架橋旁。近來，歐洲有些城市劃設「寧靜區」，[限制/限量 控訴 開放]車速並鼓勵種樹，成效良好。安靜不應該是有錢人的[特權/特徵 權威 特產]，而是每個人的基本需求。下次按喇叭之前，也許可以先[停頓/停止 停車 整頓]一秒，想想牆後熟睡的嬰兒。
+Tác hại của tiếng ồn lâu nay bị đánh giá thấp. Theo tài liệu WHO, cư dân sống lâu năm gần sân bay có xác suất mắc bệnh tim cao hơn rõ so với người thường. Dù trong giấc ngủ, tai vẫn nhận âm thanh, khiến cơ thể ở trạng thái căng thẳng. Bất công hơn, hộ thu nhập thấp vì tiền thuê mà buộc phải sống cạnh cầu vượt. Gần đây một số thành phố châu Âu lập "khu yên tĩnh", hạn chế tốc độ và khuyến khích trồng cây, hiệu quả tốt. Yên tĩnh không nên là đặc quyền của người giàu mà là nhu cầu cơ bản của mỗi người. Lần sau trước khi bấm còi, có lẽ nên dừng một giây, nghĩ tới em bé ngủ say sau bức tường.
+
+# c2-chu-viet-tay|Nghề viết biển hiệu
+走在老街上，偶爾還能[看見/偏見 預見 罕見]手寫的招牌。七十二歲的林師傅是鎮上最後一位寫招牌的人。電腦字體[問世/去世 逝世 出世]之後，同行紛紛轉業，只有他不肯放下毛筆。他說，機器印的字整齊[劃一/萬一 唯一 專一]，卻沒有溫度；手寫的字則會隨店家的性格而[變化/美化 惡化 簡化]：麵店的字要飽滿，茶行的字要清瘦。去年，一位設計系學生把他的字[收錄/收購 錄取 登陸]成數位字型，意外大受歡迎。林師傅起先[擔憂/分擔 無憂 期盼]這是最後一根稻草，後來卻發現，許多年輕人因此上門拜師。科技有時不是傳統的敵人，[反倒/倒閉 倒數 反正]是它的一雙翅膀。
+Đi trên phố cổ, thỉnh thoảng vẫn thấy biển hiệu viết tay. Bác Lâm bảy mươi hai tuổi là người viết biển cuối cùng của thị trấn. Từ khi phông chữ máy tính ra đời, đồng nghiệp lần lượt đổi nghề, chỉ bác không chịu buông bút lông. Bác nói chữ máy in đều tăm tắp nhưng không có hơi ấm; chữ viết tay thì thay đổi theo tính cách từng tiệm: chữ quán mì phải đầy đặn, chữ tiệm trà phải thanh mảnh. Năm ngoái một sinh viên thiết kế thu chữ của bác thành phông số, bất ngờ rất được ưa chuộng. Bác Lâm ban đầu lo đây là cọng rơm cuối cùng, sau lại thấy nhiều người trẻ nhờ thế tìm đến bái sư. Công nghệ đôi khi không phải kẻ thù của truyền thống mà lại là đôi cánh của nó.
+
+# c2-gia-dinh-moi|Bữa cơm tối
+社會學者長期追蹤一千個家庭，發現每週至少一起吃五次晚餐的孩子，學業表現[優於/鑑於 限於 屬於]同齡者，情緒也較穩定。關鍵並不在菜色是否[豐盛/豐收 盛大 旺盛]，而在餐桌上的交談。大人聊工作上的煩惱，小孩說學校的趣事，彼此的世界因此有了[交集/交換 收集 集合]。遺憾的是，隨著工時拉長，全家[圍坐/圍牆 包圍 靜坐]一桌的機會愈來愈少；就算坐在一起，也各自[盯著/閉著 蓋著 背著]手機。研究團隊建議，不必強求天天團聚，只要每週有幾次關掉螢幕、[專心/擔心 粗心 傷心]聽彼此說話，效果同樣可觀。一頓簡單的飯，或許就是最[划算/打算 預算 計算]的教育投資。
+Nhà xã hội học theo dõi lâu dài một nghìn gia đình, thấy trẻ mỗi tuần ăn tối cùng nhà ít nhất năm lần có thành tích học tốt hơn bạn đồng lứa, cảm xúc cũng ổn định hơn. Mấu chốt không ở món ăn có thịnh soạn hay không mà ở chuyện trò trên bàn ăn. Người lớn kể phiền não công việc, trẻ kể chuyện vui ở trường, thế giới của nhau nhờ đó có điểm giao. Đáng tiếc giờ làm kéo dài, dịp cả nhà quây quần càng ít; dù ngồi cùng cũng ai nấy dán mắt vào điện thoại. Nhóm nghiên cứu khuyên không cần ép ngày nào cũng tụ họp, chỉ cần mỗi tuần vài lần tắt màn hình, chăm chú nghe nhau nói, hiệu quả cũng đáng kể. Một bữa cơm giản dị có lẽ là khoản đầu tư giáo dục đáng giá nhất.
+
+他的病情突然[惡化]，被送進加護病房。|好轉 康復 穩定|Bệnh tình ông đột nhiên trở nặng, được đưa vào phòng hồi sức.
+景氣逐漸[復甦]，失業率也降低了。|衰退 惡化 低迷|Kinh tế dần phục hồi, tỷ lệ thất nghiệp cũng giảm.
+公司的規模不斷[擴張]，今年又開了十家分店。|縮小 萎縮 衰退|Quy mô công ty không ngừng mở rộng, năm nay lại mở mười chi nhánh.
+這項規定[適用]於所有員工，沒有例外。|適應 合適 舒適|Quy định này áp dụng cho mọi nhân viên, không có ngoại lệ.
+由於[疏忽]，會計把數字寫錯了。|細心 謹慎 刻意|Do sơ suất, kế toán viết sai con số.
+他[謹慎]地檢查每一個數字，深怕出錯。|疏忽 隨便 粗心|Anh ấy cẩn thận kiểm tra từng con số, sợ sai.
+這本字典的[內容]非常豐富，收錄了五萬個詞。|容量 容貌 內心|Nội dung cuốn từ điển này rất phong phú, thu năm vạn từ.

@@ -345,3 +345,11 @@ Gần nhà tôi có chợ nhỏ, trái cây ở đó vừa tươi vừa rẻ. S�
 # a2-ban-cung-lop|Bạn cùng lớp mới
 我們班來了一個新同學，他叫大衛，是美國[人/國 話 字]。他中文說得很好，因為他媽媽是臺灣人。大衛長得很高，[會/給 坐 有]打籃球，大家都想跟他一起打。昨天下課以後，我[帶/穿 拿 開]他去學校旁邊的小吃店。他第一次吃臭豆腐，覺得味道很[奇怪/漂亮 安靜 容易]，但是吃了兩口以後，他說：「還不錯，再[來/去 走 做]一盤！」
 Lớp tôi có bạn mới tên David, là người Mỹ. Bạn ấy nói tiếng Trung rất giỏi vì mẹ là người Đài Loan. David rất cao, biết chơi bóng rổ, ai cũng muốn chơi cùng. Hôm qua tan học, tôi dẫn bạn tới quán ăn vặt cạnh trường. Lần đầu ăn đậu phụ thối, bạn thấy vị rất lạ, nhưng ăn hai miếng rồi nói: "Cũng được đấy, cho thêm một đĩa nữa!"
+
+這個字我不會[寫]，你可以寫給我看嗎？|吃 穿 坐|Chữ này tôi không biết viết, bạn viết cho tôi xem được không?
+天黑了，請把燈[打開]。|關上 借來 吃完|Trời tối rồi, xin bật đèn lên.
+媽媽的[生日]快到了，我想送她一個蛋糕。|名字 電話 手錶|Sắp tới sinh nhật mẹ, tôi muốn tặng mẹ một cái bánh kem.
+這班公車[經過]我們學校嗎？|參加 開始 介紹|Chuyến xe buýt này có đi qua trường mình không?
+我[忘了]帶錢包，可以先借我一百塊嗎？|記得 喜歡 知道|Tôi quên mang ví, cho tôi vay trước một trăm được không?
+夏天很熱，冬天很[冷]。|熱 甜 長|Mùa hè rất nóng, mùa đông rất lạnh.
+這裡的東西又好吃又便宜，[所以]客人很多。|但是 因為 還是|Đồ ở đây vừa ngon vừa rẻ nên khách rất đông.
