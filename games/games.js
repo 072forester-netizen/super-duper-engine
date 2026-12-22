@@ -392,22 +392,33 @@
     DUEL.ff = true; duelFinish(0); const p0 = DUEL.done.p; DUEL.done = null;
     if (show !== false) p0.catch(() => {}).then(() => { location.hash = '#/duel/' + code; }); // xem kết quả trận trong phòng
   }
+  /* Hai mặt trời trên một đường chân trời (2.0): trái là mình, phải là đối thủ. y 0–1 = độ cao: chưa vào phòng nằm dưới đường chân trời,
+     vào phòng thì ló lên, sẵn sàng thì lên cao; đếm ngược thì hai mặt trời nhập làm một; hết trận người thắng ở cao. */
+  const duo = ({ a, b, cls, mid }) => `<div class="duo ${cls || ''}">${[['a', a], ['b', b]].map(([k, x]) => `<i class="duo-s ${k}" style="--y:${x.y}"></i>`).join('')}<i class="duo-g"></i>
+    ${[['a', a], ['b', b]].map(([k, x]) => `<div class="duo-n ${k}"><b>${esc(x.name)}</b><span>${x.sub}</span></div>`).join('')}<div class="duo-c">${mid || ''}</div></div>`;
+  function duoSet(el, { a, b, cls, mid }) { // đổi tại chỗ để mặt trời chuyển động liền mạch
+    el.className = 'duo ' + (cls || '');
+    [['a', a], ['b', b]].forEach(([k, x]) => { $('.duo-s.' + k, el).style.setProperty('--y', x.y); const n = $('.duo-n.' + k, el); n.innerHTML = `<b>${esc(x.name)}</b><span>${x.sub}</span>`; });
+    if (mid != null) $('.duo-c', el).innerHTML = mid;
+  }
   function duelResult(d) {
     const box = $('#gm-vsres');
     const draw = (v) => {
       if (!$('#gm-vsres')) return true;
       const me = v.role === 'a' ? v.a : v.b, op = v.role === 'a' ? v.b : v.a, low = VS_LOW[v.game];
       const sc = (x) => (x == null ? '…' : v.mix ? x + ' vòng' : low ? (x ? fmtT(x) : 'chưa xong') : x);
-      const head = v.ff && v.role ? (v.ff === v.role ? 'Bạn đã đầu hàng' : 'Đối thủ đầu hàng, bạn thắng!')
-        : v.done ? (v.winner === 'draw' ? 'Hòa!' : v.winner === v.role ? 'Bạn thắng!' : 'Bạn thua') : 'Đối thủ đang chơi…';
-      const de = v.elo && v.role ? v.elo[v.role] : null;
-      box.innerHTML = `<div class="gm-vshead ${v.ff && v.role ? (v.ff === v.role ? 'lose' : 'win') : v.done ? (v.winner === v.role ? 'win' : v.winner === 'draw' ? '' : 'lose') : ''}">${head}</div>
-        ${v.ff === v.role && !v.done ? '<p class="note">Điểm solo được tính khi đối thủ chơi xong.</p>' : ''}
-        <div class="gm-vsrow"><span>${esc(me ? me.name : 'Bạn')}</span><b>${sc(me && me.score)}</b></div>
-        <div class="gm-vsrow"><span>${esc(op ? op.name : 'Đối thủ')}</span><b>${op && op.played ? sc(op.score) : 'đúng ' + (v.role === 'a' ? v.live.b.ok : v.live.a.ok) + ' câu…'}</b></div>
-        ${v.mix ? `<div class="gm-mixr">${v.mix.list.map((g, k) => { const mine = (v.role === 'a' ? v.mix.a : v.mix.b)[k], his = (v.role === 'a' ? v.mix.b : v.mix.a)[k], f = (x) => (x == null ? '…' : VS_LOW[g] ? (x ? fmtT(x) : '–') : x); return `<div class="gm-vsrow"><span>${k + 1}. ${esc(VS_GAMES[g])}</span><span>${f(mine)} : ${f(his)}</span></div>`; }).join('')}</div>` : ''}
-        ${de != null ? `<p class="gm-elo ${de >= 0 ? 'up' : 'down'}">${de >= 0 ? '+' : '−'}${Math.abs(de)} điểm solo${v.ff === v.role ? ' (gấp đôi vì đầu hàng)' : ''}</p>` : ''}
-        <a class="btn gm-go2" href="#/duel">Phòng đấu</a> <a class="btn gm-go2" href="#/rank" data-solo>Bảng solo</a>`;
+      const quit = v.ff && v.role, win = quit ? v.ff !== v.role : v.done && v.winner === v.role, lose = quit ? v.ff === v.role : v.done && v.winner !== 'draw' && !win;
+      const head = quit ? (win ? 'Đối thủ đầu hàng, bạn thắng!' : 'Bạn đã đầu hàng') : v.done ? (win ? 'Bạn thắng!' : lose ? 'Bạn thua' : 'Hòa!') : 'Đối thủ đang chơi…';
+      const de = v.elo && v.role ? v.elo[v.role] : null, f = (x, g) => (x == null ? '…' : VS_LOW[g] ? (x ? fmtT(x) : '–') : x);
+      const mix = v.mix ? `<div class="gm-mixr">${v.mix.list.map((g, k) => { const m1 = (v.role === 'a' ? v.mix.a : v.mix.b)[k], h1 = (v.role === 'a' ? v.mix.b : v.mix.a)[k];
+        const up = m1 != null && h1 != null && m1 !== h1 && (VS_LOW[g] ? (m1 && (!h1 || m1 < h1) ? 'l' : 'r') : m1 > h1 ? 'l' : 'r');
+        return `<div class="${up || ''}"><b>${f(m1, g)}</b><span>${k + 1}. ${esc(VS_GAMES[g])}</span><b>${f(h1, g)}</b></div>`; }).join('')}</div>` : '';
+      const html = `<div class="gm-vshead ${win ? 'win' : lose ? 'lose' : ''}">${head}</div>
+        ${duo({ a: { name: me ? me.name : 'Bạn', sub: quit && lose && me && me.score == null ? '–' : sc(me && me.score), y: win ? 1 : lose ? .1 : .6 }, b: { name: op ? op.name : 'Đối thủ', sub: op && op.played ? sc(op.score) : `đúng ${v.role === 'a' ? v.live.b.ok : v.live.a.ok} câu<small></small>`, y: lose ? 1 : win ? .1 : .6 }, cls: 'end' })}
+        ${mix}${v.ff === v.role && !v.done ? '<p class="note">Điểm solo được tính khi đối thủ chơi xong.</p>' : ''}
+        ${de != null ? `<p class="gm-elo ${de >= 0 ? 'up' : 'down'}">${de ? `${de > 0 ? '+' : '−'}${Math.abs(de)} điểm solo` : 'Điểm solo giữ nguyên'}${de && v.ff === v.role ? ' (gấp đôi vì đầu hàng)' : ''}</p>` : ''}
+        <div class="pg-two"><a class="btn" href="#/duel">Phòng đấu</a><a class="btn" href="#/rank" data-solo>Bảng solo</a></div>`;
+      if (box._h !== html) { box._h = html; box.innerHTML = html; }   // hỏi lại 2 giây một lần: chỉ vẽ lại khi có gì mới
       if (v.done && v.winner === v.role) sfx('win');
       return v.done;
     };
@@ -432,27 +443,28 @@
     if (!Rank.on()) { app.innerHTML = `${back('#/', 'Trò chơi')}<div class="card"><p class="note">Đấu trực tiếp cần máy chủ xếp hạng.</p></div>`; return; }
     code = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
     if (code.length !== 6) { duelHome(); return; }
-    app.innerHTML = `${back('#/duel', 'Phòng đấu')}<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Phòng ${esc(code)}</h1><div class="card gm-sform" id="lb-box"><p class="note">Đang vào phòng…</p></div></div>`;
+    app.innerHTML = `${back('#/duel', 'Phòng đấu')}<div class="pg pg-room"><h1>Phòng ${esc(code)}</h1><p class="gm-desc" id="lb-what">Đang vào phòng…</p>
+      <div id="lb-duo">${duo({ a: { name: Rank.me().name, sub: '', y: 0 }, b: { name: '', sub: '', y: 0 } })}</div><div class="pg-act" id="lb-box"></div></div>`;
     let off = 0, joined = false, started = false;
     const paint = (d) => {
       const box = $('#lb-box'); if (!box) { clearInterval(lobbyT); return; }
       off = d.now - Date.now();
       const me = d.role, A = d.a, B = d.b;
-      const ready = (x, r) => (x ? `${esc(x.name)} ${r ? '<span class="gm-tier r3">Sẵn sàng</span>' : '<span class="note">chưa sẵn sàng</span>'}` : '<span class="note">Đang chờ đối thủ vào phòng…</span>');
-      if (d.done || (me && (me === 'a' ? A.played : B && B.played))) { clearInterval(lobbyT); DUEL.done = null; box.innerHTML = '<div id="gm-vsres"></div>'; DUEL.done = null; duelResult({ code, p: Promise.resolve(d) }); return; }
+      const P = (x, r, none) => (x ? { name: x.name, sub: r ? 'Sẵn sàng' : 'Chưa sẵn sàng', y: r ? 1 : .45 } : { name: none, sub: 'Đang chờ vào phòng', y: 0 });
+      const left = me === 'b' ? P(B, d.live.rb) : me ? P(A, d.live.ra) : { name: Rank.me().name, sub: 'Chưa vào phòng', y: 0 }, right = me === 'a' ? P(B, d.live.rb, 'Đối thủ') : P(A, d.live.ra);
+      const meet = !!d.live.start, what = $('#lb-what'), D = $('#lb-duo .duo'); if (what) what.innerHTML = `<b>${esc(VS_GAMES[d.game] || d.game)}</b> · ${esc(optText(d.game, d.opts))}`;
+      if (d.done || (me && (me === 'a' ? A.played : B && B.played))) { clearInterval(lobbyT); DUEL.done = null; const du = $('#lb-duo'); if (du) du.remove(); box.innerHTML = '<div class="gm-vsres" id="gm-vsres"></div>'; DUEL.done = null; duelResult({ code, p: Promise.resolve(d) }); return; }
       if (d.expired) { box.innerHTML = '<p class="note">Phòng đã hết hạn 24 giờ.</p><a class="btn primary" href="#/duel">Tạo phòng mới</a>'; clearInterval(lobbyT); return; }
       if (!me && B) { box.innerHTML = '<p class="note">Phòng này đã đủ hai người.</p>'; clearInterval(lobbyT); return; }
       const st = d.live.start;
-      box.innerHTML = `<p><b>${esc(VS_GAMES[d.game] || d.game)}</b> · ${esc(optText(d.game, d.opts))}</p>
-        <div class="gm-vsrow"><span>Chủ phòng</span><span>${ready(A, d.live.ra)}</span></div>
-        <div class="gm-vsrow"><span>Đối thủ</span><span>${ready(B, d.live.rb)}</span></div>
-        ${st ? `<div class="gm-count" id="lb-count"></div>`
-          : !me ? '<button class="btn primary gm-go" id="lb-join">Vào đấu</button>'
+      if (D) duoSet(D, { a: left, b: right, cls: meet ? 'meet' : '', mid: meet ? (D._m || (D._m = '<div class="gm-count" id="lb-count"></div>')) : '' });
+      box.innerHTML = `${st ? '' : !me ? '<button class="btn primary gm-go" id="lb-join">Vào đấu</button>'
           : (me === 'a' ? d.live.ra : d.live.rb) ? '<p class="note">Chờ đối thủ bấm Sẵn sàng…</p>' : '<button class="btn primary gm-go" id="lb-ready">Sẵn sàng</button>'}
-        ${me === 'a' && !B ? `<p class="note">Gửi mã <b>${esc(code)}</b> hoặc đường link này cho bạn bè:</p><div class="gm-srow"><code class="gm-code gm-link">${esc(vsUrl(code))}</code><button class="btn" id="lb-copy">Chép</button></div>` : ''}`;
+        ${me === 'a' && !B ? `<div class="pg-inv"><p class="note">Gửi mã hoặc link này cho bạn bè</p><b class="pg-code">${esc(code)}</b><div class="pg-two"><button class="btn" id="lb-copy">Chép link</button>${navigator.share ? '<button class="btn" id="lb-share">Gửi link</button>' : ''}</div></div>` : ''}`;
       const j = $('#lb-join'); if (j) j.addEventListener('click', () => { j.disabled = true; Rank.ready().then(() => Rank.call('/api/duel/' + code + '/join', { method: 'POST' })).then((x) => { joined = true; paint(x); }).catch((e) => { j.disabled = false; box.insertAdjacentHTML('beforeend', `<p class="note">${esc(e.message)}</p>`); }); });
       const r = $('#lb-ready'); if (r) r.addEventListener('click', () => { r.disabled = true; sfx('tap'); Rank.call('/api/duel/' + code + '/ready', { method: 'POST' }).then(paint).catch(() => { r.disabled = false; }); });
-      const c = $('#lb-copy'); if (c) c.addEventListener('click', () => { (navigator.clipboard ? navigator.clipboard.writeText(vsUrl(code)) : Promise.reject()).then(() => { c.textContent = 'Đã chép'; }, () => {}); });
+      const c = $('#lb-copy'); if (c) c.addEventListener('click', () => { (navigator.clipboard ? navigator.clipboard.writeText(vsUrl(code)) : Promise.reject()).then(() => { c.textContent = 'Đã chép link'; }, () => { c.textContent = vsUrl(code); }); });
+      const sh = $('#lb-share'); if (sh) sh.addEventListener('click', () => navigator.share({ title: 'Đấu tiếng Trung', url: vsUrl(code) }).catch(() => {}));
       if (st && me && !started) {
         started = true; clearInterval(lobbyT);
         const tick = () => {
@@ -474,16 +486,18 @@
     void joined;
   }
   function duelHome() {
-    app.innerHTML = `${back('#/', 'Trò chơi')}<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Đấu trực tiếp</h1>
-      <p class="gm-desc">Hai người cùng chơi một bộ câu cùng lúc và thấy điểm của nhau. Muốn tạo phòng: mở một trò, chọn cấp rồi bấm <b>Đấu với bạn</b>.</p>
-      <div class="card gm-sform"><h3 class="gm-side-h">Hỗn hợp: mỗi vòng một trò</h3>
-        <p class="note">Máy bốc ngẫu nhiên các trò khác nhau, hai người cùng thứ tự trò và cùng bộ câu. Thắng nhiều vòng hơn là thắng trận.</p>
-        <p class="note">Luật Hỗn hợp: mỗi vòng 1 mạng, cấp cao nhất của trò đó, không pinyin, không nghĩa tiếng Việt.</p>
-        ${[['rounds', 'Số vòng', [['3', '3 vòng'], ['5', '5 vòng']], '3']]
-          .map(([id, lb, items, cur]) => `<div class="gm-opt"><div class="gm-opt-l">${lb}</div><div class="gm-picks" data-mx="${id}">${items.map(([v, l]) => `<button class="gm-pick${v === cur ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>`).join('')}
-        <button class="btn primary gm-go" id="mx-go">Tạo phòng Hỗn hợp</button></div>
-      <div class="card gm-sform"><h3 class="gm-side-h">Vào phòng của bạn bè</h3><div class="gm-srow"><input id="dh-in" maxlength="6" placeholder="Mã 6 ký tự" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="dh-go">Vào</button></div></div>
-      <div class="card gm-sform" id="dh-list"><p class="note">Đang tải trận gần đây…</p></div></div>`;
+    const nm = Rank.me().name;
+    app.innerHTML = `${back('#/', 'Trò chơi')}<div class="pg pg-duel">
+      <section class="pg-hero">${duo({ a: { name: nm, sub: '', y: .8 }, b: { name: 'Bạn bè', sub: '', y: .8 } })}
+        <h1>Đấu trực tiếp</h1><p class="gm-desc">Hai người chơi cùng một bộ câu, cùng lúc.</p>
+        <div class="pg-join"><input id="dh-in" maxlength="6" placeholder="Mã phòng 6 ký tự" aria-label="Mã phòng 6 ký tự" autocomplete="off" autocapitalize="characters"><button class="btn primary" id="dh-go">Vào phòng</button></div></section>
+      <section class="card pg-card"><h2>Hỗn hợp</h2>
+        <p class="note">Mỗi vòng một trò bốc ngẫu nhiên, ai thắng nhiều vòng hơn thì thắng trận. Mỗi vòng 1 mạng, cấp cao nhất, không pinyin, không nghĩa tiếng Việt.</p>
+        <div class="gm-picks" data-mx="rounds">${[['3', '3 vòng'], ['5', '5 vòng']].map(([v, l]) => `<button class="gm-pick${v === '3' ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>
+        <button class="btn primary gm-go" id="mx-go">Tạo phòng Hỗn hợp</button></section>
+      <section class="card pg-card"><h2>Đấu một trò</h2><p class="note">Chọn trò và cấp, rồi bấm Đấu với bạn.</p>
+        <div class="pg-games">${Object.entries(GL).map(([id, zh]) => `<a href="#/${id}"><span class="zh no-tone">${zh}</span><small>${esc(VS_GAMES[id])}</small></a>`).join('')}</div></section>
+      <section class="card pg-card" id="dh-list"><p class="note">Đang tải trận gần đây…</p></section></div>`;
     const go = () => { const v = $('#dh-in').value.toUpperCase().replace(/[^A-Z0-9]/g, ''); if (v.length === 6) location.hash = '#/duel/' + v; };
     $('#dh-go').addEventListener('click', go);
     $$('[data-mx]').forEach((box) => box.addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (!b) return; sfx('tap'); $$('.gm-pick', box).forEach((x) => x.classList.toggle('on', x === b)); }));
@@ -497,8 +511,8 @@
     Rank.ready().then(() => Rank.call('/api/duels')).then((j) => {
       const box = $('#dh-list'); if (!box) return;
       const res = (v) => (v.done ? (v.winner === 'draw' ? 'Hòa' : v.winner === v.role ? 'Thắng' : 'Thua') : v.expired ? 'Hết hạn' : 'Đang chờ');
-      box.innerHTML = `<h3 class="gm-side-h">Thành tích: ${j.rec.win} thắng · ${j.rec.lose} thua · ${j.rec.draw} hòa</h3>`
-        + (j.list.length ? j.list.map((v) => { const op = v.role === 'a' ? v.b : v.a; return `<a class="gm-vsrow gm-vslink" href="#/duel/${v.code}"><span>${esc(VS_GAMES[v.game] || v.game)} · ${esc(op ? op.name : 'chưa có đối thủ')}</span><b>${res(v)}</b></a>`; }).join('') : '<p class="note">Chưa có trận nào.</p>');
+      box.innerHTML = `<h2>Trận gần đây</h2><div class="pg-rec"><span><b>${j.rec.win}</b> thắng</span><span><b>${j.rec.lose}</b> thua</span><span><b>${j.rec.draw}</b> hòa</span></div>`
+        + (j.list.length ? j.list.map((v) => { const op = v.role === 'a' ? v.b : v.a; return `<a class="gm-vsrow gm-vslink" href="#/duel/${v.code}"><span>${esc(op ? op.name : 'Chưa có đối thủ')}<small>${esc(VS_GAMES[v.game] || v.game)}</small></span><b>${res(v)}</b></a>`; }).join('') : '<p class="note">Chưa có trận nào.</p>');
     }).catch((e) => { const b = $('#dh-list'); if (b) b.innerHTML = `<p class="note">${esc(e.message)}</p>`; });
   }
   /* dòng cuối trang chủ: kỷ lục đang đồng bộ hay chỉ lưu trên máy này */
@@ -647,31 +661,13 @@
     let song = null, timer = 0, step = 0, nextT = 0, loop = 0, bus = null, vol = .9;
     const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
     function ctx() { actx = Sound.ctx(); return actx; }
-    function tone(f, t, dur, type, vol, pluck) {
-      const o = actx.createOscillator(), g = actx.createGain();
-      o.type = type; o.frequency.setValueAtTime(f * (pluck ? 1.012 : 1), t);
-      if (pluck) o.frequency.exponentialRampToValueAtTime(f, t + 0.06); // đàn tranh: gảy hơi cao rồi về đúng nốt
-      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.008); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-      o.connect(g).connect(bus); o.start(t); o.stop(t + dur + 0.05);
-    }
-    function noise(t, vol) {
-      const b = actx.createBuffer(1, 2205, 44100), d = b.getChannelData(0);
-      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / d.length);
-      const src = actx.createBufferSource(), f = actx.createBiquadFilter(), g = actx.createGain();
-      f.type = 'highpass'; f.frequency.value = 6000; g.gain.value = vol; src.buffer = b;
-      src.connect(f).connect(g).connect(bus); src.start(t);
-    }
-    function kick(t) {
-      const o = actx.createOscillator(), g = actx.createGain();
-      o.frequency.setValueAtTime(130, t); o.frequency.exponentialRampToValueAtTime(45, t + 0.12);
-      g.gain.setValueAtTime(0.22, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.18);
-      o.connect(g).connect(bus); o.start(t); o.stop(t + 0.2);
-    }
-    /* Nhạc trận Hỗn hợp (người dùng 2026-12-21: gay cấn, hồi hộp tăng dần khi sắp hết; kiểu dàn nhạc hùng tráng).
-       Tự soạn: Rê thứ, vòng Dm–B♭–F–C. Dây kéo móc đơn, kèn đồng nhấn đầu ô nhịp, hợp xướng nền, trống lớn.
-       tension 0→1 (mạng mất, giờ cả ván sắp hết, thời gian chơi) làm nhạc nhanh hơn, dày trống hơn, dây sáng hơn. */
+    /* 決戰 Quyết chiến, bản Bình minh (2.0): trận Hỗn hợp (người dùng 2026-12-21 "gay cấn, hồi hộp tăng dần khi sắp hết, kiểu dàn nhạc hùng tráng"
+       + 2026-12-22 "tương lai, điện ảnh"). Si thứ rồi mở ra Rê trưởng, tám ô nhịp: Bm–G–D–A rồi Bm–D–Em–G, giai điệu câu sau lên cao dần. Cùng bộ nhạc cụ với
+       các bài khác (Sound.play), thêm dây móc đơn và kèn. tension 0→1 (mất mạng, sắp hết giờ, thời gian chơi) làm nhanh hơn, dày trống hơn, dây sáng hơn. */
     let tension = 0, t0 = 0;
-    const EPIC = [[50, 53, 57], [46, 50, 53], [53, 57, 60], [48, 52, 55]];
+    const EPIC = [[35, 59, 62, 66], [31, 59, 62, 67], [38, 57, 62, 66], [33, 57, 61, 64], [35, 59, 62, 66], [38, 62, 66, 69], [40, 59, 64, 67], [31, 62, 67, 71]]; // nốt trầm + ba nốt hợp âm (số MIDI)
+    const EPIC_LEAD = [[71, _, _, 74, _, _, 78, _, 76, _, _, _, 74, _, _, _], [74, _, _, 71, _, _, 74, _, 78, _, _, _, _, _, _, _], [78, _, _, 81, _, _, 83, _, 81, _, _, _, 78, _, _, _], [76, _, _, _, 73, _, _, _, 76, _, _, _, _, _, _, _],
+      [78, _, _, 76, _, _, 74, _, 78, _, _, _, 71, _, _, _], [74, _, _, 78, _, _, 81, _, 86, _, _, _, 81, _, _, _], [83, _, _, 79, _, _, 76, _, 79, _, _, _, 83, _, _, _], [83, _, _, _, 86, _, _, _, 90, _, _, _, _, _, _, _]];
     function saw(f, t, dur, vol, cut) {
       const o = actx.createOscillator(), o2 = actx.createOscillator(), fl = actx.createBiquadFilter(), g = actx.createGain();
       o.type = o2.type = 'sawtooth'; o.frequency.setValueAtTime(f, t); o2.frequency.setValueAtTime(f * 1.006, t);
@@ -679,28 +675,29 @@
       g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + Math.min(0.04, dur / 4)); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
       o.connect(fl); o2.connect(fl); fl.connect(g).connect(bus); o.start(t); o2.start(t); o.stop(t + dur + 0.05); o2.stop(t + dur + 0.05);
     }
-    function drum(t, vol) {
-      const o = actx.createOscillator(), g = actx.createGain();
-      o.frequency.setValueAtTime(95, t); o.frequency.exponentialRampToValueAtTime(38, t + 0.25);
-      g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.45);
-      o.connect(g).connect(bus); o.start(t); o.stop(t + 0.5);
-      const b = actx.createBuffer(1, 4410, 44100), d = b.getChannelData(0);
-      for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 3);
-      const s = actx.createBufferSource(), f = actx.createBiquadFilter(), g2 = actx.createGain();
-      f.type = 'lowpass'; f.frequency.value = 700; g2.gain.value = vol * 0.6; s.buffer = b; s.connect(f).connect(g2).connect(bus); s.start(t);
-    }
     function epicTick() {
       tension = Math.max(tension, Math.min(0.5, (actx.currentTime - t0) / 360)); // tự dâng dần theo thời gian
-      const T = tension, sp = 60 / (92 + T * 44) / 4;
+      const T = tension, sp = 60 / (96 + T * 40) / 4, I = Sound.play;
       while (nextT < actx.currentTime + 0.15) {
-        const i = step % 16, ch = EPIC[((step / 16) | 0) % 4];
-        if (i % 2 === 0) saw(hz(ch[[0, 1, 2, 1, 0, 2, 1, 2][i / 2]] + 12), nextT, sp * 1.7, 0.045, 1400 + T * 3000);
-        if (T > 0.35 && i % 2 === 1) saw(hz(ch[(i >> 1) % 3] + 24), nextT, sp * 0.9, 0.022 + T * 0.015, 2600 + T * 2000);
-        if (i === 0) { saw(hz(ch[0] - 12), nextT, sp * 15, 0.07, 500 + T * 300); ch.forEach((n) => tone(hz(n + 12), nextT, sp * 15, 'triangle', 0.028)); }
-        if (T > 0.15 && (i === 0 || (T > 0.5 && i === 10))) ch.forEach((n) => saw(hz(n), nextT, sp * (i ? 2 : 4), 0.04, 1200 + T * 1500));
-        const pat = T < 0.3 ? [0, 8] : T < 0.6 ? [0, 6, 8, 12] : T < 0.85 ? [0, 3, 6, 8, 11, 12, 14] : [0, 2, 3, 4, 6, 8, 10, 11, 12, 13, 14, 15];
-        if (pat.includes(i)) drum(nextT, i === 0 ? 0.4 : 0.22 + T * 0.1);
-        if (T > 0.7 && i % 2 === 1) noise(nextT, 0.02 + T * 0.02);
+        const i = step % 16, bar = (step / 16) | 0, ch = EPIC[bar % 8], up = ch.slice(1), rise = bar % 8 >= 4;
+        if (i === 0) {
+          I.drone(hz(ch[0]), nextT, sp * 17, .19, bus);
+          I.pad(up.map((n) => hz(n)), nextT, sp * 18, .024, bus, 1100 + T * 1700 + (rise ? 500 : 0));
+          if (bar % 4 === 0) I.boom(nextT, .26 + T * .12, bus);
+          if (rise && bar % 2 === 0) I.choir(up.map((n) => hz(n)), nextT, sp * 32, .018 + T * .012, bus);
+          if (bar % 8 === 7) I.rise(nextT, sp * 16, .04 + T * .03, bus);
+          // kèn: nhấn đầu mỗi hai ô nhịp, căng thì mọi ô
+          if (bar % 2 === 0 || T > .5) up.forEach((n) => saw(hz(n - 12), nextT, sp * (T > .5 ? 6 : 10), .026 + T * .012, 700 + T * 1300));
+        }
+        // dây: móc đơn chạy theo hợp âm; căng thì thêm lớp móc kép cao hơn một quãng tám
+        if (i % 2 === 0) saw(hz(up[[0, 1, 2, 1, 0, 2, 1, 2][i / 2]]), nextT, sp * 1.7, .03 + T * .012, 1200 + T * 2600);
+        if (T > .4 && i % 2 === 1) saw(hz(up[(i >> 1) % 3] + 12), nextT, sp * .9, .014 + T * .012, 2400 + T * 1800);
+        if (T > .2 && i % 4 === 2) I.pulse(hz(up[(i >> 2) % 3]), nextT, sp * 2, .04 + T * .03, bus, 700 + T * 1500);
+        const pat = T < .3 ? [0, 8, 11] : T < .6 ? [0, 3, 6, 8, 12] : T < .85 ? [0, 3, 6, 8, 11, 12, 14] : [0, 2, 3, 4, 6, 8, 10, 11, 12, 13, 14, 15];
+        if (pat.includes(i)) I.taiko(nextT, i === 0 ? .36 : .17 + T * .1, bus);
+        // đàn tranh giữ giai điệu chính, vào từ ô nhịp thứ chín, chơi 12 ô nghỉ 4 ô
+        const lead = EPIC_LEAD[bar % 8][i];
+        if (bar >= 8 && (bar >> 2) % 4 !== 1 && lead >= 0) I.zither(hz(lead), nextT, 1.6, .19 + T * .05, bus, i % 8 < 4 ? -.3 : .3);
         nextT += sp; step++;
       }
     }
@@ -1142,7 +1139,7 @@
     $('#gm-again').addEventListener('click', () => { Rank.begin(); o.again(); });
     if (DUEL.done && DUEL.mix && DUEL.done.round != null && DUEL.done.round < DUEL.mix.list.length - 1) {
       const d = DUEL.done, M = DUEL.mix, nx = d.round + 1; DUEL.done = null;
-      app.innerHTML = `<div class="gm-start gm-lobby"><div class="gm-em xl c0">鬥</div><h1>Xong vòng ${nx}/${M.list.length}</h1>
+      app.innerHTML = `${Lobby.dawn('low', nx / M.list.length)}<div class="gm-start gm-lobby pg-round"><div class="pg-steps">${M.list.map((g, i) => `<i class="${i < nx ? 'on' : i === nx ? 'now' : ''}"></i>`).join('')}</div><h1>Xong vòng ${nx}/${M.list.length}</h1>
         <p class="gm-desc">${esc(VS_GAMES[d.game])}: <b>${esc(VS_LOW[d.game] ? (d.score ? fmtT(d.score) : 'chưa xong') : d.score)}</b></p>
         <p class="gm-desc">Vòng ${nx + 1}: <b>${esc(VS_GAMES[M.list[nx]])}</b></p><div class="gm-count" id="mx-count">3</div></div>`;
       let k = 3;
@@ -1394,15 +1391,14 @@
     const allBest = g === 'parts' ? ((G.parts.bm || {})[key]) : g === 'tones' || g === 'order' ? null : ((G[g] || {}).best || {})[key];
     const myLocal = RK.p === 'week' ? wk : allBest;
     app.innerHTML = `${back('#/', 'Trò chơi')}
-      <div class="gm-start gm-rank"><div class="gm-em xl c2">榜</div><h1>Bảng xếp hạng</h1>
-      <p class="gm-desc">Tên bạn: <b id="rk-name">${esc(Rank.me().name)}</b> · <a href="#/sync">Đổi tên, mã khôi phục</a></p>
-      <div class="gm-opt"><div class="gm-opt-l">Trò</div><div class="gm-picks" id="rk-g">${list.map(([id, zh, nm]) => `<button class="gm-pick${id === g ? ' on' : ''}" data-v="${id}"><span class="zh">${zh}</span> ${esc(nm)}</button>`).join('')}</div></div>
+      <div class="pg pg-rank"><div class="pg-side"><h1>Bảng xếp hạng</h1>
+      <div class="card gm-mine" id="rk-mine" hidden></div>
+      <div class="gm-opt"><div class="gm-picks" id="rk-g">${list.map(([id, zh, nm]) => `<button class="gm-pick${id === g ? ' on' : ''}" data-v="${id}"><span class="zh">${zh}</span> ${esc(nm)}</button>`).join('')}</div></div>
       ${dims.map((d, i) => d.length > 1 ? `<div class="gm-opt"><div class="gm-opt-l">${i === 0 && dims.length > 1 ? 'Loại' : 'Cấp'}</div><div class="gm-picks" data-d="${i}">${d.map(([v, l]) => `<button class="gm-pick${v === sel[i] ? ' on' : ''}" data-v="${v}">${esc(l)}</button>`).join('')}</div></div>` : '').join('')}
-      <div class="gm-opt"${g === 'solo' ? ' hidden' : ''}><div class="gm-opt-l">Thời gian</div><div class="gm-picks" id="rk-p">${[['week', 'Tuần này'], ['all', 'Mọi lúc']].map(([v, l]) => `<button class="gm-pick${v === RK.p ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>
-      <div class="card gm-board" id="rk-list"><p class="note">${Rank.on() ? 'Đang tải…' : ''}</p></div>
-      ${g === 'overall' || g === 'solo' ? '<div class="card gm-mine" id="rk-mine" hidden></div>' : ''}
-      <p class="note">${g === 'solo' ? 'Điểm solo kiểu Elo: ai cũng bắt đầu 1.000. Thắng được cộng, thua bị trừ đúng số đó; thắng người mạnh hơn được nhiều hơn (tối đa 32). Chơi ở trang Đấu trực tiếp.' : RK.p === 'week' ? 'Bảng tuần tính lại từ 0 giờ sáng thứ Hai (giờ Đài Loan).' : 'Điểm cao nhất từ trước tới nay.'} ${g === 'pairs' ? 'Lật cặp: thời gian ít hơn đứng trên.' : ''}</p>
-      ${g === 'overall' ? `<details class="gm-how"><summary>Cách tính điểm tổng</summary><p class="note gm-note">Mỗi trò, mỗi cấp là một bảng. Người đứng đầu bảng được 1.000 điểm, người khác được theo tỉ lệ so với người đầu (Lật cặp: so thời gian). Cấp càng cao càng nhân nhiều: A1 ×1, A2 ×1,2, B1 ×1,4, B2 ×1,6, C1 ×1,8, C2 ×2, C2+ ×2,2; Trộn và Ghép bộ thủ ×1,3. Cộng mọi bảng là điểm xếp hạng. Bậc: ${TIERS.map((t) => t[1] + ' ' + fmtN(t[0])).join(' · ')} · Thách đấu: 3 người đầu trong số các Đại Cao thủ.</p></details>` : ''}</div>`;
+      <div class="gm-opt"${g === 'solo' ? ' hidden' : ''}><div class="gm-picks" id="rk-p">${[['week', 'Tuần này'], ['all', 'Mọi lúc']].map(([v, l]) => `<button class="gm-pick${v === RK.p ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div></div>
+      </div><div class="card gm-board" id="rk-list"><p class="note">${Rank.on() ? 'Đang tải…' : ''}</p></div>
+      <div class="pg-foot"><p class="note">${g === 'solo' ? 'Điểm solo kiểu Elo: ai cũng bắt đầu 1.000. Thắng được cộng, thua bị trừ đúng số đó; thắng người mạnh hơn được nhiều hơn (tối đa 32). Chơi ở trang Đấu trực tiếp.' : RK.p === 'week' ? 'Bảng tuần tính lại từ 0 giờ sáng thứ Hai (giờ Đài Loan).' : 'Điểm cao nhất từ trước tới nay.'} ${g === 'pairs' ? 'Lật cặp: thời gian ít hơn đứng trên.' : ''}</p>
+      ${g === 'overall' ? `<details class="gm-how"><summary>Cách tính điểm tổng</summary><p class="note gm-note">Mỗi trò, mỗi cấp là một bảng. Người đứng đầu bảng được 1.000 điểm, người khác được theo tỉ lệ so với người đầu (Lật cặp: so thời gian). Cấp càng cao càng nhân nhiều: A1 ×1, A2 ×1,2, B1 ×1,4, B2 ×1,6, C1 ×1,8, C2 ×2, C2+ ×2,2; Trộn và Ghép bộ thủ ×1,3. Cộng mọi bảng là điểm xếp hạng. Bậc: ${TIERS.map((t) => t[1] + ' ' + fmtN(t[0])).join(' · ')} · Thách đấu: 3 người đầu trong số các Đại Cao thủ.</p></details>` : ''}</div></div>`;
     const pick = (box, fn) => box && box.addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (b) { sfx('tap'); fn(b.dataset.v); viewRank(); } });
     pick($('#rk-g'), (v) => { RK.g = v; });
     pick($('#rk-p'), (v) => { RK.p = v; });
@@ -1424,17 +1420,24 @@
       box.innerHTML = h || `<p class="note">Chưa ai có điểm ở mục này${RK.p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu bảng!</p>`;
     }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
   }
+  /* Ba người đầu đứng trên chân trời, hạng càng cao mặt trời càng cao; từ hạng 4 xuống là danh sách */
+  function podium(rows, sub, val) {
+    if (rows.length < 3) return { top: '', from: 0 };
+    return { from: 3, top: `<div class="pd">${[1, 0, 2].map((i) => { const x = rows[i]; return `<div class="pd-p p${i + 1}${x.me ? ' me' : ''}"><i>${i + 1}</i><b>${esc(x.name)}</b>${sub(x, i + 1)}<strong>${val(x)}</strong></div>`; }).join('')}</div>` };
+  }
   function soloList(box) {
     if (!Rank.on()) { box.innerHTML = '<p class="note">Bảng solo cần máy chủ xếp hạng.</p>'; return; }
     Rank.ready().then(() => Rank.call('/api/elo')).then((j) => {
       if (!$('#rk-list') || RK.g !== 'solo') return;
       const row = (r, i) => `<div class="gm-brow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} <span class="note">${r.w}T ${r.l}B${r.d ? ' ' + r.d + 'H' : ''}</span></span><b class="gm-bs">${fmtN(r.r)}</b></div>`;
       const rows = j.top || [], m = j.mine;
-      let h = rows.map((r, i) => row(r, i + 1)).join('');
+      const pd = podium(rows, (r) => `<small>${r.w}T ${r.l}B${r.d ? ' ' + r.d + 'H' : ''}</small>`, (r) => fmtN(r.r));
+      let h = pd.top + rows.slice(pd.from).map((r, i) => row(r, i + 1 + pd.from)).join('');
       if (m && m.rank && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row(Object.assign({ name: Rank.me().name, me: true }, m), m.rank)}`;
       box.innerHTML = h || '<p class="note">Chưa ai đấu solo. Vào Đấu trực tiếp để mở màn!</p>';
       const mb = $('#rk-mine');
-      if (mb) { mb.hidden = false; mb.innerHTML = `<div class="gm-mrow"><span class="gm-tier big r3">${fmtN(m.r)}</span><div><b>${m.rank ? 'Hạng solo ' + m.rank : 'Chưa có trận solo'}</b><div class="note">${m.w} thắng · ${m.l} thua · ${m.d} hòa · <a href="#/duel">Đấu trực tiếp</a></div></div></div>`; }
+      if (mb) { mb.hidden = false; mb.innerHTML = `<div class="pg-me solo"><div><b class="lb-name">${esc(Rank.me().name)}</b><div class="note">${m.rank ? 'Hạng solo ' + m.rank : 'Chưa có trận solo'}</div><strong class="pg-pts">${fmtN(m.r)}</strong>
+        <div class="pg-rec"><span><b>${m.w}</b> thắng</span><span><b>${m.l}</b> thua</span><span><b>${m.d}</b> hòa</span></div><a class="btn" href="#/duel">Đấu trực tiếp</a></div></div>`; }
     }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
   }
   function overallList(box) {
@@ -1444,16 +1447,19 @@
       if (!$('#rk-list') || RK.g !== 'overall' || RK.p !== p) return;
       const row = (r, i) => `<div class="gm-brow gm-orow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} ${tierTag(r.pts, i)}</span><b class="gm-bs">${fmtN(r.pts)}</b></div>`;
       const rows = j.top || [];
-      let h = rows.map((r, i) => row(r, i + 1)).join('');
+      const pd = podium(rows, (r, i) => tierTag(r.pts, i), (r) => fmtN(r.pts));
+      let h = pd.top + rows.slice(pd.from).map((r, i) => row(r, i + 1 + pd.from)).join('');
       if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, pts: j.mine.pts, me: true }, j.mine.rank)}`;
       box.innerHTML = h || `<p class="note">Chưa ai có điểm${p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu!</p>`;
       const mb = $('#rk-mine'), m = j.mine;
       if (p === 'all') tierSet(m);
       if (mb) {
         mb.hidden = false;
-        if (!m) { mb.innerHTML = '<p class="note">Bạn chưa có điểm xếp hạng. Chơi bất kỳ trò nào để vào bảng.</p>'; return; }
+        if (!m) { mb.innerHTML = `<div class="pg-me"><div class="lb-em">${Emblem.svg('r1', { id: 'mine' })}</div><div><b class="lb-name">${esc(Rank.me().name)}</b><div class="note">Chưa có điểm${p === 'week' ? ' tuần này' : ''}. Chơi bất kỳ trò nào để vào bảng.</div></div></div>`; return; }
         const t = tierOf(m.pts, m.rank), nx = TIERS.find((x) => x[0] > m.pts);
-        mb.innerHTML = `<div class="gm-mrow"><span class="gm-tier big ${t[2]}">${t[1]}</span><div><b>Hạng ${m.rank}</b> · ${fmtN(m.pts)} điểm<div class="note">${t[2] === 'r8' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
+const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m.pts - lo) / (nx[0] - lo)) * 100) : 100;
+        mb.innerHTML = `<div class="pg-me"><div class="lb-em">${Emblem.svg(t[2], { id: 'mine' })}</div><div><b class="lb-name">${esc(Rank.me().name)}</b><div class="lb-tierrow"><span class="gm-tier ${t[2]}">${t[1]}</span><span class="note">Hạng ${m.rank}</span></div>
+          <strong class="pg-pts">${fmtN(m.pts)}</strong><div class="lb-bar"><i style="width:${pc}%"></i></div><div class="note">${t[2] === 'r8' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
       }
     }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
   }
@@ -1461,7 +1467,7 @@
     const m = Rank.me(), on = Rank.on();
     const code = m.code ? m.code.replace(/^(.{5})/, '$1-') : '';
     app.innerHTML = `${back('#/', 'Trò chơi')}
-      <div class="gm-start gm-syncp"><h1>Tên và đồng bộ</h1>
+      <div class="pg pg-me-page"><section class="card pg-id">${heroHtml().replace(/<a class="lb-edit"[^]*?<\/a>/, '')}</section><div class="gm-syncp">
       <div class="card gm-sform"><h3 class="gm-side-h">Tên hiện trên bảng xếp hạng</h3>
         <p class="note">Chỉ là biệt danh. Đừng dùng tên thật, số điện thoại hay email.</p>
         <div class="gm-srow"><input id="sy-name" maxlength="16" value="${esc(m.name)}" autocomplete="off"><button class="btn primary" id="sy-save">Lưu tên</button></div>
@@ -1482,7 +1488,7 @@
         <p class="note">Bậc của bạn: <span class="gm-tier ${G.tier || 'r1'}">${esc(tName(G.tier || 'r1'))}</span>. Bậc càng cao, huy hiệu càng nhiều chi tiết và hiệu ứng. Chọn được các bậc đã đạt.</p>
         <div class="gm-picks" id="em-mode">${[['me', 'Theo bậc của tôi'], ['off', 'Tắt']].map(([v, l]) => `<button class="gm-pick${(G.bgEm || 'me') === v ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>
         <div class="em-pick" id="em-pick">${TIER_ALL.map((t) => `<button data-v="${t[2]}"${tLv(t[2]) > tLv(G.tier) ? ' disabled' : ''} class="${G.bgEm === t[2] ? 'on' : ''}">${Emblem.svg(t[2], { id: 'k' })}<span>${esc(t[1])}</span></button>`).join('')}</div>
-        <p class="note"><a href="#/sync" id="em-try">Xem thử màn thăng hạng</a></p></div>` : ''}</div>`;
+        <button class="btn" id="em-try">Xem thử màn thăng hạng</button></div>` : ''}</div></div>`;
     footNote();
     $('#lf-pick').addEventListener('click', (e) => {
       const x = e.target.closest('[data-v]'); if (!x) return; sfx('tap'); G.lifeIcon = x.dataset.v; saveG();
@@ -1531,7 +1537,7 @@
     });
   }
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
-  const LB = []; // các trò trên sảnh, theo thứ tự ô
+  const LB = [], GL = SITE.solo ? { tones: '聲', order: '句', pairs: '對', listen: '聽', parts: '部', measure: '量', fill: '填', chain: '接', nums: '數', opp: '反' } : {}; // các trò trên sảnh, theo thứ tự ô
   const card = (href, zh, name, desc, badge, c) => SITE.solo
     ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
