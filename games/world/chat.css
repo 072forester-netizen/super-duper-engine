@@ -68,3 +68,4 @@ h1, h2, h3, p, ul { margin: 0; padding: 0; } ul { list-style: none; } h1, h2, h3
 }
 @media (max-height: 700px) and (max-width: 959px) { .opt { padding: 5px 12px; min-height: 46px; } .opt .zh { font-size: 17px; } .opt .py { font-size: 13px; line-height: 1.35; } .ask { gap: 6px; padding: 8px 10px 12px; } .goal { font-size: 14px; } .bb .zh { font-size: 18px; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+.lvs { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 18px 0; } .lvs b { margin-right: 4px; } .lvs .tool { min-width: 56px; }
