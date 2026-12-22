@@ -1,6 +1,6 @@
 /* 話 Giao tiếp nhập vai "Phố Nguyệt Hà": khung chat bản 2.x (người dùng 2026-12-22: luồng web thiết kế khung chat, luồng nội dung viết truyện).
    Trời phía sau chạy theo đồng hồ trong truyện: mặt trời, mặt trăng, màu trời, đèn cửa sổ và dãy phố đổi theo giờ và nơi chốn của từng cảnh.
-   Truyện nằm ở games/world/story.js, sinh bởi tools/world; luật dữ liệu ở tools/world/README.md. Không sửa tay ở đây.
+   Truyện nằm ở games/world/story.js, sinh bởi tools/world, rồi tools/split-story.js tách thành mục lục (index.js) và từng chương (c/); luật dữ liệu ở tools/world/README.md. Không sửa tay ở đây.
    games.js nạp tệp này khi mở trò, rồi gọi Talk.open(ctx). Tiến độ (SV) do games.js giữ và đồng bộ giữa các máy. Luật giao diện: DESIGN.md §9 "Khung chat". */
 window.Talk = (() => {
   'use strict';
@@ -270,11 +270,29 @@ window.Talk = (() => {
     if (!LONG.includes(last) && inHome) $(`.tw-ch[data-k="${last.chs[0]}"]`).scrollIntoView({ block: 'center' }); // vừa chơi xong một chuyện thì về đúng chỗ của nó
     const idx = () => LONG.findIndex((x) => x.id === $('.tw-tabs [data-r][aria-selected="true"]').dataset.r);
     $('.tw-page').addEventListener('click', (e) => { const g = e.target.closest('[data-b]'); if (g && g.dataset.b !== bandAt) { C.sfx('tap'); showBand(g.dataset.b, true); } const b = e.target.closest('[data-r]'); if (!b) return; const j = LONG.findIndex((x) => x.id === b.dataset.r), i = idx(); if (i !== j) { C.sfx('tap'); show(LONG[j], j > i ? 1 : -1); } });
-    $('.tw-home .tw-page').addEventListener('click', (e) => { const b = e.target.closest('.tw-ch'); if (b) { C.sfx('open'); begin(b.dataset.k, cardSky(b.dataset.k)); } });
-    if (ok) $('#tw-cont').addEventListener('click', () => { C.sfx('open'); play(r, cardSky(r.k)); });
+    $('.tw-home .tw-page').addEventListener('click', (e) => { const b = e.target.closest('.tw-ch'); if (b) { C.sfx('open'); enter(b.dataset.k, b, () => begin(b.dataset.k, cardSky(b.dataset.k))); } });
+    if (ok) { ahead(r.k); $('#tw-cont').addEventListener('click', (e) => { C.sfx('open'); enter(r.k, e.currentTarget, () => play(r, cardSky(r.k))); }); }
     $('#tw-book').addEventListener('click', () => { C.sfx('tap'); book(home); });
     $('#tw-out').addEventListener('click', () => { location.hash = '#/'; });
     keyFn = (e) => { const i = idx(); if (e.key === 'Escape') location.hash = '#/'; else if (e.key === 'ArrowRight' && LONG[i + 1]) show(LONG[i + 1], 1); else if (e.key === 'ArrowLeft' && i) show(LONG[i - 1], -1); };
+  }
+  /* Nội dung chương chỉ tải khi cần (STORY[k].h là chưa tải). Mạng đứng giữa chừng thì sau 10 giây xin lại một lần. */
+  const loads = {};
+  const load = (k) => (!ST[k].h ? Promise.resolve() : loads[k] || (loads[k] = (async () => {
+    const get = (q, ms) => new Promise((ok, no) => {
+      const el = document.createElement('script'), t = setTimeout(() => no(new Error('chậm')), ms), off = (f) => () => { clearTimeout(t); f(); };
+      el.src = `${C.base}world/c/${k}.js?h=${ST[k].h}${q}`; el.onload = off(ok); el.onerror = off(() => no(new Error(k))); document.head.append(el);
+    });
+    try { await get('', 10000); } catch (e) { if (ST[k].h) await get('&r=1', 20000); }
+  })().finally(() => { delete loads[k]; })));
+  const ahead = (k) => { if (k) load(k).catch(() => {}); }; // tải sẵn, hỏng cũng không sao
+  // vào chương k: có sẵn thì vào ngay; chưa có thì ghi "Đang tải" lên chính nút vừa chạm
+  async function enter(k, btn, go) {
+    if (!ST[k].h) { go(); return; }
+    const my = gen, el = $('small', btn) || btn, t = setTimeout(() => { el.dataset.was = el.dataset.was || el.textContent; el.textContent = 'Đang tải chương này…'; }, 180);
+    let ok = true; try { await load(k); } catch (e) { ok = false; }
+    clearTimeout(t); if (my !== gen) return; // đã sang màn khác trong lúc chờ
+    if (ok) go(); else { el.dataset.was = el.dataset.was || el.textContent; el.textContent = 'Chưa tải được. Kiểm tra mạng rồi chạm lại.'; }
   }
   function begin(k, from) { // chơi lại chương nào thì quên điều đã xảy ra ở chương đó
     const N = ST[k].nodes; const forget = (x) => { if (happened(x)) SV.flags[x] = -sec(); };
@@ -528,7 +546,7 @@ window.Talk = (() => {
       ${nat.length ? `<section class="tw-card"><h2>Người Đài Loan hay nói</h2><p class="vi">Câu của bạn đã đúng. Đây là cách nói đời thường hơn.</p>${nat.map((x) => `<div class="tw-it"><p class="vi">Bạn nói: <span class="zh">${esc(x.me[0])}</span></p>${row(x.nat)}</div>`).join('')}</section>` : ''}
       <section class="tw-card wide"><h2>Từ trong chương</h2><div class="tw-voc">${ST[run.k].voc.map((v) => `<div class="tw-it">${row(v, C.lvTag(v[3]))}</div>`).join('')}</div></section>${(ST[run.k].gram || []).length ? `<section class="tw-card wide"><h2>Ngữ pháp trong chương</h2><div class="tw-voc tw-gr">${ST[run.k].gram.map(([m, x, l]) => `<div class="tw-it"><h3>${hz(m)}</h3><p class="vi">${hz(x)}</p>${row(l)}</div>`).join('')}</div></section>` : ''}</div></div></div>`);
     C.music('lobby'); C.sfx('win');
-    if (nx) $('#tw-nxt').addEventListener('click', () => begin(nx, bigSky));
+    if (nx) { ahead(nx); $('#tw-nxt').addEventListener('click', (e) => enter(nx, e.currentTarget, () => begin(nx, bigSky))); }
     $('#tw-again').addEventListener('click', () => begin(run.k, bigSky)); $('#tw-hm').addEventListener('click', () => { SV.role = role.id; home(); });
     keyFn = (e) => { if (e.key === 'Escape') home(); };
   }

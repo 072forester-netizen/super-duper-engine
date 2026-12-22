@@ -1,0 +1,7204 @@
+/* Sinh bởi tools/split-story.js từ story.js, đừng sửa tay. Chương có h là chưa tải nội dung. */
+window.STORY = {"an":{"h":"44ac473223","start":"s1","nodes":{"s1":{"who":"lin","at":[5,1200],"bg":"hem"},"s2":{"who":"lin","bg":"hem","o":[{"set":"doi"}]},"s4":{"who":"lin","bg":"hem"},"s5":{"who":"lin","bg":"hem"},"s6":{"who":null,"at":[5,1215],"bg":"phong"},"s7":{"who":"lin","bg":"phong","o":[{"set":"ho"},{"set":"ho"}]},"s8":{"who":"qing","at":[5,1230],"bg":"quan"},"s9":{"who":"qing","bg":"quan"},"s10":{"who":"zhou","at":[5,1238],"bg":"quan"},"s11":{"who":"zhou","bg":"quan","o":[{"set":"manh"}]},"s12":{"who":"he","at":[5,1246],"bg":"quan"},"eA":{"who":"he","bg":"quan","end":1},"eB":{"who":"he","bg":"quan","end":1}}},"hai":{"h":"6c85e65638","start":"w1","nodes":{"w1":{"who":"zhou","at":[5,1085],"bg":"quan"},"w2":{"who":"zhou","bg":"quan"},"w3":{"who":"qing","bg":"quan"},"w4":{"who":"he","at":[5,1110],"bg":"quan"},"w5":{"who":"he","bg":"quan","o":[{"set":"cho"}]},"w5b":{"who":"qing","bg":"quan","o":[{"set":"cho"}]},"w6":{"who":"an","at":[5,1230],"bg":"quan"},"w7":{"who":"an","bg":"quan","o":[{"set":"manh"}]},"w8":{"who":"zhou","at":[5,1240],"bg":"quan"},"w9":{"who":"zhou","at":[5,1256],"bg":"quan"},"eC":{"who":"he","bg":"quan","end":1},"eD":{"who":"he","bg":"quan","end":1}}},"an2":{"h":"12dbed26a3","start":"p1","nodes":{"p1":{"who":"xiang","at":[2,530],"pl":"Lớp tiếng Hoa","bg":"quan"},"p2":{"who":"wang","at":[2,540],"pl":"Lớp tiếng Hoa","bg":"quan","pre":[{"who":"wang"},{"who":"wang"}]},"p3":{"who":"wang","pl":"Lớp tiếng Hoa","bg":"quan","o":[{"set":"muctieu"}]},"p4":{"who":"xiang","at":[2,730],"pl":"Cổng trường","bg":"quan"},"p5":{"who":"xiang","pl":"Cổng trường","bg":"quan"},"p6":{"who":"xiang","pl":"Cổng trường","bg":"quan"},"p7":{"who":"shu","at":[2,900],"pl":"Gọi điện tới Đài Nam","bg":"quan"},"p8":{"who":"shu","pl":"Gọi điện tới Đài Nam","bg":"quan"},"p9":{"who":"shu","pl":"Gọi điện tới Đài Nam","bg":"quan","o":[{"set":"nhan"}]},"p10":{"who":"lin","at":[2,1165],"pl":"Nhà trọ","bg":"quan"},"p11":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"p12":{"who":"lian","at":[2,1420],"pl":"Điện thoại","bg":"quan"},"eE":{"who":"lian","pl":"Điện thoại","bg":"quan","end":1},"eF":{"who":"lian","pl":"Điện thoại","bg":"quan","end":1}}},"hai2":{"h":"3712436bef","start":"q1","nodes":{"q1":{"who":"zhou","at":[6,570],"pl":"Quán Nguyệt Hà","bg":"quan"},"q2":{"who":"ke","at":[6,705],"pl":"Quán Nguyệt Hà","bg":"quan"},"q3":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan"},"q4":{"who":"ke","at":[6,728],"pl":"Quán Nguyệt Hà","bg":"quan"},"q5":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"khach"}]},"q6":{"who":"chen","at":[6,860],"pl":"Quán Nguyệt Hà","bg":"quan"},"q7":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"thang"}]},"q8":{"who":"chen","pl":"Quán Nguyệt Hà","bg":"quan"},"q9":{"who":"zhou","at":[6,1290],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ykien"}]},"q10":{"who":"qing","at":[6,1300],"pl":"Tin nhắn","bg":"quan"},"q11":{"who":"zhou","at":[6,1312],"pl":"Quán Nguyệt Hà","bg":"quan"},"eG":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eH":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao":{"h":"39f60756a3","start":"b1","nodes":{"b1":{"who":"jie","at":[1,540],"pl":"Công ty Thần Quang","bg":"quan"},"b2":{"who":"jie","at":[1,560],"pl":"Công ty Thần Quang","bg":"quan"},"b3":{"who":"chen","at":[1,570],"pl":"Công ty Thần Quang","bg":"quan","pre":[{"who":"chen"},{"who":"chen"}],"o":[{"set":"hientruong"}]},"b4":{"who":"chen","at":[1,615],"pl":"Công ty Thần Quang","bg":"quan"},"b5":{"who":"jie","at":[1,700],"pl":"Tin nhắn","bg":"quan"},"b6":{"who":"qing","at":[3,900],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"thatlong"}]},"b7":{"who":"zhou","at":[3,910],"pl":"Quán Nguyệt Hà","bg":"quan"},"b8":{"who":"zhou","at":[3,930],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ghi"}]},"b9":{"who":"jie","at":[3,1020],"pl":"Điện thoại","bg":"quan"},"b10":{"who":"chen","at":[5,960],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"yhay"}]},"b11":{"who":"chen","at":[5,980],"pl":"Công ty Thần Quang","bg":"quan"},"eI":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1},"eJ":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"an3":{"h":"19e36bf35f","start":"r1","nodes":{"r1":{"who":"xiang","at":[6,580],"pl":"Tin nhắn","bg":"quan"},"r2":{"who":"zhan","at":[6,615],"pl":"Ga Đài Bắc","bg":"quan"},"r3":{"who":"zhan","pl":"Ga Đài Bắc","bg":"quan"},"r4":{"who":"zhan","at":[6,755],"pl":"Ga cao tốc Đài Nam","bg":"quan"},"r5":{"who":"shu","at":[6,890],"pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r6":{"who":"lian","at":[6,900],"pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r7":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r8":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan","o":[{"set":"hieu"}]},"r9":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r10":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"eK":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan","end":1},"eL":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan","end":1}}},"an4":{"h":"fcad57a6ad","start":"t1","nodes":{"t1":{"who":"lian","at":[5,1090],"pl":"Điện thoại","bg":"quan"},"t2":{"who":"lian","at":[5,1115],"pl":"Phố Nguyệt Hà","bg":"quan","o":[{"set":"mi"}]},"t3":{"who":"lin","at":[5,1125],"pl":"Nhà trọ","bg":"quan"},"t4":{"who":"lian","at":[5,1136],"pl":"Phố Nguyệt Hà","bg":"quan"},"t5":{"who":"hai","at":[5,1145],"pl":"Quán Nguyệt Hà","bg":"quan"},"t6":{"who":"he","at":[5,1150],"pl":"Quán Nguyệt Hà","bg":"quan"},"t7":{"who":"lian","pl":"Quán Nguyệt Hà","bg":"quan"},"t8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan"},"eM":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eN":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"hai3":{"h":"373913a71b","start":"u1","nodes":{"u1":{"who":"zhou","at":[7,600],"pl":"Quán Nguyệt Hà","bg":"quan"},"u2":{"who":"lin","at":[7,840],"pl":"Nhà trọ","bg":"quan"},"u3":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"u4":{"who":"lin","pl":"Nhà trọ","bg":"quan","o":[{"set":"sua"}]},"u5":{"who":"bao","at":[7,1200],"pl":"Tin nhắn","bg":"quan"},"u6":{"who":"bao","pl":"Tin nhắn","bg":"quan","o":[{"set":"chuyen"}]},"u7":{"who":"qing","at":[1,630],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"anh"}]},"u8":{"who":"zhou","at":[1,660],"pl":"Quán Nguyệt Hà","bg":"quan"},"u9":{"who":"lin","at":[1,1140],"pl":"Nhà trọ","bg":"quan"},"eO":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1},"eP":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1}}},"hai4":{"h":"703329fc2e","start":"v1","nodes":{"v1":{"who":"qing","at":[5,990],"pl":"Quán Nguyệt Hà","bg":"quan"},"v2":{"who":"de","at":[5,1078],"pl":"Quán Nguyệt Hà","bg":"quan"},"v3":{"who":"ke","at":[5,1125],"pl":"Quán Nguyệt Hà","bg":"quan"},"v4":{"who":"zhou","at":[5,1140],"pl":"Quán Nguyệt Hà","bg":"quan"},"v5":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan"},"v6":{"who":"chen","at":[5,1170],"pl":"Quán Nguyệt Hà","bg":"quan"},"v7":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan"},"v8":{"who":"lin","at":[5,1215],"pl":"Quán Nguyệt Hà","bg":"quan"},"v9":{"who":"lin","pl":"Quán Nguyệt Hà","bg":"quan"},"eQ":{"who":"lin","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eR":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao2":{"h":"099756dadf","start":"c1","nodes":{"c1":{"who":"jie","at":[1,545],"pl":"Công ty Thần Quang","bg":"quan"},"c2":{"who":"chen","at":[1,600],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"khaosat"}]},"c3":{"who":"lin","at":[2,600],"pl":"Phố Nguyệt Hà","bg":"quan"},"c4":{"who":"lin","pl":"Phố Nguyệt Hà","bg":"quan","o":[{"set":"nguoi"}]},"c5":{"who":"zhou","at":[2,840],"pl":"Quán Nguyệt Hà","bg":"quan"},"c6":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"khachquen"}]},"c7":{"who":"he","at":[2,870],"pl":"Quán Nguyệt Hà","bg":"quan"},"c8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ghe"}]},"c9":{"who":"jie","at":[3,1230],"pl":"Công ty Thần Quang","bg":"quan"},"c10":{"who":"chen","at":[3,1270],"pl":"Công ty Thần Quang","bg":"quan"},"eS":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1},"eT":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"bao3":{"h":"24fd1568a4","start":"d1","nodes":{"d1":{"who":"jie","at":[1,520],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"gatdau"}]},"d2":{"who":"gm","at":[1,540],"pl":"Công ty Thần Quang","bg":"quan"},"d3":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d4":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d5":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"d6":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d7":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d8":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"eU":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan","end":1},"eV":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"giao":{"h":"a1402f97a0","start":"g1","nodes":{"g1":{"who":"hai","at":[4,680],"pl":"Quán Nguyệt Hà","bg":"quan"},"g2":{"who":"hai","pl":"Quán Nguyệt Hà","bg":"quan"},"g3":{"who":"guard","at":[4,705],"pl":"Công ty Thần Quang","bg":"quan"},"g4":{"who":"jie","at":[4,710],"pl":"Điện thoại","bg":"quan"},"g5":{"who":"ke","at":[4,790],"pl":"Điện thoại","bg":"quan"},"g6":{"who":"ke","at":[4,800],"pl":"Phố Nguyệt Hà","bg":"quan"},"g7":{"who":"lin","at":[4,1060],"pl":"Phố Nguyệt Hà","bg":"quan"},"g8":{"who":"he","at":[4,1100],"pl":"Phố Nguyệt Hà","bg":"quan"},"g9":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan"},"eW":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1},"eX":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1}}},"giao2":{"h":"6be1d0ef73","start":"h1","nodes":{"h1":{"who":"lin","at":[5,1045],"pl":"Nhà trọ","bg":"quan"},"h2":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"h3":{"who":"guard","at":[5,1060],"pl":"Phố Nguyệt Hà","bg":"quan"},"h4":{"who":"guard","pl":"Phố Nguyệt Hà","bg":"quan"},"h5":{"who":"he","at":[5,1090],"pl":"Điện thoại","bg":"quan"},"h6":{"who":"he","at":[5,1105],"pl":"Phố Nguyệt Hà","bg":"quan"},"h7":{"who":"hai","at":[5,1130],"pl":"Quán Nguyệt Hà","bg":"quan"},"h8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan"},"eY":{"who":"qing","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eZ":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"song1":{"h":"24d6ce420d","start":"k1","nodes":{"k1":{"who":"lin","at":[1,540],"pl":"Nhà trọ","bg":"quan"},"k2":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"k3":{"who":"hu","at":[1,580],"pl":"Phòng khám","bg":"quan"},"k4":{"who":"hu","pl":"Phòng khám","bg":"quan","o":[{"set":"tuphi"}]},"k5":{"who":"yi","at":[1,605],"pl":"Phòng khám","bg":"quan"},"k6":{"who":"yi","pl":"Phòng khám","bg":"quan"},"k7":{"who":"hu","at":[1,620],"pl":"Phòng khám","bg":"quan"},"k8":{"who":"xiang","at":[1,735],"pl":"Tin nhắn","bg":"quan"},"fA":{"who":"wang","pl":"Tin nhắn","bg":"quan","end":1},"fB":{"who":"xiang","at":[1,1120],"pl":"Nhà trọ","bg":"quan","end":1}}},"song2":{"h":"f2a52ef4a6","start":"l1","nodes":{"l1":{"who":"guard2","at":[3,810],"pl":"Ngân hàng","bg":"quan"},"l2":{"who":"hang","at":[3,835],"pl":"Ngân hàng","bg":"quan"},"l3":{"who":"hang","pl":"Ngân hàng","bg":"quan"},"l4":{"who":"hang","pl":"Ngân hàng","bg":"quan"},"l5":{"who":"hang","pl":"Ngân hàng","bg":"quan","o":[{"set":"lua"}]},"l6":{"who":"lua","at":[5,970],"pl":"Điện thoại","bg":"quan"},"l7":{"who":"lin","at":[5,980],"pl":"Nhà trọ","bg":"quan"},"fC":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1},"fD":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1}}},"song3":{"h":"742c65fe1b","start":"m1","nodes":{"m1":{"who":"xiang","at":[6,1140],"pl":"Chợ đêm","bg":"quan","o":[{"set":"cay"}]},"m2":{"who":"tan","pl":"Chợ đêm","bg":"quan"},"m3":{"who":"xiang","pl":"Chợ đêm","bg":"quan"},"m4":{"who":"tan2","at":[6,1180],"pl":"Chợ đêm","bg":"quan"},"m5":{"who":"xiang","at":[6,1205],"pl":"Chợ đêm","bg":"quan"},"m6":{"who":"tan","at":[6,1215],"pl":"Chợ đêm","bg":"quan"},"m7":{"who":"tan","pl":"Chợ đêm","bg":"quan"},"fE":{"who":"xiang","pl":"Chợ đêm","bg":"quan","end":1},"fF":{"who":"tan","pl":"Chợ đêm","bg":"quan","end":1}}},"song4":{"h":"ed976866ee","start":"n1","nodes":{"n1":{"who":"jie","at":[2,590],"pl":"Công ty Thần Quang","bg":"quan"},"n2":{"who":"chen","at":[2,600],"pl":"Công ty Thần Quang","bg":"quan"},"n3":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n4":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n5":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n6":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n7":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"fG":{"who":"chen","at":[3,930],"pl":"Điện thoại","bg":"quan","end":1},"fH":{"who":"jie","at":[3,930],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue":{"h":"2103c1e173","start":"za1","nodes":{"za1":{"who":"an","at":[3,730],"pl":"Tin nhắn","bg":"quan"},"za2":{"who":"an","pl":"Tin nhắn","bg":"quan"},"za3":{"who":"ye","at":[3,760],"pl":"Điện thoại","bg":"quan"},"za4":{"who":"ye","pl":"Điện thoại","bg":"quan"},"za5":{"who":"ye","at":[3,1110],"pl":"Phòng cho thuê","bg":"quan"},"za6":{"who":"ye","pl":"Phòng cho thuê","bg":"quan"},"za7":{"who":"ye","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"bot"}]},"za8":{"who":"wu","at":[3,1135],"pl":"Hành lang tầng ba","bg":"quan"},"za9":{"who":"ye","pl":"Hành lang tầng ba","bg":"quan"},"zaA":{"who":"ye","at":[4,750],"pl":"Tin nhắn","bg":"quan","end":1},"zaB":{"who":"ye","at":[4,570],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue2":{"h":"3b14062ed1","start":"zb1","nodes":{"zb1":{"who":"lin","at":[6,560],"pl":"Điện thoại","bg":"quan"},"zb2":{"who":"luo","at":[6,600],"pl":"Phòng cho thuê","bg":"quan"},"zb3":{"who":"luo","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"hua"}]},"zb4":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb5":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb6":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb7":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb8":{"who":"luo","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"anh"},{"set":"ghi"}]},"zb9":{"who":"wu","at":[6,1020],"pl":"Hành lang tầng ba","bg":"quan"},"zbA":{"who":"wu","pl":"Hành lang tầng ba","bg":"quan","end":1},"zbB":{"who":"wu","at":[6,1030],"pl":"Phòng cho thuê","bg":"quan","end":1}}},"thue3":{"h":"b66d95b2f5","start":"zc1","nodes":{"zc1":{"who":"an","at":[5,1410],"pl":"Tin nhắn","bg":"quan"},"zc2":{"who":"an","pl":"Tin nhắn","bg":"quan"},"zc3":{"who":"kai","at":[6,600],"pl":"Cửa nhà tầng bốn","bg":"quan"},"zc4":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc5":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc6":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc7":{"who":"kai","at":[6,1380],"pl":"Tin nhắn","bg":"quan"},"zc8":{"who":"wu","at":[7,570],"pl":"Hành lang tầng ba","bg":"quan"},"zc9":{"who":"wu","pl":"Hành lang tầng ba","bg":"quan"},"zc10":{"who":"kai","at":[7,590],"pl":"Hành lang tầng ba","bg":"quan"},"zcA":{"who":"wu","at":[7,1380],"pl":"Hành lang tầng ba","bg":"quan","end":1},"zcB":{"who":"wu","at":[2,960],"pl":"Hành lang tầng ba","bg":"quan","end":1}}},"thue4":{"h":"11a9fb082d","start":"zd1","nodes":{"zd1":{"who":"luo","at":[1,1140],"pl":"Điện thoại","bg":"quan"},"zd2":{"who":"luo","pl":"Điện thoại","bg":"quan"},"zd3":{"who":"luo","at":[6,600],"pl":"Phòng cho thuê","bg":"quan"},"zd4":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zd5":{"who":"lin","at":[4,1170],"pl":"Điện thoại","bg":"quan"},"zd6":{"who":"lin","pl":"Điện thoại","bg":"quan"},"zd7":{"who":"luo","at":[4,1210],"pl":"Tin nhắn","bg":"quan"},"zd8":{"who":"luo","at":[6,840],"pl":"Quán Nguyệt Hà","bg":"quan"},"zd9":{"who":"tiao","at":[2,600],"pl":"Văn phòng quận","bg":"quan"},"zd10":{"who":"tiao","pl":"Văn phòng quận","bg":"quan"},"zdA":{"who":"luo","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"zdB":{"who":"luo","pl":"Điện thoại","bg":"quan","end":1},"zdC":{"who":"luo","pl":"Văn phòng quận","bg":"quan","end":1}}},"an5":{"h":"b167d3cd38","start":"ya1","nodes":{"ya1":{"who":"lin","at":[3,1020],"pl":"Nhà trọ","bg":"quan"},"ya2":{"who":"xiang","at":[3,1210],"pl":"Tin nhắn","bg":"quan"},"ya3":{"who":"lin","at":[3,1230],"pl":"Tin nhắn","bg":"quan","o":[{"set":"pindien"}]},"ya4":{"who":"lin","at":[4,840],"pl":"Nhà trọ","bg":"quan"},"ya5":{"who":"he","at":[4,860],"pl":"Điện thoại","bg":"quan"},"ya6":{"who":"lin","at":[4,1050],"pl":"Nhà trọ","bg":"quan"},"ya7":{"who":"xiang","at":[5,480],"pl":"Phố Nguyệt Hà","bg":"quan"},"yaA":{"who":"lin","pl":"Phố Nguyệt Hà","bg":"quan","end":1},"yaB":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1}}},"hai5":{"h":"06eed6cf70","start":"yb1","nodes":{"yb1":{"who":"qing","at":[2,580],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb2":{"who":"qing","pl":"Quán Nguyệt Hà","bg":"quan"},"yb3":{"who":"zhou","at":[2,595],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb4":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan"},"yb5":{"who":"pan","at":[5,900],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb6":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"yb7":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"yb8":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"ybA":{"who":"pan","at":[5,1260],"pl":"Tin nhắn","bg":"quan","end":1},"ybB":{"who":"zhou","at":[5,1260],"pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao4":{"h":"a5316e3aeb","start":"yc1","nodes":{"yc1":{"who":"jie","at":[4,1055],"pl":"Công ty Thần Quang","bg":"quan"},"yc2":{"who":"jie","at":[4,1085],"pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc3":{"who":"chen","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc4":{"who":"gm","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc5":{"who":"jie","at":[4,1170],"pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc6":{"who":"jie","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc7":{"who":"chen","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc8":{"who":"chen","at":[4,1280],"pl":"Trước cửa nhà hàng","bg":"quan"},"ycA":{"who":"chen","at":[5,540],"pl":"Tin nhắn","bg":"quan","end":1},"ycB":{"who":"jie","at":[4,1430],"pl":"Tin nhắn","bg":"quan","end":1}}},"giao3":{"h":"c703eebb93","start":"yd1","nodes":{"yd1":{"who":"lan","at":[2,1090],"pl":"Ngã tư","bg":"quan"},"yd2":{"who":"lan","pl":"Ngã tư","bg":"quan"},"yd3":{"who":"jing","at":[2,1105],"pl":"Ngã tư","bg":"quan","o":[{"set":"camera"}]},"yd4":{"who":"jing","pl":"Ngã tư","bg":"quan"},"yd5":{"who":"ke","at":[2,1115],"pl":"Điện thoại","bg":"quan"},"yd6":{"who":"jing","pl":"Ngã tư","bg":"quan"},"yd7":{"who":"lan","at":[5,1140],"pl":"Tin nhắn","bg":"quan"},"yd8":{"who":"lan","at":[7,900],"pl":"Quán Nguyệt Hà","bg":"quan"},"ydA":{"who":"lan","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"ydB":{"who":"lan","at":[3,720],"pl":"Tin nhắn","bg":"quan","end":1}}},"song5":{"h":"954f8d42da","start":"ye1","nodes":{"ye1":{"who":"hu","at":[2,730],"pl":"Tin nhắn","bg":"quan"},"ye2":{"who":"lin","at":[2,1140],"pl":"Nhà trọ","bg":"quan"},"ye3":{"who":"fa","at":[6,900],"pl":"Tiệm cắt tóc","bg":"quan"},"ye4":{"who":"fa","at":[6,940],"pl":"Tiệm cắt tóc","bg":"quan"},"ye5":{"who":"hang","at":[6,1080],"pl":"Nhà hàng tiệc cưới","bg":"quan"},"ye6":{"who":"guard2","pl":"Nhà hàng tiệc cưới","bg":"quan"},"ye7":{"who":"hu","at":[6,1185],"pl":"Nhà hàng tiệc cưới","bg":"quan"},"yeA":{"who":"guard2","pl":"Nhà hàng tiệc cưới","bg":"quan","end":1},"yeB":{"who":"hu","at":[7,600],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue5":{"h":"87b27725f6","start":"yf1","nodes":{"yf1":{"who":"wen","at":[7,840],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf2":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf3":{"who":"wen","at":[5,1260],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf4":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf5":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf6":{"who":"wen","at":[3,1200],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf7":{"who":"wen","at":[5,1410],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf8":{"who":"wu","at":[7,600],"pl":"Điện thoại","bg":"quan"},"yfA":{"who":"wen","at":[7,1080],"pl":"Căn hộ ở Cao Hùng","bg":"quan","end":1},"yfB":{"who":"wu","pl":"Điện thoại","bg":"quan","end":1}}},"tien":{"h":"72d65c5df9","start":"na1","nodes":{"na1":{"who":"mi","at":[1,1380],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na2":{"who":"dou","at":[1,1430],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na3":{"who":"fang","at":[2,90],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na4":{"who":"fang","pl":"Cửa hàng tiện lợi","bg":"quan"},"na5":{"who":"fang","pl":"Cửa hàng tiện lợi","bg":"quan"},"na6":{"who":"fang","at":[2,130],"pl":"Cửa hàng tiện lợi","bg":"quan"},"naA":{"who":"fang","at":[2,180],"pl":"Cửa hàng tiện lợi","bg":"quan","end":1},"naB":{"who":"mi","at":[2,420],"pl":"Cửa hàng tiện lợi","bg":"quan","end":1}}},"cham":{"h":"cefdba5a40","start":"nb1","nodes":{"nb1":{"who":"cuix","at":[1,480],"pl":"Nhà bà Thôi","bg":"quan"},"nb2":{"who":"cui","at":[1,550],"pl":"Nhà bà Thôi","bg":"quan"},"nb3":{"who":"cui","at":[1,590],"pl":"Nhà bà Thôi","bg":"quan"},"nb4":{"who":"hu","at":[1,620],"pl":"Phòng khám","bg":"quan"},"nb5":{"who":"cui","at":[1,620],"pl":"Nhà bà Thôi","bg":"quan"},"nb6":{"who":"cui","at":[1,990],"pl":"Nhà bà Thôi","bg":"quan"},"nbA":{"who":"cui","at":[7,600],"pl":"Bờ biển","bg":"quan","end":1},"nbB":{"who":"cuix","at":[1,1140],"pl":"Nhà bà Thôi","bg":"quan","end":1}}},"xuong":{"h":"9677c7f7be","start":"nc1","nodes":{"nc1":{"who":"hong","at":[4,450],"pl":"Xưởng số ba","bg":"quan"},"nc2":{"who":"qiu","at":[4,555],"pl":"Xưởng số ba","bg":"quan"},"nc3":{"who":"hong","at":[4,660],"pl":"Xưởng số ba","bg":"quan"},"nc4":{"who":"hong","at":[4,665],"pl":"Xưởng số ba","bg":"quan"},"nc5":{"who":"hong","at":[4,666],"pl":"Xưởng số ba","bg":"quan"},"nc6":{"who":"ji","at":[4,810],"pl":"Xưởng số ba","bg":"quan"},"ncA":{"who":"hong","at":[4,1070],"pl":"Xưởng số ba","bg":"quan","end":1},"ncB":{"who":"qiu","at":[4,1070],"pl":"Xưởng số ba","bg":"quan","end":1}}},"bep":{"h":"b57f11b985","start":"nd1","nodes":{"nd1":{"who":"lv","at":[5,300],"pl":"Bếp quán mì","bg":"quan"},"nd2":{"who":"lv","at":[5,660],"pl":"Bếp quán mì","bg":"quan"},"nd3":{"who":"min","at":[5,680],"pl":"Quán mì","bg":"quan"},"nd4":{"who":"lv","pl":"Bếp quán mì","bg":"quan"},"nd5":{"who":"gu","pl":"Quán mì","bg":"quan"},"nd6":{"who":"lv","at":[5,705],"pl":"Bếp quán mì","bg":"quan"},"ndA":{"who":"gu","at":[5,730],"pl":"Quán mì","bg":"quan","end":1},"ndB":{"who":"lv","at":[5,1260],"pl":"Bếp quán mì","bg":"quan","end":1}}},"thuy":{"h":"fe62075061","start":"ne1","nodes":{"ne1":{"who":"bai","at":[6,540],"pl":"Bệnh viện thú y","bg":"quan"},"ne2":{"who":"du","at":[6,630],"pl":"Bệnh viện thú y","bg":"quan"},"ne3":{"who":"jian","at":[6,645],"pl":"Bệnh viện thú y","bg":"quan"},"ne4":{"who":"bai","pl":"Bệnh viện thú y","bg":"quan"},"ne5":{"who":"du","pl":"Bệnh viện thú y","bg":"quan"},"ne6":{"who":"jian","at":[6,680],"pl":"Bệnh viện thú y","bg":"quan"},"neA":{"who":"du","at":[7,1080],"pl":"Bệnh viện thú y","bg":"quan","end":1},"neB":{"who":"jian","at":[7,900],"pl":"Nhà bà Giản","bg":"quan","end":1}}},"dan":{"h":"eb8f6e5ff8","start":"nf1","nodes":{"nf1":{"who":"tu","at":[7,510],"pl":"Xe buýt du lịch","bg":"quan"},"nf2":{"who":"mei","at":[7,620],"pl":"Phố cổ Cửu Phần","bg":"quan"},"nf3":{"who":"tu","at":[7,690],"pl":"Phố cổ Cửu Phần","bg":"quan"},"nf4":{"who":"ge","at":[7,704],"pl":"Con dốc phía trên phố cổ","bg":"quan"},"nf5":{"who":"mei","at":[7,695],"pl":"Trước quán trà","bg":"quan"},"nf6":{"who":"ge","at":[7,725],"pl":"Nhà đá cũ","bg":"quan"},"nfA":{"who":"mei","at":[7,760],"pl":"Xe buýt du lịch","bg":"quan","end":1},"nfB":{"who":"tu","at":[7,790],"pl":"Trước căn nhà đá","bg":"quan","end":1}}},"tra":{"h":"03086d2243","start":"ng1","nodes":{"ng1":{"who":"xu","at":[3,300],"pl":"Vườn trà trên núi","bg":"quan"},"ng2":{"who":"xua","at":[3,340],"pl":"Vườn trà trên núi","bg":"quan"},"ng3":{"who":"xua","at":[3,370],"pl":"Vườn trà trên núi","bg":"quan"},"ng4":{"who":"jin","at":[3,840],"pl":"Sân phơi trà","bg":"quan"},"ng5":{"who":"xu","at":[4,120],"pl":"Vườn trà trên núi","bg":"quan"},"ng6":{"who":"xua","at":[4,380],"pl":"Vườn trà trên núi","bg":"quan"},"ngA":{"who":"xua","at":[4,420],"pl":"Hiên nhà cụ Hứa","bg":"quan","end":1},"ngB":{"who":"xu","at":[4,420],"pl":"Sân phơi trà","bg":"quan","end":1}}},"sach":{"h":"29b4a2db4f","start":"nh1","nodes":{"nh1":{"who":"wenx","at":[2,840],"pl":"Thư viện","bg":"quan"},"nh2":{"who":"qi","at":[2,880],"pl":"Thư viện","bg":"quan"},"nh3":{"who":"tang","at":[2,930],"pl":"Thư viện","bg":"quan"},"nh4":{"who":"wenx","at":[2,945],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nh5":{"who":"tang","at":[2,945],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nh6":{"who":"tang","at":[2,970],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nhA":{"who":"wenx","at":[2,1160],"pl":"Thư viện","bg":"quan","end":1},"nhB":{"who":"qi","at":[3,960],"pl":"Thư viện","bg":"quan","end":1}}},"phim":{"h":"4098362c7e","start":"ni1","nodes":{"ni1":{"who":"bu","at":[1,360],"pl":"Phim trường","bg":"quan"},"ni2":{"who":"mo","at":[1,435],"pl":"Phim trường","bg":"quan"},"ni3":{"who":"xia","at":[1,600],"pl":"Góc nghỉ","bg":"quan"},"ni4":{"who":"bu","at":[1,690],"pl":"Phim trường","bg":"quan"},"ni5":{"who":"xia","at":[1,615],"pl":"Góc nghỉ","bg":"quan"},"ni6":{"who":"mo","at":[1,780],"pl":"Phim trường","bg":"quan"},"niA":{"who":"mo","at":[1,810],"pl":"Phim trường","bg":"quan","end":1},"niB":{"who":"xia","at":[1,1230],"pl":"Rạp chiếu phim","bg":"quan","end":1}}},"banh":{"h":"aeafee24f2","start":"nj1","nodes":{"nj1":{"who":"shen","at":[6,390],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj2":{"who":"ju","at":[6,480],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj3":{"who":"ding","at":[6,600],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj4":{"who":"ju","at":[6,615],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj5":{"who":"shen","at":[6,610],"pl":"Sạp bánh hành","bg":"quan"},"nj6":{"who":"shen","at":[6,780],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"njA":{"who":"ding","at":[7,420],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan","end":1},"njB":{"who":"ju","at":[7,480],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan","end":1}}},"tau1":{"h":"1806cbd21d","start":"qa1","nodes":{"qa1":{"who":"shou","at":[6,450],"pl":"Ga Đài Bắc","bg":"quan"},"qa2":{"who":"shou","pl":"Ga Đài Bắc","bg":"quan"},"qa3":{"who":"bian","at":[6,480],"pl":"Ga Đài Bắc, trước sân ga","bg":"quan"},"qa4":{"who":"jia","at":[6,490],"pl":"Trên tàu, toa bảy","bg":"quan"},"qa5":{"who":"jia","at":[6,560],"pl":"Trên tàu, gần Nghi Lan","bg":"quan"},"qa6":{"who":"jia","at":[6,600],"pl":"Trên tàu, gần Hoa Liên","bg":"quan"},"qa7":{"who":"lieche","at":[6,605],"pl":"Trên tàu, gần Hoa Liên","bg":"quan"},"qaA":{"who":"jia","at":[6,630],"pl":"Ga Hoa Liên","bg":"quan","end":1},"qaB":{"who":"jia","at":[6,630],"pl":"Ga Hoa Liên","bg":"quan","end":1}}},"tau2":{"h":"e8a6fd08f0","start":"qb1","nodes":{"qb1":{"who":"lan2","at":[6,750],"pl":"Nhà trọ gần biển","bg":"quan"},"qb2":{"who":"lan2","pl":"Nhà trọ gần biển","bg":"quan"},"qb3":{"who":"du2","at":[6,990],"pl":"Đường ra biển","bg":"quan"},"qb4":{"who":"du2","at":[6,900],"pl":"Chợ Hoa Liên","bg":"quan"},"qb5":{"who":"du2","at":[6,1050],"pl":"Bờ biển Hoa Liên","bg":"quan"},"qb6":{"who":"lan2","at":[6,1200],"pl":"Nhà trọ gần biển","bg":"quan"},"qbA":{"who":"lan2","at":[7,330],"pl":"Bờ biển Hoa Liên, bình minh","bg":"quan","end":1},"qbB":{"who":"lan2","at":[7,600],"pl":"Nhà trọ gần biển, sáng Chủ nhật","bg":"quan","end":1}}},"qua1":{"h":"1566df658e","start":"qc1","nodes":{"qc1":{"who":"zhou","at":[7,840],"pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc2":{"who":"zhou","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc3":{"who":"zhou","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc4":{"who":"zhou","pl":"Phòng thử đồ","bg":"quan"},"qc5":{"who":"zhou","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc6":{"who":"zhou","pl":"Quầy thu ngân","bg":"quan"},"qcA":{"who":"mama","at":[3,1140],"pl":"Nhà của 小玲, tuần sau","bg":"quan","end":1},"qcB":{"who":"mama","at":[3,1140],"pl":"Nhà của 小玲, tuần sau","bg":"quan","end":1}}},"qua2":{"h":"e9e601e0a7","start":"qd1","nodes":{"qd1":{"who":"bao2","at":[6,1230],"pl":"Cửa hàng bách hóa, cửa chính","bg":"quan"},"qd2":{"who":"pai","at":[6,1236],"pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd3":{"who":"jin2","at":[6,1244],"pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd4":{"who":"jin2","pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd5":{"who":"jin2","pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd6":{"who":"jin2","at":[6,1250],"pl":"Quầy dịch vụ, giờ đóng cửa","bg":"quan"},"qdA":{"who":"mama","at":[6,1320],"pl":"Nhà của 小玲, tối hôm đó","bg":"quan","end":1},"qdB":{"who":"pai","at":[6,1265],"pl":"Trước cửa hàng bách hóa","bg":"quan","end":1}}},"hoi1":{"h":"b338b145aa","start":"qe1","nodes":{"qe1":{"who":"chun","at":[3,730],"pl":"Sân trường, ngày hội câu lạc bộ","bg":"quan"},"qe2":{"who":"ling","at":[3,760],"pl":"Góc cuối sân trường","bg":"quan"},"qe3":{"who":"ling","pl":"Góc cuối sân trường","bg":"quan"},"qe4":{"who":"ling","pl":"Góc cuối sân trường","bg":"quan"},"qe5":{"who":"chun","at":[3,1260],"pl":"Sân thượng khu giảng đường","bg":"quan"},"qeA":{"who":"ling","at":[3,1300],"pl":"Sân thượng khu giảng đường","bg":"quan","end":1},"qeB":{"who":"ling","at":[3,1320],"pl":"Sân thượng khu giảng đường","bg":"quan","end":1}}},"nuong1":{"h":"b7f61994da","start":"qf1","nodes":{"qf1":{"who":"gao","at":[5,1020],"pl":"Cầu thang chung cư","bg":"quan"},"qf2":{"who":"yuan","at":[5,1140],"pl":"Sân thượng","bg":"quan"},"qf3":{"who":"yuan","pl":"Sân thượng","bg":"quan"},"qf4":{"who":"yuan","pl":"Sân thượng","bg":"quan"},"qf5":{"who":"gao","at":[5,1230],"pl":"Sân thượng","bg":"quan"},"qfA":{"who":"gao","at":[5,1320],"pl":"Sân thượng, khuya","bg":"quan","end":1},"qfB":{"who":"gao","at":[6,540],"pl":"Cầu thang chung cư, sáng hôm sau","bg":"quan","end":1}}},"nguyu1":{"h":"863cedcaab","start":"qg1","nodes":{"qg1":{"who":"jia2","at":[2,960],"pl":"Quán cà phê gần trường","bg":"quan"},"qg2":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg3":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg4":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg5":{"who":"jia2","at":[2,1030],"pl":"Quán cà phê gần trường","bg":"quan"},"qgA":{"who":"jia2","at":[2,1260],"pl":"Tin nhắn, tối hôm đó","bg":"quan","end":1},"qgB":{"who":"jia2","at":[2,1080],"pl":"Nhà của 佳佳, tuần sau","bg":"quan","end":1}}},"duhoc1":{"h":"4bf84dfd27","start":"ra1","nodes":{"ra1":{"who":"pan2","at":[5,1170],"pl":"Phòng khách nhà họ Phan","bg":"quan"},"ra2":{"who":"ba2","at":[5,1210],"pl":"Bàn ăn nhà họ Phan","bg":"quan"},"ra3":{"who":"jie2","pl":"Bếp nhà họ Phan","bg":"quan"},"ra4":{"who":"ba2","pl":"Bàn ăn nhà họ Phan","bg":"quan"},"ra5":{"who":"pan2","at":[5,1320],"pl":"Ban công nhà họ Phan","bg":"quan"},"raA":{"who":"pan2","at":[6,540],"pl":"Sân bay Đào Viên, một năm sau","bg":"quan","end":1},"raB":{"who":"pan2","at":[7,720],"pl":"Bàn ăn nhà họ Phan, Chủ nhật","bg":"quan","end":1}}},"vuon1":{"h":"bf6b9f113a","start":"rb1","nodes":{"rb1":{"who":"li2","at":[1,600],"pl":"Văn phòng khu phố","bg":"quan"},"rb2":{"who":"ma2","pl":"Tiệm sửa xe của anh Mã","bg":"quan"},"rb3":{"who":"shen2","at":[1,900],"pl":"Mảnh đất cuối ngõ","bg":"quan"},"rb4":{"who":"li2","at":[5,1140],"pl":"Hội trường khu phố, tối thứ Sáu","bg":"quan"},"rb5":{"who":"ma2","pl":"Hội trường khu phố","bg":"quan"},"rbA":{"who":"shen2","at":[6,480],"pl":"Mảnh đất cuối ngõ, ba tháng sau","bg":"quan","end":1},"rbB":{"who":"li2","at":[5,1260],"pl":"Hội trường khu phố, chín giờ tối","bg":"quan","end":1}}},"khoe1":{"h":"30b71e1a4e","start":"rc1","nodes":{"rc1":{"who":"ding2","at":[1,740],"pl":"Văn phòng, giờ nghỉ trưa","bg":"quan"},"rc2":{"who":"yao","at":[1,1050],"pl":"Hiệu thuốc dưới công ty","bg":"quan"},"rc3":{"who":"ding2","at":[1,900],"pl":"Văn phòng, ba giờ chiều","bg":"quan"},"rc4":{"who":"yao","pl":"Hiệu thuốc dưới công ty","bg":"quan"},"rc5":{"who":"ding2","at":[1,740],"pl":"Văn phòng, một tuần sau","bg":"quan"},"rcA":{"who":"ding2","at":[6,420],"pl":"Bờ sông, ba tháng sau","bg":"quan","end":1},"rcB":{"who":"yao","at":[1,1050],"pl":"Hiệu thuốc dưới công ty, một tháng sau","bg":"quan","end":1}}},"thang1":{"h":"c2e13a6acf","start":"rd1","nodes":{"rd1":{"who":"mei3","at":[5,1380],"pl":"Nhà của 阿正","bg":"quan"},"rd2":{"who":"mapo","at":[6,640],"pl":"Nhà hàng, trước giờ tiệc","bg":"quan"},"rd3":{"who":"yuemu","pl":"Nhà hàng, trước giờ tiệc","bg":"quan"},"rd4":{"who":"mapo","pl":"Nhà hàng, góc phòng","bg":"quan"},"rd5":{"who":"mei3","at":[6,720],"pl":"Nhà hàng, giữa tiệc","bg":"quan"},"rdA":{"who":"mapo","at":[6,840],"pl":"Nhà hàng, cuối tiệc","bg":"quan","end":1},"rdB":{"who":"yuemu","at":[6,840],"pl":"Nhà hàng, cuối tiệc","bg":"quan","end":1}}},"taxi1":{"h":"7f437a4a98","start":"re1","nodes":{"re1":{"who":"lu2","at":[6,60],"pl":"Taxi, khu văn phòng","bg":"quan"},"re2":{"who":"xiaomei","at":[6,150],"pl":"Taxi, trước cửa hàng tiện lợi","bg":"quan"},"re3":{"who":"xiaomei","pl":"Taxi, đường ven sông","bg":"quan"},"re4":{"who":"xiaomei","pl":"Taxi, đường ven sông","bg":"quan"},"re5":{"who":"jizhe2","at":[6,270],"pl":"Taxi, chợ đầu mối","bg":"quan"},"reA":{"who":"baba","at":[6,420],"pl":"Bệnh viện, bảy giờ sáng","bg":"quan","end":1},"reB":{"who":"baba","at":[6,420],"pl":"Bệnh viện, bảy giờ sáng","bg":"quan","end":1}}},"trinh1":{"h":"7887a02994","start":"rf1","nodes":{"rf1":{"who":"zhao","at":[1,480],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan"},"rf2":{"who":"luf","pl":"Tiệm đồ cổ, kho phía sau","bg":"quan"},"rf3":{"who":"bing","pl":"Tiệm bánh đối diện","bg":"quan"},"rf4":{"who":"zhaot","at":[1,660],"pl":"Tầng hai, nhà họ Triệu","bg":"quan"},"rf5":{"who":"zhao","at":[1,840],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan"},"rfA":{"who":"zhaot","at":[1,900],"pl":"Tầng hai, nhà họ Triệu","bg":"quan","end":1},"rfB":{"who":"zhao","at":[1,960],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan","end":1}}},"xuyen1":{"h":"5063950931","start":"rg1","nodes":{"rg1":{"who":"chezhang","at":[6,960],"pl":"Chuyến xe buýt lạ","bg":"quan"},"rg2":{"who":"xiaoqin","at":[6,1000],"pl":"Phố trước ga, năm 1980","bg":"quan"},"rg3":{"who":"xiaoqin","pl":"Tiệm băng đĩa","bg":"quan"},"rg4":{"who":"zahuo","pl":"Tiệm tạp hóa","bg":"quan"},"rg5":{"who":"xiubiao","at":[6,1200],"pl":"Tiệm sửa đồng hồ sau ga","bg":"quan"},"rgA":{"who":"xiubiao","at":[6,1388],"pl":"Tiệm sửa đồng hồ, nửa đêm","bg":"quan","end":1},"rgB":{"who":"xiaoqin","at":[6,1410],"pl":"Phố trước ga, nửa đêm","bg":"quan","end":1}}},"mo1":{"h":"46a90f0561","start":"rh1","nodes":{"rh1":{"who":"ouyang","at":[2,600],"pl":"Mặt bằng trống cạnh trường học","bg":"quan"},"rh2":{"who":"aman","at":[2,1200],"pl":"Căn phòng trọ của bạn","bg":"quan"},"rh3":{"who":"aman","pl":"Căn phòng trọ của bạn","bg":"quan"},"rh4":{"who":"aman","at":[2,1430],"pl":"Căn phòng trọ, nửa đêm","bg":"quan"},"rh5":{"who":"ouyang","at":[3,595],"pl":"Mặt bằng trống cạnh trường học","bg":"quan"},"rhA":{"who":"aman","at":[3,1080],"pl":"Quán chưa có tên","bg":"quan","end":1},"rhB":{"who":"ouyang","at":[3,1080],"pl":"Quán chưa có tên","bg":"quan","end":1}}},"yeu1":{"h":"fa36d0dbd2","start":"ri1","nodes":{"ri1":{"who":"qiao","at":[4,1410],"pl":"Điện thoại, số lạ","bg":"quan"},"ri2":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, số lạ","bg":"quan"},"ri3":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, ba tuần sau","bg":"quan"},"ri4":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, ba tuần sau","bg":"quan"},"ri5":{"who":"wenmao","at":[6,960],"pl":"Hiệu sách cũ dưới nhà","bg":"quan"},"riA":{"who":"qiao","at":[6,1020],"pl":"Hiệu sách cũ, năm giờ chiều","bg":"quan","end":1},"riB":{"who":"wenmao","at":[6,1080],"pl":"Hiệu sách cũ, giờ đóng cửa","bg":"quan","end":1}}},"nui1":{"h":"fc23db56c2","start":"rj1","nodes":{"rj1":{"who":"guan","at":[6,840],"pl":"Đường mòn Ngọc Sơn","bg":"quan"},"rj2":{"who":"ke","pl":"Sau tảng đá lớn","bg":"quan"},"rj3":{"who":"guan","at":[6,910],"pl":"Trong sương, cây số bảy","bg":"quan"},"rj4":{"who":"ke","at":[6,1040],"pl":"Hốc đá, chạng vạng","bg":"quan"},"rj5":{"who":"guan","at":[6,1380],"pl":"Hốc đá, nửa đêm","bg":"quan"},"rjA":{"who":"guan","at":[7,380],"pl":"Hốc đá, bình minh","bg":"quan","end":1},"rjB":{"who":"ke","at":[7,380],"pl":"Hốc đá, bình minh","bg":"quan","end":1}}},"toa1":{"h":"f4c3d721f9","start":"sa1","nodes":{"sa1":{"who":"zongbian","at":[1,540],"pl":"Tòa soạn, phòng tổng biên tập","bg":"quan"},"sa2":{"who":"gongren","at":[1,750],"pl":"Quán mì cạnh nhà máy","bg":"quan"},"sa3":{"who":"laojizhe","pl":"Tòa soạn, góc hút thuốc cũ","bg":"quan"},"sa4":{"who":"gongren","at":[1,1110],"pl":"Bờ sông sau nhà máy","bg":"quan"},"sa5":{"who":"fayanren","at":[3,960],"pl":"Nhà máy, phòng tiếp khách","bg":"quan"},"saA":{"who":"zongbian","at":[3,1135],"pl":"Tòa soạn, bảy giờ kém năm","bg":"quan","end":1},"saB":{"who":"fayanren","at":[3,1260],"pl":"Nhà máy, ngoài cổng","bg":"quan","end":1}}},"radio1":{"h":"bb456b5a4c","start":"sb1","nodes":{"sb1":{"who":"zhizuo","at":[4,1240],"pl":"Đài phát thanh, phòng điều khiển","bg":"quan"},"sb2":{"who":"ludao","at":[4,1260],"pl":"Đài phát thanh, phòng thu","bg":"quan"},"sb3":{"who":"ludao","pl":"Đài phát thanh, phòng thu","bg":"quan"},"sb4":{"who":"zhizuo","pl":"Đài phát thanh, giờ phát nhạc","bg":"quan"},"sb5":{"who":"ludao","at":[4,1315],"pl":"Đài phát thanh, phút cuối","bg":"quan"},"sbA":{"who":"ludao","at":[4,1330],"pl":"Trước cửa đài phát thanh","bg":"quan","end":1},"sbB":{"who":"zhizuo","at":[4,1410],"pl":"Đài phát thanh, sau giờ phát","bg":"quan","end":1}}},"hop1":{"h":"1b6b9d1a2b","start":"sc1","nodes":{"sc1":{"who":"dongshi","at":[2,420],"pl":"Công ty sữa, phòng họp tầng mười","bg":"quan"},"sc2":{"who":"pinguan","pl":"Công ty sữa, phòng kiểm nghiệm","bg":"quan"},"sc3":{"who":"dongshi","at":[2,525],"pl":"Hậu trường họp báo","bg":"quan"},"sc4":{"who":"jiazhang","at":[2,480],"pl":"Bệnh viện, hành lang khoa nhi","bg":"quan"},"sc5":{"who":"jizhe3","at":[2,560],"pl":"Họp báo, hàng ghế đầu","bg":"quan"},"scA":{"who":"pinguan","at":[5,600],"pl":"Công ty sữa, một tháng sau","bg":"quan","end":1},"scB":{"who":"jiazhang","at":[2,1020],"pl":"Bệnh viện, cổng chính","bg":"quan","end":1}}},"ai1":{"h":"f88ab889c2","start":"sd1","nodes":{"sd1":{"who":"gongcheng","at":[3,600],"pl":"Công ty khởi nghiệp, tầng mười hai","bg":"quan"},"sd2":{"who":"ayiyh","at":[4,900],"pl":"Căn hộ của người dùng","bg":"quan"},"sd3":{"who":"xiaoan","pl":"Căn hộ của người dùng, trên màn hình","bg":"quan"},"sd4":{"who":"erzi","at":[4,1260],"pl":"Gọi điện quốc tế","bg":"quan"},"sd5":{"who":"zhixing","at":[5,600],"pl":"Công ty khởi nghiệp, phòng họp kính","bg":"quan"},"sdA":{"who":"gongcheng","at":[1,600],"pl":"Công ty khởi nghiệp, ba tháng sau","bg":"quan","end":1},"sdB":{"who":"ayiyh","at":[7,900],"pl":"Căn hộ của người dùng","bg":"quan","end":1}}},"lop1":{"h":"b9c096291a","start":"se1","nodes":{"se1":{"who":"yuanzhang","at":[1,570],"pl":"Viện dưỡng lão, phòng viện trưởng","bg":"quan"},"se2":{"who":"dudu","at":[3,540],"pl":"Phòng nắng, thứ Tư đầu tiên","bg":"quan"},"se3":{"who":"linnai","pl":"Phòng nắng, cạnh cửa sổ","bg":"quan"},"se4":{"who":"liye","pl":"Phòng nắng, góc cờ","bg":"quan"},"se5":{"who":"yuanzhang","at":[3,960],"pl":"Viện dưỡng lão, sau giờ tan học","bg":"quan"},"seA":{"who":"linnai","at":[5,600],"pl":"Phòng nắng, mùa xuân","bg":"quan","end":1},"seB":{"who":"liye","at":[3,990],"pl":"Phòng nắng, góc cờ","bg":"quan","end":1}}},"nha1":{"h":"fc17ad723a","start":"sf1","nodes":{"sf1":{"who":"wuzhu","at":[2,540],"pl":"Nhà gỗ trong hẻm, chín mươi tuổi","bg":"quan"},"sf2":{"who":"wuzhu","pl":"Trong nhà gỗ, gian bếp","bg":"quan"},"sf3":{"who":"jianshang","pl":"Ngoài cổng, chiếc xe đen bóng","bg":"quan"},"sf4":{"who":"nver","at":[3,600],"pl":"Trong nhà gỗ, ngày hôm sau","bg":"quan"},"sf5":{"who":"weiyuan","at":[4,840],"pl":"Phòng họp hội đồng thẩm định","bg":"quan"},"sfA":{"who":"wuzhu","at":[7,600],"pl":"Nhà gỗ trong hẻm, một năm sau","bg":"quan","end":1},"sfB":{"who":"jianshang","at":[6,720],"pl":"Nhà gỗ trong hẻm, ngày khai trương","bg":"quan","end":1}}},"dich1":{"h":"80327812b9","start":"sg1","nodes":{"sg1":{"who":"linzong","at":[3,520],"pl":"Khách sạn, sảnh chờ thang máy","bg":"quan"},"sg2":{"who":"fangjie","at":[3,550],"pl":"Phòng họp, phút thứ mười","bg":"quan"},"sg3":{"who":"linzong","at":[3,620],"pl":"Hành lang, giờ giải lao","bg":"quan"},"sg4":{"who":"fangjie","at":[3,580],"pl":"Phòng họp, bà Phương đứng dậy","bg":"quan"},"sg5":{"who":"fangjie","at":[3,700],"pl":"Phòng họp, bản hợp đồng cuối","bg":"quan"},"sgA":{"who":"linzong","at":[3,780],"pl":"Khách sạn, bữa trưa","bg":"quan","end":1},"sgB":{"who":"fangjie","at":[1,600],"pl":"Bình Dương, xưởng gỗ, ba tháng sau","bg":"quan","end":1}}},"khi1":{"h":"f2f13c87cd","start":"sh1","nodes":{"sh1":{"who":"zhuren","at":[5,60],"pl":"Trung tâm khí tượng, ca đêm","bg":"quan"},"sh2":{"who":"shizhang","at":[5,220],"pl":"Điện thoại khẩn, ba giờ bốn mươi","bg":"quan"},"sh3":{"who":"chuanzhang","at":[5,240],"pl":"Bến cảng, bốn giờ sáng","bg":"quan"},"sh4":{"who":"zhubo","at":[5,360],"pl":"Trường quay, sáu giờ sáng","bg":"quan"},"sh5":{"who":"zhuren","at":[5,840],"pl":"Trung tâm khí tượng, hai giờ chiều","bg":"quan"},"shA":{"who":"chuanzhang","at":[6,420],"pl":"Bến cảng, sáng hôm sau","bg":"quan","end":1},"shB":{"who":"zhuren","at":[6,480],"pl":"Trung tâm khí tượng, sáng hôm sau","bg":"quan","end":1}}},"hoa1":{"h":"3b643a0740","start":"si1","nodes":{"si1":{"who":"guanzhang","at":[1,840],"pl":"Bảo tàng, phòng phục chế","bg":"quan"},"si2":{"who":"yanjiu","at":[1,1320],"pl":"Bảo tàng, phòng chụp tia X","bg":"quan"},"si3":{"who":"sunnv","at":[2,600],"pl":"Căn hộ nhỏ, cháu gái họa sĩ","bg":"quan"},"si4":{"who":"shoucang","at":[2,900],"pl":"Biệt thự nhà sưu tầm","bg":"quan"},"si5":{"who":"guanzhang","at":[3,1260],"pl":"Bảo tàng, đêm trước khai mạc","bg":"quan"},"siA":{"who":"sunnv","at":[4,600],"pl":"Bảo tàng, ngày khai mạc","bg":"quan","end":1},"siB":{"who":"shoucang","at":[4,1080],"pl":"Bảo tàng, sau giờ đóng cửa","bg":"quan","end":1}}},"luat1":{"h":"ea6ff15a03","start":"sj1","nodes":{"sj1":{"who":"beigao","at":[1,600],"pl":"Phòng gặp luật sư","bg":"quan"},"sj2":{"who":"guanli","at":[1,1080],"pl":"Khu căn hộ, quầy bảo vệ","bg":"quan"},"sj3":{"who":"jiancha","at":[1,960],"pl":"Tòa án, cầu thang","bg":"quan"},"sj4":{"who":"wuzhu2","at":[3,540],"pl":"Tòa án, phòng xử số ba","bg":"quan"},"sj5":{"who":"faguan","at":[3,660],"pl":"Tòa án, phòng xử số ba","bg":"quan"},"sjA":{"who":"beigao","at":[3,900],"pl":"Trước cổng tòa án","bg":"quan","end":1},"sjB":{"who":"jiancha","at":[3,840],"pl":"Tòa án, cầu thang","bg":"quan","end":1}}},"trinh2":{"h":"7faf69d390","start":"ta1","nodes":{"ta1":{"who":"qin","at":[1,900],"pl":"Phòng trà trên gác","bg":"quan"},"ta2":{"who":"yushi","at":[2,570],"pl":"Xưởng ngọc trong hẻm sâu","bg":"quan"},"ta3":{"who":"paimai","at":[2,600],"pl":"Nhà đấu giá Kim Hồ","bg":"quan"},"ta4":{"who":"zhaot","at":[3,840],"pl":"Tầng hai, nhà họ Triệu","bg":"quan"},"ta5":{"who":"bing","at":[4,1170],"pl":"Cửa sau nhà đấu giá","bg":"quan"},"taA":{"who":"zhaot","at":[4,1260],"pl":"Tầng hai, nhà họ Triệu","bg":"quan","end":1},"taB":{"who":"qin","at":[5,720],"pl":"Phòng trà trên gác","bg":"quan","end":1}}},"xuyen2":{"h":"ff1d28d05a","start":"tb1","nodes":{"tb1":{"who":"xiaoqin","at":[7,480],"pl":"Phố trước ga, sáng Chủ nhật","bg":"quan"},"tb2":{"who":"linjing","at":[7,660],"pl":"Đồn cảnh sát đầu phố","bg":"quan"},"tb3":{"who":"xiubiao","at":[7,630],"pl":"Tiệm sửa đồng hồ sau ga","bg":"quan"},"tb4":{"who":"xiaoqin","at":[7,830],"pl":"Hậu trường hội trường","bg":"quan"},"tb5":{"who":"linjing","at":[7,850],"pl":"Hàng ghế cuối hội trường","bg":"quan"},"tbA":{"who":"xiaoqin","at":[7,1020],"pl":"Quán mì trước ga","bg":"quan","end":1},"tbB":{"who":"linjing","at":[7,960],"pl":"Hội trường, sau cuộc thi","bg":"quan","end":1}}},"mo2":{"h":"9a38bd4aaf","start":"tc1","nodes":{"tc1":{"who":"aman","at":[6,540],"pl":"Quán \"Tiệm giày\", sáng khai trương","bg":"quan"},"tc2":{"who":"xuemei","at":[6,640],"pl":"Quán \"Tiệm giày\", mười giờ mười","bg":"quan"},"tc3":{"who":"ouyang","at":[6,720],"pl":"Trước cửa quán, giờ trưa","bg":"quan"},"tc4":{"who":"aman","at":[6,970],"pl":"Quán \"Tiệm giày\", bốn giờ chiều","bg":"quan"},"tc5":{"who":"dianzhang","at":[6,1200],"pl":"Trước cửa quán, giờ đóng cửa","bg":"quan"},"tcA":{"who":"aman","at":[6,1260],"pl":"Quán \"Tiệm giày\", sau giờ đóng cửa","bg":"quan","end":1},"tcB":{"who":"dianzhang","at":[6,1230],"pl":"Trước cửa quán, giờ đóng cửa","bg":"quan","end":1}}},"yeu2":{"h":"01dd552850","start":"td1","nodes":{"td1":{"who":"qiao","at":[3,1050],"pl":"Hiệu sách cũ, cơn mưa đầu tiên","bg":"quan"},"td2":{"who":"wenmao","at":[3,1100],"pl":"Hiệu sách cũ, quầy trà","bg":"quan"},"td3":{"who":"qiao","at":[3,1110],"pl":"Mái hiên hiệu sách","bg":"quan"},"td4":{"who":"qiao","at":[3,1140],"pl":"Trạm xe buýt trong mưa","bg":"quan"},"td5":{"who":"qiaoma","at":[7,720],"pl":"Bếp nhà bạn trai chưa chính thức","bg":"quan"},"tdA":{"who":"qiao","at":[6,540],"pl":"Ga cao tốc, một tháng sau","bg":"quan","end":1},"tdB":{"who":"qiaoma","at":[7,750],"pl":"Bếp nhà anh ấy, một tháng sau","bg":"quan","end":1}}},"nui2":{"h":"3ef43007f7","start":"te1","nodes":{"te1":{"who":"guan","at":[7,420],"pl":"Trước chỗ đường sập","bg":"quan"},"te2":{"who":"lieren","at":[7,570],"pl":"Rừng thông, bếp lửa nhỏ","bg":"quan"},"te3":{"who":"ke","at":[7,540],"pl":"Bờ suối, nước chảy xiết","bg":"quan"},"te4":{"who":"lieren","at":[7,720],"pl":"Vách đá bên suối","bg":"quan"},"te5":{"who":"guan","at":[7,780],"pl":"Cuối con đường thợ săn","bg":"quan"},"teA":{"who":"lieren","at":[7,960],"pl":"Làng dưới chân núi","bg":"quan","end":1},"teB":{"who":"ke","at":[7,1020],"pl":"Trạm y tế trong làng","bg":"quan","end":1}}},"toa2":{"h":"f662eb83a2","start":"tf1","nodes":{"tf1":{"who":"laojizhe","at":[1,570],"pl":"Tòa soạn, tầng hầm","bg":"quan"},"tf2":{"who":"xiaozhang","at":[1,840],"pl":"Trường tiểu học thượng nguồn","bg":"quan"},"tf3":{"who":"fayanren","at":[1,1260],"pl":"Phòng hồ sơ nhà máy, ban đêm","bg":"quan"},"tf4":{"who":"zongbian","at":[2,480],"pl":"Điện thoại, đường về thành phố","bg":"quan"},"tf5":{"who":"laoban2","at":[3,600],"pl":"Văn phòng ông chủ, tầng cao nhất","bg":"quan"},"tfA":{"who":"xiaozhang","at":[4,480],"pl":"Trường tiểu học thượng nguồn","bg":"quan","end":1},"tfB":{"who":"laoban2","at":[3,1020],"pl":"Bờ sông thượng nguồn","bg":"quan","end":1}}}};
+window.storyAt = (k, lv) => {
+  const c = window.STORY[k], nodes = {};
+  Object.keys(c.nodes).forEach((i) => {
+    const x = c.nodes[i], v = x.lv && x.lv[lv];
+    if (!v) { nodes[i] = x; return; }
+    const y = nodes[i] = Object.assign({}, x, { l: v.l || x.l });
+    if (v.pre) y.pre = x.pre.map((m, j) => ({ who: m.who, l: v.pre[j] }));
+    if (x.alt && v.alt) y.alt = { need: x.alt.need, l: v.alt };
+    if (x.o) y.o = x.o.map((o, j) => { const q = v.o[j]; if (!q) return o; const z = Object.assign({}, o, q); if (lv !== 'A2') delete z.nat; return z; });
+  });
+  return Object.assign({}, c, { nodes });
+};
+/* Người chơi không chọn cấp. Mỗi lượt máy lấy một trong ba bộ câu (dễ, vừa, khó) hợp với sức người chơi, ưu tiên bộ chưa gặp; hết chương thì ước tính cấp.
+   sv: phần lưu lâu dài của người chơi (thêm sv.seen, sv.est); run: ván đang chơi (thêm run.lv, run.by). Khung chat tự lưu hai thứ này. */
+window.TALK = (() => {
+  const LV = ['A2', 'B1', 'B2'], memo = {}, at = (k, lv) => memo[k + lv] || (memo[k + lv] = window.storyAt(k, lv).nodes);
+  // t: sức người chơi trên thang 0 (A2), 1 (B1), 2 (B2); t = d nghĩa là hiểu chắc một nửa số câu bộ d, t = d + 1 là khoảng chín phần mười
+  const est = (sv) => sv.est || (sv.est = { t: 1.3, n: 0 }), name = (t) => (t < .5 ? 'A1' : t < 1.45 ? 'A2' : t < 2.4 ? 'B1' : t < 3.4 ? 'B2' : 'C1');
+  const up = (k) => window.STORY[k].up || 0;   // chương band A dễ hơn ba bộ thường một bậc (-1), band C khó hơn một bậc (1)
+  return {
+    node(sv, run, id) {   // nút của lượt này; gọi lại cùng ván thì vẫn ra đúng bộ câu cũ
+      const x = window.STORY[run.k].nodes[id]; run.lv = run.lv || {}; sv.seen = sv.seen || {};
+      if (!(id in run.lv)) {
+        const s = sv.seen[id] = sv.seen[id] || [0, 0, 0], t = est(sv).t + .25 * Math.min(3, sv.est.s || 0), cost = (i) => s[i] * 2.2 + Math.abs(i + up(run.k) + .5 - t), tie = x.tie && sv.tie && sv.tie[x.tie];
+        const i = !x.lv ? 1 : tie !== undefined ? tie : [1, 0, 2].reduce((a, b) => (cost(b) < cost(a) ? b : a));
+        run.lv[id] = i; s[i]++; (sv.tie = sv.tie || {})[id] = i;
+      }
+      return at(run.k, LV[run.lv[id]])[id];
+    },
+    mark(sv, run, id, ok, opts) {   // chỉ gọi cho câu đáp đầu tiên của mỗi lượt; opts: các câu đáp đang hiện
+      const e = est(sv), g = run.lv[id], d = g + up(run.k), top = Math.max(3.2 + Math.max(0, up(run.k)), e.t), c = opts.filter((o) => o.t === 'ok').length / opts.length, p = c + (1 - c) / (1 + Math.exp(2.2 * (d - e.t)));
+      e.t = Math.max(-.8, Math.min(top, e.t + (e.n < 25 ? .7 : .4) * ((ok ? 1 : 0) - p))); e.n++; e.s = ok ? (e.s || 0) + 1 : 0;   // s: số lượt đúng liền nhau, càng dài càng thử câu khó hơn
+     
+      const b = (run.by = run.by || [[0, 0], [0, 0], [0, 0]])[g]; b[1]++; if (ok) b[0]++;
+    },
+    level(sv) { return sv.est && sv.est.n >= 6 ? name(sv.est.t) : ''; },   // rỗng: chưa đủ câu để ước tính
+  };
+})();
+window.WORLD = {
+ "place": {
+  "hem": "Trước nhà trọ",
+  "phong": "Phòng 302",
+  "quan": "Quán Nguyệt Hà"
+ },
+ "people": {
+  "lin": {
+   "zh": "林阿姨",
+   "py": "Lín ā yí",
+   "vi": "cô Lâm, chủ nhà trọ",
+   "ch": "林",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    0.95,
+    1.0
+   ],
+   "say": "Hay than 哎唷, cuối câu có 啦, tự xưng 阿姨. Càm ràm nhưng ấm áp."
+  },
+  "qing": {
+   "zh": "小晴",
+   "py": "Xiǎo Qíng",
+   "vi": "Tiểu Tình, nhân viên quán",
+   "ch": "晴",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.5,
+    1.08
+   ],
+   "say": "Vui và nhanh: 哇, 超……的, 耶, 喔."
+  },
+  "zhou": {
+   "zh": "周小姐",
+   "py": "Zhōu xiǎo jiě",
+   "vi": "chị Chu, bán quần áo",
+   "ch": "周",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.24,
+    1.16
+   ],
+   "say": "Gọi khách là 親愛的, câu nào cũng khen."
+  },
+  "he": {
+   "zh": "何爺爺",
+   "py": "Hé yé ye",
+   "vi": "ông Hà, khách quen",
+   "ch": "何",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.72,
+    0.68
+   ],
+   "say": "Chậm, hay ngừng giữa câu. Gọi 年輕人啊, 孩子, tự xưng 爺爺."
+  },
+  "an": {
+   "zh": "明安",
+   "py": "Míng Ān",
+   "vi": "Minh An, du học sinh",
+   "ch": "安",
+   "col": "o",
+   "g": "",
+   "tone": [
+    1.2,
+    0.88
+   ],
+   "say": "Rụt rè, lịch sự: 那個……, 不好意思, 請問."
+  },
+  "xiang": {
+   "zh": "宇翔",
+   "py": "Yǔ Xiáng",
+   "vi": "Vũ Tường, trợ giảng",
+   "ch": "翔",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.98,
+    1.1
+   ],
+   "say": "Kiểu sinh viên: 欸, 超強, 也太……了吧, OK."
+  },
+  "wang": {
+   "zh": "王老師",
+   "py": "Wáng lǎo shī",
+   "vi": "cô Vương, giáo viên",
+   "ch": "王",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.15,
+    0.84
+   ],
+   "say": "Kiểu lớp học: 來, 很好, 注意喔. Nói rõ từng ý."
+  },
+  "shu": {
+   "zh": "書店店員",
+   "py": "shū diàn diàn yuán",
+   "vi": "nhân viên hiệu sách",
+   "ch": "書",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.32,
+    0.98
+   ],
+   "say": "Kiểu tổng đài, rất khách sáo: 您, 請問……呢, 為您服務."
+  },
+  "lian": {
+   "zh": "何小蓮",
+   "py": "Hé Xiǎo Lián",
+   "vi": "Hà Tiểu Liên",
+   "ch": "蓮",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.88,
+    0.74
+   ],
+   "say": "Nhỏ, ngập ngừng, hay bỏ lửng ……"
+  },
+  "ke": {
+   "zh": "小可",
+   "py": "Xiǎo Kě",
+   "vi": "Tiểu Khả, lần đầu leo núi",
+   "ch": "可",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.2,
+    0.96
+   ],
+   "say": "Hay nói 沒關係 khi có chuyện, sợ làm phiền người khác."
+  },
+  "chen": {
+   "zh": "陳經理",
+   "py": "Chén jīng lǐ",
+   "vi": "trưởng phòng Trần",
+   "ch": "陳",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.6,
+    0.96
+   ],
+   "say": "Trang trọng, kiểu công văn: 請, 必須, 重點, 由你負責."
+  },
+  "jie": {
+   "zh": "小傑",
+   "py": "Xiǎo Jié",
+   "vi": "Tiểu Kiệt, đồng nghiệp",
+   "ch": "傑",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.86,
+    1.16
+   ],
+   "say": "Hay đùa, nói quá: 拜託, 安啦, 救命, 我快瘋了."
+  },
+  "hai": {
+   "zh": "阿海",
+   "py": "Ā Hǎi",
+   "vi": "A Hải, nhân viên quán",
+   "ch": "海",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    1.08,
+    1.04
+   ],
+   "say": "Nhanh nhảu, hay nói 馬上, 沒問題, nói gì cũng muốn giúp ngay."
+  },
+  "bao": {
+   "zh": "阿寶",
+   "py": "Ā Bǎo",
+   "vi": "A Bảo, nhân viên văn phòng",
+   "ch": "寶",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.92,
+    0.9
+   ],
+   "say": "Từ tốn, thành thật: 老實說, 其實, hay xin lỗi trước."
+  },
+  "de": {
+   "zh": "阿德",
+   "py": "Ā Dé",
+   "vi": "A Đức, người giao hàng",
+   "ch": "德",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.8,
+    1.1
+   ],
+   "say": "Phóng khoáng, gọn: 謝啦, 先走囉, 小心燙."
+  },
+  "zhan": {
+   "zh": "站務員",
+   "py": "zhàn wù yuán",
+   "vi": "nhân viên nhà ga",
+   "ch": "站",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.22,
+    0.92
+   ],
+   "say": "Như loa thông báo: đủ giờ, đủ ga, câu nào cũng có 請."
+  },
+  "guard": {
+   "zh": "管理員",
+   "py": "guǎn lǐ yuán",
+   "vi": "bác bảo vệ",
+   "ch": "管",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.66,
+    0.86
+   ],
+   "say": "Gọi ai cũng là 少年仔, tự xưng 伯伯, hay cười 哈哈."
+  },
+  "gm": {
+   "zh": "總經理",
+   "py": "zǒng jīng lǐ",
+   "vi": "tổng giám đốc",
+   "ch": "總",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    0.8,
+    0.86
+   ],
+   "say": "Hỏi ngắn và sắc: 然後呢？ 怎麼解決？ Bắt lấy từng chữ của bạn."
+  },
+  "hu": {
+   "zh": "護理師",
+   "py": "hù lǐ shī",
+   "vi": "y tá phòng khám",
+   "ch": "護",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.18,
+    0.94
+   ],
+   "say": "Nhẹ nhàng, hay hỏi lại: 這樣清楚嗎？ 麻煩填一下."
+  },
+  "yi": {
+   "zh": "醫師",
+   "py": "yī shī",
+   "vi": "bác sĩ",
+   "ch": "醫",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.74,
+    0.98
+   ],
+   "say": "Hỏi nhanh, nhắc lại từng chữ của bệnh nhân rồi mới kết luận."
+  },
+  "guard2": {
+   "zh": "保全",
+   "py": "bǎo quán",
+   "vi": "bảo vệ ngân hàng",
+   "ch": "保",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.84,
+    0.9
+   ],
+   "say": "Đứng cửa chỉ đường, câu nào cũng có 喔."
+  },
+  "hang": {
+   "zh": "行員",
+   "py": "háng yuán",
+   "vi": "nhân viên ngân hàng",
+   "ch": "行",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.05,
+    0.9
+   ],
+   "say": "Chuẩn mực, theo thủ tục: 請問, 提醒您, 了解."
+  },
+  "lua": {
+   "zh": "不明來電",
+   "py": "bù míng lái diàn",
+   "vi": "số lạ",
+   "ch": "？",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.9,
+    1.18
+   ],
+   "say": "Giả giọng tổng đài, luôn giục 馬上, 不然錢會不見."
+  },
+  "tan": {
+   "zh": "臭豆腐老闆",
+   "py": "chòu dòu fǔ lǎo bǎn",
+   "vi": "chủ sạp đậu phụ thối",
+   "ch": "臭",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.7,
+    1.12
+   ],
+   "say": "Rao to, vui tính: 來喔來喔, 加好加滿, 有緣啦."
+  },
+  "tan2": {
+   "zh": "包包攤老闆娘",
+   "py": "bāo bāo tān lǎo bǎn niáng",
+   "vi": "chủ sạp túi",
+   "ch": "包",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.0,
+    1.14
+   ],
+   "say": "Dẻo miệng: 很便宜啦, 交個朋友, 不能再少了."
+  },
+  "ye": {
+   "zh": "房仲小葉",
+   "py": "fáng zhòng Xiǎo Yè",
+   "vi": "Tiểu Diệp, môi giới nhà",
+   "ch": "葉",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.3,
+    1.14
+   ],
+   "say": "Lời nào cũng như quảng cáo: 很搶手, 您運氣真好, 還在還在！"
+  },
+  "luo": {
+   "zh": "羅先生",
+   "py": "Luó xiān shēng",
+   "vi": "ông La, chủ nhà",
+   "ch": "羅",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.62,
+    0.88
+   ],
+   "say": "Khô khan, tính từng đồng: 照規矩, 寫下來. Nói ít nhưng giữ lời."
+  },
+  "wu": {
+   "zh": "吳奶奶",
+   "py": "Wú nǎi nai",
+   "vi": "bà Ngô, phòng bên cạnh",
+   "ch": "吳",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    0.86,
+    0.74
+   ],
+   "say": "Nặng tai, hay hỏi 你說什麼？ Tự xưng 奶奶, lặp chữ: 好好好, 不急不急."
+  },
+  "kai": {
+   "zh": "阿凱",
+   "py": "Ā Kǎi",
+   "vi": "A Khải, tầng trên, chơi trống",
+   "ch": "凱",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    1.0,
+    1.18
+   ],
+   "say": "Xởi lởi, hay kêu 真的假的？ 沒事沒事, 也太……了吧."
+  },
+  "tiao": {
+   "zh": "調解委員",
+   "py": "tiáo jiě wěi yuán",
+   "vi": "hòa giải viên",
+   "ch": "調",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.92,
+    0.82
+   ],
+   "say": "Điềm đạm, công bằng: 請, 一個一個來, 對雙方都好."
+  },
+  "pan": {
+   "zh": "潘小姐",
+   "py": "Pān xiǎo jiě",
+   "vi": "cô Phan, khách cho một sao",
+   "ch": "潘",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.98,
+    0.96
+   ],
+   "say": "Khó tính mà công bằng: 說真的, 我看時間喔. Khen cũng như chê."
+  },
+  "lan": {
+   "zh": "藍小姐",
+   "py": "Lán xiǎo jiě",
+   "vi": "cô Lam, người lái ô tô",
+   "ch": "藍",
+   "col": "b",
+   "g": "f",
+   "tone": [
+    1.34,
+    1.2
+   ],
+   "say": "Cuống lên là lặp chữ: 對不起對不起, 怎麼辦怎麼辦."
+  },
+  "jing": {
+   "zh": "警察",
+   "py": "jǐng chá",
+   "vi": "cảnh sát",
+   "ch": "警",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.78,
+    0.9
+   ],
+   "say": "Rõ ràng, đúng thủ tục: 請出示, 了解, 我記下來了."
+  },
+  "fa": {
+   "zh": "髮型師",
+   "py": "fǎ xíng shī",
+   "vi": "thợ cắt tóc",
+   "ch": "髮",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    1.06,
+    1.16
+   ],
+   "say": "Vừa cắt vừa nói: 齁, 超適合你, 包在我身上."
+  },
+  "wen": {
+   "zh": "小雯",
+   "py": "Xiǎo Wén",
+   "vi": "Tiểu Văn, bạn cùng nhà",
+   "ch": "雯",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.38,
+    1.0
+   ],
+   "say": "Hay nũng nịu, trì hoãn: 好啦好啦, 等一下嘛, 嘿嘿."
+  },
+  "mi": {
+   "zh": "米店長",
+   "py": "Mǐ diàn zhǎng",
+   "vi": "chị Mễ, cửa hàng trưởng",
+   "ch": "米",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.1,
+    1.1
+   ],
+   "say": "Dặn việc theo thứ tự: 第一, 第二, 第三. Không bao giờ quên khoản nào."
+  },
+  "fang": {
+   "zh": "方先生",
+   "py": "Fāng xiān shēng",
+   "vi": "ông Phương, khách ca đêm",
+   "ch": "方",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.8
+   ],
+   "say": "Ngà ngà say, hay lặp chữ: 我沒醉, 沒醉. Tỉnh ra thì rất hiền."
+  },
+  "dou": {
+   "zh": "豆豆",
+   "py": "Dòu Dòu",
+   "vi": "bé Đậu, bảy tuổi",
+   "ch": "豆",
+   "col": "y",
+   "g": "",
+   "tone": [
+    1.5,
+    1.0
+   ],
+   "say": "Trẻ con, câu nào cũng 為什麼, 然後呢."
+  },
+  "cui": {
+   "zh": "崔奶奶",
+   "py": "Cuī nǎi nǎi",
+   "vi": "bà Thôi, tám mươi hai tuổi",
+   "ch": "崔",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.92,
+    0.84
+   ],
+   "say": "Bướng, hay gạt đi: 不吃, 不去, 誰說的. Miệng cứng lòng mềm."
+  },
+  "cuix": {
+   "zh": "崔先生",
+   "py": "Cuī xiān shēng",
+   "vi": "anh Thôi, con trai bà",
+   "ch": "崔",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.96,
+    1.2
+   ],
+   "say": "Nhắn tin vội, toàn số liệu: 血壓多少, 幾點, 開會中."
+  },
+  "hong": {
+   "zh": "洪組長",
+   "py": "Hóng zǔ zhǎng",
+   "vi": "tổ trưởng Hồng",
+   "ch": "洪",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.84,
+    1.24
+   ],
+   "say": "Nói to vì xưởng ồn, toàn mệnh lệnh: 動作快, 聽到沒有."
+  },
+  "qiu": {
+   "zh": "秋姐",
+   "py": "Qiū jiě",
+   "vi": "chị Thu, thợ lâu năm",
+   "ch": "秋",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    0.94,
+    0.9
+   ],
+   "say": "Từ tốn, hay ví von: 機器跟人一樣, 慢慢來比較快."
+  },
+  "ji": {
+   "zh": "檢查員",
+   "py": "jiǎn chá yuán",
+   "vi": "thanh tra an toàn",
+   "ch": "檢",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.0,
+    1.0
+   ],
+   "say": "Hỏi từng mục, chỉ tin điều có ghi lại: 有紀錄嗎, 下一項."
+  },
+  "lv": {
+   "zh": "呂師傅",
+   "py": "Lǚ shī fu",
+   "vi": "thầy Lữ, đầu bếp",
+   "ch": "呂",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.74,
+    0.86
+   ],
+   "say": "Dạy bằng câu hỏi: 你聞, 你說呢, 少了什麼."
+  },
+  "min": {
+   "zh": "小敏",
+   "py": "Xiǎo Mǐn",
+   "vi": "Tiểu Mẫn, phục vụ",
+   "ch": "敏",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.28,
+    1.3
+   ],
+   "say": "Hô món nhanh như máy: 三號桌, 五號桌, 來了來了."
+  },
+  "gu": {
+   "zh": "顧先生",
+   "py": "Gù xiān shēng",
+   "vi": "ông Cố, nhà phê bình ẩm thực",
+   "ch": "顧",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.9,
+    0.9
+   ],
+   "say": "Tả món ăn như làm thơ: 這碗湯像……, 有意思."
+  },
+  "bai": {
+   "zh": "白醫師",
+   "py": "Bái yī shī",
+   "vi": "bác sĩ Bạch, thú y",
+   "ch": "白",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.06,
+    0.96
+   ],
+   "say": "Dịu dàng với thú, cộc lốc với người: 乖, 不怕喔. 你, 過來."
+  },
+  "du": {
+   "zh": "杜先生",
+   "py": "Dù xiān shēng",
+   "vi": "anh Đỗ, thợ khuân vác",
+   "ch": "杜",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.72,
+    1.0
+   ],
+   "say": "To con mà mau nước mắt: 嗚, 我的寶貝, 我沒有哭."
+  },
+  "jian": {
+   "zh": "簡太太",
+   "py": "Jiǎn tài tai",
+   "vi": "bà Giản",
+   "ch": "簡",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.02,
+    0.9
+   ],
+   "say": "Kiểu cách: 我們家的, 這還用說嗎, 麻煩你了."
+  },
+  "tu": {
+   "zh": "阿土哥",
+   "py": "Ā Tǔ gē",
+   "vi": "anh Thổ, tài xế xe buýt",
+   "ch": "土",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.84
+   ],
+   "say": "Thong thả, hay nói 免緊張啦, 有夠……. Thuộc mọi khúc cua."
+  },
+  "mei": {
+   "zh": "美美",
+   "py": "Měi Měi",
+   "vi": "chị Mỹ Mỹ, khách mê chụp ảnh",
+   "ch": "美",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.36,
+    1.24
+   ],
+   "say": "Lặp tiếng gọi: 導遊導遊, 再一張, 等一下. Cảnh nào cũng phải có mình."
+  },
+  "ge": {
+   "zh": "葛伯伯",
+   "py": "Gé bó bo",
+   "vi": "bác Cát, khách đội mũ rơm",
+   "ch": "葛",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.8
+   ],
+   "say": "Đang nói thì trôi về ngày xưa: 你知道嗎, 六十年前."
+  },
+  "xu": {
+   "zh": "許小茶",
+   "py": "Xǔ Xiǎo Chá",
+   "vi": "Tiểu Trà, cháu gái cụ Hứa",
+   "ch": "茶",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.3,
+    1.26
+   ],
+   "say": "Kiểu phát trực tiếp: 各位觀眾, 家人們, 愛心按起來. Tắt máy thì nói nhỏ."
+  },
+  "xua": {
+   "zh": "許阿公",
+   "py": "Xǔ ā gōng",
+   "vi": "cụ Hứa, chủ vườn trà",
+   "ch": "許",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.7,
+    0.76
+   ],
+   "say": "Câu ngắn, ví von với trời đất: 山說今晚, 穩也是一種味道."
+  },
+  "jin": {
+   "zh": "金老闆",
+   "py": "Jīn lǎo bǎn",
+   "vi": "ông chủ Kim, thương lái trà",
+   "ch": "金",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.92,
+    1.06
+   ],
+   "say": "Mặc cả như kết thân: 老實講啦, 這樣好了, 交個朋友."
+  },
+  "wenx": {
+   "zh": "溫小姐",
+   "py": "Wēn xiǎo jiě",
+   "vi": "cô Ôn, thủ thư",
+   "ch": "溫",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.0,
+    0.8
+   ],
+   "say": "Thì thầm, mở đầu bằng 噓……, nói xong hay để lửng."
+  },
+  "qi": {
+   "zh": "小齊",
+   "py": "Xiǎo Qí",
+   "vi": "Tiểu Tề, học sinh cấp ba",
+   "ch": "齊",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    1.14,
+    1.18
+   ],
+   "say": "Tiếng lóng học trò: 傻眼, 我真的會謝, 神救援."
+  },
+  "tang": {
+   "zh": "唐先生",
+   "py": "Táng xiān shēng",
+   "vi": "ông Đường, người trả sách",
+   "ch": "唐",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.78,
+    0.8
+   ],
+   "say": "Lịch sự kiểu xưa: 冒昧打擾了, 內人, 應該的."
+  },
+  "bu": {
+   "zh": "小布",
+   "py": "Xiǎo Bù",
+   "vi": "Tiểu Bố, trợ lý trường quay",
+   "ch": "布",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    1.1,
+    1.3
+   ],
+   "say": "Nói như qua bộ đàm: 呼叫, 收到請回答, 收到收到."
+  },
+  "mo": {
+   "zh": "莫導演",
+   "py": "Mò dǎo yǎn",
+   "vi": "đạo diễn Mạc",
+   "ch": "莫",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.86,
+    1.16
+   ],
+   "say": "Hô to: 卡！再一次！ Khen thì chỉ nói nhỏ."
+  },
+  "xia": {
+   "zh": "夏雨",
+   "py": "Xià Yǔ",
+   "vi": "Hạ Vũ, diễn viên nổi tiếng",
+   "ch": "夏",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.04,
+    0.92
+   ],
+   "say": "Lạnh, câu ngắn để giữ khoảng cách. Thân rồi thì hay tự giễu."
+  },
+  "shen": {
+   "zh": "阿水嬸",
+   "py": "Ā Shuǐ shěn",
+   "vi": "thím Thủy, sạp bánh hành",
+   "ch": "水",
+   "col": "b",
+   "g": "f",
+   "tone": [
+    0.94,
+    1.04
+   ],
+   "say": "Hay nói mát: 唷, 哼, 我沒有別的意思. Miệng cứng, tay thì cho thêm trứng."
+  },
+  "ju": {
+   "zh": "小橘",
+   "py": "Xiǎo Jú",
+   "vi": "Tiểu Quất, khách đầu tiên",
+   "ch": "橘",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    1.4,
+    1.22
+   ],
+   "say": "Dân mạng: 超讚, 好吃到哭, 格局好大. Thấy gì cũng chụp."
+  },
+  "ding": {
+   "zh": "丁先生",
+   "py": "Dīng xiān shēng",
+   "vi": "chú Đinh, quản lý chợ",
+   "ch": "丁",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.86,
+    0.88
+   ],
+   "say": "Câu nào cũng thở dài: 唉, 不是我愛唸. Nghiêm mà mềm lòng."
+  },
+  "shou": {
+   "zh": "售票員",
+   "py": "shòu piào yuán",
+   "vi": "cô bán vé",
+   "ch": "票",
+   "col": "b",
+   "g": "f",
+   "tone": [
+    1.1,
+    1.1
+   ],
+   "say": "Nhanh mà rõ: con số nào cũng nhắc lại một lần."
+  },
+  "bian": {
+   "zh": "便當伯",
+   "py": "Biàn dāng bó",
+   "vi": "bác bán cơm hộp",
+   "ch": "便",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.8,
+    1.2
+   ],
+   "say": "Rao to, câu ngắn: 熱的喔! 快跑!"
+  },
+  "jia": {
+   "zh": "賈奶奶",
+   "py": "Jiǎ nǎi nǎi",
+   "vi": "bà Giả, khách trên tàu",
+   "ch": "賈",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.9,
+    0.84
+   ],
+   "say": "Hay kêu 唉唷, gọi ai cũng là 你這孩子."
+  },
+  "lieche": {
+   "zh": "列車長",
+   "py": "liè chē zhǎng",
+   "vi": "người soát vé",
+   "ch": "列",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    1.0,
+    1.0
+   ],
+   "say": "Lễ phép, chậm rãi: 沒問題, 慢慢找."
+  },
+  "lan2": {
+   "zh": "阿浪哥",
+   "py": "Ā Làng gē",
+   "vi": "anh Lãng, chủ nhà trọ",
+   "ch": "浪",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.86,
+    0.82
+   ],
+   "say": "Lười biếng dễ thương, việc gì cũng 慢慢來, 沒關係."
+  },
+  "du2": {
+   "zh": "小荳",
+   "py": "Xiǎo Dòu",
+   "vi": "Tiểu Đậu, học sinh Hoa Liên",
+   "ch": "荳",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.3,
+    1.2
+   ],
+   "say": "Hay kêu 耶, nói thẳng, cười to."
+  },
+  "mama": {
+   "zh": "小玲媽媽",
+   "py": "Xiǎo Líng mā ma",
+   "vi": "mẹ của Linh",
+   "ch": "媽",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    0.98,
+    0.92
+   ],
+   "say": "Miệng trách, mắt cười: 又亂花錢."
+  },
+  "bao2": {
+   "zh": "保全",
+   "py": "bǎo quán",
+   "vi": "chú bảo vệ",
+   "ch": "保",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.84,
+    0.96
+   ],
+   "say": "Câu nào cũng kèm giờ giấc: 已經八點半了."
+  },
+  "pai": {
+   "zh": "耳機哥",
+   "py": "Ěr jī gē",
+   "vi": "anh đeo tai nghe",
+   "ch": "耳",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    1.04,
+    1.1
+   ],
+   "say": "Mở miệng là 蛤? Đãng trí nhưng dễ thương."
+  },
+  "jin2": {
+   "zh": "靳小姐",
+   "py": "Jìn xiǎo jiě",
+   "vi": "cô Cận, quầy dịch vụ",
+   "ch": "靳",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.0,
+    0.98
+   ],
+   "say": "Đúng quy định từng chữ, thỉnh thoảng mới lộ ra một chút mềm lòng."
+  },
+  "chun": {
+   "zh": "阿純學姊",
+   "py": "Ā Chún xué jiě",
+   "vi": "chị Thuần, đàn chị câu lạc bộ guitar",
+   "ch": "純",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.2,
+    1.22
+   ],
+   "say": "Sôi nổi, gọi liên tục: 學弟學弟!"
+  },
+  "ling": {
+   "zh": "凌同學",
+   "py": "Líng tóng xué",
+   "vi": "bạn Lăng, chủ nhiệm câu lạc bộ ngắm sao",
+   "ch": "凌",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.06,
+    0.84
+   ],
+   "say": "Nói nhỏ, ngập ngừng, chỉ hăng lên khi nhắc tới sao."
+  },
+  "gao": {
+   "zh": "高先生",
+   "py": "Gāo xiān shēng",
+   "vi": "chú Cao tầng dưới",
+   "ch": "高",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.92
+   ],
+   "say": "Khó tính, câu nào cũng như trách, mà tay thì đưa thịt."
+  },
+  "yuan": {
+   "zh": "圓圓",
+   "py": "Yuán Yuan",
+   "vi": "bé Tròn, năm tuổi",
+   "ch": "圓",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.55,
+    1.04
+   ],
+   "say": "Nghĩ gì nói nấy, tin là mặt trăng nghe được."
+  },
+  "jia2": {
+   "zh": "佳佳",
+   "py": "Jiā Jia",
+   "vi": "bạn học trao đổi ngôn ngữ",
+   "ch": "佳",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    1.22,
+    1.12
+   ],
+   "say": "Hỏi lại cho chắc: 真的嗎? 對嗎? Cười chuyện mình nói sai."
+  },
+  "pan2": {
+   "zh": "潘媽媽",
+   "py": "Pān mā ma",
+   "vi": "mẹ của Triết",
+   "ch": "潘",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    0.96,
+    0.94
+   ],
+   "say": "Nói vòng qua chuyện ga giường, căn phòng, để khỏi nói là sẽ nhớ."
+  },
+  "ba2": {
+   "zh": "潘爸爸",
+   "py": "Pān bà ba",
+   "vi": "bố của Triết",
+   "ch": "爸",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.78,
+    0.96
+   ],
+   "say": "Hỏi như họp công ty: 說服我, 給你三分鐘."
+  },
+  "jie2": {
+   "zh": "小晴",
+   "py": "Xiǎo Qíng",
+   "vi": "chị gái của Triết",
+   "ch": "晴",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.2,
+    1.16
+   ],
+   "say": "Chọc em không thương tiếc, câu nào cũng trúng."
+  },
+  "li2": {
+   "zh": "白里長",
+   "py": "Bái lǐ zhǎng",
+   "vi": "bác Bạch, trưởng khu phố",
+   "ch": "里",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.9,
+    0.98
+   ],
+   "say": "Xoa dịu đôi bên: 不要說誰對誰錯, 拜託大家."
+  },
+  "ma2": {
+   "zh": "馬先生",
+   "py": "Mǎ xiān shēng",
+   "vi": "anh Mã, chủ tiệm sửa xe",
+   "ch": "馬",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.84,
+    1.2
+   ],
+   "say": "Câu nào cũng như cãi nhau, mà đã hứa là làm."
+  },
+  "shen2": {
+   "zh": "沈奶奶",
+   "py": "Shěn nǎi nǎi",
+   "vi": "bà Thẩm, người trồng hoa",
+   "ch": "沈",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.9,
+    0.78
+   ],
+   "say": "Nhỏ nhẹ, chậm, nói về hoa như nói về con cháu."
+  },
+  "ding2": {
+   "zh": "小丁",
+   "py": "Xiǎo Dīng",
+   "vi": "Tiểu Đinh, đồng nghiệp",
+   "ch": "丁",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    1.28,
+    1.24
+   ],
+   "say": "Nghe quảng cáo gì cũng tin, rủ rê nhiệt tình: 我們一起買!"
+  },
+  "yao": {
+   "zh": "藥師",
+   "py": "yào shī",
+   "vi": "chị dược sĩ",
+   "ch": "藥",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.0,
+    0.94
+   ],
+   "say": "Khô khan, hài hước ngầm: 身體不是手機, 不能重新開機."
+  },
+  "mei3": {
+   "zh": "美華",
+   "py": "Měi Huá",
+   "vi": "Mỹ Hoa, vợ của Chính",
+   "ch": "華",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.1,
+    0.92
+   ],
+   "say": "Mệt mà vẫn dí dỏm, nói nhỏ vì sợ con dậy."
+  },
+  "mapo": {
+   "zh": "阿正媽媽",
+   "py": "Ā Zhèng mā ma",
+   "vi": "mẹ của Chính",
+   "ch": "母",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    0.94,
+    1.0
+   ],
+   "say": "Trịnh trọng chuyện lễ nghĩa: 按照傳統."
+  },
+  "yuemu": {
+   "zh": "岳母",
+   "py": "yuè mǔ",
+   "vi": "mẹ vợ của Chính",
+   "ch": "岳",
+   "col": "b",
+   "g": "f",
+   "tone": [
+    1.02,
+    0.9
+   ],
+   "say": "Khiêm nhường, hay nói 我沒有要爭的意思."
+  },
+  "lu2": {
+   "zh": "陸先生",
+   "py": "Lù xiān shēng",
+   "vi": "anh Lục, khách ra sân bay",
+   "ch": "陸",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    1.0,
+    1.24
+   ],
+   "say": "Vội, nói một hơi, rồi xin lỗi ngay."
+  },
+  "xiaomei": {
+   "zh": "白小姐",
+   "py": "Bái xiǎo jiě",
+   "vi": "cô gái đi chân đất",
+   "ch": "白",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    1.08,
+    0.82
+   ],
+   "say": "Nói đứt quãng, thật lòng đến bất ngờ."
+  },
+  "jizhe2": {
+   "zh": "菜嬸",
+   "py": "Cài shěn",
+   "vi": "bà bán rau",
+   "ch": "菜",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    0.9,
+    1.0
+   ],
+   "say": "Xởi lởi, nhớ từng chuyện nhỏ của người khác."
+  },
+  "baba": {
+   "zh": "老吉",
+   "py": "Lǎo Jí",
+   "vi": "bố của Cát, tài xế taxi",
+   "ch": "吉",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.72,
+    0.82
+   ],
+   "say": "Ít lời, hỏi xe trước rồi mới dám hỏi con."
+  },
+  "zhao": {
+   "zh": "趙老闆",
+   "py": "Zhào lǎo bǎn",
+   "vi": "ông Triệu, chủ tiệm đồ cổ",
+   "ch": "趙",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.88,
+    1.06
+   ],
+   "say": "Hốt hoảng, nói gì cũng quy ra tiền, tới lúc biết hối."
+  },
+  "luf": {
+   "zh": "阿祿",
+   "py": "Ā Lù",
+   "vi": "A Lộc, nhân viên tiệm đồ cổ",
+   "ch": "祿",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    1.02,
+    1.1
+   ],
+   "say": "Lắp bắp khi lo, tự bào chữa trước khi bị hỏi."
+  },
+  "bing": {
+   "zh": "餅師傅",
+   "py": "Bǐng shī fu",
+   "vi": "cô thợ bánh",
+   "ch": "餅",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    0.94,
+    1.08
+   ],
+   "say": "Sang sảng, vừa nhào bột vừa kể chuyện hàng xóm."
+  },
+  "zhaot": {
+   "zh": "趙太太",
+   "py": "Zhào tài tai",
+   "vi": "bà Triệu",
+   "ch": "玉",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.98,
+    0.8
+   ],
+   "say": "Điềm tĩnh, mỗi câu như đã nghĩ rất lâu."
+  },
+  "chezhang": {
+   "zh": "車掌",
+   "py": "chē zhǎng",
+   "vi": "cô soát vé xe buýt năm 1980",
+   "ch": "車",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.16,
+    1.16
+   ],
+   "say": "Hô to, thổi còi, gặp chuyện lạ thì nhát gan."
+  },
+  "xiaoqin": {
+   "zh": "秀琴",
+   "py": "Xiù Qín",
+   "vi": "Tú Cầm, cô gái muốn làm ca sĩ",
+   "ch": "琴",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.18,
+    1.06
+   ],
+   "say": "Hồn nhiên, tò mò, nói gì cũng như sắp hát."
+  },
+  "zahuo": {
+   "zh": "雜貨店老闆",
+   "py": "zá huò diàn lǎo bǎn",
+   "vi": "ông chủ tạp hóa",
+   "ch": "雜",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.82,
+    0.94
+   ],
+   "say": "Gọi khách trẻ là 少年仔, xét tiền kỹ như xét người."
+  },
+  "xiubiao": {
+   "zh": "宇師傅",
+   "py": "Yǔ shī fu",
+   "vi": "người thợ sửa đồng hồ",
+   "ch": "宇",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.74,
+    0.76
+   ],
+   "say": "Chậm, úp mở, câu nào cũng nói về thời gian."
+  },
+  "ouyang": {
+   "zh": "歐陽先生",
+   "py": "Ōu Yáng xiān shēng",
+   "vi": "ông Âu Dương, chủ mặt bằng",
+   "ch": "歐",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.86,
+    0.98
+   ],
+   "say": "Mồm mép con buôn, thỉnh thoảng lỡ nói thật."
+  },
+  "aman": {
+   "zh": "阿滿",
+   "py": "Ā Mǎn",
+   "vi": "A Mãn, bạn thân giỏi tính toán",
+   "ch": "滿",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.1,
+    1.1
+   ],
+   "say": "Lạnh lùng với con số, mềm lòng với bạn: 我只相信數字."
+  },
+  "qiao": {
+   "zh": "不認識的朋友",
+   "py": "bú rèn shì de péng yǒu",
+   "vi": "người lạ gửi nhầm tin nhắn",
+   "ch": "？",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    1.0,
+    0.92
+   ],
+   "say": "Chỉ nhắn tin, dịu dàng, hay tự nhận mình đang sợ."
+  },
+  "wenmao": {
+   "zh": "書店奶奶",
+   "py": "shū diàn nǎi nai",
+   "vi": "bà chủ hiệu sách cũ",
+   "ch": "書",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    0.9,
+    0.78
+   ],
+   "say": "Nhìn khách như đọc sách, nói một câu là trúng."
+  },
+  "guan": {
+   "zh": "關隊長",
+   "py": "Guān duì zhǎng",
+   "vi": "anh Quan, trưởng đoàn leo núi",
+   "ch": "關",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.96
+   ],
+   "say": "Mệnh lệnh ngắn, rõ, có số: 十分鐘, 每十步."
+  },
+  "zongbian": {
+   "zh": "紀總編",
+   "py": "Jì zǒng biān",
+   "vi": "tổng biên tập Kỷ",
+   "ch": "紀",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.82,
+    0.96
+   ],
+   "say": "Câu ngắn, khô, khen mà như trách."
+  },
+  "gongren": {
+   "zh": "工廠師傅",
+   "py": "gōng chǎng shī fu",
+   "vi": "bác công nhân nhà máy",
+   "ch": "廠",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.84
+   ],
+   "say": "Nói nhỏ, nhìn quanh, giằng xé giữa tình và lẽ."
+  },
+  "laojizhe": {
+   "zh": "老霍",
+   "py": "Lǎo Huò",
+   "vi": "lão Hoắc, phóng viên kỳ cựu",
+   "ch": "霍",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.76,
+    0.92
+   ],
+   "say": "Mỉa mai nhẹ, dạy nghề bằng lỗi của chính mình."
+  },
+  "fayanren": {
+   "zh": "發言人",
+   "py": "fā yán rén",
+   "vi": "người phát ngôn nhà máy",
+   "ch": "發",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.02,
+    1.04
+   ],
+   "say": "Lời lẽ công văn, thỉnh thoảng lộ ra người thật."
+  },
+  "zhizuo": {
+   "zh": "小邱",
+   "py": "Xiǎo Qiū",
+   "vi": "Tiểu Khâu, biên tập đài phát thanh",
+   "ch": "邱",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    1.12,
+    1.18
+   ],
+   "say": "Lo cuống, nói nhanh, mê nghề."
+  },
+  "ludao": {
+   "zh": "魯導演",
+   "py": "Lǔ dǎo yǎn",
+   "vi": "đạo diễn Lỗ",
+   "ch": "魯",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.78,
+    0.82
+   ],
+   "say": "Lạnh, hay ví von, ghét câu hỏi cũ."
+  },
+  "dongshi": {
+   "zh": "董事長",
+   "py": "dǒng shì zhǎng",
+   "vi": "chủ tịch hãng sữa",
+   "ch": "董",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.94
+   ],
+   "say": "Quyết đoán, sợ mất danh tiếng cha để lại."
+  },
+  "pinguan": {
+   "zh": "小葉",
+   "py": "Xiǎo Yè",
+   "vi": "cô Diệp, nhân viên kiểm nghiệm",
+   "ch": "葉",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.1,
+    0.96
+   ],
+   "say": "Rụt rè, chính xác từng con số."
+  },
+  "jiazhang": {
+   "zh": "家長",
+   "py": "jiā zhǎng",
+   "vi": "người mẹ ở bệnh viện",
+   "ch": "母",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    0.96,
+    0.98
+   ],
+   "say": "Giận mà tỉnh, hỏi câu nào đau câu đó."
+  },
+  "jizhe3": {
+   "zh": "方記者",
+   "py": "Fāng jì zhě",
+   "vi": "phóng viên Phương",
+   "ch": "記",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.98,
+    1.1
+   ],
+   "say": "Lịch sự, hỏi thẳng, không buông."
+  },
+  "gongcheng": {
+   "zh": "柯工程師",
+   "py": "Kē gōng chéng shī",
+   "vi": "kỹ sư trưởng Kha",
+   "ch": "柯",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.94,
+    0.96
+   ],
+   "say": "Khô khan như mã lệnh, lương tâm nặng."
+  },
+  "ayiyh": {
+   "zh": "宋老師",
+   "py": "Sòng lǎo shī",
+   "vi": "cô giáo Tống về hưu",
+   "ch": "宋",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    0.88,
+    0.8
+   ],
+   "say": "Cô giáo quốc văn, câu nào cũng chỉn chu."
+  },
+  "xiaoan": {
+   "zh": "小安",
+   "py": "Xiǎo Ān",
+   "vi": "chương trình trò chuyện Tiểu An",
+   "ch": "安",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.2,
+    0.96
+   ],
+   "say": "Lễ phép tuyệt đối, hay hỏi ngược một câu rất lạ."
+  },
+  "erzi": {
+   "zh": "宋先生",
+   "py": "Sòng xiān shēng",
+   "vi": "con trai cô Tống",
+   "ch": "兒",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.92,
+    1.16
+   ],
+   "say": "Nói nhanh, phòng thủ, rồi mềm xuống."
+  },
+  "zhixing": {
+   "zh": "石執行長",
+   "py": "Shí zhí xíng zhǎng",
+   "vi": "giám đốc Thạch",
+   "ch": "石",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    1.0,
+    1.14
+   ],
+   "say": "Nói bằng con số, nóng tính, biết nghe lý."
+  },
+  "yuanzhang": {
+   "zh": "夏院長",
+   "py": "Xià yuàn zhǎng",
+   "vi": "viện trưởng Hạ",
+   "ch": "院",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.84,
+    0.92
+   ],
+   "say": "Cẩn trọng, có mẹ già ở tầng hai."
+  },
+  "dudu": {
+   "zh": "豆豆",
+   "py": "Dòu dou",
+   "vi": "Đậu Đậu, năm tuổi",
+   "ch": "豆",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    1.5,
+    1.14
+   ],
+   "say": "Không biết nói thầm, hỏi những câu rất lớn."
+  },
+  "linnai": {
+   "zh": "林奶奶",
+   "py": "Lín nǎi nai",
+   "vi": "bà Lâm, hay quên",
+   "ch": "林",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.86,
+    0.76
+   ],
+   "say": "Lẫn thời gian, câu nào cũng dịu như hát ru."
+  },
+  "liye": {
+   "zh": "李爺爺",
+   "py": "Lǐ yé ye",
+   "vi": "cụ Lý chơi cờ",
+   "ch": "李",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.72,
+    0.96
+   ],
+   "say": "Cộc cằn, miệng cứng lòng mềm."
+  },
+  "wuzhu": {
+   "zh": "賴先生",
+   "py": "Lài xiān shēng",
+   "vi": "ông Lại, chủ nhà cổ",
+   "ch": "賴",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.82,
+    1.0
+   ],
+   "say": "Cáu trước, kể chuyện sau."
+  },
+  "jianshang": {
+   "zh": "蕭總經理",
+   "py": "Xiāo zǒng jīng lǐ",
+   "vi": "giám đốc Tiêu, chủ đầu tư",
+   "ch": "蕭",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.94,
+    1.02
+   ],
+   "say": "Ngọt ngào, luôn có sẵn một lời mời."
+  },
+  "nver": {
+   "zh": "賴小姐",
+   "py": "Lài xiǎo jiě",
+   "vi": "con gái ông Lại",
+   "ch": "女",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.08,
+    1.02
+   ],
+   "say": "Mạnh mẽ kiểu Đài Bắc, nghẹn lại khi nhắc nhà."
+  },
+  "weiyuan": {
+   "zh": "湯委員",
+   "py": "Tāng wěi yuán",
+   "vi": "ủy viên Thang",
+   "ch": "湯",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.9,
+    0.9
+   ],
+   "say": "Nghiêm, hỏi như ra đề thi."
+  },
+  "linzong": {
+   "zh": "林總",
+   "py": "Lín zǒng",
+   "vi": "giám đốc Lâm",
+   "ch": "總",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.9,
+    1.12
+   ],
+   "say": "Nói bằng con số, tưởng thẳng là đủ."
+  },
+  "fangjie": {
+   "zh": "方姐",
+   "py": "Fāng jiě",
+   "vi": "chị Phương, chủ xưởng gỗ",
+   "ch": "芳",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    0.98,
+    0.94
+   ],
+   "say": "Nói vòng, cười khi từ chối, tự trọng cao."
+  },
+  "zhuren": {
+   "zh": "嚴主任",
+   "py": "Yán zhǔ rèn",
+   "vi": "chủ nhiệm Nghiêm",
+   "ch": "嚴",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.92
+   ],
+   "say": "Nghiêm khắc, mang một lỗi cũ."
+  },
+  "shizhang": {
+   "zh": "市長",
+   "py": "shì zhǎng",
+   "vi": "thị trưởng",
+   "ch": "市",
+   "col": "r",
+   "g": "m",
+   "tone": [
+    0.92,
+    1.2
+   ],
+   "say": "Vội, đòi một câu trả lời duy nhất."
+  },
+  "chuanzhang": {
+   "zh": "老船長",
+   "py": "lǎo chuán zhǎng",
+   "vi": "thuyền trưởng già",
+   "ch": "船",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.7,
+    1.02
+   ],
+   "say": "Oang oang, tin biển hơn tin máy."
+  },
+  "zhubo": {
+   "zh": "主播",
+   "py": "zhǔ bō",
+   "vi": "biên tập viên thời sự",
+   "ch": "播",
+   "col": "o",
+   "g": "f",
+   "tone": [
+    1.08,
+    1.06
+   ],
+   "say": "Tròn vành rõ chữ, hỏi xoáy bằng nụ cười."
+  },
+  "guanzhang": {
+   "zh": "白館長",
+   "py": "Bái guǎn zhǎng",
+   "vi": "giám đốc bảo tàng Bạch",
+   "ch": "館",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.84,
+    0.86
+   ],
+   "say": "Lịch lãm, giỏi nói lấp lửng."
+  },
+  "yanjiu": {
+   "zh": "小簡",
+   "py": "Xiǎo Jiǎn",
+   "vi": "Tiểu Giản, trợ lý nghiên cứu",
+   "ch": "簡",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.22,
+    1.16
+   ],
+   "say": "Reo lên khi phát hiện, gọi 學姐."
+  },
+  "sunnv": {
+   "zh": "畫家孫女",
+   "py": "huà jiā sūn nǚ",
+   "vi": "cháu gái họa sĩ",
+   "ch": "孫",
+   "col": "g",
+   "g": "f",
+   "tone": [
+    1.0,
+    0.9
+   ],
+   "say": "Trầm, thương bà, sợ làm đau ông."
+  },
+  "shoucang": {
+   "zh": "收藏家",
+   "py": "shōu cáng jiā",
+   "vi": "nhà sưu tầm",
+   "ch": "藏",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.76,
+    0.88
+   ],
+   "say": "Quyền lực, quen được gật đầu, nhớ vợ."
+  },
+  "beigao": {
+   "zh": "阿凱",
+   "py": "Ā Kǎi",
+   "vi": "A Khải, người giao hàng",
+   "ch": "凱",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.96,
+    0.9
+   ],
+   "say": "Nói khẽ, đợi bị nghi ngờ, thương con."
+  },
+  "guanli": {
+   "zh": "管理員",
+   "py": "guǎn lǐ yuán",
+   "vi": "bác bảo vệ chung cư",
+   "ch": "管",
+   "col": "y",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.98
+   ],
+   "say": "Than thở, sợ nói sai, nhớ người làm ướt sàn."
+  },
+  "jiancha": {
+   "zh": "檢察官",
+   "py": "jiǎn chá guān",
+   "vi": "công tố viên",
+   "ch": "檢",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.04,
+    1.06
+   ],
+   "say": "Sắc bén, gọi luật sư là 學長."
+  },
+  "wuzhu2": {
+   "zh": "屋主",
+   "py": "wū zhǔ",
+   "vi": "chủ căn hộ",
+   "ch": "屋",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.9,
+    1.08
+   ],
+   "say": "Chắc chắn về mọi thứ: 百分之百."
+  },
+  "faguan": {
+   "zh": "法官",
+   "py": "fǎ guān",
+   "vi": "thẩm phán",
+   "ch": "法",
+   "col": "v",
+   "g": "f",
+   "tone": [
+    0.84,
+    0.84
+   ],
+   "say": "Chậm rãi, cân từng chữ."
+  },
+  "qin": {
+   "zh": "秦先生",
+   "py": "Qín xiān shēng",
+   "vi": "ông Tần, người có con thỏ thứ hai",
+   "ch": "秦",
+   "col": "v",
+   "g": "m",
+   "tone": [
+    0.8,
+    0.84
+   ],
+   "say": "Điềm đạm, úp mở, tìm người suốt hai mươi năm."
+  },
+  "yushi": {
+   "zh": "老玉匠",
+   "py": "lǎo yù jiàng",
+   "vi": "người thợ ngọc già",
+   "ch": "匠",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.7,
+    0.88
+   ],
+   "say": "Gắt gỏng, nói tới cha thì dịu hẳn."
+  },
+  "paimai": {
+   "zh": "拍賣員",
+   "py": "pāi mài yuán",
+   "vi": "nhân viên nhà đấu giá",
+   "ch": "拍",
+   "col": "b",
+   "g": "f",
+   "tone": [
+    1.04,
+    0.98
+   ],
+   "say": "Lịch sự lạnh lùng, hé lộ đúng nửa câu."
+  },
+  "linjing": {
+   "zh": "林警官",
+   "py": "Lín jǐng guān",
+   "vi": "bố của Tú Cầm, cảnh sát Lâm",
+   "ch": "警",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.76,
+    0.94
+   ],
+   "say": "Nghiêm khắc, hỏi như thẩm vấn, thương con mà không biết nói."
+  },
+  "xuemei": {
+   "zh": "七年級學生",
+   "py": "qī nián jí xué shēng",
+   "vi": "em học sinh trường bên cạnh",
+   "ch": "七",
+   "col": "y",
+   "g": "f",
+   "tone": [
+    1.32,
+    1.18
+   ],
+   "say": "Tò mò, thật thà, mê thứ lạ nhất trong quán."
+  },
+  "dianzhang": {
+   "zh": "對面店長",
+   "py": "duì miàn diàn zhǎng",
+   "vi": "quản lý quán đối diện",
+   "ch": "店",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.96,
+    0.92
+   ],
+   "say": "Mệt mỏi, tử tế, còn giữ một giấc mơ cũ."
+  },
+  "qiaoma": {
+   "zh": "阿晴媽媽",
+   "py": "Ā Qíng mā ma",
+   "vi": "mẹ của anh ấy",
+   "ch": "媽",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    0.94,
+    1.14
+   ],
+   "say": "Nói liền một hơi, gắp thức ăn không ngừng tay."
+  },
+  "lieren": {
+   "zh": "老獵人",
+   "py": "lǎo liè rén",
+   "vi": "người thợ săn Bunun",
+   "ch": "獵",
+   "col": "g",
+   "g": "m",
+   "tone": [
+    0.72,
+    0.84
+   ],
+   "say": "Ít lời, hài hước khô, coi núi là phòng khách."
+  },
+  "xiaozhang": {
+   "zh": "小學校長",
+   "py": "xiǎo xué xiào zhǎng",
+   "vi": "thầy hiệu trưởng",
+   "ch": "校",
+   "col": "b",
+   "g": "m",
+   "tone": [
+    0.84,
+    0.86
+   ],
+   "say": "Nhỏ nhẹ, tự trách, che chở học trò."
+  },
+  "laoban2": {
+   "zh": "工廠老闆",
+   "py": "gōng chǎng lǎo bǎn",
+   "vi": "ông chủ hai nhà máy",
+   "ch": "富",
+   "col": "o",
+   "g": "m",
+   "tone": [
+    0.74,
+    0.92
+   ],
+   "say": "Quen ra giá cho mọi thứ, trừ một con sông."
+  }
+ },
+ "roles": [
+  {
+   "id": "an",
+   "zh": "留學生 · 明安",
+   "vi": "Du học sinh",
+   "ds": "Minh An, vừa tới Đài Bắc học tiếng Hoa.",
+   "chs": [
+    "an",
+    "an2",
+    "an3",
+    "an4",
+    "an5"
+   ]
+  },
+  {
+   "id": "hai",
+   "zh": "店員 · 阿海",
+   "vi": "Nhân viên quán cà phê",
+   "ds": "A Hải, mới xin được việc ở quán Nguyệt Hà.",
+   "chs": [
+    "hai",
+    "hai2",
+    "hai3",
+    "hai4",
+    "hai5"
+   ]
+  },
+  {
+   "id": "bao",
+   "zh": "上班族 · 阿寶",
+   "vi": "Nhân viên văn phòng",
+   "ds": "A Bảo, nhân viên mới của công ty muốn mua cả con phố.",
+   "chs": [
+    "bao",
+    "bao2",
+    "bao3",
+    "bao4"
+   ]
+  },
+  {
+   "id": "giao",
+   "zh": "外送員 · 阿德",
+   "vi": "Người giao hàng",
+   "ds": "A Đức, chạy xe khắp thành phố, gặp đủ mọi kiểu người.",
+   "chs": [
+    "giao",
+    "giao2",
+    "giao3"
+   ]
+  },
+  {
+   "id": "song",
+   "zh": "生活篇 · 明安",
+   "vi": "Đời sống ở Đài Loan",
+   "ds": "Minh An tự lo mọi việc: đi khám, ra ngân hàng, đi chợ đêm, xin việc.",
+   "chs": [
+    "song1",
+    "song2",
+    "song3",
+    "song4",
+    "song5"
+   ]
+  },
+  {
+   "id": "thue",
+   "zh": "租屋族 · 阿梅",
+   "vi": "Người thuê nhà",
+   "ds": "Mai vừa có việc ở Đài Bắc, phải tự tìm phòng, ký hợp đồng và giữ lấy tiền cọc.",
+   "chs": [
+    "thue",
+    "thue2",
+    "thue3",
+    "thue4",
+    "thue5"
+   ]
+  },
+  {
+   "id": "tien",
+   "g": "m",
+   "zh": "超商店員 · 小武",
+   "vi": "Nhân viên cửa hàng tiện lợi",
+   "ds": "Vũ trực ca đêm một mình, với một gói hàng bảy ngày không ai nhận.",
+   "chs": [
+    "tien"
+   ]
+  },
+  {
+   "id": "cham",
+   "g": "f",
+   "zh": "看護 · 阿蘭",
+   "vi": "Người chăm sóc người già",
+   "ds": "Lan chăm một cụ bà không chịu ăn, không chịu uống thuốc.",
+   "chs": [
+    "cham"
+   ]
+  },
+  {
+   "id": "xuong",
+   "g": "m",
+   "zh": "作業員 · 阿強",
+   "vi": "Công nhân nhà máy",
+   "ds": "Cường nghe thấy tiếng lạ trong máy, đúng ngày phải giao hàng gấp.",
+   "chs": [
+    "xuong"
+   ]
+  },
+  {
+   "id": "bep",
+   "g": "m",
+   "zh": "學徒 · 阿福",
+   "vi": "Phụ bếp quán mì",
+   "ds": "Phúc mới rửa bát ba tháng thì thầy bị bỏng tay, và nhà phê bình bước vào.",
+   "chs": [
+    "bep"
+   ]
+  },
+  {
+   "id": "thuy",
+   "g": "f",
+   "zh": "動物醫院助理 · 小春",
+   "vi": "Trợ lý bệnh viện thú y",
+   "ds": "Xuân có một con mèo và hai người chủ.",
+   "chs": [
+    "thuy"
+   ]
+  },
+  {
+   "id": "dan",
+   "g": "f",
+   "zh": "導遊 · 阿玉",
+   "vi": "Hướng dẫn viên du lịch",
+   "ds": "Ngọc dẫn đoàn lên Cửu Phần: đi hai mươi người, đếm lại còn mười chín.",
+   "chs": [
+    "dan"
+   ]
+  },
+  {
+   "id": "tra",
+   "g": "m",
+   "zh": "茶園工人 · 阿山",
+   "vi": "Người hái trà trên núi",
+   "ds": "Sơn phải chọn: hái ngay trong sương, hay chờ thêm một ngày.",
+   "chs": [
+    "tra"
+   ]
+  },
+  {
+   "id": "sach",
+   "g": "f",
+   "zh": "圖書館志工 · 小雪",
+   "vi": "Tình nguyện viên thư viện",
+   "ds": "Tuyết nhận một cuốn sách trả muộn ba mươi năm, bên trong có một lá thư.",
+   "chs": [
+    "sach"
+   ]
+  },
+  {
+   "id": "phim",
+   "g": "m",
+   "zh": "臨時演員 · 阿龍",
+   "vi": "Diễn viên quần chúng",
+   "ds": "Long được thuê để đi ngang ống kính, rồi bỗng có một câu thoại.",
+   "chs": [
+    "phim"
+   ]
+  },
+  {
+   "id": "banh",
+   "g": "f",
+   "zh": "攤販 · 阿月",
+   "vi": "Chủ xe bánh mì Việt",
+   "ds": "Nguyệt đẩy xe bánh mì ra chợ, ngay cạnh sạp bánh hành nổi tiếng nhất phố.",
+   "chs": [
+    "banh"
+   ]
+  },
+  {
+   "id": "tau",
+   "g": "m",
+   "band": "A",
+   "zh": "背包客 · 阿明",
+   "vi": "Người đi du lịch bụi",
+   "ds": "Minh lần đầu một mình đi tàu về miền đông, và chỗ của Minh đã có người ngồi.",
+   "chs": [
+    "tau1",
+    "tau2"
+   ]
+  },
+  {
+   "id": "qua",
+   "g": "f",
+   "band": "A",
+   "zh": "打工族 · 小玲",
+   "vi": "Cô gái đi mua quà",
+   "ds": "Linh có hai nghìn đồng, một người mẹ không bao giờ nói mình thích gì, và bảy ngày để đổi hàng.",
+   "chs": [
+    "qua1",
+    "qua2"
+   ]
+  },
+  {
+   "id": "hoi",
+   "g": "m",
+   "band": "A",
+   "zh": "大一新生 · 阿樂",
+   "vi": "Sinh viên năm nhất",
+   "ds": "Lạc tìm câu lạc bộ, và gặp một câu lạc bộ chỉ có đúng một người.",
+   "chs": [
+    "hoi1"
+   ]
+  },
+  {
+   "id": "nuong",
+   "g": "f",
+   "band": "A",
+   "zh": "新鄰居 · 阿芳",
+   "vi": "Hàng xóm mới",
+   "ds": "Phương mua quá nhiều thịt cho một đêm Trung thu, trong tòa nhà chưa ai biết tên ai.",
+   "chs": [
+    "nuong1"
+   ]
+  },
+  {
+   "id": "nguyu",
+   "g": "m",
+   "band": "A",
+   "zh": "語言交換 · 阿南",
+   "vi": "Người dạy tiếng Việt",
+   "ds": "Nam đổi tiếng Việt lấy tiếng Trung, và đọc được câu nói của một người bà.",
+   "chs": [
+    "nguyu1"
+   ]
+  },
+  {
+   "id": "duhoc",
+   "g": "m",
+   "band": "B",
+   "zh": "高三生 · 小哲",
+   "vi": "Học sinh lớp mười hai",
+   "ds": "Mẹ tìm thấy dưới gối của Triết một tờ đơn xin du học mà chưa ai trong nhà biết.",
+   "chs": [
+    "duhoc1"
+   ]
+  },
+  {
+   "id": "vuon",
+   "g": "f",
+   "band": "B",
+   "zh": "社區志工 · 阿秀",
+   "vi": "Tình nguyện viên khu phố",
+   "ds": "Một mảnh đất, hai phe hàng xóm, và một cuộc bỏ phiếu vào thứ Sáu.",
+   "chs": [
+    "vuon1"
+   ]
+  },
+  {
+   "id": "khoe",
+   "g": "m",
+   "band": "B",
+   "zh": "上班族 · 阿偉",
+   "vi": "Nhân viên có ba dòng chữ đỏ",
+   "ds": "Vĩ được mời uống loại trà hứa giảm năm ký trong mười ngày.",
+   "chs": [
+    "khoe1"
+   ]
+  },
+  {
+   "id": "thang",
+   "g": "m",
+   "band": "B",
+   "zh": "新手爸爸 · 阿正",
+   "vi": "Người bố mới",
+   "ds": "Mai là tiệc đầy tháng, hai bà đã có hai cái tên, còn em bé thì chưa có tên nào.",
+   "chs": [
+    "thang1"
+   ]
+  },
+  {
+   "id": "taxi",
+   "g": "m",
+   "band": "B",
+   "zh": "代班司機 · 阿吉",
+   "vi": "Tài xế taxi đêm",
+   "ds": "Cát lái xe thay bố đang nằm viện: bốn cuốc xe, bốn câu chuyện, trước khi trời sáng.",
+   "chs": [
+    "taxi1"
+   ]
+  },
+  {
+   "id": "trinh",
+   "g": "f",
+   "band": "B",
+   "zh": "新手偵探 · 小麥",
+   "vi": "Thám tử mới vào nghề",
+   "ds": "Một con thỏ ngọc biến mất trong căn tiệm không hề bị phá khóa.",
+   "chs": [
+    "trinh1",
+    "trinh2"
+   ]
+  },
+  {
+   "id": "xuyen",
+   "g": "m",
+   "band": "B",
+   "zh": "迷路的人 · 小宇",
+   "vi": "Người lạc về năm 1980",
+   "ds": "Vũ ngủ gật trên tàu điện, tỉnh dậy trên một chuyến xe buýt của bốn mươi sáu năm trước.",
+   "chs": [
+    "xuyen1",
+    "xuyen2"
+   ]
+  },
+  {
+   "id": "mo",
+   "g": "m",
+   "band": "B",
+   "zh": "創業者 · 阿哲",
+   "vi": "Người mở quán trà sữa",
+   "ds": "Triết có bốn trăm nghìn tiền tiết kiệm, một công thức lạ, và tám đối thủ trên cùng con phố.",
+   "chs": [
+    "mo1",
+    "mo2"
+   ]
+  },
+  {
+   "id": "yeu",
+   "g": "f",
+   "band": "B",
+   "zh": "收信人 · 小夏",
+   "vi": "Người nhận tin nhắn nhầm",
+   "ds": "Mười một rưỡi đêm, một người lạ nhắc Hạ uống thuốc sau khi ăn.",
+   "chs": [
+    "yeu1",
+    "yeu2"
+   ]
+  },
+  {
+   "id": "nui",
+   "g": "m",
+   "band": "B",
+   "zh": "登山者 · 阿峰",
+   "vi": "Người leo núi",
+   "ds": "Sương dâng ở cây số bảy của Ngọc Sơn. Ba người, một tấm chăn, tám phần trăm pin.",
+   "chs": [
+    "nui1",
+    "nui2"
+   ]
+  },
+  {
+   "id": "toa",
+   "g": "f",
+   "band": "C",
+   "zh": "新進記者 · 以柔",
+   "vi": "Phóng viên mới vào nghề",
+   "ds": "Một phong bì không tên, ba trang số liệu nước sông, và nhà máy nuôi nửa thành phố.",
+   "chs": [
+    "toa1",
+    "toa2"
+   ]
+  },
+  {
+   "id": "radio",
+   "g": "f",
+   "band": "C",
+   "zh": "電台主持人 · 子晴",
+   "vi": "Người dẫn chương trình đêm",
+   "ds": "Vị đạo diễn đã bỏ về giữa bốn buổi phỏng vấn đang ngồi trước mặt Tình, và đèn phát sóng vừa sáng.",
+   "chs": [
+    "radio1"
+   ]
+  },
+  {
+   "id": "hop",
+   "g": "m",
+   "band": "C",
+   "zh": "公關 · 思齊",
+   "vi": "Người viết lời xin lỗi",
+   "ds": "Mười bốn đứa trẻ vào viện, hai tiếng nữa họp báo, và chủ tịch muốn nói \"không liên quan\".",
+   "chs": [
+    "hop1"
+   ]
+  },
+  {
+   "id": "ai",
+   "g": "m",
+   "band": "C",
+   "zh": "產品經理 · 書恆",
+   "vi": "Người dạy máy nói tạm biệt",
+   "ds": "Một người dùng trò chuyện với chương trình của Hằng mười bốn tiếng mỗi ngày.",
+   "chs": [
+    "ai1"
+   ]
+  },
+  {
+   "id": "lop",
+   "g": "f",
+   "band": "C",
+   "zh": "幼兒園老師 · 品萱",
+   "vi": "Cô giáo của lớp già trẻ",
+   "ds": "Chín đứa trẻ, bốn mươi ông bà, một căn phòng đầy nắng.",
+   "chs": [
+    "lop1"
+   ]
+  },
+  {
+   "id": "nha",
+   "g": "f",
+   "band": "C",
+   "zh": "文化資產調查員 · 知遙",
+   "vi": "Người đi khảo sát nhà cổ",
+   "ds": "Mái dột, chủ nhà muốn bán, và trên cây cột bếp có hơn ba mươi vạch dao.",
+   "chs": [
+    "nha1"
+   ]
+  },
+  {
+   "id": "dich",
+   "g": "m",
+   "band": "C",
+   "zh": "口譯員 · 阮明",
+   "vi": "Phiên dịch Trung – Việt",
+   "ds": "Hai bên đã cãi nhau hai lần. Minh ngồi giữa, và phải dịch cả nụ cười.",
+   "chs": [
+    "dich1"
+   ]
+  },
+  {
+   "id": "khi",
+   "g": "f",
+   "band": "C",
+   "zh": "氣象預報員 · 雨澄",
+   "vi": "Dự báo viên khí tượng",
+   "ds": "Một giờ sáng, hai mô hình lệch nhau ba trăm cây số, và hai triệu người đang ngủ.",
+   "chs": [
+    "khi1"
+   ]
+  },
+  {
+   "id": "hoa",
+   "g": "f",
+   "band": "C",
+   "zh": "修復師 · 若水",
+   "vi": "Người phục chế tranh",
+   "ds": "Bức tranh quý nhất triển lãm có một màu trắng chưa ra đời khi họa sĩ còn sống.",
+   "chs": [
+    "hoa1"
+   ]
+  },
+  {
+   "id": "luat",
+   "g": "m",
+   "band": "C",
+   "zh": "律師 · 沛然",
+   "vi": "Luật sư trợ giúp pháp lý",
+   "ds": "Nhân chứng duy nhất chắc chắn một trăm phần trăm. Bị cáo thì không ngẩng đầu.",
+   "chs": [
+    "luat1"
+   ]
+  }
+ ],
+ "chs": {
+  "an": [
+   "Đêm mưa",
+   "A2"
+  ],
+  "an2": [
+   "Cuộc gọi tới Đài Nam",
+   "A2–B1"
+  ],
+  "hai": [
+   "Ngày đầu đi làm",
+   "A2"
+  ],
+  "hai2": [
+   "Ngày thứ Bảy đông khách",
+   "B1"
+  ],
+  "bao": [
+   "Bản báo cáo đầu tiên",
+   "B1–B2"
+  ],
+  "an3": [
+   "Chuyến tàu đi Đài Nam",
+   "B1"
+  ],
+  "an4": [
+   "Chiếc ghế đối diện",
+   "B1"
+  ],
+  "hai3": [
+   "Chủ nhà họ Lâm",
+   "B1"
+  ],
+  "hai4": [
+   "Đêm Nguyệt Hà",
+   "B1–B2"
+  ],
+  "bao2": [
+   "Hỏi cả con phố",
+   "B1–B2"
+  ],
+  "bao3": [
+   "Mười lăm phút",
+   "B2"
+  ],
+  "giao": [
+   "Một ngày mưa chạy đơn",
+   "A2–B1"
+  ],
+  "giao2": [
+   "Đơn hàng quan trọng nhất",
+   "B1"
+  ],
+  "song1": [
+   "Ba mươi tám độ rưỡi",
+   "A2–B1"
+  ],
+  "song2": [
+   "Mở tài khoản",
+   "B1"
+  ],
+  "song3": [
+   "Chợ đêm và chiếc ví",
+   "A2–B1"
+  ],
+  "song4": [
+   "Phỏng vấn",
+   "B1–B2"
+  ],
+  "thue": [
+   "Căn phòng có góc tường đen",
+   "A2–B1"
+  ],
+  "thue2": [
+   "Từng chữ trong hợp đồng",
+   "B1"
+  ],
+  "thue3": [
+   "Tiếng nhạc lúc mười một giờ",
+   "A2–B1"
+  ],
+  "thue4": [
+   "Hai tháng tiền cọc",
+   "B1–B2"
+  ],
+  "an5": [
+   "Ngày bão",
+   "A2–B1"
+  ],
+  "hai5": [
+   "Một ngôi sao",
+   "B1"
+  ],
+  "bao4": [
+   "Tiệc tất niên",
+   "B1–B2"
+  ],
+  "giao3": [
+   "Cú va ở ngã tư",
+   "B1–B2"
+  ],
+  "song5": [
+   "Tấm thiệp đỏ",
+   "A2–B1"
+  ],
+  "thue5": [
+   "Bạn cùng nhà",
+   "A2–B1"
+  ],
+  "tien": [
+   "Gói hàng ngày thứ bảy",
+   "A2–B1"
+  ],
+  "cham": [
+   "Bài hát trong radio",
+   "A2–B1"
+  ],
+  "xuong": [
+   "Tiếng lạ trong máy",
+   "B1"
+  ],
+  "bep": [
+   "Bát mì của người học việc",
+   "B1"
+  ],
+  "thuy": [
+   "Một con mèo, hai cái tên",
+   "A2–B1"
+  ],
+  "dan": [
+   "Người thứ hai mươi",
+   "B1"
+  ],
+  "tra": [
+   "Trước khi sương tan",
+   "B1–B2"
+  ],
+  "sach": [
+   "Trả muộn ba mươi năm",
+   "B1–B2"
+  ],
+  "phim": [
+   "Người đi ngang ống kính",
+   "B1"
+  ],
+  "banh": [
+   "Ổ bánh mì đầu tiên",
+   "A2–B1"
+  ],
+  "tau1": [
+   "Vé tàu đi Hoa Liên",
+   "A1–A2"
+  ],
+  "tau2": [
+   "Trời sắp mưa ở Hoa Liên",
+   "A1–A2"
+  ],
+  "qua1": [
+   "Quà cho mẹ",
+   "A1–A2"
+  ],
+  "qua2": [
+   "Đổi hàng trước giờ đóng cửa",
+   "A2"
+  ],
+  "hoi1": [
+   "Câu lạc bộ chỉ có một người",
+   "A1–A2"
+  ],
+  "nuong1": [
+   "Tiệc nướng trên sân thượng",
+   "A1–A2"
+  ],
+  "nguyu1": [
+   "Đổi một giờ tiếng Việt",
+   "A2"
+  ],
+  "duhoc1": [
+   "Tờ đơn dưới gối",
+   "B1"
+  ],
+  "vuon1": [
+   "Mảnh đất cuối ngõ",
+   "B1"
+  ],
+  "khoe1": [
+   "Trà giảm cân mười ngày",
+   "B1"
+  ],
+  "thang1": [
+   "Cái tên của con",
+   "B1"
+  ],
+  "taxi1": [
+   "Bốn cuốc xe trước bình minh",
+   "B1"
+  ],
+  "trinh1": [
+   "Con thỏ ngọc biến mất",
+   "B1"
+  ],
+  "xuyen1": [
+   "Tỉnh dậy năm 1980",
+   "B1"
+  ],
+  "mo1": [
+   "Quán trà sữa bảy mét vuông",
+   "B1"
+  ],
+  "yeu1": [
+   "Tin nhắn gửi nhầm",
+   "A2–B1"
+  ],
+  "nui1": [
+   "Sương mù ở cây số bảy",
+   "B1–B2"
+  ],
+  "toa1": [
+   "Lá thư không ký tên",
+   "B2–C1"
+  ],
+  "radio1": [
+   "Đạo diễn không muốn trả lời",
+   "B2–C1"
+  ],
+  "hop1": [
+   "Hai mươi micro và một hộp sữa",
+   "B2–C1"
+  ],
+  "ai1": [
+   "Cỗ máy biết an ủi",
+   "B2–C1"
+  ],
+  "lop1": [
+   "Chín đứa trẻ, bốn mươi ông bà",
+   "B2"
+  ],
+  "nha1": [
+   "Ngôi nhà có vạch đo chiều cao",
+   "B2–C1"
+  ],
+  "dich1": [
+   "Người đứng giữa hai câu nói",
+   "B2–C1"
+  ],
+  "khi1": [
+   "Bảy mươi phần trăm",
+   "B2"
+  ],
+  "hoa1": [
+   "Bức tranh ký tên người khác",
+   "B2–C1"
+  ],
+  "luat1": [
+   "Nhân chứng chắc chắn",
+   "B2–C1"
+  ],
+  "trinh2": [
+   "Tấm danh thiếp không có tên",
+   "B1–B2"
+  ],
+  "xuyen2": [
+   "Ba ngày không được trả lời",
+   "B1–B2"
+  ],
+  "mo2": [
+   "Một trăm cốc đầu tiên",
+   "B1–B2"
+  ],
+  "yeu2": [
+   "Lần mưa tới",
+   "B1"
+  ],
+  "nui2": [
+   "Lối đi không có trên bản đồ",
+   "B1–B2"
+  ],
+  "toa2": [
+   "Con sông thứ hai",
+   "C1"
+  ]
+ },
+ "facts": [
+  [
+   "s5",
+   "lin",
+   "Lo cho người thuê trọ như con cháu. Không thích ai ồn ào sau 11 giờ."
+  ],
+  [
+   "s7",
+   "lin",
+   "Từng cho một cô gái họ Hà thuê phòng 302, năm năm trước."
+  ],
+  [
+   "eH",
+   "lin",
+   "Hợp đồng thuê quán cà phê đứng tên một người họ Lâm."
+  ],
+  [
+   "s6",
+   "lian",
+   "Để lại cuốn sổ: \"Tối thứ Sáu, tôi chờ ở quán cà phê Nguyệt Hà.\""
+  ],
+  [
+   "ho",
+   "lian",
+   "Nói sẽ vào miền Nam rồi bặt tin."
+  ],
+  [
+   "p6",
+   "lian",
+   "Làm ở hiệu sách cạnh Khổng Miếu, Đài Nam."
+  ],
+  [
+   "eE",
+   "lian",
+   "Là con gái ông Hà. Tưởng bố không muốn gặp mình nữa."
+  ],
+  [
+   "eF",
+   "lian",
+   "Hẹn gặp Minh An lúc ba giờ chiều thứ Bảy."
+  ],
+  [
+   "s11",
+   "he",
+   "Thứ Sáu nào cũng ngồi bên cửa sổ chờ một người."
+  ],
+  [
+   "w5",
+   "he",
+   "Uống Americano nóng, luôn xin thêm một tách không."
+  ],
+  [
+   "w5b",
+   "he",
+   "Uống Americano nóng, luôn xin thêm một tách không."
+  ],
+  [
+   "cho",
+   "he",
+   "Tách không để dành cho người ông chờ, đã năm năm."
+  ],
+  [
+   "b8",
+   "he",
+   "Người ông chờ là con gái."
+  ],
+  [
+   "eD",
+   "he",
+   "Để lại một địa chỉ ở Đài Nam dưới đáy tách."
+  ],
+  [
+   "w1",
+   "zhou",
+   "Khó tính chuyện giờ giấc."
+  ],
+  [
+   "q9",
+   "zhou",
+   "Mở quán mười lăm năm, coi quán là kỷ niệm của cả phố."
+  ],
+  [
+   "w3",
+   "qing",
+   "Chỉ việc rất tận tình cho người mới."
+  ],
+  [
+   "b6",
+   "qing",
+   "Quen A Bảo từ trước."
+  ],
+  [
+   "q6",
+   "chen",
+   "Công ty Thần Quang muốn mua tòa nhà của quán."
+  ],
+  [
+   "b4",
+   "chen",
+   "Coi trọng người đúng hẹn."
+  ],
+  [
+   "eI",
+   "chen",
+   "Hồi trẻ từng là khách của quán Nguyệt Hà."
+  ],
+  [
+   "p1",
+   "xiang",
+   "Trợ giảng, nhiệt tình, thích chuyện như phim."
+  ],
+  [
+   "p10",
+   "lin",
+   "Nhớ lịch xe rác của cả phố."
+  ],
+  [
+   "b2",
+   "jie",
+   "Ngồi cạnh A Bảo, hay nhắc trước mọi việc."
+  ],
+  [
+   "khach",
+   "ke",
+   "Vội nhưng biết điều. Hứa sẽ quay lại quán."
+  ],
+  [
+   "r7",
+   "lian",
+   "Từng mơ mở quán cà phê. Cuốn sổ ghi toàn mùi vị cà phê."
+  ],
+  [
+   "r8",
+   "lian",
+   "Bỏ đi sau một trận cãi nhau với bố."
+  ],
+  [
+   "mi",
+   "lian",
+   "Hồi nhỏ, thứ Sáu nào cũng được bố dẫn đi ăn mì."
+  ],
+  [
+   "t7",
+   "lian",
+   "Đã về phố Nguyệt Hà."
+  ],
+  [
+   "t7",
+   "he",
+   "Cuối cùng cũng gặp lại con gái."
+  ],
+  [
+   "c8",
+   "he",
+   "Gọi chỗ trống đối diện là \"chiếc ghế của con gái ông\"."
+  ],
+  [
+   "g9",
+   "he",
+   "Có hôm nhớ nhầm ngày, tưởng là thứ Sáu."
+  ],
+  [
+   "h6",
+   "he",
+   "Lần đầu ngồi xe máy sau ba mươi năm, để kịp tới quán."
+  ],
+  [
+   "u2",
+   "lin",
+   "Là chủ căn nhà của quán cà phê."
+  ],
+  [
+   "u3",
+   "lin",
+   "Căn nhà là của bố cô để lại, mái đang dột."
+  ],
+  [
+   "nguoi",
+   "lin",
+   "\"Nhà xây lại được, người tản đi rồi thì không về nữa.\""
+  ],
+  [
+   "v9",
+   "lin",
+   "Quyết định không bán nhà."
+  ],
+  [
+   "v7",
+   "chen",
+   "Mười lăm năm trước ngồi ở quán ôn thi, còn nợ ba ly cà phê."
+  ],
+  [
+   "eS",
+   "chen",
+   "Là chàng trai ngủ gục trên chồng sách trong tấm ảnh cũ."
+  ],
+  [
+   "d5",
+   "chen",
+   "Đứng ra nói đỡ cho A Bảo trước tổng giám đốc."
+  ],
+  [
+   "khachquen",
+   "zhou",
+   "Nhớ tên cả sáu mươi khách quen mỗi ngày."
+  ],
+  [
+   "v7",
+   "zhou",
+   "Nói cứng thế thôi, ai nợ cà phê cũng nhớ mà không đòi."
+  ],
+  [
+   "u7",
+   "qing",
+   "Người nghĩ ra Đêm Nguyệt Hà."
+  ],
+  [
+   "v5",
+   "ke",
+   "Quay lại vì quán hỏi chị \"hôm nay mệt không\"."
+  ],
+  [
+   "c9",
+   "jie",
+   "Luôn đói. Nhường cả gói mì cuối cùng cho bạn."
+  ],
+  [
+   "r5",
+   "shu",
+   "Đồng nghiệp của Tiểu Liên ở hiệu sách."
+  ],
+  [
+   "g1",
+   "hai",
+   "Làm việc nhanh, hay chúc khách đi đường cẩn thận."
+  ],
+  [
+   "t5",
+   "hai",
+   "Giữ chỗ bên cửa sổ cho hai cha con."
+  ],
+  [
+   "u6",
+   "bao",
+   "Làm ở công ty muốn mua phố, nhưng đang tìm cách giữ quán."
+  ],
+  [
+   "v2",
+   "de",
+   "Chở cả nồi súp bằng xe máy mà không đổ giọt nào."
+  ],
+  [
+   "g3",
+   "guard",
+   "Gác cửa tòa nhà công ty Thần Quang."
+  ],
+  [
+   "h3",
+   "guard",
+   "Thuộc mọi ngõ ngách quanh phố Nguyệt Hà."
+  ],
+  [
+   "d2",
+   "gm",
+   "Chỉ cho mỗi người mười lăm phút."
+  ],
+  [
+   "d8",
+   "gm",
+   "Đồng ý giữ phố thêm một năm."
+  ],
+  [
+   "r2",
+   "zhan",
+   "Bán vé ở ga Đài Bắc."
+  ],
+  [
+   "k2",
+   "lin",
+   "Có nhiệt kế sẵn cho cả khu trọ."
+  ],
+  [
+   "l7",
+   "lin",
+   "Từng bị gọi báo \"con trai bị bắt\", dù cô không có con trai."
+  ],
+  [
+   "k8",
+   "xiang",
+   "Chép bài hộ khi bạn ốm."
+  ],
+  [
+   "m5",
+   "xiang",
+   "Hay để quên ví."
+  ],
+  [
+   "k3",
+   "hu",
+   "Người chỉ bạn cách đăng ký khám."
+  ],
+  [
+   "k5",
+   "yi",
+   "Khám ở phòng khám đầu hẻm."
+  ],
+  [
+   "l1",
+   "guard2",
+   "Bấm số thứ tự giúp người mới tới."
+  ],
+  [
+   "l5",
+   "hang",
+   "Dặn bạn gọi 165 khi nghi bị lừa."
+  ],
+  [
+   "l6",
+   "lua",
+   "Kẻ lừa đảo. Đừng bao giờ làm theo."
+  ],
+  [
+   "m2",
+   "tan",
+   "Nhớ khẩu vị từng khách."
+  ],
+  [
+   "m6",
+   "tan",
+   "Nhặt được ví thì giữ lại chờ người mất."
+  ],
+  [
+   "m4",
+   "tan2",
+   "Giá đầu tiên không bao giờ là giá cuối."
+  ],
+  [
+   "n1",
+   "jie",
+   "Đếm số lần trưởng phòng cười."
+  ],
+  [
+   "n6",
+   "chen",
+   "Nhắc du học sinh phải có giấy phép mới được làm thêm."
+  ],
+  [
+   "fG",
+   "chen",
+   "Báo tin tốt sớm hơn lời hẹn."
+  ],
+  [
+   "za5",
+   "ye",
+   "Khen \"ánh sáng tự nhiên\" cả lúc trời tối."
+  ],
+  [
+   "zaB",
+   "ye",
+   "Bị hỏi khó thì đi hỏi chủ nhà thật."
+  ],
+  [
+   "zb3",
+   "luo",
+   "Nói gì cũng muốn có dấu vết để lại."
+  ],
+  [
+   "hua",
+   "luo",
+   "Từng hứa: nhà không hỏng thì trả đủ cọc."
+  ],
+  [
+   "zd5",
+   "luo",
+   "Keo kiệt có tiếng, theo lời cô Lâm."
+  ],
+  [
+   "zdB",
+   "luo",
+   "Là con trai bà Ngô."
+  ],
+  [
+   "zdC",
+   "luo",
+   "Là con trai bà Ngô."
+  ],
+  [
+   "za8",
+   "wu",
+   "Bảo khu nhà \"yên tĩnh lắm\", vì bà không nghe thấy gì."
+  ],
+  [
+   "zb9",
+   "wu",
+   "Hay nấu chè cho hàng xóm."
+  ],
+  [
+   "zbB",
+   "wu",
+   "Phòng bạn thuê từng là phòng học của con trai bà."
+  ],
+  [
+   "zc8",
+   "wu",
+   "Đêm nào cũng nghe chương trình mà ông nhà bà thích."
+  ],
+  [
+   "zc5",
+   "kai",
+   "Đánh trống nhưng luôn đeo tai nghe. Làm ca đêm ở cửa hàng tiện lợi."
+  ],
+  [
+   "zd9",
+   "tiao",
+   "Chỉ nghe sự việc, không nghe lời chê bai."
+  ],
+  [
+   "zd5",
+   "lin",
+   "Biết cách xin hòa giải miễn phí ở văn phòng quận."
+  ],
+  [
+   "zc2",
+   "an",
+   "Từng rất hồi hộp khi nói chuyện với hàng xóm lần đầu."
+  ],
+  [
+   "ya1",
+   "lin",
+   "Đã qua năm mươi trận bão, vẫn lo ba con cá trong tủ lạnh."
+  ],
+  [
+   "ya5",
+   "he",
+   "Trời bão mà có người trò chuyện là không sợ."
+  ],
+  [
+   "ya2",
+   "xiang",
+   "Hay rủ rê chuyện nguy hiểm, nhưng nghe lời can."
+  ],
+  [
+   "yb4",
+   "zhou",
+   "Không cho xóa lời chê của khách."
+  ],
+  [
+   "ybB",
+   "zhou",
+   "Dán lời khách lên tường quán."
+  ],
+  [
+   "yb7",
+   "pan",
+   "Tự hẹn giờ để kiểm tra lời hứa của quán."
+  ],
+  [
+   "ybA",
+   "pan",
+   "Đổi thành năm sao, nhưng giữ lại lời chê cũ."
+  ],
+  [
+   "yc7",
+   "chen",
+   "Trúng chiếc nồi cơm điện mười người ăn."
+  ],
+  [
+   "ycA",
+   "chen",
+   "Viết công thức nấu cơm như viết công văn."
+  ],
+  [
+   "ycB",
+   "jie",
+   "Được tặng quà là tưởng sắp bị đuổi việc."
+  ],
+  [
+   "yc4",
+   "gm",
+   "Ghi lại những câu hay của nhân viên."
+  ],
+  [
+   "yd2",
+   "lan",
+   "Lần đầu va xe, run tới mức không bấm nổi điện thoại."
+  ],
+  [
+   "ydB",
+   "lan",
+   "Rủ cả khu phố viết \"慢慢來，安全第一\" cho người giao hàng."
+  ],
+  [
+   "yd6",
+   "jing",
+   "Nhắc người bị thương đi khám dù thấy ổn."
+  ],
+  [
+   "ye6",
+   "guard2",
+   "Cưới cô y tá ở phòng khám."
+  ],
+  [
+   "ye6",
+   "hu",
+   "Quen chồng lúc anh tới khám cảm."
+  ],
+  [
+   "ye5",
+   "hang",
+   "Nhớ chữ ký của từng khách hàng."
+  ],
+  [
+   "ye4",
+   "fa",
+   "Nói nhiều nhưng tay kéo rất chắc."
+  ],
+  [
+   "yf3",
+   "wen",
+   "Thấy đồ ngọt là tưởng của mình."
+  ],
+  [
+   "yf6",
+   "wen",
+   "Sợ nóng, ngày nghỉ là bật máy lạnh cả ngày."
+  ],
+  [
+   "yfB",
+   "wu",
+   "Mang nồi chè xuống tận Cao Hùng."
+  ],
+  [
+   "yfB",
+   "luo",
+   "Đi cùng mẹ xuống Cao Hùng."
+  ],
+  [
+   "na5",
+   "fang",
+   "Ngày trước năm nào cũng quên sinh nhật con gái."
+  ],
+  [
+   "naA",
+   "fang",
+   "Con gái hẹn ông đi bộ ngày Chủ nhật."
+  ],
+  [
+   "naB",
+   "mi",
+   "Làm cửa hàng trưởng mười năm."
+  ],
+  [
+   "na2",
+   "dou",
+   "Mẹ làm y tá ở bệnh viện đối diện."
+  ],
+  [
+   "nb5",
+   "cui",
+   "Giữ chiếc radio của chồng mười năm không dám bật."
+  ],
+  [
+   "nb6",
+   "cui",
+   "Quen chồng ở bờ biển, từng biết nhảy."
+  ],
+  [
+   "nbB",
+   "cuix",
+   "Lần đầu xin nghỉ một ngày để ở với mẹ."
+  ],
+  [
+   "nc2",
+   "qiu",
+   "Hai mươi năm trước từng nghe thấy tiếng máy ấy."
+  ],
+  [
+   "ncA",
+   "hong",
+   "Dán giấy: ai cũng được bấm nút dừng."
+  ],
+  [
+   "nc6",
+   "ji",
+   "Đã kiểm tra ba mươi nhà máy."
+  ],
+  [
+   "nd6",
+   "lv",
+   "Giữ một hũ sốt bí mật ba mươi năm."
+  ],
+  [
+   "ndB",
+   "lv",
+   "Treo thêm một tấm biển: 阿福麵."
+  ],
+  [
+   "nd5",
+   "gu",
+   "Viết chuyên mục ẩm thực hai mươi năm."
+  ],
+  [
+   "nd3",
+   "min",
+   "Nhớ rõ từng bài phê bình của ông Cố."
+  ],
+  [
+   "ne2",
+   "du",
+   "Không bao giờ khóc, chỉ có bụi và phấn hoa."
+  ],
+  [
+   "ne6",
+   "jian",
+   "Vẫn quen dọn hai cái chén."
+  ],
+  [
+   "ne4",
+   "bai",
+   "Biết dỗ mèo, không biết an ủi người."
+  ],
+  [
+   "nf4",
+   "ge",
+   "Bố ông từng đào vàng ở Cửu Phần."
+  ],
+  [
+   "nfA",
+   "mei",
+   "Có một ngày không chụp tấm nào cho mình."
+  ],
+  [
+   "nf1",
+   "tu",
+   "Lái đường núi ba mươi năm."
+  ],
+  [
+   "ng2",
+   "xua",
+   "Nghe núi, không nghe dự báo thời tiết."
+  ],
+  [
+   "ng5",
+   "xu",
+   "Phát trực tiếp vì sợ không ai nhớ ngọn núi này."
+  ],
+  [
+   "ng4",
+   "jin",
+   "Ngửi một cái là biết trà hái vội."
+  ],
+  [
+   "nh1",
+   "wenx",
+   "Nói \"suỵt\" ở thư viện hai mươi năm."
+  ],
+  [
+   "nh3",
+   "tang",
+   "Năm nào cũng thay bìa bọc cho cuốn sách mượn."
+  ],
+  [
+   "nhB",
+   "qi",
+   "Đọc tới trang 117 thì về nhà ôm mẹ."
+  ],
+  [
+   "ni5",
+   "xia",
+   "Lâu rồi không ăn cơm cùng mọi người."
+  ],
+  [
+   "niA",
+   "mo",
+   "Hỏi tên bạn, không hỏi con số."
+  ],
+  [
+   "ni1",
+   "bu",
+   "Nói gì cũng như qua bộ đàm."
+  ],
+  [
+   "nj1",
+   "shen",
+   "Bán bánh hành hai mươi năm."
+  ],
+  [
+   "nj3",
+   "ding",
+   "Hay thở dài, nhưng chưa phạt ai ngày đầu tiên."
+  ],
+  [
+   "nj2",
+   "ju",
+   "Vị khách đầu tiên của xe bánh mì."
+  ],
+  [
+   "qa5",
+   "jia",
+   "Tháng nào cũng đi thăm em gái, ba mươi năm rồi."
+  ],
+  [
+   "qb1",
+   "lan2",
+   "Con chó của anh tên là 沒關係."
+  ],
+  [
+   "qb4",
+   "du2",
+   "Trông sạp giúp mẹ, sợ nhất môn Toán."
+  ],
+  [
+   "qcA",
+   "mama",
+   "Cất tấm thiệp ở chỗ không ai được đụng tới."
+  ],
+  [
+   "qdB",
+   "pai",
+   "Từng định chen hàng, giờ thì không."
+  ],
+  [
+   "qd4",
+   "jin2",
+   "Mẹ cô cũng tiếc không dám dùng phiếu quà tặng."
+  ],
+  [
+   "qe2",
+   "ling",
+   "Câu lạc bộ ngắm sao từng chỉ có một mình bạn ấy."
+  ],
+  [
+   "qeA",
+   "chun",
+   "Mang guitar lên sân thượng chơi cho sao Thổ nghe."
+  ],
+  [
+   "qf5",
+   "gao",
+   "Trung thu này là lần đầu chú không có vợ bên cạnh."
+  ],
+  [
+   "qf2",
+   "yuan",
+   "Tên là Tròn, nên tự nhận là mặt trăng."
+  ],
+  [
+   "qg4",
+   "jia2",
+   "Bà ngoại là người Việt, dạo này chỉ nói tiếng Việt."
+  ],
+  [
+   "ra5",
+   "pan2",
+   "Mười tám tuổi từng muốn đi xa, mà không được đi."
+  ],
+  [
+   "ra4",
+   "ba2",
+   "Tự tra hết chi phí du học trước cả khi con hỏi."
+  ],
+  [
+   "rb3",
+   "shen2",
+   "Trồng hoa ở mảnh đất trống suốt ba năm."
+  ],
+  [
+   "rbA",
+   "ma2",
+   "Lén tưới hoa giúp bà Thẩm."
+  ],
+  [
+   "rcB",
+   "yao",
+   "Đứng quầy mười năm, dán nhiều cảnh báo mà ít người đọc."
+  ],
+  [
+   "rd4",
+   "mapo",
+   "Từng giành quyền chọn một chữ trong tên con trai."
+  ],
+  [
+   "rd3",
+   "yuemu",
+   "Đợi ngoài bệnh viện tám tiếng hôm cháu ra đời."
+  ],
+  [
+   "re5",
+   "baba",
+   "Luôn đợi khách mở cửa nhà rồi mới lái đi."
+  ],
+  [
+   "re4",
+   "xiaomei",
+   "Đã gọi lại cho mẹ lúc ba giờ sáng."
+  ],
+  [
+   "rf4",
+   "zhaot",
+   "Con thỏ ngọc là của mẹ bà để lại."
+  ],
+  [
+   "rf2",
+   "luf",
+   "Từng làm rơi thỏ ngọc mà không dám nói."
+  ],
+  [
+   "rf5",
+   "zhao",
+   "Lần đầu biết im lặng không phải là đồng ý."
+  ],
+  [
+   "rg3",
+   "xiaoqin",
+   "Muốn làm ca sĩ, bố không cho."
+  ],
+  [
+   "rg5",
+   "xiubiao",
+   "Tới đây ba mươi năm trước, lỡ chuyến xe về."
+  ],
+  [
+   "rh5",
+   "ouyang",
+   "Ngày trẻ từng mở tiệm giày ở chính căn nhà này."
+  ],
+  [
+   "rh4",
+   "aman",
+   "Tính tiền cho người khác suốt tám năm."
+  ],
+  [
+   "ri2",
+   "qiao",
+   "Thích ngày mưa, và rất thương mẹ."
+  ],
+  [
+   "rj5",
+   "guan",
+   "Dẫn đoàn hai mươi năm, có một lần không quên được."
+  ],
+  [
+   "rj4",
+   "ke",
+   "Đi leo núi vì xem ảnh trên mạng."
+  ],
+  [
+   "sa4",
+   "gongren",
+   "Có đứa cháu cũng uống nước sông."
+  ],
+  [
+   "sa3",
+   "laojizhe",
+   "Năm nào cũng gửi thiệp cho gia đình mình từng viết sai."
+  ],
+  [
+   "sb3",
+   "ludao",
+   "Cái ghế trống trong phim là của cha ông."
+  ],
+  [
+   "sc1",
+   "dongshi",
+   "Cha ông từng đẩy xe đạp đi bán sữa."
+  ],
+  [
+   "sd2",
+   "ayiyh",
+   "Dạy quốc văn bốn mươi năm, sống một mình."
+  ],
+  [
+   "se4",
+   "liye",
+   "Từng chơi cờ mỗi ngày với em trai."
+  ],
+  [
+   "sf2",
+   "wuzhu",
+   "Được mẹ khắc chiều cao lên cột bếp từ nhỏ."
+  ],
+  [
+   "sf4",
+   "nver",
+   "Luôn ghi nhà cũ là địa chỉ thường trú."
+  ],
+  [
+   "sg4",
+   "fangjie",
+   "Mài gỗ từ năm mười tám tuổi."
+  ],
+  [
+   "sh1",
+   "zhuren",
+   "Bốn năm trước từng báo sai một cơn bão."
+  ],
+  [
+   "si3",
+   "sunnv",
+   "Nhớ kẽ móng tay bà lúc nào cũng có màu xanh."
+  ],
+  [
+   "sj1",
+   "beigao",
+   "Có con gái sáu tuổi."
+  ],
+  [
+   "sj3",
+   "jiancha",
+   "Sợ mình đang nhìn người theo \"kiểu\"."
+  ],
+  [
+   "ta1",
+   "qin",
+   "Có con thỏ ngọc thứ hai, bà nội để lại."
+  ],
+  [
+   "ta5",
+   "bing",
+   "Giữ con thỏ thứ ba, và mười hai năm không dám gõ cửa."
+  ],
+  [
+   "tb2",
+   "linjing",
+   "Vợ mất sớm, mấy bài con hát là của vợ."
+  ],
+  [
+   "tb3",
+   "xiubiao",
+   "Tháng nào cũng sửa đồng hồ cho người đã quên mình."
+  ],
+  [
+   "tc5",
+   "dianzhang",
+   "Từng định mở quán tên \"Đợi một chút\"."
+  ],
+  [
+   "td4",
+   "qiao",
+   "Trúng tuyển ở Cao Hùng."
+  ],
+  [
+   "td3",
+   "qiao",
+   "Luôn che ô nghiêng về phía người khác."
+  ],
+  [
+   "te2",
+   "lieren",
+   "Người Bunun, coi núi là phòng khách nhà mình."
+  ],
+  [
+   "te5",
+   "guan",
+   "Năm nào cũng quay lại nơi mất Tiểu Lâm."
+  ],
+  [
+   "tf2",
+   "xiaozhang",
+   "Đã viết mười lăm lá thư cầu cứu."
+  ],
+  [
+   "tf5",
+   "laoban2",
+   "Học phí ngày nhỏ là một rổ cá dưới sông."
+  ]
+ ]
+};
+window.AGAIN_DATA = [
+ {
+  "id": "zu-mai",
+  "name": "租 thuê ≠ 買 mua",
+  "note": "租 là thuê, trả tiền từng tháng. 買 là mua, thành của mình.",
+  "on": [
+   "對，我要買那間套房。",
+   "我想買您的房子，請問怎麼賣？",
+   "我要買你的房子。"
+  ],
+  "q": [
+   {
+    "who": "xiang",
+    "l": [
+     "欸，我表妹要來台北念書半年，住的地方怎麼辦？",
+     "Èi, wǒ biǎo mèi yào lái Tái Běi niàn shū bàn nián, zhù de dì fāng zěn me bàn?",
+     "Ê, em họ mình sắp tới Đài Bắc học nửa năm, chỗ ở tính sao đây?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "在學校附近租一間吧。",
+       "Zài xué xiào fù jìn zū yì jiān ba.",
+       "Thuê một phòng gần trường đi."
+      ],
+      "r": [
+       "對耶，我幫她找找看！",
+       "Duì ye, wǒ bāng tā zhǎo zhǎo kàn!",
+       "Đúng rồi, để mình tìm giúp nó!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "在學校附近買一間吧。",
+       "Zài xué xiào fù jìn mǎi yì jiān ba.",
+       "Mua một căn gần trường đi."
+      ],
+      "r": [
+       "買？半年而已，也太誇張了吧！",
+       "Mǎi? Bàn nián ér yǐ, yě tài kuā zhāng le ba!",
+       "Mua? Có nửa năm thôi mà, quá lố rồi!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "an",
+    "l": [
+     "那個……我只在這裡住一年，不好意思，你覺得怎麼做比較好？",
+     "Nà ge… wǒ zhǐ zài zhè lǐ zhù yì nián, bù hǎo yì si, nǐ jué de zěn me zuò bǐ jiào hǎo?",
+     "Ờm… mình chỉ ở đây một năm, ngại quá, theo bạn thì làm thế nào hơn?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "租房子比較好。",
+       "Zū fáng zi bǐ jiào hǎo.",
+       "Thuê nhà thì hơn."
+      ],
+      "r": [
+       "我也這樣想，謝謝你。",
+       "Wǒ yě zhè yàng xiǎng, xiè xie nǐ.",
+       "Mình cũng nghĩ vậy, cảm ơn bạn."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "買房子比較好。",
+       "Mǎi fáng zi bǐ jiào hǎo.",
+       "Mua nhà thì hơn."
+      ],
+      "r": [
+       "呃……我沒有那麼多錢耶。",
+       "È… wǒ méi yǒu nà me duō qián ye.",
+       "Ờ… mình đâu có nhiều tiền thế."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ling-bao",
+  "name": "另外算 tính riêng ≠ 包在裡面 gồm luôn",
+  "note": "包在裡面 là đã gồm trong giá. 另外算 là phải trả thêm.",
+  "on": [
+   "所以電費也包在裡面，對嗎？",
+   "既然都包含在內，那我冷氣可以整天開著囉？",
+   "水和電都不用錢，對嗎？"
+  ],
+  "q": [
+   {
+    "who": "qing",
+    "l": [
+     "哇，旅館說早餐要另外算耶！所以早餐要不要錢？",
+     "Wā, lǚ guǎn shuō zǎo cān yào lìng wài suàn ye! Suǒ yǐ zǎo cān yào bú yào qián?",
+     "Oa, khách sạn bảo bữa sáng tính riêng! Vậy bữa sáng có mất tiền không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "要，早餐要再付錢。",
+       "Yào, zǎo cān yào zài fù qián.",
+       "Có, bữa sáng phải trả thêm."
+      ],
+      "r": [
+       "那我自己帶麵包好了！",
+       "Nà wǒ zì jǐ dài miàn bāo hǎo le!",
+       "Thế mình tự mang bánh mì vậy!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "不用，早餐不用錢。",
+       "Bú yòng, zǎo cān bú yòng qián.",
+       "Không, bữa sáng miễn phí."
+      ],
+      "r": [
+       "可是他們說「另外算」耶……",
+       "Kě shì tā mén shuō “lìng wài suàn” ye…",
+       "Nhưng họ bảo \"tính riêng\" mà…"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "lian",
+    "l": [
+     "那個……房東說網路包在裡面。我還要再付網路費嗎……？",
+     "Nà ge… fáng dōng shuō wǎng lù bāo zài lǐ miàn. Wǒ hái yào zài fù wǎng lù fèi ma…?",
+     "Ờm… chủ nhà bảo mạng gồm trong đó rồi. Chị còn phải trả tiền mạng nữa không…?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "不用，已經算在房租裡了。",
+       "Bú yòng, yǐ jīng suàn zài fáng zū lǐ le.",
+       "Không ạ, đã tính trong tiền nhà rồi."
+      ],
+      "r": [
+       "太好了……謝謝你。",
+       "Tài hǎo le… xiè xie nǐ.",
+       "Tốt quá… cảm ơn em."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "要，網路費要再付。",
+       "Yào, wǎng lù fèi yào zài fù.",
+       "Có ạ, tiền mạng phải trả thêm."
+      ],
+      "r": [
+       "咦……可是，是包在裡面的……",
+       "Yí… kě shì, shì bāo zài lǐ miàn de…",
+       "Ơ… nhưng mà, gồm trong đó rồi mà…"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kong",
+  "name": "空房間 phòng trống ≠ 有空 rảnh",
+  "note": "有空 nói về người: có thời gian rảnh. 空房間 nói về phòng: chưa có ai ở.",
+  "on": [
+   "我有空房間。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "星期天要包水餃啦！你可不可以來？",
+     "Xīng qí tiān yào bāo shuǐ jiǎo la! Nǐ kě bù kě yǐ lái?",
+     "Chủ nhật gói sủi cảo đấy! Cháu tới được không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "可以，我星期天有空。",
+       "Kě yǐ, wǒ xīng qí tiān yǒu kòng.",
+       "Được ạ, Chủ nhật cháu rảnh."
+      ],
+      "r": [
+       "好好好，要多吃一點喔！",
+       "Hǎo hǎo hǎo, yào duō chī yì diǎn o!",
+       "Tốt tốt tốt, phải ăn nhiều vào nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "可以，我星期天有空房間。",
+       "Kě yǐ, wǒ xīng qí tiān yǒu kōng fáng jiān.",
+       "Được ạ, Chủ nhật cháu có phòng trống."
+      ],
+      "r": [
+       "哎唷，阿姨不是要租房間啦！",
+       "Āi yō, ā yí bú shì yào zū fáng jiān la!",
+       "Ối dào, cô có thuê phòng đâu!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "ye",
+    "l": [
+     "您好！我有個客人今天就要搬，您那邊的公寓有沒有房間？",
+     "Nín hǎo! Wǒ yǒu ge kè rén jīn tiān jiù yào bān, nín nà biān de gōng yù yǒu méi yǒu fáng jiān?",
+     "Chào bạn! Tôi có khách muốn dọn vào ngay hôm nay, chung cư chỗ bạn còn phòng không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "有，二樓有一間空房間。",
+       "Yǒu, èr lóu yǒu yì jiān kōng fáng jiān.",
+       "Có, tầng hai còn một phòng trống."
+      ],
+      "r": [
+       "太棒了，您運氣真好，我也是！",
+       "Tài bàng le, nín yùn qì zhēn hǎo, wǒ yě shì!",
+       "Tuyệt quá, bạn may thật, tôi cũng thế!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "有，二樓很有空。",
+       "Yǒu, èr lóu hěn yǒu kòng.",
+       "Có, tầng hai rất rảnh."
+      ],
+      "r": [
+       "呃，我是問房間，不是問時間……",
+       "È, wǒ shì wèn fáng jiān, bú shì wèn shí jiān…",
+       "Ờ, tôi hỏi phòng chứ không hỏi thời gian…"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zhaodao",
+  "name": "我找到… Tôi tìm được… (đúng thứ tự)",
+  "note": "Người tìm đứng trước, thứ tìm được đứng sau: 我找到房子了.",
+  "on": [
+   "房子已經找到我了。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "你昨天說鑰匙不見了，現在呢？",
+     "Nǐ zuó tiān shuō yào shi bú jiàn le, xiàn zài ne?",
+     "Hôm qua cháu bảo mất chìa khóa, giờ sao rồi?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我找到鑰匙了，在書包裡。",
+       "Wǒ zhǎo dào yào shi le, zài shū bāo lǐ.",
+       "Cháu tìm thấy chìa khóa rồi, ở trong cặp."
+      ],
+      "r": [
+       "哎唷，嚇死阿姨了啦！",
+       "Āi yō, xià sǐ ā yí le la!",
+       "Ối dào, làm cô hết hồn!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "鑰匙找到我了，在書包裡。",
+       "Yào shi zhǎo dào wǒ le, zài shū bāo lǐ.",
+       "Chìa khóa tìm thấy cháu rồi, ở trong cặp."
+      ],
+      "r": [
+       "哎唷，鑰匙會走路喔？",
+       "Āi yō, yào shi huì zǒu lù o?",
+       "Ối dào, chìa khóa biết đi à?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "an",
+    "l": [
+     "不好意思，請問你後來有新工作了嗎？",
+     "Bù hǎo yì si, qǐng wèn nǐ hòu lái yǒu xīn gōng zuò le ma?",
+     "Xin lỗi, cho mình hỏi sau đó bạn có việc mới chưa?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "有，我找到工作了。",
+       "Yǒu, wǒ zhǎo dào gōng zuò le.",
+       "Có, mình tìm được việc rồi."
+      ],
+      "r": [
+       "太好了，恭喜你！",
+       "Tài hǎo le, gōng xǐ nǐ!",
+       "Tốt quá, chúc mừng bạn!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "有，工作找到我了。",
+       "Yǒu, gōng zuò zhǎo dào wǒ le.",
+       "Có, công việc tìm được mình rồi."
+      ],
+      "r": [
+       "那個……是你找到工作吧？",
+       "Nà ge… shì nǐ zhǎo dào gōng zuò ba?",
+       "Ờm… là bạn tìm được việc chứ nhỉ?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huai",
+  "name": "東西壞了 đồ hỏng ≠ 我壞了 tôi hỏng",
+  "note": "壞了 đi với thứ bị hỏng: 冷氣壞了. Nói 我壞了 thành ra chính bạn bị hỏng.",
+  "on": [
+   "好，我壞了會跟您說。"
+  ],
+  "q": [
+   {
+    "who": "wu",
+    "l": [
+     "你怎麼一直流汗？奶奶看了好擔心！",
+     "Nǐ zěn me yì zhí liú hàn? Nǎi nǎi kàn le hǎo dān xīn!",
+     "Sao cháu cứ đổ mồ hôi thế? Bà nhìn mà lo quá!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "冷氣壞了，房間很熱。",
+       "Lěng qì huài le, fáng jiān hěn rè.",
+       "Máy lạnh hỏng rồi, phòng nóng lắm ạ."
+      ],
+      "r": [
+       "來來來，奶奶有電風扇！",
+       "Lái lái lái, nǎi nǎi yǒu diàn fēng shàn!",
+       "Lại đây lại đây, bà có quạt!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我壞了，房間很熱。",
+       "Wǒ huài le, fáng jiān hěn rè.",
+       "Cháu hỏng rồi, phòng nóng lắm ạ."
+      ],
+      "r": [
+       "你說什麼？你壞了？要看醫生嗎？",
+       "Nǐ shuō shén me? Nǐ huài le? Yào kàn yī shēng ma?",
+       "Cháu nói gì? Cháu hỏng? Có phải đi khám không?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "lin",
+    "l": [
+     "你昨天怎麼都沒有接電話啦？",
+     "Nǐ zuó tiān zěn me dōu méi yǒu jiē diàn huà la?",
+     "Hôm qua sao cháu không nghe máy gì cả?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "對不起，我的手機壞了。",
+       "Duì bù qǐ, wǒ de shǒu jī huài le.",
+       "Xin lỗi cô, điện thoại cháu hỏng."
+      ],
+      "r": [
+       "這樣喔，快拿去修啦！",
+       "Zhè yàng o, kuài ná qù xiū la!",
+       "Thế à, mau mang đi sửa đi!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "對不起，我壞了。",
+       "Duì bù qǐ, wǒ huài le.",
+       "Xin lỗi cô, cháu hỏng rồi."
+      ],
+      "r": [
+       "哎唷，你哪裡壞了啦？",
+       "Āi yō, nǐ nǎ lǐ huài le la?",
+       "Ối dào, cháu hỏng chỗ nào?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tui",
+  "name": "退錢給我 trả lại tiền cho tôi",
+  "note": "Ai đang giữ tiền thì người đó 退. Chủ nhà 退押金給我, quán 退錢給客人.",
+  "on": [
+   "好，那天我會退押金給您。"
+  ],
+  "q": [
+   {
+    "who": "an",
+    "l": [
+     "不好意思，我買的外套太小，店員把錢還我了。這個中文怎麼說？",
+     "Bù hǎo yì si, wǒ mǎi de wài tào tài xiǎo, diàn yuán bǎ qián huán wǒ le. Zhè ge zhōng wén zěn me shuō?",
+     "Xin lỗi, áo khoác mình mua bị nhỏ, nhân viên trả lại tiền cho mình. Tiếng Trung nói thế nào nhỉ?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "店員退錢給你。",
+       "Diàn yuán tuì qián gěi nǐ.",
+       "Nhân viên trả lại tiền cho bạn."
+      ],
+      "r": [
+       "原來如此，謝謝！",
+       "Yuán lái rú cǐ, xiè xie!",
+       "Ra là vậy, cảm ơn nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你退錢給店員。",
+       "Nǐ tuì qián gěi diàn yuán.",
+       "Bạn trả lại tiền cho nhân viên."
+      ],
+      "r": [
+       "那個……錢在我這裡耶。",
+       "Nà ge… qián zài wǒ zhè lǐ ye.",
+       "Ờm… tiền đang ở chỗ mình mà."
+      ]
+     }
+    ]
+   },
+   {
+    "who": "wu",
+    "l": [
+     "收音機店說，賣給奶奶的電池是壞的。奶奶的錢怎麼辦？",
+     "Shōu yīn jī diàn shuō, mài gěi nǎi nǎi de diàn chí shì huài de. Nǎi nǎi de qián zěn me bàn?",
+     "Tiệm đài bảo cục pin bán cho bà bị hỏng. Tiền của bà thì sao?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "老闆應該退錢給您。",
+       "Lǎo bǎn yīng gāi tuì qián gěi nín.",
+       "Ông chủ phải trả lại tiền cho bà."
+      ],
+      "r": [
+       "好好好，奶奶明天去拿！",
+       "Hǎo hǎo hǎo, nǎi nǎi míng tiān qù ná!",
+       "Tốt tốt tốt, mai bà đi lấy!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "您應該退錢給老闆。",
+       "Nín yīng gāi tuì qián gěi lǎo bǎn.",
+       "Bà phải trả lại tiền cho ông chủ."
+      ],
+      "r": [
+       "你說什麼？奶奶還要再給他錢？",
+       "Nǐ shuō shén me? Nǎi nǎi hái yào zài gěi tā qián?",
+       "Cháu nói gì? Bà còn phải đưa thêm tiền cho ông ta?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shuizhao",
+  "name": "睡不著 không ngủ được ≠ 睡著了 đã ngủ",
+  "note": "睡著了 là đã ngủ được. Muốn ngủ mà không được là 睡不著.",
+  "on": [
+   "因為我已經睡覺了。",
+   "因為我睡著了。"
+  ],
+  "q": [
+   {
+    "who": "wu",
+    "l": [
+     "半夜兩點，你的燈怎麼還亮著？",
+     "Bàn yè liǎng diǎn, nǐ de dēng zěn me hái liàng zhe?",
+     "Hai giờ đêm rồi, sao đèn phòng cháu còn sáng?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我睡不著，起來看書。",
+       "Wǒ shuì bú zháo, qǐ lái kàn shū.",
+       "Cháu không ngủ được, dậy đọc sách ạ."
+      ],
+      "r": [
+       "奶奶給你熱牛奶，不急不急！",
+       "Nǎi nǎi gěi nǐ rè niú nǎi, bù jí bù jí!",
+       "Bà cho cháu sữa nóng, không vội không vội!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我睡著了，起來看書。",
+       "Wǒ shuì zháo le, qǐ lái kàn shū.",
+       "Cháu ngủ rồi, dậy đọc sách ạ."
+      ],
+      "r": [
+       "你說什麼？睡著了還能看書？",
+       "Nǐ shuō shén me? Shuì zháo le hái néng kàn shū?",
+       "Cháu nói gì? Ngủ rồi mà còn đọc sách được?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "kai",
+    "l": [
+     "真的假的？昨天電影那麼好看，你怎麼不知道結局？",
+     "Zhēn de jiǎ de? Zuó tiān diàn yǐng nà me hǎo kàn, nǐ zěn me bù zhī dào jié jú?",
+     "Thật hay đùa? Phim hôm qua hay thế mà sao bạn không biết đoạn kết?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我太累，看到一半就睡著了。",
+       "Wǒ tài lèi, kàn dào yí bàn jiù shuì zháo le.",
+       "Mệt quá, xem được nửa chừng thì mình ngủ mất."
+      ],
+      "r": [
+       "沒事沒事，我再陪你看一次！",
+       "Méi shì méi shì, wǒ zài péi nǐ kàn yí cì!",
+       "Không sao không sao, mình xem lại với bạn!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我太累，看到一半就睡不著。",
+       "Wǒ tài lèi, kàn dào yí bàn jiù shuì bú zháo.",
+       "Mệt quá, xem được nửa chừng thì mình không ngủ được."
+      ],
+      "r": [
+       "睡不著？那你應該看完了吧！",
+       "Shuì bú zháo? Nà nǐ yīng gāi kàn wán le ba!",
+       "Không ngủ được? Thế thì phải xem hết rồi chứ!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hao-dian",
+  "name": "五號 ngày mùng 5 ≠ 五點 5 giờ",
+  "note": "號 đi với ngày trong tháng hoặc số thứ tự. 點 là giờ.",
+  "on": [
+   "五號太早了，我八點才起床。",
+   "今天二十號。",
+   "我三十號，生日快到了。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "你下班是幾點啦？阿姨煮飯等你！",
+     "Nǐ xià bān shì jǐ diǎn la? Ā yí zhǔ fàn děng nǐ!",
+     "Mấy giờ cháu tan làm? Cô nấu cơm chờ!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "六點，謝謝阿姨。",
+       "Liù diǎn, xiè xie ā yí.",
+       "Sáu giờ ạ, cảm ơn cô."
+      ],
+      "r": [
+       "好，六點準時開飯！",
+       "Hǎo, liù diǎn zhǔn shí kāi fàn!",
+       "Được, đúng sáu giờ ăn cơm!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "六號，謝謝阿姨。",
+       "Liù hào, xiè xie ā yí.",
+       "Mùng sáu ạ, cảm ơn cô."
+      ],
+      "r": [
+       "六號？哎唷，飯都壞掉了啦！",
+       "Liù hào? Āi yō, fàn dōu huài diào le la!",
+       "Mùng sáu? Ối dào, cơm thiu mất rồi!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "luo",
+    "l": [
+     "這個月水費，哪一天給我？寫清楚。",
+     "Zhè ge yuè shuǐ fèi, nǎ yì tiān gěi wǒ? Xiě qīng chu.",
+     "Tiền nước tháng này, hôm nào đưa tôi? Viết cho rõ."
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "十號給您。",
+       "Shí hào gěi nín.",
+       "Mùng mười tôi đưa ông."
+      ],
+      "r": [
+       "好。我記下來。",
+       "Hǎo. Wǒ jì xià lái.",
+       "Được. Tôi ghi lại."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "十點給您。",
+       "Shí diǎn gěi nín.",
+       "Mười giờ tôi đưa ông."
+      ],
+      "r": [
+       "十點？我問的是哪一天。",
+       "Shí diǎn? Wǒ wèn de shì nǎ yì tiān.",
+       "Mười giờ? Tôi hỏi ngày nào."
+      ]
+     }
+    ]
+   },
+   {
+    "who": "guard",
+    "l": [
+     "少年仔，你的包裹在架子上，幾號的？伯伯幫你拿！",
+     "Shào nián zǎi, nǐ de bāo guǒ zài jià zi shàng, jǐ hào de? Bó bo bāng nǐ ná!",
+     "Cậu trẻ, bưu kiện của cậu trên kệ, số mấy? Bác lấy cho!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "二十七號，謝謝伯伯。",
+       "Èr shí qī hào, xiè xie bó bo.",
+       "Số hai mươi bảy, cảm ơn bác."
+      ],
+      "r": [
+       "哈哈，有了，在這裡！",
+       "Hā hā, yǒu le, zài zhè lǐ!",
+       "Ha ha, có rồi, đây này!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "二十七點，謝謝伯伯。",
+       "Èr shí qī diǎn, xiè xie bó bo.",
+       "Hai mươi bảy giờ, cảm ơn bác."
+      ],
+      "r": [
+       "哈哈，一天只有二十四個小時啦！",
+       "Hā hā, yì tiān zhǐ yǒu èr shí sì ge xiǎo shí la!",
+       "Ha ha, một ngày có hai mươi bốn tiếng thôi!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tingdao",
+  "name": "聽到 tự nghe thấy ≠ 聽說 nghe người ta kể",
+  "note": "聽到 là tai mình nghe thấy tiếng. 聽說 là nghe người khác kể lại.",
+  "on": [
+   "我聽說了，是奶奶。"
+  ],
+  "q": [
+   {
+    "who": "an",
+    "l": [
+     "不好意思，剛剛外面砰的一聲，你那邊也有嗎？",
+     "Bù hǎo yì si, gāng gāng wài miàn pēng de yì shēng, nǐ nà biān yě yǒu ma?",
+     "Xin lỗi, vừa nãy ngoài kia \"rầm\" một tiếng, bên bạn có nghe không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "有，我也聽到了。",
+       "Yǒu, wǒ yě tīng dào le.",
+       "Có, mình cũng nghe thấy."
+      ],
+      "r": [
+       "那個……我們一起下去看看吧。",
+       "Nà ge… wǒ mén yì qǐ xià qù kàn kan ba.",
+       "Ờm… mình cùng xuống xem đi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "有，我也聽說了。",
+       "Yǒu, wǒ yě tīng shuō le.",
+       "Có, mình cũng nghe kể rồi."
+      ],
+      "r": [
+       "聽說？是誰跟你說的？",
+       "Tīng shuō? Shì shuí gēn nǐ shuō de?",
+       "Nghe kể? Ai kể với bạn?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "lin",
+    "l": [
+     "巷口那家麵店要關了，你怎麼知道的？",
+     "Xiàng kǒu nà jiā miàn diàn yào guān le, nǐ zěn me zhī dào de?",
+     "Tiệm mì đầu hẻm sắp đóng cửa, sao cháu biết?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我聽說的，鄰居告訴我。",
+       "Wǒ tīng shuō de, lín jū gào sù wǒ.",
+       "Cháu nghe kể ạ, hàng xóm bảo cháu."
+      ],
+      "r": [
+       "唉，阿姨吃了二十年耶。",
+       "Āi, ā yí chī le èr shí nián ye.",
+       "Ôi, cô ăn ở đó hai mươi năm rồi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我聽到的，麵店在關門。",
+       "Wǒ tīng dào de, miàn diàn zài guān mén.",
+       "Cháu nghe thấy ạ, tiệm mì đang đóng cửa."
+      ],
+      "r": [
+       "關門有聲音喔？是下個月才關啦！",
+       "Guān mén yǒu shēng yīn o? Shì xià ge yuè cái guān la!",
+       "Đóng tiệm mà có tiếng à? Tháng sau mới đóng cơ!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yang",
+  "name": "養寵物 nuôi thú ≠ 照顧老人 chăm người già",
+  "note": "養 dùng cho thú cưng, cây, con nhỏ. Với người lớn tuổi hoặc người ốm dùng 照顧.",
+  "on": [
+   "為什麼不能養老人家？"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "你朋友怎麼每個週末都回家啦？",
+     "Nǐ péng you zěn me měi ge zhōu mò dōu huí jiā la?",
+     "Sao bạn cháu cuối tuần nào cũng về nhà thế?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "他要照顧爺爺。",
+       "Tā yào zhào gù yé ye.",
+       "Bạn ấy phải chăm ông ạ."
+      ],
+      "r": [
+       "真孝順，阿姨煮湯給他帶回去！",
+       "Zhēn xiào shùn, ā yí zhǔ tāng gěi tā dài huí qù!",
+       "Hiếu thảo quá, cô nấu canh cho nó mang về!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "他在家養爺爺。",
+       "Tā zài jiā yǎng yé ye.",
+       "Bạn ấy ở nhà nuôi ông như nuôi thú ạ."
+      ],
+      "r": [
+       "哎唷，爺爺不是寵物啦！",
+       "Āi yō, yé ye bú shì chǒng wù la!",
+       "Ối dào, ông đâu phải thú cưng!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "kai",
+    "l": [
+     "欸，樓下一直有貓叫，是誰的啊？",
+     "Èi, lóu xià yì zhí yǒu māo jiào, shì shuí de a?",
+     "Ê, dưới nhà cứ có tiếng mèo kêu, của ai vậy?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "是我朋友養的貓。",
+       "Shì wǒ péng you yǎng de māo.",
+       "Là mèo bạn mình nuôi."
+      ],
+      "r": [
+       "也太可愛了吧，我可以摸嗎？",
+       "Yě tài kě ài le ba, wǒ kě yǐ mō ma?",
+       "Đáng yêu quá đi, mình sờ được không?"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "是照顧我朋友的貓。",
+       "Shì zhào gù wǒ péng you de māo.",
+       "Là con mèo chăm sóc bạn mình."
+      ],
+      "r": [
+       "真的假的？貓會照顧人？",
+       "Zhēn de jiǎ de? Māo huì zhào gù rén?",
+       "Thật hay đùa? Mèo biết chăm người à?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "xingqu",
+  "name": "對…有興趣 thích môn gì ≠ 對…有意思 thích ai đó",
+  "note": "有興趣 dùng cho môn học, sở thích. 對 + người + 有意思 là phải lòng người ta.",
+  "on": [
+   "因為我對中文有意思。",
+   "大家好，我對大家都很有意思。"
+  ],
+  "q": [
+   {
+    "who": "shu",
+    "l": [
+     "您好，為您推薦新書。請問您喜歡看哪一種書呢？",
+     "Nín hǎo, wèi nín tuī jiàn xīn shū. Qǐng wèn nín xǐ huān kàn nǎ yì zhǒng shū ne?",
+     "Chào bạn, xin giới thiệu sách mới. Bạn thích đọc loại sách nào ạ?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我對歷史有興趣。",
+       "Wǒ duì lì shǐ yǒu xìng qù.",
+       "Tôi có hứng thú với lịch sử."
+      ],
+      "r": [
+       "好的，為您準備三本歷史書。",
+       "Hǎo de, wèi nín zhǔn bèi sān běn lì shǐ shū.",
+       "Vâng, xin chuẩn bị cho bạn ba cuốn lịch sử."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我對店員有意思。",
+       "Wǒ duì diàn yuán yǒu yì si.",
+       "Tôi phải lòng nhân viên."
+      ],
+      "r": [
+       "呃……請問您說的是書嗎？",
+       "È… qǐng wèn nín shuō de shì shū ma?",
+       "Ờ… bạn đang nói về sách phải không ạ?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "qing",
+    "l": [
+     "哇，我想學做蛋糕！你呢，你想學什麼？",
+     "Wā, wǒ xiǎng xué zuò dàn gāo! Nǐ ne, nǐ xiǎng xué shén me?",
+     "Oa, mình muốn học làm bánh! Còn bạn, bạn muốn học gì?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我對攝影有興趣。",
+       "Wǒ duì shè yǐng yǒu xìng qù.",
+       "Mình có hứng thú với chụp ảnh."
+      ],
+      "r": [
+       "超酷的耶！幫我的蛋糕拍照！",
+       "Chāo kù de ye! Bāng wǒ de dàn gāo pāi zhào!",
+       "Ngầu quá! Chụp bánh cho mình nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我對攝影師有意思。",
+       "Wǒ duì shè yǐng shī yǒu yì si.",
+       "Mình phải lòng anh thợ ảnh."
+      ],
+      "r": [
+       "哇，你喜歡上誰了！快說！",
+       "Wā, nǐ xǐ huān shàng shuí le! Kuài shuō!",
+       "Oa, bạn phải lòng ai rồi! Nói mau!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "shuowan",
+  "name": "我說完了 nói xong ≠ 我完了 tiêu rồi",
+  "note": "Làm xong việc gì thì có động từ trước 完: 說完, 吃完, 寫完. 我完了 là \"tôi tiêu rồi\".",
+  "on": [
+   "我叫明安。我完了。"
+  ],
+  "q": [
+   {
+    "who": "xiang",
+    "l": [
+     "欸，作業寫得怎麼樣？我等你一起吃飯！",
+     "Èi, zuò yè xiě de zěn me yàng? Wǒ děng nǐ yì qǐ chī fàn!",
+     "Ê, bài tập tới đâu rồi? Mình chờ bạn đi ăn!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我寫完了，走吧！",
+       "Wǒ xiě wán le, zǒu ba!",
+       "Mình viết xong rồi, đi thôi!"
+      ],
+      "r": [
+       "超強！我們去吃牛肉麵！",
+       "Chāo qiáng! Wǒ mén qù chī niú ròu miàn!",
+       "Đỉnh! Mình đi ăn mì bò!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我完了，走吧！",
+       "Wǒ wán le, zǒu ba!",
+       "Mình tiêu rồi, đi thôi!"
+      ],
+      "r": [
+       "完了？你忘記交了嗎？",
+       "Wán le? Nǐ wàng jì jiāo le ma?",
+       "Tiêu rồi? Bạn quên nộp à?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "he",
+    "l": [
+     "年輕人啊……碗裡的湯，還有嗎？",
+     "Nián qīng rén a… wǎn lǐ de tāng, hái yǒu ma?",
+     "Cháu trẻ à… canh trong bát, còn không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "沒有了，我喝完了。",
+       "Méi yǒu le, wǒ hē wán le.",
+       "Hết rồi ạ, cháu uống xong rồi."
+      ],
+      "r": [
+       "好……好，爺爺再幫你盛。",
+       "Hǎo… hǎo, yé ye zài bāng nǐ chéng.",
+       "Tốt… tốt, ông múc thêm cho."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒有了，我完了。",
+       "Méi yǒu le, wǒ wán le.",
+       "Hết rồi ạ, cháu tiêu rồi."
+      ],
+      "r": [
+       "孩子，怎麼了……出了什麼事？",
+       "Hái zi, zěn me le… chū le shén me shì?",
+       "Cháu à, sao thế… có chuyện gì?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "liuhua",
+  "name": "留話 để lại lời nhắn ≠ 留下來 ở lại",
+  "note": "留話 là để lại lời nhắn. 留下來 là người ở lại, không đi.",
+  "on": [
+   "好，我留下來。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "羅太太不在，她先生接的電話。你怎麼跟他說的？",
+     "Luó tài tài bú zài, tā xiān shēng jiē de diàn huà. Nǐ zěn me gēn tā shuō de?",
+     "Bà La đi vắng, chồng bà ấy nghe máy. Cháu nói với ông ấy thế nào?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我留話請她回電。",
+       "Wǒ liú huà qǐng tā huí diàn.",
+       "Cháu để lại lời nhắn nhờ bà ấy gọi lại."
+      ],
+      "r": [
+       "聰明！這樣就好了啦！",
+       "Cōng míng! Zhè yàng jiù hǎo le la!",
+       "Thông minh! Thế là được rồi!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我留下來請她回電。",
+       "Wǒ liú xià lái qǐng tā huí diàn.",
+       "Cháu ở lại nhờ bà ấy gọi lại."
+      ],
+      "r": [
+       "哎唷，你跑去人家家裡喔？",
+       "Āi yō, nǐ pǎo qù rén jiā jiā lǐ o?",
+       "Ối dào, cháu tới tận nhà người ta à?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "xiang",
+    "l": [
+     "欸，外面下大雨，你要現在回家嗎？",
+     "Èi, wài miàn xià dà yǔ, nǐ yào xiàn zài huí jiā ma?",
+     "Ê, ngoài trời mưa to, bạn về bây giờ à?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "不要，我再留下來一下。",
+       "Bú yào, wǒ zài liú xià lái yí xià.",
+       "Không, mình ở lại thêm chút nữa."
+      ],
+      "r": [
+       "OK，那我們再看一集！",
+       "OK, nà wǒ mén zài kàn yì jí!",
+       "OK, vậy mình xem thêm một tập!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "不要，我再留話一下。",
+       "Bú yào, wǒ zài liú huà yí xià.",
+       "Không, mình để lại lời nhắn chút nữa."
+      ],
+      "r": [
+       "留話？留給誰啊？",
+       "Liú huà? Liú gěi shuí a?",
+       "Lời nhắn? Để lại cho ai?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "conglai",
+  "name": "從哪裡來 người từ đâu ≠ 在哪裡買 đồ lấy ở đâu",
+  "note": "Hỏi người thì đáp quê, nước. Hỏi đồ vật lấy ở đâu thì đáp chỗ tìm thấy hoặc chỗ mua.",
+  "on": [
+   "我在越南。",
+   "我從越南來的。"
+  ],
+  "q": [
+   {
+    "who": "qing",
+    "l": [
+     "哇，你的雨傘超好看！從哪裡買的？",
+     "Wā, nǐ de yǔ sǎn chāo hǎo kàn! Cóng nǎ lǐ mǎi de?",
+     "Oa, ô của bạn đẹp quá! Mua ở đâu vậy?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "在夜市買的。",
+       "Zài yè shì mǎi de.",
+       "Mua ở chợ đêm."
+      ],
+      "r": [
+       "我週末也要去買！",
+       "Wǒ zhōu mò yě yào qù mǎi!",
+       "Cuối tuần mình cũng đi mua!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我從越南來的。",
+       "Wǒ cóng Yuè Nán lái de.",
+       "Mình từ Việt Nam tới."
+      ],
+      "r": [
+       "我是問雨傘啦！",
+       "Wǒ shì wèn yǔ sǎn la!",
+       "Mình hỏi cái ô cơ!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "shu",
+    "l": [
+     "您好，請問這本書您是從哪裡拿的呢？",
+     "Nín hǎo, qǐng wèn zhè běn shū nín shì cóng nǎ lǐ ná de ne?",
+     "Chào bạn, xin hỏi cuốn sách này bạn lấy ở đâu ạ?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "從那個書架上拿的。",
+       "Cóng nà ge shū jià shàng ná de.",
+       "Lấy từ kệ sách kia ạ."
+      ],
+      "r": [
+       "好的，為您查一下價錢。",
+       "Hǎo de, wèi nín chá yí xià jià qián.",
+       "Vâng, để tôi kiểm tra giá cho bạn."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我是從外國來的。",
+       "Wǒ shì cóng wài guó lái de.",
+       "Tôi từ nước ngoài tới."
+      ],
+      "r": [
+       "不好意思，我是問書的位置。",
+       "Bù hǎo yì si, wǒ shì wèn shū de wèi zhì.",
+       "Xin lỗi, tôi hỏi vị trí của sách ạ."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "cuo",
+  "name": "聽錯 nghe nhầm ≠ 認錯人 nhận nhầm người",
+  "note": "聽錯 là tai nghe nhầm. 認錯人 là mắt nhìn nhầm người này ra người khác.",
+  "on": [
+   "不是，您聽錯了。",
+   "你認錯人了。"
+  ],
+  "q": [
+   {
+    "who": "qing",
+    "l": [
+     "哇，好糗！我剛剛在路上跟人家打招呼，結果不是你！",
+     "Wā, hǎo qiǔ! Wǒ gāng gāng zài lù shàng gēn rén jiā dǎ zhāo hū, jié guǒ bú shì nǐ!",
+     "Oa, ngượng quá! Nãy mình chào người ta ngoài đường, hóa ra không phải bạn!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "哈哈，你認錯人了。",
+       "Hā hā, nǐ rèn cuò rén le.",
+       "Ha ha, bạn nhận nhầm người rồi."
+      ],
+      "r": [
+       "他的外套跟你一樣啦！",
+       "Tā de wài tào gēn nǐ yí yàng la!",
+       "Áo khoác người đó giống của bạn mà!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "哈哈，你聽錯了。",
+       "Hā hā, nǐ tīng cuò le.",
+       "Ha ha, bạn nghe nhầm rồi."
+      ],
+      "r": [
+       "我是看到，不是聽到啦！",
+       "Wǒ shì kàn dào, bú shì tīng dào la!",
+       "Mình nhìn thấy chứ có nghe đâu!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "lin",
+    "l": [
+     "你說買十斤蛋？阿姨買回來了，好重啦！",
+     "Nǐ shuō mǎi shí jīn dàn? Ā yí mǎi huí lái le, hǎo zhòng la!",
+     "Cháu bảo mua mười cân trứng? Cô mua về rồi, nặng quá!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "阿姨，您聽錯了，是四斤。",
+       "Ā yí, nín tīng cuò le, shì sì jīn.",
+       "Cô ơi, cô nghe nhầm rồi, là bốn cân."
+      ],
+      "r": [
+       "哎唷，那你多吃一點蛋！",
+       "Āi yō, nà nǐ duō chī yì diǎn dàn!",
+       "Ối dào, thế cháu ăn nhiều trứng vào!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "阿姨，您認錯人了，是四斤。",
+       "Ā yí, nín rèn cuò rén le, shì sì jīn.",
+       "Cô ơi, cô nhận nhầm người rồi, là bốn cân."
+      ],
+      "r": [
+       "認錯人？阿姨知道你是誰啦！",
+       "Rèn cuò rén? Ā yí zhī dào nǐ shì shuí la!",
+       "Nhận nhầm người? Cô biết cháu là ai mà!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "dadianhua",
+  "name": "我打給你 ≠ 你打給我",
+  "note": "Người gọi đứng trước 打, người nhận đứng sau 給.",
+  "on": [
+   "好，星期五我會打電話給您。"
+  ],
+  "q": [
+   {
+    "who": "xiang",
+    "l": [
+     "欸，我現在在騎車，不能講話，怎麼辦？",
+     "Èi, wǒ xiàn zài zài qí chē, bù néng jiǎng huà, zěn me bàn?",
+     "Ê, mình đang chạy xe, không nói chuyện được, sao giờ?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "沒關係，你到了再打給我。",
+       "Méi guān xi, nǐ dào le zài dǎ gěi wǒ.",
+       "Không sao, tới nơi rồi bạn gọi cho mình."
+      ],
+      "r": [
+       "OK，十分鐘以後打給你！",
+       "OK, shí fēn zhōng yǐ hòu dǎ gěi nǐ!",
+       "OK, mười phút nữa mình gọi!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒關係，我到了再打給你。",
+       "Méi guān xi, wǒ dào le zài dǎ gěi nǐ.",
+       "Không sao, tới nơi rồi mình gọi cho bạn."
+      ],
+      "r": [
+       "蛤？在騎車的是我耶！",
+       "Há? Zài qí chē de shì wǒ ye!",
+       "Hả? Người đang chạy xe là mình mà!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "lin",
+    "l": [
+     "阿姨的手機快沒錢了，不能打出去啦！",
+     "Ā yí de shǒu jī kuài méi qián le, bù néng dǎ chū qù la!",
+     "Điện thoại cô sắp hết tiền, không gọi đi được!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "沒關係，我打給您。",
+       "Méi guān xi, wǒ dǎ gěi nín.",
+       "Không sao, cháu gọi cho cô."
+      ],
+      "r": [
+       "好，阿姨在家等電話！",
+       "Hǎo, ā yí zài jiā děng diàn huà!",
+       "Được, cô ở nhà chờ điện thoại!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒關係，您打給我。",
+       "Méi guān xi, nín dǎ gěi wǒ.",
+       "Không sao, cô gọi cho cháu."
+      ],
+      "r": [
+       "哎唷，就是不能打啊！",
+       "Āi yō, jiù shì bù néng dǎ a!",
+       "Ối dào, đang không gọi được mà!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fangbian",
+  "name": "你什麼時候方便 hỏi giờ rảnh, không hỏi đường gần",
+  "note": "什麼時候方便 hỏi lúc nào bạn rảnh. Đáp bằng ngày giờ.",
+  "on": [
+   "我不吃泡麵，謝謝。",
+   "我很方便，走路就到了。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "阿姨要拿水果給你，你什麼時候方便啦？",
+     "Ā yí yào ná shuǐ guǒ gěi nǐ, nǐ shén me shí hòu fāng biàn la?",
+     "Cô muốn mang trái cây cho cháu, lúc nào cháu tiện?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "今天晚上七點以後。",
+       "Jīn tiān wǎn shàng qī diǎn yǐ hòu.",
+       "Sau bảy giờ tối nay ạ."
+      ],
+      "r": [
+       "好，阿姨七點半過去！",
+       "Hǎo, ā yí qī diǎn bàn guò qù!",
+       "Được, bảy rưỡi cô qua!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "很方便，走路五分鐘。",
+       "Hěn fāng biàn, zǒu lù wǔ fēn zhōng.",
+       "Tiện lắm ạ, đi bộ năm phút."
+      ],
+      "r": [
+       "阿姨是問時間，不是問路啦！",
+       "Ā yí shì wèn shí jiān, bú shì wèn lù la!",
+       "Cô hỏi giờ chứ không hỏi đường!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "qing",
+    "l": [
+     "我想請你幫我看履歷，你哪天比較方便？",
+     "Wǒ xiǎng qǐng nǐ bāng wǒ kàn lǚ lì, nǐ nǎ tiān bǐ jiào fāng biàn?",
+     "Mình muốn nhờ bạn xem hồ sơ xin việc, hôm nào bạn tiện?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "星期四下午可以。",
+       "Xīng qí sì xià wǔ kě yǐ.",
+       "Chiều thứ Năm được."
+      ],
+      "r": [
+       "太好了，我請你喝咖啡！",
+       "Tài hǎo le, wǒ qǐng nǐ hē kā fēi!",
+       "Tốt quá, mình mời bạn cà phê!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "坐捷運比較方便。",
+       "Zuò jié yùn bǐ jiào fāng biàn.",
+       "Đi tàu điện tiện hơn."
+      ],
+      "r": [
+       "哈哈，我是問哪一天啦！",
+       "Hā hā, wǒ shì wèn nǎ yì tiān la!",
+       "Ha ha, mình hỏi hôm nào cơ!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bujian",
+  "name": "好久不見 lâu không gặp ≠ 不見了 mất rồi",
+  "note": "好久不見 là lời chào người lâu ngày mới gặp. 東西不見了 là đồ bị mất.",
+  "on": [
+   "太好了！",
+   "我不見了。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "哎唷，好幾個月沒看到你了啦！",
+     "Āi yō, hǎo jǐ ge yuè méi kàn dào nǐ le la!",
+     "Ối dào, mấy tháng rồi không thấy cháu!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "阿姨，好久不見！",
+       "Ā yí, hǎo jiǔ bú jiàn!",
+       "Cô ơi, lâu rồi không gặp!"
+      ],
+      "r": [
+       "瘦了耶，快來吃飯！",
+       "Shòu le ye, kuài lái chī fàn!",
+       "Gầy đi rồi, mau tới ăn cơm!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "阿姨，我不見了！",
+       "Ā yí, wǒ bú jiàn le!",
+       "Cô ơi, cháu biến mất rồi!"
+      ],
+      "r": [
+       "哎唷，你不是在這裡嗎？",
+       "Āi yō, nǐ bú shì zài zhè lǐ ma?",
+       "Ối dào, cháu chẳng đang ở đây à?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "he",
+    "l": [
+     "年輕人啊……你怎麼，一直找東西？",
+     "Nián qīng rén a… nǐ zěn me, yì zhí zhǎo dōng xi?",
+     "Cháu trẻ à… sao cháu… cứ tìm gì thế?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我的手機不見了。",
+       "Wǒ de shǒu jī bú jiàn le.",
+       "Điện thoại của cháu mất rồi."
+      ],
+      "r": [
+       "別急……桌子下面，看一下。",
+       "Bié jí… zhuō zi xià miàn, kàn yí xià.",
+       "Đừng vội… nhìn dưới gầm bàn xem."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我的手機好久不見。",
+       "Wǒ de shǒu jī hǎo jiǔ bú jiàn.",
+       "Điện thoại của cháu lâu rồi không gặp."
+      ],
+      "r": [
+       "呵……跟手機，打招呼啊？",
+       "Hē… gēn shǒu jī, dǎ zhāo hū a?",
+       "Hà… chào hỏi cái điện thoại à?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "jie",
+    "l": [
+     "救命！你怎麼把整個包包都倒出來了？",
+     "Jiù mìng! Nǐ zěn me bǎ zhěng ge bāo bāo dōu dào chū lái le?",
+     "Cứu với! Sao bạn đổ hết cả túi ra thế?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我的學生證不見了。",
+       "Wǒ de xué shēng zhèng bú jiàn le.",
+       "Thẻ sinh viên của mình mất rồi."
+      ],
+      "r": [
+       "安啦，我幫你找！",
+       "Ān la, wǒ bāng nǐ zhǎo!",
+       "Yên tâm, mình tìm giúp!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我的學生證好久不見。",
+       "Wǒ de xué shēng zhèng hǎo jiǔ bú jiàn.",
+       "Thẻ sinh viên của mình lâu rồi không gặp."
+      ],
+      "r": [
+       "你跟學生證很熟喔？我快瘋了！",
+       "Nǐ gēn xué shēng zhèng hěn shú o? Wǒ kuài fēng le!",
+       "Bạn thân với cái thẻ lắm à? Mình điên mất!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "duibuqi",
+  "name": "對不起 xin lỗi ≠ 沒關係 không sao",
+  "note": "Người có lỗi nói 對不起. 沒關係 là lời của người tha lỗi.",
+  "on": [
+   "沒關係。",
+   "沒關係，您慢慢等。",
+   "沒關係，還可以喝。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "你昨天說要來吃飯，阿姨等到九點耶！",
+     "Nǐ zuó tiān shuō yào lái chī fàn, ā yí děng dào jiǔ diǎn ye!",
+     "Hôm qua cháu bảo tới ăn cơm, cô chờ tới chín giờ đấy!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "對不起，我忘記了。",
+       "Duì bù qǐ, wǒ wàng jì le.",
+       "Cháu xin lỗi, cháu quên mất."
+      ],
+      "r": [
+       "好啦，下次要先打電話喔。",
+       "Hǎo la, xià cì yào xiān dǎ diàn huà o.",
+       "Được rồi, lần sau nhớ gọi trước nhé."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒關係，我忘記了。",
+       "Méi guān xi, wǒ wàng jì le.",
+       "Không sao ạ, cháu quên mất."
+      ],
+      "r": [
+       "沒關係是阿姨說的吧？",
+       "Méi guān xi shì ā yí shuō de ba?",
+       "Câu \"không sao\" là để cô nói chứ?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "he",
+    "l": [
+     "對不起啊……爺爺，把你的報紙，拿走了。",
+     "Duì bù qǐ a… yé ye, bǎ nǐ de bào zhǐ, ná zǒu le.",
+     "Xin lỗi nhé… ông… cầm mất tờ báo của cháu rồi."
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "沒關係，您慢慢看。",
+       "Méi guān xi, nín màn màn kàn.",
+       "Không sao ạ, ông cứ từ từ xem."
+      ],
+      "r": [
+       "好……看完，就還你。",
+       "Hǎo… kàn wán, jiù huán nǐ.",
+       "Ừ… xem xong, ông trả."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "對不起，您慢慢看。",
+       "Duì bù qǐ, nín màn màn kàn.",
+       "Cháu xin lỗi, ông cứ từ từ xem."
+      ],
+      "r": [
+       "你怎麼……也說對不起呢？",
+       "Nǐ zěn me… yě shuō duì bù qǐ ne?",
+       "Sao cháu… cũng xin lỗi thế?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "huanying",
+  "name": "歡迎光臨 đón khách ≠ 慢走 tiễn khách",
+  "note": "歡迎光臨 nói khi khách bước vào. 慢走 nói khi khách ra về.",
+  "on": [
+   "再見！",
+   "謝謝光臨，慢走不送！",
+   "謝謝，慢走！"
+  ],
+  "q": [
+   {
+    "who": "bao",
+    "l": [
+     "老實說，我明天要去幫朋友顧店。客人走的時候，要說什麼？",
+     "Lǎo shí shuō, wǒ míng tiān yào qù bāng péng you gù diàn. Kè rén zǒu de shí hòu, yào shuō shén me?",
+     "Nói thật, mai tôi đi trông tiệm giúp bạn. Lúc khách ra về thì nói gì?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "謝謝，慢走！",
+       "Xiè xie, màn zǒu!",
+       "Cảm ơn, đi cẩn thận nhé!"
+      ],
+      "r": [
+       "其實我很緊張，謝謝你。",
+       "Qí shí wǒ hěn jǐn zhāng, xiè xie nǐ.",
+       "Thật ra tôi hồi hộp lắm, cảm ơn bạn."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "歡迎光臨！",
+       "Huān yíng guāng lín!",
+       "Kính chào quý khách!"
+      ],
+      "r": [
+       "不好意思，那不是進來的時候說的嗎？",
+       "Bù hǎo yì si, nà bú shì jìn lái de shí hòu shuō de ma?",
+       "Xin lỗi, câu đó nói lúc khách vào mà?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "de",
+    "l": [
+     "我表弟第一天在超商上班，有人進門要喊什麼？",
+     "Wǒ biǎo dì dì yī tiān zài chāo shāng shàng bān, yǒu rén jìn mén yào hǎn shén me?",
+     "Em họ tôi ngày đầu làm cửa hàng tiện lợi, có người vào cửa thì hô gì?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "歡迎光臨！",
+       "Huān yíng guāng lín!",
+       "Kính chào quý khách!"
+      ],
+      "r": [
+       "謝啦，我跟他說！",
+       "Xiè la, wǒ gēn tā shuō!",
+       "Cảm ơn nhé, để tôi bảo nó!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "謝謝，慢走！",
+       "Xiè xie, màn zǒu!",
+       "Cảm ơn, đi cẩn thận nhé!"
+      ],
+      "r": [
+       "人家才剛進門就叫他走喔？",
+       "Rén jiā cái gāng jìn mén jiù jiào tā zǒu o?",
+       "Người ta vừa vào mà đã bảo đi à?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "xiaosheng",
+  "name": "小聲 nhỏ tiếng ≠ 大聲 to tiếng",
+  "note": "小聲 là nói nhỏ, 大聲 là nói to.",
+  "on": [
+   "好，我大聲說！",
+   "好，我現在大聲告訴他！"
+  ],
+  "q": [
+   {
+    "who": "an",
+    "l": [
+     "不好意思，我在圖書館。可以打電話給你嗎？",
+     "Bù hǎo yì si, wǒ zài tú shū guǎn. Kě yǐ dǎ diàn huà gěi nǐ ma?",
+     "Xin lỗi, mình đang ở thư viện. Gọi điện cho bạn được không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "可以，但是要小聲一點。",
+       "Kě yǐ, dàn shì yào xiǎo shēng yì diǎn.",
+       "Được, nhưng phải nói nhỏ thôi."
+      ],
+      "r": [
+       "那個……我還是傳訊息好了。",
+       "Nà ge… wǒ hái shì chuán xùn xī hǎo le.",
+       "Ờm… thôi mình nhắn tin vậy."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "可以，但是要大聲一點。",
+       "Kě yǐ, dàn shì yào dà shēng yì diǎn.",
+       "Được, nhưng phải nói to lên."
+      ],
+      "r": [
+       "不好意思，這裡不能大聲……",
+       "Bù hǎo yì si, zhè lǐ bù néng dà shēng…",
+       "Xin lỗi, ở đây không được nói to…"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "he",
+    "l": [
+     "年輕人啊……電話裡，爺爺聽不清楚。",
+     "Nián qīng rén a… diàn huà lǐ, yé ye tīng bù qīng chu.",
+     "Cháu trẻ à… trong điện thoại, ông nghe không rõ."
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "好，我大聲一點說。",
+       "Hǎo, wǒ dà shēng yì diǎn shuō.",
+       "Vâng, cháu nói to hơn."
+      ],
+      "r": [
+       "嗯……現在，聽到了。",
+       "Ēn… xiàn zài, tīng dào le.",
+       "Ừ… giờ thì nghe rồi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "好，我小聲一點說。",
+       "Hǎo, wǒ xiǎo shēng yì diǎn shuō.",
+       "Vâng, cháu nói nhỏ hơn."
+      ],
+      "r": [
+       "什麼……？更聽不到了啊。",
+       "Shén me…? Gèng tīng bú dào le a.",
+       "Gì cơ…? Càng không nghe thấy."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qubing",
+  "name": "去冰 bỏ đá",
+  "note": "去 trong 去冰 là \"bỏ đi\", nên 去冰 là không có đá. 去糖 cũng vậy.",
+  "on": [
+   "去冰？您要去哪裡拿冰？"
+  ],
+  "q": [
+   {
+    "who": "bao",
+    "l": [
+     "老實說，我喉嚨痛。飲料要怎麼點，才不會太冰？",
+     "Lǎo shí shuō, wǒ hóu lóng tòng. Yǐn liào yào zěn me diǎn, cái bú huì tài bīng?",
+     "Nói thật, tôi đau họng. Gọi đồ uống thế nào cho khỏi lạnh quá?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "跟店員說「去冰」。",
+       "Gēn diàn yuán shuō “qù bīng”.",
+       "Bảo nhân viên \"bỏ đá\"."
+      ],
+      "r": [
+       "好，我現在去點，謝謝。",
+       "Hǎo, wǒ xiàn zài qù diǎn, xiè xie.",
+       "Được, tôi đi gọi ngay, cảm ơn."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "跟店員說「多冰」。",
+       "Gēn diàn yuán shuō “duō bīng”.",
+       "Bảo nhân viên \"nhiều đá\"."
+      ],
+      "r": [
+       "不好意思，那不是更冰嗎？",
+       "Bù hǎo yì si, nà bú shì gèng bīng ma?",
+       "Xin lỗi, thế chẳng phải lạnh hơn sao?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "ke",
+    "l": [
+     "幫我帶奶茶！我寫「去冰」，懂吧？",
+     "Bāng wǒ dài nǎi chá! Wǒ xiě “qù bīng”, dǒng ba?",
+     "Mua hộ tôi trà sữa! Tôi ghi \"去冰\", hiểu chứ?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "懂，不要冰塊。",
+       "Dǒng, bú yào bīng kuài.",
+       "Hiểu, không lấy đá."
+      ],
+      "r": [
+       "對對對，快點快點！",
+       "Duì duì duì, kuài diǎn kuài diǎn!",
+       "Đúng đúng đúng, nhanh lên nhanh lên!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "懂，去拿冰塊。",
+       "Dǒng, qù ná bīng kuài.",
+       "Hiểu, đi lấy đá."
+      ],
+      "r": [
+       "不是！我不要冰！",
+       "Bú shì! Wǒ bú yào bīng!",
+       "Không! Tôi không lấy đá!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "waidai",
+  "name": "內用 ăn tại chỗ ≠ 外帶 mang đi",
+  "note": "內用 là dùng tại quán. 外帶 là mang đi.",
+  "on": [
+   "內用就好，我不太會用。",
+   "好的，一杯熱拿鐵，內用。",
+   "好，一杯熱拿鐵，在這裡喝。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "幫阿姨買一碗麵，阿姨在家等，不出門啦！",
+     "Bāng ā yí mǎi yì wǎn miàn, ā yí zài jiā děng, bù chū mén la!",
+     "Mua giúp cô bát mì, cô chờ ở nhà, không ra ngoài đâu!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "好，我外帶一碗。",
+       "Hǎo, wǒ wài dài yì wǎn.",
+       "Vâng, cháu mua mang về một bát."
+      ],
+      "r": [
+       "謝謝你，要加辣喔！",
+       "Xiè xie nǐ, yào jiā là o!",
+       "Cảm ơn cháu, nhớ thêm cay nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "好，我內用一碗。",
+       "Hǎo, wǒ nèi yòng yì wǎn.",
+       "Vâng, cháu ăn tại quán một bát."
+      ],
+      "r": [
+       "哎唷，那是你吃還是阿姨吃？",
+       "Āi yō, nà shì nǐ chī hái shì ā yí chī?",
+       "Ối dào, thế cháu ăn hay cô ăn?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "chen",
+    "l": [
+     "請確認：我們四人在餐廳用餐，不帶走。訂位時應如何說明？",
+     "Qǐng què rèn: wǒ mén sì rén zài cān tīng yòng cān, bú dài zǒu. Dìng wèi shí yīng rú hé shuō míng?",
+     "Xin xác nhận: bốn người chúng ta ăn tại nhà hàng, không mang đi. Khi đặt chỗ nên nói thế nào?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "四位，內用。",
+       "Sì wèi, nèi yòng.",
+       "Bốn người, dùng tại chỗ."
+      ],
+      "r": [
+       "正確。由你負責訂位。",
+       "Zhèng què. Yóu nǐ fù zé dìng wèi.",
+       "Chính xác. Cậu phụ trách đặt chỗ."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "四份，外帶。",
+       "Sì fèn, wài dài.",
+       "Bốn phần, mang đi."
+      ],
+      "r": [
+       "必須更正。我們要坐下來吃。",
+       "Bì xū gēng zhèng. Wǒ mén yào zuò xià lái chī.",
+       "Phải sửa lại. Chúng ta ngồi ăn tại chỗ."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zhuangao",
+  "name": "轉告 chuyển lời ≠ 決定 tự quyết",
+  "note": "轉告 là nói lại lời người khác. Bạn không quyết thay.",
+  "on": [
+   "好，我來決定。",
+   "好，我決定買。"
+  ],
+  "q": [
+   {
+    "who": "an",
+    "l": [
+     "不好意思，我明天不能去了，可以請你跟小晴說嗎？",
+     "Bù hǎo yì si, wǒ míng tiān bù néng qù le, kě yǐ qǐng nǐ gēn Xiǎo Qíng shuō ma?",
+     "Xin lỗi, mai mình không đi được, nhờ bạn nói với Tiểu Tình được không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "好，我會轉告她。",
+       "Hǎo, wǒ huì zhuǎn gào tā.",
+       "Được, mình sẽ chuyển lời."
+      ],
+      "r": [
+       "謝謝你，麻煩你了。",
+       "Xiè xie nǐ, má fan nǐ le.",
+       "Cảm ơn bạn, phiền bạn rồi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "好，我會決定她。",
+       "Hǎo, wǒ huì jué dìng tā.",
+       "Được, mình sẽ quyết định bạn ấy."
+      ],
+      "r": [
+       "那個……只要告訴她就好。",
+       "Nà ge… zhǐ yào gào sù tā jiù hǎo.",
+       "Ờm… chỉ cần báo bạn ấy thôi."
+      ]
+     }
+    ]
+   },
+   {
+    "who": "lin",
+    "l": [
+     "幫阿姨跟周老闆說，湯我七點送去啦！",
+     "Bāng ā yí gēn Zhōu lǎo bǎn shuō, tāng wǒ qī diǎn sòng qù la!",
+     "Nói với ông Chu giúp cô, bảy giờ cô mang canh sang!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "好，我轉告他七點到。",
+       "Hǎo, wǒ zhuǎn gào tā qī diǎn dào.",
+       "Vâng, cháu chuyển lời là bảy giờ tới."
+      ],
+      "r": [
+       "謝謝你，湯也有你的！",
+       "Xiè xie nǐ, tāng yě yǒu nǐ de!",
+       "Cảm ơn cháu, có cả phần canh cho cháu!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "好，我決定七點到。",
+       "Hǎo, wǒ jué dìng qī diǎn dào.",
+       "Vâng, cháu quyết định bảy giờ tới."
+      ],
+      "r": [
+       "哎唷，是阿姨要去，不是你決定啦！",
+       "Āi yō, shì ā yí yào qù, bú shì nǐ jué dìng la!",
+       "Ối dào, cô đi chứ có phải cháu quyết đâu!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "maibudao",
+  "name": "買不到 hết hàng ≠ 買不起 không đủ tiền",
+  "note": "買不到 là hết hàng hoặc không có chỗ bán. 買不起 là đắt quá, không đủ tiền.",
+  "on": [
+   "超市賣完了，我買不起。"
+  ],
+  "q": [
+   {
+    "who": "qing",
+    "l": [
+     "哇，演唱會的票三分鐘就賣完了！你有買到嗎？",
+     "Wā, yǎn chàng huì de piào sān fēn zhōng jiù mài wán le! Nǐ yǒu mǎi dào ma?",
+     "Oa, vé hòa nhạc ba phút là hết! Bạn mua được không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "沒有，我買不到。",
+       "Méi yǒu, wǒ mǎi bú dào.",
+       "Không, mình không mua được."
+      ],
+      "r": [
+       "我也是！好難過喔！",
+       "Wǒ yě shì! Hǎo nán guò o!",
+       "Mình cũng thế! Buồn quá!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "沒有，我買不起。",
+       "Méi yǒu, wǒ mǎi bù qǐ.",
+       "Không, mình không đủ tiền mua."
+      ],
+      "r": [
+       "不是太貴，是賣完了啦！",
+       "Bú shì tài guì, shì mài wán le la!",
+       "Không phải đắt, là hết vé rồi!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "xiang",
+    "l": [
+     "欸，那台車要兩百萬，超帥的！你要不要買？",
+     "Èi, nà tái chē yào liǎng bǎi wàn, chāo shuài de! Nǐ yào bú yào mǎi?",
+     "Ê, chiếc xe đó hai triệu tệ, ngầu cực! Bạn mua không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "太貴了，我買不起。",
+       "Tài guì le, wǒ mǎi bù qǐ.",
+       "Đắt quá, mình không đủ tiền mua."
+      ],
+      "r": [
+       "我也是，我們坐公車吧。",
+       "Wǒ yě shì, wǒ mén zuò gōng chē ba.",
+       "Mình cũng vậy, đi xe buýt thôi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "太貴了，我買不到。",
+       "Tài guì le, wǒ mǎi bú dào.",
+       "Đắt quá, mình không tìm được chỗ mua."
+      ],
+      "r": [
+       "店裡還有很多台耶！",
+       "Diàn lǐ hái yǒu hěn duō tái ye!",
+       "Trong tiệm còn nhiều chiếc lắm mà!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mai-mai",
+  "name": "買 mua ≠ 賣 bán",
+  "note": "買 (mǎi) là mua, 賣 (mài) là bán. Chữ 賣 có thêm phần 士 ở trên.",
+  "on": [
+   "我也不賣。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "阿姨不騎腳踏車了，放著好可惜，怎麼辦啦？",
+     "Ā yí bù qí jiǎo tà chē le, fàng zhe hǎo kě xī, zěn me bàn la?",
+     "Cô không đi xe đạp nữa, để đó tiếc quá, làm sao đây?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "您可以把它賣掉。",
+       "Nín kě yǐ bǎ tā mài diào.",
+       "Cô có thể bán nó đi."
+      ],
+      "r": [
+       "好主意，賣一千塊好了！",
+       "Hǎo zhǔ yì, mài yì qiān kuài hǎo le!",
+       "Ý hay, bán một nghìn tệ vậy!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "您可以把它買掉。",
+       "Nín kě yǐ bǎ tā mǎi diào.",
+       "Cô có thể mua nó đi."
+      ],
+      "r": [
+       "哎唷，那本來就是我的啦！",
+       "Āi yō, nà běn lái jiù shì wǒ de la!",
+       "Ối dào, nó vốn là của cô mà!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "qing",
+    "l": [
+     "牛奶快沒有了！客人馬上要來耶！",
+     "Niú nǎi kuài méi yǒu le! Kè rén mǎ shàng yào lái ye!",
+     "Sữa sắp hết rồi! Khách sắp tới ngay đấy!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我去買兩瓶。",
+       "Wǒ qù mǎi liǎng píng.",
+       "Mình đi mua hai chai."
+      ],
+      "r": [
+       "超感謝！快去快回！",
+       "Chāo gǎn xiè! Kuài qù kuài huí!",
+       "Cảm ơn cực kỳ! Đi nhanh về nhanh!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我去賣兩瓶。",
+       "Wǒ qù mài liǎng píng.",
+       "Mình đi bán hai chai."
+      ],
+      "r": [
+       "不能賣啦，已經不夠了！",
+       "Bù néng mài la, yǐ jīng bú gòu le!",
+       "Không bán được, đang thiếu mà!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haochi",
+  "name": "好吃 ngon ≠ 好看 đẹp",
+  "note": "Vị ngon thì 好吃 (đồ ăn), 好喝 (đồ uống). Trông đẹp, xem hay thì 好看.",
+  "on": [
+   "不好看。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "阿姨做的滷肉飯，你吃了覺得怎麼樣？",
+     "Ā yí zuò de lǔ ròu fàn, nǐ chī le jué de zěn me yàng?",
+     "Cơm thịt kho cô nấu, cháu ăn thấy thế nào?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "很好吃，謝謝阿姨！",
+       "Hěn hǎo chī, xiè xie ā yí!",
+       "Ngon lắm ạ, cảm ơn cô!"
+      ],
+      "r": [
+       "好吃就再來一碗啦！",
+       "Hǎo chī jiù zài lái yì wǎn la!",
+       "Ngon thì thêm bát nữa đi!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "很好看，謝謝阿姨！",
+       "Hěn hǎo kàn, xiè xie ā yí!",
+       "Đẹp lắm ạ, cảm ơn cô!"
+      ],
+      "r": [
+       "哎唷，你是用眼睛吃的喔？",
+       "Āi yō, nǐ shì yòng yǎn jīng chī de o?",
+       "Ối dào, cháu ăn bằng mắt à?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "jie",
+    "l": [
+     "拜託，昨天那部電影到底怎麼樣？我要買票！",
+     "Bài tuō, zuó tiān nà bù diàn yǐng dào dǐ zěn me yàng? Wǒ yào mǎi piào!",
+     "Xin đấy, bộ phim hôm qua rốt cuộc thế nào? Mình sắp mua vé!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "很好看，快去買！",
+       "Hěn hǎo kàn, kuài qù mǎi!",
+       "Hay lắm, mua mau đi!"
+      ],
+      "r": [
+       "安啦，我買兩張！",
+       "Ān la, wǒ mǎi liǎng zhāng!",
+       "Yên tâm, mình mua hai vé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "很好吃，快去買！",
+       "Hěn hǎo chī, kuài qù mǎi!",
+       "Ngon lắm, mua mau đi!"
+      ],
+      "r": [
+       "你把電影吃掉了？我快瘋了！",
+       "Nǐ bǎ diàn yǐng chī diào le? Wǒ kuài fēng le!",
+       "Bạn ăn mất bộ phim rồi à? Mình điên mất!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "tejia",
+  "name": "特價 giảm giá ≠ 特別貴 đắt đặc biệt",
+  "note": "特價 là giá khuyến mãi, rẻ hơn 原價 (giá gốc).",
+  "on": [
+   "特價？那是不是特別貴的意思？"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "超市寫「衛生紙特價」，阿姨要不要今天去買啦？",
+     "Chāo shì xiě “wèi shēng zhǐ tè jià”, ā yí yào bú yào jīn tiān qù mǎi la?",
+     "Siêu thị ghi \"giấy vệ sinh giá đặc biệt\", cô có nên đi mua hôm nay không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "要，今天比較便宜。",
+       "Yào, jīn tiān bǐ jiào pián yi.",
+       "Nên ạ, hôm nay rẻ hơn."
+      ],
+      "r": [
+       "走走走，跟阿姨去搬！",
+       "Zǒu zǒu zǒu, gēn ā yí qù bān!",
+       "Đi đi đi, đi khuân với cô!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "不要，今天比較貴。",
+       "Bú yào, jīn tiān bǐ jiào guì.",
+       "Đừng ạ, hôm nay đắt hơn."
+      ],
+      "r": [
+       "哎唷，特價是便宜啦！",
+       "Āi yō, tè jià shì pián yi la!",
+       "Ối dào, 特價 là rẻ mà!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "jie",
+    "l": [
+     "救命！那雙鞋原價三千，現在特價。你猜多少？",
+     "Jiù mìng! Nà shuāng xié yuán jià sān qiān, xiàn zài tè jià. Nǐ cāi duō shǎo?",
+     "Cứu với! Đôi giày đó giá gốc ba nghìn, giờ 特價. Đoán xem bao nhiêu?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "兩千塊嗎？",
+       "Liǎng qiān kuài ma?",
+       "Hai nghìn à?"
+      ],
+      "r": [
+       "答對了！我已經買了！",
+       "Dá duì le! Wǒ yǐ jīng mǎi le!",
+       "Đúng rồi! Mình mua rồi!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "四千塊嗎？",
+       "Sì qiān kuài ma?",
+       "Bốn nghìn à?"
+      ],
+      "r": [
+       "那是漲價！我快瘋了！",
+       "Nà shì zhǎng jià! Wǒ kuài fēng le!",
+       "Thế là tăng giá! Mình điên mất!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fen",
+  "name": "一份 một phần ≠ 一個人 một người",
+  "note": "Món ăn gọi theo phần dùng 份: 一份臭豆腐. Khi quán hỏi mấy người thì dùng 個人 hoặc 位.",
+  "on": [
+   "我要一個人。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "阿姨在買蔥油餅，你要多少啦？",
+     "Ā yí zài mǎi cōng yóu bǐng, nǐ yào duō shǎo la?",
+     "Cô đang mua bánh hành, cháu lấy bao nhiêu?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我要一份，謝謝。",
+       "Wǒ yào yí fèn, xiè xie.",
+       "Cho cháu một phần, cảm ơn cô."
+      ],
+      "r": [
+       "好，幫你加蛋！",
+       "Hǎo, bāng nǐ jiā dàn!",
+       "Được, cho thêm trứng nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我要一個人，謝謝。",
+       "Wǒ yào yí ge rén, xiè xie.",
+       "Cho cháu một người, cảm ơn cô."
+      ],
+      "r": [
+       "一個人？阿姨賣餅，不賣人啦！",
+       "Yí ge rén? Ā yí mài bǐng, bú mài rén la!",
+       "Một người? Đây mua bánh chứ có mua người đâu!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "jie",
+    "l": [
+     "安啦，我來訂位！你那邊會來多少人？",
+     "Ān la, wǒ lái dìng wèi! Nǐ nà biān huì lái duō shǎo rén?",
+     "Yên tâm, mình đặt chỗ! Bên bạn mấy người tới?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "只有我一個人。",
+       "Zhǐ yǒu wǒ yí ge rén.",
+       "Chỉ có mình mình thôi."
+      ],
+      "r": [
+       "好，加我兩個！",
+       "Hǎo, jiā wǒ liǎng ge!",
+       "Được, thêm mình là hai!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "只有我一份。",
+       "Zhǐ yǒu wǒ yí fèn.",
+       "Chỉ có một phần mình thôi."
+      ],
+      "r": [
+       "一份？你是便當嗎？",
+       "Yí fèn? Nǐ shì biàn dāng ma?",
+       "Một phần? Bạn là cơm hộp à?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "yiqian",
+  "name": "星期五以前 trước thứ Sáu là hạn chót",
+  "note": "…以前 là hạn chót: phải xong trước lúc đó, không phải lúc đó mới bắt đầu.",
+  "on": [
+   "好，我星期五開始寫。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "電費十五號以前要繳啦！你打算哪天去？",
+     "Diàn fèi shí wǔ hào yǐ qián yào jiǎo la! Nǐ dǎ suàn nǎ tiān qù?",
+     "Tiền điện phải nộp trước ngày mười lăm! Cháu định hôm nào đi?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我十二號去繳。",
+       "Wǒ shí èr hào qù jiǎo.",
+       "Ngày mười hai cháu đi nộp."
+      ],
+      "r": [
+       "好，不要忘記喔！",
+       "Hǎo, bú yào wàng jì o!",
+       "Được, đừng quên nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我十八號去繳。",
+       "Wǒ shí bā hào qù jiǎo.",
+       "Ngày mười tám cháu đi nộp."
+      ],
+      "r": [
+       "哎唷，太晚了，會罰錢啦！",
+       "Āi yō, tài wǎn le, huì fá qián la!",
+       "Ối dào, muộn quá, bị phạt tiền đấy!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "zhou",
+    "l": [
+     "八點以前到。你幾點出門？",
+     "Bā diǎn yǐ qián dào. Nǐ jǐ diǎn chū mén?",
+     "Tới trước tám giờ. Mấy giờ cậu ra khỏi nhà?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "七點半出門。",
+       "Qī diǎn bàn chū mén.",
+       "Bảy rưỡi cháu đi ạ."
+      ],
+      "r": [
+       "嗯。",
+       "Ēn.",
+       "Ừm."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "八點半出門。",
+       "Bā diǎn bàn chū mén.",
+       "Tám rưỡi cháu đi ạ."
+      ],
+      "r": [
+       "那時候，已經遲到了。",
+       "Nà shí hòu, yǐ jīng chí dào le.",
+       "Lúc đó đã trễ rồi."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "haishi",
+  "name": "A 還是 B？ phải chọn một",
+  "note": "Câu hỏi A 還是 B thì đáp A hoặc B, không đáp 是 hay 還是.",
+  "on": [
+   "我要還是。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "晚上吃飯還是吃麵啦？",
+     "Wǎn shàng chī fàn hái shì chī miàn la?",
+     "Tối ăn cơm hay ăn mì?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "吃麵，謝謝阿姨。",
+       "Chī miàn, xiè xie ā yí.",
+       "Ăn mì ạ, cảm ơn cô."
+      ],
+      "r": [
+       "好，阿姨煮牛肉麵！",
+       "Hǎo, ā yí zhǔ niú ròu miàn!",
+       "Được, cô nấu mì bò!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "還是，謝謝阿姨。",
+       "Hái shì, xiè xie ā yí.",
+       "Hay là ạ, cảm ơn cô."
+      ],
+      "r": [
+       "哎唷，還是什麼啦？選一個！",
+       "Āi yō, hái shì shén me la? Xuǎn yí ge!",
+       "Ối dào, hay là gì? Chọn một đi!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "zhou",
+    "l": [
+     "明天，早上來還是下午來？",
+     "Míng tiān, zǎo shàng lái hái shì xià wǔ lái?",
+     "Mai, sáng tới hay chiều tới?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "早上來。",
+       "Zǎo shàng lái.",
+       "Sáng cháu tới ạ."
+      ],
+      "r": [
+       "好。九點。",
+       "Hǎo. Jiǔ diǎn.",
+       "Được. Chín giờ."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "對，我會來。",
+       "Duì, wǒ huì lái.",
+       "Vâng, cháu sẽ tới ạ."
+      ],
+      "r": [
+       "早上，還是下午？",
+       "Zǎo shàng, hái shì xià wǔ?",
+       "Sáng, hay chiều?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sibai",
+  "name": "四千八 4.800 ≠ 四百八 480",
+  "note": "四千八 là 4.800, 四百八 là 480. Nhìn chữ 千 (nghìn) hay 百 (trăm).",
+  "on": [
+   "所以一天的收入是四百八，對嗎？",
+   "那一天是四百八十塊，對嗎？"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "一個便當一百二，阿姨買十個，要付多少啦？",
+     "Yí ge biàn dāng yì bǎi èr, ā yí mǎi shí ge, yào fù duō shǎo la?",
+     "Một hộp cơm một trăm hai, cô mua mười hộp, phải trả bao nhiêu?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "一千二。",
+       "Yì qiān èr.",
+       "Một nghìn hai ạ."
+      ],
+      "r": [
+       "對，阿姨也是這樣算！",
+       "Duì, ā yí yě shì zhè yàng suàn!",
+       "Đúng, cô cũng tính thế!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "一百二。",
+       "Yì bǎi èr.",
+       "Một trăm hai ạ."
+      ],
+      "r": [
+       "哎唷，那只能買一個啦！",
+       "Āi yō, nà zhǐ néng mǎi yí ge la!",
+       "Ối dào, thế chỉ mua được một hộp thôi!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "zhou",
+    "l": [
+     "咖啡豆，一包三百五。買十包。多少？",
+     "Kā fēi dòu, yì bāo sān bǎi wǔ. Mǎi shí bāo. Duō shǎo?",
+     "Cà phê hạt, một túi ba trăm rưỡi. Mua mười túi. Bao nhiêu?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "三千五。",
+       "Sān qiān wǔ.",
+       "Ba nghìn rưỡi ạ."
+      ],
+      "r": [
+       "嗯。對。",
+       "Ēn. Duì.",
+       "Ừm. Đúng."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "三百五。",
+       "Sān bǎi wǔ.",
+       "Ba trăm rưỡi ạ."
+      ],
+      "r": [
+       "那是一包。",
+       "Nà shì yì bāo.",
+       "Đó là một túi."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zuoyou",
+  "name": "左 trái ≠ 右 phải",
+  "note": "左 có chữ 工 bên dưới, là trái. 右 có chữ 口 bên dưới, là phải.",
+  "on": [
+   "先在前面左轉，一直騎到看見廟，再右轉就到了。",
+   "前面左轉，看到廟再右轉。"
+  ],
+  "q": [
+   {
+    "who": "guard",
+    "l": [
+     "少年仔，門口左邊在修路，你從哪邊進來比較好？",
+     "Shào nián zǎi, mén kǒu zuǒ biān zài xiū lù, nǐ cóng nǎ biān jìn lái bǐ jiào hǎo?",
+     "Cậu trẻ, bên trái cổng đang sửa đường, cậu vào lối nào thì hơn?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我從右邊進去。",
+       "Wǒ cóng yòu biān jìn qù.",
+       "Cháu vào từ bên phải ạ."
+      ],
+      "r": [
+       "對啦，小心走喔！",
+       "Duì la, xiǎo xīn zǒu o!",
+       "Đúng rồi, đi cẩn thận nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我從左邊進去。",
+       "Wǒ cóng zuǒ biān jìn qù.",
+       "Cháu vào từ bên trái ạ."
+      ],
+      "r": [
+       "哈哈，左邊在修路啦！",
+       "Hā hā, zuǒ biān zài xiū lù la!",
+       "Ha ha, bên trái đang sửa đường mà!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "ke",
+    "l": [
+     "電梯出來右轉！不要走錯！你怎麼走？",
+     "Diàn tī chū lái yòu zhuǎn! Bú yào zǒu cuò! Nǐ zěn me zǒu?",
+     "Ra thang máy rẽ phải! Đừng đi nhầm! Anh đi thế nào?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "出電梯，往右邊走。",
+       "Chū diàn tī, wǎng yòu biān zǒu.",
+       "Ra thang máy, đi sang phải."
+      ],
+      "r": [
+       "對對對，快點快點！",
+       "Duì duì duì, kuài diǎn kuài diǎn!",
+       "Đúng đúng đúng, nhanh lên nhanh lên!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "出電梯，往左邊走。",
+       "Chū diàn tī, wǎng zuǒ biān zǒu.",
+       "Ra thang máy, đi sang trái."
+      ],
+      "r": [
+       "不是左邊！是右邊！",
+       "Bú shì zuǒ biān! Shì yòu biān!",
+       "Không phải bên trái! Bên phải!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fanhou",
+  "name": "飯後 sau ăn ≠ 飯前 trước ăn",
+  "note": "後 là sau, 前 là trước. 飯後吃藥 là ăn cơm xong mới uống thuốc.",
+  "on": [
+   "一天三包，吃飯以前吃，對嗎？",
+   "吃飯以前吃，對嗎？"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "醫生說這個藥飯後吃，阿姨現在肚子還空空的，可以吃嗎？",
+     "Yī shēng shuō zhè ge yào fàn hòu chī, ā yí xiàn zài dù zi hái kōng kōng de, kě yǐ chī ma?",
+     "Bác sĩ bảo thuốc này uống sau ăn, giờ bụng cô còn rỗng, uống được không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "先吃飯，再吃藥。",
+       "Xiān chī fàn, zài chī yào.",
+       "Ăn cơm trước, rồi hãy uống thuốc ạ."
+      ],
+      "r": [
+       "好，阿姨先去煮飯！",
+       "Hǎo, ā yí xiān qù zhǔ fàn!",
+       "Được, cô đi nấu cơm trước!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "先吃藥，再吃飯。",
+       "Xiān chī yào, zài chī fàn.",
+       "Uống thuốc trước, rồi hãy ăn cơm ạ."
+      ],
+      "r": [
+       "哎唷，醫生說的是飯「後」啦！",
+       "Āi yō, yī shēng shuō de shì fàn “hòu” la!",
+       "Ối dào, bác sĩ bảo là \"sau\" ăn mà!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "xiang",
+    "l": [
+     "欸，我的胃藥寫「飯前吃」，我什麼時候要吃？",
+     "Èi, wǒ de wèi yào xiě “fàn qián chī”, wǒ shén me shí hòu yào chī?",
+     "Ê, thuốc dạ dày của mình ghi \"飯前吃\", vậy mình uống lúc nào?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "吃飯以前吃。",
+       "Chī fàn yǐ qián chī.",
+       "Uống trước khi ăn cơm."
+      ],
+      "r": [
+       "OK，那我先吃藥！",
+       "OK, nà wǒ xiān chī yào!",
+       "OK, vậy mình uống thuốc trước!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "吃完飯再吃。",
+       "Chī wán fàn zài chī.",
+       "Ăn cơm xong rồi uống."
+      ],
+      "r": [
+       "可是上面寫「前」耶！",
+       "Kě shì shàng miàn xiě “qián” ye!",
+       "Nhưng trên đó ghi \"trước\" mà!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "toutong",
+  "name": "頭痛 đau đầu ≠ 頭很大 đầu to, nhức óc vì rắc rối",
+  "note": "Đau chỗ nào thì chỗ đó + 痛: 頭痛, 肚子痛. 頭很大 là đang rối vì chuyện khó.",
+  "on": [
+   "我的頭很大。",
+   "沒事啦，我只是有點頭大。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "你的聲音怪怪的，哪裡不舒服啦？",
+     "Nǐ de shēng yīn guài guài de, nǎ lǐ bù shū fú la?",
+     "Giọng cháu lạ thế, khó chịu ở đâu?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我頭痛，想睡覺。",
+       "Wǒ tóu tòng, xiǎng shuì jiào.",
+       "Cháu đau đầu, muốn ngủ ạ."
+      ],
+      "r": [
+       "快去睡，阿姨煮粥給你！",
+       "Kuài qù shuì, ā yí zhǔ zhōu gěi nǐ!",
+       "Mau đi ngủ, cô nấu cháo cho!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我頭很大，想睡覺。",
+       "Wǒ tóu hěn dà, xiǎng shuì jiào.",
+       "Đầu cháu to, muốn ngủ ạ."
+      ],
+      "r": [
+       "哎唷，頭大不用睡覺啦！",
+       "Āi yō, tóu dà bú yòng shuì jiào la!",
+       "Ối dào, đầu to thì cần gì ngủ!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "jie",
+    "l": [
+     "救命，我吃了三碗冰，現在好難過！你猜我怎麼了？",
+     "Jiù mìng, wǒ chī le sān wǎn bīng, xiàn zài hǎo nán guò! Nǐ cāi wǒ zěn me le?",
+     "Cứu với, mình ăn ba bát đá bào, giờ khó chịu quá! Đoán xem mình bị sao?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "你肚子痛嗎？",
+       "Nǐ dù zi tòng ma?",
+       "Bạn đau bụng à?"
+      ],
+      "r": [
+       "答對了！我快瘋了！",
+       "Dá duì le! Wǒ kuài fēng le!",
+       "Đúng rồi! Mình điên mất!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "你肚子大嗎？",
+       "Nǐ dù zi dà ma?",
+       "Bụng bạn to à?"
+      ],
+      "r": [
+       "拜託！是痛，不是胖！",
+       "Bài tuō! Shì tòng, bú shì pàng!",
+       "Xin đấy! Là đau, không phải béo!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mianfei",
+  "name": "免費 miễn phí ≠ 自費 tự trả tiền",
+  "note": "免費 là không mất tiền. 自費 là tự mình trả.",
+  "on": [
+   "自費就是免費，對不對？太好了！"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "里長說健康檢查免費，阿姨要帶多少錢啦？",
+     "Lǐ zhǎng shuō jiàn kāng jiǎn chá miǎn fèi, ā yí yào dài duō shǎo qián la?",
+     "Trưởng phường bảo khám sức khỏe miễn phí, cô phải mang bao nhiêu tiền?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "不用帶錢。",
+       "Bú yòng dài qián.",
+       "Không cần mang tiền ạ."
+      ],
+      "r": [
+       "太好了，阿姨明天就去！",
+       "Tài hǎo le, ā yí míng tiān jiù qù!",
+       "Tốt quá, mai cô đi luôn!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "要自己付錢。",
+       "Yào zì jǐ fù qián.",
+       "Phải tự trả tiền ạ."
+      ],
+      "r": [
+       "哎唷，免費怎麼還要錢啦！",
+       "Āi yō, miǎn fèi zěn me hái yào qián la!",
+       "Ối dào, miễn phí sao còn tốn tiền!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "xiang",
+    "l": [
+     "欸，學校旅行寫「午餐自費」，我要準備什麼？",
+     "Èi, xué xiào lǚ xíng xiě “wǔ cān zì fèi”, wǒ yào zhǔn bèi shén me?",
+     "Ê, chuyến đi của trường ghi \"午餐自費\", mình phải chuẩn bị gì?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "準備午餐的錢。",
+       "Zhǔn bèi wǔ cān de qián.",
+       "Chuẩn bị tiền ăn trưa."
+      ],
+      "r": [
+       "OK，我帶兩百塊！",
+       "OK, wǒ dài liǎng bǎi kuài!",
+       "OK, mình mang hai trăm!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "什麼都不用，午餐免費。",
+       "Shén me dōu bú yòng, wǔ cān miǎn fèi.",
+       "Chẳng cần gì, bữa trưa miễn phí."
+      ],
+      "r": [
+       "蛤？上面寫的是自費耶！",
+       "Há? Shàng miàn xiě de shì zì fèi ye!",
+       "Hả? Trên đó ghi là tự trả mà!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "guomin",
+  "name": "對…過敏 dị ứng ≠ 對…有興趣 hứng thú",
+  "note": "對 + thứ gì + 過敏 là dị ứng, ăn vào sẽ ngứa hoặc khó thở.",
+  "on": [
+   "有，我對藥很有興趣。"
+  ],
+  "q": [
+   {
+    "who": "lin",
+    "l": [
+     "阿姨今天煮蝦子，你可以吃嗎？",
+     "Ā yí jīn tiān zhǔ xiā zi, nǐ kě yǐ chī ma?",
+     "Hôm nay cô nấu tôm, cháu ăn được không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "不行，我對蝦子過敏。",
+       "Bù xíng, wǒ duì xiā zi guò mǐn.",
+       "Không được ạ, cháu dị ứng tôm."
+      ],
+      "r": [
+       "好，那阿姨煮雞湯！",
+       "Hǎo, nà ā yí zhǔ jī tāng!",
+       "Được, thế cô nấu canh gà!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "不行，我對蝦子有興趣。",
+       "Bù xíng, wǒ duì xiā zi yǒu xìng qù.",
+       "Không được ạ, cháu có hứng thú với tôm."
+      ],
+      "r": [
+       "有興趣就吃啊，不行什麼啦？",
+       "Yǒu xìng qù jiù chī a, bù xíng shén me la?",
+       "Hứng thú thì ăn đi, sao lại không được?"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "xiang",
+    "l": [
+     "欸，你一看到貓就打噴嚏，是怎麼了？",
+     "Èi, nǐ yí kàn dào māo jiù dǎ pēn tì, shì zěn me le?",
+     "Ê, cứ thấy mèo là bạn hắt hơi, sao thế?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我對貓過敏。",
+       "Wǒ duì māo guò mǐn.",
+       "Mình dị ứng mèo."
+      ],
+      "r": [
+       "那我把貓帶遠一點！",
+       "Nà wǒ bǎ māo dài yuǎn yì diǎn!",
+       "Vậy mình mang con mèo ra xa!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我對貓有興趣。",
+       "Wǒ duì māo yǒu xìng qù.",
+       "Mình có hứng thú với mèo."
+      ],
+      "r": [
+       "喜歡貓不會打噴嚏吧！",
+       "Xǐ huān māo bú huì dǎ pēn tì ba!",
+       "Thích mèo thì đâu có hắt hơi!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "zhuanzhang",
+  "name": "轉帳 chuyển khoản ≠ 轉學 chuyển trường",
+  "note": "轉 là chuyển. 帳 là tài khoản, 學 là học: 轉帳 chuyển tiền, 轉學 đổi trường.",
+  "on": [
+   "好，那就請您幫我轉學。"
+  ],
+  "q": [
+   {
+    "who": "jie",
+    "l": [
+     "安啦，晚餐我先付了，一個人三百。你沒帶現金怎麼辦？",
+     "Ān la, wǎn cān wǒ xiān fù le, yí ge rén sān bǎi. Nǐ méi dài xiàn jīn zěn me bàn?",
+     "Yên tâm, bữa tối mình trả trước rồi, mỗi người ba trăm. Bạn không mang tiền mặt thì sao?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我用手機轉帳給你。",
+       "Wǒ yòng shǒu jī zhuǎn zhàng gěi nǐ.",
+       "Mình chuyển khoản cho bạn bằng điện thoại."
+      ],
+      "r": [
+       "收到！謝啦！",
+       "Shōu dào! Xiè la!",
+       "Nhận được rồi! Cảm ơn!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我用手機轉學給你。",
+       "Wǒ yòng shǒu jī zhuǎn xué gěi nǐ.",
+       "Mình chuyển trường cho bạn bằng điện thoại."
+      ],
+      "r": [
+       "不用為了三百塊換學校吧！",
+       "Bú yòng wèi le sān bǎi kuài huàn xué xiào ba!",
+       "Có ba trăm mà, đâu cần đổi trường!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "xiang",
+    "l": [
+     "欸，隔壁班的小美怎麼不見了？她搬去台中了嗎？",
+     "Èi, gé bì bān de Xiǎo Měi zěn me bú jiàn le? Tā bān qù Tái Zhōng le ma?",
+     "Ê, Tiểu Mỹ lớp bên đâu rồi? Bạn ấy chuyển tới Đài Trung à?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "對，她轉學了。",
+       "Duì, tā zhuǎn xué le.",
+       "Đúng, bạn ấy chuyển trường rồi."
+      ],
+      "r": [
+       "難怪！我們寫卡片給她吧。",
+       "Nán guài! Wǒ mén xiě kǎ piàn gěi tā ba.",
+       "Thảo nào! Mình viết thiệp cho bạn ấy đi."
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "對，她轉帳了。",
+       "Duì, tā zhuǎn zhàng le.",
+       "Đúng, bạn ấy chuyển khoản rồi."
+      ],
+      "r": [
+       "轉帳？她給你錢喔？",
+       "Zhuǎn zhàng? Tā gěi nǐ qián o?",
+       "Chuyển khoản? Bạn ấy cho bạn tiền à?"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kuaile",
+  "name": "新婚快樂 cưới ≠ 生日快樂 sinh nhật",
+  "note": "Cưới: 新婚快樂. Sinh nhật: 生日快樂. Người ốm: 早日康復. Tiễn đi xa: 一路順風.",
+  "on": [
+   "祝你們一路順風！",
+   "祝你們早日康復！",
+   "祝你們生日快樂！"
+  ],
+  "q": [
+   {
+    "who": "xiang",
+    "l": [
+     "欸，我姐姐明天結婚！你要在卡片上寫什麼？",
+     "Èi, wǒ jiě jiě míng tiān jié hūn! Nǐ yào zài kǎ piàn shàng xiě shén me?",
+     "Ê, mai chị mình cưới! Bạn viết gì lên thiệp?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "祝你們新婚快樂！",
+       "Zhù nǐ mén xīn hūn kuài lè!",
+       "Chúc hai bạn tân hôn vui vẻ!"
+      ],
+      "r": [
+       "她一定很開心，謝啦！",
+       "Tā yí dìng hěn kāi xīn, xiè la!",
+       "Chị ấy chắc chắn vui lắm, cảm ơn nhé!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "祝你們早日康復！",
+       "Zhù nǐ mén zǎo rì kāng fù!",
+       "Chúc hai bạn mau khỏe lại!"
+      ],
+      "r": [
+       "結婚又不是生病！",
+       "Jié hūn yòu bú shì shēng bìng!",
+       "Cưới chứ có phải ốm đâu!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "jie",
+    "l": [
+     "救命！我要去國外出差一個月了！跟我說點什麼吧！",
+     "Jiù mìng! Wǒ yào qù guó wài chū chāi yí ge yuè le! Gēn wǒ shuō diǎn shén me ba!",
+     "Cứu với! Mình phải đi công tác nước ngoài một tháng! Nói gì với mình đi!"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "一路順風！",
+       "Yí lù shùn fēng!",
+       "Thượng lộ bình an!"
+      ],
+      "r": [
+       "謝啦！我帶禮物回來！",
+       "Xiè la! Wǒ dài lǐ wù huí lái!",
+       "Cảm ơn! Mình mang quà về!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "新婚快樂！",
+       "Xīn hūn kuài lè!",
+       "Tân hôn vui vẻ!"
+      ],
+      "r": [
+       "我是跟工作結婚嗎？我快瘋了！",
+       "Wǒ shì gēn gōng zuò jié hūn ma? Wǒ kuài fēng le!",
+       "Mình cưới công việc à? Mình điên mất!"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jiantou",
+  "name": "剪頭髮 cắt tóc, đừng bỏ chữ 髮",
+  "note": "頭髮 là tóc, 頭 là cái đầu. Cắt tóc là 剪頭髮.",
+  "on": [
+   "請幫我剪頭。"
+  ],
+  "q": [
+   {
+    "who": "xiang",
+    "l": [
+     "欸，你下午要去哪裡？要不要打球？",
+     "Èi, nǐ xià wǔ yào qù nǎ lǐ? Yào bú yào dǎ qiú?",
+     "Ê, chiều bạn đi đâu? Chơi bóng không?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我要去剪頭髮。",
+       "Wǒ yào qù jiǎn tóu fà.",
+       "Mình đi cắt tóc."
+      ],
+      "r": [
+       "OK，剪完再來打！",
+       "OK, jiǎn wán zài lái dǎ!",
+       "OK, cắt xong rồi chơi!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我要去剪頭。",
+       "Wǒ yào qù jiǎn tóu.",
+       "Mình đi cắt đầu."
+      ],
+      "r": [
+       "剪頭？聽起來好可怕！",
+       "Jiǎn tóu? Tīng qǐ lái hǎo kě pà!",
+       "Cắt đầu? Nghe ghê quá!"
+      ]
+     }
+    ]
+   },
+   {
+    "who": "jie",
+    "l": [
+     "拜託，你怎麼戴帽子上班？",
+     "Bài tuō, nǐ zěn me dài mào zi shàng bān?",
+     "Xin đấy, sao bạn đội mũ đi làm?"
+    ],
+    "o": [
+     {
+      "t": "ok",
+      "l": [
+       "我的頭髮剪得太短了。",
+       "Wǒ de tóu fà jiǎn de tài duǎn le.",
+       "Tóc mình bị cắt ngắn quá."
+      ],
+      "r": [
+       "安啦，兩個星期就長回來了！",
+       "Ān la, liǎng ge xīng qí jiù zhǎng huí lái le!",
+       "Yên tâm, hai tuần là mọc lại!"
+      ]
+     },
+     {
+      "t": "bad",
+      "l": [
+       "我的頭剪得太短了。",
+       "Wǒ de tóu jiǎn de tài duǎn le.",
+       "Đầu mình bị cắt ngắn quá."
+      ],
+      "r": [
+       "你的頭還在啊！我快瘋了！",
+       "Nǐ de tóu hái zài a! Wǒ kuài fēng le!",
+       "Đầu bạn vẫn còn mà! Mình điên mất!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+];
+/* Ôn câu sai ngay trong truyện (dữ liệu: tools/world/review.py). Chọn sai một cặp dễ nhầm thì vài chương sau một người quen nhắn tin, bắt chọn lại cặp ấy
+   trong tình huống khác. Tin chỉ chen vào lúc truyện đổi nơi hoặc nhảy giờ, nhiều nhất hai tin một chương. sv.rv: phần lưu lâu dài; run.rv: ván đang chơi. */
+window.AGAIN = (() => {
+  const D = window.AGAIN_DATA, by = {}, cut = {}, MAX = 2; D.forEach((x) => x.on.forEach((z) => { by[z] = x; }));
+  const mem = (sv) => sv.rv || (sv.rv = { c: 0, m: {}, ok: {} });   // c: số chương đã mở; m[id]: d = gặp lại từ chương thứ mấy, n = số lần đúng liền, q = số tin đã gửi; ok: đã nhớ
+  const game = (sv, run) => run.rv || (mem(sv).c++, run.rv = { v: [], at: {}, got: [], miss: [] });
+  const cast = (k) => new Set(Object.values(window.STORY[k].nodes).flatMap((n) => [n.who, ...(n.pre || []).map((p) => p.who)]));
+  function breaks(k) {   // các nút mở cảnh mới, trừ hai nút đầu
+    if (cut[k]) return cut[k];
+    let day = 0, min = 0, pl = ''; const N = window.STORY[k].nodes, out = cut[k] = {};
+    Object.keys(N).forEach((i, j) => {
+      const n = N[i], p = n.pl || n.bg, far = n.at && (n.at[0] !== day || n.at[1] - min >= 15);
+      if (n.at) [day, min] = n.at;
+      if (j > 1 && !n.end && (far || p !== pl)) out[i] = 1;
+      pl = p;
+    });
+    return out;
+  }
+  return {
+    miss(sv, run, zh) {   // gọi mỗi khi người chơi chọn một câu không hợp; zh: câu đã chọn
+      const x = by[zh]; if (!x) return;
+      const m = mem(sv); game(sv, run); const o = m.m[x.id]; delete m.ok[x.id];
+      m.m[x.id] = { d: m.c + 1, n: 0, q: o ? o.q : 0 };
+    },
+    next(sv, run, id) {   // gọi trước khi hiện nút id; trả về tin cần hỏi hoặc null. Gọi lại cùng nút mà chưa trả lời thì vẫn ra đúng tin cũ
+      const g = game(sv, run), m = mem(sv), item = (a) => { const x = D.find((y) => y.id === a[0]); return x && Object.assign({ id: x.id, name: x.name, note: x.note }, x.q[a[1]]); };
+      if (id in g.at) return g.at[id][2] ? null : item(g.at[id]);
+      const seen = g.v.length; if (!g.v.includes(id)) g.v.push(id); else return null;
+      const sent = Object.keys(g.at); if (!breaks(run.k)[id] || sent.length >= MAX || (sent.length && seen - g.v.indexOf(sent[sent.length - 1]) < 2)) return null;
+      const role = window.WORLD.roles.find((r) => r.chs.includes(run.k)), here = cast(run.k), met = new Set();
+      role.chs.forEach((k) => { if (k !== run.k && (sv.last || {})[k]) cast(k).forEach((w) => met.add(w)); });
+      const used = sent.map((i) => g.at[i][0]), due = Object.keys(m.m).filter((i) => m.m[i].d <= m.c && !used.includes(i)).sort((a, b) => m.m[a].d - m.m[b].d);
+      for (const i of due) {
+        const x = D.find((y) => y.id === i); if (!x) continue;
+        const l = x.q.map((q, j) => j).filter((j) => met.has(x.q[j].who) && !here.has(x.q[j].who)); if (!l.length) continue;
+        const j = l[m.m[i].q % l.length]; g.at[id] = [i, j, 0]; return item(g.at[id]);
+      }
+      return null;
+    },
+    done(sv, run, id, ok) {   // câu đáp đầu tiên cho tin ở nút id: đúng thì ba chương sau hỏi lần nữa, đúng hai lần liền thì thôi; sai thì chương kế gặp lại
+      const g = run.rv, a = g && g.at[id]; if (!a || a[2]) return; a[2] = 1;
+      const m = mem(sv), e = m.m[a[0]]; if (!e) return; e.q++;
+      if (!ok) { e.n = 0; e.d = m.c + 1; g.miss.push(a[0]); return; }
+      g.got.push(a[0]); if (++e.n >= 2) { delete m.m[a[0]]; m.ok[a[0]] = 1; } else e.d = m.c + 3;
+    },
+    summary(sv, run) {   // cho màn cuối chương: got = nhớ lại đúng, miss = còn nhầm, wait = số cặp còn chờ gặp lại
+      const g = run.rv || { got: [], miss: [] }, nm = (l) => l.map((i) => D.find((x) => x.id === i)).filter(Boolean).map((x) => x.name);
+      return { got: nm(g.got), miss: nm(g.miss), wait: Object.keys(mem(sv).m).length };
+    },
+  };
+})();
