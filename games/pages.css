@@ -62,6 +62,7 @@ html.solo #app .gm-vsres { width: 100%; max-width: 720px; margin-inline: auto; g
 html.solo .gm-vshead { font: 700 var(--fs-1)/1.3 var(--disp); }
 html.solo .gm-vshead.win { color: var(--sunlit); }
 .gm-vsres ~ .gm-res > :is(.gm-em, .tp-stars) { display: none; }
+main:has(> .gm-vsres) > .dawn.low { --hy: 100vh; } .gm-vsres ~ .gm-res .gm-desc { color: var(--text); }
 .gm-mixr > div { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--muted); }
 .gm-mixr > div > :first-child { text-align: left; } .gm-mixr > div > :last-child { text-align: right; } .gm-mixr b { font-family: var(--disp); }
 .gm-mixr .l > :first-child { color: var(--lit); } .gm-mixr .r > :last-child { color: var(--sunlit); }
