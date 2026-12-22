@@ -1,6 +1,6 @@
 # Truyện Giao tiếp nhập vai "Phố Nguyệt Hà"
 
-Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
+Nội dung viết ở `story.py` (chương 1), `story2.py`, `story3.py`, `story4.py` (mạch đời sống), `story5.py` (mạch người thuê nhà). Chạy `python tools/world/story.py` (cần pypinyin) để sinh `games/world/story.js`; không sửa tay tệp này.
 Khung chat mẫu: `games/world/chat.html`, `chat.js`, `chat.css`. Bản 3D (`index.html`, `world.*`, `img/`, `ch.py`, `bg.py`) đang cất, dùng lại sau.
 
 ## window.WORLD
@@ -24,7 +24,7 @@ Câu đáp: `t` (ok hợp, off hơi lệch, bad sai nghĩa), `l`, `r` lời ngư
 - Lưu ở localStorage `choi.world2`.
 
 ## Ba bộ câu, máy tự ước tính cấp
-Người chơi không chọn cấp (người dùng quyết định 2026-12-22). Mỗi lượt có ba bộ câu cùng cốt truyện: A2 (dễ), B1 (câu gốc), B2 (khó), viết ở `level4.py` (đời sống), `level_an.py` (du học sinh), `level_hai.py` (nhân viên quán), `level_bao.py` (văn phòng), `level_giao.py` (giao hàng). Tên nút, thứ tự câu đáp, nút kế, cờ, điểm quý mến giống nhau ở cả ba bộ.
+Người chơi không chọn cấp (người dùng quyết định 2026-12-22). Mỗi lượt có ba bộ câu cùng cốt truyện: A2 (dễ), B1 (câu gốc), B2 (khó), viết ở `level4.py` (đời sống), `level_an.py` (du học sinh), `level_hai.py` (nhân viên quán), `level_bao.py` (văn phòng), `level_giao.py` (giao hàng), `level_thue.py` (người thuê nhà). Tên nút, thứ tự câu đáp, nút kế, cờ, điểm quý mến giống nhau ở cả ba bộ.
 Khung chat dùng `window.TALK` (trong `story.js`), không gọi `storyAt` nữa:
 - `TALK.node(sv, run, id)`: nút của lượt này, đúng hình dạng nút trong `STORY`. Lấy bộ câu gần sức người chơi, ưu tiên bộ chưa gặp nên chơi lại thấy câu khác. `sv` là phần lưu lâu dài, `run` là ván đang chơi có `run.k`; hàm ghi thêm vào hai thứ này nên phải lưu cả hai.
 - `TALK.mark(sv, run, id, ok, opts)`: gọi một lần cho câu đáp đầu tiên của mỗi lượt, `opts` là các câu đáp đang hiện.
