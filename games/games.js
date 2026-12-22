@@ -3436,18 +3436,19 @@
       for (const src of [shuffle(sameB), shuffle(nearB), shuffle(same)]) for (const x of src) { if (out.length >= 3) break; if (!used.has(x.hz)) { used.add(x.hz); out.push(x); } }
       return shuffle(out.concat(w));
     }
+    const light = () => Math.min(streak, 6) / 6; // đúng liên tiếp thì trời sáng dần
     function showQ() {
       const w = words[n], os = opts(w);
       let done = false;
-      app.innerHTML = `<div class="gm-full ls-full">
+      app.innerHTML = `<div class="gm-full ls-full v2">
         ${hudBar('ls-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
-        ${arena('listen', `${timeBar('ls-clock')}<div class="ls-stage"><button class="ls-ear" id="ls-play" aria-label="Nghe lại"><span class="ls-ring"></span><span class="ls-ring r2"></span>${ic('vol')}</button>
-          <button class="btn small" id="ls-slow">Nghe chậm</button></div>
+        ${arena('listen', `${Lobby.dawn('play', light())}${timeBar('ls-clock')}
+        <div class="ls-stage"><button class="ls-ear" id="ls-play" aria-label="Nghe lại">${ic('vol')}</button><div class="ls-ans" id="ls-ans" aria-live="polite"><span class="zh no-tone">第${n + 1}題</span></div></div>
         <div class="ls-opts" id="ls-opts">${os.map((o, i) => `<button class="ls-opt" data-i="${i}"><span class="zh no-tone">${esc(o.hz)}</span>${show === 'py' ? `<span class="ls-py">${esc(o.py)}</span>` : ''}</button>`).join('')}</div>
         <div id="ls-out"></div>`)}
-        <div class="or-acts" id="ls-acts"></div>
+        <div class="or-acts" id="ls-acts"><button class="btn" id="ls-slow">Nghe chậm</button></div>
       </div>`;
-      fitFull();
+      fitFull(); Lobby.sky($('#ls-play'));
       $('#ls-stop').addEventListener('click', viewListen);
       const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(w.hz, rate); };
       $('#ls-play').addEventListener('click', () => play());
@@ -3460,12 +3461,16 @@
         const o = el ? os[+el.dataset.i] : null, ok = o === w, fast = Date.now() - t0 < 5000;
         $$('.ls-opt').forEach((x) => { const oo = os[+x.dataset.i]; x.classList.add(oo === w ? 'hit' : 'off'); x.insertAdjacentHTML('beforeend', show === 'py' ? '' : `<span class="ls-py">${esc(oo.py)}</span>`); });
         if (!ok && el) el.classList.add('wrong');
-        sfx(ok ? 'ok' : 'bad');
+        $('#ls-opts').classList.add('done'); sfx(ok ? 'ok' : 'bad');
         mark('listen', w.hz, ok);
         if (ok) { right++; streak++; score += 10 + (fast ? 5 : 0) + Math.min(streak - 1, 5) * 2; }
         else { streak = 0; lives--; lifeUI(lives, L0); wrong.push([w, o]); }
-        $('#ls-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? (fast ? 'Đúng, nhanh! +' + (15 + Math.min(streak - 1, 5) * 2) : 'Đúng rồi!') : o ? 'Bạn chọn ' + esc(o.hz) + ' (' + esc(o.py) + ')' : 'Hết giờ.'}</b>
-          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div></div>`;
+        const word = w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join(''), msg = ok ? (fast ? 'Đúng, nhanh! +' + (15 + Math.min(streak - 1, 5) * 2) : 'Đúng rồi!') : o ? 'Bạn chọn ' + esc(o.hz) + ' (' + esc(o.py) + ')' : 'Hết giờ.';
+        // chữ đúng hiện ngay trên mặt hồ; máy tính có thêm thẻ giải thích ở cột phải
+        $('.ls-stage').classList.add(ok ? 'ok' : 'bad'); $('.dawn.play').style.setProperty('--sun', light());
+        $('#ls-ans').innerHTML = `<b class="ls-msg">${msg}</b><div class="zh ls-w">${word}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div>`;
+        $('#ls-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${msg}</b>
+          <div class="exr"><div class="exr-t"><div class="zh exr-zh">${word}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div></div>`;
         const go = lives > 0 && n + 1 < N;
         $('#ls-acts').innerHTML = endBtn('ls-next', go, true, 'Từ tiếp');
         $('#ls-next').addEventListener('click', () => { if (go) { n++; showQ(); } else finish(); });

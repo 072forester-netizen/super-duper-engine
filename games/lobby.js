@@ -12,7 +12,13 @@ window.Lobby = (() => {
   /* ---------- Chân trời ----------
      Người dùng 2026-12-22: "cảm giác tương lai tươi sáng đang chờ phía trước". Đường chân trời lúc bình minh nằm dưới chữ của trò nổi bật,
      càng gần bậc kế (--sun 0–1) càng sáng; màn kết quả và thăng hạng dùng lại, đặt thấp (low) và sáng hẳn. */
-  const dawn = (kind, lit = 1) => `<div class="dawn ${kind}" style="--sun:${lit}" aria-hidden="true"><i></i><b></b></div>`;
+  const dawn = (kind, lit = 1) => `<div class="dawn ${kind}" style="--sun:${lit}" aria-hidden="true"><i></i><b>${kind === 'play' ? '<s></s><s></s><s></s>' : ''}</b></div>`;
+  // trong ván: chân trời đi qua giữa nút tròn (at), giữ đúng chỗ khi đổi cỡ màn hình
+  function sky(at) {
+    const el = $('.dawn.play'), box = at.parentElement;
+    const put = () => { const r = box.getBoundingClientRect(); el.style.setProperty('--hx', r.left + at.offsetLeft + at.offsetWidth / 2 + 'px'); el.style.setProperty('--hy', r.top + at.offsetTop + at.offsetHeight / 2 + 'px'); };
+    put(); const ro = new ResizeObserver(() => (el.isConnected ? put() : ro.disconnect())); ro.observe(box); ro.observe(document.body);
+  }
   const sun = (pc) => { const el = $('.dawn.home'); if (el) el.style.setProperty('--sun', pc / 100); };
   function horizon(root) {
     const el = $('.dawn.home'); if (!el) return;
@@ -196,5 +202,5 @@ window.Lobby = (() => {
     if (sheetEl()) { if (e.key === 'Escape' && !closing) { e.preventDefault(); leave(); } return; }
     const st = $('.st'); if (st && st._step && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); st._step(e.key === 'ArrowRight' ? 1 : -1); }
   });
-  return { load, stage, openSheet, go, dawn, sun };
+  return { load, stage, openSheet, go, dawn, sun, sky };
 })();
