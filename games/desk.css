@@ -57,6 +57,19 @@
   .v2.desk > .or-acts { justify-self: center; width: min(100%, 560px); }
   body:has(.gm-full.v2.desk) .gm-vs { top: calc(var(--tb, 64px) + 8px); bottom: auto; }
 }
+/* cửa sổ thấp, thường là máy tính xách tay đang phóng to (games/view.js): bớt khoảng trống để hàng phím trả lời luôn nằm trọn trong màn */
+@media (min-width: 960px) and (max-height: 640px) {
+  html:has(.gm-full.v2.desk) { font-size: calc(16px * min(var(--txt, 1), 1)); }
+  .gm-full.v2.desk { --opt: clamp(64px, 13dvh, 84px); gap: 4px 0; padding-bottom: 12px; } .gm-full.v2.desk > .or-acts { margin-bottom: 0; } .gm-full.v2.desk > .or-acts .btn { min-height: 48px; }
+  .v2.desk .ga-in { gap: 8px; padding-bottom: 8px; } .v2.desk .ga-in .gm-clockrow { margin-block: 0; }
+  .v2.desk .pt-frame { width: clamp(88px, 20dvh, 128px); } .gm-full.v2.desk .pt-piece { min-height: 56px; } .gm-full.v2.desk .or-tile { min-height: 64px; padding: 8px 12px; } .v2.desk .or-bag { gap: 8px; }
+  .gm-full.v2.desk .ls-opt .zh { font-size: min(clamp(1.5rem, 5dvh, 2rem), calc(84cqi / var(--len, 2))); }
+}
+@media (min-width: 960px) and (max-height: 900px) {   /* Ghép bộ thủ: sáu mảnh một hàng, khung chữ nhường chỗ */
+  .v2.desk .ga-in > .pt-bag { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); } .v2.desk .pt-stage { padding-block: 8px; }
+}
+@media (min-width: 960px) and (min-height: 641px) and (max-height: 700px) { .v2.desk .pt-frame { width: 152px; } }
+@media (min-width: 960px) and (max-height: 500px) { body:has(.gm-full) .gm-now { display: none; } }
 @keyframes wing { from { opacity: 0; transform: translateX(24px); } }
 @keyframes hist-in { from { opacity: 0; transform: translateX(24px); } }
 @media (prefers-reduced-motion: reduce) { .v2.desk .gm-side-out > * > *, .v2.desk .gm-hist li:first-child { animation: none; } }
