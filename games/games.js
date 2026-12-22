@@ -957,7 +957,12 @@
       const keyRow = (ids, label) => { const ks = ids.map((id) => keysOf(id)[0]).filter(Boolean); return ks.length ? `<div><span>${ks.map((k) => `<kbd>${esc(kName(k))}</kbd>`).join('')}</span><span>${label}</span></div>` : ''; };
       // cột trái là MỘT khung cao hết màn: thanh số liệu + bảng phím (dời .gm-hud vào, id nút Dừng giữ nguyên)
       full.insertAdjacentHTML('afterbegin', `<aside class="gm-left"><div class="gm-keyhelp"><h3 class="gm-side-h">Phím tắt</h3>${keyRow(['g.o1', 'g.o2', 'g.o3', 'g.o4'], 'chọn ô')}${keyRow(['g.go'], 'kiểm tra, câu tiếp')}${keyRow(['g.say'], 'nghe lại')}${keyRow(['g.stop'], 'dừng')}<a href="#/keys">Đổi phím</a></div></aside>`);
-      if (hud) full.querySelector(':scope > .gm-left').prepend(hud);
+      const left = full.querySelector(':scope > .gm-left');
+      if (full.classList.contains('v2')) { // 2.0: bảng phím gập vào một nút, cảnh không bị che
+        left.insertAdjacentHTML('afterbegin', '<button class="btn small gm-kb" aria-expanded="false">Phím tắt</button>');
+        const kb = left.firstChild; kb.addEventListener('click', () => { sfx('tap'); kb.setAttribute('aria-expanded', String(kb.getAttribute('aria-expanded') !== 'true')); kb.blur(); });
+      }
+      if (hud) left.prepend(hud);
     }
     const out = full.querySelector('.gm-arena [id$="-out"]');
     if (out) { full._out = document.createComment(''); out.before(full._out); side.querySelector('.gm-side-out').appendChild(out); }

@@ -1,0 +1,65 @@
+/* Màn chơi trên máy tính, bố cục TOÀN CẢNH (người dùng 2026-12-22 "Thiết kế lại không gian trong trò chơi trên web máy tính"; thay ba khung của v5.3.1).
+   Không còn khung che cảnh: cảnh trải hết cửa sổ, chữ nằm thẳng trên trời. Một dải số liệu mảnh ở trên; câu hỏi giữa trời; các phím trả lời xếp MỘT HÀNG
+   ở đáy, cùng thứ tự với phím 1 2 3 4 trên bàn phím; giải thích hiện bên phải khi có, "Câu vừa làm" mờ dần bên trái. Hai bên luôn chừa chỗ sẵn nên không gì nhảy chỗ.
+   Luật ở DESIGN.md §9 "Màn chơi máy tính". */
+@media (min-width: 960px) {
+  .gm-full.v2.desk { --wing: clamp(232px, 21vw, 420px); --opt: clamp(104px, 17dvh, 196px); gap: 8px 0; padding: 0 3vw 24px;
+    grid-template-columns: var(--wing) minmax(0, 1fr) var(--wing); grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "left left left" "arena arena arena" "acts acts acts"; }
+  .gm-full.v2.desk > .gm-arena { overflow: visible; }
+
+  /* dải số liệu */
+  .gm-full.v2.desk > .gm-left { position: relative; z-index: 4; flex-direction: row; align-items: center; gap: 8px; padding: 0; overflow: visible; border-radius: 0; background: none; }
+  .v2 .gm-left .gm-hud { flex: 1; display: flex; align-items: center; gap: 32px; }
+  .v2 .gm-left .gm-slot { display: flex; align-items: baseline; gap: 8px; padding: 0; border: 0; }
+  .v2 .gm-left .gm-slot:has(.gm-lives) { align-items: center; }
+  .v2 .gm-left .gm-hud > .btn { margin-left: auto; min-width: 96px; }
+  .gm-kb { flex: none; } .gm-kb[aria-expanded="true"] { background: var(--lit) !important; color: var(--tier-deep) !important; }
+  .v2 .gm-left .gm-keyhelp { position: absolute; right: 0; top: calc(100% + 8px); margin: 0; padding: 16px; min-width: 264px; border: 1px solid var(--line); border-radius: var(--r-l); background: var(--sf);
+    transform-origin: 100% 0; opacity: 0; visibility: hidden; transform: scale(.94) translateY(-8px); transition: opacity .16s, transform .24s var(--out), visibility .16s; }
+  .v2 .gm-left .gm-kb[aria-expanded="true"] ~ .gm-keyhelp { opacity: 1; visibility: visible; transform: none; }
+
+  .v2 .gm-left .gm-keyhelp > .gm-side-h { display: none; }
+
+  /* hai bên: chữ nằm trên cảnh, không khung */
+  .gm-full.v2.desk > .gm-side { display: contents; }
+  .v2.desk .gm-side-out { grid-column: 3; grid-row: 2; z-index: 3; align-self: start; margin: 48px 0 0 24px; max-height: calc(100% - var(--opt) - 72px); overflow-y: auto; border-radius: var(--r-l); }
+  .v2.desk .gm-side-ph { display: none; }
+  .v2.desk .gm-side-out > * > * { animation: wing .32s var(--out) both; }
+  .v2.desk .gm-side > .gm-side-h, .v2.desk .gm-hist { grid-column: 1; grid-row: 2; z-index: 1; align-self: start; pointer-events: none; text-shadow: 0 1px 8px var(--g-night), 0 0 2px var(--g-night); }
+  .v2.desk .gm-side > .gm-side-h { margin: 48px 24px 0 0; } .v2.desk .gm-hist { position: relative; top: 72px; margin: 0 24px 0 0; max-height: calc(100% - var(--opt) - 96px); overflow: hidden; }
+  .v2.desk .gm-hist li { margin-bottom: 4px; padding: 8px 12px; border: 0; border-radius: var(--r-m); color: var(--text); background: linear-gradient(90deg, color-mix(in srgb, var(--g-night) 64%, transparent), transparent); } .v2.desk .gm-hist li .note { color: color-mix(in srgb, var(--text) 78%, transparent); }
+  .v2.desk .gm-hist li:nth-child(2) { opacity: .72; } .v2.desk .gm-hist li:nth-child(3) { opacity: .5; } .v2.desk .gm-hist li:nth-child(n+4) { display: none; }
+  .v2.desk .gm-hist li:first-child { animation: hist-in .4s var(--out); }
+  .v2.desk > .gm-side:not(:has(.gm-hist i)) > :is(.gm-side-h, .gm-hist) { display: none; }
+
+  /* giữa trời: mọi thứ của câu hỏi nằm trong khoảng giữa hai bên */
+  .v2.desk .ga-in { gap: 16px; }
+  .v2.desk .ga-in > *:not(.gm-clockrow, .ls-opts, .tn-pad, .pr-grid, .or-bag, .pt-bag, .fm-grid, .sd-opts, .dawn, .op-sky, .ch-river, .nm-bg) { width: 100%; max-width: calc(100% - var(--wing) * 2); margin-inline: auto; }
+
+  /* hàng phím trả lời */
+  .v2.desk .ga-in > .ls-opts, .v2.desk .ga-in > .sd-opts { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: auto 0 0; }
+  .v2.desk .ga-in > .ls-opts > .ls-opt { min-height: var(--opt); }
+  .v2.desk .ga-in > :is(.ls-opts.two, .sd-opts) { grid-template-columns: repeat(2, minmax(0, 1fr)); width: calc(50% - 8px); margin-inline: auto; }
+  .v2.desk .ga-in > .ls-opts.one { grid-template-columns: repeat(2, minmax(0, 1fr)); } .v2.desk .ga-in > .ls-opts.one > .ls-opt { min-height: calc(var(--opt) / 2); }
+  .v2.desk .ga-in > .tn-pad { grid-template: var(--opt) / repeat(5, minmax(0, 1fr)); gap: 16px; } .v2.desk .tn-pad > * { grid-area: auto; min-height: 0; } .v2.desk .tn-pad > .k5 { order: 5; }
+  .v2.desk .ga-in > .pr-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .v2.desk .ga-in > :is(.or-bag, .pt-bag) { justify-content: center; margin-top: auto; } .v2.desk .ga-in > .or-out { margin-top: auto; }
+  .v2.desk .ga-in > .nm-board { width: fit-content; }
+  /* Ghép bộ thủ: giải thích sang phải như các trò khác, khung chữ đứng yên */
+  .v2.desk .sc-parts .ga-in:has(.pt-frame) { position: relative; } .v2.desk .sc-parts .ga-in:has(.pt-frame) > .or-out { position: absolute; right: 0; top: 48px; width: calc(var(--wing) - 24px); max-height: calc(100% - 56px); overflow-y: auto; margin: 0; animation: wing .32s var(--out) both; }
+  .v2.desk .ga-in .gm-clockrow { background: none; }
+  .v2.desk .ga-in > .fm-grid { width: calc(100% - var(--wing) * 2); margin-inline: auto; } .v2.desk .fm-ch { min-height: clamp(72px, 12.5dvh, 176px); }
+  .v2.desk .pt-frame { width: clamp(152px, 28dvh, 320px); height: auto; aspect-ratio: 1; }
+  .v2.desk .tn-stage { overflow: visible clip; }
+  /* màn lớn: chữ câu hỏi to theo cửa sổ */
+  .gm-full.v2.desk :is(.fl-zh, .or-vi) { font-size: clamp(1.5rem, min(2.2vw, 4dvh), 4rem); }
+  .gm-full.v2.desk .ls-opt .zh { font-size: min(clamp(2rem, 6dvh, 5rem), calc(84cqi / var(--len, 2))); }
+  .v2.desk > .or-acts { justify-self: center; width: min(100%, 560px); }
+  body:has(.gm-full.v2.desk) .gm-vs { top: calc(var(--tb, 64px) + 8px); bottom: auto; }
+}
+@keyframes wing { from { opacity: 0; transform: translateX(24px); } }
+@keyframes hist-in { from { opacity: 0; transform: translateX(24px); } }
+@media (prefers-reduced-motion: reduce) { .v2.desk .gm-side-out > * > *, .v2.desk .gm-hist li:first-child { animation: none; } }
+@media (min-width: 1900px) and (min-height: 1200px) {
+  .gm-full.v2.desk { font-size: 1.25rem; --fs-1: 2.25rem; --fs-2: 1.625rem; --fs-3: 1.375rem; --fs-4: 1.125rem; --fs-5: 1rem; --zh-m: 2.5rem; --zh-l: 4.5rem; } /* màn 2K trở lên: cả bậc cỡ chữ lên một nấc */
+}
