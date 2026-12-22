@@ -1,6 +1,7 @@
 """Khoang lái du thuyền không gian cho /choi: dựng bằng Blender (bpy), dò tia bằng Cycles.
-python bridge.py <pc|ph> <hull|desk> <base|glow> <tỉ lệ %> <số mẫu> <ra.png>
-hull = khung kính, trần, bệ cửa; desk = bàn điều khiển. base = nắng + ánh Trái Đất + đèn khoang; glow = chỉ đèn viền (trắng, web nhân với màu bậc hạng)."""
+python bridge.py <pc|ph> <hull|desk> <base|glow|depth> <tỉ lệ %> <số mẫu> <ra.png>
+hull = khung kính, trần, bệ cửa; desk = bàn điều khiển. base = nắng + ánh Trái Đất + đèn khoang; glow = chỉ đèn viền (trắng, web nhân với màu bậc hạng).
+depth = độ gần (0,9 m / khoảng cách) để web xê dịch từng điểm theo góc nhìn."""
 import bpy, sys, math, random
 from math import sin, cos, radians, tan, pi
 kind, layer, pas, pct, spp, out = sys.argv[1:7]; pct = int(pct); spp = int(spp)
@@ -154,11 +155,6 @@ for s in (-1, 1):
             an = s * (a + 1 + i * (w - 2) / 7); q = r0 + (r1 - r0) * .12; x, y, z = pol(q, an, top(q) + .013)
             bpy.ops.mesh.primitive_cube_add(size=1, location=(x, y, z), scale=(.026, .018, .007), rotation=(0, 0, -radians(an))); o = bpy.context.object; o.data.materials.append(led if random.random() < .3 else knob); o.modifiers.new('b', 'BEVEL').width = .002; D(o)
         a += w + 1.6
-# vòng chiếu chữ nổi ở mép xa, chính giữa
-for rr, mm, t in [(.20, champ, .007), (.165, line, .004), (.12, steel, .004), (.07, line, .003)]:
-    bpy.ops.mesh.primitive_torus_add(major_radius=rr, minor_radius=t, major_segments=128, minor_segments=12, location=(0, r1 + .3, z1 + .03)); o = bpy.context.object; o.data.materials.append(mm); bpy.ops.object.shade_smooth(); D(o)
-bpy.ops.mesh.primitive_cylinder_add(radius=.23, depth=.5, vertices=128, location=(0, r1 + .3, z1 - .226)); o = bpy.context.object; o.data.materials.append(graph); o.modifiers.new('b', 'BEVEL').width = .02; D(o)
-
 # ---------- ánh sáng ----------
 if not GLOW:
     l = bpy.data.lights.new('sun', 'SUN'); l.energy = 4.2; l.angle = radians(3); l.color = (1, .74, .48); o = bpy.data.objects.new('sun', l); o.rotation_euler = (radians(-86), 0, radians(4)); S.collection.objects.link(o)
@@ -184,4 +180,9 @@ for o in hide: o.visible_camera = False
 S.view_settings.view_transform = 'Standard' if GLOW else 'AgX'
 if not GLOW: S.view_settings.look = 'AgX - Medium High Contrast'; S.view_settings.exposure = -.2
 R_.image_settings.file_format = 'PNG'; R_.image_settings.color_mode = 'RGBA'; R_.filepath = out
+if pas == 'depth':
+    m = bpy.data.materials.new('depth'); m.use_nodes = True; nt = m.node_tree; nt.nodes.clear()
+    cd = nt.nodes.new('ShaderNodeCameraData'); dv = nt.nodes.new('ShaderNodeMath'); dv.operation = 'DIVIDE'; dv.inputs[0].default_value = .9; em = nt.nodes.new('ShaderNodeEmission'); ou = nt.nodes.new('ShaderNodeOutputMaterial')
+    nt.links.new(cd.outputs['View Z Depth'], dv.inputs[1]); nt.links.new(dv.outputs[0], em.inputs[0]); nt.links.new(em.outputs[0], ou.inputs[0])
+    S.view_layers[0].material_override = m; S.view_settings.view_transform = 'Raw'; S.view_settings.look = 'None'; S.view_settings.exposure = 0; c.use_denoising = False; c.max_bounces = 0
 bpy.ops.render.render(write_still=True)

@@ -1,6 +1,6 @@
 /* Sảnh /choi (v5.17.0, người dùng 2026-12-22 "hiện đại, tương lai", "đóng mở, vuốt chạm mượt mà, logic").
-   Ba phần: Stage = trò nổi bật, chữ viết bằng ánh sáng theo đúng thứ tự nét; Sheet = màn bắt đầu mở đè lên sảnh; Page = chuyển trang + thanh dưới.
-   Chỉ chuyển động bằng transform/opacity (và nét vẽ). Tôn trọng "giảm chuyển động". */
+   Ba phần: Stage = trò sẽ chơi (tên, kỷ lục, nút Chơi), vuốt trên cửa kính để đổi; Sheet = màn bắt đầu mở đè lên sảnh; Page = chuyển trang + thanh dưới.
+   Chỉ chuyển động bằng transform/opacity. Tôn trọng "giảm chuyển động". */
 window.Lobby = (() => {
   'use strict';
   const $ = (s, el = document) => el.querySelector(s);
@@ -23,46 +23,24 @@ window.Lobby = (() => {
   function horizon(root) {
     const el = $('.dawn.home'); if (!el) return;
     const put = () => {
-      const g = $('.st-glyph', root); if (!g || !g.offsetWidth) return;
+      const g = root; if (!g.offsetWidth) return;
       const home = el.parentElement.getBoundingClientRect(), up = home.top + scrollY;
       el.style.left = -home.left + 'px'; el.style.top = -up + 'px'; el.style.width = document.documentElement.clientWidth + 'px';
       // offset* bỏ qua dịch chuyển lúc đang vuốt
-      let x = g.offsetWidth / 2, y = g.offsetHeight; for (let n = g; n && n !== document.body; n = n.offsetParent) { x += n.offsetLeft; y += n.offsetTop; }
-      el.style.setProperty('--hx', x + 'px'); el.style.setProperty('--hy', y + 10 + 'px');
+      let x = g.offsetWidth / 2, y = g.offsetHeight - 72; for (let n = g; n && n !== document.body; n = n.offsetParent) { x += n.offsetLeft; y += n.offsetTop; }
+      el.style.setProperty('--hx', x + 'px'); el.style.setProperty('--hy', y - 72 + 'px');
     };
     put(); const ro = new ResizeObserver(() => (el.isConnected ? put() : ro.disconnect())); ro.observe(el.parentElement); ro.observe(root);
   }
 
   /* ---------- Trò nổi bật ---------- */
-  let STROKES = null;
-  const load = (url) => fetch(url).then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((d) => { STROKES = d; });
-
-  function glyph(zh) {
-    const ss = (STROKES || {})[zh];
-    if (!ss) return `<span class="st-zh zh no-tone">${zh}</span>`;
-    // cả chữ viết xong trong khoảng 1 giây, chữ nhiều nét thì mỗi nét nhanh hơn
-    const step = Math.min(110, 900 / ss.length);
-    return `<svg viewBox="-20 -20 1064 1064" aria-hidden="true">
-      <path class="st-grid" d="M0 0H1024V1024H0ZM0 512H1024M512 0V1024M0 0 1024 1024M1024 0 0 1024"/>
-      <path class="st-corner" d="M0 90V0H90M934 0H1024V90M1024 934V1024H934M90 1024H0V934"/>
-      <g transform="translate(0 900) scale(1 -1)">
-        <defs>${ss.map(([o], i) => `<clipPath id="st-c${i}"><path d="${o}"/></clipPath>`).join('')}</defs>
-        ${ss.map(([o]) => `<path class="st-out" d="${o}"/>`).join('')}
-        ${ss.map(([, m], i) => `<g clip-path="url(#st-c${i})"><path class="st-ink" pathLength="1" d="${m}" style="--n:${Math.round((i / ss.length) * 100)}%;animation-delay:${Math.round(i * step)}ms;animation-duration:${Math.round(step * 1.9)}ms"/></g>`).join('')}
-      </g></svg>`;
-  }
-
   function stage(root, list, first, onPick) {
-    const body = $('.st-body', root), tiles = list.map((g) => $(`.lb-tile[href="${g.href}"]`)), dots = $('.st-dots', root);
+    const body = $('.st-body', root), tiles = list.map((g) => $(`.lb-tile[href="${g.href}"]`));
     let cur = Math.max(0, list.findIndex((g) => g.href === first)), turn = 0;
-    dots.innerHTML = list.map(() => '<i></i>').join('');
     const paint = () => {
       const g = list[cur];
-      body.innerHTML = `<div class="st-glyph">${glyph(g.zh)}</div><div class="st-txt"><h2>${g.name}</h2><p>${g.desc}</p>
-        <div class="st-row"><a class="btn primary st-go" href="${g.href}">Chơi</a>${g.badge ? `<b class="st-rec">${g.badge}</b>` : ''}</div></div>`;
+      body.innerHTML = `<div class="st-txt"><h2>${g.name}</h2>${g.badge ? `<b class="st-rec">${g.badge}</b>` : ''}</div><a class="btn primary st-go" href="${g.href}">Chơi</a>`;
       tiles.forEach((t, i) => t && t.classList.toggle('on', i === cur));
-      [...dots.children].forEach((d, i) => d.classList.toggle('on', i === cur));
-      if (window.Ship) window.Ship.glyph((STROKES || {})[g.zh]);
       onPick(g);
     };
     // dir: 1 = sang trò sau, -1 = trò trước, 0 = đổi tại chỗ; from: đang kéo tới đâu
@@ -203,5 +181,5 @@ window.Lobby = (() => {
     if (sheetEl()) { if (e.key === 'Escape' && !closing) { e.preventDefault(); leave(); } return; }
     const st = $('.st'); if (st && st._step && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); st._step(e.key === 'ArrowRight' ? 1 : -1); }
   });
-  return { load, stage, openSheet, go, dawn, sun, sky };
+  return { stage, openSheet, go, dawn, sun, sky };
 })();

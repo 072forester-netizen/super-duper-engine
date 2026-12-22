@@ -1,8 +1,8 @@
 /* Bố cục khoang lái của /choi 2.0 (người dùng 2026-12-22: "không bị gò bó, không gian hẹp", "siêu máy tính có bảng điều khiển", "màn hình tổng").
    Nạp sau lobby.css và play.css. Cảnh 3D vẽ ở games/ship.js; file này xếp chữ và nút lên cảnh đó:
-   cửa kính = chữ của trò nổi bật; bàn điều khiển = 12 phím trò; hai màn hình bên = người chơi, chỉ số, đấu, xếp hạng.
+   cửa kính để trống cho hậu cảnh; mép trên bàn = trò sẽ chơi; bàn điều khiển = 12 phím trò; hai màn hình bên = người chơi, chỉ số, đấu, xếp hạng.
    Không thẻ, không khung trong sảnh: chỉ có mặt kính mờ dần ra mép và một vạch sáng theo màu bậc. */
-#ship { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none; }
+#ship { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100lvh; z-index: -2; pointer-events: none; }
 html.ship body.gm { background: none; } html.ship { background: #050a16; }
 html.ship body.gm::before { content: ""; position: fixed; left: 0; right: 0; top: 0; height: 176px; z-index: -1; pointer-events: none; background: linear-gradient(rgba(5, 10, 22, .78), rgba(5, 10, 22, .5) 40%, transparent); }
 html.ship :is(.em-bg, .dawn.home, .dawn.low, main > .dawn) { display: none; }
@@ -11,19 +11,19 @@ html.ship body.gm .chip[aria-pressed="true"] { background: rgba(8, 16, 32, .6); 
 
 /* ---------- Sảnh: một màn hình, không phải cuộn ---------- */
 html.solo body.gm:has(.lb-home) { padding-bottom: 0; }
-.lb-home { min-height: calc(100dvh - 61px - 104px); grid-template-rows: auto minmax(0, 1fr) auto; }
+.lb-home { min-height: calc(100dvh - 61px - 104px); grid-template-rows: auto auto minmax(0, 1fr) auto; }
 html.solo .lb-home > .lb-stats { display: none; }
 html.solo body.gm .lb-home > .card { background: none; border: 0; border-radius: 0; }
 html.solo .lb-home > .lb-hero { margin: 0; padding: 0; grid-template-columns: 48px 1fr 44px; }
 html.solo .lb-em { width: 48px; } .lb-tierrow > * { white-space: nowrap; }
 html.solo .lb-home .lb-bar { margin: 4px 0; }
-.st { display: grid; align-items: center; padding: 0; }
-.st-body { gap: 16px; }
-.st-glyph { width: min(46vw, 27vh, 224px); }
 .st-txt { text-shadow: 0 0 16px #050a16, 0 0 4px #050a16; }
-.st-txt p { color: var(--text); } .st-txt .btn { text-shadow: none; }
-.st-dots { display: none; }
-html.ship .st-glyph > *, html.ship .st-glyph::before { visibility: hidden; }
+/* ba số tổng: chỉ chữ và một vạch mảnh, để cửa kính thoáng */
+.lb-ov { order: 1; display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 16px; text-shadow: 0 0 12px #050a16; }
+.lb-ov div { display: grid; }
+.lb-ov small { color: var(--muted); font-size: var(--fs-5); } .lb-ov > div > small { color: var(--text); }
+.lb-ov b { font-family: var(--disp); font-size: var(--fs-1); line-height: 1.2; color: var(--tier-hi); } .lb-ov b small { font-weight: 600; margin-left: 2px; }
+.lb-ov i { height: 2px; margin-top: 4px; background: linear-gradient(90deg, var(--lit) var(--pc), rgba(200, 225, 255, .22) 0); }
 
 /* phím trò trên mặt bàn điều khiển */
 html.solo .lb-grid { grid-template-columns: repeat(4, 1fr); gap: 8px; }
@@ -35,24 +35,23 @@ html.solo .lb-tile.on b { color: var(--text); }
 html.solo .gm-foot { display: none; }
 .sy-stats { width: 100%; }
 @media (max-width: 1099px) {
+  html.ship body.gm:has(.lb-home)::before { height: 264px; background: linear-gradient(rgba(5, 10, 22, .84), rgba(5, 10, 22, .72) 70%, transparent); }
   html.ship .dock { background: rgba(10, 19, 36, .88); box-shadow: inset 0 1px 0 rgba(200, 225, 255, .16); }
   html.solo main:has(> .lb-home) { padding-top: 8px; padding-bottom: 96px; }
-  html.solo .lb-who { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0 12px; } .lb-who .lb-bar { grid-column: 1 / -1; } .lb-who .note { display: none; }
+  html.solo .lb-who { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 0 12px; } .lb-who .lb-bar { grid-column: 1 / -1; } .lb-who > .note { font-size: var(--fs-5); grid-column: 1 / -1; white-space: nowrap; }
 }
-@media (max-width: 1099px) and (max-height: 700px) { .st-txt p { display: none; } .st-row { margin-top: 8px; } html.solo .lb-tile { min-height: 56px; } .st-body { gap: 4px; } .lb-home { gap: 8px; } .st-glyph { width: 18vh; } }
+@media (max-width: 379px) { .lb-tierrow .note { display: none; } }
+@media (max-width: 1099px) and (max-height: 700px) { html.solo .lb-tile { min-height: 56px; } .lb-home { gap: 12px; } }
 
-/* máy tính bảng và máy tính: chữ giữa cửa kính */
 @media (min-width: 700px) {
-  .st-body { display: grid; grid-template-columns: none; justify-items: center; text-align: center; gap: 24px; padding: 0; }
-  .st-glyph { grid-column: auto; grid-row: auto; width: min(32vh, 336px); }
-  .st-txt { grid-column: auto; grid-row: auto; } .st-txt p { margin: 8px auto 0; } .st-row { justify-content: center; margin-top: 16px; }
+  .st-body { justify-content: center; gap: 24px; } .st-txt h2 { font-size: var(--zh-m); }
   html.solo .lb-grid { grid-template-columns: repeat(6, 1fr); max-width: 760px; margin-inline: auto; }
 }
 @media (min-width: 1100px) {
   html.solo main:has(> .lb-home) { max-width: none; padding: 0 32px 24px; }
   .lb-home { min-height: calc(100dvh - 64px - 24px); gap: 0 24px; grid-template-columns: clamp(264px, 21vw, 328px) minmax(0, 1fr) clamp(264px, 21vw, 328px);
     grid-template-rows: auto minmax(0, 1fr) auto; grid-template-areas: "hero stage duel" "stats stage rank" "main main main"; perspective: 1400px; }
-  html.solo .lb-home > .lb-stats { display: block; }
+  html.solo .lb-home > .lb-stats { display: block; } .lb-ov { display: none; }
   /* màn hình bên: kính cong về phía người ngồi, mờ dần về giữa */
   html.solo .lb-home > .card { padding: 16px 24px; }
   html.solo body.gm .lb-home > :is(.lb-hero, .lb-stats) { transform-origin: 0 50%; transform: rotateY(13deg); background: linear-gradient(90deg, rgba(8, 17, 34, .84) 45%, rgba(8, 17, 34, 0)); box-shadow: inset 2px 0 0 var(--lit); }
@@ -69,7 +68,7 @@ html.solo .gm-foot { display: none; }
   html.solo .lb-tile:is(:nth-child(6n + 1), :nth-child(6n)) { translate: 0 14px; } html.solo .lb-tile:is(:nth-child(6n + 2), :nth-child(6n + 5)) { translate: 0 5px; }
   html.solo .lb-tile b { font-size: var(--fs-4); }
 }
-@media (min-width: 1100px) and (max-height: 760px) { html.solo .lb-grid { grid-auto-rows: 68px; } .st-glyph { width: min(26vh, 200px); } .st-body { gap: 12px; } .lb-stats .lb-tip { display: none; } }
+@media (min-width: 1100px) and (max-height: 760px) { html.solo .lb-grid { grid-auto-rows: 68px; } .lb-stats .lb-tip { display: none; } }
 
 /* ---------- Tấm chọn cấp: màn hình nổi giữa khoang ---------- */
 html.ship .sh-bg { background: rgba(3, 7, 16, .5); }
