@@ -1242,7 +1242,7 @@
     let ask = null;
     const inApp = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
     const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ask = e; paint(); });
+    (typeof View === 'undefined' ? window : View.win).addEventListener('beforeinstallprompt', (e) => { e.preventDefault(); ask = e; paint(); });
     addEventListener('appinstalled', () => { ask = null; paint(); });
     function paint() {
       const el = $('#ap-in'); if (!el) return;
@@ -1503,12 +1503,32 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       }
     }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
   }
+  /* Thu phóng màn hình, cỡ chữ (người dùng 2026-12-22), games/view.js. Chữ đổi ngay khi kéo; cả màn hình thì đổi lúc thả tay,
+     vì thanh trượt cũng to nhỏ theo và sẽ chạy khỏi ngón tay. Trong lúc kéo, câu mẫu cho thấy trước. */
+  const SIZES = [['z', 'Thu phóng'], ['t', 'Cỡ chữ']], hasView = typeof View !== 'undefined';
+  const sizeCard = () => !hasView ? '' : `<div class="card gm-sform vw"><h3 class="gm-side-h">Màn hình</h3>
+        ${SIZES.map(([k, l]) => `<div class="vw-r"><label for="vw-${k}">${l}</label><output id="vw-${k}-o" for="vw-${k}">${View.get(k)}%</output>
+          <input type="range" id="vw-${k}" data-k="${k}" min="${View.LIM[k][0]}" max="${View.LIM[k][1]}" step="5" value="${View.get(k)}"></div>`).join('')}
+        <div class="vw-s"><div id="vw-s"><b class="zh" lang="zh-Hant">我們一起去喝茶吧！</b><span class="py">Wǒmen yìqǐ qù hē chá ba!</span><span>Mình cùng đi uống trà nhé!</span></div></div>
+        <div class="gm-srow"><p class="note">Chỉ đổi trên máy này.</p><button class="btn" id="vw-0">Về 100%</button></div></div>`;
+  function sizeWire() {
+    if (!hasView) return;
+    const box = $('.vw'), zero = $('#vw-0'), at = (k) => $('#vw-' + k);
+    const paint = () => { SIZES.forEach(([k]) => { const i = at(k), v = +i.value; $(`#vw-${k}-o`).textContent = v + '%'; i.style.setProperty('--at', (v - i.min) / (i.max - i.min)); }); $('#vw-s').style.zoom = at('z').value / View.get('z'); zero.disabled = SIZES.every(([k]) => +at(k).value === 100); };
+    const apply = (k) => { if (View.set(k, at(k).value)) { sessionStorage.setItem('choi.vw', k); location.reload(); } else paint(); };
+    box.addEventListener('input', (e) => { if (e.target.dataset.k === 't') apply('t'); else paint(); });
+    box.addEventListener('change', (e) => { if (e.target.dataset.k === 'z') apply('z'); });
+    zero.addEventListener('click', () => { sfx('tap'); SIZES.forEach(([k]) => { at(k).value = 100; apply(k); }); });
+    paint();
+    const was = sessionStorage.getItem('choi.vw'); sessionStorage.removeItem('choi.vw');   // vừa tải lại vì đổi thu phóng: về đúng thanh trượt
+    if (was) { box.scrollIntoView({ block: 'center' }); at(was).focus({ preventScroll: true }); }
+  }
   function viewSync() {
     const m = Rank.me(), on = Rank.on();
     const code = m.code ? m.code.replace(/^(.{5})/, '$1-') : '';
     app.innerHTML = `${back('#/', 'Trò chơi')}
       <div class="pg pg-me-page"><section class="card pg-id">${heroHtml().replace(/<a class="lb-edit"[^]*?<\/a>/, '')}</section><div class="gm-syncp">
-      <div class="card gm-sform"><h3 class="gm-side-h">Tên hiện trên bảng xếp hạng</h3>
+      ${sizeCard()}<div class="card gm-sform"><h3 class="gm-side-h">Tên hiện trên bảng xếp hạng</h3>
         <p class="note">Chỉ là biệt danh. Đừng dùng tên thật, số điện thoại hay email.</p>
         <div class="gm-srow"><input id="sy-name" maxlength="16" value="${esc(m.name)}" autocomplete="off"><button class="btn primary" id="sy-save">Lưu tên</button></div>
         <p class="note" id="sy-rn">Mỗi tháng chỉ đổi tên được 1 lần.</p>
@@ -1529,7 +1549,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         <div class="gm-picks" id="em-mode">${[['me', 'Theo bậc của tôi'], ['off', 'Tắt']].map(([v, l]) => `<button class="gm-pick${(G.bgEm || 'me') === v ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>
         <div class="em-pick" id="em-pick">${TIER_ALL.map((t) => `<button data-v="${t[2]}"${tLv(t[2]) > tLv(G.tier) ? ' disabled' : ''} class="${G.bgEm === t[2] ? 'on' : ''}">${Emblem.svg(t[2], { id: 'k' })}<span>${esc(t[1])}</span></button>`).join('')}</div>
         <button class="btn" id="em-try">Xem thử màn thăng hạng</button></div>` : ''}</div></div>`;
-    footNote();
+    footNote(); sizeWire();
     $('#lf-pick').addEventListener('click', (e) => {
       const x = e.target.closest('[data-v]'); if (!x) return; sfx('tap'); G.lifeIcon = x.dataset.v; saveG();
       document.querySelectorAll('#lf-pick button').forEach((b) => { const on = b === x; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });

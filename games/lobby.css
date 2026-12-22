@@ -25,6 +25,7 @@ html.solo body.gm .topbar { background: rgba(8, 16, 32, .72); border-image: none
 html.solo body.gm .chip { background: transparent; border-color: transparent; color: var(--muted); transition: color .2s, background-color .2s, transform .12s; }
 html.solo body.gm .chip[aria-pressed="true"] { background: var(--surface-2); border-color: transparent; color: var(--text); }
 html.solo body.gm .chip:active { transform: scale(.94); }
+html.solo body.gm :is(.chip, .lb-word) { white-space: nowrap; } @media (max-width: 344px) { html.solo .lb-word { display: none; } }   /* màn hẹp khi phóng to: thanh trên luôn một dòng */
 html.solo body.gm .card { background: var(--sf); border: 1px solid var(--line); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
 html.solo body.gm .btn { min-height: 48px; border-radius: var(--r-m); background: var(--surface-2); border: 0; color: var(--text); font-weight: 600; transition: transform .12s, background-color .2s; }
 html.solo body.gm .btn.primary { background: var(--lit); color: var(--tier-deep); box-shadow: none; }

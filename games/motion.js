@@ -127,12 +127,12 @@ window.Motion = (() => {
   /* ---------- Cỡ cửa sổ ---------- */
   const bar = $('.topbar');
   new ResizeObserver(() => document.body.style.setProperty('--tb', bar.offsetHeight + 'px')).observe(bar);
-  const fs = $('#btn-full'), root = document.documentElement;
-  if (fs && document.fullscreenEnabled && !matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) {
+  const fs = $('#btn-full'), D = typeof View !== 'undefined' ? View.win.document : document;   // đang thu phóng trên máy tính thì trang ngoài mới là cả màn hình
+  if (fs && D.fullscreenEnabled && !matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches) {
     fs.hidden = false;
-    const paint = () => { const on = !!document.fullscreenElement; fs.setAttribute('aria-pressed', on); fs.title = on ? 'Thoát toàn màn hình' : 'Toàn màn hình'; fs.setAttribute('aria-label', fs.title); };
-    fs.addEventListener('click', () => (document.fullscreenElement ? document.exitFullscreen() : root.requestFullscreen({ navigationUI: 'hide' })).catch(() => {}));
-    document.addEventListener('fullscreenchange', paint); paint();
+    const paint = () => { const on = !!D.fullscreenElement; fs.setAttribute('aria-pressed', on); fs.title = on ? 'Thoát toàn màn hình' : 'Toàn màn hình'; fs.setAttribute('aria-label', fs.title); };
+    fs.addEventListener('click', () => (D.fullscreenElement ? D.exitFullscreen() : D.documentElement.requestFullscreen({ navigationUI: 'hide' })).catch(() => {}));
+    D.addEventListener('fullscreenchange', paint); paint();
   }
   return { openWin, closeWin, start, stop, beat };
 })();
