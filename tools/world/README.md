@@ -31,6 +31,15 @@ Khung chat dùng `window.TALK` (trong `story.js`), không gọi `storyAt` nữa:
 - `TALK.level(sv)`: `A1`, `A2`, `B1`, `B2`, hoặc rỗng khi chưa đủ 6 lượt. `run.by`: `[[đúng, tổng], …]` theo dễ, vừa, khó. Là ước tính trong trò, không phải điểm thi.
 - Nút có `tie`: phải cùng bộ câu với nút đó vì lời thoại nhắc lại chi tiết.
 
+## Ôn câu sai ngay trong truyện
+Chọn sai một cặp dễ nhầm (`review.py`, 40 cặp) thì chương sau một người quen nhắn tin riêng, bắt chọn lại cặp ấy trong tình huống khác. Trả lời đúng: ba chương sau hỏi lần nữa, đúng hai lần liền thì thôi. Trả lời sai: chương kế gặp lại. Nhiều nhất hai tin một chương, chỉ lúc truyện đổi nơi hoặc nhảy giờ; người nhắn đã gặp trong vai đang chơi và không có mặt trong chương này. Không đụng tới cốt truyện, `TALK`, giờ ảo hay thiện cảm.
+Khung chat gọi `window.AGAIN` (trong `story.js`):
+- `AGAIN.miss(sv, run, zh)`: mỗi lần chọn câu không hợp trong truyện, `zh` là chữ Hán của câu đã chọn.
+- `AGAIN.next(sv, run, id)`: trước khi hiện nút `id`. Trả về `null` hoặc tin `{id, name, note, who, l, o: [{t, l, r}]}`; `run.id` phải được lưu là `id` trước đó để tải lại trang vẫn ra đúng tin. Khung tự xáo câu đáp.
+- `AGAIN.done(sv, run, id, ok)`: một lần, cho câu đáp đầu tiên. Chọn sai thì hiện `r`, `note`, rồi cho chọn lại tới khi đúng.
+- `AGAIN.summary(sv, run)`: `{got, miss, wait}` cho màn cuối chương.
+Lưu ở `sv.rv` (`{c, m, ok}`, cần đồng bộ giữa các máy) và `run.rv`. Không đổi id cặp đã phát hành. Không có tiếng đúng sai.
+
 ## Giọng đọc
 Dùng giọng Google của máy (speechSynthesis, zh-TW), chỉ hai giọng: nhân vật nam giọng nam, nhân vật nữ giọng nữ, theo `people[].g`. Câu của người chơi đọc theo vai: 阿海, 阿寶, 阿德 là nam; 明安 không nêu giới tính thì dùng giọng nữ mặc định. Máy không cho chọn giọng nam thì hạ độ cao. `tone` không còn dùng.
 

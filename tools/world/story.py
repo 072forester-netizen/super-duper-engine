@@ -4,7 +4,7 @@ Nút N(...): g = việc cần làm; o = các câu đáp; go = nút kế. Câu đ
 t: ok = hợp, off = hơi lệch, bad = sai nghĩa. nat = cách người Đài Loan hay nói."""
 import json, re, os
 from pypinyin import lazy_pinyin, Style, load_phrases_dict
-load_phrases_dict({'超長的': [['chāo'], ['cháng'], ['de']], '好長': [['hǎo'], ['cháng']], '比較長': [['bǐ'], ['jiào'], ['cháng']], '一點長': [['yì'], ['diǎn'], ['cháng']], '重寫': [['chóng'], ['xiě']], '得主': [['dé'], ['zhǔ']], '中獎': [['zhòng'], ['jiǎng']], '中過獎': [['zhòng'], ['guò'], ['jiǎng']], '長紅': [['cháng'], ['hóng']], '話長': [['huà'], ['cháng']], '有血': [['yǒu'], ['xiě']], '教我的': [['jiāo'], ['wǒ'], ['de']], '奶奶教的': [['nǎi'], ['nǎi'], ['jiāo'], ['de']], '學校不教': [['xué'], ['xiào'], ['bù'], ['jiāo']], '倒垃圾': [['dào'], ['lè'], ['sè']], '擅長': [['shàn'], ['cháng']], '薄禮': [['bó'], ['lǐ']], '照應': [['zhào'], ['yìng']], '花蓮': [['huā'], ['lián']], '微調': [['wéi'], ['tiáo']], '無表情地': [['wú'], ['biǎo'], ['qíng'], ['de']], '樹倒了': [['shù'], ['dǎo'], ['le']], '也倒了': [['yě'], ['dǎo'], ['le']], '吹倒': [['chuī'], ['dǎo']], '功不可沒': [['gōng'], ['bù'], ['kě'], ['mò']], '空著': [['kòng'], ['zhe']], '掃把': [['sào'], ['bǎ']], '切過來': [['qiē'], ['guò'], ['lái']], '得意': [['dé'], ['yì']], '得體': [['dé'], ['tǐ']], '內行': [['nèi'], ['háng']], '寧可': [['nìng'], ['kě']], '說了事實': [['shuō'], ['le'], ['shì'], ['shí']], '出了事': [['chū'], ['le'], ['shì']], '看押金': [['kàn'], ['yā'], ['jīn']], '漂不漂亮': [['piào'], ['bú'], ['piào'], ['liàng']], '打的是': [['dǎ'], ['de'], ['shì']], '長遠': [['cháng'], ['yuǎn']], '空房間': [['kōng'], ['fáng'], ['jiān']], '重做': [['chóng'], ['zuò']], '沒收全部': [['mò'], ['shōu'], ['quán'], ['bù']], '恐嚇': [['kǒng'], ['hè']], '西門町': [['xī'], ['mén'], ['dīng']], '興建': [['xīng'], ['jiàn']], '反彈': [['fǎn'], ['tán']], '呼應': [['hū'], ['yìng']], '眼鏡行': [['yǎn'], ['jìng'], ['háng']], '累積': [['lěi'], ['jī']], '問卷': [['wèn'], ['juàn']], '倒楣': [['dǎo'], ['méi']], '顛倒': [['diān'], ['dǎo']], '勉強': [['miǎn'], ['qiǎng']], '乾脆': [['gān'], ['cuì']], '擦乾': [['cā'], ['gān']], '著手': [['zhuó'], ['shǒu']], '請假': [['qǐng'], ['jià']], '一撇一捺': [['yì'], ['piě'], ['yí'], ['nà']], '鋪陳': [['pū'], ['chén']], '難不倒': [['nán'], ['bù'], ['dǎo']], '快倒了': [['kuài'], ['dǎo'], ['le']], '處境': [['chǔ'], ['jìng']], '掙扎': [['zhēng'], ['zhá']], '一興奮': [['yì'], ['xīng'], ['fèn']], '興奮': [['xīng'], ['fèn']], '應付': [['yìng'], ['fù']], '反應': [['fǎn'], ['yìng']], '代為': [['dài'], ['wéi']], '不漏地': [['bú'], ['lòu'], ['de']], '一張相': [['yì'], ['zhāng'], ['xiàng']], '大汗': [['dà'], ['hàn']], '很長': [['hěn'], ['cháng']], '長期': [['cháng'], ['qí']], '應徵': [['yìng'], ['zhēng']], '現炸': [['xiàn'], ['zhá']], '怎麼調': [['zěn'], ['me'], ['tiáo']], '調整': [['tiáo'], ['zhěng']], '調低': [['tiáo'], ['dī']], '我得先': [['wǒ'], ['děi'], ['xiān']], '不不不': [['bù'], ['bù'], ['bù']], '囉': [['luo']], '星期五': [['xīng'], ['qí'], ['wǔ']], '星期': [['xīng'], ['qí']], '下星期五': [['xià'], ['xīng'], ['qí'], ['wǔ']],
+load_phrases_dict({'有空房間': [['yǒu'], ['kōng'], ['fáng'], ['jiān']], '幫你盛': [['bāng'], ['nǐ'], ['chéng']], '肚子': [['dù'], ['zi']], '超長的': [['chāo'], ['cháng'], ['de']], '好長': [['hǎo'], ['cháng']], '比較長': [['bǐ'], ['jiào'], ['cháng']], '一點長': [['yì'], ['diǎn'], ['cháng']], '重寫': [['chóng'], ['xiě']], '得主': [['dé'], ['zhǔ']], '中獎': [['zhòng'], ['jiǎng']], '中過獎': [['zhòng'], ['guò'], ['jiǎng']], '長紅': [['cháng'], ['hóng']], '話長': [['huà'], ['cháng']], '有血': [['yǒu'], ['xiě']], '教我的': [['jiāo'], ['wǒ'], ['de']], '奶奶教的': [['nǎi'], ['nǎi'], ['jiāo'], ['de']], '學校不教': [['xué'], ['xiào'], ['bù'], ['jiāo']], '倒垃圾': [['dào'], ['lè'], ['sè']], '擅長': [['shàn'], ['cháng']], '薄禮': [['bó'], ['lǐ']], '照應': [['zhào'], ['yìng']], '花蓮': [['huā'], ['lián']], '微調': [['wéi'], ['tiáo']], '無表情地': [['wú'], ['biǎo'], ['qíng'], ['de']], '樹倒了': [['shù'], ['dǎo'], ['le']], '也倒了': [['yě'], ['dǎo'], ['le']], '吹倒': [['chuī'], ['dǎo']], '功不可沒': [['gōng'], ['bù'], ['kě'], ['mò']], '空著': [['kòng'], ['zhe']], '掃把': [['sào'], ['bǎ']], '切過來': [['qiē'], ['guò'], ['lái']], '得意': [['dé'], ['yì']], '得體': [['dé'], ['tǐ']], '內行': [['nèi'], ['háng']], '寧可': [['nìng'], ['kě']], '說了事實': [['shuō'], ['le'], ['shì'], ['shí']], '出了事': [['chū'], ['le'], ['shì']], '看押金': [['kàn'], ['yā'], ['jīn']], '漂不漂亮': [['piào'], ['bú'], ['piào'], ['liàng']], '打的是': [['dǎ'], ['de'], ['shì']], '長遠': [['cháng'], ['yuǎn']], '空房間': [['kōng'], ['fáng'], ['jiān']], '重做': [['chóng'], ['zuò']], '沒收全部': [['mò'], ['shōu'], ['quán'], ['bù']], '恐嚇': [['kǒng'], ['hè']], '西門町': [['xī'], ['mén'], ['dīng']], '興建': [['xīng'], ['jiàn']], '反彈': [['fǎn'], ['tán']], '呼應': [['hū'], ['yìng']], '眼鏡行': [['yǎn'], ['jìng'], ['háng']], '累積': [['lěi'], ['jī']], '問卷': [['wèn'], ['juàn']], '倒楣': [['dǎo'], ['méi']], '顛倒': [['diān'], ['dǎo']], '勉強': [['miǎn'], ['qiǎng']], '乾脆': [['gān'], ['cuì']], '擦乾': [['cā'], ['gān']], '著手': [['zhuó'], ['shǒu']], '請假': [['qǐng'], ['jià']], '一撇一捺': [['yì'], ['piě'], ['yí'], ['nà']], '鋪陳': [['pū'], ['chén']], '難不倒': [['nán'], ['bù'], ['dǎo']], '快倒了': [['kuài'], ['dǎo'], ['le']], '處境': [['chǔ'], ['jìng']], '掙扎': [['zhēng'], ['zhá']], '一興奮': [['yì'], ['xīng'], ['fèn']], '興奮': [['xīng'], ['fèn']], '應付': [['yìng'], ['fù']], '反應': [['fǎn'], ['yìng']], '代為': [['dài'], ['wéi']], '不漏地': [['bú'], ['lòu'], ['de']], '一張相': [['yì'], ['zhāng'], ['xiàng']], '大汗': [['dà'], ['hàn']], '很長': [['hěn'], ['cháng']], '長期': [['cháng'], ['qí']], '應徵': [['yìng'], ['zhēng']], '現炸': [['xiàn'], ['zhá']], '怎麼調': [['zěn'], ['me'], ['tiáo']], '調整': [['tiáo'], ['zhěng']], '調低': [['tiáo'], ['dī']], '我得先': [['wǒ'], ['děi'], ['xiān']], '不不不': [['bù'], ['bù'], ['bù']], '囉': [['luo']], '星期五': [['xīng'], ['qí'], ['wǔ']], '星期': [['xīng'], ['qí']], '下星期五': [['xià'], ['xīng'], ['qí'], ['wǔ']],
   '一家': [['yì'], ['jiā']], '一杯': [['yì'], ['bēi']], '一條': [['yì'], ['tiáo']], '一碗': [['yì'], ['wǎn']], '一位': [['yí'], ['wèi']], '一個月': [['yí'], ['ge'], ['yuè']], '一個': [['yí'], ['ge']],
   '一度': [['yí'], ['dù']], '一起': [['yì'], ['qǐ']], '一點': [['yì'], ['diǎn']], '一次': [['yí'], ['cì']], '一樣': [['yí'], ['yàng']], '一層': [['yì'], ['céng']], '一句': [['yí'], ['jù']], '第一句': [['dì'], ['yī'], ['jù']], '擦一擦': [['cā'], ['yì'], ['cā']],
   '一下': [['yí'], ['xià']], '等一下': [['děng'], ['yí'], ['xià']], '兩個': [['liǎng'], ['ge']], '不是': [['bú'], ['shì']], '不錯': [['bú'], ['cuò']], '不要': [['bú'], ['yào']], '要不要': [['yào'], ['bú'], ['yào']], '不賣': [['bú'], ['mài']], '不對': [['bú'], ['duì']], '不用': [['bú'], ['yòng']], '不認識': [['bú'], ['rèn'], ['shì']], '認不認識': [['rèn'], ['bú'], ['rèn'], ['shì']], '認識': [['rèn'], ['shì']], '不過': [['bú'], ['guò']], '是不是': [['shì'], ['bú'], ['shì']], '對不對': [['duì'], ['bú'], ['duì']], '不確定': [['bú'], ['què'], ['dìng']], '包水不包電': [['bāo'], ['shuǐ'], ['bù'], ['bāo'], ['diàn']],
@@ -35,13 +35,13 @@ def py(z):
         if c == '楚': p[i] = 'chu'
         if c == '中' and z[i + 1:i + 3] == '「獎': p[i] = 'zhòng'
         if c == '著' and z[i - 2:i] == '睡不': p[i] = 'zháo'
-        if c == '還' and (b == '了' or z[i - 2:i + 2] == '方便還喔' or z[i - 1:i + 2] == '不還？' or b == '給' or z[i - 1:i + 3] == '就還你們' or a == '退' or b and b in '錢押鑰價' or z[i - 2:i + 1] in ('洗好再還', '好再還') or a == '不' and b != '是' or a + b in ('會您', '個你', '會我', '部我', '部你', '他我', '沒你') or z[i - 1:i + 3] == '碗還得這'): p[i] = 'huán'
+        if c == '還' and (b == '了' or z[i - 2:i + 2] == '方便還喔' or z[i - 1:i + 2] == '不還？' or b == '給' or z[i - 1:i + 3] == '就還你們' or a == '退' or b and b in '錢押鑰價' or z[i - 2:i + 1] in ('洗好再還', '好再還') or a == '不' and b != '是' or a + b in ('就你', '錢我', '會您', '個你', '會我', '部我', '部你', '他我', '沒你') or z[i - 1:i + 3] == '碗還得這'): p[i] = 'huán'
     s = ' '.join(x.strip() for x in p if x.strip())
     s = re.sub(r'\s+([，。？！、；：」』])', r'\1', s); s = re.sub(r'([「『])\s*', r'\1', s); s = re.sub(r'… …', '……', s)
     for a, b in {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '……': '… ', '…': '…', '、': ', ', '「': '“', '」': '”', '『': '‘', '』': '’', '：': ': ', '；': '; '}.items(): s = s.replace(a, b)
     s = re.sub(r'\s+', ' ', s).strip()
     s = re.sub(r'\s+([,.?!…”’])', r'\1', s)
-    for a in ('ā bǎo', 'ā hǎi', 'ā dé', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán', 'nán mén', 'kǒng miào', 'ā méi', 'ā kǎi', 'xiǎo yè', 'xī mén dīng', 'gāo xióng', 'xiǎo wén', 'huā lián'): s = re.sub(r'(?<![a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])' + a, a.title(), s)
+    for a in ('ā bǎo', 'ā hǎi', 'ā dé', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán', 'nán mén', 'kǒng miào', 'ā méi', 'ā kǎi', 'xiǎo yè', 'xī mén dīng', 'gāo xióng', 'xiǎo wén', 'huā lián', 'xiǎo měi', 'tái zhōng'): s = re.sub(r'(?<![a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])' + a, a.title(), s)
     s = s.replace('xìng hé', 'xìng Hé').replace('hé xiǎo lián', 'Hé Xiǎo Lián').replace('hé Xiǎo', 'Hé Xiǎo').replace('xìng chén', 'xìng Chén').replace('iǎo chén', 'iǎo Chén').replace('chén jīng', 'Chén jīng').replace('chén xiān', 'Chén xiān').replace('lín ā', 'Lín ā').replace(' ～', '').replace('O K', 'OK').replace('— —', '—').replace('hé xiān shēng', 'Hé xiān shēng').replace('xìng ruǎn', 'xìng Ruǎn').replace('wáng lǎo', 'Wáng lǎo').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye').replace('luó xiān', 'Luó xiān').replace('xìng luó', 'xìng Luó').replace('wú nǎi', 'Wú nǎi')
     return re.sub(r'(^|[.?!] ?[”’]?\s?|: “|^“)([a-zāáǎàēéěèōóǒòêü])', lambda m: m[1] + m[2].upper(), s)
 def L(z, v): return [z, py(z), v]
@@ -103,6 +103,59 @@ window.TALK = (() => {
       const b = (run.by = run.by || [[0, 0], [0, 0], [0, 0]])[d]; b[1]++; if (ok) b[0]++;
     },
     level(sv) { return sv.est && sv.est.n >= 6 ? name(sv.est.t) : ''; },   // rỗng: chưa đủ câu để ước tính
+  };
+})();
+'''
+
+AGAIN = '''/* Ôn câu sai ngay trong truyện (dữ liệu: tools/world/review.py). Chọn sai một cặp dễ nhầm thì vài chương sau một người quen nhắn tin, bắt chọn lại cặp ấy
+   trong tình huống khác. Tin chỉ chen vào lúc truyện đổi nơi hoặc nhảy giờ, nhiều nhất hai tin một chương. sv.rv: phần lưu lâu dài; run.rv: ván đang chơi. */
+window.AGAIN = (() => {
+  const D = window.AGAIN_DATA, by = {}, cut = {}, MAX = 2; D.forEach((x) => x.on.forEach((z) => { by[z] = x; }));
+  const mem = (sv) => sv.rv || (sv.rv = { c: 0, m: {}, ok: {} });   // c: số chương đã mở; m[id]: d = gặp lại từ chương thứ mấy, n = số lần đúng liền, q = số tin đã gửi; ok: đã nhớ
+  const game = (sv, run) => run.rv || (mem(sv).c++, run.rv = { v: [], at: {}, got: [], miss: [] });
+  const cast = (k) => new Set(Object.values(window.STORY[k].nodes).flatMap((n) => [n.who, ...(n.pre || []).map((p) => p.who)]));
+  function breaks(k) {   // các nút mở cảnh mới, trừ hai nút đầu
+    if (cut[k]) return cut[k];
+    let day = 0, min = 0, pl = ''; const N = window.STORY[k].nodes, out = cut[k] = {};
+    Object.keys(N).forEach((i, j) => {
+      const n = N[i], p = n.pl || n.bg, far = n.at && (n.at[0] !== day || n.at[1] - min >= 15);
+      if (n.at) [day, min] = n.at;
+      if (j > 1 && !n.end && (far || p !== pl)) out[i] = 1;
+      pl = p;
+    });
+    return out;
+  }
+  return {
+    miss(sv, run, zh) {   // gọi mỗi khi người chơi chọn một câu không hợp; zh: câu đã chọn
+      const x = by[zh]; if (!x) return;
+      const m = mem(sv); game(sv, run); const o = m.m[x.id]; delete m.ok[x.id];
+      m.m[x.id] = { d: m.c + 1, n: 0, q: o ? o.q : 0 };
+    },
+    next(sv, run, id) {   // gọi trước khi hiện nút id; trả về tin cần hỏi hoặc null. Gọi lại cùng nút mà chưa trả lời thì vẫn ra đúng tin cũ
+      const g = game(sv, run), m = mem(sv), item = (a) => { const x = D.find((y) => y.id === a[0]); return x && Object.assign({ id: x.id, name: x.name, note: x.note }, x.q[a[1]]); };
+      if (id in g.at) return g.at[id][2] ? null : item(g.at[id]);
+      const seen = g.v.length; if (!g.v.includes(id)) g.v.push(id); else return null;
+      const sent = Object.keys(g.at); if (!breaks(run.k)[id] || sent.length >= MAX || (sent.length && seen - g.v.indexOf(sent[sent.length - 1]) < 2)) return null;
+      const role = window.WORLD.roles.find((r) => r.chs.includes(run.k)), here = cast(run.k), met = new Set();
+      role.chs.forEach((k) => { if (k !== run.k && (sv.last || {})[k]) cast(k).forEach((w) => met.add(w)); });
+      const used = sent.map((i) => g.at[i][0]), due = Object.keys(m.m).filter((i) => m.m[i].d <= m.c && !used.includes(i)).sort((a, b) => m.m[a].d - m.m[b].d);
+      for (const i of due) {
+        const x = D.find((y) => y.id === i); if (!x) continue;
+        const l = x.q.map((q, j) => j).filter((j) => met.has(x.q[j].who) && !here.has(x.q[j].who)); if (!l.length) continue;
+        const j = l[m.m[i].q % l.length]; g.at[id] = [i, j, 0]; return item(g.at[id]);
+      }
+      return null;
+    },
+    done(sv, run, id, ok) {   // câu đáp đầu tiên cho tin ở nút id: đúng thì ba chương sau hỏi lần nữa, đúng hai lần liền thì thôi; sai thì chương kế gặp lại
+      const g = run.rv, a = g && g.at[id]; if (!a || a[2]) return; a[2] = 1;
+      const m = mem(sv), e = m.m[a[0]]; if (!e) return; e.q++;
+      if (!ok) { e.n = 0; e.d = m.c + 1; g.miss.push(a[0]); return; }
+      g.got.push(a[0]); if (++e.n >= 2) { delete m.m[a[0]]; m.ok[a[0]] = 1; } else e.d = m.c + 3;
+    },
+    summary(sv, run) {   // cho màn cuối chương: got = nhớ lại đúng, miss = còn nhầm, wait = số cặp còn chờ gặp lại
+      const g = run.rv || { got: [], miss: [] }, nm = (l) => l.map((i) => D.find((x) => x.id === i)).filter(Boolean).map((x) => x.name);
+      return { got: nm(g.got), miss: nm(g.miss), wait: Object.keys(mem(sv).m).length };
+    },
   };
 })();
 '''
@@ -237,6 +290,17 @@ if __name__ == '__main__':
         for q, b in zip(o, x.get('o', [])): assert q is None or len(q) < 5 or 'why' in b, (i, lv, q)
         assert not ('alt' in x and not alt), (i, lv, 'thiếu alt'); x.setdefault('lv', {})[lv] = d
     for f in ('level4.py', 'level_an.py', 'level_hai.py', 'level_bao.py', 'level_giao.py', 'level_thue.py', 'level6.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), dict(V=V))
+    RV, hero = [], {'an': 'an', 'hai': 'hai', 'bao': 'bao', 'giao': 'de', 'song': 'an'}
+    def R(i, name, refs, note, *q):   # cặp dễ nhầm; xem review.py
+        on, roles = set(), set()
+        for f in refs.split():
+            n, k, lv = re.fullmatch(r'(\w+)\.(\d)(A2|B1|B2)', f).groups(); x = BY[n]; o = x['o'][int(k)]; v = x.get('lv', {}).get(lv)
+            assert o['t'] != 'ok', f; on.add((v['o'][int(k)] or o)['l'][0] if v else o['l'][0]); roles.add(next(r['id'] for r in ns['WORLD']['roles'] if any(n in CH[c]['nodes'] for c in r['chs'])))
+        for r in roles:   # vai có câu sai phải gặp được ít nhất một người nhắn
+            assert any(m[0] in {y['who'] for c in next(z for z in ns['WORLD']['roles'] if z['id'] == r)['chs'] for y in CH[c]['nodes'].values()} - {hero.get(r)} for m in q), (i, r)
+        assert i not in [x['id'] for x in RV] and all(len(m) == 11 and m[0] in ns['WORLD']['people'] for m in q), i
+        RV.append(dict(id=i, name=name, note=note, on=sorted(on), q=[dict(who=m[0], l=L(m[1], m[2]), o=[dict(t='ok', l=L(m[3], m[4]), r=L(m[7], m[8])), dict(t='bad', l=L(m[5], m[6]), r=L(m[9], m[10]))]) for m in q]))
+    exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'review.py'), encoding='utf-8').read(), dict(R=R))
     for k, c in CH.items():
         n = [set(x.get('lv', {})) for x in c['nodes'].values()]
         assert all(q == n[0] for q in n), (k, 'có nút thiếu cấp'); c['lvs'] = sorted(n[0] | {'B1'}) if n[0] else []
@@ -257,10 +321,13 @@ if __name__ == '__main__':
             assert x['who'] is None or x['who'] in ns['WORLD']['people'], i
             assert 'end' in x or any('go' in o and 'need' not in o for o in x['o'])
         c['voc'] = [[w, py(w).lower(), v, LV.get(w, '')] for w, v in VOC[k]]
-    open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\n' + AT_LV + 'window.WORLD = ' + json.dumps(ns['WORLD'], ensure_ascii=False, indent=1) + ';\n')
+    open(os.path.join(R, 'games', 'world', 'story.js'), 'w', encoding='utf-8').write('/* Sinh bởi tools/world/story.py, đừng sửa tay. */\nwindow.STORY = ' + json.dumps(CH, ensure_ascii=False, indent=1) + ';\n' + AT_LV + 'window.WORLD = ' + json.dumps(ns['WORLD'], ensure_ascii=False, indent=1) + ';\n' + 'window.AGAIN_DATA = ' + json.dumps(RV, ensure_ascii=False, indent=1) + ';\n' + AGAIN)
     for c in CH.values():
         for i, x in c['nodes'].items():
             for l in [x['l']] + [y['l'] for y in x.get('pre', [])] + ([x['alt']['l']] if 'alt' in x else []) + [q for o in x.get('o', []) for q in ([o['l']] + ([o['nat']] if 'nat' in o else []) + ([o['r']] if 'r' in o else []))]: print(l[0], '|', l[1])
             for lv, v in x.get('lv', {}).items():
                 for l in [v.get('l'), v.get('alt')] + v.get('pre', []) + [q for o in v['o'] if o for q in (o['l'], o['r'])]:
                     if l: print(l[0], '|', l[1])
+    for x in RV:
+        for m in x['q']:
+            for l in [m['l']] + [z for o in m['o'] for z in (o['l'], o['r'])]: print(l[0], '|', l[1])

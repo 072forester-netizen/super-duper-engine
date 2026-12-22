@@ -118,7 +118,29 @@ u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
     }
     function button(label, fn) { ask.innerHTML = `<button class="btn go" id="nx">${label}</button>`; $('#nx').addEventListener('click', fn); keyFn = (e) => { if (e.key === 'Enter') { e.preventDefault(); fn(); } }; down(); }
 
+    /* Tin nhắn ôn: người quen hỏi lại chỗ mình từng nhầm, xong thì về đúng chỗ đang đọc. */
+    async function again(id) {
+      const q = AGAIN.next(SV, R, id); save(); if (!q) return;
+      ask.innerHTML = '<p class="vi">…</p>'; add(`<p class="sys">Điện thoại rung: ${P[q.who].zh} nhắn cho bạn</p>`); await wait(500);
+      await says(q.who, q.l); let opts = shuffle(q.o), first = true;
+      while (true) {
+        const o = await new Promise((ok) => {
+          ask.innerHTML = `<p class="goal">Trả lời ${P[q.who].zh}.</p>${opts.map((x, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span class="zh">${esc(x.l[0])}</span><span class="py">${esc(x.l[1])}</span></button>`).join('')}`;
+          ask.scrollTop = 0; down();
+          ask.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => ok(opts[+b.dataset.i])));
+          keyFn = (e) => { const x = opts[+e.key - 1]; if (x) ok(x); };
+        });
+        const ok = o.t === 'ok'; keyFn = null; hush(); ask.innerHTML = '<p class="vi">…</p>';
+        if (first) { AGAIN.done(SV, R, id, ok); first = false; save(); }
+        add(`<div class="me ${ok ? '' : 'x'}"><div class="zh">${esc(o.l[0])}</div><div class="py">${esc(o.l[1])}</div>${stamp()}</div>`); await wait(350);
+        if (SV.snd && canSay(o.l[0], '')) { speak(o.l[0], ''); await heard(o.l, ''); }
+        await says(q.who, o.r); await heard(o.r, q.who);
+        if (ok) return;
+        add(`<p class="why">${esc(q.note)}</p>`); opts = opts.filter((x) => x !== o);
+      }
+    }
     async function node(id) {
+      R.id = id; SV.run = R; await again(id);
       const N = TALK.node(SV, R, id), l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = N.pl || W.place[N.bg];
       R.id = id; SV.run = N.end ? null : R; SV.flags[id] = 1; save(); keyFn = null; ask.innerHTML = '<p class="vi">…</p>';
       $('.prog i').style.width = (N.end ? 100 : ids.indexOf(id) / ids.length * 100) + '%';
@@ -145,6 +167,7 @@ u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
         const ok = o.t === 'ok'; R.min += 1; now(); if (first) TALK.mark(SV, R, R.id, ok, opts);
         add(`<div class="me ${ok ? '' : 'x'}"><div class="zh">${esc(o.l[0])}</div><div class="py">${esc(o.l[1])}</div>${stamp()}</div>`);
         if (o.set) SV.flags[o.set] = 1;
+        if (!ok) AGAIN.miss(SV, R, o.l[0]);
         if (!ok) R.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) R.log.push({ me: o.l, nat: o.nat });
         await wait(350);
@@ -179,10 +202,11 @@ u.pitch = man(who) && !real ? .6 : 1; u.rate = .92;
   /* ---- xem lại cuối chương ---- */
   function finish(R, N) {
     leave();
-    const bad = R.log.filter((x) => x.why), nat = R.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(R.k), lv = TALK.level(SV), by = R.by || [[0, 0], [0, 0], [0, 0]], nx = role.chs[role.chs.indexOf(R.k) + 1];
+    const bad = R.log.filter((x) => x.why), nat = R.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(R.k), rv = AGAIN.summary(SV, R), lv = TALK.level(SV), by = R.by || [[0, 0], [0, 0], [0, 0]], nx = role.chs[role.chs.indexOf(R.k) + 1];
     app.innerHTML = `<div class="done"><section class="panel"><h1>${esc(N.end[0])}</h1><p class="lead">${esc(N.end[1])}</p><p class="vi" style="margin-top:10px">Bạn đã xem ${SV.ends[R.k].length} trên 2 kết của chương này.</p>
         <div class="ppl">${Object.keys(R.rel).map((w) => `<div>${av(w)}<span><b class="zh">${P[w].zh}</b><small>${mood(R.rel[w])}</small></span></div>`).join('')}</div></section>
       ${lv ? `<section class="panel"><h2>Bạn đang ở khoảng ${lv}</h2><p class="vi">Máy ước tính từ ${SV.est.n} lượt bạn đã trả lời trong trò này, tính lần chọn đầu tiên. Đây không phải điểm thi TOCFL.</p><div class="by">${['dễ', 'vừa', 'khó'].map((n, i) => (by[i][1] ? `<div><b>${by[i][0]}/${by[i][1]}</b><small>câu ${n}</small></div>` : '')).join('')}</div></section>` : ''}
+      ${rv.got.length || rv.miss.length || rv.wait ? `<section class="panel"><h2>Chỗ từng nhầm</h2>${rv.got.map((x) => `<p>Lần này đúng: <b>${esc(x)}</b></p>`).join('')}${rv.miss.map((x) => `<p>Còn nhầm: <b>${esc(x)}</b></p>`).join('')}<p class="vi">${rv.wait ? `Còn ${rv.wait} cặp dễ nhầm sẽ quay lại trong các chương sau.` : 'Không còn cặp nào chờ gặp lại.'}</p></section>` : ''}
       <div class="top">${nx ? `<button class="btn go" id="nxt">Chương sau: ${esc(W.chs[nx][0])}</button>` : ''}<button class="btn ${nx ? '' : 'go'}" id="again">Chơi lại, chọn khác đi</button><button class="btn" id="bk2">Sổ tay nhân vật</button><button class="btn" id="hm">Chọn vai khác</button></div>
       <section class="panel"><h2>Câu cần sửa</h2>${bad.length ? bad.map((x) => `<div class="it"><s class="zh">${esc(x.me[0])}</s><p class="vi">${esc(x.why)}</p><div class="rw"><div><div class="lb">Nên nói</div><div class="zh">${esc(x.better[0])}</div><div class="py">${esc(x.better[1])}</div><div class="vi">${esc(x.better[2])}</div></div>${sayB(x.better[0])}</div></div>`).join('') : '<p class="vi">Không có câu nào lệch. Mọi người đều hiểu bạn ngay.</p>'}</section>
       ${nat.length ? `<section class="panel"><h2>Người Đài Loan hay nói</h2><p class="vi">Câu của bạn đã đúng. Đây là cách nói đời thường hơn.</p>${nat.map((x) => `<div class="it"><div class="vi">Bạn nói: <span class="zh" style="font-size:16px">${esc(x.me[0])}</span></div><div class="rw"><div><div class="zh">${esc(x.nat[0])}</div><div class="py">${esc(x.nat[1])}</div><div class="vi">${esc(x.nat[2])}</div></div>${sayB(x.nat[0])}</div></div>`).join('')}</section>` : ''}
