@@ -4,7 +4,7 @@
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const SPK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
   /* flags: điều đã xảy ra (cờ, nút đã qua) của mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. */
-  const SV = { py: true, snd: true, lv: 'B1', flags: {}, rels: {}, ends: {}, last: {}, run: null };
+  const SV = { py: true, snd: true, flags: {}, rels: {}, ends: {}, last: {}, run: null };
   try { Object.assign(SV, JSON.parse(localStorage.getItem('choi.world2') || '{}')); } catch (e) { /* không lưu được thì vẫn chơi */ }
   const save = () => { try { localStorage.setItem('choi.world2', JSON.stringify(SV)); } catch (e) { /* như trên */ } };
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -74,11 +74,10 @@
     const r = SV.run, ok = r && STORY[r.k] && STORY[r.k].nodes[r.id];
     app.innerHTML = `<div class="home"><header><h1>Phố Nguyệt Hà</h1><p>Một con phố nhỏ ở Đài Bắc, một cuốn sổ bị bỏ lại, và một ông cụ chờ ai đó mỗi thứ Sáu. Chọn một vai rồi nhắn chuyện bằng tiếng Trung. Mọi người nhớ những gì bạn đã nói.</p></header>
       <div class="top">${ok ? `<button class="btn go" id="cont">Chơi tiếp: ${esc(W.chs[r.k][0])}</button>` : ''}<button class="btn" id="book">Sổ tay nhân vật</button></div>
-      <div class="lvs" role="group" aria-label="Cấp câu thoại"><b>Cấp câu thoại</b>${['A2', 'B1', 'B2'].map((v) => `<button class="tool" data-lv="${v}" aria-pressed="${SV.lv === v}">${v}</button>`).join('')}</div>
+      ${TALK.level(SV) ? `<p class="lv">Tiếng Trung của bạn trong trò này: khoảng <b>${TALK.level(SV)}</b></p>` : ''}
       <div class="roles">${W.roles.map((o) => `<section class="panel role"><h2>${o.vi}</h2><div class="zh">${o.zh}</div><p>${o.ds}</p>
-        ${o.chs.map((k, i) => { const open = !i || SV.last[o.chs[i - 1]], n = (SV.ends[k] || []).length; return `<button class="ch" data-k="${k}" ${open ? '' : 'disabled'}><b>${i + 1}. ${W.chs[k][0]}</b><small>${open ? (STORY[k].lvs.length ? 'Cấp ' + SV.lv : W.chs[k][1] + ', chưa chia cấp') : `Mở sau khi xong chương ${i}`}</small>${n ? `<em>${n}/2 kết</em>` : ''}</button>`; }).join('')}</section>`).join('')}</div></div>`;
+        ${o.chs.map((k, i) => { const open = !i || SV.last[o.chs[i - 1]], n = (SV.ends[k] || []).length; return `<button class="ch" data-k="${k}" ${open ? '' : 'disabled'}><b>${i + 1}. ${W.chs[k][0]}</b><small>${open ? '' : `Mở sau khi xong chương ${i}`}</small>${n ? `<em>${n}/2 kết</em>` : ''}</button>`; }).join('')}</section>`).join('')}</div></div>`;
     app.querySelectorAll('.ch:not(:disabled)').forEach((b) => b.addEventListener('click', () => begin(b.dataset.k)));
-    app.querySelectorAll('[data-lv]').forEach((b) => b.addEventListener('click', () => { SV.lv = b.dataset.lv; save(); home(); }));
     $('#book').addEventListener('click', () => book(home));
     if (ok) $('#cont').addEventListener('click', () => play(r));
   }
@@ -90,7 +89,7 @@
 
   /* ---- khung chat ---- */
   function play(R) {
-    leave(); voices4(R.k); const my = gen, ND = storyAt(R.k, SV.lv).nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
+    leave(); voices4(R.k); const my = gen, ND = STORY[R.k].nodes, ids = Object.keys(ND).filter((i) => !ND[i].end), has = (f) => !!SV.flags[f];
     app.innerHTML = `<div class="play"><div class="bar"><button class="tool" id="quit">Thoát</button><div class="t"><b>${esc(W.chs[R.k][0])}</b><small id="pl"></small></div><button class="tool" id="t-py" aria-pressed="${SV.py}">拼音</button><button class="tool" id="t-snd" aria-pressed="${SV.snd}" aria-label="Tự đọc câu thoại">${SPK}</button></div>
       <div class="prog"><i style="width:0"></i></div><div class="chat" id="chat" role="log"></div><div class="ask" id="ask"></div></div>`;
     setPy(); $('#quit').addEventListener('click', home);
@@ -120,7 +119,7 @@
     function button(label, fn) { ask.innerHTML = `<button class="btn go" id="nx">${label}</button>`; $('#nx').addEventListener('click', fn); keyFn = (e) => { if (e.key === 'Enter') { e.preventDefault(); fn(); } }; down(); }
 
     async function node(id) {
-      const N = ND[id], l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = N.pl || W.place[N.bg];
+      const N = TALK.node(SV, R, id), l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = N.pl || W.place[N.bg];
       R.id = id; SV.run = N.end ? null : R; SV.flags[id] = 1; save(); keyFn = null; ask.innerHTML = '<p class="vi">…</p>';
       $('.prog i').style.width = (N.end ? 100 : ids.indexOf(id) / ids.length * 100) + '%';
       const at = N.at || (R.day ? null : [5, 1200]);
@@ -135,15 +134,15 @@
         const e = SV.ends[R.k] = SV.ends[R.k] || []; if (!e.includes(id)) e.push(id);
         SV.last[R.k] = id; save(); button('Xem kết chương', () => finish(R, N)); return;
       }
-      choose(N, l, shuffle(N.o.filter((o) => !o.need || has(o.need))));
+      choose(N, l, shuffle(N.o.filter((o) => !o.need || has(o.need))), true);
     }
-    function choose(N, l, opts) {
+    function choose(N, l, opts, first) {
       ask.innerHTML = `<p class="goal">${esc(N.g)}</p>${opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd>${o.by ? `<em>${esc(o.by)}</em>` : ''}<span class="zh">${esc(o.l[0])}</span><span class="py">${esc(o.l[1])}</span></button>`).join('')}`;
       ask.scrollTop = 0; down(); requestAnimationFrame(down);
       let lock = false;
       const pick = async (o) => {
         if (lock) return; lock = true; keyFn = null; hush(); ask.innerHTML = '<p class="vi">…</p>';
-        const ok = o.t === 'ok'; R.min += 1; now();
+        const ok = o.t === 'ok'; R.min += 1; now(); if (first) TALK.mark(SV, R, R.id, ok, opts);
         add(`<div class="me ${ok ? '' : 'x'}"><div class="zh">${esc(o.l[0])}</div><div class="py">${esc(o.l[1])}</div>${stamp()}</div>`);
         if (o.set) SV.flags[o.set] = 1;
         if (!ok) R.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
@@ -180,9 +179,10 @@
   /* ---- xem lại cuối chương ---- */
   function finish(R, N) {
     leave();
-    const bad = R.log.filter((x) => x.why), nat = R.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(R.k), nx = role.chs[role.chs.indexOf(R.k) + 1];
+    const bad = R.log.filter((x) => x.why), nat = R.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(R.k), lv = TALK.level(SV), by = R.by || [[0, 0], [0, 0], [0, 0]], nx = role.chs[role.chs.indexOf(R.k) + 1];
     app.innerHTML = `<div class="done"><section class="panel"><h1>${esc(N.end[0])}</h1><p class="lead">${esc(N.end[1])}</p><p class="vi" style="margin-top:10px">Bạn đã xem ${SV.ends[R.k].length} trên 2 kết của chương này.</p>
         <div class="ppl">${Object.keys(R.rel).map((w) => `<div>${av(w)}<span><b class="zh">${P[w].zh}</b><small>${mood(R.rel[w])}</small></span></div>`).join('')}</div></section>
+      ${lv ? `<section class="panel"><h2>Bạn đang ở khoảng ${lv}</h2><p class="vi">Máy ước tính từ ${SV.est.n} lượt bạn đã trả lời trong trò này, tính lần chọn đầu tiên. Đây không phải điểm thi TOCFL.</p><div class="by">${['dễ', 'vừa', 'khó'].map((n, i) => (by[i][1] ? `<div><b>${by[i][0]}/${by[i][1]}</b><small>câu ${n}</small></div>` : '')).join('')}</div></section>` : ''}
       <div class="top">${nx ? `<button class="btn go" id="nxt">Chương sau: ${esc(W.chs[nx][0])}</button>` : ''}<button class="btn ${nx ? '' : 'go'}" id="again">Chơi lại, chọn khác đi</button><button class="btn" id="bk2">Sổ tay nhân vật</button><button class="btn" id="hm">Chọn vai khác</button></div>
       <section class="panel"><h2>Câu cần sửa</h2>${bad.length ? bad.map((x) => `<div class="it"><s class="zh">${esc(x.me[0])}</s><p class="vi">${esc(x.why)}</p><div class="rw"><div><div class="lb">Nên nói</div><div class="zh">${esc(x.better[0])}</div><div class="py">${esc(x.better[1])}</div><div class="vi">${esc(x.better[2])}</div></div>${sayB(x.better[0])}</div></div>`).join('') : '<p class="vi">Không có câu nào lệch. Mọi người đều hiểu bạn ngay.</p>'}</section>
       ${nat.length ? `<section class="panel"><h2>Người Đài Loan hay nói</h2><p class="vi">Câu của bạn đã đúng. Đây là cách nói đời thường hơn.</p>${nat.map((x) => `<div class="it"><div class="vi">Bạn nói: <span class="zh" style="font-size:16px">${esc(x.me[0])}</span></div><div class="rw"><div><div class="zh">${esc(x.nat[0])}</div><div class="py">${esc(x.nat[1])}</div><div class="vi">${esc(x.nat[2])}</div></div>${sayB(x.nat[0])}</div></div>`).join('')}</section>` : ''}

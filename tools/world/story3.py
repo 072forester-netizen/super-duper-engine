@@ -403,6 +403,8 @@ AT3 = {'an3': dict(r1='6 9:40', r2='6 10:15', r4='6 12:35', r5='6 14:50', r6='6 
 for c in AT3:
     for i, t in AT3[c].items():
         d, h, m = re.split('[ :]', t); CH[c]['nodes'][i]['at'] = [int(d), int(h) * 60 + int(m)]
+CH['hai4']['nodes']['v3']['tie'] = 'q2'   # khách nhắc lại món đã gọi ở hai2 nên phải cùng bộ câu
+for c, i in (('an', 's1'), ('hai', 'w1'), ('giao', 'g7')): CH[c]['nodes'][i]['wx'] = 'mua'   # trời mưa từ nút này tới hết chương
 
 def P(id, zh, py, vi, ch, col, g, tone, say): WORLD['people'][id] = dict(zh=zh, py=py, vi=vi, ch=ch, col=col, g=g, tone=tone, say=say)
 P('hai', '阿海', 'Ā Hǎi', 'A Hải, nhân viên quán', '海', 'b', 'm', [1.08, 1.04], 'Nhanh nhảu, hay nói 馬上, 沒問題, nói gì cũng muốn giúp ngay.')

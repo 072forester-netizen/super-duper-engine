@@ -12,7 +12,7 @@ Khung chat mẫu: `games/world/chat.html`, `chat.js`, `chat.css`. Bản 3D (`ind
 ## window.STORY
 `STORY[chương] = {start, nodes, voc: [[chữ, pinyin, nghĩa, cấp]]}`. Mỗi câu là `[chữ, pinyin, nghĩa]`.
 
-Nút: `who` (rỗng = chữ trong cuốn sổ), `l` câu nói, `pre[]` các câu nói trước đó `{who, l}`, `alt {need, l}` câu thay khi đã có cờ, `nar` lời dẫn, `pl` nơi chốn, `at` [thứ 1–7, phút trong ngày], `g` việc cần làm, `o[]` câu đáp, `end` [tên kết, lời kết].
+Nút: `who` (rỗng = chữ trong cuốn sổ), `l` câu nói, `pre[]` các câu nói trước đó `{who, l}`, `alt {need, l}` câu thay khi đã có cờ, `nar` lời dẫn, `pl` nơi chốn, `at` [thứ 1–7, phút trong ngày], `wx` thời tiết ("mua": mưa từ nút này, "": tạnh; không có: giữ như trước), `g` việc cần làm, `o[]` câu đáp, `end` [tên kết, lời kết].
 
 Câu đáp: `t` (ok hợp, off hơi lệch, bad sai nghĩa), `l`, `r` lời người kia đáp lại, `why` vì sao lệch, `go` nút kế (không có thì người kia đáp rồi chọn lại), `rel` thiện cảm cộng trừ, `set` cờ bật lên, `need` cờ phải có mới hiện, `by` lý do hiện câu đó, `nat` cách người Đài Loan hay nói.
 
@@ -23,9 +23,13 @@ Câu đáp: `t` (ok hợp, off hơi lệch, bad sai nghĩa), `l`, `r` lời ngư
 - Cuối chương: câu cần sửa, người Đài Loan hay nói, từ trong chương. Có sổ tay nhân vật.
 - Lưu ở localStorage `choi.world2`.
 
-## Cấp câu thoại (A2, B1, B2)
-Người chơi chọn cấp; cốt truyện giữ nguyên, câu thoại đổi. Câu gốc là B1, câu A2 và B2 viết ở `level4.py`. `STORY[chương].lvs` là các cấp đã có (mảng rỗng: chương chưa chia cấp, cấp nào cũng dùng câu gốc).
-Khung chat gọi `storyAt(chương, cấp)`, nhận về đúng hình dạng của `STORY[chương]` với câu của cấp đó. Tên nút, thứ tự câu đáp, nút kế, cờ, điểm quý mến giống nhau ở mọi cấp, nên đổi cấp giữa chừng vẫn chơi tiếp được.
+## Ba bộ câu, máy tự ước tính cấp
+Người chơi không chọn cấp (người dùng quyết định 2026-12-22). Mỗi lượt có ba bộ câu cùng cốt truyện: A2 (dễ), B1 (câu gốc), B2 (khó), viết ở `level4.py` (đời sống), `level_an.py` (du học sinh), `level_hai.py` (nhân viên quán), `level_bao.py` (văn phòng), `level_giao.py` (giao hàng). Tên nút, thứ tự câu đáp, nút kế, cờ, điểm quý mến giống nhau ở cả ba bộ.
+Khung chat dùng `window.TALK` (trong `story.js`), không gọi `storyAt` nữa:
+- `TALK.node(sv, run, id)`: nút của lượt này, đúng hình dạng nút trong `STORY`. Lấy bộ câu gần sức người chơi, ưu tiên bộ chưa gặp nên chơi lại thấy câu khác. `sv` là phần lưu lâu dài, `run` là ván đang chơi có `run.k`; hàm ghi thêm vào hai thứ này nên phải lưu cả hai.
+- `TALK.mark(sv, run, id, ok, opts)`: gọi một lần cho câu đáp đầu tiên của mỗi lượt, `opts` là các câu đáp đang hiện.
+- `TALK.level(sv)`: `A1`, `A2`, `B1`, `B2`, hoặc rỗng khi chưa đủ 6 lượt. `run.by`: `[[đúng, tổng], …]` theo dễ, vừa, khó. Là ước tính trong trò, không phải điểm thi.
+- Nút có `tie`: phải cùng bộ câu với nút đó vì lời thoại nhắc lại chi tiết.
 
 ## Giọng thu sẵn
 `python tools/world/voice.py THƯ_MỤC_MÔ_HÌNH [chương ...]` thu cả chương thành `games/world/voice/<chương>.mp3` và ghi bảng tra `games/world/voice.js`: `window.VOICE[chương]["người|câu chữ Hán"] = [byte đầu, số byte, mã]` (người chơi, chữ trong sổ, từ vựng: người là chuỗi rỗng). Cắt đúng đoạn byte đó ra Blob `audio/mpeg` là phát được. Khung chat tìm trong bảng này trước, không có mới dùng giọng của máy. App Claude trên Android và WebView không có giọng của máy.

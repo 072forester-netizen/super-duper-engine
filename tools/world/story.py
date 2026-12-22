@@ -4,7 +4,7 @@ Nút N(...): g = việc cần làm; o = các câu đáp; go = nút kế. Câu đ
 t: ok = hợp, off = hơi lệch, bad = sai nghĩa. nat = cách người Đài Loan hay nói."""
 import json, re, os
 from pypinyin import lazy_pinyin, Style, load_phrases_dict
-load_phrases_dict({'大汗': [['dà'], ['hàn']], '很長': [['hěn'], ['cháng']], '長期': [['cháng'], ['qí']], '應徵': [['yìng'], ['zhēng']], '現炸': [['xiàn'], ['zhá']], '怎麼調': [['zěn'], ['me'], ['tiáo']], '調整': [['tiáo'], ['zhěng']], '調低': [['tiáo'], ['dī']], '我得先': [['wǒ'], ['děi'], ['xiān']], '不不不': [['bù'], ['bù'], ['bù']], '囉': [['luo']], '星期五': [['xīng'], ['qí'], ['wǔ']], '星期': [['xīng'], ['qí']], '下星期五': [['xià'], ['xīng'], ['qí'], ['wǔ']],
+load_phrases_dict({'興建': [['xīng'], ['jiàn']], '反彈': [['fǎn'], ['tán']], '呼應': [['hū'], ['yìng']], '眼鏡行': [['yǎn'], ['jìng'], ['háng']], '累積': [['lěi'], ['jī']], '問卷': [['wèn'], ['juàn']], '倒楣': [['dǎo'], ['méi']], '顛倒': [['diān'], ['dǎo']], '勉強': [['miǎn'], ['qiǎng']], '乾脆': [['gān'], ['cuì']], '擦乾': [['cā'], ['gān']], '著手': [['zhuó'], ['shǒu']], '請假': [['qǐng'], ['jià']], '一撇一捺': [['yì'], ['piě'], ['yí'], ['nà']], '鋪陳': [['pū'], ['chén']], '難不倒': [['nán'], ['bù'], ['dǎo']], '快倒了': [['kuài'], ['dǎo'], ['le']], '處境': [['chǔ'], ['jìng']], '掙扎': [['zhēng'], ['zhá']], '一興奮': [['yì'], ['xīng'], ['fèn']], '興奮': [['xīng'], ['fèn']], '應付': [['yìng'], ['fù']], '反應': [['fǎn'], ['yìng']], '代為': [['dài'], ['wéi']], '不漏地': [['bú'], ['lòu'], ['de']], '一張相': [['yì'], ['zhāng'], ['xiàng']], '大汗': [['dà'], ['hàn']], '很長': [['hěn'], ['cháng']], '長期': [['cháng'], ['qí']], '應徵': [['yìng'], ['zhēng']], '現炸': [['xiàn'], ['zhá']], '怎麼調': [['zěn'], ['me'], ['tiáo']], '調整': [['tiáo'], ['zhěng']], '調低': [['tiáo'], ['dī']], '我得先': [['wǒ'], ['děi'], ['xiān']], '不不不': [['bù'], ['bù'], ['bù']], '囉': [['luo']], '星期五': [['xīng'], ['qí'], ['wǔ']], '星期': [['xīng'], ['qí']], '下星期五': [['xià'], ['xīng'], ['qí'], ['wǔ']],
   '一家': [['yì'], ['jiā']], '一杯': [['yì'], ['bēi']], '一條': [['yì'], ['tiáo']], '一碗': [['yì'], ['wǎn']], '一位': [['yí'], ['wèi']], '一個月': [['yí'], ['ge'], ['yuè']], '一個': [['yí'], ['ge']],
   '一度': [['yí'], ['dù']], '一起': [['yì'], ['qǐ']], '一點': [['yì'], ['diǎn']], '一次': [['yí'], ['cì']], '一樣': [['yí'], ['yàng']], '一層': [['yì'], ['céng']], '一句': [['yí'], ['jù']], '第一句': [['dì'], ['yī'], ['jù']], '擦一擦': [['cā'], ['yì'], ['cā']],
   '一下': [['yí'], ['xià']], '等一下': [['děng'], ['yí'], ['xià']], '兩個': [['liǎng'], ['ge']], '不是': [['bú'], ['shì']], '不錯': [['bú'], ['cuò']], '不要': [['bú'], ['yào']], '要不要': [['yào'], ['bú'], ['yào']], '不賣': [['bú'], ['mài']], '不對': [['bú'], ['duì']], '不用': [['bú'], ['yòng']], '不認識': [['bú'], ['rèn'], ['shì']], '認不認識': [['rèn'], ['bú'], ['rèn'], ['shì']], '認識': [['rèn'], ['shì']], '不過': [['bú'], ['guò']], '是不是': [['shì'], ['bú'], ['shì']], '對不對': [['duì'], ['bú'], ['duì']], '不確定': [['bú'], ['què'], ['dìng']], '包水不包電': [['bāo'], ['shuǐ'], ['bù'], ['bāo'], ['diàn']],
@@ -25,10 +25,11 @@ def py(z):
         if c == '一' and i and (z[i - 1] in '第十' or z[i - 2:i] == '星期'): p[i] = 'yī'
     for i, c in enumerate(z):   # chữ nhiều âm, đọc theo cách Đài Loan
         a, b = z[i - 1] if i else '', z[i + 1:i + 2]
-        if c == '著' and a != '睡' and z[i - 2:i] != '睡不': p[i] = 'zhe'
-        if c == '得' and a: p[i] = 'dé' if a in '值不' or b == '到' and a not in '聽做掛' else 'děi' if a == '我' and b == '先' else 'de'
+        if c == '著' and a != '睡' and b != '手' and z[i - 2:i] != '睡不': p[i] = 'zhe'
+        if c == '得' and a: p[i] = 'dé' if a in '值不' or b == '到' and a not in '聽做掛' else 'děi' if a + b in ('我先', '午去', '就跟', '你答', '是快') else 'de'
         if c == '個' and z[i - 1:i + 2] != '我個人': p[i] = 'ge'
         if c == '期': p[i] = 'qí'
+        if c == '乾' and b != '坤': p[i] = 'gān'
         if c == '倒' and b == '是': p[i] = 'dào'
         if c == '楚': p[i] = 'chu'
         if c == '著' and z[i - 2:i] == '睡不': p[i] = 'zháo'
@@ -39,7 +40,7 @@ def py(z):
     s = re.sub(r'\s+', ' ', s).strip()
     s = re.sub(r'\s+([,.?!…”’])', r'\1', s)
     for a in ('ā bǎo', 'ā hǎi', 'ā dé', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán', 'nán mén', 'kǒng miào'): s = re.sub(r'(?<![a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])' + a, a.title(), s)
-    s = s.replace('xìng hé', 'xìng Hé').replace('hé xiǎo lián', 'Hé Xiǎo Lián').replace('hé Xiǎo', 'Hé Xiǎo').replace('xìng chén', 'xìng Chén').replace('chén jīng', 'Chén jīng').replace('chén xiān', 'Chén xiān').replace('lín ā', 'Lín ā').replace(' ～', '').replace('O K', 'OK').replace('— —', '—').replace('hé xiān shēng', 'Hé xiān shēng').replace('xìng ruǎn', 'xìng Ruǎn').replace('wáng lǎo', 'Wáng lǎo').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye')
+    s = s.replace('xìng hé', 'xìng Hé').replace('hé xiǎo lián', 'Hé Xiǎo Lián').replace('hé Xiǎo', 'Hé Xiǎo').replace('xìng chén', 'xìng Chén').replace('iǎo chén', 'iǎo Chén').replace('chén jīng', 'Chén jīng').replace('chén xiān', 'Chén xiān').replace('lín ā', 'Lín ā').replace(' ～', '').replace('O K', 'OK').replace('— —', '—').replace('hé xiān shēng', 'Hé xiān shēng').replace('xìng ruǎn', 'xìng Ruǎn').replace('wáng lǎo', 'Wáng lǎo').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye')
     return re.sub(r'(^|[.?!] ?[”’]?\s?|: “)([a-zāáǎàēéěèōóǒòêü])', lambda m: m[1] + m[2].upper(), s)
 def L(z, v): return [z, py(z), v]
 def O(t, z, v, go=None, r=None, why=None, rel=None, mood=None, set=None, need=None, by=None):
@@ -71,11 +72,36 @@ AT_LV = '''window.storyAt = (k, lv) => {
     const x = c.nodes[i], v = x.lv && x.lv[lv];
     if (!v) { nodes[i] = x; return; }
     const y = nodes[i] = Object.assign({}, x, { l: v.l || x.l });
+    if (v.pre) y.pre = x.pre.map((m, j) => ({ who: m.who, l: v.pre[j] }));
     if (x.alt && v.alt) y.alt = { need: x.alt.need, l: v.alt };
     if (x.o) y.o = x.o.map((o, j) => { const q = v.o[j]; if (!q) return o; const z = Object.assign({}, o, q); if (lv !== 'A2') delete z.nat; return z; });
   });
   return Object.assign({}, c, { nodes });
 };
+/* Người chơi không chọn cấp. Mỗi lượt máy lấy một trong ba bộ câu (dễ, vừa, khó) hợp với sức người chơi, ưu tiên bộ chưa gặp; hết chương thì ước tính cấp.
+   sv: phần lưu lâu dài của người chơi (thêm sv.seen, sv.est); run: ván đang chơi (thêm run.lv, run.by). Khung chat tự lưu hai thứ này. */
+window.TALK = (() => {
+  const LV = ['A2', 'B1', 'B2'], memo = {}, at = (k, lv) => memo[k + lv] || (memo[k + lv] = window.storyAt(k, lv).nodes);
+  // t: sức người chơi trên thang 0 (A2), 1 (B1), 2 (B2); t = d nghĩa là hiểu chắc một nửa số câu bộ d, t = d + 1 là khoảng chín phần mười
+  const est = (sv) => sv.est || (sv.est = { t: 1.3, n: 0 }), name = (t) => (t < .5 ? 'A1' : t < 1.45 ? 'A2' : t < 2.4 ? 'B1' : 'B2');
+  return {
+    node(sv, run, id) {   // nút của lượt này; gọi lại cùng ván thì vẫn ra đúng bộ câu cũ
+      const x = window.STORY[run.k].nodes[id]; run.lv = run.lv || {}; sv.seen = sv.seen || {};
+      if (!(id in run.lv)) {
+        const s = sv.seen[id] = sv.seen[id] || [0, 0, 0], t = est(sv).t, cost = (i) => s[i] * 2.2 + Math.abs(i + .5 - t), tie = x.tie && sv.tie && sv.tie[x.tie];
+        const i = !x.lv ? 1 : tie !== undefined ? tie : [1, 0, 2].reduce((a, b) => (cost(b) < cost(a) ? b : a));
+        run.lv[id] = i; s[i]++; (sv.tie = sv.tie || {})[id] = i;
+      }
+      return at(run.k, LV[run.lv[id]])[id];
+    },
+    mark(sv, run, id, ok, opts) {   // chỉ gọi cho câu đáp đầu tiên của mỗi lượt; opts: các câu đáp đang hiện
+      const e = est(sv), d = run.lv[id], c = opts.filter((o) => o.t === 'ok').length / opts.length, p = c + (1 - c) / (1 + Math.exp(2.2 * (d - e.t)));
+      e.t = Math.max(-.8, Math.min(3.2, e.t + (e.n < 25 ? .7 : .4) * ((ok ? 1 : 0) - p))); e.n++;
+      const b = (run.by = run.by || [[0, 0], [0, 0], [0, 0]])[d]; b[1]++; if (ok) b[0]++;
+    },
+    level(sv) { return sv.est && sv.est.n >= 6 ? name(sv.est.t) : ''; },   // rỗng: chưa đủ câu để ước tính
+  };
+})();
 '''
 CH = {}
 CH['an'] = dict(start='s1', nodes=dict(
@@ -199,14 +225,15 @@ if __name__ == '__main__':
     ns = dict(L=L, O=O, N=N, CH=CH, VOC=VOC)
     for f in ('story2.py', 'story3.py', 'story4.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), ns)
     BY = {i: x for c in CH.values() for i, x in c['nodes'].items()}
-    def V(i, lv, l=None, o=(), alt=None):   # câu của nút i ở cấp lv; xem level4.py
+    def V(i, lv, l=None, o=(), alt=None, pre=None):   # câu của nút i ở cấp lv; xem level4.py
         x, d = BY[i], {}; assert lv not in x.get('lv', {}) and len(o) == len(x.get('o', [])), (i, lv, len(o))
         if l: d['l'] = L(*l)
         if alt: assert 'alt' in x, i; d['alt'] = L(*alt)
+        if 'pre' in x: assert pre and len(pre) == len(x['pre']), i; d['pre'] = [L(*q) for q in pre]
         d['o'] = [None if q is None else dict(l=L(q[0], q[1]), r=L(q[2], q[3]), **(dict(why=q[4]) if len(q) > 4 else {})) for q in o]
         for q, b in zip(o, x.get('o', [])): assert q is None or len(q) < 5 or 'why' in b, (i, lv, q)
-        x.setdefault('lv', {})[lv] = d
-    for f in ('level4.py',): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), dict(V=V))
+        assert not ('alt' in x and not alt), (i, lv, 'thiếu alt'); x.setdefault('lv', {})[lv] = d
+    for f in ('level4.py', 'level_an.py', 'level_hai.py', 'level_bao.py', 'level_giao.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), dict(V=V))
     for k, c in CH.items():
         n = [set(x.get('lv', {})) for x in c['nodes'].values()]
         assert all(q == n[0] for q in n), (k, 'có nút thiếu cấp'); c['lvs'] = sorted(n[0] | {'B1'}) if n[0] else []
@@ -232,5 +259,5 @@ if __name__ == '__main__':
         for i, x in c['nodes'].items():
             for l in [x['l']] + [y['l'] for y in x.get('pre', [])] + ([x['alt']['l']] if 'alt' in x else []) + [q for o in x.get('o', []) for q in ([o['l']] + ([o['nat']] if 'nat' in o else []) + ([o['r']] if 'r' in o else []))]: print(l[0], '|', l[1])
             for lv, v in x.get('lv', {}).items():
-                for l in [v.get('l'), v.get('alt')] + [q for o in v['o'] if o for q in (o['l'], o['r'])]:
+                for l in [v.get('l'), v.get('alt')] + v.get('pre', []) + [q for o in v['o'] if o for q in (o['l'], o['r'])]:
                     if l: print(l[0], '|', l[1])

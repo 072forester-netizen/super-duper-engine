@@ -26,8 +26,10 @@ def lines(ch):   # (người, câu) của một chương, đúng như khung chat
         for v in x.get('lv', {}).values():   # câu theo cấp
             for l in (v.get('l'), v.get('alt')):
                 if l: yield x['who'] or '', l[0]
+            for q, l in zip(x.get('pre', []), v.get('pre', [])): yield q['who'] or '', l[0]
             for o in v['o']:
-                if o: yield '', o['l'][0]; yield x['who'] or '', o['r'][0]
+                if o: yield '', o['l'][0]
+                if o and x['who']: yield x['who'], o['r'][0]
     for v in ch['voc']: yield '', v[0]
 def lexicon(D):   # đọc theo cách Đài Loan
     f = tempfile.NamedTemporaryFile('w', suffix='.txt', delete=False, encoding='utf-8')
