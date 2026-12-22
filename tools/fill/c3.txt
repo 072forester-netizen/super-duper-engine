@@ -185,14 +185,14 @@ Quê hương dưới ngòi bút nhà văn thường bắt đầu từ một bát
 這位選手[締造]了新的世界紀錄。|締結 捏造 開啟|Tuyển thủ này lập kỷ lục thế giới mới.
 記者[捏造]新聞，遭到報社開除。|締造 打造 採訪|Phóng viên bịa tin, bị tòa soạn sa thải.
 法院下令[凍結]他的銀行帳戶。|締結 開立 開啟|Tòa ra lệnh phong tỏa tài khoản ngân hàng của ông ta.
-此舉[違背]了當初的承諾。|遵守 信守 履行|Hành động này đi ngược lời hứa ban đầu.
+此舉[違背]了當初的承諾，令支持者大失所望。|遵守 信守 履行|Hành động này đi ngược lời hứa ban đầu, khiến người ủng hộ rất thất vọng.
 他一生[信守]承諾，深得鄰里敬重。|違背 背棄 毀棄|Ông cả đời giữ lời hứa, được xóm giềng kính trọng.
 因資金[短絀]，工程被迫停擺。|充裕 盈餘 寬裕|Vì thiếu vốn, công trình buộc phải ngưng.
 時間[充裕]，大家可以慢慢討論。|短絀 緊迫 倉促|Thời gian dư dả, mọi người có thể thong thả bàn.
 決定做得太[倉促]，許多細節都沒考慮到。|充裕 周詳 縝密|Quyết định quá vội vàng, nhiều chi tiết chưa tính tới.
 這起竊案計畫[縝密]，顯然不是臨時起意。|倉促 粗糙 草率|Vụ trộm này lên kế hoạch kín kẽ, rõ ràng không phải nảy ý nhất thời.
 他的手工雖然[粗糙]，卻充滿誠意。|細緻 精美 縝密|Đồ anh ấy làm tay tuy thô nhưng đầy thành ý.
-這項發明[顛覆]了人們對能源的想像。|符合 沿襲 迎合|Phát minh này lật đổ hình dung của con người về năng lượng.
+這項發明[顛覆]了人們對能源的想像。|廢除 沿襲 迎合|Phát minh này lật đổ hình dung của con người về năng lượng.
 典禮至今仍[沿襲]百年前的形式。|顛覆 摒棄 革除|Nghi lễ đến nay vẫn theo hình thức trăm năm trước.
 我們應當[摒棄]對少數族群的偏見。|沿襲 堅守 助長|Chúng ta nên từ bỏ thành kiến với các nhóm thiểu số.
 過度的獎勵反而會[助長]投機的風氣。|遏止 杜絕 抑制|Thưởng quá mức lại tiếp tay cho thói đầu cơ.
@@ -309,7 +309,7 @@ Người đời đa phần cho rằng bản đồ là tái hiện khách quan, t
 坊間盛傳「一萬小時定律」：任何人只要[投入/加入 陷入 輸入]足夠的時間，便能成為大師。此說激勵人心，卻[流於/善於 敢於 樂於]簡化。原始研究所強調的，並非時數，而是[刻意/好意 愜意 隨意]練習，亦即在師長指導下，針對弱點反覆修正。機械式的重複，縱然經年累月，[充其量/不計其數 無論如何 說不定]只是鞏固了既有的錯誤。再者，天賦與際遇的影響亦不容[抹煞/刪去 讚許 遺忘]：缺乏資源的孩子，連起跑線都難以[企及/企圖 普及 涉及]。與其迷信數字，不如坦然承認，成就往往是汗水、機緣與社會條件[交織/交代 交接 交涉]而成的結果。
 Dân gian đồn rộng "quy luật mười nghìn giờ": ai chỉ cần bỏ đủ thời gian là thành bậc thầy. Thuyết này khích lệ lòng người nhưng sa vào giản lược. Điều nghiên cứu gốc nhấn mạnh không phải số giờ mà là luyện tập có chủ đích, tức dưới sự chỉ dẫn của thầy, nhắm vào điểm yếu sửa đi sửa lại. Lặp máy móc dù năm này qua tháng nọ, cùng lắm chỉ củng cố lỗi sẵn có. Hơn nữa, ảnh hưởng của thiên phú và cảnh ngộ cũng không thể xóa bỏ: đứa trẻ thiếu nguồn lực đến vạch xuất phát cũng khó với tới. Thay vì mê tín con số, chi bằng thản nhiên thừa nhận thành tựu thường là kết quả đan xen của mồ hôi, cơ duyên và điều kiện xã hội.
 
-此次改革[觸及]既得利益者，阻力可想而知。|觸怒 觸感 觸電|Cải cách lần này đụng tới người có lợi ích sẵn có, trở lực thế nào có thể hình dung.
+此次改革[觸及]既得利益者，阻力可想而知。|觸摸 觸感 觸電|Cải cách lần này đụng tới người có lợi ích sẵn có, trở lực thế nào có thể hình dung.
 他直言進諫，因而[觸怒]了皇帝。|觸及 取悅 安撫|Ông thẳng thắn can gián nên làm hoàng đế nổi giận.
 為了[取悅]客戶，業務員不惜說謊。|觸怒 得罪 怠慢|Để làm vui lòng khách, nhân viên kinh doanh không ngại nói dối.
 祖父留下的[遺囑]引發了家族的爭執。|遺憾 遺址 遺傳|Di chúc ông nội để lại gây ra tranh chấp trong gia tộc.
@@ -388,3 +388,8 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 [茲]證明王小明君為本校學生。|孰 焉 豈|Nay chứng nhận em Vương Tiểu Minh là học sinh trường chúng tôi.
 臨別[在即]，全班合影留念。|在意 在場 在乎|Sắp đến lúc chia tay, cả lớp chụp ảnh kỷ niệm.
 祖父於昨晚安詳[辭世]，享壽九十二歲。|問世 辭職 告辭|Ông nội đã thanh thản qua đời tối qua, hưởng thọ chín mươi hai tuổi.
+
+他自幼[聰穎]過人，三歲便能背誦唐詩。|愚鈍 遲鈍 笨拙|Ông từ nhỏ thông minh hơn người, ba tuổi đã thuộc thơ Đường.
+此書文字[艱澀]，非有古文基礎者難以讀懂。|淺白 通俗 流暢|Sách này chữ nghĩa khó hiểu, người không có nền cổ văn khó đọc nổi.
+兩國邊境衝突再起，和平協議形同[虛設]。|虛構 虛弱 虛偽|Xung đột biên giới hai nước lại nổi lên, hiệp định hòa bình chẳng khác nào đặt cho có.
+他為官清廉，死後家中竟[一貧如洗]。|家財萬貫 衣食無憂 豐衣足食|Ông làm quan thanh liêm, chết rồi trong nhà lại nghèo rớt mồng tơi.

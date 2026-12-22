@@ -41,7 +41,6 @@
 中國菜的[做法]跟越南菜不一樣。|年紀 天氣 地址|Cách nấu món Trung Quốc khác món Việt.
 請把你家的[地址]寫在這裡，我寄給你。|意見 習慣 年紀|Viết địa chỉ nhà bạn vào đây, tôi gửi cho bạn.
 早睡早起是好[習慣]。|意思 地址 年紀|Ngủ sớm dậy sớm là thói quen tốt.
-這個字是什麼[意思]？|習慣 味道 地址|Chữ này nghĩa là gì?
 老師給我一個學中文的好[機會]。|習慣 樣子 地址|Thầy cho tôi một cơ hội tốt để học tiếng Trung.
 你去那裡的[經驗]怎麼樣？可以說給我們聽嗎？|地址 顏色 年紀|Trải nghiệm của bạn ở đó thế nào? Kể cho chúng tôi nghe được không?
 我對中國[文化]很有興趣。|地址 鑰匙 樓梯|Tôi rất hứng thú với văn hóa Trung Quốc.
@@ -148,7 +147,7 @@
 這[家]麵包店的麵包很新鮮。|把 棵 條|Bánh mì ở tiệm này rất tươi.
 他們家有三[口]人。|本 件 條|Nhà họ có ba người.
 你要不要加[糖]？我覺得這杯茶不夠甜。|鹽 醋 水|Bạn thêm đường không? Tôi thấy ly trà này chưa đủ ngọt.
-這個湯沒有味道，我想加一點[鹽]。|糖 冰 水|Canh này nhạt, tôi muốn thêm chút muối.
+這個湯不夠鹹，我想加一點[鹽]。|糖 冰 水|Canh này nhạt, tôi muốn thêm chút muối.
 檸檬很[酸]，我不敢吃。|辣 鹹 甜|Chanh chua lắm, tôi không dám ăn.
 藥很[苦]，吃完要喝水。|甜 香 新|Thuốc đắng lắm, uống xong phải uống nước.
 廚房裡好[香]，你在做什麼菜？|臭 髒 吵|Trong bếp thơm quá, bạn đang nấu món gì?
@@ -311,9 +310,6 @@ Tối mai bão sẽ tới Đài Loan, gió mưa đều rất lớn. Xin mọi ng
 我的眼睛不好，要戴[眼鏡]才看得清楚。|帽子 手錶 鞋子|Mắt tôi kém, phải đeo kính mới nhìn rõ.
 這個蘋果太[酸]了，我不想吃。|高 新 忙|Quả táo này chua quá, tôi không muốn ăn.
 咖啡裡放了三包糖，太[甜]了。|冷 苦 貴|Cà phê bỏ ba gói đường, ngọt quá.
-他每天[走路]去學校，因為家很近。|坐飛機 坐船 開車|Ngày nào nó cũng đi bộ đến trường vì nhà rất gần.
-圖書館裡要[安靜]，不可以大聲說話。|熱鬧 高興 便宜|Trong thư viện phải yên lặng, không được nói to.
-夜市人很多，非常[熱鬧]。|安靜 乾淨 清楚|Chợ đêm đông người, rất náo nhiệt.
 我把房間打掃得很[乾淨]。|髒 吵 熱鬧|Tôi dọn phòng rất sạch.
 老師，我聽不[清楚]，請再說一次。|乾淨 漂亮 便宜|Thưa thầy, em nghe không rõ, xin nói lại lần nữa.
 哥哥比我大三歲，我是他的[弟弟]。|爸爸 叔叔 爺爺|Anh trai lớn hơn tôi ba tuổi, tôi là em trai của anh.
@@ -325,7 +321,6 @@ Tối mai bão sẽ tới Đài Loan, gió mưa đều rất lớn. Xin mọi ng
 一個[星期]有七天。|小時 月 年|Một tuần có bảy ngày.
 我不會游泳，你可以[教]我嗎？|學 問 看|Tôi không biết bơi, bạn dạy tôi được không?
 你有問題的時候，可以[問]老師。|教 給 送|Khi có thắc mắc, bạn có thể hỏi thầy cô.
-媽媽在[廚房]做飯。|浴室 教室 公園|Mẹ đang nấu cơm trong bếp.
 我們去[公園]散步、看花吧。|廚房 醫院 銀行|Chúng ta đi công viên dạo bộ, ngắm hoa đi.
 我要去[銀行]拿錢。|公園 廚房 教室|Tôi phải đến ngân hàng lấy tiền.
 你[喜歡]吃辣的嗎？我覺得很好吃。|知道 認識 希望|Bạn có thích ăn cay không? Tôi thấy rất ngon.
@@ -353,3 +348,11 @@ Lớp tôi có bạn mới tên David, là người Mỹ. Bạn ấy nói tiến
 我[忘了]帶錢包，可以先借我一百塊嗎？|記得 喜歡 知道|Tôi quên mang ví, cho tôi vay trước một trăm được không?
 夏天很熱，冬天很[冷]。|熱 甜 長|Mùa hè rất nóng, mùa đông rất lạnh.
 這裡的東西又好吃又便宜，[所以]客人很多。|但是 因為 還是|Đồ ở đây vừa ngon vừa rẻ nên khách rất đông.
+
+我每天[洗澡]以後才睡覺。|上課 出門 上班|Ngày nào tôi cũng tắm xong mới ngủ.
+這條[路]很長，我們坐車去吧。|菜 書 筆|Con đường này rất dài, chúng ta đi xe đi.
+我的中文名字是老師幫我[取]的。|買 吃 坐|Tên tiếng Trung của tôi là thầy đặt cho.
+請把[垃圾]拿去外面丟。|禮物 護照 信|Hãy đem rác ra ngoài vứt.
+這個房間沒有[窗戶]，所以很熱。|桌子 電視 書|Phòng này không có cửa sổ nên rất nóng.
+我[沒有]去過日本，明年想去看看。|不是 不要 不會|Tôi chưa từng đi Nhật, sang năm muốn đi xem.
+他的車開得太[快]，警察叫他停下來。|慢 高 新|Anh ấy lái xe quá nhanh, cảnh sát bảo dừng lại.

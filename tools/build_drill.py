@@ -604,9 +604,12 @@ for ln in (ROOT / 'tools/fill_use.txt').read_text(encoding='utf-8').splitlines()
 need = {(f.get('g') or 'c') + ':' + f['a'] for f in fill if 'w' not in f}
 assert need == set(use), f'fill_use.txt thiếu {sorted(need - set(use))}, thừa {sorted(set(use) - need)}'
 
-out = {'liang': {'cls': cls, 'nouns': nouns}, 'fill': fill, 'fpass': fpass, 'fw': fgl, 'gt': gt, 'use': use, 'fan': {'pairs': fan, 'w': fwords}}
+# câu của trò Điền từ để ở tệp riêng, chỉ tải khi vào trò này
+out = {'liang': {'cls': cls, 'nouns': nouns}, 'fan': {'pairs': fan, 'w': fwords}}
+fdst = ROOT / 'games/data/fill.json'
+fdst.write_text(json.dumps({'fill': fill, 'fpass': fpass, 'fw': fgl, 'gt': gt, 'use': use}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 dst = ROOT / 'games/data/drill.json'
 dst.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-print(f'drill.json {dst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'
+print(f'drill.json {dst.stat().st_size} byte, fill.json {fdst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'
       f' · {len(fill)} câu điền ({nc} câu liên từ), {len(fpass)} đoạn văn {sum(len(p["q"]) for p in fpass)} chỗ trống'
       f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp đồng nghĩa, {nauto} cặp tự sinh (thiếu: {" ".join(fmiss) or "-"})')

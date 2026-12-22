@@ -14,8 +14,8 @@
 專案結束後，大家要坐下來[檢討]得失。|慶祝 掩飾 吹噓|Dự án xong, mọi người phải ngồi lại rút kinh nghiệm.
 受景氣影響，今年的出口量不增反減，比去年[下降]了一成。|上升 攀升 回升|Do kinh tế khó khăn, xuất khẩu năm nay không tăng mà giảm một phần mười so với năm ngoái.
 老闆的一番話[打動]了所有員工，沒有人想離開。|激怒 冒犯 得罪|Lời của sếp làm lay động toàn bộ nhân viên, không ai muốn rời đi.
-這部作品[出自]一位年輕作家之手。|出於 出沒 出席|Tác phẩm này do một nhà văn trẻ viết ra.
-他[出於]好意幫你，你別誤會。|出自 出現 出席|Anh ấy giúp bạn vì ý tốt, đừng hiểu lầm.
+這部作品[出自]一位年輕作家之手。|出訪 出沒 出席|Tác phẩm này do một nhà văn trẻ viết ra.
+他[出於]好意幫你，你別誤會。|出沒 出現 出席|Anh ấy giúp bạn vì ý tốt, đừng hiểu lầm.
 董事長因病無法[出席]會議。|出沒 出於 出動|Chủ tịch vì bệnh không thể dự họp.
 這座小鎮三面[圍繞]著山。|穿越 跨越 遠離|Thị trấn nhỏ này ba mặt có núi bao quanh.
 這孩子很[懂事]，會主動幫媽媽做家事。|任性 調皮 淘氣|Đứa trẻ này rất hiểu chuyện, biết chủ động giúp mẹ việc nhà.
@@ -48,7 +48,6 @@
 災民需要大家的[捐款]。|罰款 貸款 存款|Nạn nhân thiên tai cần mọi người quyên góp.
 他向銀行[貸款]買了這間房子。|捐款 匯款 罰款|Anh ấy vay ngân hàng mua căn nhà này.
 這篇文章的[觀點]很新穎，引起不少討論。|觀眾 觀光 參觀|Quan điểm của bài viết này rất mới, gây nhiều bàn luận.
-請按照號碼[順序]入場。|順利 順便 順從|Xin vào theo thứ tự số.
 你去超市的時候，[順便]幫我買瓶牛奶。|順利 順序 順從|Lúc đi siêu thị, tiện thể mua giúp tôi chai sữa.
 看到老人跌倒，他[連忙]過去扶。|遲早 逐漸 慢慢|Thấy cụ già ngã, anh ấy vội chạy tới đỡ.
 這樣下去，公司[遲早]會倒閉。|連忙 早已 趁早|Cứ thế này thì sớm muộn công ty cũng phá sản.
@@ -146,8 +145,6 @@
 軍隊的[紀律]非常嚴格。|定律 旋律 規模|Kỷ luật quân đội rất nghiêm.
 這首歌的[旋律]很優美。|紀律 定律 法律|Giai điệu bài hát này rất đẹp.
 公司的[規模]越來越大，已經有五百名員工。|規則 規律 模樣|Quy mô công ty ngày càng lớn, đã có năm trăm nhân viên.
-他的生活很有[規律]，每天十點睡，六點起。|規模 模型 定律|Cuộc sống anh ấy rất điều độ, mỗi ngày mười giờ ngủ, sáu giờ dậy.
-玩遊戲以前，要先了解[規則]。|規模 規律 模範|Trước khi chơi phải hiểu luật.
 她是全班的[模範]，大家都向她學習。|規範 模型 模式|Cô ấy là tấm gương của cả lớp, ai cũng học theo.
 他花了一個月做出這艘船的[模型]。|模範 規範 榜樣|Anh ấy mất một tháng làm ra mô hình con tàu này.
 學校舉辦活動來[慶祝]創校五十週年。|哀悼 譴責 懲罰|Trường tổ chức hoạt động mừng 50 năm thành lập.
@@ -173,7 +170,7 @@
 老人和孕婦可以[優先]上車。|原先 領先 預先|Người già và phụ nữ mang thai được ưu tiên lên xe.
 主隊目前以三比一[領先]。|優先 原先 首先|Đội chủ nhà đang dẫn trước 3-1.
 @c1a|大家都以為他會輸，沒想到他[居然]贏了。|果然 反而 偏偏|Ai cũng tưởng anh ấy thua, không ngờ lại thắng.
-@c1a|你不讓他去，他[偏偏]要去。|果然 竟然 居然|Bạn không cho nó đi thì nó cứ nhất quyết đi.
+@c1a|你不讓他去，他[偏偏]要去。|從而 以免 未免|Bạn không cho nó đi thì nó cứ nhất quyết đi.
 @c1a|天氣預報說會放晴，今天[果然]出太陽了。|竟然 居然 反而|Dự báo nói trời quang, hôm nay quả nhiên có nắng.
 @c1b|外表冷淡的人[未必]沒有感情。|難免 以便 甚至|Người vẻ ngoài lạnh lùng chưa hẳn không có tình cảm.
 @c1b|為了這點小事離婚，[未免]太衝動了。|未必 不至於 不見得|Vì chuyện nhỏ này mà ly hôn thì chẳng phải quá bốc đồng sao.
@@ -197,7 +194,6 @@
 這些照片[勾起]了我的回憶。|舉起 撿起 拿起|Những tấm ảnh này gợi lại ký ức trong tôi.
 他的研究[填補]了這個領域的空白。|擴大 製造 掩蓋|Nghiên cứu của ông lấp vào khoảng trống của lĩnh vực này.
 市民對政府的服務感到[滿意]，投訴明顯減少。|反感 憤怒 不滿|Người dân hài lòng với dịch vụ của chính quyền, khiếu nại giảm rõ.
-他說的話前後[矛盾]，讓人無法相信。|一致 連貫 吻合|Lời anh ta trước sau mâu thuẫn, không ai tin được.
 指紋與現場留下的完全[吻合]，證明他到過那裡。|矛盾 衝突 相反|Dấu vân tay khớp hoàn toàn với hiện trường, chứng tỏ hắn đã tới đó.
 她[擅長]畫人物，不太會畫風景。|生疏 厭倦 忌諱|Cô ấy giỏi vẽ người, không giỏi vẽ phong cảnh.
 很久沒說法語，我已經有點[生疏]了。|擅長 熟練 精通|Lâu rồi không nói tiếng Pháp, tôi hơi lụt nghề.
@@ -344,7 +340,7 @@ Khi phỏng vấn, nhiều người tìm việc chú trọng giới thiệu bằ
 三位市長[候選人]今晚將進行電視辯論。|生還者 旁觀者 繼承人|Ba ứng viên thị trưởng tối nay sẽ tranh luận trên truyền hình.
 
 廚師用新鮮的食材[搭配]特製的醬汁。|分配 支配 搭乘|Đầu bếp dùng nguyên liệu tươi kết hợp nước sốt đặc chế.
-請[搭乘]電梯到十樓。|搭配 分配 操作|Xin đi thang máy lên tầng mười.
+請[搭乘]電梯到十樓。|搭配 分配 支配|Xin đi thang máy lên tầng mười.
 警察要求他[出示]駕照。|出席 出版 出租|Cảnh sát yêu cầu anh ấy xuất trình bằng lái.
 市長親自[出席]了開幕典禮。|出示 出產 出版|Thị trưởng đích thân dự lễ khai mạc.
 這個地區[出產]高品質的茶葉。|出席 出示 出差|Vùng này sản xuất trà chất lượng cao.
@@ -357,7 +353,6 @@ Khi phỏng vấn, nhiều người tìm việc chú trọng giới thiệu bằ
 為了健康，醫生建議他[戒]菸。|吸 買 賣|Vì sức khỏe, bác sĩ khuyên anh ấy bỏ thuốc.
 這道菜的[口味]太重，我吃不慣。|口氣 口音 口號|Món này vị đậm quá, tôi ăn không quen.
 從他的[口音]就聽得出他是南部人。|口號 口味 胃口|Nghe giọng là biết ông ấy người miền Nam.
-遊行的群眾高喊[口號]。|口味 口音 胃口|Đoàn tuần hành hô to khẩu hiệu.
 天氣太熱，我一點[胃口]都沒有，什麼都不想吃。|口音 口號 口才|Trời nóng quá, tôi chẳng muốn ăn gì cả.
 律師必須有很好的[口才]。|胃口 口味 口號|Luật sư phải có tài ăn nói.
 他[假裝]沒聽見，繼續看報紙。|假設 假如 假定|Anh ta giả vờ không nghe, tiếp tục đọc báo.
@@ -388,3 +383,12 @@ Học từ vựng vì sao cứ học rồi quên? Nhà tâm lý phát hiện nga
 # c1-nong-dan-tre|Nông dân trẻ
 大學念資訊工程的佳玲，畢業後沒有[進/出 退 交]科技公司，而是回鄉種稻。父母起初極力[反對/贊成 相反 對付]，覺得種田辛苦又賺不了錢。她利用所學，在田裡安裝感應器，用手機就能[掌握/握手 手掌 放棄]水量與溫度，節省了大量人力。她還把種稻的過程拍成影片，讓消費者直接在網路上[訂購/訂婚 收購 訂正]，不必再透過中間商。三年下來，她的收入已經[超過/通過 不過 難過]當工程師的同學。最近，她開始[帶領/領帶 帶走 攜帶]村裡的長輩學習新技術。她說：「土地不會騙人，你付出多少，它就回報多少。」
 Giai Linh học công nghệ thông tin ở đại học, tốt nghiệp xong không vào công ty công nghệ mà về quê trồng lúa. Cha mẹ ban đầu hết sức phản đối, thấy làm ruộng vừa khổ vừa không ra tiền. Cô dùng điều đã học, lắp cảm biến ngoài ruộng, dùng điện thoại là nắm được lượng nước và nhiệt độ, tiết kiệm nhiều nhân lực. Cô còn quay quá trình trồng lúa thành phim, để người tiêu dùng đặt mua thẳng trên mạng, khỏi qua trung gian. Sau ba năm, thu nhập của cô đã vượt bạn học làm kỹ sư. Gần đây cô bắt đầu dẫn dắt các bậc lớn tuổi trong làng học kỹ thuật mới. Cô nói: "Đất không lừa ai, bạn bỏ ra bao nhiêu nó đáp lại bấy nhiêu."
+
+由於天氣惡劣，飛機改在鄰近的機場[降落]。|出發 啟程 登機|Do thời tiết xấu, máy bay chuyển sang hạ cánh ở sân bay lân cận.
+這幅畫的[價值]無法用金錢來衡量。|價錢 價格 物價|Giá trị của bức tranh này không thể đo bằng tiền.
+他的論文[抄襲]別人的研究，因此被取消學位。|引用 參考 推薦|Luận văn anh ta sao chép nghiên cứu người khác, vì thế bị hủy học vị.
+博物館[展示]了三百多件古代玉器。|隱藏 遺失 破壞|Bảo tàng trưng bày hơn ba trăm món đồ ngọc cổ.
+請在三天內[繳交]報名費，逾期不受理。|領取 索取 收取|Xin nộp phí đăng ký trong ba ngày, quá hạn không nhận.
+她的努力終於得到主管的[肯定]。|否定 懷疑 忽視|Nỗ lực của cô ấy cuối cùng được cấp trên công nhận.
+夜裡氣溫[驟降]，登山客差點凍傷。|驟升 上漲 回暖|Đêm nhiệt độ giảm đột ngột, người leo núi suýt bị bỏng lạnh.
+這項新技術已經[申請]專利，別人不能隨便使用。|放棄 拒絕 違反|Kỹ thuật mới này đã đăng ký bằng sáng chế, người khác không được tùy tiện dùng.

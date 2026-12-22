@@ -32,7 +32,6 @@
 飯沒吃完就丟掉，太[浪費]了。|節省 環保 珍惜|Cơm chưa ăn hết đã đổ đi, phí quá.
 請大家[珍惜]水資源，不要浪費。|浪費 破壞 忽略|Mọi người hãy quý trọng nguồn nước, đừng lãng phí.
 塑膠袋對環境造成很大的[汙染]。|保護 幫助 改善|Túi ni lông gây ô nhiễm lớn cho môi trường.
-為了[保護]環境，我自己帶杯子買咖啡。|汙染 破壞 浪費|Để bảo vệ môi trường, tôi tự mang cốc đi mua cà phê.
 空瓶子可以[回收]，不要丟在一般垃圾裡。|浪費 購買 製造|Chai rỗng có thể tái chế, đừng bỏ vào rác thường.
 這裡的[空氣]汙染很嚴重，出門最好戴口罩。|風景 交通 語言|Ô nhiễm không khí ở đây nghiêm trọng, ra ngoài nên đeo khẩu trang.
 這幾年[氣候]變化很大，夏天越來越熱。|氣氛 脾氣 力氣|Mấy năm nay khí hậu biến đổi nhiều, mùa hè ngày càng nóng.
@@ -54,7 +53,7 @@
 抽菸會[影響]身體健康。|改善 增加 照顧|Hút thuốc ảnh hưởng đến sức khỏe.
 多運動可以[改善]睡眠。|破壞 浪費 減少|Vận động nhiều có thể cải thiện giấc ngủ.
 因為天氣的關係，比賽[取消]了，不會再辦。|舉行 開始 參加|Vì thời tiết nên trận đấu bị hủy, sẽ không tổ chức nữa.
-會議[延後]到下星期三，請大家記得改時間。|取消 提前 結束|Cuộc họp dời sang thứ Tư tuần sau, mọi người nhớ đổi lịch.|到下星期三 là muộn hơn lịch cũ, 取消 không đi với 到 + thời điểm.
+準備的時間不夠，會議只好[延後]三天。|取消 提前 結束|Không đủ thời gian chuẩn bị, cuộc họp đành lùi lại ba ngày.
 畢業典禮將在體育館[舉行]。|發明 製造 表達|Lễ tốt nghiệp sẽ được tổ chức ở nhà thi đấu.
 歡迎大家[踴躍]報名，名額有限。|勉強 偷偷 難過|Mời mọi người hăng hái đăng ký, số suất có hạn.
 這個活動的[名額]只有二十個，要報名就快。|價格 年齡 題目|Hoạt động này chỉ có hai mươi suất, muốn đăng ký thì nhanh lên.
@@ -93,7 +92,6 @@
 他[假裝]沒看見我，直接走過去了。|希望 記得 答應|Anh ấy giả vờ không thấy tôi, đi thẳng qua.
 我真[羨慕]你可以在家工作。|討厭 可憐 懷疑|Tôi thật ngưỡng mộ bạn được làm việc ở nhà.
 警察[懷疑]他就是小偷。|感謝 羨慕 祝福|Cảnh sát nghi ngờ anh ta chính là kẻ trộm.
-他[承認]是自己做錯了，並且向大家道歉。|否認 懷疑 忘記|Anh ấy thừa nhận mình làm sai và xin lỗi mọi người.
 做錯事就要[道歉]。|道謝 驕傲 抱怨|Làm sai thì phải xin lỗi.
 他說的話不能[相信]，他常常騙人。|懷疑 反對 拒絕|Lời anh ta nói không tin được, anh ta hay lừa người.
 小孩子不可以[騙]人。|幫 等 找|Trẻ con không được lừa người.
@@ -169,7 +167,6 @@
 這臺冷氣壞了，要找人來[修理]。|布置 製造 購買|Máy lạnh hỏng rồi, phải gọi người đến sửa.
 冷氣的[溫度]不要開太低。|速度 高度 程度|Đừng để nhiệt độ máy lạnh thấp quá.
 高鐵的[速度]很快，一個小時就到了。|溫度 態度 角度|Tốc độ tàu cao tốc rất nhanh, một tiếng là tới.
-那個店員的服務[態度]很差，我不會再去了。|距離 溫度 高度|Thái độ phục vụ của nhân viên đó rất tệ, tôi sẽ không đến nữa.
 我們應該從別人的[角度]想一想。|溫度 速度 高度|Chúng ta nên thử nghĩ từ góc độ của người khác.
 請[按照]說明書的步驟安裝。|為了 除了 關於|Xin lắp đặt theo các bước trong sách hướng dẫn.
 [根據]氣象報告，明天會下大雨。|為了 除了 由於|Theo dự báo thời tiết, mai mưa to.
@@ -196,9 +193,9 @@
 @g74|他什麼[都]不說，我怎麼知道？|才 就 再|Anh ấy chẳng nói gì, sao tôi biết được?
 @g79|路太滑，我差一點[就]跌倒了。|才 都 再|Đường trơn quá, tôi suýt ngã.
 @g80|他每天不是上班[就]是睡覺，沒有別的生活。|才 都 再|Ngày nào anh ấy không đi làm thì ngủ, chẳng có gì khác.
-@g84|這家店的東西[又]便宜又好吃。|也 再 很|Đồ của tiệm này vừa rẻ vừa ngon.
+@g84|這家店的東西[又]便宜又好吃。|才 再 被|Đồ của tiệm này vừa rẻ vừa ngon.
 @g86|我好不[容易]才買到這張票。|簡單 方便 難|Khó khăn lắm tôi mới mua được vé này.
-@g89|我[剛]下班，還在路上。|剛才 曾經 從來|Tôi vừa tan làm, còn đang trên đường.
+@g89|我[剛]下班，還在路上。|將要 曾經 從來|Tôi vừa tan làm, còn đang trên đường.
 @g90|你再生氣[也]沒有用。|就 才 還|Bạn có giận đến mấy cũng vô ích.
 @g92|末班車開走了，我[只好]坐計程車。|除了 雖然 隨著|Chuyến cuối chạy mất rồi, tôi đành đi taxi.
 @g118|他一個字[也]沒寫。|就 才 再|Anh ấy không viết một chữ nào.
@@ -247,19 +244,16 @@ Sinh viên có nên đi làm thêm không? Mỗi người một quan điểm. Ng
 
 他的手機沒電了，所以我[聯絡]不到他。|練習 連續 介紹|Điện thoại anh ấy hết pin nên tôi không liên lạc được.
 這個箱子太重，請你[幫忙]搬一下。|生氣 聊天 請客|Cái thùng này nặng quá, nhờ bạn giúp khiêng một chút.
-電梯壞了，我們只好走[樓梯]。|電梯 天橋 走廊|Thang máy hỏng, chúng tôi đành đi cầu thang.
 這雙鞋子有點[緊]，有沒有大一號的？|鬆 寬 長|Đôi giày này hơi chật, có cỡ lớn hơn một số không?
 外面風很大，把[窗戶]關起來吧。|冰箱 電視 抽屜|Ngoài kia gió to, đóng cửa sổ lại đi.
 我把護照放在桌子的[抽屜]裡。|窗戶 牆壁 地板|Tôi để hộ chiếu trong ngăn kéo bàn.
 弟弟把牛奶倒在[地板]上，媽媽正在擦。|天花板 屋頂 抽屜|Em trai làm đổ sữa ra sàn, mẹ đang lau.
-他[突然]站起來，把大家都嚇了一跳。|慢慢 平常 永遠|Anh ấy đột nhiên đứng dậy, làm mọi người giật mình.
 我[平常]七點起床，週末會睡到九點。|突然 剛才 後來|Bình thường tôi dậy lúc bảy giờ, cuối tuần ngủ tới chín giờ.
 我[將來]想當醫生，所以現在很用功。|剛才 從前 昨天|Tương lai tôi muốn làm bác sĩ nên giờ rất chăm học.
 [從前]這裡是一片田，現在都是高樓。|將來 以後 剛才|Ngày trước nơi này là ruộng, giờ toàn nhà cao tầng.
 出國以前，要先去銀行[換錢]。|還書 看病 請假|Trước khi ra nước ngoài phải tới ngân hàng đổi tiền.
 我感冒了，今天想跟老闆[請假]。|換錢 加班 下班|Tôi bị cảm, hôm nay muốn xin sếp nghỉ.
 工作做不完，今天晚上又要[加班]了。|請假 退休 休息|Làm không xong việc, tối nay lại phải tăng ca.
-爸爸六十五歲就[退休]了，現在每天去爬山。|加班 請假 畢業|Bố nghỉ hưu năm sáu mươi lăm tuổi, giờ ngày nào cũng leo núi.
 這條褲子太長了，可以幫我[改短]一點嗎？|洗乾淨 穿上 掛起來|Quần này dài quá, sửa ngắn bớt giúp tôi được không?
 他們兩個[吵架]了，好幾天沒說話。|聊天 跳舞 結婚|Hai người họ cãi nhau, mấy ngày không nói chuyện.
 媽媽[擔心]我一個人在國外沒吃飽。|開心 放心 小心|Mẹ lo tôi một mình ở nước ngoài ăn không no.
@@ -285,3 +279,9 @@ Hôm qua mưa to, lúc đi xe buýt tôi để quên ô trên ghế. Chiếc ô 
 # b1-mua-dien-thoai|Mua điện thoại cho bà
 奶奶的手機用了八年，聲音越來越[小/甜 貴 亮]，常常聽不清楚我們說什麼。上個週末，我陪她去買新的。店員[介紹/練習 照顧 參加]了好幾種最新的手機，可是奶奶覺得太複雜了。最後她選了一支[字/車 桌子 紙]比較大、按鈕比較少的。回到家，我教她怎麼傳照片。她學得很慢，但是很[認真/隨便 緊張 無聊]。晚上我收到她的第一張照片，拍的是她自己的[腳/歌 聲音 名字]！
 Điện thoại của bà dùng tám năm, tiếng càng lúc càng nhỏ, hay không nghe rõ chúng tôi nói gì. Cuối tuần trước tôi đưa bà đi mua cái mới. Nhân viên giới thiệu nhiều loại mới nhất nhưng bà thấy phức tạp quá. Cuối cùng bà chọn cái chữ to, ít nút. Về nhà tôi dạy bà gửi ảnh. Bà học chậm nhưng rất nghiêm túc. Tối đó tôi nhận tấm ảnh đầu tiên của bà, chụp đúng bàn chân bà!
+
+我的電腦[當機]了，剛才寫的報告都不見了。|開機 上網 充電|Máy tính tôi bị treo, báo cáo vừa viết mất hết.
+這件毛衣洗過以後[縮水]了，我穿不下。|流行 打折 過期|Áo len này giặt xong bị co, tôi mặc không vừa.
+地震的時候，要趕快[躲]到桌子下面。|跳 掛 丟|Khi động đất phải mau trốn xuống gầm bàn.
+他[戴]著口罩，我沒認出他來。|穿 拿 貼|Anh ấy đeo khẩu trang, tôi không nhận ra.
+外送員把餐點[送]錯地方了。|買 煮 吃|Người giao hàng giao đồ ăn nhầm chỗ.

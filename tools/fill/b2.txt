@@ -1,4 +1,3 @@
-這項政策引起社會各界的[熱烈]討論。|冷淡 安靜 緩慢|Chính sách này gây ra thảo luận sôi nổi trong xã hội.
 公司決定[縮減]開支，今年不辦尾牙。|擴大 增加 延長|Công ty quyết định cắt giảm chi tiêu, năm nay không tổ chức tiệc cuối năm.
 專家[預測]明年的經濟會慢慢恢復。|回憶 紀念 追蹤|Chuyên gia dự đoán kinh tế sang năm sẽ dần hồi phục.
 這個產品一[推出]就受到消費者歡迎。|推翻 退出 取消|Sản phẩm này vừa tung ra đã được người tiêu dùng đón nhận.
@@ -6,7 +5,6 @@
 同業之間的[競爭]越來越激烈。|合作 溝通 團結|Cạnh tranh trong ngành ngày càng khốc liệt.
 雙方經過[溝通]，終於解決了誤會。|爭吵 隱瞞 逃避|Hai bên qua trao đổi, cuối cùng giải tỏa được hiểu lầm.
 遇到問題應該面對，不要[逃避]。|解決 承擔 處理|Gặp vấn đề nên đối mặt, đừng trốn tránh.
-他願意[承擔]所有的責任。|逃避 推開 懷疑|Anh ấy sẵn lòng gánh mọi trách nhiệm.
 請儘快[處理]客人的投訴。|製造 忽視 引起|Hãy mau xử lý khiếu nại của khách.
 警方正在[調查]這起案件的原因。|宣傳 推銷 欣賞|Cảnh sát đang điều tra nguyên nhân vụ án này.
 根據[統計]，去年離婚的人數增加了百分之五。|想像 廣告 回憶|Theo thống kê, số người ly hôn năm ngoái tăng 5%.
@@ -30,8 +28,6 @@
 他[故意]把門關得很大聲，讓大家知道他在生氣。|無意 難免 幸虧|Anh ấy cố tình đóng cửa thật mạnh để ai cũng biết mình đang giận.
 第一次做菜[難免]會失敗，別難過。|故意 絕不 何必|Lần đầu nấu ăn khó tránh khỏi thất bại, đừng buồn.
 既然你不喜歡，[何必]勉強自己呢？|難免 幸虧 未必|Bạn đã không thích thì việc gì phải ép mình?
-[幸虧]你提醒我，不然我就忘了。|難免 何必 偏偏|May mà bạn nhắc, không thì tôi quên mất.
-我今天沒帶傘，[偏偏]就下起雨來。|幸虧 難怪 何必|Hôm nay tôi không mang ô thì trời lại cứ mưa.
 請不要[勉強]自己，累了就休息。|安慰 鼓勵 稱讚|Đừng gượng ép bản thân, mệt thì nghỉ.
 朋友失戀了，我不知道怎麼[安慰]她。|勉強 責備 欺騙|Bạn tôi thất tình, tôi không biết an ủi thế nào.
 他[欺騙]了我，我再也不相信他了。|安慰 保護 支持|Anh ta lừa dối tôi, tôi không bao giờ tin nữa.
@@ -49,7 +45,6 @@
 他答應了又[反悔]，讓大家很生氣。|反映 反應 反覆|Anh ta đồng ý rồi lại đổi ý, làm mọi người rất giận.
 這份文件我[反覆]看了三次，沒有發現錯誤。|反悔 反而 反正|Tài liệu này tôi đọc đi đọc lại ba lần, không thấy lỗi.
 [反正]明天放假，晚一點睡沒關係。|反而 反覆 反悔|Dù sao mai cũng nghỉ, ngủ muộn chút không sao.
-吃了藥，病沒好，[反而]更嚴重了。|反正 反覆 反映|Uống thuốc rồi, bệnh không khỏi mà còn nặng hơn.
 這兩種顏色放在一起很不[協調]。|激烈 積極 具體|Hai màu này đặt cạnh nhau rất không hài hòa.
 請你說得[具體]一點，不要只說「還可以」。|抽象 模糊 簡略|Bạn nói cụ thể hơn đi, đừng chỉ nói "cũng tạm".
 照片太[模糊]了，看不清楚是誰。|清晰 具體 鮮豔|Ảnh mờ quá, không nhìn rõ là ai.
@@ -141,7 +136,7 @@
 他打破了一百公尺的世界[紀錄]。|記憶 紀念 回憶|Anh ấy phá kỷ lục thế giới 100 mét.
 我們拍張照片做[紀念]吧。|紀錄 記憶 反應|Mình chụp tấm ảnh làm kỷ niệm đi.
 這個字的[發音]跟那個字一樣。|發言 發表 發明|Phát âm của chữ này giống chữ kia.
-他在雜誌上[發表]了一篇文章。|發明 發生 發現|Anh ấy đăng một bài trên tạp chí.
+他在會議上[發表]了自己的看法。|發明 發生 發現|Anh ấy đã phát biểu quan điểm của mình trong cuộc họp.
 愛迪生[發明]了電燈。|發現 發表 發生|Edison phát minh ra đèn điện.
 考古學家在這裡[發現]了古代的城市。|發明 發表 發揮|Các nhà khảo cổ phát hiện thành phố cổ ở đây.
 在團隊中，每個人都應該[發揮]自己的長處。|發生 發明 發現|Trong nhóm, ai cũng nên phát huy sở trường của mình.
@@ -159,7 +154,7 @@
 請你[估計]一下，修理需要多少錢？|設計 統計 計較|Anh ước tính xem sửa mất bao nhiêu tiền?
 朋友之間不要太[計較]錢的事。|估計 計畫 設計|Bạn bè đừng quá so đo chuyện tiền nong.
 這個杯子是用玻璃做的，很容易[破]。|溶化 生鏽 燒焦|Cái cốc này làm bằng thủy tinh, rất dễ vỡ.
-警察終於[逮捕]了那個小偷。|放走 保護 邀請|Cảnh sát cuối cùng đã bắt được tên trộm.
+警察追了三條街，終於[逮捕]了那個小偷。|放走 保護 邀請|Cảnh sát đuổi ba con phố, cuối cùng đã bắt được tên trộm.
 他被[判]了三年徒刑。|罵 送 打|Anh ta bị xử ba năm tù.
 父母對孩子的[期望]太高，孩子壓力很大。|失望 絕望 看望|Cha mẹ kỳ vọng quá cao, con cái áp lực lớn.
 試了十次都失敗，他幾乎[絕望]了。|期望 希望 看望|Thử mười lần đều thất bại, anh ấy gần như tuyệt vọng.
@@ -260,7 +255,6 @@ Mạng khiến tin tức lan nhanh hơn nhưng cũng làm tin giả dễ xuất 
 開車時請保持安全[距離]。|程度 溫度 角度|Khi lái xe xin giữ khoảng cách an toàn.
 他的中文[程度]比我高得多。|距離 態度 溫度|Trình độ tiếng Trung của anh ấy cao hơn tôi nhiều.
 房東說下個月要[調整]房租。|調查 整理 安排|Chủ nhà nói tháng sau sẽ điều chỉnh tiền thuê.
-警察正在[調查]這起車禍的原因。|調整 整理 布置|Cảnh sát đang điều tra nguyên nhân vụ tai nạn xe này.
 老闆請我[負責]新產品的宣傳。|負擔 責任 責怪|Sếp nhờ tôi phụ trách quảng bá sản phẩm mới.
 學費太貴，他的父母[負擔]不起。|負責 擔任 責備|Học phí quá đắt, cha mẹ anh ấy không kham nổi.
 她在這家銀行[擔任]經理已經五年了。|擔心 負擔 責備|Cô ấy làm giám đốc ngân hàng này đã năm năm.
@@ -276,11 +270,9 @@ Mạng khiến tin tức lan nhanh hơn nhưng cũng làm tin giả dễ xuất 
 情況跟我們想的完全[相反]。|反對 反應 反而|Tình hình hoàn toàn ngược với điều chúng tôi nghĩ.
 大部分的居民都[反對]蓋垃圾場。|相反 反應 反而|Phần lớn cư dân phản đối xây bãi rác.
 吃了藥以後，如果有不良[反應]，要馬上停藥。|反對 反映 反省|Uống thuốc xong nếu có phản ứng xấu thì ngưng ngay.
-這部小說[反映]了當時的社會問題。|反應 反對 反省|Tiểu thuyết này phản ánh vấn đề xã hội thời đó.
 他一個人坐在房間裡[反省]自己的錯誤。|反映 反應 反對|Anh ấy ngồi một mình trong phòng tự kiểm điểm lỗi của mình.
 請把垃圾[分類]以後再丟。|分手 分配 分享|Hãy phân loại rác rồi hãy vứt.
 經理把工作[分配]給每個人。|分類 分手 分別|Giám đốc phân công việc cho từng người.
-他們交往三年，上個月[分手]了。|分配 分類 分享|Họ quen nhau ba năm, tháng trước chia tay.
 她常在網路上[分享]旅行的照片。|分配 分手 享受|Cô ấy hay chia sẻ ảnh du lịch lên mạng.
 週末我喜歡在家[享受]安靜的時光。|分享 忍受 難受|Cuối tuần tôi thích ở nhà tận hưởng thời gian yên tĩnh.
 樓上的噪音讓我無法[忍受]。|享受 接受 感受|Tiếng ồn trên lầu khiến tôi không chịu nổi.
@@ -293,3 +285,8 @@ Mạng khiến tin tức lan nhanh hơn nhưng cũng làm tin giả dễ xuất 
 # b2-thu-vien-do-choi|Thư viện đồ chơi
 孩子的玩具常常玩幾天就[膩/餓 懂 忙]了，丟掉又很浪費。為了解決這個問題，我們社區成立了一個「玩具圖書館」。家長只要[繳/賺 省 騙]一百元的年費，就可以像借書一樣把玩具借回家，兩個星期以後再[歸還/回答 還價 歸納]。如果弄壞了，不必賠錢，但是要來當半天的志工，幫忙[修理/理解 處理 修改]玩具。這個辦法不但替父母省了錢，也讓孩子[學會/社會 開會 約會]珍惜東西。現在，附近幾個社區也開始[模仿/防止 阻止 禁止]我們的做法了。
 Đồ chơi của trẻ thường chơi vài ngày là chán, vứt thì phí. Để giải quyết, khu chúng tôi lập "thư viện đồ chơi". Phụ huynh chỉ cần đóng phí năm một trăm đồng là có thể mượn đồ chơi về như mượn sách, hai tuần sau trả lại. Nếu làm hỏng thì không phải đền tiền, nhưng phải đến làm tình nguyện nửa ngày, giúp sửa đồ chơi. Cách này không chỉ tiết kiệm cho cha mẹ mà còn dạy trẻ biết quý đồ vật. Nay vài khu gần đó cũng bắt đầu bắt chước cách làm của chúng tôi.
+
+這家工廠因為汙染河水而被[罰款]。|獎勵 表揚 贊助|Nhà máy này bị phạt tiền vì làm ô nhiễm nước sông.
+醫生說這種病只要早期[治療]，就能完全好起來。|隱瞞 忽視 傳染|Bác sĩ nói bệnh này chỉ cần chữa sớm là khỏi hoàn toàn.
+這個城市的[交通]很發達，有三條捷運線。|空氣 治安 氣候|Giao thông thành phố này rất phát triển, có ba tuyến metro.
+你應該把這些資料[整理]好再交出去。|破壞 浪費 忽略|Bạn nên sắp xếp những tài liệu này cho xong rồi hãy nộp.

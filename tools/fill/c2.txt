@@ -199,7 +199,6 @@ Năm 1995, ngư dân khi làm việc ngoài khơi Bành Hồ vô tình vớt đ�
 機器二十四小時不停[運轉]。|週轉 轉讓 轉達|Máy móc vận hành suốt hai mươi bốn giờ.
 請替我[轉達]謝意。|轉移 旋轉 週轉|Xin chuyển lời cảm ơn giúp tôi.
 魔術師用聊天來[轉移]觀眾的注意力。|轉達 週轉 轉讓|Nhà ảo thuật trò chuyện để đánh lạc sự chú ý của khán giả.
-這本小說曾[改編]成電影。|改造 改正 改良|Tiểu thuyết này từng được chuyển thể thành phim.
 經過[改良]，這種稻米更能耐旱。|改編 改寫 改期|Qua cải tiến, giống lúa này chịu hạn tốt hơn.
 這項發現[改寫]了人類的歷史。|改編 改期 改良|Phát hiện này viết lại lịch sử loài người.
 雨水不斷[滲透]進牆壁，天花板都發霉了。|噴灑 沖洗 蒸發|Nước mưa không ngừng thấm vào tường, trần nhà mốc hết.
@@ -230,7 +229,6 @@ Năm 1995, ngư dân khi làm việc ngoài khơi Bành Hồ vô tình vớt đ�
 朋友耐心地[開導]他，他才想通。|誤導 嘲笑 刺激|Bạn kiên nhẫn khuyên giải, anh ấy mới nghĩ thông.
 同學們[嘲笑]他的口音，使他不敢開口。|讚賞 羨慕 開導|Bạn học chế giễu giọng của cậu, khiến cậu không dám mở miệng.
 評審對她的演出大為[讚賞]。|嘲笑 附和 譴責|Ban giám khảo hết lời khen ngợi phần diễn của cô.
-各國同聲[譴責]這次恐怖攻擊。|讚賞 慶祝 祝福|Các nước đồng thanh lên án vụ khủng bố này.
 他家境[貧寒]，靠獎學金念完大學。|富裕 優渥 闊氣|Nhà anh ấy nghèo khó, nhờ học bổng mà học xong đại học.
 她從小家境[優渥]，不知道賺錢的辛苦。|貧寒 清寒 困苦|Cô ấy từ nhỏ gia cảnh sung túc, không biết kiếm tiền vất vả.
 他說的理由太[牽強]，沒人相信。|充分 合理 有力|Lý do anh ta đưa ra quá gượng ép, không ai tin.
@@ -304,7 +302,7 @@ Hội nghị khí hậu mỗi năm luôn khép lại trong tranh luận gay gắ
 獨自旅行的人[日益/利益 日程 日常]增多，旅館業者也開始推出單人方案。有人說，一個人上路最大的好處是不必[遷就/成就 遷移 就業]別人：想在咖啡館坐一下午，就坐一下午。[當然/居然 忽然 雖然]，自由是有代價的，生病時沒人照顧，看到壯麗的風景也無人[分享/分配 享福 分散]。不過，許多旅人[坦言/謠言 寓言 發言]，正是這些不便，逼得他們向陌生人開口，結識了意想不到的朋友。心理學者也指出，在陌生的環境中獨自做決定，能有效[提升/貶低 提醒 提問]自信。旅行的終點，與其說是某座城市，[不如/不料 不免 不宜]說是一個更了解自己的人。
 Người du lịch một mình ngày càng nhiều, khách sạn cũng bắt đầu ra gói cho một người. Có người nói lợi lớn nhất khi đi một mình là khỏi chiều theo người khác: muốn ngồi quán cà phê cả buổi chiều thì ngồi. Dĩ nhiên tự do có giá, ốm không ai chăm, thấy cảnh hùng vĩ cũng không ai để chia sẻ. Nhưng nhiều người đi thú thật chính những bất tiện ấy buộc họ mở lời với người lạ, quen được bạn bè không ngờ tới. Nhà tâm lý cũng chỉ ra tự mình quyết định nơi xa lạ giúp tăng tự tin hiệu quả. Đích của chuyến đi, thay vì nói là một thành phố, chi bằng nói là một con người hiểu mình hơn.
 
-會議因故[延後]，新的時間另行通知。|提前 遲到 超前|Cuộc họp vì lý do nào đó hoãn lại, thời gian mới sẽ báo sau.
+會議因故[延後]，新的時間另行通知。|落後 遲到 超前|Cuộc họp vì lý do nào đó hoãn lại, thời gian mới sẽ báo sau.
 這項工程的進度[超前]，預計年底就能完工。|落後 延後 停頓|Tiến độ công trình này vượt trước, dự kiến cuối năm là xong.
 他把工作和生活分得很[清楚]，下班後從不談公事。|模糊 混亂 含糊|Anh ấy tách bạch công việc và cuộc sống, tan làm không bao giờ nói chuyện công.
 他回答得很[含糊]，誰也聽不懂他的意思。|明確 清晰 乾脆|Anh ta trả lời rất mập mờ, chẳng ai hiểu ý.
@@ -398,3 +396,8 @@ Nhà xã hội học theo dõi lâu dài một nghìn gia đình, thấy trẻ m
 由於[疏忽]，會計把數字寫錯了。|細心 謹慎 刻意|Do sơ suất, kế toán viết sai con số.
 他[謹慎]地檢查每一個數字，深怕出錯。|疏忽 隨便 粗心|Anh ấy cẩn thận kiểm tra từng con số, sợ sai.
 這本字典的[內容]非常豐富，收錄了五萬個詞。|容量 容貌 內心|Nội dung cuốn từ điển này rất phong phú, thu năm vạn từ.
+
+海平面上升，許多島國面臨被[淹沒]的危機。|埋葬 融化 乾涸|Mực nước biển dâng, nhiều đảo quốc đứng trước nguy cơ bị nhấn chìm.
+長期乾旱使這條河幾乎[乾涸]。|氾濫 淹沒 結冰|Hạn hán kéo dài khiến con sông này gần như cạn khô.
+連日豪雨造成河水[氾濫]，低窪地區全部淹水。|乾涸 蒸發 凝結|Mưa lớn nhiều ngày khiến nước sông tràn bờ, vùng trũng ngập hết.
+他在演講中[強調]，教育是國家發展的根本。|忽略 否認 隱瞞|Trong bài nói, ông nhấn mạnh giáo dục là gốc rễ phát triển quốc gia.
