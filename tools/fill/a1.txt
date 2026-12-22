@@ -243,6 +243,62 @@
 @g33|這些菜我[都]不喜歡。|再 的 呢|Mấy món này tôi đều không thích.
 @g41|[這]本書是我的，那本是你的。|哪 誰 幾|Quyển này của tôi, quyển kia của bạn.
 @g36|太晚了，我不[可]以跟你去。|會 能 有|Muộn quá, tôi không đi cùng bạn được.
+弟弟在[門口]等你，你快出去。|國家 名字 生日|Em trai đang đợi bạn ở cửa, bạn ra nhanh đi.
+我家在五[樓]，沒有電梯。|塊 本 歲|Nhà tôi ở tầng năm, không có thang máy.
+這個地方我[來]過，你看，那是我買東西的店。|說 寫 穿|Chỗ này tôi từng đến rồi, xem kìa, đó là tiệm tôi mua đồ.
+老師，我可以[進]來嗎？|寫 睡 買|Thưa thầy, em vào được không ạ?
+你的書[拿]來了嗎？我想看。|坐 聽 說|Bạn mang sách tới chưa? Tôi muốn xem.
+我想喝[果汁]，不要加糖。|麵包 雞蛋 青菜|Tôi muốn uống nước ép, không thêm đường.
+冰箱裡有[啤酒]，你想喝嗎？|包子 餅乾 麵包|Trong tủ lạnh có bia, bạn uống không?
+早上我在路上買了兩個[包子]吃。|茶 咖啡 牛奶|Buổi sáng tôi mua hai cái bánh bao ăn trên đường.
+[晚餐]我們吃火鍋，下班早點回來。|早餐 功課 午餐|Bữa tối mình ăn lẩu, tan làm về sớm nhé.
+我在[銀行]換錢。|公園 廚房 教室|Tôi đổi tiền ở ngân hàng.
+[學校]裡有很多學生和老師。|飛機 冰箱 書包|Trong trường có nhiều học sinh và thầy cô.
+我在火車[站]等你，你幾點到？|家 房 課|Tôi đợi bạn ở ga tàu, mấy giờ bạn tới?
+他是美國人，在這裡教[英文]。|名字 國家 天氣|Anh ấy là người Mỹ, dạy tiếng Anh ở đây.
+你會寫幾個[漢字]？|電話 朋友 房間|Bạn biết viết mấy chữ Hán?
+這個[問題]太難了，我不會。|水果 衣服 朋友|Câu hỏi này khó quá, tôi không biết.
+你什麼[時候]去日本？|時間 小時 以後|Khi nào bạn đi Nhật?
+我今天沒有[時間]，明天再去吧。|時候 天氣 生日|Hôm nay tôi không có thời gian, mai hãy đi.
+他[是]我的中文老師。|在 有 會|Anh ấy là thầy dạy tiếng Trung của tôi.
+我[叫]王大明，你呢？|問 說 看|Tôi tên Vương Đại Minh, còn bạn?
+我[姓]陳，叫陳美美。|是 問 有|Tôi họ Trần, tên là Trần Mỹ Mỹ.
+星期六我想在家[休息]，不想出去。|上班 上課 開車|Thứ Bảy tôi muốn nghỉ ở nhà, không muốn ra ngoài.
+吃飯了，快去[洗]手！|看 拿 開|Ăn cơm rồi, mau đi rửa tay!
+妹妹每天[洗]兩次頭髮。|穿 吃 喝|Em gái gội đầu mỗi ngày hai lần.
+他[騎]腳踏車上學。|開 坐 走|Bạn ấy đạp xe đi học.
+奶奶喜歡在家看[報紙]。|音樂 電話 桌子|Bà thích đọc báo ở nhà.
+你可以[借]我一枝筆嗎？下課還你。|賣 問 吃|Cho tôi mượn cây bút được không? Tan học trả bạn.
+爸爸在外面抽菸，很快就[進來]。|出去 上去 下去|Bố đang hút thuốc bên ngoài, sẽ vào ngay.
+[春天]來了，花都開了。|冬天 晚上 昨天|Mùa xuân tới rồi, hoa nở hết.
+臺灣的[夏天]很熱，大家都喜歡吃冰。|冬天 早上 晚上|Mùa hè Đài Loan rất nóng, ai cũng thích ăn đá bào.
+[冬天]的時候，山上會下雪。|夏天 中午 週末|Mùa đông trên núi có tuyết.
+這個字[念]「好」。|吃 走 坐|Chữ này đọc là "hảo".
+你的房間好[乾淨]啊！|好吃 高興 便宜|Phòng bạn sạch quá!
+這個杯子很[髒]，請洗一下。|乾淨 忙 餓|Cái cốc này bẩn, rửa giúp nhé.
+我有點[渴]，有水嗎？|餓 胖 高|Tôi hơi khát, có nước không?
+這個菜太[辣]了，我要喝水！|高 忙 舊|Món này cay quá, tôi phải uống nước!
+你[請]我吃飯，我請你喝咖啡。|問 給 說|Bạn mời tôi ăn cơm, tôi mời bạn uống cà phê.
+我不[知道]他的電話，你問小美吧。|覺得 喜歡 歡迎|Tôi không biết số điện thoại của anh ấy, bạn hỏi Tiểu Mỹ đi.
+你家有沒有養[貓]？我好像聽到「喵」的聲音。|狗 魚 鳥|Nhà bạn có nuôi mèo không? Hình như tôi nghe tiếng "meo".
+今天的[作業]是寫十個漢字。|天氣 早餐 電影|Bài tập hôm nay là viết mười chữ Hán.
+他在[醫院]工作，是護士。|餐廳 銀行 學校|Anh ấy làm ở bệnh viện, là y tá.
+我想看看那[條]裙子。|本 杯 隻|Tôi muốn xem chiếc váy kia.
+下課的時候，我們在教室[外面]玩。|今天 以前 上面|Giờ ra chơi chúng tôi chơi ngoài lớp học.
+妹妹在[畫]一隻小貓。|唱 喝 穿|Em gái đang vẽ một con mèo con.
+爺爺[每]天早上都去公園。|這 那 哪|Sáng nào ông cũng ra công viên.
+這是我的電話，有事可以[找]我。|送 賣 教|Đây là số của tôi, có việc cứ tìm tôi.
+這個蘋果很大，我們一人吃一[半]吧。|個 塊 天|Quả táo này to, mình mỗi người ăn một nửa nhé.
+電影七點[開始]，我們快走吧！|休息 起床 認識|Phim bảy giờ bắt đầu, mình đi nhanh lên!
+我[忘了]他叫什麼名字。|看了 穿了 吃了|Tôi quên mất anh ấy tên gì rồi.
+媽媽[說]今天晚上吃餃子。|寫 喝 坐|Mẹ nói tối nay ăn sủi cảo.
+這是誰的手機？[放]在這裡沒人拿。|說 寫 跑|Điện thoại của ai đây? Để đây không ai lấy.
+@g04|我買了[兩]杯咖啡，一杯給你。|二 雙 第|Tôi mua hai ly cà phê, một ly cho bạn.
+@g37|你是新來的學生[吧]？我是這裡的老師。|呢 的 得|Bạn là học sinh mới đến phải không? Tôi là giáo viên ở đây.
+@g31|桌子上[有]一杯水。|在 是 會|Trên bàn có một cốc nước.
+@g32|爸爸[在]銀行工作。|有 是 給|Bố làm việc ở ngân hàng.
+@g46|昨天下雨，我們[沒]去打球。|不 很 太|Hôm qua trời mưa, chúng tôi không đi đánh bóng.
+@g44|星期天我[跟]家人一起吃飯。|給 在 從|Chủ nhật tôi ăn cơm cùng gia đình.
 
 # a1-mot-ngay|Một ngày của tôi
 我每天六點半[起床/睡覺 下班 回家]。七點吃[早餐/晚餐 午餐 功課]，喝一杯牛奶。我家離學校很近，所以我[走路/坐飛機 坐船 開會]去學校。下午四點下課，我先寫[功課/衣服 電話 水果]，再看電視。晚上十點我就去[睡覺/上課 起床 上班]了。
@@ -319,3 +375,7 @@ Nhà hết đồ ăn, tôi và bạn cùng phòng đi siêu thị mua thức ăn
 # a1-mon-an|Món tôi thích
 我最喜歡吃越南的河粉。河粉的湯很[熱/老 忙 新]，裡面有牛肉和很多[菜/票 門 筆]。在臺灣，我家附近也有一家越南[餐廳/教室 銀行 醫院]，老闆是我們國家的人。他做的河粉跟我媽媽做的[一樣/一起 一共 一些]好吃。我想家的時候，就會去那裡[吃/寫 開 穿]一碗。
 Tôi thích nhất là phở Việt Nam. Nước phở nóng, trong có thịt bò và nhiều rau. Ở Đài Loan, gần nhà tôi cũng có một nhà hàng Việt, ông chủ là người nước tôi. Phở ông nấu ngon như mẹ tôi nấu. Mỗi khi nhớ nhà tôi lại đến đó ăn một bát.
+
+# a1-que-toi|Quê tôi
+我的[國家/房間 學校 公司]在臺灣的南邊，坐飛機要三個小時。那裡一年都很熱，沒有[冬天/夏天 晚上 早上]。我家在一個小地方，附近有山[也/都 就 太]有河。那裡的東西很[便宜/生病 高興 認真]，一碗麵只要四十塊。我很想家，每個星期都打[電話/漢字 桌子 功課]給爸爸媽媽。
+Nước tôi ở phía nam Đài Loan, đi máy bay mất ba tiếng. Ở đó nóng quanh năm, không có mùa đông. Nhà tôi ở một nơi nhỏ, gần đó có núi cũng có sông. Đồ ở đó rất rẻ, một bát mì chỉ bốn mươi đồng. Tôi nhớ nhà lắm, tuần nào cũng gọi điện cho bố mẹ.

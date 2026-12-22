@@ -43,3 +43,36 @@
 後面|hòumiàn|phía sau
 手錶|shǒubiǎo|đồng hồ đeo tay
 火車站|huǒchēzhàn|ga tàu hỏa
+一路平安|yílù píng'ān|lên đường bình an
+生日快樂|shēngrì kuàilè|chúc mừng sinh nhật
+新年快樂|xīnnián kuàilè|chúc mừng năm mới
+早日康復|zǎorì kāngfù|sớm bình phục
+上去|shàngqù|đi lên
+下去|xiàqù|đi xuống
+出去|chūqù|đi ra ngoài
+進來|jìnlái|vào đây
+上樓|shàng lóu|lên lầu
+上面|shàngmiàn|bên trên
+外面|wàimiàn|bên ngoài
+中秋節|Zhōngqiūjié|Tết Trung thu
+端午節|Duānwǔjié|Tết Đoan Ngọ
+付錢|fù qián|trả tiền
+做法|zuòfǎ|cách làm
+刷牙|shuā yá|đánh răng
+右轉|yòu zhuǎn|rẽ phải
+吃藥|chī yào|uống thuốc
+忘了|wàng le|quên rồi
+看了|kàn le|xem rồi
+吃了|chī le|ăn rồi
+穿了|chuān le|mặc rồi
+快要|kuàiyào|sắp
+拿走|názǒu|cầm đi
+洗車|xǐ chē|rửa xe
+照相機|zhàoxiàngjī|máy ảnh
+電視機|diànshìjī|tivi
+衣櫃|yīguì|tủ quần áo
+關上|guānshàng|đóng lại
+試吃|shì chī|ăn thử
+試穿|shì chuān|mặc thử
+試聽|shì tīng|nghe thử
+試車|shì chē|chạy thử xe
