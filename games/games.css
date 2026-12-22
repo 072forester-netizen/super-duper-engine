@@ -45,13 +45,15 @@ body.gm .brand-zh { color: var(--g-gold); }
 @media (min-width: 960px) {
   /* ngày giờ đặt chính giữa thanh trên (người dùng 2026-12-19) */
   body.gm .topbar { position: relative; }
-  /* ngày trên, giờ dưới (người dùng 2026-12-22) */
-  .gm-now { display: inline-flex; flex-direction: column; gap: 0; align-items: center; line-height: 1.25; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; color: var(--muted); font-size: var(--fs-3); font-variant-numeric: tabular-nums; }
-  /* giờ có bề rộng cố định: số giây đổi không đẩy ngày tháng (người dùng 2026-12-19) */
-  /* ngày và giờ cùng cỡ chữ (người dùng 2026-12-22); số dạng bảng nên giây đổi không xê dịch */
-  .gm-now span, .gm-now b { font-size: var(--fs-3); font-weight: 600; }
-  .gm-now .fx-d { vertical-align: -.22em; }
-  .gm-now b { display: inline-block; text-align: center; color: var(--g-gold); font-variant-numeric: tabular-nums; }
+  /* Ngày trên, giờ dưới, cùng cỡ chữ và dài bằng nhau (người dùng 2026-12-22 "bằng nhau", "chỉnh đẹp lên").
+     Chữ Hán dùng phông serif như tên web, số dùng phông số; dòng ngắn hơn tự giãn đều cho hai đầu thẳng nhau. */
+  .gm-now { display: inline-grid; gap: 4px; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); white-space: nowrap; font-size: var(--fs-3); line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .gm-now span, .gm-now b { font-weight: 600; }
+  .gm-now > * { display: flex; justify-content: space-between; }
+  .gm-now > span { color: var(--text); }
+  .gm-now > span i { font-style: normal; }
+  .gm-now > b { color: var(--lit, var(--g-gold)); }
+  .gm-now .fx-s { white-space: pre; }
   .no-now .gm-now { display: none; }
   .chip.pc-only { display: inline-flex; }
 }
