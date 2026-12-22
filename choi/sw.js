@@ -30,7 +30,7 @@ self.addEventListener('fetch', (e) => {
     }
     const hit = await c.match(e.request); if (hit) return hit;
     const r = await fetch(e.request);
-    if (r.ok && (u.search === Q || /\.woff2$/.test(u.pathname))) c.put(e.request, r.clone());
+    if (r.status === 200 && (u.search === Q || /\.woff2$/.test(u.pathname))) c.put(e.request, r.clone());
     return r;
   })());
 });

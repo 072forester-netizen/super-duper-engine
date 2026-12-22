@@ -90,17 +90,26 @@ window.Talk = (() => {
      Mỗi người một giọng. Có giọng thu sẵn thì cắt đúng đoạn của câu trong tệp âm thanh của chương; chưa thu thì dùng giọng của máy. */
   const SS = window.speechSynthesis, SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>';
   const MALE = /zhiwei|yunjhe|eddy|reed|rocko|grandpa/i;
-  let voices = [], VC = {}, pack = null, talking = false, turn = 0, url = '';
+  let voices = [], VC = {}, pack = {}, talking = false, turn = 0, url = '';
   if (SS) { const g = () => { voices = SS.getVoices(); }; g(); if (SS.addEventListener) SS.addEventListener('voiceschanged', g); }
   const au = new Audio();
   const quiet = () => { talking = false; if (C) C.duck(false); $$('.tw .talk').forEach((x) => x.classList.remove('talk')); };
   ['ended', 'error', 'pause'].forEach((e) => au.addEventListener(e, quiet));
   const soundOn = () => C.G.sound !== false;
   const clip = (t, who) => VC[(who || '') + '|' + t], canSay = (t, who) => !!clip(t, who) || !!(SS && voices.length);
-  function loadVoice(k) {
-    VC = (window.VOICE || {})[k] || {};
-    pack = window.VOICE && window.VOICE[k] ? fetch(C.url(`world/voice/${k}.mp3`)).then((r) => { if (!r.ok) throw 0; return r.arrayBuffer(); }).catch(() => { VC = {}; return null; }) : null;
+  /* Tệp giọng cả chương nặng vài MB nên chỉ xin đúng đoạn byte của câu sắp nói; nơi nào không cho xin từng đoạn (trả 200) thì dùng luôn cả tệp vừa nhận. */
+  function loadVoice(k) { VC = (window.VOICE || {})[k] || {}; pack = { url: C.url(`world/voice/${k}.mp3`), got: {}, first: null, whole: null }; }
+  function grab(h) {
+    const pk = pack, key = h[0], cut = () => pk.whole.slice(h[0], h[0] + h[1]);
+    if (pk.whole) return Promise.resolve(cut());
+    if (pk.got[key]) return pk.got[key];
+    const ask = () => fetch(pk.url, { headers: { Range: `bytes=${h[0]}-${h[0] + h[1] - 1}` } }).then((r) => { if (!r.ok) throw 0; return r.arrayBuffer().then((b) => { if (r.status === 206) return b; pk.whole = b; return cut(); }); });
+    const p = pk.first ? pk.first.then(() => (pk.whole ? cut() : ask())) : ask(); // câu đầu cho biết máy chủ có trả từng đoạn không
+    if (!pk.first) pk.first = p.catch(() => {});
+    pk.got[key] = p; p.catch(() => { delete pk.got[key]; });
+    return p;
   }
+  const ready = (l, who) => { const h = l && soundOn() && clip(l[0], who); if (h) grab(h).catch(() => {}); };
   const hush = () => { turn++; au.pause(); if (SS) SS.cancel(); quiet(); };
   function voiceFor(who) {
     const n = (v) => v.lang.replace('_', '-').toLowerCase(), p = P[who];
@@ -113,11 +122,11 @@ window.Talk = (() => {
     hush(); const me = turn, h = clip(t, who), on = () => { C.duck(true); if (from) from.classList.add('talk'); };
     if (h) {
       talking = true;
-      pack.then((b) => {
-        if (me !== turn) return; if (!b) { quiet(); return; }
-        URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob([b.slice(h[0], h[0] + h[1])], { type: 'audio/mpeg' }));
-        au.src = url; talking = true; on(); au.play().catch(() => { if (me === turn) quiet(); });
-      });
+      grab(h).then((b) => {
+        if (me !== turn) return;
+        URL.revokeObjectURL(url); url = URL.createObjectURL(new Blob([b], { type: 'audio/mpeg' }));
+        au.src = url; talking = true; on(); return au.play();
+      }).catch(() => { if (me === turn) quiet(); });
       return;
     }
     if (!SS || !voices.length) return;
@@ -140,6 +149,9 @@ window.Talk = (() => {
   const lines = (l, vi = '') => `<div class="zh">${esc(l[0])}</div><div class="py">${esc(l[1])}</div>${vi === null ? '' : `<div class="vi"${vi}>${esc(l[2])}</div>`}`;
   const relAll = () => { const o = {}; Object.values(SV.rels).forEach((r) => Object.keys(r).forEach((w) => { o[w] = (o[w] || 0) + r[w]; })); return o; };
   const factsOf = (w) => [...new Set(W.facts.filter((x) => x[1] === w && SV.flags[x[0]]).map((x) => x[2]))];
+  // cấp do máy ước tính (người dùng 2026-12-22: "người chơi không cần lựa chọn cấp độ, chơi xong máy sẽ tính"): mặt trời đứng trên thang A1 → B2
+  const LVS = ['A1', 'A2', 'B1', 'B2'];
+  const lvScale = (lv) => `<div class="tw-lv" style="--l:${LVS.indexOf(lv)}" aria-hidden="true"><i></i>${LVS.map((x) => `<span${x === lv ? ' class="on"' : ''}>${x}</span>`).join('')}</div>`;
   const startAt = (k) => { const n = ST[k].nodes[ST[k].start]; return [n.at ? n.at[1] : 1200, kindOf(n.pl || W.place[n.bg] || '')]; };
 
   let gen = 0, keyFn = null, rush = null; // gen: đổi màn thì các tin đang chờ bị bỏ; rush: bỏ qua thời gian chờ
@@ -160,11 +172,11 @@ window.Talk = (() => {
 
   /* ---------- Phố: chọn vai, chọn chương ---------- */
   function home() {
-    const r = SV.run, ok = r && ST[r.k] && ST[r.k].nodes[r.id], d = new Date(), all = relAll();
+    const r = SV.run, ok = r && ST[r.k] && ST[r.k].nodes[r.id], d = new Date(), all = relAll(), lv = TALK.level(SV);
     const role = W.roles.find((x) => x.id === SV.role) || (ok && roleOf(r.k)) || W.roles[0], met = Object.keys(P).filter((w) => w in all || factsOf(w).length).length;
     screen('tw-home', d.getHours() * 60 + d.getMinutes(), 'street', `<div class="tw-scroll"><div class="tw-page">
       <header class="tw-top"><h1>Phố Nguyệt Hà<span class="zh no-tone">月河街</span></h1><p>Một con phố nhỏ ở Đài Bắc, một cuốn sổ bị bỏ lại, và một ông cụ chờ ai đó mỗi thứ Sáu.</p>
-        ${ok ? `<button class="btn primary" id="tw-cont">Chơi tiếp: ${esc(W.chs[r.k][0])}</button>` : ''}</header>
+        ${lv ? `<p class="tw-sub">Tiếng Trung của bạn trong trò này: khoảng <b>${lv}</b></p>` : ''}${ok ? `<button class="btn primary" id="tw-cont">Chơi tiếp: ${esc(W.chs[r.k][0])}</button>` : ''}</header>
       <div class="tw-tabs" role="tablist" aria-label="Vai của bạn">${W.roles.map((o) => `<button role="tab" data-r="${o.id}" aria-selected="${o === role}"><span class="zh no-tone">${esc(o.zh.split('·')[0].trim())}</span>${esc(o.vi)}</button>`).join('')}</div>
       <div id="tw-role"></div>
       <div class="tw-more"><button class="tw-link" id="tw-book"><b>Sổ tay nhân vật</b><span>${met ? `Đã gặp ${met}/${Object.keys(P).length} người` : 'Bạn chưa gặp ai'}</span></button><a class="tw-link" href="#/taipei/luyen"><b>Luyện hội thoại tính giờ</b><span>12 chủ đề, có mạng và điểm xếp hạng</span></a></div>
@@ -175,7 +187,7 @@ window.Talk = (() => {
       $$('.tw-tabs button').forEach((b) => { const on = b.dataset.r === o.id; b.setAttribute('aria-selected', on); if (on) b.parentElement.scrollTo({ left: b.offsetLeft - (b.parentElement.clientWidth - b.offsetWidth) / 2, behavior: dir ? 'smooth' : 'auto' }); });
       $('#tw-role').innerHTML = `<p class="tw-ds">${esc(o.ds)}</p><div class="tw-chs">${o.chs.map((k, i) => {
         const open = !i || SV.last[o.chs[i - 1]], n = (SV.ends[k] || []).length, [m, kd] = startAt(k);
-        return `<button class="tw-ch" data-k="${k}"${open ? '' : ' disabled'}>${skyHtml(m, kd, 'mini')}<span class="tw-cht"><b>${esc(W.chs[k][0])}</b><small>${open ? `Chương ${i + 1}, ${esc(W.chs[k][1])}${n ? `, đã xem ${n}/${endsOf(k)} kết` : ''}` : `Mở khi xong chương ${i}`}</small></span></button>`; }).join('')}</div>`;
+        return `<button class="tw-ch" data-k="${k}"${open ? '' : ' disabled'}>${skyHtml(m, kd, 'mini')}<span class="tw-cht"><b>${esc(W.chs[k][0])}</b><small>${open ? `Chương ${i + 1}${n ? `, đã xem ${n}/${endsOf(k)} kết` : ''}` : `Mở khi xong chương ${i}`}</small></span></button>`; }).join('')}</div>`;
       if (dir && !still()) $('#tw-role').animate([{ transform: `translateX(${dir * 32}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 320, easing: OUT });
     };
     show(role);
@@ -219,6 +231,7 @@ window.Talk = (() => {
     const head = (who) => `<div class="tw-m npc${who ? '' : ' paper'}${lastWho === (who || 'book') ? ' same' : ''}">${av(who)}<div class="tw-c"><span class="tw-n">${who ? `<span class="zh no-tone">${esc(P[who].zh)}</span>` : 'Trong cuốn sổ'}</span>`;
     const stamp = () => `<time>${hm(run.min)}</time>`;
     async function says(who, l) { // "đang gõ…" rồi tin hiện ra
+      ready(l, who);
       if (who) {
         if (!run.met.includes(who)) run.met.push(who);
         speaker(who); add(`${head(who)}<div class="tw-b typing" aria-label="đang nhắn"><i></i><i></i><i></i></div></div></div>`, lastWho);
@@ -251,7 +264,7 @@ window.Talk = (() => {
     function button(label, fn) { tray(`<button class="btn primary" id="tw-nx">${label}</button>`); const go = () => { C.sfx('tap'); fn(); }; $('#tw-nx').addEventListener('click', go, { once: true }); keyFn = (e) => { if (e.key === 'Enter') { e.preventDefault(); keyFn = null; go(); } }; }
 
     async function node(id) {
-      const N = ND[id], l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = nodePlace(N);
+      const N = TALK.node(SV, run, id), l = N.alt && has(N.alt.need) ? N.alt.l : N.l, pl = nodePlace(N);
       run.id = id; SV.run = N.end ? null : run; SV.flags[id] = 1; save(); keyFn = null; if (ask.innerHTML) tray('');
       $('.tw-prog i').style.transform = `scaleX(${N.end ? 1 : ids.indexOf(id) / ids.length})`;
       const at = N.at || (run.day ? null : [5, 1200]);
@@ -267,14 +280,15 @@ window.Talk = (() => {
         const e = SV.ends[run.k] = SV.ends[run.k] || []; if (!e.includes(id)) e.push(id);
         SV.last[run.k] = id; save(); button('Xem kết chương', () => finish(run, N)); return;
       }
-      choose(N, l, shuffle(N.o.filter((o) => !o.need || has(o.need))));
+      choose(N, l, shuffle(N.o.filter((o) => !o.need || has(o.need))), id);
     }
-    function choose(N, l, opts) {
+    function choose(N, l, opts, id) { // id: lượt này, chỉ có ở lần chọn đầu để máy tính cấp
       tray(`<p class="tw-goal">${esc(N.g)}</p><div class="tw-opts" style="--n:${opts.length}">${opts.map((o, i) => `<button class="tw-o" type="button" data-i="${i}" style="--i:${i}"><kbd>${esc(C.key(i))}</kbd><span>${lines(o.l, null)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`).join('')}</div>`);
       let lock = false;
       const pick = async (i) => {
         if (lock) return; lock = true; keyFn = null; hush(); C.sfx('tap');
         const o = opts[i], ok = o.t === 'ok', a = $(`.tw-o[data-i="${i}"]`).getBoundingClientRect(); run.min += 1; now();
+        if (id && !(run.mk = run.mk || []).includes(id)) { run.mk.push(id); TALK.mark(SV, run, id, ok, opts); }
         // câu vừa chọn bay từ khung đáy lên thành tin nhắn
         ask.innerHTML = ''; ask.classList.remove('on');
         add(`<div class="tw-m me${ok ? '' : ' x'}"><div class="tw-c"><div class="tw-b">${lines(o.l, null)}${stamp()}</div></div></div>`);
@@ -283,7 +297,7 @@ window.Talk = (() => {
         if (o.set) SV.flags[o.set] = 1;
         if (!ok) run.log.push({ me: o.l, why: o.why, better: N.o.find((x) => x.t === 'ok' && !x.need).l });
         else if (o.nat) run.log.push({ me: o.l, nat: o.nat });
-        await wait(350);
+        ready(o.l, ''); ready(o.r, N.who); await wait(350);
         if (soundOn() && canSay(o.l[0], '')) { speak(o.l[0], ''); await heard(o.l, ''); } // đọc câu của người chơi trước khi người kia đáp
         if (o.r) { if (N.who) await says(N.who, o.r); else add(`<p class="tw-nar">${esc(o.r[2])}</p>`); }
         relShow(N.who, o.rel);
@@ -312,10 +326,11 @@ window.Talk = (() => {
 
   /* ---------- Kết chương và xem lại ---------- */
   function finish(run, N) {
-    const bad = run.log.filter((x) => x.why), nat = run.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(run.k), nx = role.chs[role.chs.indexOf(run.k) + 1];
+    const bad = run.log.filter((x) => x.why), nat = run.log.filter((x) => x.nat && x.me[0] !== x.nat[0]), role = roleOf(run.k), lv = TALK.level(SV), by = run.by || [], nx = role.chs[role.chs.indexOf(run.k) + 1];
     const row = (l, extra = '') => `<div class="tw-row"><div>${extra}${lines(l)}</div>${sayBtn(l[0])}</div>`;
     screen('tw-end', run.min, kindOf(N.pl || W.place[N.bg] || ''), `<div class="tw-scroll"><div class="tw-page"><header class="tw-top"><h1>${esc(N.end[0])}</h1><p>${esc(N.end[1])}</p><p class="tw-sub">Bạn đã xem ${SV.ends[run.k].length}/${endsOf(run.k)} kết của chương này.</p></header>
       <div class="tw-acts">${nx ? `<button class="btn primary" id="tw-nxt">Chương sau: ${esc(W.chs[nx][0])}</button>` : ''}<button class="btn${nx ? '' : ' primary'}" id="tw-again">Chơi lại, chọn khác đi</button><button class="btn" id="tw-hm">Về phố</button></div>
+      ${lv ? `<section class="tw-card tw-lvc"><h2>Tiếng Trung của bạn: khoảng ${lv}</h2>${lvScale(lv)}<p>${by.map(([a, b], i) => (b ? `${['Câu dễ', 'Câu vừa', 'Câu khó'][i]} đúng ${a}/${b}` : '')).filter(Boolean).join('. ')}. Máy ước tính từ lần chọn đầu của ${SV.est.n} lượt trong trò này, không phải điểm thi TOCFL.</p></section>` : ''}
       <div class="tw-ppl">${Object.keys(run.rel).map((w) => `<div>${sunOf(run.rel[w])}<span><b class="zh no-tone">${esc(P[w].zh)}</b><small>${mood(run.rel[w])}</small></span></div>`).join('')}</div>
       <div class="tw-rev"><section class="tw-card"><h2>Câu cần sửa</h2>${bad.length ? bad.map((x) => `<div class="tw-it"><p class="zh was">${esc(x.me[0])}</p><p class="vi">${esc(x.why)}</p>${row(x.better, '<small>Nên nói</small>')}</div>`).join('') : '<p class="vi">Không có câu nào lệch. Mọi người đều hiểu bạn ngay.</p>'}</section>
       ${nat.length ? `<section class="tw-card"><h2>Người Đài Loan hay nói</h2><p class="vi">Câu của bạn đã đúng. Đây là cách nói đời thường hơn.</p>${nat.map((x) => `<div class="tw-it"><p class="vi">Bạn nói: <span class="zh">${esc(x.me[0])}</span></p>${row(x.nat)}</div>`).join('')}</section>` : ''}
