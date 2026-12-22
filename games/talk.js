@@ -8,7 +8,7 @@ window.Talk = (() => {
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-  const OUT = 'cubic-bezier(.22, 1, .36, 1)', EASE = 'cubic-bezier(.32, .1, .14, 1)', MOVE = 640, PACE = 3000, BREATH = 1200; // PACE: mỗi câu cách câu trước 3 giây (người dùng 2026-12-22, "để tránh bị ngợp"); BREATH: nghỉ rồi mới hiện "đang gõ"; MOVE, khung chat: tin nhắn, khung đáy, câu đang bay cùng một nhịp, chuyển động này xong mới tới chuyển động sau
+  const OUT = 'cubic-bezier(.22, 1, .36, 1)', EASE = 'cubic-bezier(.32, .1, .14, 1)', MOVE = 640, PACE = 3000, SLOW = 5000, BREATH = 1200; // SLOW: người kia nói xong 5 giây thì câu đáp đầu tiên vào, rồi mỗi câu cách nhau 5 giây (người dùng 2026-12-22 22:07); PACE: mỗi câu cách câu trước 3 giây (người dùng 2026-12-22, "để tránh bị ngợp"); BREATH: nghỉ rồi mới hiện "đang gõ"; MOVE, khung chat: tin nhắn, khung đáy, câu đang bay cùng một nhịp, chuyển động này xong mới tới chuyển động sau
   let C, W, P, ST, LONG, ONE; // C: những thứ games.js đưa sang; W, P, ST: thế giới, nhân vật, truyện; LONG: vai nhiều chương, là thẻ chọn; ONE: vai một chương, vào thẳng truyện
 
   /* SV.flags: điều đã xảy ra ở mọi vai, mọi chương, nên chương sau nhớ chương trước. last: kết gần nhất của từng chương. run: ván đang dở.
@@ -225,13 +225,16 @@ window.Talk = (() => {
       my = gen; log = $('#tw-log'); list = $('.tw-list'); ask = $('#tw-ask');
       $('#tw-stop').addEventListener('click', () => { C.sfx('close'); SV.role = role.id; morph(bigSky, home, cardSky(run.k)); });
       ask.addEventListener('scroll', more, { passive: true });
-      [log, ask].forEach((x) => x.addEventListener('click', (e) => { if (e.target.closest('button')) return; if (rush) rush(); else if (!ask.classList.contains('on')) early = true; }));
+      [log, ask].forEach((x) => x.addEventListener('click', (e) => { if (e.target.closest('button')) return; if (rush) rush(); else if (!$('.btn', ask)) early = true; }));
     };
     /* Mọi thay đổi trong khung chat đi qua settle: tin cũ trượt tới chỗ mới thay vì nhảy, khung đáy cao thấp thế nào cũng vậy. */
     function settle(change, el = list.lastElementChild) {
-      const y = el.getBoundingClientRect().top; if (slide) slide.cancel(); change(); log.scrollTop = log.scrollHeight;
+      const y = el.getBoundingClientRect().top; if (slide) slide.cancel(); log.style.removeProperty('--sp'); change(); log.scrollTop = log.scrollHeight;
       const d = y - el.getBoundingClientRect().top;
       slide = Math.abs(d) > 1 && !still() ? list.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: MOVE, easing: EASE }) : null;
+      if (slide && d > 0) { // khung chat vừa thấp đi: cho nó tràn xuống dưới cho tới khi trượt xong, tin nhắn khỏi bị cắt mép dưới
+        const a = slide; log.style.setProperty('--sp', d + 'px'); a.onfinish = () => { if (slide === a) log.style.removeProperty('--sp'); };
+      }
       return slide ? d : 0;
     }
     const mark = () => { lastAt = performance.now(); }; // vừa có câu mới: câu sau tính giờ từ đây
@@ -259,8 +262,8 @@ window.Talk = (() => {
     }
     // wait: chờ ms. tap: chạm màn hình thì thôi chờ; trả về true nếu vừa bị chạm.
     const wait = (ms, tap) => new Promise((ok, no) => {
-      const end = (hit) => { clearTimeout(t); rush = null; if (gen === my) ok(hit); else no(0); }, t = setTimeout(end, ms, false);
-      rush = tap ? () => end(true) : null;
+      const end = (hit) => { clearTimeout(t); if (rush === mine) rush = null; if (gen === my) ok(hit); else no(0); }, t = setTimeout(end, ms, false), mine = tap ? () => end(true) : null;
+      rush = mine;
     });
     // rest: chờ tới khi câu trước đã hiện được ms. Chạm thì chỉ bỏ qua lần chờ này, và câu trước vẫn trượt xong đã. early: chạm đúng lúc đang trượt thì tính cho lần chờ kế tiếp.
     async function rest(ms) {
@@ -334,17 +337,39 @@ window.Talk = (() => {
       const done = () => { c.remove(); b.style.visibility = ''; };
       c.animate([{ opacity: 0, transform: `translate(${a.left + (a.width - r.width) / 2 - r.left}px, ${a.top - r.top + d}px)` }, { opacity: 1, offset: .3 }, { opacity: 1, transform: 'none' }], { duration: MOVE, easing: EASE }).finished.then(done, done);
     }
-    // hiện các câu đáp rồi giao câu được chọn cho pick(câu, chỗ của ô vừa bấm); hear: đọc lại câu hỏi bằng phím cách
+    // hiện lần lượt các câu đáp rồi giao câu được chọn cho pick(câu, chỗ của ô vừa bấm); hear: đọc lại câu hỏi bằng phím cách
     async function offer(goal, opts, hear, pick) {
-      await rest(PACE);
-      tray(`<p class="tw-goal">${goal}</p><div class="tw-opts" style="--n:${opts.length}">${opts.map((o, i) => `<button class="tw-o" type="button" data-i="${i}" style="--i:${i}"><kbd>${esc(C.key(i))}</kbd><span>${lines(o.l, null)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`).join('')}</div>`);
-      let lock = false;
+      await rest(SLOW);
+      let lock = false, box = null, n = 0;
       const go = (i) => {
         if (lock) return; lock = true; keyFn = null; hush(); C.sfx('tap');
-        pick(opts[i], $(`.tw-o[data-i="${i}"]`).getBoundingClientRect()).catch((e) => { if (e) throw e; });
+        pick(opts[i], $(`.tw-o[data-i="${i}"]`, box).getBoundingClientRect()).catch((e) => { if (e) throw e; });
       };
-      $('.tw-opts').addEventListener('click', (e) => { const b = e.target.closest('.tw-o'); if (b) go(+b.dataset.i); });
-      keyFn = (e) => { const i = C.opt(e, opts.length); if (i >= 0) { e.preventDefault(); go(i); } else if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); hear(); } };
+      keyFn = (e) => { const i = C.opt(e, opts.length); if (i >= 0) { e.preventDefault(); if (i < n) go(i); } else if (e.key === ' ' && !e.target.closest('button')) { e.preventDefault(); hear(); } };
+      // từng câu trượt vào từ bên phải, phía chat của mình, và đẩy các câu trước lên; chọn được ngay khi câu đã hiện, không phải chờ đủ
+      for (const o of opts) {
+        if (n) await rest(SLOW);
+        if (lock) return;
+        push(() => {
+          if (!box) {
+            ask.innerHTML = `<p class="tw-goal"><span>${goal}</span> <small></small></p><div class="tw-opts" style="--n:${opts.length}"></div>`; box = $('.tw-opts', ask);
+            box.addEventListener('click', (e) => { const b = e.target.closest('.tw-o'); if (b) go(+b.dataset.i); });
+          }
+          box.insertAdjacentHTML('beforeend', `<button class="tw-o" type="button" data-i="${n}"><kbd>${esc(C.key(n))}</kbd><span>${lines(o.l, null)}${o.by ? `<em>${esc(o.by)}</em>` : ''}</span></button>`);
+          $('.tw-goal small', ask).textContent = `${++n}/${opts.length}`;
+          return box.lastElementChild;
+        });
+        mark();
+      }
+    }
+    // thêm một câu đáp vào khung đáy: câu mới trượt ngang từ mép phải vào đúng chỗ, tin nhắn và các câu trước cùng trượt lên
+    function push(change) {
+      const old = $$('.tw-goal, .tw-o', ask), y = old.map((x) => x.getBoundingClientRect().top); let el;
+      settle(() => { el = change(); ask.classList.add('on'); ask.scrollTop = ask.scrollHeight; }); more();
+      if (still()) return;
+      old.forEach((x, i) => { const d = y[i] - x.getBoundingClientRect().top; if (Math.abs(d) > 1) x.animate([{ transform: `translateY(${d}px)` }, { transform: 'none' }], { duration: MOVE, easing: EASE }); });
+      if (!old.length) $('.tw-goal', ask).animate([{ opacity: 0 }, { opacity: 1 }], { duration: MOVE, easing: 'ease-out' });
+      el.animate([{ transform: `translateX(${innerWidth - el.getBoundingClientRect().left}px)` }, { transform: 'none' }], { duration: MOVE, delay: old.length ? 240 : 0, fill: 'backwards', easing: EASE }); // các câu trước nhường chỗ rồi câu mới mới vào
     }
     const hearing = (l, who) => () => speak(l[0], who, $$('.tw-m.npc').pop());
     // câu vừa chọn bay từ khung đáy lên thành tin nhắn
