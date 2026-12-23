@@ -21,7 +21,7 @@
         },
         {
           "zh": "今天 ___ 明天去都可以。",
-          "vi": "Hôm nay hoặc mai đi đều được.",
+          "vi": "Hôm nay hay ngày mai đi đều được.",
           "answer": "或者"
         },
         {
@@ -67,7 +67,7 @@
         },
         {
           "zh": "爸爸 ___ 媽媽都是老師。",
-          "vi": "Bố và mẹ đều là giáo viên.",
+          "vi": "Ba và mẹ đều là giáo viên.",
           "answer": "和"
         },
         {
@@ -97,7 +97,7 @@
       "explain_vi": "可是/但是 = nhưng, đứng đầu vế sau. Vế trước có thể thêm 雖然 (xem cặp 雖然…但是).",
       "example": {
         "zh": "這件衣服很好看，可是太貴了。",
-        "vi": "Cái áo này đẹp nhưng đắt quá."
+        "vi": "Cái áo này đẹp nhưng mắc quá."
       },
       "fill": [
         {
@@ -152,7 +152,7 @@
         },
         {
           "zh": "你往前走，___ 在第二個路口右轉。",
-          "vi": "Bạn đi thẳng, sau đó rẽ phải ở ngã tư thứ hai.",
+          "vi": "Bạn đi thẳng, sau đó quẹo phải ở ngã tư thứ hai.",
           "answer": "然後"
         },
         {
@@ -186,7 +186,7 @@
       "explain_vi": "因為 nêu lý do, 所以 nêu kết quả. Có thể bỏ một trong hai từ, nhưng không đảo thành 所以…因為.",
       "example": {
         "zh": "因為今天下大雨，所以比賽取消了。",
-        "vi": "Vì hôm nay mưa to nên trận đấu bị hủy."
+        "vi": "Vì hôm nay mưa lớn nên trận đấu bị hủy."
       },
       "fill": [
         {
@@ -201,7 +201,7 @@
         },
         {
           "zh": "___ 房租太貴了，___ 他決定搬家。",
-          "vi": "Vì tiền nhà đắt quá nên anh ấy quyết định chuyển nhà.",
+          "vi": "Vì tiền nhà mắc quá nên anh ấy quyết định chuyển nhà.",
           "answer": "因為…所以"
         },
         {
@@ -281,12 +281,12 @@
       "fill": [
         {
           "zh": "___ 你有問題，___ 打電話給我。",
-          "vi": "Nếu bạn có vấn đề thì gọi cho tôi.",
+          "vi": "Nếu có gì thắc mắc thì bạn gọi điện cho tôi.",
           "answer": "如果…就"
         },
         {
           "zh": "___ 你不舒服，我們 ___ 早點回家吧。",
-          "vi": "Nếu bạn không khỏe thì chúng ta về sớm nhé.",
+          "vi": "Nếu bạn không khỏe thì chúng ta về sớm nha.",
           "answer": "如果…就"
         },
         {
@@ -381,7 +381,7 @@
         },
         {
           "zh": "你 ___ 想清楚，___ 決定吧。",
-          "vi": "Bạn nghĩ kỹ trước rồi hẵng quyết định.",
+          "vi": "Bạn nghĩ kỹ trước rồi hãy quyết định.",
           "answer": "先…然後/再"
         },
         {
@@ -431,7 +431,7 @@
         },
         {
           "zh": "我室友 ___ 不打掃，___ 常常很晚回來吵我。",
-          "vi": "Bạn cùng phòng tôi không những không dọn dẹp mà còn hay về khuya làm ồn tôi.",
+          "vi": "Bạn cùng phòng tôi không những không dọn dẹp mà còn hay về khuya làm ồn, khiến tôi ngủ không được.",
           "answer": "不但…而且"
         }
       ],
@@ -511,7 +511,7 @@
         },
         {
           "zh": "___ 夜市 ___，我也想去九份看看。",
-          "vi": "Ngoài chợ đêm ra, tôi cũng muốn đi Cửu Phần xem.",
+          "vi": "Ngoài chợ đêm ra, tôi cũng muốn đi Cửu Phần cho biết.",
           "answer": "除了…以外"
         },
         {
@@ -566,7 +566,7 @@
         },
         {
           "zh": "___ 有悠遊卡，坐捷運 ___ 很方便。",
-          "vi": "Chỉ cần có thẻ Easy Card là đi tàu điện rất tiện.",
+          "vi": "Chỉ cần có thẻ EasyCard là đi tàu điện rất tiện.",
           "answer": "只要…就"
         }
       ],
@@ -601,7 +601,7 @@
         },
         {
           "zh": "___ 考過TOCFL，___ 可以申請這個獎學金。",
-          "vi": "Chỉ khi thi đỗ TOCFL mới được xin học bổng này.",
+          "vi": "Chỉ khi thi đậu TOCFL mới được xin học bổng này.",
           "answer": "只有…才"
         },
         {
@@ -651,12 +651,12 @@
         },
         {
           "zh": "___ 打折，這件衣服 ___ 太貴了。",
-          "vi": "Cho dù giảm giá thì cái áo này vẫn quá đắt.",
+          "vi": "Cho dù giảm giá thì cái áo này vẫn quá mắc.",
           "answer": "即使…也"
         },
         {
           "zh": "___ 考不過，我 ___ 不會後悔。",
-          "vi": "Cho dù thi trượt, tôi cũng không hối hận.",
+          "vi": "Cho dù thi rớt, tôi cũng không hối hận.",
           "answer": "即使…也"
         }
       ],
@@ -681,7 +681,7 @@
       "explain_vi": "不管/無論 + câu hỏi (誰, 什麼, 多…, A不A, A還是B)，都 B: bất kể… đều B. Vế sau 不管 phải có dạng câu hỏi.",
       "example": {
         "zh": "不管多晚，他都會等我。",
-        "vi": "Bất kể muộn thế nào anh ấy cũng đợi tôi."
+        "vi": "Bất kể trễ thế nào anh ấy cũng đợi tôi."
       },
       "fill": [
         {
@@ -701,7 +701,7 @@
         },
         {
           "zh": "___ 多難，我 ___ 要考過TOCFL。",
-          "vi": "Dù khó thế nào tôi cũng phải thi đỗ TOCFL.",
+          "vi": "Dù khó thế nào tôi cũng phải thi đậu TOCFL.",
           "answer": "不管…都"
         }
       ],
@@ -736,7 +736,7 @@
         },
         {
           "zh": "___ 來了台灣，___ 應該去夜市看看。",
-          "vi": "Đã đến Đài Loan thì nên đi chợ đêm xem.",
+          "vi": "Đã đến Đài Loan thì nên đi chợ đêm cho biết.",
           "answer": "既然…就"
         },
         {
@@ -746,7 +746,7 @@
         },
         {
           "zh": "___ 下雨了，我們 ___ 在家看電影吧。",
-          "vi": "Trời đã mưa thì chúng ta ở nhà xem phim nhé.",
+          "vi": "Trời đã mưa thì chúng ta ở nhà xem phim nha.",
           "answer": "既然…就"
         }
       ],
@@ -817,7 +817,7 @@
       "explain_vi": "由於 A，因此 B: do A nên B. Dùng trong văn viết, tin tức, thông báo; trang trọng hơn 因為…所以.",
       "example": {
         "zh": "由於天氣不好，因此班機延後起飛。",
-        "vi": "Do thời tiết xấu nên chuyến bay cất cánh muộn."
+        "vi": "Do thời tiết xấu nên chuyến bay cất cánh trễ."
       },
       "fill": [
         {
@@ -832,7 +832,7 @@
         },
         {
           "zh": "___ 油價上漲，___ 很多東西都變貴了。",
-          "vi": "Do giá xăng tăng nên nhiều thứ đều đắt lên.",
+          "vi": "Do giá xăng tăng nên nhiều thứ cũng mắc lên theo.",
           "answer": "由於…因此"
         },
         {
@@ -927,7 +927,7 @@
         },
         {
           "zh": "我 ___ 晚一點到，___ 開快車。",
-          "vi": "Tôi thà đến muộn chứ không lái xe nhanh.",
+          "vi": "Tôi thà đến trễ chứ không lái xe nhanh.",
           "answer": "寧可…也不"
         }
       ],
@@ -967,12 +967,12 @@
         },
         {
           "zh": "___ 價錢有點貴，買的人 ___ 很多。",
-          "vi": "Mặc dù giá hơi đắt, người mua vẫn rất đông.",
+          "vi": "Mặc dù giá hơi mắc, người mua vẫn rất đông.",
           "answer": "儘管…還是"
         },
         {
           "zh": "___ 下著大雨，比賽 ___ 照常舉行。",
-          "vi": "Mặc dù đang mưa to, trận đấu vẫn diễn ra bình thường.",
+          "vi": "Mặc dù đang mưa lớn, trận đấu vẫn diễn ra bình thường.",
           "answer": "儘管…還是"
         }
       ],
@@ -1007,7 +1007,7 @@
         },
         {
           "zh": "住在市中心 ___ 很方便，___ 房租太貴。",
-          "vi": "Ở trung tâm một mặt rất tiện, mặt khác tiền nhà quá đắt.",
+          "vi": "Ở trung tâm một mặt rất tiện, mặt khác tiền nhà quá mắc.",
           "answer": "一方面…另一方面"
         },
         {
@@ -1052,7 +1052,7 @@
         },
         {
           "zh": "出門要帶傘，___ 會淋濕。",
-          "vi": "Ra ngoài phải mang ô, không thì sẽ ướt.",
+          "vi": "Ra ngoài phải mang dù, không thì sẽ ướt.",
           "answer": "否則"
         },
         {
@@ -1087,7 +1087,7 @@
       "explain_vi": "A，以免 B: làm A để tránh B. Vế sau là điều không muốn xảy ra.",
       "example": {
         "zh": "出門前檢查一下門窗，以免小偷進來。",
-        "vi": "Trước khi ra ngoài kiểm tra cửa để tránh trộm vào."
+        "vi": "Trước khi ra ngoài hãy kiểm tra cửa nẻo để tránh trộm vào nhà."
       },
       "fill": [
         {
@@ -1132,7 +1132,7 @@
       "explain_vi": "甚至 = thậm chí, đưa ra ví dụ mạnh nhất, hay đi sau 不但… hoặc trước 連…都.",
       "example": {
         "zh": "他忙得甚至沒時間吃飯。",
-        "vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn."
+        "vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn cơm."
       },
       "fill": [
         {
@@ -1142,7 +1142,7 @@
         },
         {
           "zh": "她緊張得 ___ 說不出話來。",
-          "vi": "Cô ấy căng thẳng đến mức thậm chí không nói nên lời.",
+          "vi": "Cô ấy hồi hộp đến mức thậm chí nói không nên lời.",
           "answer": "甚至"
         },
         {

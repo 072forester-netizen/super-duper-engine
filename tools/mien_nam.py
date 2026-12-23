@@ -1,7 +1,7 @@
 """Đổi nghĩa tiếng Việt sang giọng miền Nam khi ghi dữ liệu trò chơi (ForesterX chọn 2026-12-23).
 
-Nghĩa từ và câu ví dụ lấy từ kho dùng chung với web học (data/tbcl_vi.json, conjunctions.json, grammar.json) còn từ miền Bắc.
-Chỉ đổi lúc ghi ra games/data, kho gốc giữ nguyên. Dùng trong build_drill.py và build_games.py.
+Kho dùng chung với web học (data/*.json) đã sửa sang giọng miền Nam ở web học v5.18.0; bước đổi này giữ lại để nội dung mới lỡ
+còn từ miền Bắc vẫn được đổi lúc ghi ra games/data. Dùng trong build_drill.py và build_games.py.
 """
 import re
 

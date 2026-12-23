@@ -359,7 +359,7 @@
         {
           "zh": "這個字連老師也不認識。",
           "pinyin": "Zhè ge zì lián lǎoshī yě bú rènshì.",
-          "vi": "Chữ này đến thầy giáo cũng không biết."
+          "vi": "Chữ này ngay cả thầy giáo cũng không biết."
         }
       ],
       "level": "B1"
@@ -416,7 +416,7 @@
         {
           "zh": "這麼多菜，你吃得完嗎？",
           "pinyin": "Zhème duō cài, nǐ chī de wán ma?",
-          "vi": "Nhiều món thế này, bạn ăn hết được không?"
+          "vi": "Nhiều món như vậy, bạn ăn hết được không?"
         }
       ],
       "level": "B1"
@@ -473,7 +473,7 @@
         {
           "zh": "你吃過臭豆腐嗎？",
           "pinyin": "Nǐ chī guò chòudòufu ma?",
-          "vi": "Bạn ăn đậu hũ thối bao giờ chưa?"
+          "vi": "Bạn đã từng ăn đậu hũ thối chưa?"
         }
       ],
       "level": "A2"
@@ -683,7 +683,7 @@
         {
           "zh": "這裡可以拍照嗎？",
           "pinyin": "Zhèlǐ kěyǐ pāizhào ma?",
-          "vi": "Ở đây được chụp ảnh không?"
+          "vi": "Ở đây được chụp hình không?"
         }
       ]
     },
@@ -1414,7 +1414,7 @@
       "level": "B1",
       "title_vi": "V下去: tiếp tục",
       "pattern": "V + 下去 · Adj + 下去 (cứ… tiếp)",
-      "explain_vi": "下去 sau động từ là tiếp tục làm từ giờ trở đi (說下去, 學下去). 再這樣下去 = cứ thế này mãi thì…",
+      "explain_vi": "下去 sau động từ là tiếp tục làm từ giờ trở đi (說下去, 學下去). 再這樣下去 = cứ như vậy hoài thì…",
       "examples": [
         {
           "zh": "你說下去，我在聽。",
@@ -1424,7 +1424,7 @@
         {
           "zh": "再這樣下去，你的身體會出問題。",
           "pinyin": "Zài zhèyàng xiàqù, nǐ de shēntǐ huì chū wèntí.",
-          "vi": "Cứ thế này mãi, sức khỏe bạn sẽ có vấn đề."
+          "vi": "Cứ như vậy hoài, sức khỏe bạn sẽ có vấn đề."
         }
       ]
     },
@@ -1519,7 +1519,7 @@
         {
           "zh": "這幾天不是下雨就是颳風。",
           "pinyin": "Zhè jǐ tiān bú shì xià yǔ jiù shì guā fēng.",
-          "vi": "Mấy hôm nay không mưa thì gió."
+          "vi": "Mấy bữa nay không mưa thì gió."
         }
       ]
     },
@@ -1823,7 +1823,7 @@
         {
           "zh": "中文我都說不好，何況台語？",
           "pinyin": "Zhōngwén wǒ dōu shuō bù hǎo, hékuàng Táiyǔ?",
-          "vi": "Tiếng Hoa tôi còn nói chưa tốt, huống hồ tiếng Đài?"
+          "vi": "Tiếng Trung tôi còn nói chưa giỏi, huống hồ tiếng Đài?"
         }
       ]
     },
@@ -1861,7 +1861,7 @@
         {
           "zh": "你病得這麼重，非去醫院不可。",
           "pinyin": "Nǐ bìng de zhème zhòng, fēi qù yīyuàn bùkě.",
-          "vi": "Bạn bệnh nặng vậy, nhất định phải đi viện."
+          "vi": "Bạn bệnh nặng vậy, nhất định phải đi bệnh viện."
         }
       ]
     },
@@ -2198,12 +2198,12 @@
         {
           "zh": "這個孩子動不動就哭。",
           "pinyin": "Zhège háizi dòngbúdòng jiù kū.",
-          "vi": "Đứa bé này hơi tí là khóc."
+          "vi": "Đứa bé này hơi một chút là khóc."
         },
         {
           "zh": "他動不動就請假。",
           "pinyin": "Tā dòngbúdòng jiù qǐngjià.",
-          "vi": "Anh ta hơi tí là xin nghỉ."
+          "vi": "Anh ta hơi một chút là xin nghỉ."
         }
       ]
     },

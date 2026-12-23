@@ -41,7 +41,7 @@
    "type": "message",
    "title_vi": "Tin nhắn hẹn bạn",
    "zh": "小美：\n我今天下班以後要去看醫生，不能跟你去吃晚飯了。真不好意思！我們改天再約，好嗎？\n安娜",
-   "vi": "Tiểu Mỹ: Hôm nay tan làm mình phải đi khám bệnh, không đi ăn tối với bạn được. Thật ngại quá! Hôm khác mình hẹn lại nhé? — Anna",
+   "vi": "Tiểu Mỹ: Hôm nay tan làm mình phải đi khám bệnh, không đi ăn tối với bạn được. Thật ngại quá! Hôm khác mình hẹn lại nha? — Anna",
    "questions": [
     {
      "q": "安娜為什麼不能去吃晚飯？",
@@ -169,7 +169,7 @@
    "type": "message",
    "title_vi": "Tin nhắn của mẹ",
    "zh": "兒子，媽媽今天晚上要開會，會晚一點回家。冰箱裡有菜，你自己熱一下就可以吃。不要玩手機玩到太晚，早點睡！",
-   "vi": "Con trai, tối nay mẹ họp, sẽ về muộn một chút. Trong tủ lạnh có đồ ăn, con tự hâm nóng là ăn được. Đừng chơi điện thoại muộn quá, ngủ sớm nhé!",
+   "vi": "Con trai, tối nay mẹ họp, sẽ về trễ một chút. Trong tủ lạnh có đồ ăn, con tự hâm nóng là ăn được. Đừng chơi điện thoại trễ quá, ngủ sớm nha!",
    "questions": [
     {
      "q": "媽媽要兒子晚上做什麼？",
@@ -190,7 +190,7 @@
    "type": "notice",
    "title_vi": "Thông báo của trường",
    "zh": "同學們注意：\n下週三下午學校要舉行運動會，所以下午的課都取消。早上的課照常上。請大家穿運動服，一點半以前到操場集合。下雨的話，運動會改到下週五。",
-   "vi": "Các bạn chú ý: Chiều thứ Tư tuần sau trường tổ chức hội thao nên các tiết chiều đều hủy. Buổi sáng học bình thường. Mọi người mặc đồ thể thao, tập trung ở sân trước 1 giờ rưỡi. Nếu mưa, hội thao dời sang thứ Sáu tuần sau.",
+   "vi": "Các bạn chú ý: Chiều thứ Tư tuần sau trường tổ chức hội thao nên các tiết buổi chiều đều được nghỉ. Các tiết buổi sáng vẫn học bình thường. Mọi người mặc đồ thể thao, tập trung ở sân trước 1 giờ rưỡi. Nếu mưa, hội thao dời sang thứ Sáu tuần sau.",
    "questions": [
     {
      "q": "下週三早上要上課嗎？",
@@ -222,7 +222,7 @@
    "type": "ad",
    "title_vi": "Tuyển nhân viên làm thêm",
    "zh": "徵工讀生\n工作地點：火車站旁邊的早餐店\n時間：週末早上六點到十點\n薪水：一小時一百九十元\n會說台語的人優先。有興趣請打電話給王先生：0912-345-678",
-   "vi": "Tuyển sinh viên làm thêm. Nơi làm: quán ăn sáng cạnh ga tàu. Thời gian: sáng cuối tuần 6–10 giờ. Lương: 190 đồng/giờ. Ưu tiên người nói được tiếng Đài. Ai quan tâm gọi cho anh Vương.",
+   "vi": "Tuyển sinh viên làm thêm. Nơi làm: quán ăn sáng cạnh ga tàu. Thời gian: sáng cuối tuần 6–10 giờ. Lương: 190 đồng/giờ. Ưu tiên người nói được tiếng Đài. Ai quan tâm xin gọi cho anh Vương: 0912-345-678.",
    "questions": [
     {
      "q": "這個工作一天可以賺多少錢？",
@@ -254,7 +254,7 @@
    "type": "article",
    "title_vi": "Đi chợ đêm",
    "zh": "很多外國人來台灣，一定會去逛夜市。夜市裡有很多小吃，像臭豆腐、雞排、蚵仔煎，價錢都不貴。不過，週末的夜市人特別多，走路很擠。如果你不喜歡人多，最好平日晚上去。",
-   "vi": "Nhiều người nước ngoài đến Đài Loan nhất định sẽ đi dạo chợ đêm. Chợ đêm có nhiều món ăn vặt như đậu phụ thối, gà rán, trứng chiên hàu, giá đều không đắt. Nhưng cuối tuần chợ đêm đặc biệt đông, đi lại rất chen chúc. Nếu bạn không thích đông người, tốt nhất đi vào tối ngày thường.",
+   "vi": "Nhiều người nước ngoài đến Đài Loan nhất định sẽ đi dạo chợ đêm. Chợ đêm có nhiều món ăn vặt như đậu hũ thối, gà chiên, trứng chiên hàu, giá đều không mắc. Nhưng cuối tuần chợ đêm đặc biệt đông, đi lại rất chật chội. Nếu bạn không thích đông người, tốt nhất đi vào tối ngày thường.",
    "questions": [
     {
      "q": "作者建議不喜歡人多的人怎麼做？",
@@ -286,7 +286,7 @@
    "type": "message",
    "title_vi": "Email xin nghỉ học",
    "zh": "陳老師您好：\n我是一年二班的阮明。我昨天晚上開始發燒，今天早上去看醫生，醫生說我要在家休息兩天。所以今天和明天我不能去上課，很抱歉。我會請同學幫我拿上課的資料。\n阮明 敬上",
-   "vi": "Kính gửi cô Trần: Em là Nguyễn Minh lớp 1-2. Tối qua em bắt đầu sốt, sáng nay đi khám, bác sĩ nói em phải nghỉ ở nhà 2 ngày. Vì vậy hôm nay và ngày mai em không đi học được, em rất xin lỗi. Em sẽ nhờ bạn lấy tài liệu buổi học giúp.",
+   "vi": "Kính gửi cô Trần: Em là Nguyễn Minh lớp 1-2. Tối qua em bắt đầu sốt, sáng nay đi khám, bác sĩ nói em phải nghỉ ở nhà 2 ngày. Vì vậy hôm nay và ngày mai em không đi học được, em rất xin lỗi. Em sẽ nhờ bạn lấy giúp tài liệu của buổi học.",
    "questions": [
     {
      "q": "阮明為什麼寫這封信？",
@@ -297,7 +297,7 @@
       "要請同學吃飯"
      ],
      "answer": 1,
-     "explain_vi": "Bị sốt, bác sĩ bảo nghỉ 2 ngày → xin nghỉ ốm (請病假)."
+     "explain_vi": "Bị sốt, bác sĩ bảo nghỉ 2 ngày → xin nghỉ bệnh (請病假)."
     },
     {
      "q": "阮明打算怎麼拿上課的資料？",
@@ -329,7 +329,7 @@
       "都不行"
      ],
      "answer": 2,
-     "explain_vi": "120 đi muộn nhất (10:00) mà vẫn đến trước 12 giờ (11:50)."
+     "explain_vi": "120 đi trễ nhất (10:00) mà vẫn đến trước 12 giờ (11:50)."
     },
     {
      "q": "為什麼 116 次比 120 次慢？",
@@ -433,7 +433,7 @@
    "id": "r15",
    "level": 3,
    "type": "article",
-   "title_vi": "Thói quen ngủ muộn",
+   "title_vi": "Thói quen ngủ trễ",
    "zh": "調查發現，台灣的高中生平均每天只睡六個半小時，比醫生建議的八小時少很多。很多學生白天上課，晚上還要補習，回家以後又想玩手機，所以常常熬夜。睡不夠不只會影響上課的精神，時間久了，身體也容易出問題。醫生建議，睡覺前一個小時最好不要看手機。",
    "vi": "Khảo sát cho thấy học sinh cấp 3 ở Đài Loan trung bình mỗi ngày chỉ ngủ 6 tiếng rưỡi, ít hơn nhiều so với 8 tiếng bác sĩ khuyên. Nhiều học sinh ban ngày đi học, tối còn học thêm, về nhà lại muốn chơi điện thoại nên hay thức khuya. Ngủ không đủ không chỉ ảnh hưởng tinh thần lúc học mà lâu dần cơ thể cũng dễ có vấn đề. Bác sĩ khuyên một tiếng trước khi ngủ tốt nhất đừng xem điện thoại.",
    "questions": [
@@ -478,7 +478,7 @@
    "type": "message",
    "title_vi": "Thư xin lỗi khách",
    "zh": "王小姐您好：\n您上週在我們網站訂的外套，因為倉庫的問題，寄送時間要延後五天，非常抱歉。如果您不想等，可以取消訂單，我們會在三天內把錢退回您的信用卡。如果您願意等，我們會送您一張一百元的折價券。\n快樂購客服中心",
-   "vi": "Chào chị Vương: Chiếc áo khoác chị đặt trên trang web tuần trước, do vấn đề kho, thời gian gửi phải lùi 5 ngày, rất xin lỗi. Nếu chị không muốn chờ có thể hủy đơn, chúng tôi sẽ hoàn tiền vào thẻ tín dụng trong 3 ngày. Nếu chị đồng ý chờ, chúng tôi tặng một phiếu giảm giá 100 đồng.",
+   "vi": "Chào chị Vương: Chiếc áo khoác chị đặt trên trang web tuần trước, do kho hàng gặp trục trặc nên thời gian gửi hàng phải dời lại 5 ngày, chúng tôi thành thật xin lỗi. Nếu chị không muốn chờ có thể hủy đơn, chúng tôi sẽ hoàn tiền vào thẻ tín dụng trong 3 ngày. Nếu chị đồng ý chờ, chúng tôi tặng một phiếu giảm giá 100 đồng.",
    "questions": [
     {
      "q": "這封信的主要目的是什麼？",
@@ -489,7 +489,7 @@
       "邀請王小姐參加活動"
      ],
      "answer": 1,
-     "explain_vi": "寄送時間要延後五天 → báo hàng đến muộn."
+     "explain_vi": "寄送時間要延後五天 → báo hàng đến trễ."
     },
     {
      "q": "如果王小姐願意等，她會得到什麼？",
@@ -542,7 +542,7 @@
    "type": "dialogue",
    "title_vi": "Đặt bàn nhà hàng",
    "zh": "客人：你好，我想訂這個星期六晚上的位子，四個人。\n店員：星期六晚上七點以後都滿了，六點可以嗎？\n客人：六點太早了，我朋友下班來不及。星期天呢？\n店員：星期天七點還有位子。\n客人：好，那就星期天七點。",
-   "vi": "Khách: Chào bạn, tôi muốn đặt chỗ tối thứ Bảy này, 4 người. NV: Tối thứ Bảy sau 7 giờ đều kín rồi, 6 giờ được không? Khách: 6 giờ sớm quá, bạn tôi tan làm không kịp. Chủ nhật thì sao? NV: Chủ nhật 7 giờ còn chỗ. Khách: Được, vậy Chủ nhật 7 giờ.",
+   "vi": "Khách: Chào bạn, tôi muốn đặt chỗ tối thứ Bảy này, 4 người. NV: Tối thứ Bảy sau 7 giờ hết chỗ rồi, 6 giờ được không? Khách: 6 giờ sớm quá, bạn tôi tan làm không kịp. Chủ nhật thì sao? NV: Chủ nhật 7 giờ còn chỗ. Khách: Được, vậy Chủ nhật 7 giờ.",
    "questions": [
     {
      "q": "客人最後訂了什麼時候？",
@@ -724,7 +724,7 @@
    "type": "article",
    "title_vi": "Người cao tuổi",
    "zh": "台灣已經進入高齡社會，六十五歲以上的人口超過總人口的百分之十七。政府鼓勵老人多參加社區活動，例如唱歌、跳舞、上電腦課，讓他們不但身體健康，也不會覺得孤單。有些社區還請年輕人當志工，教老人用手機跟家人視訊，結果老人和年輕人都覺得收穫很多。",
-   "vi": "Đài Loan đã bước vào xã hội già, dân số trên 65 tuổi vượt 17% tổng dân số. Chính phủ khuyến khích người già tham gia hoạt động cộng đồng như hát, nhảy, học máy tính, để họ không chỉ khỏe mạnh mà còn không thấy cô đơn. Một số cộng đồng còn mời người trẻ làm tình nguyện viên dạy người già dùng điện thoại gọi video với gia đình, kết quả cả người già và người trẻ đều thấy thu được nhiều.",
+   "vi": "Đài Loan đã bước vào xã hội già, người từ 65 tuổi trở lên chiếm hơn 17% tổng dân số. Chính phủ khuyến khích người già tham gia hoạt động cộng đồng như hát, nhảy, học máy tính, để họ không chỉ khỏe mạnh mà còn không thấy cô đơn. Một số cộng đồng còn mời người trẻ làm tình nguyện viên dạy người già dùng điện thoại gọi video với gia đình, kết quả là cả người già lẫn người trẻ đều thấy mình học được nhiều điều.",
    "questions": [
     {
      "q": "政府為什麼鼓勵老人參加社區活動？",
@@ -756,7 +756,7 @@
    "type": "dialogue",
    "title_vi": "Thảo luận đi du lịch",
    "zh": "男：連假我們去花蓮好不好？聽說那裡風景很漂亮。\n女：好是好，可是連假火車票一定很難買，開車又會塞車。\n男：那我們提早一天出發，星期四晚上就走。\n女：我星期五要上班，請假恐怕不行。要不然我們等連假結束以後再去，人比較少。\n男：也對，那就下下個週末吧。",
-   "vi": "Nam: Kỳ nghỉ dài mình đi Hoa Liên được không? Nghe nói phong cảnh đẹp lắm. Nữ: Hay thì hay, nhưng nghỉ dài vé tàu chắc khó mua, lái xe lại kẹt. Nam: Vậy mình đi sớm một ngày, tối thứ Năm đi luôn. Nữ: Thứ Sáu em phải làm, xin nghỉ e là không được. Hay là đợi hết kỳ nghỉ rồi đi, ít người hơn. Nam: Cũng đúng, vậy cuối tuần sau nữa nhé.",
+   "vi": "Nam: Kỳ nghỉ dài này mình đi Hoa Liên nha? Nghe nói phong cảnh đẹp lắm. Nữ: Hay thì hay, nhưng dịp nghỉ dài vé tàu chắc chắn khó mua, lái xe thì lại kẹt xe. Nam: Vậy mình đi sớm một ngày, tối thứ Năm đi luôn. Nữ: Thứ Sáu em phải làm, xin nghỉ e là không được. Hay là đợi hết kỳ nghỉ rồi đi, ít người hơn. Nam: Cũng đúng, vậy cuối tuần sau nữa nha.",
    "questions": [
     {
      "q": "女的為什麼不能星期四晚上出發？",
@@ -788,7 +788,7 @@
    "type": "article",
    "title_vi": "Lối sống tối giản",
    "zh": "近年來，「極簡生活」在年輕人之間越來越流行。所謂極簡，並不是什麼都不買，而是只留下真正需要和喜愛的東西。支持者認為，東西少了，打掃的時間跟著減少，心情也比較輕鬆，還能把錢花在旅行或學習上。然而，也有人批評，極簡生活常常被商人拿來當作賣「設計感商品」的理由，反而讓人買得更多。由此可見，重要的不是形式，而是能不能想清楚自己真正需要什麼。",
-   "vi": "Những năm gần đây, \"sống tối giản\" ngày càng phổ biến trong giới trẻ. Tối giản không phải là không mua gì, mà là chỉ giữ lại những thứ thật sự cần và yêu thích. Người ủng hộ cho rằng đồ ít đi thì thời gian dọn dẹp giảm theo, tâm trạng cũng nhẹ nhõm hơn, còn có thể dùng tiền cho du lịch hay học tập. Tuy nhiên cũng có người phê phán rằng lối sống tối giản thường bị thương nhân lấy làm lý do bán \"sản phẩm có thiết kế\", ngược lại khiến người ta mua nhiều hơn. Từ đó có thể thấy, quan trọng không phải là hình thức mà là có nghĩ rõ được mình thật sự cần gì hay không.",
+   "vi": "Những năm gần đây, \"sống tối giản\" ngày càng phổ biến trong giới trẻ. Tối giản không phải là không mua gì, mà là chỉ giữ lại những thứ thật sự cần và yêu thích. Người ủng hộ cho rằng đồ ít đi thì thời gian dọn dẹp giảm theo, tâm trạng cũng nhẹ nhõm hơn, lại còn có thể dành tiền cho du lịch hay học tập. Tuy nhiên cũng có người phê phán rằng lối sống tối giản thường bị thương nhân lấy làm lý do bán \"sản phẩm có thiết kế\", ngược lại khiến người ta mua nhiều hơn. Từ đó có thể thấy, quan trọng không phải là hình thức mà là có nghĩ rõ được mình thật sự cần gì hay không.",
    "questions": [
     {
      "q": "根據文章，「極簡生活」是什麼意思？",
@@ -906,7 +906,7 @@
    "type": "article",
    "title_vi": "Thư bạn đọc",
    "zh": "編輯先生您好：\n我住的巷子最近開了一家二十四小時的娛樂場所，每天半夜都有客人在門口大聲聊天、抽菸，機車的聲音更是吵得讓人睡不著。我已經跟店家反映過好幾次，對方雖然每次都說會改善，情況卻一點也沒有好轉。我希望相關單位能出面處理，讓附近的居民能過正常的生活。\n一位失眠的讀者",
-   "vi": "Thưa ban biên tập: Con hẻm tôi ở gần đây mở một cơ sở giải trí 24 giờ, đêm nào cũng có khách đứng trước cửa nói chuyện to, hút thuốc, tiếng xe máy lại càng ồn đến mức không ngủ được. Tôi đã phản ánh với chủ quán nhiều lần, họ dù lần nào cũng nói sẽ cải thiện nhưng tình hình chẳng khá hơn chút nào. Tôi mong cơ quan liên quan ra mặt xử lý, để cư dân gần đó được sống bình thường. — Một độc giả mất ngủ",
+   "vi": "Thưa ban biên tập: Trong con hẻm tôi ở, gần đây mới mở một tụ điểm giải trí hoạt động 24 giờ, đêm nào cũng có khách đứng trước cửa nói chuyện lớn tiếng, hút thuốc, tiếng xe máy lại càng ồn đến mức không ai ngủ được. Tôi đã phản ánh với chủ quán nhiều lần, họ dù lần nào cũng nói sẽ cải thiện nhưng tình hình chẳng khá hơn chút nào. Tôi mong cơ quan liên quan ra mặt xử lý, để cư dân gần đó được sống bình thường. — Một độc giả mất ngủ",
    "questions": [
     {
      "q": "寫信的人為什麼不高興？",
@@ -1035,7 +1035,7 @@
    ],
    "answer": 2,
    "explain_vi": "給我一杯熱水就好.",
-   "vi": "Nam: Bạn uống cà phê hay trà? Nữ: Buổi tối uống cà phê tôi sẽ mất ngủ, cho tôi cốc nước nóng là được."
+   "vi": "Nam: Bạn uống cà phê hay trà? Nữ: Buổi tối uống cà phê tôi sẽ mất ngủ, cho tôi ly nước nóng là được."
   },
   {
    "id": "k05",
@@ -1116,7 +1116,7 @@
    ],
    "answer": 1,
    "explain_vi": "那我們去看電影好了.",
-   "vi": "Nữ: Cuối tuần đi leo núi không? Nam: Dự báo nói cuối tuần mưa to. Nữ: Vậy mình đi xem phim vậy."
+   "vi": "Nữ: Cuối tuần đi leo núi không? Nam: Dự báo nói cuối tuần mưa lớn. Nữ: Vậy thôi mình đi xem phim đi."
   },
   {
    "id": "k08",
@@ -1204,7 +1204,7 @@
    ],
    "answer": 1,
    "explain_vi": "將延後二十分鐘出發.",
-   "vi": "Thông báo: Tàu Tự Cường đi Cao Hùng do đoạn đường phía trước xảy ra sự cố sẽ khởi hành muộn 20 phút, mong quý khách thông cảm."
+   "vi": "Thông báo: Tàu Tự Cường đi Cao Hùng do đoạn đường phía trước xảy ra sự cố sẽ khởi hành trễ 20 phút, mong quý khách thông cảm."
   },
   {
    "id": "k12",
@@ -1235,7 +1235,7 @@
    ],
    "answer": 1,
    "explain_vi": "保固一年，我們免費幫您換新的.",
-   "vi": "Nam: Máy sấy tóc tôi mua ở cửa hàng tháng trước bị hỏng, đổi cái khác được không? Nữ: Anh có mang hóa đơn không? Nam: Có, đây. Nữ: Vâng, bảo hành một năm, chúng tôi đổi mới miễn phí cho anh."
+   "vi": "Nam: Máy sấy tóc tôi mua ở cửa hàng tháng trước bị hư, đổi cái khác được không? Nữ: Anh có mang hóa đơn không? Nam: Có, đây. Nữ: Dạ, bảo hành một năm, chúng tôi đổi mới miễn phí cho anh."
   },
   {
    "id": "k13",
@@ -1258,7 +1258,7 @@
    ],
    "answer": 1,
    "explain_vi": "閱讀的時間不夠.",
-   "vi": "Nữ: Bạn thấy kỳ thi lần này khó không? Nam: Nghe thì ổn, đọc không đủ thời gian, 5 câu cuối tôi toàn đoán."
+   "vi": "Nữ: Bạn thấy kỳ thi lần này khó không? Nam: Phần nghe thì tạm ổn, phần đọc không đủ thời gian, 5 câu cuối tôi toàn đánh lụi."
   },
   {
    "id": "k14",
@@ -1312,7 +1312,7 @@
    ],
    "answer": 1,
    "explain_vi": "會不會是誤會？",
-   "vi": "Nữ: Dạo này sao anh không nói chuyện với Tiểu Vương? Nam: Lần trước cậu ấy nói xấu tôi, bị tôi nghe thấy. Nữ: Có khi nào là hiểu lầm? Hôm đó thật ra cậu ấy nói về người khác."
+   "vi": "Nữ: Dạo này sao anh không nói chuyện với Tiểu Vương? Nam: Lần trước cậu ấy nói xấu tôi, tôi nghe được. Nữ: Có khi nào là hiểu lầm? Hôm đó thật ra cậu ấy nói về người khác."
   },
   {
    "id": "k16",
@@ -1331,7 +1331,7 @@
    ],
    "answer": 1,
    "explain_vi": "二十六度到二十八度之間.",
-   "vi": "Theo số liệu Cục Khí tượng, nhiệt độ trung bình mùa hè năm nay cao hơn năm ngoái 0,8 độ, lượng điện dùng cũng lập kỷ lục. Chuyên gia khuyên người dân để điều hòa ở 26–28 độ, vừa dễ chịu vừa tiết kiệm điện."
+   "vi": "Theo số liệu Cục Khí tượng, nhiệt độ trung bình mùa hè năm nay cao hơn năm ngoái 0,8 độ, lượng điện dùng cũng lập kỷ lục. Chuyên gia khuyên người dân để máy lạnh ở 26–28 độ, vừa dễ chịu vừa tiết kiệm điện."
   },
   {
    "id": "k17",
@@ -1381,7 +1381,7 @@
    ],
    "answer": 2,
    "explain_vi": "連一毛都沒有 = không có một xu.",
-   "vi": "Nam: Công ty bạn năm nay phát thưởng cuối năm chưa? Nữ: Đừng nhắc nữa, sếp nói năm nay kinh tế xấu, chỉ phát một tháng. Nam: Một tháng là khá rồi, công ty tôi đến một xu cũng không có."
+   "vi": "Nam: Công ty bạn năm nay phát thưởng cuối năm chưa? Nữ: Đừng nhắc nữa, sếp nói năm nay kinh tế khó khăn, chỉ phát một tháng. Nam: Một tháng là khá rồi, công ty tôi một xu cũng không có."
   },
   {
    "id": "k19",
@@ -1404,7 +1404,7 @@
    ],
    "answer": 1,
    "explain_vi": "乾脆設定自動轉帳算了.",
-   "vi": "Nữ: Nếu không nhờ anh nhắc, tôi suýt quên hôm nay là hạn cuối nộp tiền nhà. Nam: Tháng nào bạn cũng quên, dứt khoát cài chuyển khoản tự động cho xong."
+   "vi": "Nữ: Nếu không nhờ anh nhắc, tôi suýt quên hôm nay là hạn chót đóng tiền nhà. Nam: Tháng nào bạn cũng quên, thôi cài chuyển khoản tự động luôn cho rồi."
   },
   {
    "id": "k20",
@@ -1423,7 +1423,7 @@
    ],
    "answer": 1,
    "explain_vi": "來的人不如預期，但是…回饋都相當正面.",
-   "vi": "Hoạt động lần này tuy số người đến không như dự kiến nhưng phản hồi của người tham gia đều khá tích cực. Tôi cho rằng lần sau chỉ cần quảng bá sớm hơn, hiệu quả sẽ tốt hơn."
+   "vi": "Hoạt động lần này tuy số người đến không được như mong đợi nhưng phản hồi của người tham gia đều khá tích cực. Tôi cho rằng lần sau chỉ cần quảng bá sớm hơn, hiệu quả sẽ tốt hơn."
   },
   {
    "id": "k21",
@@ -1536,7 +1536,7 @@
    "id": "s14",
    "level": 3,
    "zh": "雖然工作很累，但是同事都很照顧我。",
-   "vi": "Tuy công việc rất mệt nhưng đồng nghiệp đều rất quan tâm tôi."
+   "vi": "Tuy công việc rất mệt nhưng đồng nghiệp ai cũng quan tâm, giúp đỡ tôi."
   },
   {
    "id": "s15",
