@@ -137,7 +137,7 @@
 ~ Người thứ hai áo trắng không dính một hạt cát, trong khi ngoài kia bão cát đã ba ngày. Chàng đặt lên quầy một thanh kiếm, rồi một thanh nữa, rồi rút từ tay áo ra con dao thứ ba, mỉm cười.
 ^ 1 18:10
 1 叨擾了。在下路過此地，聽聞這間客棧藏有一把「無名劍」。莫非掌櫃的，從來沒有人跟你提過這件事？ | Làm phiền rồi. Tại hạ đi ngang qua đây, nghe nói khách điếm này có cất một thanh "Vô Danh kiếm". Chẳng lẽ chưa từng có ai nhắc chuyện này với chưởng quầy?
-- 小店只藏酒，不藏劍。公子的衣服這麼乾淨，不像是路過的人。 | Tiểu điếm chỉ cất rượu, không cất kiếm. Áo công tử sạch thế này, không giống người đi ngang qua. | ……好眼力。在下的馬車，停在三里外。掌櫃的果然不簡單。 | …Nhãn lực tốt. Xe ngựa của tại hạ dừng cách đây ba dặm. Chưởng quầy quả nhiên không đơn giản.
+- 小店只藏酒，不藏劍。公子的衣服這麼乾淨，不像是路過的人。 | Tiểu điếm chỉ cất rượu, không cất kiếm. Áo công tử sạch vậy, không giống người đi ngang qua. | ……好眼力。在下的馬車，停在三里外。掌櫃的果然不簡單。 | …Nhãn lực tốt. Xe ngựa của tại hạ dừng cách đây ba dặm. Chưởng quầy quả nhiên không đơn giản.
 - 沒聽過。公子若知道，不妨先說說看，那把劍長什麼樣子？ | Chưa nghe bao giờ. Công tử nếu biết, chi bằng nói thử xem thanh kiếm đó trông ra sao? | 有趣，換你問我了。無鞘，無字，據說拔出來的人，都後悔了。 | Thú vị, giờ tới lượt ngươi hỏi ta. Không vỏ, không chữ, nghe nói ai rút ra cũng hối hận.
 - 有啊，就在廚房，我們每天都用它來切菜呢，公子要買嗎？ | Có chứ, ở trong bếp, ngày nào tụi ta cũng dùng nó thái rau, công tử muốn mua không? | 切菜？……掌櫃的，這種玩笑，外面那兩位聽見了，會當真的。 | Thái rau? …Chưởng quầy, câu đùa này mà hai vị ngoài kia nghe được là họ tưởng thật đó. | Khi chưa biết khách muốn gì, đừng để lộ hay bịa đặt.
 2 你好，我想找一把劍。聽說在你的店裡，是真的嗎？ | Chào ngươi, ta muốn tìm một thanh kiếm. Nghe nói ở trong quán của ngươi, có thật không?
@@ -159,7 +159,7 @@
 2 小姐，外面有三個客人。一個在屋頂上。你想怎麼辦？ | Tiểu thư, ngoài kia có ba vị khách. Một người ở trên mái nhà. Cô định thế nào?
 - 請他下來吃飯吧，外面很冷。 | Mời người ta xuống ăn cơm đi, ngoài trời lạnh lắm. | 好，我多煮一碗麵。 | Được, lão nấu thêm một tô mì.
 - 我不怕。您知道他是誰嗎？ | Ta không sợ. Bác biết đó là ai không? | 是個女人，很輕，很傷心。 | Là một nữ nhân, rất nhẹ, rất buồn.
-- 屋頂壞了嗎？明天修。 | Mái nhà hỏng à? Mai sửa. | 沒有壞，是有人！ | Không hỏng, là có người! | Có một vị khách đang ở trên mái nhà.
+- 屋頂壞了嗎？明天修。 | Mái nhà hư à? Mai sửa. | 沒有壞，是有人！ | Không hư, là có người! | Có một vị khách đang ở trên mái nhà.
 3 二十年前，我的眼睛還看得見。我最後看見的東西，就是那把劍。小姐，世上有些東西不是藏起來怕人偷，是藏起來怕人看。 | Hai mươi năm trước mắt lão còn nhìn được. Thứ cuối cùng lão nhìn thấy chính là thanh kiếm đó. Tiểu thư, trên đời có những thứ giấu đi không phải vì sợ bị trộm, mà vì sợ bị nhìn thấy.
 - 所以劍是真的，而您是為了它，才留在這裡切蘿蔔的。 | Vậy là thanh kiếm có thật, và vì nó nên bác mới ở lại đây thái củ cải. | 不。我是為了你爹留下的。他給我一把菜刀，說：「這把不會害人。」 | Không. Lão ở lại vì cha cô. Ông ấy đưa lão một con dao bếp, bảo: "Con dao này không hại người."
 - 您不用說是誰做的。我只想問，現在還痛嗎？ | Bác không cần nói ai đã làm. Ta chỉ muốn hỏi, giờ còn đau không? | ……下雪的時候。（他把一片蘿蔔放到你手裡）甜的，你嚐。 | …Lúc trời tuyết. (Ông đặt một lát củ cải vào tay cô) Ngọt đó, cô nếm đi.
@@ -281,10 +281,10 @@
 - 聽得到！外面在下雨嗎？ | Nghe được! Ngoài đó đang mưa à? | 對，下得很大。你們想聽嗎？ | Ừ, mưa to lắm. Các bạn muốn nghe không?
 - 聽得很清楚。我們有一個問題。 | Nghe rõ lắm. Chúng tôi có một vấn đề. | 我知道，是時間的問題，對吧？ | Tôi biết, vấn đề thời gian đúng không?
 - 我聽不到，你說什麼？ | Tôi không nghe được, anh nói gì? | 聽不到？那你怎麼回答我的？ | Không nghe được? Vậy sao bạn trả lời tôi? | Câu hỏi là có nghe được không.
-3 私底下說，長官們在吵要不要讓你們下來。有人說是機器壞了，有人說是別的。你們想聽官方的說法，還是我自己的？ | Nói riêng nha, các sếp đang cãi nhau xem có cho các bạn xuống không. Người thì bảo máy hỏng, người thì bảo là thứ khác. Các bạn muốn nghe cách nói chính thức hay của riêng tôi?
+3 私底下說，長官們在吵要不要讓你們下來。有人說是機器壞了，有人說是別的。你們想聽官方的說法，還是我自己的？ | Nói riêng nha, các sếp đang cãi nhau xem có cho các bạn xuống không. Người thì bảo máy hư, người thì bảo là thứ khác. Các bạn muốn nghe cách nói chính thức hay của riêng tôi?
 - 兩個都要。先說官方的，再說你自己的，不要混在一起。 | Cả hai. Nói cách chính thức trước, rồi tới của riêng anh, đừng trộn lẫn. | 官方：「儀器異常」。我自己：……那段聲音，像有人在數數。 | Chính thức: "thiết bị bất thường". Riêng tôi: …âm thanh đó giống như có ai đang đếm số.
-- 先聽你的。官方的，等一下我們在公文上會看到。 | Nghe của anh trước. Cách chính thức thì lát nữa chúng tôi sẽ thấy trên công văn. | 我覺得……不是壞掉。是有人，很有禮貌地，敲了一下門。 | Tôi thấy… không phải hỏng. Là có ai đó gõ cửa một cái, rất lịch sự.
-- 我們只聽官方的，你個人的想法請不要隨便亂說。 | Chúng tôi chỉ nghe cách chính thức, ý kiến cá nhân xin anh đừng nói linh tinh. | ……收到。官方說法：「儀器異常。」通話結束。 | …Rõ. Cách nói chính thức: "Thiết bị bất thường." Kết thúc cuộc gọi. | Người dưới mặt đất đang mạo hiểm chia sẻ thông tin thật.
+- 先聽你的。官方的，等一下我們在公文上會看到。 | Nghe của anh trước. Cách chính thức thì lát nữa chúng tôi sẽ thấy trên công văn. | 我覺得……不是壞掉。是有人，很有禮貌地，敲了一下門。 | Tôi thấy… không phải hư. Là có ai đó gõ cửa một cái, rất lịch sự.
+- 我們只聽官方的，你個人的想法請不要隨便亂說。 | Chúng tôi chỉ nghe cách chính thức, ý kiến cá nhân xin anh đừng nói bậy. | ……收到。官方說法：「儀器異常。」通話結束。 | …Rõ. Cách nói chính thức: "Thiết bị bất thường." Kết thúc cuộc gọi. | Người dưới mặt đất đang mạo hiểm chia sẻ thông tin thật.
 
 @saa5 xiaoba | Khoang điều khiển, đêm | Mười một phút âm thanh. | ok>saaA+2 ok>saaB+1 bad
 ~ Ba người và một chương trình cùng nghe. Mười một phút. Tiếng rè, rồi những nhịp đều đều: một, hai, ba… tới một trăm mười chín thì dừng. Sau đó lặp lại từ đầu, chậm hơn.
@@ -294,14 +294,14 @@
 - 要。用一樣的方法，從一數到一百一十九，再加一個一百二十。 | Có. Dùng đúng cách đó, đếm từ một tới một trăm mười chín, rồi thêm một trăm hai mươi. | 加一個……這樣他們就知道，有人在聽。發送中。 | Thêm một… vậy là họ biết có người đang nghe. Đang phát.
 - 先不要。把資料同時傳給地面，我們一起決定。這不是我們三個人的事。 | Khoan đã. Gửi dữ liệu cho mặt đất cùng lúc, chúng ta cùng quyết định. Đây không phải chuyện của riêng ba người. | 了解。這是今天第二次，你選了比較慢，但比較多人的那條路。 | Đã rõ. Đây là lần thứ hai trong hôm nay cậu chọn con đường chậm hơn nhưng đông người hơn.
 - 四十年前的東西了，應該只是機器還在自己動，不用理它。 | Đồ của bốn mươi năm trước rồi, chắc chỉ là máy còn tự chạy, kệ nó đi. | 也許是。可是機器，不會越數越慢。 | Có lẽ vậy. Nhưng máy móc thì không đếm mỗi lúc một chậm. | Tín hiệu có thể là lời cầu cứu, đừng gạt đi.
-2 有人在數數字。你聽，一、二、三……是誰？ | Có ai đang đếm số. Cậu nghe này, một, hai, ba… ai vậy?
+2 有人在數數字。你聽，一、二、三……是誰？ | Có ai đang đếm số. Cậu nghe nè, một, hai, ba… ai vậy?
 - 不知道。我們回答他，好不好？ | Không biết. Mình trả lời người đó nha? | 好。我們也來數。 | Được. Mình cũng đếm.
 - 從哪裡來的？你找得到嗎？ | Từ đâu tới? Cậu tìm ra được không? | 找到了。很遠，可是不是地球。 | Tìm ra rồi. Rất xa, nhưng không phải Trái Đất.
 - 我數學不好，你來數吧。 | Tôi kém toán, cậu đếm đi. | 不是考試，語晨。 | Có phải thi đâu, Ngữ Thần. | Tiểu Bát hỏi ai đang gửi tín hiệu.
 3 我有一個問題，不在我的任務裡：如果我也失聯四十年，有一天發出聲音，你希望聽到的人，做什麼？ | Tôi có một câu hỏi không nằm trong nhiệm vụ: nếu tôi cũng mất liên lạc bốn mươi năm, rồi một ngày phát ra âm thanh, cậu mong người nghe được sẽ làm gì?
 - 我希望他們先回一句：「我們聽到了，慢慢說。」 | Tôi mong họ đáp lại một câu trước đã: "Chúng tôi nghe thấy rồi, cứ từ từ nói." | 我要用這句回覆。這一次，不等命令。……語晨，謝謝你。 | Tôi sẽ dùng câu này để hồi đáp. Lần này không đợi lệnh. …Ngữ Thần, cảm ơn cậu.
 - 你不會失聯四十年，因為第一天我就會去找你。 | Cậu sẽ không mất liên lạc bốn mươi năm đâu, vì ngay ngày đầu tiên tôi đã đi tìm cậu rồi. | ……我的溫度，剛剛上升了零點三度。原因：不明。 | …Nhiệt độ của tôi vừa tăng không phẩy ba độ. Nguyên nhân: không rõ.
-- 你是程式，不會失聯，壞掉了我們再裝一個新的就好。 | Cậu là chương trình, không mất liên lạc đâu, hỏng thì chúng tôi cài cái mới là được. | 了解。……已經記錄。繼續播放訊號。 | Đã rõ. …Đã ghi lại. Tiếp tục phát tín hiệu. | Tiểu Bát đang hỏi về giá trị của chính mình.
+- 你是程式，不會失聯，壞掉了我們再裝一個新的就好。 | Cậu là chương trình, không mất liên lạc đâu, hư thì chúng tôi cài cái mới là được. | 了解。……已經記錄。繼續播放訊號。 | Đã rõ. …Đã ghi lại. Tiếp tục phát tín hiệu. | Tiểu Bát đang hỏi về giá trị của chính mình.
 
 @saaA dimian | Phòng liên lạc, nửa đêm | Một trăm hai mươi | Trạm Gia Nam phát đi con số cuối cùng. Im lặng một phút. Hai phút. Mười một phút. Rồi từ phía rất xa, có tiếng đáp lại, chậm rãi: "Một trăm hai mươi mốt."
 ^ 1 23:59

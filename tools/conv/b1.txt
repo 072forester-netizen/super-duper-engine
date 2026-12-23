@@ -18,7 +18,7 @@ m 味道還可以，可是等了快一個小時才上菜，下次我不會再來
 ! 味道還可以 nghĩa là vị ổn; điều khó chịu là 等了快一個小時.
 # b1-03 B1 d
 m 妳的報告寫完了沒有？明天就要交了。=Bạn viết xong báo cáo chưa? Mai phải nộp rồi.
-f 別提了，昨天電腦突然壞掉，我只好從頭再寫一次。=Đừng nhắc nữa, hôm qua máy tính tự nhiên hỏng, tôi đành viết lại từ đầu.
+f 別提了，昨天電腦突然壞掉，我只好從頭再寫一次。=Đừng nhắc nữa, hôm qua máy tính tự nhiên hư, tôi đành viết lại từ đầu.
 ? 這位小姐的報告怎麼了？=Báo cáo của cô ấy thế nào rồi?
 * 得重新寫=Phải viết lại
 - 已經交了=Nộp rồi
@@ -102,7 +102,7 @@ f 你怎麼不接我電話？我打了五通！=Sao anh không nghe máy? Em g�
 m 我在圖書館，手機關靜音，剛剛才看到。=Anh ở thư viện, điện thoại để im lặng, vừa mới thấy.
 ? 這位先生為什麼沒接電話？=Sao anh ấy không nghe máy?
 * 他沒聽到手機響=Không nghe thấy chuông
-- 他的手機壞了=Điện thoại hỏng
+- 他的手機壞了=Điện thoại hư
 - 他不想跟她說話=Không muốn nói chuyện với cô
 - 他忘了帶手機=Quên mang điện thoại
 ! 關靜音 = để chế độ im lặng nên không nghe thấy.

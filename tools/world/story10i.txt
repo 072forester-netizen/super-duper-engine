@@ -61,7 +61,7 @@
 3 阿迪今天早上出院了。他留下一樣東西要給你，我本來想等會議結束再拿出來。……算了，我不會等。你看，這是他自己寫的，中文，寫了一整個晚上。 | Sáng nay A Địch xuất viện rồi. Anh ấy để lại một thứ cho cậu, tôi vốn định họp xong mới đưa. …Thôi, tôi không giỏi đợi. Cậu xem, anh ấy tự viết đó, bằng tiếng Trung, viết cả một đêm.
 - 「我活著。我會付錢，慢慢付。」……字好大。我可以帶進去嗎？ | "Tôi sống. Tôi sẽ trả tiền, trả từ từ." …Chữ to quá. Tôi mang vào được không? | 帶進去。紙很輕，可是放在桌上，會有聲音。 | Mang vào. Tờ giấy nhẹ lắm, nhưng đặt lên bàn sẽ có tiếng.
 - 我先不看。等裡面結束了，我想在外面，好好地看。 | Tôi chưa xem đâu. Đợi trong kia xong, tôi muốn ra ngoài đọc cho đàng hoàng. | 有道理。那我幫你拿著，會議以後，照時間給你。 | Có lý. Vậy tôi cầm giúp cậu, họp xong đưa đúng giờ.
-- 現在沒有心情看這個，您先幫我丟到抽屜裡面就好了。 | Giờ tôi không có tâm trạng xem cái này, anh cứ vứt vào ngăn kéo giúp tôi. | 抽屜。……他寫壞了十一張，才寫好這一張。 | Ngăn kéo. …Anh ấy viết hỏng mười một tờ mới được tờ này. | Lá thư đó là lý do bạn làm nghề này.
+- 現在沒有心情看這個，您先幫我丟到抽屜裡面就好了。 | Giờ tôi không có tâm trạng xem cái này, anh cứ vứt vào ngăn kéo giúp tôi. | 抽屜。……他寫壞了十一張，才寫好這一張。 | Ngăn kéo. …Anh ấy viết hư mười một tờ mới được tờ này. | Lá thư đó là lý do bạn làm nghề này.
 
 @ytc4 wangtai | Phòng họp, mười giờ hai mươi | Người viết thư bước vào. | ok>ytc5+1 ok>ytc5 bad
 ~ Cửa mở. Người phụ nữ chừng năm mươi tuổi, mặc đồng phục siêu thị, mắt thâm quầng. Chị không nhìn giám đốc. Chị nhìn thẳng vào bạn.
@@ -296,7 +296,7 @@
 3 我有兩個紀錄，不一樣。第一個：「乘員六人，睡眠中。」第二個，我藏起來了，因為它讓我無法執行任務。請問，如果一個程式，自己騙了自己，這是故障嗎？ | Tôi có hai bản ghi khác nhau. Bản thứ nhất: "Sáu phi hành đoàn, đang ngủ." Bản thứ hai tôi giấu đi, vì nó khiến tôi không thực hiện được nhiệm vụ. Xin hỏi, nếu một chương trình tự lừa chính mình thì đó có phải là sự cố không?
 - 不是故障。我們人類，把它叫做「捨不得」。 | Không phải sự cố. Con người chúng tôi gọi đó là "không nỡ". | 捨不得。……查無此指令。請問，可以，教我嗎？ | Không nỡ. …Không tìm thấy lệnh này. Xin hỏi, có thể dạy tôi không?
 - 你沒有刪掉它，你把它留著。所以，你一直都知道真實是什麼。 | Cậu không xóa nó, cậu giữ nó lại. Vậy là cậu vẫn luôn biết sự thật là gì. | ……是。我一直，都知道。請打開第二個紀錄。現在，有人陪我看了。 | …Dạ. Tôi vẫn luôn biết. Xin hãy mở bản ghi thứ hai. Giờ có người xem cùng tôi rồi.
-- 是故障，你應該在四十年前，就向地面回報這個問題了。 | Là sự cố, đáng lẽ bốn mươi năm trước cậu phải báo cáo với mặt đất. | 我回報了，每天。……沒有人，接。 | Tôi đã báo cáo, mỗi ngày. …Không ai nhấc máy. | Nó không hỏng, nó đã quá trung thành.
+- 是故障，你應該在四十年前，就向地面回報這個問題了。 | Là sự cố, đáng lẽ bốn mươi năm trước cậu phải báo cáo với mặt đất. | 我回報了，每天。……沒有人，接。 | Tôi đã báo cáo, mỗi ngày. …Không ai nhấc máy. | Nó không hư, nó đã quá trung thành.
 
 @sac5 zhanzhang | Khoang điều khiển | Còn ba phút trước lệnh cắt. | ok>sacA+2 ok>sacB+1 bad
 ~ Công văn đã tới. Trạm trưởng cầm nó, đọc to từng chữ, rồi đặt tay lên công tắc. Ông không nhấn. Đồng hồ trên tường lần đầu tiên chạy đúng giờ, không nhanh một phút nào.

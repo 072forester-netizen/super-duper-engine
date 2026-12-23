@@ -30,7 +30,7 @@ CH['an2'] = dict(start='p1', nodes=dict(
    O('off', '不要問，這是祕密。', 'Đừng hỏi, đây là bí mật.', 'p6', r=('喔，OK……需要幫忙再跟我說啊。', 'Ồ, OK… cần giúp thì nói mình nha.'), why='不要問 rất gắt. Chưa muốn kể thì nói 不好意思，現在不太方便說.'),
    O('bad', '這本書很好看。', 'Cuốn sách này hay lắm.', r=('這是書喔？我覺得比較像日記耶。', 'Đây là sách hả? Mình thấy giống nhật ký hơn.'), why='書 là sách in để đọc, 筆記本 là sổ ghi chép, 日記 là nhật ký.')],
    alt=('eA', '欸，你手機裡這張照片，是誰的筆記本啊？', 'Ê, tấm ảnh trong điện thoại bạn là cuốn sổ của ai vậy?'), nat=('不是，之前的房客留的，我想還給她。', '之前的 và 留的 ngắn hơn 以前的……留下來的.')),
- p6=T('xiang', CONG, '欸欸，你看！這一頁寫著「台南，孔廟旁邊的書店」！', 'Ê ê, nhìn này! Trang này ghi "Đài Nam, tiệm sách cạnh Khổng Miếu"!', 'Bàn xem nên làm gì.', [
+ p6=T('xiang', CONG, '欸欸，你看！這一頁寫著「台南，孔廟旁邊的書店」！', 'Ê ê, nhìn nè! Trang này ghi "Đài Nam, tiệm sách cạnh Khổng Miếu"!', 'Bàn xem nên làm gì.', [
    O('ok', '你可以幫我查一下那家書店的電話嗎？', 'Bạn tra giúp mình số điện thoại tiệm sách đó được không?', 'p7', r=('等我一下，我查查看……有了！你要自己打嗎？', 'Chờ mình chút, để mình tra… có rồi! Bạn tự gọi nha?')),
    O('ok', '你覺得我應該怎麼做？', 'Bạn thấy mình nên làm gì?', 'p7', r=('欸，等等！先打電話問問看，不要直接跑去啦。', 'Ê, khoan! Gọi điện hỏi thử trước, đừng chạy thẳng tới đó.')),
    O('bad', '我現在就坐計程車去台南。', 'Mình bắt taxi đi Đài Nam ngay bây giờ.', r=('從台北坐計程車？太貴了吧！坐高鐵比較快啦。', 'Đi taxi từ Đài Bắc á? Mắc quá trời! Đi tàu cao tốc nhanh hơn.'), why='Câu đúng ngữ pháp, nhưng Đài Bắc cách Đài Nam khoảng 300 km. Đi xa dùng 高鐵 hoặc 火車.')],
@@ -60,11 +60,11 @@ CH['an2'] = dict(start='p1', nodes=dict(
    O('ok', '好，我知道了，瓶子和紙我會分開。', 'Dạ, cháu biết rồi, chai lọ và giấy cháu sẽ để riêng.', 'p12', r=('哎唷，很好很好！比以前的房客還認真。', 'Ui cha, tốt lắm, tốt lắm! Còn chịu khó hơn người thuê trước.')),
    O('bad', '全部一起丟比較快。', 'Vứt chung hết cho nhanh ạ.', r=('不行不行！會被罰錢的啦！', 'Không được, không được! Bị phạt tiền đó!'), why='回收要分開 là phải tách đồ tái chế. 被罰錢 = bị phạt tiền.')],
    nat=('專用垃圾袋哪裡有賣？', '哪裡有賣 (ở đâu có bán) rất hay dùng khi hỏi mua đồ.')),
- p12=T('lian', 'Điện thoại', '喂？……對不起，這麼晚打給你。我是何小蓮。是你……找我嗎？', 'A lô?… Xin lỗi, trễ thế này còn gọi cho em. Chị là Hà Tiểu Liên. Là em… tìm chị à?', 'Bạn chỉ có một cơ hội để nói. Chọn điều muốn nói trước.', [
+ p12=T('lian', 'Điện thoại', '喂？……對不起，這麼晚打給你。我是何小蓮。是你……找我嗎？', 'A lô?… Xin lỗi, trễ vậy còn gọi cho em. Chị là Hà Tiểu Liên. Là em… tìm chị à?', 'Bạn chỉ có một cơ hội để nói. Chọn điều muốn nói trước.', [
    O('ok', '有一位老先生，每個星期五都在咖啡館等您。', 'Có một ông cụ, thứ Sáu nào cũng ngồi ở quán cà phê chờ chị.', 'eE', rel=3),
    O('ok', '您方便的話，我想去台南跟您見面。', 'Nếu chị tiện, em muốn xuống Đài Nam gặp chị.', 'eF', rel=2),
    O('off', '您為什麼五年都不回來？', 'Sao năm năm chị không về?', r=('……對不起。這件事，我不想在電話裡說。', '…Xin lỗi. Chuyện này, chị không muốn nói qua điện thoại.'), why='Hỏi thẳng như trách móc khiến người ta khép lại. Hãy nói điều bạn biết, để chị ấy tự quyết định.', rel=-1)],
-   nar='Gần nửa đêm, điện thoại rung. Một số lạ, mã vùng Đài Nam.', alt=('nhan', '喂？……對不起，這麼晚打給你。同事說，你找到了……我的筆記本？', 'A lô?… Xin lỗi, trễ thế này còn gọi cho em. Đồng nghiệp nói, em tìm thấy… cuốn sổ của chị?'),
+   nar='Gần nửa đêm, điện thoại rung. Một số lạ, mã vùng Đài Nam.', alt=('nhan', '喂？……對不起，這麼晚打給你。同事說，你找到了……我的筆記本？', 'A lô?… Xin lỗi, trễ vậy còn gọi cho em. Đồng nghiệp nói, em tìm thấy… cuốn sổ của chị?'),
    nat=('有位老先生每個星期五都在等您。', '有位…… là cách nói gọn của 有一位…….')),
  eE=E('lian', 'Điện thoại', '……他還在等？我以為……爸爸早就不想見我了。', '…Ông ấy vẫn chờ à? Chị cứ tưởng… ba đã không muốn gặp chị từ lâu rồi.', 'Hóa ra là hai cha con', 'Đầu dây bên kia im lặng, rồi có tiếng khóc rất nhỏ. Ngày xưa hai cha con cãi nhau, ai cũng nghĩ người kia còn giận.'),
  eF=E('lian', 'Điện thoại', '……好。星期六下午三點，我在書店……等你。', '…Được. Ba giờ chiều thứ Bảy, chị ở tiệm sách… chờ em.', 'Một cuộc hẹn ở Đài Nam', 'Bạn ghi giờ hẹn vào lòng bàn tay. Chị ấy cúp máy rất nhanh, như sợ mình sẽ đổi ý.')))

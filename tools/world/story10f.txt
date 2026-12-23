@@ -19,7 +19,7 @@
 = ytaA | 沒有證件，沒有手機，問他名字也不回答。先登記成「無名氏」。左邊肋骨有瘀青，臉色發白，一直說「沒事」。這兩個字，我們早上才講過吧？你想到什麼？ | Không giấy tờ, không điện thoại, hỏi tên cũng không trả lời. Cứ ghi tạm là "người vô danh". Sườn trái bầm tím, mặt tái, cứ nói "không sao". Hai chữ này sáng nọ mình vừa nói với nhau ha? Em nghĩ tới gì?
 - 左邊是脾臟，可能內出血。我先量血壓、打點滴，同時通知醫師。 | Bên trái là lá lách, có thể chảy máu trong. Em đo huyết áp, truyền dịch trước, đồng thời báo bác sĩ. | 對。九十、五十五，心跳一百二十八。推進去，現在。 | Đúng. Chín mươi trên năm mươi lăm, nhịp tim một trăm hai mươi tám. Đẩy vào, ngay bây giờ.
 - 他說的「沒事」，跟陳阿姨一樣。我不相信，先送急救區。 | Cái "không sao" của anh ấy giống hệt bà Trần. Em không tin, đưa vào khu cấp cứu trước. | 好。你的耳朵，比上個禮拜靈了。血壓在掉，快。 | Tốt. Tai em thính hơn tuần trước rồi. Huyết áp đang tụt, nhanh.
-- 沒有證件就沒辦法掛號，先請他到外面等，我打電話問警察。 | Không giấy tờ thì không đăng ký khám được, mời anh ấy ra ngoài đợi, để em gọi hỏi công an. | 等？你量過他的血壓了嗎？去量，然後再把這句話說一次。 | Đợi? Em đo huyết áp cho anh ta chưa? Đi đo đi, rồi nói lại câu đó một lần nữa. | Không có giấy tờ vẫn phải được cấp cứu.
+- 沒有證件就沒辦法掛號，先請他到外面等，我打電話問警察。 | Không giấy tờ thì không đăng ký khám được, mời anh ấy ra ngoài đợi, để em gọi hỏi cảnh sát. | 等？你量過他的血壓了嗎？去量，然後再把這句話說一次。 | Đợi? Em đo huyết áp cho anh ta chưa? Đi đo đi, rồi nói lại câu đó một lần nữa. | Không có giấy tờ vẫn phải được cấp cứu.
 2 這個人沒有證件，也不說名字。他的肚子很痛。你先做什麼？ | Người này không có giấy tờ, cũng không nói tên. Bụng anh ấy đau lắm. Em làm gì trước?
 = ytaA | 又來一個說「沒事」的。他沒有證件，也不說名字。你先做什麼？ | Lại thêm một người nói "không sao". Anh ấy không có giấy tờ, cũng không nói tên. Em làm gì trước?
 - 先量血壓，名字等一下再問。 | Đo huyết áp trước, tên lát nữa hỏi. | 對，身體先說話。 | Đúng, để cơ thể nói trước.
@@ -42,7 +42,7 @@
 - 很危險的時候，可以先開刀。 | Lúc rất nguy hiểm thì được mổ trước. | 對。你把時間寫下來。 | Đúng. Cậu ghi giờ lại.
 - 我去試試看，跟他說明。 | Để tôi thử giải thích với anh ấy. | 好，你有十五分鐘。 | Được, cậu có mười lăm phút.
 - 沒關係，我幫他簽我的名字。 | Không sao, tôi ký tên tôi thay anh ấy. | 不行，你不是他的家人。 | Không được, cậu không phải người nhà anh ta. | Không được tự ý ký thay bệnh nhân.
-3 十年前我第一次遇到無名氏。我救了他，他半夜把點滴拔掉，跑了。三天以後，警察來問我認不認識一個人。所以，會開刀，只算做了一半。你懂嗎？ | Mười năm trước lần đầu tôi gặp một người vô danh. Tôi cứu anh ta, nửa đêm anh ta rút dây truyền, bỏ trốn. Ba hôm sau công an tới hỏi tôi có nhận ra một người không. Cho nên biết mổ mới chỉ là làm được một nửa. Cậu hiểu không?
+3 十年前我第一次遇到無名氏。我救了他，他半夜把點滴拔掉，跑了。三天以後，警察來問我認不認識一個人。所以，會開刀，只算做了一半。你懂嗎？ | Mười năm trước lần đầu tôi gặp một người vô danh. Tôi cứu anh ta, nửa đêm anh ta rút dây truyền, bỏ trốn. Ba hôm sau cảnh sát tới hỏi tôi có nhận ra một người không. Cho nên biết mổ mới chỉ là làm được một nửa. Cậu hiểu không?
 - 懂。另外一半，是讓他相信，他可以留下來。 | Tôi hiểu. Nửa còn lại là khiến anh ấy tin rằng mình được phép ở lại. | 對。前一半歸我，後一半歸你。去。 | Đúng. Nửa đầu của tôi, nửa sau của cậu. Đi đi.
 - 那個人，您現在還記得他的臉嗎？ | Người đó, giờ anh còn nhớ mặt không? | 我記得他拔掉點滴以後，把管子折得很整齊。……去吧，十三分鐘。 | Tôi nhớ sau khi rút kim, anh ta cuộn dây lại rất gọn. …Đi đi, còn mười ba phút.
 - 他自己要跑，那是他的選擇，醫師您已經盡到責任了。 | Anh ta tự bỏ trốn, đó là lựa chọn của anh ta, bác sĩ đã làm hết trách nhiệm rồi. | 選擇。一個人只剩下一扇窗的時候，跳出去叫做選擇嗎？ | Lựa chọn. Khi một người chỉ còn lại một cái cửa sổ, nhảy ra ngoài có gọi là lựa chọn không? | Bác sĩ đang nói vì sao niềm tin quan trọng như ca mổ.
@@ -51,7 +51,7 @@
 ~ Danh sách phiên dịch tình nguyện của bệnh viện có mười một cái tên. Mười người đầu không bắt máy. Người thứ mười một nhấc máy ngay hồi chuông đầu, giọng nhỏ, vì bên cạnh có một bà cụ đang ngủ.
 ^ 2 2:20
 1 喂？我是妮娜，印尼翻譯。你說那個人只會說「沒事」？他手上有沒有一條紅色的繩子？那是我們那邊，媽媽給孩子綁的。你要我先跟他說什麼？ | Alô? Tôi là Nina, phiên dịch tiếng Indonesia. Anh bảo người đó chỉ biết nói "không sao"? Trên tay anh ấy có sợi dây đỏ không? Ở vùng tôi, mẹ hay buộc cho con. Anh muốn tôi nói gì với anh ấy trước?
-- 有，左手。請先跟他說：「這裡只有醫生，沒有警察。」 | Có, tay trái. Nhờ chị nói trước: "Ở đây chỉ có bác sĩ, không có công an." | 好。……（她說了一句，那個男人的眼睛第一次看著電話）他在聽！再說！ | Được. …(Chị nói một câu, lần đầu tiên người đàn ông nhìn vào điện thoại) Anh ấy đang nghe! Nói tiếp đi!
+- 有，左手。請先跟他說：「這裡只有醫生，沒有警察。」 | Có, tay trái. Nhờ chị nói trước: "Ở đây chỉ có bác sĩ, không có cảnh sát." | 好。……（她說了一句，那個男人的眼睛第一次看著電話）他在聽！再說！ | Được. …(Chị nói một câu, lần đầu tiên người đàn ông nhìn vào điện thoại) Anh ấy đang nghe! Nói tiếp đi!
 - 請告訴他，肚子裡在流血，要開刀，開完會好。慢慢說，讓他問問題。 | Nhờ chị nói trong bụng anh ấy đang chảy máu, phải mổ, mổ xong sẽ khỏi. Nói từ từ, để anh ấy hỏi. | 他問：「要多少錢？」……他問的第一句，是錢。 | Anh ấy hỏi: "Bao nhiêu tiền?" …Câu đầu tiên anh ấy hỏi là tiền.
 - 請你叫他趕快簽名，我們沒有時間跟他解釋那麼多了。 | Chị bảo anh ấy ký nhanh đi, chúng tôi không có thời gian giải thích nhiều. | 他現在一直搖頭……你的聲音，他聽得懂。不是意思，是聲音。 | Anh ấy cứ lắc đầu… Giọng của anh thì anh ấy hiểu được đó. Không phải ý, mà là giọng. | Người đang sợ cần nghe rằng mình an toàn.
 2 你好，我會說印尼話。我可以幫忙。他叫什麼名字？ | Chào anh, tôi nói được tiếng Indonesia. Tôi giúp được. Anh ấy tên gì?
@@ -75,7 +75,7 @@
 - 要等醫生說可以。你會痛嗎？ | Phải đợi bác sĩ cho phép. Anh có đau không? | 一點點。沒關係。 | Một chút. Không sao.
 - 可以啊，冰箱裡還有兩瓶啤酒。 | Được chứ, trong tủ lạnh còn hai chai bia. | 啤酒？剛剛開刀，可以喝？ | Bia? Vừa mổ xong uống được à? | Mới mổ xong chưa được uống nước, càng không được uống bia.
 3 我弟弟……十九歲。還在那裡。那個地方，高，沒有繩子。我掉下來，大家說：「不要叫醫生，叫醫生，大家都完了。」我一直想，下一個，是他。 | Em trai tôi… mười chín tuổi. Vẫn ở đó. Chỗ đó cao, không có dây. Tôi té xuống, mọi người nói: "Đừng gọi bác sĩ, gọi bác sĩ là chết cả lũ." Tôi cứ nghĩ, người tiếp theo là nó.
-- 我不能自己決定，可是醫院有社工，專門幫這種忙。我陪你一起跟她說。 | Tôi không tự quyết được, nhưng bệnh viện có nhân viên xã hội chuyên giúp chuyện này. Tôi cùng anh nói với cô ấy. | 社工……不是警察？……好。你在，我說。 | Nhân viên xã hội… không phải công an? …Được. Anh ở đây thì tôi nói.
+- 我不能自己決定，可是醫院有社工，專門幫這種忙。我陪你一起跟她說。 | Tôi không tự quyết được, nhưng bệnh viện có nhân viên xã hội chuyên giúp chuyện này. Tôi cùng anh nói với cô ấy. | 社工……不是警察？……好。你在，我說。 | Nhân viên xã hội… không phải cảnh sát? …Được. Anh ở đây thì tôi nói.
 - 你弟弟叫什麼，你可以先不說。先告訴我，他今天早上也上去了嗎？ | Em trai anh tên gì chưa cần nói. Nói tôi nghe trước, sáng nay cậu ấy cũng leo lên đó à? | （他看著時鐘，九點）……已經，上去了。拜託你。快。 | (Anh nhìn đồng hồ, chín giờ) …Lên, rồi. Xin anh. Nhanh.
 - 這個我幫不上忙，你先把身體養好，別的事以後再說吧。 | Chuyện này tôi không giúp được, anh cứ dưỡng sức đã, chuyện khác tính sau. | ……以後。……我們掉下來，都是「以後」。 | …Sau này. …Tụi tôi té xuống, đều là "sau này". | Một người khác đang gặp nguy hiểm ngay lúc này.
 
@@ -202,7 +202,7 @@
 3 當年我也是他的徒弟。我看見了不該看的，他沒有殺我，只拿走了我的眼睛，還說：「這是仁慈。」小姐，我二十年沒恨，不是因為我大方，是因為你爹讓我每天都很忙。 | Năm xưa lão cũng là đồ đệ của hắn. Lão nhìn thấy điều không nên thấy, hắn không giết, chỉ lấy đi đôi mắt lão, còn bảo: "Đây là nhân từ." Tiểu thư, hai mươi năm lão không hận, chẳng phải vì lão rộng lượng, mà vì cha cô bắt lão ngày nào cũng bận.
 - 那三天後，請您把看見的說出來。這次，我們都在旁邊。 | Vậy ba ngày nữa, xin bác nói ra điều mình đã thấy. Lần này tụi ta đều ở bên cạnh. | ……二十年，我每天切蘿蔔，就是在練，說那句話的時候，手不要抖。 | …Hai mươi năm, ngày nào lão cũng thái củ cải, chính là để luyện cho lúc nói câu đó tay không run.
 - 我爹是怕您有空去恨。……他也讓我從小洗碗，洗到睡著。 | Cha ta sợ bác rảnh để mà hận. …Ông cũng bắt ta rửa chén từ nhỏ, rửa tới ngủ gật. | 哈！他也怕你。他說，這孩子的脾氣，拿劍會是天下第一。 | Ha! Ông ấy cũng sợ cô. Ông bảo, tính khí con bé này mà cầm kiếm thì thành đệ nhất thiên hạ.
-- 您怎麼到現在才說呢？早點說，我們今天就不會這麼被動了。 | Sao tới giờ bác mới nói? Nói sớm thì hôm nay mình đâu bị động thế này. | 早說。……小姐，有些話，不是不說，是說出來就會死人。 | Nói sớm. …Tiểu thư, có những lời không phải không muốn nói, mà nói ra là có người chết. | Ông đã mang bí mật đó suốt hai mươi năm.
+- 您怎麼到現在才說呢？早點說，我們今天就不會這麼被動了。 | Sao tới giờ bác mới nói? Nói sớm thì hôm nay mình đâu bị động vậy. | 早說。……小姐，有些話，不是不說，是說出來就會死人。 | Nói sớm. …Tiểu thư, có những lời không phải không muốn nói, mà nói ra là có người chết. | Ông đã mang bí mật đó suốt hai mươi năm.
 
 @kibA baiyi | Đại sảnh, canh ba | Áo trắng nhuộm chàm | Công tử áo trắng bước vào, trên người mặc bộ quần áo phụ bếp màu chàm. Bộ áo trắng gấp gọn trên tay, trên cùng là tấm lệnh bài của sư môn.
 ^ 5 0:30
@@ -231,10 +231,10 @@
 @sab1 xiaoba | Khoang điều khiển, sáng | Con số tụt chậm. | ok>sab2+1 ok>sab3 bad
 ~ Ba ngày sau tín hiệu đếm số. Còn mười sáu ngày nữa trạm trưởng về nhà. Tiểu Bát hạ giọng xuống đúng hai nấc, việc mà nó chỉ làm khi không muốn ai hoảng sợ.
 ^ 1 7:00
-1 語晨，請先坐下。艙內氧氣濃度從百分之二十一，降到百分之十九點三。照這樣下去，我們只剩十一個小時。我已經檢查過維修紀錄，機器並沒有故障。你要先叫醒大家，還是先找原因？ | Ngữ Thần, xin ngồi xuống đã. Nồng độ oxy trong khoang giảm từ hai mươi mốt phần trăm xuống mười chín phẩy ba. Cứ đà này chúng ta chỉ còn mười một tiếng. Tôi đã xem lại nhật ký bảo trì, máy không hỏng. Cậu gọi mọi người dậy trước hay tìm nguyên nhân trước?
-= saaA | 語晨，請先坐下。從它回答「一百二十一」的那一刻起，氧氣就開始下降，現在是百分之十九點三。照這樣下去，我們只剩十一個小時。機器沒有故障。要先叫醒大家，還是先找原因？ | Ngữ Thần, xin ngồi xuống đã. Từ khoảnh khắc nó đáp "một trăm hai mươi mốt", oxy bắt đầu giảm, giờ còn mười chín phẩy ba phần trăm. Cứ đà này chúng ta chỉ còn mười một tiếng. Máy không hỏng. Gọi mọi người dậy trước hay tìm nguyên nhân trước?
+1 語晨，請先坐下。艙內氧氣濃度從百分之二十一，降到百分之十九點三。照這樣下去，我們只剩十一個小時。我已經檢查過維修紀錄，機器並沒有故障。你要先叫醒大家，還是先找原因？ | Ngữ Thần, xin ngồi xuống đã. Nồng độ oxy trong khoang giảm từ hai mươi mốt phần trăm xuống mười chín phẩy ba. Cứ đà này chúng ta chỉ còn mười một tiếng. Tôi đã xem lại nhật ký bảo trì, máy không hư. Cậu gọi mọi người dậy trước hay tìm nguyên nhân trước?
+= saaA | 語晨，請先坐下。從它回答「一百二十一」的那一刻起，氧氣就開始下降，現在是百分之十九點三。照這樣下去，我們只剩十一個小時。機器沒有故障。要先叫醒大家，還是先找原因？ | Ngữ Thần, xin ngồi xuống đã. Từ khoảnh khắc nó đáp "một trăm hai mươi mốt", oxy bắt đầu giảm, giờ còn mười chín phẩy ba phần trăm. Cứ đà này chúng ta chỉ còn mười một tiếng. Máy không hư. Gọi mọi người dậy trước hay tìm nguyên nhân trước?
 - 先叫醒大家。三個人找，比一個人快；而且他們有權利知道。 | Gọi mọi người dậy trước. Ba người tìm nhanh hơn một người; hơn nữa họ có quyền được biết. | 同意。我用鳥叫聲叫醒他們，以免心跳太快，多用氧氣。 | Đồng ý. Tôi sẽ đánh thức họ bằng tiếng chim, để tim khỏi đập nhanh mà tốn thêm oxy.
-- 機器沒壞，氧氣卻變少，那就是有地方多用了。把每一艙的流量列給我。 | Máy không hỏng mà oxy ít đi, vậy là có chỗ dùng nhiều lên. Liệt kê lưu lượng từng khoang cho tôi. | 正在列。……奇怪。八個艙，數字加起來，少了一塊。 | Đang liệt kê. …Lạ thật. Tám khoang cộng lại vẫn thiếu mất một phần.
+- 機器沒壞，氧氣卻變少，那就是有地方多用了。把每一艙的流量列給我。 | Máy không hư mà oxy ít đi, vậy là có chỗ dùng nhiều lên. Liệt kê lưu lượng từng khoang cho tôi. | 正在列。……奇怪。八個艙，數字加起來，少了一塊。 | Đang liệt kê. …Lạ thật. Tám khoang cộng lại vẫn thiếu mất một phần.
 - 十一個小時還很久，我先喝杯咖啡，等數字更低一點再說吧。 | Mười một tiếng còn lâu, tôi uống ly cà phê đã, đợi con số thấp thêm chút rồi tính. | 提醒您：煮一杯咖啡，需要四分鐘的電。您，有點不像您。 | Nhắc cậu: pha một ly cà phê tốn bốn phút điện. Cậu hơi không giống cậu. | Thiếu oxy phải xử lý ngay và báo cho cả đội.
 2 語晨，氧氣變少了！我們只剩十一個小時。怎麼辦？ | Ngữ Thần, oxy ít đi rồi! Chúng ta chỉ còn mười một tiếng. Làm sao đây?
 = saaA | 語晨，那個聲音回答以後，氧氣就變少了！只剩十一個小時。怎麼辦？ | Ngữ Thần, từ lúc giọng đó trả lời, oxy cứ ít đi! Chỉ còn mười một tiếng. Làm sao đây?

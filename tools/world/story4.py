@@ -3,7 +3,7 @@ TRO, PK, NH, CHO, PHO, SMS, DT, VP = 'Nhà trọ', 'Phòng khám', 'Ngân hàng'
 
 # ---------------------------------------------------------------- 1. Khám bệnh
 CH['song1'] = dict(start='k1', nodes=dict(
- k1=T('lin', TRO, '哎唷，都九點了，你怎麼還在睡？臉這麼紅，是不是發燒了啊？', 'Ui cha, chín giờ rồi, sao cháu còn ngủ? Mặt đỏ thế kia, có phải sốt rồi không?', 'Nói cho cô biết bạn thấy thế nào.', [
+ k1=T('lin', TRO, '哎唷，都九點了，你怎麼還在睡？臉這麼紅，是不是發燒了啊？', 'Ui cha, chín giờ rồi, sao cháu còn ngủ? Mặt đỏ vậy, có phải sốt rồi không?', 'Nói cho cô biết bạn thấy thế nào.', [
    OK('我頭很痛，喉嚨也不舒服。', 'Cháu đau đầu lắm, họng cũng khó chịu.', 'k2', ('哎唷，一定是感冒了啦！', 'Ui cha, chắc chắn là cảm rồi!'), rel=2),
    OK('好像有一點發燒，全身沒有力氣。', 'Hình như cháu hơi sốt, cả người không có sức.', 'k2', ('發燒還不說！阿姨去拿體溫計！', 'Sốt mà không nói! Cô đi lấy nhiệt kế!')),
    BAD('我的頭很大。', 'Đầu cháu to lắm.', ('哎唷，頭大？是頭痛吧？', 'Ui cha, đầu to? Là đau đầu chứ?'), '頭很大 là đầu to, hoặc bóng gió "nhức đầu vì chuyện rắc rối". Đau đầu là 頭痛.')],
@@ -73,7 +73,7 @@ CH['song2'] = dict(start='l1', nodes=dict(
    OFF('好，我馬上去，要按什麼？', 'Dạ, tôi đi ngay, phải bấm gì ạ?', ('很好，先告訴我您的密碼。', 'Tốt lắm, trước hết cho tôi biết mật khẩu.'), 'Đây là kịch bản lừa đảo rất phổ biến. Bị giục ra máy rút tiền thì cúp máy và gọi 165.'),
    BAD('你們銀行有問題，我沒有問題。', 'Ngân hàng các anh có vấn đề, tôi không có vấn đề.', ('對對對，所以請您快去提款機！', 'Đúng đúng đúng, nên mời anh chị ra máy rút tiền nhanh lên!'), 'Đùa cũng không đuổi được kẻ gian. Hỏi chi nhánh, tự gọi lại, hoặc cúp máy.')],
    nar='Hai ngày sau, một số lạ gọi tới.', nat=('我自己打去銀行確認，再見。', 'Ngắn, lịch sự, rồi cúp máy. 確認 là xác nhận.')),
- l7=T('lin', TRO, '剛剛誰打來的啊？你臉色怎麼那麼難看？', 'Vừa nãy ai gọi vậy? Sao sắc mặt cháu khó coi vậy?', 'Kể lại cho cô nghe.', [
+ l7=T('lin', TRO, '剛剛誰打來的啊？你臉色怎麼那麼難看？', 'Hồi nãy ai gọi vậy? Sao sắc mặt cháu khó coi vậy?', 'Kể lại cho cô nghe.', [
    OK('是詐騙電話，叫我去操作提款機。', 'Là điện thoại lừa đảo, bảo cháu ra thao tác máy rút tiền.', 'fC', ('哎唷，又是他們！上次說阿姨的兒子被抓了，阿姨根本沒有兒子！', 'Ui cha, lại bọn đó! Lần trước nó bảo con trai cô bị bắt, cô làm gì có con trai!'), rel=2),
    OK('有人說我的帳戶有問題，我覺得怪怪的。', 'Có người nói tài khoản cháu có vấn đề, cháu thấy sao sao ấy.', 'fD', ('怪就對了！來，阿姨陪你打一六五。', 'Thấy lạ là đúng rồi! Nào, cô gọi 165 cùng cháu.'), rel=2),
    BAD('我的臉本來就這樣。', 'Mặt cháu vốn vậy mà.', ('哎唷，阿姨是問你怎麼了啦！', 'Ui cha, cô hỏi cháu bị làm sao ấy!'), '臉色難看 là trông nhợt nhạt, lo lắng, không phải chê xấu.')]),
@@ -90,7 +90,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
  m2=T('tan', CHO, '來喔來喔！臭豆腐！帥哥美女，要幾份？要不要辣？', 'Lại đây lại đây! Đậu hũ thối! Anh đẹp trai chị xinh gái, mấy phần? Có cay không?', 'Gọi món.', [
    OK('一份，小辣就好，泡菜多一點，謝謝。', 'Một phần, cay ít thôi, cho nhiều dưa chua, cảm ơn.', 'm3', ('內行喔！泡菜給你加好加滿！', 'Sành ăn ghê! Dưa chua cho đầy luôn!'), rel=2),
    OK('兩份，都不要辣，謝謝。', 'Hai phần, đều không cay, cảm ơn.', 'm3', ('兩份不辣！馬上好！', 'Hai phần không cay! Xong ngay!')),
-   BAD('你的豆腐壞掉了，好臭。', 'Đậu hũ của anh hỏng rồi, thối quá.', ('哈哈哈！不臭的，我還不敢賣給你咧！', 'Ha ha ha! Không thối tôi còn chẳng dám bán ấy!'), '臭豆腐 càng thối càng ngon. Chê "hỏng" thì hơi oan cho người bán.')],
+   BAD('你的豆腐壞掉了，好臭。', 'Đậu hũ của anh hư rồi, thối quá.', ('哈哈哈！不臭的，我還不敢賣給你咧！', 'Ha ha ha! Không thối tôi còn chẳng dám bán ấy!'), '臭豆腐 càng thối càng ngon. Chê "hư" thì hơi oan cho người bán.')],
    nat=('一份小辣，泡菜多一點！', 'Ở chợ đêm, gọi món càng ngắn càng tốt.')),
  m3=T('xiang', CHO, '怎麼樣？敢吃嗎？味道如何？', 'Sao rồi? Dám ăn không? Vị thế nào?', 'Tả món ăn.', [
    OK('聞起來很臭，可是吃起來很香！', 'Ngửi thì thối, nhưng ăn thì rất thơm!', 'm4', ('對吧對吧！你是台灣人了啦！', 'Đúng chưa đúng chưa! Bạn thành người Đài Loan rồi!'), rel=2),
@@ -102,7 +102,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
    OK('有一點貴，六百可以嗎？', 'Hơi mắc, sáu trăm được không?', 'm5', ('六百？我會賠錢啦！七百，交個朋友！', 'Sáu trăm? Tôi lỗ mất! Bảy trăm, coi như kết bạn!')),
    BAD('太貴了，你騙人！', 'Mắc quá, chị lừa người ta!', ('喂喂，不買沒關係，不要亂說話喔！', 'Này này, không mua không sao, đừng nói bậy nha!'), 'Trả giá mà nói 騙人 (lừa đảo) là gây sự. Dùng 可以算便宜一點嗎？')],
    nat=('老闆，算便宜一點啦！', '算便宜一點啦: nài giá thân thiện, thường kèm nụ cười.')),
- m5=T('xiang', CHO, '欸，等等……我的錢包呢？剛剛還在啊！', 'Ê, khoan… ví mình đâu? Vừa nãy còn mà!', 'Giúp bạn ấy.', [
+ m5=T('xiang', CHO, '欸，等等……我的錢包呢？剛剛還在啊！', 'Ê, khoan… ví mình đâu? Hồi nãy còn mà!', 'Giúp bạn ấy.', [
    OK('你先別慌，想想看最後在哪裡用過。', 'Bạn đừng cuống, thử nhớ xem lần cuối dùng ở đâu.', 'm6', ('最後……臭豆腐！我在那裡付錢的！', 'Lần cuối… đậu hũ thối! Mình trả tiền ở đó!'), rel=2),
    OK('我們走回去，一攤一攤問。', 'Mình quay lại, hỏi từng sạp một.', 'm6', ('好，走！拜託不要被人拿走啊！', 'Được, đi! Mong là đừng bị ai lấy mất!')),
    BAD('那今天你請客。', 'Vậy hôm nay bạn bao nha.', ('我沒有錢包，怎麼請啦！', 'Mình có ví đâu mà bao!'), '請客 là đãi. Người vừa mất ví thì không đãi được, và cũng không vui nổi.')]),

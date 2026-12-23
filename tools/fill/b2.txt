@@ -178,7 +178,7 @@
 投資股票有[風險]，可能會賠錢。|保險 風景 風俗|Đầu tư cổ phiếu có rủi ro, có thể lỗ.
 每個地方的[風俗]習慣都不一樣。|風險 風景 風味|Phong tục tập quán mỗi nơi mỗi khác.
 買車以後一定要買[保險]。|風險 危險 風景|Mua xe xong nhất định phải mua bảo hiểm.
-這臺電視有兩年的[保固]，壞了可以免費修。|保密 保險 固定|Chiếc tivi này bảo hành hai năm, hỏng được sửa miễn phí.
+這臺電視有兩年的[保固]，壞了可以免費修。|保密 保險 固定|Chiếc tivi này bảo hành hai năm, hư được sửa miễn phí.
 這件事請你[保密]，不要告訴別人。|保證 公開 宣傳|Chuyện này xin bạn giữ bí mật, đừng nói với ai.
 總統[公開]向人民道歉。|祕密 保密 隱藏|Tổng thống công khai xin lỗi người dân.
 @g93|難道你忘了我們的約會[嗎]？|吧 了 的|Lẽ nào bạn quên cuộc hẹn của chúng ta rồi sao?
@@ -284,7 +284,7 @@ Mạng khiến tin tức lan nhanh hơn nhưng cũng làm tin giả dễ xuất 
 
 # b2-thu-vien-do-choi|Thư viện đồ chơi
 孩子的玩具常常玩幾天就[膩/餓 懂 忙]了，丟掉又很浪費。為了解決這個問題，我們社區成立了一個「玩具圖書館」。家長只要[繳/賺 省 騙]一百元的年費，就可以像借書一樣把玩具借回家，兩個星期以後再[歸還/回答 還價 歸納]。如果弄壞了，不必賠錢，但是要來當半天的志工，幫忙[修理/理解 處理 修改]玩具。這個辦法不但替父母省了錢，也讓孩子[學會/社會 開會 約會]珍惜東西。現在，附近幾個社區也開始[模仿/防止 阻止 禁止]我們的做法了。
-Đồ chơi của trẻ thường chơi vài ngày là chán, vứt thì phí. Để giải quyết, khu chúng tôi lập "thư viện đồ chơi". Phụ huynh chỉ cần đóng phí năm một trăm đồng là có thể mượn đồ chơi về như mượn sách, hai tuần sau trả lại. Nếu làm hỏng thì không phải đền tiền, nhưng phải đến làm tình nguyện nửa ngày, giúp sửa đồ chơi. Cách này không chỉ tiết kiệm cho cha mẹ mà còn dạy trẻ biết quý đồ vật. Nay vài khu gần đó cũng bắt đầu bắt chước cách làm của chúng tôi.
+Đồ chơi của trẻ thường chơi vài ngày là chán, vứt thì phí. Để giải quyết, khu chúng tôi lập "thư viện đồ chơi". Phụ huynh chỉ cần đóng phí năm một trăm đồng là có thể mượn đồ chơi về như mượn sách, hai tuần sau trả lại. Nếu làm hư thì không phải đền tiền, nhưng phải đến làm tình nguyện nửa ngày, giúp sửa đồ chơi. Cách này không chỉ tiết kiệm cho cha mẹ mà còn dạy trẻ biết quý đồ vật. Nay vài khu gần đó cũng bắt đầu bắt chước cách làm của chúng tôi.
 
 這家工廠因為汙染河水而被[罰款]。|獎勵 表揚 贊助|Nhà máy này bị phạt tiền vì làm ô nhiễm nước sông.
 醫生說這種病只要早期[治療]，就能完全好起來。|隱瞞 忽視 傳染|Bác sĩ nói bệnh này chỉ cần chữa sớm là khỏi hoàn toàn.

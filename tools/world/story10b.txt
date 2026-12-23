@@ -47,7 +47,7 @@
 @boa3 huowang | Tiệm tạp hóa đầu làng | Ông chủ tiệm nhìn trái bóng. | ok>boa4+1 ok>boa4 bad
 ~ Bạn vào tiệm mua nước. Ông chủ có vai phải thấp hơn vai trái. Trái bóng trong túi bạn lăn ra quầy, và ông bắt lấy nó mà không nhìn, bằng ba ngón tay, đúng cách.
 ^ 2 16:30
-1 水二十塊。……你們的球，線都鬆了。這種球丟出去會轉彎，害投手的手受傷。誰給你們用的？ | Nước hai mươi đồng. …Bóng của mấy đứa bung chỉ hết rồi. Bóng thế này ném ra là lệch, hại tay người ném. Ai đưa cho mấy đứa dùng?
+1 水二十塊。……你們的球，線都鬆了。這種球丟出去會轉彎，害投手的手受傷。誰給你們用的？ | Nước hai mươi đồng. …Bóng của mấy đứa bung chỉ hết rồi. Bóng vậy ném ra là lệch, hại tay người ném. Ai đưa cho mấy đứa dùng?
 - 學校沒有錢買新的。老闆，您怎麼知道這麼多？ | Trường không có tiền mua mới ạ. Sao ông biết nhiều vậy? | 看電視看的。……這盒線拿去，不用錢。 | Xem ti vi thì biết. …Cầm hộp chỉ này đi, không lấy tiền.
 - 您剛才是用三根手指接的。您是投手，對不對？ | Vừa rồi ông bắt bằng ba ngón tay. Ông là tay ném, đúng không ạ? | ……水二十塊。你要不要買？不買，我要關門了。 | …Nước hai mươi đồng. Có mua không? Không mua thì tôi đóng cửa.
 - 二十塊太貴了，隔壁便宜五塊，我去隔壁買好了。 | Hai mươi đồng mắc quá, hàng bên rẻ hơn năm đồng, cháu sang đó mua. | 隔壁？隔壁是海。你去跟魚買。 | Hàng bên? Bên cạnh là biển. Đi mà mua của cá. | Ông ấy vừa để lộ điều quan trọng về trái bóng.
@@ -68,7 +68,7 @@
 - 他們已經在笑我們八個人了，九個人至少可以比賽。 | Họ đang cười mình có tám người rồi, chín người ít ra còn thi đấu được. | ……也對。被笑著贏，比沒得比好。 | …Cũng đúng. Bị cười mà thắng còn hơn không được thi.
 - 你說得對，那我請她回去，我們再找一個男生吧。 | Cậu nói đúng, vậy mình bảo bạn ấy về, mình tìm một cậu con trai đi. | 可是，明天就截止了耶……唉。 | Nhưng mai là hết hạn rồi… haizz. | Hãy để khả năng lên tiếng.
 2 她會打棒球嗎？她是女生耶。 | Bạn ấy biết chơi bóng chày không? Bạn ấy là con gái mà.
-- 女生也可以打。你看！ | Con gái cũng chơi được. Cậu xem này! | 哇！好快！ | Oa! Nhanh quá!
+- 女生也可以打。你看！ | Con gái cũng chơi được. Cậu xem nè! | 哇！好快！ | Oa! Nhanh quá!
 - 她丟得比你快喔。 | Bạn ấy ném nhanh hơn cậu đó. | 真的嗎？我要試試看！ | Thật á? Mình phải thử xem!
 - 對，她是女生，我也是。 | Đúng, bạn ấy là con gái, mình cũng vậy. | 我知道啊。可是，她會打嗎？ | Mình biết mà. Nhưng bạn ấy có biết chơi không? | Hãy cho đội trưởng thấy bạn ấy ném.
 3 我不是怕她是女生，我是怕她明天就不來了。我們已經走了三個人。每走一個，我就要重新騙大家一次：「沒關係，夠了。」 | Mình không sợ bạn ấy là con gái, mình sợ mai bạn ấy không tới nữa. Đội mình đi mất ba người rồi. Cứ một người đi, mình lại phải dỗ cả đội một lần: "Không sao, đủ rồi."
@@ -113,8 +113,8 @@
 + 記錄 | ghi chép, nhật ký
 + 規定 | quy định
 + 霧 | sương mù
-! 從來沒 / 從來不 | chưa từng, không bao giờ | 從來沒壞過 | chưa hỏng bao giờ
-! 明明…卻… | rõ ràng… vậy mà… | 明明沒壞，卻在每個月十五號停三分鐘 | rõ ràng không hỏng mà rằm nào cũng dừng ba phút
+! 從來沒 / 從來不 | chưa từng, không bao giờ | 從來沒壞過 | chưa hư bao giờ
+! 明明…卻… | rõ ràng… vậy mà… | 明明沒壞，卻在每個月十五號停三分鐘 | rõ ràng không hư mà rằm nào cũng dừng ba phút
 ! 再說 | để rồi tính, hãy nói sau | 先吃飯再說 | ăn cơm đã rồi tính
 
 @daa1 chuanfu | Trên thuyền ra đảo | Người lái thuyền nói nửa câu. | ok>daa2 ok>daa2+1 bad
@@ -128,10 +128,10 @@
 - 對，我是新來的，在燈塔工作。 | Dạ, tôi mới tới, làm việc ở hải đăng. | 燈塔！那你要跟老葛一起住。 | Hải đăng! Vậy cậu phải ở cùng lão Cát rồi.
 - 是第一次。要坐多久？ | Lần đầu ạ. Đi mất bao lâu? | 一個小時。不要看下面，看前面。 | Một tiếng. Đừng nhìn xuống, nhìn phía trước ấy.
 - 不是，我是第二個人。 | Không, tôi là người thứ hai. | 船上只有你一個人啊。 | Trên thuyền có mỗi mình cậu mà. | 第一次 là lần đầu tiên.
-3 老葛守了三十八年，那個燈從來沒壞過。不過……算了，你自己看吧。十五號晚上，你就知道了。 | Lão Cát canh ba mươi tám năm, ngọn đèn đó chưa hỏng bao giờ. Nhưng mà… thôi, cậu tự xem đi. Đêm rằm là cậu biết.
+3 老葛守了三十八年，那個燈從來沒壞過。不過……算了，你自己看吧。十五號晚上，你就知道了。 | Lão Cát canh ba mươi tám năm, ngọn đèn đó chưa hư bao giờ. Nhưng mà… thôi, cậu tự xem đi. Đêm rằm là cậu biết.
 - 十五號？為什麼是十五號？您話說一半，我會睡不著。 | Đêm rằm? Sao lại là đêm rằm? Bác nói nửa chừng tôi mất ngủ đó. | 睡不著剛好，你的工作就是不睡覺。 | Mất ngủ là vừa, việc của cậu là không ngủ mà.
 - 好，那我不問。我自己看，自己記下來。 | Được, vậy tôi không hỏi. Tôi tự xem, tự ghi lại. | 嗯，你這個可以待久一點。至少四個月。 | Ừ, cậu này chắc ở được lâu hơn. Ít nhất bốn tháng.
-- 三十八年都沒壞，那應該是別人偷偷修好的吧。 | Ba mươi tám năm không hỏng thì chắc là có người lén sửa rồi. | 偷偷修？島上四十一個人，誰放屁大家都知道。 | Lén sửa? Đảo có bốn mươi mốt người, ai đánh rắm cả đảo đều biết. | Bác đang gợi một bí mật về đêm rằm.
+- 三十八年都沒壞，那應該是別人偷偷修好的吧。 | Ba mươi tám năm không hư thì chắc là có người lén sửa rồi. | 偷偷修？島上四十一個人，誰放屁大家都知道。 | Lén sửa? Đảo có bốn mươi mốt người, ai đánh rắm cả đảo đều biết. | Bác đang gợi một bí mật về đêm rằm.
 
 @daa2 laoge | Cửa hải đăng | Gặp người gác đèn già. | ok>daa3+1 ok>daa3 bad
 ~ Ông già đứng trước cửa, thắt lưng đeo mười một chiếc chìa khóa. Ông nhìn giày của bạn trước, rồi mới nhìn mặt.
@@ -176,7 +176,7 @@
 - 燈沒有了，我很擔心。 | Đèn tắt rồi, cháu lo lắm. | 不用擔心，三分鐘就好。 | Không phải lo, ba phút thôi.
 - 您還好嗎？ | Bác có sao không ạ? | 我很好。你看海。 | Tôi không sao. Cậu nhìn biển đi.
 - 我要吃早餐。 | Cháu muốn ăn sáng. | 現在是三點。 | Bây giờ là ba giờ. | Hãy nói vì sao bạn lên đây.
-3 這個燈明明沒壞，卻在每個月十五號停三分鐘。那三分鐘，附近一定沒有船，我查過。你要寫進記錄，就寫吧。我不怪你。 | Ngọn đèn này rõ ràng không hỏng, vậy mà rằm nào cũng dừng ba phút. Ba phút đó chắc chắn quanh đây không có thuyền, tôi kiểm tra rồi. Cậu muốn ghi vào nhật ký thì cứ ghi. Tôi không trách.
+3 這個燈明明沒壞，卻在每個月十五號停三分鐘。那三分鐘，附近一定沒有船，我查過。你要寫進記錄，就寫吧。我不怪你。 | Ngọn đèn này rõ ràng không hư, vậy mà rằm nào cũng dừng ba phút. Ba phút đó chắc chắn quanh đây không có thuyền, tôi kiểm tra rồi. Cậu muốn ghi vào nhật ký thì cứ ghi. Tôi không trách.
 - 我會寫。可是我想先知道，那三分鐘是給誰的。 | Cháu sẽ ghi. Nhưng cháu muốn biết trước, ba phút đó dành cho ai. | 給誰的……三十八年，你是第一個這樣問的。 | Dành cho ai… ba mươi tám năm, cậu là người đầu tiên hỏi vậy.
 - 您查了三十八年的船。這不是忘記規定，是記得很清楚。 | Bác kiểm tra thuyền suốt ba mươi tám năm. Vậy không phải quên quy định, mà là nhớ rất rõ. | ……你去睡吧。明天的玻璃，我幫你擦一半。 | …Cậu đi ngủ đi. Kính ngày mai tôi lau giúp một nửa.
 - 好，那我當作沒看到，反正您明年就退休了。 | Dạ, vậy cháu coi như không thấy, đằng nào sang năm bác cũng nghỉ hưu. | 沒看到。守燈的人，不可以說這三個字。 | Không thấy. Người gác đèn không được nói mấy chữ này. | Bác cần sự thành thật, không cần sự làm ngơ.
@@ -354,7 +354,7 @@
 - 不要急，在哪裡掉的？ | Đừng vội, em rơi ở đâu? | 在車上，昨天。 | Trên tàu, hôm qua ạ.
 - 我的耳朵也很小。 | Tai chị cũng nhỏ lắm. | 不是耳朵，是耳機！ | Không phải tai, là tai nghe mà! | 耳機 là tai nghe.
 3 其實耳機很便宜，我可以再買。可是裡面有一段錄音，是我奶奶說的……我忘記存在別的地方了。 | Thật ra tai nghe rẻ lắm, em mua lại được. Nhưng trong đó có một đoạn ghi âm, là bà em nói… em quên lưu ra chỗ khác.
-- 那我們一副一副找。五十副，兩個人，很快。 | Vậy mình tìm từng cái một. Năm mươi cái, hai người, nhanh thôi. | 真的嗎？……（第三十一副）就是這個！姐姐，你聽，她在叫我吃飯。 | Thật ạ? …(Cái thứ ba mươi mốt) Chính nó! Chị nghe này, bà đang gọi em ăn cơm.
+- 那我們一副一副找。五十副，兩個人，很快。 | Vậy mình tìm từng cái một. Năm mươi cái, hai người, nhanh thôi. | 真的嗎？……（第三十一副）就是這個！姐姐，你聽，她在叫我吃飯。 | Thật ạ? …(Cái thứ ba mươi mốt) Chính nó! Chị nghe nè, bà đang gọi em ăn cơm.
 - 找到以後，我先幫你存三份，再讓你帶走。 | Tìm được rồi chị lưu giúp em ba bản đã rồi mới cho mang về. | 三份！你比我媽還小心！……謝謝姐姐。 | Ba bản! Chị còn cẩn thận hơn mẹ em! …Em cảm ơn chị.
 - 錄音可以請奶奶再說一次啊，那不就好了嗎？ | Ghi âm thì nhờ bà nói lại lần nữa là được mà? | ……她不能再說了。 | …Bà không nói lại được nữa rồi. | Hãy đoán xem vì sao cậu ấy cần đoạn ghi âm đó.
 

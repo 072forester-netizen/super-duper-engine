@@ -70,7 +70,7 @@
 - 他站在樓梯上，正在往上走！是幾點拍的？ | Bác ấy đứng trên bậc thang, đang đi lên! Chụp lúc mấy giờ ạ? | 十點四十六分！他旁邊有一棵大樹！ | Mười giờ bốn mươi sáu! Bên cạnh ông ấy có cây to!
 - 太好了，您的照片救了我們！請傳給我。 | Tuyệt quá, ảnh của chị cứu tụi em rồi! Chị gửi cho em với. | 傳！全部傳！一百二十張都給你！ | Gửi! Gửi hết! Cho em cả một trăm hai mươi tấm!
 - 真的很美，我們再拍一張吧。 | Đẹp thật ạ, mình chụp thêm tấm nữa đi. | 好啊好啊……等等，不是要找人嗎？ | Được được… khoan, không phải đang tìm người sao? | Việc gấp là tìm bác Cát. Hỏi giờ và chỗ chụp: 是幾點拍的？
-2 你看！葛伯伯在我後面！在這張照片裡！ | Em xem này! Bác Cát ở sau lưng chị! Trong tấm này này!
+2 你看！葛伯伯在我後面！在這張照片裡！ | Em xem nè! Bác Cát ở sau lưng chị! Trong tấm này này!
 - 他在樓梯上！他往上面走了。 | Bác ấy ở trên cầu thang! Bác ấy đi lên trên rồi. | 對！旁邊有一棵大樹！ | Đúng! Bên cạnh có cây to!
 - 謝謝您！這張照片很重要！ | Cảm ơn chị! Tấm ảnh này quan trọng lắm! | 我就說拍照很有用吧！ | Chị đã bảo chụp ảnh có ích mà!
 - 照片裡很小，他出不來。 | Trong ảnh chật quá, bác ấy không ra được. | 什麼啦！他人在山上啊！ | Gì vậy! Người ta đang ở trên núi mà! | Tấm ảnh chỉ cho biết ông đã đi hướng nào.
@@ -97,7 +97,7 @@
 
 @nfA mei | Xe buýt du lịch | Hai tấm ảnh cách nhau sáu mươi năm | Mỹ Mỹ chỉnh ánh sáng, bác tài giữ cánh cửa. Trong ảnh, ông Cát đứng đúng chỗ mẹ đã đứng. Lần đầu tiên trong ngày, Mỹ Mỹ không chụp tấm nào cho mình.
 ^ 7 12:40
-1 導遊，兩張放在一起了，你看！我……我不拍了，我要先哭一下。 | Hướng dẫn viên, ghép hai tấm lại rồi, em xem này! Chị… chị không chụp nữa đâu, chị phải khóc một lát đã.
+1 導遊，兩張放在一起了，你看！我……我不拍了，我要先哭一下。 | Hướng dẫn viên, ghép hai tấm lại rồi, em xem nè! Chị… chị không chụp nữa đâu, chị phải khóc một lát đã.
 2 你看，兩張照片一樣！好感動喔！ | Em xem, hai tấm ảnh giống nhau! Cảm động quá!
 3 我今天拍了三百張，只有這一張，不用修圖。 | Hôm nay chị chụp ba trăm tấm, chỉ có tấm này là không cần chỉnh sửa.
 @nfB tu | Trước căn nhà đá | Điểm dừng thứ sáu | Mười chín người ngồi trên bậc đá nghe ông Cát kể chuyện đào vàng. Từ tháng sau, lịch trình có thêm một dòng: "Nhà của bác Cát, 40 phút."
@@ -110,7 +110,7 @@
 @ng1 xu | Vườn trà trên núi | Lên sóng bất ngờ. | ok>ng2 ok>ng2+2 bad
 ~ Năm giờ sáng thứ Tư, núi còn chìm trong sương. Bạn là Sơn (阿山). Một chiếc điện thoại gắn trên gậy chĩa thẳng vào mặt bạn.
 ^ 3 5:00
-1 各位觀眾早安！這是我們家的採茶高手阿山！來，跟大家說，為什麼要這麼早起？ | Chào buổi sáng các bạn khán giả! Đây là cao thủ hái trà nhà mình, anh Sơn! Nào, nói với mọi người xem sao phải dậy sớm thế này?
+1 各位觀眾早安！這是我們家的採茶高手阿山！來，跟大家說，為什麼要這麼早起？ | Chào buổi sáng các bạn khán giả! Đây là cao thủ hái trà nhà mình, anh Sơn! Nào, nói với mọi người xem sao phải dậy sớm vậy?
 - 因為早上的茶葉最嫩，太陽太大就不好了。 | Vì lá trà buổi sáng non nhất, nắng to là không ngon nữa. | 家人們，聽到沒有？最嫩的！愛心按起來！ | Cả nhà nghe chưa? Non nhất đó! Thả tim đi nào!
 - 早安。其實我是被阿公叫起來的。 | Chào buổi sáng. Thật ra tôi bị ông gọi dậy. | 哈哈哈，留言都在笑！阿公也在看喔！ | Ha ha ha, bình luận toàn cười! Ông cũng đang xem đó!
 - 因為我昨天一直看手機，沒有睡覺。 | Vì hôm qua tôi xem điện thoại suốt, không ngủ. | 蛤？那你還爬得上來？ | Hả? Vậy mà anh còn leo lên nổi? | Khán giả hỏi lý do hái trà sớm: 早上的茶葉最嫩.
@@ -157,7 +157,7 @@
 @ng4 jin | Sân phơi trà | Thương lái ép giá. | ok>ng6+2 ok>ng6 bad
 ~ Hai giờ chiều. Lá trà trải khắp sân. Một chiếc xe bóng loáng đậu lại, ông thương lái bốc một nắm lên ngửi.
 ^ 3 14:00
-1 老實講啦，今年的不夠香。這樣好了，一斤八百，我全部帶走，交個朋友。 | Nói thật nha, trà năm nay không đủ thơm. Thế này đi, tám trăm một cân, tôi lấy hết, coi như kết bạn.
+1 老實講啦，今年的不夠香。這樣好了，一斤八百，我全部帶走，交個朋友。 | Nói thật nha, trà năm nay không đủ thơm. Vầy đi, tám trăm một cân, tôi lấy hết, coi như kết bạn.
 - 金老闆，去年是一千二。請您先喝一杯再談。 | Ông chủ Kim, năm ngoái là một ngàn hai. Mời ông uống một chén rồi hẵng bàn. | 喝就喝……嗯。……九百五。 | Uống thì uống… ừm. …Chín trăm rưỡi.
 - 香氣比較淡，可是很乾淨，喝得出來沒有用藥。 | Hương hơi nhạt, nhưng rất sạch, uống là biết không phun thuốc. | 年輕人，你比那個阿公還會賣喔。 | Cậu trai này, cậu còn khéo bán hơn ông cụ đó.
 - 八百？好，沒問題，我現在就給您八百。 | Tám trăm ạ? Dạ, không vấn đề gì, cháu đưa ông tám trăm ngay. | 是我給你錢，不是你給我啦！ | Là tôi trả cậu, không phải cậu trả tôi! | Người mua trả tiền cho người bán. Muốn mặc cả thì nhắc giá năm ngoái.
@@ -210,7 +210,7 @@
 @ngB xu | Sân phơi trà | Một cân không bán | Một cái ấm to, mười hai cái chén không cái nào giống cái nào. Trên cửa có tờ giấy mới: "Ấm đầu tiên thuộc về người hái."
 ^ 4 7:00
 1 各位觀眾，今天不賣茶！今天我們自己喝！阿山，看鏡頭，乾杯！ | Các bạn khán giả ơi, hôm nay không bán trà! Hôm nay nhà mình tự uống! Anh Sơn, nhìn ống kính nào, cạn chén!
-2 大家看！這是我們的茶！來，一起喝！ | Mọi người xem này! Đây là trà nhà mình! Nào, cùng uống!
+2 大家看！這是我們的茶！來，一起喝！ | Mọi người xem nè! Đây là trà nhà mình! Nào, cùng uống!
 3 家人們，有人問這泡多少錢。不好意思，這一泡，要昨天有來的人才喝得到。 | Cả nhà ơi, có bạn hỏi ấm này bao nhiêu tiền. Xin lỗi nha, ấm này chỉ người hôm qua có mặt mới được uống.
 
 # ================ 圖書館: Trả trễ ba mươi năm
@@ -250,7 +250,7 @@
 ~ Ông cụ mặc áo len xám đặt lên quầy một cuốn sách bọc giấy báo. Trên phiếu mượn đóng dấu ngày: ba mươi năm trước.
 ^ 2 15:30
 1 小姐，真對不起，這本書我遲還了……三十年。請問，要罰多少錢？ | Cô ơi, thật xin lỗi, cuốn này tôi trả trễ… ba mươi năm. Cho hỏi phải phạt bao nhiêu tiền?
-- 不用罰錢，書回來就好。您保存得真好。 | Không phạt đâu ạ, sách quay về là tốt rồi. Bác giữ gìn cẩn thận quá. | 我每年都換一次書套。它不是我的，不敢弄壞。 | Năm nào tôi cũng thay bìa bọc một lần. Nó không phải của tôi, không dám làm hỏng.
+- 不用罰錢，書回來就好。您保存得真好。 | Không phạt đâu ạ, sách quay về là tốt rồi. Bác giữ gìn cẩn thận quá. | 我每年都換一次書套。它不是我的，不敢弄壞。 | Năm nào tôi cũng thay bìa bọc một lần. Nó không phải của tôi, không dám làm hư.
 - 三十年……這本書對您一定很重要吧？ | Ba mươi năm… chắc cuốn sách này quan trọng với bác lắm ạ? | 是我太太借的。她還沒看完，就走了。 | Là nhà tôi mượn. Bà ấy chưa đọc xong thì đã ra đi.
 - 三十年？我算一下，一天五塊，請給我五萬四。 | Ba mươi năm ạ? Để cháu tính, một ngày năm đồng, cho cháu xin năm mươi tư ngàn. | 五萬四……我、我回去拿。 | Năm mươi tư ngàn… để, để tôi về lấy. | Cô thủ thư đã dặn không phạt tiền: 人回來就好.
 2 對不起，這本書，我三十年沒有還。 | Xin lỗi cô, cuốn sách này ba mươi năm rồi tôi chưa trả.
@@ -314,7 +314,7 @@
 ^ 2 19:20
 1 噓……今天，不用小聲。最後一頁了，大聲念出來，讓她也聽到。 | Suỵt… hôm nay không cần nói nhỏ. Trang cuối rồi, đọc to lên, để bà ấy cũng nghe thấy.
 2 今天可以大聲念。大家都在聽。 | Hôm nay được đọc to. Mọi người đều đang nghe.
-3 我在這裡說了二十年的「噓」。今天第一次覺得，安靜，是為了讓這樣的聲音被聽見。 | Chị nói "suỵt" ở đây hai mươi năm. Hôm nay lần đầu thấy, yên lặng là để những giọng nói như thế này được nghe thấy.
+3 我在這裡說了二十年的「噓」。今天第一次覺得，安靜，是為了讓這樣的聲音被聽見。 | Chị nói "suỵt" ở đây hai mươi năm. Hôm nay lần đầu thấy, yên lặng là để những giọng nói như vầy được nghe thấy.
 @nhB qi | Thư viện | Người đọc sau | Hai tuần sau, cuốn sách trở lại kệ, bên trong có hai phong thư. Phiếu mượn có thêm một cái tên mới: Tiểu Tề.
 ^ 3 16:00
 1 我考完了！這本是我借的喔。……欸，裡面有信。「給下一個讀者」，是我耶。 | Em thi xong rồi! Cuốn này em mượn nha. …Ơ, trong này có thư. "Gửi người đọc sau", là em đó.
@@ -445,7 +445,7 @@
 - 沒有別的意思？那是什麼意思？ | Không có ý gì khác? Vậy là ý gì? | 哎，你這個人很會抓話耶。 | Ơ, cô này hay bắt bẻ ha. | Hỏi vặn thế này dễ gây gổ. Cứ cảm ơn lời nhắc, dù có hơi châm chọc.
 
 @nj2 ju | Chợ sáng phố Nguyệt Hà | Vị khách đầu tiên. | ok>nj3 ok>nj3+2 bad
-~ Tám giờ. Chưa bán được ổ nào. Một cô gái tóc cam dừng xe đạp, tròn mắt nhìn tấm biển.
+~ Tám giờ. Chưa bán được ổ nào. Một cô gái tóc cam dừng xe đạp, tròn mắt nhìn tấm bảng.
 ^ 6 8:00
 1 老闆，這是越南麵包？裡面有什麼？會辣嗎？ | Chủ quán ơi, đây là bánh mì Việt Nam ạ? Bên trong có gì? Có cay không?
 - 有肉、蛋和醃蘿蔔。辣椒可以不加。 | Có thịt, trứng và củ cải muối. Ớt thì không cho cũng được. | 那我要小辣！看起來超讚！ | Vậy cho em cay ít! Nhìn đỉnh quá!
@@ -512,7 +512,7 @@
 1 賣完了喔？第一天就賣完，哼。……你那個，最後一個，多少錢？ | Bán hết rồi à? Ngày đầu đã bán hết, hừ. …Cái cuối cùng kia của cô, bao nhiêu tiền?
 - 不用錢，跟您換那個蔥油餅。 | Không lấy tiền ạ, cháu đổi lấy cái bánh hành kia của thím. | 換？……好啊，換就換。 | Đổi? …Được, đổi thì đổi.
 - 一人一半吧。我想把您的蔥放進我的麵包裡。 | Mỗi người một nửa đi ạ. Cháu muốn cho hành của thím vào bánh mì của cháu. | 蔥放進麵包？……拿來，我切。 | Hành cho vào bánh mì? …Đưa đây, tôi cắt.
-- 最後一個比較貴，算您兩百塊就好。 | Cái cuối cùng thì mắc hơn, tính thím hai trăm đồng thôi ạ. | 兩百？你搶錢喔！ | Hai trăm? Cô ăn cướp à! | Hàng xóm muốn làm hòa mà hét giá thì hỏng mất. Hãy mời hoặc đổi.
+- 最後一個比較貴，算您兩百塊就好。 | Cái cuối cùng thì mắc hơn, tính thím hai trăm đồng thôi ạ. | 兩百？你搶錢喔！ | Hai trăm? Cô ăn cướp à! | Hàng xóm muốn làm hòa mà hét giá là hư chuyện. Hãy mời hoặc đổi.
 2 都賣完了？那個麵包，我可以買嗎？ | Bán hết rồi à? Ổ bánh mì kia tôi mua được không?
 - 不用買，送給您！ | Không cần mua ạ, cháu tặng thím! | 送我？那我也送你一個餅！ | Tặng tôi? Vậy tôi cũng tặng cô một cái bánh!
 - 我們一起吃吧，一人一半。 | Mình cùng ăn đi ạ, mỗi người một nửa. | 好。加一點我的蔥，更好吃。 | Được. Thêm chút hành của tôi, ngon hơn đó.
@@ -527,7 +527,7 @@
 1 唉，我昨天才重新畫的線，誰擦掉的？……算了，我也沒看到。給我一份麵包，一份餅。 | Haizz, vạch tôi mới kẻ lại hôm qua, ai xóa rồi? …Thôi, coi như tôi không thấy. Cho tôi một bánh mì, một bánh hành.
 2 唉，線不見了……沒關係。我要一個麵包，一個蔥油餅！ | Haizz, vạch mất tiêu rồi… không sao. Cho tôi một bánh mì, một bánh hành!
 3 照規定，兩攤之間要留六十公分。唉，不是我愛唸……不過規定裡沒說，中間不能放一張桌子。 | Theo quy định, giữa hai sạp phải chừa sáu mươi phân. Haizz, không phải tôi thích cằn nhằn… nhưng quy định đâu có nói ở giữa không được đặt cái bàn.
-@njB ju | Chợ sáng phố Nguyệt Hà | Món thứ ba | Tuần sau, giữa hai sạp có tấm biển viết tay: "Bánh mì hành thím Thủy, chỉ bán Chủ nhật." Hàng người dài tới tận quán cà phê Nguyệt Hà.
+@njB ju | Chợ sáng phố Nguyệt Hà | Món thứ ba | Tuần sau, giữa hai sạp có tấm bảng viết tay: "Bánh mì hành thím Thủy, chỉ bán Chủ nhật." Hàng người dài tới tận quán cà phê Nguyệt Hà.
 ^ 7 8:00
 1 老闆！我排第一個！阿水嬸笑了！我有拍到！我真的有拍到！ | Chủ quán ơi! Em xếp đầu tiên! Thím Thủy cười kìa! Em chụp được rồi! Em chụp được thật đó!
 2 今天我第一個來！阿水嬸在笑耶！ | Hôm nay em tới đầu tiên! Thím Thủy đang cười kìa!

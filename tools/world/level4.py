@@ -5,7 +5,7 @@ Thứ tự, nút kế, cờ và điểm quý mến giữ theo câu gốc nên đ
 V('k1', 'A2', ('九點了！你的臉很紅，不舒服嗎？', 'Chín giờ rồi! Mặt cháu đỏ quá, khó chịu à?'), [
   ('我頭痛。', 'Cháu đau đầu.', '哎唷，你感冒了！', 'Ui cha, cháu bị cảm rồi!'),
   ('我很不舒服，也很累。', 'Cháu khó chịu lắm, cũng rất mệt.', '哎唷，你發燒了！', 'Ui cha, cháu sốt rồi!'), None])
-V('k1', 'B2', ('哎唷，都日上三竿了還賴床？臉紅成這樣，該不會是發燒了吧？', 'Ui cha, mặt trời lên tới ngọn sào rồi còn nằm ườn? Mặt đỏ thế này, chẳng lẽ sốt rồi?'), [
+V('k1', 'B2', ('哎唷，都日上三竿了還賴床？臉紅成這樣，該不會是發燒了吧？', 'Ui cha, mặt trời lên tới ngọn sào rồi còn nằm ườn? Mặt đỏ vậy, chẳng lẽ sốt rồi?'), [
   ('昨晚就覺得頭重腳輕，今天連吞口水都會痛。', 'Tối qua cháu đã thấy đầu nặng chân nhẹ, hôm nay nuốt nước bọt cũng đau.', '哎唷，這八成是重感冒，拖不得啦！', 'Ui cha, chắc tám phần là cảm nặng, để lâu không được đâu!'),
   ('全身痠痛，一點力氣都使不上來。', 'Cả người đau ê ẩm, chẳng dùng được chút sức nào.', '發燒還硬撐！阿姨去拿體溫計！', 'Sốt mà còn cố! Cô đi lấy nhiệt kế!'),
   ('沒事啦，我只是有點頭大。', 'Không sao đâu ạ, cháu chỉ hơi nhức đầu vì rắc rối thôi.', '頭大？你在煩惱什麼？阿姨是問你的身體啦！', 'Nhức đầu? Cháu lo chuyện gì? Cô hỏi sức khỏe của cháu mà!', '頭大 nghĩa là đau đầu vì chuyện rắc rối. Tả triệu chứng phải nói 頭痛, 頭暈 hoặc 頭重腳輕.')])
@@ -136,7 +136,7 @@ V('m1', 'A2', ('這裡就是夜市！你想吃什麼？', 'Đây là chợ đêm
 V('m1', 'B2', ('欸，第一次逛夜市齁？跟著我就對了，保證你扶著牆走出去！', 'Ê, lần đầu dạo chợ đêm chứ gì? Cứ theo mình là đúng, đảm bảo bạn phải vịn tường mà đi ra!'), [
   ('那就交給你了！有沒有觀光客不知道的隱藏版美食？', 'Vậy giao cho bạn đó! Có món ngon ẩn giấu nào khách du lịch không biết không?', '內行！前面那攤臭豆腐，在地人才知道，超讚！', 'Sành đó! Sạp đậu hũ thối phía trước, dân ở đây mới biết, siêu ngon!'),
   ('我腸胃比較敏感，太油太辣的恐怕吃不消。', 'Bụng dạ mình hơi nhạy cảm, đồ dầu quá cay quá e là chịu không nổi.', '沒問題，每一攤都可以調整辣度啦！', 'Không vấn đề gì, sạp nào cũng chỉnh độ cay được mà!'),
-  ('為什麼要扶牆？牆壞了嗎？', 'Sao phải vịn tường? Tường hỏng à?', '哈哈哈，是吃太飽，站不直啦！', 'Ha ha ha, là no quá đứng không thẳng ấy!', '扶著牆走出去 là nói quá: ăn no tới mức phải vịn tường mới đi được.')])
+  ('為什麼要扶牆？牆壞了嗎？', 'Sao phải vịn tường? Tường hư à?', '哈哈哈，是吃太飽，站不直啦！', 'Ha ha ha, là no quá đứng không thẳng ấy!', '扶著牆走出去 là nói quá: ăn no tới mức phải vịn tường mới đi được.')])
 V('m2', 'A2', ('來喔！臭豆腐！要幾份？要辣的嗎？', 'Lại đây! Đậu hũ thối! Mấy phần? Có cay không?'), [
   ('一份，一點點辣，謝謝。', 'Một phần, cay một chút, cảm ơn.', '好！馬上來！', 'Được! Có ngay!'),
   ('兩份，不要辣，謝謝。', 'Hai phần, không cay, cảm ơn.', '兩份，不要辣！好！', 'Hai phần, không cay! Được!'),
@@ -162,11 +162,11 @@ V('m4', 'B2', ('小姐先生好眼光！這款是今年最流行的，原價一�
   ('隔壁攤差不多的才賣六百，您再考慮一下吧？', 'Sạp bên cạnh cái na ná chỉ bán sáu trăm, chị cân nhắc lại nha?', '哎，一分錢一分貨啦！不然七百，當作交個朋友！', 'Ôi, tiền nào của nấy mà! Thôi thì bảy trăm, coi như kết bạn!'),
   ('特價？那是不是特別貴的意思？', '"Đặc giá"? Có phải nghĩa là đặc biệt mắc không?', '哪有！特價是比較便宜啦！', 'Đâu có! Đặc giá là rẻ hơn chứ!', '特價 là giá khuyến mãi, rẻ hơn 原價 (giá gốc).')])
 V('m5', 'A2', ('等一下！我的錢包不見了！', 'Khoan! Ví của mình mất rồi!'), [
-  ('你剛剛在哪裡用錢？', 'Vừa nãy bạn trả tiền ở đâu?', '臭豆腐那裡！', 'Chỗ đậu hũ thối!'),
+  ('你剛剛在哪裡用錢？', 'Hồi nãy bạn trả tiền ở đâu?', '臭豆腐那裡！', 'Chỗ đậu hũ thối!'),
   ('不要怕，我們回去找。', 'Đừng sợ, mình quay lại tìm.', '好，我們快走！', 'Được, mình đi mau!'),
   ('太好了！', 'Tốt quá!', '蛤？哪裡好了！裡面有我的錢耶！', 'Hả? Tốt chỗ nào! Trong đó có tiền của mình đó!', '不見了 là mất rồi, tin xấu. Đáp 你剛剛在哪裡用過？ hoặc 我們去找.')])
 V('m5', 'B2', ('欸，等等……完蛋了，我的錢包好像掉了！證件跟提款卡全在裡面耶！', 'Ê, khoan… toi rồi, hình như mình rơi ví! Giấy tờ với thẻ rút tiền ở trong đó hết!'), [
-  ('先深呼吸，把剛才走過的路線從頭回想一遍。', 'Hít thở sâu đã, nhớ lại từ đầu những chỗ mình vừa đi qua.', '剛才……買包包之前，臭豆腐！錢是我付的！', 'Vừa nãy… trước lúc xem túi, đậu hũ thối! Mình là người trả tiền!'),
+  ('先深呼吸，把剛才走過的路線從頭回想一遍。', 'Hít thở sâu đã, nhớ lại từ đầu những chỗ mình vừa đi qua.', '剛才……買包包之前，臭豆腐！錢是我付的！', 'Hồi nãy… trước lúc xem túi, đậu hũ thối! Mình là người trả tiền!'),
   ('你先掛失提款卡，我陪你沿路問回去。', 'Bạn báo khóa thẻ trước đi, mình cùng bạn hỏi ngược lại dọc đường.', '對，先掛失！好險有你在，走！', 'Đúng, khóa thẻ trước! May mà có bạn, đi!'),
   ('誰叫你這麼不小心，自己想辦法吧。', 'Ai bảo bạn bất cẩn vậy, tự lo đi.', '……我都急死了，你還講風涼話。', '…Mình cuống muốn chết, bạn còn nói mát.', '誰叫你…… là câu trách "ai bảo…". Lúc bạn đang cuống, hãy giúp trước, góp ý sau.')])
 V('m6', 'A2', ('你們又來了？還要吃嗎？', 'Lại tới à? Còn muốn ăn nữa không?'), [
@@ -174,7 +174,7 @@ V('m6', 'A2', ('你們又來了？還要吃嗎？', 'Lại tới à? Còn muốn
   ('我朋友的錢包不見了。', 'Ví của bạn tôi mất rồi.', '喔，我有看到！裡面有什麼？', 'Ồ, tôi có thấy! Bên trong có gì?'),
   ('我們要買錢包。', 'Chúng tôi muốn mua ví.', '錢包？這裡只有臭豆腐喔！', 'Ví? Ở đây chỉ có đậu hũ thối!', 'Bạn đang tìm ví bị mất: 有沒有看到……？, không phải mua ví.')])
 V('m6', 'B2', ('哎呀，又是你們！怎麼跑得滿頭大汗？臭豆腐吃上癮了喔？', 'Ái chà, lại là các bạn! Sao chạy mồ hôi đầm đìa vậy? Nghiện đậu hũ thối rồi à?'), [
-  ('不好意思，請問剛才有沒有人撿到一個黑色的錢包？', 'Xin lỗi, cho hỏi vừa nãy có ai lượm được một cái ví màu đen không ạ?', '有喔，在我這裡。不過我得先核對一下，免得給錯人。', 'Có, tôi đang giữ. Nhưng tôi phải đối chiếu đã, kẻo đưa nhầm người.'),
+  ('不好意思，請問剛才有沒有人撿到一個黑色的錢包？', 'Xin lỗi, cho hỏi hồi nãy có ai lượm được một cái ví màu đen không ạ?', '有喔，在我這裡。不過我得先核對一下，免得給錯人。', 'Có, tôi đang giữ. Nhưng tôi phải đối chiếu đã, kẻo đưa nhầm người.'),
   ('我朋友可能把錢包忘在您的桌上了，想跟您確認一下。', 'Có lẽ bạn tôi để quên ví trên bàn của anh, muốn hỏi lại anh cho chắc.', '原來是你朋友的！我收起來了，先說說看長什麼樣子？', 'Hóa ra của bạn cậu! Tôi cất rồi, tả thử xem trông thế nào?'),
   ('少裝傻，錢包一定是你拿走的！', 'Đừng giả ngốc, ví chắc chắn anh lấy!', '喂！我特地幫你們收好，還被當小偷？', 'Này! Tôi cất cẩn thận hộ, còn bị coi là kẻ trộm?', '少裝傻 rất nặng lời. Chưa có chứng cứ thì hỏi 請問有沒有人撿到……？')])
 V('m7', 'A2', ('裡面有什麼？', 'Bên trong có gì?'), [

@@ -13,26 +13,26 @@
 ! 從…到… | từ… tới… | 從早上騎到現在 | đạp từ sáng tới giờ
 
 @vod1 shandian | Đường núi, đoạn dốc dài nhất | Hai mươi cây số chỉ có dốc. | ok>vod2+1 ok>vod3 bad
-~ Con đường rời biển, chui vào núi. Hai mươi cây số chỉ có dốc. Chiếc xe của ông nặng hai mươi cân, giờ như bốn mươi. Tia Chớp, người từng đạp một trăm tám mươi cây một ngày, đang dắt bộ và thở như cái ống bơm.
+~ Con đường rời biển, chui vào núi. Hai mươi cây số chỉ có dốc. Chiếc xe của ông nặng hai mươi ký, giờ như bốn mươi. Tia Chớp, người từng đạp một trăm tám mươi cây một ngày, đang dắt bộ và thở như cái ống bơm.
 ^ 1 11:00
 1 我們從早上騎到現在，還在這個坡上！我快要沒有力氣了！以前我一個小時就上去了。阿誠，你的車最重，你怎麼還在笑？ | Mình đạp từ sáng tới giờ mà vẫn ở con dốc này! Tôi sắp hết sức rồi! Trước đây tôi một tiếng là lên tới nơi. A Thành, xe cậu nặng nhất, sao cậu còn cười?
 = vocA | 三位客人，火車很慢！我們從早上騎到現在，還在這個坡上！我快要沒有力氣了！阿誠，你的車最重，你怎麼還在笑？ | Ba vị khách ơi, tàu này chậm quá! Mình đạp từ sáng tới giờ mà vẫn ở con dốc này! Tôi sắp hết sức rồi! A Thành, xe cậu nặng nhất, sao cậu còn cười?
-- 因為爺爺說過，上坡的時候不要看山，看前面的一公尺。 | Vì ông em từng bảo, lúc lên dốc đừng nhìn núi, nhìn một mét trước mặt thôi. | 一公尺……好，一公尺。又一公尺。欸，真的比較不累！ | Một mét… được, một mét. Lại một mét. Ê, đỡ mệt thật!
+- 因為爺爺說過，上坡的時候不要看山，看前面的一公尺。 | Vì ông tôi từng bảo, lúc lên dốc đừng nhìn núi, nhìn một mét trước mặt thôi. | 一公尺……好，一公尺。又一公尺。欸，真的比較不累！ | Một mét… được, một mét. Lại một mét. Ê, đỡ mệt thật!
 - 因為今天三個人都一樣慢，沒有人要等誰。 | Vì hôm nay cả ba đều chậm như nhau, chẳng ai phải đợi ai. | 哈哈！對！這是我第一次喜歡「一樣慢」！ | Ha ha! Đúng! Lần đầu tiên tôi thích "chậm như nhau"!
-- 那你自己先騎上去，把我們兩個留在這裡就好了。 | Vậy anh cứ đạp lên trước, để hai đứa em ở lại đây là được. | 留在這裡？不要！我以前就是這樣，把大家都弄丟了。 | Ở lại đây? Không! Ngày trước tôi cũng vậy, nên mới làm lạc mất mọi người. | Ba người đã hẹn không bỏ lại ai.
+- 那你自己先騎上去，把我們兩個留在這裡就好了。 | Vậy anh cứ đạp lên trước, để hai đứa tôi ở lại đây là được. | 留在這裡？不要！我以前就是這樣，把大家都弄丟了。 | Ở lại đây? Không! Ngày trước tôi cũng vậy, nên mới làm lạc mất mọi người. | Ba người đã hẹn không bỏ lại ai.
 2 這座山好高！我好累！你累不累？ | Núi này cao quá! Tôi mệt quá! Cậu mệt không?
 = vocA | 花蓮在山的後面！我好累！你累不累？ | Hoa Liên ở sau núi! Tôi mệt quá! Cậu mệt không?
 - 很累，可是我們快到了。 | Mệt lắm, nhưng mình sắp tới rồi. | 快到了？太好了！ | Sắp tới rồi? Tốt quá!
-- 我也累，休息一下吧。 | Em cũng mệt, nghỉ một lát đi. | 好，我有巧克力！ | Được, tôi có sô cô la!
+- 我也累，休息一下吧。 | Tôi cũng mệt, nghỉ một lát đi. | 好，我有巧克力！ | Được, tôi có sô cô la!
 - 不累，我們再騎一次好了。 | Không mệt, mình đạp lại lần nữa đi. | 再騎一次？不要！ | Lại lần nữa? Không! | Anh ấy đang mệt, cần nghỉ hoặc cần động viên.
 3 我太太昨天問我，第一名跟最後一名，看到的山一樣嗎？我想了一個晚上。不一樣。第一名只看到路，最後一名，看到前面兩個朋友的背。 | Hôm qua vợ tôi hỏi, người về nhất với người về chót nhìn thấy ngọn núi có giống nhau không. Tôi nghĩ cả đêm. Không giống. Người về nhất chỉ thấy đường, người về chót thấy lưng của hai người bạn phía trước.
 = vocA | 小禾幫我們「剪票」以後，我打給我太太。她問：「第一名跟最後一名，看到的山一樣嗎？」不一樣。最後一名，看得到前面兩個朋友的背。 | Sau khi Tiểu Hòa "bấm vé" cho mình, tôi gọi cho vợ. Cô ấy hỏi: "Người về nhất với người về chót nhìn thấy ngọn núi có giống nhau không?" Không giống. Người về chót nhìn thấy lưng của hai người bạn phía trước.
 - 你把這句話告訴她吧，她等的可能就是這一句。 | Anh nói câu này cho chị ấy đi, có khi chị ấy đang đợi đúng câu này. | ……這裡有訊號嗎？有一格！你們先喝水，我打一下電話。 | …Ở đây có sóng không? Có một vạch! Hai cậu uống nước đi, tôi gọi điện một chút.
-- 那我也要當最後一名，我們輪流看。 | Vậy em cũng muốn về chót, mình thay phiên nhau ngắm. | 輪流當最後一名？好！這是我最喜歡的比賽！ | Thay phiên về chót? Hay! Đây là cuộc đua tôi thích nhất!
-- 你以前是第一名，現在是最後一名，真的有點可惜。 | Trước đây anh về nhất, giờ lại về chót, kể cũng hơi tiếc. | 可惜？……我以前也這樣想，所以才騎到腿壞掉。 | Tiếc? …Ngày trước tôi cũng nghĩ vậy nên mới đạp tới hỏng cả chân. | Anh ấy vừa hiểu ra một điều quý hơn hạng nhất.
+- 那我也要當最後一名，我們輪流看。 | Vậy tôi cũng muốn về chót, mình thay phiên nhau ngắm. | 輪流當最後一名？好！這是我最喜歡的比賽！ | Thay phiên về chót? Hay! Đây là cuộc đua tôi thích nhất!
+- 你以前是第一名，現在是最後一名，真的有點可惜。 | Trước đây anh về nhất, giờ lại về chót, kể cũng hơi tiếc. | 可惜？……我以前也這樣想，所以才騎到腿壞掉。 | Tiếc? …Ngày trước tôi cũng nghĩ vậy nên mới đạp tới hư cả chân. | Anh ấy vừa hiểu ra một điều quý hơn hạng nhất.
 
-@vod2 xiaohe | Đỉnh dốc, một trạm nghỉ cũ | Hai chai nước và một tấm biển. | ok>vod4 ok>vod4+1 bad
-~ Trên đỉnh có một trạm nghỉ cũ của người đi xe. Biển sắt ghi "Bạn làm được rồi!". Có người viết thêm bên dưới bằng bút: "Thật đó." Tiểu Hòa đứng trước nó rất lâu, mắt đỏ.
+@vod2 xiaohe | Đỉnh dốc, một trạm nghỉ cũ | Hai chai nước và một tấm bảng. | ok>vod4 ok>vod4+1 bad
+~ Trên đỉnh có một trạm nghỉ cũ của người đi xe. Bảng sắt ghi "Bạn làm được rồi!". Có người viết thêm bên dưới bằng bút: "Thật đó." Tiểu Hòa đứng trước nó rất lâu, mắt đỏ.
 ^ 1 14:00
 1 我到了！阿誠，我真的騎上來了！雖然很慢，可是我們到了！你幫我拍照，我要傳給我媽。你說，我要在下面寫什麼？ | Mình tới rồi! A Thành, mình đạp lên được thật rồi! Tuy chậm nhưng tụi mình tới rồi! Bạn chụp cho mình, mình gửi cho mẹ. Bạn bảo mình nên viết gì bên dưới?
 = vocB | 我到了！那個黑黑的手印還在，輪子也好好的！雖然很慢，可是我們到了！你幫我拍照，我要傳給我媽。你說，我要在下面寫什麼？ | Mình tới rồi! Dấu tay đen đen vẫn còn, bánh xe cũng vẫn tốt! Tuy chậm nhưng tụi mình tới rồi! Bạn chụp cho mình, mình gửi cho mẹ. Bạn bảo mình nên viết gì bên dưới?
@@ -40,7 +40,7 @@
 - 什麼都不用寫，她看你的臉就知道了。 | Không cần viết gì, mẹ nhìn mặt bạn là biết. | 我的臉？又紅又髒！……好，就這樣傳！ | Mặt mình? Vừa đỏ vừa dơ! …Được, cứ vậy mà gửi!
 - 寫：「你看，你以前說的話全部都是錯的吧！」 | Viết: "Mẹ xem, những gì ngày trước mẹ nói sai hết nha!" | 不要啦，她會難過。……其實，她也常常幫我加油，只是很小聲。 | Thôi, mẹ sẽ buồn. …Thật ra mẹ cũng hay cổ vũ mình, chỉ là nói nhỏ thôi. | Tin vui để chia sẻ, không phải để trách.
 2 我們到了！你看，海在那邊！ | Mình tới rồi! Bạn xem, biển ở đằng kia!
-= vocB | 我們到了！輪子沒有壞！你看，海在那邊！ | Mình tới rồi! Bánh xe không hỏng! Bạn xem, biển ở đằng kia!
+= vocB | 我們到了！輪子沒有壞！你看，海在那邊！ | Mình tới rồi! Bánh xe không hư! Bạn xem, biển ở đằng kia!
 - 好漂亮！我們拍一張照片吧！ | Đẹp quá! Mình chụp một tấm ảnh đi! | 好！三個人一起！ | Được! Cả ba cùng chụp!
 - 你好厲害！你沒有放棄！ | Bạn giỏi quá! Bạn không bỏ cuộc! | 你也很厲害！ | Bạn cũng giỏi!
 - 海在那邊，那我們走回去吧。 | Biển ở đằng kia, vậy mình đi bộ quay về thôi. | 走回去？我們要往前啊！ | Quay về? Mình phải đi tiếp chứ! | Cô ấy đang vui vì lên tới đỉnh.
@@ -56,7 +56,7 @@
 1 那個人……是我太太！她怎麼會在這裡？她從台北坐火車，再坐公車，快要六個小時！阿誠，我現在很髒，頭髮也很亂，怎麼辦？ | Người kia… là vợ tôi! Sao cô ấy lại ở đây? Từ Đài Bắc đi tàu rồi đi xe buýt, gần sáu tiếng! A Thành, giờ tôi dơ lắm, tóc cũng rối, làm sao đây?
 - 快去吧！她坐了六個小時，不是來看你的頭髮。 | Tới đi! Chị ấy ngồi sáu tiếng đâu phải để xem tóc anh. | 對！……（他沒有騎車，他用走的，走得很慢，很慢） | Đúng! …(Anh không đạp xe, anh đi bộ, đi rất chậm, rất chậm)
 - 把水給她，問她累不累。這次，你先問她。 | Đưa nước cho chị ấy, hỏi có mệt không. Lần này anh hỏi trước. | 我先問……好。「你累不累？」這句話，我以前都沒有說過。 | Tôi hỏi trước… được. "Em mệt không?" Câu này trước đây tôi chưa nói bao giờ.
-- 我們騎快一點，不要讓她看到你現在這個樣子。 | Mình đạp nhanh lên, đừng để chị ấy thấy anh thế này. | 騎快一點？……我以前每一次，都是這樣騎過去的。 | Đạp nhanh lên? …Ngày trước lần nào tôi cũng đạp vụt qua như vậy. | Anh ấy đã học cách dừng lại rồi.
+- 我們騎快一點，不要讓她看到你現在這個樣子。 | Mình đạp nhanh lên, đừng để chị ấy thấy anh như vầy. | 騎快一點？……我以前每一次，都是這樣騎過去的。 | Đạp nhanh lên? …Ngày trước lần nào tôi cũng đạp vụt qua như vậy. | Anh ấy đã học cách dừng lại rồi.
 2 你看，我太太來了！我要說什麼？ | Cậu xem, vợ tôi tới! Tôi nói gì đây?
 - 說你很高興看到她。 | Nói là anh rất vui khi thấy chị ấy. | 對，我真的很高興！ | Đúng, tôi vui thật!
 - 先說你好，再請她喝水。 | Chào trước, rồi mời chị ấy uống nước. | 好，水在這裡！ | Được, nước đây!
@@ -64,7 +64,7 @@
 3 她說：「我不是來帶你回家的，我是來看你慢下來是什麼樣子。」阿誠，我跟她說，我把手錶關掉了。她哭了。……為什麼關一個手錶，她會哭？ | Cô ấy bảo: "Em không tới để đưa anh về, em tới xem anh lúc chậm lại thì thế nào." A Thành, tôi nói với cô ấy là tôi tắt đồng hồ rồi. Cô ấy khóc. …Sao tắt một cái đồng hồ mà cô ấy lại khóc?
 - 因為以前，你看手錶的時間，比看她多。 | Vì ngày trước anh nhìn đồng hồ nhiều hơn nhìn chị ấy. | ……阿誠，你才幾歲，怎麼會知道這種事？ | …A Thành, cậu mới mấy tuổi mà sao biết chuyện này?
 - 你自己問她吧。今天你有很多時間。 | Anh tự hỏi chị ấy đi. Hôm nay anh có nhiều thời gian mà. | 對，我今天有很多時間。……這句話好好聽。 | Đúng, hôm nay tôi có nhiều thời gian. …Câu này nghe hay thật.
-- 可能是那個手錶很貴，你關掉她覺得很可惜吧。 | Chắc cái đồng hồ đó mắc, anh tắt đi chị ấy thấy tiếc. | 不是啦！那個是她送我的，她早就想丟掉了！ | Không phải! Cái đó cô ấy tặng tôi, cô ấy muốn vứt từ lâu rồi! | Cô ấy khóc vì cuối cùng anh đã dành thời gian cho mình.
+- 可能是那個手錶很貴，你關掉她覺得很可惜吧。 | Chắc cái đồng hồ đó mắc, anh tắt đi chị ấy thấy tiếc. | 不是啦！那個是她送我的，她早就想丟掉了！ | Không phải! Cái đó cô ấy tặng tôi, cô ấy muốn bỏ từ lâu rồi! | Cô ấy khóc vì cuối cùng anh đã dành thời gian cho mình.
 
 @vod4 linlaoshi | Hoa Liên, trường tiểu học ven biển | Bức tranh tường trong sân trường. | ok>vod5+1 ok>vod5 bad
 ~ Hai ngày sau. Hoa Liên. Một trường tiểu học nhỏ, sân trường nhìn thẳng ra biển. Trên bức tường dài vẽ kín hoa mai trắng. Ở góc tường, giữa đám hoa, có một chấm xanh lá nhỏ xíu: một người đưa thư đi xe đạp.
@@ -179,7 +179,7 @@
 ^ 6 14:00
 1 ……狗。……我家以前，也有。黃色的。牠叫……叫什麼？我想不起來了。……我可以，摸牠嗎？ | …Chó. …Nhà tôi ngày trước cũng có. Màu vàng. Nó tên… tên gì ta? Tôi không nhớ ra. …Tôi sờ nó được không?
 - 可以，您慢慢摸。牠叫包子。名字，我們一起慢慢想。 | Được ạ, bà cứ từ từ. Nó tên Bánh Bao. Tên con kia mình cùng từ từ nhớ. | 包子……（她的手放在牠頭上，沒有拿開）軟軟的，熱熱的。 | Bánh Bao… (Tay bà đặt lên đầu nó, không rời) Mềm mềm, ấm ấm.
-- 當然可以。您手放低一點，牠會自己過來。 | Tất nhiên ạ. Bà để tay thấp xuống, nó sẽ tự lại gần. | ……過來了。你看，牠過來了。（護理長轉過去，擦了擦眼睛） | …Lại đây rồi. Cô nhìn này, nó lại đây rồi. (Bà điều dưỡng trưởng quay đi, lau mắt)
+- 當然可以。您手放低一點，牠會自己過來。 | Tất nhiên ạ. Bà để tay thấp xuống, nó sẽ tự lại gần. | ……過來了。你看，牠過來了。（護理長轉過去，擦了擦眼睛） | …Lại đây rồi. Cô nhìn nè, nó lại đây rồi. (Bà điều dưỡng trưởng quay đi, lau mắt)
 - 奶奶，您先想起來牠叫什麼名字，再摸好嗎？ | Bà ơi, bà nhớ ra tên nó trước rồi hẵng sờ nha? | ……想不起來。（她把手收回去，又看著窗戶） | …Không nhớ ra. (Bà rụt tay lại, lại nhìn ra cửa sổ) | Bà không cần trả lời đúng mới được chạm vào điều mình nhớ.
 2 小狗，來，來這裡。……牠好乖。 | Chó con, lại đây, lại đây. …Nó ngoan quá.
 - 奶奶，牠喜歡您！ | Bà ơi, nó thích bà đó! | 我也喜歡牠。 | Tôi cũng thích nó.
@@ -256,12 +256,12 @@
 1 阿力，這張海報是你寫的？「說錯沒關係」……你知道，我們廠裡有兩百個人，出過三次小意外，都是因為聽不懂。這個班，真的有用嗎？ | A Lực, tấm áp phích này cậu viết à? "Nói sai không sao"… Cậu biết không, nhà máy mình có hai trăm người, từng xảy ra ba vụ tai nạn nhỏ, đều do nghe không hiểu. Lớp này có ích thật không?
 - 有用。以前我聽不懂，也不敢說「我不懂」。現在我敢了。 | Có ích ạ. Trước tôi nghe không hiểu mà không dám nói "tôi không hiểu". Giờ tôi dám rồi. | 敢說「我不懂」……這一句，比什麼都安全。貼吧，貼大門口！ | Dám nói "tôi không hiểu"… câu này an toàn hơn mọi thứ. Dán đi, dán ngay cổng chính!
 - 您可以來看一次。星期一晚上七點，有茶。 | Sếp tới xem một buổi đi ạ. Bảy giờ tối thứ Hai, có trà. | 我？我中文很好……好啦，我去看看，順便喝茶。 | Tôi? Tiếng Trung tôi tốt mà… thôi được, tôi tới xem, tiện thể uống trà.
-- 沒有什麼用，可是老師很可憐，請您幫忙一下。 | Chẳng có ích mấy, nhưng cô giáo tội lắm, sếp giúp một chút ạ. | 可憐？……阿力，你上次來找我算薪水的時候，不是這樣說話的。 | Tội? …A Lực, lần trước cậu tới tính lương với tôi, cậu đâu có nói năng thế này. | Lớp học đã giúp bạn thật, hãy nói điều đó.
+- 沒有什麼用，可是老師很可憐，請您幫忙一下。 | Chẳng có ích mấy, nhưng cô giáo tội lắm, sếp giúp một chút ạ. | 可憐？……阿力，你上次來找我算薪水的時候，不是這樣說話的。 | Tội? …A Lực, lần trước cậu tới tính lương với tôi, cậu đâu có nói năng vậy. | Lớp học đã giúp bạn thật, hãy nói điều đó.
 2 這是什麼班？什麼時候上課？ | Lớp gì đây? Học lúc nào?
 - 中文班，每個星期一晚上七點。 | Lớp tiếng Trung, bảy giờ tối thứ Hai hằng tuần ạ. | 晚上七點，下班以後，很好。 | Bảy giờ tối, sau giờ làm, tốt.
 - 是中文班。大家可以一起來。 | Lớp tiếng Trung ạ. Mọi người cùng tới được. | 好，我幫你告訴大家。 | Được, tôi báo mọi người giúp cậu.
 - 是一班火車，每天晚上七點到。 | Là xe lửa, bảy giờ tối hằng ngày tới. | 火車？我問的是這張紙！ | Xe lửa? Tôi hỏi tờ giấy này mà! | Sếp hỏi về lớp học trên áp phích.
-3 我跟你說過我爸爸的事吧？他在國外三年，寫信都說「很好」。如果那時候，有一個這樣的教室，他可能就會寫：「今天我學會說，我不好。」 | Tôi kể với cậu chuyện ba tôi rồi ha? Ông ở nước ngoài ba năm, thư nào cũng viết "tốt lắm". Nếu hồi đó có một phòng học thế này, có khi ông đã viết: "Hôm nay ba học được cách nói, ba không ổn."
+3 我跟你說過我爸爸的事吧？他在國外三年，寫信都說「很好」。如果那時候，有一個這樣的教室，他可能就會寫：「今天我學會說，我不好。」 | Tôi kể với cậu chuyện ba tôi rồi ha? Ông ở nước ngoài ba năm, thư nào cũng viết "tốt lắm". Nếu hồi đó có một phòng học như vầy, có khi ông đã viết: "Hôm nay ba học được cách nói, ba không ổn."
 - 那今天，請您幫別人的爸爸，開這個門。 | Vậy hôm nay xin sếp mở cánh cửa này cho ba của người khác. | ……星期一，你們不用加班。這是命令！聽到沒有！ | …Thứ Hai các cậu khỏi tăng ca. Đây là lệnh! Nghe rõ chưa!
 - 他現在還好嗎？您可以帶他來喝茶。 | Bác ấy giờ khỏe không ạ? Sếp dẫn bác tới uống trà đi. | 他八十二了，天天說無聊。……好，我問他。 | Ông tám mươi hai rồi, ngày nào cũng kêu chán. …Được, tôi hỏi ông.
 - 可是信都寄了，現在才知道，已經沒有什麼用了。 | Nhưng thư gửi hết rồi, giờ mới biết cũng chẳng ích gì nữa. | ……對。所以我現在聽到「很好」，都會再問一次。 | …Đúng. Nên giờ hễ nghe "tốt lắm" là tôi hỏi lại lần nữa. | Ông đang kể vì sao ông muốn giúp.
@@ -296,8 +296,8 @@
 - 會的，我們再等一下。 | Có ạ, mình đợi thêm chút nữa. | 好，我很會等。 | Được, tôi đợi giỏi lắm.
 - 我去外面看看。 | Cháu ra ngoài xem sao. | 請拿我的傘。 | Mời cậu cầm dù của tôi.
 - 不會，他們去看電影了。 | Không ạ, họ đi xem phim rồi. | 啊……是嗎？我買了很多餅乾。 | Ồ… vậy à? Tôi mua nhiều bánh quy lắm. | Bác cần thêm hy vọng.
-3 我昨天去看我太太，告訴她，我學會「等」這個字了。左邊沒有人，上面是竹子，下面是一個「寺」。我想，等，就是在一個安靜的地方，聽竹子的聲音。 | Hôm qua tôi đi thăm bà nhà tôi, kể là tôi học được chữ "đợi" rồi. Phía trên là tre, phía dưới là chữ "chùa". Tôi nghĩ, đợi tức là ở một nơi yên tĩnh, nghe tiếng tre.
-- 您聽，外面有聲音。不是竹子，是人。 | Bác nghe này, ngoài kia có tiếng. Không phải tre, là người. | 啊！……一、二、三……阿力，很多把傘！ | A! …Một, hai, ba… A Lực, nhiều dù quá!
+3 我昨天去看我太太，告訴她，我學會「等」這個字了。左邊沒有人，上面是竹子，下面是一個「寺」。我想，等，就是在一個安靜的地方，聽竹子的聲音。 | Hôm qua tôi đi thăm bà nhà tôi, kể là tôi học được chữ "đợi" rồi. Bên trái không có bộ "nhân", phía trên là tre, phía dưới là chữ "chùa". Tôi nghĩ, đợi tức là ở một nơi yên tĩnh, nghe tiếng tre.
+- 您聽，外面有聲音。不是竹子，是人。 | Bác nghe nè, ngoài kia có tiếng. Không phải tre, là người. | 啊！……一、二、三……阿力，很多把傘！ | A! …Một, hai, ba… A Lực, nhiều dù quá!
 - 這是最好的作業。下次請您寫在黑板上。 | Đây là bài tập hay nhất. Lần sau mời bác viết lên bảng. | 寫在黑板上……那要有黑板才行。我們，不能沒有這間教室。 | Viết lên bảng… vậy phải có bảng mới được. Chúng ta không thể không có phòng học này.
 - 其實那個字的意思只是「等」，沒有那麼複雜啦。 | Thật ra chữ đó chỉ có nghĩa là "đợi" thôi, không phức tạp vậy đâu. | 是嗎。……對不起，我想太多了。 | Vậy à. …Xin lỗi, tôi nghĩ nhiều quá. | Bác vừa chia sẻ cách bác nhớ vợ.
 

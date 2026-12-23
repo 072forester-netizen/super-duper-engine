@@ -123,8 +123,8 @@
 @dab1 laoge | Phòng đèn, bảy giờ tối | Sương xuống sớm. | ok>dab2+1 ok>dab3 bad
 ~ Hai tuần sau. Sương xuống từ chiều, trắng đến mức đứng ở cửa không thấy bậc thang. Đèn chớp hai cái rồi tắt hẳn. Lần này không phải đêm rằm.
 ^ 4 19:05
-1 停電了，整個島都停了。發電機半年前壞了，公司說「再等等」。霧越來越大，八點還有一班船。阿澤，第一件事是什麼？ | Cúp điện rồi, cả đảo mất. Máy phát hỏng nửa năm nay, công ty cứ bảo "đợi thêm chút". Sương mỗi lúc một dày, tám giờ còn một chuyến thuyền. A Trạch, việc đầu tiên là gì?
-= daaA | 停電了，整個島都停了。今天不是十五號，我沒有關燈。發電機壞了半年，霧越來越大，八點還有一班船。阿澤，第一件事是什麼？ | Cúp điện rồi, cả đảo mất. Hôm nay không phải rằm, tôi không tắt đèn. Máy phát hỏng nửa năm, sương mỗi lúc một dày, tám giờ còn một chuyến thuyền. A Trạch, việc đầu tiên là gì?
+1 停電了，整個島都停了。發電機半年前壞了，公司說「再等等」。霧越來越大，八點還有一班船。阿澤，第一件事是什麼？ | Cúp điện rồi, cả đảo mất. Máy phát hư nửa năm nay, công ty cứ bảo "đợi thêm chút". Sương mỗi lúc một dày, tám giờ còn một chuyến thuyền. A Trạch, việc đầu tiên là gì?
+= daaA | 停電了，整個島都停了。今天不是十五號，我沒有關燈。發電機壞了半年，霧越來越大，八點還有一班船。阿澤，第一件事是什麼？ | Cúp điện rồi, cả đảo mất. Hôm nay không phải rằm, tôi không tắt đèn. Máy phát hư nửa năm, sương mỗi lúc một dày, tám giờ còn một chuyến thuyền. A Trạch, việc đầu tiên là gì?
 - 看錶，七點零五分。然後用手轉。船要靠我們。 | Xem đồng hồ, bảy giờ năm phút. Rồi quay bằng tay. Thuyền trông vào mình cả. | 對。油燈在櫃子裡，我點火，你轉。一圈十秒，不能快，不能慢。 | Đúng. Đèn dầu trong tủ, tôi châm lửa, cậu quay. Một vòng mười giây, không nhanh, không chậm.
 - 先通知船不要來！電話還可以用嗎？ | Báo cho thuyền đừng tới! Điện thoại còn dùng được không ạ? | 沒有電，訊號也沒有。船已經開了。去問阿鳳，她有舊的無線電。 | Không có điện thì cũng chẳng có sóng. Thuyền chạy rồi. Đi hỏi cô Phượng, cô ấy có cái bộ đàm cũ.
 - 先找手電筒，太黑了，我怕走樓梯會跌倒。 | Tìm đèn pin trước đã, tối quá, cháu sợ té cầu thang. | 我們怕跌倒，海上的人怕什麼？ | Mình sợ té, vậy người trên biển sợ cái gì? | Quy định thứ nhất: đèn không được dừng.
@@ -136,7 +136,7 @@
 3 我守了三十八年，自己關過四百多次燈。可是「不是我關的」，這是第一次。阿澤，我的手在抖。你看到了，就看到了，不要說。 | Tôi canh ba mươi tám năm, tự tay tắt đèn hơn bốn trăm lần. Nhưng "không phải tôi tắt" thì đây là lần đầu. A Trạch, tay tôi đang run. Cậu thấy thì thấy, đừng nói gì.
 = daaA | 你寫過「等人」。今天，換我們是被等的那一邊。阿澤，我的手在抖。你看到了，就看到了，不要說。 | Cậu từng viết "đợi người". Hôm nay tới lượt mình là phía được đợi. A Trạch, tay tôi đang run. Cậu thấy thì thấy, đừng nói gì.
 - 我什麼都沒說。我只是把手放在這裡，跟您一起轉。 | Cháu có nói gì đâu. Cháu chỉ đặt tay ở đây, quay cùng bác thôi. | ……好。一、二、三……十。再一圈。 | …Được. Một, hai, ba… mười. Thêm một vòng nữa.
-- 我的也在抖。兩個人一起抖，燈就會穩了。 | Tay cháu cũng run. Hai người cùng run thì đèn sẽ vững. | 胡說八道。……再靠過來一點。 | Nói linh tinh. …Đứng sát lại đây chút.
+- 我的也在抖。兩個人一起抖，燈就會穩了。 | Tay cháu cũng run. Hai người cùng run thì đèn sẽ vững. | 胡說八道。……再靠過來一點。 | Nói bậy. …Đứng sát lại đây chút.
 - 您年紀大了，先去旁邊休息，這種事讓我來就好。 | Bác có tuổi rồi, ra kia nghỉ đi, việc này để cháu. | 年紀大了。那你告訴我，油燈怎麼點？ | Có tuổi rồi. Vậy cậu nói xem đèn dầu châm thế nào? | Bác cần người bên cạnh, không cần bị thay thế.
 
 @dab2 laoge | Phòng đèn, tám giờ rưỡi | Đã quay hơn một tiếng. | ok>dab4+1 ok>dab4 bad
@@ -183,7 +183,7 @@
 - 我敲累了，換您敲，好嗎？ | Lúc nào tôi mỏi thì cô gõ thay nha? | 好！我們輪流！ | Được! Mình thay nhau!
 - 現在幾點？學校下課了嗎？ | Mấy giờ rồi? Trường tan học chưa? | 學校關了十九年了！快敲！ | Trường đóng cửa mười chín năm rồi! Gõ mau! | Chuông dùng để gọi thuyền về.
 3 你聽……好久沒有這麼多人站在這裡了。上一次，是最後一個學生畢業，我們也敲鐘。那天敲一下，就停了，因為大家都在哭。 | Cậu nghe xem… lâu lắm rồi mới có nhiều người đứng đây thế này. Lần trước là lúc học sinh cuối cùng tốt nghiệp, tụi tôi cũng gõ chuông. Hôm đó gõ một tiếng rồi dừng, vì ai cũng khóc.
-- 那今天就把那天沒敲完的，一起敲完。 | Vậy hôm nay gõ nốt những tiếng hôm đó chưa gõ xong. | 好。……「噹、噹、噹！」校長，你在天上，也聽一下！ | Được. …"Coong, coong, coong!" Thầy hiệu trưởng ơi, thầy ở trên trời cũng nghe này!
+- 那今天就把那天沒敲完的，一起敲完。 | Vậy hôm nay gõ nốt những tiếng hôm đó chưa gõ xong. | 好。……「噹、噹、噹！」校長，你在天上，也聽一下！ | Được. …"Coong, coong, coong!" Thầy hiệu trưởng ơi, thầy ở trên trời cũng nghe nè!
 - 今天可以哭，手不要停就好。 | Hôm nay khóc cũng được, miễn là tay đừng dừng. | 哈！我哭了四十年，手從來沒停過，麵還是照煮！ | Ha! Tôi khóc bốn mươi năm mà tay có dừng bao giờ, mì vẫn cứ nấu!
 - 以前的事以後再說吧，現在講這個，有一點不吉利。 | Chuyện cũ để sau đi ạ, giờ nói chuyện này hơi xui. | 不吉利？我們是靠記得，才活到今天的。 | Xui? Tụi tôi sống được tới hôm nay là nhờ nhớ đó. | Ký ức giúp mọi người có thêm sức.
 
@@ -212,7 +212,7 @@
 
 @dabB afeng | Quán ăn, mười một giờ đêm | Bốn mươi lăm | Cả đảo chen trong quán, ba cái bàn không đủ, người ta ngồi cả lên bậc cửa. Cô Phượng cầm phấn, đứng trước tấm bảng rất lâu.
 ^ 4 23:00
-1 四十二……加三……四十五！你看！加了三個！雖然明天他們就回去了，可是今天晚上，就是四十五！ | Bốn mươi hai… cộng ba… bốn mươi lăm! Cậu nhìn này! Cộng được ba! Tuy mai họ về rồi, nhưng tối nay đúng là bốn mươi lăm!
+1 四十二……加三……四十五！你看！加了三個！雖然明天他們就回去了，可是今天晚上，就是四十五！ | Bốn mươi hai… cộng ba… bốn mươi lăm! Cậu nhìn nè! Cộng được ba! Tuy mai họ về rồi, nhưng tối nay đúng là bốn mươi lăm!
 2 快來吃！今天的湯，不用錢！ | Vào ăn mau! Canh hôm nay không lấy tiền!
 3 那個穿皮鞋的小姐，喝了兩碗湯，一直看我的牌子。她說她是來寫報告的，寫「這座燈塔還要不要有人」。……她的碗，我故意沒收。 | Cô đi giày da kia uống hai tô canh, cứ nhìn tấm bảng của tôi mãi. Cô ấy bảo tới để viết báo cáo, viết xem "ngọn hải đăng này có còn cần người không". …Chén của cô ấy, tôi cố ý không dọn.
 

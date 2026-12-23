@@ -31,7 +31,7 @@ P('xuesheng2', '耳機同學', 'ěr jī tóng xué', 'cậu học sinh mất tai
 P('saozi', '清潔阿姨', 'qīng jié ā yí', 'chị lao công của ga', '潔', 'o', 'f', [.96, 1.0], 'Mộc mạc, tinh ý, nhìn đồ mà hiểu người.')
 P('xingqisan', '星期三先生', 'xīng qí sān xiān shēng', 'người đàn ông thứ Tư', '三', 'v', 'm', [.8, .78], 'Nhỏ nhẹ, đúng giờ, mỗi tuần kể thêm một chút.')
 vai('bong', 'f', 'B', '球隊經理 · 小棠', 'Quản lý đội bóng chày làng', 'Tám cầu thủ, bốn ngày, và một cô bạn ném trúng cái lon cách ba mươi mét.', 'bong1')
-vai('dao', 'm', 'B', '燈塔管理員 · 阿澤', 'Người gác hải đăng', 'Ngọn đèn chưa hỏng bao giờ, nhưng đêm rằm nào cũng tắt đúng ba phút.', 'dao1')
+vai('dao', 'm', 'B', '燈塔管理員 · 阿澤', 'Người gác hải đăng', 'Ngọn đèn chưa hư bao giờ, nhưng đêm rằm nào cũng tắt đúng ba phút.', 'dao1')
 vai('nhac', 'f', 'B', '樂團主唱 · 小虹', 'Ca sĩ của ban nhạc nhỏ', 'Một tay trống chậm nửa nhịp, một chị bưng bê, một cậu không nói, và buổi diễn đầu ở tiệm giặt.', 'nhac1')
 vai('that', 'f', 'B', '失物招領 · 小寧', 'Người giữ đồ thất lạc', 'Thứ Tư nào cũng có một người tới hỏi một cây dù mà ai cũng biết là không có.', 'that1')
 W['facts'] += [['boa2', 'xiaoyu2', 'Đã chuyển năm trường, sợ bị quên tên.'], ['boa3', 'huowang', 'Vai phải thấp hơn vai trái, bắt bóng bằng ba ngón tay.'], ['daa4', 'laoge', 'Ba mươi tám năm, đêm rằm nào cũng tắt đèn ba phút.'], ['daa3', 'afeng', 'Nhớ lúc đảo còn sáu trăm mười ba người.'], ['nha1', 'agu', 'Tập trống cùng máy giặt vì chủ nhà cấm.'], ['nha3', 'xiaobei', 'Hai năm nói một trăm câu, viết ba mươi bảy bài hát.'], ['tha4', 'xingqisan', 'Tìm một cây dù xanh có con chim khắc suốt mười một năm.'], ['tha3', 'saozi', 'Quét ga mười chín năm, đọc được chuyện từ đồ rơi.']]
@@ -98,7 +98,7 @@ P('linlaoshi', '林老師', 'Lín lǎo shī', 'cô Lâm, cô giáo ở trường
 P('linai', '李奶奶', 'Lǐ nǎi nai', 'bà Lý ở viện dưỡng lão', '李', 'v', 'f', [.84, .82], 'Ít nói, nói câu nào cũng từ rất xa về.')
 P('xiaoyuba', '小雨爸爸', 'Xiǎo Yǔ bà ba', 'ba của Tiểu Vũ', '爸', 'g', 'm', [.86, .92], 'Lịch sự, vụng về, quen nghe hai chữ 還好.')
 P('zhuguan2', '總負責人', 'zǒng fù zé rén', 'ông tổng phụ trách của công ty', '總', 'b', 'm', [.88, 1.0], 'Nói bằng con số, giấu một người cha gác đèn.')
-P('cangku', '倉庫先生', 'cāng kù xiān shēng', 'ông giữ kho dù hỏng', '倉', 'o', 'm', [.76, .86], 'Thợ sửa dù cũ, không vứt cái gì bao giờ.')
+P('cangku', '倉庫先生', 'cāng kù xiān shēng', 'ông giữ kho dù hư', '倉', 'o', 'm', [.76, .86], 'Thợ sửa dù cũ, không vứt cái gì bao giờ.')
 P('juzi', '橘子太太', 'jú zi tài tai', 'người gửi quýt', '橘', 'o', 'f', [.92, .86], 'Mộc mạc, chỉ giỏi trồng quýt, nói câu nào cũng ấm.')
 P('qishi', '少年騎士', 'shào nián qí shì', 'cậu kỵ sĩ mười bảy tuổi', '騎', 'y', 'm', [1.16, 1.18], 'Hấp tấp, hay lắp, vừa học cách tự nghĩ.')
 P('suguan', '蘇主任', 'Sū zhǔ rèn', 'chủ nhiệm Tô ở trung tâm mặt đất', '蘇', 'g', 'f', [.86, .92], 'Lạnh, ngắn, đang tập viết lời xin lỗi.')

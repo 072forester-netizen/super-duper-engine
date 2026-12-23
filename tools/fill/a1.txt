@@ -124,7 +124,7 @@
 我沒有車，每天坐[公車]上學。|電話 房間 飛機|Tôi không có xe, ngày nào cũng đi xe buýt đến trường.
 太晚了，沒有公車，我們坐[計程車]回家吧。|公車 飛機 船|Trễ quá, hết xe buýt rồi, mình đi taxi về đi.
 到了，請在這裡[下車]。|上車 開車 上班|Tới rồi, mời xuống xe ở đây.
-電腦[壞]了，不能用。|新 快 大|Máy tính hỏng rồi, không dùng được.
+電腦[壞]了，不能用。|新 快 大|Máy tính hư rồi, không dùng được.
 我的手機沒[電]了。|水 風 雨|Điện thoại tôi hết pin rồi.
 這裡不能[照相]，請把手機收好。|吃飯 走路 說話|Ở đây không được chụp ảnh, xin cất điện thoại đi.|把手機收好 cho biết việc bị cấm là chụp ảnh.
 嘴巴裡有東西的時候，不要[說話]。|睡覺 走路 起床|Khi trong miệng có đồ ăn thì đừng nói chuyện.
@@ -450,7 +450,7 @@ Nước tôi ở phía nam Đài Loan, đi máy bay mất ba tiếng. Ở đó n
 昨天我淋了雨，今天[感冒]了。|起床 游泳 結婚|Hôm qua tôi dính mưa, hôm nay bị cảm.
 我很[愛]我的家人。|怕 找 問|Tôi rất yêu gia đình mình.
 她很[怕]狗，看到狗就跑。|愛 想 像|Cô ấy rất sợ chó, thấy chó là chạy.
-弟弟把我的手機弄壞了，我很[生氣]。|高興 好吃 便宜|Em trai làm hỏng điện thoại của tôi, tôi rất giận.
+弟弟把我的手機弄壞了，我很[生氣]。|高興 好吃 便宜|Em trai làm hư điện thoại của tôi, tôi rất giận.
 這個孩子很[聰明]，什麼都學得很快。|好喝 很遠 方便|Đứa bé này thông minh, học gì cũng nhanh.
 這本書很[有意思]，我看了很多次。|沒意思 好喝 好吃|Quyển sách này rất thú vị, tôi đọc nhiều lần rồi.
 這杯茶真[好喝]，我想再喝一杯。|好看 好聽 難喝|Trà này ngon thật, tôi muốn uống thêm ly nữa.
@@ -463,7 +463,7 @@ Nước tôi ở phía nam Đài Loan, đi máy bay mất ba tiếng. Ở đó n
 已經十二點了，太[晚]了，快去睡覺！|早 快 近|Mười hai giờ rồi, trễ quá, mau đi ngủ!
 我晚上和家人一起看[電視]。|電話 冰箱 桌子|Buổi tối tôi xem ti vi cùng gia đình.
 房間裡有一張[床]，晚上我在那裡睡覺。|門 燈 車|Trong phòng có một cái giường, tối tôi ngủ ở đó.
-我的[手錶]壞了，不知道現在幾點。|書包 鞋子 帽子|Đồng hồ của tôi hỏng rồi, không biết bây giờ mấy giờ.
+我的[手錶]壞了，不知道現在幾點。|書包 鞋子 帽子|Đồng hồ của tôi hư rồi, không biết bây giờ mấy giờ.
 這張[照片]裡的人是我爺爺。|桌子 椅子 床|Người trong tấm ảnh này là ông nội tôi.
 我想去看電影，可是沒買到[票]。|書 飯 車|Tôi muốn đi xem phim nhưng không mua được vé.
 我沒帶[錢]，你可以幫我買嗎？|手 飯 名字|Tôi không mang tiền, bạn mua giúp tôi được không?
@@ -497,7 +497,7 @@ Gần nhà tôi có một quán ăn sáng. Bảy giờ mỗi ngày tôi đều �
 Chủ nhật ba dẫn tôi và em trai đi sở thú. Chúng tôi đi tàu điện ngầm, người rất đông. Em trai thích voi, em nói mũi voi dài thật! Tôi thích gấu trúc nhưng nó đang ngủ, không nhìn chúng tôi. Chúng tôi đi bộ ba tiếng, chân rất đau nhưng rất vui.
 # a1-dien-thoai-moi|Điện thoại mới
 我的舊手機[壞/餓 累 忙]了，不能打電話。昨天下午姐姐跟我去商店[看/聽 坐 吃]新手機。黑色的那個很好看，可是太[貴/便宜 小 慢]了，要三萬塊。我買了白色的，[只/都 很 也]要八千塊。現在我可以用新手機跟朋友[聊天/游泳 吃飯 起床]，也可以[照相/睡覺 洗澡 打球]。
-Điện thoại cũ của tôi hỏng, không gọi được. Chiều hôm qua chị tôi cùng tôi ra cửa hàng xem điện thoại mới. Cái màu đen đẹp nhưng mắc quá, ba mươi ngàn. Tôi mua cái màu trắng, chỉ tám ngàn. Giờ tôi có thể dùng điện thoại mới nói chuyện với bạn, cũng có thể chụp ảnh.
+Điện thoại cũ của tôi hư, không gọi được. Chiều hôm qua chị tôi cùng tôi ra cửa hàng xem điện thoại mới. Cái màu đen đẹp nhưng mắc quá, ba mươi ngàn. Tôi mua cái màu trắng, chỉ tám ngàn. Giờ tôi có thể dùng điện thoại mới nói chuyện với bạn, cũng có thể chụp ảnh.
 # a1-mua-dong|Mùa đông
 台灣的冬天[不/沒 別 嗎]常下雪，可是有時候很冷。早上我不想[起床/結婚 下班 上車]，因為外面的[風/花 魚 月亮]很大。媽媽叫我多[穿/洗 賣 開]一件衣服，也叫我喝[熱/冰 舊 遠]湯。晚上我們全家一起吃火鍋，吃完以後就[不冷/不好 不見 不多]了。
 Mùa đông Đài Loan không hay có tuyết nhưng đôi khi rất lạnh. Buổi sáng tôi không muốn dậy vì gió bên ngoài to. Mẹ bảo tôi mặc thêm một cái áo, cũng bảo tôi uống canh nóng. Tối cả nhà cùng ăn lẩu, ăn xong là hết lạnh.

@@ -164,7 +164,7 @@
 他寫的[小說]被拍成了電影。|收據 合約 履歷|Tiểu thuyết ông viết được dựng thành phim.
 這個故事的[內容]很有意思，可是文字太難。|年齡 重量 脾氣|Nội dung câu chuyện này rất hay nhưng chữ nghĩa khó quá.
 我把房間重新[布置]了一下，看起來像新的一樣。|破壞 忽略 參觀|Tôi bài trí lại phòng một chút, trông như mới.
-這臺冷氣壞了，要找人來[修理]。|布置 製造 購買|Máy lạnh hỏng rồi, phải gọi người đến sửa.
+這臺冷氣壞了，要找人來[修理]。|布置 製造 購買|Máy lạnh hư rồi, phải gọi người đến sửa.
 冷氣的[溫度]不要開太低。|速度 高度 程度|Đừng để nhiệt độ máy lạnh thấp quá.
 高鐵的[速度]很快，一個小時就到了。|溫度 態度 角度|Tốc độ tàu cao tốc rất nhanh, một tiếng là tới.
 我們應該從別人的[角度]想一想。|溫度 速度 高度|Chúng ta nên thử nghĩ từ góc độ của người khác.
@@ -295,7 +295,7 @@ Hôm qua mưa to, lúc đi xe buýt tôi để quên dù trên ghế. Cây dù �
 孩子[吹]滅了蛋糕上的蠟燭。|咬 切 推|Đứa bé thổi tắt nến trên bánh kem.
 媽媽把西瓜[切]成八塊。|吹 折 煮|Mẹ cắt trái dưa hấu thành tám miếng.
 門打不開，你用力[推]推看。|切 折 咬|Cửa không mở được, bạn thử đẩy mạnh xem.
-小狗[咬]壞了我的拖鞋。|吹 踢 推|Con chó con cắn hỏng dép của tôi.
+小狗[咬]壞了我的拖鞋。|吹 踢 推|Con chó con cắn hư dép của tôi.
 他一腳把球[踢]進了球門。|咬 拍 接|Anh ấy sút một cú đưa bóng vào khung thành.
 我[敲]了半天門，都沒有人來開。|鎖 修 推開|Tôi gõ cửa mãi mà không ai ra mở.
 離開辦公室以前，別忘了把門[鎖]好。|敲 踢 咬|Trước khi rời văn phòng đừng quên khóa cửa.

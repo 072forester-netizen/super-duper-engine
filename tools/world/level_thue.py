@@ -56,7 +56,7 @@ V('za8', 'A2', ('你住這裡嗎？我沒看過你！', 'Cháu sống ở đây 
   ('奶奶，這裡晚上很安靜嗎？', 'Bà ơi, ở đây buổi tối yên tĩnh không ạ?', '你說什麼？……喔，很安靜！我什麼都聽不到！', 'Cháu nói gì? …À, yên tĩnh lắm! Bà chẳng nghe thấy gì hết!'),
   ('對，我是學生。', 'Dạ, cháu là học sinh.', '學生？奶奶是問你住不住這裡啦！', 'Học sinh? Bà hỏi cháu có sống ở đây không mà!', 'Bà hỏi 你住這裡嗎. Đáp: 還沒有，我來看房子.')])
 V('za8', 'B2', ('唉呀，好久沒有年輕人搬來了！你是要租隔壁這間嗎？', 'Ôi chao, lâu lắm rồi mới có người trẻ dọn tới! Cháu định thuê phòng bên cạnh này à?'), [
-  ('我還在考慮，今天先來了解一下環境。', 'Cháu còn đang cân nhắc, hôm nay tới tìm hiểu khu này trước ạ.', '環境好得很！鄰居也好，就是我嘛！', 'Khu này tốt lắm! Hàng xóm cũng tốt, là bà đây này!'),
+  ('我還在考慮，今天先來了解一下環境。', 'Cháu còn đang cân nhắc, hôm nay tới tìm hiểu khu này trước ạ.', '環境好得很！鄰居也好，就是我嘛！', 'Khu này tốt lắm! Hàng xóm cũng tốt, là bà đây nè!'),
   ('如果真的租下來，想請教您，這邊晚上會不會很吵？', 'Nếu cháu thuê thật thì cho cháu hỏi, ở đây buổi tối có ồn lắm không ạ?', '你說什麼？……吵？不會不會，我從來沒聽過什麼聲音！', 'Cháu nói gì? …Ồn? Không không, bà chưa từng nghe thấy tiếng gì cả!'),
   ('我不年輕了，您看錯了。', 'Cháu không trẻ nữa, bà nhìn nhầm rồi.', '哈哈，在奶奶面前，誰都是年輕人！', 'Ha ha, đứng trước bà thì ai cũng là người trẻ!', 'Bà đang chào đón, không cần đính chính. Hãy trả lời câu hỏi: 我還在考慮.')])
 V('za9', 'A2', ('您喜歡嗎？今天先付一點錢，好不好？', 'Chị thích không ạ? Hôm nay trả trước một chút tiền nha?'), [
@@ -72,7 +72,7 @@ V('zaB', 'A2', ('合約在這裡，請您先看。我們星期六十點見！', 
 V('zaB', 'B2', ('合約寄過去了！房東還問我，這位房客是不是當律師的呢。星期六十點見！', 'Em gửi hợp đồng qua rồi ạ! Chủ nhà còn hỏi em, vị khách này có phải làm luật sư không. Mười giờ thứ Bảy gặp chị!'))
 # ---------------------------------------------------------------- 2. Ký hợp đồng
 V('zb1', 'A2', ('你是明安的朋友喔？今天要簽約，對不對？要小心啦！', 'Cháu là bạn của Minh An à? Hôm nay ký hợp đồng đúng không? Phải cẩn thận đó!'), [
-  ('阿姨好，我要看什麼？', 'Cháu chào cô, cháu phải xem gì ạ?', '看押金多少，看東西壞了誰付錢！', 'Xem cọc bao nhiêu, xem đồ hỏng thì ai trả tiền!'),
+  ('阿姨好，我要看什麼？', 'Cháu chào cô, cháu phải xem gì ạ?', '看押金多少，看東西壞了誰付錢！', 'Xem cọc bao nhiêu, xem đồ hư thì ai trả tiền!'),
   ('阿姨，很多字我看不懂。', 'Cô ơi, nhiều chữ cháu đọc không hiểu.', '不懂就要問！不要怕啦！', 'Không hiểu thì phải hỏi! Đừng sợ!'),
   ('我很小，今年二十四歲。', 'Cháu nhỏ, năm nay hai mươi bốn tuổi.', '哎唷，「小心」不是說你年紀小啦！', 'Ui cha, "cẩn thận" đâu phải nói cháu nhỏ tuổi!', '小心 là cẩn thận, không liên quan tới tuổi hay cỡ.')])
 V('zb1', 'B2', ('你就是明安常提起的阿梅喔？哎唷，簽約這種事，寧可囉嗦一點，也不能吃虧啦！', 'Cháu là Mai mà Minh An hay nhắc tới đó hả? Ui cha, chuyện ký hợp đồng thì thà lắm lời một chút còn hơn chịu thiệt!'), [
@@ -89,11 +89,11 @@ V('zb2', 'B2', ('敝姓羅，是這裡的房東。照規矩，簽約前先核對
   ('您不必客氣，叫我阿梅就好，不用核對了。', 'Ông khỏi khách sáo, gọi tôi là Mai được rồi, khỏi đối chiếu.', '我不是客氣。這是程序。', 'Tôi không khách sáo. Đây là thủ tục.', '核對身分 là kiểm tra giấy tờ, một bước cần có, không phải lời xã giao.')])
 V('zb3', 'A2', ('住一年，押金兩個月，每個月五號以前給我房租。好嗎？', 'Ở một năm, cọc hai tháng, đưa tiền thuê cho tôi trước mùng năm mỗi tháng. Được không?'), [
   ('好。我可以從銀行轉錢給您嗎？', 'Dạ. Tôi chuyển tiền từ ngân hàng cho ông được không ạ?', '可以。轉完告訴我。', 'Được. Chuyển xong báo tôi.'),
-  ('我搬走的時候，您會還我押金嗎？', 'Lúc tôi dọn đi, ông có trả lại tiền cọc cho tôi không ạ?', '房子沒壞，就全部還你。一塊錢都不會少。', 'Nhà không hỏng thì trả cô hết. Một đồng cũng không thiếu.'), None],
+  ('我搬走的時候，您會還我押金嗎？', 'Lúc tôi dọn đi, ông có trả lại tiền cọc cho tôi không ạ?', '房子沒壞，就全部還你。一塊錢都不會少。', 'Nhà không hư thì trả cô hết. Một đồng cũng không thiếu.'), None],
   alt=('小葉說你會講價。好，一萬一千五。押金兩個月，每個月五號以前給我房租。', 'Tiểu Diệp bảo cô biết trả giá. Được, mười một ngàn rưỡi. Cọc hai tháng, đưa tiền thuê trước mùng năm mỗi tháng.'))
 V('zb3', 'B2', ('租期一年，押金兩個月，租金最晚每月五號入帳，逾期我會打電話。有異議嗎？', 'Thời hạn một năm, cọc hai tháng, tiền thuê chậm nhất mùng năm mỗi tháng phải vào tài khoản, quá hạn tôi sẽ gọi. Có ý kiến gì không?'), [
   ('沒有異議，我會設定自動轉帳，免得忘記。', 'Tôi không có ý kiến, tôi sẽ đặt chuyển khoản tự động để khỏi quên.', '自動轉帳。好，省得我打電話。', 'Chuyển tự động. Tốt, đỡ mất công tôi gọi.'),
-  ('想先跟您確認，押金在什麼情況下會被扣？', 'Tôi muốn xác nhận trước với ông, tiền cọc sẽ bị trừ trong trường hợp nào ạ?', '人為損壞才扣。房子沒壞，一塊錢都不會少。', 'Do người làm hỏng mới trừ. Nhà không hỏng thì một đồng cũng không thiếu.'),
+  ('想先跟您確認，押金在什麼情況下會被扣？', 'Tôi muốn xác nhận trước với ông, tiền cọc sẽ bị trừ trong trường hợp nào ạ?', '人為損壞才扣。房子沒壞，一塊錢都不會少。', 'Do người làm hư mới trừ. Nhà không hư thì một đồng cũng không thiếu.'),
   ('我沒有異議，因為我不知道這個月有幾號。', 'Tôi không có ý kiến, vì tôi không biết tháng này có mấy ngày.', '……每個月都有五號。', '…Tháng nào cũng có mùng năm.', '異議 là ý kiến phản đối. Vế sau không liên quan. Muốn hỏi thêm thì nói 想先跟您確認……')],
   alt=('聽小葉說，你很會討價還價。也罷，一萬一千五。租期一年，押金兩個月，每月五號前入帳。', 'Nghe Tiểu Diệp nói cô rất giỏi mặc cả. Thôi được, mười một ngàn rưỡi. Thời hạn một năm, cọc hai tháng, vào tài khoản trước mùng năm mỗi tháng.'))
 V('zb4', 'A2', ('電費一度五塊錢。', 'Tiền điện năm đồng một số.'), [
@@ -103,11 +103,11 @@ V('zb4', 'B2', ('電費每度五塊，每兩個月結算一次。以前的房客
   ('據我了解，每度的價錢不能超過帳單上的平均電價。', 'Theo tôi được biết, giá mỗi số không được vượt quá giá điện trung bình trên hóa đơn.', '……你查得很仔細。好，以帳單為準。', '…Cô tra kỹ đó. Được, lấy hóa đơn làm chuẩn.'),
   ('那起算的度數，我們今天一起拍照記錄，好嗎？', 'Vậy số điện bắt đầu tính, hôm nay mình cùng chụp ảnh ghi lại nha?', '好習慣。以後沒得吵。', 'Thói quen tốt. Sau này khỏi cãi.'),
   ('以前的房客一定很有錢。', 'Người thuê trước chắc giàu lắm.', '他有沒有錢，跟電費沒關係。', 'Anh ta có tiền hay không chẳng liên quan tới tiền điện.', 'Nói bóng gió không giúp được gì. Hãy hỏi thẳng cách tính: 可以照帳單算嗎？')])
-V('zb5', 'A2', ('東西壞了，要打電話給我。', 'Đồ hỏng thì phải gọi cho tôi.'), [
-  ('冷氣壞了，誰要付錢？', 'Máy lạnh hỏng thì ai phải trả tiền ạ?', '太舊了，壞了，我付。你弄壞的，你付。', 'Cũ quá mà hỏng thì tôi trả. Cô làm hỏng thì cô trả.'),
+V('zb5', 'A2', ('東西壞了，要打電話給我。', 'Đồ hư thì phải gọi cho tôi.'), [
+  ('冷氣壞了，誰要付錢？', 'Máy lạnh hư thì ai phải trả tiền ạ?', '太舊了，壞了，我付。你弄壞的，你付。', 'Cũ quá mà hư thì tôi trả. Cô làm hư thì cô trả.'),
   ('好。這個可以寫在合約上嗎？', 'Dạ. Điều này viết vào hợp đồng được không ạ?', '可以。寫下來比較清楚。', 'Được. Viết ra cho rõ.'), None])
-V('zb5', 'B2', ('設備如果故障，務必先通知我。沒經過我同意就找人來修，費用自理。', 'Thiết bị mà hỏng thì nhất định phải báo tôi trước. Chưa được tôi đồng ý mà gọi người tới sửa thì tự chịu tiền.'), [
-  ('自然老化造成的故障，應該是由您負擔吧？', 'Hỏng do cũ đi tự nhiên thì chắc là ông chịu chứ ạ?', '那當然。人為的，才算你的。', 'Đương nhiên. Do người làm thì mới tính cho cô.'),
+V('zb5', 'B2', ('設備如果故障，務必先通知我。沒經過我同意就找人來修，費用自理。', 'Thiết bị mà hư thì nhất định phải báo tôi trước. Chưa được tôi đồng ý mà gọi người tới sửa thì tự chịu tiền.'), [
+  ('自然老化造成的故障，應該是由您負擔吧？', 'Hư do cũ đi tự nhiên thì chắc là ông chịu chứ ạ?', '那當然。人為的，才算你的。', 'Đương nhiên. Do người làm thì mới tính cho cô.'),
   ('那麼雙方各自負責的範圍，能不能明確寫進合約？', 'Vậy phần trách nhiệm của mỗi bên có thể ghi rõ vào hợp đồng không ạ?', '可以。白紙黑字，大家都安心。', 'Được. Giấy trắng mực đen, ai cũng yên tâm.'),
   ('費用自理，就是您自己處理的意思吧？', '"Phí tự lo" nghĩa là ông tự xử lý, đúng không ạ?', '不是我。是「你」自己付錢。', 'Không phải tôi. Là "cô" tự trả tiền.', '費用自理 là người làm tự trả tiền. Ở đây là người thuê, không phải chủ nhà.')])
 V('zb6', 'A2', ('這裡不可以養貓、養狗，晚上也要安靜。', 'Ở đây không được nuôi mèo, nuôi chó, buổi tối cũng phải yên lặng.'), [
@@ -129,7 +129,7 @@ V('zb7', 'B2', ('如果都沒有疑問，就請在最後一頁簽名蓋章。', 
 V('zb8', 'A2', ('這是鑰匙，一共兩把。還有問題嗎？', 'Chìa khóa đây, tất cả hai cái. Còn câu hỏi gì không?'), [
   ('我想先給房間拍照。', 'Tôi muốn chụp ảnh căn phòng trước ạ.', '拍吧。那個黑的地方也要拍。', 'Chụp đi. Chỗ đen kia cũng phải chụp.'),
   ('牆上有水的地方，可以寫在合約上嗎？', 'Chỗ tường bị nước, ghi vào hợp đồng được không ạ?', '可以。你寫，我簽名。', 'Được. Cô viết, tôi ký tên.'),
-  ('沒有，謝謝，再見。', 'Không có ạ, cảm ơn, tạm biệt.', '真的沒有？牆上黑黑的，你不想先拍照？', 'Thật sự không có? Tường đen đen thế kia, cô không muốn chụp ảnh trước à?')])
+  ('沒有，謝謝，再見。', 'Không có ạ, cảm ơn, tạm biệt.', '真的沒有？牆上黑黑的，你不想先拍照？', 'Thật sự không có? Tường đen đen vậy, cô không muốn chụp ảnh trước à?')])
 V('zb8', 'B2', ('兩把鑰匙，請清點。遺失的話，換鎖的費用由你負擔。還有其他事項嗎？', 'Hai chìa khóa, mời cô kiểm. Nếu làm mất, phí thay khóa cô chịu. Còn việc gì khác không?'), [
   ('為了避免日後的爭議，我想先把屋況拍照存證。', 'Để tránh tranh cãi về sau, tôi muốn chụp ảnh hiện trạng căn phòng làm bằng chứng trước ạ.', '應該的。牆角那塊，拍近一點。', 'Nên vậy. Chỗ góc tường ấy, chụp gần vào.'),
   ('牆角原有的水漬，能不能在合約上加註說明？', 'Vết nước có sẵn ở góc tường, có thể ghi chú thêm vào hợp đồng không ạ?', '可以。日期也寫上，我簽名。', 'Được. Ghi cả ngày vào, tôi ký tên.'),
@@ -137,7 +137,7 @@ V('zb8', 'B2', ('兩把鑰匙，請清點。遺失的話，換鎖的費用由你
 V('zb9', 'A2', ('你來了！奶奶有綠豆湯，你要喝嗎？', 'Cháu tới rồi! Bà có chè đậu xanh, cháu uống không?'), [
   ('謝謝奶奶！我喝完再洗碗。', 'Cháu cảm ơn bà! Uống xong cháu rửa chén ạ.', '好，慢慢喝！', 'Được, uống từ từ thôi!'),
   ('謝謝奶奶！請進來坐。', 'Cháu cảm ơn bà! Mời bà vào ngồi ạ.', '你說什麼？……喔，坐！好好好！', 'Cháu nói gì? …À, ngồi! Được được được!'), None])
-V('zb9', 'B2', ('終於搬好啦？奶奶熬了一鍋綠豆湯，天氣這麼熱，來一碗消消暑！', 'Dọn xong rồi à? Bà nấu một nồi chè đậu xanh, trời nóng thế này, uống một chén cho mát người!'), [
+V('zb9', 'B2', ('終於搬好啦？奶奶熬了一鍋綠豆湯，天氣這麼熱，來一碗消消暑！', 'Dọn xong rồi à? Bà nấu một nồi chè đậu xanh, trời nóng vậy, uống một chén cho mát người!'), [
   ('您太照顧我了！我喝完把碗洗乾淨，再給您送過去。', 'Bà chăm cháu quá! Cháu uống xong rửa chén sạch rồi mang qua cho bà ạ.', '不急不急，碗放著也不會跑！', 'Không vội không vội, cái chén để đó cũng có chạy đâu!'),
   ('光聞味道就覺得涼快了！您要不要進來一起喝？', 'Chỉ ngửi mùi thôi đã thấy mát rồi! Bà có vào uống cùng cháu không ạ?', '你說什麼？……一起喝？好好好，奶奶去拿碗！', 'Cháu nói gì? …Uống cùng à? Được được được, bà đi lấy chén!'),
   ('不用麻煩，我不習慣跟鄰居來往。', 'Khỏi phiền ạ, cháu không quen qua lại với hàng xóm.', '喔……這樣啊。那奶奶不吵你了。', 'À… vậy à. Vậy bà không làm phiền cháu nữa.', 'Câu này đóng sập cửa với một người tốt bụng. Nếu bận: 謝謝奶奶，我晚一點再喝.')])
@@ -187,7 +187,7 @@ V('zc6', 'A2', ('今天晚上你再聽一次，看是哪一間。', 'Tối nay b
   ('好，聽到的時候，我告訴你。', 'Được, lúc nghe thấy mình báo bạn.', '讚！等你的訊息！', 'Tuyệt! Chờ tin của bạn!'),
   ('是旁邊那間嗎？可是那裡住一位奶奶。', 'Có phải phòng bên cạnh không? Nhưng ở đó là một bà cụ.', '奶奶？真的假的！', 'Bà cụ? Thật hay đùa vậy!'),
   ('我住三樓那一間。', 'Mình ở phòng tầng ba đó.', '我知道啊！我是問「聲音」在哪一間！', 'Mình biết mà! Mình hỏi "tiếng nhạc" ở phòng nào mà!', 'Bạn ấy muốn biết 聲音 phát ra từ phòng nào.')])
-V('zc6', 'B2', ('這樣好了，今晚你當偵探，循著聲音找，看源頭到底在哪裡！', 'Thế này đi, tối nay bạn làm thám tử, lần theo tiếng nhạc xem rốt cuộc nguồn ở đâu!'), [
+V('zc6', 'B2', ('這樣好了，今晚你當偵探，循著聲音找，看源頭到底在哪裡！', 'Vầy đi, tối nay bạn làm thám tử, lần theo tiếng nhạc xem rốt cuộc nguồn ở đâu!'), [
   ('沒問題，一有線索我立刻通知你。', 'Không vấn đề gì, có manh mối là mình báo bạn ngay.', '讚！我在店裡待命，隨時支援！', 'Tuyệt! Mình trực ở cửa hàng, lúc nào cũng sẵn sàng hỗ trợ!'),
   ('其實我心裡有個人選，只是不太敢相信。', 'Thật ra trong lòng mình có một người rồi, chỉ là không dám tin lắm.', '誰？……你隔壁的奶奶？真的假的！', 'Ai? …Bà cụ phòng bên bạn? Thật hay đùa vậy!'),
   ('我沒有源頭，只有枕頭。', 'Mình không có nguồn, chỉ có gối thôi.', '哈哈哈，你是不是真的很睏？', 'Ha ha ha, có phải bạn buồn ngủ lắm rồi không?', '源頭 là nguồn gốc, 枕頭 là cái gối. Chỉ giống nhau chữ 頭.')])
@@ -209,7 +209,7 @@ V('zc8', 'B2', ('你說什麼？唉呀，奶奶這對耳朵，十句話只聽得
 V('zc9', 'A2', ('唉呀，你晚上睡不好，是因為奶奶嗎？', 'Ôi chao, buổi tối cháu ngủ không ngon là vì bà à?'), [
   ('有一點，可是沒關係，奶奶。', 'Một chút thôi ạ, nhưng không sao đâu bà.', '你真乖。奶奶不知道，對不起喔。', 'Cháu ngoan quá. Bà không biết, xin lỗi cháu nha.'),
   ('歌很好聽，只是有一點大聲。', 'Hát hay lắm ạ, chỉ là hơi to một chút.', '好聽喔？那奶奶教你唱！', 'Hay à? Vậy bà dạy cháu hát!'), None])
-V('zc9', 'B2', ('唉呀！牆壁這麼薄，我是不是害你好幾天沒睡好？你怎麼都不吭聲呢！', 'Ôi chao! Tường mỏng thế này, có phải bà làm cháu mấy ngày ngủ không ngon không? Sao cháu chẳng nói gì cả!'), [
+V('zc9', 'B2', ('唉呀！牆壁這麼薄，我是不是害你好幾天沒睡好？你怎麼都不吭聲呢！', 'Ôi chao! Tường mỏng vậy, có phải bà làm cháu mấy ngày ngủ không ngon không? Sao cháu chẳng nói gì cả!'), [
   ('老實說有受到一點影響，不過一定有兩全其美的辦法。', 'Nói thật là có ảnh hưởng một chút, nhưng nhất định có cách vẹn cả đôi đường ạ.', '兩全其美……好，奶奶聽你的。', 'Vẹn cả đôi đường… được, bà nghe cháu.'),
   ('我不想讓您為難，因為我聽得出來，那些歌對您很重要。', 'Cháu không muốn làm bà khó xử, vì cháu nghe ra được những bài hát đó rất quan trọng với bà.', '你這孩子……說得奶奶眼睛都濕了。', 'Con bé này… nói làm mắt bà ướt cả rồi.'),
   ('哪有，是我自己愛熬夜。', 'Đâu có ạ, tại cháu thích thức khuya thôi.', '別騙奶奶，你十點就關燈了，我都看得到。', 'Đừng lừa bà, mười giờ cháu đã tắt đèn rồi, bà nhìn thấy hết.', 'Nói dối cho vui lòng thì vấn đề vẫn còn. Nói thật nhẹ nhàng: 老實說有一點影響.')])
@@ -219,7 +219,7 @@ V('zc10', 'A2', ('奶奶，我有兩個耳機，這個送您！阿梅，好不�
 V('zc10', 'B2', ('我想到了！我有一副多出來的無線耳機，音量再大也不會吵到別人。奶奶，要不要試試看？', 'Cháu nghĩ ra rồi! Cháu có một cái tai nghe không dây thừa, mở to tới mấy cũng không ồn ai. Bà ơi, bà thử không?'), [
   ('這個點子真棒！操作的部分，就包在我身上。', 'Ý này hay quá! Phần sử dụng cứ để mình lo.', '太有默契了吧！那充電就交給我！', 'Ăn ý quá đi! Vậy sạc pin cứ giao cho mình!'),
   ('謝謝你！不過為了長遠著想，還是先帶奶奶做聽力檢查吧。', 'Cảm ơn bạn! Nhưng tính đường dài thì vẫn nên đưa bà đi kiểm tra thính lực trước.', '還是你想得周到！星期二我休假，一起去！', 'Vẫn là bạn nghĩ chu đáo! Thứ Ba mình được nghỉ, đi cùng nhau nha!'),
-  ('耳機太貴重了，你還是自己留著賣錢吧。', 'Tai nghe quý quá, bạn cứ giữ lại mà bán lấy tiền.', '蛤？我是要送奶奶耶，不是要做生意！', 'Hả? Mình định tặng bà mà, có phải buôn bán đâu!', 'Nói vậy làm hỏng lòng tốt của A Khải. Khen và nhận phần việc: 包在我身上.')])
+  ('耳機太貴重了，你還是自己留著賣錢吧。', 'Tai nghe quý quá, bạn cứ giữ lại mà bán lấy tiền.', '蛤？我是要送奶奶耶，不是要做生意！', 'Hả? Mình định tặng bà mà, có phải buôn bán đâu!', 'Nói vậy làm hư lòng tốt của A Khải. Khen và nhận phần việc: 包在我身上.')])
 V('zcA', 'A2', ('我聽到了！這是爺爺最喜歡的歌！', 'Bà nghe thấy rồi! Đây là bài hát ông thích nhất!'))
 V('zcA', 'B2', ('唉呀，連他以前跟著哼的那一段，我都聽得清清楚楚！', 'Ôi chao, tới cả đoạn ngày xưa ông ấy hay ngân nga theo, bà cũng nghe rõ mồn một!'))
 V('zcB', 'A2', ('我現在聽得到了！你的聲音好好聽喔！', 'Giờ bà nghe được rồi! Giọng cháu hay quá!'))
@@ -243,18 +243,18 @@ V('zd3', 'A2', ('這裡黑黑的，是你弄的吧？要扣你一個月押金。
   ('您看照片，我搬來那天就有了。', 'Ông xem ảnh đi ạ, hôm tôi dọn tới đã có rồi.', '……這張照片，是我叫你拍的。', '…Tấm ảnh này là tôi bảo cô chụp.'),
   ('您看合約，這裡寫了，以前就有。', 'Ông xem hợp đồng đi ạ, chỗ này ghi rồi, trước đây đã có.', '……是我的名字。沒錯。', '…Là tên của tôi. Không sai.'),
   ('不是我弄的，小葉也知道。', 'Không phải tôi làm, Tiểu Diệp cũng biết ạ.', '小葉？她只會說房間很亮。', 'Tiểu Diệp? Cô ấy chỉ biết nói phòng rất sáng.'), None])
-V('zd3', 'B2', ('地板不錯。但是牆角發黑成這樣，我得重新粉刷，這筆費用要從押金扣一個月。', 'Sàn nhà được. Nhưng góc tường đen thế này, tôi phải sơn lại, khoản này phải trừ một tháng tiền cọc.'), [
+V('zd3', 'B2', ('地板不錯。但是牆角發黑成這樣，我得重新粉刷，這筆費用要從押金扣一個月。', 'Sàn nhà được. Nhưng góc tường đen vậy, tôi phải sơn lại, khoản này phải trừ một tháng tiền cọc.'), [
   ('這是入住當天拍的照片，上面有日期，水漬早就存在了。', 'Đây là ảnh chụp đúng ngày dọn vào, có ngày tháng trên đó, vết nước đã có từ trước rồi ạ.', '……日期沒錯。照片還是我叫你拍的。', '…Ngày tháng không sai. Ảnh còn là tôi bảo cô chụp.'),
   ('請您翻到合約最後一頁，當初已經註明了這塊水漬。', 'Mời ông lật tới trang cuối hợp đồng, lúc đầu đã ghi chú vết nước này rồi ạ.', '……日期、簽名，都有。是我簽的。', '…Ngày tháng, chữ ký đều có. Là tôi ký.'),
   ('這是舊的漏水痕跡，當初帶看的小葉可以證明。', 'Đây là dấu vết thấm nước cũ, Tiểu Diệp dẫn tôi xem nhà hồi đó có thể làm chứng ạ.', '小葉？牆破個洞，她都會說通風很好。', 'Tiểu Diệp? Tường thủng một lỗ cô ấy cũng bảo là thoáng khí.'),
   ('既然您這麼說，那就扣吧，我不想吵架。', 'Ông đã nói vậy thì trừ đi, tôi không muốn cãi nhau.', '哦？你不說明一下？那我真的扣了。', 'Ồ? Cô không giải thích gì à? Vậy tôi trừ thật đó.', 'Giữ hòa khí không có nghĩa là chịu thiệt. Đưa bằng chứng một cách bình tĩnh.')])
 V('zd4', 'A2', ('好，不是你弄的。可是油漆要錢，誰付？', 'Được, không phải cô làm. Nhưng sơn thì tốn tiền, ai trả?'), [
   ('房子漏水，應該是房東付錢。', 'Nhà bị thấm nước thì chủ nhà nên trả tiền ạ.', '……我想一想。', '…Để tôi nghĩ đã.'),
-  ('您說過，房子沒壞，就全部還我。', 'Ông từng nói, nhà không hỏng thì trả tôi hết.', '……我說過？……我想一想。', '…Tôi nói vậy à? …Để tôi nghĩ đã.'),
+  ('您說過，房子沒壞，就全部還我。', 'Ông từng nói, nhà không hư thì trả tôi hết.', '……我說過？……我想一想。', '…Tôi nói vậy à? …Để tôi nghĩ đã.'),
   ('我每天都打掃，房子很乾淨，請您想一想。', 'Ngày nào tôi cũng quét dọn, nhà rất sạch, xin ông nghĩ lại ạ.', '是很乾淨。……我想一想。', 'Sạch thật. …Để tôi nghĩ.'), None])
 V('zd4', 'B2', ('就算不是你造成的，這面牆總得重做。你住了一年，分攤一點也合情合理吧？', 'Cho dù không phải cô gây ra, bức tường này vẫn phải làm lại. Cô ở một năm, chia sẻ một chút cũng hợp tình hợp lý chứ?'), [
   ('房屋漏水屬於結構問題，修繕的責任在房東。', 'Nhà thấm nước thuộc về vấn đề kết cấu, trách nhiệm sửa chữa là của chủ nhà ạ.', '……你讓我考慮一下。', '…Để tôi cân nhắc đã.'),
-  ('您當初親口答應過，只要房子沒壞，一塊錢都不會少。', 'Hồi đầu chính miệng ông đã hứa, chỉ cần nhà không hỏng thì một đồng cũng không thiếu.', '……我說話算話。但是，讓我想一想。', '…Tôi nói là giữ lời. Nhưng để tôi nghĩ đã.'),
+  ('您當初親口答應過，只要房子沒壞，一塊錢都不會少。', 'Hồi đầu chính miệng ông đã hứa, chỉ cần nhà không hư thì một đồng cũng không thiếu.', '……我說話算話。但是，讓我想一想。', '…Tôi nói là giữ lời. Nhưng để tôi nghĩ đã.'),
   ('正常居住留下的痕跡，不應該從押金裡扣，請您再斟酌。', 'Dấu vết do ở bình thường để lại không nên trừ vào tiền cọc, xin ông cân nhắc lại ạ.', '斟酌。……好，我斟酌。', 'Cân nhắc. …Được, tôi cân nhắc.'),
   ('合情合理的話，那您為什麼不自己住？', 'Nếu hợp tình hợp lý thì sao ông không tự ở?', '……這兩件事有關係嗎？', '…Hai chuyện này có liên quan không?', 'Vặn lại kiểu này lạc đề. Nói rõ trách nhiệm thuộc về ai: 修繕的責任在房東.')])
 V('zd5', 'A2', ('哎唷，羅先生還沒還你錢喔？他真的很小氣啦！', 'Ui cha, ông La vẫn chưa trả tiền cháu à? Ông ấy keo thật đó!'), [
@@ -290,10 +290,10 @@ V('zd8', 'B2', ('我請人估過價，粉刷三千塊。各退一步，一人負
   ('各退一步？那我先退到門口。', 'Mỗi bên lùi một bước? Vậy tôi lùi ra cửa trước.', '……我是說讓步。坐下。', '…Tôi nói nhượng bộ. Ngồi xuống.', '各退一步 là mỗi bên nhường một chút để thỏa thuận.')])
 V('zd9', 'A2', ('請坐。房客先說，房東等一下再說。', 'Mời ngồi. Người thuê nói trước, chủ nhà lát nữa nói.'), [
   ('我搬來的時候，牆上就黑黑的了。', 'Lúc tôi dọn tới, tường đã đen đen rồi ạ.', '好，我看到紀錄了。', 'Được, tôi thấy bản ghi rồi.'),
-  ('房子沒有壞，請他還我兩個月的押金。', 'Nhà không hỏng, xin ông ấy trả tôi hai tháng tiền cọc.', '好，我知道你的意思了。', 'Được, tôi hiểu ý cô rồi.'), None])
+  ('房子沒有壞，請他還我兩個月的押金。', 'Nhà không hư, xin ông ấy trả tôi hai tháng tiền cọc.', '好，我知道你的意思了。', 'Được, tôi hiểu ý cô rồi.'), None])
 V('zd9', 'B2', ('調解的目的是取得共識，不是分輸贏。請房客先陳述事情的經過。', 'Mục đích của hòa giải là đạt được đồng thuận, không phải phân thắng thua. Mời người thuê trình bày diễn biến sự việc trước.'), [
   ('入住時牆角已有水漬，我當天就留下了紀錄，請您過目。', 'Lúc vào ở góc tường đã có vết nước, tôi lưu lại ngay hôm đó, mời bà xem qua ạ.', '時間和內容都很明確，謝謝。', 'Thời gian và nội dung đều rất rõ ràng, cảm ơn cô.'),
-  ('我按時付租，房屋也沒有人為損壞，因此請求全額退還押金。', 'Tôi trả tiền thuê đúng hạn, căn nhà cũng không bị ai làm hỏng, vì vậy tôi đề nghị hoàn trả toàn bộ tiền cọc.', '訴求很清楚。羅先生，請先聽她說完。', 'Yêu cầu rất rõ. Ông La, xin nghe cô ấy nói hết đã.'),
+  ('我按時付租，房屋也沒有人為損壞，因此請求全額退還押金。', 'Tôi trả tiền thuê đúng hạn, căn nhà cũng không bị ai làm hư, vì vậy tôi đề nghị hoàn trả toàn bộ tiền cọc.', '訴求很清楚。羅先生，請先聽她說完。', 'Yêu cầu rất rõ. Ông La, xin nghe cô ấy nói hết đã.'),
   ('反正我一定要贏，他一定要輸。', 'Dù sao thì tôi phải thắng, ông ấy phải thua.', '剛才說過了，這裡不分輸贏。', 'Vừa nói rồi, ở đây không phân thắng thua.', 'Hòa giải cần 共識 (đồng thuận). Trình bày sự việc và yêu cầu, đừng nói chuyện thắng thua.')])
 V('zd10', 'A2', ('房東說，修房子很貴。你覺得怎麼做比較好？', 'Chủ nhà nói sửa nhà rất mắc. Cô thấy làm thế nào thì tốt hơn?'), [
   ('那是房東的事，請他把錢都還給我。', 'Đó là việc của chủ nhà, xin ông ấy trả hết tiền cho tôi ạ.', '你說得對。羅先生，您覺得呢？', 'Cô nói đúng. Ông La, ông thấy sao?'),

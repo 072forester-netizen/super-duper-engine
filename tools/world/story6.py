@@ -32,7 +32,7 @@ CH['an5'] = dict(start='ya1', nodes=dict(
  ya6=T('lin', TRO, '風好像變小了。你要出去看看嗎？', 'Gió hình như nhỏ đi rồi. Cháu có định ra ngoài xem không?', 'Quyết định có ra ngoài không.', [
    OK('先聽新聞怎麼說，再決定吧。', 'Nghe thời sự nói thế nào đã rồi hẵng quyết ạ.', 'ya7', ('對對對！有時候風停一下，等一下更大！', 'Đúng đúng đúng! Có khi gió ngừng một lát, lát nữa còn to hơn!'), rel=2),
    OK('不要，我在家陪您煮魚湯。', 'Thôi ạ, cháu ở nhà nấu canh cá với cô.', 'ya7', ('好啊！三條魚，今天通通煮掉！', 'Được đó! Ba con cá, hôm nay nấu hết luôn!'), rel=2),
-   OFF('好，我出去拍照。', 'Dạ, cháu ra chụp ảnh.', ('哎唷，招牌會掉下來耶！等明天啦！', 'Ui cha, biển hiệu rơi xuống đó! Đợi mai đi!'), 'Gió lặng có thể chỉ là lúc mắt bão đi qua. Chờ thông báo hết bão rồi hãy ra.')]),
+   OFF('好，我出去拍照。', 'Dạ, cháu ra chụp ảnh.', ('哎唷，招牌會掉下來耶！等明天啦！', 'Ui cha, bảng hiệu rơi xuống đó! Đợi mai đi!'), 'Gió lặng có thể chỉ là lúc mắt bão đi qua. Chờ thông báo hết bão rồi hãy ra.')]),
  ya7=T('xiang', PHO, '欸，整條街都是樹葉！也太誇張了吧！要從哪裡開始？', 'Ê, cả phố toàn lá cây! Quá trời luôn! Bắt đầu từ đâu đây?', 'Rủ mọi người cùng dọn.', [
    OK('我們先把路中間的樹枝搬開。', 'Mình dọn mấy cành cây giữa đường trước.', 'yaA', ('OK！一、二、三，搬！', 'OK! Một, hai, ba, nhấc!')),
    OK('你掃這邊，我去看看何爺爺。', 'Bạn quét bên này, mình sang xem ông Hà thế nào.', 'yaB', ('快去快去！幫我跟爺爺說早安！', 'Đi mau đi mau! Chào ông buổi sáng giúp mình!'), rel=2),
@@ -229,7 +229,7 @@ CH['thue5'] = dict(start='yf1', nodes=dict(
    nat=('不然你洗碗，垃圾我來倒。', '不然……: "hay là", mở đầu một đề nghị thỏa hiệp.')),
  yf6=T('wen', GHEP, '電費三千多！是不是你一直開冷氣？', 'Tiền điện hơn ba ngàn! Có phải cậu bật máy lạnh suốt không?', 'Bị nghi oan. Giữ bình tĩnh.', [
    OK('我白天都在公司，我們一起看帳單吧。', 'Ban ngày mình toàn ở công ty, mình cùng xem hóa đơn đi.', 'yf7', ('……啊，上個月我放假，在家吹了十天冷氣。嘿嘿。', '…A, tháng trước mình nghỉ, ở nhà bật máy lạnh mười ngày. Hì hì.'), rel=2),
-   OK('高雄這麼熱，以後我們定二十七度好不好？', 'Cao Hùng nóng thế này, sau này mình để hai mươi bảy độ nha?', 'yf7', ('二十七喔……好啦，再加電風扇。', 'Hai bảy à… được rồi, thêm cái quạt nữa.')),
+   OK('高雄這麼熱，以後我們定二十七度好不好？', 'Cao Hùng nóng vậy, sau này mình để hai mươi bảy độ nha?', 'yf7', ('二十七喔……好啦，再加電風扇。', 'Hai bảy à… được rồi, thêm cái quạt nữa.')),
    BAD('不是我，是太陽開的。', 'Không phải mình, là mặt trời bật đó.', ('太陽？那叫太陽付錢啊！', 'Mặt trời? Vậy bảo mặt trời trả tiền đi!'), 'Đùa thì vui nhưng chưa giải quyết được hóa đơn. Hãy đề nghị: 我們一起看帳單.')]),
  yf7=T('wen', GHEP, '阿梅……你睡了嗎？我今天被老闆罵了，好難過。', 'Mai ơi… cậu ngủ chưa? Hôm nay mình bị sếp mắng, buồn quá.', 'An ủi bạn cùng nhà.', [
    OK('還沒睡。發生什麼事？說給我聽。', 'Chưa ngủ. Có chuyện gì? Kể mình nghe đi.', 'yf8', ('說來話長……你真的要聽喔？', 'Chuyện dài lắm… cậu nghe thật à?'), rel=2),

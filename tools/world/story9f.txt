@@ -10,13 +10,13 @@
 + 冷靜 | bình tĩnh
 ! 只有…才… | chỉ có… mới… | 只有您才知道 | chỉ có bác mới biết
 ! 果然 | quả nhiên | 果然是這樣 | quả nhiên là vậy
-! 並沒有 | đâu có, hoàn toàn không | 門並沒有壞 | cửa đâu có hỏng
+! 並沒有 | đâu có, hoàn toàn không | 門並沒有壞 | cửa đâu có hư
 
 @ts1 paimai | Phòng triển lãm Kim Hồ, đêm Trung thu | Bốn cái bệ trống. | ok>ts2+1 ok>ts3 bad
 ~ Sáu giờ mười phút chiều. Còn năm mươi phút nữa triển lãm mở cửa. Bốn cái bệ nhung đen được chiếu đèn rất đẹp, và trên đó không có gì cả.
 ^ 5 18:10
-1 不見了！四隻全部不見了！我五點半還看過！門並沒有壞，玻璃也沒有破。偵探小姐，七點客人就要進來了，怎麼辦？ | Mất rồi! Cả bốn con mất sạch! Năm rưỡi tôi còn nhìn thấy! Cửa đâu có hỏng, kính cũng không vỡ. Cô thám tử, bảy giờ khách vào rồi, làm sao đây?
-- 先冷靜。門沒壞，表示這個人有鑰匙，或者有人開門給他。 | Bình tĩnh đã. Cửa không hỏng nghĩa là người này có chìa khóa, hoặc có người mở cửa cho. | 有鑰匙的只有五個人……全部都是家人。我不敢往下想。 | Có chìa chỉ có năm người… toàn là người nhà cả. Tôi không dám nghĩ tiếp.
+1 不見了！四隻全部不見了！我五點半還看過！門並沒有壞，玻璃也沒有破。偵探小姐，七點客人就要進來了，怎麼辦？ | Mất rồi! Cả bốn con mất sạch! Năm rưỡi tôi còn nhìn thấy! Cửa đâu có hư, kính cũng không bể. Cô thám tử, bảy giờ khách vào rồi, làm sao đây?
+- 先冷靜。門沒壞，表示這個人有鑰匙，或者有人開門給他。 | Bình tĩnh đã. Cửa không hư nghĩa là người này có chìa khóa, hoặc có người mở cửa cho. | 有鑰匙的只有五個人……全部都是家人。我不敢往下想。 | Có chìa chỉ có năm người… toàn là người nhà cả. Tôi không dám nghĩ tiếp.
 - 請先不要讓任何人進來。現場的每一樣東西，都不要動。 | Xin đừng cho ai vào vội. Mọi thứ ở hiện trường đừng động vào. | 好，我把門關上。……咦，地上怎麼有麵粉？不對，是鹽。 | Được, tôi đóng cửa lại. …Ơ, sao dưới đất có bột mì? Không, là muối.
 - 一定是秦先生，他以前就想買，現在他的嫌疑最大了。 | Chắc chắn là ông Tần, trước đây ông ấy muốn mua, giờ hiềm nghi lớn nhất. | 秦先生？他正在外面掛燈籠，還從梯子上跌下來。 | Ông Tần? Ông ấy đang treo đèn lồng ngoài kia, còn vừa té thang nữa. | Đừng kết tội ai theo ấn tượng cũ khi chưa xem hiện trường.
 2 兔子不見了！四隻都不見了！怎麼辦？ | Thỏ mất rồi! Cả bốn con! Làm sao đây?
@@ -34,7 +34,7 @@
 1 不是我！雖然我知道，全世界都會先看我。我五點四十還給人開過後門，是一位老太太，她說她是「家人」。難道不是嗎？ | Không phải tôi! Tuy tôi biết cả thế giới sẽ nhìn tôi trước. Năm giờ bốn mươi tôi còn mở cửa sau cho một người, một bà cụ, bà bảo bà là "người nhà". Chẳng lẽ không phải sao?
 - 老太太身上，有沒有魚的味道？手上有沒有提東西？ | Trên người bà cụ có mùi cá không? Tay có xách gì không? | 有！一個很大的籃子！還有……她罵我太瘦！ | Có! Một cái giỏ to lắm! Với cả… bà mắng tôi gầy quá!
 - 我沒有懷疑您。您願意把門打開，是因為她說了「家人」。 | Tôi không nghi ông. Ông chịu mở cửa vì bà ấy nói hai chữ "người nhà". | ……對。這兩個字，現在對我來說，比鑰匙還好用。 | …Đúng. Hai chữ đó giờ với tôi còn hiệu nghiệm hơn chìa khóa.
-- 您隨便給陌生人開門，兔子不見了，您要負全部責任。 | Ông tùy tiện mở cửa cho người lạ, thỏ mất rồi, ông phải chịu hết trách nhiệm. | 我負責。我本來就……總是把事情弄壞。 | Tôi chịu. Tôi vốn… lúc nào cũng làm hỏng việc. | Bây giờ cần thông tin về bà cụ, không cần đổ lỗi.
+- 您隨便給陌生人開門，兔子不見了，您要負全部責任。 | Ông tùy tiện mở cửa cho người lạ, thỏ mất rồi, ông phải chịu hết trách nhiệm. | 我負責。我本來就……總是把事情弄壞。 | Tôi chịu. Tôi vốn… lúc nào cũng làm hư việc. | Bây giờ cần thông tin về bà cụ, không cần đổ lỗi.
 2 不是我拿的！可是我開了後門給一位老太太。 | Không phải tôi lấy! Nhưng tôi có mở cửa sau cho một bà cụ.
 - 她長什麼樣子？ | Bà ấy trông thế nào? | 很老，聲音很大，拿著籃子。 | Già lắm, giọng to, cầm cái giỏ.
 - 她往哪裡走了？ | Bà ấy đi về hướng nào? | 往花園。她說要看月亮。 | Ra vườn. Bà bảo muốn ngắm trăng.
@@ -89,7 +89,7 @@
 - 好，我去開門。 | Được, để tôi ra mở cửa. | 謝謝你，小麥。 | Cảm ơn cô, Tiểu Mạch.
 - 不要，月餅不夠吃。 | Không, bánh không đủ ăn. | 一個可以切成八塊啊！ | Một cái cắt được thành tám miếng mà! | Trung thu là ngày để chia sẻ.
 3 我以前以為，你的工作是把不見的東西找回來。現在我覺得不是。你找回來的，都是我們不敢去找的東西。以後，你還會繼續做嗎？ | Trước đây tôi nghĩ việc của cô là tìm lại đồ bị mất. Giờ tôi thấy không phải. Thứ cô tìm về toàn là những thứ chúng tôi không dám đi tìm. Sau này cô còn làm tiếp không?
-- 會。城市這麼大，一定還有很多人，站在門口沒敲門。 | Có. Thành phố lớn thế này, chắc còn nhiều người đứng trước cửa mà chưa gõ. | 那他們運氣很好。你會站在他們旁邊。 | Vậy họ may mắn lắm. Cô sẽ đứng bên cạnh họ.
+- 會。城市這麼大，一定還有很多人，站在門口沒敲門。 | Có. Thành phố lớn vậy, chắc còn nhiều người đứng trước cửa mà chưa gõ. | 那他們運氣很好。你會站在他們旁邊。 | Vậy họ may mắn lắm. Cô sẽ đứng bên cạnh họ.
 - 會。不過明天休息一天，今天先讓我吃一塊月餅。 | Có. Nhưng mai tôi nghỉ một ngày, hôm nay cho tôi ăn một miếng bánh đã. | 你坐那個位子。那副碗筷，是給你準備的。 | Cô ngồi chỗ đó đi. Bộ chén đũa đó là chuẩn bị cho cô.
 - 看錢多不多吧，偵探也是要吃飯的，對不對？ | Còn xem tiền có nhiều không, thám tử cũng phải ăn cơm mà, đúng không? | ……對。錢的事，請你跟我先生說。 | …Đúng. Chuyện tiền thì cô nói với chồng tôi. | Bà đang cảm ơn bạn từ đáy lòng.
 
@@ -123,7 +123,7 @@
 1 我縫了三個晚上，還是歪的。你外婆說沒關係，可是我看得出來，她今天既高興又害怕，早上把鹽當成糖了。你去陪陪她？ | Mẹ khâu ba tối rồi mà vẫn lệch. Bà bảo không sao, nhưng mẹ nhìn ra, hôm nay bà vừa vui vừa sợ, sáng nay lấy nhầm muối làm đường. Con ra với bà đi?
 - 媽，你也一起來。她今天需要的，不是只有我。 | Mẹ cũng ra cùng đi. Hôm nay người bà cần không chỉ có con. | ……我？我怕我一看到她，就會先哭出來。好啦，走。 | …Mẹ á? Mẹ sợ vừa nhìn thấy bà là mẹ khóc trước. Thôi được, đi.
 - 歪的很好。這樣她一摸，就知道是你縫的。 | Lệch mới hay. Vậy bà sờ vào là biết mẹ khâu. | 你的嘴，怎麼這麼像你外公。……我再縫最後一針。 | Cái miệng con sao giống ông ngoại vậy. …Để mẹ khâu mũi cuối.
-- 歪成這樣不能穿啦，去百貨公司買一件新的比較快。 | Lệch thế này sao mặc được, ra trung tâm thương mại mua cái mới nhanh hơn. | 新的，就不是她媽媽的了。……算了，你不懂。 | Cái mới thì đâu còn là của mẹ bà nữa. …Thôi, con không hiểu. | Chiếc váy có giá trị vì ai đã mặc và ai đã khâu nó.
+- 歪成這樣不能穿啦，去百貨公司買一件新的比較快。 | Lệch vậy sao mặc được, ra trung tâm thương mại mua cái mới nhanh hơn. | 新的，就不是她媽媽的了。……算了，你不懂。 | Cái mới thì đâu còn là của mẹ bà nữa. …Thôi, con không hiểu. | Chiếc váy có giá trị vì ai đã mặc và ai đã khâu nó.
 2 外婆今天要比賽，她很緊張。你也緊張嗎？ | Hôm nay bà thi, bà hồi hộp lắm. Con có hồi hộp không?
 - 我比她還緊張！ | Con còn hồi hộp hơn bà! | 哈哈，我們全家都一樣。 | Ha ha, cả nhà mình đều vậy.
 - 不緊張，她一定可以。 | Không ạ, bà nhất định làm được. | 對，她練習了好久。 | Đúng, bà tập lâu lắm rồi.
@@ -218,7 +218,7 @@
 + 退休 | nghỉ hưu
 + 投資 | đầu tư
 + 滿足 | thỏa mãn, đủ đầy
-! 寧可…也不… | thà… cũng không… | 寧可慢一點，也不要做壞 | thà chậm một chút cũng không làm hỏng
+! 寧可…也不… | thà… cũng không… | 寧可慢一點，也不要做壞 | thà chậm một chút cũng không làm hư
 ! 是否 | có hay không, liệu có | 你是否想過 | cậu đã từng nghĩ chưa
 ! 隨著 | cùng với, theo | 隨著店越來越忙 | theo đà quán ngày càng bận
 
@@ -284,14 +284,14 @@
 3 我修了四十年的鞋，每一雙都要還給客人。這家店，是我第一次有東西，不想還，也不用還。……人老了，很容易就滿足了。 | Tôi sửa giày bốn mươi năm, đôi nào cũng phải trả lại cho khách. Cái quán này là lần đầu tiên tôi có một thứ không muốn trả, cũng không phải trả. …Người già dễ thấy thỏa mãn lắm.
 - 您沒有還的還有一個：您教我，不要一個人撐。 | Có một thứ nữa bác chưa lấy lại: bác dạy cháu đừng gồng một mình. | 那個不用還。你教給下一個人就好。 | Cái đó khỏi trả. Cậu dạy lại cho người tiếp theo là được.
 - 您的鞋子我看到了，換了新的底。您要去走很多路吧？ | Đôi giày của bác cháu thấy rồi, thay đế mới. Chắc bác định đi nhiều lắm? | 對！我修了一輩子別人的路，現在，換我走。 | Đúng! Cả đời tôi sửa đường cho người khác đi, giờ tới lượt tôi đi.
-- 您說的這些，可以寫在招牌上，客人一定會很感動。 | Mấy lời bác nói viết lên biển hiệu được đó, khách chắc cảm động lắm. | 這是說給你聽的，不是說給招牌聽的。 | Cái này nói cho cậu nghe, không phải nói cho biển hiệu nghe. | Lời riêng tư của ông không phải để quảng cáo.
+- 您說的這些，可以寫在招牌上，客人一定會很感動。 | Mấy lời bác nói viết lên bảng hiệu được đó, khách chắc cảm động lắm. | 這是說給你聽的，不是說給招牌聽的。 | Cái này nói cho cậu nghe, không phải nói cho bảng hiệu nghe. | Lời riêng tư của ông không phải để quảng cáo.
 
 @tu5 aman | Quán "Tiệm giày", tối tròn một năm | Một lời đề nghị mở mười chi nhánh. | ok>tuA+2 ok>tuB+1 bad
 ~ Quán chật kín. Mười hai cô khiêu vũ, mười một học sinh, một bà mẹ rửa ly, một nhân viên Sở Y tế đang nghỉ phép. A Mãn kéo bạn vào bếp, tay cầm một bức thư.
 ^ 6 19:00
 * 我們慢慢來，一家店，一把椅子。 | Mình cứ từ từ, một cái quán, một cái ghế.
 1 你看這封信！有人要投資我們，一年開十家分店！十家！我手在抖，可是我不知道是高興還是害怕。你呢？你想開嗎？ | Cậu xem thư này! Có người muốn đầu tư cho mình, một năm mở mười chi nhánh! Mười! Tay mình đang run mà không biết là vui hay sợ. Còn cậu? Cậu có muốn mở không?
-- 我寧可慢一點，也不要做壞。先開「等一下」那一家。 | Mình thà chậm một chút cũng không muốn làm hỏng. Cứ mở quán "Đợi một chút" trước đã. | 只開一家，還是別人的！……我怎麼覺得，這樣最對。 | Chỉ mở một quán, lại là của người khác! …Sao mình thấy thế này là đúng nhất ha.
+- 我寧可慢一點，也不要做壞。先開「等一下」那一家。 | Mình thà chậm một chút cũng không muốn làm hư. Cứ mở quán "Đợi một chút" trước đã. | 只開一家，還是別人的！……我怎麼覺得，這樣最對。 | Chỉ mở một quán, lại là của người khác! …Sao mình thấy thế này là đúng nhất ha.
 - 先問外面的人。十家店，他們還坐得到自己的位子嗎？ | Hỏi mọi người ngoài kia trước đã. Mười quán thì họ còn ngồi được chỗ của mình không? | 自己的位子……對。我們賣的東西，不能一次做十份。 | Chỗ của mình… đúng. Thứ mình bán không làm một lần mười phần được.
 - 當然要開！十家以後開一百家，我們就變成對面那樣了！ | Tất nhiên phải mở! Mười rồi thành một trăm, mình sẽ thành như bên kia! | 變成對面那樣……你剛才，有聽到自己說什麼嗎？ | Thành như bên kia… cậu có nghe thấy mình vừa nói gì không? | Quán bạn sống được chính vì không giống bên kia.
 2 有人想幫我們開十家店！你覺得呢？ | Có người muốn giúp mình mở mười quán! Cậu thấy sao?

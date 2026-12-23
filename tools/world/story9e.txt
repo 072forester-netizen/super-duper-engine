@@ -99,7 +99,7 @@
 2 我到家了！紙在牆上，你在電話裡！ | Mình về tới nhà rồi! Tờ giấy ở trên tường, còn bạn ở trong điện thoại!
 3 今天是第一百題。以前都是我問你，今天我想問我自己：「我快樂嗎？」……答案寫在第三格，我不念了，你自己猜。 | Hôm nay là câu hỏi thứ một trăm. Trước giờ toàn mình hỏi bạn, hôm nay mình muốn tự hỏi: "Mình có vui không?" …Đáp án viết ở ô thứ ba, mình không đọc đâu, bạn tự đoán đi.
 
-@tpB wenmao | Tiệm sách cũ, sáng thứ Hai | Tấm biển "Nghỉ ba ngày" | Bà chủ tiệm sách khóa cửa, lần đầu tiên sau hai mươi năm. Va li của bà rất nhỏ. Bà đưa chìa khóa và con mèo cho bạn.
+@tpB wenmao | Tiệm sách cũ, sáng thứ Hai | Tấm bảng "Nghỉ ba ngày" | Bà chủ tiệm sách khóa cửa, lần đầu tiên sau hai mươi năm. Va li của bà rất nhỏ. Bà đưa chìa khóa và con mèo cho bạn.
 ^ 1 8:00
 1 貓一天吃兩次，書不用吃。我去京都三天。……如果我喜歡，就四天。不要打電話給我，我要寫信。 | Mèo ăn ngày hai bữa, sách thì khỏi ăn. Bà đi Kyoto ba ngày. …Nếu thích thì bốn ngày. Đừng gọi điện cho bà, bà sẽ viết thư.
 2 我要去日本了！書店就交給你囉！ | Bà đi Nhật đây! Tiệm sách giao cho cháu nha!
@@ -172,7 +172,7 @@
 - 林媽媽說過，走最後面的人，看得到所有的人。 | Mẹ của Tiểu Lâm từng nói, người đi cuối nhìn thấy được tất cả mọi người. | ……她連這個都先想好了。那，前面誰走？ | …Đến cái này bà ấy cũng nghĩ trước rồi. Vậy ai đi trước?
 - 您還是隊長。只是這一次，我們替您背東西。 | Anh vẫn là trưởng đoàn. Chỉ là lần này tụi em cõng đồ thay anh. | 替我背……那個背包，也交給你？好。交給你。 | Cõng thay anh… cái ba lô đó cũng giao cho em? Được. Giao cho em.
 - 那您就不要去了，我們自己去也可以，沒有關係的。 | Vậy anh đừng đi nữa, tụi em tự đi cũng được, không sao đâu. | ……嗯。也對。你們年輕人去吧。我放棄。 | …Ừ. Cũng phải. Các em trẻ tuổi đi đi. Anh bỏ cuộc. | Anh ấy cần một vị trí mới, không phải bị bỏ lại.
-2 我的膝蓋不好了，不能走前面了。 | Đầu gối anh hỏng rồi, không đi trước được nữa.
+2 我的膝蓋不好了，不能走前面了。 | Đầu gối anh hư rồi, không đi trước được nữa.
 - 沒關係，我們走在您前面。 | Không sao, tụi em đi trước anh. | 你們？……好，我看著你們走。 | Các em? …Được, anh nhìn các em đi.
 - 會痛嗎？我們可以走慢一點。 | Có đau không anh? Mình đi chậm lại được mà. | 有一點。慢一點，就可以。 | Một chút. Chậm một chút là được.
 - 您老了，換一個新的膝蓋。 | Anh già rồi, thay cái đầu gối mới đi. | 換？你以為是換輪胎嗎？ | Thay? Em tưởng thay lốp xe à? | Câu này làm anh ấy càng thấy mình vô dụng.
