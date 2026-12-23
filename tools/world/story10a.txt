@@ -41,7 +41,7 @@
 - 我不知道。上面寫什麼？ | Cháu không biết. Trên đó viết gì ạ? | 「小梅，你好嗎？」 | "Tiểu Mai, em khỏe không?"
 - 是，我很好，謝謝你。 | Dạ, cháu khỏe, cảm ơn chú. | 我不是問你好不好，是問這個！ | Tôi có hỏi cậu khỏe không đâu, hỏi cái này mà! | 是你的嗎 là hỏi "có phải của cậu không".
 3 這本子裡有九個地方的名字，八個都蓋了章，只有最後一個沒有。你爺爺以前是不是郵差？ | Trong cuốn sổ có tên chín nơi, tám nơi đóng dấu rồi, chỉ có nơi cuối cùng là chưa. Ngày xưa ông cậu là người đưa thư phải không?
-- 對，他送信送了三十年。這張可能沒送到。 | Dạ, ông đưa thư ba mươi năm. Tấm này chắc chưa giao tới nơi. | 三十年只有一張沒送到……難怪他把它放在椅子下面。 | Ba mươi năm chỉ có một tấm chưa tới… thảo nào ông để nó dưới yên.
+- 對，他送信送了三十年。這張可能沒送到。 | Dạ, ông đưa thư ba mươi năm. Tấm này chắc chưa giao tới nơi. | 三十年只有一張沒送到……難怪他把它放在椅子下面。 | Ba mươi năm chỉ có một tấm chưa tới… hèn chi ông để nó dưới yên.
 - 九個地方？那我這次就照著本子走。 | Chín nơi ạ? Vậy lần này cháu đi theo cuốn sổ. | 好主意！環島本來就會經過這些地方。 | Ý hay! Đi vòng đảo vốn sẽ qua những nơi này mà.
 - 九個人太多了，我這次想一個人去。 | Chín người nhiều quá, lần này cháu muốn đi một mình. | 不是九個人，是九個地方，你爺爺都去過。 | Không phải chín người, là chín nơi, ông cậu từng tới cả. | 九個地方 là chín địa điểm trong sổ của ông.
 
@@ -49,12 +49,12 @@
 ~ Mười giờ. Bạn mới đi được mười hai cây số. Một người mặc đồ vàng vọt qua, rồi quay lại vòng quanh bạn như một con ong.
 ^ 6 10:00
 1 嘿！你騎得好慢！我今天要騎一百五十公里！你要騎幾公里？ | Này! Cậu đạp chậm quá! Hôm nay tôi đi một trăm năm mươi cây! Cậu định đi mấy cây?
-- 我今天騎到新竹就好，八十公里。 | Hôm nay tôi chỉ đi tới Tân Trúc thôi, tám mươi cây. | 八十？騎這台車？你很厲害耶！不對，是很奇怪！ | Tám mươi? Đạp chiếc này á? Cậu giỏi ghê! Không, là lạ ghê!
+- 我今天騎到新竹就好，八十公里。 | Hôm nay tôi chỉ đi tới Tân Trúc thôi, tám mươi cây. | 八十？騎這台車？你很厲害耶！不對，是很奇怪！ | Tám mươi? Đạp chiếc này hả? Cậu giỏi ghê! Không, là lạ ghê!
 - 我不知道，累了就先休息，再出發。 | Tôi không biết, mệt thì nghỉ trước rồi hãy đi. | 休息？我沒有時間休息！再見！……等一下，你有水嗎？ | Nghỉ? Tôi không có thời gian nghỉ! Tạm biệt! …Khoan, cậu có nước không?
 - 我有兩個弟弟，他們都在台北。 | Tôi có hai em trai, đều ở Đài Bắc. | 我是問公里，不是問弟弟！ | Tôi hỏi cây số chứ có hỏi em trai đâu! | 幾公里 là bao nhiêu cây số.
 2 你好！我很快，你很慢！你要去哪裡？ | Chào cậu! Tôi nhanh, cậu chậm! Cậu đi đâu?
 - 我要去新竹。你呢？ | Tôi đi Tân Trúc. Còn anh? | 我要去台中！今天！ | Tôi đi Đài Trung! Hôm nay luôn!
-- 沒關係，我喜歡慢慢騎。 | Không sao, tôi thích đạp từ từ. | 慢慢騎？那你明年才到！ | Từ từ á? Vậy sang năm cậu mới tới!
+- 沒關係，我喜歡慢慢騎。 | Không sao, tôi thích đạp từ từ. | 慢慢騎？那你明年才到！ | Từ từ hả? Vậy sang năm cậu mới tới!
 - 現在是十點，早安。 | Bây giờ là mười giờ, chào buổi sáng. | 早安！可是，你去哪裡？ | Chào buổi sáng! Nhưng cậu đi đâu? | 去哪裡 là đi đâu.
 3 我六天就要騎完全台灣，破自己的紀錄！你騎這麼重的車，不會覺得很丟臉嗎？ | Tôi sẽ đạp hết Đài Loan trong sáu ngày, phá kỷ lục của chính mình! Cậu đi chiếc xe nặng vậy không thấy ngại à?
 - 不會啊，我不是在比賽，我是來看看的。 | Không, tôi có thi đâu, tôi tới để ngắm mà. | 來看看……我騎過三次，好像什麼都沒看到。 | Tới để ngắm… tôi đi ba lần rồi, hình như chẳng nhìn thấy gì.
@@ -83,8 +83,8 @@
 * 我們一起走吧。 | …吧 ở cuối câu: lời rủ nhẹ nhàng.
 1 不好意思，請問新竹是往這邊，還是往那邊？我一個人環島，今天是第一天，已經走錯四次了…… | Xin lỗi, cho hỏi Tân Trúc đi hướng này hay hướng kia? Mình đi vòng đảo một mình, hôm nay ngày đầu mà đi nhầm bốn lần rồi…
 - 往那邊。我也要去新竹，我們一起走吧。 | Hướng kia. Mình cũng đi Tân Trúc, mình đi cùng nhau nha. | 真的嗎？太好了！可是我騎得很慢喔。 | Thật à? Tốt quá! Nhưng mình đạp rất chậm đó.
-- 你的地圖拿錯了，上面在下面。你看。 | Bản đồ của bạn cầm ngược rồi, trên thành dưới. Bạn xem nè. | 啊！難怪海一直在右邊！謝謝你！ | A! Thảo nào biển cứ ở bên phải! Cảm ơn bạn!
-- 對，你走錯四次了，明天再走一次。 | Đúng, bạn đi nhầm bốn lần rồi, mai đi lại lần nữa. | 明天？那今天晚上，我睡哪裡？ | Mai á? Vậy tối nay mình ngủ đâu? | Bạn ấy hỏi đường: 往這邊 hay 往那邊.
+- 你的地圖拿錯了，上面在下面。你看。 | Bản đồ của bạn cầm ngược rồi, trên thành dưới. Bạn xem nè. | 啊！難怪海一直在右邊！謝謝你！ | A! Hèn chi biển cứ ở bên phải! Cảm ơn bạn!
+- 對，你走錯四次了，明天再走一次。 | Đúng, bạn đi nhầm bốn lần rồi, mai đi lại lần nữa. | 明天？那今天晚上，我睡哪裡？ | Mai hả? Vậy tối nay mình ngủ đâu? | Bạn ấy hỏi đường: 往這邊 hay 往那邊.
 2 你好，請問新竹在哪裡？ | Chào bạn, cho mình hỏi Tân Trúc ở đâu?
 - 在那邊。我也去新竹！ | Ở đằng kia. Mình cũng đi Tân Trúc! | 真的嗎？我們一起去，好嗎？ | Thật à? Mình đi cùng nhau được không?
 - 往前走，不遠。你累嗎？ | Đi thẳng, không xa. Bạn mệt không? | 很累，可是我很高興！ | Mệt lắm, nhưng mình vui!
@@ -227,7 +227,7 @@
 ~ Tối thứ Hai. Bạn là A Lực (阿力), ban ngày làm ở nhà máy linh kiện, tay còn mùi dầu. Phòng học có sáu cái bàn, năm người, và một cô giáo tóc trắng đang viết chữ 早 lên bảng dù trời đã tối.
 ^ 1 19:05
 * 對不起，我遲到了。 | Tới trễ thì nói câu này trước, lý do nói sau.
-1 晚安，請進！你是新同學嗎？你是怎麼來的？外面雨很大吧？ | Chào buổi tối, mời vào! Em là bạn học mới à? Em tới bằng gì? Ngoài kia mưa to lắm phải không?
+1 晚安，請進！你是新同學嗎？你是怎麼來的？外面雨很大吧？ | Chào buổi tối, mời vào! Em là bạn học mới à? Em tới bằng gì? Ngoài kia mưa lớn lắm phải không?
 - 對不起，我遲到了。我是騎車來的。 | Em xin lỗi, em tới trễ. Em đi xe máy tới. | 沒關係。下雨天慢慢騎，遲到比受傷好。請坐。 | Không sao. Trời mưa đi chậm thôi, tới trễ còn hơn bị thương. Mời ngồi.
 - 是的，老師好。我是走路來的，我叫阿力。 | Dạ, chào cô ạ. Em đi bộ tới, em tên A Lực. | 阿力，有力氣的「力」，對不對？好名字。 | A Lực, chữ "lực" (力) trong "sức lực" đúng không? Tên hay.
 - 我是昨天來的，從我的媽媽那裡來的。 | Em tới hôm qua, từ chỗ mẹ em tới. | 哈哈，大家都是從媽媽那裡來的！我是問，今天騎車還是走路？ | Ha ha, ai mà chẳng từ chỗ mẹ mà ra! Cô hỏi là hôm nay đi xe hay đi bộ? | 怎麼來的 là hỏi tới bằng cách nào: 騎車, 走路, 坐車.

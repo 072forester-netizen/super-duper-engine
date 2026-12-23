@@ -15,7 +15,7 @@
 @boe1 xiaoyu2 | Sân bóng của làng, sáu giờ sáng | Buổi tập cuối trước chung kết. | ok>boe2+1 ok>boe3 bad
 ~ Sáu giờ sáng ngày chung kết. Sương còn đọng trên cỏ. Tiểu Vũ tới sớm hơn bạn. Bên cạnh bệ ném, hòn đá rất xấu được đặt ngay ngắn, như một cái gối.
 ^ 7 6:00
-1 早。我今天沒有帶箱子，箱子拿去裝棒球了。……小棠，要不是你數球，我就不會停下來。我想問你：你每天來得最早、走得最晚，你自己，想不想打一球？ | Chào. Hôm nay tôi không mang vali, vali đem đi đựng bóng rồi. …Tiểu Đường, nếu không phải cậu đếm bóng thì tôi đã không dừng lại. Tôi muốn hỏi: ngày nào cậu cũng tới sớm nhất, về trễ nhất, bản thân cậu có muốn đánh một trái không?
+1 早。我今天沒有帶箱子，箱子拿去裝棒球了。……小棠，要不是你數球，我就不會停下來。我想問你：你每天來得最早、走得最晚，你自己，想不想打一球？ | Chào. Hôm nay tôi không mang va li, va li đem đi đựng bóng rồi. …Tiểu Đường, nếu không phải cậu đếm bóng thì tôi đã không dừng lại. Tôi muốn hỏi: ngày nào cậu cũng tới sớm nhất, về trễ nhất, bản thân cậu có muốn đánh một trái không?
 = bodB | 早。我爸說，他今天坐最前面，而且他學會喊「我的球」了，很吵。……小棠，要不是你數球，我就不會停下來。你每天來得最早、走得最晚，你自己，想不想打一球？ | Chào. Ba tôi bảo hôm nay ông ngồi hàng đầu, với lại ông học được cách hô "bóng của tôi" rồi, ồn lắm. …Tiểu Đường, nếu không phải cậu đếm bóng thì tôi đã không dừng lại. Ngày nào cậu cũng tới sớm nhất, về trễ nhất, bản thân cậu có muốn đánh một trái không?
 - 想。我從來沒有說過，可是每天晚上，我都在家裡揮棒。 | Muốn. Mình chưa nói bao giờ, nhưng tối nào ở nhà mình cũng vung gậy. | 我知道。你手上的繭，跟我們的一樣。……來，我丟，你打。 | Tôi biết. Vết chai trên tay cậu giống hệt tụi tôi. …Nào, tôi ném, cậu đánh.
 - 我想，可是我怕我打不到，大家會笑我。 | Muốn, nhưng mình sợ đánh không trúng, mọi người cười. | 笑？隊長第一球丟到狗，第二球丟到主任的車。沒有人有資格笑你。 | Cười? Trái đầu tiên đội trưởng ném trúng chó, trái thứ hai trúng xe thầy chủ nhiệm. Chẳng ai có tư cách cười cậu.
@@ -24,10 +24,10 @@
 = bodB | 早安！我爸爸也來了，他比我緊張。你緊張嗎？ | Chào buổi sáng! Ba tôi cũng tới, ông hồi hộp hơn tôi. Cậu hồi hộp không?
 - 很緊張，可是也很高興。 | Hồi hộp lắm, nhưng cũng vui lắm. | 我也一樣。 | Tôi cũng vậy.
 - 有一點。你睡得好嗎？ | Hơi hơi. Cậu ngủ ngon không? | 睡得很好，第一次。 | Ngủ ngon lắm, lần đầu tiên đó.
-- 不緊張，因為我忘記今天要比賽。 | Không, vì mình quên hôm nay thi đấu. | 你忘記了？毛巾是誰帶的！ | Cậu quên á? Vậy khăn ai mang đây! | Hôm nay là trận chung kết.
+- 不緊張，因為我忘記今天要比賽。 | Không, vì mình quên hôm nay thi đấu. | 你忘記了？毛巾是誰帶的！ | Cậu quên hả? Vậy khăn ai mang đây! | Hôm nay là trận chung kết.
 3 我查過了，我以前讀過的五個學校，沒有一個還記得我的背號。昨天那個七年級的小孩問我：「學姐，你畢業以後，九號可以給我嗎？」……我說，再等一下。 | Tôi hỏi rồi, năm trường tôi từng học, chẳng trường nào còn nhớ số áo của tôi. Hôm qua cậu bé lớp bảy hỏi: "Chị ơi, chị tốt nghiệp rồi cho em số chín nha?" …Tôi bảo, đợi thêm chút đã.
 = bodB | 我爸昨天去看新房子，問房東的第一個問題是：「走路到棒球場，幾分鐘？」……還有，那個七年級的小孩問我：「學姐，你畢業以後，九號可以給我嗎？」 | Hôm qua ba tôi đi xem nhà mới, câu đầu tiên ông hỏi chủ nhà là: "Đi bộ tới sân bóng mất mấy phút?" …Còn nữa, cậu bé lớp bảy hỏi tôi: "Chị ơi, chị tốt nghiệp rồi cho em số chín nha?"
-- 有人在等你的號碼，就是有人會一直記得你。 | Có người đợi số áo của cậu, tức là sẽ có người nhớ cậu mãi. | ……嗯。小棠，早上風很大，我眼睛才這樣的。 | …Ừ. Tiểu Đường, sáng nay gió to nên mắt tôi mới như vầy.
+- 有人在等你的號碼，就是有人會一直記得你。 | Có người đợi số áo của cậu, tức là sẽ có người nhớ cậu mãi. | ……嗯。小棠，早上風很大，我眼睛才這樣的。 | …Ừ. Tiểu Đường, sáng nay gió lớn nên mắt tôi mới như vầy.
 - 給他以前，你先把名字寫在帽子裡面。 | Trước khi cho nó, cậu viết tên vào trong nón đã. | 名字、日期，還有……「八十」。好，我寫。 | Tên, ngày tháng, và… "tám mươi". Được, tôi viết.
 - 他好像很希望你快一點畢業耶，真沒禮貌。 | Hình như nó mong cậu tốt nghiệp cho nhanh ha, bất lịch sự thật. | 他是很沒禮貌。……可是，我那時候，很高興。 | Nó bất lịch sự thật. …Nhưng lúc đó tôi vui lắm. | Được ai đó muốn nối tiếp mình là một niềm vui.
 
@@ -67,16 +67,16 @@
 ~ Hiệp tám. 4–4. Tiểu Vũ đã ném đủ tám mươi trái và rời sân; cậu bé lớp bảy vào thay. Đội trưởng lên ném, giữ được điểm. Rồi khi chạy về gôn hai, cậu té. Cậu ôm cổ chân, mặt trắng bệch, cố cười.
 ^ 7 11:50
 1 我沒事！真的！只是扭傷！你看，我可以站……啊！……小棠，我不能下去。我下去，我們就只剩八個人。八個人，就是輸了。你跟大家說，我沒事，好不好？ | Mình không sao! Thật đó! Chỉ trẹo chân thôi! Cậu xem, mình đứng được… á! …Tiểu Đường, mình không ra được. Mình ra thì đội chỉ còn tám người. Tám người là thua. Cậu nói với mọi người là mình không sao nha?
-- 不好。你下去，我上去。名單上，有第十一個名字。 | Không. Cậu ra, mình vào. Trong danh sách có cái tên thứ mười một. | 你？！……（他看著你背上的號碼）我就知道！我早就看過名單了！ | Cậu á?! …(Cậu nhìn con số sau lưng bạn) Mình biết ngay mà! Mình thấy danh sách từ lâu rồi!
+- 不好。你下去，我上去。名單上，有第十一個名字。 | Không. Cậu ra, mình vào. Trong danh sách có cái tên thứ mười một. | 你？！……（他看著你背上的號碼）我就知道！我早就看過名單了！ | Cậu hả?! …(Cậu nhìn con số sau lưng bạn) Mình biết ngay mà! Mình thấy danh sách từ lâu rồi!
 - 你教過我，隊長要讓大家安心。現在，請你安心。 | Cậu từng dạy mình, đội trưởng phải làm mọi người yên tâm. Giờ xin cậu hãy yên tâm. | 換我安心……好。球棒，拿我的。上面有寫「加油」，是我阿公寫的。 | Tới lượt mình yên tâm… được. Gậy, lấy gậy của mình. Trên đó có viết "cố lên", ông nội mình viết đó.
 - 好，你忍耐一下，只剩一局而已，很快就結束了。 | Ừ, cậu cố chịu chút, chỉ còn một hiệp, nhanh hết thôi. | （火旺伯走過來了。他沒有看你，只說：「二十年前，也有人這樣跟我說。」） | (Ông Hỏa Vượng đi tới. Ông không nhìn bạn, chỉ nói: "Hai mươi năm trước cũng có người nói với tôi như vậy.") | Không ai phải đổi cơ thể mình lấy một trận đấu.
 2 我的腳好痛！我不能跑了！怎麼辦？ | Chân mình đau quá! Không chạy được nữa! Làm sao đây?
-- 你休息，我替你上場。 | Cậu nghỉ đi, mình vào sân thay. | 真的？太好了！加油！ | Thật á? Tuyệt quá! Cố lên!
+- 你休息，我替你上場。 | Cậu nghỉ đi, mình vào sân thay. | 真的？太好了！加油！ | Thật hả? Tuyệt quá! Cố lên!
 - 先坐下，我拿冰塊來。 | Ngồi xuống đã, mình lấy đá. | 謝謝，好冰，好痛！ | Cảm ơn, lạnh quá, đau quá!
-- 你用手跑，也是很快的。 | Cậu chạy bằng tay cũng nhanh mà. | 用手怎麼跑！我又不是猴子！ | Chạy bằng tay kiểu gì! Mình có phải khỉ đâu! | Bạn ấy bị thương, cần nghỉ và cần người thay.
+- 你用手跑，也是很快的。 | Cậu chạy bằng tay cũng nhanh mà. | 用手怎麼跑！我又不是猴子！ | Chạy bằng tay sao được! Mình có phải khỉ đâu! | Bạn ấy bị thương, cần nghỉ và cần người thay.
 3 你知道嗎，我一直以為隊長就是要撐到最後。剛剛躺在地上，看到天空，我突然想：要是我撐，小雨那天的八十球，就白停了。……小棠，換你了。我說的，隊長說的。 | Cậu biết không, mình cứ nghĩ đội trưởng là phải trụ tới cuối. Hồi nãy nằm dưới đất nhìn trời, mình chợt nghĩ: nếu mình cố trụ thì hôm đó Tiểu Vũ dừng ở trái tám mươi thành ra vô ích. …Tiểu Đường, tới lượt cậu. Mình nói đó, đội trưởng nói đó.
 - 是，隊長。你在旁邊喊，我聽得到。 | Rõ, đội trưởng. Cậu ở ngoài hô, mình nghe được. | 我會喊到沒有聲音！喂，大家聽好：十一號，上場！ | Mình sẽ hô tới mất tiếng! Này, mọi người nghe đây: số mười một, vào sân!
-- 你今天，比撐到最後還要帥。 | Hôm nay cậu ngầu hơn cả trụ tới cuối. | 真的嗎？！……等一下，你再說一次，我要叫我阿公聽！ | Thật á?! …Khoan, nói lại lần nữa đi, mình phải gọi ông nội ra nghe!
+- 你今天，比撐到最後還要帥。 | Hôm nay cậu ngầu hơn cả trụ tới cuối. | 真的嗎？！……等一下，你再說一次，我要叫我阿公聽！ | Thật hả?! …Khoan, nói lại lần nữa đi, mình phải gọi ông nội ra nghe!
 - 你現在才說這些，是不是因為你怕了？ | Giờ cậu mới nói mấy câu này, có phải vì cậu sợ rồi không? | 怕……對啦，我怕。可是我說的，也是真的啊。 | Sợ… ừ, mình sợ. Nhưng điều mình nói cũng là thật mà. | Cậu ấy vừa đưa ra quyết định dũng cảm nhất.
 
 @boe5 huowang | Hiệp chín, bên vạch đánh | Hai người ra, gôn ba có người. | ok>boeA+2 ok>boeB+1 bad
@@ -90,7 +90,7 @@
 2 小棠，輪到你打擊了！不要怕！ | Tiểu Đường, tới lượt cháu đánh bóng! Đừng sợ!
 - 好，我會看清楚再打。 | Dạ, cháu sẽ nhìn rõ rồi mới đánh. | 對！看球，不要看人！ | Đúng! Nhìn bóng, đừng nhìn người!
 - 我不怕，大家都在。 | Cháu không sợ, có mọi người ở đây mà. | 對，我們都在這裡！ | Đúng, mọi người đều ở đây!
-- 我先去買瓶水，等一下。 | Cháu đi mua chai nước đã, đợi chút. | 現在？！大家都在等你！ | Bây giờ á?! Mọi người đang đợi cháu! | Tới lượt bạn đánh bóng.
+- 我先去買瓶水，等一下。 | Cháu đi mua chai nước đã, đợi chút. | 現在？！大家都在等你！ | Bây giờ hả?! Mọi người đang đợi cháu! | Tới lượt bạn đánh bóng.
 3 我那天，第一百二十一球，丟出去以前，回頭看了一眼板凳。沒有人看我。大家都在看比分。……你等一下回頭看看。我們十二個人，沒有一個在看比分。 | Hôm đó, trước khi ném trái thứ một trăm hai mươi mốt, tôi ngoái lại nhìn băng ghế. Không ai nhìn tôi. Ai cũng nhìn bảng điểm. …Lát nữa cháu ngoái lại mà xem. Mười hai người chúng tôi không ai nhìn bảng điểm cả.
 - （你回頭。十二雙眼睛。你點點頭，走上去。） | (Bạn ngoái lại. Mười hai đôi mắt. Bạn gật đầu, bước lên.) | （沒有人說話。火旺伯把右手舉起來了，舉得比肩膀還高） | (Không ai nói gì. Ông Hỏa Vượng giơ tay phải lên, cao hơn cả vai)
 - 火旺伯，這一球，是還給您的。 | Ông Hỏa Vượng, trái này cháu trả lại cho ông. | 不用還。……這一球是你的。我的，早就丟完了。 | Khỏi trả. …Trái này là của cháu. Của tôi ném xong từ lâu rồi.
@@ -104,7 +104,7 @@
 
 @boeB xiaoyu2 | Sân bóng của làng, hoàng hôn | Hòn đá rất xấu | Trái thứ ba. Bạn chạm nhẹ, bóng lăn sát vạch, cậu bé lớp bảy lao về, 5–4. Hoàng hôn hôm ấy, khi pháo đã tàn, Tiểu Vũ đào một cái lỗ nhỏ bên cạnh bệ ném, đặt hòn đá xấu xí xuống.
 ^ 7 18:00
-1 我把它種在這裡。以後，不用裝進箱子了。……小棠，你今天打的那一球，滾得好慢，慢到我把五個學校都想完了。然後我想，第六個，最好。 | Tôi trồng nó ở đây. Từ nay khỏi phải nhét vào vali. …Tiểu Đường, trái bóng cậu đánh hôm nay lăn chậm quá, chậm tới mức tôi nghĩ hết cả năm ngôi trường. Rồi tôi nghĩ, trường thứ sáu là tốt nhất.
+1 我把它種在這裡。以後，不用裝進箱子了。……小棠，你今天打的那一球，滾得好慢，慢到我把五個學校都想完了。然後我想，第六個，最好。 | Tôi trồng nó ở đây. Từ nay khỏi phải nhét vào va li. …Tiểu Đường, trái bóng cậu đánh hôm nay lăn chậm quá, chậm tới mức tôi nghĩ hết cả năm ngôi trường. Rồi tôi nghĩ, trường thứ sáu là tốt nhất.
 2 今天是我最開心的一天。謝謝你。 | Hôm nay là ngày vui nhất của tôi. Cảm ơn cậu.
 3 冠軍隊長剛剛傳訊息給我：「明年，請你們當心。」他學我的。……還有，他問我們唱的是什麼歌。你敢相信嗎？他們全隊，想學。 | Đội trưởng đội vô địch vừa nhắn cho tôi: "Sang năm, mời các bạn cẩn thận." Bắt chước tôi đó. …Còn nữa, cậu ta hỏi tụi mình hát bài gì. Cậu tin được không? Cả đội họ muốn học.
 
@@ -118,14 +118,14 @@
 + 交給 | giao cho
 ! 之前 | trước khi | 關燈之前，請先說晚安 | trước khi tắt đèn xin hãy nói chúc ngủ ngon
 ! 除了…還… | ngoài… còn… | 除了機器，還帶了一個蛋糕 | ngoài máy móc còn mang một cái bánh kem
-! 難怪 | thảo nào | 難怪你每天都笑 | thảo nào ngày nào cậu cũng cười
+! 難怪 | hèn chi | 難怪你每天都笑 | hèn chi ngày nào cậu cũng cười
 
 @dae1 chuanfu | Bến thuyền, sáng 31 tháng 12 | Thuyền chở hai thùng hàng. | ok>dae2+1 ok>dae3 bad
-~ Ngày cuối năm. Biển phẳng như tờ giấy. Con thuyền cập bến, chìm hơn mọi khi. Trên boong có một thùng gỗ to và một hộp giấy nhỏ buộc dây đỏ, được đặt cách xa nhau, như hai người đang giận nhau.
+~ Ngày cuối năm. Biển phẳng như tờ giấy. Con thuyền cập bến, chìm hơn mọi khi. Trên boong có một thùng gỗ lớn và một hộp giấy nhỏ buộc dây đỏ, được đặt cách xa nhau, như hai người đang giận nhau.
 ^ 4 8:00
 1 今天的貨很奇怪。除了機器，還帶了一個蛋糕。機器三百公斤，沒有人幫我搬；蛋糕三百公克，大家都問我：「小心嗎？」……年輕人，你先搬哪一個？ | Hàng hôm nay lạ lắm. Ngoài máy móc còn mang một cái bánh kem. Cái máy ba trăm ký chẳng ai khuân giúp; cái bánh ba trăm gam thì ai cũng hỏi: "Cẩn thận chưa?" …Cậu trai này, cậu khuân cái nào trước?
 = dadA | 聽說你們寫了四十三件事，公司給了一間教室。做得好。今天除了機器，還帶了一個蛋糕，二海的。機器三百公斤，沒有人幫我搬。……年輕人，你先搬哪一個？ | Nghe nói các cậu viết bốn mươi ba chuyện, công ty cho một lớp học. Làm tốt lắm. Hôm nay ngoài máy móc còn mang một cái bánh kem, của Nhị Hải. Cái máy ba trăm ký chẳng ai khuân giúp. …Cậu trai này, cậu khuân cái nào trước?
-- 先搬機器。它今天第一天上班，也會緊張。 | Khuân máy trước ạ. Hôm nay ngày đầu nó đi làm, nó cũng hồi hộp. | 哈！難怪老葛說你有意思。好，一、二、三，抬！ | Ha! Thảo nào lão Cát bảo cậu thú vị. Được, một, hai, ba, nhấc!
+- 先搬機器。它今天第一天上班，也會緊張。 | Khuân máy trước ạ. Hôm nay ngày đầu nó đi làm, nó cũng hồi hộp. | 哈！難怪老葛說你有意思。好，一、二、三，抬！ | Ha! Hèn chi lão Cát bảo cậu thú vị. Được, một, hai, ba, nhấc!
 - 先搬蛋糕，不然會化掉。機器可以等，人不能。 | Bánh trước ạ, không là chảy mất. Máy đợi được, người thì không. | 對。機器等一個小時，沒有感覺。二海等了三十八年。 | Đúng. Máy đợi một tiếng cũng chẳng cảm thấy gì. Nhị Hải đợi ba mươi tám năm rồi.
 - 都不要搬，把機器丟到海裡就好了，沒有人會知道。 | Đừng khuân gì cả, ném cái máy xuống biển là xong, chẳng ai biết đâu. | 丟到海裡？……海已經收了我們夠多東西了，年輕人。 | Ném xuống biển? …Biển lấy của chúng ta đủ nhiều thứ rồi, cháu ạ. | Cái máy không phải kẻ thù.
 2 早！這個很重，來幫我一下！ | Chào! Cái này nặng lắm, tới giúp tôi một tay!
@@ -148,12 +148,12 @@
 - 有一點傻，您直接跟他說就好了，不用這麼麻煩吧。 | Hơi ngốc ạ, chú nói thẳng với bác ấy là được, cần gì phiền vậy. | 直接說？……要是能直接說，就不會有這三十八年了。 | Nói thẳng? …Nếu nói thẳng được thì đã không có ba mươi tám năm này. | Với chú ấy, viết ra là một bước rất lớn.
 2 今天是我的生日。晚上一起吃蛋糕吧！ | Hôm nay sinh nhật tôi. Tối cùng ăn bánh kem nha!
 - 生日快樂！您幾歲了？ | Chúc mừng sinh nhật! Chú bao nhiêu tuổi rồi ạ? | 六十五。可是我覺得像五歲。 | Sáu mươi lăm. Nhưng tôi thấy như năm tuổi.
-- 好啊！祝您生日快樂！ | Dạ! Chúc chú sinh nhật vui vẻ! | 謝謝！你要吃大塊的！ | Cảm ơn! Cậu phải ăn miếng to!
+- 好啊！祝您生日快樂！ | Dạ! Chúc chú sinh nhật vui vẻ! | 謝謝！你要吃大塊的！ | Cảm ơn! Cậu phải ăn miếng bự!
 - 謝謝，可是今天不是我的生日。 | Cảm ơn chú, nhưng hôm nay không phải sinh nhật cháu. | 是我的生日！你在聽嗎？ | Sinh nhật tôi mà! Cậu có nghe không đó? | Hôm nay là sinh nhật của chú ấy.
-3 我小時候，爸爸每年都在今天，讓我按一次燈。他說：「二海，這是你的蠟燭，全世界最大的。」……後來我離開家，每年的今天，我都對著海吹一口氣。 | Hồi nhỏ, năm nào đúng hôm nay ba cũng cho tôi bấm đèn một lần. Ba bảo: "Nhị Hải, đây là cây nến của con, to nhất thế giới." …Về sau tôi bỏ nhà đi, năm nào hôm nay tôi cũng thổi một hơi về phía biển.
+3 我小時候，爸爸每年都在今天，讓我按一次燈。他說：「二海，這是你的蠟燭，全世界最大的。」……後來我離開家，每年的今天，我都對著海吹一口氣。 | Hồi nhỏ, năm nào đúng hôm nay ba cũng cho tôi bấm đèn một lần. Ba bảo: "Nhị Hải, đây là cây nến của con, lớn nhất thế giới." …Về sau tôi bỏ nhà đi, năm nào hôm nay tôi cũng thổi một hơi về phía biển.
 - 那今天晚上那三分鐘，請您來吹。 | Vậy ba phút tối nay xin chú tới thổi. | 我來吹……（他笑了，然後用袖子擦了一下臉）你去跟我哥說，我說不出口。 | Tôi thổi… (Ông cười, rồi lấy tay áo lau mặt) Cậu nói với anh tôi giúp, tôi không mở miệng được.
-- 難怪您每年都回來，停在黑礁那裡。 | Thảo nào năm nào chú cũng về, đậu ở bãi đá Hắc Tiêu. | 你怎麼知道？！……那個開船的，嘴巴真大。 | Sao cậu biết?! …Lão lái thuyền đó, đúng là nhiều chuyện.
-- 那麼大的蠟燭，應該很浪費電吧，現在不可以了。 | Cây nến to vậy chắc tốn điện lắm, giờ thì không được nữa đâu. | 浪費電。……嗯，現在有機器了，它會算。 | Tốn điện. …Ừ, giờ có máy rồi, nó biết tính. | Đó là ký ức đẹp nhất của chú ấy về ba.
+- 難怪您每年都回來，停在黑礁那裡。 | Hèn chi năm nào chú cũng về, đậu ở bãi đá Hắc Tiêu. | 你怎麼知道？！……那個開船的，嘴巴真大。 | Sao cậu biết?! …Lão lái thuyền đó, đúng là nhiều chuyện.
+- 那麼大的蠟燭，應該很浪費電吧，現在不可以了。 | Cây nến lớn vậy chắc tốn điện lắm, giờ thì không được nữa đâu. | 浪費電。……嗯，現在有機器了，它會算。 | Tốn điện. …Ừ, giờ có máy rồi, nó biết tính. | Đó là ký ức đẹp nhất của chú ấy về ba.
 
 @dae3 zhuguan2 | Lớp học hải đăng, chiều | Ông tổng phụ trách mang theo một cuốn sổ. | ok>dae4+1 ok>dae4 bad
 ~ Phòng kho cũ đã thành lớp học: bốn cái bàn, một tấm bảng, một cái chuông. Ông tổng phụ trách đứng ở cửa, không đeo cà vạt, tay dắt một cậu bé, tay kia ôm một cuốn sổ gáy đã long.
@@ -184,16 +184,16 @@
 - 最後一天？那我可以坐您的椅子嗎？ | Ngày cuối ạ? Vậy cháu ngồi ghế của bác được không? | 可以啊。……等我站起來以後。 | Được chứ. …Đợi tôi đứng dậy đã. | Hãy quan tâm tới bác trước cái ghế.
 3 我今天寫最後一頁。日期，天氣，風。然後……我不知道該寫什麼。我爸的最後一頁，只寫了四個字：「交給阿葛。」我當年覺得太短。現在，我覺得太長了。 | Hôm nay tôi viết trang cuối. Ngày tháng, thời tiết, gió. Rồi… tôi không biết viết gì. Trang cuối của ba tôi chỉ có mấy chữ: "Giao cho Cát." Hồi đó tôi thấy ngắn quá. Giờ tôi thấy dài quá.
 - 那就不要寫最後。寫「明天」，後面，我來寫。 | Vậy bác đừng viết chữ cuối. Bác viết "ngày mai", phần sau cháu viết. | 「明天」，然後兩個點。……好。這個，不算結束。 | "Ngày mai", rồi hai chấm. …Được. Như vầy không tính là kết thúc.
-- 寫您今天吃了什麼。我想知道的，就是這個。 | Bác viết hôm nay bác ăn gì. Cháu muốn biết đúng chuyện đó. | 魚麵，兩碗。弟弟煮的，很鹹。……寫好了。這樣，剛剛好。 | Mì cá, hai tô. Em trai nấu, mặn lắm. …Viết xong rồi. Như vầy là vừa đẹp.
+- 寫您今天吃了什麼。我想知道的，就是這個。 | Bác viết hôm nay bác ăn gì. Cháu muốn biết đúng chuyện đó. | 魚麵，兩碗。弟弟煮的，很鹹。……寫好了。這樣，剛剛好。 | Mì cá, hai tô. Em trai nấu, mặn lắm. …Viết xong rồi. Như vầy là vừa đủ.
 - 您就隨便寫一點吧，反正以後也沒有人會看了。 | Bác viết đại chút gì đi, dù gì sau này cũng chẳng ai đọc. | 沒有人看。……三十八年，我每天都這樣想，還是寫了。 | Chẳng ai đọc. …Ba mươi tám năm ngày nào tôi cũng nghĩ vậy, mà vẫn viết. | Có người sẽ đọc: chính là bạn.
 
 @dae5 laoge | Phòng đèn, mười một giờ năm mươi bảy phút | Ba phút trước nửa đêm. | ok>daeA+2 ok>daeB+1 bad
-~ 23:57. Hôm nay không phải rằm. Nhưng cả đảo đã trèo lên một trăm lẻ tám bậc thang: bốn mươi ba người, một con mèo, một ông tổng phụ trách, một cậu bé tám tuổi. Lão Cát đặt tay lên công tắc, cái công tắc bằng đồng mà ba bác từng đặt tay lên.
+~ 23:57. Hôm nay không phải rằm. Nhưng cả đảo đã leo lên một trăm lẻ tám bậc thang: bốn mươi ba người, một con mèo, một ông tổng phụ trách, một cậu bé tám tuổi. Lão Cát đặt tay lên công tắc, cái công tắc bằng đồng mà ba bác từng đặt tay lên.
 ^ 4 23:57
 * 今天的燈，是我們一起關的。 | Đèn hôm nay là chúng ta cùng tắt.
 1 最後一次了。以前這三分鐘，是我一個人的。……阿澤，開關很小，只放得下一隻手。可是我想，二海，你，還有那個小孩，都在這裡。你說，誰來按？ | Lần cuối rồi. Trước đây ba phút này là của một mình tôi. …A Trạch, cái công tắc nhỏ lắm, chỉ đặt vừa một bàn tay. Nhưng tôi nghĩ, Nhị Hải, cậu, cả thằng nhỏ kia đều ở đây. Cậu nói xem, ai bấm?
 - 您的手放最下面，我們的手，一個一個放上去。 | Tay bác đặt dưới cùng, tay tụi cháu đặt lên từng người một. | （四隻手，疊在一起。最上面那一隻，很小。）……好。一、二、三。 | (Bốn bàn tay chồng lên nhau. Bàn tay trên cùng rất nhỏ.) …Được. Một, hai, ba.
-- 讓二海叔按。這是他的蠟燭，全世界最大的。 | Để chú Nhị Hải bấm. Đây là cây nến của chú ấy, to nhất thế giới. | ……爸說過的話，你還記得？（二海沒有回答，他深深地，吸了一口氣） | …Lời ba nói em vẫn nhớ à? (Nhị Hải không đáp, ông hít một hơi thật sâu)
+- 讓二海叔按。這是他的蠟燭，全世界最大的。 | Để chú Nhị Hải bấm. Đây là cây nến của chú ấy, lớn nhất thế giới. | ……爸說過的話，你還記得？（二海沒有回答，他深深地，吸了一口氣） | …Lời ba nói em vẫn nhớ à? (Nhị Hải không đáp, ông hít một hơi thật sâu)
 - 讓機器自己關就好了，這樣大家都不用再搶了。 | Cứ để máy tự tắt là được, vậy khỏi ai phải tranh. | 機器不會關。它不知道，為什麼要關。（大家都安靜了） | Máy không biết tắt. Nó không biết vì sao phải tắt. (Mọi người đều im lặng) | Ba phút này chỉ con người mới hiểu.
 2 要關燈了。你要跟我一起按嗎？ | Sắp tắt đèn rồi. Cậu bấm cùng tôi không?
 - 要，我跟您一起。 | Có, cháu cùng bác. | 好，手給我。 | Được, đưa tay đây.
@@ -206,7 +206,7 @@
 
 @daeA afeng | Quán ăn trên đảo, mùa xuân | Con số trên bảng | Mùa xuân. Chuyến thuyền đầu tiên của lớp học hải đăng cập bến: mười bảy học sinh, bốn em say sóng. Lão Cát đứng trên bến, tay cầm chuông, nghiêm như một ông hiệu trưởng. Cô Phượng lau bảng, viết con số mới.
 ^ 1 11:00
-1 四十五！那個主管的媽媽，帶著她妹妹搬來了，說要住在看得到燈的地方！……老葛退休第一天，早上四點就起來了，煮麵給學生吃，一人兩碗，沒有人敢剩！難怪你每天都笑！ | Bốn mươi lăm! Mẹ của ông tổng phụ trách dắt em gái dọn tới rồi, bảo muốn sống ở chỗ nhìn thấy đèn! …Ngày đầu nghỉ hưu, lão Cát bốn giờ sáng đã dậy nấu mì cho học sinh, mỗi đứa hai tô, chẳng đứa nào dám bỏ thừa! Thảo nào ngày nào cậu cũng cười!
+1 四十五！那個主管的媽媽，帶著她妹妹搬來了，說要住在看得到燈的地方！……老葛退休第一天，早上四點就起來了，煮麵給學生吃，一人兩碗，沒有人敢剩！難怪你每天都笑！ | Bốn mươi lăm! Mẹ của ông tổng phụ trách dắt em gái dọn tới rồi, bảo muốn sống ở chỗ nhìn thấy đèn! …Ngày đầu nghỉ hưu, lão Cát bốn giờ sáng đã dậy nấu mì cho học sinh, mỗi đứa hai tô, chẳng đứa nào dám bỏ thừa! Hèn chi ngày nào cậu cũng cười!
 2 今天好多人！麵不夠了！你快去買！ | Hôm nay đông quá! Hết mì rồi! Cậu mau đi mua!
 3 有一個小女孩問老葛：「爺爺，燈自己會亮，那你在這裡做什麼？」你猜他怎麼說？他說：「我在這裡，它才有人可以照。」……我把這句，寫在菜單後面了。 | Có một bé gái hỏi lão Cát: "Ông ơi, đèn tự sáng thì ông ở đây làm gì?" Cậu đoán lão nói sao? Lão bảo: "Ông ở đây thì nó mới có người để chiếu." …Tôi chép câu đó ra sau thực đơn rồi.
 
@@ -234,23 +234,23 @@
 1 二十年前，是我按的鈕，把她的歌剪掉了。廣告，三十秒。我一直記得。……禮拜六，最後十分鐘，是你們的。你們要什麼燈光、什麼樂器，都可以說。小虹，你們想要什麼？ | Hai mươi năm trước chính tôi bấm nút cắt bài hát của cô ấy. Quảng cáo, ba mươi giây. Tôi nhớ mãi. …Thứ Bảy, mười phút cuối là của các cô. Muốn ánh sáng gì, nhạc cụ gì cứ nói. Tiểu Hồng, các cô muốn gì?
 = nhdB | 你們的經紀人找到我，他說：「你欠她一首歌。」他說得對。二十年前，是我按的鈕，把她的歌剪掉了，廣告，三十秒。……禮拜六，最後十分鐘是你們的。小虹，你們想要什麼？ | Quản lý của các cô tìm tới tôi, bảo: "Ông nợ cô ấy một bài hát." Cậu ấy nói đúng. Hai mươi năm trước chính tôi bấm nút cắt bài hát của cô ấy, quảng cáo, ba mươi giây. …Thứ Bảy, mười phút cuối là của các cô. Tiểu Hồng, các cô muốn gì?
 - 四張椅子，還有一張空的，放在旁邊。 | Bốn cái ghế, và một cái ghế trống đặt bên cạnh. | 空的那張……給誰？好，不用說。我會請燈光，也照它。 | Cái ghế trống… cho ai? Được, khỏi nói. Tôi sẽ bảo ánh sáng chiếu cả nó.
-- 請讓玲姐先唱。唱那首，被剪掉的歌。 | Xin cho chị Linh hát trước. Hát bài bị cắt ấy. | （玲姐說：「我沒有練。」導播說：「我也沒有。我二十年，都沒有練習道歉。」） | (Chị Linh nói: "Tôi chưa tập." Đạo diễn nói: "Tôi cũng chưa. Hai mươi năm nay tôi chưa tập xin lỗi.")
-- 要很多很多煙火！越大越好，讓大家都嚇一跳。 | Muốn thật nhiều pháo hoa! Càng to càng tốt, cho ai cũng giật mình. | 煙火。……可以，有預算。（他看著那卷帶子，把盒子，蓋起來了） | Pháo hoa. …Được, có kinh phí. (Ông nhìn cuộn băng, đậy cái hộp lại) | Ông ấy đang muốn sửa lại một lỗi cũ.
+- 請讓玲姐先唱。唱那首，被剪掉的歌。 | Xin cho chị Linh hát trước. Hát bài bị cắt đó. | （玲姐說：「我沒有練。」導播說：「我也沒有。我二十年，都沒有練習道歉。」） | (Chị Linh nói: "Tôi chưa tập." Đạo diễn nói: "Tôi cũng chưa. Hai mươi năm nay tôi chưa tập xin lỗi.")
+- 要很多很多煙火！越大越好，讓大家都嚇一跳。 | Muốn thật nhiều pháo hoa! Càng lớn càng tốt, cho ai cũng giật mình. | 煙火。……可以，有預算。（他看著那卷帶子，把盒子，蓋起來了） | Pháo hoa. …Được, có kinh phí. (Ông nhìn cuộn băng, đậy cái hộp lại) | Ông ấy đang muốn sửa lại một lỗi cũ.
 2 你們好！星期六的表演，你們要唱哪一首？ | Chào các cô cậu! Buổi diễn thứ Bảy các cô hát bài nào?
 = nhdB | 你們好！聽說你們又在一起了。星期六要唱哪一首？ | Chào các cô cậu! Nghe nói lại về với nhau rồi. Thứ Bảy hát bài nào?
 - 我們要唱《慢半拍》。 | Chúng tôi hát bài "Chậm nửa nhịp". | 好！我很喜歡那首。 | Được! Tôi rất thích bài đó.
 - 一首新的，剛寫好。 | Một bài mới, vừa viết xong. | 新的？太好了！ | Bài mới? Tuyệt quá!
 - 星期六我們要去洗衣服。 | Thứ Bảy chúng tôi phải đi giặt đồ. | 洗衣服？可以改天嗎？ | Giặt đồ? Để hôm khác được không? | Ông ấy hỏi các bạn hát bài nào.
 3 你知道做導播的人，最怕什麼嗎？安靜。只要有三秒沒有聲音，就算出事。所以我一輩子都在把安靜剪掉。……老了才發現，我剪掉的，都是最真的那幾秒。 | Cô biết người làm đạo diễn truyền hình sợ nhất gì không? Im lặng. Chỉ cần ba giây không có tiếng là coi như sự cố. Nên cả đời tôi cắt bỏ những khoảng im lặng. …Già rồi mới nhận ra, thứ tôi cắt đi toàn là mấy giây thật nhất.
-= nhdB | 經紀人給我看了你們的合約，第九條，字小得要用放大鏡看。我笑了。我們這一行，好的事情，都寫得特別小。……我一輩子都在把安靜剪掉，老了才發現，那是最真的幾秒。 | Người quản lý cho tôi xem hợp đồng của các cô, điều chín, chữ bé tới mức phải dùng kính lúp. Tôi bật cười. Nghề chúng tôi, chuyện tốt toàn viết thật nhỏ. …Cả đời tôi cắt bỏ những khoảng im lặng, già rồi mới nhận ra đó là mấy giây thật nhất.
+= nhdB | 經紀人給我看了你們的合約，第九條，字小得要用放大鏡看。我笑了。我們這一行，好的事情，都寫得特別小。……我一輩子都在把安靜剪掉，老了才發現，那是最真的幾秒。 | Người quản lý cho tôi xem hợp đồng của các cô, điều chín, chữ nhỏ tới mức phải dùng kính lúp. Tôi bật cười. Nghề chúng tôi, chuyện tốt toàn viết thật nhỏ. …Cả đời tôi cắt bỏ những khoảng im lặng, già rồi mới nhận ra đó là mấy giây thật nhất.
 - 那禮拜六，請您給我們三秒，不要剪。 | Vậy thứ Bảy xin ông cho chúng tôi ba giây, đừng cắt. | 三秒的安靜，現場。……會被罵。好，我讓他們罵。 | Ba giây im lặng, trực tiếp. …Sẽ bị mắng. Được, cứ để họ mắng.
-- 我們的鼓手，每一首都送您半拍的安靜。 | Tay trống của chúng tôi bài nào cũng tặng ông nửa nhịp im lặng. | 哈哈哈！難怪叫這個名字。我終於聽懂了。 | Ha ha ha! Thảo nào lấy cái tên này. Cuối cùng tôi cũng nghe ra.
+- 我們的鼓手，每一首都送您半拍的安靜。 | Tay trống của chúng tôi bài nào cũng tặng ông nửa nhịp im lặng. | 哈哈哈！難怪叫這個名字。我終於聽懂了。 | Ha ha ha! Hèn chi lấy cái tên này. Cuối cùng tôi cũng nghe ra.
 - 沒聲音的話，觀眾會以為電視壞掉了吧。 | Không có tiếng thì khán giả tưởng ti vi hư mất. | 對，以前我也這樣說。說了二十年。 | Phải, trước đây tôi cũng nói vậy. Nói suốt hai mươi năm. | Ông ấy đang nói về điều mình hối tiếc.
 
 @nhe2 agu | Tiệm giặt, thứ Bảy, năm giờ chiều | Tờ giấy dán trên cửa. | ok>nhe4+1 ok>nhe4 bad
 ~ Năm giờ chiều thứ Bảy. Bốn người ghé tiệm giặt lấy cái ghế thứ năm. Trên cửa dán một tờ giấy: "Hôm nay là ngày cuối cùng mở cửa. Chín giờ tối đóng cửa. Cảm ơn mọi người." Bên trong, máy số bảy đã bị kéo ra khỏi tường.
 ^ 6 17:00
-1 小虹……今天是最後一天？！可是我們八點要上台！奶奶九點會來啊，她每個禮拜六九點都來！她來了，我們不在，洗衣店也不在……怎麼辦？你說怎麼辦？ | Tiểu Hồng… hôm nay là ngày cuối?! Nhưng tám giờ mình phải lên sân khấu! Chín giờ bà sẽ tới mà, thứ Bảy nào chín giờ bà cũng tới! Bà tới mà mình không ở đây, tiệm giặt cũng không còn… Làm sao bây giờ? Cô bảo làm sao?
+1 小虹……今天是最後一天？！可是我們八點要上台！奶奶九點會來啊，她每個禮拜六九點都來！她來了，我們不在，洗衣店也不在……怎麼辦？你說怎麼辦？ | Tiểu Hồng… hôm nay là ngày cuối?! Nhưng tám giờ mình phải lên sân khấu! Chín giờ bà sẽ tới mà, thứ Bảy nào chín giờ bà cũng tới! Bà tới mà mình không ở đây, tiệm giặt cũng không còn… Làm sao bây giờ? Cô nói coi làm sao?
 - 與其讓她來看我們，不如我們去看她。我們在這裡唱。 | Thay vì để bà tới xem mình, chi bằng mình tới gặp bà. Mình hát ở đây. | 在這裡？！那三千個人……（他看看七號洗衣機）好！七號，你還行嗎？ | Ở đây?! Vậy còn ba ngàn người… (Anh nhìn máy số bảy) Được! Số bảy, mày còn chạy được không?
 - 先打給導播。他說過，我們要什麼，都可以說。 | Gọi cho đạo diễn trước. Ông ấy bảo mình muốn gì cứ nói. | 對對對，打！……我手在抖，小貝，你打！小貝說：「好。」 | Đúng đúng, gọi! …Tay tôi run, Tiểu Bối, cậu gọi! Tiểu Bối nói: "Được."
 - 沒辦法，三千個觀眾比較重要，下次再來看奶奶吧。 | Đành chịu thôi, ba ngàn khán giả quan trọng hơn, lần sau tới thăm bà vậy. | 下次？……小虹，沒有下次了。上面寫的是，最後一天。 | Lần sau? …Tiểu Hồng, không có lần sau nữa đâu. Trên đó ghi là ngày cuối cùng. | Bà Tú Anh là khán giả đầu tiên của các bạn.
@@ -259,7 +259,7 @@
 - 我們要做一點什麼。 | Mình phải làm gì đó. | 我也這樣想！ | Tôi cũng nghĩ vậy!
 - 沒關係，我的衣服很乾淨。 | Không sao, quần áo tôi sạch lắm. | 不是衣服的問題啦！ | Có phải chuyện quần áo đâu! | Đây là nơi ban nhạc bắt đầu.
 3 我爸爸以前說，鼓不是打給耳朵聽的，是打給地板的。站在上面的人，腳會知道。……三千個人的地板是新的。這裡的地板，認識我。 | Ba tôi ngày trước bảo, trống không phải đánh cho tai nghe, mà đánh cho sàn nhà. Người đứng trên đó, chân sẽ biết. …Sàn của ba ngàn người kia là sàn mới. Sàn ở đây biết tôi.
-- 那今天晚上，好好跟它說再見。 | Vậy tối nay mình tạm biệt nó cho tử tế. | 嗯。慢慢地說。……我最會慢了。 | Ừ. Nói chậm thôi. …Chậm thì tôi giỏi nhất.
+- 那今天晚上，好好跟它說再見。 | Vậy tối nay mình tạm biệt nó cho đàng hoàng. | 嗯。慢慢地說。……我最會慢了。 | Ừ. Nói chậm thôi. …Chậm thì tôi giỏi nhất.
 - 只要四個人都在，哪裡都是舞台。這裡是第一個。 | Chỉ cần đủ bốn người thì ở đâu cũng là sân khấu. Đây là cái đầu tiên. | 第一個，也是最後一個。……我去叫我媽！她要坐第一排！ | Đầu tiên, cũng là cuối cùng. …Tôi đi gọi mẹ tôi! Mẹ phải ngồi hàng đầu!
 - 地板都差不多啊，電視台的還比較乾淨耶。 | Sàn nào chẳng vậy, sàn đài truyền hình còn sạch hơn. | 比較乾淨。……對，也不會有人罵我們吵。 | Sạch hơn. …Phải, cũng chẳng có ai mắng mình ồn. | Anh ấy đang nói về nơi nhớ mình.
 
@@ -275,7 +275,7 @@
 - 真的嗎？在哪裡？很遠嗎？ | Thật ạ? Ở đâu ạ? Có xa không? | 在南部，坐車要四個小時。 | Ở miền Nam, đi xe mất bốn tiếng.
 - 太好了，那您的房子給我住嗎？ | Tốt quá, vậy nhà của bà cho cháu ở nha? | 你這個孩子，先幫我搬箱子！ | Con nhỏ này, khiêng thùng giúp bà đã! | Bà sắp đi xa, hãy nói lời quan tâm.
 3 我先生走的那天，這條棉被還是溫的。我一直洗，不是因為髒，是因為洗衣機轉的時候，很像有人在隔壁打呼。……去了南部，女兒家的洗衣機是靜音的。 | Hôm ông nhà bà mất, tấm mền này còn ấm. Bà cứ giặt mãi không phải vì dơ, mà vì lúc máy giặt quay nghe như có người ngáy ở phòng bên. …Xuống miền Nam, máy giặt nhà con gái bà loại không tiếng ồn.
-- 那我們把七號的聲音，錄給您。阿鼓，也慢慢地打在裡面。 | Vậy tụi cháu thu tiếng máy số bảy cho bà. A Cổ cũng đánh chậm chậm trong đó. | 錄下來？……那我先生，就可以跟我一起去南部了。 | Thu lại á? …Vậy thì ông nhà bà xuống miền Nam cùng bà được rồi.
+- 那我們把七號的聲音，錄給您。阿鼓，也慢慢地打在裡面。 | Vậy tụi cháu thu tiếng máy số bảy cho bà. A Cổ cũng đánh chậm chậm trong đó. | 錄下來？……那我先生，就可以跟我一起去南部了。 | Thu lại hả? …Vậy thì ông nhà bà xuống miền Nam cùng bà được rồi.
 - 今天晚上，我們陪您聽到它停。 | Tối nay tụi cháu nghe cùng bà tới khi nó dừng. | 要四十五分鐘喔。……好。那我多帶幾個橘子。 | Bốn mươi lăm phút đó. …Được. Vậy bà mang thêm mấy trái cam.
 - 靜音的比較好啊，晚上才不會吵到別人。 | Loại không ồn tốt hơn chứ ạ, tối khỏi làm phiền người khác. | 對，比較好。……大家都這樣說。 | Phải, tốt hơn. …Ai cũng nói vậy. | Với bà, tiếng máy giặt là tiếng của chồng.
 
@@ -288,7 +288,7 @@
 - 今天是現場的，你確定嗎？萬一唱錯了怎麼辦？ | Hôm nay truyền trực tiếp đó, em chắc không? Lỡ hát sai thì sao? | 萬一……（他把那一頁，折起來了一半）那，那還是你唱吧。 | Lỡ mà… (Cậu gấp đôi trang giấy lại) Vậy, vậy vẫn để chị hát đi. | Cậu ấy đã đi rất xa mới hỏi được câu này.
 2 今天，我想唱一段。可以嗎？ | Hôm nay em muốn hát một đoạn. Được không ạ?
 - 可以！我好高興！ | Được! Chị vui quá! | 我也是。我不怕了。 | Em cũng vậy. Em không sợ nữa.
-- 當然，你唱哪一段？ | Tất nhiên, em hát đoạn nào? | 第三段，船的那段。 | Đoạn ba, đoạn con thuyền ấy.
+- 當然，你唱哪一段？ | Tất nhiên, em hát đoạn nào? | 第三段，船的那段。 | Đoạn ba, đoạn con thuyền đó.
 - 不可以，你沒有洗頭。 | Không được, em chưa gội đầu. | 我有洗啊！昨天洗的！ | Em gội rồi mà! Hôm qua gội rồi! | Cậu ấy vừa xin một điều rất can đảm.
 3 我阿公不會寫字。他每次出海以前，都對著門唱兩句，我阿嬤就知道他要去幾天。唱慢的，就是很久。……這首歌為什麼慢，我今天，想告訴大家。 | Ông em không biết chữ. Lần nào ra khơi ông cũng đứng trước cửa hát hai câu, vậy là bà em biết ông đi mấy ngày. Hát chậm là đi lâu. …Vì sao bài hát này chậm, hôm nay em muốn kể với mọi người.
 - 那就先說再唱。連導播都說，不會剪掉。 | Vậy em nói trước rồi hát. Ngay cả đạo diễn cũng bảo sẽ không cắt. | 嗯。說給一個人聽就好。……我已經選好了，是秀英奶奶。 | Dạ. Nói cho một người nghe là được. …Em chọn rồi, là bà Tú Anh.
@@ -299,7 +299,7 @@
 ~ 20:59. Tiệm giặt chật kín: hàng xóm, bà bán đồ ăn sáng, ông cảnh sát từng tới nhắc vì ồn. Năm cái ghế. Máy số bảy đã được sửa bằng một sợi dây đàn guitar. Bà Tú Anh bỏ mền vào, ấn nút. Máy quay.
 ^ 6 20:59
 * 只要四個人都在，哪裡都是舞台。 | Chỉ cần đủ bốn người thì ở đâu cũng là sân khấu.
-1 三千個人在那邊看大螢幕，三十個人在這邊看我們。二十年前，我一個人站在那麼大的台上，覺得好小。……今天這裡這麼小，我怎麼覺得，好大。小虹，開始以前，你想說什麼？ | Ba ngàn người đằng kia xem màn hình lớn, ba mươi người ở đây xem mình. Hai mươi năm trước chị đứng một mình trên cái sân khấu to vậy mà thấy nhỏ xíu. …Hôm nay chỗ này bé vậy mà sao chị thấy rộng ghê. Tiểu Hồng, trước khi bắt đầu, em muốn nói gì?
+1 三千個人在那邊看大螢幕，三十個人在這邊看我們。二十年前，我一個人站在那麼大的台上，覺得好小。……今天這裡這麼小，我怎麼覺得，好大。小虹，開始以前，你想說什麼？ | Ba ngàn người đằng kia xem màn hình lớn, ba mươi người ở đây xem mình. Hai mươi năm trước chị đứng một mình trên cái sân khấu lớn vậy mà thấy nhỏ xíu. …Hôm nay chỗ này nhỏ vậy mà sao chị thấy rộng ghê. Tiểu Hồng, trước khi bắt đầu, em muốn nói gì?
 - 我想說：「我們是慢半拍。這首歌，送給秀英。」 | Em muốn nói: "Chúng tôi là Chậm Nửa Nhịp. Bài hát này xin tặng Tú Anh." | （第一排，有人用橘子擋住了臉）……好。阿鼓，四拍，慢慢來。 | (Ở hàng đầu có người lấy trái cam che mặt) …Được. A Cổ, bốn nhịp, từ từ thôi.
 - 什麼都不說。先一起呼吸一次，像在公車上那樣。 | Không nói gì cả. Cùng thở một nhịp đã, như hồi trên xe buýt. | （四個人，吸氣。洗衣機也剛好，停了一下）……我們準時了。 | (Bốn người hít vào. Máy giặt cũng vừa khéo ngừng một nhịp) …Mình đúng giờ rồi.
 - 我想介紹我自己，因為電視上的人都是為了看我。 | Em muốn giới thiệu bản thân, vì người xem ti vi đều vì muốn xem em. | 為了看你。……小虹，你看一下，你坐在第幾張椅子上？ | Vì muốn xem em. …Tiểu Hồng, em nhìn xem, em đang ngồi ghế thứ mấy? | Đây là đêm của cả bốn người và một chiếc ghế trống.
@@ -307,15 +307,15 @@
 - 準備好了！我們開始吧！ | Sẵn sàng rồi! Bắt đầu thôi! | 好！一，二，三，四！ | Được! Một, hai, ba, bốn!
 - 好了，大家看我這裡。 | Rồi, mọi người nhìn em nha. | 看到了，一起來！ | Thấy rồi, cùng nhau nào!
 - 還沒有，我的襪子還在洗。 | Chưa ạ, vớ của em còn đang giặt. | 你把襪子也放進去了？！ | Em bỏ cả vớ vào đó à?! | Chị hỏi mọi người đã sẵn sàng chưa.
-3 我化妝室的鏡子上，刻過一個音符。你在旁邊，也刻了一個，對不對？……剛才導播傳照片給我，那面鏡子上，現在有四個。不知道後面兩個，是誰刻的。 | Trên tấm gương phòng trang điểm chị từng khắc một nốt nhạc. Em cũng khắc một nốt bên cạnh đúng không? …Vừa rồi đạo diễn gửi ảnh cho chị, trên tấm gương đó giờ có bốn nốt. Không biết hai nốt sau ai khắc.
-- 是還沒來的人。他們也在找，會慢半拍的朋友。 | Là những người chưa tới. Họ cũng đang tìm những người bạn chậm nửa nhịp. | 那我們唱大聲一點。讓他們，找得到路。 | Vậy mình hát to lên. Để họ tìm được đường.
+3 我化妝室的鏡子上，刻過一個音符。你在旁邊，也刻了一個，對不對？……剛才導播傳照片給我，那面鏡子上，現在有四個。不知道後面兩個，是誰刻的。 | Trên tấm gương phòng trang điểm chị từng khắc một nốt nhạc. Em cũng khắc một nốt bên cạnh đúng không? …Vừa rồi đạo diễn gửi hình cho chị, trên tấm gương đó giờ có bốn nốt. Không biết hai nốt sau ai khắc.
+- 是還沒來的人。他們也在找，會慢半拍的朋友。 | Là những người chưa tới. Họ cũng đang tìm những người bạn chậm nửa nhịp. | 那我們唱大聲一點。讓他們，找得到路。 | Vậy mình hát lớn lên. Để họ tìm được đường.
 - 一個是阿鼓，他刻歪了。一個是小貝，他刻了兩次。 | Một nốt là A Cổ, anh ấy khắc lệch. Một nốt là Tiểu Bối, cậu ấy khắc hai lần. | 你們什麼時候……（她笑了，二十年前的那種笑） | Mấy đứa khắc lúc nào… (Chị cười, nụ cười của hai mươi năm trước)
 - 在鏡子上亂刻，電視台的人會不會要我們賠錢啊？ | Khắc bậy lên gương, đài truyền hình có bắt mình đền tiền không? | 賠錢……會吧。好了，準備開始，不要想那個。 | Đền tiền… chắc có. Thôi, chuẩn bị bắt đầu, đừng nghĩ chuyện đó. | Những nốt nhạc đó là lời nhắn cho người đến sau.
 
 @nheA mianbei | Tiệm giặt, chín giờ bốn mươi lăm | Máy số bảy dừng lại | Bài hát dài bốn phút. Ba giây im lặng không ai cắt. Ngay cả máy giặt cũng hát theo. Khi máy số bảy dừng, không ai vỗ tay, vì mọi người đều đang nghe nó dừng. Rồi tiếng vỗ tay tới, trễ đúng nửa nhịp.
 ^ 6 21:45
-1 洗好了。……喂，你們四個，謝幕就謝幕，哭什麼。這條棉被是溫的，你們摸摸看。今天，連洗衣機都會跟著唱，我先生一定笑死了。來，橘子。五個。這次，我也有一個。 | Giặt xong rồi. …Này, bốn đứa, chào khán giả thì chào, khóc cái gì. Tấm mền này ấm đó, sờ thử xem. Hôm nay ngay cả máy giặt cũng hát theo, chắc ông nhà bà cười chết mất. Nào, cam đây. Năm trái. Lần này bà cũng có một trái.
-2 你們聽，掌聲好大！再唱一次！ | Các cháu nghe kìa, tiếng vỗ tay to quá! Hát lại lần nữa đi!
+1 洗好了。……喂，你們四個，謝幕就謝幕，哭什麼。這條棉被是溫的，你們摸摸看。今天，連洗衣機都會跟著唱，我先生一定笑死了。來，橘子。五個。這次，我也有一個。 | Giặt xong rồi. …Nè, bốn đứa, chào khán giả thì chào, khóc cái gì. Tấm mền này ấm đó, sờ thử xem. Hôm nay ngay cả máy giặt cũng hát theo, chắc ông nhà bà cười chết mất. Nào, cam đây. Năm trái. Lần này bà cũng có một trái.
+2 你們聽，掌聲好大！再唱一次！ | Các cháu nghe kìa, tiếng vỗ tay lớn quá! Hát lại lần nữa đi!
 3 我女兒打電話來，說她在電視上看到我了。她說：「媽，原來你有這麼多朋友。」她叫我不用急著搬，她要先來聽你們唱。……我就說嘛，樓梯，也沒有那麼高。 | Con gái bà gọi, bảo thấy bà trên ti vi. Nó nói: "Mẹ ơi, hóa ra mẹ có nhiều bạn vậy." Nó bảo khỏi vội chuyển, nó muốn lên nghe các cháu hát đã. …Bà đã bảo mà, cầu thang có cao đến vậy đâu.
 
 @nheB jingji | Tiệm giặt, nửa đêm | Người thứ năm | Nửa đêm. Mọi người đã về. Người quản lý đứng ở cửa, cởi áo vest, tay xách một cái hộp đàn phủ bụi mười lăm năm. Anh nhìn cái ghế thứ năm, rồi nhìn bạn.
@@ -341,7 +341,7 @@
 ^ 3 15:00
 1 你們兩個，今天都沒有看我的眼睛。……小寧，我做了一輩子老師，學生有話不敢說，我看得出來。你說吧。是要告訴我，以後不要再來了嗎？ | Hôm nay cả hai đều không nhìn vào mắt tôi. …Tiểu Ninh, tôi làm thầy giáo cả đời, học trò có điều gì không dám nói tôi nhìn ra ngay. Cô nói đi. Có phải muốn bảo tôi từ nay đừng tới nữa không?
 = thdB | 你們兩個，今天都沒有看我的眼睛。連那位掃地的太太，剛才看到我，也把掃把掉在地上了。……小寧，我做了一輩子老師，我看得出來。你說吧。是要我以後不要再來了嗎？ | Hôm nay cả hai đều không nhìn vào mắt tôi. Ngay cả chị quét dọn, hồi nãy thấy tôi cũng làm rơi cái chổi. …Tiểu Ninh, tôi làm thầy giáo cả đời, tôi nhìn ra ngay. Cô nói đi. Có phải muốn tôi từ nay đừng tới nữa không?
-- 不是。您隨時都可以來。我想先問您：如果找到了，您想知道嗎？ | Không ạ. Ông có thể tới bất cứ lúc nào. Tôi muốn hỏi trước: nếu tìm thấy rồi, ông có muốn biết không? | ……（茶杯在他手裡，響了很久）想。我想知道。請你，慢慢說。 | …(Cốc trà trong tay ông kêu lách cách rất lâu) Muốn. Tôi muốn biết. Xin cô nói từ từ.
+- 不是。您隨時都可以來。我想先問您：如果找到了，您想知道嗎？ | Không ạ. Ông có thể tới bất cứ lúc nào. Tôi muốn hỏi trước: nếu tìm thấy rồi, ông có muốn biết không? | ……（茶杯在他手裡，響了很久）想。我想知道。請你，慢慢說。 | …(Ly trà trong tay ông kêu lách cách rất lâu) Muốn. Tôi muốn biết. Xin cô nói từ từ.
 - 是要告訴您一件事。不管您聽了怎麼樣，這個杯子，都是您的。 | Là muốn nói với ông một chuyện. Dù nghe xong ông thế nào, cái ly này vẫn là của ông. | （他把杯子翻過來，看到名字）……你們，找到了。對不對？ | (Ông lật cái ly lên, nhìn thấy cái tên) …Các cô tìm thấy rồi. Phải không?
 - 沒有啦，真的沒什麼事，您今天也是跟平常一樣，來填表格的嗎？ | Đâu có, thật sự chẳng có gì, hôm nay ông cũng tới điền đơn như mọi khi ạ? | ……是啊。第五百七十三張。（他拿起筆，可是沒有寫） | …Phải. Tờ thứ năm trăm bảy mươi ba. (Ông cầm bút lên nhưng không viết) | Ông đã biết có chuyện, đừng giấu nữa.
 2 你好，今天又來麻煩你們了。有消息嗎？ | Chào cô, hôm nay lại tới làm phiền rồi. Có tin gì không?
@@ -360,7 +360,7 @@
 ^ 3 15:20
 1 是它。……這隻鳥，她刻了三個晚上，手都破了。她說：「你老是掉東西，刻一隻鳥，牠會自己飛回來。」小寧，十一年，牠真的，飛得好慢。……我可以，摸一下嗎？ | Đúng nó rồi. …Con chim này bà ấy khắc mất ba đêm, tay xước hết cả. Bà ấy bảo: "Ông cứ hay làm rơi đồ, khắc một con chim thì nó tự bay về." Tiểu Ninh, mười một năm, nó bay chậm thật đó. …Tôi sờ một chút được không?
 - 它是您的。不用填表格，不用簽名。 | Nó là của ông. Không cần điền đơn, không cần ký tên. | ……（他用大拇指，摸那隻鳥。摸的地方，跟亮的地方，一樣） | …(Ông lấy ngón cái vuốt con chim. Chỗ ông vuốt trùng khít với chỗ bóng nhất)
-- 牠沒有飛得慢。牠在等您，準備好。 | Nó không bay chậm đâu ạ. Nó đợi ông sẵn sàng. | 等我準備好。……她也是這樣的人。從來不催我。 | Đợi tôi sẵn sàng. …Bà ấy cũng là người như vậy. Chưa bao giờ giục tôi.
+- 牠沒有飛得慢。牠在等您，準備好。 | Nó không bay chậm đâu ạ. Nó đợi ông sẵn sàng. | 等我準備好。……她也是這樣的人。從來不催我。 | Đợi tôi sẵn sàng. …Bà ấy cũng là người như vậy. Chưa bao giờ hối tôi.
 - 傘面破得很嚴重，我建議您不要拿出去用。 | Mặt dù rách nặng lắm, tôi khuyên ông đừng mang ra dùng. | 不會用的。……下雨的時候，我有這把紅色的。 | Không dùng đâu. …Lúc mưa tôi có cây dù đỏ này rồi. | Lúc này hãy để ông ở bên kỷ vật của mình.
 2 這是我太太的傘。謝謝你歸還給我。 | Đây là dù của vợ tôi. Cảm ơn cô đã trả lại cho tôi.
 - 不客氣。這隻鳥很漂亮。 | Không có gì ạ. Con chim này đẹp lắm. | 她刻的。她的手很巧。 | Bà ấy khắc đó. Bà ấy khéo tay lắm.
@@ -379,13 +379,13 @@
 - 請您妹妹也說。他還不知道，他救了誰。 | Nhờ em gái chị nói nữa đi. Ông ấy vẫn chưa biết mình đã cứu ai. | （妹妹走過去，把手套脫下來，說：「我是那通電話。」） | (Người em bước tới, tháo găng tay ra, nói: "Tôi chính là cuộc gọi đó.")
 - 可能是您把手帕洗壞了，他才不高興的吧？ | Chắc chị giặt hư cái khăn nên ông ấy không vui chăng? | 我用手洗的！還用了最好的肥皂！……真的洗壞了嗎？ | Tôi giặt tay đó! Còn dùng xà bông tốt nhất! …Giặt hư thật à? | Ông đang xúc động, không phải đang giận.
 2 我說了！我好緊張！我說得好嗎？ | Tôi nói rồi! Hồi hộp quá! Tôi nói có được không?
-- 很好！他聽懂了。 | Hay lắm! Ông ấy hiểu rồi. | 太好了！我的腳都軟了！ | Tốt quá! Chân tôi nhũn cả ra rồi!
+- 很好！他聽懂了。 | Hay lắm! Ông ấy hiểu rồi. | 太好了！我的腳都軟了！ | Tốt quá! Chân tôi mềm nhũn luôn rồi!
 - 說得很好，您真勇敢。 | Nói hay lắm, chị dũng cảm thật. | 沒有啦！我練習了一百次！ | Đâu có! Tôi tập một trăm lần rồi!
 - 很好，您可以去掃廁所了。 | Hay lắm, giờ chị đi quét nhà vệ sinh được rồi. | 我今天已經掃完了啦！ | Hôm nay tôi quét xong rồi mà! | Chị vừa làm một việc rất can đảm.
 3 他剛才問我：「那張椅子，是你擦的嗎？」我說是。他說：「十一年，我以為是車站的規定。」……小寧，原來一件事做久了，別人會以為是規定。這樣，很好耶。 | Vừa rồi ông ấy hỏi: "Cái ghế đó là chị lau à?" Tôi bảo dạ. Ông ấy nói: "Mười một năm nay tôi cứ tưởng là quy định của nhà ga." …Tiểu Ninh, hóa ra một việc làm lâu rồi thì người ta tưởng là quy định. Vậy cũng hay ha.
 - 那我們就把它，變成真的規定吧。 | Vậy mình biến nó thành quy định thật luôn đi. | 「每個星期三，擦兩次。」……我來寫！我妹妹幫我寫！ | "Thứ Tư hằng tuần lau hai lần." …Để tôi viết! Em gái viết giúp tôi!
 - 您知道嗎，這就是這個車站最好的地方。 | Chị biết không, đó chính là điều hay nhất của nhà ga này. | 最好的地方？那我要再去擦一次！ | Điều hay nhất? Vậy tôi phải đi lau thêm lần nữa!
-- 那您做了十一年都沒有人知道，不是很不划算嗎？ | Vậy chị làm mười một năm chẳng ai biết, vậy không thiệt lắm sao? | 不划算？……你這樣一說，我好像有一點累了。 | Thiệt? …Cô nói vậy tự nhiên tôi thấy hơi mệt. | Lòng tốt không tính bằng lời lãi.
+- 那您做了十一年都沒有人知道，不是很不划算嗎？ | Vậy chị làm mười một năm chẳng ai biết, vậy không thiệt lắm sao? | 不划算？……你這樣一說，我好像有一點累了。 | Thiệt? …Cô nói vậy tự nhiên tôi thấy hơi mệt. | Lòng tốt không tính bằng lời lỗ.
 
 @the4 xingqisan | Quầy đồ thất lạc, bốn giờ chiều | Tờ giấy kẹp trong dù. | ok>the5+1 ok>the5 bad
 ~ Bốn giờ. Ông đã uống hết ly trà. Bạn đặt lên quầy một phong bì nhỏ: tờ giấy tìm thấy trong dù. Bạn nói bạn chưa đọc hết. Ông đeo kính, tháo kính lau, rồi lại đeo vào.
@@ -404,12 +404,12 @@
 - 就這樣嗎？那這十一年，您不就白白浪費了？ | Chỉ vậy thôi ạ? Vậy mười một năm nay chẳng phải ông phí hoài sao? | 白費……也許吧。可是，我認識了你們。 | Phí hoài… có lẽ vậy. Nhưng tôi quen được mọi người. | Mười một năm đó không hề vô ích.
 
 @the5 kezhang | Quầy đồ thất lạc, sáu giờ | Quyết định của công ty. | ok>theA+2 ok>theB+1 bad
-~ Sáu giờ. Điện thoại nội bộ reo. Trưởng phòng nghe, chỉ nói "dạ" ba lần, rồi đặt máy. Ông đứng dậy, rót nốt trà vào ba cái ly, chia đều tới từng giọt.
+~ Sáu giờ. Điện thoại nội bộ reo. Trưởng phòng nghe, chỉ nói "dạ" ba lần, rồi đặt máy. Ông đứng dậy, rót hết trà còn lại vào ba cái ly, chia đều tới từng giọt.
 ^ 3 18:00
 * 東西會不見，人會等。 | Đồ có thể mất, còn người thì đợi.
 1 公司決定了。機器留下來，管東西；櫃檯也留下來，管人。他們說，這叫「人工關懷窗口」，名字很難聽。……還有，我可以退休了。小寧，這張椅子，你要不要坐？ | Công ty quyết rồi. Máy ở lại, lo đồ vật; quầy cũng ở lại, lo con người. Họ gọi là "cửa sổ chăm sóc thủ công", tên nghe chán thật. …Với lại, tôi được nghỉ hưu rồi. Tiểu Ninh, cái ghế này cô có muốn ngồi không?
 - 要。可是對面，也要放一張。以前，只有一邊有椅子。 | Có ạ. Nhưng phía đối diện cũng phải đặt một cái. Trước giờ chỉ một bên có ghế. | 對面一張……我三十年沒有想到。你第一天，就想到了。 | Đối diện một cái… ba mươi năm tôi không nghĩ ra. Cô vừa ngày đầu đã nghĩ ra.
-- 我坐。名字我們自己改，叫「等人的地方」。 | Tôi ngồi. Tên thì mình tự đổi, gọi là "chỗ đợi người". | 等人的地方……好。我來寫牌子。我的字，還可以。 | Chỗ đợi người… được. Để tôi viết biển. Chữ tôi cũng khá.
+- 我坐。名字我們自己改，叫「等人的地方」。 | Tôi ngồi. Tên thì mình tự đổi, gọi là "chỗ đợi người". | 等人的地方……好。我來寫牌子。我的字，還可以。 | Chỗ đợi người… được. Để tôi viết bảng. Chữ tôi cũng khá.
 - 我可以坐，不過薪水會變多嗎？請您先說清楚。 | Tôi ngồi được, vậy lương có tăng không ạ? Xin nói rõ trước đã. | 會，多兩千塊。……我本來想先說別的。算了，先說錢也對。 | Có, thêm hai ngàn. …Tôi vốn định nói chuyện khác trước. Thôi, nói tiền trước cũng phải. | Ông đang trao cho bạn ba mươi năm của mình.
 2 我要退休了。以後，這裡交給你。 | Tôi sắp nghỉ hưu. Từ nay chỗ này giao cho cô.
 - 謝謝您教我這麼多。 | Cảm ơn ông đã dạy tôi nhiều vậy. | 你也教了我很多。 | Cô cũng dạy tôi nhiều lắm.
@@ -418,7 +418,7 @@
 3 登記本第一頁，「心情」那格，我寫過「跟我一樣」。今天，我想補一句。寫什麼好？……我太太要是還在，她會說：「你終於，準時下班了。」 | Trang đầu sổ, ô "tâm trạng", tôi từng viết "giống như tôi". Hôm nay tôi muốn thêm một câu. Viết gì ta? …Vợ tôi mà còn, bà ấy sẽ nói: "Cuối cùng ông cũng tan làm đúng giờ."
 - 就寫這一句。她說的，最好。 | Viết đúng câu đó đi ạ. Lời bà ấy là hay nhất. | 「終於準時下班了。」……（他把筆蓋，蓋上了。蓋了兩次才蓋好） | "Cuối cùng cũng tan làm đúng giờ." …(Ông đậy nắp bút. Hai lần mới đậy được)
 - 寫「找到了」。您們兩個，今天寫一樣的。 | Viết "tìm thấy rồi" ạ. Hôm nay hai ông viết giống nhau. | 我跟他，寫一樣的……好。十一年的同學，一起畢業。 | Tôi với ông ấy viết giống nhau… được. Bạn học mười một năm, cùng tốt nghiệp.
-- 那本已經很舊了，換一本新的比較好看吧。 | Cuốn đó cũ quá rồi, đổi cuốn mới cho đẹp chứ ạ. | 舊了。……新的你去領吧。這一本，我帶回家。 | Cũ rồi. …Cuốn mới cô đi lĩnh đi. Cuốn này tôi mang về nhà. | Cuốn sổ cũ giữ cả quãng đời của ông.
+- 那本已經很舊了，換一本新的比較好看吧。 | Cuốn đó cũ quá rồi, đổi cuốn mới cho đẹp chứ ạ. | 舊了。……新的你去領吧。這一本，我帶回家。 | Cũ rồi. …Cuốn mới cô đi lãnh đi. Cuốn này tôi mang về nhà. | Cuốn sổ cũ giữ cả quãng đời của ông.
 
 @theA xingqisan | Quầy đồ thất lạc, thứ Tư tuần sau | Tình nguyện viên thứ Tư | Thứ Tư tuần sau. Ba giờ đúng. Cửa mở. Ông bước vào, không cầm đơn, mà cầm một hộp bánh kem và một tấm thẻ đeo trước ngực: "Tình nguyện viên". Ông ngồi xuống cái ghế mới phía bên này quầy.
 ^ 3 15:00
@@ -426,7 +426,7 @@
 2 大家好！我是新來的志工。請多指教！ | Chào mọi người! Tôi là tình nguyện viên mới. Mong được chỉ giáo!
 3 剛才在門口，那個壞掉的傘的先生，送來五十把修好的傘，上面寫「下雨請用」。我把紅色那把，也放進去了。……下雨的時候，就會有人需要它。跟我那天一樣。 | Hồi nãy ở cửa, ông giữ mấy cây dù hư chở tới năm mươi cái đã sửa, trên có ghi "mưa thì xin cứ dùng". Tôi để cả cây dù đỏ vào đó rồi. …Lúc mưa sẽ có người cần nó. Giống tôi hôm đó.
 
-@theB duanfa | Quầy đồ thất lạc, một ngày mưa | Cái ghế đối diện | Mùa mưa. Một cô gái tóc ngắn, da rám nắng, đẩy cửa bước vào, nước nhỏ từ mái tóc. Cô nhìn cái biển mới: "Chỗ đợi người". Cô ngồi xuống cái ghế đối diện bạn, đặt lên quầy một con thuyền gỗ bé bằng bàn tay.
+@theB duanfa | Quầy đồ thất lạc, một ngày mưa | Cái ghế đối diện | Mùa mưa. Một cô gái tóc ngắn, da rám nắng, đẩy cửa bước vào, nước nhỏ từ mái tóc. Cô nhìn tấm bảng mới: "Chỗ đợi người". Cô ngồi xuống cái ghế đối diện bạn, đặt lên quầy một con thuyền gỗ nhỏ bằng bàn tay.
 ^ 5 10:00
 1 小寧，我回來了。在門口，有人給我一把傘，紅色的。你猜，是誰的？……我當初只借出去一把傘，它怎麼，帶著這麼多人回來？ | Tiểu Ninh, tôi về rồi. Ở cửa có người đưa tôi một cây dù, màu đỏ. Cô đoán xem của ai? …Hồi đó tôi chỉ cho mượn một cây dù, sao nó dắt về nhiều người như vầy?
 2 我回來了！好久不見！ | Tôi về rồi! Lâu quá không gặp!

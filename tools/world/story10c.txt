@@ -24,7 +24,7 @@
 - 可以。我先去看看大家。 | Được ạ. Em đi xem mọi người trước. | 好。看臉，也看手。 | Tốt. Nhìn mặt, nhìn cả tay nữa.
 - 可以，我會請大家先排好隊。 | Được ạ, em sẽ bảo mọi người xếp hàng. | 排隊？生病可以排隊嗎？ | Xếp hàng? Bệnh mà xếp hàng được à? | Phân loại theo mức nặng nhẹ.
 3 我當年第一個晚上，有個人說他只是「有點累」。我請他坐一下。那個「一下」，我記了十二年。不是要嚇你，是要你別急著相信「沒事」。 | Đêm đầu tiên năm đó của chị, có một người bảo chỉ "hơi mệt". Chị mời anh ấy ngồi một lát. Cái "một lát" đó chị nhớ mười hai năm. Không phải để dọa em, mà để em đừng vội tin hai chữ "không sao".
-- 我會記得。今天凡是說「沒事」的人，我都多看一眼。 | Em sẽ nhớ. Hôm nay ai nói "không sao" em đều nhìn thêm một lần. | 好。還有，等一下你自己說「沒事」的時候，也一樣。 | Tốt. Với cả lát nữa chính em nói "không sao" thì cũng vậy nha.
+- 我會記得。今天凡是說「沒事」的人，我都多看一眼。 | Em sẽ nhớ. Hôm nay ai nói "không sao" em đều nhìn thêm một lần. | 好。還有，等一下你自己說「沒事」的時候，也一樣。 | Tốt. Còn nữa lát nữa chính em nói "không sao" thì cũng vậy nha.
 - 謝謝您把這個晚上告訴我。那個人，後來怎麼了？ | Cảm ơn chị đã kể đêm đó cho em. Người đó về sau thế nào ạ? | ……他太太每年過年，會寄橘子來。她沒有怪我。那比怪我還重。 | …Năm nào Tết vợ anh ấy cũng gửi quýt tới. Chị ấy không trách chị. Vậy còn nặng hơn là trách.
 - 學姐您壓力太大了吧，那種事情應該很少會發生啦。 | Chị áp lực quá rồi, chuyện như vậy chắc hiếm khi xảy ra mà. | 很少。一個晚上一次，就叫做很少。交班了，專心。 | Hiếm. Mỗi đêm một lần thì gọi là hiếm. Bàn giao rồi, tập trung vào. | Đàn chị đang truyền lại bài học mắc nhất của mình.
 
@@ -56,7 +56,7 @@
 - 多久了？手會不會麻？ | Lâu chưa ạ? Tay bà có tê không? | 一個多小時了。左手，會。 | Hơn một tiếng rồi. Tay trái, có tê.
 - 悶嗎？那我把電視打開。 | Buồn à bà? Vậy cháu mở ti vi lên. | 不是無聊的悶，是胸口悶。 | Không phải buồn, là tức ngực. | 胸口悶 là tức ngực, một dấu hiệu nguy hiểm.
 3 我女兒在台中，明天要開會，請不要打給她。我本來也想在家忍到天亮。……你們已經夠忙了，我這樣，是不是浪費你們的時間？ | Con gái bà ở Đài Trung, mai nó có họp, cháu đừng gọi cho nó. Bà vốn định ở nhà nhịn tới sáng. …Các cháu bận lắm rồi, bà như vầy có phải làm mất thời gian của các cháu không?
-- 您來，就是幫我們做對了最難的一步。剩下的，換我們來。 | Bà tới đây là đã giúp chúng cháu làm đúng bước khó nhất rồi. Phần còn lại để chúng cháu. | ……你說話，跟我女兒小時候一樣，很認真。好，交給你們。 | …Cháu nói chuyện giống con gái bà hồi nhỏ, nghiêm túc lắm. Được, giao cho các cháu.
+- 您來，就是幫我們做對了最難的一步。剩下的，換我們來。 | Bà tới đây là đã giúp tụi cháu làm đúng bước khó nhất rồi. Phần còn lại để tụi cháu. | ……你說話，跟我女兒小時候一樣，很認真。好，交給你們。 | …Cháu nói chuyện giống con gái bà hồi nhỏ, nghiêm túc lắm. Được, giao cho các cháu.
 - 會議明天可以再開。阿姨，她只有一個媽媽，讓我打這通電話。 | Họp thì mai kia họp lại được. Bà ơi, cô ấy chỉ có một người mẹ, để cháu gọi cuộc này. | ……好。你跟她說，叫她慢慢開車，不要哭。 | …Ừ. Cháu bảo nó lái xe từ từ, đừng khóc.
 - 不會浪費啦，不過如果您想回家，也可以先簽名再走。 | Không mất đâu ạ, nhưng nếu bà muốn về thì ký tên rồi về cũng được. | 可以回家嗎？那……我就不麻煩你們了。 | Về được à? Vậy… bà không làm phiền các cháu nữa. | Tuyệt đối không để bà về lúc này.
 
@@ -118,7 +118,7 @@
 ! 莫非 | chẳng lẽ, phải chăng | 莫非掌櫃的，從來沒有人跟你提過這件事 | chẳng lẽ chưa từng có ai nhắc chuyện này với chưởng quầy
 
 @kia1 daoke | Khách điếm Vô Phong, hoàng hôn | Vị khách thứ nhất không chịu bỏ đao. | ok>kia2+1 ok>kia2 bad
-~ Đời nào không rõ, ngã ba sa mạc. Bạn là Thẩm Thanh, chưởng quầy của khách điếm Vô Phong, vừa nhận quán từ cha được mười ngày. Trên cửa có một tấm biển: "Bỏ binh khí xuống, mới có cơm ăn." Gió cát thổi tung cửa. Một người to như con gấu bước vào.
+~ Đời nào không rõ, ngã ba sa mạc. Bạn là Thẩm Thanh, chưởng quầy của khách điếm Vô Phong, vừa nhận quán từ cha được mười ngày. Trên cửa có một tấm bảng: "Bỏ binh khí xuống, mới có cơm ăn." Gió cát thổi tung cửa. Một người to như con gấu bước vào.
 ^ 1 17:30
 1 掌櫃的！三斤牛肉，一壺酒！什麼？要老子放下刀才能吃飯？這把刀跟了我二十年，睡覺都沒離過手！你算老幾？ | Chưởng quầy! Ba cân thịt bò, một bình rượu! Cái gì? Bắt lão tử bỏ đao mới được ăn cơm? Thanh đao này theo ta hai mươi năm, ngủ cũng chưa rời tay! Ngươi là cái thá gì?
 - 小店規矩，天下第一來了也一樣。刀掛在您看得見的地方，如何？ | Luật của tiểu điếm, đệ nhất thiên hạ tới cũng vậy. Treo đao ở chỗ ngài nhìn thấy, được chăng? | 看得見的地方……哼，你這小掌櫃，膽子倒不小。掛！酒先上！ | Chỗ nhìn thấy… hừ, chưởng quầy nhỏ này gan cũng không nhỏ. Treo! Rượu lên trước!
@@ -139,7 +139,7 @@
 1 叨擾了。在下路過此地，聽聞這間客棧藏有一把「無名劍」。莫非掌櫃的，從來沒有人跟你提過這件事？ | Làm phiền rồi. Tại hạ đi ngang qua đây, nghe nói khách điếm này có cất một thanh "Vô Danh kiếm". Chẳng lẽ chưa từng có ai nhắc chuyện này với chưởng quầy?
 - 小店只藏酒，不藏劍。公子的衣服這麼乾淨，不像是路過的人。 | Tiểu điếm chỉ cất rượu, không cất kiếm. Áo công tử sạch vậy, không giống người đi ngang qua. | ……好眼力。在下的馬車，停在三里外。掌櫃的果然不簡單。 | …Nhãn lực tốt. Xe ngựa của tại hạ dừng cách đây ba dặm. Chưởng quầy quả nhiên không đơn giản.
 - 沒聽過。公子若知道，不妨先說說看，那把劍長什麼樣子？ | Chưa nghe bao giờ. Công tử nếu biết, chi bằng nói thử xem thanh kiếm đó trông ra sao? | 有趣，換你問我了。無鞘，無字，據說拔出來的人，都後悔了。 | Thú vị, giờ tới lượt ngươi hỏi ta. Không vỏ, không chữ, nghe nói ai rút ra cũng hối hận.
-- 有啊，就在廚房，我們每天都用它來切菜呢，公子要買嗎？ | Có chứ, ở trong bếp, ngày nào tụi ta cũng dùng nó thái rau, công tử muốn mua không? | 切菜？……掌櫃的，這種玩笑，外面那兩位聽見了，會當真的。 | Thái rau? …Chưởng quầy, câu đùa này mà hai vị ngoài kia nghe được là họ tưởng thật đó. | Khi chưa biết khách muốn gì, đừng để lộ hay bịa đặt.
+- 有啊，就在廚房，我們每天都用它來切菜呢，公子要買嗎？ | Có chứ, ở trong bếp, ngày nào tụi ta cũng dùng nó xắt rau, công tử muốn mua không? | 切菜？……掌櫃的，這種玩笑，外面那兩位聽見了，會當真的。 | Xắt rau? …Chưởng quầy, câu đùa này mà hai vị ngoài kia nghe được là họ tưởng thật đó. | Khi chưa biết khách muốn gì, đừng để lộ hay bịa đặt.
 2 你好，我想找一把劍。聽說在你的店裡，是真的嗎？ | Chào ngươi, ta muốn tìm một thanh kiếm. Nghe nói ở trong quán của ngươi, có thật không?
 - 我不知道。您是聽誰說的？ | Ta không biết. Ngài nghe ai nói vậy? | 聽一個老朋友說的。他已經死了。 | Nghe một người bạn cũ nói. Hắn chết rồi.
 - 我們這裡只有飯跟酒。您要不要先吃飯？ | Ở đây chỉ có cơm với rượu. Ngài ăn cơm trước không? | 也好。吃飽了，再慢慢找。 | Cũng được. Ăn no rồi từ từ tìm.
@@ -166,7 +166,7 @@
 - 那把劍一定很值錢，賣掉的話，我們就可以離開這裡了。 | Thanh kiếm đó chắc đáng tiền lắm, bán đi là mình rời khỏi đây được. | 值錢。值三條人命，加上一雙眼睛。你開價吧。 | Đáng tiền. Đáng ba mạng người, cộng thêm một đôi mắt. Cô ra giá đi. | Ông vừa kể cái giá thật của thanh kiếm.
 
 @kia4 heiyi | Mái nhà | Vị khách thứ ba, dưới trăng. | ok>kia5+2 ok>kia5+1 bad
-~ Bạn bưng một tô mì trèo lên mái. Một nữ nhân áo đen ngồi đó, quay lưng, tay không. Người duy nhất đêm nay không mang binh khí.
+~ Bạn bưng một tô mì leo lên mái. Một nữ nhân áo đen ngồi đó, quay lưng, tay không. Người duy nhất đêm nay không mang binh khí.
 ^ 1 20:00
 1 你上來做什麼？……麵？他們兩個為劍而來，誰知我空手而來，你反而給我送麵。你不問我要什麼？ | Ngươi lên đây làm gì? …Mì? Hai kẻ kia vì kiếm mà tới, ai ngờ ta tới tay không, ngươi lại mang mì cho ta. Ngươi không hỏi ta muốn gì sao?
 - 麵會涼，問題不會。您先吃，我在這裡看月亮。 | Mì thì nguội, câu hỏi thì không. Ngài ăn đi, ta ở đây ngắm trăng. | ……（她吃了一口，停了很久）這個味道，跟十五年前一樣。 | …(Nàng ăn một miếng, dừng rất lâu) Mùi vị này giống hệt mười lăm năm trước.
@@ -178,7 +178,7 @@
 - 我怕高，我要下去了。 | Ta sợ độ cao, ta xuống đây. | 那你上來做什麼？ | Vậy ngươi lên làm gì? | Bạn lên đây để mang mì cho nàng.
 3 我爹死在那把劍下。拿劍的人，後來把劍藏在這裡，開了一間不准帶刀的店。你說，我今晚該恨誰？一個死人，還是他的女兒？ | Cha ta chết dưới thanh kiếm đó. Người cầm kiếm về sau giấu nó ở đây, mở một cái quán không cho mang đao vào. Ngươi nói xem, đêm nay ta nên hận ai? Một người chết, hay con gái ông ta?
 - 我不知道。可是這個問題，不該由您一個人在屋頂上想。 | Ta không biết. Nhưng câu hỏi này không nên để một mình ngài nghĩ trên mái nhà. | ……（她把空碗遞給你）你爹欠我爹一條命。你，欠我一個答案。 | …(Nàng đưa lại cái chén không) Cha ngươi nợ cha ta một mạng. Ngươi nợ ta một câu trả lời.
-- 原來如此。所以他每年今天，都在門口擺一副空碗筷。 | Thì ra là vậy. Thảo nào năm nào ngày này ông cũng bày một bộ chén đũa trống trước cửa. | ……每年？（月光下，她的手第一次握緊，又鬆開） | …Năm nào cũng vậy? (Dưới trăng, lần đầu tiên bàn tay nàng nắm chặt, rồi buông ra)
+- 原來如此。所以他每年今天，都在門口擺一副空碗筷。 | Thì ra là vậy. Hèn chi năm nào ngày này ông cũng bày một bộ chén đũa trống trước cửa. | ……每年？（月光下，她的手第一次握緊，又鬆開） | …Năm nào cũng vậy? (Dưới trăng, lần đầu tiên bàn tay nàng nắm chặt, rồi buông ra)
 - 冤有頭，債有主，那是我爹的事，跟我沒有關係吧。 | Oan có đầu, nợ có chủ, đó là chuyện của cha ta, có liên quan gì tới ta đâu. | 沒有關係。……你坐在他的店裡，說沒有關係。 | Không liên quan. …Ngươi ngồi trong quán của ông ta mà nói không liên quan. | Thừa kế quán là thừa kế cả ân oán.
 
 @kia5 daoke | Đại sảnh, nửa đêm | Ba người ngồi một bàn. | ok>kiaA+2 ok>kiaB+1 bad
@@ -262,8 +262,8 @@
 - 你比電腦還快發現。除此之外，它們還有什麼不一樣嗎？ | Cậu phát hiện nhanh hơn cả máy tính. Ngoài ra chúng còn gì khác không? | 有。它們……長得比較好。好像昨天晚上，有人幫它們唱歌。 | Có. Chúng… lớn tốt hơn. Cứ như đêm qua có ai hát cho chúng nghe.
 - 葉子每天都會動啊，我現在很忙，等一下再聊植物吧。 | Lá thì ngày nào chẳng động đậy, giờ mình bận lắm, chuyện cây cối để lát nữa. | ……好。不過，你要找的答案，可能就長在這裡喔。 | …Được. Nhưng câu trả lời cậu cần tìm có khi mọc ngay ở đây đó. | Cây cối vừa cho bạn một bằng chứng độc lập.
 2 早安！你看，我的番薯今天很有精神！ | Chào buổi sáng! Cậu xem, khoai lang của mình hôm nay khỏe lắm!
-- 真的耶！它們今天幾點醒的？ | Thật này! Hôm nay chúng dậy lúc mấy giờ? | 比平常早，早了十分鐘左右。 | Sớm hơn mọi ngày, sớm khoảng mười phút.
-- 好漂亮！時鐘也變快了，你知道嗎？ | Đẹp quá! Đồng hồ cũng chạy nhanh hơn, cậu biết không? | 啊！難怪它們早就醒了！ | A! Thảo nào chúng dậy từ sớm!
+- 真的耶！它們今天幾點醒的？ | Thật nè! Hôm nay chúng dậy lúc mấy giờ? | 比平常早，早了十分鐘左右。 | Sớm hơn mọi ngày, sớm khoảng mười phút.
+- 好漂亮！時鐘也變快了，你知道嗎？ | Đẹp quá! Đồng hồ cũng chạy nhanh hơn, cậu biết không? | 啊！難怪它們早就醒了！ | A! Hèn chi chúng dậy từ sớm!
 - 我現在不餓，不想吃番薯，謝謝。 | Mình không muốn ăn khoai lang, cảm ơn. | 誰說要給你吃！它們是我的朋友！ | Ai bảo cho cậu ăn! Chúng là bạn mình mà! | Cô ấy khoe cây khỏe, không mời ăn.
 3 我在這裡種了四百天，地面的人只問我一個問題：「產量多少？」沒有人問過：「它們想家嗎？」你不要笑，根一直往地球那邊長。 | Mình trồng ở đây bốn trăm ngày, người dưới mặt đất chỉ hỏi mình một câu: "Sản lượng bao nhiêu?" Chưa ai hỏi: "Chúng có nhớ nhà không?" Cậu đừng cười, rễ cứ mọc về phía Trái Đất đó.
 - 我不笑。我睡覺的時候，臉也都朝著那一邊。 | Mình không cười. Lúc ngủ mặt mình cũng toàn quay về phía đó. | ……我以為只有我。那我們三個，還有番薯，都一樣。 | …Mình cứ tưởng chỉ mỗi mình mình bị vậy. Vậy ba người chúng ta, cả khoai lang nữa, đều giống nhau.
@@ -278,7 +278,7 @@
 - 在回答以前，我想確認：那段訊號，是從我們的天線發出去的嗎？ | Trước khi trả lời tôi muốn xác nhận: tín hiệu đó phát ra từ ăng-ten của chúng tôi à? | 是你們的天線。可是方向……不是從裡面發的，像是「經過」你們。 | Là ăng-ten của các bạn. Nhưng hướng thì… không phải phát từ bên trong, giống như là "đi ngang qua" các bạn.
 - 是我們發的沒錯，應該是小八半夜太無聊，自己在玩天線吧。 | Chúng tôi phát đó, chắc là nửa đêm Tiểu Bát buồn chán tự nghịch thôi. | 小八，是這樣嗎？（小八：「我沒有無聊的功能。」） | Tiểu Bát, có phải vậy không? (Tiểu Bát: "Tôi không có chức năng buồn chán.") | Đừng khẳng định điều chưa kiểm chứng.
 2 你們好！我是地面的小許。你們聽得到嗎？ | Chào các bạn! Tôi là Tiểu Hứa dưới mặt đất. Các bạn nghe được không?
-- 聽得到！外面在下雨嗎？ | Nghe được! Ngoài đó đang mưa à? | 對，下得很大。你們想聽嗎？ | Ừ, mưa to lắm. Các bạn muốn nghe không?
+- 聽得到！外面在下雨嗎？ | Nghe được! Ngoài đó đang mưa à? | 對，下得很大。你們想聽嗎？ | Ừ, mưa lớn lắm. Các bạn muốn nghe không?
 - 聽得很清楚。我們有一個問題。 | Nghe rõ lắm. Chúng tôi có một vấn đề. | 我知道，是時間的問題，對吧？ | Tôi biết, vấn đề thời gian đúng không?
 - 我聽不到，你說什麼？ | Tôi không nghe được, anh nói gì? | 聽不到？那你怎麼回答我的？ | Không nghe được? Vậy sao bạn trả lời tôi? | Câu hỏi là có nghe được không.
 3 私底下說，長官們在吵要不要讓你們下來。有人說是機器壞了，有人說是別的。你們想聽官方的說法，還是我自己的？ | Nói riêng nha, các sếp đang cãi nhau xem có cho các bạn xuống không. Người thì bảo máy hư, người thì bảo là thứ khác. Các bạn muốn nghe cách nói chính thức hay của riêng tôi?

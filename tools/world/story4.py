@@ -113,7 +113,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
    nat=('老闆，有沒有撿到黑色的錢包？', '撿到 là lượm được, từ khóa khi đi tìm đồ rơi.')),
  m7=T('tan', CHO, '裡面有什麼證件？說對了，就還你們。', 'Bên trong có giấy tờ gì? Nói đúng thì trả các bạn.', 'Tả những thứ trong ví.', [
    OK('有學生證，還有一張悠遊卡，名字是宇翔。', 'Có thẻ sinh viên, và một thẻ EasyCard, tên là Vũ Tường.', 'fE', ('答對了！下次小心一點，錢包比臭豆腐重要啦！', 'Đúng rồi! Lần sau cẩn thận nha, ví quan trọng hơn đậu hũ thối đó!'), rel=2),
-   OK('有大概五百塊，跟一張他的照片。', 'Có khoảng năm trăm đồng, và một tấm ảnh của bạn ấy.', 'fF', ('哈哈，那張照片很好笑！來，拿去！', 'Ha ha, tấm ảnh đó buồn cười lắm! Đây, cầm lấy!'), rel=2),
+   OK('有大概五百塊，跟一張他的照片。', 'Có khoảng năm trăm đồng, và một tấm hình của bạn ấy.', 'fF', ('哈哈，那張照片很好笑！來，拿去！', 'Ha ha, tấm hình đó buồn cười lắm! Đây, cầm lấy!'), rel=2),
    BAD('有一個人。', 'Có một người.', ('一個人？錢包裡面住人喔？', 'Một người? Trong ví có người ở hả?'), '證件 là giấy tờ tùy thân: 身分證, 學生證, 居留證.')]),
  fE=E('xiang', CHO, '欸，你剛剛超冷靜的！走，珍珠奶茶，我請客！', 'Ê, hồi nãy bạn siêu bình tĩnh luôn! Đi, trà sữa trân châu, mình bao!', 'Ví về, bạn ở lại', 'Hai người ngồi bên lề đường uống trà sữa. Vũ Tường nói: lần đầu có người ngoài lớp học dẫn mình đi tìm đồ bằng tiếng Trung.'),
  fF=E('tan', CHO, '這份臭豆腐送你們！有緣啦，下次再來！', 'Phần đậu hũ này tặng các bạn! Có duyên mà, lần sau lại tới!', 'Phần đậu hũ có duyên', 'Từ hôm đó, mỗi lần bạn đi ngang, ông chủ sạp đều gọi to: "小辣，泡菜多一點！" (Cay ít, nhiều dưa chua!) Cả dãy sạp quay lại nhìn.')))

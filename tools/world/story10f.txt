@@ -79,7 +79,7 @@
 - 你弟弟叫什麼，你可以先不說。先告訴我，他今天早上也上去了嗎？ | Em trai anh tên gì chưa cần nói. Nói tôi nghe trước, sáng nay cậu ấy cũng leo lên đó à? | （他看著時鐘，九點）……已經，上去了。拜託你。快。 | (Anh nhìn đồng hồ, chín giờ) …Lên, rồi. Xin anh. Nhanh.
 - 這個我幫不上忙，你先把身體養好，別的事以後再說吧。 | Chuyện này tôi không giúp được, anh cứ dưỡng sức đã, chuyện khác tính sau. | ……以後。……我們掉下來，都是「以後」。 | …Sau này. …Tụi tôi té xuống, đều là "sau này". | Một người khác đang gặp nguy hiểm ngay lúc này.
 
-@ytb5 shegong | Hành lang, chín giờ rưỡi | Cô nhân viên xã hội đi giày thể thao. | ok>ytbA+2 ok>ytbB+1 bad
+@ytb5 shegong | Hành lang, chín giờ rưỡi | Cô nhân viên xã hội mang giày thể thao. | ok>ytbA+2 ok>ytbB+1 bad
 ~ Cô nhân viên xã hội tới trong bốn phút, giày thể thao, tóc rối, cổ đeo ba tấm thẻ. Cô nghe hết, không ghi chép, rồi mới rút bút.
 ^ 2 9:30
 * 我說話算話。 | Tôi nói là giữ lời: một lời hứa ngắn mà nặng.
@@ -94,7 +94,7 @@
 3 我做社工第九年了。常常有人問我：「你幫得完嗎？」我說幫不完。你們每天晚上，也救不完吧？那你為什麼明天還來？ | Tôi làm công tác xã hội năm thứ chín rồi. Hay có người hỏi: "Cô giúp cho hết được không?" Tôi bảo không hết được. Các anh đêm nào cũng cứu, cũng đâu cứu hết được? Vậy sao mai anh vẫn tới?
 - 因為對那一個人來說，不是「一個」，是「全部」。 | Vì với riêng người đó, đó không phải "một", mà là "tất cả". | ……我要把這句話貼在桌上。好了，去救他的「全部」。 | …Tôi phải dán câu này lên bàn. Nào, đi cứu cái "tất cả" của anh ấy.
 - 我也還沒有答案。也許，來，就是答案。 | Tôi cũng chưa có câu trả lời. Có khi việc tới đây chính là câu trả lời. | 嗯。那我們兩個，都答對了九年跟十個月。 | Ừ. Vậy hai ta đều trả lời đúng rồi, chín năm và mười tháng.
-- 這是工作啊，領薪水就要來，想太多會很累的。 | Đây là công việc mà, lĩnh lương thì phải tới, nghĩ nhiều mệt lắm. | 也是一種答案。不過，你九點就下班了，現在是九點半。 | Cũng là một câu trả lời. Có điều chín giờ anh đã tan ca, giờ là chín rưỡi rồi. | Cô đang hỏi điều gì giữ bạn lại với nghề.
+- 這是工作啊，領薪水就要來，想太多會很累的。 | Đây là công việc mà, lãnh lương thì phải tới, nghĩ nhiều mệt lắm. | 也是一種答案。不過，你九點就下班了，現在是九點半。 | Cũng là một câu trả lời. Có điều chín giờ anh đã tan ca, giờ là chín rưỡi rồi. | Cô đang hỏi điều gì giữ bạn lại với nghề.
 
 @ytbA wuming | Phòng bệnh, chiều hôm sau | Chữ ký | Một cậu thanh niên mười chín tuổi ngồi cạnh giường, tay cũng đeo sợi dây đỏ. Anh cầm bút, viết rất chậm vào ô trống trên hồ sơ, chỗ đang ghi "người vô danh".
 ^ 3 15:00
@@ -102,7 +102,7 @@
 2 謝謝你。我弟弟來了！ | Cảm ơn anh. Em trai tôi tới rồi!
 3 在家裡，媽媽說，名字是一條繩子，另外一邊，要有人拿著。以前，沒有人拿。現在，有你，有妮娜，有弟弟。很多手。 | Ở nhà, mẹ bảo tên là một sợi dây, đầu bên kia phải có người cầm. Trước đây không ai cầm. Bây giờ có anh, có Nina, có em trai. Nhiều tay lắm.
 
-@ytbB xuejie | Phòng nghỉ nhân viên | Bảng phân loại | Đàn chị gạch chữ "người vô danh" trên bảng, thay bằng "anh Dây Đỏ". Rồi chị ngồi xuống, mở một thùng quýt vừa gửi tới, bóc một trái, chia cho bạn một nửa.
+@ytbB xuejie | Phòng nghỉ nhân viên | Bảng phân loại | Đàn chị gạch chữ "người vô danh" trên bảng, thay bằng "anh Dây Đỏ". Rồi chị ngồi xuống, mở một thùng quýt vừa gửi tới, lột một trái, chia cho bạn một nửa.
 ^ 3 7:40
 1 今年的橘子提早到了。以前我都一個人吃，邊吃邊想那個晚上。……今年，你吃一半。很甜。真奇怪，我第一次發現它是甜的。 | Quýt năm nay tới sớm. Trước chị toàn ăn một mình, vừa ăn vừa nghĩ về đêm đó. …Năm nay em ăn một nửa. Ngọt lắm. Lạ thật, lần đầu chị nhận ra nó ngọt.
 2 吃橘子吧。你昨天做得很好。 | Ăn quýt đi. Hôm qua em làm tốt lắm.
@@ -145,7 +145,7 @@
 1 掌櫃的，三十個人，老子拿了刀，能擋十個。那個白衣服的擋十個，屋頂那個女的擋十個。剛剛好！你點個頭，我現在就把刀拿下來！ | Chưởng quầy, ba mươi người, lão tử cầm đao cản được mười. Tên áo trắng cản mười, nữ nhân trên mái cản mười. Vừa khéo! Ngươi gật đầu một cái, ta lấy đao xuống ngay!
 - 刀一拿下來，這裡就只是一間普通的店了。我們還沒輸，先別打。 | Đao vừa lấy xuống thì đây chỉ còn là một cái quán bình thường. Chúng ta đã thua đâu, khoan đánh. | ……（他把手放下，放得很慢）你爹。你這口氣，就是你爹。好！那老子做什麼？搬椅子？ | …(Hắn hạ tay, rất chậm) Cha ngươi. Cái giọng này đúng là cha ngươi. Được! Vậy lão tử làm gì? Khiêng ghế à?
 - 您算漏了一件事：三十個人騎了一夜的馬，他們現在最想要的是什麼？ | Ngài tính sót một điều: ba mươi người cưỡi ngựa suốt đêm, thứ họ muốn nhất bây giờ là gì? | 最想要……（他的肚子叫了一聲）哈！是麵！老張！水燒大一點！ | Muốn nhất… (Bụng hắn réo một tiếng) Ha! Là mì! Lão Trương! Nấu nhiều nước vào!
-- 好，您去把刀拿下來，門口那塊牌子我也先收起來好了。 | Được, ngài lấy đao xuống đi, tấm biển ngoài cửa ta cũng cất đi luôn. | 收起來？……掌櫃的，那塊牌子，你爹在雪裡都沒有收過。 | Cất đi? …Chưởng quầy, tấm biển đó, giữa trời tuyết cha ngươi còn chưa từng cất. | Quán này đứng được là nhờ luật bỏ binh khí.
+- 好，您去把刀拿下來，門口那塊牌子我也先收起來好了。 | Được, ngài lấy đao xuống đi, tấm bảng ngoài cửa ta cũng cất đi luôn. | 收起來？……掌櫃的，那塊牌子，你爹在雪裡都沒有收過。 | Cất đi? …Chưởng quầy, tấm bảng đó, giữa trời tuyết cha ngươi còn chưa từng cất. | Quán này đứng được là nhờ luật bỏ binh khí.
 2 他們人很多！我可以拿刀嗎？ | Họ đông lắm! Ta lấy đao được không?
 - 不可以。這是店裡的規矩。 | Không được. Đây là luật của quán. | 那我們怎麼辦？用手嗎？ | Vậy mình làm sao? Dùng tay à?
 - 先不要。請你幫我搬椅子。 | Khoan đã. Nhờ ngài khiêng ghế giúp ta. | 搬椅子？……好，搬幾張？ | Khiêng ghế? …Được, mấy cái?

@@ -56,7 +56,7 @@ P('fang', '方先生', 'Fāng xiān shēng', 'ông Phương, khách ca đêm', '
 P('dou', '豆豆', 'Dòu Dòu', 'bé Đậu, bảy tuổi', '豆', 'y', '', [1.5, 1.0], 'Trẻ con, câu nào cũng 為什麼, 然後呢.')
 P('cui', '崔奶奶', 'Cuī nǎi nǎi', 'bà Thôi, tám mươi hai tuổi', '崔', 'v', 'f', [.92, .84], 'Bướng, hay gạt đi: 不吃, 不去, 誰說的. Miệng cứng lòng mềm.')
 P('cuix', '崔先生', 'Cuī xiān shēng', 'anh Thôi, con trai bà', '崔', 'b', 'm', [.96, 1.2], 'Nhắn tin vội, toàn số liệu: 血壓多少, 幾點, 開會中.')
-P('hong', '洪組長', 'Hóng zǔ zhǎng', 'tổ trưởng Hồng', '洪', 'r', 'm', [.84, 1.24], 'Nói to vì xưởng ồn, toàn mệnh lệnh: 動作快, 聽到沒有.')
+P('hong', '洪組長', 'Hóng zǔ zhǎng', 'tổ trưởng Hồng', '洪', 'r', 'm', [.84, 1.24], 'Nói lớn vì xưởng ồn, toàn mệnh lệnh: 動作快, 聽到沒有.')
 P('qiu', '秋姐', 'Qiū jiě', 'chị Thu, thợ lâu năm', '秋', 'o', 'f', [.94, .9], 'Từ tốn, hay ví von: 機器跟人一樣, 慢慢來比較快.')
 P('ji', '檢查員', 'jiǎn chá yuán', 'thanh tra an toàn', '檢', 'g', 'f', [1.0, 1.0], 'Hỏi từng mục, chỉ tin điều có ghi lại: 有紀錄嗎, 下一項.')
 P('lv', '呂師傅', 'Lǚ shī fu', 'thầy Lữ, đầu bếp', '呂', 'r', 'm', [.74, .86], 'Dạy bằng câu hỏi: 你聞, 你說呢, 少了什麼.')
@@ -79,7 +79,7 @@ W['roles'] += [
 W['chs'].update(tien=['Gói hàng ngày thứ bảy', 'A2–B1'], cham=['Bài hát trong radio', 'A2–B1'], xuong=['Tiếng lạ trong máy', 'B1'], bep=['Tô mì của người học việc', 'B1'], thuy=['Một con mèo, hai cái tên', 'A2–B1'],
  dan=['Người thứ hai mươi', 'B1'], tra=['Trước khi sương tan', 'B1–B2'], sach=['Trả trễ ba mươi năm', 'B1–B2'], phim=['Người đi ngang ống kính', 'B1'], banh=['Ổ bánh mì đầu tiên', 'A2–B1'])
 P('tu', '阿土哥', 'Ā Tǔ gē', 'anh Thổ, tài xế xe buýt', '土', 'o', 'm', [.8, .84], 'Thong thả, hay nói 免緊張啦, 有夠……. Thuộc mọi khúc cua.')
-P('mei', '美美', 'Měi Měi', 'chị Mỹ Mỹ, khách mê chụp ảnh', '美', 'r', 'f', [1.36, 1.24], 'Lặp tiếng gọi: 導遊導遊, 再一張, 等一下. Cảnh nào cũng phải có mình.')
+P('mei', '美美', 'Měi Měi', 'chị Mỹ Mỹ, khách mê chụp hình', '美', 'r', 'f', [1.36, 1.24], 'Lặp tiếng gọi: 導遊導遊, 再一張, 等一下. Cảnh nào cũng phải có mình.')
 P('ge', '葛伯伯', 'Gé bó bo', 'bác Cát, khách đội nón rơm', '葛', 'y', 'm', [.8, .8], 'Đang nói thì trôi về ngày xưa: 你知道嗎, 六十年前.')
 P('xu', '許小茶', 'Xǔ Xiǎo Chá', 'Tiểu Trà, cháu gái cụ Hứa', '茶', 'g', 'f', [1.3, 1.26], 'Kiểu phát trực tiếp: 各位觀眾, 家人們, 愛心按起來. Tắt máy thì nói nhỏ.')
 P('xua', '許阿公', 'Xǔ ā gōng', 'cụ Hứa, chủ vườn trà', '許', 'b', 'm', [.7, .76], 'Câu ngắn, ví von với trời đất: 山說今晚, 穩也是一種味道.')

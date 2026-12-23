@@ -49,7 +49,7 @@ window.Talk = (() => {
 
   /* ---------- Dãy phố ----------
      Khung 1200 × 240, mặt đất ở y = 240; điện thoại chỉ thấy khoảng x 340–860 nên nhà chính nằm giữa. */
-  const PLACE = [[/rạng sáng$|đống tro/, 'ash', 'kiem4'], [/lửa bén mái/, 'burn'], [/^Trên mái nhà mới|^Trước tấm biển|^Chuồng ngựa|^Sân sau, mùa mưa/, 'inn'], [/trạm Thự Quang/, 'spold'], [/^Tàu con thoi/, 'spfly'], [/^Trạm Gia Nam|^Trước cửa khoang/, 'space'], [/lễ cưới/, 'wed'],
+  const PLACE = [[/rạng sáng$|đống tro/, 'ash', 'kiem4'], [/lửa bén mái/, 'burn'], [/^Trên mái nhà mới|^Trước tấm bảng|^Chuồng ngựa|^Sân sau, mùa mưa/, 'inn'], [/trạm Thự Quang/, 'spold'], [/^Tàu con thoi/, 'spfly'], [/^Trạm Gia Nam|^Trước cửa khoang/, 'space'], [/lễ cưới/, 'wed'],
     [/gốc mai|^Ngôi làng nhỏ ven biển/, 'plum'], [/^Nhà kho cũ|^Trong kho/, 'shed'], [/^Đường núi|^Đỉnh dốc/, 'pass'], [/khán đài|khu ghế dự bị|^Phòng thay đồ|^Hiệp (tám|chín)|^Đường vào sân/i, 'ball'], [/^Đầu xe, tuyến/, 'bus'], [/chung cư|^Nhà bà Tú Anh|nhà A Cổ/, 'flat'], [/^Hành lang tầng hai/, 'sun'],
     [/^Bến tàu/, 'port'], [/đài truyền hình/, 'radio'], [/^Hậu trường thư viện/, 'film'], [/^Bàn phân loại|^Sảnh cấp cứu/, 'er'], [/^Phòng khám thú y/, 'pet'], [/^Phòng nghỉ nhân viên vệ sinh/, 'station'], [/^Bưu thiếp từ/, 'port'], [/^Công viên/, 'lot'],
     [/hải đăng|^Trên thuyền ra đảo|^Bến thuyền|^Phòng đèn|^Bàn ghi nhật ký|trên đảo|^Quán ăn, (bữa trưa|mười một giờ đêm)/, 'lamp'], [/^Sân bóng|^Sân sau trường|^Khu ghế dự bị|^Giữa sân|^Sau nhà thể chất/, 'ball'], [/^Trạm "Gia Nam"|^Khoang |^Phòng liên lạc/, 'space'], [/^Khách điếm|^Đại sảnh|^Nhà bếp|^Mái nhà|^Sân sau, cạnh giếng|^Trước cổng khách điếm/, 'inn'],

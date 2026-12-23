@@ -11,24 +11,24 @@
 - 大家好！我叫阿玉，我是導遊。 | Chào mọi người! Em tên Ngọc, em là hướng dẫn viên. | 很好嘛，大家都在笑。 | Tốt mà, mọi người đang cười đó.
 - 大家好！我們今天有二十個人。 | Chào mọi người! Hôm nay mình có hai mươi người. | 對，要記得數喔。 | Đúng, nhớ đếm nha.
 - 大家再見！ | Tạm biệt mọi người! | 還沒出發就再見喔？ | Chưa đi đã tạm biệt à? | 再見 là tạm biệt. Mở đầu thì nói 大家好.
-3 車上有三種人：愛睡的、愛拍照的、愛亂跑的。前兩種不要管，第三種，眼睛要黏在他身上。 | Trên xe có ba loại người: mê ngủ, mê chụp ảnh, mê chạy lung tung. Hai loại đầu kệ họ, loại thứ ba thì phải dán mắt vào.
+3 車上有三種人：愛睡的、愛拍照的、愛亂跑的。前兩種不要管，第三種，眼睛要黏在他身上。 | Trên xe có ba loại người: mê ngủ, mê chụp hình, mê chạy lung tung. Hai loại đầu kệ họ, loại thứ ba thì phải dán mắt vào.
 - 受教了。那您看得出來，今天第三種是誰嗎？ | Em xin ghi nhớ. Vậy bác nhìn ra hôm nay loại thứ ba là ai không? | 最後一排，戴草帽那位。上車前他就不見過一次了。 | Hàng cuối, ông đội nón rơm. Chưa lên xe đã biến mất một lần rồi.
 - 我先把集合時間講三遍，再請大家互相照顧。 | Em sẽ nói giờ tập trung ba lần, rồi nhờ mọi người để ý lẫn nhau. | 三遍不夠，講五遍啦。 | Ba lần không đủ, nói năm lần đi.
 - 黏在他身上？車上沒有膠水，我下車去買一瓶好了。 | Dán vào người ông ấy ạ? Trên xe không có keo, để em xuống mua một chai. | 是叫你盯緊一點啦！ | Là bảo cô để mắt cho kỹ! | 眼睛黏在他身上 là theo dõi không rời mắt.
 
-@nf2 mei | Phố cổ Cửu Phần | Khách mải chụp ảnh. Dặn giờ tập trung. | ok>nf3 ok>nf3+2 bad
+@nf2 mei | Phố cổ Cửu Phần | Khách mải chụp hình. Dặn giờ tập trung. | ok>nf3 ok>nf3+2 bad
 ~ Bậc thang đá, đèn lồng đỏ, sương trắng. Cô khách mặc váy đỏ đã chụp tấm thứ một trăm.
 ^ 7 10:20
 1 導遊導遊，幫我拍一張！再一張！等一下，剛剛那張我眼睛閉起來了！ | Hướng dẫn viên ơi, chụp cho chị một tấm! Tấm nữa! Khoan, tấm vừa rồi chị nhắm mắt!
 - 好，最後一張！我們十一點半在茶館門口集合喔。 | Dạ, tấm cuối ạ! Mười một rưỡi mình tập trung trước cửa quán trà nha. | 十一點半！還可以拍七十張！ | Mười một rưỡi! Còn chụp được bảy mươi tấm!
 - 您站過去一點，後面的海更漂亮。 | Chị đứng dịch sang một chút, biển phía sau đẹp hơn ạ. | 哇！你好會拍！以後都找你！ | Oa! Em chụp khéo quá! Sau này toàn tìm em thôi!
-- 眼睛閉起來了？您一定很累，先去睡覺吧。 | Nhắm mắt ạ? Chắc chị mệt lắm, chị đi ngủ trước đi. | 我是說照片啦！再拍一次！ | Chị nói tấm ảnh mà! Chụp lại lần nữa! | 眼睛閉起來 là lỡ nhắm mắt trong ảnh, cần chụp lại.
+- 眼睛閉起來了？您一定很累，先去睡覺吧。 | Nhắm mắt ạ? Chắc chị mệt lắm, chị đi ngủ trước đi. | 我是說照片啦！再拍一次！ | Chị nói tấm hình mà! Chụp lại lần nữa! | 眼睛閉起來 là lỡ nhắm mắt trong hình, cần chụp lại.
 2 導遊，可以幫我拍照嗎？這裡好漂亮！ | Hướng dẫn viên ơi, chụp giúp chị được không? Ở đây đẹp quá!
 - 可以！一、二、三！我們十一點半見面。 | Được ạ! Một, hai, ba! Mười một rưỡi mình gặp nhau nha. | 好！十一點半！再一張！ | Được! Mười một rưỡi! Một tấm nữa!
 - 好，請往右邊走一點。 | Dạ, chị sang phải một chút ạ. | 這裡嗎？哇，看得到海！ | Đây à? Oa, nhìn thấy biển!
 - 可以，我很漂亮。 | Được ạ, em đẹp lắm. | 你是很漂亮，可是我要拍我！ | Em đẹp thật, nhưng chị muốn chụp chị mà! | 幫我拍照 là chụp cho chị ấy.
 3 這個角度顯胖，那個角度逆光，導遊，你老實說，是風景配不上我，還是我配不上風景？ | Góc này trông mập, góc kia ngược sáng, em nói thật đi, là cảnh không xứng với chị, hay chị không xứng với cảnh?
-- 都配，只是光線會跑。先拍這張，十一點半我們準時集合。 | Đều xứng ạ, chỉ là ánh sáng nó chạy mất. Chụp tấm này trước, mười một rưỡi mình tập trung đúng giờ. | 光線會跑！這句我要寫在照片下面！ | Ánh sáng nó chạy mất! Câu này chị phải viết dưới ảnh!
+- 都配，只是光線會跑。先拍這張，十一點半我們準時集合。 | Đều xứng ạ, chỉ là ánh sáng nó chạy mất. Chụp tấm này trước, mười một rưỡi mình tập trung đúng giờ. | 光線會跑！這句我要寫在照片下面！ | Ánh sáng nó chạy mất! Câu này chị phải viết dưới hình!
 - 您轉過去看海，不要看鏡頭，這樣最自然。 | Chị quay ra ngắm biển, đừng nhìn ống kính, vậy là tự nhiên nhất. | 天啊，這張我要洗出來掛在客廳！ | Trời ơi, tấm này chị phải in ra treo phòng khách!
 - 是您配不上風景。 | Là chị không xứng với cảnh ạ. | ……你剛剛說什麼？ | …Em vừa nói gì? | Khách hỏi đùa để được khen. 配不上 là không xứng, nói thẳng thì rất vô duyên.
 
@@ -37,16 +37,16 @@
 ^ 7 11:30
 1 少一個喔？是不是那個戴草帽的葛伯伯？手機咧？ | Thiếu một à? Có phải ông Cát đội nón rơm không? Điện thoại đâu?
 - 他沒帶手機。您陪大家喝茶，我去找他。 | Ông ấy không mang điện thoại. Bác ngồi uống trà với mọi người, em đi tìm. | 好。往上走，老人家都愛走老路。 | Được. Đi lên trên ấy, người già hay thích đường cũ.
-- 請大家想一想，最後一次看到他是在哪裡？ | Nhờ mọi người nhớ xem, lần cuối thấy ông ấy là ở đâu ạ? | 美美有拍照！叫她翻一下！ | Mỹ Mỹ có chụp ảnh! Bảo cô ấy lật lại xem!
+- 請大家想一想，最後一次看到他是在哪裡？ | Nhờ mọi người nhớ xem, lần cuối thấy ông ấy là ở đâu ạ? | 美美有拍照！叫她翻一下！ | Mỹ Mỹ có chụp hình! Bảo cô ấy lật lại xem!
 - 只少一個，沒關係，還有十九個，我們先走吧。 | Thiếu có một người, không sao, còn mười chín người, mình đi trước thôi. | 小姐，那是人，不是便當啦！ | Cô ơi, đó là người, không phải hộp cơm! | Dẫn đoàn không được bỏ lại ai: 一個都不能少.
 2 只有十九個人？誰不見了？ | Chỉ có mười chín người? Ai mất rồi?
 - 葛伯伯不見了。我去找他，請等我。 | Bác Cát không thấy đâu. Em đi tìm, mọi người đợi em nha. | 好，我在這裡等。你往上走。 | Được, tôi đợi ở đây. Cô đi lên trên ấy.
-- 是葛伯伯。有人看到他嗎？ | Là bác Cát ạ. Có ai thấy bác ấy không? | 美美有很多照片，看看吧！ | Mỹ Mỹ có nhiều ảnh lắm, xem đi!
+- 是葛伯伯。有人看到他嗎？ | Là bác Cát ạ. Có ai thấy bác ấy không? | 美美有很多照片，看看吧！ | Mỹ Mỹ có nhiều hình lắm, xem đi!
 - 是我不見了。 | Là em mất tích. | 你在這裡啊，小姐。 | Cô đang ở đây mà, cô em. | 誰不見了 hỏi ai vắng mặt. Đáp tên người đó.
 3 霧上來了，等一下連路都看不到。要報警，還是我們自己先找？你是導遊，你決定。 | Sương lên rồi, lát nữa đường cũng chẳng thấy. Báo cảnh sát hay mình tự tìm trước? Cô là hướng dẫn viên, cô quyết đi.
 - 我先找二十分鐘，十二點前沒消息，您就幫我報警。 | Em tìm hai mươi phút trước, trước mười hai giờ mà không có tin, bác báo cảnh sát giúp em. | 有頭有尾，好。手電筒拿去。 | Có đầu có đuôi, được. Cầm lấy đèn pin.
-- 先不要亂跑。看看大家的照片，也許有線索。 | Khoan chạy lung tung ạ. Xem ảnh của mọi người, biết đâu có manh mối. | 聰明。一千張裡面總有一張拍到他。 | Thông minh. Một ngàn tấm kiểu gì cũng có một tấm chụp được ông ấy.
-- 起霧了，好浪漫，我們先拍照吧。 | Sương lên rồi, lãng mạn quá, mình chụp ảnh trước đi. | 浪漫？人都不見了，還浪漫！ | Lãng mạn? Người mất rồi còn lãng mạn! | Có người lạc trong sương là chuyện gấp. 線索 là manh mối.
+- 先不要亂跑。看看大家的照片，也許有線索。 | Khoan chạy lung tung ạ. Xem hình của mọi người, biết đâu có manh mối. | 聰明。一千張裡面總有一張拍到他。 | Thông minh. Một ngàn tấm kiểu gì cũng có một tấm chụp được ông ấy.
+- 起霧了，好浪漫，我們先拍照吧。 | Sương lên rồi, lãng mạn quá, mình chụp hình trước đi. | 浪漫？人都不見了，還浪漫！ | Lãng mạn? Người mất rồi còn lãng mạn! | Có người lạc trong sương là chuyện gấp. 線索 là manh mối.
 
 @nf4 ge | Con dốc phía trên phố cổ | Tìm thấy ông. Bắt chuyện nhẹ nhàng. | ok>nf6 ok>nf6+2 bad
 ~ Hết bậc thang, tiếng ồn tắt hẳn. Trước một căn nhà đá đã sập mái, ông cụ đội nón rơm đứng im.
@@ -60,45 +60,45 @@
 - 真的嗎？您在這裡住了幾年？ | Thật ạ? Bác sống ở đây mấy năm? | 十二年。那時候人很多，很熱鬧。 | Mười hai năm. Hồi ấy đông người, náo nhiệt lắm.
 - 您的家很小，不好看。 | Nhà bác nhỏ, không đẹp ạ. | ……以前很漂亮的。 | …Ngày xưa đẹp lắm đó. | Chê nhà cũ của ông thì buồn lắm. Hãy hỏi 您住了幾年？
 3 那年礦坑收了，大家連夜搬走，門都沒鎖。我媽說：「反正會回來。」這一等，就是六十年。 | Năm ấy mỏ đóng cửa, mọi người dọn đi ngay trong đêm, cửa cũng không khóa. Mẹ tôi bảo: "Dù gì cũng quay lại." Đợi một cái, thành sáu mươi năm.
-- 那今天，您算是替她回來了。 | Vậy hôm nay, coi như bác quay về thay bà ạ. | 替她……對，我帶了她的照片來。 | Thay bà… phải, tôi có mang ảnh bà theo.
+- 那今天，您算是替她回來了。 | Vậy hôm nay, coi như bác quay về thay bà ạ. | 替她……對，我帶了她的照片來。 | Thay bà… phải, tôi có mang hình bà theo.
 - 您慢慢看，我陪您五分鐘，再一起下去，好嗎？ | Bác cứ xem từ từ, cháu ở với bác năm phút rồi mình cùng xuống nha? | 五分鐘，夠了。六十年都等了。 | Năm phút, đủ rồi. Sáu mươi năm còn đợi được mà.
 - 門沒鎖？太不小心了，那裡面的東西一定都被偷光了。 | Cửa không khóa ạ? Bất cẩn quá, chắc đồ trong đó bị trộm sạch rồi. | 孩子，我們那時候，沒有東西可以偷。 | Cháu à, hồi đó chúng tôi chẳng có gì để mà trộm. | 沒鎖門 cho thấy họ tin sẽ sớm quay về. Hãy đáp lại nỗi nhớ ấy.
 
-@nf5 mei | Trước quán trà | Dò ảnh tìm manh mối. | ok>nf6 ok>nf6+2 bad
+@nf5 mei | Trước quán trà | Dò hình tìm manh mối. | ok>nf6 ok>nf6+2 bad
 ^ 7 11:35
 1 有了有了！第八十三張！我後面那個草帽！等一下，這張我好美！ | Đây rồi đây rồi! Tấm thứ tám mươi ba! Cái nón rơm sau lưng chị! Khoan, tấm này chị đẹp quá!
 - 他站在樓梯上，正在往上走！是幾點拍的？ | Bác ấy đứng trên bậc thang, đang đi lên! Chụp lúc mấy giờ ạ? | 十點四十六分！他旁邊有一棵大樹！ | Mười giờ bốn mươi sáu! Bên cạnh ông ấy có cây to!
-- 太好了，您的照片救了我們！請傳給我。 | Tuyệt quá, ảnh của chị cứu tụi em rồi! Chị gửi cho em với. | 傳！全部傳！一百二十張都給你！ | Gửi! Gửi hết! Cho em cả một trăm hai mươi tấm!
+- 太好了，您的照片救了我們！請傳給我。 | Tuyệt quá, hình của chị cứu tụi em rồi! Chị gửi cho em với. | 傳！全部傳！一百二十張都給你！ | Gửi! Gửi hết! Cho em cả một trăm hai mươi tấm!
 - 真的很美，我們再拍一張吧。 | Đẹp thật ạ, mình chụp thêm tấm nữa đi. | 好啊好啊……等等，不是要找人嗎？ | Được được… khoan, không phải đang tìm người sao? | Việc gấp là tìm bác Cát. Hỏi giờ và chỗ chụp: 是幾點拍的？
 2 你看！葛伯伯在我後面！在這張照片裡！ | Em xem nè! Bác Cát ở sau lưng chị! Trong tấm này nè!
 - 他在樓梯上！他往上面走了。 | Bác ấy ở trên cầu thang! Bác ấy đi lên trên rồi. | 對！旁邊有一棵大樹！ | Đúng! Bên cạnh có cây to!
-- 謝謝您！這張照片很重要！ | Cảm ơn chị! Tấm ảnh này quan trọng lắm! | 我就說拍照很有用吧！ | Chị đã bảo chụp ảnh có ích mà!
-- 照片裡很小，他出不來。 | Trong ảnh chật quá, bác ấy không ra được. | 什麼啦！他人在山上啊！ | Gì vậy! Người ta đang ở trên núi mà! | Tấm ảnh chỉ cho biết ông đã đi hướng nào.
-3 我把亮度調高了！你看，他手上拿著一張舊照片，好像在跟房子比對！不像是迷路耶！ | Chị chỉnh sáng lên rồi! Em xem, tay ông ấy cầm tấm ảnh cũ, hình như đang so với mấy căn nhà! Không giống đi lạc đâu!
+- 謝謝您！這張照片很重要！ | Cảm ơn chị! Tấm hình này quan trọng lắm! | 我就說拍照很有用吧！ | Chị đã bảo chụp hình có ích mà!
+- 照片裡很小，他出不來。 | Trong hình chật quá, bác ấy không ra được. | 什麼啦！他人在山上啊！ | Gì vậy! Người ta đang ở trên núi mà! | Tấm hình chỉ cho biết ông đã đi hướng nào.
+3 我把亮度調高了！你看，他手上拿著一張舊照片，好像在跟房子比對！不像是迷路耶！ | Chị chỉnh sáng lên rồi! Em xem, tay ông ấy cầm tấm hình cũ, hình như đang so với mấy căn nhà! Không giống đi lạc đâu!
 - 所以他是在找一個地方，也許是以前的家。 | Vậy là bác ấy đang tìm một nơi, có lẽ là nhà cũ. | 天啊，我起雞皮疙瘩了！快去！ | Trời ơi, chị nổi da gà rồi! Đi mau!
 - 您觀察得真仔細。上面的老房子往哪裡走？ | Chị quan sát kỹ thật. Mấy căn nhà cũ phía trên đi lối nào ạ? | 大樹右邊有小路！我本來想去拍的！ | Bên phải cây to có lối nhỏ! Chị vốn định lên chụp!
-- 亮度太高，對眼睛不好。 | Để sáng quá hại mắt đó ạ. | 現在是擔心眼睛的時候嗎？ | Giờ là lúc lo cho mắt à? | Chi tiết quan trọng là tấm ảnh cũ trên tay ông (比對: đối chiếu).
+- 亮度太高，對眼睛不好。 | Để sáng quá hại mắt đó ạ. | 現在是擔心眼睛的時候嗎？ | Giờ là lúc lo cho mắt à? | Chi tiết quan trọng là tấm hình cũ trên tay ông (比對: đối chiếu).
 
 @nf6 ge | Nhà đá cũ | Còn hai mươi phút trước giờ xe chạy. | ok>nfA ok>nfB+2 bad
-~ Trong tay ông là một tấm ảnh đen trắng: một người phụ nữ đứng trước cánh cửa này, bế một đứa bé.
+~ Trong tay ông là một tấm hình đen trắng: một người phụ nữ đứng trước cánh cửa này, bồng một đứa bé.
 ^ 7 12:05
 1 我只有一個願望，想在這裡拍一張一樣的照片。可是大家都在等，算了吧。 | Tôi chỉ có một điều ước, muốn chụp một tấm giống hệt ở đây. Nhưng mọi người đang đợi, thôi vậy.
 - 不能算了！您站好，我現在就幫您拍。 | Không thôi được đâu ạ! Bác đứng vào đi, cháu chụp cho bác ngay. | 現在？那……我帽子要戴，還是不戴？ | Bây giờ? Vậy… tôi đội nón hay không đội?
 - 我請大家上來，聽您說這裡的故事，好不好？ | Cháu mời mọi người lên đây nghe bác kể chuyện nơi này nha? | 聽我說？我這個老頭子，有人要聽嗎？ | Nghe tôi kể? Lão già này, có ai muốn nghe à?
 - 算了嗎？好，我算一下，一共三百塊。 | Tính rồi ạ? Dạ, để cháu tính, tổng cộng ba trăm đồng. | 我說「算了」，不是算錢啦。 | Tôi nói "thôi vậy", không phải tính tiền. | 算了 là "thôi, bỏ đi". 算錢 mới là tính tiền.
-2 我想在這裡拍照，跟我媽媽一樣。可是，沒有時間了吧？ | Tôi muốn chụp ảnh ở đây, giống như mẹ tôi. Nhưng hết giờ rồi ha?
+2 我想在這裡拍照，跟我媽媽一樣。可是，沒有時間了吧？ | Tôi muốn chụp hình ở đây, giống như mẹ tôi. Nhưng hết giờ rồi ha?
 - 有時間！請站在門前面。 | Còn giờ ạ! Bác đứng trước cửa đi. | 這裡嗎？好，好。 | Đây à? Được, được.
 - 我請大家來這裡，您說故事給我們聽！ | Cháu mời mọi người tới đây, bác kể chuyện cho tụi cháu nghe! | 你們想聽嗎？真的嗎？ | Mọi người muốn nghe à? Thật không?
-- 對，沒有時間了，快走！ | Đúng ạ, hết giờ rồi, đi mau! | ……好，走吧。 | …Ừ, đi thôi. | Vẫn còn hai mươi phút. Một tấm ảnh chỉ mất một phút.
+- 對，沒有時間了，快走！ | Đúng ạ, hết giờ rồi, đi mau! | ……好，走吧。 | …Ừ, đi thôi. | Vẫn còn hai mươi phút. Một tấm hình chỉ mất một phút.
 3 行程表上沒有這一站吧？我不該耽誤你們。人老了，總以為全世界會停下來等自己的回憶。 | Trong lịch trình không có điểm này đúng không? Tôi không nên làm lỡ mọi người. Già rồi, cứ tưởng cả thế giới sẽ dừng lại chờ ký ức của mình.
 - 世界不會停，但是這班車會。來，看鏡頭。 | Thế giới không dừng, nhưng chuyến xe này thì có ạ. Nào, bác nhìn ống kính. | 這班車會……謝謝你，小姐。 | Chuyến xe này thì có… cảm ơn cô.
 - 行程表是死的，故事是活的。我想把這一站加進去。 | Lịch trình là chết, câu chuyện mới sống ạ. Cháu muốn thêm điểm này vào. | 加進去……那我得想想，從哪一年開始說。 | Thêm vào… vậy tôi phải nghĩ xem, kể từ năm nào.
 - 您放心，全世界都沒有在等您。 | Bác yên tâm, cả thế giới chẳng ai đợi bác đâu. | ……這樣說也沒錯啦。 | …Nói vậy cũng không sai. | Câu này phũ quá. Hãy cho ông thấy có người sẵn lòng chờ.
 
-@nfA mei | Xe buýt du lịch | Hai tấm ảnh cách nhau sáu mươi năm | Mỹ Mỹ chỉnh ánh sáng, bác tài giữ cánh cửa. Trong ảnh, ông Cát đứng đúng chỗ mẹ đã đứng. Lần đầu tiên trong ngày, Mỹ Mỹ không chụp tấm nào cho mình.
+@nfA mei | Xe buýt du lịch | Hai tấm hình cách nhau sáu mươi năm | Mỹ Mỹ chỉnh ánh sáng, bác tài giữ cánh cửa. Trong hình, ông Cát đứng đúng chỗ mẹ đã đứng. Lần đầu tiên trong ngày, Mỹ Mỹ không chụp tấm nào cho mình.
 ^ 7 12:40
 1 導遊，兩張放在一起了，你看！我……我不拍了，我要先哭一下。 | Hướng dẫn viên, ghép hai tấm lại rồi, em xem nè! Chị… chị không chụp nữa đâu, chị phải khóc một lát đã.
-2 你看，兩張照片一樣！好感動喔！ | Em xem, hai tấm ảnh giống nhau! Cảm động quá!
+2 你看，兩張照片一樣！好感動喔！ | Em xem, hai tấm hình giống nhau! Cảm động quá!
 3 我今天拍了三百張，只有這一張，不用修圖。 | Hôm nay chị chụp ba trăm tấm, chỉ có tấm này là không cần chỉnh sửa.
 @nfB tu | Trước căn nhà đá | Điểm dừng thứ sáu | Mười chín người ngồi trên bậc đá nghe ông Cát kể chuyện đào vàng. Từ tháng sau, lịch trình có thêm một dòng: "Nhà của bác Cát, 40 phút."
 ^ 7 13:10
@@ -168,7 +168,7 @@
 3 老實講，你們趕著採，外行人看不出來，我鼻子一聞就知道。八百，是看在老交情的份上。 | Nói thật, các cậu hái vội, người ngoài nghề không nhận ra chứ mũi tôi ngửi là biết. Tám trăm là nể tình quen lâu đó.
 - 您說得沒錯，是趕著採的。正因為這樣，今年數量少，別家也許一片都沒有。 | Ông nói đúng, là hái vội. Chính vì vậy năm nay hàng ít, nhà khác có khi không có lá nào. | ……結霜？今晚？你等等，我打個電話。 | …Sương muối? Tối nay? Khoan, để tôi gọi cú điện thoại.
 - 既然是老交情，您更不會讓阿公過不了年吧？ | Đã là chỗ quen lâu, ông càng không để ông cụ không có Tết chứ ạ? | 唉，你這張嘴。好啦，一千。 | Haizz, cái miệng cậu. Thôi được, một ngàn.
-- 您的鼻子真大，難怪聞得到。 | Mũi ông to thật, thảo nào ngửi được. | 我的鼻子是專業，不是大！ | Mũi tôi là chuyên nghiệp, không phải to! | Đang mặc cả thì đừng chọc ngoại hình. Hãy đưa lý do về hàng.
+- 您的鼻子真大，難怪聞得到。 | Mũi ông to thật, hèn chi ngửi được. | 我的鼻子是專業，不是大！ | Mũi tôi là chuyên nghiệp, không phải to! | Đang mặc cả thì đừng chọc ngoại hình. Hãy đưa lý do về hàng.
 
 @ng5 xu | Vườn trà trên núi | Đêm canh lửa. Có người muốn bỏ cuộc. | ok>ng6+2 ok>ng6 bad
 ~ Hai giờ sáng. Hai mươi đống lửa nhỏ giữa các luống trà. Tiểu Trà tắt điện thoại, lần đầu tiên không nói với khán giả.
@@ -183,7 +183,7 @@
 - 會，都會死。 | Có, chết hết. | 你怎麼這樣說…… | Sao anh lại nói vậy… | Người đang sợ cần được trấn an. Hãy nói 火還很大 hoặc 一起等.
 3 你知道嗎，我開直播是因為怕。怕阿公老了，沒人記得這座山。可是留言越多，我越覺得，沒有一個人真的在這裡。 | Anh biết không, em phát trực tiếp là vì sợ. Sợ ông già đi, chẳng ai nhớ ngọn núi này. Nhưng bình luận càng nhiều, em càng thấy chẳng có ai thật sự ở đây.
 - 今天晚上有。二十堆火，每一堆旁邊都有人。 | Tối nay thì có. Hai mươi đống lửa, đống nào cũng có người ngồi cạnh. | ……你說得對。我沒拍，可是我會記得。 | …Anh nói đúng. Em không quay, nhưng em sẽ nhớ.
-- 你把它拍下來，也許就有人想來了。我就是這樣來的。 | Em quay lại đi, biết đâu có người muốn tới. Anh cũng tới đây như vậy đó. | 真的？你是看我的影片來的？你怎麼不早說！ | Thật á? Anh xem video của em rồi mới tới? Sao không nói sớm!
+- 你把它拍下來，也許就有人想來了。我就是這樣來的。 | Em quay lại đi, biết đâu có người muốn tới. Anh cũng tới đây như vậy đó. | 真的？你是看我的影片來的？你怎麼不早說！ | Thật hả? Anh xem video của em rồi mới tới? Sao không nói sớm!
 - 直播沒有人看，可以改賣衣服。 | Phát trực tiếp không ai xem thì chuyển sang bán quần áo. | ……我們剛剛是在說這個嗎？ | …Mình vừa nói chuyện đó à? | Cô ấy đang nói nỗi cô đơn, không hỏi cách kiếm tiền.
 
 @ng6 xua | Vườn trà trên núi | Trời sáng. Ông hỏi bạn một câu cuối. | ok>ngA ok>ngB+2 bad
@@ -202,7 +202,7 @@
 - 留一斤不賣，每年第一泡，請所有動手的人一起喝。 | Giữ lại một cân không bán, mỗi năm ấm đầu tiên mời tất cả những người đã góp tay cùng uống ạ. | 寫下來，貼在門口。這是新規矩。 | Viết ra, dán ở cửa. Đây là lệ mới.
 - 規矩不能改，改了會被罰錢。 | Lệ không sửa được đâu ạ, sửa là bị phạt tiền. | 誰罰我？這座山是我種的。 | Ai phạt ông? Ngọn núi này ông trồng mà. | 規矩 ở đây là lệ trong nhà, chủ có quyền đổi. Ông muốn nghe ý kiến của bạn.
 
-@ngA xua | Hiên nhà cụ Hứa | Người ngồi uống trà | Tiểu Trà không phát trực tiếp. Cô chỉ chụp một tấm: ông cụ ngồi trên ghế tre, hai tay ôm chén, mắt nhắm. Tấm ảnh treo ở hiên, không đăng lên mạng.
+@ngA xua | Hiên nhà cụ Hứa | Người ngồi uống trà | Tiểu Trà không phát trực tiếp. Cô chỉ chụp một tấm: ông cụ ngồi trên ghế tre, hai tay ôm chén, mắt nhắm. Tấm hình treo ở hiên, không đăng lên mạng.
 ^ 4 7:00
 1 原來我種的茶，是這個味道。阿山，明年，你還在嗎？ | Hóa ra trà ông trồng có vị như vầy. Sơn, sang năm cháu còn ở đây không?
 2 真好喝。阿山，明年再來，好嗎？ | Ngon thật. Sơn, sang năm lại tới nha?
@@ -228,7 +228,7 @@
 - 我不想還書。 | Em không muốn trả sách. | 不是你還……是別人還。 | Không phải em trả… là người khác trả. | 還書 là trả sách. Bạn là người nhận sách ở quầy.
 3 噓……在這裡工作，耳朵比嘴巴重要。有些人來還書，其實是想找人說說話。 | Suỵt… làm việc ở đây, đôi tai quan trọng hơn cái miệng. Có người tới trả sách, thật ra là muốn tìm ai đó để trò chuyện.
 - 我明白了。先聽，再處理書。 | Em hiểu rồi ạ. Lắng nghe trước, rồi xử lý sách. | 你跟我想的一樣……坐吧，椅子會響，輕一點。 | Em nghĩ giống chị… ngồi đi, cái ghế hay kêu, nhẹ thôi.
-- 那遇到想說很久的人，該怎麼辦？ | Vậy gặp người muốn nói thật lâu thì làm sao ạ? | 倒杯水，帶他去後面的小房間……那裡可以大聲。 | Rót ly nước, đưa họ vào căn phòng nhỏ phía sau… trong đó nói to được.
+- 那遇到想說很久的人，該怎麼辦？ | Vậy gặp người muốn nói thật lâu thì làm sao ạ? | 倒杯水，帶他去後面的小房間……那裡可以大聲。 | Rót ly nước, đưa họ vào căn phòng nhỏ phía sau… trong đó nói lớn được.
 - 那我可能不適合，我的耳朵比較小，嘴巴比較大。 | Vậy chắc em không hợp rồi, tai em hơi nhỏ, miệng thì hơi to ạ. | 看得出來……噓。 | Nhìn là biết… suỵt. | 耳朵比嘴巴重要 nghĩa là nên nghe nhiều hơn nói.
 
 @nh2 qi | Thư viện | Cậu học sinh bực vì sách bị mượn mất. | ok>nh3 ok>nh3+2 bad
@@ -236,7 +236,7 @@
 1 傻眼……我要的那本書又被借走了。後天就考試了耶，我真的會謝。 | Cạn lời… cuốn em cần lại bị mượn mất rồi. Ngày mốt thi rồi đó, em xin cảm ơn luôn.
 - 我幫你查別的圖書館有沒有，一般一天就送到。 | Để chị tra xem thư viện khác có không, thường một ngày là chuyển tới. | 一天？那還來得及！神救援！ | Một ngày? Vậy thì kịp! Cứu tinh!
 - 有一本內容很像的，你要不要先看看？ | Có một cuốn nội dung rất giống, em xem tạm không? | 哦？這本有整理重點！賺到！ | Ồ? Cuốn này có tóm tắt ý chính! Hời quá!
-- 不客氣。 | Không có gì. | 不是啦，「我真的會謝」是很無言的意思。 | Không phải, "em xin cảm ơn luôn" là ý cạn lời ấy ạ. | 我真的會謝 là tiếng lóng: bó tay, cạn lời. Không phải lời cảm ơn thật.
+- 不客氣。 | Không có gì. | 不是啦，「我真的會謝」是很無言的意思。 | Không phải, "em xin cảm ơn luôn" là ý cạn lời đó ạ. | 我真的會謝 là tiếng lóng: bó tay, cạn lời. Không phải lời cảm ơn thật.
 2 那本書沒有了！我後天要考試！怎麼辦？ | Cuốn sách đó hết rồi! Ngày mốt em thi! Làm sao đây?
 - 別的圖書館有。明天會送來。 | Thư viện khác có. Mai sẽ chuyển tới. | 真的嗎？太好了！ | Thật ạ? Hay quá!
 - 這本也很好，你看看。 | Cuốn này cũng hay, em xem đi. | 這本有很多圖！謝謝！ | Cuốn này nhiều hình! Cảm ơn chị!
@@ -292,7 +292,7 @@
 3 她寫的是「給下一個讀者」，不是給我。內人一向如此，心裡裝著的，總是別人。 | Bà ấy viết là "gửi người đọc sau", không phải gửi tôi. Nhà tôi xưa nay vẫn vậy, trong lòng lúc nào cũng nghĩ cho người khác.
 - 可是三十年來，拿著這本書的人只有您。下一個讀者，就是您。 | Nhưng ba mươi năm nay, người cầm cuốn sách này chỉ có bác. Người đọc sau chính là bác ạ. | ……我從來沒有這樣想過。從來沒有。 | …Tôi chưa từng nghĩ như vậy. Chưa từng.
 - 她也許知道，還書的人一定會先看到。 | Có lẽ bà biết, người trả sách chắc chắn sẽ thấy trước ạ. | 她連這個都算到了嗎？……像她。 | Bà ấy tính được cả chuyện này sao? …Đúng là bà ấy.
-- 對，上面寫得很清楚，不是給您的，請您還給我們。 | Đúng ạ, trên này ghi rất rõ, không phải gửi bác, xin bác trả lại cho chúng cháu. | ……好。應該的。 | …Dạ. Phải vậy thôi. | Đúng quy định nhưng quá lạnh lùng. Hãy giúp ông thấy lá thư cũng dành cho ông.
+- 對，上面寫得很清楚，不是給您的，請您還給我們。 | Đúng ạ, trên này ghi rất rõ, không phải gửi bác, xin bác trả lại cho tụi cháu. | ……好。應該的。 | …Dạ. Phải vậy thôi. | Đúng quy định nhưng quá lạnh lùng. Hãy giúp ông thấy lá thư cũng dành cho ông.
 
 @nh6 tang | Phòng nhỏ phía sau | Đọc xong thư. Làm gì tiếp? | ok>nhA ok>nhB+2 bad
 ~ Trong thư chỉ có ba dòng: "Tôi đọc tới đây thì phải đi. Ai đọc sau, xin cho tôi biết kết thúc. Nếu là anh Đường thì nhớ mặc ấm."
@@ -306,14 +306,14 @@
 - 您再借一次，回家慢慢看吧。 | Bác mượn lại lần nữa, về nhà đọc từ từ ạ. | 可以再借？好，我再借。 | Được mượn nữa à? Vậy tôi mượn tiếp.
 - 最後大家都回家了。 | Cuối cùng mọi người đều về nhà ạ. | 你看過了嗎？還是亂說的？ | Cô đọc rồi à? Hay nói bừa? | Chưa đọc thì đừng bịa kết thúc.
 3 「如果是老唐，記得穿暖一點。」……她要走的人，還在擔心我冷。小姐，我該怎麼回報這樣的人？ | "Nếu là anh Đường thì nhớ mặc ấm." …Người sắp đi mà còn lo tôi lạnh. Cô ơi, tôi phải đáp lại một người như vậy thế nào đây?
-- 完成她沒做完的事。剩下的八十頁，我們今天一起讀完。 | Làm nốt việc bà còn dang dở ạ. Tám mươi trang còn lại, hôm nay mình cùng đọc hết. | 一起……好。從一百一十七頁，開始。 | Cùng nhau… được. Từ trang một trăm mười bảy, bắt đầu.
+- 完成她沒做完的事。剩下的八十頁，我們今天一起讀完。 | Làm cho xong việc bà còn dang dở ạ. Tám mươi trang còn lại, hôm nay mình cùng đọc hết. | 一起……好。從一百一十七頁，開始。 | Cùng nhau… được. Từ trang một trăm mười bảy, bắt đầu.
 - 把結局寫給她，也寫給下一個讀者。讓這封信繼續走下去。 | Viết kết thúc cho bà, và cho cả người đọc sau. Để lá thư này đi tiếp ạ. | 繼續走下去……她會喜歡這個主意。 | Đi tiếp… bà ấy sẽ thích ý này.
 - 回報？要填表格，一式三份。 | Báo cáo ạ? Phải điền biểu mẫu, ba bản. | 我說的……不是公文。 | Ý tôi… không phải công văn. | 回報 ở đây là đền đáp tình cảm, không phải báo cáo lên cấp trên.
 
 @nhA wenx | Thư viện | Trang cuối cùng | Bảy giờ tối, thư viện đóng cửa nhưng đèn phòng nhỏ còn sáng. Cậu học sinh cũng ngồi lại, đọc thay bạn khi bạn khản giọng.
 ^ 2 19:20
-1 噓……今天，不用小聲。最後一頁了，大聲念出來，讓她也聽到。 | Suỵt… hôm nay không cần nói nhỏ. Trang cuối rồi, đọc to lên, để bà ấy cũng nghe thấy.
-2 今天可以大聲念。大家都在聽。 | Hôm nay được đọc to. Mọi người đều đang nghe.
+1 噓……今天，不用小聲。最後一頁了，大聲念出來，讓她也聽到。 | Suỵt… hôm nay không cần nói nhỏ. Trang cuối rồi, đọc lớn lên, để bà ấy cũng nghe thấy.
+2 今天可以大聲念。大家都在聽。 | Hôm nay được đọc lớn. Mọi người đều đang nghe.
 3 我在這裡說了二十年的「噓」。今天第一次覺得，安靜，是為了讓這樣的聲音被聽見。 | Chị nói "suỵt" ở đây hai mươi năm. Hôm nay lần đầu thấy, yên lặng là để những giọng nói như vầy được nghe thấy.
 @nhB qi | Thư viện | Người đọc sau | Hai tuần sau, cuốn sách trở lại kệ, bên trong có hai phong thư. Phiếu mượn có thêm một cái tên mới: Tiểu Tề.
 ^ 3 16:00
@@ -356,11 +356,11 @@
 @ni3 xia | Góc nghỉ | Ngôi sao ngồi một mình. Chọn cách bắt chuyện. | ok>ni4 ok>ni5+2 bad
 ~ Giờ nghỉ. Cô diễn viên nổi tiếng ngồi sau tấm phông, tay cầm kịch bản, mắt đỏ mà không phải do hóa trang.
 ^ 1 10:00
-1 不要拍照，不簽名，謝謝。……你站在那裡做什麼？ | Đừng chụp ảnh, không ký tên, cảm ơn. …Anh đứng đó làm gì?
+1 不要拍照，不簽名，謝謝。……你站在那裡做什麼？ | Đừng chụp hình, không ký tên, cảm ơn. …Anh đứng đó làm gì?
 - 不好意思，我只是來拿水。您要一瓶嗎？ | Xin lỗi, tôi chỉ tới lấy nước. Chị uống một chai không? | ……好。謝謝。放那邊就可以了。 | …Dạ. Cảm ơn. Để đó là được.
 - 您剛剛那場哭戲，我差點忘了自己是路人。 | Cảnh khóc vừa rồi của chị, tôi suýt quên mình là người đi đường. | 你就是那個一直笑的四十七號？ | Anh là số bốn mươi bảy cứ cười suốt đó hả?
 - 不簽名也沒關係，請您在這裡寫名字就好。 | Không ký tên cũng không sao, chị viết cái tên vào đây là được. | 那不就是簽名嗎？ | Vậy chẳng phải là ký tên à? | 簽名 chính là viết tên mình tặng người hâm mộ. Cô ấy đã từ chối.
-2 你要什麼？我現在不拍照。 | Anh cần gì? Bây giờ tôi không chụp ảnh.
+2 你要什麼？我現在不拍照。 | Anh cần gì? Bây giờ tôi không chụp hình.
 - 沒事，我來拿水。您也喝一點吧。 | Không có gì, tôi tới lấy nước. Chị cũng uống một chút đi. | ……謝謝。 | …Cảm ơn.
 - 您哭得真好，我很感動。 | Chị khóc hay quá, tôi cảm động lắm. | 你是四十七號，對不對？ | Anh là số bốn mươi bảy đúng không?
 - 我要一杯咖啡。 | Cho tôi một ly cà phê. | 我不是店員。 | Tôi không phải nhân viên quán. | 你要什麼 ở đây là "anh cần gì ở tôi", không phải hỏi gọi món.
@@ -434,13 +434,13 @@
 1 唷，新來的喔？賣麵包？這條街的人早上都吃蔥油餅啦，我賣二十年了。 | Ồ, người mới à? Bán bánh mì? Người phố này sáng ra toàn ăn bánh hành thôi, tôi bán hai mươi năm rồi.
 - 阿姨早，我是阿月，第一天來，請多多指教。 | Cháu chào cô, cháu là Nguyệt, ngày đầu tới, mong cô chỉ bảo ạ. | 嘴巴很甜嘛。車子不要超過那條線喔。 | Miệng ngọt đó. Xe đừng lấn qua vạch kia nha.
 - 二十年！那一定很好吃，我先買一份。 | Hai mươi năm! Vậy chắc ngon lắm, cháu mua một phần trước ạ. | 哼……加蛋啦，不加蛋怎麼會好吃。 | Hừ… thêm trứng vào, không trứng thì ngon sao được.
-- 可是蔥油餅很油，每天早上吃，不太健康吧。 | Nhưng bánh hành nhiều dầu, sáng nào cũng ăn thì không tốt cho sức khỏe đâu ạ. | 你說什麼？你再說一次！ | Cô nói gì? Nói lại xem nào! | Ngày đầu đừng chê hàng của hàng xóm. Hãy chào hỏi: 請多多指教.
+- 可是蔥油餅很油，每天早上吃，不太健康吧。 | Nhưng bánh hành nhiều dầu, sáng nào cũng ăn thì không tốt cho sức khỏe đâu ạ. | 你說什麼？你再說一次！ | Cô nói gì? Nói lại coi! | Ngày đầu đừng chê hàng của hàng xóm. Hãy chào hỏi: 請多多指教.
 2 你是新來的？你賣什麼？ | Cô mới tới à? Cô bán gì?
 - 阿姨好！我賣越南麵包。 | Chào cô ạ! Cháu bán bánh mì Việt Nam. | 越南的喔？我賣蔥油餅啦。 | Của Việt Nam à? Tôi bán bánh hành.
 - 阿姨好！您的蔥油餅好香！ | Chào cô ạ! Bánh hành của cô thơm quá! | 當然香啊！要不要吃一個？ | Đương nhiên là thơm! Ăn một cái không?
 - 我不賣。 | Cháu không bán ạ. | 不賣？那你來做什麼？ | Không bán? Vậy cô tới làm gì? | 你賣什麼 hỏi bạn bán món gì: 我賣越南麵包.
 3 十二號啊……上一個賣鬆餅的，撐了三個月；再上一個賣果汁的，兩個禮拜。我沒有別的意思，提醒你一下而已。 | Ô mười hai à… người trước bán bánh quế trụ ba tháng; người trước nữa bán nước ép, hai tuần. Tôi không có ý gì đâu, nhắc cô một câu thôi.
-- 謝謝您提醒。請問他們是哪裡沒做好？我想學一學。 | Cảm ơn cô đã nhắc ạ. Cho cháu hỏi họ chưa làm tốt chỗ nào? Cháu muốn học hỏi. | ……他們啊，都不跟人打招呼。你至少會問。 | …Họ ấy à, chẳng chào hỏi ai cả. Cô ít ra còn biết hỏi.
+- 謝謝您提醒。請問他們是哪裡沒做好？我想學一學。 | Cảm ơn cô đã nhắc ạ. Cho cháu hỏi họ chưa làm tốt chỗ nào? Cháu muốn học hỏi. | ……他們啊，都不跟人打招呼。你至少會問。 | …Họ hả, chẳng chào hỏi ai cả. Cô ít ra còn biết hỏi.
 - 那我先跟您約好，三個月後，我請您吃麵包。 | Vậy cháu hẹn trước với cô, ba tháng nữa cháu mời cô ăn bánh mì. | 哼，口氣不小。我等著看。 | Hừ, nói nghe lớn lối dữ. Để tôi chờ coi.
 - 沒有別的意思？那是什麼意思？ | Không có ý gì khác? Vậy là ý gì? | 哎，你這個人很會抓話耶。 | Ơ, cô này hay bắt bẻ ha. | Hỏi vặn như vậy dễ gây gổ. Cứ cảm ơn lời nhắc, dù có hơi châm chọc.
 
@@ -449,7 +449,7 @@
 ^ 6 8:00
 1 老闆，這是越南麵包？裡面有什麼？會辣嗎？ | Chủ quán ơi, đây là bánh mì Việt Nam ạ? Bên trong có gì? Có cay không?
 - 有肉、蛋和醃蘿蔔。辣椒可以不加。 | Có thịt, trứng và củ cải muối. Ớt thì không cho cũng được. | 那我要小辣！看起來超讚！ | Vậy cho em cay ít! Nhìn đỉnh quá!
-- 您是我第一位客人，我幫您多加一份蛋！ | Bạn là khách đầu tiên của mình, mình thêm cho bạn một phần trứng! | 第一位？我好幸運！我要拍照！ | Đầu tiên ạ? Em may mắn quá! Em phải chụp ảnh!
+- 您是我第一位客人，我幫您多加一份蛋！ | Bạn là khách đầu tiên của mình, mình thêm cho bạn một phần trứng! | 第一位？我好幸運！我要拍照！ | Đầu tiên ạ? Em may mắn quá! Em phải chụp hình!
 - 現在裡面只有我一個人，不會辣。 | Bây giờ bên trong chỉ có mình tôi, không cay. | 哈哈，我問麵包裡面啦！ | Ha ha, em hỏi trong bánh mì mà! | 裡面有什麼 hỏi nhân bánh có gì.
 2 這個是什麼？多少錢？ | Cái này là gì? Bao nhiêu tiền?
 - 越南麵包，一個六十塊。 | Bánh mì Việt Nam, sáu mươi đồng một ổ. | 我要一個！不要辣！ | Cho em một ổ! Không cay!
@@ -478,7 +478,7 @@
 
 @nj4 ju | Chợ sáng phố Nguyệt Hà | Khách trong hàng góp ý. | ok>nj6 ok>nj6+2 bad
 ^ 6 10:15
-1 老闆，我朋友看到照片都要來耶！可是這樣排，隔壁阿姨的臉好可怕。 | Chủ quán ơi, bạn em xem ảnh xong đều đòi tới! Nhưng xếp hàng như vầy, mặt cô bên cạnh đáng sợ quá.
+1 老闆，我朋友看到照片都要來耶！可是這樣排，隔壁阿姨的臉好可怕。 | Chủ quán ơi, bạn em xem hình xong đều đòi tới! Nhưng xếp hàng như vầy, mặt cô bên cạnh đáng sợ quá.
 - 可以幫我一個忙嗎？請大家沿著牆排。 | Giúp mình một việc được không? Nhờ mọi người xếp dọc theo tường nha. | 沒問題！大家！跟我來！靠牆站！ | Không vấn đề gì! Mọi người ơi! Theo em! Đứng sát tường!
 - 等的時候，可以先吃隔壁的蔥油餅，很好吃喔。 | Trong lúc đợi, mọi người ăn thử bánh hành bên cạnh trước đi, ngon lắm. | 對耶！鹹的配鹹的，好吃到哭！ | Đúng ha! Mặn ăn kèm mặn, ngon phát khóc!
 - 臉怎麼了？那請她快點去看醫生吧。 | Mặt cô ấy bị sao à? Vậy bảo cô ấy mau đi khám đi. | 不是生病，是生氣啦！ | Không phải bệnh, là đang giận! | 臉好可怕 ở đây là mặt đang giận dữ.

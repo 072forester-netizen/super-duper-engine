@@ -8,7 +8,7 @@ V('s1', 'B2', ('哎唷，這麼晚了，外頭又是風又是雨的，你怎麼�
   ('我是明安，已經付過訂金了，麻煩直接帶我去房間。', 'Tôi là Minh An, đã trả tiền cọc rồi, phiền dẫn tôi thẳng lên phòng.', '哎唷，先別急啦，進來擦乾再說嘛。', 'Ui cha, đừng vội, vào lau khô đã rồi nói.', 'Có 麻煩 nhưng cả câu vẫn như ra lệnh. Nên chào 您好 và xin lỗi vì tới trễ.'),
   ('我想買您的房子，請問怎麼賣？', 'Tôi muốn mua nhà của cô, bán thế nào ạ?', '哎唷，阿姨是租房子給人，不是賣房子啦！', 'Ui cha, cô cho thuê nhà chứ có bán nhà đâu!', '租 là thuê hoặc cho thuê, 買 là mua, 賣 là bán.')])
 V('s2', 'A2', ('是明安啊！你吃飯了嗎？', 'Minh An đó hả! Cháu ăn cơm chưa?'), [
-  ('還沒，我剛到。', 'Dạ chưa, cháu vừa tới.', '還沒吃？那怎麼可以！前面的咖啡館有熱湯，快去喝！', 'Chưa ăn á? Sao vậy được! Quán cà phê phía trước có canh nóng, đi uống mau!'),
+  ('還沒，我剛到。', 'Dạ chưa, cháu vừa tới.', '還沒吃？那怎麼可以！前面的咖啡館有熱湯，快去喝！', 'Chưa ăn hả? Sao vậy được! Quán cà phê phía trước có canh nóng, đi uống mau!'),
   ('吃了，謝謝阿姨。', 'Cháu ăn rồi, cảm ơn cô.', '那很好。前面有咖啡館，老闆人很好。', 'Vậy thì tốt. Phía trước có quán cà phê, ông chủ tốt lắm.'),
   ('為什麼問我吃飯？', 'Sao lại hỏi tôi ăn cơm?', '哎唷，阿姨是關心你！', 'Ui cha, cô quan tâm cháu mà!')])
 V('s2', 'B2', ('哎唷，原來是明安啊！我還以為你今天不來了呢。飛了這麼久，肚子一定餓扁了吧？', 'Ui cha, hóa ra là Minh An! Cô cứ tưởng hôm nay cháu không tới nữa. Bay lâu vậy, chắc bụng đói lép rồi?'), [
@@ -69,7 +69,7 @@ V('s10', 'A2', ('……這本筆記本，在哪裡找到的？', '…Cuốn sổ
   ('這是我的。', 'Cái này của cháu.', '是嗎？這不是你的名字。', 'Vậy à? Đây đâu phải tên cháu.', 'Ông hỏi tìm thấy ở đâu. Nói dối ở đây làm ông mất lòng tin.'),
   ('我在越南。', 'Cháu ở Việt Nam.', '我問的是筆記本。', 'Chú hỏi cuốn sổ.', '在哪裡找到的 hỏi nơi tìm thấy cuốn sổ. Đáp 在我的房間.')])
 V('s10', 'B2', ('……等等。這本筆記本，怎麼會在你手上？', '…Khoan. Cuốn sổ này, sao lại ở trong tay cháu?'), [
-  ('是在房間抽屜旁邊的桌上發現的，我今天才剛搬進去。', 'Cháu thấy trên bàn cạnh ngăn kéo trong phòng, hôm nay cháu mới dọn vào.', '……那間房。難怪。', '…Căn phòng đó. Thảo nào.'),
+  ('是在房間抽屜旁邊的桌上發現的，我今天才剛搬進去。', 'Cháu thấy trên bàn cạnh ngăn kéo trong phòng, hôm nay cháu mới dọn vào.', '……那間房。難怪。', '…Căn phòng đó. Hèn chi.'),
   ('這是我的私人物品，不方便回答。', 'Đây là đồ riêng của cháu, không tiện trả lời.', '是嗎。那上面的字，你唸給我聽。', 'Vậy à. Vậy chữ trên đó, cháu đọc cho chú nghe.', 'Ông nhận ra nét chữ rồi. Nói dối làm ông mất lòng tin, nên kể thật mình tìm thấy ở đâu.'),
   ('因為我的手比較大，拿得住。', 'Vì tay cháu to hơn nên cầm được.', '……我問的是，你從哪裡得到的。', '…Chú hỏi là, cháu có được nó từ đâu.', '怎麼會在你手上 là "sao lại tới tay cháu", hỏi nguồn gốc chứ không hỏi bàn tay.')])
 V('s11', 'A2', ('這是小蓮寫的。每個星期五，有一位老先生在這裡等她。', 'Cái này Tiểu Liên viết. Thứ Sáu nào cũng có một ông cụ ở đây chờ cô ấy.'), [
@@ -81,7 +81,7 @@ V('s11', 'B2', ('小蓮的字，我不會認錯。五年來，每個星期五，
   ('兩個杯子……難道另一個是留給小蓮的？', 'Hai cái tách… lẽ nào cái kia để dành cho Tiểu Liên?', '他從來沒說。但是，大家都知道。', 'Ông ấy chưa từng nói. Nhưng ai cũng biết.'),
   ('一個人用兩個杯子，不是很浪費嗎？', 'Một người dùng hai cái tách, chẳng phải phí sao ạ?', '……那個杯子，不是用來喝的。', '…Cái tách đó không phải để uống.', 'Chiếc tách thừa là để dành cho người vắng mặt. Hỏi về phí phạm là bỏ lỡ ý ông muốn nói.')])
 V('s12', 'A2', ('年輕人啊……你說的是小蓮嗎？', 'Cháu à… cháu nói Tiểu Liên phải không?'), [
-  ('爺爺，這是小蓮的筆記本，給您看。', 'Ông ơi, đây là sổ của Tiểu Liên, cháu đưa ông xem.', '小蓮的……讓爺爺看看。', 'Của Tiểu Liên… cho ông xem nào.'),
+  ('爺爺，這是小蓮的筆記本，給您看。', 'Ông ơi, đây là sổ của Tiểu Liên, cháu đưa ông xem.', '小蓮的……讓爺爺看看。', 'Của Tiểu Liên… cho ông coi.'),
   ('對不起，我還不知道。我想再問問。', 'Xin lỗi ông, cháu chưa biết. Cháu muốn hỏi thêm.', '好……好，慢慢來。', 'Được… được, cứ từ từ.'),
   ('不是，您聽錯了。', 'Không phải, ông nghe nhầm rồi.', '是嗎……可是，爺爺聽得很清楚啊。', 'Vậy à… nhưng ông nghe rõ lắm mà.', '聽錯 là nghe nhầm. Ông không nhầm, ông đã nghe thấy cái tên đó.')])
 V('s12', 'B2', ('年輕人啊……爺爺耳朵不中用了，可是剛才那個名字，我不會聽錯……你認識小蓮？', 'Cháu à… tai ông không còn dùng được mấy, nhưng cái tên vừa rồi, ông không nghe nhầm được… cháu quen Tiểu Liên?'), [
@@ -131,13 +131,13 @@ V('p5', 'A2', ('這本筆記本很舊！是你的嗎？', 'Cuốn sổ này cũ 
   ('不是，是以前住那裡的人的。我想找她。', 'Không, của người từng ở đó. Mình muốn tìm cô ấy.', '真的嗎？我幫你！', 'Thật à? Mình giúp bạn!'),
   ('不要問！', 'Đừng hỏi!', '喔……好。', 'Ồ… được.', '不要問 rất gắt. Chưa muốn kể thì nói 對不起，現在不方便說.'),
   ('對，我很舊。', 'Đúng, mình cũ lắm.', '哈哈，我是說筆記本很舊！', 'Ha ha, mình nói cuốn sổ cũ mà!', '舊 là cũ, dùng cho đồ vật. Câu hỏi là cuốn sổ có phải của bạn không.')],
-  alt=('這張照片是誰的筆記本？', 'Tấm ảnh này là sổ của ai vậy?'))
+  alt=('這張照片是誰的筆記本？', 'Tấm hình này là sổ của ai vậy?'))
 V('p5', 'B2', ('欸，這本筆記本很有年代感耶，該不會是什麼藏寶圖吧？', 'Ê, cuốn sổ này đậm mùi thời gian ghê, không lẽ là bản đồ kho báu gì đó?'), [
   ('比藏寶圖還珍貴。是之前的房客留下的，我想物歸原主。', 'Quý hơn bản đồ kho báu. Là khách trọ trước để lại, mình muốn trả về cho chủ cũ.', '哇塞，這劇情我可以！算我一份！', 'Trời, cốt truyện này mình duyệt! Cho mình tham gia với!'),
   ('這是別人的隱私，你少管閒事。', 'Đây là chuyện riêng của người khác, bạn bớt lo chuyện bao đồng đi.', '喔，OK……我只是好奇而已啦。', 'Ồ, OK… mình chỉ tò mò thôi.', '少管閒事 rất nặng lời. Muốn giữ kín thì nói 這是別人的東西，我不太方便說.'),
   ('對，裡面有地圖，可是沒有寶。', 'Đúng, bên trong có bản đồ, nhưng không có báu.', '真的假的？我看看……沒有啊，都是字耶！', 'Thật hay đùa? Cho mình xem… đâu có, toàn chữ mà!', '藏寶圖 chỉ là lời đùa vì cuốn sổ trông cũ. Hãy nói cuốn sổ là của ai.')],
-  alt=('欸，你手機桌布這本筆記本很有故事喔，誰的啊？', 'Ê, cuốn sổ trong ảnh nền điện thoại của bạn có vẻ nhiều chuyện lắm, của ai vậy?'))
-V('p6', 'A2', ('你看！這裡寫「台南的書店」！', 'Nhìn này! Ở đây viết "tiệm sách ở Đài Nam"!'), [
+  alt=('欸，你手機桌布這本筆記本很有故事喔，誰的啊？', 'Ê, cuốn sổ trong hình nền điện thoại của bạn có vẻ nhiều chuyện lắm, của ai vậy?'))
+V('p6', 'A2', ('你看！這裡寫「台南的書店」！', 'Nhìn nè! Ở đây viết "tiệm sách ở Đài Nam"!'), [
   ('你可以幫我找書店的電話嗎？', 'Bạn tìm giúp mình số điện thoại tiệm sách được không?', '好，等一下……有了！你打吧！', 'Được, chờ chút… có rồi! Bạn gọi đi!'),
   ('我要怎麼做？', 'Mình phải làm sao?', '先打電話問問看！', 'Gọi điện hỏi thử trước đã!'),
   ('台南在哪一國？', 'Đài Nam ở nước nào?', '蛤？台南在台灣啊！在南部！', 'Hả? Đài Nam ở Đài Loan mà! Ở miền Nam!', '台南 là thành phố ở miền Nam Đài Loan. Việc cần làm là tìm cách liên lạc với tiệm sách.')])
@@ -347,7 +347,7 @@ V('t7', 'B2', ('……爸。對不起，路上，耽擱了五年。', '…Ba. Co
   ('五年都塞在路上？交通也太差了吧。', 'Kẹt đường tận năm năm? Giao thông tệ quá vậy.', '……呵。是啊，塞了好久。', '…Hì. Ừ, kẹt lâu lắm.', '路上耽擱了五年 là cách nói thay cho năm năm xa nhà. Đùa lúc này dễ phá vỡ khoảnh khắc.')])
 V('t8', 'A2', ('這個杯子等了你五年。咖啡冷了，可是你回來了。', 'Cái tách này chờ con năm năm. Cà phê nguội rồi, nhưng con đã về.'), [
   ('我去買兩杯熱的！', 'Cháu đi mua hai ly nóng!', '好，好……要熱的。', 'Được, được… lấy loại nóng.'),
-  ('爺爺，我幫你們照一張相，好嗎？', 'Ông ơi, cháu chụp cho hai người một tấm nha?', '照相……好啊，好啊。', 'Chụp ảnh… được chứ, được chứ.'),
+  ('爺爺，我幫你們照一張相，好嗎？', 'Ông ơi, cháu chụp cho hai người một tấm nha?', '照相……好啊，好啊。', 'Chụp hình… được chứ, được chứ.'),
   ('冷咖啡也很好喝。', 'Cà phê nguội cũng ngon mà.', '呵呵……爺爺說的，不是咖啡。', 'Hà hà… điều ông nói không phải là cà phê.', 'Ông mượn ly cà phê nguội để nói về năm năm chờ đợi.')])
 V('t8', 'B2', ('你瞧，這個杯子空了五年，灰塵我天天擦。咖啡冷了可以再泡，人回來了……就什麼都好。', 'Con xem, cái tách này trống năm năm, bụi ngày nào ba cũng lau. Cà phê nguội thì pha lại được, người đã về… là gì cũng tốt.'), [
   ('那這一次，換我請老闆泡兩杯，都要熱的。', 'Vậy lần này, để cháu nhờ ông chủ pha hai ly, đều nóng cả.', '兩杯……好多年，沒聽過這兩個字了。', 'Hai ly… nhiều năm rồi, ông chưa nghe lại hai chữ ấy.'),
@@ -356,4 +356,4 @@ V('t8', 'B2', ('你瞧，這個杯子空了五年，灰塵我天天擦。咖啡�
 V('eM', 'A2', ('兩杯熱咖啡。……不用錢。', 'Hai ly cà phê nóng. …Không lấy tiền.'))
 V('eM', 'B2', ('兩杯熱美式。……這一桌，永遠不收錢。', 'Hai ly Americano nóng. …Bàn này, mãi mãi không lấy tiền.'))
 V('eN', 'A2', ('好啊，好啊……孩子，你也來一起照。', 'Được chứ, được chứ… cháu à, cháu cũng vào chụp cùng.'))
-V('eN', 'B2', ('好啊，好啊……孩子，你也過來。少了你，這張照片就不完整了。', 'Được chứ, được chứ… cháu à, cháu cũng lại đây. Thiếu cháu, tấm ảnh này không trọn vẹn.'))
+V('eN', 'B2', ('好啊，好啊……孩子，你也過來。少了你，這張照片就不完整了。', 'Được chứ, được chứ… cháu à, cháu cũng lại đây. Thiếu cháu, tấm hình này không trọn vẹn.'))

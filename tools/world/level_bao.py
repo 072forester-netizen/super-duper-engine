@@ -167,11 +167,11 @@ V('c9', 'B2', ('救命，都八點半了，整層樓只剩你這盞燈還亮著�
   ('求之不得！你就假裝是總經理，看不懂的地方儘管挑。', 'Cầu còn không được! Cậu cứ giả làm tổng giám đốc, chỗ nào không hiểu cứ bắt bẻ.', '咳咳……第三頁，字多到像便當裡的飯，菜呢？重點呢？', 'E hèm… trang ba, chữ nhiều như cơm trong hộp, thức ăn đâu? Trọng điểm đâu?'),
   ('心領了，只剩結論沒寫，你早點回去休息。', 'Mình xin nhận tấm lòng, chỉ còn phần kết luận, cậu về nghỉ sớm đi.', '好吧，抽屜裡的泡麵隨你拿，別把自己累垮喔！', 'Thôi được, mì gói trong ngăn kéo cứ lấy, đừng để kiệt sức nha!'),
   ('錯字會跑嗎？為什麼要抓？', 'Chữ sai biết chạy à? Sao phải bắt?', '哈哈哈，你加班加到傻了啦！', 'Ha ha ha, cậu tăng ca tới ngốc luôn rồi!', '抓錯字 = tìm lỗi chính tả. 抓 (bắt) ở đây là nghĩa bóng.')])
-V('c10', 'A2', ('你還在。……這張照片，是誰給你的？', 'Cậu vẫn ở đây. …Tấm ảnh này, ai đưa cậu?'), [
+V('c10', 'A2', ('你還在。……這張照片，是誰給你的？', 'Cậu vẫn ở đây. …Tấm hình này, ai đưa cậu?'), [
   ('是周老闆給我的。這個年輕人，是您嗎？', 'Là ông chủ Chu đưa tôi ạ. Người trẻ này là ông phải không?', '……你看出來了。', '…Cậu nhận ra rồi.'),
   ('是那條街的人給我的。要拿掉嗎？', 'Là người ở con phố đó đưa tôi ạ. Có cần bỏ đi không?', '……不用。', '…Không cần.'),
   ('我不知道，網路上找的。', 'Tôi không biết, tìm trên mạng ạ.', '不知道？報告裡，不可以寫「不知道」。', 'Không biết? Trong báo cáo, không được viết "không biết".', 'Trong công việc phải nêu nguồn rõ ràng: 是周老闆給我的.')])
-V('c10', 'B2', ('這麼晚了，你還沒走。……第一頁這張老照片，月河咖啡館，十五年前。你是從哪裡弄來的？', 'Trễ vầy rồi mà cậu vẫn chưa về. …Tấm ảnh cũ ở trang đầu này, quán Nguyệt Hà, mười lăm năm trước. Cậu kiếm đâu ra?'), [
+V('c10', 'B2', ('這麼晚了，你還沒走。……第一頁這張老照片，月河咖啡館，十五年前。你是從哪裡弄來的？', 'Trễ vầy rồi mà cậu vẫn chưa về. …Tấm hình cũ ở trang đầu này, quán Nguyệt Hà, mười lăm năm trước. Cậu kiếm đâu ra?'), [
   ('周老闆珍藏的，借我掃描。角落裡埋頭看書的那位，跟您很像。', 'Ông chủ Chu cất giữ, cho tôi mượn quét lại. Người cắm cúi đọc sách ở góc rất giống ông.', '……他居然，還留著。', '…Ông ấy vậy mà vẫn còn giữ.'),
   ('是當地居民提供的，我有取得同意。您若覺得不妥，我馬上換掉。', 'Do cư dân ở đó cung cấp, tôi đã xin phép. Nếu ông thấy không ổn, tôi thay ngay.', '……沒有不妥。', '…Không có gì không ổn.'),
   ('網路上抓的，反正沒人會注意。', 'Lấy trên mạng, dù gì cũng chẳng ai để ý.', '我注意到了。來源不明的資料，不該出現在報告裡。', 'Tôi để ý đó. Tư liệu không rõ nguồn không nên có trong báo cáo.', '來源不明 = không rõ nguồn gốc. 反正沒人會注意 cho thấy thái độ cẩu thả.')])
@@ -216,12 +216,12 @@ V('d5', 'A2', ('不好意思，我也想說一句。這條街，我也很熟。'
   ('謝謝經理。請您說給大家聽。', 'Cảm ơn trưởng phòng. Mời ông kể cho mọi người nghe ạ.', '好。所以，我覺得阿寶說得對。', 'Được. Vì vậy, tôi thấy A Bảo nói đúng.'),
   ('謝謝經理。我們看第四頁。', 'Cảm ơn trưởng phòng. Ta xem trang bốn ạ.', '請。', 'Mời.'),
   ('經理，請等一下，我還沒說完。', 'Trưởng phòng, xin chờ đã, tôi chưa nói xong.', '……我知道。我是在幫你。', '…Tôi biết. Tôi đang giúp cậu.', 'Ông đang nói đỡ cho bạn. Đón bằng 謝謝經理 rồi nói tiếp.')],
-  alt=('不好意思，我也想說一句。第一張照片裡的年輕人，就是我。', 'Xin lỗi, tôi cũng muốn nói một câu. Người trẻ trong tấm ảnh đầu tiên chính là tôi.'))
+  alt=('不好意思，我也想說一句。第一張照片裡的年輕人，就是我。', 'Xin lỗi, tôi cũng muốn nói một câu. Người trẻ trong tấm hình đầu tiên chính là tôi.'))
 V('d5', 'B2', ('總經理，容我補充一點。月河街對我來說，不只是一個案子，我在那裡度過了人生中最難熬的一段日子。', 'Tổng giám đốc, cho phép tôi bổ sung một điểm. Phố Nguyệt Hà với tôi không chỉ là một dự án, tôi đã sống quãng ngày khó khăn nhất đời mình ở đó.'), [
   ('感謝經理現身說法，這正是數據無法呈現的價值。', 'Cảm ơn trưởng phòng đã lấy chính mình làm dẫn chứng, đây đúng là giá trị số liệu không thể hiện được.', '沒錯。因此，我以個人的名義支持這個方案。', 'Đúng vậy. Vì vậy, tôi lấy danh nghĩa cá nhân ủng hộ phương án này.'),
   ('謝謝經理。接下來的第四頁，正好呼應您剛才說的。', 'Cảm ơn trưởng phòng. Trang bốn tiếp theo vừa khớp với điều ông vừa nói.', '請繼續。', 'Mời tiếp tục.'),
   ('經理，私事可以等開完會再說嗎？', 'Trưởng phòng, chuyện riêng để họp xong hãy nói được không ạ?', '……我是在替你說話。', '…Tôi đang nói đỡ cho cậu.', 'Lời kể ấy là chứng cứ mạnh cho đề xuất của bạn. 現身說法 = lấy chuyện thật của mình để thuyết phục.')],
-  alt=('總經理，容我補充一點。第一頁那張照片，坐在角落埋頭苦讀的年輕人，就是我本人。', 'Tổng giám đốc, cho phép tôi bổ sung một điểm. Tấm ảnh ở trang đầu, người trẻ ngồi góc cắm cúi học chính là tôi.'))
+  alt=('總經理，容我補充一點。第一頁那張照片，坐在角落埋頭苦讀的年輕人，就是我本人。', 'Tổng giám đốc, cho phép tôi bổ sung một điểm. Tấm hình ở trang đầu, người trẻ ngồi góc cắm cúi học chính là tôi.'))
 V('d6', 'A2', ('那裡的人都同意嗎？有人說不好嗎？', 'Người ở đó đều đồng ý chứ? Có ai nói không tốt không?'), [
   ('有。他們怕房租變貴，所以我們三年不變。', 'Có ạ. Họ sợ tiền nhà mắc lên, nên ta giữ nguyên ba năm.', '三年。可以談。', 'Ba năm. Có thể bàn.'),
   ('有。我們每個月去聽他們說話。', 'Có ạ. Mỗi tháng ta tới nghe họ nói.', '聽了以後，也要做。', 'Nghe xong rồi cũng phải làm.'),

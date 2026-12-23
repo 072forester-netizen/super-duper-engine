@@ -52,7 +52,7 @@
 ^ 4 10:15
 1 他……沒有跟你們一起來，對不對？我聽到三個人的腳步，都很年輕。你跟我說真的，沒關係。他現在，在哪裡？ | Anh ấy… không tới cùng các cháu, phải không? Bà nghe tiếng chân ba người, đều còn trẻ. Cháu nói thật với bà, không sao đâu. Anh ấy giờ ở đâu?
 - 他已經不在了。去年冬天，很安靜地走的。他的車，一直放在門口。 | Ông đã mất rồi ạ. Mùa đông năm ngoái, ông đi rất lặng lẽ. Xe của ông vẫn luôn để ở cửa. | ……很安靜。嗯，像他。（她把手放在坐墊上，放了很久） | …Lặng lẽ. Ừ, giống anh ấy. (Bà đặt tay lên yên xe, để rất lâu)
-- 他不能來了。可是他每天，都坐在您的信上面。 | Ông không tới được nữa ạ. Nhưng ngày nào ông cũng ngồi lên trên lá thư của bà. | 坐在上面……（她又哭又笑）這個傻瓜。怪不得，字會不清楚。 | Ngồi lên trên… (Bà vừa khóc vừa cười) Đồ ngốc này. Thảo nào chữ bị mờ.
+- 他不能來了。可是他每天，都坐在您的信上面。 | Ông không tới được nữa ạ. Nhưng ngày nào ông cũng ngồi lên trên lá thư của bà. | 坐在上面……（她又哭又笑）這個傻瓜。怪不得，字會不清楚。 | Ngồi lên trên… (Bà vừa khóc vừa cười) Đồ ngốc này. Hèn chi chữ bị mờ.
 - 他很忙，下次會自己來看您，您再等一等他吧。 | Ông bận lắm, lần sau sẽ tự tới thăm bà, bà đợi thêm chút nữa nha. | 下次。……孩子，我七十三歲了。請你，不要騙我。 | Lần sau. …Cháu à, bà bảy mươi ba tuổi rồi. Xin cháu đừng lừa bà. | Bà đã xin bạn nói thật.
 2 你爺爺好嗎？他今天有來嗎？ | Ông cháu khỏe không? Hôm nay ông có tới không?
 - 對不起，他去年走了。 | Cháu xin lỗi, năm ngoái ông mất rồi ạ. | ……謝謝你告訴我。 | …Cảm ơn cháu đã nói cho bà biết.
@@ -104,9 +104,9 @@
 
 @voeB chelao | Tiệm xe đạp, Đài Bắc, hai tuần sau | Chiếc xe về nhà | Hai tuần sau, chiếc xe xanh lại dựng trước tiệm. Trên ghi đông có một con dấu mai, một dấu tay đen dầu, và một nơ hồng của Tiểu Hòa. Ông chủ đi quanh nó ba vòng.
 ^ 5 10:00
-1 二十公斤的車，真的讓你騎完了！九個章，一個都不少！……你看，我把你的照片貼在牆上了，寫著：「老車，會到。」 | Chiếc xe hai mươi ký mà cậu đạp hết vòng thật! Chín con dấu, không thiếu cái nào! …Cậu xem, tôi dán ảnh cậu lên tường rồi, ghi là: "Xe cũ, sẽ tới nơi."
+1 二十公斤的車，真的讓你騎完了！九個章，一個都不少！……你看，我把你的照片貼在牆上了，寫著：「老車，會到。」 | Chiếc xe hai mươi ký mà cậu đạp hết vòng thật! Chín con dấu, không thiếu cái nào! …Cậu xem, tôi dán hình cậu lên tường rồi, ghi là: "Xe cũ, sẽ tới nơi."
 2 歡迎回來！車好好的，你也好好的！ | Mừng cậu về! Xe vẫn tốt, cậu cũng vẫn tốt!
-3 昨天有一個小朋友，拿了一台他阿嬤的車來，問我可不可以騎去很遠的地方。我說，你去問阿誠哥哥。……欸，你有空嗎？他等你半個小時了。 | Hôm qua có một cậu bé mang chiếc xe của bà nó tới, hỏi tôi có đạp đi thật xa được không. Tôi bảo cháu đi hỏi anh A Thành. …Này, cậu rảnh không? Nó đợi cậu nửa tiếng rồi.
+3 昨天有一個小朋友，拿了一台他阿嬤的車來，問我可不可以騎去很遠的地方。我說，你去問阿誠哥哥。……欸，你有空嗎？他等你半個小時了。 | Hôm qua có một cậu bé mang chiếc xe của bà nó tới, hỏi tôi có đạp đi thật xa được không. Tôi bảo cháu đi hỏi anh A Thành. …Nè, cậu rảnh không? Nó đợi cậu nửa tiếng rồi.
 
 # ================ Nhận nuôi chó 5
 % cun5 cue | Con chó mở cửa | A2 | -1
@@ -135,7 +135,7 @@
 - 會，可是我的生日是六月。 | Có, nhưng sinh nhật chị là tháng sáu. | 不是你的生日啦！ | Có phải sinh nhật chị đâu! | Ngày mai là sinh nhật ông Bao.
 3 姐姐，包子越來越慢了。昨天我數，牠上樓要三分鐘。我以前會說「快一點」，現在我就坐在樓梯上，等牠。……姐姐，牠會不會有一天，走不上來？ | Chị ơi, Bánh Bao càng ngày càng chậm. Hôm qua em đếm, nó lên cầu thang mất ba phút. Trước em hay bảo "nhanh lên", giờ em ngồi ở bậc thang đợi nó. …Chị ơi, có ngày nào nó không lên nổi không?
 = cudA | 姐姐，包子越來越慢了。昨天牠上樓要三分鐘。爺爺說「二十步」的那天，也是很慢，可是大家都在等他，沒有人說快一點。……包子會不會有一天，走不上來？ | Chị ơi, Bánh Bao càng ngày càng chậm. Hôm qua nó lên cầu thang mất ba phút. Hôm ông đi "hai mươi bước" cũng chậm lắm, mà ai cũng đợi, không ai giục. …Có ngày nào Bánh Bao không lên nổi không?
-- 會。到那一天，我抱牠。現在，我們先坐著等。 | Có. Tới ngày đó chị bế nó. Còn bây giờ mình cứ ngồi đợi đã. | 我也可以抱！我現在很強壯！……姐姐，你手借我一下。 | Em cũng bế được! Giờ em khỏe lắm! …Chị cho em nắm tay một chút.
+- 會。到那一天，我抱牠。現在，我們先坐著等。 | Có. Tới ngày đó chị bồng nó. Còn bây giờ mình cứ ngồi đợi đã. | 我也可以抱！我現在很強壯！……姐姐，你手借我一下。 | Em cũng bồng được! Giờ em khỏe lắm! …Chị cho em nắm tay một chút.
 - 會吧。所以今天，牠走上來了，我們就很高興。 | Chắc là có. Nên hôm nay nó lên được là mình rất vui. | 嗯。那我明天，要拍手！牠每次走上來，我都拍手！ | Dạ. Vậy mai em sẽ vỗ tay! Lần nào nó lên được em cũng vỗ tay!
 - 不會啦，你不要亂想，包子永遠永遠都不會老的。 | Không đâu, em đừng nghĩ bậy, Bánh Bao mãi mãi không già. | 真的嗎？……可是老師說，每一個都會老。你也會。 | Thật ạ? …Nhưng cô giáo bảo ai cũng già. Chị cũng vậy. | Trẻ con cần câu trả lời thật và dịu dàng.
 
@@ -210,7 +210,7 @@
 2 門開著，大家都進來了！ | Cửa mở, mọi người vào hết rồi!
 3 我長大以後，要當那個會等別人的人。媽媽說那不是工作。我說，那包子做的是什麼？她想了很久，說：「好吧，那是最好的工作。」 | Lớn lên em muốn làm người biết đợi người khác. Mẹ bảo đó không phải là nghề. Em hỏi vậy Bánh Bao làm nghề gì? Mẹ nghĩ rất lâu rồi bảo: "Thôi được, đó là nghề tốt nhất."
 
-@cueB baoye | Vườn hoa viện dưỡng lão, tối | Miếng bánh cuối cùng | Tối. Khách về hết. Trên bàn còn một miếng bánh kem, bên cạnh là khung ảnh có tấm vé xe buýt cũ. Bánh Bao ngủ, đầu gối lên chân ông, chân gác lên giày của bạn.
+@cueB baoye | Vườn hoa viện dưỡng lão, tối | Miếng bánh cuối cùng | Tối. Khách về hết. Trên bàn còn một miếng bánh kem, bên cạnh là khung hình có tấm vé xe buýt cũ. Bánh Bao ngủ, đầu gối lên chân ông, chân gác lên giày của bạn.
 ^ 6 19:30
 1 這一塊，留給秀蘭。她說只吃一口，每次都吃完。……小姐，謝謝你那天，走到最後面，選了一隻沒有人看的狗。你選牠的時候，也選了我。 | Miếng này để dành cho Tú Lan. Bà ấy bảo ăn một miếng thôi mà lần nào cũng ăn hết. …Cô à, cảm ơn cô hôm đó đi tới cuối dãy, chọn một con chó không ai nhìn. Lúc chọn nó, cô cũng chọn cả tôi.
 2 今天是最好的一天。晚安，包子。 | Hôm nay là ngày đẹp nhất. Ngủ ngon nha, Bánh Bao.
@@ -233,7 +233,7 @@
 ^ 5 19:30
 1 背得很好，一個字都沒有錯。可是阿力，我聽完以後，不知道你是誰。這個題目是「我的一句中文」。你自己說說看，你最重要的一句，是哪一句？ | Thuộc rất tốt, không sai chữ nào. Nhưng A Lực, cô nghe xong mà không biết em là ai. Đề tài là "Một câu tiếng Trung của tôi". Em tự nói xem, câu quan trọng nhất của em là câu nào?
 = lddB | 你回家的路上，有沒有跟每一站說你的名字？……這三頁背得很好，一個字都沒有錯。可是我聽完，不知道你是誰。題目是「我的一句中文」。你最重要的一句，是哪一句？ | Trên đường về em có nói tên mình với từng trạm không? …Ba trang này thuộc rất tốt, không sai chữ nào. Nhưng cô nghe xong mà không biết em là ai. Đề tài là "Một câu tiếng Trung của tôi". Câu quan trọng nhất của em là câu nào?
-- 「我不懂。」這是我第一句，敢大聲說的中文。 | "Tôi không hiểu." Đó là câu tiếng Trung đầu tiên em dám nói to. | ……（她把三頁紙，慢慢地摺起來）就是這一句。明天，說這個故事。 | …(Cô từ từ gấp ba trang giấy lại) Chính là câu này. Ngày mai kể câu chuyện này.
+- 「我不懂。」這是我第一句，敢大聲說的中文。 | "Tôi không hiểu." Đó là câu tiếng Trung đầu tiên em dám nói lớn. | ……（她把三頁紙，慢慢地摺起來）就是這一句。明天，說這個故事。 | …(Cô từ từ gấp ba trang giấy lại) Chính là câu này. Ngày mai kể câu chuyện này.
 - 「早餐吃什麼？」因為說了這一句，所以我有了第一個朋友。 | "Bữa sáng ăn gì?" Vì nói câu này nên em có người bạn đầu tiên. | 老吳！他聽到會哭的，然後說他沒有哭。 | Bác Ngô! Bác ấy nghe xong sẽ khóc, rồi bảo mình không khóc.
 - 最重要的，應該是第三頁的那一句成語，評審會喜歡。 | Quan trọng nhất chắc là câu thành ngữ ở trang ba, giám khảo sẽ thích. | 評審會喜歡。……那句話，你自己喜歡嗎？ | Giám khảo sẽ thích. …Còn chính em có thích câu đó không? | Cô muốn nghe câu của riêng bạn.
 2 明天就要比賽了！你緊張嗎？ | Mai là thi rồi! Em hồi hộp không?
@@ -253,10 +253,10 @@
 1 （他睜開眼睛）十分！……什麼？你還沒開始說？沒關係，我先給。阿力，我們練習：你在台上，忽然忘記了，怎麼辦？你現在就忘記一次。 | (Cậu ấy mở mắt) Mười điểm! …Gì? Bạn chưa bắt đầu nói à? Không sao, mình cho trước. A Lực, mình tập nha: bạn ở trên sân khấu, đột nhiên quên, làm sao đây? Giờ bạn quên thử một lần đi.
 - 「對不起，我忘記了。請給我一分鐘，我換一個方法說。」 | "Xin lỗi, tôi quên rồi. Cho tôi một phút, tôi nói bằng cách khác." | 哇，這句話，比不忘記還厲害！十一分！ | Oa, câu này còn giỏi hơn cả không quên! Mười một điểm!
 - 我就看你們。你們在笑，我就會想起來。 | Mình sẽ nhìn các bạn. Các bạn cười là mình nhớ ra. | 那我們坐第一排！我保證不睡！……我保證，努力不睡！ | Vậy tụi mình ngồi hàng đầu! Mình đảm bảo không ngủ! …Đảm bảo cố không ngủ!
-- 如果忘記了，我就馬上下台，坐公車回家。 | Nếu quên thì mình xuống sân khấu ngay, đi xe buýt về nhà. | 回家？可是我們買了一個很大的蛋糕，在台下等你耶。 | Về nhà? Nhưng tụi mình mua cái bánh kem to lắm, đợi bạn dưới sân khấu đó. | Quên không có nghĩa là hết, vẫn còn cách nói tiếp.
+- 如果忘記了，我就馬上下台，坐公車回家。 | Nếu quên thì mình xuống sân khấu ngay, đi xe buýt về nhà. | 回家？可是我們買了一個很大的蛋糕，在台下等你耶。 | Về nhà? Nhưng tụi mình mua cái bánh kem lớn lắm, đợi bạn dưới sân khấu đó. | Quên không có nghĩa là hết, vẫn còn cách nói tiếp.
 2 你說，我們聽。說錯了也沒關係！ | Bạn nói đi, tụi mình nghe. Nói sai cũng không sao!
 - 好，我開始了。大家好！ | Được, mình bắt đầu đây. Chào mọi người! | 大家好！很好聽！ | Chào bạn! Nghe hay lắm!
-- 謝謝，請你們幫我聽。 | Cảm ơn, nhờ các bạn nghe giúp. | 沒問題，我的耳朵很大。 | Không vấn đề gì, tai mình to lắm.
+- 謝謝，請你們幫我聽。 | Cảm ơn, nhờ các bạn nghe giúp. | 沒問題，我的耳朵很大。 | Không vấn đề gì, tai mình lớn lắm.
 - 好，那你先說，我來睡覺。 | Được, vậy bạn nói trước, mình ngủ đây. | 欸，睡覺是我的工作！ | Ê, ngủ là việc của mình! | Các bạn đang giúp bạn tập nói.
 3 你知道我為什麼上課一直睡覺嗎？我晚上在麵包店工作，三點上班。我只有在這裡睡得著，因為旁邊有人說話，很小聲，像我家的廚房。……這個，不要寫進你的演講喔。 | Bạn biết sao mình cứ ngủ trong lớp không? Đêm mình làm ở tiệm bánh, ba giờ vào ca. Mình chỉ ngủ được ở đây, vì bên cạnh có người nói chuyện nho nhỏ, giống nhà bếp ở quê mình. …Chuyện này đừng viết vào bài nói nha.
 - 不寫。可是以後，我們會幫你留一個靠牆的位子。 | Không viết. Nhưng từ nay tụi mình sẽ để dành cho bạn một chỗ dựa tường. | 靠牆的！……你們怎麼可以，讓我這麼想哭又這麼想睡。 | Dựa tường! …Sao các bạn lại làm mình vừa muốn khóc vừa muốn ngủ vậy.
@@ -301,8 +301,8 @@
 * 我是阿力，我說話。 | Tôi là A Lực, tôi nói chuyện.
 1 （台下很安靜。老師看著你，好像在說：「你最重要的那一句，是什麼？」）……慢慢說，阿力。 | (Dưới sân khấu rất yên lặng. Cô giáo nhìn bạn, như đang nói: "Câu quan trọng nhất của em là gì?") …Từ từ nói, A Lực.
 - 「大家好，我忘記了我要說的話。所以，我說真的。」 | "Chào mọi người, tôi quên mất điều định nói rồi. Nên tôi nói thật." | （有人笑了，然後全部的人都坐直了。你說了三分鐘，沒有看紙） | (Có người cười, rồi mọi người đều ngồi thẳng dậy. Bạn nói ba phút, không nhìn giấy)
-- 「我不懂。這是我第一句，敢大聲說的中文。」 | "Tôi không hiểu. Đây là câu tiếng Trung đầu tiên tôi dám nói to." | （一個穿工作服的人在後面拍手。然後，五十個人一起拍手） | (Một người mặc đồ công nhân ở phía sau vỗ tay. Rồi năm mươi người cùng vỗ tay)
-- 「對不起，我的中文不好，我說完了，謝謝大家。」 | "Xin lỗi, tiếng Trung của tôi không tốt, tôi nói xong rồi, cảm ơn mọi người." | （老師沒有拍手。她站起來，大聲說：「還有兩分五十秒！」） | (Cô giáo không vỗ tay. Cô đứng dậy, nói to: "Còn hai phút năm mươi giây!") | Mọi người tới để nghe bạn, không phải nghe tiếng Trung hoàn hảo.
+- 「我不懂。這是我第一句，敢大聲說的中文。」 | "Tôi không hiểu. Đây là câu tiếng Trung đầu tiên tôi dám nói lớn." | （一個穿工作服的人在後面拍手。然後，五十個人一起拍手） | (Một người mặc đồ công nhân ở phía sau vỗ tay. Rồi năm mươi người cùng vỗ tay)
+- 「對不起，我的中文不好，我說完了，謝謝大家。」 | "Xin lỗi, tiếng Trung của tôi không tốt, tôi nói xong rồi, cảm ơn mọi người." | （老師沒有拍手。她站起來，大聲說：「還有兩分五十秒！」） | (Cô giáo không vỗ tay. Cô đứng dậy, nói lớn: "Còn hai phút năm mươi giây!") | Mọi người tới để nghe bạn, không phải nghe tiếng Trung hoàn hảo.
 2 （老師在台下，小聲說：「你叫什麼名字？」） | (Dưới sân khấu cô giáo nói khẽ: "Em tên gì?")
 - 大家好，我叫阿力！ | Chào mọi người, tôi tên A Lực! | （大家一起說：「阿力好！」） | (Mọi người cùng nói: "Chào A Lực!")
 - 我是阿力，我是越南人。 | Tôi là A Lực, tôi là người Việt Nam. | （老吳大聲喊：「好！」） | (Bác Ngô hô to: "Hay!")
@@ -314,7 +314,7 @@
 
 @ldeA yelao | Cửa lớp học, tối thứ Hai, ba tháng sau | Người mở cửa | Ba tháng sau. Lớp có ba mươi mốt người, phải mở thêm phòng thứ hai. Trên cửa phòng mới có một cái tên viết bằng phấn. Ngoài trời mưa. Một cô gái trẻ đứng ngoài cửa, ướt sũng, đã ba phút.
 ^ 1 19:00
-1 阿力老師，你的學生來了。……怎麼，你緊張嗎？第一課很簡單，你已經會了。把門打開，然後問她：「你是怎麼來的？外面雨很大吧？」 | Thầy A Lực, học trò của em tới rồi. …Sao, em hồi hộp à? Bài một dễ lắm, em biết rồi mà. Mở cửa ra, rồi hỏi cô ấy: "Em tới bằng gì? Ngoài kia mưa to lắm ha?"
+1 阿力老師，你的學生來了。……怎麼，你緊張嗎？第一課很簡單，你已經會了。把門打開，然後問她：「你是怎麼來的？外面雨很大吧？」 | Thầy A Lực, học trò của em tới rồi. …Sao, em hồi hộp à? Bài một dễ lắm, em biết rồi mà. Mở cửa ra, rồi hỏi cô ấy: "Em tới bằng gì? Ngoài kia mưa lớn lắm ha?"
 2 晚安！請進！我們的門是開的！ | Chào buổi tối! Mời vào! Cửa lớp mình đang mở!
 3 我現在可以寫答案了。四十年，我教了什麼？我教了一個晚上不敢說話的人，在下雨的晚上，幫別人開門。……好了，快去吧，她鞋子都濕了。 | Giờ cô viết được câu trả lời rồi. Bốn mươi năm cô dạy được gì? Cô dạy một người từng cả buổi tối không dám nói câu nào, để rồi trong một tối mưa, biết mở cửa cho người khác. …Thôi, mau đi đi, giày cô ấy ướt hết rồi.
 

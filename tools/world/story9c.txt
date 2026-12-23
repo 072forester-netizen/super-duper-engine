@@ -8,7 +8,7 @@
 + 吵架 | cãi nhau
 + 信任 | tin tưởng
 + 習慣 | quen, thói quen
-! 難怪 | thảo nào | 難怪他的聲音怪怪的 | thảo nào giọng anh ấy lạ lạ
+! 難怪 | hèn chi | 難怪他的聲音怪怪的 | hèn chi giọng anh ấy lạ lạ
 ! 一邊…一邊… | vừa… vừa… | 一邊開會，一邊想你 | vừa họp vừa nhớ bạn
 ! 與其…不如… | thay vì… chi bằng… | 與其在電話裡吵，不如見面吵 | thay vì cãi nhau trên điện thoại, chi bằng gặp mặt mà cãi
 
@@ -24,15 +24,15 @@
 - 有一點。下次先告訴我，好嗎？ | Một chút. Lần sau báo mình trước nha? | 好，下次我一定先說。 | Ừ, lần sau nhất định mình nói trước.
 - 我也忘了，我昨天去唱歌了。 | Mình cũng quên, hôm qua mình đi hát. | 喔……你玩得開心就好。 | Ồ… bạn chơi vui là được. | Anh ấy đang xin lỗi chân thành, đừng tỏ ra không quan tâm.
 3 我發現一件事：我一邊開會，一邊想你，結果會沒開好，你也沒想好。距離最討厭的地方，就是讓人兩邊都做不好。 | Mình phát hiện ra một chuyện: mình vừa họp vừa nhớ bạn, kết quả họp không ra họp, nhớ cũng không ra nhớ. Chỗ đáng ghét nhất của khoảng cách là làm hại cả hai bên.
-- 那開會的時候就開會。想我的時間，我們另外約。 | Vậy lúc họp thì cứ họp. Còn giờ để nhớ mình, ta hẹn riêng. | 另外約……好。晚上十點，十五分鐘，只想你，不做別的。 | Hẹn riêng… được. Mười giờ tối, mười lăm phút, chỉ nhớ bạn, không làm gì khác.
-- 我也是。我今天把鹽加到咖啡裡了，喝了才發現。 | Mình cũng vậy. Hôm nay mình bỏ muối vào cà phê, uống rồi mới biết. | 你也有？難怪我剛才打了一個噴嚏，是鹹的。 | Bạn cũng vậy à? Thảo nào hồi nãy mình hắt hơi một cái, thấy mằn mặn.
+- 那開會的時候就開會。想我的時間，我們另外約。 | Vậy lúc họp thì cứ họp. Còn giờ để nhớ mình, mình hẹn riêng. | 另外約……好。晚上十點，十五分鐘，只想你，不做別的。 | Hẹn riêng… được. Mười giờ tối, mười lăm phút, chỉ nhớ bạn, không làm gì khác.
+- 我也是。我今天把鹽加到咖啡裡了，喝了才發現。 | Mình cũng vậy. Hôm nay mình bỏ muối vào cà phê, uống rồi mới biết. | 你也有？難怪我剛才打了一個噴嚏，是鹹的。 | Bạn cũng vậy à? Hèn chi hồi nãy mình hắt hơi một cái, thấy mằn mặn.
 - 所以你的意思是，都是我害你沒辦法好好工作嗎？ | Vậy ý bạn là tại mình mà bạn không làm việc tử tế được à? | 不是！我不是那個意思……算了，我不太會說話。 | Không! Ý mình không phải vậy… thôi, mình không giỏi ăn nói. | Anh ấy đang nói nhớ bạn. Đừng nghe thành lời trách.
 
 @tj2 qiaoma | Bếp nhà mẹ anh ấy | Bác biết một chuyện. | ok>tj4+1 ok>tj4 bad
 ~ Chủ nhật. Bác vừa gói sủi cảo vừa liếc bạn. Hôm nay bác gói nhanh hơn mọi khi, và cái nào cũng rách.
 ^ 7 11:00
 1 我問你，阿晴這個禮拜有沒有打給你？……有？那他有沒有說他感冒了，發燒到三十九度？……你看，沒有吧！ | Bác hỏi cháu, tuần này A Tình có gọi cho cháu không? …Có? Vậy nó có nói nó cảm, sốt tới ba mươi chín độ không? …Đó, không nói chứ gì!
-- 三十九度？難怪他的聲音怪怪的。他有去看醫生嗎？ | Ba mươi chín độ? Thảo nào giọng anh ấy lạ lạ. Anh ấy đi khám chưa ạ? | 去了，昨天退燒了。你先問這個，沒有先生氣，很好。 | Đi rồi, hôm qua hạ sốt rồi. Cháu hỏi chuyện này trước chứ không giận trước, tốt lắm.
+- 三十九度？難怪他的聲音怪怪的。他有去看醫生嗎？ | Ba mươi chín độ? Hèn chi giọng anh ấy lạ lạ. Anh ấy đi khám chưa ạ? | 去了，昨天退燒了。你先問這個，沒有先生氣，很好。 | Đi rồi, hôm qua hạ sốt rồi. Cháu hỏi chuyện này trước chứ không giận trước, tốt lắm.
 - 他怕我們擔心。阿姨，他是不是跟您也只說了一半？ | Anh ấy sợ mình lo. Bác ơi, có phải với bác anh ấy cũng chỉ nói một nửa không? | 一半？他只說「有點累」，是我聽他咳嗽聽出來的！ | Một nửa? Nó chỉ nói "hơi mệt", là bác nghe nó ho mà đoán ra đó!
 - 他都不告訴我，我也不想管他了，讓他自己生病吧。 | Anh ấy không nói với cháu thì cháu cũng chẳng thèm lo nữa, để anh ấy tự bệnh đi. | ……你跟我以前講的話，一模一樣。後來我很後悔。 | …Cháu nói y hệt bác ngày xưa. Về sau bác hối hận lắm. | Giận vì lo là bình thường, nhưng bỏ mặc thì cả hai cùng khổ.
 2 阿晴生病了，他有告訴你嗎？ | A Tình bệnh rồi, nó có nói với cháu không?
@@ -40,12 +40,12 @@
 - 真的嗎？我等一下打給他。 | Thật ạ? Lát nữa cháu gọi cho anh ấy. | 好，叫他多喝水！ | Ừ, bảo nó uống nhiều nước!
 - 有，他說他在海邊玩。 | Có ạ, anh ấy bảo đang chơi ở bờ biển. | 發燒還去海邊？他騙你的吧！ | Sốt mà còn ra biển? Nó lừa cháu đó! | Đừng bịa chuyện, bác sẽ càng lo hơn.
 3 他爸爸也是這樣，什麼都說「沒事」。我信了二十年的「沒事」，最後一次，是在醫院裡。所以我現在，最怕聽到這兩個字。 | Ba nó cũng vậy, cái gì cũng bảo "không sao". Bác tin hai mươi năm cái câu "không sao", lần cuối cùng là ở trong bệnh viện. Nên giờ bác sợ nhất nghe hai chữ đó.
-- 那我會跟他說，以後在我們家，不可以說「沒事」。 | Vậy cháu sẽ nói với anh ấy, từ nay ở nhà mình không được nói "không sao". | 我們家……你說「我們家」。來，這顆給你，最大的。 | Nhà mình… cháu nói "nhà mình". Này, cho cháu cái này, to nhất đó.
+- 那我會跟他說，以後在我們家，不可以說「沒事」。 | Vậy cháu sẽ nói với anh ấy, từ nay ở nhà mình không được nói "không sao". | 我們家……你說「我們家」。來，這顆給你，最大的。 | Nhà mình… cháu nói "nhà mình". Nè, cho cháu cái này, lớn nhất đó.
 - 阿姨，您今天自己呢？您也不可以跟我說沒事喔。 | Bác ơi, vậy hôm nay bác thì sao? Bác cũng không được bảo cháu là không sao đâu đó. | ……膝蓋痛。三天了。唉，我也是這樣的人，對不對？ | …Đau đầu gối. Ba ngày rồi. Ôi, bác cũng là loại người như vậy, đúng không?
 - 沒事啦，阿姨，他還年輕，發燒一下不會怎麼樣的。 | Không sao đâu bác, anh ấy còn trẻ, sốt một chút chẳng làm sao đâu ạ. | ……你剛剛，也說了那兩個字。 | …Vừa rồi cháu cũng nói hai chữ đó. | Bác vừa bảo sợ nhất câu "không sao". Hãy lắng nghe kỹ.
 
 @tj3 wenmao | Tiệm sách cũ, tối thứ Tư | Lời khuyên bên chồng sách. | ok>tj4+1 ok>tj4 bad
-~ Bạn xuống tiệm sách. Con mèo Duyên Phận nằm đè lên đúng cuốn sách bạn cần. Bà chủ nhìn mặt bạn rồi rót hai chén trà.
+~ Bạn xuống tiệm sách. Con mèo Duyên Phận nằm đè lên đúng cuốn sách bạn cần. Bà chủ nhìn mặt bạn rồi rót hai ly trà.
 ^ 3 20:10
 1 看你的臉，就知道他今天沒怎麼說話。孩子，寫信的時代，一封信要等七天。你們等七個小時，就覺得天要塌了。 | Nhìn mặt cháu là biết hôm nay cậu ấy ít nói. Cháu à, thời viết thư, một lá thư phải đợi bảy ngày. Các cháu đợi bảy tiếng đã thấy trời sập.
 - 那七天裡面，您都在做什麼，才不會一直亂想呢？ | Trong bảy ngày đó bà làm gì để khỏi nghĩ lung tung ạ? | 我把想說的先寫下來。寫到第三張，氣就消了。 | Bà viết ra trước những điều muốn nói. Viết tới tờ thứ ba là hết giận.
@@ -54,7 +54,7 @@
 2 你怎麼了？跟他吵架了嗎？ | Cháu sao vậy? Cãi nhau với cậu ấy à?
 - 沒有，只是他很忙，我有點想他。 | Không ạ, chỉ là anh ấy bận, cháu hơi nhớ. | 那就告訴他，你想他。 | Vậy nói cho cậu ấy biết là cháu nhớ.
 - 還沒，可是我快要生氣了。 | Chưa ạ, nhưng cháu sắp giận rồi. | 先喝茶，再生氣。 | Uống trà đã rồi hãy giận.
-- 對，我想換一個男朋友。 | Dạ, cháu muốn đổi bạn trai khác. | 換？他又不是書！ | Đổi? Cậu ấy có phải quyển sách đâu! | Mới hơi buồn đã đòi đổi người thì vội quá.
+- 對，我想換一個男朋友。 | Dạ, cháu muốn đổi bạn trai khác. | 換？他又不是書！ | Đổi? Cậu ấy có phải cuốn sách đâu! | Mới hơi buồn đã đòi đổi người thì vội quá.
 3 我先生走了以後，我才發現，他有一封信寫了沒寄。上面說：「今天跟你吵架，是我不對，可是我不想先說。」我晚了八年才看到。 | Ông nhà bà mất rồi bà mới phát hiện có một lá thư ông viết mà không gửi. Trong thư nói: "Hôm nay cãi nhau với em là anh sai, nhưng anh không muốn nói trước." Bà đọc được nó trễ mất tám năm.
 - 那我今天晚上就先說。不管是誰對，誰不對。 | Vậy tối nay cháu sẽ nói trước. Bất kể ai đúng ai sai. | 去吧。貓的晚飯，我來。你先去打電話。 | Đi đi. Bữa tối của mèo để bà lo. Cháu đi gọi điện đã.
 - 八年以後看到，您是生氣，還是比較想他了？ | Tám năm sau đọc được, bà giận hay lại nhớ ông hơn ạ? | 我罵了他一個下午，然後把信放在枕頭下面，睡得很好。 | Bà mắng ông ấy cả buổi chiều, rồi đặt lá thư dưới gối, ngủ rất ngon.
@@ -66,7 +66,7 @@
 1 我沒說我生病，是因為你離這裡三百五十公里，說了你也不能來，只會睡不著。我以為，我是在為你想。 | Mình không nói mình bệnh vì bạn ở cách đây ba trăm năm mươi cây số, nói thì bạn cũng không tới được, chỉ mất ngủ thôi. Mình tưởng là mình đang nghĩ cho bạn.
 - 睡不著是我的事。你不說，我連睡不著的機會都沒有。 | Mất ngủ là việc của mình. Bạn không nói thì đến cơ hội mất ngủ mình cũng không có. | ……對不起。我把你關在門外，還以為是在保護你。 | …Xin lỗi. Mình nhốt bạn ngoài cửa mà cứ tưởng là đang bảo vệ bạn.
 - 我現在有一點生氣，可是我不會掛電話，你慢慢說。 | Giờ mình hơi giận, nhưng mình sẽ không cúp máy, bạn cứ từ từ nói. | 你生氣，還不掛電話？……我第一次遇到這樣的人。 | Bạn giận mà không cúp máy à? …Lần đầu mình gặp người như vậy.
-- 旁邊為什麼有人在笑？你是不是根本就沒有生病？ | Sao bên cạnh có người cười? Có phải bạn chẳng bệnh đau gì không? | 那是室友在看電視。……你不信任我嗎？ | Đó là bạn cùng phòng đang xem tivi. …Bạn không tin mình à? | Khi chưa hỏi rõ, nghi ngờ sẽ làm rạn sự tin tưởng.
+- 旁邊為什麼有人在笑？你是不是根本就沒有生病？ | Sao bên cạnh có người cười? Có phải bạn đâu có bệnh gì không? | 那是室友在看電視。……你不信任我嗎？ | Đó là bạn cùng phòng đang xem tivi. …Bạn không tin mình à? | Khi chưa hỏi rõ, nghi ngờ sẽ làm rạn sự tin tưởng.
 2 對不起，我沒有告訴你我生病了。 | Xin lỗi, mình đã không nói với bạn là mình bệnh.
 - 下次一定要告訴我，好嗎？ | Lần sau nhất định phải nói với mình nha? | 好，我答應你。 | Ừ, mình hứa.
 - 你現在還發燒嗎？吃藥了沒有？ | Giờ bạn còn sốt không? Uống thuốc chưa? | 不燒了，藥也吃了。 | Hết sốt rồi, thuốc cũng uống rồi.
@@ -103,7 +103,7 @@
 ^ 6 20:00
 1 我學會開群組了！規則：不可以說「沒事」！我先來：膝蓋痛，今天去看醫生了。換你們！ | Bác biết lập nhóm rồi! Luật: không được nói "không sao"! Bác trước nha: đau đầu gối, hôm nay đi khám rồi. Tới lượt các con!
 2 這是我們三個人的群組！大家每天都要說話！ | Đây là nhóm của ba chúng ta! Ngày nào cũng phải nói chuyện nha!
-3 他爸爸要是有這個群組，不知道會說什麼。大概會傳一張魚的照片，然後說：沒……不對，他會說：今天有一點累。 | Ba nó mà có nhóm này, không biết sẽ nói gì. Chắc gửi tấm ảnh con cá rồi bảo: không… không phải, ông ấy sẽ nói: hôm nay hơi mệt.
+3 他爸爸要是有這個群組，不知道會說什麼。大概會傳一張魚的照片，然後說：沒……不對，他會說：今天有一點累。 | Ba nó mà có nhóm này, không biết sẽ nói gì. Chắc gửi tấm hình con cá rồi bảo: không… không phải, ông ấy sẽ nói: hôm nay hơi mệt.
 
 # ================ Sinh tồn 3
 % nui3 tk | Người vẫn nhìn lên núi | B1–B2 | 0
@@ -145,7 +145,7 @@
 - 還好。這盒茶，是送給您的。 | Cũng bình thường ạ. Hộp trà này biếu bác. | 這個茶……是我兒子愛喝的。 | Trà này… con trai tôi thích uống lắm.
 - 對，好遠。您家為什麼這麼遠？ | Dạ, xa lắm. Sao nhà bác xa vậy ạ? | 因為我想住在看得到山的地方。 | Vì tôi muốn sống ở nơi nhìn thấy núi. | Khi tới nhà người ta, hãy cảm ơn trước đã.
 3 大家都對我說「時間會讓你忘記」。我不想忘記。我只是想找一個人，可以跟我一起說說他。他們一聽到名字，就換話題。 | Ai cũng bảo tôi "thời gian sẽ giúp bà quên". Tôi không muốn quên. Tôi chỉ muốn tìm một người có thể cùng tôi nói về nó. Họ hễ nghe tên là đổi chủ đề.
-- 我們今天不換。阿姨，他小時候是怎麼樣的孩子？ | Hôm nay tụi cháu không đổi. Bác ơi, hồi nhỏ anh ấy là đứa trẻ thế nào ạ? | 他啊……六歲就爬到屋頂上，說要看山有沒有起床。 | Nó à… sáu tuổi đã trèo lên mái nhà, bảo để xem núi dậy chưa.
+- 我們今天不換。阿姨，他小時候是怎麼樣的孩子？ | Hôm nay tụi cháu không đổi. Bác ơi, hồi nhỏ anh ấy là đứa trẻ thế nào ạ? | 他啊……六歲就爬到屋頂上，說要看山有沒有起床。 | Nó à… sáu tuổi đã leo lên mái nhà, bảo để xem núi dậy chưa.
 - 關大哥記得很多。他說小林唱歌，比我還難聽。 | Anh Quan nhớ nhiều lắm. Anh ấy bảo Tiểu Lâm hát còn dở hơn cháu. | 哈！對！他唱歌，連狗都會跑走！……你再多說一點。 | Ha! Đúng! Nó hát thì chó cũng bỏ chạy! …Cậu kể thêm đi.
 - 他們說得對，時間久了就好了，您再等等看就會忘記的。 | Họ nói đúng đó ạ, lâu rồi sẽ ổn, bác cứ đợi thêm là sẽ quên thôi. | ……你看，你也換話題了。喝茶吧。 | …Đó, cậu cũng đổi chủ đề rồi. Uống trà đi. | Bà vừa nói bà không muốn quên.
 
@@ -169,7 +169,7 @@
 ~ Chén trà thứ ba đã nguội. Anh Quan đặt hai tay lên đầu gối, như người đang chờ tuyên án, và bắt đầu nói.
 ^ 6 12:00
 1 阿姨，那天是我說要走的。霧很大，有人勸我，我沒聽。小林走在我後面，他說「隊長，等一下」。我……我沒有等。對不起。 | Bác ơi, hôm đó là cháu bảo đi. Sương dày, có người khuyên mà cháu không nghe. Tiểu Lâm đi sau cháu, cậu ấy nói "anh ơi, đợi một chút". Cháu… cháu đã không đợi. Cháu xin lỗi.
-- （不說話，把手輕輕放在他的肩膀上，等林媽媽開口） | (Không nói gì, khẽ đặt tay lên vai anh, đợi mẹ Tiểu Lâm lên tiếng) | ……（林媽媽低著頭，很久，然後把他的茶倒掉，換了熱的） | …(Bà cúi đầu rất lâu, rồi đổ chén trà của anh đi, rót chén nóng)
+- （不說話，把手輕輕放在他的肩膀上，等林媽媽開口） | (Không nói gì, khẽ đặt tay lên vai anh, đợi mẹ Tiểu Lâm lên tiếng) | ……（林媽媽低著頭，很久，然後把他的茶倒掉，換了熱的） | …(Bà cúi đầu rất lâu, rồi đổ ly trà của anh đi, rót ly nóng)
 - 他二十年都沒有原諒自己。上個月，他一步都沒有離開我們。 | Hai mươi năm anh ấy chưa tha thứ cho mình. Tháng trước anh ấy không rời tụi cháu một bước. | （林媽媽看著你的腳，看著小可的腳）……都走下來了。好。 | (Bà nhìn chân bạn, nhìn chân Tiểu Khả) …Đều đi xuống được cả. Tốt.
 - 隊長那時候也很年輕，這其實不能完全算是他的錯。 | Hồi đó anh Quan cũng còn trẻ, thật ra không thể tính hết là lỗi của anh ấy. | 阿峰，不要幫我說話。這句話，我一定要自己說完。 | Phong, đừng nói đỡ cho anh. Lời này anh phải tự nói cho hết. | Bênh vực lúc này là ngắt mất lời xin lỗi anh nợ hai mươi năm.
 2 我是來道歉的。那天，我沒有等他。都是我不好。 | Cháu tới để xin lỗi. Hôm đó cháu không đợi cậu ấy. Đều tại cháu.
@@ -177,7 +177,7 @@
 - 阿姨，他每年都回來看小林。 | Bác ơi, năm nào anh ấy cũng về thăm Tiểu Lâm. | 我知道，我都知道。 | Tôi biết, tôi biết hết.
 - 隊長，我們去吃午餐吧。 | Anh ơi, mình đi ăn trưa đi. | 等一下。我今天不能再走掉了。 | Khoan đã. Hôm nay anh không thể bỏ đi nữa. | Anh ấy đang nói điều quan trọng nhất đời mình.
 3 我不是來請您原諒的。我是來告訴您，他最後說的那句話。這二十年，只有我一個人知道，這是我最大的遺憾。 | Cháu không tới để xin bác tha thứ. Cháu tới để kể cho bác câu cuối cùng cậu ấy nói. Hai mươi năm nay chỉ mình cháu biết, đó là nuối tiếc lớn nhất của cháu.
-- 阿姨，您想現在聽，還是想先休息一下再聽？ | Bác ơi, bác muốn nghe bây giờ, hay muốn nghỉ một lát rồi nghe ạ? | （林媽媽握住杯子）……現在。我等很久了。 | (Bà nắm chặt chén trà) …Bây giờ. Tôi đợi lâu rồi.
+- 阿姨，您想現在聽，還是想先休息一下再聽？ | Bác ơi, bác muốn nghe bây giờ, hay muốn nghỉ một lát rồi nghe ạ? | （林媽媽握住杯子）……現在。我等很久了。 | (Bà nắm chặt ly trà) …Bây giờ. Tôi đợi lâu rồi.
 - 隊長，這句話您背了二十年，今天可以放下來了。 | Anh ơi, câu này anh mang hai mươi năm, hôm nay đặt xuống được rồi. | 他說：「隊長，等一下，你看後面，星星好多。」……就是這樣。 | Cậu ấy nói: "Anh ơi, đợi một chút, nhìn đằng sau kìa, nhiều sao quá." …Chỉ vậy thôi.
 - 都過去這麼久了，說出來只會讓阿姨更難過而已。 | Chuyện qua lâu vậy rồi, nói ra chỉ làm bác buồn thêm thôi. | 孩子，不說，我才難過。讓他說。 | Cháu à, không nói tôi mới buồn. Để cậu ấy nói. | Bà có quyền được biết lời cuối của con mình.
 
@@ -186,7 +186,7 @@
 ^ 6 13:00
 * 我可以坐下來，多聽一點他的故事嗎？ | Câu nói với người muốn nhắc tới ai đó đã mất.
 1 這是救難隊帶回來的背包。二十年來，我每年都洗一次。裡面有一本本子，最後一頁寫著明年要去的山。關先生，我自己爬不上去。 | Đây là chiếc ba lô đội cứu hộ mang về. Hai mươi năm nay năm nào tôi cũng giặt một lần. Bên trong có cuốn sổ, trang cuối viết ngọn núi năm sau muốn đi. Cậu Quan, tôi không tự leo lên được.
-- 阿姨，請讓我們背它上去。明年二月，櫻花開的時候。 | Bác ơi, xin để tụi cháu cõng nó lên. Tháng Hai sang năm, lúc hoa anh đào nở. | 二月……他本子上寫的，也是二月。你怎麼會知道？ | Tháng Hai… trong sổ nó cũng viết là tháng Hai. Sao cậu biết?
+- 阿姨，請讓我們背它上去。明年二月，櫻花開的時候。 | Bác ơi, xin để tụi cháu mang nó lên. Tháng Hai sang năm, lúc hoa anh đào nở. | 二月……他本子上寫的，也是二月。你怎麼會知道？ | Tháng Hai… trong sổ nó cũng viết là tháng Hai. Sao cậu biết?
 - 那座山叫什麼名字？我們可以每走一段，就打給您。 | Ngọn núi đó tên gì ạ? Đi được đoạn nào tụi cháu gọi cho bác đoạn ấy. | 每走一段……那我就等於，也走上去了，對不對？ | Đi được đoạn nào… vậy cũng như là tôi leo lên theo, đúng không?
 - 這個背包太舊了，現在的又輕又好，買一個新的吧。 | Ba lô này cũ quá, đồ bây giờ vừa nhẹ vừa tốt, mua cái mới đi ạ. | ……它不是拿來用的，孩子。 | …Nó đâu phải để dùng, cháu. | Đây là kỷ vật của con bà.
 2 這是我兒子的房間，這是他的背包。 | Đây là phòng con trai tôi, đây là ba lô của nó.
@@ -206,7 +206,7 @@
 
 @tkB guan | Sân ga thị trấn, xế chiều | Chiếc ba lô màu cam | Trên tàu về, chiếc ba lô màu cam có hẳn một ghế riêng. Anh Quan cài dây an toàn cho nó, rồi quay ra cửa sổ, và ngủ. Tiểu Khả bảo chưa bao giờ thấy anh ngủ.
 ^ 6 17:30
-1 她不但沒有罵我，而且叫我帶這個上山。……我背過很重的東西，這個是最輕的，也是最重的。 | Bà ấy không những không mắng anh mà còn bảo anh mang cái này lên núi. …Anh từng cõng những thứ rất nặng, cái này là nhẹ nhất, cũng là nặng nhất.
+1 她不但沒有罵我，而且叫我帶這個上山。……我背過很重的東西，這個是最輕的，也是最重的。 | Bà ấy không những không mắng anh mà còn bảo anh mang cái này lên núi. …Anh từng mang những thứ rất nặng, cái này là nhẹ nhất, cũng là nặng nhất.
 2 今天終於走到了。謝謝你們陪我。 | Hôm nay cuối cùng cũng đi tới nơi. Cảm ơn hai đứa đã đi cùng anh.
 3 我以前覺得，勇氣是往上走。今天我才知道，勇氣是走到一扇門前面，然後不要走開。 | Trước đây anh nghĩ dũng khí là đi lên. Hôm nay anh mới biết, dũng khí là đi tới trước một cánh cửa, rồi đừng bỏ đi.
 
@@ -227,7 +227,7 @@
 ^ 1 6:30
 1 三個村子簽了名以後，有人寄來這份股東名單。前面十六個，你可以慢慢查。最後一個，我想請你先坐下來，再看。 | Sau khi ba ngôi làng ký tên, có người gửi tới danh sách cổ đông này. Mười sáu người đầu cô cứ từ từ tra. Người cuối cùng, tôi muốn cô ngồi xuống đã rồi hãy xem.
 = tfB | 那個老闆留下的信封，最下面還有一份股東名單。前面十六個，你可以慢慢查。最後一個，我想請你先坐下來，再看。 | Dưới đáy cái phong bì ông chủ đó để lại còn có một danh sách cổ đông. Mười sáu người đầu cô cứ từ từ tra. Người cuối cùng, tôi muốn cô ngồi xuống đã rồi hãy xem.
-- 我坐好了。……這個姓，跟樓上牆上那張照片一樣。 | Tôi ngồi rồi. …Họ này giống người trong tấm ảnh trên tường lầu trên. | 對。是我們的社長。給我們發薪水的那個人。 | Đúng. Là chủ báo của chúng ta. Người trả lương cho chúng ta.
+- 我坐好了。……這個姓，跟樓上牆上那張照片一樣。 | Tôi ngồi rồi. …Họ này giống người trong tấm hình trên tường lầu trên. | 對。是我們的社長。給我們發薪水的那個人。 | Đúng. Là chủ báo của chúng ta. Người trả lương cho chúng ta.
 - 您用尺擋著，是因為您自己也希望沒有看到，對嗎？ | Anh lấy thước che là vì chính anh cũng ước mình chưa thấy, đúng không? | ……我擋了一個晚上。尺拿開，它還是在那裡。 | …Tôi che cả đêm. Bỏ thước ra nó vẫn nằm đó.
 - 十六個人已經夠寫一個月了，最後一個就先不管吧。 | Mười sáu người đủ viết cả tháng rồi, người cuối cùng tạm bỏ qua đi. | 你知道嗎？這就是每一個壞新聞開始的那句話。 | Cô biết không? Đây chính là câu mở đầu của mọi bản tin tồi. | Bỏ qua cái tên vì nó khó chịu là đánh mất niềm tin của độc giả.
 2 這是股東名單。最後一個名字，是我們的社長。 | Đây là danh sách cổ đông. Tên cuối cùng là chủ báo của chúng ta.
@@ -273,7 +273,7 @@
 - 謝謝您告訴我。這句話，我可以寫進報導裡嗎？ | Cảm ơn chị đã nói. Tôi viết câu này vào bài được không? | 可以。用我的名字。以免有人說你在編故事。 | Được. Dùng tên tôi. Để khỏi có người bảo cô bịa chuyện.
 - 既然是陷阱，那我們就先不要管社長，當作沒看到。 | Đã là bẫy thì mình cứ mặc kệ chủ báo, coi như không thấy. | 是陷阱，也是事實。這才是它厲害的地方。 | Là bẫy, nhưng cũng là sự thật. Đó mới là chỗ lợi hại của nó. | Động cơ của người đưa tin không làm sự thật biến mất.
 
-@tl4 shezhang | Phòng chủ báo, tầng chín | Người trong tấm ảnh trên tường. | ok>tl5+1 ok>tl5+1 bad
+@tl4 shezhang | Phòng chủ báo, tầng chín | Người trong tấm hình trên tường. | ok>tl5+1 ok>tl5+1 bad
 ~ Chủ báo bảy mươi mốt tuổi, gầy, mặc áo len sờn khuỷu. Ông đã đặt sẵn ba cái ghế, và một phong bì.
 ^ 1 14:00
 1 我等你們三天了。老霍第一天就知道，對不對？他過年收了三十四次「辛苦了」，今天換他來跟我說。……坐吧，問你們該問的。 | Tôi đợi các cô ba ngày rồi. Lão Hoắc biết từ ngày đầu, đúng không? Ông ấy nhận ba mươi bốn lần "vất vả rồi" dịp Tết, hôm nay tới lượt ông ấy nói với tôi. …Ngồi đi, hỏi những gì các cô phải hỏi.

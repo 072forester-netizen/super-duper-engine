@@ -179,11 +179,11 @@ V('m6', 'B2', ('哎呀，又是你們！怎麼跑得滿頭大汗？臭豆腐吃�
   ('少裝傻，錢包一定是你拿走的！', 'Đừng giả ngốc, ví chắc chắn anh lấy!', '喂！我特地幫你們收好，還被當小偷？', 'Này! Tôi cất kỹ giùm các bạn mà còn bị coi là kẻ trộm?', '少裝傻 rất nặng lời. Chưa có chứng cứ thì hỏi 請問有沒有人撿到……？')])
 V('m7', 'A2', ('裡面有什麼？', 'Bên trong có gì?'), [
   ('有學生證，上面的名字是宇翔。', 'Có thẻ sinh viên, tên trên đó là Vũ Tường.', '對！還給你們！', 'Đúng! Trả các bạn này!'),
-  ('有五百塊和一張照片。', 'Có năm trăm đồng và một tấm ảnh.', '對！照片很好笑！', 'Đúng! Tấm ảnh buồn cười lắm!'),
-  ('有臭豆腐。', 'Có đậu hũ thối.', '哈哈，錢包裡面怎麼會有臭豆腐！', 'Ha ha, trong ví sao lại có đậu hũ thối được!', '裡面 ở đây là bên trong cái ví. Hãy tả giấy tờ, tiền hoặc ảnh.')])
+  ('有五百塊和一張照片。', 'Có năm trăm đồng và một tấm hình.', '對！照片很好笑！', 'Đúng! Tấm hình buồn cười lắm!'),
+  ('有臭豆腐。', 'Có đậu hũ thối.', '哈哈，錢包裡面怎麼會有臭豆腐！', 'Ha ha, trong ví sao lại có đậu hũ thối được!', '裡面 ở đây là bên trong cái ví. Hãy tả giấy tờ, tiền hoặc hình.')])
 V('m7', 'B2', ('為了確認是本人的，麻煩描述一下裡面的東西，越詳細越好。', 'Để chắc là của chính chủ, phiền tả những thứ bên trong, càng chi tiết càng tốt.'), [
   ('夾層裡有一張學生證，還有一張貼了貼紙的悠遊卡，都是宇翔的名字。', 'Trong ngăn có một thẻ sinh viên, và một thẻ EasyCard dán nhãn, đều tên Vũ Tường.', '連貼紙都說對了！來，物歸原主，下次小心啦！', 'Đến nhãn dán cũng nói đúng! Đây, của về chủ cũ, lần sau cẩn thận nha!'),
-  ('現金大概五百多，另外還有一張他小時候的大頭照。', 'Tiền mặt khoảng hơn năm trăm, ngoài ra còn tấm ảnh thẻ hồi nhỏ của bạn ấy.', '哈哈，就是那張照片，我笑了十分鐘！拿去吧！', 'Ha ha, chính tấm ảnh đó, tôi cười mười phút luôn! Cầm lấy đi!'),
+  ('現金大概五百多，另外還有一張他小時候的大頭照。', 'Tiền mặt khoảng hơn năm trăm, ngoài ra còn tấm hình thẻ hồi nhỏ của bạn ấy.', '哈哈，就是那張照片，我笑了十分鐘！拿去吧！', 'Ha ha, chính tấm hình đó, tôi cười mười phút luôn! Cầm lấy đi!'),
   ('這個不方便透露，反正快還給我就對了。', 'Cái này không tiện tiết lộ, nói chung trả nhanh cho tôi là được.', '那我也不方便還喔，萬一給錯人怎麼辦？', 'Vậy thì tôi cũng không tiện trả, lỡ đưa nhầm người thì sao?', 'Ông chủ hỏi để trả đúng người. Muốn nhận lại đồ rơi thì phải tả được đồ bên trong.')])
 V('fE', 'A2', ('謝謝你！走，我請你喝珍珠奶茶！', 'Cảm ơn bạn! Đi, mình mời bạn uống trà sữa trân châu!'))
 V('fE', 'B2', ('欸，你剛剛超可靠的！要不是有你，我今天就慘了。走，珍奶我請，不准跟我搶！', 'Ê, hồi nãy bạn siêu đáng tin! Không có bạn là hôm nay mình thảm rồi. Đi, trà sữa mình bao, cấm giành!'))
