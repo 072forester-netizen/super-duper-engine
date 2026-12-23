@@ -2575,7 +2575,10 @@
   function oppAsk(w, k, lv) {
     const Wd = DATA.drill.fan.w, direct = oppMates(w, k), ok = oppAccept(w, k), other = oppMates(w, k === 't' ? 'g' : 't').filter((h) => !ok.includes(h));
     const a = shuffle(direct)[0], bad = new Set(ok.concat(w));
-    const all = Object.keys(Wd).filter((h) => !bad.has(h) && Wd[h].lv <= Math.max(lv, 2));  // nhiễu không khó hơn cấp đang chơi
+    // nhiễu không khó hơn cấp đang chơi, và không trùng một nghĩa nào với đáp án (hai từ gần nghĩa mà không ghép cặp thì dễ cãi nhau)
+    const senses = (h) => Wd[h].vi.toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,]/).map((x) => x.trim()).filter(Boolean);
+    const taken = new Set((k === 'g' ? [w, a] : [a]).flatMap(senses));
+    const all = Object.keys(Wd).filter((h) => !bad.has(h) && Wd[h].lv <= Math.max(lv, 2) && !senses(h).some((x) => taken.has(x)));
     const sameLen = all.filter((h) => h.length === w.length);
     const pick = shuffle(other.filter((h) => !bad.has(h))).slice(0, 1);
     for (const src of [shuffle(sameLen), shuffle(all)]) for (const h of src) { if (pick.length >= 3) break; if (!pick.includes(h)) pick.push(h); }

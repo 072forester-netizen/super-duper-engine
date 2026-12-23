@@ -1,8 +1,9 @@
 """Điền nghĩa tiếng Việt còn thiếu trong data/tbcl_vi.json từ từ điển CVDICT (v5.4.0).
 
-Nghĩa Claude soạn sẵn (cấp 1–4) được giữ nguyên; chỉ từ chưa có nghĩa mới lấy từ CVDICT
+data/tbcl_vi.json là bản gốc: mọi nghĩa đã được đọc từng từ và sửa thẳng trong tệp đó (cấp 1–4 ở
+v5.18.0, cấp 5–7 ở v5.19.0), nên nghĩa đang có luôn được giữ nguyên. Chỉ từ chưa có nghĩa mới lấy từ CVDICT
 (https://github.com/ph0ngp/CVDICT, Phong Phan, giấy phép CC BY-SA 4.0, dịch từ CC-CEDICT).
-Các nghĩa lấy từ CVDICT được ghi số seq trong "cvdict" để biết nguồn và ghi công.
+Nghĩa còn theo CVDICT được ghi số seq trong "cvdict" để biết nguồn và ghi công.
 
     curl -sL https://raw.githubusercontent.com/ph0ngp/CVDICT/main/CVDICT.u8 -o /tmp/cvd/CVDICT.u8
     python3 -I tools/build_tbcl_vi.py /tmp/cvd/CVDICT.u8
@@ -69,8 +70,7 @@ src = set(vi.get('cvdict', []))
 for line in (ROOT / 'tools' / 'tbcl_vi_claude.txt').read_text(encoding='utf-8').splitlines():
     if line and not line.startswith('#'):
         k, v = line.split('=', 1)
-        mean[k] = v
-        src.discard(k)
+        mean.setdefault(k, v)
 # nghĩa Claude đã soạn sẵn ở chỗ khác trên web (từ vựng theo chủ đề, từ thêm, từ giáo trình) đứng trước CVDICT
 OWN = {}
 for w in json.loads((D / 'vocab.json').read_text(encoding='utf-8'))['words']:
@@ -85,7 +85,7 @@ for b in json.loads((D / 'textbook.json').read_text(encoding='utf-8'))['books']:
 miss, nown = [], 0
 for seq, hz, py, lv, star in words:
     k = str(seq)
-    if mean.get(k) and k not in src:
+    if mean.get(k):
         continue
     forms = [f.strip().rstrip('0123456789') for f in re.split(r'[／/]', hz)]
     forms += [variant(f) for f in forms if variant(f) != f]
@@ -116,7 +116,7 @@ for line in (ROOT / 'tools' / 'vi_ro.txt').read_text(encoding='utf-8').splitline
                 mean[str(seq)] = new
 vi['meanings'] = dict(sorted(mean.items(), key=lambda kv: int(kv[0])))
 vi['cvdict'] = sorted(src, key=int)
-vi['note_vi'] = ('Nghĩa tiếng Việt. Cấp 1–4 và từ có trong từ vựng / giáo trình của web: Claude soạn. Từ có số seq trong "cvdict": lấy từ từ điển CVDICT '
+vi['note_vi'] = ('Nghĩa tiếng Việt. Claude soạn và đọc lại từng từ. Từ có số seq trong "cvdict": theo từ điển CVDICT '
                  '(Phong Phan, https://github.com/ph0ngp/CVDICT, CC BY-SA 4.0). Khóa = số thứ tự (seq) trong tbcl.json.')
 vp.write_text(json.dumps(vi, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'tbcl_vi.json: {len(mean)}/{len(words)} từ có nghĩa · {nown} từ lấy nghĩa đã soạn trên web · {len(src)} từ CVDICT · thiếu {len(miss)}: {" ".join(miss[:80])}')

@@ -1644,7 +1644,7 @@
         <div class="seg"><button class="${only === 'todo' ? 'on' : ''}" data-f="todo">Chưa biết</button><button class="${only === 'all' ? 'on' : ''}" data-f="all">Tất cả</button></div>
         <input class="w-half" type="text" id="bank-q" placeholder="Tìm chữ, pinyin, nghĩa">
       </div>
-      <p class="note">Chạm <b>Biết</b> cho từ bạn đã biết chắc. Chạm <b>+ Ôn</b> để đưa từ vào thẻ ôn tập (ngày mai đến hạn). Từ có dấu * là từ hay dùng khi nói.${lv >= 5 ? ' Nghĩa phần lớn từ cấp 5–7 lấy từ từ điển <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (Phong Phan, CC BY-SA 4.0).' : ''}</p>
+      <p class="note">Chạm <b>Biết</b> cho từ bạn đã biết chắc. Chạm <b>+ Ôn</b> để đưa từ vào thẻ ôn tập (ngày mai đến hạn). Từ có dấu * là từ hay dùng khi nói.${lv >= 5 ? ' Nghĩa từ cấp 5–7 đã được đọc lại và sửa từng từ, dựa trên từ điển <a href="https://github.com/ph0ngp/CVDICT" target="_blank" rel="noopener">CVDICT</a> (Phong Phan, CC BY-SA 4.0).' : ''}</p>
       <div class="card" id="bank-list">${rows.length ? rows.map((r) => {
         const hz = r[1], main = bankForms(hz)[0];
         const k = bankForms(hz).some((f) => known.has(f));
@@ -2959,7 +2959,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.18.1';
+  const APP_VERSION = 'v5.19.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
