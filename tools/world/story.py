@@ -106,12 +106,20 @@ def py(z):
         if c == '空' and b == '著' and z[i + 2:i + 3] == '手': p[i] = 'kōng'
         if c == '著' and a == '空': p[i] = 'zhe'
         if c == '轉' and (z[i + 1:i + 5] in ('了一千', '到天亮') or z[i - 2:i] == '棉被' or z[i - 2:i] == '外面' or z[i + 1:i + 3] == '三圈'): p[i] = 'zhuàn'
+        if c == '教' and a != '請' and (b in ('畫', '您', '球') or b == '到' and z[i + 2:i + 3] == '八'): p[i] = 'jiāo'
+        if c == '數' and (a != '數' and b == '到' and a != '人' or b in ('球', '完', '火') or a == '著' or b == '得'): p[i] = 'shǔ'
+        if c == '得' and z[i - 1:i + 2] == '就得坐': p[i] = 'děi'
+        if c == '種' and (b in ('蔥', '下') or z[i + 1:i + 3] in ('一點', '一半') or z[i - 1:i + 2] == '以種嗎'): p[i] = 'zhòng'
+        if c == '轉' and z[i + 1:i + 4] == '到天亮': p[i] = 'zhuàn'
+        if c == '調' and b in ('高', '回', '低'): p[i] = 'tiáo'
+        if c == '背' and (b in ('一', '我') or z[i + 1:i + 3] == '在自'): p[i] = 'bēi'
+        if c == '倒' and (a == '暈' or z[i - 2:i] == '大車'): p[i] = 'dǎo'
     s = ' '.join(x.strip() for x in p if x.strip())
     s = re.sub(r'\s+([，。？！、；：」』])', r'\1', s); s = re.sub(r'([「『])\s*', r'\1', s); s = re.sub(r'… …', '……', s)
     for a, b in {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '……': '… ', '…': '…', '、': ', ', '「': '“', '」': '”', '『': '‘', '』': '’', '：': ': ', '；': '; '}.items(): s = s.replace(a, b)
     s = re.sub(r'\s+', ' ', s).strip()
     s = re.sub(r'\s+([,.?!…”’])', r'\1', s)
-    for a in ('ā bǎo', 'ā hǎi', 'ā dé', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán', 'nán mén', 'kǒng miào', 'ā méi', 'ā kǎi', 'xiǎo yè', 'xī mén dīng', 'gāo xióng', 'xiǎo wén', 'huā lián', 'xiǎo měi', 'tái zhōng', 'xiǎo wǔ', 'ā lán', 'ā qiáng', 'ā fú', 'xiǎo chūn', 'ā yù', 'ā shān', 'xiǎo xuě', 'ā lóng', 'ā yuè', 'xiǎo mǐn', 'jiǔ fèn', 'měi měi', 'xuě qiú', 'xiǎo qí', 'ā shuǐ', 'hú zhì míng'): s = re.sub(r'(?<![a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])' + a, a.title(), s)
+    for a in ('ā bǎo', 'ā hǎi', 'ā dé', 'yǔ xiáng', 'xiǎo jié', 'tái nán', 'tái běi', 'tái wān', 'míng ān', 'xiǎo lián', 'xiǎo qíng', 'yuè hé', 'yuè nán', 'nán mén', 'kǒng miào', 'ā méi', 'ā kǎi', 'xiǎo yè', 'xī mén dīng', 'gāo xióng', 'xiǎo wén', 'huā lián', 'xiǎo měi', 'tái zhōng', 'xiǎo wǔ', 'ā lán', 'ā qiáng', 'ā fú', 'xiǎo chūn', 'ā yù', 'ā shān', 'xiǎo xuě', 'ā lóng', 'ā yuè', 'xiǎo mǐn', 'jiǔ fèn', 'měi měi', 'xuě qiú', 'xiǎo qí', 'ā shuǐ', 'hú zhì míng', 'xiǎo táng', 'ā zé', 'xiǎo hóng', 'xiǎo níng', 'bó yǔ', 'yǔ chén', 'shěn qīng', 'xiǎo mǎn', 'ā dí', 'xiǎo bā', 'ā gǔ', 'ā fèng', 'qiū yuè', 'ā lì', 'ā chéng', 'xiǎo yuè', 'duǒ duo', 'duǒ duǒ', 'xiǎo yàn', 'èr hǎi'): s = re.sub(r'(?<![a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])' + a, a.title(), s)
     s = s.replace('xìng hé', 'xìng Hé').replace('hé xiǎo lián', 'Hé Xiǎo Lián').replace('hé Xiǎo', 'Hé Xiǎo').replace('xìng chén', 'xìng Chén').replace('iǎo chén', 'iǎo Chén').replace('chén jīng', 'Chén jīng').replace('chén xiān', 'Chén xiān').replace('lín ā', 'Lín ā').replace(' ～', '').replace('O K', 'OK').replace('— —', '—').replace('hé xiān shēng', 'Hé xiān shēng').replace('xìng ruǎn', 'xìng Ruǎn').replace('wáng lǎo', 'Wáng lǎo').replace('zhōu lǎo bǎn', 'Zhōu lǎo bǎn').replace('hé yé ye', 'Hé yé ye').replace('luó xiān', 'Luó xiān').replace('xìng luó', 'xìng Luó').replace('wú nǎi', 'Wú nǎi')
     s = re.sub(r'(?<![a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ])(fāng xiān shēng|dù xiān shēng|gù xiān shēng|táng xiān shēng|gé bó bo|jiǎn tài tai|jīn lǎo bǎn|qiū jiě|xìng fāng|xìng dù|lǎo táng)', lambda m: ('xìng ' + m[1][5:].title() if m[1].startswith('xìng') else 'lǎo Táng' if m[1] == 'lǎo táng' else m[1][0].upper() + m[1][1:]), s)
     return re.sub(r'(^|[.?!] ?[”’]?\s?|: “|^“)([a-zāáǎàēéěèōóǒòêü])', lambda m: m[1] + m[2].upper(), s)

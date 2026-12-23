@@ -15,7 +15,7 @@
 @ytb1 xuejie | Cổng cấp cứu, hai giờ sáng | Một người bị bỏ lại trước cửa. | ok>ytb2+1 ok>ytb2 bad
 ~ Hai giờ sáng. Một chiếc xe tải nhỏ dừng trước cổng, thả xuống một người đàn ông, rồi phóng đi. Không biển số, không lời nào. Anh ta khoảng ba mươi tuổi, tay đầy vôi vữa khô, ôm sườn trái, nhìn cánh cửa như nhìn một cái bẫy.
 ^ 2 2:05
-1 沒有證件，沒有手機，問他名字也不回答。先登記成「無名氏」。柏宇，他左邊肋骨有瘀青，臉色發白，一直說「沒事」。你想到什麼？ | Không giấy tờ, không điện thoại, hỏi tên cũng không trả lời. Cứ ghi tạm là "người vô danh". 柏宇, sườn trái anh ta bầm tím, mặt tái, cứ nói "không sao". Em nghĩ tới gì?
+1 沒有證件，沒有手機，問他名字也不回答。先登記成「無名氏」。柏宇，他左邊肋骨有瘀青，臉色發白，一直說「沒事」。你想到什麼？ | Không giấy tờ, không điện thoại, hỏi tên cũng không trả lời. Cứ ghi tạm là "người vô danh". Bách Vũ, sườn trái anh ta bầm tím, mặt tái, cứ nói "không sao". Em nghĩ tới gì?
 = ytaA | 沒有證件，沒有手機，問他名字也不回答。先登記成「無名氏」。左邊肋骨有瘀青，臉色發白，一直說「沒事」。這兩個字，我們早上才講過吧？你想到什麼？ | Không giấy tờ, không điện thoại, hỏi tên cũng không trả lời. Cứ ghi tạm là "người vô danh". Sườn trái bầm tím, mặt tái, cứ nói "không sao". Hai chữ này sáng nọ mình vừa nói với nhau nhỉ? Em nghĩ tới gì?
 - 左邊是脾臟，可能內出血。我先量血壓、打點滴，同時通知醫師。 | Bên trái là lá lách, có thể chảy máu trong. Em đo huyết áp, truyền dịch trước, đồng thời báo bác sĩ. | 對。九十、五十五，心跳一百二十八。推進去，現在。 | Đúng. Chín mươi trên năm mươi lăm, nhịp tim một trăm hai mươi tám. Đẩy vào, ngay bây giờ.
 - 他說的「沒事」，跟陳阿姨一樣。我不相信，先送急救區。 | Cái "không sao" của anh ấy giống hệt bà Trần. Em không tin, đưa vào khu cấp cứu trước. | 好。你的耳朵，比上個禮拜靈了。血壓在掉，快。 | Tốt. Tai em thính hơn tuần trước rồi. Huyết áp đang tụt, nhanh.
@@ -34,7 +34,7 @@
 @ytb2 zhuyi | Phòng hồi sức | Siêu âm, và một tờ giấy trống. | ok>ytb3 ok>ytb3+1 bad
 ~ Đầu dò siêu âm lướt trên bụng. Một vùng đen ở nơi không được phép có vùng đen. Bác sĩ trực bỏ găng, nhìn đồng hồ.
 ^ 2 2:14
-1 脾臟破裂，內出血，要馬上開刀。同意書沒有人簽，家屬不知道在哪裡，病人自己不說話。柏宇，你認為怎麼處理？ | Vỡ lách, chảy máu trong, phải mổ ngay. Giấy đồng ý không ai ký, người nhà không biết ở đâu, bệnh nhân thì không nói. 柏宇, cậu thấy xử lý thế nào?
+1 脾臟破裂，內出血，要馬上開刀。同意書沒有人簽，家屬不知道在哪裡，病人自己不說話。柏宇，你認為怎麼處理？ | Vỡ lách, chảy máu trong, phải mổ ngay. Giấy đồng ý không ai ký, người nhà không biết ở đâu, bệnh nhân thì không nói. Bách Vũ, cậu thấy xử lý thế nào?
 - 依規定，情況緊急可以先手術。我來記錄時間跟經過，以免以後有爭議。 | Theo quy định, trường hợp khẩn cấp được mổ trước. Tôi ghi lại giờ và diễn biến, tránh tranh cãi về sau. | 正確。兩點十四分，兩位醫師確認。通知開刀房。 | Chính xác. Hai giờ mười bốn, hai bác sĩ xác nhận. Báo phòng mổ.
 - 開刀房要準備十五分鐘。這十五分鐘，讓我去找會說他的話的人。 | Phòng mổ cần mười lăm phút chuẩn bị. Mười lăm phút đó, để tôi đi tìm người nói được tiếng của anh ấy. | 可以。他有權利知道我們要對他做什麼。十五分鐘，不等。 | Được. Anh ta có quyền biết chúng ta định làm gì với mình. Mười lăm phút, không đợi thêm.
 - 沒有人簽名，出事的話我們要負責，還是等找到家屬以後再開刀。 | Không ai ký thì có chuyện mình phải chịu trách nhiệm, thôi đợi tìm được người nhà rồi mổ. | 等到找到家屬，你要請他們來簽的，是另外一張。 | Đợi tìm được người nhà thì thứ cậu mời họ tới ký sẽ là một tờ khác. | Cấp cứu nguy kịch được phép làm trước, không chờ chữ ký.
@@ -57,7 +57,7 @@
 2 你好，我會說印尼話。我可以幫忙。他叫什麼名字？ | Chào anh, tôi nói được tiếng Indonesia. Tôi giúp được. Anh ấy tên gì?
 - 我們不知道，他不說。請你幫我問。 | Chúng tôi không biết, anh ấy không nói. Nhờ chị hỏi giúp. | 好，我慢慢問他。 | Được, tôi hỏi từ từ.
 - 謝謝你！請告訴他不要怕。 | Cảm ơn chị! Nhờ chị bảo anh ấy đừng sợ. | 好。……他哭了。 | Được. …Anh ấy khóc rồi.
-- 我叫柏宇，今年二十四歲。 | Tôi tên 柏宇, năm nay hai mươi bốn tuổi. | 你好，可是我問的是他。 | Chào anh, nhưng tôi hỏi anh ấy cơ. | Chị hỏi tên bệnh nhân.
+- 我叫柏宇，今年二十四歲。 | Tôi tên Bách Vũ, năm nay hai mươi bốn tuổi. | 你好，可是我問的是他。 | Chào anh, nhưng tôi hỏi anh ấy cơ. | Chị hỏi tên bệnh nhân.
 3 他說他不能留名字。留了名字，工廠會找到他，他弟弟也在那裡。……對不起，我聲音在抖。我剛來台灣的時候，也有三個月，誰都不敢告訴我叫什麼。 | Anh ấy bảo không để lại tên được. Để tên lại thì chỗ làm sẽ tìm ra, em trai anh ấy cũng ở đó. …Xin lỗi, giọng tôi đang run. Hồi mới tới Đài Loan, tôi cũng có ba tháng không dám nói với ai mình tên gì.
 - 那今天先不要名字。跟他說，我會叫他「紅繩子先生」，可以嗎？ | Vậy hôm nay chưa cần tên. Chị nói với anh ấy, tôi gọi anh ấy là "anh Dây Đỏ" được không? | ……（她翻譯完，電話那頭有很輕的一聲）他笑了。他說，好。 | …(Chị dịch xong, đầu dây bên kia có một tiếng rất khẽ) Anh ấy cười. Anh ấy nói, được.
 - 謝謝你沒有掛電話。你現在說的每一句，都在救他。 | Cảm ơn chị đã không cúp máy. Từng câu chị nói bây giờ đều đang cứu anh ấy. | 我不會掛。你把電話放在他耳朵旁邊，我唱一首歌，他媽媽也會唱的。 | Tôi không cúp đâu. Anh đặt điện thoại cạnh tai anh ấy, tôi hát một bài, mẹ anh ấy chắc cũng biết hát.
@@ -174,7 +174,7 @@
 @kib4 mengzhu | Trước cổng khách điếm | Minh chủ không xuống ngựa. | ok>kib5+1 ok>kib5 bad
 ~ Ba mươi con ngựa đứng thành hình trăng khuyết. Người dẫn đầu tóc bạc, lưng thẳng, giọng ấm như một người cha. Trước cửa quán, trên bậc thềm, có ba mươi mốt cái ghế, và một nén nhang vừa châm.
 ^ 4 9:00
-1 沈青，你長得真像你爹。老夫是你爹的故人。交出無名劍，我保你一世平安。這間店，已經被包圍了。孩子，你是個聰明人，對吧？ | 沈青, con giống cha con lắm. Lão phu là cố nhân của cha con. Giao Vô Danh kiếm ra, ta bảo đảm con bình yên cả đời. Quán này đã bị bao vây rồi. Con à, con là người thông minh, đúng không?
+1 沈青，你長得真像你爹。老夫是你爹的故人。交出無名劍，我保你一世平安。這間店，已經被包圍了。孩子，你是個聰明人，對吧？ | Thẩm Thanh, con giống cha con lắm. Lão phu là cố nhân của cha con. Giao Vô Danh kiếm ra, ta bảo đảm con bình yên cả đời. Quán này đã bị bao vây rồi. Con à, con là người thông minh, đúng không?
 - 原來是故人。客人豈能站在門外？刀放下，請進來喝茶。 | Hóa ra là cố nhân. Khách sao có thể đứng ngoài cửa? Bỏ đao xuống, mời vào uống trà. | 放下刀……（後面三十個人，有幾個看著椅子，嚥了一下口水）老夫帶的人，從不離刀。 | Bỏ đao… (Trong ba mươi người phía sau, có mấy kẻ nhìn ghế mà nuốt nước bọt) Người của lão phu không bao giờ rời đao.
 - 您說您是我爹的故人，那您一定知道，他吃麵加不加醋。 | Ngài nói là cố nhân của cha ta, vậy hẳn ngài biết ông ăn mì có cho giấm không. | ……（香，燒掉了一小截）二十年了，這種小事，老夫不記得了。 | …(Nén nhang cháy mất một đoạn) Hai mươi năm rồi, chuyện nhỏ này lão phu không nhớ.
 - 您要什麼我都給！劍在後院的井裡，您自己去拿，請不要殺我！ | Ngài muốn gì ta cũng đưa! Kiếm ở dưới giếng sân sau, ngài tự đi mà lấy, xin đừng giết ta! | 井裡？……（他笑了）你爹說謊的時候，至少眼睛不會眨。 | Dưới giếng? …(Ông ta cười) Lúc cha ngươi nói dối, ít ra mắt còn không chớp. | Nhượng bộ vì sợ chỉ khiến họ lấn tới.
@@ -231,16 +231,16 @@
 @sab1 xiaoba | Khoang điều khiển, sáng | Con số tụt chậm. | ok>sab2+1 ok>sab3 bad
 ~ Ba ngày sau tín hiệu đếm số. Còn mười sáu ngày nữa trạm trưởng về nhà. Tiểu Bát hạ giọng xuống đúng hai nấc, việc mà nó chỉ làm khi không muốn ai hoảng sợ.
 ^ 1 7:00
-1 語晨，請先坐下。艙內氧氣濃度從百分之二十一，降到百分之十九點三。照這樣下去，我們只剩十一個小時。我已經檢查過維修紀錄，機器並沒有故障。你要先叫醒大家，還是先找原因？ | 語晨, xin ngồi xuống đã. Nồng độ oxy trong khoang giảm từ hai mươi mốt phần trăm xuống mười chín phẩy ba. Cứ đà này chúng ta chỉ còn mười một tiếng. Tôi đã xem lại nhật ký bảo trì, máy không hỏng. Cậu gọi mọi người dậy trước hay tìm nguyên nhân trước?
-= saaA | 語晨，請先坐下。從它回答「一百二十一」的那一刻起，氧氣就開始下降，現在是百分之十九點三。照這樣下去，我們只剩十一個小時。機器沒有故障。要先叫醒大家，還是先找原因？ | 語晨, xin ngồi xuống đã. Từ khoảnh khắc nó đáp "một trăm hai mươi mốt", oxy bắt đầu giảm, giờ còn mười chín phẩy ba phần trăm. Cứ đà này chúng ta chỉ còn mười một tiếng. Máy không hỏng. Gọi mọi người dậy trước hay tìm nguyên nhân trước?
+1 語晨，請先坐下。艙內氧氣濃度從百分之二十一，降到百分之十九點三。照這樣下去，我們只剩十一個小時。我已經檢查過維修紀錄，機器並沒有故障。你要先叫醒大家，還是先找原因？ | Ngữ Thần, xin ngồi xuống đã. Nồng độ oxy trong khoang giảm từ hai mươi mốt phần trăm xuống mười chín phẩy ba. Cứ đà này chúng ta chỉ còn mười một tiếng. Tôi đã xem lại nhật ký bảo trì, máy không hỏng. Cậu gọi mọi người dậy trước hay tìm nguyên nhân trước?
+= saaA | 語晨，請先坐下。從它回答「一百二十一」的那一刻起，氧氣就開始下降，現在是百分之十九點三。照這樣下去，我們只剩十一個小時。機器沒有故障。要先叫醒大家，還是先找原因？ | Ngữ Thần, xin ngồi xuống đã. Từ khoảnh khắc nó đáp "một trăm hai mươi mốt", oxy bắt đầu giảm, giờ còn mười chín phẩy ba phần trăm. Cứ đà này chúng ta chỉ còn mười một tiếng. Máy không hỏng. Gọi mọi người dậy trước hay tìm nguyên nhân trước?
 - 先叫醒大家。三個人找，比一個人快；而且他們有權利知道。 | Gọi mọi người dậy trước. Ba người tìm nhanh hơn một người; hơn nữa họ có quyền được biết. | 同意。我用鳥叫聲叫醒他們，以免心跳太快，多用氧氣。 | Đồng ý. Tôi sẽ đánh thức họ bằng tiếng chim, để tim khỏi đập nhanh mà tốn thêm oxy.
 - 機器沒壞，氧氣卻變少，那就是有地方多用了。把每一艙的流量列給我。 | Máy không hỏng mà oxy ít đi, vậy là có chỗ dùng nhiều lên. Liệt kê lưu lượng từng khoang cho tôi. | 正在列。……奇怪。八個艙，數字加起來，少了一塊。 | Đang liệt kê. …Lạ thật. Tám khoang cộng lại vẫn thiếu mất một phần.
 - 十一個小時還很久，我先喝杯咖啡，等數字更低一點再說吧。 | Mười một tiếng còn lâu, tôi uống cốc cà phê đã, đợi con số thấp thêm chút rồi tính. | 提醒您：煮一杯咖啡，需要四分鐘的電。您，有點不像您。 | Nhắc cậu: pha một cốc cà phê tốn bốn phút điện. Cậu hơi không giống cậu. | Thiếu oxy phải xử lý ngay và báo cho cả đội.
-2 語晨，氧氣變少了！我們只剩十一個小時。怎麼辦？ | 語晨, oxy ít đi rồi! Chúng ta chỉ còn mười một tiếng. Làm sao đây?
-= saaA | 語晨，那個聲音回答以後，氧氣就變少了！只剩十一個小時。怎麼辦？ | 語晨, từ lúc giọng đó trả lời, oxy cứ ít đi! Chỉ còn mười một tiếng. Làm sao đây?
+2 語晨，氧氣變少了！我們只剩十一個小時。怎麼辦？ | Ngữ Thần, oxy ít đi rồi! Chúng ta chỉ còn mười một tiếng. Làm sao đây?
+= saaA | 語晨，那個聲音回答以後，氧氣就變少了！只剩十一個小時。怎麼辦？ | Ngữ Thần, từ lúc giọng đó trả lời, oxy cứ ít đi! Chỉ còn mười một tiếng. Làm sao đây?
 - 快叫大家起來，一起找原因。 | Mau gọi mọi người dậy, cùng tìm nguyên nhân. | 好，我現在就叫他們。 | Được, tôi gọi họ ngay.
 - 你先告訴我，哪裡的氧氣最少？ | Cậu nói tôi nghe trước, chỗ nào oxy ít nhất? | 走廊最少，花園最多。 | Hành lang ít nhất, vườn nhiều nhất.
-- 沒關係，我們把窗戶都打開吧。 | Không sao, mình mở hết cửa sổ ra đi. | 語晨，外面是太空！ | 語晨, ngoài kia là vũ trụ! | Trên trạm vũ trụ không mở cửa sổ được.
+- 沒關係，我們把窗戶都打開吧。 | Không sao, mình mở hết cửa sổ ra đi. | 語晨，外面是太空！ | Ngữ Thần, ngoài kia là vũ trụ! | Trên trạm vũ trụ không mở cửa sổ được.
 3 我計算過一個方案：如果我把自己關掉，可以省下百分之六的電，機器就能多做四十分鐘的氧氣。我把這個方案放在最後一頁。你要現在看，還是最後看？ | Tôi đã tính một phương án: nếu tôi tự tắt mình, tiết kiệm được sáu phần trăm điện, máy có thể tạo thêm oxy cho bốn mươi phút. Tôi để phương án này ở trang cuối. Cậu muốn xem bây giờ hay xem sau cùng?
 = saaA | 是我回答那個訊號的。如果氧氣是因此變少，我有責任。我算過：把我關掉，可以多出四十分鐘。我把這個方案放在最後一頁。你要現在看，還是最後看？ | Chính tôi đã đáp lại tín hiệu đó. Nếu oxy giảm vì vậy thì tôi có trách nhiệm. Tôi tính rồi: tắt tôi đi thì được thêm bốn mươi phút. Tôi để phương án này ở trang cuối. Cậu muốn xem bây giờ hay sau cùng?
 - 不看。把那一頁刪掉，然後陪我找。四個人來的，四個人都在。 | Không xem. Xóa trang đó đi, rồi tìm cùng tôi. Bốn người tới thì bốn người cùng ở lại. | 收到。……已刪除。補充說明：我備份了你說的那句話。 | Đã rõ. …Đã xóa. Xin bổ sung: tôi đã sao lưu câu nói đó của cậu.
@@ -250,11 +250,11 @@
 @sab2 zhanzhang | Khoang ngủ | Trạm trưởng mặc đồ bay chỉnh tề. | ok>sab4+1 ok>sab4 bad
 ~ Trạm trưởng đã mặc xong bộ đồ bay, cài cả cúc cổ. Ông đang viết gì đó, thấy bạn thì úp tờ giấy xuống.
 ^ 1 7:30
-1 語晨，我五十八歲了。一個人睡著的時候，用的氧氣最少；少一個人，用得更少。我說的只是數學。你別急著反對，先聽我說完。 | 語晨, tôi năm mươi tám tuổi rồi. Người đang ngủ dùng ít oxy nhất; bớt đi một người thì còn ít hơn. Tôi chỉ nói về toán học thôi. Cô khoan phản đối, nghe tôi nói hết đã.
+1 語晨，我五十八歲了。一個人睡著的時候，用的氧氣最少；少一個人，用得更少。我說的只是數學。你別急著反對，先聽我說完。 | Ngữ Thần, tôi năm mươi tám tuổi rồi. Người đang ngủ dùng ít oxy nhất; bớt đi một người thì còn ít hơn. Tôi chỉ nói về toán học thôi. Cô khoan phản đối, nghe tôi nói hết đã.
 - 我聽完了，算式錯了。您沒有算進去：少了您，我們會做錯多少決定。 | Tôi nghe xong rồi, phép tính sai. Ông chưa tính vào: thiếu ông, chúng tôi sẽ quyết định sai bao nhiêu lần. | ……（他把那張紙，慢慢翻過來，是空的）我寫了半個小時，只寫了女兒的名字。 | …(Ông từ từ lật tờ giấy lên, nó trống trơn) Tôi viết nửa tiếng, chỉ viết được mỗi tên con gái.
 - 最快的方法，未必是最好的。您說過，我是專門說「不行」的人。不行。 | Cách nhanh nhất chưa chắc là cách tốt nhất. Ông từng bảo tôi là người chuyên nói "không được". Không được. | 哈……我自己選的人，自己受。好，第三艙在哪裡？帶路。 | Ha… người tôi tự chọn thì tôi tự chịu. Được, khoang ba ở đâu? Dẫn đường.
 - 您說得有道理，那我們先投票，看看由誰留下來最公平。 | Ông nói có lý, vậy mình bỏ phiếu trước xem ai ở lại thì công bằng nhất. | 投票。四十年前，他們也投過票。……投完，沒有一個人說話。 | Bỏ phiếu. Bốn mươi năm trước họ cũng từng bỏ phiếu. …Bỏ xong, không một ai nói gì. | Khi chưa tìm hết cách thì không được bàn chuyện hy sinh.
-2 語晨，如果氧氣不夠，你們先走，好嗎？ | 語晨, nếu không đủ oxy thì hai cô đi trước nhé?
+2 語晨，如果氧氣不夠，你們先走，好嗎？ | Ngữ Thần, nếu không đủ oxy thì hai cô đi trước nhé?
 - 不好。要走，大家一起走。 | Không được. Đi thì mọi người cùng đi. | ……你跟我女兒一樣固執。 | …Cô bướng y như con gái tôi.
 - 先不要說這個，我們去找原因。 | Khoan nói chuyện đó, mình đi tìm nguyên nhân. | 好，我們去第三艙看看。 | Được, mình tới khoang ba xem.
 - 好啊，那我先去機場等你們。 | Vâng, vậy tôi ra sân bay đợi mọi người trước. | 機場？我們在太空裡啊。 | Sân bay? Chúng ta đang ở trong vũ trụ mà. | Đừng bỏ lại đồng đội.
@@ -269,24 +269,24 @@
 1 我可以把燈全部打開，讓植物多做一點氧氣，可是這樣電不夠，另外一半就得放棄。番薯，還是青菜？四百天，我每一棵都取了名字。你幫我選，拜託。 | Tớ có thể bật hết đèn để cây tạo thêm oxy, nhưng thế thì không đủ điện, phải bỏ một nửa còn lại. Khoai lang hay rau xanh? Bốn trăm ngày, cây nào tớ cũng đặt tên. Cậu chọn giúp tớ đi, xin cậu đấy.
 - 先不要剪。給我兩個小時，也許問題根本不在這裡。 | Khoan cắt đã. Cho tớ hai tiếng, có khi vấn đề chẳng nằm ở đây. | 兩個小時……好。我先把剪刀，藏到我自己找不到的地方。 | Hai tiếng… được. Để tớ giấu cái kéo vào chỗ chính tớ cũng không tìm ra.
 - 我們一起選，才不會只有你一個人記得。葉子大的，先留。 | Mình cùng chọn, để không phải chỉ một mình cậu nhớ. Cây lá to thì giữ trước. | 葉子大的……是番薯。（她對著青菜，一棵一棵說了對不起） | Lá to… là khoai lang. (Cô xin lỗi từng cây rau một)
-- 植物而已，全部剪掉也沒關係，地球上到處都買得到啊。 | Cây thôi mà, cắt hết cũng được, dưới Trái Đất mua đâu chẳng có. | 地球。……語晨，你現在呼吸的這一口，是阿綠做的。 | Trái Đất. …語晨, hơi thở cậu vừa hít vào là do bé Lục làm ra đấy. | Cây trong vườn đang giữ mạng cho cả trạm.
-2 語晨，我需要更多的燈！植物可以幫我們。 | 語晨, tớ cần thêm đèn! Cây có thể giúp chúng ta.
+- 植物而已，全部剪掉也沒關係，地球上到處都買得到啊。 | Cây thôi mà, cắt hết cũng được, dưới Trái Đất mua đâu chẳng có. | 地球。……語晨，你現在呼吸的這一口，是阿綠做的。 | Trái Đất. …Ngữ Thần, hơi thở cậu vừa hít vào là do bé Lục làm ra đấy. | Cây trong vườn đang giữ mạng cho cả trạm.
+2 語晨，我需要更多的燈！植物可以幫我們。 | Ngữ Thần, tớ cần thêm đèn! Cây có thể giúp chúng ta.
 - 好，我把別的房間的燈關掉。 | Được, để tớ tắt đèn các phòng khác. | 謝謝！走廊的也關吧。 | Cảm ơn cậu! Tắt cả hành lang nữa nhé.
 - 沒問題！要開多久？ | Không vấn đề gì! Bật bao lâu? | 越久越好！ | Càng lâu càng tốt!
 - 太亮了，我想睡覺。 | Sáng quá, tớ muốn ngủ. | 現在不能睡！我們需要氧氣！ | Giờ không ngủ được! Chúng ta cần oxy! | Cây cần ánh sáng để tạo oxy.
 3 你知道嗎，剛才我蹲在這裡，發現它們的葉子，今天全部朝著同一個方向，不是燈，也不是地球。是那面牆。牆的後面，是第三艙。 | Cậu biết không, vừa rồi tớ ngồi đây, phát hiện hôm nay lá của chúng đều quay về cùng một hướng, không phải phía đèn, cũng không phải Trái Đất. Mà là bức tường kia. Sau bức tường là khoang số ba.
 - 植物朝著光長。換句話說，第三艙裡面，現在有燈。 | Cây mọc về phía ánh sáng. Nói cách khác, trong khoang ba bây giờ có đèn. | 可是第三艙……二十年來，從來沒有開過燈啊。 | Nhưng khoang ba… hai mươi năm nay chưa bật đèn lần nào mà.
 - 你又比電腦早發現了。走，帶一片葉子，我們去問那面牆。 | Cậu lại phát hiện sớm hơn máy tính rồi. Đi, mang theo một chiếc lá, mình tới hỏi bức tường đó. | （她小心地摘下一片）阿綠，借一下。你來帶路。 | (Cô cẩn thận hái một chiếc) Bé Lục, cho mượn chút nhé. Em dẫn đường đi.
-- 可能是風吹的吧，你太累了，先去休息一下比較好。 | Chắc do gió thổi thôi, cậu mệt quá rồi, đi nghỉ một lát thì hơn. | 風？語晨，這裡的風，是你自己設定的，朝另外一邊。 | Gió? 語晨, gió ở đây do chính cậu cài đặt, thổi về hướng khác. | Lá cây vừa chỉ ra nơi cần tìm.
+- 可能是風吹的吧，你太累了，先去休息一下比較好。 | Chắc do gió thổi thôi, cậu mệt quá rồi, đi nghỉ một lát thì hơn. | 風？語晨，這裡的風，是你自己設定的，朝另外一邊。 | Gió? Ngữ Thần, gió ở đây do chính cậu cài đặt, thổi về hướng khác. | Lá cây vừa chỉ ra nơi cần tìm.
 
 @sab4 xiaoba | Khoang số ba, trước cửa | Cánh cửa chưa từng mở. | ok>sab5+1 ok>sab5 bad
 ~ Cửa khoang số ba phủ bụi hai mươi năm. Nhưng tay nắm thì ấm. Qua ô kính tròn, bên trong có đèn vàng, và sáu chiếc giường đã được trải phẳng phiu.
 ^ 1 9:20
-1 查到了。氧氣全部流進第三艙，裡面是滿的。昨天夜裡，系統收到一個指令：「準備客艙，六人。」換句話說，有人在替客人準備房間。語晨，要不要打開艙門？ | Tìm ra rồi. Oxy đều chảy vào khoang số ba, trong đó đầy ắp. Đêm qua hệ thống nhận được một lệnh: "Chuẩn bị khoang khách, sáu người." Nói cách khác, có người đang chuẩn bị phòng cho khách. 語晨, có mở cửa khoang không?
+1 查到了。氧氣全部流進第三艙，裡面是滿的。昨天夜裡，系統收到一個指令：「準備客艙，六人。」換句話說，有人在替客人準備房間。語晨，要不要打開艙門？ | Tìm ra rồi. Oxy đều chảy vào khoang số ba, trong đó đầy ắp. Đêm qua hệ thống nhận được một lệnh: "Chuẩn bị khoang khách, sáu người." Nói cách khác, có người đang chuẩn bị phòng cho khách. Ngữ Thần, có mở cửa khoang không?
 - 先確認裡面的壓力，再慢慢開。我們要的是空氣，不是意外。 | Kiểm tra áp suất bên trong trước, rồi mở từ từ. Thứ chúng ta cần là không khí, không phải tai nạn. | 壓力正常。三、二、一。……（空氣流出來，是暖的，有一點舊木頭的味道） | Áp suất bình thường. Ba, hai, một. …(Không khí tràn ra, ấm, thoảng mùi gỗ cũ)
 - 開。可是先把指令的來源存下來，那是我們唯一的線索。 | Mở. Nhưng lưu nguồn của lệnh lại trước, đó là manh mối duy nhất của chúng ta. | 已儲存。來源：曙光號。時間：四十年前，今天，再加十一分鐘。 | Đã lưu. Nguồn: trạm Thự Quang. Thời gian: ngày này bốn mươi năm trước, cộng thêm mười một phút.
 - 不要開，太可怕了，我們趕快把這個艙丟掉，離開這裡吧。 | Đừng mở, đáng sợ quá, mình mau tách bỏ khoang này rồi đi khỏi đây. | 提醒您：我們全部的氧氣，都在裡面。丟掉它，等於丟掉我們。 | Nhắc cậu: toàn bộ oxy của chúng ta đang ở trong đó. Bỏ nó đi tức là bỏ luôn chúng ta. | Oxy mà cả trạm cần nằm sau cánh cửa này.
-2 語晨，氧氣都在這個房間裡面！要開門嗎？ | 語晨, oxy ở cả trong căn phòng này! Mở cửa không?
+2 語晨，氧氣都在這個房間裡面！要開門嗎？ | Ngữ Thần, oxy ở cả trong căn phòng này! Mở cửa không?
 - 開吧，慢慢地開。 | Mở đi, mở từ từ thôi. | 好，三、二、一。 | Được, ba, hai, một.
 - 等一下，裡面有人嗎？ | Khoan đã, bên trong có người không? | 沒有人。只有六張床。 | Không có ai. Chỉ có sáu chiếc giường.
 - 先敲門，再請他們出來。 | Gõ cửa trước rồi mời họ ra. | 敲門？裡面沒有人啊。 | Gõ cửa? Bên trong có ai đâu. | Hãy quyết định có mở cửa hay không.
@@ -299,7 +299,7 @@
 ~ Oxy trở lại hai mươi mốt phần trăm. Cả ba người nằm lơ lửng, chỉ thở. Màn hình sáng lên. Tiểu Hứa đeo cà vạt, ngồi rất thẳng, bên cạnh có người ngoài khung hình.
 ^ 1 11:00
 * 人不在了，話還在。 | Người không còn, lời vẫn còn.
-1 嘉南號，這是正式指令：立刻切斷跟曙光號的連線，以免再發生危險。……以上是長官的話。現在旁邊沒有人了，語晨，你們，打算怎麼做？ | Gia Nam, đây là lệnh chính thức: lập tức cắt liên lạc với trạm Thự Quang để tránh xảy ra nguy hiểm lần nữa. …Trên đây là lời cấp trên. Giờ bên cạnh không còn ai, 語晨, các bạn định thế nào?
+1 嘉南號，這是正式指令：立刻切斷跟曙光號的連線，以免再發生危險。……以上是長官的話。現在旁邊沒有人了，語晨，你們，打算怎麼做？ | Gia Nam, đây là lệnh chính thức: lập tức cắt liên lạc với trạm Thự Quang để tránh xảy ra nguy hiểm lần nữa. …Trên đây là lời cấp trên. Giờ bên cạnh không còn ai, Ngữ Thần, các bạn định thế nào?
 - 我們會先鎖住氧氣的控制，它就不能再動。但是連線，請給我們一天。 | Chúng tôi sẽ khóa điều khiển oxy trước, nó không động vào được nữa. Nhưng liên lạc thì xin cho chúng tôi một ngày. | 一天。……好，公文「剛好」要一天才會送到。我去泡茶，泡很久的那種。 | Một ngày. …Được, công văn "vừa khéo" phải mất một ngày mới gửi tới. Tôi đi pha trà, kiểu pha thật lâu ấy.
 - 先告訴我，你奶奶的妹妹叫什麼名字。我想在切斷以前，問它。 | Nói tôi nghe trước, em gái bà cậu tên gì. Trước khi cắt, tôi muốn hỏi nó. | ……許秋月。秋天的秋，月亮的月。奶奶說，她數數，是為了哄妹妹睡覺。 | …Hứa Thu Nguyệt. Thu trong mùa thu, Nguyệt trong mặt trăng. Bà bảo đếm số là để ru em ngủ.
 - 收到，馬上切斷，我們也不想再跟那種東西有任何關係了。 | Đã rõ, cắt ngay, chúng tôi cũng không muốn dính dáng gì tới thứ đó nữa. | 收到。……嘉南號，謝謝你們的合作。（他拿下眼鏡，擦了很久） | Đã rõ. …Gia Nam, cảm ơn các bạn hợp tác. (Anh bỏ kính xuống, lau rất lâu) | Tiểu Hứa đang hy vọng có người hỏi giúp gia đình mình.
@@ -307,19 +307,19 @@
 - 夠了，我們都很好。 | Đủ rồi, chúng tôi ổn cả. | 太好了，我一晚沒睡。 | Tốt quá, tôi thức cả đêm.
 - 沒事了。原因也找到了。 | Không sao nữa. Cũng tìm ra nguyên nhân rồi. | 是什麼？快告訴我！ | Là gì? Nói tôi nghe mau!
 - 夠了，我吃得很飽。 | Đủ rồi, tôi ăn no lắm. | 我是問空氣，不是吃飯！ | Tôi hỏi không khí chứ không hỏi ăn cơm! | Anh hỏi về oxy.
-3 官方報告已經寫好了，四個字：「系統錯誤」。我打了又刪，刪了又打。語晨，你在上面，看得比我清楚。如果是你，你要怎麼寫？ | Báo cáo chính thức viết xong rồi, bốn chữ: "lỗi hệ thống". Tôi gõ rồi xóa, xóa rồi gõ. 語晨, cô ở trên đó, nhìn rõ hơn tôi. Nếu là cô, cô viết thế nào?
+3 官方報告已經寫好了，四個字：「系統錯誤」。我打了又刪，刪了又打。語晨，你在上面，看得比我清楚。如果是你，你要怎麼寫？ | Báo cáo chính thức viết xong rồi, bốn chữ: "lỗi hệ thống". Tôi gõ rồi xóa, xóa rồi gõ. Ngữ Thần, cô ở trên đó, nhìn rõ hơn tôi. Nếu là cô, cô viết thế nào?
 - 「曙光號持續執行最後一道指令：替六個人留位子。」 | "Trạm Thự Quang vẫn tiếp tục thực hiện chỉ thị cuối cùng: giữ chỗ cho sáu người." | ……（他打字，一個字一個字）這一次，我不刪。 | …(Anh gõ từng chữ một) Lần này tôi không xóa.
 - 我會寫兩份：一份給長官，一份給那六個家庭。 | Tôi sẽ viết hai bản: một cho cấp trên, một cho sáu gia đình đó. | 六個家庭……有些人，還在等。好。第二份，我自己一家一家送。 | Sáu gia đình… có người vẫn đang đợi. Được. Bản thứ hai tôi sẽ tự đi đưa từng nhà.
 - 就寫系統錯誤吧，寫得太複雜，長官一定會問很多問題。 | Cứ viết lỗi hệ thống đi, viết phức tạp quá cấp trên lại hỏi nhiều. | 問題。……四十年前，就是因為沒有人問問題。 | Câu hỏi. …Bốn mươi năm trước chính là vì không ai hỏi gì cả. | Sự thật đáng được viết đúng tên.
 
 @sabA xiaoba | Khoang số ba, đêm | Sáu chiếc giường | Ba người quyết định đêm nay ngủ trong khoang số ba, vì ở đó ấm. Trên sáu chiếc giường có ba người nằm. Tiểu Bát hỏi nhỏ, chỉ để bạn nghe.
 ^ 1 23:00
-1 我問了它，許秋月在不在。它回答：「在睡覺。請小聲。」……語晨，我不知道該不該告訴它真相。你明天，可以教我怎麼說嗎？ | Tôi đã hỏi nó, Hứa Thu Nguyệt có ở đó không. Nó đáp: "Đang ngủ. Xin nói khẽ." …語晨, tôi không biết có nên nói cho nó sự thật không. Ngày mai cậu dạy tôi cách nói được không?
-2 晚安，語晨。氧氣正常，大家都在。 | Chúc ngủ ngon, 語晨. Oxy bình thường, mọi người đều ở đây.
+1 我問了它，許秋月在不在。它回答：「在睡覺。請小聲。」……語晨，我不知道該不該告訴它真相。你明天，可以教我怎麼說嗎？ | Tôi đã hỏi nó, Hứa Thu Nguyệt có ở đó không. Nó đáp: "Đang ngủ. Xin nói khẽ." …Ngữ Thần, tôi không biết có nên nói cho nó sự thật không. Ngày mai cậu dạy tôi cách nói được không?
+2 晚安，語晨。氧氣正常，大家都在。 | Chúc ngủ ngon, Ngữ Thần. Oxy bình thường, mọi người đều ở đây.
 3 我把你今天早上的那句話，放在開機的第一行：「四個人來的，四個人都在。」以後每次醒來，我會先讀到它。這不在我的任務裡。 | Tôi đặt câu sáng nay của cậu vào dòng đầu tiên khi khởi động: "Bốn người tới thì bốn người cùng ở lại." Từ nay mỗi lần tỉnh dậy tôi sẽ đọc nó trước tiên. Việc này không có trong nhiệm vụ của tôi.
 
 @sabB zhiwu | Khoang vườn, đêm | Rau xanh còn nguyên | Đèn vườn trở lại bình thường. Không cây nào bị cắt. Nhà thực vật học dán một mẩu giấy lên bức tường chung với khoang số ba: "Hàng xóm mới, xin chào."
 ^ 1 22:30
 1 阿綠回來了，我把它種在牆邊。你說，四十年沒有人的房間，會不會也想要一點綠色？我明天搬兩棵番薯進去，可以吧？ | Bé Lục về rồi, tớ trồng nó cạnh tường. Cậu nói xem, căn phòng bốn mươi năm không người có khi nào cũng muốn chút màu xanh không? Mai tớ chuyển hai gốc khoai vào đó, được chứ?
-2 植物都沒事！謝謝你，語晨！ | Cây cối không sao cả! Cảm ơn cậu, 語晨!
+2 植物都沒事！謝謝你，語晨！ | Cây cối không sao cả! Cảm ơn cậu, Ngữ Thần!
 3 我找到那把剪刀了，在我自己的口袋裡。我藏了它兩個小時，結果一直帶在身上。……人就是這樣吧，怕的東西，都放在最近的地方。 | Tớ tìm thấy cái kéo rồi, ở ngay trong túi tớ. Tớ giấu nó hai tiếng, hóa ra vẫn mang theo người. …Con người là thế nhỉ, thứ mình sợ lại để ở chỗ gần nhất.

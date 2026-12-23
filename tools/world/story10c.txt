@@ -13,7 +13,7 @@
 ! 並非 | không phải là, văn viết | 等待並非不重要 | phải đợi không có nghĩa là không quan trọng
 
 @yta1 xuejie | Phòng cấp cứu, mười một giờ đêm | Bàn giao ca. | ok>yta2+1 ok>yta2 bad
-~ Bạn là 柏宇, y tá, mười tháng tuổi nghề. Đêm nay lần đầu tiên bạn ngồi một mình ở bàn phân loại. Mười bảy người đang ngồi đợi. Đàn chị trực ca trước buộc lại tóc, tay vẫn không rời hồ sơ.
+~ Bạn là Bách Vũ, y tá, mười tháng tuổi nghề. Đêm nay lần đầu tiên bạn ngồi một mình ở bàn phân loại. Mười bảy người đang ngồi đợi. Đàn chị trực ca trước buộc lại tóc, tay vẫn không rời hồ sơ.
 ^ 5 23:00
 1 今晚你一個人做檢傷。記住：按照輕重緩急，而不是先來後到。會大聲罵你的，通常還有力氣。你要先找的，是安靜的那一個。懂嗎？ | Đêm nay em phân loại một mình. Nhớ nhé: theo nặng nhẹ gấp hoãn, chứ không phải ai tới trước. Người còn lớn tiếng mắng em thường vẫn còn sức. Người em phải tìm trước là người im lặng. Hiểu chưa?
 - 懂。那我先走一圈，把十七張臉都看過一次。 | Em hiểu. Vậy em đi một vòng trước, nhìn đủ mười bảy khuôn mặt. | 對。機器量得到血壓，量不到「不對勁」。去吧。 | Đúng. Máy đo được huyết áp, không đo được "có gì đó không ổn". Đi đi.
@@ -64,7 +64,7 @@
 ~ Đường điện tim chạy ra. Bác sĩ trực nhìn đúng hai giây, rồi cả căn phòng chuyển động. Ông hỏi bạn mà mắt không rời màn hình.
 ^ 5 23:36
 1 心肌梗塞。幾點開始痛的？對什麼藥過敏？家屬到了沒？一個一個說，講清楚，不要用「大概」。 | Nhồi máu cơ tim. Đau từ mấy giờ? Dị ứng thuốc gì? Người nhà tới chưa? Nói từng cái một, rõ ràng, đừng dùng chữ "khoảng".
-- 十點二十分開始。她說沒有過敏。家屬在台中，我正在聯絡。 | Bắt đầu lúc mười giờ hai mươi. Bà nói không dị ứng. Người nhà ở Đài Trung, tôi đang liên lạc. | 好。準備送心導管室。……柏宇，你從她坐下到現在，幾分鐘？四分鐘。記住這個數字。 | Tốt. Chuẩn bị đưa tới phòng thông tim. …柏宇, từ lúc cậu tới chỗ bà ấy tới giờ mấy phút? Bốn phút. Nhớ con số này.
+- 十點二十分開始。她說沒有過敏。家屬在台中，我正在聯絡。 | Bắt đầu lúc mười giờ hai mươi. Bà nói không dị ứng. Người nhà ở Đài Trung, tôi đang liên lạc. | 好。準備送心導管室。……柏宇，你從她坐下到現在，幾分鐘？四分鐘。記住這個數字。 | Tốt. Chuẩn bị đưa tới phòng thông tim. …Bách Vũ, từ lúc cậu tới chỗ bà ấy tới giờ mấy phút? Bốn phút. Nhớ con số này.
 - 開始時間是十點二十分，症狀是胸悶、左手麻。過敏我還沒問到，馬上去問。 | Bắt đầu lúc mười giờ hai mươi, triệu chứng tức ngực, tê tay trái. Dị ứng thì tôi chưa hỏi được, đi hỏi ngay. | 很好，不知道就說不知道。快去。 | Tốt lắm, không biết thì nói không biết. Đi mau.
 - 大概是晚上開始的吧，應該沒有過敏，家屬可能也快要到了。 | Chắc là buổi tối, có lẽ không dị ứng, người nhà chắc sắp tới. | 大概、應該、可能。你剛剛說了三個，會害死人的字。 | Khoảng, có lẽ, chắc. Cậu vừa nói ba chữ có thể giết người đấy. | Trong cấp cứu, phải tách rõ điều đã biết và điều chưa biết.
 2 她什麼時候開始不舒服？有沒有吃藥？快說。 | Bà ấy bắt đầu khó chịu từ lúc nào? Có uống thuốc gì không? Nói nhanh.
@@ -118,7 +118,7 @@
 ! 莫非 | chẳng lẽ, phải chăng | 莫非掌櫃的，從來沒有人跟你提過這件事 | chẳng lẽ chưa từng có ai nhắc chuyện này với chưởng quầy
 
 @kia1 daoke | Khách điếm Vô Phong, hoàng hôn | Vị khách thứ nhất không chịu bỏ đao. | ok>kia2+1 ok>kia2 bad
-~ Đời nào không rõ, ngã ba sa mạc. Bạn là 沈青, chưởng quầy của khách điếm Vô Phong, vừa nhận quán từ cha được mười ngày. Trên cửa có một tấm biển: "Bỏ binh khí xuống, mới có cơm ăn." Gió cát thổi tung cửa. Một người to như con gấu bước vào.
+~ Đời nào không rõ, ngã ba sa mạc. Bạn là Thẩm Thanh, chưởng quầy của khách điếm Vô Phong, vừa nhận quán từ cha được mười ngày. Trên cửa có một tấm biển: "Bỏ binh khí xuống, mới có cơm ăn." Gió cát thổi tung cửa. Một người to như con gấu bước vào.
 ^ 1 17:30
 1 掌櫃的！三斤牛肉，一壺酒！什麼？要老子放下刀才能吃飯？這把刀跟了我二十年，睡覺都沒離過手！你算老幾？ | Chưởng quầy! Ba cân thịt bò, một bình rượu! Cái gì? Bắt lão tử bỏ đao mới được ăn cơm? Thanh đao này theo ta hai mươi năm, ngủ cũng chưa rời tay! Ngươi là cái thá gì?
 - 小店規矩，天下第一來了也一樣。刀掛在您看得見的地方，如何？ | Luật của tiểu điếm, đệ nhất thiên hạ tới cũng vậy. Treo đao ở chỗ ngài nhìn thấy, được chăng? | 看得見的地方……哼，你這小掌櫃，膽子倒不小。掛！酒先上！ | Chỗ nhìn thấy… hừ, chưởng quầy nhỏ này gan cũng không nhỏ. Treo! Rượu lên trước!
@@ -223,17 +223,17 @@
 ! 與其…不如… | thay vì… chi bằng… | 與其猜，不如去看 | thay vì đoán, chi bằng đi xem
 
 @saa1 xiaoba | Trạm "Gia Nam", khoang ngủ | Đồng hồ trên trạm chạy nhanh. | ok>saa2+1 ok>saa2 bad
-~ Năm 2071. Bạn là 語晨, kỹ sư của trạm vũ trụ "Gia Nam", cách mặt đất ba mươi sáu nghìn cây số. Trên trạm có ba người và một chương trình tên là Tiểu Bát. Bạn tỉnh dậy vì đèn sáng, sớm hơn mọi ngày.
+~ Năm 2071. Bạn là Ngữ Thần, kỹ sư của trạm vũ trụ "Gia Nam", cách mặt đất ba mươi sáu nghìn cây số. Trên trạm có ba người và một chương trình tên là Tiểu Bát. Bạn tỉnh dậy vì đèn sáng, sớm hơn mọi ngày.
 ^ 1 5:49
-1 早安，語晨。現在是六點整。……更正：根據地球的訊號，現在是五點四十九分。我們的時間，快了十一分鐘。理論上不可能。 | Chào buổi sáng, 語晨. Bây giờ là đúng sáu giờ. …Đính chính: theo tín hiệu từ Trái Đất, bây giờ là năm giờ bốn mươi chín. Thời gian của chúng ta nhanh mười một phút. Về lý thuyết là không thể.
+1 早安，語晨。現在是六點整。……更正：根據地球的訊號，現在是五點四十九分。我們的時間，快了十一分鐘。理論上不可能。 | Chào buổi sáng, Ngữ Thần. Bây giờ là đúng sáu giờ. …Đính chính: theo tín hiệu từ Trái Đất, bây giờ là năm giờ bốn mươi chín. Thời gian của chúng ta nhanh mười một phút. Về lý thuyết là không thể.
 - 昨天的誤差是多少？把過去三十天的數字都給我看。 | Sai số hôm qua là bao nhiêu? Cho tôi xem số liệu ba mươi ngày qua. | 昨天是零。前天也是零。這十一分鐘，是一次出現的。……我不喜歡「一次」。 | Hôm qua là không. Hôm kia cũng là không. Mười một phút này xuất hiện cùng một lúc. …Tôi không thích chữ "cùng một lúc".
 - 是我們快了，還是地球慢了？先別急著說不可能。 | Là chúng ta nhanh, hay Trái Đất chậm? Khoan vội nói không thể. | 好問題。我從來沒想過，錯的可能是地球。請給我四秒鐘難過一下。 | Câu hỏi hay. Tôi chưa từng nghĩ người sai có thể là Trái Đất. Xin cho tôi bốn giây để buồn.
-- 十一分鐘而已，那我可以再多睡一下，晚點再叫我吧。 | Có mười một phút thôi, vậy tôi ngủ thêm chút nữa, lát hãy gọi. | 語晨，在這個高度，一秒鐘的誤差，等於三公里。 | 語晨, ở độ cao này, sai một giây bằng ba cây số. | Trên trạm vũ trụ, sai lệch thời gian là chuyện sống còn.
-2 早安，語晨！我們的時鐘有問題，快了十一分鐘。 | Chào buổi sáng, 語晨! Đồng hồ của chúng ta có vấn đề, nhanh mười một phút.
+- 十一分鐘而已，那我可以再多睡一下，晚點再叫我吧。 | Có mười một phút thôi, vậy tôi ngủ thêm chút nữa, lát hãy gọi. | 語晨，在這個高度，一秒鐘的誤差，等於三公里。 | Ngữ Thần, ở độ cao này, sai một giây bằng ba cây số. | Trên trạm vũ trụ, sai lệch thời gian là chuyện sống còn.
+2 早安，語晨！我們的時鐘有問題，快了十一分鐘。 | Chào buổi sáng, Ngữ Thần! Đồng hồ của chúng ta có vấn đề, nhanh mười một phút.
 - 真的嗎？什麼時候開始的？ | Thật à? Bắt đầu từ lúc nào? | 昨天晚上，大家都在睡覺的時候。 | Đêm qua, lúc mọi người đang ngủ.
 - 謝謝你，小八。我馬上去看。 | Cảm ơn cậu, Tiểu Bát. Tôi đi xem ngay. | 好，我把燈打開。 | Được, tôi bật đèn lên.
 - 那我今天要快一點吃早餐了。 | Vậy tôi phải ăn sáng nhanh lên. | 不是你要快，是時鐘太快！ | Không phải cậu phải nhanh, là đồng hồ quá nhanh! | Đồng hồ bị sai, cần kiểm tra.
-3 我檢查了自己四千次，沒有錯誤。可是一個出錯的程式，也會說自己沒有錯誤。語晨，請問，人類遇到這種情況，都怎麼辦？ | Tôi tự kiểm tra bốn nghìn lần, không có lỗi. Nhưng một chương trình bị lỗi cũng sẽ nói mình không có lỗi. 語晨, xin hỏi con người gặp tình huống này thì làm thế nào?
+3 我檢查了自己四千次，沒有錯誤。可是一個出錯的程式，也會說自己沒有錯誤。語晨，請問，人類遇到這種情況，都怎麼辦？ | Tôi tự kiểm tra bốn nghìn lần, không có lỗi. Nhưng một chương trình bị lỗi cũng sẽ nói mình không có lỗi. Ngữ Thần, xin hỏi con người gặp tình huống này thì làm thế nào?
 - 找另一個人問。所以太空站上，從來不會只放一個人。 | Tìm một người khác để hỏi. Nên trên trạm vũ trụ không bao giờ để chỉ một người. | 原來如此。那麼，你就是我的「另一個人」。我把這句存在最安全的地方。 | Thì ra là vậy. Thế thì cậu chính là "người khác" của tôi. Tôi lưu câu này ở chỗ an toàn nhất.
 - 我們就先承認不確定，然後一步一步去量。 | Chúng tôi thừa nhận là chưa chắc trước, rồi đo từng bước một. | 承認不確定……這在我的系統裡，是紅色的。我把它改成黃色。 | Thừa nhận chưa chắc… trong hệ thống của tôi cái này màu đỏ. Tôi đổi nó thành màu vàng.
 - 人類通常會重新開機，你自己先關掉再打開試試看。 | Con người thường khởi động lại, cậu tự tắt đi rồi bật lên thử xem. | 如果我關掉，誰幫你們換空氣？ | Nếu tôi tắt, ai thay không khí cho các cậu? | Tiểu Bát đang điều khiển hệ thống sự sống của trạm.
@@ -241,18 +241,18 @@
 @saa2 zhanzhang | Khoang điều khiển | Trạm trưởng muốn giữ kín. | ok>saa3+1 ok>saa3 bad
 ~ Trạm trưởng đã năm mươi tám tuổi, còn mười chín ngày nữa là được về nhà. Ông lơ lửng giữa khoang, tay ôm bình cà phê, nghe bạn báo cáo không cắt lời.
 ^ 1 6:30
-1 十一分鐘。地面控制中心如果知道，會立刻停止所有任務，把我們叫回去。二十年的計畫就完了。語晨，你認為，現在該不該回報？ | Mười một phút. Nếu trung tâm điều khiển mặt đất biết, họ sẽ lập tức dừng mọi nhiệm vụ, gọi chúng ta về. Kế hoạch hai mươi năm thế là hết. 語晨, cô thấy bây giờ có nên báo cáo không?
+1 十一分鐘。地面控制中心如果知道，會立刻停止所有任務，把我們叫回去。二十年的計畫就完了。語晨，你認為，現在該不該回報？ | Mười một phút. Nếu trung tâm điều khiển mặt đất biết, họ sẽ lập tức dừng mọi nhiệm vụ, gọi chúng ta về. Kế hoạch hai mươi năm thế là hết. Ngữ Thần, cô thấy bây giờ có nên báo cáo không?
 - 該。先回報事實，再說我們的判斷。瞞著，才是真的結束。 | Nên ạ. Báo cáo sự thật trước, rồi nói nhận định của chúng ta. Giấu đi mới thật sự là kết thúc. | ……你跟我二十年前一樣討厭。好，你來寫，我來簽名。 | …Cô đáng ghét y như tôi hai mươi năm trước. Được, cô viết, tôi ký.
 - 給我兩個小時。我要先分清楚，是時鐘的問題，還是訊號的問題。 | Cho tôi hai tiếng. Tôi phải phân rõ trước, là vấn đề ở đồng hồ hay ở tín hiệu. | 兩小時。一分鐘都不能多……尤其是今天，一分鐘很貴。 | Hai tiếng. Không được thêm một phút… nhất là hôm nay, một phút đắt lắm.
 - 不用回報吧，再過十九天您就回家了，何必多一件事呢？ | Khỏi báo cáo đi ạ, mười chín ngày nữa ông về nhà rồi, việc gì phải thêm chuyện? | 十九天。你知道我最怕什麼嗎？就是有人這樣勸我，而我聽進去了。 | Mười chín ngày. Cô biết tôi sợ nhất gì không? Là có người khuyên tôi như thế, và tôi nghe theo. | An toàn của cả trạm quan trọng hơn sự thuận tiện.
-2 語晨，時鐘怎麼了？很嚴重嗎？ | 語晨, đồng hồ sao thế? Nghiêm trọng không?
+2 語晨，時鐘怎麼了？很嚴重嗎？ | Ngữ Thần, đồng hồ sao thế? Nghiêm trọng không?
 - 還不知道，我正在找原因。 | Chưa biết ạ, tôi đang tìm nguyên nhân. | 好，找到了馬上告訴我。 | Được, tìm ra thì báo tôi ngay.
 - 可能很嚴重，我們應該告訴地球。 | Có thể nghiêm trọng, ta nên báo cho Trái Đất. | 你說得對。我來打電話。 | Cô nói đúng. Để tôi gọi.
 - 時鐘很漂亮，我很喜歡。 | Đồng hồ đẹp lắm, tôi rất thích. | 我不是問你喜不喜歡！ | Tôi có hỏi cô thích hay không đâu! | Trạm trưởng hỏi mức độ nghiêm trọng.
 3 我女兒下個月結婚。如果封站調查，我可能趕不上。你看，我先告訴你這件事，是要你知道，我現在的判斷，不一定可靠。 | Tháng sau con gái tôi cưới. Nếu phong tỏa trạm để điều tra, có thể tôi không về kịp. Cô xem, tôi nói trước chuyện này là để cô biết, phán đoán của tôi lúc này chưa chắc đáng tin.
 - 您會這樣說，就表示您還可靠。決定，我們三個一起做。 | Ông nói được thế tức là vẫn đáng tin. Quyết định thì ba người chúng ta cùng làm. | ……三個人。加上小八，四個。好，開會。 | …Ba người. Tính cả Tiểu Bát là bốn. Được, họp.
 - 謝謝您信任我。那我來當那個，一定會說「不行」的人。 | Cảm ơn ông đã tin tôi. Vậy tôi sẽ làm người chắc chắn nói "không được". | 這是整個太空站最重要的工作。我女兒會謝謝你的……也許。 | Đó là công việc quan trọng nhất cả trạm. Con gái tôi sẽ cảm ơn cô… có lẽ thế.
-- 那我們更不應該說出去，讓您可以準時去參加婚禮。 | Vậy ta càng không nên nói ra, để ông dự đám cưới cho đúng giờ. | 語晨，如果我們錯了，她等到的就不是遲到的爸爸。 | 語晨, nếu ta sai, thứ nó đợi được sẽ không phải là ông bố tới muộn đâu. | Ông tự nói ra điểm yếu để bạn giúp ông tỉnh táo.
+- 那我們更不應該說出去，讓您可以準時去參加婚禮。 | Vậy ta càng không nên nói ra, để ông dự đám cưới cho đúng giờ. | 語晨，如果我們錯了，她等到的就不是遲到的爸爸。 | Ngữ Thần, nếu ta sai, thứ nó đợi được sẽ không phải là ông bố tới muộn đâu. | Ông tự nói ra điểm yếu để bạn giúp ông tỉnh táo.
 
 @saa3 zhiwu | Khoang vườn | Cô bạn trồng khoai lang. | ok>saa4+1 ok>saa4 bad
 ~ Khoang vườn là chỗ duy nhất trên trạm có mùi. Đồng nghiệp thứ ba, nhà thực vật học, đang trò chuyện với một dây khoai lang. Cô nhìn bạn, rồi nhìn những chiếc lá.
@@ -274,7 +274,7 @@
 ~ Màn hình rè rè, rồi hiện lên khuôn mặt một nhân viên trực ở Đài Nam, cốc trà sữa còn trên bàn. Sau lưng anh là cửa sổ, và ngoài cửa sổ là mưa. Cả ba người trên trạm đều nhìn mưa.
 ^ 1 8:30
 1 嘉南號，這裡是地面。我們收到報告了。不過很奇怪，我們這邊昨天晚上，也收到你們的一段訊號，長度剛好十一分鐘。是你們發的嗎？ | Gia Nam, đây là mặt đất. Chúng tôi nhận được báo cáo rồi. Nhưng lạ lắm, đêm qua bên này cũng nhận được một đoạn tín hiệu từ các bạn, dài đúng mười một phút. Các bạn phát à?
-- 不是。昨天晚上我們都在睡。請把那段訊號傳回來給我們。 | Không. Đêm qua chúng tôi đều ngủ. Xin gửi đoạn tín hiệu đó lại cho chúng tôi. | 馬上傳。……語晨，我先說，我們這裡的人聽了，都安靜了很久。 | Gửi ngay. …語晨, tôi nói trước, người ở đây nghe xong đều im lặng rất lâu.
+- 不是。昨天晚上我們都在睡。請把那段訊號傳回來給我們。 | Không. Đêm qua chúng tôi đều ngủ. Xin gửi đoạn tín hiệu đó lại cho chúng tôi. | 馬上傳。……語晨，我先說，我們這裡的人聽了，都安靜了很久。 | Gửi ngay. …Ngữ Thần, tôi nói trước, người ở đây nghe xong đều im lặng rất lâu.
 - 在回答以前，我想確認：那段訊號，是從我們的天線發出去的嗎？ | Trước khi trả lời tôi muốn xác nhận: tín hiệu đó phát ra từ ăng-ten của chúng tôi à? | 是你們的天線。可是方向……不是從裡面發的，像是「經過」你們。 | Là ăng-ten của các bạn. Nhưng hướng thì… không phải phát từ bên trong, giống như là "đi ngang qua" các bạn.
 - 是我們發的沒錯，應該是小八半夜太無聊，自己在玩天線吧。 | Chúng tôi phát đấy, chắc là nửa đêm Tiểu Bát buồn chán tự nghịch thôi. | 小八，是這樣嗎？（小八：「我沒有無聊的功能。」） | Tiểu Bát, có phải vậy không? (Tiểu Bát: "Tôi không có chức năng buồn chán.") | Đừng khẳng định điều chưa kiểm chứng.
 2 你們好！我是地面的小許。你們聽得到嗎？ | Chào các bạn! Tôi là Tiểu Hứa dưới mặt đất. Các bạn nghe được không?
@@ -290,16 +290,16 @@
 ~ Ba người và một chương trình cùng nghe. Mười một phút. Tiếng rè, rồi những nhịp đều đều: một, hai, ba… tới một trăm mười chín thì dừng. Sau đó lặp lại từ đầu, chậm hơn.
 ^ 1 21:00
 * 與其猜，不如去看。 | Thay vì ngồi đoán, chi bằng đi xem.
-1 我比對過了。這段訊號的來源，是「曙光號」，四十年前失聯的太空站。官方紀錄說，上面沒有人生還。語晨，我們要回覆嗎？ | Tôi đối chiếu rồi. Nguồn của đoạn tín hiệu là trạm "Thự Quang", trạm vũ trụ mất liên lạc bốn mươi năm trước. Hồ sơ chính thức nói không ai sống sót. 語晨, chúng ta có hồi đáp không?
+1 我比對過了。這段訊號的來源，是「曙光號」，四十年前失聯的太空站。官方紀錄說，上面沒有人生還。語晨，我們要回覆嗎？ | Tôi đối chiếu rồi. Nguồn của đoạn tín hiệu là trạm "Thự Quang", trạm vũ trụ mất liên lạc bốn mươi năm trước. Hồ sơ chính thức nói không ai sống sót. Ngữ Thần, chúng ta có hồi đáp không?
 - 要。用一樣的方法，從一數到一百一十九，再加一個一百二十。 | Có. Dùng đúng cách đó, đếm từ một tới một trăm mười chín, rồi thêm một trăm hai mươi. | 加一個……這樣他們就知道，有人在聽。發送中。 | Thêm một… thế là họ biết có người đang nghe. Đang phát.
 - 先不要。把資料同時傳給地面，我們一起決定。這不是我們三個人的事。 | Khoan đã. Gửi dữ liệu cho mặt đất cùng lúc, chúng ta cùng quyết định. Đây không phải chuyện của riêng ba người. | 了解。這是今天第二次，你選了比較慢，但比較多人的那條路。 | Đã rõ. Đây là lần thứ hai trong hôm nay cậu chọn con đường chậm hơn nhưng đông người hơn.
 - 四十年前的東西了，應該只是機器還在自己動，不用理它。 | Đồ của bốn mươi năm trước rồi, chắc chỉ là máy còn tự chạy, kệ nó đi. | 也許是。可是機器，不會越數越慢。 | Có lẽ thế. Nhưng máy móc thì không đếm mỗi lúc một chậm. | Tín hiệu có thể là lời cầu cứu, đừng gạt đi.
 2 有人在數數字。你聽，一、二、三……是誰？ | Có ai đang đếm số. Cậu nghe này, một, hai, ba… ai vậy?
 - 不知道。我們回答他，好不好？ | Không biết. Mình trả lời người đó nhé? | 好。我們也來數。 | Được. Mình cũng đếm.
 - 從哪裡來的？你找得到嗎？ | Từ đâu tới? Cậu tìm ra được không? | 找到了。很遠，可是不是地球。 | Tìm ra rồi. Rất xa, nhưng không phải Trái Đất.
-- 我數學不好，你來數吧。 | Tôi kém toán, cậu đếm đi. | 不是考試，語晨。 | Có phải thi đâu, 語晨. | Tiểu Bát hỏi ai đang gửi tín hiệu.
+- 我數學不好，你來數吧。 | Tôi kém toán, cậu đếm đi. | 不是考試，語晨。 | Có phải thi đâu, Ngữ Thần. | Tiểu Bát hỏi ai đang gửi tín hiệu.
 3 我有一個問題，不在我的任務裡：如果我也失聯四十年，有一天發出聲音，你希望聽到的人，做什麼？ | Tôi có một câu hỏi không nằm trong nhiệm vụ: nếu tôi cũng mất liên lạc bốn mươi năm, rồi một ngày phát ra âm thanh, cậu mong người nghe được sẽ làm gì?
-- 我希望他們先回一句：「我們聽到了，慢慢說。」 | Tôi mong họ đáp lại một câu trước đã: "Chúng tôi nghe thấy rồi, cứ từ từ nói." | 我要用這句回覆。這一次，不等命令。……語晨，謝謝你。 | Tôi sẽ dùng câu này để hồi đáp. Lần này không đợi lệnh. …語晨, cảm ơn cậu.
+- 我希望他們先回一句：「我們聽到了，慢慢說。」 | Tôi mong họ đáp lại một câu trước đã: "Chúng tôi nghe thấy rồi, cứ từ từ nói." | 我要用這句回覆。這一次，不等命令。……語晨，謝謝你。 | Tôi sẽ dùng câu này để hồi đáp. Lần này không đợi lệnh. …Ngữ Thần, cảm ơn cậu.
 - 你不會失聯四十年，因為第一天我就會去找你。 | Cậu sẽ không mất liên lạc bốn mươi năm đâu, vì ngay ngày đầu tiên tôi đã đi tìm cậu rồi. | ……我的溫度，剛剛上升了零點三度。原因：不明。 | …Nhiệt độ của tôi vừa tăng không phẩy ba độ. Nguyên nhân: không rõ.
 - 你是程式，不會失聯，壞掉了我們再裝一個新的就好。 | Cậu là chương trình, không mất liên lạc đâu, hỏng thì chúng tôi cài cái mới là được. | 了解。……已經記錄。繼續播放訊號。 | Đã rõ. …Đã ghi lại. Tiếp tục phát tín hiệu. | Tiểu Bát đang hỏi về giá trị của chính mình.
 
@@ -311,6 +311,6 @@
 
 @saaB zhanzhang | Khoang điều khiển, nửa đêm | Mười chín ngày | Trạm trưởng tắt đèn, để lại một ngọn. Ông mở lịch, nhìn con số mười chín khoanh đỏ, rồi lật sang trang sau.
 ^ 1 23:40
-1 我年輕的時候，差一點就上了曙光號。最後一天，他們換了人。四十年，我一直以為自己是運氣好。……語晨，明天，我們去查。 | Hồi trẻ, suýt nữa tôi lên trạm Thự Quang. Ngày cuối cùng họ đổi người. Bốn mươi năm nay tôi cứ nghĩ là mình may mắn. …語晨, ngày mai chúng ta đi tìm.
+1 我年輕的時候，差一點就上了曙光號。最後一天，他們換了人。四十年，我一直以為自己是運氣好。……語晨，明天，我們去查。 | Hồi trẻ, suýt nữa tôi lên trạm Thự Quang. Ngày cuối cùng họ đổi người. Bốn mươi năm nay tôi cứ nghĩ là mình may mắn. …Ngữ Thần, ngày mai chúng ta đi tìm.
 2 很晚了，去睡吧。明天會很忙。 | Muộn rồi, đi ngủ đi. Mai sẽ bận lắm.
 3 我剛剛寫信給女兒，說爸爸可能會遲到。她回了三個字：「我們等。」你看，等待這件事，有時候是一種禮物。 | Tôi vừa viết thư cho con gái, bảo bố có thể tới muộn. Nó trả lời ba chữ: "Chúng con đợi." Cô xem, chờ đợi có khi cũng là một món quà.
