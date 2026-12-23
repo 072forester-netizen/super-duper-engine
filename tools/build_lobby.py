@@ -4,7 +4,7 @@ Nguồn: Make Me a Hanzi graphics.txt (Arphic Public License, xem games/data/str
 Chạy: MMH=/thư/mục/chứa/graphics.txt python3 -I tools/build_lobby.py"""
 import json, os
 MMH = os.environ.get('MMH', '/tmp/mmh')
-CHARS = '聲句對聽部首量填接數反話播溫'  # thêm trò mới thì thêm chữ biểu tượng của trò vào đây
+CHARS = '聲句對聽部首量填接數反話播溫考'  # thêm trò mới thì thêm chữ biểu tượng của trò vào đây
 out = {}
 with open(os.path.join(MMH, 'graphics.txt'), encoding='utf-8') as f:
     for line in f:

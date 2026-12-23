@@ -139,3 +139,35 @@ f 很多人問我，開了三十年的書店，在這個沒有人買書的年代
 - 書店要換新的燈=Tiệm sách thay đèn mới
 - 店裡需要更亮的燈=Trong tiệm cần đèn sáng hơn
 ! Ngọn đèn là hình ảnh của tiệm sách còn mở cửa.
+# c2-90 C2 p 評論
+f 有人把城市裡的老樹視為開發的絆腳石，動輒以「移植」二字輕描淡寫地帶過。殊不知百年老樹的根系早已盤根錯節，移植後的存活率往往不到三成。=Có người coi cây cổ thụ trong thành phố là hòn đá cản đường phát triển, động chút là dùng hai chữ "di dời" nói cho qua. Đâu biết rễ của cây trăm tuổi đã đan chằng chịt từ lâu, tỉ lệ sống sau khi dời thường chưa tới 30%.
+f 所謂移植，十之八九只是把死亡的地點換到人們看不見的地方罷了。=Cái gọi là di dời, mười phần hết tám chín chỉ là đổi chỗ chết tới nơi người ta không nhìn thấy mà thôi.
+? 說話者對移植老樹的看法是什麼？=Người nói nghĩ gì về việc di dời cây cổ thụ?
+* 幾乎等於讓老樹死去=Gần như để cây chết đi
+- 是保護老樹最好的辦法=Là cách bảo vệ cây tốt nhất
+- 費用太高，不值得做=Chi phí quá cao, không đáng làm
+- 應該由專家來決定=Nên để chuyên gia quyết định
+! 只是把死亡的地點換到人們看不見的地方罷了.
+? 為什麼老樹移植以後不容易存活？=Vì sao cây cổ thụ khó sống sau khi dời?
+* 根已經長得太深太複雜=Rễ đã mọc quá sâu, quá chằng chịt
+- 新的地方雨水不夠=Chỗ mới không đủ mưa
+- 移植的工人經驗不足=Thợ dời cây thiếu kinh nghiệm
+- 老樹本來就已經生病=Cây vốn đã bệnh sẵn
+! 根系早已盤根錯節.
+# c2-91 C2 d
+m 新任執行長一上台就大刀闊斧地裁併部門，妳怎麼看？=Tân tổng giám đốc vừa nhậm chức đã mạnh tay sáp nhập, cắt giảm phòng ban, chị thấy sao?
+f 立意固然不錯，只是他連各部門在做什麼都還沒摸清楚，未免操之過急。=Ý thì tốt thật, chỉ là các phòng ban làm gì ông ấy còn chưa nắm rõ, có phần nóng vội quá.
+m 可是再拖下去，公司恐怕撐不過明年。=Nhưng cứ kéo dài nữa, e là công ty không trụ qua năm sau.
+f 我不是反對動刀，我是怕他切掉的正好是還能救命的那一塊。=Tôi không phản đối cắt, tôi sợ chỗ ông ấy cắt lại đúng là phần còn cứu được mạng.
+? 這位小姐擔心什麼？=Cô ấy lo điều gì?
+* 改革時誤刪重要的部門=Lúc cải tổ cắt lầm phòng ban quan trọng
+- 改革的速度太慢=Cải tổ quá chậm
+- 執行長很快就會離職=Tổng giám đốc sẽ sớm nghỉ
+- 自己的職位會被取消=Chức vụ của mình bị bỏ
+! 怕他切掉的正好是還能救命的那一塊.
+? 這位先生為什麼支持馬上改革？=Vì sao anh ấy ủng hộ cải tổ liền?
+* 公司的情況已經很危急=Tình hình công ty đã rất nguy cấp
+- 他跟執行長是老朋友=Anh là bạn cũ của tổng giám đốc
+- 他的部門不會受影響=Phòng ban anh không bị ảnh hưởng
+- 員工都要求改變=Nhân viên đều đòi thay đổi
+! 再拖下去，公司恐怕撐不過明年.

@@ -1,0 +1,401 @@
+// Phần 1: đọc câu, chọn tranh
+# ra1-01 A1 p1
+? 我的狗很大，可是牠很怕貓。=Con chó của tôi rất lớn, nhưng nó rất sợ mèo.
+* ~ dog-face cat-face ; sweat-droplets
+- ~ dog-face*2
+- ~ cat-face mouse-face
+! Câu có 狗 và 貓.
+# ra1-02 A1 p1
+? 弟弟正在喝果汁。=Em trai đang uống nước trái cây.
+* ~ boy beverage-box
+- ~ boy ice-cream
+- ~ girl beverage-box
+! 弟弟 là em trai, 喝果汁 là uống nước trái cây.
+# ra1-03 A1 p1
+? 我每天晚上十點睡覺。=Mỗi tối mười giờ tôi ngủ.
+* ~ time=10:00 person-in-bed
+- ~ time=10:00 person-taking-bath
+- ~ time=8:00 person-in-bed
+! 十點 và 睡覺.
+# ra1-04 A1 p1
+? 桌上有一杯茶和兩個蛋糕。=Trên bàn có một ly trà và hai cái bánh kem.
+* ~ teacup-without-handle ; shortcake*2
+- ~ teacup-without-handle*2 ; shortcake
+- ~ teacup-without-handle ; shortcake
+! 一杯茶, 兩個蛋糕.
+# ra1-05 A2 p1
+? 雨停了，太陽出來了。=Mưa tạnh, mặt trời ló ra rồi.
+* ~ sun rainbow
+- ~ cloud-with-rain umbrella-with-rain-drops
+- ~ cloud-with-snow snowman
+! 雨停了: mưa đã tạnh.
+# ra1-06 A2 p1
+? 醫生叫他多喝水、多休息。=Bác sĩ bảo anh ấy uống nhiều nước, nghỉ ngơi nhiều.
+* ~ person-in-bed droplet
+- ~ person-running droplet
+- ~ person-in-bed beer-mug
+! 喝水 và 休息.
+# ra1-07 A2 p1
+? 她一邊走路一邊打電話。=Cô ấy vừa đi vừa gọi điện thoại.
+* ~ woman-walking telephone-receiver
+- ~ woman-walking musical-notes
+- ~ woman-biking telephone-receiver
+! 一邊…一邊…: làm hai việc cùng lúc, 走路 và 打電話.
+# ra1-08 A2 p1
+? 除了香蕉以外，這些水果我都買了。=Trừ chuối ra, mấy trái cây này tôi mua hết.
+* ~ red-apple grapes ; watermelon
+- ~ banana grapes ; watermelon
+- ~ banana
+! 除了香蕉以外…都: chuối là thứ không mua.
+# ra1-09 A2 p1
+? 請把手機關掉，電影快開始了。=Làm ơn tắt điện thoại, phim sắp bắt đầu rồi.
+* ~ !mobile-phone cinema
+- ~ mobile-phone cinema
+- ~ !camera cinema
+! 把手機關掉: tắt điện thoại.
+# ra1-10 A2 p1
+? 爸爸比媽媽早回家，所以晚飯是他做的。=Ba về sớm hơn mẹ nên bữa tối do ba nấu.
+* ~ man-cook house
+- ~ woman-cook house
+- ~ man takeout-box
+! 晚飯是他做的: 他 là 爸爸.
+# ra1-11 A1 p1
+? 我坐公車去學校。=Tôi đi xe buýt tới trường.
+* ~ bus right-arrow school
+- ~ bicycle right-arrow school
+- ~ bus right-arrow hospital
+! 坐公車 và 學校.
+# ra1-12 A2 p1
+? 這件外套又貴又重，我不想買。=Cái áo khoác này vừa mắc vừa nặng, tôi không muốn mua.
+* ~ coat ; price=8900
+- ~ coat ; price=99
+- ~ t-shirt ; price=8900
+! 又貴: giá cao; 外套 là áo khoác.
+# ra1-13 A2 p1
+? 小美的頭髮剪短了，大家都說很好看。=Tóc Tiểu Mỹ cắt ngắn rồi, ai cũng khen đẹp.
+* ~ scissors woman-getting-haircut
+- ~ scissors man-getting-haircut
+- ~ comet woman-standing
+! 頭髮剪短了: đi cắt tóc; 小美 là con gái.
+# ra1-14 A2 p1
+? 下課以後，學生都到操場打籃球去了。=Tan học xong, học sinh ra sân đánh bóng rổ hết rồi.
+* ~ student basketball
+- ~ student open-book
+- ~ student soccer-ball
+! 打籃球: đánh bóng rổ.
+# ra1-15 A2 p1
+? 路口有紅綠燈，過了紅綠燈就是郵局。=Ngã tư có đèn giao thông, qua đèn là tới bưu điện.
+* ~ vertical-traffic-light right-arrow post-office
+- ~ post-office right-arrow vertical-traffic-light
+- ~ vertical-traffic-light right-arrow bank
+! 過了紅綠燈 rồi mới tới 郵局.
+# ra1-16 A2 p1
+? 他忘了帶鑰匙，只好在門口等太太回來。=Anh ấy quên đem chìa khóa nên đành đứng chờ vợ ở cửa.
+* ~ door man-standing ; !key
+- ~ door man-standing ; key
+- ~ door woman-standing ; !key
+! 忘了帶鑰匙: không có chìa khóa; người chờ là 他.
+# ra1-17 A2 p1
+? 今天太熱了，我們去海邊吃冰吧！=Hôm nay nóng quá, tụi mình ra biển ăn đá bào đi!
+* ~ beach-with-umbrella shaved-ice
+- ~ beach-with-umbrella steaming-bowl
+- ~ mountain shaved-ice
+! 海邊 và 吃冰.
+// Phần 2: nhìn tranh hoặc mẩu giấy, chọn câu đúng
+# ra2-01 A1 p2
+~ woman broccoli carrot
+* 她買了一些青菜。=Cô ấy mua một ít rau.
+- 她正在洗衣服。=Cô ấy đang giặt đồ.
+- 她買了很多水果。=Cô ấy mua nhiều trái cây.
+! Hình có bông cải và cà rốt: 青菜.
+# ra2-02 A1 p2
+~ man-swimming sun
+* 天氣很好，他在游泳。=Trời đẹp, anh ấy đang bơi.
+- 天氣很冷，他在跑步。=Trời lạnh, anh ấy đang chạy.
+- 下雨了，他想回家。=Mưa rồi, anh ấy muốn về nhà.
+! Trời nắng, người đang bơi.
+# ra2-03 A1 p2
+~ dog-face cat-face ; boy girl
+* 他們一人有一隻動物。=Mỗi đứa có một con vật.
+- 他們有兩隻狗。=Tụi nó có hai con chó.
+- 他們不喜歡動物。=Tụi nó không thích động vật.
+! Hai đứa nhỏ, một con chó và một con mèo: mỗi đứa một con.
+# ra2-04 A2 p2
+~ person-in-bed time=11:00 ; sun
+* 他還沒起床。=Anh ấy vẫn chưa dậy.
+- 他起得很早。=Anh ấy dậy rất sớm.
+- 他已經出門了。=Anh ấy đã ra khỏi nhà.
+! Mười một giờ, trời nắng mà vẫn nằm: 還沒起床.
+# ra2-05 A2 p2
+~ man-running bus
+* 他快趕不上公車了。=Anh ấy sắp trễ xe buýt rồi.
+- 他坐在公車上看書。=Anh ấy ngồi trên xe buýt đọc sách.
+- 他正在開公車。=Anh ấy đang lái xe buýt.
+! Người chạy theo xe buýt: 趕不上 là không kịp.
+# ra2-06 A2 p2
+~ woman-teacher student*2
+* 老師正在給學生上課。=Cô giáo đang dạy học sinh.
+- 學生都在操場運動。=Học sinh đang tập ngoài sân.
+- 老師一個人在教室裡。=Cô giáo ở một mình trong lớp.
+! Có cô giáo và hai học sinh.
+# ra2-07 A2 p2
+~ money-with-wings shopping-bags ; woman
+* 她買東西花了不少錢。=Cô ấy mua đồ tốn không ít tiền.
+- 她的錢不見了。=Tiền của cô ấy bị mất.
+- 她在銀行上班。=Cô ấy làm ở ngân hàng.
+! Tiền bay đi và có túi đồ: 花了不少錢.
+# ra2-08 A2 p2
+~ man-getting-massage house
+* 他覺得很累，想放鬆一下。=Anh ấy thấy mệt, muốn thư giãn chút.
+- 他忙著打掃房間。=Anh ấy bận dọn phòng.
+- 他要幫別人剪頭髮。=Anh ấy cắt tóc cho người khác.
+! Người đang được mát-xa: 放鬆 là thư giãn.
+# ra2-09 A2 p2
+[] 圖書館開放時間
+[] 星期一到星期五｜上午九點～晚上九點
+[] 星期六｜上午九點～下午五點
+[] 星期日｜休息
+* 星期天圖書館不開門。=Chủ nhật thư viện không mở cửa.
+- 星期六晚上可以去看書。=Tối thứ Bảy có thể tới đọc sách.
+- 圖書館每天早上八點開門。=Thư viện mỗi sáng mở cửa lúc tám giờ.
+! 星期日｜休息: Chủ nhật nghỉ.
+# ra2-10 A2 p2
+[] 小華：
+[] 媽媽去買菜，六點回來。
+[] 冰箱裡有水果，餓了先吃。
+[] 功課要寫完喔！
+[] 媽媽
+* 媽媽現在不在家。=Bây giờ mẹ không có ở nhà.
+- 小華要去買水果。=Tiểu Hoa phải đi mua trái cây.
+- 媽媽六點要出門。=Sáu giờ mẹ ra khỏi nhà.
+! 媽媽去買菜，六點回來: mẹ đang đi chợ.
+# ra2-11 A2 p2
+[] 房屋出租
+[] 三樓，兩個房間，有冷氣、洗衣機
+[] 走路到捷運站五分鐘
+[] 一個月一萬五千元，水電另外算
+[] 林太太 0912-345-678
+* 住在這裡坐捷運很方便。=Ở đây đi tàu điện ngầm rất tiện.
+- 房租包括水費和電費。=Tiền nhà gồm cả tiền nước, tiền điện.
+- 這裡沒有洗衣機。=Chỗ này không có máy giặt.
+! 走路到捷運站五分鐘. 水電另外算 là tính riêng.
+# ra2-12 A2 p2
+[] 今日特價
+[] 牛奶｜一瓶 85 元，買二送一
+[] 雞蛋｜一盒 60 元
+[] 每人只能買三盒雞蛋
+* 買兩瓶牛奶會再送一瓶。=Mua hai chai sữa được tặng thêm một chai.
+- 牛奶一瓶六十元。=Sữa sáu mươi đồng một chai.
+- 雞蛋想買幾盒都可以。=Trứng muốn mua mấy hộp cũng được.
+! 買二送一: mua hai tặng một. Trứng chỉ được mua ba hộp.
+# ra2-13 A2 p2
+[] 開往高雄
+[] 車次 123｜08:30｜第二月台
+[] 車次 145｜10:15｜第四月台
+[] 車次 145 今天晚二十分鐘
+* 十點十五分的車今天會晚到。=Chuyến mười giờ mười lăm hôm nay tới trễ.
+- 八點半的車在第四月台。=Chuyến tám giờ rưỡi ở sân ga số bốn.
+- 今天只有一班車到高雄。=Hôm nay chỉ có một chuyến đi Cao Hùng.
+! 145 là chuyến 10:15, 晚二十分鐘.
+# ra2-14 A2 p2
+[] 飯後三十分鐘吃藥
+[] 一天三次，一次一包
+[] 吃藥以後不要開車
+[] 姓名：陳大文
+* 陳先生一天要吃三包藥。=Ông Trần một ngày phải uống ba gói thuốc.
+- 陳先生吃飯以前要先吃藥。=Ông Trần phải uống thuốc trước khi ăn.
+- 吃了藥就可以馬上開車。=Uống thuốc xong lái xe liền được.
+! 一天三次，一次一包 = ba gói một ngày; 飯後 là sau khi ăn.
+# ra2-15 A2 p2
+[] 徵服務生
+[] 時間：下午五點到十點
+[] 會說英文，沒有經驗也可以
+[] 有興趣的人請在下午三點以後打電話
+[] 02-2345-6789
+* 沒做過服務生的人也能來。=Người chưa từng phục vụ cũng tới được.
+- 這個工作早上開始。=Công việc này bắt đầu buổi sáng.
+- 不會說英文沒關係。=Không biết tiếng Anh cũng không sao.
+! 沒有經驗也可以: chưa có kinh nghiệm cũng được.
+# ra2-16 A2 p2
+[] 游泳池注意事項
+[] 請戴泳帽
+[] 不要在池邊跑步
+[] 十歲以下的孩子要有大人陪
+* 八歲的孩子不能自己來游泳。=Trẻ tám tuổi không được tự tới bơi một mình.
+- 游泳的時候可以不戴泳帽。=Lúc bơi không đội nón bơi cũng được.
+- 在池邊可以慢慢跑。=Ở cạnh hồ có thể chạy chậm.
+! 十歲以下 phải có người lớn đi cùng; tám tuổi là dưới mười.
+# ra2-17 A2 p2
+[] 小林：
+[] 對不起，我今天要加班，不能去看電影了。
+[] 票我已經給小張了，你們兩個去吧！
+[] 阿文
+* 小林會跟小張去看電影。=Tiểu Lâm sẽ đi coi phim với Tiểu Trương.
+- 阿文把電影票弄丟了。=A Văn làm mất vé phim.
+- 小張今天要加班。=Hôm nay Tiểu Trương phải tăng ca.
+! 你們兩個: Tiểu Lâm và Tiểu Trương; người tăng ca là A Văn.
+// Phần 3: năm câu theo một tranh
+# ra3-01 A2 p3
+~ man woman girl ; birthday-cake wrapped-gift balloon ; cat-face
+? 今天是妹妹的生日，爸爸媽媽＿她過生日。=Hôm nay là sinh nhật em gái, ba mẹ mừng sinh nhật cho em.
+* 幫
+- 被
+- 向
+? 桌上有一個蛋糕，＿有一個禮物。=Trên bàn có một cái bánh kem, còn có một món quà.
+* 還
+- 就
+- 才
+? 妹妹看到禮物，高興＿跳了起來。=Em thấy quà, mừng tới mức nhảy lên.
+* 得
+- 的
+- 地
+? 家裡的那＿貓也想吃蛋糕。=Con mèo trong nhà cũng muốn ăn bánh.
+* 隻
+- 條
+- 張
+? 吃完蛋糕＿，他們要一起拍照。=Ăn bánh xong, cả nhà sẽ chụp hình chung.
+* 以後
+- 以前
+- 的話
+! Câu 1: 幫 + người + việc, làm giúp ai. Câu 2: 還有 là còn có thêm. Câu 3: 高興得… tả mức độ. Câu 4: mèo đếm bằng 隻. Câu 5: 吃完…以後 là sau khi ăn xong.
+# ra3-02 A2 p3
+~ station train ; woman-walking luggage ; time=9:00
+? 王小姐要坐火車＿花蓮找朋友。=Cô Vương đi xe lửa tới Hoa Liên tìm bạn.
+* 去
+- 來
+- 回
+? 火車九點半開，她九點就＿了。=Xe lửa chín giờ rưỡi chạy, chín giờ cô đã tới rồi.
+* 到
+- 走
+- 完
+? 她的行李很重，＿有一位先生幫她拿。=Hành lý của cô rất nặng, may có một ông giúp cô xách.
+* 還好
+- 只好
+- 最好
+? 車站裡的人＿多，沒有位子可以坐。=Người trong ga quá đông, không có chỗ ngồi.
+* 太
+- 別
+- 再
+? 她想先買一＿水，再上車。=Cô muốn mua một chai nước trước rồi mới lên xe.
+* 瓶
+- 本
+- 件
+! Câu 1: đi tới nơi khác dùng 去. Câu 2: 到了 là đã tới. Câu 3: 還好 là may mà. Câu 4: 太多 là quá đông. Câu 5: 一瓶水.
+# ra3-03 A2 p3
+~ man-cook woman ; pot-of-food fish leafy-green ; time=6:30
+? 林先生正在廚房裡做晚飯，太太在＿他洗菜。=Anh Lâm đang nấu bữa tối trong bếp, vợ rửa rau giúp anh.
+* 幫
+- 讓
+- 比
+? 他今天＿買了一條很大的魚。=Hôm nay anh đặc biệt mua một con cá rất lớn.
+* 特別
+- 非常
+- 一定
+? ＿朋友要來吃飯，所以他多煮了幾個菜。=Vì bạn sắp tới ăn nên anh nấu thêm vài món.
+* 因為
+- 雖然
+- 如果
+? 湯＿煮好了，聞起來很香。=Canh đã nấu xong, ngửi rất thơm.
+* 已經
+- 常常
+- 將來
+? 他們希望客人吃得＿開心。=Họ mong khách ăn thật vui.
+* 很
+- 都
+- 又
+! Câu 1: 幫他. Câu 2: 特別買 là cố ý mua cho dịp này. Câu 3: 因為…所以. Câu 4: 已經…了. Câu 5: 吃得很開心.
+// Phần 4: điền sáu mảnh vào năm chỗ (dòng + theo thứ tự chỗ 1–5, dòng cuối là mảnh thừa)
+# ra4-01 A2 p4
+| 我叫阿海，去年九月來台灣（1）。剛來的時候，（2），所以買東西很不方便。後來我認識了一個台灣朋友，他（3），也常常帶我去夜市。現在我已經可以（4），老闆都說我說得很好。下個月（5），我要請他吃越南菜。
+= Tôi tên A Hải, tháng 9 năm ngoái tới Đài Loan học tiếng Trung. Lúc mới tới, tôi nghe không hiểu nên mua đồ rất bất tiện. Sau đó tôi quen một người bạn Đài Loan, bạn ấy dạy tôi nói tiếng Trung, cũng hay dẫn tôi đi chợ đêm. Bây giờ tôi đã tự gọi món được, ông chủ nào cũng khen tôi nói giỏi. Tháng sau là sinh nhật bạn ấy, tôi sẽ mời bạn ăn món Việt.
++ 學中文
++ 我聽不懂中文
++ 教我說中文
++ 自己點菜
++ 是他的生日
++ 沒去過夜市
+! Chỗ 1: 來 + việc sẽ làm. Chỗ 2: nguyên nhân mua đồ bất tiện. Chỗ 3: 他 + việc bạn làm cho tôi. Chỗ 4: 可以 + động từ. Chỗ 5: lý do mời ăn.
+# ra4-02 A2 p4
+| 昨天是星期六，我和妹妹（1）。我們早上八點出門，坐了兩個小時的車。山上的空氣很好，（2）。中午我們在樹下（3），妹妹說這是她吃過最好吃的飯。下山的時候，（4），我們沒帶傘，衣服都濕了。雖然很累，（5）。
+= Hôm qua thứ Bảy, tôi và em gái đi leo núi. Tám giờ sáng tụi tôi ra khỏi nhà, ngồi xe hai tiếng. Không khí trên núi rất tốt, hoa cũng rất đẹp. Buổi trưa tụi tôi ăn cơm hộp dưới gốc cây, em nói đây là bữa ngon nhất em từng ăn. Lúc xuống núi trời bỗng đổ mưa, tụi tôi không đem dù nên quần áo ướt hết. Tuy mệt nhưng tụi tôi chơi rất vui.
++ 一起去爬山
++ 花也很漂亮
++ 吃便當
++ 突然下雨了
++ 但是我們玩得很開心
++ 所以我們沒有去
+! Chỗ 1: việc hai chị em làm. Chỗ 2: 也 nối tiếp ý khen. Chỗ 3: buổi trưa ăn. Chỗ 4: vì sao ướt. Chỗ 5: 雖然…但是….
+# ra4-03 A2 p4
+| 李先生每天坐捷運上班。昨天早上，他（1）一個黑色的包包，裡面有錢和手機。他想，（2），所以馬上把包包交給站務員。下午，站務員打電話告訴他，包包的主人（3）。那位小姐很感謝他，（4）。李先生說不用客氣，因為（5）。
+= Anh Lý mỗi ngày đi tàu điện ngầm đi làm. Sáng hôm qua, anh thấy trên ghế một cái giỏ đen, trong đó có tiền và điện thoại. Anh nghĩ người chủ chắc đang rất lo, nên đưa liền cho nhân viên nhà ga. Buổi chiều, nhân viên gọi điện báo chủ cái giỏ đã tìm được rồi. Cô ấy rất biết ơn, muốn mời anh uống cà phê. Anh Lý nói khỏi khách sáo, vì ai cũng nên làm như vậy.
++ 在椅子上看到
++ 主人一定很著急
++ 已經找到了
++ 想請他喝咖啡
++ 每個人都應該這樣做
++ 他忘了帶錢包
+! Chỗ 1: thấy cái giỏ ở đâu. Chỗ 2: điều anh nghĩ. Chỗ 3: tin báo buổi chiều. Chỗ 4: cách cảm ơn. Chỗ 5: lý do khỏi khách sáo.
+// Phần 5: đọc đoạn ngắn
+# ra5-01 A1 p5
+| 我家旁邊有一家小店，賣早餐。老闆是一位老太太，她做的蛋餅很好吃，也很便宜。每天早上都有很多人排隊，我常常要等十分鐘。
+= Cạnh nhà tôi có một tiệm nhỏ bán đồ ăn sáng. Chủ tiệm là một bà cụ, bánh trứng bà làm rất ngon mà cũng rẻ. Sáng nào cũng có nhiều người xếp hàng, tôi thường phải chờ mười phút.
+? 為什麼要等十分鐘？=Vì sao phải chờ mười phút? @ld
+* 因為客人很多
+- 因為老闆做得不好
+- 因為小店很遠
+- 因為老闆起得很晚
+! 每天早上都有很多人排隊: đông người xếp hàng.
+# ra5-02 A2 p5
+| 小文上個星期買了一台新的腳踏車。以前他坐公車上學，要花四十分鐘，現在騎車只要二十分鐘。他說騎車不但快，還可以運動。可是下雨的時候，他還是會坐公車。
+= Tuần trước Tiểu Văn mua một chiếc xe đạp mới. Hồi trước đi học bằng xe buýt mất bốn mươi phút, giờ đạp xe chỉ hai mươi phút. Tiểu Văn nói đạp xe không những nhanh mà còn được tập thể dục. Nhưng lúc trời mưa vẫn đi xe buýt.
+? 小文什麼時候坐公車？=Khi nào Tiểu Văn đi xe buýt? @ct
+* 下雨天
+- 每天早上
+- 想運動的時候
+- 起得太晚的時候
+! 下雨的時候，他還是會坐公車.
+# ra5-03 A2 p5
+| 這個週末公司要去海邊玩。經理說早上七點半在公司門口坐車，不要遲到。中午大家一起烤肉，肉和飲料公司都準備好了，只要帶自己的杯子和碗就可以了。想游泳的人也別忘了帶衣服來換。
+= Cuối tuần này công ty đi biển chơi. Quản lý nói bảy rưỡi sáng lên xe trước cửa công ty, đừng tới trễ. Buổi trưa cả nhóm nướng thịt, thịt và đồ uống công ty chuẩn bị hết rồi, chỉ cần đem ly với chén của mình. Ai muốn bơi thì cũng đừng quên đem đồ để thay.
+? 每個人都要帶什麼？=Ai cũng phải đem gì? @ct
+* 杯子和碗
+- 肉和飲料
+- 游泳的衣服
+- 坐車的錢
+! 只要帶自己的杯子和碗. Đồ bơi chỉ cho người muốn bơi.
+# ra5-04 A2 p5
+| 我剛搬到新家的時候，一個鄰居都不認識。有一天晚上我生病了，樓下的張太太聽到我一直咳嗽，就拿了熱湯和水果上來給我。從那天開始，我們變成了好朋友。現在我做了好吃的東西，也會送一些到樓下去。
+= Lúc mới dọn tới nhà mới, tôi không quen người hàng xóm nào. Một tối tôi bị bệnh, bà Trương ở dưới lầu nghe tôi ho hoài nên đem canh nóng và trái cây lên cho. Từ hôm đó tụi tôi thành bạn thân. Bây giờ tôi làm món gì ngon cũng đem xuống dưới một ít.
+? 張太太為什麼上樓來？=Vì sao bà Trương lên lầu? @ld
+* 她知道「我」身體不舒服
+- 她覺得「我」太吵了
+- 她想認識新鄰居
+- 她要送「我」生日禮物
+! Bà 聽到我一直咳嗽: biết tôi bệnh nên đem canh lên.
+# ra5-05 A2 p5
+| 弟弟以前很喜歡玩電腦，每天都玩到很晚，早上起不來。爸爸沒有罵他，只問他要不要一起學做麵包。沒想到弟弟越學越有興趣，現在每個星期六都很早起床，因為他要做麵包給全家人吃。
+= Em trai hồi trước rất mê chơi máy tính, ngày nào cũng chơi tới khuya, sáng dậy không nổi. Ba không la, chỉ hỏi em có muốn cùng học làm bánh mì không. Không ngờ em càng học càng thích, giờ thứ Bảy nào cũng dậy thật sớm vì phải làm bánh cho cả nhà ăn.
+? 弟弟現在為什麼早起？=Vì sao bây giờ em trai dậy sớm? @ld
+* 要做早餐吃的麵包
+- 怕爸爸生氣
+- 要去學校上課
+- 想早點玩電腦
+! 因為他要做麵包給全家人吃.
+# ra5-06 A2 p5
+| 台灣的便利商店很多，走幾步路就有一家。在便利商店不但可以買東西，還可以寄東西、付水費和電費，也能買火車票。很多店二十四小時都開著，所以半夜肚子餓了也不用怕。
+= Cửa hàng tiện lợi ở Đài Loan rất nhiều, đi vài bước là có một tiệm. Ở đó không những mua đồ được mà còn gửi đồ, trả tiền nước tiền điện, mua vé xe lửa. Nhiều tiệm mở suốt hai mươi bốn tiếng nên nửa đêm đói bụng cũng không lo.
+? 這段話主要在說什麼？=Đoạn này chủ yếu nói gì? @yc
+* 便利商店能做很多事
+- 便利商店的東西很便宜
+- 怎麼在網路上買車票
+- 半夜吃東西對身體不好
+! Cả đoạn kể nhiều việc làm được ở 便利商店.
+# ra5-07 A2 p5
+| 美玲：你好！我下個月十號到台北，會住五天。我想吃牛肉麵，也想去故宮看看。聽說故宮很大，一天看不完，是真的嗎？你有空的話，可以陪我去嗎？你不用來機場接我，我自己坐捷運就好。家豪
+= Mỹ Linh: Chào bạn! Ngày 10 tháng sau tôi tới Đài Bắc, ở năm ngày. Tôi muốn ăn mì bò, cũng muốn đi coi Cố Cung. Nghe nói Cố Cung rất lớn, một ngày coi không hết, có thật không? Nếu rảnh bạn đi với tôi được không? Bạn khỏi ra sân bay đón, tôi tự đi tàu điện ngầm được rồi. Gia Hào
+? 家豪希望美玲做什麼？=Gia Hào mong Mỹ Linh làm gì? @td
+* 跟他一起去故宮
+- 去機場接他
+- 給他做牛肉麵
+- 幫他買捷運票
+! 你有空的話，可以陪我去嗎？ Còn sân bay thì 不用來接.

@@ -250,3 +250,33 @@ m 難怪滿意度高達九成五。拿這種數字去跟總公司報告，等於
 - 花的時間太長=Mất quá nhiều thời gian
 - 總公司不想看報告=Tổng công ty không muốn xem
 ! 全是在自己的門市填的: người đã tới cửa hàng vốn dễ hài lòng, mẫu lệch.
+# c1-90 C1 p 演講
+f 各位同學，今天想跟大家談「拖延」。很多人以為拖延是懶惰，其實心理學的研究發現，拖延的人往往標準太高，怕做不好，乾脆先不做。=Các bạn, hôm nay tôi muốn nói về "trì hoãn". Nhiều người tưởng trì hoãn là lười, thật ra nghiên cứu tâm lý học thấy người hay trì hoãn thường đặt tiêu chuẩn quá cao, sợ làm không tốt nên thôi khỏi làm trước đã.
+f 所以下次遇到大任務，不妨先告訴自己：我只做五分鐘，而且做得很差也沒關係。一旦開了頭，你會發現最難的部分已經過去了。=Vậy nên lần sau gặp việc lớn, cứ thử tự nhủ: mình chỉ làm năm phút, mà làm dở cũng không sao. Một khi đã bắt đầu, bạn sẽ thấy phần khó nhất đã qua rồi.
+? 根據演講，人們拖延的真正原因是什麼？=Theo bài nói, nguyên nhân thật của trì hoãn là gì?
+* 害怕自己做得不夠好=Sợ mình làm không đủ tốt
+- 天生就比別人懶惰=Bẩm sinh lười hơn người khác
+- 不知道任務的內容=Không biết nội dung công việc
+- 手上的工作太多=Có quá nhiều việc trong tay
+! 標準太高，怕做不好，乾脆先不做.
+? 演講的人建議怎麼做？=Người nói khuyên làm thế nào?
+* 先做一小段時間就好=Làm một chút thời gian trước là được
+- 把標準訂得更高一點=Đặt tiêu chuẩn cao hơn chút
+- 請別人幫忙完成=Nhờ người khác làm giùm
+- 等心情好的時候再做=Chờ lúc tâm trạng tốt hãy làm
+! 我只做五分鐘，而且做得很差也沒關係.
+# c1-91 C1 p 新聞
+m 農業部今天公布，由於連續兩個月雨量不足，中南部部分地區第一期稻作將停止灌溉，受影響的農民每公頃可領取補償金。=Bộ Nông nghiệp hôm nay công bố, do hai tháng liền thiếu mưa, vụ lúa thứ nhất ở một số vùng miền Trung và miền Nam sẽ ngưng tưới, nông dân bị ảnh hưởng được lãnh tiền bồi thường theo mỗi héc-ta.
+m 不過農民代表指出，補償金只夠支付種子和肥料，先前投入的人工完全沒有計算在內，希望政府重新評估。=Nhưng đại diện nông dân chỉ ra tiền bồi thường chỉ đủ trả giống và phân bón, công sức đã bỏ ra trước đó hoàn toàn không được tính, mong chính phủ xem xét lại.
+? 為什麼要停止灌溉？=Vì sao phải ngưng tưới?
+* 雨下得太少=Mưa quá ít
+- 稻米的價錢太低=Giá lúa quá thấp
+- 農民的人數不夠=Không đủ nông dân
+- 灌溉的設備壞了=Thiết bị tưới bị hư
+! 連續兩個月雨量不足.
+? 農民對補償金有什麼意見？=Nông dân có ý kiến gì về tiền bồi thường?
+* 沒有把工錢算進去=Không tính tiền công vào
+- 發放的時間太慢=Phát quá chậm
+- 申請的手續太複雜=Thủ tục xin quá rắc rối
+- 只給中部的農民=Chỉ cho nông dân miền Trung
+! 先前投入的人工完全沒有計算在內.
