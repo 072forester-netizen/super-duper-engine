@@ -242,7 +242,7 @@
 - 有一點累，也有一點寂寞。 | Hơi mệt, cũng hơi cô đơn. | 休息一下吧，我去買茶。 | Nghỉ chút đi, tôi đi mua trà.
 - 我很好，椅子比較累。 | Tôi khỏe, cái ghế mệt hơn. | 椅子？你坐了十個小時了。 | Cái ghế? Cô ngồi mười tiếng rồi đấy. | Anh ấy quan tâm tới bạn thật.
 3 我們打的那個賭，你記得嗎？一百個人會打給你，沒有一個打給他們。……我錯了一半。有人打給他們，是我打的。他們，都沒接。 | Vụ cá cược của mình cô nhớ không? Một trăm người sẽ gọi cho cô, không ai gọi cho họ. …Tôi sai một nửa. Có người gọi cho họ, là tôi gọi. Họ đều không nghe máy.
-= nhcA | 你把合約拿給他們看的那天晚上，我站在樓下，沒有走。我們打的賭，我錯了一半：有人打電話給他們，是我打的。他們，都沒接。 | Tối cô đưa hợp đồng cho họ xem, tôi đứng dưới lầu không đi. Vụ cá cược tôi sai một nửa: có người gọi cho họ, là tôi gọi. Họ đều không nghe máy.
+= nhcA | 你把合約拿給他們看的那天晚上，我站在樓下，沒有走。我們打的賭，我錯了一半：有人打電話給他們，是我打的。他們，都沒接。 | Tối cô đưa hợp đồng cho họ xem, tôi đứng dưới tầng không đi. Vụ cá cược tôi sai một nửa: có người gọi cho họ, là tôi gọi. Họ đều không nghe máy.
 - 您為什麼要打？您不是說，團都會散嗎？ | Sao anh lại gọi? Chẳng phải anh bảo ban nhạc nào rồi cũng tan sao? | 會散。……我只是想知道，這次，會不會有人去撿。 | Sẽ tan. …Tôi chỉ muốn biết lần này có ai đi nhặt lại không.
 - 不要用電話。他們三個，都不會在電話裡說真話。 | Đừng dùng điện thoại. Ba người đó đều không nói thật qua điện thoại đâu. | 那要去哪裡說？……喔。有洗衣機的地方。 | Vậy phải nói ở đâu? …À. Chỗ có máy giặt.
 - 都沒接？那表示他們也不想再跟我們聯絡了吧。 | Không nghe máy? Vậy tức là họ cũng không muốn liên lạc với chúng ta nữa. | 也許吧。……你要不要，自己去確認一次？ | Có lẽ thế. …Cô có muốn tự đi xác nhận một lần không? | Im lặng không có nghĩa là không còn quan tâm.
@@ -311,11 +311,11 @@
 - 我很想你們。對不起。 | Tôi nhớ mọi người lắm. Tôi xin lỗi. | 進來吧，吃早餐了嗎？ | Vào đi, ăn sáng chưa?
 - 我很好，那我先走了。 | Tôi khỏe, vậy tôi đi trước nhé. | 啊？你才剛到而已……再見。 | Hả? Cô vừa mới tới thôi mà… tạm biệt. | Bạn tới để làm lành.
 3 我把鼓賣了那天，我媽沒有罵我。她只說：「你爸賣過一次，後來又去買回來。」我問她為什麼。她說：「因為家裡太安靜，他睡不著。」……我已經，三個月沒睡好了。 | Hôm tôi bán trống, mẹ không mắng. Mẹ chỉ nói: "Bố con từng bán một lần, rồi lại đi mua về." Tôi hỏi vì sao. Mẹ bảo: "Vì trong nhà yên quá, ông ấy không ngủ được." …Ba tháng nay tôi cũng ngủ không ngon.
-- 你去看樓下。玲姐在那裡，跟你爸爸的鼓一起。 | Anh nhìn xuống dưới lầu đi. Chị Linh ở đó, cùng với bộ trống của bố anh. | （他跑到窗戶旁邊，看了很久）……媽！媽！你快來看！ | (Anh chạy ra cửa sổ, nhìn rất lâu) …Mẹ! Mẹ! Mẹ mau ra mà xem!
+- 你去看樓下。玲姐在那裡，跟你爸爸的鼓一起。 | Anh nhìn xuống dưới tầng đi. Chị Linh ở đó, cùng với bộ trống của bố anh. | （他跑到窗戶旁邊，看了很久）……媽！媽！你快來看！ | (Anh chạy ra cửa sổ, nhìn rất lâu) …Mẹ! Mẹ! Mẹ mau ra mà xem!
 - 那我們今天就吵一點，讓你跟你媽媽都睡得著。 | Vậy hôm nay mình ồn một chút, để anh với mẹ đều ngủ được. | 哈……我們會被樓上罵喔。……好，我想被罵。 | Ha… tầng trên mắng đấy. …Được, tôi muốn bị mắng.
 - 睡不好的話，可以去看醫生，或是換一個枕頭。 | Ngủ không ngon thì anh đi khám, hoặc đổi cái gối. | 枕頭。……嗯，我再看看。你去忙吧。 | Cái gối. …Ừ, để tôi xem. Cô đi làm việc của cô đi. | Anh ấy đang nói rằng mình nhớ tiếng nhạc.
 
-@nhdA lingjie | Dưới lầu nhà A Cổ | Bộ trống về nhà | Dưới lầu, chị Linh dựng bộ trống ngay trên vỉa hè. Mặt trống có một vết vá cũ. Mẹ A Cổ xuống, tay cầm tấm ảnh, đặt nó lên cái ghế thứ năm.
+@nhdA lingjie | Dưới tầng nhà A Cổ | Bộ trống về nhà | Dưới tầng, chị Linh dựng bộ trống ngay trên vỉa hè. Mặt trống có một vết vá cũ. Mẹ A Cổ xuống, tay cầm tấm ảnh, đặt nó lên cái ghế thứ năm.
 ^ 4 7:40
 1 人到了，鼓到了。現在只剩一個問題：你那張合約，還有兩年。上面寫：「不可以跟別人一起演出。」小虹，你打算怎麼做？……不管你怎麼做，我這次，會站在你旁邊。 | Người tới rồi, trống tới rồi. Giờ chỉ còn một vấn đề: hợp đồng của em còn hai năm. Trên đó ghi: "Không được biểu diễn cùng người khác." Tiểu Hồng, em định làm thế nào? …Dù em làm thế nào, lần này chị cũng đứng cạnh em.
 2 四個人，都在了。先吃早餐吧。 | Đủ bốn người rồi. Ăn sáng đã.

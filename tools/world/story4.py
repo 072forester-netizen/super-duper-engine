@@ -48,7 +48,7 @@ CH['song2'] = dict(start='l1', nodes=dict(
  l1=T('guard2', NH, '您好，請問要辦什麼？先抽號碼牌喔。', 'Chào bạn, bạn cần làm gì? Lấy số thứ tự trước nhé.', 'Nói việc bạn cần làm.', [
    OK('我想開戶，請問要抽哪一個？', 'Tôi muốn mở tài khoản, lấy số nào ạ?', 'l2', ('開戶按這個，在二樓，前面還有五個人。', 'Mở tài khoản bấm nút này, ở tầng hai, phía trước còn năm người.')),
    OK('我是留學生，第一次來開戶。', 'Tôi là du học sinh, lần đầu tới mở tài khoản.', 'l2', ('來來來，我幫你按，二樓喔。', 'Lại đây, tôi bấm giúp, tầng hai nhé.'), rel=2),
-   BAD('我要打開窗戶。', 'Tôi muốn mở cửa sổ.', ('窗戶？冷氣開著呢，不能開喔。', 'Cửa sổ? Đang bật máy lạnh, không mở được đâu.'), '開戶 là mở tài khoản. 開窗戶 mới là mở cửa sổ.')],
+   BAD('我要打開窗戶。', 'Tôi muốn mở cửa sổ.', ('窗戶？冷氣開著呢，不能開喔。', 'Cửa sổ? Đang bật điều hòa, không mở được đâu.'), '開戶 là mở tài khoản. 開窗戶 mới là mở cửa sổ.')],
    nar='Thứ Tư. Bạn cần tài khoản để nhận học bổng.', nat=('您好，我要開戶。', '我要…… ở quầy dịch vụ là bình thường, không hề cộc.')),
  l2=T('hang', NH, '您好，六十八號。請給我您的居留證和護照。', 'Chào quý khách số sáu mươi tám. Xin cho tôi thẻ cư trú và hộ chiếu.', 'Đưa giấy tờ.', [
    OK('在這裡。請問需要印章嗎？', 'Đây ạ. Có cần con dấu không ạ?', 'l3', ('有印章最好，沒有的話，簽名也可以。', 'Có con dấu thì tốt nhất, không có thì ký tên cũng được.'), rel=2),
@@ -78,7 +78,7 @@ CH['song2'] = dict(start='l1', nodes=dict(
    OK('有人說我的帳戶有問題，我覺得怪怪的。', 'Có người nói tài khoản cháu có vấn đề, cháu thấy sao sao ấy.', 'fD', ('怪就對了！來，阿姨陪你打一六五。', 'Thấy lạ là đúng rồi! Nào, cô gọi 165 cùng cháu.'), rel=2),
    BAD('我的臉本來就這樣。', 'Mặt cháu vốn thế mà.', ('哎唷，阿姨是問你怎麼了啦！', 'Ối dào, cô hỏi cháu bị làm sao ấy!'), '臉色難看 là trông nhợt nhạt, lo lắng, không phải chê xấu.')]),
  fC=E('lin', TRO, '你很聰明，沒被騙！晚上阿姨煮麵給你吃啦！', 'Cháu thông minh lắm, không bị lừa! Tối cô nấu mì cho cháu ăn!', 'Cúp máy đúng lúc', 'Bạn chặn số đó, rồi viết "165" lên giấy dán tường. Cô Lâm bảo chụp lại gửi cho cả phố.'),
- fD=E('lin', TRO, '喂，一六五嗎？我們要檢舉！對，現在！……來，你自己說。', 'A lô, 165 à? Chúng tôi muốn tố giác! Đúng, ngay bây giờ!… Nào, cháu tự nói đi.', 'Cuộc gọi tới 165', 'Bạn kể lại toàn bộ bằng tiếng Trung, từng câu một. Người ở đầu dây bên kia nói: "您說得很清楚。"')))
+ fD=E('lin', TRO, '喂，一六五嗎？我們要檢舉！對，現在！……來，你自己說。', 'A lô, 165 à? Chúng tôi muốn tố giác! Đúng, ngay bây giờ!… Nào, cháu tự nói đi.', 'Cuộc gọi tới 165', 'Bạn kể lại toàn bộ bằng tiếng Trung, từng câu một. Người ở đầu dây bên kia nói: "您說得很清楚。" (Anh nói rất rõ ràng.)')))
 
 # ---------------------------------------------------------------- 3. Chợ đêm
 CH['song3'] = dict(start='m1', nodes=dict(
@@ -116,7 +116,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
    OK('有大概五百塊，跟一張他的照片。', 'Có khoảng năm trăm đồng, và một tấm ảnh của bạn ấy.', 'fF', ('哈哈，那張照片很好笑！來，拿去！', 'Ha ha, tấm ảnh đó buồn cười lắm! Đây, cầm lấy!'), rel=2),
    BAD('有一個人。', 'Có một người.', ('一個人？錢包裡面住人喔？', 'Một người? Trong ví có người ở hả?'), '證件 là giấy tờ tùy thân: 身分證, 學生證, 居留證.')]),
  fE=E('xiang', CHO, '欸，你剛剛超冷靜的！走，珍珠奶茶，我請客！', 'Ê, lúc nãy bạn siêu bình tĩnh luôn! Đi, trà sữa trân châu, mình bao!', 'Ví về, bạn ở lại', 'Hai người ngồi bên lề đường uống trà sữa. Vũ Tường nói: lần đầu có người ngoài lớp học dẫn mình đi tìm đồ bằng tiếng Trung.'),
- fF=E('tan', CHO, '這份臭豆腐送你們！有緣啦，下次再來！', 'Phần đậu phụ này tặng các bạn! Có duyên mà, lần sau lại tới!', 'Phần đậu phụ có duyên', 'Từ hôm đó, mỗi lần bạn đi ngang, ông chủ sạp đều gọi to: "小辣，泡菜多一點！" Cả dãy sạp quay lại nhìn.')))
+ fF=E('tan', CHO, '這份臭豆腐送你們！有緣啦，下次再來！', 'Phần đậu phụ này tặng các bạn! Có duyên mà, lần sau lại tới!', 'Phần đậu phụ có duyên', 'Từ hôm đó, mỗi lần bạn đi ngang, ông chủ sạp đều gọi to: "小辣，泡菜多一點！" (Cay ít, nhiều dưa chua!) Cả dãy sạp quay lại nhìn.')))
 
 # ---------------------------------------------------------------- 4. Phỏng vấn
 CH['song4'] = dict(start='n1', nodes=dict(
@@ -135,7 +135,7 @@ CH['song4'] = dict(start='n1', nodes=dict(
    OK('這份工作可以用到我的語言能力，也能學習溝通。', 'Công việc này dùng được khả năng ngôn ngữ của tôi, và giúp tôi học cách trao đổi.', 'n4', ('合理。那麼，談談你的經驗。', 'Hợp lý. Vậy nói về kinh nghiệm của bạn.')),
    OFF('因為薪水很高。', 'Vì lương cao.', ('薪水的部分，最後會談。還有別的理由嗎？', 'Phần lương cuối buổi sẽ bàn. Còn lý do nào khác không?'), 'Lương là lý do thật, nhưng nên hỏi ở cuối. Trước hết nêu điều bạn đóng góp được.')]),
  n4=T('chen', VP, '請舉一個例子，說明你怎麼解決問題。', 'Hãy nêu một ví dụ, cho thấy bạn giải quyết vấn đề thế nào.', 'Kể một chuyện có thật của bạn.', [
-   O('ok', '我找到一本舊筆記本，後來幫主人跟家人見了面。', 'Tôi tìm thấy một cuốn sổ cũ, rồi giúp chủ nhân của nó gặp lại người nhà.', 'n5', r=('……是何先生的那件事？原來是你。', '…Là chuyện của ông Hà? Hóa ra là bạn.'), need='t7', by='Nhờ bạn đã đưa 小蓮 về gặp bố', rel=3),
+   O('ok', '我找到一本舊筆記本，後來幫主人跟家人見了面。', 'Tôi tìm thấy một cuốn sổ cũ, rồi giúp chủ nhân của nó gặp lại người nhà.', 'n5', r=('……是何先生的那件事？原來是你。', '…Là chuyện của ông Hà? Hóa ra là bạn.'), need='t7', by='Nhờ bạn đã đưa Tiểu Liên về gặp bố', rel=3),
    OK('有一次朋友掉了錢包，我陪他一攤一攤問，最後找到了。', 'Có lần bạn tôi rơi ví, tôi cùng bạn hỏi từng sạp, cuối cùng tìm được.', 'n5', ('有耐心，也不慌張。可以。', 'Kiên nhẫn, lại không hoảng. Được.'), rel=2),
    OK('我接過詐騙電話，我先確認，沒有被騙。', 'Tôi từng nhận điện thoại lừa đảo, tôi xác minh trước nên không bị lừa.', 'n5', ('先確認，再行動。很好的習慣。', 'Xác minh trước, hành động sau. Thói quen rất tốt.')),
    BAD('我沒有問題，我很健康。', 'Tôi không có vấn đề gì, tôi khỏe lắm.', ('我問的是工作上的能力，不是身體。', 'Tôi hỏi năng lực làm việc, không phải sức khỏe.'), '解決問題 là giải quyết vấn đề. Trả lời theo thứ tự: chuyện gì, bạn làm gì, kết quả.')]),
@@ -154,7 +154,7 @@ CH['song4'] = dict(start='n1', nodes=dict(
    BAD('如果不要我，您會後悔。', 'Nếu không nhận tôi, ông sẽ hối hận.', ('我做決定，不靠威脅。', 'Tôi quyết định không dựa vào lời đe dọa.'), 'Câu này nghe như đe dọa. Kết thúc bằng 謝謝您給我這個機會.')],
    nat=('謝謝您今天的時間，期待您的通知。', '期待您的通知: câu kết phỏng vấn trang trọng và rất chuẩn.')),
  fG=E('chen', DT, '恭喜。下星期一，早上九點，請準時。', 'Chúc mừng. Thứ Hai tuần sau, chín giờ sáng, xin đúng giờ.', 'Cuộc gọi sớm hơn hẹn', 'Ông gọi ngay chiều thứ Tư, sớm hai ngày. Tiểu Kiệt kể lại: hôm đó ông Trần cười lần thứ hai.'),
- fH=E('jie', SMS, '嘿，偷偷告訴你，你上了！不要說是我說的，不然我會沒命！', 'Hê, nói nhỏ cho bạn biết, bạn đậu rồi! Đừng bảo là mình nói nhé, không là mình mất mạng!', 'Tin mật từ tầng năm', 'Hai phút sau, ông Trần gửi thư báo chính thức. Dòng cuối ghi: "請轉告小傑，我知道了。"')))
+ fH=E('jie', SMS, '嘿，偷偷告訴你，你上了！不要說是我說的，不然我會沒命！', 'Hê, nói nhỏ cho bạn biết, bạn đậu rồi! Đừng bảo là mình nói nhé, không là mình mất mạng!', 'Tin mật từ tầng năm', 'Hai phút sau, ông Trần gửi thư báo chính thức. Dòng cuối ghi: "請轉告小傑，我知道了。" (Nhờ nhắn Tiểu Kiệt là tôi biết rồi.)')))
 
 VOC['song1'] = [('感冒', 'cảm'), ('發燒', 'sốt'), ('喉嚨', 'cổ họng'), ('咳嗽', 'ho'), ('掛號', 'đăng ký khám'), ('過敏', 'dị ứng'), ('藥', 'thuốc'), ('請假', 'xin nghỉ')]
 VOC['song2'] = [('開戶', 'mở tài khoản'), ('證件', 'giấy tờ tùy thân'), ('印章', 'con dấu'), ('目的', 'mục đích'), ('提款', 'rút tiền'), ('密碼', 'mật khẩu'), ('詐騙', 'lừa đảo'), ('確認', 'xác nhận')]

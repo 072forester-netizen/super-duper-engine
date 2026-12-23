@@ -65,7 +65,7 @@ V('k8', 'B2', ('欸，你怎麼人間蒸發了？老師點名點到你，全班�
   ('我又不是故意的，你點什麼名？', 'Mình có cố ý đâu, bạn điểm danh cái gì?', '蛤？點名的是老師，我是在關心你耶！', 'Hả? Người điểm danh là cô giáo, mình đang lo cho bạn mà!', 'Người 點名 (điểm danh) là cô giáo. Bạn mình trêu để hỏi thăm, đáp gắt là hiểu lầm giọng đùa.')])
 V('fA', 'A2', ('明安，好好休息。功課不急。', 'Minh An, nghỉ ngơi cho tốt nhé. Bài tập không vội.'))
 V('fA', 'B2', ('明安同學，病好了再來，請不要勉強自己。落後的進度，老師會幫你補上。', 'Em Minh An, khỏi hẳn rồi hãy đi học, đừng gắng quá. Bài bị chậm cô sẽ giúp em bù.'))
-V('fB', 'A2', ('粥來了！我買一碗，阿姨也煮了一碗！', 'Cháo tới đây! Mình mua một tô, cô cũng nấu một tô!'))
+V('fB', 'A2', ('粥來了！我買一碗，阿姨也煮了一碗！', 'Cháo tới đây! Mình mua một bát, cô cũng nấu một bát!'))
 V('fB', 'B2', ('欸，粥來了！結果阿姨早就煮了一大鍋，我根本是多此一舉嘛！', 'Ê, cháo tới đây! Ai dè cô đã nấu cả nồi to từ lâu, mình đúng là làm chuyện thừa!'))
 # ---------------------------------------------------------------- Ngân hàng
 V('l1', 'A2', ('您好，您要做什麼？', 'Chào bạn, bạn cần làm gì?'), [

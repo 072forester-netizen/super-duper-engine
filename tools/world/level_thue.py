@@ -37,7 +37,7 @@ V('za5', 'B2', ('請進請進！這間採光、通風都是一流的，住進來
   ('外面天都黑了，您是怎麼看出來的？', 'Ngoài trời tối đen rồi, em nhìn ra bằng cách nào vậy?', '呃……憑我的專業！還有，這幾盞燈也不錯嘛！', 'Ờ… nhờ chuyên môn của em! Với lại mấy cái đèn này cũng tốt mà!'),
   ('窗戶對面就是牆，白天真的不需要開燈嗎？', 'Đối diện cửa sổ là bức tường, ban ngày thật sự không cần bật đèn sao?', '早上九點以前……陽光會從旁邊照進來一點點！', 'Trước chín giờ sáng… nắng sẽ lọt vào từ bên cạnh một chút xíu ạ!'),
   ('通風很好，那我會不會感冒？', 'Thoáng gió thế, vậy tôi có bị cảm không?', '呵呵，通風是空氣好，不是一直吹風啦！', 'Hi hi, thoáng khí là không khí tốt, không phải gió thổi suốt đâu ạ!', '通風 là thoáng khí, một ưu điểm của phòng.')])
-V('za6', 'A2', ('這裡有冷氣，也有冰箱。您還想看什麼？', 'Ở đây có máy lạnh, có cả tủ lạnh. Chị còn muốn xem gì ạ?'), [
+V('za6', 'A2', ('這裡有冷氣，也有冰箱。您還想看什麼？', 'Ở đây có điều hòa, có cả tủ lạnh. Chị còn muốn xem gì ạ?'), [
   ('我可以看一下浴室的水嗎？', 'Tôi xem nước trong phòng tắm một chút được không?', '可以可以！您看，水很大喔！', 'Được ạ, được ạ! Chị xem, nước mạnh lắm!'),
   ('這裡為什麼黑黑的？', 'Sao chỗ này đen đen vậy?', '喔，那個……以前下雨，水會進來。現在好了！', 'À, cái đó… trước đây trời mưa thì nước vào. Giờ ổn rồi ạ!'), None])
 V('za6', 'B2', ('家具家電一應俱全，拎著行李就能入住！還有哪裡想再確認的嗎？', 'Nội thất, đồ điện đủ cả, xách hành lý là vào ở được! Chị còn chỗ nào muốn kiểm tra thêm không ạ?'), [
@@ -104,7 +104,7 @@ V('zb4', 'B2', ('電費每度五塊，每兩個月結算一次。以前的房客
   ('那起算的度數，我們今天一起拍照記錄，好嗎？', 'Vậy số điện bắt đầu tính, hôm nay mình cùng chụp ảnh ghi lại nhé?', '好習慣。以後沒得吵。', 'Thói quen tốt. Sau này khỏi cãi.'),
   ('以前的房客一定很有錢。', 'Người thuê trước chắc giàu lắm.', '他有沒有錢，跟電費沒關係。', 'Anh ta có tiền hay không chẳng liên quan tới tiền điện.', 'Nói bóng gió không giúp được gì. Hãy hỏi thẳng cách tính: 可以照帳單算嗎？')])
 V('zb5', 'A2', ('東西壞了，要打電話給我。', 'Đồ hỏng thì phải gọi cho tôi.'), [
-  ('冷氣壞了，誰要付錢？', 'Máy lạnh hỏng thì ai phải trả tiền ạ?', '太舊了，壞了，我付。你弄壞的，你付。', 'Cũ quá mà hỏng thì tôi trả. Cô làm hỏng thì cô trả.'),
+  ('冷氣壞了，誰要付錢？', 'Điều hòa hỏng thì ai phải trả tiền ạ?', '太舊了，壞了，我付。你弄壞的，你付。', 'Cũ quá mà hỏng thì tôi trả. Cô làm hỏng thì cô trả.'),
   ('好。這個可以寫在合約上嗎？', 'Vâng. Điều này viết vào hợp đồng được không ạ?', '可以。寫下來比較清楚。', 'Được. Viết ra cho rõ.'), None])
 V('zb5', 'B2', ('設備如果故障，務必先通知我。沒經過我同意就找人來修，費用自理。', 'Thiết bị mà hỏng thì nhất định phải báo tôi trước. Chưa được tôi đồng ý mà gọi người tới sửa thì tự chịu tiền.'), [
   ('自然老化造成的故障，應該是由您負擔吧？', 'Hỏng do cũ đi tự nhiên thì chắc là ông chịu chứ ạ?', '那當然。人為的，才算你的。', 'Đương nhiên. Do người làm thì mới tính cho cô.'),
@@ -142,20 +142,20 @@ V('zb9', 'B2', ('終於搬好啦？奶奶熬了一鍋綠豆湯，天氣這麼熱
   ('光聞味道就覺得涼快了！您要不要進來一起喝？', 'Chỉ ngửi mùi thôi đã thấy mát rồi! Bà có vào uống cùng cháu không ạ?', '你說什麼？……一起喝？好好好，奶奶去拿碗！', 'Cháu nói gì cơ? …Uống cùng à? Được được được, bà đi lấy bát!'),
   ('不用麻煩，我不習慣跟鄰居來往。', 'Khỏi phiền ạ, cháu không quen qua lại với hàng xóm.', '喔……這樣啊。那奶奶不吵你了。', 'À… vậy à. Thế bà không làm phiền cháu nữa.', 'Câu này đóng sập cửa với một người tốt bụng. Nếu bận: 謝謝奶奶，我晚一點再喝.')])
 V('zbA', 'A2', ('碗好乾淨！明天奶奶再煮紅豆湯給你喝！', 'Bát sạch quá! Mai bà nấu chè đậu đỏ cho cháu uống nữa!'))
-V('zbA', 'B2', ('唉呀，你還在碗裡放了水果？你這孩子，比我兒子還貼心！', 'Ôi chao, cháu còn để trái cây trong bát nữa à? Con bé này, còn chu đáo hơn cả con trai bà!'))
+V('zbA', 'B2', ('唉呀，你還在碗裡放了水果？你這孩子，比我兒子還貼心！', 'Ôi chao, cháu còn để hoa quả trong bát nữa à? Con bé này, còn chu đáo hơn cả con trai bà!'))
 V('zbB', 'A2', ('以前，我兒子在這個房間念書。', 'Ngày trước, con trai bà học bài ở căn phòng này.'))
 V('zbB', 'B2', ('這間以前是我兒子的書房。他啊，從小就什麼都要算得清清楚楚。', 'Phòng này hồi trước là phòng học của con trai bà. Nó ấy à, từ bé cái gì cũng phải tính cho rõ ràng rành mạch.'))
 # ---------------------------------------------------------------- 3. Tiếng nhạc lúc mười một giờ
 V('zc1', 'A2', ('阿梅，已經很晚了，你怎麼不睡覺？', 'Mai ơi, muộn lắm rồi, sao bạn không ngủ?'), [
   ('外面有音樂，太大聲了。', 'Bên ngoài có nhạc, to quá.', '現在嗎？都十一點半了耶……', 'Bây giờ á? Mười một giờ rưỡi rồi mà…'),
-  ('我聽到樓上有聲音。', 'Mình nghe thấy trên lầu có tiếng động.', '樓上啊……你認識他們嗎？', 'Trên lầu à… Bạn có quen họ không?'),
+  ('我聽到樓上有聲音。', 'Mình nghe thấy trên tầng có tiếng động.', '樓上啊……你認識他們嗎？', 'Trên tầng à… Bạn có quen họ không?'),
   ('因為我已經睡覺了。', 'Vì mình ngủ rồi.', '咦？你在睡覺……可是你在傳訊息耶。', 'Ơ? Bạn đang ngủ… nhưng bạn đang nhắn tin mà.', 'Đang nhắn tin tức là chưa ngủ. Nói lý do: 太吵了，我睡不著.')])
 V('zc1', 'B2', ('阿梅？你平常不是十點就睡了嗎？該不會又在加班吧？', 'Mai à? Bình thường mười giờ bạn đã ngủ rồi mà? Chẳng lẽ lại tăng ca à?'), [
   ('不是，是有人半夜放老歌，害我翻來覆去睡不著。', 'Không, có người nửa đêm bật nhạc xưa, làm mình trằn trọc không ngủ được.', '半夜放老歌……那個，聽起來有點可怕耶。', 'Nửa đêm bật nhạc xưa… À, nghe hơi đáng sợ đấy.'),
   ('連續三天了，每到十一點就有音樂，我猜是樓上。', 'Ba ngày liên tiếp rồi, cứ tới mười một giờ là có nhạc, mình đoán là tầng trên.', '三天啊……那個，你確定是樓上嗎？', 'Ba ngày à… À, bạn chắc là tầng trên không?'),
   ('對，我在加油站。', 'Ừ, mình đang ở trạm xăng.', '咦？我是說「加班」，不是「加油」……', 'Ơ? Mình nói "tăng ca", không phải "đổ xăng"…', '加班 là làm thêm giờ, 加油 là đổ xăng hoặc cố lên.')])
 V('zc2', 'A2', ('那個……你可以去跟他說，要客氣一點。', 'À… bạn có thể tới nói với họ, nhẹ nhàng một chút.'), [
-  ('好，我明天去樓上問他。', 'Ừ, mai mình lên lầu hỏi họ.', '嗯！加油！', 'Ừ! Cố lên!'),
+  ('好，我明天去樓上問他。', 'Ừ, mai mình lên tầng hỏi họ.', '嗯！加油！', 'Ừ! Cố lên!'),
   ('我有一點怕，要怎麼說？', 'Mình hơi sợ, phải nói thế nào?', '先說「不好意思」，再慢慢說。', 'Nói "ngại quá" trước, rồi nói từ từ.'),
   ('我不客氣，我現在就去！', 'Mình không khách sáo đâu, mình đi ngay bây giờ!', '等、等一下……你先喝水好不好？', 'Khoan, khoan đã… bạn uống nước trước được không?')])
 V('zc2', 'B2', ('那個……與其一直忍耐，不如好好溝通。不過，講話的方式很重要。', 'À… thay vì cứ nhịn mãi, chi bằng nói chuyện tử tế. Có điều cách nói rất quan trọng.'), [
@@ -298,7 +298,7 @@ V('zd9', 'B2', ('調解的目的是取得共識，不是分輸贏。請房客先
 V('zd10', 'A2', ('房東說，修房子很貴。你覺得怎麼做比較好？', 'Chủ nhà nói sửa nhà rất đắt. Cô thấy làm thế nào thì tốt hơn?'), [
   ('那是房東的事，請他把錢都還給我。', 'Đó là việc của chủ nhà, xin ông ấy trả hết tiền cho tôi ạ.', '你說得對。羅先生，您覺得呢？', 'Cô nói đúng. Ông La, ông thấy sao?'),
   ('請他修好房子，我可以找朋友來住。', 'Xin ông ấy sửa nhà cho tốt, tôi có thể tìm bạn tới ở.', '這個辦法很好，兩位都高興。', 'Cách này hay, cả hai đều vui.'),
-  ('我覺得這裡很冷。', 'Tôi thấy ở đây lạnh quá.', '……我把冷氣關小一點。那，修房子的事呢？', '…Để tôi giảm máy lạnh. Thế còn chuyện sửa nhà?', 'Người ta hỏi cách giải quyết chuyện sửa nhà. Hãy đưa ra ý kiến của bạn.')])
+  ('我覺得這裡很冷。', 'Tôi thấy ở đây lạnh quá.', '……我把冷氣關小一點。那，修房子的事呢？', '…Để tôi giảm điều hòa. Thế còn chuyện sửa nhà?', 'Người ta hỏi cách giải quyết chuyện sửa nhà. Hãy đưa ra ý kiến của bạn.')])
 V('zd10', 'B2', ('房東也有他的難處，整面牆的防水工程所費不貲。你是否有折衷的方案？', 'Chủ nhà cũng có cái khó của ông ấy, làm chống thấm cả bức tường tốn không ít. Cô có phương án dung hòa nào không?'), [
   ('我能體諒，但責任歸屬很清楚，押金還是應該全額退還。', 'Tôi thông cảm được, nhưng trách nhiệm thuộc về ai đã rất rõ, tiền cọc vẫn nên được hoàn trả toàn bộ ạ.', '於法於理都說得通。羅先生，您的看法是？', 'Xét luật hay xét lý đều thông. Ông La, quan điểm của ông thế nào?'),
   ('如果他願意徹底修好，我可以推薦可靠的朋友接著租，他就不怕空屋了。', 'Nếu ông ấy chịu sửa triệt để, tôi có thể giới thiệu người bạn đáng tin thuê tiếp, ông ấy khỏi lo nhà bỏ trống.', '各取所需，這正是調解最理想的結果。', 'Ai cũng được điều mình cần, đây chính là kết quả lý tưởng nhất của hòa giải.'),

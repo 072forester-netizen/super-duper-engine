@@ -228,7 +228,7 @@
 ! 除了…以外 | ngoài… ra | 除了茶以外 | ngoài trà ra
 
 @ti1 aman | Quán "Tiệm giày", sáng thứ Hai | Bên kia đường treo biểu ngữ mới. | ok>ti2+1 ok>ti3 bad
-~ Tám giờ sáng. Tấm biểu ngữ đỏ dài năm mét phủ kín mặt tiền bên kia đường: "Toàn bộ 20 đồng". 阿滿 đứng sau cửa kính, máy tính cầm tay kẹp dưới nách.
+~ Tám giờ sáng. Tấm biểu ngữ đỏ dài năm mét phủ kín mặt tiền bên kia đường: "Toàn bộ 20 đồng". A Mãn đứng sau cửa kính, máy tính cầm tay kẹp dưới nách.
 ^ 1 8:00
 1 二十塊！我們光是茶葉加杯子就要二十三塊！如果我們也降價，即使賣一百杯，也是賠錢！我算了三次，三次都是賠！ | Hai mươi đồng! Riêng trà với cốc của mình đã hai mươi ba đồng! Nếu mình cũng giảm giá, cho dù bán một trăm cốc cũng vẫn lỗ! Tớ tính ba lần, ba lần đều lỗ!
 = tcB | 杯子下面寫的日期，就是今天！二十塊！如果我們也降價，即使賣一百杯，也是賠錢！我算了三次，三次都是賠！ | Ngày ghi dưới đáy cốc chính là hôm nay! Hai mươi đồng! Nếu mình cũng giảm giá, cho dù bán một trăm cốc cũng vẫn lỗ! Tớ tính ba lần, ba lần đều lỗ!
@@ -247,10 +247,10 @@
 - 對，你輸了。下次要哭，請等對面的人先哭完。 | Đúng, cậu thua rồi. Lần sau muốn khóc thì đợi bên kia khóc xong đã. | 你今天很不好笑。去把地板拖一拖。 | Hôm nay cậu chẳng buồn cười tí nào. Đi lau nhà đi. | Bạn ấy đang yếu lòng, cần được vực dậy chứ không phải trêu.
 
 @ti2 ouyang | Tầng trên quán, nhà ông chủ | Tiền thuê tháng này. | ok>ti4+1 ok>ti4 bad
-~ Mười một giờ trưa, bốn cốc bán được. Ông chủ nhà gọi bạn lên lầu. Trên bàn là một đôi giày da cũ, đế đã mòn, và hai chén trà.
+~ Mười một giờ trưa, bốn cốc bán được. Ông chủ nhà gọi bạn lên tầng. Trên bàn là một đôi giày da cũ, đế đã mòn, và hai chén trà.
 ^ 1 11:00
 1 坐。對面這個月給我的價錢，又多了一萬。年輕人，我七十歲了，不是慈善家。你給我一個理由，讓我繼續不賣。 | Ngồi đi. Tháng này bên kia trả tôi thêm mười nghìn nữa. Cậu trai này, tôi bảy mươi tuổi rồi, không phải nhà từ thiện. Cho tôi một lý do để tôi tiếp tục không bán.
-- 我沒有更多的錢。可是您每天中午下樓，喝的不只是茶。 | Cháu không có thêm tiền. Nhưng trưa nào bác cũng xuống lầu, thứ bác uống đâu chỉ là trà. | ……你倒是看得很清楚。樓下有人聲，我才吃得下飯。 | …Cậu nhìn rõ thật. Dưới nhà có tiếng người tôi mới nuốt nổi cơm.
+- 我沒有更多的錢。可是您每天中午下樓，喝的不只是茶。 | Cháu không có thêm tiền. Nhưng trưa nào bác cũng xuống tầng, thứ bác uống đâu chỉ là trà. | ……你倒是看得很清楚。樓下有人聲，我才吃得下飯。 | …Cậu nhìn rõ thật. Dưới nhà có tiếng người tôi mới nuốt nổi cơm.
 - 請給我八個禮拜。撐不過去，我自己把鑰匙還給您。 | Xin cho cháu tám tuần. Không trụ nổi thì cháu tự trả chìa khóa cho bác. | 八個禮拜。你沒有跟我殺價，也沒有哭。好，成交。 | Tám tuần. Cậu không mặc cả, cũng không khóc. Được, chốt.
 - 如果您賣給他們，他們一定會把您的老招牌丟掉。 | Nếu bác bán cho họ, họ chắc chắn sẽ vứt cái biển cũ của bác. | 你這是在威脅我嗎？我最不喜歡人家威脅我。 | Cậu đang dọa tôi đấy à? Tôi ghét nhất bị người ta dọa. | Dùng tấm biển để gây áp lực khiến ông thấy bị ép.
 2 生意怎麼樣？這個月的房租有問題嗎？ | Buôn bán thế nào? Tiền thuê tháng này có vấn đề gì không?
@@ -319,6 +319,6 @@
 
 @tiB ouyang | Trước cửa quán, buổi trưa | Bức tường được đục ra | Ông chủ nhà cầm búa tạ đứng trước bức tường ngăn quán với kho giày cũ. Bên trong còn trống mười mét vuông, và bốn mươi cái ghế thử giày.
 ^ 4 12:00
-1 對面的人走了以後，我上樓想了一下。倉庫空著也是空著。椅子有四十把，都是以前客人試鞋用的。房租？不加。快來幫忙！ | Bên kia đi rồi, tôi lên lầu nghĩ một lát. Kho để không cũng là để không. Ghế có bốn mươi cái, toàn là ghế khách thử giày ngày trước. Tiền thuê? Không tăng. Mau lại giúp!
+1 對面的人走了以後，我上樓想了一下。倉庫空著也是空著。椅子有四十把，都是以前客人試鞋用的。房租？不加。快來幫忙！ | Bên kia đi rồi, tôi lên tầng nghĩ một lát. Kho để không cũng là để không. Ghế có bốn mươi cái, toàn là ghế khách thử giày ngày trước. Tiền thuê? Không tăng. Mau lại giúp!
 2 這個房間給你們用，不用多給錢！ | Phòng này cho các cậu dùng, không phải trả thêm tiền!
 3 我當年說了四十年的「不用」。今天，我想試試看說「拿去用」。……欸，這個槌子，怎麼比以前重？ | Ngày xưa tôi nói "khỏi cần" suốt bốn mươi năm. Hôm nay tôi muốn thử nói "cầm lấy mà dùng". …Này, cái búa này sao nặng hơn ngày trước thế?

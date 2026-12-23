@@ -1,12 +1,12 @@
 # Câu cấp A2 và B2 cho vai Nhân viên quán (hai, hai2, hai3, hai4). Cùng cách viết với level4.py.
 # ---------------------------------------------------------------- Buổi làm đầu tiên
-V('w1', 'A2', ('六點零五分。你晚了五分鐘。', 'Sáu giờ năm phút. Cháu trễ năm phút.'), [
+V('w1', 'A2', ('六點零五分。你晚了五分鐘。', 'Sáu giờ năm phút. Cháu muộn năm phút.'), [
   ('對不起，今天車很多。', 'Cháu xin lỗi, hôm nay nhiều xe quá.', '下次早一點。', 'Lần sau sớm hơn.'),
-  ('五分鐘不多。', 'Năm phút có nhiều đâu.', '五分鐘，也是晚了。', 'Năm phút cũng là trễ.', '不多 (không nhiều) làm lỗi nghe nhỏ đi. Đến trễ thì nói 對不起 trước.'),
+  ('五分鐘不多。', 'Năm phút có nhiều đâu.', '五分鐘，也是晚了。', 'Năm phút cũng là muộn.', '不多 (không nhiều) làm lỗi nghe nhỏ đi. Đến muộn thì nói 對不起 trước.'),
   ('沒關係。', 'Không sao đâu.', '……這是我說的，不是你說的。', '…Câu đó chú nói, không phải cháu nói.', '沒關係 là lời của người tha lỗi. Người có lỗi nói 對不起.')])
-V('w1', 'B2', ('現在是六點零五分。第一天上班就遲到，你有什麼要說的？', 'Bây giờ là sáu giờ năm phút. Ngày đầu đi làm đã trễ, cháu có gì để nói?'), [
+V('w1', 'B2', ('現在是六點零五分。第一天上班就遲到，你有什麼要說的？', 'Bây giờ là sáu giờ năm phút. Ngày đầu đi làm đã muộn, cháu có gì để nói?'), [
   ('非常抱歉，我沒把塞車的時間算進去，以後一定提早出門。', 'Cháu thành thật xin lỗi, cháu không tính thời gian kẹt xe, sau này nhất định ra khỏi nhà sớm.', '好。記住就行。', 'Được. Nhớ là được.'),
-  ('下這麼大的雨，遲到五分鐘也情有可原吧。', 'Mưa to thế này, trễ năm phút cũng thông cảm được chứ ạ.', '雨，不是只下在你家。', 'Mưa đâu chỉ rơi ở nhà cháu.', '情有可原 (có thể thông cảm) là lời người khác nói giúp mình. Tự nói thì thành bao biện.'),
+  ('下這麼大的雨，遲到五分鐘也情有可原吧。', 'Mưa to thế này, muộn năm phút cũng thông cảm được chứ ạ.', '雨，不是只下在你家。', 'Mưa đâu chỉ rơi ở nhà cháu.', '情有可原 (có thể thông cảm) là lời người khác nói giúp mình. Tự nói thì thành bao biện.'),
   ('沒什麼要說的，開始上班吧。', 'Không có gì để nói, bắt đầu làm thôi.', '……你倒是很乾脆。', '…Cháu cũng thẳng thắn đấy.', 'Câu hỏi 你有什麼要說的 là chờ một lời xin lỗi, không phải hỏi chuyện.')])
 V('w2', 'A2', ('好。客人來了，你要說什麼？', 'Được. Khách đến, cháu phải nói gì?'), [
   ('歡迎光臨！', 'Chào mừng quý khách!', '嗯。大聲一點。', 'Ừ. To hơn chút.'),
@@ -32,29 +32,29 @@ V('w4', 'B2', ('六點半，一分不差……咦，新面孔啊。年輕人，�
   ('不好意思，我今天第一天上班，能不能請您告訴我「照舊」是哪些東西？', 'Cháu xin lỗi, hôm nay cháu đi làm ngày đầu, ông cho cháu biết "như cũ" gồm những gì được không ạ?', '好孩子，不懂就問，這樣很好。', 'Cháu ngoan lắm, không biết thì hỏi, thế là tốt.'),
   ('好的，您先坐，我去跟同事確認一下，馬上就來。', 'Vâng, ông ngồi trước ạ, cháu đi hỏi lại đồng nghiệp rồi tới ngay.', '去吧，去吧。爺爺不趕時間。', 'Đi đi, đi đi. Ông không vội.'),
   ('照舊？我們的杯子都是新的。', 'Như cũ? Tách của quán đều mới cả ạ.', '呵呵……不是杯子舊，是跟從前一樣的意思。', 'Hà hà… không phải tách cũ, ý là giống như trước.', '照舊 = theo như trước. Khách quen nói để gọi đúng món vẫn uống.')])
-V('w5', 'A2', ('一杯熱咖啡……還有，請給爺爺一個空杯子。', 'Một ly cà phê nóng… và cho ông thêm một cái tách trống.'), [
-  ('好，一杯熱咖啡，一個空杯子。', 'Vâng, một ly cà phê nóng, một cái tách trống.', '對，對。謝謝你。', 'Đúng, đúng. Cảm ơn cháu.'),
+V('w5', 'A2', ('一杯熱咖啡……還有，請給爺爺一個空杯子。', 'Một cốc cà phê nóng… và cho ông thêm một cái tách trống.'), [
+  ('好，一杯熱咖啡，一個空杯子。', 'Vâng, một cốc cà phê nóng, một cái tách trống.', '對，對。謝謝你。', 'Đúng, đúng. Cảm ơn cháu.'),
   ('好的。空杯子是給誰的？', 'Vâng. Tách trống là cho ai ạ?', '我在等一個人……等了五年了。', 'Ông đang đợi một người… đợi năm năm rồi.'),
-  ('好，兩杯咖啡。', 'Vâng, hai ly cà phê.', '不是兩杯喔。是一杯，和一個空杯子。', 'Không phải hai ly. Là một ly, và một cái tách trống.', '空杯子 là tách không có gì bên trong. 一杯咖啡 là một ly cà phê đầy.')])
-V('w5', 'B2', ('一杯熱美式，不加糖……另外，再幫爺爺擺一個空杯子，放在對面那個位子上，好嗎？', 'Một ly Americano nóng, không đường… ngoài ra, bày giúp ông một cái tách trống ở chỗ đối diện nhé?'), [
+  ('好，兩杯咖啡。', 'Vâng, hai cốc cà phê.', '不是兩杯喔。是一杯，和一個空杯子。', 'Không phải hai cốc. Là một cốc, và một cái tách trống.', '空杯子 là tách không có gì bên trong. 一杯咖啡 là một cốc cà phê đầy.')])
+V('w5', 'B2', ('一杯熱美式，不加糖……另外，再幫爺爺擺一個空杯子，放在對面那個位子上，好嗎？', 'Một cốc Americano nóng, không đường… ngoài ra, bày giúp ông một cái tách trống ở chỗ đối diện nhé?'), [
   ('好的，熱美式不加糖，空杯子我會擺在對面。', 'Vâng, Americano nóng không đường, tách trống cháu sẽ bày ở đối diện.', '你很細心……謝謝。', 'Cháu chu đáo lắm… cảm ơn cháu.'),
   ('沒問題。冒昧請問，對面的位子是留給誰的呢？', 'Vâng ạ. Cho cháu mạo muội hỏi, chỗ đối diện để dành cho ai ạ?', '留給一個……五年沒回來的人。', 'Để cho một người… năm năm rồi chưa về.'),
   ('空的杯子也要算錢喔。', 'Tách trống cũng tính tiền đấy ạ.', '……好，好。該付的，爺爺會付。', '…Được, được. Cần trả thì ông trả.', 'Khách quen xin một cái tách trống mà nhắc tiền thì nghe rất lạnh. Chỉ cần nhắc lại món: 好的，熱美式不加糖.')])
-V('w5b', 'A2', ('何爺爺每次都喝一杯熱咖啡，還要一個空杯子喔！', 'Ông Hà lần nào cũng uống một ly cà phê nóng, và xin một cái tách trống nữa đó!'), [
+V('w5b', 'A2', ('何爺爺每次都喝一杯熱咖啡，還要一個空杯子喔！', 'Ông Hà lần nào cũng uống một cốc cà phê nóng, và xin một cái tách trống nữa đó!'), [
   ('空杯子是給誰的？', 'Tách trống cho ai vậy?', '他在等一個人，等了五年了耶……', 'Ông đang đợi một người, đợi năm năm rồi đó…'),
   ('好，我拿給他。', 'Được, mình mang cho ông.', '謝謝你！小心，很燙喔！', 'Cảm ơn bạn! Cẩn thận, nóng lắm nhé!'),
   ('熱咖啡是冰的嗎？', 'Cà phê nóng là đồ đá à?', '哈哈，熱咖啡當然是熱的啊！', 'Ha ha, cà phê nóng thì tất nhiên là nóng rồi!', '熱 đứng trước tên món là bản nóng, 冰 là bản lạnh: 冰咖啡.')])
-V('w5b', 'B2', ('噓，我偷偷跟你說喔，何爺爺的「照舊」就是一杯熱美式，外加一個空杯子，五年來從來沒變過耶！', 'Suỵt, mình nói nhỏ bạn nghe, "như cũ" của ông Hà là một ly Americano nóng, thêm một cái tách trống, năm năm nay chưa từng đổi đó!'), [
+V('w5b', 'B2', ('噓，我偷偷跟你說喔，何爺爺的「照舊」就是一杯熱美式，外加一個空杯子，五年來從來沒變過耶！', 'Suỵt, mình nói nhỏ bạn nghe, "như cũ" của ông Hà là một cốc Americano nóng, thêm một cái tách trống, năm năm nay chưa từng đổi đó!'), [
   ('五年都沒變？那個空杯子，背後一定有故事吧。', 'Năm năm không đổi? Cái tách trống đó chắc hẳn có câu chuyện phía sau.', '嗯……他在等一個人。每個星期五都來，從來沒有等到……', 'Ừ… ông đang đợi một người. Thứ Sáu nào cũng tới, chưa lần nào đợi được…'),
   ('謝謝妳提醒我，我這就端過去。', 'Cảm ơn bạn đã nhắc, mình bưng ra ngay.', '好喔，杯子記得放在對面！', 'Ok, nhớ để tách ở phía đối diện nhé!'),
   ('偷偷？妳偷了什麼東西？', 'Lén? Bạn lấy trộm cái gì à?', '沒有啦！「偷偷」是小聲說，不是偷東西！', 'Không có! "偷偷" là nói nhỏ, không phải trộm đồ!', '偷偷 + động từ = làm lén, làm khẽ. 偷 đứng một mình mới là ăn trộm.')])
 V('w6', 'A2', ('不好意思，雨很大，我可以進來嗎？', 'Xin lỗi, mưa to quá, mình vào được không ạ?'), [
   ('可以！請坐，我去拿毛巾。', 'Được chứ! Mời ngồi, mình đi lấy khăn.', '謝謝你，你真好。', 'Cảm ơn bạn, bạn tốt quá.'),
-  ('可以，你要買什麼？', 'Được, bạn mua gì?', '啊，好……我要一杯熱茶。', 'A, vâng… cho mình một ly trà nóng.', 'Không sai, nhưng người ta đang ướt và lạnh. Mời ngồi trước: 請坐.'),
+  ('可以，你要買什麼？', 'Được, bạn mua gì?', '啊，好……我要一杯熱茶。', 'A, vâng… cho mình một cốc trà nóng.', 'Không sai, nhưng người ta đang ướt và lạnh. Mời ngồi trước: 請坐.'),
   ('你不可以下雨。', 'Bạn không được mưa.', '那個……下雨的不是我……', 'Ờm… người mưa đâu phải mình…', '下雨 là trời mưa, người không làm chủ ngữ được.')])
 V('w6', 'B2', ('那個……真不好意思，外面雨實在太大了，我可以在這裡躲一下，等雨小一點再走嗎？', 'Ờm… thật ngại quá, ngoài kia mưa to quá, mình trú ở đây một lát, chờ mưa ngớt rồi đi được không ạ?'), [
   ('當然可以，快進來！你都濕透了，我先拿毛巾給你擦一擦。', 'Tất nhiên rồi, vào nhanh đi! Bạn ướt sũng rồi, để mình lấy khăn cho bạn lau.', '那個……謝謝，我怕把地板弄濕。', 'Ờm… cảm ơn, mình sợ làm ướt sàn.'),
-  ('可以是可以，不過我們有低消，至少要點一杯飲料。', 'Được thì được, nhưng quán có mức gọi tối thiểu, ít nhất phải gọi một ly.', '啊，應該的……那我點一杯熱薑茶。', 'A, phải rồi… vậy cho mình một trà gừng nóng.', '低消 (mức tiêu dùng tối thiểu) là có thật, nhưng nói ngay lúc người ta ướt mưa thì lạnh lùng.'),
+  ('可以是可以，不過我們有低消，至少要點一杯飲料。', 'Được thì được, nhưng quán có mức gọi tối thiểu, ít nhất phải gọi một cốc.', '啊，應該的……那我點一杯熱薑茶。', 'A, phải rồi… vậy cho mình một trà gừng nóng.', '低消 (mức tiêu dùng tối thiểu) là có thật, nhưng nói ngay lúc người ta ướt mưa thì lạnh lùng.'),
   ('雨小一點？要多小？我去跟天空說。', 'Mưa nhỏ hơn? Nhỏ cỡ nào? Để mình nói với ông trời.', '呃……你，是在開玩笑嗎？', 'Ờ… bạn đang đùa à?', '等雨小一點 chỉ là chờ mưa ngớt. Đùa với người đang lạnh cóng thì chưa đúng lúc.')])
 V('w7', 'A2', ('謝謝，我叫明安。這本筆記本在我的房間裡。你認識「小蓮」嗎？', 'Cảm ơn, mình tên Minh An. Cuốn sổ này ở trong phòng mình. Bạn có biết "Tiểu Liên" không?'), [
   ('不認識，可是那位爺爺每個星期五都在等人。', 'Không biết, nhưng ông cụ kia thứ Sáu nào cũng đợi người.', '真的嗎？他等的人是小蓮嗎？', 'Thật sao? Người ông đợi là Tiểu Liên à?'),
@@ -98,7 +98,7 @@ V('q2', 'A2', ('我要一杯冰拿鐵，糖少一點，帶走。快一點，我�
   ('好，一杯熱拿鐵，在這裡喝。', 'Vâng, một latte nóng, uống tại đây.', '不是！冰的！帶走！', 'Không! Đá! Mang đi!', '冰 là lạnh, 帶走 là mang đi. Nhắc lại từng ý để khỏi nhầm.'),
   ('您十二點要喝嗎？', 'Mười hai giờ quý khách uống ạ?', '我現在就要！十二點我要開會！', 'Tôi cần ngay bây giờ! Mười hai giờ tôi họp!', '十二點 là giờ họp. Món thì cần ngay bây giờ: 快一點.')])
 V('q2', 'B2', ('一杯冰拿鐵，微糖去冰，換燕麥奶，外帶。麻煩快一點，我十二點要跟客戶開會！', 'Một latte lạnh, ít ngọt không đá, đổi sữa yến mạch, mang đi. Phiền nhanh lên, mười hai giờ tôi họp với khách hàng!'), [
-  ('跟您確認一下：冰拿鐵、微糖去冰、換燕麥奶，外帶一杯。', 'Cho cháu xác nhận: latte lạnh, ít ngọt không đá, đổi sữa yến mạch, một ly mang đi.', '沒錯，就是這樣，快！', 'Đúng, vậy đó, nhanh!'),
+  ('跟您確認一下：冰拿鐵、微糖去冰、換燕麥奶，外帶一杯。', 'Cho cháu xác nhận: latte lạnh, ít ngọt không đá, đổi sữa yến mạch, một cốc mang đi.', '沒錯，就是這樣，快！', 'Đúng, vậy đó, nhanh!'),
   ('燕麥奶賣完了，我直接幫您換成牛奶喔。', 'Sữa yến mạch hết rồi, cháu đổi luôn thành sữa bò cho quý khách nhé.', '等等，我喝牛奶會肚子痛！先問我啊！', 'Khoan, tôi uống sữa bò là đau bụng! Phải hỏi tôi trước chứ!', 'Đổi nguyên liệu phải hỏi khách trước (có người dị ứng): 可以換成……嗎？'),
   ('去冰？您要去哪裡拿冰？', '"Đi đá"? Quý khách đi đâu lấy đá ạ?', '去冰就是不要冰塊！你是新來的吧？', '"去冰" là không lấy đá viên! Cậu mới tới à?', '去冰 = bỏ đá. 去 ở đây là "loại bỏ", không phải "đi".')])
 V('q3', 'A2', ('多少錢？我沒有帶錢，可以用卡嗎？', 'Bao nhiêu tiền? Tôi không mang tiền mặt, dùng thẻ được không?'), [
@@ -107,24 +107,24 @@ V('q3', 'A2', ('多少錢？我沒有帶錢，可以用卡嗎？', 'Bao nhiêu t
   ('您的卡很漂亮。', 'Thẻ của quý khách đẹp quá.', '謝謝，可是，可以用嗎？', 'Cảm ơn, nhưng dùng được không?', 'Khách hỏi 可以用卡嗎 (trả bằng thẻ được không), không hỏi thẻ đẹp hay không.')])
 V('q3', 'B2', ('一共多少？我只帶了信用卡，順便開統編，公司要報帳。', 'Tổng cộng bao nhiêu? Tôi chỉ mang thẻ tín dụng, tiện ghi mã số thuế giúp, để công ty thanh toán.'), [
   ('不好意思，本店不收信用卡，不過可以用手機支付。請問統編幾號？', 'Xin lỗi, quán không nhận thẻ tín dụng, nhưng trả bằng điện thoại được ạ. Xin hỏi mã số thuế số mấy?', '好，手機付。統編我唸給你聽。', 'Được, trả bằng điện thoại. Mã số để tôi đọc cho.'),
-  ('我們規定不能刷卡，您去別的地方領錢吧。', 'Quy định quán không quẹt thẻ, quý khách đi chỗ khác rút tiền đi.', '我都快遲到了，你還叫我去領錢？', 'Tôi sắp trễ rồi mà cậu còn bảo đi rút tiền?', 'Câu này đúng quy định nhưng đẩy việc cho khách. Nên đưa ra cách tiện hơn: 可以用手機支付.'),
+  ('我們規定不能刷卡，您去別的地方領錢吧。', 'Quy định quán không quẹt thẻ, quý khách đi chỗ khác rút tiền đi.', '我都快遲到了，你還叫我去領錢？', 'Tôi sắp muộn rồi mà cậu còn bảo đi rút tiền?', 'Câu này đúng quy định nhưng đẩy việc cho khách. Nên đưa ra cách tiện hơn: 可以用手機支付.'),
   ('報帳？您要報警嗎？', '"Báo sổ"? Quý khách muốn báo cảnh sát ạ?', '報帳！公司還我錢的那種！', 'Là để công ty thanh toán chi phí! Kiểu tôi trả trước, công ty hoàn lại ấy!', '報帳 là nộp hóa đơn để công ty hoàn tiền. 報警 là báo cảnh sát. 統編 là mã số thuế công ty.')])
 V('q4', 'A2', ('十二點多了！我等了二十分鐘！我的拿鐵呢？', 'Hơn mười hai giờ rồi! Tôi đợi hai mươi phút! Latte của tôi đâu?'), [
   ('對不起，讓您等很久，我現在就做。', 'Cháu xin lỗi để quý khách đợi lâu, cháu làm ngay đây.', '快一點！', 'Nhanh lên!'),
   ('今天人很多。', 'Hôm nay đông người.', '人很多，我就要一直等嗎？', 'Đông thì tôi cứ phải đợi mãi à?', 'Chỉ nói lý do nghe như đổ lỗi. Xin lỗi trước, rồi nói bạn sẽ làm gì.'),
   ('沒關係，您慢慢等。', 'Không sao, quý khách cứ từ từ đợi.', '慢慢等？！', 'Từ từ đợi?!', '沒關係 là lời của người bị phiền. 慢慢等 với người đang vội thì như trêu tức.')])
 V('q4', 'B2', ('搞什麼啊，都十二點多了！我足足等了二十分鐘，後面的人都拿到了，我的拿鐵到底做了沒？', 'Làm cái gì vậy, hơn mười hai giờ rồi! Tôi đợi đúng hai mươi phút, người phía sau còn lấy được rồi, latte của tôi rốt cuộc làm chưa?'), [
-  ('非常抱歉，是我漏了您的單，我現在第一個幫您做。', 'Cháu thành thật xin lỗi, là cháu sót đơn của quý khách, cháu làm cho quý khách đầu tiên ngay đây.', '……快點，我真的來不及了。', '…Nhanh lên, tôi trễ thật rồi.'),
+  ('非常抱歉，是我漏了您的單，我現在第一個幫您做。', 'Cháu thành thật xin lỗi, là cháu sót đơn của quý khách, cháu làm cho quý khách đầu tiên ngay đây.', '……快點，我真的來不及了。', '…Nhanh lên, tôi muộn thật rồi.'),
   ('今天只有我一個人，您也體諒一下嘛。', 'Hôm nay có mình cháu thôi, quý khách cũng thông cảm chút chứ.', '你們人手不夠，關我什麼事？', 'Các cậu thiếu người thì liên quan gì tới tôi?', '體諒 là điều để khách tự nói. Đang có lỗi mà đòi khách thông cảm thì càng làm họ giận.'),
   ('您足足等了二十分鐘，腳會痠嗎？', 'Quý khách đợi "đủ chân" hai mươi phút, chân có mỏi không ạ?', '我的腳不重要！我的拿鐵呢？！', 'Chân tôi không quan trọng! Latte của tôi đâu?!', '足足 = tròn, đủ (nhấn mạnh lâu, nhiều), không liên quan tới chân.')])
-V('q5', 'A2', ('不要了！我開會已經晚了！可以把錢還我嗎？', 'Thôi khỏi! Tôi họp trễ rồi! Trả lại tiền cho tôi được không?'), [
+V('q5', 'A2', ('不要了！我開會已經晚了！可以把錢還我嗎？', 'Thôi khỏi! Tôi họp muộn rồi! Trả lại tiền cho tôi được không?'), [
   ('可以，錢還您。咖啡也好了，請您喝。', 'Được ạ, cháu trả lại tiền. Cà phê cũng xong rồi, mời quý khách uống.', '……好啦，謝謝。我下次再來。', '…Thôi được, cảm ơn. Lần sau tôi lại tới.'),
   ('可以，請等一下，我拿錢給您。', 'Được ạ, chờ cháu một chút, cháu lấy tiền cho quý khách.', '好，謝了。', 'Được, cảm ơn.'),
   ('不行，錢是我的了。', 'Không được, tiền là của cháu rồi.', '什麼？叫你們老闆來！', 'Cái gì? Gọi ông chủ các cậu ra đây!', 'Lỗi do quán làm chậm mà từ chối thẳng thì khách càng giận.')])
 V('q5', 'B2', ('算了算了，會都開始了，我現在喝也沒意義！直接退錢，我不要了！', 'Thôi thôi, cuộc họp bắt đầu rồi, giờ uống cũng chẳng để làm gì! Trả tiền luôn đi, tôi không lấy nữa!'), [
-  ('全額退給您，另外這杯剛做好，就當作我們的一點心意。', 'Cháu hoàn lại toàn bộ, còn ly này vừa làm xong, xem như chút lòng thành của quán.', '……算你會做人。下次別再漏單了。', '…Coi như cậu biết cư xử. Lần sau đừng sót đơn nữa.'),
+  ('全額退給您，另外這杯剛做好，就當作我們的一點心意。', 'Cháu hoàn lại toàn bộ, còn cốc này vừa làm xong, xem như chút lòng thành của quán.', '……算你會做人。下次別再漏單了。', '…Coi như cậu biết cư xử. Lần sau đừng sót đơn nữa.'),
   ('好的，馬上幫您退。耽誤您的時間，真的很抱歉。', 'Vâng, cháu hoàn tiền ngay. Làm mất thời gian của quý khách, cháu rất xin lỗi.', '好，我也趕時間，就這樣吧。', 'Được, tôi cũng đang vội, vậy đi.'),
-  ('飲料已經做好了，照規定不能退。', 'Đồ uống làm xong rồi, theo quy định không hoàn được.', '照規定？那照規定要等二十分鐘嗎？叫你們老闆出來！', 'Theo quy định? Thế quy định phải đợi hai mươi phút à? Gọi ông chủ ra đây!', '照規定 nghe rất cứng khi lỗi thuộc về quán. Giữ khách quan trọng hơn giữ tiền một ly.')])
+  ('飲料已經做好了，照規定不能退。', 'Đồ uống làm xong rồi, theo quy định không hoàn được.', '照規定？那照規定要等二十分鐘嗎？叫你們老闆出來！', 'Theo quy định? Thế quy định phải đợi hai mươi phút à? Gọi ông chủ ra đây!', '照規定 nghe rất cứng khi lỗi thuộc về quán. Giữ khách quan trọng hơn giữ tiền một cốc.')])
 V('q6', 'A2', ('您好，我姓陳。請問老闆在嗎？', 'Xin chào, tôi họ Trần. Xin hỏi ông chủ có đây không?'), [
   ('您好，您和老闆約好了嗎？', 'Xin chào, ông có hẹn với ông chủ chưa ạ?', '沒有。不過，他認識我。', 'Chưa. Nhưng ông ấy biết tôi.'),
   ('請坐，我去叫老闆。', 'Mời ông ngồi, cháu đi gọi ông chủ.', '謝謝，我在這裡等。', 'Cảm ơn, tôi chờ ở đây.'),
@@ -160,7 +160,7 @@ V('q9', 'B2', ('十五年了，每一張桌子都是我親手釘的。店要是�
 V('q10', 'A2', ('欸，陳先生又來了喔？我的朋友阿寶在他的公司上班耶！', 'Ê, ông Trần lại tới hả? Bạn mình A Bảo làm ở công ty ông ấy đó!'), [
   ('真的？我們可以跟他見面嗎？', 'Thật á? Mình gặp anh ấy được không?', '可以啊！他人很好！', 'Được chứ! Anh ấy tốt lắm!'),
   ('他知道我們的店嗎？', 'Anh ấy biết quán mình không?', '知道啊！他來喝過咖啡耶。', 'Biết chứ! Anh ấy từng tới uống cà phê mà.'),
-  ('阿寶多少錢？', 'A Bảo bao nhiêu tiền?', '哈哈哈，他是人，不是東西啦！', 'Ha ha ha, anh ấy là người, không phải đồ vật!', '阿 + tên là cách gọi thân mật tên người: 阿寶, 阿海.')])
+  ('阿寶多少錢？', 'A Bảo bao nhiêu tiền?', '哈哈哈，他是人，不是東西啦！', 'Ha ha ha, anh ấy là người, không phải đồ vật!', '阿 + tên là cách gọi thân mật tên người: A Bảo, A Hải.')])
 V('q10', 'B2', ('欸欸，聽說那個陳經理又來施壓了？超巧的，我朋友阿寶剛好在他底下做事，而且他自己也很掙扎耶！', 'Ê ê, nghe nói ông trưởng phòng Trần đó lại tới gây sức ép hả? Trùng hợp ghê, bạn mình A Bảo làm dưới quyền ông ấy, mà chính anh ấy cũng đang giằng xé đó!'), [
   ('那能不能請妳牽個線，約他出來坐坐，聽聽他的想法？', 'Vậy nhờ bạn làm cầu nối, hẹn anh ấy ra ngồi chút, nghe anh ấy nghĩ gì được không?', '包在我身上！我現在就傳訊息給他！', 'Cứ để mình lo! Mình nhắn anh ấy ngay!'),
   ('他掙扎什麼？難道他也不贊成收掉這家店？', 'Anh ấy giằng xé chuyện gì? Lẽ nào anh ấy cũng không tán thành dẹp quán?', '對啊！他說每次寫報告，都想到何爺爺的空杯子……', 'Đúng rồi! Anh ấy bảo mỗi lần viết báo cáo lại nhớ tới cái tách trống của ông Hà…'),
@@ -180,14 +180,14 @@ V('eH', 'B2', ('好。明天一早，我就打電話約房東。到時候，你�
 # ---------------------------------------------------------------- Chủ nhà là ai
 V('u1', 'A2', ('我找到了。房東……姓林。', 'Chú tìm thấy rồi. Chủ nhà… họ Lâm.'), [
   ('姓林？是林阿姨嗎？', 'Họ Lâm? Là cô Lâm ạ?', '……就是她。', '…Chính là cô ấy.'),
-  ('那我們今天就去找她。', 'Vậy hôm nay mình tới gặp cô ấy luôn ạ.', '嗯。帶水果去。', 'Ừ. Mang trái cây theo.'),
+  ('那我們今天就去找她。', 'Vậy hôm nay mình tới gặp cô ấy luôn ạ.', '嗯。帶水果去。', 'Ừ. Mang hoa quả theo.'),
   ('姓林的人很多，不要找了。', 'Người họ Lâm nhiều lắm, đừng tìm nữa ạ.', '不找？這是我的店。', 'Không tìm? Đây là quán của chú.', '不要找了 là buông xuôi. Khi người khác đang lo, hãy đưa ra việc có thể làm.')])
 V('u1', 'B2', ('翻了一整晚，合約總算找到了。這麼多年，租金都是匯款，我竟然沒留意，房東……姓林。', 'Lục cả đêm, cuối cùng cũng thấy hợp đồng. Bao năm nay tiền thuê toàn chuyển khoản, vậy mà chú không để ý, chủ nhà… họ Lâm.'), [
   ('姓林，又有房子在這條街上……該不會就是林阿姨吧？', 'Họ Lâm, lại có nhà trên phố này… không lẽ chính là cô Lâm?', '……就是她。繞了一大圈，原來是熟人。', '…Chính là cô ấy. Đi một vòng lớn, hóa ra người quen.'),
-  ('既然知道是誰了，事不宜遲，今天就登門拜訪吧。', 'Đã biết là ai rồi thì không nên chậm trễ, hôm nay tới nhà thăm luôn đi ạ.', '嗯。別空手去，帶點水果。', 'Ừ. Đừng đi tay không, mang ít trái cây.'),
+  ('既然知道是誰了，事不宜遲，今天就登門拜訪吧。', 'Đã biết là ai rồi thì không nên chậm trễ, hôm nay tới nhà thăm luôn đi ạ.', '嗯。別空手去，帶點水果。', 'Ừ. Đừng đi tay không, mang ít hoa quả.'),
   ('十五年都沒發現，現在知道也太遲了。', 'Mười lăm năm không nhận ra, giờ biết cũng quá muộn.', '太遲？店還開著，就不遲。', 'Quá muộn? Quán còn mở thì chưa muộn.', '太遲了 dập tắt hy vọng. Câu hợp lúc này là 事不宜遲: việc không nên chậm trễ.')])
 V('u2', 'A2', ('哎唷，周老闆！阿海！你們怎麼來了？快進來坐！', 'Ối dào, ông chủ Chu! A Hải! Sao lại tới đây? Vào ngồi mau!'), [
-  ('阿姨好，這是給您的水果。', 'Chào cô, đây là trái cây biếu cô ạ.', '哎唷，不用帶東西啦！謝謝喔！', 'Ối dào, không cần mang gì đâu! Cảm ơn nhé!'),
+  ('阿姨好，這是給您的水果。', 'Chào cô, đây là hoa quả biếu cô ạ.', '哎唷，不用帶東西啦！謝謝喔！', 'Ối dào, không cần mang gì đâu! Cảm ơn nhé!'),
   ('阿姨，不要賣房子。', 'Cô ơi, đừng bán nhà.', '哎唷，先喝茶啦！', 'Ối dào, uống trà trước đã!', 'Vào thẳng việc lớn thì hơi vội. Người lớn tuổi thường hỏi thăm, uống trà rồi mới bàn việc.'),
   ('我們坐車來的。', 'Bọn cháu đi xe tới.', '哎唷，這麼近，你們坐車喔？', 'Ối dào, gần thế này mà đi xe à?', '你們怎麼來了 là câu đón khách ngạc nhiên vui vẻ, không hỏi đi bằng gì.')])
 V('u2', 'B2', ('哎唷喂，周老闆，稀客稀客！阿海也來了！今天是吹什麼風啊？別站在門口，快進來喝杯茶！', 'Ôi chao, ông chủ Chu, khách quý khách quý! A Hải cũng tới! Hôm nay gió nào thổi vậy? Đừng đứng ở cửa, vào uống chén trà mau!'), [
@@ -215,7 +215,7 @@ V('u5', 'A2', ('你好，我是阿寶，小晴的朋友。現在可以跟你說�
   ('你們公司不好！', 'Công ty các bạn không tốt!', '對不起。其實，我也想幫你們。', 'Xin lỗi. Thật ra mình cũng muốn giúp các bạn.', 'Bạn ấy tới để giúp. Trách ngay câu đầu thì khó hợp tác, cảm ơn trước đã.'),
   ('不可以，我不認識你。', 'Không được, mình không biết bạn.', '呃，我是小晴的朋友……她沒有跟你說嗎？', 'Ờ, mình là bạn của Tiểu Tình… cô ấy chưa nói với bạn à?', 'Bạn ấy vừa giới thiệu là 小晴的朋友, và bạn đang cần giúp. Hãy đáp 可以.')])
 V('u5', 'B2', ('您好，冒昧傳訊息給您。我是阿寶，在神光公司上班，是小晴介紹的。不好意思，請問現在方便聊幾句嗎？', 'Chào bạn, mạo muội nhắn tin cho bạn. Mình là A Bảo, làm ở công ty Thần Quang, Tiểu Tình giới thiệu. Xin lỗi, giờ có tiện nói vài câu không?'), [
-  ('方便。你在那邊上班，還願意幫我們，真的很感謝。', 'Tiện. Bạn làm bên đó mà vẫn chịu giúp bọn mình, thật sự cảm ơn.', '老實說，我也猶豫過。但那杯咖啡，我忘不了。', 'Nói thật, mình cũng từng do dự. Nhưng ly cà phê đó, mình không quên được.'),
+  ('方便。你在那邊上班，還願意幫我們，真的很感謝。', 'Tiện. Bạn làm bên đó mà vẫn chịu giúp bọn mình, thật sự cảm ơn.', '老實說，我也猶豫過。但那杯咖啡，我忘不了。', 'Nói thật, mình cũng từng do dự. Nhưng cốc cà phê đó, mình không quên được.'),
   ('神光公司？你該不會是來打聽消息的吧？', 'Công ty Thần Quang? Không phải bạn tới dò tin đấy chứ?', '我能理解您的懷疑。其實，我是想找別的辦法。', 'Mình hiểu bạn nghi ngờ. Thật ra, mình muốn tìm cách khác.', 'Nghi ngờ cũng dễ hiểu, nhưng hỏi thẳng vậy làm người có ý tốt chùn lại. Cảm ơn trước rồi hãy hỏi.'),
   ('冒昧？我不認識姓冒的人。', '"Mạo muội"? Mình không quen ai họ Mạo.', '呃，「冒昧」是我怕打擾您的意思……', 'Ờ, "mạo muội" là ý mình sợ làm phiền bạn…', '冒昧 = mạo muội, lời mở đầu khi bất ngờ liên lạc với người chưa quen.')])
 V('u6', 'A2', ('我們的老闆還沒決定。如果很多人都喜歡這家店，也許他會聽。', 'Sếp mình vẫn chưa quyết. Nếu rất nhiều người thích quán này, có lẽ ông ấy sẽ nghe.'), [
@@ -240,7 +240,7 @@ V('u8', 'A2', ('請很多人來？……我不會說話。', 'Mời nhiều ngư
   ('對，您說話不好聽。', 'Đúng, chú nói chuyện khó nghe.', '……你明天早一點來，洗廁所。', '…Mai cháu tới sớm, cọ nhà vệ sinh.', '我不會說話 là lời khiêm tốn, nên đáp để người ta yên tâm, đừng gật theo.')])
 V('u8', 'B2', ('辦活動？要我站在一堆人面前講話？……我這個人，嘴巴笨，你們饒了我吧。', 'Tổ chức sự kiện? Bắt chú đứng nói trước cả đám người? …Chú vụng miệng lắm, các cháu tha cho chú đi.'), [
   ('您負責泡咖啡，主持的事交給我們，各做各的拿手活。', 'Chú lo pha cà phê, việc dẫn chương trình để bọn cháu, ai làm việc nấy giỏi.', '……泡咖啡，倒是難不倒我。', '…Pha cà phê thì không làm khó được chú.'),
-  ('您十五年來泡的每一杯，比什麼話都有說服力。', 'Từng ly chú pha suốt mười lăm năm nay thuyết phục hơn mọi lời nói.', '……少灌我迷湯。', '…Bớt nịnh chú đi.'),
+  ('您十五年來泡的每一杯，比什麼話都有說服力。', 'Từng cốc chú pha suốt mười lăm năm nay thuyết phục hơn mọi lời nói.', '……少灌我迷湯。', '…Bớt nịnh chú đi.'),
   ('嘴巴笨沒關係，臉不要那麼兇就好。', 'Vụng miệng không sao, mặt đừng dữ vậy là được.', '……我天生就長這樣。', '…Trời sinh mặt chú thế.', '嘴巴笨 là lời tự nhận khiêm tốn. Chê thêm vẻ mặt thì chỉ làm ông chủ ngại hơn.')])
 V('u9', 'A2', ('星期五有很多人來喔？哎唷，好熱鬧。阿姨可以做什麼？', 'Thứ Sáu nhiều người tới hả? Ối dào, vui quá. Cô làm được gì nào?'), [
   ('請您來坐坐，聽大家說話。', 'Mời cô tới ngồi, nghe mọi người nói chuyện ạ.', '好啊，阿姨最喜歡聽故事了。', 'Được chứ, cô thích nghe chuyện nhất.'),
@@ -264,11 +264,11 @@ V('v1', 'B2', ('完蛋了完蛋了！燈串打結，杯子少了二十個，投�
   ('我們排個優先順序，沒做也不會怎樣的，就先放掉。', 'Mình xếp thứ tự ưu tiên, việc nào không làm cũng không sao thì bỏ trước.', '對喔，投影機沒有也沒差！那就只剩兩件事了嘛！', 'Phải ha, không có máy chiếu cũng chẳng sao! Vậy chỉ còn hai việc thôi!'),
   ('早就叫你提前準備，你都不聽。', 'Đã bảo bạn chuẩn bị sớm rồi mà không nghe.', '嗚……現在說這個有什麼用啦！', 'Hu… giờ nói cái đó ích gì chứ!', 'Trách móc lúc gấp không giúp được gì. Chia việc trước, rút kinh nghiệm sau.')])
 V('v2', 'A2', ('您好，外送！林阿姨的湯，很燙喔，小心！', 'Xin chào, giao hàng! Canh của cô Lâm, nóng lắm nhé, cẩn thận!'), [
-  ('謝謝！請放在這裡，喝杯水吧。', 'Cảm ơn! Để đây giúp mình, uống ly nước đi.', '謝啦！我還有事，先走囉！', 'Cảm ơn nhé! Mình còn việc, đi trước đây!'),
+  ('謝謝！請放在這裡，喝杯水吧。', 'Cảm ơn! Để đây giúp mình, uống cốc nước đi.', '謝啦！我還有事，先走囉！', 'Cảm ơn nhé! Mình còn việc, đi trước đây!'),
   ('很重吧？我幫你拿。', 'Nặng lắm phải không? Mình cầm giúp.', '謝啦！一、二、三！……好！', 'Cảm ơn! Một, hai, ba! …Xong!'),
-  ('我們沒有買湯。', 'Bọn mình có mua canh đâu.', '咦？可是，這裡是月河咖啡館吧？', 'Ủa? Nhưng đây là quán Nguyệt Hà mà?', 'Súp này cô Lâm gửi tới, bạn ấy vừa nói 林阿姨的湯. Hãy cảm ơn và nhận.')])
+  ('我們沒有買湯。', 'Bọn mình có mua canh đâu.', '咦？可是，這裡是月河咖啡館吧？', 'Ủa? Nhưng đây là quán Nguyệt Hà mà?', 'Canh này cô Lâm gửi tới, bạn ấy vừa nói 林阿姨的湯. Hãy cảm ơn và nhận.')])
 V('v2', 'B2', ('您好，外送！林阿姨特製排骨湯，一大鍋，一路上一滴都沒灑出來，小心燙喔！', 'Xin chào, giao hàng! Canh sườn đặc biệt của cô Lâm, một nồi to, dọc đường không đổ một giọt, cẩn thận nóng nhé!'), [
-  ('一滴都沒灑？太厲害了！歇一會兒，喝杯涼的再走吧。', 'Không đổ một giọt? Giỏi quá! Nghỉ một lát, uống ly mát rồi hãy đi.', '謝啦！心領了，還有個老人家等著我去載，先走囉！', 'Cảm ơn! Xin nhận tấm lòng, còn một cụ già chờ mình tới chở, đi trước đây!'),
+  ('一滴都沒灑？太厲害了！歇一會兒，喝杯涼的再走吧。', 'Không đổ một giọt? Giỏi quá! Nghỉ một lát, uống cốc mát rồi hãy đi.', '謝啦！心領了，還有個老人家等著我去載，先走囉！', 'Cảm ơn! Xin nhận tấm lòng, còn một cụ già chờ mình tới chở, đi trước đây!'),
   ('這麼大一鍋，你一個人怎麼搬啊？來，我抬這邊。', 'Nồi to thế này, một mình bạn khiêng sao nổi? Nào, mình khiêng bên này.', '一、二、三，起！……好，安全抵達！', 'Một, hai, ba, lên! …Xong, tới nơi an toàn!'),
   ('特製？裡面加了什麼不能說的東西嗎？', 'Đặc chế? Bên trong có thêm thứ gì không nói được à?', '哈哈，加了阿姨的愛心啦！', 'Ha ha, thêm tấm lòng của cô đó!', '特製 = làm riêng, đặc biệt. Hỏi vậy nghe như nghi ngờ món cô Lâm tặng.')])
 V('v3', 'A2', ('人好多！我說過我會再來。我要一杯拿鐵！', 'Đông ghê! Tôi nói sẽ quay lại mà. Cho tôi một latte!'), [
@@ -305,11 +305,11 @@ V('v6', 'B2', ('晚安。不必招呼我，我只是……代表公司，過來�
   ('來者是客，陳經理。喝點什麼？今晚老闆請客。', 'Đã tới là khách, trưởng phòng Trần. Ông uống gì? Tối nay ông chủ mời.', '……那就，熱美式。跟十五年前一樣。', '…Vậy thì, Americano nóng. Như mười lăm năm trước.'),
   ('與其看報告，不如坐下來聽。這裡的每個人，都有話想說。', 'Thay vì xem báo cáo, chi bằng ngồi xuống nghe. Ai ở đây cũng có điều muốn nói.', '您說得是。那麼，我就洗耳恭聽。', 'Cậu nói phải. Vậy tôi xin lắng tai nghe.'),
   ('代表公司？那這裡沒有您的位子。', 'Đại diện công ty? Vậy ở đây không có chỗ cho ông.', '……我了解您的心情。請容我把話說完。', '…Tôi hiểu tâm trạng của cậu. Xin cho tôi nói hết lời.', 'Từ chối người có quyền quyết định thì mất cơ hội. 來者是客 = ai tới cũng là khách.')])
-V('v7', 'A2', ('小陳。十五年前，你每天在這裡看書。你還有三杯咖啡，沒給錢。', 'Tiểu Trần. Mười lăm năm trước, ngày nào cậu cũng ngồi đây đọc sách. Cậu còn ba ly cà phê chưa trả tiền.'), [
+V('v7', 'A2', ('小陳。十五年前，你每天在這裡看書。你還有三杯咖啡，沒給錢。', 'Tiểu Trần. Mười lăm năm trước, ngày nào cậu cũng ngồi đây đọc sách. Cậu còn ba cốc cà phê chưa trả tiền.'), [
   ('原來陳經理以前也是客人啊！', 'Hóa ra trước đây trưởng phòng Trần cũng là khách của quán ạ!', '哼。最老的客人。', 'Hừ. Khách lâu năm nhất.'),
   ('那今天可以給了！', 'Vậy hôm nay trả được rồi!', '……不用給。人來就好。', '…Không cần trả. Người tới là được.'),
-  ('沒給錢？我要叫警察！', 'Chưa trả tiền? Cháu gọi cảnh sát!', '三杯咖啡，你叫警察？', 'Ba ly cà phê mà cậu gọi cảnh sát?', 'Ông Chu đang trêu người quen cũ. 叫警察 là gọi cảnh sát, nặng quá.')])
-V('v7', 'B2', ('小陳，別裝不認識。十五年前，你窩在角落準備考試，一坐就是一整天。那三杯咖啡，到現在還賒著。', 'Tiểu Trần, đừng giả vờ không quen. Mười lăm năm trước, cậu thu mình ở góc ôn thi, ngồi một cái là cả ngày. Ba ly cà phê đó, tới giờ vẫn còn thiếu.'), [
+  ('沒給錢？我要叫警察！', 'Chưa trả tiền? Cháu gọi cảnh sát!', '三杯咖啡，你叫警察？', 'Ba cốc cà phê mà cậu gọi cảnh sát?', 'Ông Chu đang trêu người quen cũ. 叫警察 là gọi cảnh sát, nặng quá.')])
+V('v7', 'B2', ('小陳，別裝不認識。十五年前，你窩在角落準備考試，一坐就是一整天。那三杯咖啡，到現在還賒著。', 'Tiểu Trần, đừng giả vờ không quen. Mười lăm năm trước, cậu thu mình ở góc ôn thi, ngồi một cái là cả ngày. Ba cốc cà phê đó, tới giờ vẫn còn thiếu.'), [
   ('真看不出來，陳經理也是在這家店熬過來的！', 'Thật không ngờ, trưởng phòng Trần cũng từng trải qua những ngày vất vả ở quán này!', '哼。他熬夜，我陪著熬。', 'Hừ. Cậu ta thức, tôi thức theo.'),
   ('陳經理，連本帶利，今天是不是該結清了？', 'Trưởng phòng Trần, cả vốn lẫn lời, hôm nay có phải nên thanh toán rồi không ạ?', '……結什麼清。人肯回來，就算還了。', '…Thanh toán gì. Người chịu quay về là coi như trả rồi.'),
   ('賒帳十五年？這種人不能信任。', 'Thiếu nợ mười lăm năm? Loại người này không thể tin được.', '……是我讓他賒的。別亂說。', '…Là tôi cho cậu ta thiếu. Đừng nói bậy.', '賒 là mua chịu. Ông Chu nhắc món nợ cũ vì thân tình, không phải để kết tội.')])

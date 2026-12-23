@@ -1,6 +1,6 @@
 # ================ 超商: Gói hàng ngày thứ bảy
 @na1 mi | Cửa hàng tiện lợi | Nhận việc ca đêm. | ok>na2 ok>na2+2 bad
-~ Mười một giờ đêm thứ Hai. Bạn là 小武, hôm nay lần đầu trực ca đêm một mình. Chị cửa hàng trưởng mặc áo khoác, tay vẫn chỉ khắp nơi.
+~ Mười một giờ đêm thứ Hai. Bạn là Vũ (小武), hôm nay lần đầu trực ca đêm một mình. Chị cửa hàng trưởng mặc áo khoác, tay vẫn chỉ khắp nơi.
 ^ 1 23:00
 * 沒問題，有事我再打給您。 | 有事: "nếu có chuyện gì", nói gọn mà đủ ý.
 1 今天晚上只有你一個人。第一，補貨；第二，拖地；第三，有問題打給我。記得了嗎？ | Tối nay chỉ có mình em. Một, xếp thêm hàng; hai, lau nhà; ba, có vấn đề thì gọi chị. Nhớ chưa?
@@ -49,7 +49,7 @@
 - 路在動？那一定是地震，我們快點跑到外面去吧！ | Đường động ạ? Chắc chắn là động đất, mình mau chạy ra ngoài đi! | 地震？……沒有啊，是我在晃。 | Động đất? …Có đâu, là tôi lảo đảo. | 路在動 là cảm giác của người say. Hãy mời ông nghỉ: 先喝杯熱茶吧.
 
 @na4 fang | Cửa hàng tiện lợi | Phát hiện tên trên gói hàng. | ok>na6 ok>na6+2 bad
-~ Ông ngồi xuống, đặt thẻ hội viên lên bàn. Trên thẻ ghi: 方國明. Bạn chợt nhớ tới cái tên trên gói hàng.
+~ Ông ngồi xuống, đặt thẻ hội viên lên bàn. Trên thẻ ghi: Phương Quốc Minh. Bạn chợt nhớ tới cái tên trên gói hàng.
 1 謝謝你的茶。我姓方，就住在樓上。真丟臉。 | Cảm ơn cốc trà của cậu. Tôi họ Phương, ở ngay tầng trên. Thật xấu hổ.
 - 方先生？您有一個包裹，等您七天了！ | Chú Phương ạ? Chú có một gói hàng, đợi chú bảy ngày rồi! | 包裹？我沒有買東西啊。 | Gói hàng? Tôi có mua gì đâu.
 - 不丟臉，每個人都有難過的時候。 | Không xấu hổ đâu ạ, ai cũng có lúc buồn. | ……你幾歲？說話像我爸爸。 | …Cậu mấy tuổi? Nói chuyện như bố tôi ấy.
@@ -107,7 +107,7 @@
 
 # ================ 看護: Bài hát trong radio
 @nb1 cuix | Nhà bà Thôi | Hỏi kỹ trước khi nhận việc. | ok>nb2 ok>nb2+2 bad
-~ Tám giờ sáng. Bạn là 阿蘭, ngày đầu chăm bà cụ nhà họ Thôi. Người con trai vừa thắt cà vạt vừa nói.
+~ Tám giờ sáng. Bạn là Lan (阿蘭), ngày đầu chăm bà cụ nhà họ Thôi. Người con trai vừa thắt cà vạt vừa nói.
 ^ 1 8:00
 * 她平常喜歡做什麼？ | 平常: thường ngày. Hỏi sở thích là cách làm quen nhanh nhất.
 1 藥早晚各一次，血壓每天量。她兩天沒好好吃飯了，我九點要開會，拜託你了。 | Thuốc sáng tối mỗi buổi một lần, huyết áp đo hằng ngày. Hai ngày rồi mẹ tôi không ăn uống tử tế, chín giờ tôi họp, nhờ chị cả.
@@ -215,7 +215,7 @@
 
 # ================ 工廠: Tiếng lạ trong máy
 @nc1 hong | Xưởng số ba | Nhận lệnh đầu ca. | ok>nc2 ok>nc2+2 bad
-~ Bảy giờ rưỡi sáng thứ Năm. Bạn là 阿強. Tổ trưởng Hồng gào át tiếng máy.
+~ Bảy giờ rưỡi sáng thứ Năm. Bạn là Cường (阿強). Tổ trưởng Hồng gào át tiếng máy.
 ^ 4 7:30
 1 今天要做完兩千個，下午五點出貨！動作快！聽到沒有？ | Hôm nay phải làm xong hai nghìn cái, năm giờ chiều xuất hàng! Làm nhanh lên! Nghe rõ chưa?
 - 聽到了，兩千個，五點以前。 | Nghe rõ, hai nghìn cái, trước năm giờ. | 對！手套戴好！開工！ | Đúng! Đeo găng tay vào! Bắt đầu!
@@ -309,7 +309,7 @@
 - 是有人二十年前付過代價，所以我們學會了提早停。 | Là có người hai mươi năm trước đã trả giá, nên chúng tôi học được cách dừng sớm. | 我想見見這個人。 | Tôi muốn gặp người đó.
 - 都不是，現在一點半，機器跟我們一樣，正在睡午覺。 | Đều không phải, giờ là một rưỡi, máy cũng như chúng tôi, đang ngủ trưa. | 我不會把這句話寫進報告。 | Tôi sẽ không viết câu này vào báo cáo đâu. | Với thanh tra nên nói sự thật kèm ghi chép.
 
-@ncA hong | Xưởng số ba | Hai nghìn cái, sáu giờ kém mười | Hàng ra trễ năm mươi phút. Khách không hủy đơn, chỉ hỏi máy nào hỏng. Trên nút dừng khẩn cấp có một tờ giấy mới: "Ai cũng được bấm. Hồng."
+@ncA hong | Xưởng số ba | Hai nghìn cái, sáu giờ kém mười | Hàng ra muộn năm mươi phút. Khách không hủy đơn, chỉ hỏi máy nào hỏng. Trên nút dừng khẩn cấp có một tờ giấy mới: "Ai cũng được bấm. Hồng."
 ^ 4 17:50
 1 阿強！明天早上，你來開早會！教大家怎麼聽機器！聽到沒有？ | Cường! Sáng mai cậu chủ trì họp đầu ca! Dạy mọi người cách nghe máy! Nghe rõ chưa?
 2 阿強！你今天做得對！謝謝！聽到沒有？ | Cường! Hôm nay cậu làm đúng! Cảm ơn! Nghe rõ chưa?
@@ -322,7 +322,7 @@
 
 # ================ 學徒: Bát mì của người học việc
 @nd1 lv | Bếp quán mì | Thầy bảo ngửi nồi nước dùng. | ok>nd2 ok>nd2+2 bad
-~ Năm giờ sáng thứ Sáu. Bạn là 阿福, rửa bát ở quán mì này đã ba tháng. Hôm nay thầy mở nắp nồi, vẫy tay gọi.
+~ Năm giờ sáng thứ Sáu. Bạn là Phúc (阿福), rửa bát ở quán mì này đã ba tháng. Hôm nay thầy mở nắp nồi, vẫy tay gọi.
 ^ 5 5:00
 1 過來。你聞。這鍋湯，少了什麼？ | Lại đây. Con ngửi đi. Nồi nước này thiếu gì?
 - 好像少了一點薑的味道。 | Hình như thiếu một chút mùi gừng ạ. | 嗯。鼻子還可以。薑在你後面。 | Ừm. Mũi tạm được. Gừng ở sau lưng con.
@@ -418,7 +418,7 @@
 1 這碗湯，像有人在下雨天幫你留了一盞燈。三十年的味道，還在。 | Bát nước dùng này như có ai để dành cho bạn một ngọn đèn trong ngày mưa. Hương vị ba mươi năm vẫn còn đây.
 2 真好喝。這個味道，我記得。跟以前一樣。 | Ngon thật. Vị này tôi nhớ. Vẫn y như xưa.
 3 手藝會老，味道不會，只要有人願意接過去。我想，今天我親眼看到了。 | Tay nghề sẽ già, hương vị thì không, miễn là có người chịu đón lấy. Tôi nghĩ hôm nay mình đã tận mắt thấy điều đó.
-@ndB lv | Bếp quán mì | Hai giọt nước mắm | Ông Cố viết: "Quán mì này sắp có món thứ hai." Tuần sau, trên tường có thêm một tấm biển gỗ nhỏ: 阿福麵.
+@ndB lv | Bếp quán mì | Hai giọt nước mắm | Ông Cố viết: "Quán mì này sắp có món thứ hai." Tuần sau, trên tường có thêm một tấm biển gỗ nhỏ: 阿福麵 (Mì A Phúc).
 ^ 5 21:00
 1 碗，明天我請人洗。你，五點到。帶你的魚露來。 | Bát, mai ta thuê người rửa. Còn con, năm giờ có mặt. Mang nước mắm của con tới.
 2 明天你不用洗碗了。你來煮麵。 | Mai con không phải rửa bát nữa. Con tới nấu mì.
@@ -426,7 +426,7 @@
 
 # ================ 動物醫院: Một con mèo, hai cái tên
 @ne1 bai | Bệnh viện thú y | Bác sĩ giao một con mèo lạ. | ok>ne2 ok>ne2+2 bad
-~ Chín giờ sáng thứ Bảy. Bạn là 小春. Trước cửa có một hộp giấy, trong hộp là một con mèo trắng có đốm đen trên mũi.
+~ Chín giờ sáng thứ Bảy. Bạn là Xuân (小春). Trước cửa có một hộp giấy, trong hộp là một con mèo trắng có đốm đen trên mũi.
 ^ 6 9:00
 1 乖，不怕喔……你，過來。這隻貓沒有人陪，先幫牠量體重。 | Ngoan, đừng sợ nhé… Cô, lại đây. Con mèo này không có ai đi cùng, cân cho nó trước đã.
 - 好，四公斤半。牠很乖，也很乾淨。 | Vâng, bốn cân rưỡi ạ. Nó ngoan lắm, cũng sạch nữa. | 乾淨，就是有人養。查一下晶片。 | Sạch tức là có người nuôi. Tra con chip đi.
@@ -474,7 +474,7 @@
 - 只喝溫水？那我覺得牠不是貓，應該是一個茶壺。 | Chỉ uống nước ấm? Vậy cháu nghĩ nó không phải mèo, chắc là cái ấm trà. | 你是在取笑我嗎？ | Cô đang cười nhạo tôi đấy à? | Khách đang lo cho thú cưng, đừng đùa. Hỏi để tìm manh mối.
 
 @ne4 bai | Bệnh viện thú y | Kết quả con chip. Báo tin khéo. | ok>ne6 ok>ne6+2 bad
-~ Máy quét kêu "tít". Màn hình hiện tên chủ: 杜大山.
+~ Máy quét kêu "tít". Màn hình hiện tên chủ: Đỗ Đại Sơn.
 1 晶片是杜先生的。你，去跟那位太太說。好好說。 | Chip là của anh Đỗ. Cô, ra nói với bà kia. Nói cho khéo.
 - 好，我會告訴她，牠也很喜歡她。 | Vâng, cháu sẽ nói là nó cũng rất quý bà ấy. | 對。動物不會假裝。 | Đúng. Động vật không biết giả vờ.
 - 她一定會難過。您可以跟我一起去嗎？ | Chắc bà ấy sẽ buồn. Bác sĩ ra cùng cháu được không ạ? | ……我不會安慰人。好，我站在旁邊。 | …Tôi không biết an ủi người. Được, tôi đứng bên cạnh.

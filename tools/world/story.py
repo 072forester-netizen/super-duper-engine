@@ -265,13 +265,13 @@ CH['an'] = dict(start='s1', nodes=dict(
    O('bad', '我要買你的房子。', 'Tôi muốn mua nhà của cô.', r=('買？哎唷，阿姨的房子不賣啦！', 'Mua á? Ối dào, nhà cô không bán đâu!'), why='買 là mua. Thuê nhà là 租房子, dọn vào ở là 搬進來.', rel=-1, mood='worry')],
    nar='Tám giờ tối, trời mưa. Bạn là Minh An, vừa xuống máy bay, kéo vali tới phố Nguyệt Hà. Một cô mở cửa nhà trọ.', nat=('阿姨好，我是明安，今天搬進來。', '阿姨好 gọn hơn 阿姨您好 mà vẫn lễ phép.')),
  s2=N('hem', 'lin', 'happy', '哎唷，是明安啊！阿姨等你很久了。你吃飽了嗎？', 'Ối dào, Minh An đấy à! Cô chờ cháu lâu lắm rồi. Cháu ăn cơm chưa?', 'Đáp lại lời hỏi thăm của cô.', [
-   O('ok', '還沒，我剛下飛機。', 'Dạ chưa, cháu vừa xuống máy bay.', 's4', r=('還沒吃？那怎麼行！巷口的咖啡館有熱湯，等一下快去吃，聽到沒？', 'Chưa ăn á? Thế sao được! Quán cà phê đầu hẻm có súp nóng, lát nữa đi ăn ngay, nghe chưa?'), rel=1, set='doi'),
+   O('ok', '還沒，我剛下飛機。', 'Dạ chưa, cháu vừa xuống máy bay.', 's4', r=('還沒吃？那怎麼行！巷口的咖啡館有熱湯，等一下快去吃，聽到沒？', 'Chưa ăn á? Thế sao được! Quán cà phê đầu hẻm có canh nóng, lát nữa đi ăn ngay, nghe chưa?'), rel=1, set='doi'),
    O('ok', '吃飽了，謝謝阿姨關心。', 'Cháu ăn rồi, cảm ơn cô quan tâm.', 's4', r=('那就好，那就好。想喝熱的，巷口有一家咖啡館，老闆人很好啦。', 'Thế thì tốt, thế thì tốt. Muốn uống gì nóng thì đầu hẻm có quán cà phê, ông chủ tốt lắm.'), rel=1),
    O('off', '你為什麼問我吃飯？', 'Sao cô lại hỏi cháu chuyện ăn cơm?', r=('沒有啦，阿姨只是關心你嘛。', 'Có gì đâu, cô chỉ quan tâm cháu thôi mà.'), why='你吃飽了嗎 là lời hỏi thăm thân mật của người Đài Loan, không phải tra hỏi. Chỉ cần đáp 吃飽了 hoặc 還沒.', rel=-1, mood='worry')],
    nat=('還沒耶，剛下飛機。', 'Thêm 耶 ở cuối câu nghe mềm và gần gũi hơn.')),
  s4=N('hem', 'lin', 'calm', '來來來，阿姨跟你說。房租一個月八千五，水費包在裡面，電費另外算。', 'Nào nào, cô bảo này. Tiền nhà một tháng 8.500, đã gồm tiền nước, tiền điện tính riêng.', 'Bạn chưa rõ tiền điện. Hỏi lại cho chắc.', [
    O('ok', '請問電費怎麼算？', 'Cho cháu hỏi tiền điện tính thế nào ạ?', 's5', rel=1),
-   O('off', '電費是什麼？', 'Tiền điện là gì?', r=('哎唷，就是你開燈、吹冷氣要付的錢啊。', 'Ối dào, là tiền cháu trả khi bật đèn, bật máy lạnh đó.'), why='Câu này hỏi "tiền điện là cái gì". Muốn hỏi cách tính thì dùng 怎麼算.', mood='worry'),
+   O('off', '電費是什麼？', 'Tiền điện là gì?', r=('哎唷，就是你開燈、吹冷氣要付的錢啊。', 'Ối dào, là tiền cháu trả khi bật đèn, bật điều hòa đó.'), why='Câu này hỏi "tiền điện là cái gì". Muốn hỏi cách tính thì dùng 怎麼算.', mood='worry'),
    O('bad', '所以電費也包在裡面，對嗎？', 'Vậy tiền điện cũng gồm trong đó rồi, đúng không ạ?', r=('沒有沒有，包水不包電啦。', 'Không không, gồm nước chứ không gồm điện đâu.'), why='另外算 nghĩa là tính riêng. Cô nói tiền nước gồm trong tiền nhà (包在裡面), còn tiền điện thì không.', mood='worry')],
    nat=('那電費怎麼算？', 'Đang nói chuyện liền mạch thì mở đầu bằng 那 (vậy thì) là tự nhiên nhất.')),
  s5=N('hem', 'lin', 'calm', '看電表，一度五塊。還有啊，晚上十一點以後要小聲一點，樓下的爺爺很早睡喔。', 'Xem đồng hồ điện, một số năm đồng. Còn nữa này, sau 11 giờ đêm phải nhỏ tiếng, ông cụ tầng dưới ngủ sớm đấy.', 'Cho cô biết bạn đã hiểu.', [
@@ -295,11 +295,11 @@ CH['an'] = dict(start='s1', nodes=dict(
    O('bad', '好，我想洗澡。', 'Được, tôi muốn tắm.', r=('蛤？洗澡？我們這裡是咖啡館耶！', 'Hả? Tắm á? Ở đây là quán cà phê mà!'), why='擦 là lau, 洗澡 là tắm. Tiểu Tình chỉ hỏi bạn có muốn lau khô người không.', mood='worry')],
    nar='Bạn ôm cuốn sổ chạy qua cơn mưa tới quán cà phê đầu hẻm. Một bạn nhân viên tròn mắt nhìn bạn.', nat=('可以跟你借一條毛巾嗎？', 'Mượn đồ của ai: 跟 + người + 借 + đồ. Nghe tự nhiên hơn 借我.')),
  s9=N('quan', 'qing', 'happy', '今天超冷的，我超推薦熱薑茶！你想喝什麼？', 'Hôm nay lạnh kinh khủng, bạn thử trà gừng nóng nhé, ngon lắm! Bạn muốn uống gì?', 'Gọi đồ uống.', [
-   O('ok', '那我要一杯熱薑茶，謝謝。', 'Vậy cho mình một ly trà gừng nóng, cảm ơn.', 's10', rel=1),
-   O('ok', '薑茶可以做無糖的嗎？', 'Trà gừng làm không đường được không?', 's10', r=('可以啊！那我幫你做無糖的喔！', 'Được chứ! Vậy mình làm không đường cho bạn nha!'), rel=1),
+   O('ok', '那我要一杯熱薑茶，謝謝。', 'Vậy cho mình một cốc trà gừng nóng, cảm ơn.', 's10', rel=1),
+   O('ok', '薑茶可以做無糖的嗎？', 'Trà gừng làm không đường được không?', 's10', r=('可以啊！那我幫你做無糖的喔！', 'Được chứ! Vậy mình làm không đường cho bạn nhé!'), rel=1),
    O('bad', '給我一個熱。', 'Cho tôi một cái nóng.', r=('蛤？一個熱……什麼？', 'Hả? Một cái nóng… gì cơ?'), why='熱 là tính từ, phải có tên món đi sau. Đồ uống đếm bằng 杯: 一杯熱薑茶.', mood='worry')],
    nat=('一杯熱薑茶，內用，謝謝。', 'Gọi món ở quán có thể bỏ 我要, và báo luôn 內用 (uống tại quán) hay 外帶 (mang đi).'),
-   alt=('doi', '欸欸，林阿姨打電話來，說你還沒吃飯，我留了一碗熱湯給你喔！你想喝什麼？', 'Này này, cô Lâm vừa gọi, bảo bạn chưa ăn, mình để phần bạn một bát súp nóng rồi đó! Bạn muốn uống gì?')),
+   alt=('doi', '欸欸，林阿姨打電話來，說你還沒吃飯，我留了一碗熱湯給你喔！你想喝什麼？', 'Này này, cô Lâm vừa gọi, bảo bạn chưa ăn, mình để phần bạn một bát canh nóng rồi đó! Bạn muốn uống gì?')),
  s10=N('quan', 'zhou', 'worry', '……這本筆記本，你從哪裡拿到的？', '…Cuốn sổ này, cháu lấy ở đâu?', 'Giải thích vì sao bạn có cuốn sổ.', [
    O('ok', '在我房間的桌子上。我今天剛搬來。', 'Ở trên bàn trong phòng cháu. Hôm nay cháu mới dọn tới.', 's11', rel=2),
    O('off', '這是我的筆記本。', 'Đây là sổ của cháu.', r=('是嗎？上面寫的不是你的名字。', 'Vậy sao? Tên ghi trên đó không phải tên cháu.'), why='Ông hỏi 從哪裡 (từ đâu). Nói dối ở đây làm ông mất lòng tin.', rel=-2),
@@ -323,7 +323,7 @@ CH['hai'] = dict(start='w1', nodes=dict(
    O('ok', '不好意思，路上塞車。我下次會早一點出門。', 'Xin lỗi chú, đường kẹt xe. Lần sau cháu sẽ ra khỏi nhà sớm hơn.', 'w2', rel=2),
    O('off', '才五分鐘而已。', 'Có năm phút thôi mà.', r=('五分鐘，也是遲到。', 'Năm phút cũng là muộn.'), why='才……而已 (chỉ… thôi) làm lỗi nghe nhỏ đi, giống như bạn không thấy mình sai.', rel=-2),
    O('bad', '沒關係。', 'Không sao đâu.', r=('……「沒關係」是我說的，不是你說的。', '…"Không sao" là để chú nói, không phải cháu.'), why='沒關係 là lời của người tha lỗi. Người có lỗi nói 不好意思 hoặc 對不起.', rel=-1)],
-   nar='Sáu giờ tối, trời bắt đầu mưa. Bạn là 阿海, hôm nay đi làm buổi đầu ở quán cà phê Nguyệt Hà. Ông chủ khoanh tay nhìn bạn.', nat=('不好意思，路上塞車，我下次早點出門。', 'Lỗi nhỏ thì người Đài Loan dùng 不好意思 nhiều hơn 對不起.')),
+   nar='Sáu giờ tối, trời bắt đầu mưa. Bạn là A Hải (阿海), hôm nay đi làm buổi đầu ở quán cà phê Nguyệt Hà. Ông chủ khoanh tay nhìn bạn.', nat=('不好意思，路上塞車，我下次早點出門。', 'Lỗi nhỏ thì người Đài Loan dùng 不好意思 nhiều hơn 對不起.')),
  w2=N('quan', 'zhou', 'calm', '好。客人進來，第一句說什麼？', 'Được. Khách bước vào, câu đầu tiên nói gì?', 'Trả lời ông chủ.', [
    O('ok', '歡迎光臨！', 'Chào mừng quý khách!', 'w3', rel=1),
    O('off', '你好，你是誰？', 'Xin chào, bạn là ai?', r=('你是店員，不是警察。', 'Cháu là nhân viên quán, không phải cảnh sát.'), why='你是誰 nghe như tra hỏi. Nhân viên chào khách bằng 歡迎光臨.', mood='worry'),
@@ -331,20 +331,20 @@ CH['hai'] = dict(start='w1', nodes=dict(
    nat=('歡迎光臨，內用還是外帶？', 'Ở quán thật, câu chào thường nối luôn với câu hỏi uống tại quán hay mang đi.')),
  w3=N('quan', 'qing', 'happy', '嗨嗨，我是小晴！杯子在上面那一層，牛奶在冰箱裡喔。先幫我拿兩個杯子，好嗎？', 'Chào bạn, mình là Tiểu Tình! Tách ở ngăn trên, sữa trong tủ lạnh nhé. Lấy giúp mình hai cái tách trước được không?', 'Nhận việc. Nghe chưa kịp thì hỏi lại.', [
    O('ok', '好，在上面那一層，對嗎？', 'Được, ở ngăn trên đúng không?', 'w4', r=('對對對！哇，你學得超快的！', 'Đúng đúng đúng! Oa, bạn học siêu nhanh luôn!'), rel=1),
-   O('ok', '不好意思，可以再說一次嗎？', 'Xin lỗi, nói lại một lần được không?', 'w4', r=('沒問題！兩個杯子，在上面喔！', 'Không thành vấn đề! Hai cái tách, ở phía trên nha!'), rel=1),
-   O('off', '好，我去拿牛奶。', 'Được, để mình đi lấy sữa.', r=('啊，不是牛奶啦，是杯子喔！', 'A, không phải sữa đâu, là tách nha!'), why='Cô ấy nhắc tới sữa, nhưng việc nhờ nằm sau chữ 幫我: 幫我拿兩個杯子.', mood='worry')],
+   O('ok', '不好意思，可以再說一次嗎？', 'Xin lỗi, nói lại một lần được không?', 'w4', r=('沒問題！兩個杯子，在上面喔！', 'Không thành vấn đề! Hai cái tách, ở phía trên nhé!'), rel=1),
+   O('off', '好，我去拿牛奶。', 'Được, để mình đi lấy sữa.', r=('啊，不是牛奶啦，是杯子喔！', 'A, không phải sữa đâu, là tách nhé!'), why='Cô ấy nhắc tới sữa, nhưng việc nhờ nằm sau chữ 幫我: 幫我拿兩個杯子.', mood='worry')],
    nat=('好喔，上面那層對不對？', '好喔 thân thiện hơn 好, hay dùng với đồng nghiệp ngang tuổi.')),
  w4=N('quan', 'he', 'calm', '六點半，剛剛好……年輕人啊，老樣子，麻煩你了。', 'Sáu rưỡi, vừa đúng giờ… Cháu à, như mọi khi nhé, phiền cháu.', 'Ông là khách quen, còn bạn là người mới. Xử lý thế nào?', [
    O('ok', '不好意思，我是新來的。請問您平常喝什麼？', 'Xin lỗi ông, cháu mới vào làm. Bình thường ông uống gì ạ?', 'w5', rel=2),
    O('ok', '好的，請稍等。', 'Vâng, ông chờ một chút ạ.', 'w5b', rel=1),
    O('bad', '我們沒有賣「老樣子」。', 'Quán cháu không bán món "như mọi khi".', r=('呵呵……老樣子啊，就是「跟平常一樣」的意思。', 'Hà hà… "lão dạng tử" ấy à, nghĩa là "giống mọi khi".'), why='老樣子 không phải tên món. Khách quen nói vậy để gọi đúng món vẫn uống.', mood='happy')],
    nar='Cửa mở. Một ông cụ đội mũ bước vào, ngồi xuống chiếc bàn cạnh cửa sổ.', nat=('不好意思，我新來的，您平常都喝什麼？', '平常都 + động từ để hỏi thói quen.')),
- w5=N('quan', 'he', 'happy', '一杯熱美式……再給爺爺一個空杯子，好嗎？', 'Một ly Americano nóng… và cho ông thêm một cái tách không, được chứ?', 'Xác nhận món.', [
+ w5=N('quan', 'he', 'happy', '一杯熱美式……再給爺爺一個空杯子，好嗎？', 'Một cốc Americano nóng… và cho ông thêm một cái tách không, được chứ?', 'Xác nhận món.', [
    O('ok', '好，一杯熱美式、一個空杯子，馬上來。', 'Vâng, một Americano nóng, một tách không, có ngay ạ.', 'w6', rel=1),
    O('ok', '好的。請問空杯子是給誰的？', 'Vâng ạ. Cho cháu hỏi tách không dành cho ai ạ?', 'w6', r=('給我在等的人啊……等了五年了。', 'Cho người ông đang chờ… Chờ năm năm rồi.'), rel=1, set='cho', mood='calm'),
-   O('bad', '好，兩杯熱美式。', 'Vâng, hai ly Americano nóng.', r=('不是兩杯喔，孩子。是一杯，還有一個空的杯子。', 'Không phải hai ly đâu cháu. Một ly thôi, và một cái tách không.'), why='空杯子 là tách không có gì bên trong. 一杯 đếm lượng nước uống, 一個杯子 đếm cái tách.')],
+   O('bad', '好，兩杯熱美式。', 'Vâng, hai cốc Americano nóng.', r=('不是兩杯喔，孩子。是一杯，還有一個空的杯子。', 'Không phải hai cốc đâu cháu. Một cốc thôi, và một cái tách không.'), why='空杯子 là tách không có gì bên trong. 一杯 đếm lượng nước uống, 一個杯子 đếm cái tách.')],
    nat=('好，一杯熱美，馬上來。', '熱美 là cách gọi tắt của 熱美式, nghe hằng ngày ở quán cà phê Đài Loan.')),
- w5b=N('quan', 'qing', 'calm', '我跟你說喔，何爺爺的老樣子就是一杯熱美式，再放一個空杯子！', 'Mình kể bạn nghe nha, "như mọi khi" của ông Hà là một ly Americano nóng, đặt thêm một cái tách không!', 'Bạn hỏi nhỏ Tiểu Tình. Đáp lại cô ấy.', [
+ w5b=N('quan', 'qing', 'calm', '我跟你說喔，何爺爺的老樣子就是一杯熱美式，再放一個空杯子！', 'Mình kể bạn nghe nhé, "như mọi khi" của ông Hà là một cốc Americano nóng, đặt thêm một cái tách không!', 'Bạn hỏi nhỏ Tiểu Tình. Đáp lại cô ấy.', [
    O('ok', '空杯子是給誰的？', 'Tách không để cho ai vậy?', 'w6', r=('給他在等的人喔。他每個星期五都來，等了五年了耶……', 'Cho người ông ấy đang chờ đó. Thứ Sáu nào ông cũng tới, chờ năm năm rồi đấy…'), rel=1, set='cho'),
    O('ok', '好，我馬上送過去。', 'Được, mình mang ra ngay.', 'w6', rel=1),
    O('bad', '熱美式是冰的嗎？', 'Americano nóng là đồ lạnh à?', r=('哈哈，「熱」美式當然是熱的啊！', 'Ha ha, Americano "nóng" thì đương nhiên là nóng rồi!'), why='熱 đứng trước tên món là bản nóng, 冰 là bản lạnh: 冰美式.', mood='happy')],

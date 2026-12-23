@@ -28,7 +28,7 @@ CH['thue'] = dict(start='za1', nodes=dict(
    OK('請問白天太陽照得進來嗎？', 'Cho hỏi ban ngày nắng có chiếu vào được không?', 'za6', ('早上會！這扇窗戶是朝東的。', 'Buổi sáng có ạ! Cửa sổ này hướng Đông.')),
    BAD('對，彩色很好，我喜歡紅色。', 'Đúng, màu sắc đẹp, tôi thích màu đỏ.', ('紅色？呵呵，我說的是「採光」喔。', 'Màu đỏ? Hi hi, em nói "ánh sáng tự nhiên" cơ ạ.'), '採光 là ánh sáng tự nhiên trong phòng. 彩色 là nhiều màu. Hai từ nghe gần giống nhau.')],
    nar='Ngoài cửa sổ trời đã tối đen. Tiểu Diệp bật hết mọi ngọn đèn trong phòng.'),
- za6=T('ye', PHONG3, '冷氣、冰箱都有，洗衣機在頂樓。您還想看哪裡？', 'Máy lạnh, tủ lạnh có đủ, máy giặt ở sân thượng. Chị còn muốn xem chỗ nào ạ?', 'Kiểm tra căn phòng.', [
+ za6=T('ye', PHONG3, '冷氣、冰箱都有，洗衣機在頂樓。您還想看哪裡？', 'Điều hòa, tủ lạnh có đủ, máy giặt ở sân thượng. Chị còn muốn xem chỗ nào ạ?', 'Kiểm tra căn phòng.', [
    OK('我可以開水龍頭，看看水夠不夠大嗎？', 'Tôi mở vòi nước xem nước chảy có mạnh không, được không?', 'za7', ('當然可以！……哇，很會看房喔！', 'Tất nhiên được ạ! …Ôi, chị biết xem nhà ghê!'), rel=2),
    OK('牆角這塊黑黑的是什麼？', 'Chỗ đen đen ở góc tường này là gì vậy?', 'za7', ('喔，那個……以前漏過水，房東說修好了啦。', 'À, cái đó… trước từng bị thấm nước, chủ nhà bảo sửa xong rồi ạ.'), rel=2),
    BAD('我還想看電影。', 'Tôi còn muốn xem phim.', ('電影？那要去西門町喔！我們先看房間。', 'Phim ạ? Vậy phải ra Tây Môn Đình! Mình xem phòng trước đã.'), '看哪裡 ở đây là xem chỗ nào trong phòng: 水龍頭, 牆壁, 窗戶, 浴室.')],
@@ -48,7 +48,7 @@ CH['thue'] = dict(start='za1', nodes=dict(
    BAD('好，我現在就把錢全部給您！', 'Được, tôi đưa hết tiền cho em luôn bây giờ!', ('全部？呃……連我都覺得您太快了。', 'Hết luôn ạ? Ờ… tới em còn thấy chị nhanh quá.'), 'Chưa xem hợp đồng, chưa gặp chủ nhà thì đừng đưa tiền. Nói 我想先看合約.')],
    nat=('我考慮看看，明天跟您說。', '考慮看看: "để tôi cân nhắc xem", cách hoãn quyết định rất lịch sự.')),
  zaA=E('ye', SMS, '好消息！房東說留給您！星期六早上十點簽約，記得帶證件喔！', 'Tin vui! Chủ nhà bảo giữ cho chị! Mười giờ sáng thứ Bảy ký hợp đồng, chị nhớ mang giấy tờ nhé!', 'Một đêm để suy nghĩ', 'Trưa hôm sau bạn nhắn đồng ý. "Ba người cùng hỏi" mà Tiểu Diệp kể hóa ra không ai quay lại.'),
- zaB=E('ye', SMS, '合約寄給您了！房東說，很少有人會先看合約呢。星期六十點見！', 'Em gửi hợp đồng cho chị rồi ạ! Chủ nhà bảo hiếm có ai đòi xem hợp đồng trước đấy. Mười giờ thứ Bảy gặp chị!', 'Xem trước, trả sau', 'Bản hợp đồng dài sáu trang, chữ nhỏ như kiến. Bạn pha một ly trà và lấy bút dạ quang ra.')))
+ zaB=E('ye', SMS, '合約寄給您了！房東說，很少有人會先看合約呢。星期六十點見！', 'Em gửi hợp đồng cho chị rồi ạ! Chủ nhà bảo hiếm có ai đòi xem hợp đồng trước đấy. Mười giờ thứ Bảy gặp chị!', 'Xem trước, trả sau', 'Bản hợp đồng dài sáu trang, chữ nhỏ như kiến. Bạn pha một cốc trà và lấy bút dạ quang ra.')))
 
 # ---------------------------------------------------------------- 2. Ký hợp đồng
 CH['thue2'] = dict(start='zb1', nodes=dict(
@@ -71,7 +71,7 @@ CH['thue2'] = dict(start='zb1', nodes=dict(
    OK('那我先拍一下現在的電表，可以嗎？', 'Vậy tôi chụp đồng hồ điện lúc này trước nhé, được không ạ?', 'zb5', ('好習慣。拍清楚一點。', 'Thói quen tốt. Chụp rõ vào.')),
    BAD('一度？今天三十度，很熱啊。', 'Một độ? Hôm nay ba mươi độ, nóng lắm mà.', ('我說的是電，不是天氣。', 'Tôi nói điện, không phải thời tiết.'), '度 dùng cho nhiệt độ, và cũng là "số" điện: 一度電.')]),
  zb5=T('luo', PHONG3, '東西壞了要先跟我說，不可以自己修。', 'Đồ hỏng phải báo tôi trước, không được tự sửa.', 'Hỏi ai chịu tiền sửa.', [
-   OK('如果冷氣壞了，修理費是誰付？', 'Nếu máy lạnh hỏng thì ai trả tiền sửa ạ?', 'zb6', ('正常用壞的，我付。你弄壞的，你付。', 'Dùng bình thường mà hỏng, tôi trả. Cô làm hỏng, cô trả.')),
+   OK('如果冷氣壞了，修理費是誰付？', 'Nếu điều hòa hỏng thì ai trả tiền sửa ạ?', 'zb6', ('正常用壞的，我付。你弄壞的，你付。', 'Dùng bình thường mà hỏng, tôi trả. Cô làm hỏng, cô trả.')),
    OK('好，那可以把這個寫進合約裡嗎？', 'Vâng, vậy viết điều này vào hợp đồng được không ạ?', 'zb6', ('可以。寫下來，大家都清楚。', 'Được. Viết ra thì ai cũng rõ.'), rel=2),
    BAD('好，我壞了會跟您說。', 'Vâng, tôi hỏng thì sẽ báo ông.', ('你壞了？那要找醫生，不是找我。', 'Cô hỏng? Thế thì tìm bác sĩ, đừng tìm tôi.'), '我壞了 là "tôi bị hỏng". Phải nói 東西壞了，我會跟您說.')],
    nat=('冷氣要是壞了，算誰的？', '算誰的: "tính cho ai", hỏi ai chịu tiền, rất đời thường.')),
@@ -83,7 +83,7 @@ CH['thue2'] = dict(start='zb1', nodes=dict(
    OK('等一下，這一條寫「提早搬走，押金不退」，可以改嗎？', 'Khoan đã, điều này ghi "dọn đi sớm không trả cọc", sửa được không ạ?', 'zb8', ('……可以。改成一個月前通知，最多扣一個月。', '…Được. Sửa thành báo trước một tháng, trừ tối đa một tháng.'), rel=2),
    OK('請等我一下，我想把每一條都看完。', 'Xin đợi tôi một chút, tôi muốn đọc hết từng điều.', 'zb8', ('看吧。……第九條？好，那條我改。提早搬，一個月前通知。', 'Đọc đi. …Điều chín à? Được, điều đó tôi sửa. Dọn sớm thì báo trước một tháng.')),
    BAD('好，我不用看，我相信您。', 'Vâng, tôi không cần đọc, tôi tin ông.', ('不看就簽？那我說什麼你都要聽囉？', 'Không đọc mà ký? Thế tôi nói gì cô cũng phải nghe à?'), 'Tin người là chuyện tốt, nhưng hợp đồng thì phải đọc hết. Nói 我想先看完.')],
-   nar='Ông La đẩy cây bút qua. Ở điều chín có dòng chữ nhỏ: "提早搬走，押金不退".', nat=('不好意思，第九條我覺得不太合理。', '不太合理: "không hợp lý lắm", phản đối mà vẫn giữ hòa khí.')),
+   nar='Ông La đẩy cây bút qua. Ở điều chín có dòng chữ nhỏ: "提早搬走，押金不退" (dọn đi trước hạn, không hoàn tiền cọc).', nat=('不好意思，第九條我覺得不太合理。', '不太合理: "không hợp lý lắm", phản đối mà vẫn giữ hòa khí.')),
  zb8=T('luo', PHONG3, '鑰匙兩把，收好。還有事嗎？', 'Hai chìa khóa, cất kỹ. Còn gì nữa không?', 'Giữ lại một bằng chứng cho ngày trả phòng.', [
    OK('搬進來以前，我想把房間都拍下來。', 'Trước khi dọn vào, tôi muốn chụp lại cả căn phòng.', 'zb9', ('拍。牆角那塊黑的，也拍。', 'Chụp đi. Chỗ đen ở góc tường cũng chụp luôn.'), set='anh'),
    OK('牆角的水漬，可以寫在合約後面嗎？', 'Vết nước ở góc tường, ghi vào cuối hợp đồng được không ạ?', 'zb9', ('寫吧。我不會佔你便宜。', 'Ghi đi. Tôi không lợi dụng cô đâu.'), set='ghi'),
@@ -100,11 +100,11 @@ CH['thue2'] = dict(start='zb1', nodes=dict(
 CH['thue3'] = dict(start='zc1', nodes=dict(
  zc1=T('an', SMS, '阿梅？這麼晚了，你怎麼還沒睡？', 'Mai à? Muộn thế này rồi, sao bạn còn chưa ngủ?', 'Kể chuyện tiếng ồn.', [
    OK('有人一直在放音樂，我睡不著。', 'Có ai cứ bật nhạc suốt, mình không ngủ được.', 'zc2', ('現在？都十一點半了耶……', 'Bây giờ á? Mười một giờ rưỡi rồi mà…')),
-   OK('我被吵醒了，好像是樓上的聲音。', 'Mình bị ồn làm tỉnh, hình như là tiếng ở trên lầu.', 'zc2', ('樓上啊……那個，你知道是誰住的嗎？', 'Trên lầu à… À, bạn có biết ai ở đó không?')),
+   OK('我被吵醒了，好像是樓上的聲音。', 'Mình bị ồn làm tỉnh, hình như là tiếng ở trên tầng.', 'zc2', ('樓上啊……那個，你知道是誰住的嗎？', 'Trên tầng à… À, bạn có biết ai ở đó không?')),
    BAD('因為我睡著了。', 'Vì mình ngủ mất rồi.', ('咦？睡著了……還可以傳訊息嗎？', 'Ơ? Ngủ mất rồi… mà vẫn nhắn tin được à?'), '睡著 là đã ngủ được. Không ngủ được là 睡不著.')],
    nar='Đêm thứ ba ở phòng mới. Đúng mười một giờ, có tiếng nhạc cũ vọng vào phòng bạn.', nat=('不知道誰在放音樂，吵得我睡不著。', '吵得我睡不著: ồn tới mức mình không ngủ được.')),
  zc2=T('an', SMS, '那個……要不要先跟鄰居好好說？我第一次也很緊張。', 'À… hay là nói chuyện tử tế với hàng xóm trước? Lần đầu mình cũng hồi hộp lắm.', 'Quyết định sẽ làm gì.', [
-   OK('好，我明天去樓上問問看。', 'Ừ, mai mình lên lầu hỏi thử xem.', 'zc3', ('嗯！加油。說的時候記得笑一下。', 'Ừ! Cố lên. Lúc nói nhớ cười một chút.')),
+   OK('好，我明天去樓上問問看。', 'Ừ, mai mình lên tầng hỏi thử xem.', 'zc3', ('嗯！加油。說的時候記得笑一下。', 'Ừ! Cố lên. Lúc nói nhớ cười một chút.')),
    OK('我怕吵架，不知道怎麼開口。', 'Mình sợ cãi nhau, không biết mở lời thế nào.', 'zc3', ('先說「不好意思」，再說你的感覺，就不像罵人了。', 'Nói "ngại quá" trước, rồi nói cảm giác của bạn, thì không giống mắng người.'), rel=2),
    OFF('我現在就上去罵他！', 'Mình lên mắng họ ngay bây giờ!', ('現在？等、等一下……你先喝杯水好不好？', 'Bây giờ á? Khoan, khoan đã… bạn uống cốc nước trước được không?'), 'Đi mắng lúc nửa đêm chỉ làm to chuyện. Để hôm sau rồi hỏi nhẹ nhàng: 不好意思，想問一下……')]),
  zc3=T('kai', LAU, '誰啊？……喔，你是樓下新搬來的？', 'Ai đấy? …Ồ, bạn là người mới dọn tới tầng dưới à?', 'Chào và mở lời.', [
@@ -173,7 +173,7 @@ CH['thue4'] = dict(start='zd1', nodes=dict(
    OK('他說要想一想，已經五天了。', 'Ông ấy bảo để nghĩ, đã năm ngày rồi ạ.', 'zd6', ('五天！不能再等了，要寫訊息，留紀錄！', 'Năm ngày! Không đợi nữa, phải viết tin nhắn, để lại dấu vết!')),
    OK('阿姨，如果他一直不退，該怎麼辦？', 'Cô ơi, nếu ông ấy cứ không trả thì làm sao ạ?', 'zd6', ('可以去區公所申請調解，不用錢的啦！不過先傳訊息。', 'Có thể ra văn phòng quận xin hòa giải, không mất tiền đâu! Nhưng nhắn tin trước đã.'), rel=2),
    OFF('算了，錢送給他好了。', 'Thôi ạ, cho ông ấy luôn số tiền đó.', ('算了？哎唷，那是你辛苦賺的錢耶！', 'Thôi? Ối dào, đó là tiền cháu vất vả kiếm được mà!'), 'Tiền cọc là của bạn. 算了 là bỏ qua, chỉ nên dùng khi thật sự không cần.')],
-   nar='Tối thứ Năm. Tin nhắn cuối của ông La vẫn chỉ có ba chữ: "再想想".', nat=('他一直說再想想，都過五天了。', '都過五天了: "đã năm ngày rồi đấy", 都 tỏ ý sốt ruột.')),
+   nar='Tối thứ Năm. Tin nhắn cuối của ông La vẫn chỉ có ba chữ: "再想想" (để nghĩ thêm).', nat=('他一直說再想想，都過五天了。', '都過五天了: "đã năm ngày rồi đấy", 都 tỏ ý sốt ruột.')),
  zd6=T('lin', DT, '那你要怎麼寫？念給阿姨聽聽看。', 'Thế cháu định viết thế nào? Đọc cho cô nghe thử.', 'Soạn tin nhắn đòi cọc.', [
    OK('「羅先生您好，我已經搬走了，請您在月底以前退還押金，謝謝。」', '"Chào ông La, tôi đã dọn đi rồi, xin ông trả lại tiền cọc trước cuối tháng, cảm ơn ông."', 'zd7', ('有日期，有禮貌，很好！傳出去！', 'Có ngày, có phép tắc, tốt lắm! Gửi đi!')),
    OK('「羅先生，月底以前如果沒有結果，我會申請調解。」', '"Ông La, nếu trước cuối tháng không có kết quả, tôi sẽ xin hòa giải."', 'zd7', ('哎唷，有氣勢！這樣他就會怕了啦！', 'Ối dào, có khí thế! Thế này là ông ấy sợ ngay!'), rel=2),

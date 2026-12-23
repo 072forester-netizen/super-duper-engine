@@ -1,7 +1,7 @@
 # Mười truyện dài mới, chương 5 (chương kết), band A. Cách viết: xem đầu story7.py.
 
 # ================ Đạp xe vòng đảo 5
-% vong5 voe | Lá thư trễ năm mươi năm | A2 | -1
+% vong5 voe | Lá thư muộn năm mươi năm | A2 | -1
 + 腳步 | bước chân
 + 聲音 | giọng, tiếng
 + 念 | đọc thành tiếng
@@ -35,7 +35,7 @@
 ~ Ngôi làng có bảy ngôi nhà. Trước cổng căn nhà cuối, bên gốc mai, một bà cụ tóc trắng đang đứng, tay vịn cây gậy. Mắt bà nhìn ra biển, nhưng tai bà nghiêng về phía con đường. Bà nghe thấy tiếng xích xe kêu. Tay bà bắt đầu run.
 ^ 4 10:00
 1 這個聲音……右邊的踏板，每轉一圈，就響一下。這台車，我認得。……是誰？你終於來了嗎？ | Tiếng này… bàn đạp bên phải, cứ quay một vòng là kêu một tiếng. Chiếc xe này tôi nhận ra. …Ai đấy? Cuối cùng anh cũng tới rồi à?
-- 您好，有您的信。對不起，晚了五十年。 | Chào bà, bà có thư ạ. Xin lỗi, trễ năm mươi năm. | ……（她笑了，眼淚掉下來）沒關係。郵差先生，路上辛苦了。 | …(Bà cười, nước mắt rơi xuống) Không sao. Anh đưa thư ơi, đi đường vất vả rồi.
+- 您好，有您的信。對不起，晚了五十年。 | Chào bà, bà có thư ạ. Xin lỗi, muộn năm mươi năm. | ……（她笑了，眼淚掉下來）沒關係。郵差先生，路上辛苦了。 | …(Bà cười, nước mắt rơi xuống) Không sao. Anh đưa thư ơi, đi đường vất vả rồi.
 - 我是他的孫子，阿誠。車是他的，我替他來了。 | Cháu là cháu nội của ông, A Thành ạ. Xe là của ông, cháu tới thay ông. | 孫子……你走近一點。讓我聽聽你的聲音。 | Cháu nội… cháu lại gần đây. Cho bà nghe giọng cháu nào.
 - 不是，您聽錯了，我只是剛好騎車經過這裡。 | Không ạ, bà nghe nhầm rồi, cháu chỉ tình cờ đạp xe ngang qua đây. | 喔……對不起。我每天都聽錯。 | Ồ… xin lỗi cháu. Ngày nào bà cũng nghe nhầm. | Bà đã đợi tiếng xe này năm mươi năm.
 2 你好。你是誰？你的車，聲音很老。 | Chào cháu. Cháu là ai? Xe của cháu tiếng già lắm.

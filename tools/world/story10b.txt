@@ -13,7 +13,7 @@
 ! 差一點 | suýt nữa | 差一點打到我的頭 | suýt nữa đập vào đầu tôi
 
 @boa1 zhutou | Sân bóng trường làng, Hoa Liên | Nhà trường muốn giải tán đội. | ok>boa2+1 ok>boa3 bad
-~ Bạn là 小棠, mười sáu tuổi, không ném được bóng, không đánh được bóng, nhưng nhớ mọi con số. Bạn là quản lý của đội bóng chày trường làng: tám cầu thủ, một con chó, và một tấm lưới rách.
+~ Bạn là Tiểu Đường (小棠), mười sáu tuổi, không ném được bóng, không đánh được bóng, nhưng nhớ mọi con số. Bạn là quản lý của đội bóng chày trường làng: tám cầu thủ, một con chó, và một tấm lưới rách.
 ^ 1 15:40
 1 小棠，完了！主任說，除非找到第九個人，否則就要解散！報名星期五截止！我們連球衣都不夠，去哪裡找人？ | Tiểu Đường, xong rồi! Thầy chủ nhiệm bảo trừ khi tìm được người thứ chín, nếu không phải giải tán! Thứ Sáu là hết hạn đăng ký! Đến áo đấu mình còn không đủ, tìm người ở đâu?
 - 還有四天。全校六十二個人，我一個一個去問。 | Còn bốn ngày. Cả trường sáu mươi hai người, tớ đi hỏi từng người một. | 六十二個，有三十個是女生，十二個不會跑……算了，你去！ | Sáu mươi hai người, ba mươi là nữ, mười hai người không biết chạy… thôi, cậu đi đi!
@@ -118,7 +118,7 @@
 ! 再說 | để rồi tính, hãy nói sau | 先吃飯再說 | ăn cơm đã rồi tính
 
 @daa1 chuanfu | Trên thuyền ra đảo | Người lái thuyền nói nửa câu. | ok>daa2 ok>daa2+1 bad
-~ Bạn là 阿澤, hai mươi sáu tuổi, vừa thi đỗ làm nhân viên hải đăng. Hòn đảo có bốn mươi mốt người, một quán ăn, và một ngọn đèn sáng suốt một trăm ba mươi năm.
+~ Bạn là A Trạch (阿澤), hai mươi sáu tuổi, vừa thi đỗ làm nhân viên hải đăng. Hòn đảo có bốn mươi mốt người, một quán ăn, và một ngọn đèn sáng suốt một trăm ba mươi năm.
 ^ 3 9:00
 1 你就是新來的？上一個待了三個月，再上一個，三個禮拜。島上什麼都沒有喔，只有風。你為什麼要來？ | Cậu là người mới tới à? Người trước ở được ba tháng, người trước nữa ba tuần. Trên đảo chẳng có gì đâu, chỉ có gió. Sao cậu lại tới?
 - 我在台北太吵了，想找一個安靜的地方。 | Ở Đài Bắc ồn quá, tôi muốn tìm chỗ yên tĩnh. | 安靜？風一來，你連自己說話都聽不見。哈哈！ | Yên tĩnh? Gió lên thì cậu còn chẳng nghe thấy chính mình nói. Ha ha!
@@ -223,7 +223,7 @@
 ! 反正 | đằng nào thì, dù sao thì | 反正沒有人認識我們 | dù sao cũng chẳng ai biết mình
 
 @nha1 agu | Tiệm giặt tự động, mười giờ đêm | Người gõ nhịp lên máy giặt. | ok>nha2+1 ok>nha2 bad
-~ Bạn là 小虹, ban ngày làm ở quầy thu ngân. Đêm nào bạn cũng ra tiệm giặt tự động viết lời bài hát, vì ở đó ồn đều đều. Hôm nay có người gõ hai chiếc đũa lên nắp máy giặt, và gõ rất hay, chỉ là chậm nửa nhịp.
+~ Bạn là Tiểu Hồng (小虹), ban ngày làm ở quầy thu ngân. Đêm nào bạn cũng ra tiệm giặt tự động viết lời bài hát, vì ở đó ồn đều đều. Hôm nay có người gõ hai chiếc đũa lên nắp máy giặt, và gõ rất hay, chỉ là chậm nửa nhịp.
 ^ 2 22:00
 1 啊，對不起！我吵到你了嗎？我是鼓手，可是房東不准我在家打鼓，所以我都來這裡，跟洗衣機一起練。 | A, xin lỗi! Tôi làm ồn cô à? Tôi là tay trống, mà chủ nhà không cho đánh trống ở nhà, nên tôi toàn ra đây tập cùng máy giặt.
 - 沒有吵到我。你打得很好，可是慢了半拍。 | Không ồn đâu. Anh đánh hay lắm, nhưng chậm nửa nhịp. | 你聽得出來？難怪沒人要跟我一起玩！我自己覺得剛剛好。 | Cô nghe ra à? Thảo nào chẳng ai chịu chơi cùng tôi! Tôi cứ thấy vừa khéo.
@@ -328,7 +328,7 @@
 ! 好像…一樣 | giống như… vậy | 好像昨天才掉的一樣 | cứ như hôm qua mới rơi vậy
 
 @tha1 kezhang | Ga Đài Bắc, tầng hầm hai | Ngày đầu ở quầy đồ thất lạc. | ok>tha2+1 ok>tha2 bad
-~ Bạn là 小寧, vừa được chuyển từ quầy vé xuống tầng hầm hai: quầy đồ thất lạc. Bốn nghìn món đồ, một cái quạt, và một ông trưởng phòng uống trà từ chiếc cốc cũng không có ai nhận.
+~ Bạn là Tiểu Ninh (小寧), vừa được chuyển từ quầy vé xuống tầng hầm hai: quầy đồ thất lạc. Bốn nghìn món đồ, một cái quạt, và một ông trưởng phòng uống trà từ chiếc cốc cũng không có ai nhận.
 ^ 3 9:00
 1 歡迎來到失物招領。規定很簡單：不管多小的東西，都要登記，保管六個月；只要說得出來，就可以領回去。你知道上個月最奇怪的東西是什麼嗎？ | Chào mừng tới quầy đồ thất lạc. Quy định đơn giản: bất kể đồ nhỏ thế nào đều phải ghi vào sổ, giữ sáu tháng; chỉ cần nói ra được là nhận về được. Cô biết món lạ nhất tháng trước là gì không?
 - 是什麼？總不會是一隻活的動物吧？ | Là gì ạ? Chẳng lẽ là con vật còn sống? | 一鍋還熱的雞湯。……後來有人領走了，那個太太哭了。 | Một nồi canh gà còn nóng. …Về sau có người nhận, bà ấy khóc.

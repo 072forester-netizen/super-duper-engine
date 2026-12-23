@@ -1,6 +1,6 @@
 # ================ 導遊: Người thứ hai mươi
 @nf1 tu | Xe buýt du lịch | Mở đầu chuyến đi. | ok>nf2 ok>nf2+2 bad
-~ Tám giờ rưỡi sáng Chủ nhật. Bạn là 阿玉, lần đầu tự dẫn đoàn hai mươi người lên Cửu Phần. Bác tài đưa bạn chiếc micro.
+~ Tám giờ rưỡi sáng Chủ nhật. Bạn là Ngọc (阿玉), lần đầu tự dẫn đoàn hai mươi người lên Cửu Phần. Bác tài đưa bạn chiếc micro.
 ^ 7 8:30
 * 各位早安，我是今天的導遊阿玉。 | 各位: "quý vị", mở đầu quen thuộc khi nói trước đông người.
 1 小姐，免緊張啦。山路我開三十年了。你先跟大家打個招呼嘛。 | Cô em, khỏi căng thẳng. Đường núi tôi lái ba mươi năm rồi. Cô chào mọi người một tiếng đi.
@@ -108,7 +108,7 @@
 
 # ================ 茶園: Trước khi sương tan
 @ng1 xu | Vườn trà trên núi | Lên sóng bất ngờ. | ok>ng2 ok>ng2+2 bad
-~ Năm giờ sáng thứ Tư, núi còn chìm trong sương. Bạn là 阿山. Một chiếc điện thoại gắn trên gậy chĩa thẳng vào mặt bạn.
+~ Năm giờ sáng thứ Tư, núi còn chìm trong sương. Bạn là Sơn (阿山). Một chiếc điện thoại gắn trên gậy chĩa thẳng vào mặt bạn.
 ^ 3 5:00
 1 各位觀眾早安！這是我們家的採茶高手阿山！來，跟大家說，為什麼要這麼早起？ | Chào buổi sáng các bạn khán giả! Đây là cao thủ hái trà nhà mình, anh Sơn! Nào, nói với mọi người xem sao phải dậy sớm thế này?
 - 因為早上的茶葉最嫩，太陽太大就不好了。 | Vì lá trà buổi sáng non nhất, nắng to là không ngon nữa. | 家人們，聽到沒有？最嫩的！愛心按起來！ | Cả nhà nghe chưa? Non nhất đấy! Thả tim đi nào!
@@ -215,7 +215,7 @@
 
 # ================ 圖書館: Trả muộn ba mươi năm
 @nh1 wenx | Thư viện | Nhận ca, nói nhỏ thôi. | ok>nh2 ok>nh2+2 bad
-~ Hai giờ chiều thứ Ba, thư viện khu phố. Bạn là 小雪, tình nguyện viên mới. Cô thủ thư đặt ngón tay lên môi.
+~ Hai giờ chiều thứ Ba, thư viện khu phố. Bạn là Tuyết (小雪), tình nguyện viên mới. Cô thủ thư đặt ngón tay lên môi.
 ^ 2 14:00
 * 還書請放這邊，借書請到二樓。 | 這邊 / 到二樓: chỉ chỗ gọn mà vẫn lịch sự nhờ 請.
 1 噓……小聲一點。你今天負責還書的櫃台。書回來了，先看日期，再看有沒有破。 | Suỵt… nhỏ tiếng thôi. Hôm nay em phụ trách quầy trả sách. Sách về thì xem ngày trước, rồi xem có rách không.
@@ -276,7 +276,7 @@
 3 按規定，書裡的東西要登記、封存。可是……有些東西，登記了就冷了。你怎麼想？ | Theo quy định, đồ trong sách phải ghi sổ rồi niêm phong. Nhưng… có những thứ, ghi sổ xong là nguội mất. Em nghĩ sao?
 - 先讓唐先生看，登記的事可以晚一個小時。 | Để ông Đường xem trước ạ, chuyện ghi sổ muộn một tiếng cũng được. | 晚一個小時……我當館員二十年，第一次想違規。 | Muộn một tiếng… chị làm thủ thư hai mươi năm, lần đầu muốn phạm quy định.
 - 規定是為了保護東西，這一次，要保護的是人。 | Quy định là để bảo vệ đồ vật, lần này thứ cần bảo vệ là con người ạ. | ……噓，不要讓我在上班時間哭。 | …Suỵt, đừng làm chị khóc trong giờ làm.
-- 會冷的話，我去把冷氣關掉。 | Nếu lạnh thì để em đi tắt máy lạnh. | 我說的不是溫度…… | Chị không nói nhiệt độ… | 登記了就冷了 là mất đi tình cảm, không phải lạnh vì nhiệt độ.
+- 會冷的話，我去把冷氣關掉。 | Nếu lạnh thì để em đi tắt điều hòa. | 我說的不是溫度…… | Chị không nói nhiệt độ… | 登記了就冷了 là mất đi tình cảm, không phải lạnh vì nhiệt độ.
 
 @nh5 tang | Phòng nhỏ phía sau | Nghe câu chuyện, và lá thư lộ ra. | ok>nh6+2 ok>nh6 bad
 ~ Bạn rót nước. Ông kể tới đoạn bà đọc dở trang 117. Ông mở đúng trang ấy, và một phong thư rơi ra.
@@ -315,7 +315,7 @@
 1 噓……今天，不用小聲。最後一頁了，大聲念出來，讓她也聽到。 | Suỵt… hôm nay không cần nói nhỏ. Trang cuối rồi, đọc to lên, để bà ấy cũng nghe thấy.
 2 今天可以大聲念。大家都在聽。 | Hôm nay được đọc to. Mọi người đều đang nghe.
 3 我在這裡說了二十年的「噓」。今天第一次覺得，安靜，是為了讓這樣的聲音被聽見。 | Chị nói "suỵt" ở đây hai mươi năm. Hôm nay lần đầu thấy, yên lặng là để những giọng nói như thế này được nghe thấy.
-@nhB qi | Thư viện | Người đọc sau | Hai tuần sau, cuốn sách trở lại kệ, bên trong có hai phong thư. Phiếu mượn có thêm một cái tên mới: 小齊.
+@nhB qi | Thư viện | Người đọc sau | Hai tuần sau, cuốn sách trở lại kệ, bên trong có hai phong thư. Phiếu mượn có thêm một cái tên mới: Tiểu Tề.
 ^ 3 16:00
 1 我考完了！這本是我借的喔。……欸，裡面有信。「給下一個讀者」，是我耶。 | Em thi xong rồi! Cuốn này em mượn nhé. …Ơ, trong này có thư. "Gửi người đọc sau", là em đấy.
 2 考試考完了！我要借這本。欸，有一封信！ | Thi xong rồi! Em mượn cuốn này. Ơ, có một lá thư!
@@ -323,7 +323,7 @@
 
 # ================ 片場: Người đi ngang ống kính
 @ni1 bu | Phim trường | Nhận vai và việc phải làm. | ok>ni2 ok>ni2+2 bad
-~ Sáu giờ sáng thứ Hai, con phố giả dựng bằng gỗ. Bạn là 阿龍. Một người đeo bộ đàm ghim số 47 lên áo bạn.
+~ Sáu giờ sáng thứ Hai, con phố giả dựng bằng gỗ. Bạn là Long (阿龍). Một người đeo bộ đàm ghim số 47 lên áo bạn.
 ^ 1 6:00
 1 四十七號，收到請回答。你演路人，從左邊走到右邊，不要看鏡頭。收到？ | Số bốn mươi bảy, nghe rõ trả lời. Anh đóng người đi đường, đi từ trái sang phải, đừng nhìn ống kính. Rõ chưa?
 - 收到。從左走到右，不看鏡頭。 | Rõ. Đi từ trái sang phải, không nhìn ống kính. | 收到收到！早餐在藍色箱子裡！ | Rõ rồi rõ rồi! Đồ ăn sáng ở thùng màu xanh!
@@ -363,7 +363,7 @@
 2 你要什麼？我現在不拍照。 | Anh cần gì? Bây giờ tôi không chụp ảnh.
 - 沒事，我來拿水。您也喝一點吧。 | Không có gì, tôi tới lấy nước. Chị cũng uống một chút đi. | ……謝謝。 | …Cảm ơn.
 - 您哭得真好，我很感動。 | Chị khóc hay quá, tôi cảm động lắm. | 你是四十七號，對不對？ | Anh là số bốn mươi bảy đúng không?
-- 我要一杯咖啡。 | Cho tôi một ly cà phê. | 我不是店員。 | Tôi không phải nhân viên quán. | 你要什麼 ở đây là "anh cần gì ở tôi", không phải hỏi gọi món.
+- 我要一杯咖啡。 | Cho tôi một cốc cà phê. | 我不是店員。 | Tôi không phải nhân viên quán. | 你要什麼 ở đây là "anh cần gì ở tôi", không phải hỏi gọi món.
 3 粉絲說我冷，記者說我傲。其實我只是一休息，臉就會垮下來。你也是來看這張臉的？ | Người hâm mộ bảo tôi lạnh, phóng viên bảo tôi kiêu. Thật ra chỉ là cứ nghỉ một cái là mặt tôi xị xuống. Anh cũng tới xem cái mặt này à?
 - 我是來拿水的，臉的事我沒資格說，我的早上才被罵過。 | Tôi tới lấy nước thôi. Chuyện mặt mũi tôi không có tư cách nói, sáng nay mặt tôi mới bị mắng xong. | 哈……好久沒有人這樣跟我說話了。 | Ha… lâu lắm rồi không ai nói chuyện với tôi như thế.
 - 累了就讓它垮著吧，反正鏡頭還沒開。 | Mệt thì cứ để nó xị đi, đằng nào máy quay cũng chưa bật. | ……你坐吧。那張椅子沒有人。 | …Anh ngồi đi. Ghế kia không có ai.
@@ -420,7 +420,7 @@
 1 ……卡。過了。四十七號，你叫什麼名字？我說的不是號碼。 | …Cắt. Qua rồi. Số bốn mươi bảy, cậu tên gì? Tôi không hỏi con số.
 2 卡！很好！你叫什麼名字？ | Cắt! Tốt lắm! Cậu tên gì?
 3 十二次，我都在等她哭。原來該等的，是有人好好說一句話。……阿龍是吧？明天，六點。 | Mười hai lần tôi đều chờ cô ấy khóc. Hóa ra thứ cần chờ là có người nói một câu cho tử tế. …Long đúng không? Ngày mai, sáu giờ.
-@niB xia | Rạp chiếu phim | Dòng chữ chạy cuối phim | Một năm sau, trong rạp tối. Cuối phim, giữa hàng trăm cái tên có một dòng: "Chủ quán mì: 阿龍. Lời thoại thêm: 阿龍."
+@niB xia | Rạp chiếu phim | Dòng chữ chạy cuối phim | Một năm sau, trong rạp tối. Cuối phim, giữa hàng trăm cái tên có một dòng: "Chủ quán mì: Long. Lời thoại thêm: Long."
 ^ 1 20:30
 1 噓，還沒完。看，你的名字。……麵攤老闆，我真的餓了，你請客。 | Suỵt, chưa hết đâu. Nhìn kìa, tên anh. …Ông chủ quán mì ơi, tôi đói thật rồi, anh mời nhé.
 2 你看！是你的名字！走吧，我們去吃麵！ | Nhìn kìa! Tên anh đấy! Đi thôi, mình đi ăn mì!
@@ -428,7 +428,7 @@
 
 # ================ 攤販: Ổ bánh mì đầu tiên
 @nj1 shen | Chợ sáng phố Nguyệt Hà | Chào hàng xóm mới. | ok>nj2 ok>nj2+2 bad
-~ Sáu rưỡi sáng thứ Bảy. Bạn là 阿月, đẩy chiếc xe bánh mì sơn vàng tới ô số mười hai. Sạp bên cạnh, bà chủ bánh hành liếc sang.
+~ Sáu rưỡi sáng thứ Bảy. Bạn là Nguyệt (阿月), đẩy chiếc xe bánh mì sơn vàng tới ô số mười hai. Sạp bên cạnh, bà chủ bánh hành liếc sang.
 ^ 6 6:30
 * 老闆娘早，我今天第一天，請多多指教。 | 請多多指教: "mong được chỉ bảo", câu ra mắt quen thuộc.
 1 唷，新來的喔？賣麵包？這條街的人早上都吃蔥油餅啦，我賣二十年了。 | Ồ, người mới à? Bán bánh mì? Người phố này sáng ra toàn ăn bánh hành thôi, tôi bán hai mươi năm rồi.

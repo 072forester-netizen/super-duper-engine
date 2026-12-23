@@ -92,7 +92,7 @@ CH['hai2'] = dict(start='q1', nodes=dict(
    O('bad', '沒關係，您慢慢等。', 'Không sao, chị cứ từ từ đợi.', r=('慢慢等？！我還要慢慢等？！', 'Từ từ đợi?! Tôi còn phải từ từ đợi nữa á?!'), why='慢慢 + động từ là mời ai cứ thong thả (慢慢吃). Với người đang đợi lâu thì thành trêu tức.', rel=-1)],
    nat=('不好意思讓您久等，馬上好！', '馬上好 (xong ngay) là câu cửa miệng ở quán đồ uống.')),
  q5=T('ke', TRUA, '算了算了，我開會已經遲到了！可以退錢嗎？', 'Thôi thôi, tôi muộn họp rồi! Trả lại tiền được không?', 'Giữ khách hay trả tiền?', [
-   O('ok', '可以，錢退給您。這杯算我們請您的，已經好了。', 'Được ạ, em gửi lại tiền. Ly này quán mời chị, làm xong rồi ạ.', 'q6', r=('……好啦，你們態度真好。我下次再來。', '…Thôi được, thái độ của các bạn tốt thật. Lần sau tôi lại tới.'), rel=3, set='khach'),
+   O('ok', '可以，錢退給您。這杯算我們請您的，已經好了。', 'Được ạ, em gửi lại tiền. Cốc này quán mời chị, làm xong rồi ạ.', 'q6', r=('……好啦，你們態度真好。我下次再來。', '…Thôi được, thái độ của các bạn tốt thật. Lần sau tôi lại tới.'), rel=3, set='khach'),
    O('ok', '可以，請稍等，我現在幫您退。', 'Được ạ, chị chờ chút, em trả lại ngay.', 'q6', r=('好，謝了。', 'Được, cảm ơn.')),
    O('bad', '不行，已經收錢了。', 'Không được, đã thu tiền rồi.', r=('什麼？叫你們老闆出來！', 'Cái gì? Gọi ông chủ ra đây!'), why='Lỗi do quán làm chậm mà từ chối thẳng thì khách càng giận. 退錢 là trả lại tiền.', rel=-2)],
    nat=('可以喔，這杯也請您喝，真的不好意思。', '請您喝 = mời anh chị uống, quán trả.')),
@@ -119,23 +119,23 @@ CH['hai2'] = dict(start='q1', nodes=dict(
  q10=T('qing', 'Tin nhắn', '欸欸，聽說陳先生又來了？我朋友阿寶在他們公司上班耶！', 'Này này, nghe nói ông Trần lại tới à? Bạn mình là A Bảo làm ở công ty đó đấy!', 'Tận dụng tin này.', [
    O('ok', '真的？你可以幫我們約他出來聊聊嗎？', 'Thật à? Bạn hẹn cậu ấy ra nói chuyện giúp bọn mình được không?', 'q11', r=('可以啊！他人超好的！', 'Được chứ! Cậu ấy siêu tốt luôn!')),
    O('ok', '他知道這家店的事嗎？', 'Cậu ấy có biết chuyện quán này không?', 'q11', r=('知道啊！他前幾天還來過耶。', 'Biết chứ! Mấy hôm trước cậu ấy còn ghé mà.')),
-   O('bad', '阿寶多少錢？', 'A Bảo bao nhiêu tiền?', r=('哈哈哈，他是人，不是東西啦！', 'Ha ha ha, cậu ấy là người, có phải đồ vật đâu!'), why='阿 + tên là cách gọi thân mật tên người: 阿寶, 阿海.')],
+   O('bad', '阿寶多少錢？', 'A Bảo bao nhiêu tiền?', r=('哈哈哈，他是人，不是東西啦！', 'Ha ha ha, cậu ấy là người, có phải đồ vật đâu!'), why='阿 + tên là cách gọi thân mật tên người: A Bảo, A Hải.')],
    nat=('真假？可以幫我們約他嗎？', '真假？(thật hay đùa?) là tiếng lóng người trẻ Đài Loan rất hay nhắn.')),
  q11=T('zhou', TOI, '快十點了。今天，辛苦了。第一步，你覺得要做什麼？', 'Gần mười giờ rồi. Hôm nay, vất vả rồi. Bước đầu tiên, cháu nghĩ nên làm gì?', 'Quyết định của bạn.', [
    O('ok', '我來寫一封信給客人，貼在門口。', 'Để cháu viết một lá thư cho khách, dán ở cửa.', 'eG', rel=3),
    O('ok', '先跟房東談談看，了解他的想法。', 'Nói chuyện thử với chủ nhà trước, tìm hiểu ý ông ấy.', 'eH', rel=2),
    O('off', '第一步是回家睡覺。', 'Bước đầu tiên là về nhà ngủ ạ.', r=('……也對。睡覺以前，再想一想。', '…Cũng đúng. Trước khi ngủ, nghĩ thêm chút đi.'), why='Đùa thì được, nhưng ông chủ đang hỏi thật. Trả lời bằng 先…… (trước hết…) để nêu một việc cụ thể.')],
    nat=('我寫封信貼在門口好了。', '好了 ở cuối câu là chốt một đề nghị.')),
- eG=E('zhou', TOI, '「請留下我們的咖啡館」……嗯。寫得好。', '"Xin hãy giữ lại quán cà phê của chúng tôi"… Ừ. Viết hay.', 'Lá thư trước cửa', 'Sáng hôm sau, dưới lá thư đã có mười hai chữ ký. Chữ ký đầu tiên viết run run: 何.'),
- eH=E('zhou', TOI, '好。明天我打電話給房東。你陪我去。', 'Được. Mai chú gọi cho chủ nhà. Cháu đi cùng chú.', 'Một cuộc gọi khó', 'Ông Chu tìm trong ngăn kéo tờ hợp đồng cũ. Người đứng tên chủ nhà mang một cái tên bạn từng nghe: 林.')))
+ eG=E('zhou', TOI, '「請留下我們的咖啡館」……嗯。寫得好。', '"Xin hãy giữ lại quán cà phê của chúng tôi"… Ừ. Viết hay.', 'Lá thư trước cửa', 'Sáng hôm sau, dưới lá thư đã có mười hai chữ ký. Chữ ký đầu tiên viết run run: 何 (Hà).'),
+ eH=E('zhou', TOI, '好。明天我打電話給房東。你陪我去。', 'Được. Mai chú gọi cho chủ nhà. Cháu đi cùng chú.', 'Một cuộc gọi khó', 'Ông Chu tìm trong ngăn kéo tờ hợp đồng cũ. Người đứng tên chủ nhà mang một họ bạn từng nghe: 林 (Lâm).')))
 
 VP, SMS = 'Công ty Thần Quang', 'Tin nhắn'
 CH['bao'] = dict(start='b1', nodes=dict(
- b1=T('jie', VP, '嘿，你就是新來的阿寶吧？我是小傑，坐你隔壁，以後請多多照顧啦！', 'Hê, cậu là A Bảo mới vào hả? Mình là Tiểu Kiệt, ngồi cạnh cậu, sau này nhờ cậu chiếu cố nha!', 'Chào đồng nghiệp mới.', [
+ b1=T('jie', VP, '嘿，你就是新來的阿寶吧？我是小傑，坐你隔壁，以後請多多照顧啦！', 'Hê, cậu là A Bảo mới vào hả? Mình là Tiểu Kiệt, ngồi cạnh cậu, sau này nhờ cậu chiếu cố nhé!', 'Chào đồng nghiệp mới.', [
    O('ok', '你好，我是阿寶，請多多指教！', 'Chào cậu, mình là A Bảo, mong cậu chỉ giúp nhiều!', 'b2', r=('安啦安啦，有問題就問我！', 'Yên tâm, yên tâm, có gì cứ hỏi mình!')),
-   O('off', '對，你要教我。', 'Đúng, cậu phải dạy mình.', r=('哈哈，好啊，不過先讓我喝杯咖啡，不然我會睡著。', 'Ha ha, được thôi, nhưng để mình uống ly cà phê đã, không thì ngủ gật mất.'), why='你要教我 nghe như ra lệnh. Câu quen thuộc khi mới vào làm là 請多多指教.'),
+   O('off', '對，你要教我。', 'Đúng, cậu phải dạy mình.', r=('哈哈，好啊，不過先讓我喝杯咖啡，不然我會睡著。', 'Ha ha, được thôi, nhưng để mình uống cốc cà phê đã, không thì ngủ gật mất.'), why='你要教我 nghe như ra lệnh. Câu quen thuộc khi mới vào làm là 請多多指教.'),
    O('bad', '隔壁是誰？', 'Bên cạnh là ai?', r=('拜託，隔壁就是我啊！', 'Trời ạ, bên cạnh chính là mình đây!'), why='坐你隔壁 = ngồi ngay cạnh cậu. 隔壁 là bên cạnh, sát vách.')],
-   nar='Bạn là 阿寶, hôm nay bắt đầu đi làm ở một công ty xây dựng tại Đài Bắc.', nat=('你好你好，我是阿寶，再麻煩你了！', '再麻煩你了 là câu nhờ cậy trước, rất thường nghe ở công sở.')),
+   nar='Bạn là A Bảo (阿寶), hôm nay bắt đầu đi làm ở một công ty xây dựng tại Đài Bắc.', nat=('你好你好，我是阿寶，再麻煩你了！', '再麻煩你了 là câu nhờ cậy trước, rất thường nghe ở công sở.')),
  b2=T('jie', VP, '跟你說個祕密：九點半要開會，只剩十分鐘了，陳經理最討厭人家遲到！', 'Nói cậu nghe một bí mật: chín rưỡi họp, còn có mười phút thôi, trưởng phòng Trần ghét nhất ai đến muộn!', 'Chuẩn bị cho cuộc họp.', [
    O('ok', '謝謝提醒！會議室在幾樓？', 'Cảm ơn cậu nhắc! Phòng họp ở tầng mấy?', 'b3', r=('五樓！跟我走，不會迷路啦。', 'Tầng năm! Đi theo mình, không lạc đâu.')),
    O('ok', '我需要準備什麼嗎？', 'Mình có cần chuẩn bị gì không?', 'b3', r=('帶筆電就好。第一次嘛，先聽就對了。', 'Mang laptop là được. Lần đầu mà, cứ nghe là chuẩn rồi.')),
@@ -152,7 +152,7 @@ CH['bao'] = dict(start='b1', nodes=dict(
    O('bad', '好，我星期五開始寫。', 'Vâng, thứ Sáu tôi bắt đầu viết.', r=('我說的是，星期五以前必須交。', 'Ý tôi là, bắt buộc phải nộp trước thứ Sáu.'), why='星期五以前 = trước thứ Sáu, tức là hạn chót chứ không phải ngày bắt đầu.', rel=-1)],
    nat=('沒問題，星期四下班前給您。', '下班前 ngắn gọn hơn 下班以前.')),
  b5=T('jie', SMS, '救命，還有二十分鐘才中午，我快餓死了！要一起訂便當嗎？排骨還是雞腿？', 'Cứu với, còn hai mươi phút nữa mới đến trưa mà mình sắp chết đói rồi! Đặt cơm hộp chung không? Sườn hay đùi gà?', 'Đặt cơm trưa.', [
-   O('ok', '我要雞腿的，多少錢？', 'Mình lấy đùi gà, bao nhiêu tiền?', 'b6', r=('一百二，我先幫你付。別跑喔！', 'Một trăm hai, mình trả giúp trước. Đừng có chạy nha!')),
+   O('ok', '我要雞腿的，多少錢？', 'Mình lấy đùi gà, bao nhiêu tiền?', 'b6', r=('一百二，我先幫你付。別跑喔！', 'Một trăm hai, mình trả giúp trước. Đừng có chạy nhé!')),
    O('ok', '有素食的嗎？我吃素。', 'Có đồ chay không? Mình ăn chay.', 'b6', r=('安啦，有素的，我幫你訂！', 'Yên tâm, có đồ chay, mình đặt cho cậu!')),
    O('bad', '我要還是。', 'Mình lấy "hay là".', r=('拜託，「還是」不能吃啦！', 'Trời ạ, "hay là" có ăn được đâu!'), why='A 還是 B: phải chọn A hoặc B.')],
    nat=('雞腿好了，等等給你錢。', '好了 = "chọn cái này đi". 等等 = lát nữa.')),

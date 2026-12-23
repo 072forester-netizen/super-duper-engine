@@ -361,7 +361,7 @@
 1 阿姨你好。我的媽媽掉了。她很大，穿黃色的衣服，會唱歌。那個白白的機器說我「編號錯誤」。可是媽媽，沒有編號啊。 | Chào cô ạ. Mẹ cháu bị rơi mất rồi. Mẹ to lắm, mặc áo màu vàng, biết hát. Cái máy trắng trắng kia bảo cháu "mã số không đúng". Nhưng mẹ làm gì có mã số ạ.
 - 你做得很好，來對地方了。除了衣服以外，媽媽還有什麼特徵？ | Cháu giỏi lắm, tới đúng chỗ rồi. Ngoài quần áo ra, mẹ còn đặc điểm gì nữa? | 特徵是什麼？……她笑的時候，這裡有一個洞！（她指著自己的臉） | Đặc điểm là gì ạ? …Lúc mẹ cười, chỗ này có một cái lỗ! (Cô bé chỉ vào má mình)
 - 好，我幫你登記。媽媽，一位，黃色的。你叫什麼名字？ | Được, cô ghi vào sổ cho cháu. Mẹ, một người, màu vàng. Cháu tên gì? | 我叫朵朵，五歲。你要寫漂亮一點喔，媽媽喜歡漂亮的字。 | Cháu tên Đóa Đóa, năm tuổi. Cô viết đẹp vào nhé, mẹ thích chữ đẹp.
-- 小妹妹，這裡只有東西，沒有媽媽，你去樓上問別人好嗎？ | Bé ơi, ở đây chỉ có đồ, không có mẹ, cháu lên lầu hỏi người khác nhé? | 可是門口寫「掉了的都來這裡」。（她的嘴巴開始往下彎） | Nhưng ngoài cửa ghi "cái gì bị rơi đều tới đây" mà. (Miệng cô bé bắt đầu mếu) | Không để trẻ lạc đi một mình.
+- 小妹妹，這裡只有東西，沒有媽媽，你去樓上問別人好嗎？ | Bé ơi, ở đây chỉ có đồ, không có mẹ, cháu lên tầng hỏi người khác nhé? | 可是門口寫「掉了的都來這裡」。（她的嘴巴開始往下彎） | Nhưng ngoài cửa ghi "cái gì bị rơi đều tới đây" mà. (Miệng cô bé bắt đầu mếu) | Không để trẻ lạc đi một mình.
 2 阿姨，我找不到媽媽。 | Cô ơi, cháu không tìm thấy mẹ.
 - 不要怕，我幫你找。 | Đừng sợ, cô tìm giúp cháu. | 真的嗎？打勾勾！ | Thật ạ? Ngoéo tay!
 - 你叫什麼名字？幾歲？ | Cháu tên gì? Mấy tuổi? | 朵朵，五歲！ | Đóa Đóa, năm tuổi ạ!

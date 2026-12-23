@@ -97,7 +97,7 @@
 ^ 6 7:10
 1 四分鐘。值班醫師跟每個人都講了一遍，他從來不誇人的。喝吧，熱的。……你現在，還好嗎？不准說「沒事」。 | Bốn phút. Bác sĩ trực đi kể với từng người một, ông ấy có khen ai bao giờ. Uống đi, còn nóng. …Giờ em ổn không? Cấm nói "không sao".
 2 你做得很好。先喝豆漿，再回家睡覺。 | Em làm tốt lắm. Uống sữa đậu nành đã rồi về nhà ngủ.
-3 我當年那個人，也姓陳。昨天晚上你推那位陳阿姨進去的時候，我在樓上看著監視器，站起來了。我十二年沒有站起來過了。 | Người năm đó của chị cũng họ Trần. Đêm qua lúc em đẩy bà Trần vào, chị ở trên lầu nhìn màn hình giám sát, chị đứng bật dậy. Mười hai năm rồi chị chưa đứng dậy như thế.
+3 我當年那個人，也姓陳。昨天晚上你推那位陳阿姨進去的時候，我在樓上看著監視器，站起來了。我十二年沒有站起來過了。 | Người năm đó của chị cũng họ Trần. Đêm qua lúc em đẩy bà Trần vào, chị ở trên tầng nhìn màn hình giám sát, chị đứng bật dậy. Mười hai năm rồi chị chưa đứng dậy như thế.
 
 @ytaB dashu | Quầy phân loại, năm giờ sáng | Mỗi nửa tiếng | Ông mặt đỏ đã khâu xong bốn mũi. Ông không về. Ông ngồi trên đúng cái ghế mình sợ, bên cạnh một cậu thanh niên đang run, và nói chuyện với cậu.
 ^ 6 5:00
@@ -204,7 +204,7 @@
 2 早安。風停了。你的麵很好吃。 | Chào buổi sáng. Gió ngừng rồi. Mì của ngươi ngon lắm.
 3 有件事，本不該說：找這把劍的，不只我們三個。昨夜風中，我聽見了馬蹄聲，至少三十騎。他們，不會放下刀吃麵的。 | Có một chuyện vốn không nên nói: người tìm thanh kiếm này không chỉ có ba bọn ta. Đêm qua trong gió ta nghe thấy tiếng vó ngựa, ít nhất ba mươi kỵ. Bọn họ sẽ không bỏ đao xuống ăn mì đâu.
 
-@kiaB laozhang2 | Nhà bếp, rạng sáng | Câu nói của cha | Ông đầu bếp mù nhóm lại lò. Ông đếm: ba đôi chân ngủ yên trên lầu. Rồi ông nói cho bạn nghe câu mà cha bạn để lại.
+@kiaB laozhang2 | Nhà bếp, rạng sáng | Câu nói của cha | Ông đầu bếp mù nhóm lại lò. Ông đếm: ba đôi chân ngủ yên trên tầng. Rồi ông nói cho bạn nghe câu mà cha bạn để lại.
 ^ 2 5:00
 1 你爹說：「劍不在店裡，劍就是這間店。」我想了二十年，沒想明白。小姐，也許你會明白。 | Cha cô nói: "Kiếm không ở trong quán, kiếm chính là cái quán này." Lão nghĩ hai mươi năm vẫn không hiểu. Tiểu thư, có lẽ cô sẽ hiểu.
 2 他們都睡了。你也去睡吧。 | Họ ngủ cả rồi. Cô cũng đi ngủ đi.

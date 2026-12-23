@@ -13,7 +13,7 @@
 ! 離 A 很遠 | cách A rất xa | 離這裡很遠 | cách đây rất xa
 
 @voa1 chelao | Tiệm xe đạp, Đài Bắc | Mang chiếc xe cũ đi sửa. | ok>voa2+1 ok>voa2 bad
-~ Sáu giờ rưỡi sáng. Bạn là 阿誠. Ông nội mất mùa xuân năm nay, để lại một chiếc xe đạp màu xanh lá đậm, nặng như một cái tủ. Bạn muốn đạp nó đi hết một vòng Đài Loan.
+~ Sáu giờ rưỡi sáng. Bạn là A Thành (阿誠). Ông nội mất mùa xuân năm nay, để lại một chiếc xe đạp màu xanh lá đậm, nặng như một cái tủ. Bạn muốn đạp nó đi hết một vòng Đài Loan.
 ^ 6 6:30
 * 我要去環島。 | 環島 là đi trọn một vòng quanh đảo Đài Loan, giấc mơ của nhiều người trẻ ở đây.
 1 早安！哇，這台腳踏車比我還老！你要去哪裡？ | Chào buổi sáng! Chà, chiếc xe đạp này còn già hơn cả tôi! Cậu định đi đâu?
@@ -90,7 +90,7 @@
 - 往前走，不遠。你累嗎？ | Đi thẳng, không xa. Bạn mệt không? | 很累，可是我很高興！ | Mệt lắm, nhưng mình vui!
 - 新竹是一個很好的朋友。 | Tân Trúc là một người bạn rất tốt. | 朋友？新竹是一個地方！ | Bạn? Tân Trúc là một địa danh mà! | 在哪裡 là hỏi vị trí.
 3 你也是一個人嗎？我媽媽說我一定三天就會放棄。說真的，我自己也這麼覺得。你為什麼想環島？ | Bạn cũng đi một mình à? Mẹ mình bảo chắc chắn ba ngày là mình bỏ cuộc. Nói thật mình cũng nghĩ thế. Sao bạn muốn đi vòng đảo?
-- 我要幫爺爺送一張明信片，晚了五十年。 | Mình đi giao một tấm bưu thiếp giúp ông, trễ năm mươi năm rồi. | 五十年？！我可以跟你去嗎？我想知道最後怎麼了！ | Năm mươi năm?! Mình đi cùng bạn được không? Mình muốn biết cuối cùng thế nào!
+- 我要幫爺爺送一張明信片，晚了五十年。 | Mình đi giao một tấm bưu thiếp giúp ông, muộn năm mươi năm rồi. | 五十年？！我可以跟你去嗎？我想知道最後怎麼了！ | Năm mươi năm?! Mình đi cùng bạn được không? Mình muốn biết cuối cùng thế nào!
 - 三天以後，我們再問你要不要放棄，好不好？ | Ba ngày nữa mình hỏi lại xem bạn có muốn bỏ cuộc không, được không? | 「我們」？……好！那這三天，我不准自己哭。 | "Mình"? …Được! Vậy ba ngày này mình cấm mình khóc.
 - 你媽媽說得對，三天真的太長了，快回家吧。 | Mẹ bạn nói đúng đấy, ba ngày dài lắm, mau về nhà đi. | ……你怎麼跟我媽媽一樣。我偏不回去！ | …Sao bạn giống mẹ mình thế. Mình cứ không về đấy! | Bạn ấy cần một lời động viên hoặc một lý do để đi tiếp.
 
@@ -119,7 +119,7 @@
 ! 一點也不 + tính từ | chẳng… chút nào | 一點也不兇 | chẳng dữ chút nào
 
 @cua1 shoushou | Trung tâm cứu hộ động vật | Muốn nhận nuôi một con chó. | ok>cua2 ok>cua2+1 bad
-~ Chiều Chủ nhật. Bạn là 小悅, sống một mình ở Đài Bắc được hai năm. Hôm qua bạn nhận ra cả ngày chưa nói với ai câu nào. Sáng nay bạn tới đây.
+~ Chiều Chủ nhật. Bạn là Tiểu Duyệt (小悅), sống một mình ở Đài Bắc được hai năm. Hôm qua bạn nhận ra cả ngày chưa nói với ai câu nào. Sáng nay bạn tới đây.
 ^ 7 14:00
 * 我想領養一隻狗。 | 隻 là lượng từ của con vật: 一隻狗, 兩隻貓.
 1 歡迎！今天有二十三隻狗在等新家。你想領養大狗還是小狗？ | Chào mừng bạn! Hôm nay có hai mươi ba con chó đang đợi nhà mới. Bạn muốn nhận nuôi chó lớn hay chó nhỏ?
@@ -224,12 +224,12 @@
 ! 會…嗎 | biết làm… không | 你會說中文嗎 | bạn biết nói tiếng Trung không
 
 @lda1 yelao | Phòng học 203, bảy giờ tối | Bạn tới muộn năm phút. | ok>lda2+1 ok>lda2 bad
-~ Tối thứ Hai. Bạn là 阿力, ban ngày làm ở nhà máy linh kiện, tay còn mùi dầu. Phòng học có sáu cái bàn, năm người, và một cô giáo tóc trắng đang viết chữ 早 lên bảng dù trời đã tối.
+~ Tối thứ Hai. Bạn là A Lực (阿力), ban ngày làm ở nhà máy linh kiện, tay còn mùi dầu. Phòng học có sáu cái bàn, năm người, và một cô giáo tóc trắng đang viết chữ 早 lên bảng dù trời đã tối.
 ^ 1 19:05
 * 對不起，我遲到了。 | Tới muộn thì nói câu này trước, lý do nói sau.
 1 晚安，請進！你是新同學嗎？你是怎麼來的？外面雨很大吧？ | Chào buổi tối, mời vào! Em là bạn học mới à? Em tới bằng gì? Ngoài kia mưa to lắm phải không?
 - 對不起，我遲到了。我是騎車來的。 | Em xin lỗi, em tới muộn. Em đi xe máy tới. | 沒關係。下雨天慢慢騎，遲到比受傷好。請坐。 | Không sao. Trời mưa đi chậm thôi, tới muộn còn hơn bị thương. Mời ngồi.
-- 是的，老師好。我是走路來的，我叫阿力。 | Vâng, chào cô ạ. Em đi bộ tới, em tên A Lực. | 阿力，有力氣的「力」，對不對？好名字。 | A Lực, chữ 力 trong "sức lực" đúng không? Tên hay.
+- 是的，老師好。我是走路來的，我叫阿力。 | Vâng, chào cô ạ. Em đi bộ tới, em tên A Lực. | 阿力，有力氣的「力」，對不對？好名字。 | A Lực, chữ "lực" (力) trong "sức lực" đúng không? Tên hay.
 - 我是昨天來的，從我的媽媽那裡來的。 | Em tới hôm qua, từ chỗ mẹ em tới. | 哈哈，大家都是從媽媽那裡來的！我是問，今天騎車還是走路？ | Ha ha, ai mà chẳng từ chỗ mẹ mà ra! Cô hỏi là hôm nay đi xe hay đi bộ? | 怎麼來的 là hỏi tới bằng cách nào: 騎車, 走路, 坐車.
 2 你好！你是新同學嗎？ | Chào em! Em là bạn học mới à?
 - 是，老師好！我叫阿力。 | Vâng, chào cô ạ! Em tên A Lực. | 阿力，你好！請坐。 | Chào A Lực! Mời ngồi.
@@ -311,7 +311,7 @@
 2 早安！你叫什麼名字？我是老吳！ | Chào buổi sáng! Cậu tên gì? Tôi là lão Ngô!
 3 三句？你已經說了五句了。跟你們老師說，作業太少。……對了，你下班以後，要不要一起看球？ | Ba câu? Cậu nói năm câu rồi. Bảo cô giáo cậu là bài tập ít quá. …À, tan ca có muốn xem bóng cùng không?
 
-@ldaB tianzhong | Trạm xe buýt, chín giờ rưỡi | Một câu mỗi trạm | Hai người chung một chuyến xe về. Tanaka mở sổ, viết cho bạn chữ 力 thật to. Cứ qua một trạm, bác lại hỏi một câu, và bạn trả lời. Tới trạm thứ bảy, cả hai quên xuống xe.
+@ldaB tianzhong | Trạm xe buýt, chín giờ rưỡi | Một câu mỗi trạm | Hai người chung một chuyến xe về. Tanaka mở sổ, viết cho bạn chữ 力 (lực) thật to. Cứ qua một trạm, bác lại hỏi một câu, và bạn trả lời. Tới trạm thứ bảy, cả hai quên xuống xe.
 ^ 1 21:30
 1 啊！我們坐過站了！……沒關係，這樣可以多練習三站！ | A! Mình đi quá trạm rồi! …Không sao, thế là được luyện thêm ba trạm!
 2 晚安，阿力！下個禮拜見！ | Chào nhé A Lực! Tuần sau gặp lại!

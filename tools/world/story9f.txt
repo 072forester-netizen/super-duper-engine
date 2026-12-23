@@ -103,7 +103,7 @@
 ^ 6 9:00
 1 這盒名片送你。以前我的名片上沒有名字，因為我怕別人找到我。你的，一定要有名字，因為有人會需要找到你。 | Hộp danh thiếp này tặng cô. Trước đây danh thiếp của tôi không có tên vì tôi sợ người ta tìm ra tôi. Của cô thì nhất định phải có tên, vì sẽ có người cần tìm được cô.
 2 這是你的新名片！上面有一隻兔子！ | Đây là danh thiếp mới của cô! Trên đó có một con thỏ!
-3 對了，樓下有一位客人，說他的影子不見了。我聽了很久，沒聽懂。我想，這個案子，只有你能接。 | À, dưới lầu có một vị khách, bảo cái bóng của ông ấy bị mất. Tôi nghe mãi không hiểu. Tôi nghĩ vụ này chỉ có cô nhận được thôi.
+3 對了，樓下有一位客人，說他的影子不見了。我聽了很久，沒聽懂。我想，這個案子，只有你能接。 | À, dưới tầng có một vị khách, bảo cái bóng của ông ấy bị mất. Tôi nghe mãi không hiểu. Tôi nghĩ vụ này chỉ có cô nhận được thôi.
 
 # ================ Xuyên không 5
 % xuyen5 tt | Câu cuối cùng trên sân khấu | B1–B2 | 0
@@ -195,7 +195,7 @@
 - 哪個人？警察嗎？ | Người nào ạ? Cảnh sát á? | 警察是我爸爸啦！ | Cảnh sát là bố bà! | Bà đang hỏi điều quan trọng nhất.
 3 我這輩子一直覺得，有人從很遠的地方來看過我，所以我不能隨便過日子。你不用告訴我是真的還是假的。我只想說，謝謝他來。 | Cả đời bà luôn thấy có người từ nơi rất xa tới thăm bà, nên bà không được sống qua loa. Cháu không cần nói là thật hay giả. Bà chỉ muốn nói, cảm ơn người ấy đã tới.
 - 我想，他也想謝謝您。因為您唱歌，他才找到路回家。 | Cháu nghĩ người ấy cũng muốn cảm ơn bà. Nhờ bà hát mà người ấy tìm được đường về nhà. | 回家了。……那就好。走吧，外婆煮麵給你吃。 | Về nhà rồi. …Thế thì tốt. Đi thôi, bà nấu mì cho cháu ăn.
-- 那以後換我去看您。不用搭車，走路五分鐘就到。 | Vậy từ nay đến lượt cháu tới thăm bà. Không cần bắt xe, đi bộ năm phút là tới. | 五分鐘！那你每天都要來，不准遲到四十六年！ | Năm phút! Vậy ngày nào cháu cũng phải tới, không được trễ bốn mươi sáu năm nữa!
+- 那以後換我去看您。不用搭車，走路五分鐘就到。 | Vậy từ nay đến lượt cháu tới thăm bà. Không cần bắt xe, đi bộ năm phút là tới. | 五分鐘！那你每天都要來，不准遲到四十六年！ | Năm phút! Vậy ngày nào cháu cũng phải tới, không được muộn bốn mươi sáu năm nữa!
 - 那只是您的想像而已，不過能讓您開心也很不錯。 | Đó chỉ là bà tưởng tượng thôi, nhưng làm bà vui thì cũng tốt. | ……想像啊。那，也是很長、很長的想像了。 | …Tưởng tượng à. Vậy cũng là một sự tưởng tượng rất dài, rất dài. | Đừng biến lời cảm ơn cả đời của bà thành ảo giác.
 
 @ttA waipo | Bếp nhà bà ngoại, buổi tối | Mỗi người một quả | Giải đặc biệt: một cái phích nước. Bà đặt nó trên kệ, cạnh cái cũ. Mười một giờ tám phút, xa xa có tiếng còi tàu. Bà ngẩng lên nghe, rồi tiếp tục bóc đậu.
@@ -222,8 +222,8 @@
 ! 是否 | có hay không, liệu có | 你是否想過 | cậu đã từng nghĩ chưa
 ! 隨著 | cùng với, theo | 隨著店越來越忙 | theo đà quán ngày càng bận
 
-@tu1 aman | Quán "Tiệm giày", trước ngày tròn một năm | 阿滿 có chuyện muốn nói. | ok>tu2+1 ok>tu3 bad
-~ Trên tủ lạnh giờ dán kín giấy: bảng lương sáu người, lịch rửa máy đá, bài văn điểm chín mươi hai. 阿滿 gỡ xuống tờ đầu tiên, tờ "ba tháng sau".
+@tu1 aman | Quán "Tiệm giày", trước ngày tròn một năm | A Mãn có chuyện muốn nói. | ok>tu2+1 ok>tu3 bad
+~ Trên tủ lạnh giờ dán kín giấy: bảng lương sáu người, lịch rửa máy đá, bài văn điểm chín mươi hai. A Mãn gỡ xuống tờ đầu tiên, tờ "ba tháng sau".
 ^ 4 21:30
 1 明天就一週年了！我們沒有剩下兩萬塊，我們剩下一家店！……可是我有一件事要說。你先坐下。不對，你站著好了，我比較緊張。 | Mai là tròn một năm rồi! Mình không còn lại hai mươi nghìn, mình còn lại một cái quán! …Nhưng tớ có chuyện muốn nói. Cậu ngồi xuống đi. Không, cậu cứ đứng đi, tớ hồi hộp hơn.
 - 我站著。你慢慢說，不管是什麼，我都先聽完。 | Tớ đứng đây. Cậu từ từ nói, chuyện gì tớ cũng nghe hết đã. | 你每次都這樣，害我準備好的眼淚都沒有用了。 | Lần nào cậu cũng thế, hại nước mắt tớ chuẩn bị sẵn chẳng dùng được.
@@ -287,7 +287,7 @@
 - 您說的這些，可以寫在招牌上，客人一定會很感動。 | Mấy lời bác nói viết lên biển hiệu được đấy, khách chắc cảm động lắm. | 這是說給你聽的，不是說給招牌聽的。 | Cái này nói cho cậu nghe, không phải nói cho biển hiệu nghe. | Lời riêng tư của ông không phải để quảng cáo.
 
 @tu5 aman | Quán "Tiệm giày", tối tròn một năm | Một lời đề nghị mở mười chi nhánh. | ok>tuA+2 ok>tuB+1 bad
-~ Quán chật kín. Mười hai cô khiêu vũ, mười một học sinh, một bà mẹ rửa cốc, một nhân viên Sở Y tế đang nghỉ phép. 阿滿 kéo bạn vào bếp, tay cầm một bức thư.
+~ Quán chật kín. Mười hai cô khiêu vũ, mười một học sinh, một bà mẹ rửa cốc, một nhân viên Sở Y tế đang nghỉ phép. A Mãn kéo bạn vào bếp, tay cầm một bức thư.
 ^ 6 19:00
 * 我們慢慢來，一家店，一把椅子。 | Mình cứ từ từ, một cái quán, một cái ghế.
 1 你看這封信！有人要投資我們，一年開十家分店！十家！我手在抖，可是我不知道是高興還是害怕。你呢？你想開嗎？ | Cậu xem thư này! Có người muốn đầu tư cho mình, một năm mở mười chi nhánh! Mười! Tay tớ đang run mà không biết là vui hay sợ. Còn cậu? Cậu có muốn mở không?
@@ -303,7 +303,7 @@
 - 我寫：「有一杯茶，喝了會讓人笑。」那是你要做的。 | Tớ viết: "Có một cốc trà, uống vào là người ta cười." Cái đó là việc của cậu. | 你還記得！……好，那我寫：「有人每天來喝。」 | Cậu vẫn nhớ! …Được, vậy tớ viết: "Có người ngày nào cũng tới uống."
 - 我寫：「賺一千萬。」這樣明年才知道有沒有成功。 | Tớ viết: "Kiếm mười triệu." Thế sang năm mới biết có thành công không. | 好啊。……可是一年前，我們好像不是為了這個開始的。 | Được. …Nhưng một năm trước hình như mình đâu có bắt đầu vì cái này. | Tờ giấy trên tủ lạnh ghi điều hai người thật sự muốn giữ.
 
-@tuA aman | Quán "Tiệm giày", nửa đêm | Cốc trà khiến người ta bật cười | 阿滿 pha tới lần thứ bốn mươi mốt. Dưới đáy cốc có một chữ viết bằng bút lông, uống hết mới đọc được: "Đợi một chút, đừng đi vội."
+@tuA aman | Quán "Tiệm giày", nửa đêm | Cốc trà khiến người ta bật cười | A Mãn pha tới lần thứ bốn mươi mốt. Dưới đáy cốc có một chữ viết bằng bút lông, uống hết mới đọc được: "Đợi một chút, đừng đi vội."
 ^ 6 23:50
 1 你笑了！你笑了對不對！我看到了！四十一次！……名字我想好了，叫「不用趕」。一杯六十五塊，椅子免費。 | Cậu cười rồi! Cậu cười rồi đúng không! Tớ thấy rồi! Bốn mươi mốt lần! …Tên tớ nghĩ xong rồi, gọi là "Không phải vội". Sáu mươi lăm đồng một cốc, ghế miễn phí.
 2 一週年快樂！明年也要一起喔！ | Chúc mừng tròn một năm! Sang năm cũng phải cùng nhau nhé!

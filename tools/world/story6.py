@@ -50,12 +50,12 @@ CH['hai5'] = dict(start='yb1', nodes=dict(
    nar='Sáng thứ Ba, quán chưa mở cửa. Tiểu Tình nhìn chằm chằm vào điện thoại.'),
  yb2=T('qing', QUAN, '她說：「拿鐵是冷的，等了三十分鐘，店員還在聊天。」', 'Chị ấy viết: "Latte thì nguội, đợi ba mươi phút, nhân viên còn mải tán gẫu."', 'Tìm hiểu, đừng đổ lỗi.', [
    OK('她是哪一天來的？我查一下訂單。', 'Chị ấy tới hôm nào? Để mình tra đơn.', 'yb3', ('星期六下午！那天超多人的！', 'Chiều thứ Bảy! Hôm đó đông kinh khủng!')),
-   OK('是我的錯，那杯拿鐵我忘了馬上送。', 'Lỗi của mình, ly latte đó mình quên mang ra ngay.', 'yb3', ('不要這樣說啦，那天我們都忙瘋了。', 'Đừng nói vậy mà, hôm đó bọn mình đều bận phát điên.'), rel=2),
+   OK('是我的錯，那杯拿鐵我忘了馬上送。', 'Lỗi của mình, cốc latte đó mình quên mang ra ngay.', 'yb3', ('不要這樣說啦，那天我們都忙瘋了。', 'Đừng nói vậy mà, hôm đó bọn mình đều bận phát điên.'), rel=2),
    OFF('她一定在說謊。', 'Chắc chắn chị ấy nói dối.', ('可是……那天真的很慢耶。', 'Nhưng mà… hôm đó chậm thật mà.'), 'Chưa kiểm tra mà bảo khách nói dối thì không giải quyết được gì. Hãy tra lại: 我查一下訂單.')],
    nat=('是我沒注意到，不好意思。', '沒注意到: không để ý thấy. Nhận lỗi nhẹ nhàng mà rõ.', 1)),
  yb3=T('zhou', QUAN, '看到了。你想怎麼回？', 'Chú thấy rồi. Cháu định trả lời thế nào?', 'Đề nghị cách trả lời.', [
    OK('先道歉，再告訴她我們怎麼改。', 'Xin lỗi trước, rồi nói cho chị ấy biết mình sửa thế nào.', 'yb4', ('嗯。寫。', 'Ừm. Viết đi.')),
-   OK('我想請她再來一次，重新做一杯給她。', 'Cháu muốn mời chị ấy tới lần nữa, làm lại một ly cho chị ấy.', 'yb4', ('嗯。算我的。', 'Ừm. Tính cho chú.'), rel=2),
+   OK('我想請她再來一次，重新做一杯給她。', 'Cháu muốn mời chị ấy tới lần nữa, làm lại một cốc cho chị ấy.', 'yb4', ('嗯。算我的。', 'Ừm. Tính cho chú.'), rel=2),
    BAD('把她的留言刪掉就好了。', 'Xóa bình luận của chị ấy đi là xong.', ('刪不掉。也不該刪。', 'Không xóa được. Cũng không nên xóa.'), 'Quán không tự xóa được đánh giá của khách, và giấu lời chê thì càng mất lòng tin.')]),
  yb4=T('zhou', QUAN, '念。', 'Đọc đi.', 'Viết lời phản hồi cho khách.', [
    OK('「很抱歉讓您久等了，是我們沒有做好。」', '"Rất xin lỗi đã để chị đợi lâu, là chúng tôi chưa làm tốt."', 'yb5', ('可以。貼上去。', 'Được. Đăng lên.')),
@@ -66,9 +66,9 @@ CH['hai5'] = dict(start='yb1', nodes=dict(
    OK('不用，大概五分鐘就好，這邊請。', 'Không ạ, khoảng năm phút là có, mời chị lối này.', 'yb6', ('五分鐘。好，我看時間喔。', 'Năm phút. Được, tôi xem giờ đấy.')),
    OK('不會，我先給您倒杯水，請坐。', 'Không đâu ạ, để tôi rót cho chị cốc nước trước, mời chị ngồi.', 'yb6', ('……謝謝。', '…Cảm ơn.'), rel=2),
    BAD('不知道，您自己看。', 'Không biết, chị tự xem đi.', ('呵，態度也跟上次一樣嘛。', 'Hừ, thái độ cũng y như lần trước nhỉ.'), 'Câu này cụt và bất lịch sự với khách. Hãy cho một khoảng thời gian: 大概五分鐘.')],
-   nar='Ba giờ chiều thứ Sáu. Một chị khách bước vào, nói chữ "也" hơi nhấn giọng.'),
- yb6=T('pan', QUAN, '說真的，上次的拿鐵是冷的。', 'Nói thật nhé, ly latte lần trước nguội ngắt.', 'Bạn đã nhận ra chị ấy là ai.', [
-   OK('真的很抱歉，今天這杯我馬上送來，您摸摸看。', 'Thật sự xin lỗi chị, ly hôm nay tôi mang ra ngay, chị sờ thử xem.', 'yb7', ('嗯，是熱的。……四分鐘。', 'Ừm, nóng đấy. …Bốn phút.')),
+   nar='Ba giờ chiều thứ Sáu. Một chị khách bước vào, nói chữ "也" (cũng) hơi nhấn giọng.'),
+ yb6=T('pan', QUAN, '說真的，上次的拿鐵是冷的。', 'Nói thật nhé, cốc latte lần trước nguội ngắt.', 'Bạn đã nhận ra chị ấy là ai.', [
+   OK('真的很抱歉，今天這杯我馬上送來，您摸摸看。', 'Thật sự xin lỗi chị, cốc hôm nay tôi mang ra ngay, chị sờ thử xem.', 'yb7', ('嗯，是熱的。……四分鐘。', 'Ừm, nóng đấy. …Bốn phút.')),
    OK('您就是上次留言的客人嗎？謝謝您願意再來。', 'Chị là vị khách để lại bình luận lần trước phải không ạ? Cảm ơn chị đã chịu quay lại.', 'yb7', ('被你發現了。你的回覆，我看了三次。', 'Bị cậu phát hiện rồi. Lời phản hồi của cậu, tôi đọc ba lần.'), rel=2),
    BAD('冷的也很好喝啊。', 'Nguội cũng ngon mà.', ('我點的是熱的耶。', 'Tôi gọi nóng cơ mà.'), 'Khách gọi 熱 mà nhận đồ nguội là lỗi của quán. Hãy xin lỗi rồi làm lại.')]),
  yb7=T('pan', QUAN, '我只給一顆星，你們怎麼不生氣？', 'Tôi chỉ cho một sao, sao quán không giận?', 'Trả lời chân thành.', [
@@ -81,14 +81,14 @@ CH['hai5'] = dict(start='yb1', nodes=dict(
    BAD('隨便，都一樣。', 'Tùy chị, món nào cũng như nhau.', ('都一樣？那我為什麼要點？', 'Như nhau cả? Thế tôi gọi làm gì?'), 'Khi được nhờ gợi ý, hãy tả vị: 酸酸甜甜, 配拿鐵剛剛好.')],
    nat=('我個人很喜歡檸檬蛋糕，不會太甜。', '不會太甜: "không ngọt quá", lời khen cao nhất cho món ngọt ở Đài Loan.')),
  ybA=E('pan', SMS, '「五顆星。咖啡是熱的，人也是。」', '"Năm sao. Cà phê nóng, và người cũng vậy."', 'Năm sao', 'Bình luận cũ vẫn còn đó. Chị ấy chỉ viết thêm một dòng ở dưới, và dòng đó được 212 lượt thích.'),
- ybB=E('zhou', QUAN, '看到了。五顆星。……杯子還沒洗。', 'Chú thấy rồi. Năm sao. …Ly còn chưa rửa đấy.', 'Tờ giấy trên tường', 'Hôm sau trên tường có thêm một tờ giấy, nét chữ của ông Chu: "有人說，我們才知道。"')))
+ ybB=E('zhou', QUAN, '看到了。五顆星。……杯子還沒洗。', 'Chú thấy rồi. Năm sao. …Cốc còn chưa rửa đấy.', 'Tờ giấy trên tường', 'Hôm sau trên tường có thêm một tờ giấy, nét chữ của ông Chu: "有人說，我們才知道。" (Có người nói, chúng tôi mới biết.)')))
 
 # ---------------------------------------------------------------- A Bảo: tiệc tất niên
 CH['bao4'] = dict(start='yc1', nodes=dict(
  yc1=T('jie', VP, '救命！尾牙六點開始，你怎麼還在打報告？', 'Cứu với! Tiệc tất niên sáu giờ bắt đầu, sao bạn còn ngồi gõ báo cáo?', 'Trả lời đồng nghiệp.', [
    OK('再五分鐘就好，你等我一下！', 'Năm phút nữa là xong, đợi mình một chút!', 'yc2', ('五分鐘？我的肚子等不了那麼久！', 'Năm phút? Bụng mình không đợi được lâu thế đâu!')),
    OK('尾牙要穿什麼？我第一次參加。', 'Tiệc tất niên phải mặc gì? Mình dự lần đầu.', 'yc2', ('舒服就好，重點是口袋要大，可以裝獎品！', 'Thoải mái là được, quan trọng là túi phải to để đựng giải thưởng!')),
-   BAD('我的牙齒不痛，不用去。', 'Răng mình không đau, không cần đi.', ('不是看牙醫！「尾牙」是年底的大餐啦！', 'Có đi khám răng đâu! "Vĩ nha" là bữa tiệc lớn cuối năm mà!'), '尾牙 là tiệc cuối năm công ty mời nhân viên, không liên quan tới răng.')],
+   BAD('我的牙齒不痛，不用去。', 'Răng mình không đau, không cần đi.', ('不是看牙醫！「尾牙」是年底的大餐啦！', 'Có đi khám răng đâu! "Vĩ nhé" là bữa tiệc lớn cuối năm mà!'), '尾牙 là tiệc cuối năm công ty mời nhân viên, không liên quan tới răng.')],
    nar='Chiều thứ Năm, cả tầng năm đã tắt đèn. Chỉ còn màn hình của bạn.'),
  yc2=T('jie', TIEC, '等等！不要坐那裡！雞頭正對著那個位子！', 'Khoan! Đừng ngồi chỗ đó! Đầu gà đang chỉ thẳng vào ghế ấy!', 'Hỏi về một tục lệ vui.', [
    OK('雞頭對著誰，有什麼意思嗎？', 'Đầu gà chỉ vào ai thì có ý nghĩa gì à?', 'yc3', ('以前的說法是，老闆明年不要那個人了！', 'Người xưa bảo là, sang năm ông chủ không cần người đó nữa!')),
@@ -161,7 +161,7 @@ CH['giao3'] = dict(start='yd1', nodes=dict(
    OK('金額跟日期都對，那我們簽名吧。', 'Số tiền và ngày tháng đều đúng, vậy mình ký nhé.', 'ydA', ('呼……我這個星期終於可以睡覺了。', 'Phù… tuần này cuối cùng em cũng ngủ được rồi.')),
    OK('對。以後右轉，記得先看後面喔。', 'Đúng rồi. Sau này rẽ phải nhớ nhìn phía sau trước nhé.', 'ydB', ('我記得！我現在右轉都看三次！', 'Em nhớ mà! Giờ rẽ phải em nhìn ba lần!'), rel=2),
    BAD('我不看，字太醜了。', 'Tôi không xem, chữ xấu quá.', ('醜？……我重寫一張好了。', 'Xấu á? …Để em viết lại tờ khác vậy.'), '和解書 phải đọc kỹ số tiền, ngày tháng, tên hai bên trước khi ký.')]),
- ydA=E('lan', QUAN, '謝謝你沒有罵我。這杯，我請！', 'Cảm ơn anh đã không mắng em. Ly này em mời!', 'Ba chữ ký', 'Ông Chu ký tên làm chứng, chữ ký nhỏ nhất và gọn nhất. Chiếc xe máy của A Đức có thêm một miếng dán hình quả táo.'),
+ ydA=E('lan', QUAN, '謝謝你沒有罵我。這杯，我請！', 'Cảm ơn anh đã không mắng em. Cốc này em mời!', 'Ba chữ ký', 'Ông Chu ký tên làm chứng, chữ ký nhỏ nhất và gọn nhất. Chiếc xe máy của A Đức có thêm một miếng dán hình quả táo.'),
  ydB=E('lan', SMS, '我今天點了外送，備註寫：「慢慢來，安全第一。」', 'Hôm nay em gọi đồ ăn, phần ghi chú viết: "Cứ từ từ, an toàn là trên hết."', 'Dòng ghi chú', 'Cả tuần đó, A Đức gặp dòng ghi chú ấy bảy lần, từ bảy địa chỉ khác nhau. Có người đang rủ cả khu phố cùng viết.')))
 
 # ---------------------------------------------------------------- Minh An: đi ăn cưới
@@ -227,8 +227,8 @@ CH['thue5'] = dict(start='yf1', nodes=dict(
    OK('我們一人一個星期，輪流做。', 'Mỗi người một tuần, mình thay phiên nhau.', 'yf6', ('輪流喔……公平啦。那這個星期你先！', 'Thay phiên à… công bằng. Thế tuần này cậu trước!')),
    BAD('我也討厭垃圾，所以我討厭這裡。', 'Tớ cũng ghét rác, nên tớ ghét chỗ này.', ('蛤，那我們要搬家嗎？', 'Hả, thế mình phải chuyển nhà à?'), 'Hai người cùng ghét thì cần chia việc. Đề nghị: 那你……，我…….')],
    nat=('不然你洗碗，垃圾我來倒。', '不然……: "hay là", mở đầu một đề nghị thỏa hiệp.')),
- yf6=T('wen', GHEP, '電費三千多！是不是你一直開冷氣？', 'Tiền điện hơn ba nghìn! Có phải cậu bật máy lạnh suốt không?', 'Bị nghi oan. Giữ bình tĩnh.', [
-   OK('我白天都在公司，我們一起看帳單吧。', 'Ban ngày tớ toàn ở công ty, mình cùng xem hóa đơn đi.', 'yf7', ('……啊，上個月我放假，在家吹了十天冷氣。嘿嘿。', '…A, tháng trước tớ nghỉ, ở nhà bật máy lạnh mười ngày. Hì hì.'), rel=2),
+ yf6=T('wen', GHEP, '電費三千多！是不是你一直開冷氣？', 'Tiền điện hơn ba nghìn! Có phải cậu bật điều hòa suốt không?', 'Bị nghi oan. Giữ bình tĩnh.', [
+   OK('我白天都在公司，我們一起看帳單吧。', 'Ban ngày tớ toàn ở công ty, mình cùng xem hóa đơn đi.', 'yf7', ('……啊，上個月我放假，在家吹了十天冷氣。嘿嘿。', '…A, tháng trước tớ nghỉ, ở nhà bật điều hòa mười ngày. Hì hì.'), rel=2),
    OK('高雄這麼熱，以後我們定二十七度好不好？', 'Cao Hùng nóng thế này, sau này mình để hai mươi bảy độ nhé?', 'yf7', ('二十七喔……好啦，再加電風扇。', 'Hai bảy à… được rồi, thêm cái quạt nữa.')),
    BAD('不是我，是太陽開的。', 'Không phải tớ, là mặt trời bật đấy.', ('太陽？那叫太陽付錢啊！', 'Mặt trời? Thế bảo mặt trời trả tiền đi!'), 'Đùa thì vui nhưng chưa giải quyết được hóa đơn. Hãy đề nghị: 我們一起看帳單.')]),
  yf7=T('wen', GHEP, '阿梅……你睡了嗎？我今天被老闆罵了，好難過。', 'Mai ơi… cậu ngủ chưa? Hôm nay tớ bị sếp mắng, buồn quá.', 'An ủi bạn cùng nhà.', [
@@ -240,8 +240,8 @@ CH['thue5'] = dict(start='yf1', nodes=dict(
    OK('很熱！可是我有一個很可愛的室友。', 'Nóng lắm ạ! Nhưng cháu có một bạn cùng nhà rất dễ thương.', 'yfA', ('好好好！兩個人吃飯，飯才香！', 'Tốt tốt tốt! Hai người ăn thì cơm mới ngon!')),
    OK('奶奶，我好想您，也想喝您的湯。', 'Bà ơi, cháu nhớ bà lắm, cũng nhớ chè của bà nữa.', 'yfB', ('你說什麼？……想奶奶？唉呀，奶奶也想你！', 'Cháu nói gì cơ? …Nhớ bà? Ôi chao, bà cũng nhớ cháu!'), rel=2),
    BAD('有，太陽每天都陪我。', 'Có ạ, ngày nào mặt trời cũng ở bên cháu.', ('太陽？奶奶是問有沒有朋友啦！', 'Mặt trời? Bà hỏi có bạn bè không cơ!'), 'Bà lo bạn ở một mình. Hãy kể về người: 我有一個很可愛的室友.')]),
- yfA=E('wen', GHEP, '碗洗好了！布丁買了兩個！這次有寫名字喔！', 'Bát rửa xong rồi! Pudding mua hai cái! Lần này có ghi tên nhé!', 'Hai hũ pudding', 'Trên hũ thứ nhất ghi "阿梅的", trên hũ thứ hai ghi "也是阿梅的". Bảng phân công có thêm một dòng: thứ Sáu, ăn cơm chung.'),
- yfB=E('wu', DT, '奶奶下個月去高雄看你！你跟室友說，奶奶會帶一鍋湯！', 'Tháng sau bà xuống Cao Hùng thăm cháu! Cháu nói với bạn cùng nhà, bà mang theo một nồi chè!', 'Nồi chè đi tàu cao tốc', 'Ông La nhắn riêng cho bạn: "我媽買了兩張票。我也去。" Tiểu Văn nghe xong, tự động đi lau nhà.')))
+ yfA=E('wen', GHEP, '碗洗好了！布丁買了兩個！這次有寫名字喔！', 'Bát rửa xong rồi! Pudding mua hai cái! Lần này có ghi tên nhé!', 'Hai hũ pudding', 'Trên hũ thứ nhất ghi "阿梅的" (của A Mai), trên hũ thứ hai ghi "也是阿梅的" (cũng của A Mai). Bảng phân công có thêm một dòng: thứ Sáu, ăn cơm chung.'),
+ yfB=E('wu', DT, '奶奶下個月去高雄看你！你跟室友說，奶奶會帶一鍋湯！', 'Tháng sau bà xuống Cao Hùng thăm cháu! Cháu nói với bạn cùng nhà, bà mang theo một nồi chè!', 'Nồi chè đi tàu cao tốc', 'Ông La nhắn riêng cho bạn: "我媽買了兩張票。我也去。" (Mẹ tôi mua hai vé rồi. Tôi cũng đi.) Tiểu Văn nghe xong, tự động đi lau nhà.')))
 
 VOC['an5'] = [('颱風', 'bão'), ('準備', 'chuẩn bị'), ('停電', 'mất điện'), ('電池', 'pin'), ('手電筒', 'đèn pin'), ('危險', 'nguy hiểm'), ('新聞', 'tin tức, thời sự'), ('搬', 'dời, chuyển')]
 VOC['hai5'] = [('網路', 'mạng internet'), ('留言', 'bình luận, để lại lời nhắn'), ('道歉', 'xin lỗi'), ('態度', 'thái độ'), ('機會', 'cơ hội'), ('改', 'sửa, thay đổi'), ('推薦', 'gợi ý, giới thiệu'), ('甜點', 'món ngọt')]
@@ -270,5 +270,5 @@ for r, k in (('an', 'an5'), ('hai', 'hai5'), ('bao', 'bao4'), ('giao', 'giao3'),
 W['chs'].update(an5=['Ngày bão', 'A2–B1'], hai5=['Một ngôi sao', 'B1'], bao4=['Tiệc tất niên', 'B1–B2'], giao3=['Cú va ở ngã tư', 'B1–B2'], song5=['Tấm thiệp đỏ', 'A2–B1'], thue5=['Bạn cùng nhà', 'A2–B1'])
 W['facts'] += [['ya1', 'lin', 'Đã qua năm mươi trận bão, vẫn lo ba con cá trong tủ lạnh.'], ['ya5', 'he', 'Trời bão mà có người trò chuyện là không sợ.'], ['ya2', 'xiang', 'Hay rủ rê chuyện nguy hiểm, nhưng nghe lời can.'], ['yb4', 'zhou', 'Không cho xóa lời chê của khách.'], ['ybB', 'zhou', 'Dán lời khách lên tường quán.'],
  ['yb7', 'pan', 'Tự hẹn giờ để kiểm tra lời hứa của quán.'], ['ybA', 'pan', 'Đổi thành năm sao, nhưng giữ lại lời chê cũ.'], ['yc7', 'chen', 'Trúng chiếc nồi cơm điện mười người ăn.'], ['ycA', 'chen', 'Viết công thức nấu cơm như viết công văn.'], ['ycB', 'jie', 'Được tặng quà là tưởng sắp bị đuổi việc.'], ['yc4', 'gm', 'Ghi lại những câu hay của nhân viên.'],
- ['yd2', 'lan', 'Lần đầu va xe, run tới mức không bấm nổi điện thoại.'], ['ydB', 'lan', 'Rủ cả khu phố viết "慢慢來，安全第一" cho người giao hàng.'], ['yd6', 'jing', 'Nhắc người bị thương đi khám dù thấy ổn.'], ['ye6', 'guard2', 'Cưới cô y tá ở phòng khám.'], ['ye6', 'hu', 'Quen chồng lúc anh tới khám cảm.'], ['ye5', 'hang', 'Nhớ chữ ký của từng khách hàng.'], ['ye4', 'fa', 'Nói nhiều nhưng tay kéo rất chắc.'],
- ['yf3', 'wen', 'Thấy đồ ngọt là tưởng của mình.'], ['yf6', 'wen', 'Sợ nóng, ngày nghỉ là bật máy lạnh cả ngày.'], ['yfB', 'wu', 'Mang nồi chè xuống tận Cao Hùng.'], ['yfB', 'luo', 'Đi cùng mẹ xuống Cao Hùng.']]
+ ['yd2', 'lan', 'Lần đầu va xe, run tới mức không bấm nổi điện thoại.'], ['ydB', 'lan', 'Rủ cả khu phố viết "慢慢來，安全第一" (Cứ từ từ, an toàn là trên hết) cho người giao hàng.'], ['yd6', 'jing', 'Nhắc người bị thương đi khám dù thấy ổn.'], ['ye6', 'guard2', 'Cưới cô y tá ở phòng khám.'], ['ye6', 'hu', 'Quen chồng lúc anh tới khám cảm.'], ['ye5', 'hang', 'Nhớ chữ ký của từng khách hàng.'], ['ye4', 'fa', 'Nói nhiều nhưng tay kéo rất chắc.'],
+ ['yf3', 'wen', 'Thấy đồ ngọt là tưởng của mình.'], ['yf6', 'wen', 'Sợ nóng, ngày nghỉ là bật điều hòa cả ngày.'], ['yfB', 'wu', 'Mang nồi chè xuống tận Cao Hùng.'], ['yfB', 'luo', 'Đi cùng mẹ xuống Cao Hùng.']]

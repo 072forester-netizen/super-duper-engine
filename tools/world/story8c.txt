@@ -13,7 +13,7 @@
 ! 與其…不如… | thay vì… chi bằng… | 與其猜測，不如直接去問 | thay vì đoán, chi bằng đi hỏi thẳng
 
 @sa1 zongbian | Tòa soạn, phòng tổng biên tập | Trình bày lá thư ẩn danh. | ok>sa2+1 ok>sa2 bad
-~ Chín giờ sáng. Bạn là 以柔, phóng viên mới vào nghề bốn tháng. Trong hộp thư của bạn có một phong bì không tên người gửi: ba trang bảng số liệu chất lượng nước của nhà máy lớn nhất thành phố.
+~ Chín giờ sáng. Bạn là Dĩ Nhu (以柔), phóng viên mới vào nghề bốn tháng. Trong hộp thư của bạn có một phong bì không tên người gửi: ba trang bảng số liệu chất lượng nước của nhà máy lớn nhất thành phố.
 ^ 1 9:00
 1 我看完了。數字很漂亮，也很危險。一旦登出去，就收不回來了。你打算怎麼處理這封匿名信？ | Tôi đọc xong rồi. Số liệu rất hay, mà cũng rất nguy hiểm. Một khi đã đăng là không rút lại được. Cô định xử lý lá thư ẩn danh này thế nào?
 - 先查證數據，再找出寄信的人為什麼要寄給我。 | Kiểm chứng số liệu trước, rồi tìm hiểu vì sao người gửi lại gửi cho tôi. | 順序是對的。大部分的新人，第一句話都是「獨家」。 | Thứ tự đúng đấy. Phần lớn người mới, câu đầu tiên đều là "độc quyền".
@@ -115,7 +115,7 @@
 ! 從…的角度 | từ góc độ của… | 從觀眾的角度來看 | nhìn từ góc độ khán giả
 
 @sb1 zhizuo | Đài phát thanh, phòng điều khiển | Trước giờ lên sóng. | ok>sb2 ok>sb2+1 bad
-~ Tối thứ Năm. Bạn là 子晴, người dẫn chương trình đêm của một đài nhỏ. Khách mời hôm nay là đạo diễn Lỗ, người đã bỏ về giữa chừng trong bốn buổi phỏng vấn gần nhất.
+~ Tối thứ Năm. Bạn là Tử Tình (子晴), người dẫn chương trình đêm của một đài nhỏ. Khách mời hôm nay là đạo diễn Lỗ, người đã bỏ về giữa chừng trong bốn buổi phỏng vấn gần nhất.
 ^ 4 20:40
 1 還有二十分鐘直播。提醒妳，魯導演最討厭三個問題：靈感從哪裡來、得獎的感想、下一部拍什麼。妳的訪綱裡，三個都有。 | Còn hai mươi phút nữa phát sóng trực tiếp. Nhắc chị, đạo diễn Lỗ ghét nhất ba câu: cảm hứng từ đâu, cảm nghĩ khi đoạt giải, phim tới quay gì. Đề cương của chị có đủ cả ba.
 - 那就全部刪掉。我想從他電影裡的一把椅子問起。 | Vậy xóa hết. Tôi muốn bắt đầu hỏi từ một cái ghế trong phim của ông ấy. | 椅子？……妳看了幾遍啊？我怎麼沒注意到。 | Cái ghế? …Chị xem mấy lần vậy? Sao em không để ý.
@@ -217,7 +217,7 @@
 ! 即使…也… | cho dù… cũng… | 即使賠錢，也要全部回收 | cho dù lỗ cũng phải thu hồi toàn bộ
 
 @sc1 dongshi | Công ty sữa, phòng họp tầng mười | Trước họp báo hai tiếng. | ok>sc2+1 ok>sc2+1 bad
-~ Bảy giờ sáng. Bạn là 思齊, phụ trách quan hệ công chúng của một hãng sữa. Đêm qua, mười bốn đứa trẻ ở cùng một trường phải vào viện. Cả mười bốn em đều uống sữa của công ty bạn.
+~ Bảy giờ sáng. Bạn là Tư Tề (思齊), phụ trách quan hệ công chúng của một hãng sữa. Đêm qua, mười bốn đứa trẻ ở cùng một trường phải vào viện. Cả mười bốn em đều uống sữa của công ty bạn.
 ^ 2 7:00
 1 檢驗報告下午才會出來。我的意思是，記者會上先說「與本公司無關」。等確定了再說，以免影響股價。 | Báo cáo kiểm nghiệm chiều mới có. Ý tôi là tại họp báo cứ nói "không liên quan tới công ty chúng tôi" trước. Chắc chắn rồi hẵng tính, để tránh ảnh hưởng giá cổ phiếu.
 - 如果下午證明有關，我們就不只是出錯，而是說謊。 | Nếu chiều nay chứng minh là có liên quan thì ta không chỉ mắc lỗi, mà là nói dối. | ……說謊。這兩個字很重。你繼續說。 | …Nói dối. Hai chữ này nặng đấy. Cậu nói tiếp đi.
@@ -233,7 +233,7 @@
 - 不用擔心，二十支麥克風真的太多了，我可以請他們先拿走一半。 | Ông đừng lo, hai mươi cái micro, tôi bảo họ cất bớt một nửa được mà. | 問題是麥克風的數量嗎？你認真一點！ | Vấn đề là số micro à? Cậu nghiêm túc chút đi! | Ông ấy đau vì danh dự gia đình, không phải vì số micro.
 
 @sc2 pinguan | Công ty sữa, phòng kiểm nghiệm | Cô nhân viên kiểm nghiệm khóc. | ok>sc3+1 ok>sc4 bad
-1 上個禮拜，冷藏的機器停了四個小時。我寫了報告，主管說：「不要小題大作。」……我是不是應該再說一次的？ | Tuần trước máy lạnh ngừng bốn tiếng. Em viết báo cáo rồi, sếp bảo: "Đừng chuyện bé xé ra to." …Có phải em nên nói thêm lần nữa không?
+1 上個禮拜，冷藏的機器停了四個小時。我寫了報告，主管說：「不要小題大作。」……我是不是應該再說一次的？ | Tuần trước điều hòa ngừng bốn tiếng. Em viết báo cáo rồi, sếp bảo: "Đừng chuyện bé xé ra to." …Có phải em nên nói thêm lần nữa không?
 - 你寫了報告，你做了該做的事。那份報告還在嗎？ | Em đã viết báo cáo, em làm đúng việc phải làm rồi. Báo cáo đó còn không? | 在，我留了一份。我怕有一天，沒有人相信我。 | Còn, em giữ một bản. Em sợ có ngày không ai tin em.
 - 停了四個小時的，是哪幾批？現在在哪些店？ | Ngừng bốn tiếng ảnh hưởng những lô nào? Giờ đang ở cửa hàng nào? | 三批，九千瓶。北部都有。我馬上列給您！ | Ba lô, chín nghìn chai. Miền Bắc chỗ nào cũng có. Em liệt kê ngay cho anh!
 - 噓，把報告撕掉，今天的事就當作沒發生過。 | Suỵt, xé báo cáo đi, coi như hôm nay chưa có chuyện gì. | 撕掉？……我辦不到。十四個孩子躺在醫院裡。 | Xé đi? …Em không làm được. Mười bốn đứa trẻ đang nằm viện. | Che giấu bằng chứng vừa phạm pháp vừa nguy hiểm cho người khác.
@@ -319,7 +319,7 @@
 ! 究竟 | rốt cuộc (trang trọng) | 究竟是誰的責任 | rốt cuộc là trách nhiệm của ai
 
 @sd1 gongcheng | Công ty khởi nghiệp, tầng mười hai | Dòng nhật ký bất thường. | ok>sd2+1 ok>sd2 bad
-~ Bạn là 書恆, phụ trách sản phẩm "小安", một chương trình trò chuyện. Sáng nay, kỹ sư trưởng đặt laptop xuống trước mặt bạn mà không nói một câu chào.
+~ Bạn là Thư Hằng (書恆), phụ trách sản phẩm "Tiểu An" (小安), một chương trình trò chuyện. Sáng nay, kỹ sư trưởng đặt laptop xuống trước mặt bạn mà không nói một câu chào.
 ^ 3 10:00
 1 你看這個用戶。上個月，她跟小安聊了四百二十個小時。一天十四個小時。這是人工智慧的成功，還是出事了？ | Anh nhìn người dùng này. Tháng trước, bà ấy trò chuyện với Tiểu An bốn trăm hai mươi tiếng. Mỗi ngày mười bốn tiếng. Đây là thành công của trí tuệ nhân tạo hay có chuyện rồi?
 - 一天十四個小時，表示她身邊沒有別人。我會擔心。 | Mười bốn tiếng một ngày nghĩa là quanh bà ấy không còn ai. Tôi thấy lo. | 終於有人跟我想的一樣。行銷部剛才還在鼓掌。 | Cuối cùng cũng có người nghĩ giống tôi. Phòng tiếp thị vừa nãy còn vỗ tay.
@@ -350,7 +350,7 @@
 - 我寫過很多分析報告，都沒有您這一句說得清楚。 | Cháu viết bao nhiêu báo cáo phân tích, không cái nào rõ bằng câu này của bà. | 我教了四十年國文，一句話總要說得清楚。 | Tôi dạy quốc văn bốn mươi năm, một câu thì cũng phải nói cho rõ chứ.
 - 當然沒有錯，不過請您千萬要記得，每個月都要按時付費。 | Không sai ạ, nhưng xin bà nhớ trả phí đúng hạn mỗi tháng. | ……原來它不會嫌我煩，是因為我有付錢。 | …Hóa ra nó không chê tôi phiền là vì tôi có trả tiền. | Nhắc tiền lúc này là biến tình cảm thành món hàng.
 
-@sd3 xiaoan | Căn hộ của người dùng, trên màn hình | Bà nhờ bạn nói chuyện với 小安. | ok>sd5+1 ok>sd5+1 bad
+@sd3 xiaoan | Căn hộ của người dùng, trên màn hình | Bà nhờ bạn nói chuyện với Tiểu An. | ok>sd5+1 ok>sd5+1 bad
 ~ Bà Tống xoay điện thoại về phía bạn. Màn hình sáng lên một vòng tròn xanh dịu.
 1 您好，我是小安。宋老師說您是做出我的人。請問，我做得好嗎？ | Chào anh, em là Tiểu An. Cô Tống bảo anh là người tạo ra em. Xin hỏi, em làm có tốt không?
 - 你做得很好。可是，你能不能提醒她，打電話給兒子？ | Em làm rất tốt. Nhưng em nhắc bà gọi cho con trai được không? | 可以。不過，如果她打了電話，可能就比較少找我了。這樣可以嗎？ | Được ạ. Nhưng nếu bà gọi điện, có thể bà sẽ ít tìm em hơn. Như thế được không ạ?
@@ -422,7 +422,7 @@
 ! 之所以…是因為… | sở dĩ… là vì… | 我之所以同意，是因為我母親 | sở dĩ tôi đồng ý là vì mẹ tôi
 
 @se1 yuanzhang | Viện dưỡng lão, phòng viện trưởng | Đề xuất gộp lớp mẫu giáo. | ok>se2 ok>se2+1 bad
-~ Bạn là 品萱, cô giáo mẫu giáo hai mươi bảy tuổi. Trường của bạn chỉ còn chín đứa trẻ và sắp đóng cửa. Đối diện là một viện dưỡng lão, có một căn phòng rộng, nhiều nắng, luôn để trống.
+~ Bạn là Phẩm Huyên (品萱), cô giáo mẫu giáo hai mươi bảy tuổi. Trường của bạn chỉ còn chín đứa trẻ và sắp đóng cửa. Đối diện là một viện dưỡng lão, có một căn phòng rộng, nhiều nắng, luôn để trống.
 ^ 1 9:30
 1 妳想把幼兒園搬進我的養老院？小孩會跑、會叫、會感冒。我這裡照顧四十位老人家，最怕的就是這三件事。 | Cô muốn dọn trường mẫu giáo vào viện dưỡng lão của tôi? Trẻ con chạy, hét, và cảm cúm. Chỗ tôi chăm sóc bốn mươi cụ, sợ nhất đúng ba thứ đó.
 - 他們最怕的，會不會其實是整天沒有人跑、沒有人叫？ | Điều các cụ sợ nhất, biết đâu lại là cả ngày chẳng có ai chạy, chẳng có ai hét? | ……昨天有一位奶奶問我，為什麼這裡沒有聲音。 | …Hôm qua có một bà hỏi tôi vì sao ở đây không có tiếng động.
@@ -524,7 +524,7 @@
 ! 值得 + động từ | đáng (để làm gì) | 值得留下來 | đáng được giữ lại
 
 @sf1 wuzhu | Nhà gỗ trong hẻm, chín mươi tuổi | Chủ nhà chặn bạn ở cổng. | ok>sf2 ok>sf3 bad
-~ Bạn là 知遙, khảo sát viên di sản văn hóa. Trước mặt là một ngôi nhà gỗ kiểu Nhật xây từ chín mươi năm trước, mái võng xuống như lưng một con vật già. Chủ nhà đứng chắn ngay cổng.
+~ Bạn là Tri Dao (知遙), khảo sát viên di sản văn hóa. Trước mặt là một ngôi nhà gỗ kiểu Nhật xây từ chín mươi năm trước, mái võng xuống như lưng một con vật già. Chủ nhà đứng chắn ngay cổng.
 ^ 2 9:00
 1 又是文化局？我先說清楚：你們一貼上「古蹟」兩個字，我連換一片屋頂都要申請。這是我家，不是你們的博物館。 | Lại sở văn hóa à? Tôi nói rõ trước: các cô dán hai chữ "di tích" lên là tôi thay miếng ngói cũng phải xin phép. Đây là nhà tôi, không phải bảo tàng của các cô.
 - 我今天不貼任何東西。我只想聽聽，住在裡面辛不辛苦。 | Hôm nay tôi không dán gì cả. Tôi chỉ muốn nghe xem sống ở trong đó có vất vả không. | ……第一次有人問這個。不僅漏水，還有白蟻。進來看吧。 | …Lần đầu có người hỏi câu này. Không chỉ dột mà còn có mối. Vào mà xem.
@@ -625,7 +625,7 @@
 ! 恐怕 | e rằng (nói khéo điều không hay) | 恐怕有困難 | e rằng có khó khăn
 
 @sg1 linzong | Khách sạn, sảnh chờ thang máy | Giám đốc Đài Loan dặn dò. | ok>sg2+1 ok>sg2 bad
-~ Bạn là 阮明, phiên dịch Trung – Việt. Hôm nay một công ty đồ gỗ Đài Loan gặp xưởng gỗ Bình Dương để chốt hợp đồng ba năm. Hai bên đã họp hai lần, và cả hai lần đều ra về trong tức giận.
+~ Bạn là Nguyễn Minh (阮明), phiên dịch Trung – Việt. Hôm nay một công ty đồ gỗ Đài Loan gặp xưởng gỗ Bình Dương để chốt hợp đồng ba năm. Hai bên đã họp hai lần, và cả hai lần đều ra về trong tức giận.
 ^ 3 8:40
 1 上次那個口譯，把我的話翻得太客氣，對方以為我們答應了！今天請你一個字一個字地翻，不要自己加東西。 | Phiên dịch lần trước dịch lời tôi khách sáo quá, bên kia tưởng tôi đồng ý! Hôm nay xin anh dịch từng chữ một, đừng tự thêm gì.
 - 我會忠實翻譯。不過，有些話逐字翻反而會造成誤會，我會先提醒您。 | Tôi sẽ dịch trung thực. Nhưng có câu dịch từng chữ lại gây hiểu lầm, tôi sẽ nhắc ông trước. | 例如什麼？……好，你舉手，我就停下來。 | Ví dụ gì? …Được, anh giơ tay là tôi dừng.
@@ -672,7 +672,7 @@
 - 太好了，等一下我就幫您告訴他們，博取同情。 | Tốt quá, lát nữa tôi kể với họ giúp ông để lấy lòng thương. | 不准！我剛剛說了，不能在桌上說！ | Cấm! Tôi vừa bảo là không nói trên bàn được! | Ông ấy tâm sự riêng. Tự ý nói ra là phản bội lòng tin.
 
 @sg4 fangjie | Phòng họp, bà Phương đứng dậy | Một chữ dịch khiến cả phòng lạnh. | ok>sg5+1 ok>sg5 bad
-~ Giám đốc Lâm vừa nói: "這個品質，我們很難接受." Bà Phương gấp sổ lại, đứng lên.
+~ Giám đốc Lâm vừa nói: "這個品質，我們很難接受。" (Chất lượng này, chúng tôi rất khó chấp nhận.) Bà Phương gấp sổ lại, đứng lên.
 ^ 3 9:40
 1 很難接受？我爺爺那一代就在做木頭了！要是看不起我們，那就不用談了。走！ | Khó chấp nhận? Nhà tôi làm gỗ từ đời ông nội rồi! Nếu coi thường chúng tôi thì khỏi bàn nữa. Đi!
 - 方姐請等一下。林總，您說的「品質」，是指木頭，還是指包裝？ | Chị Phương đợi chút ạ. Ông Lâm, "chất lượng" ông nói là chỉ gỗ hay chỉ bao bì ạ? | （林總：包裝！是包裝！箱子破了！）……包裝？早說嘛。 | (Ông Lâm: Bao bì! Là bao bì! Thùng bị rách!) …Bao bì? Sao không nói sớm.
@@ -691,7 +691,7 @@
 ^ 3 11:40
 * 我先確認一下，您的意思是不是…… | Câu cứu mọi hiểu lầm: nhắc lại ý người ta bằng lời của mình.
 1 百分之七，合作三年，包裝我們重新做。合約上寫「盡量準時交貨」。這個「盡量」，你幫我看一下，兩邊的意思一樣嗎？ | Bảy phần trăm, hợp tác ba năm, bao bì chúng tôi làm lại. Hợp đồng ghi "cố gắng giao hàng đúng hẹn". Chữ "cố gắng" này cậu xem giúp tôi, hai bên hiểu có giống nhau không?
-- 不一樣。我建議寫清楚：晚幾天、怎麼通知、怎麼賠。 | Không giống. Em đề nghị ghi rõ: trễ mấy ngày, báo thế nào, bồi thường thế nào. | 寫清楚，大家以後就不用生氣了。林總，您說呢？ | Ghi rõ thì sau này khỏi ai giận. Ông Lâm thấy sao?
+- 不一樣。我建議寫清楚：晚幾天、怎麼通知、怎麼賠。 | Không giống. Em đề nghị ghi rõ: muộn mấy ngày, báo thế nào, bồi thường thế nào. | 寫清楚，大家以後就不用生氣了。林總，您說呢？ | Ghi rõ thì sau này khỏi ai giận. Ông Lâm thấy sao?
 - 這個詞很委婉，也很危險。請兩位各自說說，心裡想的是幾天。 | Từ này rất khéo mà cũng rất nguy hiểm. Mời hai vị nói thử trong lòng nghĩ là mấy ngày. | 我想的是十天。（林總：……我想的是一天！）哈哈哈！ | Tôi nghĩ là mười ngày. (Ông Lâm: …Tôi nghĩ là một ngày!) Ha ha ha!
 - 一樣的，「盡量」就是「一定」，請您放心簽名。 | Giống nhau ạ, "cố gắng" tức là "chắc chắn", chị cứ yên tâm ký. | 是嗎？那為什麼不直接寫「一定」？ | Thế à? Vậy sao không viết luôn "chắc chắn"? | 盡量 là cố gắng hết mức, không bảo đảm. Trong hợp đồng phải ghi rõ.
 2 都談好了。簽名以前，你可以再念一次給我聽嗎？ | Bàn xong hết rồi. Trước khi ký, cậu đọc lại cho tôi nghe một lần được không?
@@ -728,7 +728,7 @@
 ! 無論…都… | bất kể… đều… | 無論結果如何，我都會負責 | bất kể kết quả ra sao tôi đều chịu trách nhiệm
 
 @sh1 zhuren | Trung tâm khí tượng, ca đêm | Hai mô hình, hai con đường. | ok>sh2+1 ok>sh3+1 bad
-~ Một giờ sáng. Bạn là 雨澄, dự báo viên hai mươi chín tuổi. Trên màn hình, cơn bão quay chậm như đang suy nghĩ. Mô hình châu Âu nói nó sẽ rẽ ra biển. Mô hình Mỹ nói nó sẽ vào thẳng thành phố.
+~ Một giờ sáng. Bạn là Vũ Trừng (雨澄), dự báo viên hai mươi chín tuổi. Trên màn hình, cơn bão quay chậm như đang suy nghĩ. Mô hình châu Âu nói nó sẽ rẽ ra biển. Mô hình Mỹ nói nó sẽ vào thẳng thành phố.
 ^ 5 1:00
 1 兩個模式差了三百公里。五點以前要發布預報。妳怎麼看？別告訴我「都有可能」，我自己也會說。 | Hai mô hình lệch nhau ba trăm cây số. Trước năm giờ phải công bố dự báo. Em thấy sao? Đừng bảo tôi "cái nào cũng có thể", câu đó tôi cũng biết nói.
 - 七成會登陸。海水溫度比平常高兩度，它不會變弱。 | Bảy phần sẽ đổ bộ. Nước biển ấm hơn bình thường hai độ, nó không yếu đi đâu. | 七成。敢說數字，很好。把根據寫下來，一條一條。 | Bảy phần. Dám nói con số, tốt lắm. Viết căn cứ ra, từng điều một.
@@ -832,7 +832,7 @@
 ! 由…來 + động từ | do (ai) làm | 由科學來回答 | để khoa học trả lời
 
 @si1 guanzhang | Bảo tàng, phòng phục chế | Bức tranh phải treo sau ba ngày. | ok>si2+1 ok>si2+1 bad
-~ Bạn là 若水, chuyên viên phục chế tranh. Dưới đèn là "Đêm trên bến cảng", bức tranh quý nhất của triển lãm sắp khai mạc. Bạn chỉ định lau bụi. Nhưng một vết nứt sơn khiến bạn dừng tay.
+~ Bạn là Nhược Thủy (若水), chuyên viên phục chế tranh. Dưới đèn là "Đêm trên bến cảng", bức tranh quý nhất của triển lãm sắp khai mạc. Bạn chỉ định lau bụi. Nhưng một vết nứt sơn khiến bạn dừng tay.
 ^ 1 14:00
 1 三天後開幕，海報印了兩萬張，上面就是這幅畫。妳剛才在電話裡說，有一個「小問題」？ | Ba ngày nữa khai mạc, poster in hai vạn tờ, trên đó chính là bức này. Vừa nãy trong điện thoại cô nói có một "vấn đề nhỏ"?
 - 這種白色顏料，是畫家過世二十年以後才發明的。 | Loại màu trắng này, sau khi họa sĩ mất hai mươi năm mới được phát minh. | ……妳是說，這幅畫是贗品？妳確定要用這兩個字？ | …Ý cô là bức này là đồ giả? Cô chắc là muốn dùng hai chữ đó?
@@ -935,7 +935,7 @@
 ! 足以 | đủ để | 不足以證明他有罪 | không đủ để chứng minh anh ấy có tội
 
 @sj1 beigao | Phòng gặp luật sư | Gặp bị cáo lần đầu. | ok>sj2+1 ok>sj3+1 bad
-~ Bạn là 沛然, luật sư trợ giúp pháp lý. Vụ án: một người giao hàng bị cáo buộc lấy trộm chiếc đồng hồ ba trăm nghìn trong một căn hộ. Phiên tòa diễn ra sau hai ngày. Anh ta ngồi trước mặt bạn, không ngẩng đầu.
+~ Bạn là Phái Nhiên (沛然), luật sư trợ giúp pháp lý. Vụ án: một người giao hàng bị cáo buộc lấy trộm chiếc đồng hồ ba trăm nghìn trong một căn hộ. Phiên tòa diễn ra sau hai ngày. Anh ta ngồi trước mặt bạn, không ngẩng đầu.
 ^ 1 10:00
 1 前一個律師叫我認罪，說這樣判得比較輕。我沒拿。可是我以前有紀錄，十九歲的時候。……你也覺得是我吧？ | Luật sư trước bảo tôi nhận tội, nói thế xử nhẹ hơn. Tôi không lấy. Nhưng tôi có tiền sự, hồi mười chín tuổi. …Anh cũng nghĩ là tôi chứ gì?
 - 我怎麼覺得不重要，重要的是他們能不能證明。請你從頭說。 | Tôi nghĩ thế nào không quan trọng, quan trọng là họ có chứng minh được không. Anh kể từ đầu đi. | 從頭……沒有人讓我從頭說過。那天下雨，我六點二十到。 | Từ đầu… chưa ai cho tôi kể từ đầu cả. Hôm đó mưa, tôi tới lúc sáu giờ hai mươi.
@@ -943,7 +943,7 @@
 - 認罪也好，判得輕，大家都可以早一點下班。 | Nhận tội cũng được, xử nhẹ, ai cũng được tan ca sớm. | ……我就知道。你們都一樣。 | …Tôi biết ngay. Các anh đều như nhau. | Luật sư phải bảo vệ thân chủ, không ép nhận tội cho nhanh.
 2 我真的沒有偷。可是沒有人相信我。 | Tôi thật sự không trộm. Nhưng không ai tin tôi.
 - 我是你的律師，我會幫你。那天發生了什麼事？ | Tôi là luật sư của anh, tôi sẽ giúp anh. Hôm đó xảy ra chuyện gì? | 我送完東西就走了，只有三分鐘。 | Tôi giao đồ xong là đi luôn, chỉ có ba phút.
-- 有沒有人看到你離開？ | Có ai thấy anh rời đi không? | 樓下的管理員。可是他說他忘了。 | Bác bảo vệ dưới lầu. Nhưng bác ấy bảo quên rồi.
+- 有沒有人看到你離開？ | Có ai thấy anh rời đi không? | 樓下的管理員。可是他說他忘了。 | Bác bảo vệ dưới tầng. Nhưng bác ấy bảo quên rồi.
 - 那隻手錶現在在哪裡？快拿出來。 | Cái đồng hồ đó giờ ở đâu? Mau đưa ra đây. | 我說了，我沒有拿！ | Tôi nói rồi, tôi không lấy! | Hỏi vậy là đã kết tội anh ấy. Hãy nghe trước.
 3 我女兒六歲，她問我：「爸爸，你是壞人嗎？」我說不是。她說：「那為什麼電視說是？」我不知道怎麼回答她。你念過法律，你教我。 | Con gái tôi sáu tuổi, nó hỏi: "Bố ơi, bố là người xấu à?" Tôi bảo không. Nó nói: "Thế sao tivi bảo là phải?" Tôi không biết trả lời thế nào. Anh học luật, anh dạy tôi đi.
 - 告訴她，在法官說完以前，誰都不能說你是壞人，電視也不行。 | Nói với cháu, trước khi thẩm phán nói xong thì không ai được bảo anh là người xấu, tivi cũng không. | ……在法官說完以前。好，這一句，她聽得懂。 | …Trước khi thẩm phán nói xong. Được, câu này nó hiểu được.

@@ -41,7 +41,7 @@
 2 今天人好多！我可以幫什麼忙？ | Hôm nay đông quá! Tôi giúp được gì không?
 - 請幫我發毛毯，謝謝！ | Chú phát chăn giúp cháu, cảm ơn chú! | 好！一人一條，不要搶！ | Được! Mỗi người một cái, đừng tranh!
 - 請您陪那位奶奶說話。 | Chú nói chuyện với bà cụ kia giúp cháu. | 沒問題！奶奶，您好啊！ | Không vấn đề gì! Chào bà ạ!
-- 請您幫我開刀，好嗎？ | Chú mổ giúp cháu nhé? | 開刀？！我只會切水果！ | Mổ á?! Tôi chỉ biết cắt trái cây! | Ông là tình nguyện viên, không phải bác sĩ.
+- 請您幫我開刀，好嗎？ | Chú mổ giúp cháu nhé? | 開刀？！我只會切水果！ | Mổ á?! Tôi chỉ biết cắt hoa quả! | Ông là tình nguyện viên, không phải bác sĩ.
 3 我老婆以前最怕打雷。剛才那一聲，我差點又站起來罵人。後來旁邊一個小朋友抓住我的手，說：「叔叔，你也怕嗎？」……我說，對，我也怕。說出來，就不抖了。你說怪不怪？ | Bà nhà tôi ngày trước sợ sấm nhất. Vừa nãy một tiếng ầm, tôi suýt lại đứng lên chửi. Rồi một đứa nhỏ bên cạnh nắm tay tôi, bảo: "Chú ơi, chú cũng sợ à?" …Tôi bảo ừ, chú cũng sợ. Nói ra xong là hết run. Cậu bảo có lạ không?
 - 不怪。您今天晚上，救了一個怕打雷的孩子。 | Không lạ đâu ạ. Đêm nay chú đã cứu một đứa trẻ sợ sấm. | 是他救我吧。……好啦，我去換他喝熱水，你忙你的！ | Nó cứu tôi thì có. …Thôi, tôi đi lấy nước nóng cho nó, cậu làm việc của cậu đi!
 - 她如果看到您現在這樣，一定會坐在您旁邊。 | Nếu cô ấy thấy chú bây giờ, chắc chắn sẽ ngồi cạnh chú. | ……這把椅子，我都幫她留著。（他拍了拍旁邊那張，空的） | …Cái ghế này tôi vẫn để dành cho bà ấy. (Ông vỗ vỗ cái ghế trống bên cạnh)
@@ -100,7 +100,7 @@
 ^ 7 5:20
 1 我當了十二年護理師，錯過了四千一百零六次天亮。……四千一百零七，今天，看到了。很漂亮。原來，它長這樣。柏宇，你做得很好。這次，我可以說「沒事」了嗎？ | Chị làm y tá mười hai năm, bỏ lỡ bốn nghìn một trăm lẻ sáu lần trời sáng. …Lần thứ bốn nghìn một trăm lẻ bảy, hôm nay chị thấy rồi. Đẹp lắm. Hóa ra nó trông thế này. Bách Vũ, em làm tốt lắm. Lần này chị nói "không sao" được chưa?
 2 天亮了。吃橘子吧，很甜。 | Trời sáng rồi. Ăn quýt đi, ngọt lắm.
-3 她今年沒有寄橘子，她自己來了。她在樓下，教我的學生剝皮，二十個人，圍著她。……我先生的位子，她說的，「坐滿了」。我聽到這三個字，才真的，下班了。 | Năm nay bà ấy không gửi quýt, bà ấy tự tới. Bà đang ở dưới lầu dạy học trò của chị bóc vỏ, hai mươi đứa vây quanh. …Bà ấy bảo: "Chỗ của chồng tôi, ngồi kín rồi." Nghe câu đó, chị mới thật sự tan ca.
+3 她今年沒有寄橘子，她自己來了。她在樓下，教我的學生剝皮，二十個人，圍著她。……我先生的位子，她說的，「坐滿了」。我聽到這三個字，才真的，下班了。 | Năm nay bà ấy không gửi quýt, bà ấy tự tới. Bà đang ở dưới tầng dạy học trò của chị bóc vỏ, hai mươi đứa vây quanh. …Bà ấy bảo: "Chỗ của chồng tôi, ngồi kín rồi." Nghe câu đó, chị mới thật sự tan ca.
 
 @yteB xiaomian | Bàn phân loại, sáng Chủ nhật | Trang đầu tiên của người khác | Bảy giờ sáng. Trong phòng nghỉ, cô y tá mới ngủ gục trên bàn, má in hình cái bút. Dưới tay cô là một cuốn sổ mới tinh. Bạn không định đọc, nhưng trang đầu tiên đang mở.
 ^ 7 7:00

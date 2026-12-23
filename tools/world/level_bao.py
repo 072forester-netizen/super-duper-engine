@@ -12,7 +12,7 @@ V('b2', 'A2', ('跟你說，九點半要開會，還有十分鐘。陳經理不�
   ('謝謝你告訴我！在幾樓？', 'Cảm ơn cậu cho mình biết! Ở tầng mấy?', '五樓！跟我走！', 'Tầng năm! Đi theo mình!'),
   ('我要帶什麼嗎？', 'Mình cần mang gì không?', '帶電腦就好。你先聽就可以了。', 'Mang máy tính là được. Cậu cứ nghe trước đã.'),
   ('我也不喜歡陳經理。', 'Mình cũng không thích trưởng phòng Trần.', '噓！他在你後面！', 'Suỵt! Ông ấy sau lưng cậu kìa!', 'Câu gốc: ông Trần không thích người đến muộn, không phải mọi người không thích ông Trần.')])
-V('b2', 'B2', ('偷偷告訴你，九點半的會，提早五分鐘到才叫準時。陳經理最受不了人家姍姍來遲，上次有人晚了一分鐘，被唸了半小時！', 'Nói nhỏ cậu nghe, họp chín rưỡi thì tới sớm năm phút mới gọi là đúng giờ. Trưởng phòng Trần không chịu nổi ai tới trễ, lần trước có người trễ một phút mà bị cằn nhằn nửa tiếng!'), [
+V('b2', 'B2', ('偷偷告訴你，九點半的會，提早五分鐘到才叫準時。陳經理最受不了人家姍姍來遲，上次有人晚了一分鐘，被唸了半小時！', 'Nói nhỏ cậu nghe, họp chín rưỡi thì tới sớm năm phút mới gọi là đúng giờ. Trưởng phòng Trần không chịu nổi ai tới muộn, lần trước có người muộn một phút mà bị cằn nhằn nửa tiếng!'), [
   ('幸好有你提醒！那我們現在就上去，會議室在幾樓？', 'May mà có cậu nhắc! Vậy mình lên luôn đi, phòng họp tầng mấy?', '五樓！電梯超慢的，我們走樓梯！', 'Tầng năm! Thang máy chậm lắm, mình đi thang bộ!'),
   ('謝了。除了準時，他還有什麼忌諱嗎？', 'Cảm ơn. Ngoài đúng giờ, ông ấy còn kiêng kỵ gì không?', '講話繞圈子！記住，先講結論，保你平安。', 'Nói vòng vo! Nhớ nhé, nói kết luận trước là cậu bình an.'),
   ('他唸什麼？唸課文嗎？', 'Ông ấy đọc gì? Đọc bài khóa à?', '拜託，「被唸」是被罵啦！', 'Trời ơi, "bị đọc" là bị mắng đó!', '唸 còn có nghĩa cằn nhằn, la rầy: 被媽媽唸, 被老闆唸.')])
@@ -129,18 +129,18 @@ V('c4', 'B2', ('好啦，阿姨洗耳恭聽。不過先說好，問得太深，�
   ('請問您每個月的收入有多少？', 'Xin hỏi thu nhập mỗi tháng của cô là bao nhiêu ạ?', '哎唷！一開口就查戶口喔？', 'Ối dào! Mở miệng là tra hộ khẩu à?', '查戶口 (tra hộ khẩu) là cách trêu người hỏi quá riêng tư. Thu nhập nên để cuối hoặc bỏ qua.')])
 V('c5', 'A2', ('你又來了。', 'Cậu lại tới.'), [
   ('今天不說買房子，我有問題想問您。', 'Hôm nay cháu không nói chuyện mua nhà, cháu có câu muốn hỏi chú.', '……什麼問題？說吧。', '…Câu gì? Nói đi.'),
-  ('我是來喝咖啡的，一杯熱咖啡，謝謝。', 'Cháu tới uống cà phê, một ly cà phê nóng, cảm ơn chú.', '……坐。', '…Ngồi đi.'),
+  ('我是來喝咖啡的，一杯熱咖啡，謝謝。', 'Cháu tới uống cà phê, một cốc cà phê nóng, cảm ơn chú.', '……坐。', '…Ngồi đi.'),
   ('對，我又來了，您高興嗎？', 'Vâng, cháu lại tới, chú vui không ạ?', '你看我高興嗎？', 'Cậu nhìn tôi có vui không?', '又來了 thường mang ý "lại nữa à", không vui. Nên nói ngay lý do mình tới.')])
 V('c5', 'B2', ('又是你。陰魂不散。', 'Lại là cậu. Bám dai như ma.'), [
   ('您放心，今天絕口不提買賣，純粹是來向您請教的。', 'Chú yên tâm, hôm nay cháu tuyệt không nhắc chuyện mua bán, chỉ tới xin chú chỉ giáo.', '……嘴巴倒是變會說了。問吧。', '…Miệng lưỡi khá lên đấy. Hỏi đi.'),
   ('沒辦法，喝過您的咖啡，別家的都喝不下去了。', 'Biết làm sao được, uống cà phê của chú rồi thì cà phê chỗ khác nuốt không trôi.', '……哼。坐。', '…Hừ. Ngồi.'),
   ('這裡有鬼嗎？我最怕鬼了！', 'Ở đây có ma ạ? Cháu sợ ma nhất!', '……我說的是你。', '…Tôi nói cậu đấy.', '陰魂不散 (hồn ma lởn vởn) là lời châm người cứ bám riết. Nên đáp khéo lý do mình tới.')])
-V('c6', 'A2', ('一天八十杯。一杯六十塊。沒了。', 'Một ngày tám mươi ly. Một ly sáu mươi đồng. Hết.'), [
-  ('八十杯，有多少是老客人？', 'Tám mươi ly, bao nhiêu là khách quen ạ?', '六十杯。名字，我都記得。', 'Sáu mươi ly. Tên, tôi đều nhớ.'),
+V('c6', 'A2', ('一天八十杯。一杯六十塊。沒了。', 'Một ngày tám mươi cốc. Một cốc sáu mươi đồng. Hết.'), [
+  ('八十杯，有多少是老客人？', 'Tám mươi cốc, bao nhiêu là khách quen ạ?', '六十杯。名字，我都記得。', 'Sáu mươi cốc. Tên, tôi đều nhớ.'),
   ('那一天是四千八百塊，對嗎？', 'Vậy một ngày là bốn nghìn tám trăm đồng, đúng không ạ?', '嗯。你算得很快。', 'Ừ. Cậu tính nhanh đấy.'),
   ('那一天是四百八十塊，對嗎？', 'Vậy một ngày là bốn trăm tám mươi đồng, đúng không ạ?', '……再算一次。', '…Tính lại lần nữa.', '80 × 60 = 4.800, đọc là 四千八百. 四百八十 là 480.')])
-V('c6', 'B2', ('數據？沒那種東西。一天八十杯上下，一杯六十塊，房租、水電、豆子扣一扣，剩下的，夠我吃飯。', 'Số liệu? Không có thứ đó. Một ngày tầm tám mươi ly, một ly sáu mươi đồng, trừ tiền nhà, điện nước, hạt cà phê, còn lại đủ cho tôi ăn cơm.'), [
-  ('這八十杯當中，熟客大約占幾成？', 'Trong tám mươi ly đó, khách quen chiếm khoảng mấy phần ạ?', '七、八成。誰喝什麼，都在我腦子裡。', 'Bảy, tám phần. Ai uống gì đều ở trong đầu tôi.'),
+V('c6', 'B2', ('數據？沒那種東西。一天八十杯上下，一杯六十塊，房租、水電、豆子扣一扣，剩下的，夠我吃飯。', 'Số liệu? Không có thứ đó. Một ngày tầm tám mươi cốc, một cốc sáu mươi đồng, trừ tiền nhà, điện nước, hạt cà phê, còn lại đủ cho tôi ăn cơm.'), [
+  ('這八十杯當中，熟客大約占幾成？', 'Trong tám mươi cốc đó, khách quen chiếm khoảng mấy phần ạ?', '七、八成。誰喝什麼，都在我腦子裡。', 'Bảy, tám phần. Ai uống gì đều ở trong đầu tôi.'),
   ('換句話說，每天的營業額大約是四千八，對嗎？', 'Nói cách khác, doanh thu mỗi ngày khoảng bốn nghìn tám, đúng không ạ?', '嗯。算得比我快。', 'Ừ. Tính nhanh hơn tôi.'),
   ('所以您每天淨賺四千八？真不少！', 'Vậy mỗi ngày chú lãi ròng bốn nghìn tám? Không ít đâu!', '……房租不用付？豆子是天上掉下來的？', '…Tiền nhà không phải trả à? Hạt cà phê từ trên trời rơi xuống à?', '營業額 là doanh thu, 淨賺 là lãi ròng sau khi trừ chi phí. Ông vừa nói phải 扣一扣.')])
 V('c7', 'A2', ('年輕人啊，你在寫什麼？', 'Cháu trai à, cháu đang viết gì thế?'), [
@@ -205,7 +205,7 @@ V('d3', 'B2', ('感人歸感人，公司不是慈善機構。不拆的話，獲�
   ('短期獲利確實不如蓋大樓，但風險低，長期的現金流也更穩定。', 'Lợi nhuận ngắn hạn đúng là không bằng xây tòa nhà, nhưng rủi ro thấp, dòng tiền dài hạn cũng ổn định hơn.', '肯承認缺點，我才聽得下去。繼續。', 'Chịu thừa nhận điểm yếu thì tôi mới nghe tiếp được. Tiếp tục.'),
   ('賺錢有那麼重要嗎？做人要有良心。', 'Kiếm tiền quan trọng vậy sao? Làm người phải có lương tâm.', '良心發不出薪水。請回答我的問題。', 'Lương tâm không phát được lương. Hãy trả lời câu hỏi của tôi.', 'Lên giọng đạo đức với người ra quyết định thì mất thiện cảm. Nói lợi ích: 回本, 風險, 現金流.')])
 V('d4', 'A2', ('你的報告，哪裡不夠好？', 'Báo cáo của cậu, chỗ nào chưa đủ tốt?'), [
-  ('時間。可能會晚三個月。', 'Thời gian ạ. Có thể trễ ba tháng.', '你敢說，很好。那怎麼辦？', 'Dám nói, tốt lắm. Vậy làm sao?'),
+  ('時間。可能會晚三個月。', 'Thời gian ạ. Có thể muộn ba tháng.', '你敢說，很好。那怎麼辦？', 'Dám nói, tốt lắm. Vậy làm sao?'),
   ('錢。第一年賺得不多，所以我寫了第二個辦法。', 'Tiền ạ. Năm đầu lãi không nhiều, nên tôi viết cách thứ hai.', '你準備得很好。我多聽五分鐘。', 'Cậu chuẩn bị tốt lắm. Tôi nghe thêm năm phút.'),
   ('都很好，沒有問題。', 'Đều tốt cả, không có vấn đề gì.', '沒有問題的報告，我沒看過。', 'Báo cáo không có vấn đề gì, tôi chưa thấy bao giờ.', 'Nói không có điểm yếu sẽ mất lòng tin. Nêu một điểm thật, kèm cách xử lý.')])
 V('d4', 'B2', ('換個問題。假如我是反對你的人，我會從哪裡攻擊這份報告？', 'Đổi câu hỏi. Giả sử tôi là người phản đối cậu, tôi sẽ công kích báo cáo này từ chỗ nào?'), [

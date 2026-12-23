@@ -56,7 +56,7 @@
 - 您不寫名字，她當然會誤會啊，這樣真的很奇怪。 | Cô không ghi tên thì tất nhiên chị ấy hiểu lầm, làm thế kỳ thật đấy ạ. | 奇怪……對不起。我不太會寫字，我只會種橘子。 | Kỳ… xin lỗi cậu. Tôi không giỏi viết, tôi chỉ biết trồng quýt. | Người phụ nữ này đã đi rất xa vì lòng tốt.
 2 你好，橘子是我寄的。她喜歡嗎？ | Chào cậu, quýt là tôi gửi. Cô ấy có thích không?
 - 是您寄的！謝謝您。 | Là cô gửi ạ! Cảm ơn cô. | 不客氣，自己種的。 | Có gì đâu, nhà trồng mà.
-- 您要不要自己問她？她在樓上。 | Cô tự hỏi chị ấy nhé? Chị ấy ở trên lầu. | 可以嗎？我有一點緊張。 | Được không? Tôi hơi hồi hộp.
+- 您要不要自己問她？她在樓上。 | Cô tự hỏi chị ấy nhé? Chị ấy ở trên tầng. | 可以嗎？我有一點緊張。 | Được không? Tôi hơi hồi hộp.
 - 她不喜歡，她喜歡香蕉。 | Chị ấy không thích, chị ấy thích chuối. | 香蕉？……我沒有種香蕉。 | Chuối? …Tôi không trồng chuối. | Bà muốn biết tấm lòng mình có tới nơi không.
 3 那天晚上，我趕到的時候，他已經走了。醫生說話很快，我什麼都沒聽懂。只有一個小護士，坐在地上，握著他的手，還在跟他說話：「您太太快到了。」……這件事，她自己，大概忘了。 | Đêm đó lúc tôi chạy tới thì anh ấy đi rồi. Bác sĩ nói nhanh lắm, tôi chẳng hiểu gì. Chỉ có một cô y tá nhỏ ngồi dưới đất, nắm tay anh ấy, vẫn đang nói với anh ấy: "Vợ anh sắp tới rồi." …Chuyện này chắc chính cô ấy cũng quên rồi.
 - 她只記得那二十分鐘。後面這一段，只有您能還給她。 | Chị ấy chỉ nhớ hai mươi phút đó. Đoạn sau này chỉ có cô trả lại cho chị ấy được. | 還給她……好。原來，我帶著她的東西，十二年了。 | Trả lại cho cô ấy… được. Hóa ra tôi giữ đồ của cô ấy mười hai năm rồi.
@@ -76,7 +76,7 @@
 - 天氣太熱了，我開冷氣。 | Trời nóng quá, em bật điều hòa. | 不是熱！是他的心臟！ | Không phải nóng! Là tim anh ấy! | Vã mồ hôi lạnh là dấu hiệu nguy hiểm.
 3 （救回來了。她靠在牆上，看著自己的手）……它剛才沒有抖。柏宇，它沒有抖。你說，是我好了，還是，因為我終於知道，今天是最後一次？ | (Cứu được rồi. Chị dựa vào tường, nhìn bàn tay mình) …Vừa rồi nó không run. Bách Vũ, nó không run. Em nói xem, là chị khỏi rồi, hay vì cuối cùng chị biết hôm nay là lần cuối?
 - 也許兩個都是。不管是哪一個，那個人，現在有心跳。 | Có lẽ cả hai. Dù là cái nào thì người đó giờ có nhịp tim. | 有心跳。……嗯。這三個字，比什麼答案都好聽。 | Có nhịp tim. …Ừ. Mấy chữ này nghe hay hơn mọi câu trả lời.
-- 您不用今天就知道。有一個人，在樓下等您，帶著橘子。 | Chị không cần biết ngay hôm nay đâu. Có một người đợi chị dưới lầu, mang theo quýt. | 橘子……（她站直了，把頭髮重新綁好）幾樓？ | Quýt… (Chị đứng thẳng dậy, buộc lại tóc) Tầng mấy?
+- 您不用今天就知道。有一個人，在樓下等您，帶著橘子。 | Chị không cần biết ngay hôm nay đâu. Có một người đợi chị dưới tầng, mang theo quýt. | 橘子……（她站直了，把頭髮重新綁好）幾樓？ | Quýt… (Chị đứng thẳng dậy, buộc lại tóc) Tầng mấy?
 - 既然您的手已經好了，那您就沒有什麼理由要辭職了吧？ | Tay khỏi rồi thì chị đâu còn lý do gì để nghỉ nữa? | 沒有理由。……你看，連不抖，都變成一種負擔。 | Không còn lý do. …Em thấy chưa, đến không run cũng thành gánh nặng. | Hãy để chị tự quyết định, đừng dồn ép.
 
 @ytd5 xuejie | Sân thượng bệnh viện, trước bình minh | Quả quýt đầu tiên. | ok>ytdA+2 ok>ytdB+1 bad
@@ -142,9 +142,9 @@
 @kid2 laozhang2 | Sân sau, cạnh giếng | Lão Trương nghe nước. | ok>kid4+1 ok>kid4 bad
 ~ Hai mươi chín kỵ sĩ xếp thành hàng từ giếng tới bếp, chuyền thùng. Lão Trương đứng ở miệng giếng, tai nghiêng xuống, nghe tiếng gàu chạm nước. Mỗi lần, tiếng ấy một sâu hơn.
 ^ 7 19:00
-1 小姐，井水快見底了。省著用，大概只夠救一處。廚房、大堂、樓上的客房，還有你爹的牌子。火要是真的燒起來，你想救哪一處？現在就得想好，到時候來不及的。 | Tiểu thư, nước giếng sắp cạn rồi. Dùng dè sẻn thì chắc chỉ đủ cứu một chỗ. Nhà bếp, đại sảnh, phòng khách trên lầu, còn cả tấm biển của cha cô nữa. Nếu lửa cháy thật, cô muốn cứu chỗ nào? Phải nghĩ xong ngay bây giờ, tới lúc đó không kịp đâu.
+1 小姐，井水快見底了。省著用，大概只夠救一處。廚房、大堂、樓上的客房，還有你爹的牌子。火要是真的燒起來，你想救哪一處？現在就得想好，到時候來不及的。 | Tiểu thư, nước giếng sắp cạn rồi. Dùng dè sẻn thì chắc chỉ đủ cứu một chỗ. Nhà bếp, đại sảnh, phòng khách trên tầng, còn cả tấm biển của cha cô nữa. Nếu lửa cháy thật, cô muốn cứu chỗ nào? Phải nghĩ xong ngay bây giờ, tới lúc đó không kịp đâu.
 - 救人。人都出來以後，救廚房。有廚房，明天就還有客棧。 | Cứu người. Người ra hết rồi thì cứu bếp. Còn bếp thì ngày mai vẫn còn khách điếm. | （他笑了，露出三顆牙）你爹問過我一樣的話。我當年答的，也是廚房。 | (Lão cười, lộ ba cái răng) Cha cô từng hỏi lão câu y hệt. Năm đó lão cũng đáp là nhà bếp.
-- 先救樓上的客人，尤其是那個發燒的孩子。別的，燒就燒吧。 | Cứu khách trên lầu trước, nhất là đứa nhỏ đang sốt. Mấy thứ khác cháy thì cháy. | 對。木頭會再長，人不會。……我這就去，把孩子抱到井邊來。 | Đúng. Gỗ còn mọc lại, người thì không. …Lão đi bế đứa nhỏ ra cạnh giếng ngay.
+- 先救樓上的客人，尤其是那個發燒的孩子。別的，燒就燒吧。 | Cứu khách trên tầng trước, nhất là đứa nhỏ đang sốt. Mấy thứ khác cháy thì cháy. | 對。木頭會再長，人不會。……我這就去，把孩子抱到井邊來。 | Đúng. Gỗ còn mọc lại, người thì không. …Lão đi bế đứa nhỏ ra cạnh giếng ngay.
 - 當然要先救我爹的牌子，那是他親手寫的，留下來的寶貝。 | Tất nhiên cứu tấm biển của cha ta trước, đó là báu vật ông tự tay viết để lại. | 牌子。……小姐，寫牌子的人，會叫你先救牌子嗎？ | Tấm biển. …Tiểu thư, người viết biển liệu có bảo cô cứu biển trước không? | Tấm biển dạy phải quý con người.
 2 水不多了。要先放在哪裡？ | Nước không còn nhiều. Để ở đâu trước?
 - 放在樓梯旁邊，救人用。 | Để cạnh cầu thang, dùng cứu người. | 好，我叫他們搬過去。 | Được, lão bảo họ khiêng qua.
@@ -191,12 +191,12 @@
 ~ Chín mươi chín bó đuốc đã hạ xuống. Bó thứ một trăm, trong tay minh chủ, bay lên mái. Cỏ khô bắt lửa. Tiểu Mãn từ mái nhà nhảy xuống, tay áo bén lửa, trong lòng ôm một thứ gì đó rất nhỏ.
 ^ 7 21:00
 * 先救人，再救廚房。 | Cứu người trước, rồi cứu bếp.
-1 火上了屋頂，他往西邊跑了，一個人，沒有馬！我追得上！三十步，我一定追得上！……可是樓上，還有那個孩子的藥，還有你爹的牌子。掌櫃的，我追，還是不追？ | Lửa lên mái rồi, hắn chạy về phía tây, một mình, không có ngựa! Ta đuổi kịp! Ba mươi bước, ta nhất định đuổi kịp! …Nhưng trên lầu còn thuốc của đứa nhỏ, còn tấm biển của cha ngươi. Chưởng quầy, ta đuổi hay không đuổi?
+1 火上了屋頂，他往西邊跑了，一個人，沒有馬！我追得上！三十步，我一定追得上！……可是樓上，還有那個孩子的藥，還有你爹的牌子。掌櫃的，我追，還是不追？ | Lửa lên mái rồi, hắn chạy về phía tây, một mình, không có ngựa! Ta đuổi kịp! Ba mươi bước, ta nhất định đuổi kịp! …Nhưng trên tầng còn thuốc của đứa nhỏ, còn tấm biển của cha ngươi. Chưởng quầy, ta đuổi hay không đuổi?
 - 不追。過來，站在我旁邊，接水桶。這裡缺一個人。 | Không đuổi. Lại đây, đứng cạnh ta, đón thùng nước. Ở đây thiếu một người. | 缺一個人……（她轉過身，背對著西邊）給我。兩桶，一起給我。 | Thiếu một người… (Nàng quay người, lưng về phía tây) Đưa đây. Hai thùng, đưa cả đây.
 - 你自己決定。不過，你懷裡抱的那個，是什麼？ | Ngươi tự quyết định. Có điều, thứ ngươi đang ôm trong lòng là gì thế? | ……蔥。才發芽，我怕它燒死。（她低頭看看，又看看西邊，笑了）算了，不追了。 | …Hành. Mới nhú mầm, ta sợ nó cháy chết. (Nàng cúi nhìn, lại nhìn phía tây, rồi cười) Thôi, không đuổi nữa.
-- 快追！別讓他跑了！房子燒掉了，以後可以再蓋啊！ | Mau đuổi! Đừng để hắn chạy! Nhà cháy thì xây lại được mà! | 好！（她跑了三步，停下來。樓上，有孩子在咳嗽） | Được! (Nàng chạy ba bước thì dừng lại. Trên lầu có tiếng trẻ con ho) | Trên lầu còn người cần cứu.
+- 快追！別讓他跑了！房子燒掉了，以後可以再蓋啊！ | Mau đuổi! Đừng để hắn chạy! Nhà cháy thì xây lại được mà! | 好！（她跑了三步，停下來。樓上，有孩子在咳嗽） | Được! (Nàng chạy ba bước thì dừng lại. Trên tầng có tiếng trẻ con ho) | Trên tầng còn người cần cứu.
 2 失火了！我可以做什麼？ | Cháy rồi! Ta làm được gì?
-- 去樓上，把孩子帶下來！ | Lên lầu bế đứa nhỏ xuống! | 好！我馬上去！ | Được! Ta đi ngay!
+- 去樓上，把孩子帶下來！ | Lên tầng bế đứa nhỏ xuống! | 好！我馬上去！ | Được! Ta đi ngay!
 - 幫我提水！快！ | Xách nước giúp ta! Nhanh! | 水來了！後面的人，跟上！ | Nước đây! Người phía sau theo kịp vào!
 - 我們來烤番薯吧！ | Mình nướng khoai lang đi! | 現在？！你的屋頂在燒！ | Bây giờ á?! Mái nhà ngươi đang cháy kìa! | Quán đang cháy, phải cứu người và dập lửa.
 3 你聽，那一百個人，在喊什麼？不是喊「殺」。……他們在喊「水」。二十年了，我第一次聽到，一群拿刀的人，一起喊別的字。掌櫃的，我爹，聽得到嗎？ | Ngươi nghe xem, một trăm người đó đang hô gì? Không phải hô "giết". …Họ đang hô "nước". Hai mươi năm rồi, lần đầu ta nghe một đám người cầm đao cùng hô một chữ khác. Chưởng quầy, cha ta có nghe thấy không?

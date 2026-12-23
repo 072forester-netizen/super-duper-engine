@@ -5,22 +5,22 @@ V('g1', 'A2', ('您好，外送嗎？請問是幾號？', 'Xin chào, giao hàng
   ('等一下，我看手機……四七二號。', 'Chờ chút, tôi xem điện thoại… số 472.', '好的，不急不急！', 'Vâng, không vội không vội!'),
   ('今天二十號。', 'Hôm nay ngày hai mươi.', '呃，不是今天幾號，是您的單子幾號啦！', 'Ờ, không phải hôm nay ngày mấy, là đơn của anh số mấy!', '幾號 có thể là ngày mấy hoặc số mấy. Ở quầy lấy hàng là hỏi số đơn.')])
 V('g1', 'B2', ('您好，外送取餐嗎？不好意思，中午單子爆量，麻煩跟我說一下單號後三碼跟品項，我馬上幫您找！', 'Xin chào, lấy đồ giao hàng ạ? Xin lỗi, trưa đơn quá tải, anh cho em ba số cuối của mã đơn và tên món, em tìm ngay ạ!'), [
-  ('後三碼四七二，兩杯拿鐵、一個三明治，其中一杯去冰。', 'Ba số cuối 472, hai latte, một sandwich, trong đó một ly không đá.', '四七二……找到了！餐點齊了，您核對一下！', '472… tìm thấy rồi! Đủ món rồi, anh kiểm tra lại giúp!'),
+  ('後三碼四七二，兩杯拿鐵、一個三明治，其中一杯去冰。', 'Ba số cuối 472, hai latte, một sandwich, trong đó một cốc không đá.', '四七二……找到了！餐點齊了，您核對一下！', '472… tìm thấy rồi! Đủ món rồi, anh kiểm tra lại giúp!'),
   ('辛苦了，你先忙，輪到我再叫我，單號四七二。', 'Vất vả rồi, em cứ làm đi, tới lượt thì gọi anh, mã đơn 472.', '哇，謝謝您體諒！再兩分鐘就好！', 'Oa, cảm ơn anh thông cảm! Hai phút nữa thôi ạ!'),
   ('爆量？哪裡爆炸了？', 'Quá tải? Chỗ nào nổ?', '呃，沒有爆炸，是單子太多了！', 'Ờ, không có nổ, là nhiều đơn quá ạ!', '爆量 = số lượng tăng vọt. 爆 ở đây chỉ mức độ, không phải nổ.')])
-V('g2', 'A2', ('一杯熱的，一杯冰的，要分開放嗎？', 'Một ly nóng, một ly đá, có để riêng không ạ?'), [
+V('g2', 'A2', ('一杯熱的，一杯冰的，要分開放嗎？', 'Một cốc nóng, một cốc đá, có để riêng không ạ?'), [
   ('好，請分開放，謝謝。', 'Được, để riêng giúp, cảm ơn.', '沒問題，馬上好！路上小心喔！', 'Không vấn đề gì, xong ngay! Đi đường cẩn thận nhé!'),
   ('放一起就好，很近。', 'Để chung là được, gần lắm.', '好！五分鐘就到，不會變冷！', 'Vâng! Năm phút là tới, không nguội đâu!'),
   ('分開？我們沒有在一起啊。', 'Chia tay? Mình có quen nhau đâu.', '呃……我是說咖啡啦！', 'Ờ… em nói cà phê cơ!', '分開 vừa là "tách riêng" vừa là "chia tay". Đi với 放 thì là để riêng.')])
-V('g2', 'B2', ('這一單有冷有熱，要不要幫您分兩袋裝？熱的我再加一層杯套，免得半路涼掉。', 'Đơn này có nóng có lạnh, em chia làm hai túi cho anh nhé? Ly nóng em bọc thêm một lớp nữa, kẻo giữa đường nguội mất.'), [
+V('g2', 'B2', ('這一單有冷有熱，要不要幫您分兩袋裝？熱的我再加一層杯套，免得半路涼掉。', 'Đơn này có nóng có lạnh, em chia làm hai túi cho anh nhé? Cốc nóng em bọc thêm một lớp nữa, kẻo giữa đường nguội mất.'), [
   ('你想得真周到，那就麻煩分兩袋，袋口封緊一點。', 'Em nghĩ chu đáo thật, vậy chia hai túi giúp anh, miệng túi dán chặt chút.', '沒問題！封好了，倒過來都不會漏！', 'Không vấn đề gì! Dán xong rồi, lật ngược cũng không rỉ!'),
   ('不用那麼麻煩，就在隔壁街，隔個紙板就行了。', 'Không cần phiền vậy đâu, ngay phố bên cạnh, chèn miếng bìa là được.', '好，省一個袋子，環保！', 'Vâng, đỡ được một cái túi, bảo vệ môi trường!'),
   ('涼掉？那掉在路上誰負責？', '"Nguội rơi"? Vậy rơi trên đường ai chịu trách nhiệm?', '呃，「涼掉」是變涼，不是掉下去啦！', 'Ờ, "涼掉" là nguội đi, không phải rơi xuống ạ!', 'Động từ/tính từ + 掉 chỉ kết quả đã mất đi: 涼掉, 壞掉, 忘掉. Không phải "rơi".')])
-V('g3', 'A2', ('少年仔，等一下！外送不可以上樓，先在這裡寫名字。', 'Này cậu trai, khoan! Giao hàng không được lên lầu, viết tên ở đây trước đã.'), [
+V('g3', 'A2', ('少年仔，等一下！外送不可以上樓，先在這裡寫名字。', 'Này cậu trai, khoan! Giao hàng không được lên tầng, viết tên ở đây trước đã.'), [
   ('好，寫在哪裡？', 'Vâng, viết ở đâu ạ?', '這邊這邊，名字、電話，寫一寫就好。', 'Đây đây, tên, điện thoại, viết một chút là được.'),
   ('伯伯，客人在開會，我可以上去嗎？', 'Bác ơi, khách đang họp, cháu lên được không ạ?', '開會喔？好啦，寫名字，快去快回。', 'Đang họp à? Được rồi, viết tên, đi nhanh về nhanh.'),
   ('我不是少年，我二十五歲了。', 'Cháu không phải thiếu niên, cháu hai mươi lăm tuổi rồi.', '哈哈，伯伯六十五歲，你就是少年仔啦！', 'Ha ha, bác sáu mươi lăm tuổi, cháu vẫn là cậu trai thôi!', '少年仔 là cách các bác lớn tuổi ở Đài Loan gọi thân mật người trẻ.')])
-V('g3', 'B2', ('少年仔，留步留步！這棟大樓有規定，外送一律在大廳交件，要上樓得先押證件換證，伯伯也是照規矩來喔。', 'Này cậu trai, dừng bước dừng bước! Tòa nhà này có quy định, giao hàng đều giao ở sảnh, muốn lên lầu phải gửi giấy tờ đổi thẻ, bác cũng làm theo quy củ thôi.'), [
+V('g3', 'B2', ('少年仔，留步留步！這棟大樓有規定，外送一律在大廳交件，要上樓得先押證件換證，伯伯也是照規矩來喔。', 'Này cậu trai, dừng bước dừng bước! Tòa nhà này có quy định, giao hàng đều giao ở sảnh, muốn lên tầng phải gửi giấy tờ đổi thẻ, bác cũng làm theo quy củ thôi.'), [
   ('了解，不讓您為難。那我請客人下來，可以借我站一下角落嗎？', 'Cháu hiểu, không làm khó bác. Vậy cháu gọi khách xuống, cho cháu đứng nhờ góc kia một lát được không ạ?', '這麼懂事！站什麼站，那邊有椅子，坐！', 'Hiểu chuyện thế! Đứng gì mà đứng, đằng kia có ghế, ngồi đi!'),
   ('伯伯，客人走不開，我押健保卡換證，五分鐘就下來。', 'Bác ơi, khách không rời ra được, cháu gửi thẻ bảo hiểm đổi thẻ, năm phút là xuống.', '好啦好啦，換一張給你，電梯在左手邊！', 'Được rồi được rồi, đổi cho cháu một thẻ, thang máy ở bên tay trái!'),
   ('規定是死的，人是活的，通融一下啦！', 'Quy định là chết, người là sống, linh động chút đi bác!', '哈哈，伯伯的工作也是活的，不能丟啊！', 'Ha ha, công việc của bác cũng còn sống, không để mất được!', '規定是死的，人是活的 là câu xin linh động, nhưng ép người giữ cửa phá lệ thì làm khó họ.')])
@@ -76,7 +76,7 @@ V('eW', 'A2', ('謝謝你，孩子。明天是星期五，對吧？', 'Cảm ơn
 V('eW', 'B2', ('謝謝你送我這一程，孩子。明天……明天才是星期五，我沒記錯吧？她最喜歡星期五了。', 'Cảm ơn cháu đưa ông đoạn đường này. Ngày mai… ngày mai mới là thứ Sáu, ông không nhớ nhầm chứ? Nó thích thứ Sáu nhất.'))
 V('eX', 'A2', ('有一個電話……五年沒打了。孩子，請你幫我寫下來。', 'Có một số điện thoại… năm năm chưa gọi. Cháu à, viết lại giúp ông nhé.'))
 V('eX', 'B2', ('有一個號碼，我背得滾瓜爛熟，卻五年不敢撥出去……孩子，哪天爺爺忘了，你替我記著。', 'Có một số điện thoại, ông thuộc làu làu, vậy mà năm năm không dám bấm… cháu à, ngày nào ông quên mất, cháu nhớ thay ông nhé.'))
-# ---------------------------------------------------------------- Nồi súp và chuyến xe
+# ---------------------------------------------------------------- Nồi canh và chuyến xe
 V('h1', 'A2', ('阿德啊，阿姨做了很多湯，要送到咖啡館，你可以幫我送嗎？', 'A Đức à, cô nấu nhiều canh lắm, phải đưa tới quán cà phê, cháu giao giúp cô được không?'), [
   ('可以，沒問題！', 'Được ạ, không vấn đề gì!', '好！很重喔，小心！', 'Tốt! Nặng lắm đấy, cẩn thận!'),
   ('這麼多？要給幾個人喝？', 'Nhiều thế? Cho mấy người uống ạ?', '很多人啊！今天晚上大家都會來！', 'Nhiều người lắm! Tối nay mọi người đều tới!'),
@@ -91,7 +91,7 @@ V('h2', 'A2', ('慢慢騎！湯沒有了沒關係，你受傷了，阿姨會生�
   ('您為什麼要生氣？', 'Sao cô lại giận ạ?', '哎唷，這是關心，關心啦！', 'Ối dào, đây là quan tâm, quan tâm đấy!', 'Dọa giận ở đây là cách thương của người lớn: đừng để bị thương nhé.')])
 V('h2', 'B2', ('路上慢慢來，別逞強。湯灑了，再煮就有；你要是摔了，阿姨可饒不了你，聽到沒？', 'Đi đường cứ từ từ, đừng cố quá. Canh đổ thì nấu lại; cháu mà ngã là cô không tha cho đâu, nghe chưa?'), [
   ('遵命！我一到就跟您報告，讓您放心。', 'Tuân lệnh! Vừa tới nơi cháu báo cáo ngay cho cô yên tâm.', '這還差不多！快去快回，不對，慢去慢回！', 'Thế còn được! Đi nhanh về nhanh, à không, đi chậm về chậm!'),
-  ('您放一百個心，我寧可遲到，也不闖紅燈。', 'Cô cứ yên tâm trăm phần trăm, cháu thà trễ chứ không vượt đèn đỏ.', '這孩子懂事！來，安全帽扣緊，阿姨檢查一下。', 'Đứa trẻ này hiểu chuyện! Nào, cài chặt mũ bảo hiểm, cô kiểm tra xem.'),
+  ('您放一百個心，我寧可遲到，也不闖紅燈。', 'Cô cứ yên tâm trăm phần trăm, cháu thà muộn chứ không vượt đèn đỏ.', '這孩子懂事！來，安全帽扣緊，阿姨檢查一下。', 'Đứa trẻ này hiểu chuyện! Nào, cài chặt mũ bảo hiểm, cô kiểm tra xem.'),
   ('饒不了我？阿姨您要告我喔？', 'Không tha cho cháu? Cô định kiện cháu à?', '哎唷，阿姨是疼你啦，傻孩子！', 'Ối dào, cô thương cháu đấy, đồ ngốc!', '饒不了你 = không tha cho cậu đâu, ở đây là lời dọa yêu vì lo lắng.')])
 V('h3', 'A2', ('少年仔，前面在修路，不可以走喔！', 'Này cậu trai, phía trước đang sửa đường, không đi được đâu!'), [
   ('請問，有別的路嗎？', 'Cho cháu hỏi, có đường khác không ạ?', '有啊！前面右轉，看到廟再左轉，兩分鐘就到。', 'Có chứ! Phía trước rẽ phải, thấy miếu thì rẽ trái, hai phút là tới.'),
@@ -126,12 +126,12 @@ V('h6', 'B2', ('摩托車啊……上次坐，是載女兒去上學，她在後�
   ('您要是不放心，我們改叫計程車，不勉強。', 'Nếu ông không yên tâm thì mình gọi taxi, không gượng ép ạ.', '不用，不用。這風，爺爺想再吹一次。', 'Không cần, không cần. Cơn gió này, ông muốn được thổi qua lần nữa.'),
   ('三十年前就有駕照了？您超速過嗎？', 'Ba mươi năm trước ông đã có bằng lái ạ? Ông từng chạy quá tốc độ chưa?', '呵呵……帶著女兒，哪捨得騎快啊。', 'Hà hà… chở con gái, nỡ nào chạy nhanh.', 'Không sai, nhưng bỏ lỡ kỷ niệm ông vừa kể. Hãy đáp vào chuyện chở con gái.')])
 V('h7', 'A2', ('歡迎光臨！啊，何爺爺！您來了，太好了！請坐！', 'Chào mừng! A, ông Hà! Ông tới rồi, tốt quá! Mời ông ngồi!'), [
-  ('爺爺的腳很痛，請給他一杯溫水。', 'Chân ông đau lắm, cho ông một ly nước ấm nhé.', '好，馬上來！爺爺，慢慢走。', 'Vâng, có ngay! Ông ơi, đi từ từ thôi ạ.'),
+  ('爺爺的腳很痛，請給他一杯溫水。', 'Chân ông đau lắm, cho ông một cốc nước ấm nhé.', '好，馬上來！爺爺，慢慢走。', 'Vâng, có ngay! Ông ơi, đi từ từ thôi ạ.'),
   ('今天最重要的，送到了！', 'Thứ quan trọng nhất hôm nay, giao tới rồi!', '哈哈，收到！謝謝你！', 'Ha ha, đã nhận! Cảm ơn anh!'),
   ('一百二十塊，誰要給？', 'Một trăm hai mươi đồng, ai trả?', '呃……送爺爺也要錢喔？', 'Ờ… đưa ông cũng tính tiền à?', 'Ông cụ đâu phải món hàng. Lúc này nên nhắc tới cái chân đau của ông.')])
 V('h7', 'B2', ('歡迎光臨！啊，何爺爺！大家看您六點半還沒到，急得差點要出去找人呢，位子一直幫您留著！', 'Chào mừng! A, ông Hà! Mọi người thấy sáu rưỡi mà ông chưa tới, lo quá suýt nữa đi tìm, chỗ vẫn giữ cho ông đây ạ!'), [
-  ('爺爺膝蓋不太舒服，麻煩拿張有靠背的椅子，再來杯溫水。', 'Đầu gối ông không được khỏe, phiền lấy giúp cái ghế có tựa lưng, thêm ly nước ấm.', '沒問題，馬上來！我扶您，慢慢走，不急！', 'Không vấn đề gì, có ngay! Cháu đỡ ông, đi từ từ, không vội!'),
-  ('本日最重要的一件，準時……呃，遲了二十分鐘，請簽收！', 'Món quan trọng nhất hôm nay, đúng giờ… ờ, trễ hai mươi phút, xin ký nhận!', '哈哈，簽收！這一單，我給您打滿分！', 'Ha ha, ký nhận! Đơn này em chấm anh điểm tối đa!'),
+  ('爺爺膝蓋不太舒服，麻煩拿張有靠背的椅子，再來杯溫水。', 'Đầu gối ông không được khỏe, phiền lấy giúp cái ghế có tựa lưng, thêm cốc nước ấm.', '沒問題，馬上來！我扶您，慢慢走，不急！', 'Không vấn đề gì, có ngay! Cháu đỡ ông, đi từ từ, không vội!'),
+  ('本日最重要的一件，準時……呃，遲了二十分鐘，請簽收！', 'Món quan trọng nhất hôm nay, đúng giờ… ờ, muộn hai mươi phút, xin ký nhận!', '哈哈，簽收！這一單，我給您打滿分！', 'Ha ha, ký nhận! Đơn này em chấm anh điểm tối đa!'),
   ('急什麼？他又不是小孩。', 'Vội gì? Ông có phải trẻ con đâu.', '呃……大家也是關心爺爺嘛。', 'Ờ… mọi người cũng vì quan tâm ông mà.', 'Mọi người lo thật lòng. Đáp bằng tình hình của ông (膝蓋不太舒服) thì hơn.')])
 V('h8', 'A2', ('年輕人啊，你也坐，喝碗湯再走吧。', 'Cháu trai à, cháu cũng ngồi đi, uống bát canh rồi hãy đi.'), [
   ('好，今天我不工作了。', 'Vâng, hôm nay cháu nghỉ làm.', '好，好……坐這邊。', 'Tốt, tốt… ngồi đây.'),

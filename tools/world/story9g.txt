@@ -65,7 +65,7 @@
 ^ 5 20:30
 1 姐姐，這是你的貓嗎？牠在你家門口一直叫，我怕牠冷，就抱著牠。……牠好像在等你回來。你不在家，牠很難過喔。 | Chị ơi, đây là mèo của chị à? Nó cứ kêu trước cửa nhà chị, em sợ nó lạnh nên ôm nó. …Hình như nó đợi chị về. Chị không có nhà, nó buồn lắm đấy.
 - 謝謝你！你一個人在這裡嗎？你怕不怕黑？ | Cảm ơn em! Em ở đây một mình à? Có sợ tối không? | 有一點。可是牠比我更怕，所以我就不怕了。 | Hơi hơi. Nhưng nó còn sợ hơn em, nên em hết sợ rồi.
-- 牠是樓下奶奶的貓。我們一起把牠送回去，好不好？ | Nó là mèo của bà ở dưới lầu. Mình cùng đưa nó về nhé? | 好！我可以抱牠到樓下嗎？我會很小心！ | Vâng! Em bế nó xuống dưới được không? Em sẽ cẩn thận lắm!
+- 牠是樓下奶奶的貓。我們一起把牠送回去，好不好？ | Nó là mèo của bà ở dưới tầng. Mình cùng đưa nó về nhé? | 好！我可以抱牠到樓下嗎？我會很小心！ | Vâng! Em bế nó xuống dưới được không? Em sẽ cẩn thận lắm!
 - 快給我，牠很髒，你媽媽看到會罵你的。 | Đưa chị ngay, nó bẩn lắm, mẹ em thấy là mắng đấy. | 牠不髒！牠只是濕濕的……你好兇。 | Nó không bẩn! Nó chỉ bị ướt thôi… chị dữ quá. | Cô bé vừa cứu con mèo. Hãy cảm ơn em.
 2 姐姐！我找到一隻貓！ | Chị ơi! Em tìm thấy một con mèo!
 - 就是牠！謝謝你！ | Đúng nó rồi! Cảm ơn em! | 牠叫什麼名字？ | Nó tên gì ạ?
@@ -226,7 +226,7 @@
 ~ Một năm sau. Tòa soạn còn chín người, và hai vạn một nghìn độc giả làm chủ. Hôm nay có hai bức thư: phán quyết của tòa, và thiệp mời dự lễ trao giải báo chí.
 ^ 1 10:00
 1 判決出來了：工廠要負責清理兩條河，十年。同一天，頒獎典禮請你上台。以柔，頭版只有一個位置，你要放哪一個？ | Phán quyết có rồi: nhà máy phải chịu trách nhiệm làm sạch hai con sông, mười năm. Cùng ngày, lễ trao giải mời cô lên sân khấu. Dĩ Nhu, trang nhất chỉ có một chỗ, cô muốn đặt cái nào?
-- 放判決。得獎的事，請放在第十二版，天氣的下面。 | Đặt phán quyết. Chuyện nhận giải xin để ở trang mười hai, dưới mục thời tiết. | 天氣的下面。……老霍說你會這樣講，我輸了一杯咖啡。 | Dưới mục thời tiết. …Lão Hoắc bảo cô sẽ nói thế, tôi thua một ly cà phê.
+- 放判決。得獎的事，請放在第十二版，天氣的下面。 | Đặt phán quyết. Chuyện nhận giải xin để ở trang mười hai, dưới mục thời tiết. | 天氣的下面。……老霍說你會這樣講，我輸了一杯咖啡。 | Dưới mục thời tiết. …Lão Hoắc bảo cô sẽ nói thế, tôi thua một cốc cà phê.
 - 兩個都不放。放三個村子第一次自己量水質的照片。 | Không đặt cái nào. Đặt tấm ảnh ba ngôi làng lần đầu tự đo chất lượng nước. | 他們自己量的？……對。這才是一年來，真正的成果。 | Họ tự đo à? …Đúng. Đây mới là thành quả thật sự của một năm qua.
 - 當然放我得獎的照片，這樣訂報紙的人才會變多。 | Tất nhiên đặt ảnh tôi nhận giải, thế người đặt báo mới tăng. | 去年你念第一段的時候，也沒有形容詞。 | Năm ngoái lúc đọc đoạn đầu, cô cũng không dùng tính từ nào cả. | Tin tức là của người dân hai con sông, không phải của người viết.
 2 兩個好消息！法院說我們是對的，還有，你得獎了！ | Hai tin vui! Tòa bảo chúng ta đúng, với cả cô được giải rồi!
@@ -283,7 +283,7 @@
 - 終於沒有菸味了！ | Cuối cùng cũng hết mùi thuốc lá! | 哈，你會想念的。 | Ha, rồi cô sẽ nhớ thôi. | Ngày chia tay, hãy nói một lời cảm ơn trước.
 3 有人問我後不後悔做這一行。我說，正因為後悔過，才沒有離開。以柔，我怕的不是退休，是明天早上，沒有人需要我查什麼。 | Có người hỏi tôi có hối hận vì làm nghề này không. Tôi nói, chính vì từng hối hận nên mới không rời đi. Dĩ Nhu, tôi không sợ nghỉ hưu, tôi sợ sáng mai không còn ai cần tôi tra cứu gì nữa.
 - 明天早上，請您幫我查一件事：河邊的早餐，好不好吃。 | Sáng mai xin anh tra giúp tôi một việc: bữa sáng ở bờ sông có ngon không. | ……這個要查好幾天。可能，要查一年。 | …Cái này phải tra mấy ngày đấy. Có khi phải tra cả năm.
-- 樓上有一個新人，把「震驚」寫在標題上。他需要您。 | Trên lầu có một cậu mới vào, viết chữ "Sốc" lên tiêu đề. Cậu ấy cần anh. | 「震驚」？！……叫他下來。現在。我的外套先不要拿。 | "Sốc"?! …Bảo nó xuống đây. Ngay. Khoan lấy áo khoác của tôi.
+- 樓上有一個新人，把「震驚」寫在標題上。他需要您。 | Trên tầng có một cậu mới vào, viết chữ "Sốc" lên tiêu đề. Cậu ấy cần anh. | 「震驚」？！……叫他下來。現在。我的外套先不要拿。 | "Sốc"?! …Bảo nó xuống đây. Ngay. Khoan lấy áo khoác của tôi.
 - 您辛苦了一輩子，應該好好休息，別再管這些事了。 | Anh vất vả cả đời rồi, nên nghỉ ngơi cho tốt, đừng lo mấy chuyện này nữa. | 休息。……好。我試試看。怎麼休息？ | Nghỉ ngơi. …Được. Tôi thử xem. Nghỉ thế nào nhỉ? | Điều ông cần không phải nghỉ ngơi, mà là vẫn có ích.
 
 @tx5 xinren | Tòa soạn, chín giờ sáng thứ Hai | Một phong bì mới. | ok>txA+2 ok>txB+1 bad

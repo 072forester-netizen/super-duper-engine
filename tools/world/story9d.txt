@@ -260,8 +260,8 @@
 - 我很想罵人，可是不是罵您。您今天來，是在幫我。 | Tôi rất muốn mắng người, nhưng không phải mắng chị. Hôm nay chị tới là giúp tôi. | ……謝謝。我做了九年，很少有人這樣信任我。 | …Cảm ơn. Tôi làm chín năm, ít có ai tin tưởng tôi như thế.
 - 您檢查一千多家，那可以告訴我哪一家最髒的嗎？ | Chị kiểm tra hơn một nghìn quán, vậy kể tôi nghe quán nào bẩn nhất được không? | 不可以。今天，我也不會告訴別人你的。 | Không được. Hôm nay tôi cũng sẽ không kể với người khác chuyện của cậu. | Tò mò chuyện quán khác lúc mình đang bị kiểm tra thì không hay.
 
-@to3 aman | Quán, nửa đêm | 阿滿 muốn đăng bài thanh minh. | ok>to4+1 ok>to4 bad
-~ Nửa đêm. 阿滿 đã viết một bài thanh minh ba nghìn chữ, mười hai dấu chấm than trong đoạn đầu.
+@to3 aman | Quán, nửa đêm | A Mãn muốn đăng bài thanh minh. | ok>to4+1 ok>to4 bad
+~ Nửa đêm. A Mãn đã viết một bài thanh minh ba nghìn chữ, mười hai dấu chấm than trong đoạn đầu.
 ^ 3 0:30
 1 我寫好了！三千字！我把每一個罵我們的人，一個一個都解釋回去！「第一，您根本沒有來過本店！」我現在就要發出去！ | Tớ viết xong rồi! Ba nghìn chữ! Tớ giải thích lại từng người đã mắng mình, từng người một! "Thứ nhất, quý vị chưa từng tới quán!" Tớ đăng ngay bây giờ!
 - 與其解釋，不如打開門。我們請大家來看廚房，好不好？ | Thay vì giải thích, chi bằng mở cửa ra. Mình mời mọi người tới xem bếp nhé? | 打開門……不用寫字？那我這三千字怎麼辦！ | Mở cửa ra… không cần viết? Vậy ba nghìn chữ này của tớ tính sao!
@@ -315,7 +315,7 @@
 2 我媽媽今天陪我寫功課！我們一起喝茶！ | Hôm nay mẹ em ngồi làm bài cùng em! Hai mẹ con uống trà với nhau!
 3 我問媽媽：「你還相信網路上的照片嗎？」她說：「我現在相信看得到廚房的地方。」我覺得這句可以當你們的招牌。 | Em hỏi mẹ: "Mẹ còn tin ảnh trên mạng không?" Mẹ bảo: "Giờ mẹ tin nơi nào nhìn thấy được bếp." Em thấy câu này làm biển hiệu của quán được đấy.
 
-@toB aman | Quán, sau giờ đóng cửa | Ba nghìn chữ rút còn bảy | 阿滿 xóa bài thanh minh ba nghìn chữ. Trên trang của quán chỉ còn một tấm ảnh cánh cửa bếp dựng vào tường và bảy chữ.
+@toB aman | Quán, sau giờ đóng cửa | Ba nghìn chữ rút còn bảy | A Mãn xóa bài thanh minh ba nghìn chữ. Trên trang của quán chỉ còn một tấm ảnh cánh cửa bếp dựng vào tường và bảy chữ.
 ^ 6 21:30
 1 「門開著，請進來看。」七個字！七千個人按讚！我那三千字，一個讚都沒有，因為我沒有發，哈哈哈！ | "Cửa mở, mời vào xem." Bảy chữ! Bảy nghìn lượt thích! Ba nghìn chữ của tớ không có lượt nào, vì tớ có đăng đâu, ha ha ha!
 2 大家都說喜歡我們的店！我今天可以睡覺了！ | Ai cũng bảo thích quán mình! Hôm nay tớ ngủ được rồi!

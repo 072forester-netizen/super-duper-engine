@@ -15,7 +15,7 @@ P('pai', '耳機哥', 'Ěr jī gē', 'anh đeo tai nghe', '耳', 'b', 'm', [1.04
 P('jin2', '靳小姐', 'Jìn xiǎo jiě', 'cô Cận, quầy dịch vụ', '靳', 'v', 'f', [1.0, .98], 'Đúng quy định từng chữ, thỉnh thoảng mới lộ ra một chút mềm lòng.')
 vai('tau', 'm', 'A', '背包客 · 阿明', 'Người đi du lịch bụi', 'Minh lần đầu một mình đi tàu về miền đông, và chỗ của Minh đã có người ngồi.', 'tau1 tau2')
 vai('qua', 'f', 'A', '打工族 · 小玲', 'Cô gái đi mua quà', 'Linh có hai nghìn đồng, một người mẹ không bao giờ nói mình thích gì, và bảy ngày để đổi hàng.', 'qua1 qua2')
-W['facts'] += [['qa5', 'jia', 'Tháng nào cũng đi thăm em gái, ba mươi năm rồi.'], ['qb1', 'lan2', 'Con chó của anh tên là 沒關係.'], ['qb4', 'du2', 'Trông sạp giúp mẹ, sợ nhất môn Toán.'], ['qcA', 'mama', 'Cất tấm thiệp ở chỗ không ai được đụng tới.'], ['qdB', 'pai', 'Từng định chen hàng, giờ thì không.'], ['qd4', 'jin2', 'Mẹ cô cũng tiếc không dám dùng phiếu quà tặng.']]
+W['facts'] += [['qa5', 'jia', 'Tháng nào cũng đi thăm em gái, ba mươi năm rồi.'], ['qb1', 'lan2', 'Con chó của anh tên là 沒關係 (Không Sao).'], ['qb4', 'du2', 'Trông sạp giúp mẹ, sợ nhất môn Toán.'], ['qcA', 'mama', 'Cất tấm thiệp ở chỗ không ai được đụng tới.'], ['qdB', 'pai', 'Từng định chen hàng, giờ thì không.'], ['qd4', 'jin2', 'Mẹ cô cũng tiếc không dám dùng phiếu quà tặng.']]
 P('chun', '阿純學姊', 'Ā Chún xué jiě', 'chị Thuần, đàn chị câu lạc bộ guitar', '純', 'r', 'f', [1.2, 1.22], 'Sôi nổi, gọi liên tục: 學弟學弟!')
 P('ling', '凌同學', 'Líng tóng xué', 'bạn Lăng, chủ nhiệm câu lạc bộ ngắm sao', '凌', 'v', 'f', [1.06, .84], 'Nói nhỏ, ngập ngừng, chỉ hăng lên khi nhắc tới sao.')
 P('gao', '高先生', 'Gāo xiān shēng', 'chú Cao tầng dưới', '高', 'b', 'm', [.8, .92], 'Khó tính, câu nào cũng như trách, mà tay thì đưa thịt.')
