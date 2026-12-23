@@ -78,6 +78,7 @@ Khi màn hình rộng từ 960px trở lên (máy tính), web dùng bố cục r
 
 ## v1.12 (2026-12-12)
 - **Nghĩa tiếng Việt cho kho từ TOCFL**: `data/tbcl_vi.json` (khóa = `seq` trong `tbcl.json`) do Claude soạn cho 2.503 từ cấp 1–4 chưa có nghĩa. Hiện trong Kho từ (tìm được theo nghĩa), ô tra từ (ghi "nghĩa do Claude soạn") và thẻ ôn của từ thêm từ kho. Số phân nghĩa ("本1") và ghi chú "(變)" trong pinyin được bỏ khi hiển thị/tra.
+- v5.19.0: nghĩa cấp 5–7 đã đọc lại và sửa từng từ. `data/tbcl_vi.json` là bản gốc, sửa thẳng ở đó rồi chạy lại các script dựng dữ liệu; `build_tbcl_vi.py` chỉ điền từ còn thiếu. Từ còn theo CVDICT có số seq trong `cvdict`.
 - **Đọc hiểu kiểu TOCFL** (`#/read`): `data/reading.json` → `passages` (28 bài, 60 câu, mức 1–5).
 - **Thi thử thích ứng** (`#/mock`): nghe (`listen_items`, phát 1 lần, 10 giây/câu) rồi đọc (giới hạn ~100 giây/câu). Chọn câu theo năng lực ước lượng (EAP, mô hình Rasch có đoán mò), điểm mỗi phần = 47 + 15θ (0–100). Kết quả lưu `S.mocks`, đồng bộ qua Gist.
 - **Luyện nói theo** (`#/speak`): 24 câu mẫu (`speaking`) hoặc câu tự nhập; nhận dạng giọng `zh-TW` (Web Speech API), so từng chữ (đúng chữ / cùng âm khác chữ / thiếu); ghi âm và nghe lại bằng MediaRecorder. Không chấm thanh điệu.
