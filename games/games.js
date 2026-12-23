@@ -1,4 +1,4 @@
-/* 遊記 v5.11.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học và web riêng /choi.
+/* 華語遊記 v5.11.0 · Trang trò chơi tiếng Trung, đặt trong /games của web học và web riêng /choi.
    Dùng chung cài đặt (pinyin, sáng/tối, màu thanh, tốc độ đọc) với web học qua localStorage 'tocfl.v1' (chỉ đọc).
    Kỷ lục, câu đã gặp và sổ học lưu ở 'tocfl.games' và tự đồng bộ giữa các máy qua gist của web học (file tocfl-games.json).
    v5.6.0: câu chơi sai không còn gửi sang Ôn tập của web học; chỉ gặp lại ở ván sau trong trò chơi. */
@@ -214,7 +214,7 @@
   }
   const GSync = (() => {
     const KEY = NS + '.sync', FILE = NS + '-games.json', MAIN_FILE = SITE.solo ? '-' : 'tocfl-progress.json', API = 'https://api.github.com';
-    const DESC = SITE.solo ? '遊記 — tiến trình trò chơi (đồng bộ tự động)' : 'TOCFL B — tiến độ học (đồng bộ tự động)';
+    const DESC = SITE.solo ? '華語遊記 — tiến trình trò chơi (đồng bộ tự động)' : 'TOCFL B — tiến độ học (đồng bộ tự động)';
     let timer = null, busy = null, lastBody = '';
     const cfg = () => readJSON(KEY, null);
     const on = () => { const c = cfg(); return !!(c && c.token); };
@@ -1333,7 +1333,7 @@
       <section class="card lb-rk"><a class="lb-act" href="#/rank"><span class="zh">榜</span><b>Xếp hạng</b><small>Điểm tổng mọi trò, solo</small></a>
         ${Rank.on() ? `<button class="lb-tt" id="lb-tt" aria-expanded="${!!G.homeTop}" aria-controls="lb-fold">Top tuần ${ic('next')}</button><div class="lb-fold" id="lb-fold"${G.homeTop ? '' : ' inert'}><div id="lb-top"><p class="note">Đang tải…</p></div></div>` : ''}</section>
       <div class="lb-main">`
-      : '<div class="gm-hero"><h1 class="gm-logo">遊記</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
+      : '<div class="gm-hero"><h1 class="gm-logo">華語遊記</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
         ${DY ? card('#/day', '程', 'Hành trình', DY.desc(), DY.badge(), 2) : ''}
         ${EX ? card('#/exam', '考', 'Kỳ thi TOCFL', 'Thi thử Nghe và Đọc như đề thật, có tính giờ, cuối bài chỉ ra phần cần luyện', EX.badge(), 1) : ''}
