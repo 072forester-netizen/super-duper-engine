@@ -50,7 +50,7 @@
 1 群組裡一說，我就來了！這是老周，跳舞的那個！我們有魚、有手電筒、有四個不好的膝蓋！你說，我們找哪裡？ | Trong nhóm vừa báo là bác tới ngay! Đây là ông Chu, bạn khiêu vũ đó! Tụi bác có cá, có đèn pin, có bốn cái đầu gối yếu! Cháu nói đi, tìm chỗ nào?
 - 阿姨，您和周伯伯找有屋頂的地方，樓梯我來爬。 | Bác với bác Chu tìm những chỗ có mái che, cầu thang để cháu leo. | 好！老周，你左邊，我右邊！跳舞的時候也是這樣！ | Được! Ông Chu, ông bên trái, tôi bên phải! Lúc khiêu vũ cũng thế này!
 - 謝謝您。牠怕打雷，喜歡書。附近還有哪裡有書？ | Cháu cảm ơn bác. Nó sợ sấm, thích sách. Quanh đây còn chỗ nào có sách ạ? | 書……三樓！你家！你的書不是最多嗎？ | Sách… tầng ba! Nhà cháu! Chẳng phải sách cháu nhiều nhất à?
-- 雨這麼大，阿姨您來做什麼？您這樣我還要照顧您。 | Mưa to thế này bác tới làm gì ạ? Thế này cháu còn phải lo cho bác. | ……我只是想幫忙。老周，我們去旁邊站。 | …Bác chỉ muốn giúp. Ông Chu, mình đứng sang bên đi. | Bác tới vì coi bạn là người nhà.
+- 雨這麼大，阿姨您來做什麼？您這樣我還要照顧您。 | Mưa to vậy bác tới làm gì ạ? Thế này cháu còn phải lo cho bác. | ……我只是想幫忙。老周，我們去旁邊站。 | …Bác chỉ muốn giúp. Ông Chu, mình đứng sang bên đi. | Bác tới vì coi bạn là người nhà.
 2 我們來幫你找貓！牠叫什麼名字？ | Tụi bác tới tìm mèo giúp cháu! Nó tên gì ta?
 - 牠叫緣分！謝謝您！ | Nó tên Duyên Phận ạ! Cháu cảm ơn bác! | 緣分！緣分！有魚喔！ | Duyên Phận! Duyên Phận! Có cá này!
 - 阿姨，小心地上的水。 | Bác ơi, cẩn thận nước dưới đất. | 沒關係，我穿了雨鞋。 | Không sao, bác đi ủng rồi.
@@ -71,7 +71,7 @@
 - 就是牠！謝謝你！ | Đúng nó rồi! Cảm ơn em! | 牠叫什麼名字？ | Nó tên gì ạ?
 - 你真棒！牠還好嗎？ | Em giỏi quá! Nó có sao không? | 牠很好，可是牠很冷。 | Nó ổn, nhưng nó lạnh lắm.
 - 停電了，你快回去睡覺。 | Cúp điện rồi, em mau về ngủ đi. | 可是貓怎麼辦？ | Nhưng còn con mèo thì sao? | Đừng quên con mèo mà cả nhà đang tìm.
-3 牠為什麼叫緣分？老師說，緣分是看不到的。可是牠這麼大一隻，我看得到，也摸得到，還會抓人。 | Sao nó lại tên là Duyên Phận ạ? Cô giáo bảo duyên phận là thứ không nhìn thấy được. Nhưng nó to thế này, em nhìn thấy, sờ được, nó còn biết cào nữa.
+3 牠為什麼叫緣分？老師說，緣分是看不到的。可是牠這麼大一隻，我看得到，也摸得到，還會抓人。 | Sao nó lại tên là Duyên Phận ạ? Cô giáo bảo duyên phận là thứ không nhìn thấy được. Nhưng nó to vậy, em nhìn thấy, sờ được, nó còn biết cào nữa.
 - 老師說的是還沒遇到的時候。遇到了，就看得到了。 | Cô giáo nói lúc chưa gặp thôi. Gặp rồi thì nhìn thấy được. | 喔！那我現在遇到了！我可以每天來遇到牠嗎？ | Ồ! Vậy em gặp rồi! Ngày nào em cũng tới gặp nó được không ạ?
 - 因為有一天下雨，牠自己走進了一家書店，再也沒走。 | Vì một hôm trời mưa, nó tự đi vào một tiệm sách rồi không đi nữa. | 自己走進去，然後不走。這個，我也會！ | Tự đi vào rồi không đi nữa. Cái này em cũng biết làm!
 - 名字就是名字，大人隨便取的，沒有什麼特別的意思。 | Tên thì là tên thôi, người lớn đặt đại, chẳng có ý nghĩa gì đặc biệt. | ……我不相信。牠聽到名字的時候，耳朵會動。 | …Em không tin. Lúc nghe gọi tên, tai nó động đậy mà. | Trẻ con hỏi thật thì hãy trả lời bằng cả tấm lòng.
@@ -80,7 +80,7 @@
 ~ Chín giờ tối. Tiệm sách thắp nến. Con mèo nằm trong lòng bà chủ. Chuông cửa rung lên. Một người ướt từ đầu tới chân đứng đó, tay cầm hai cây dù gãy.
 ^ 5 21:10
 * 你吃飽了沒？ | Em/anh ăn no chưa? Ở Đài Loan, đây là câu hỏi thăm ấm áp nhất.
-1 有一位先生開車上來，讓我坐他的車。最後兩公里，我用走的。兩把傘都壞了。……貓呢？你呢？你、你吃飽了沒？ | Có một chú lái xe lên đây cho mình đi nhờ. Hai cây số cuối mình đi bộ. Hai cây dù đều hỏng rồi. …Mèo đâu? Bạn thì sao? Bạn, bạn ăn no chưa?
+1 有一位先生開車上來，讓我坐他的車。最後兩公里，我用走的。兩把傘都壞了。……貓呢？你呢？你、你吃飽了沒？ | Có một chú lái xe lên đây cho mình đi nhờ. Hai cây số cuối mình đi bộ. Hai cây dù đều hư rồi. …Mèo đâu? Bạn thì sao? Bạn, bạn ăn no chưa?
 - 還沒，在等你。貓找到了，你也找到了，都平安。 | Chưa, đang đợi bạn. Mèo tìm được rồi, bạn cũng tìm được rồi, đều bình an cả. | 都平安……我可以坐一下嗎？我的腿好像還在台中。 | Đều bình an… mình ngồi một lát được không? Hình như chân mình còn ở Đài Trung.
 - （拿毛巾蓋在他頭上，然後抱住他，什麼都不說） | (Trùm khăn lên đầu anh, rồi ôm lấy anh, không nói gì) | ……（他的手很冰。過了很久，他小聲地說：到了） | …(Tay anh lạnh ngắt. Rất lâu sau anh nói khẽ: tới rồi)
 - 你看你，全身都是水，不要踩到奶奶的書！快出去！ | Nhìn bạn kìa, ướt hết cả người, đừng giẫm lên sách của bà! Mau ra ngoài! | ……喔，好。對不起。我站在外面就好。 | …Ồ, ừ. Xin lỗi. Mình đứng ngoài là được. | Anh đi cả quãng đường trong bão chỉ để tới được cánh cửa này.
@@ -245,7 +245,7 @@
 - 可以讓我們每個禮拜登在報紙上嗎？寫孩子的班級就好。 | Cho chúng tôi đăng lên báo mỗi tuần được không ạ? Chỉ ghi lớp của các em thôi. | 五年級一班，記者團。……他們會高興得睡不著。 | Lớp năm một, đoàn phóng viên. …Tụi trẻ sẽ vui tới mất ngủ.
 - 那位寫三年日記的孩子，現在還在寫嗎？ | Em viết nhật ký ba năm đó giờ còn viết không ạ? | 還在寫。不過最近幾頁，寫的都是養狗的事。真好。 | Vẫn viết. Nhưng mấy trang gần đây toàn chuyện nuôi chó. Thật tốt.
 - 孩子量的數字不準吧，還是要請專家來，才有人相信。 | Số trẻ con đo chắc không chuẩn đâu, phải mời chuyên gia mới có người tin. | 專家來過。他們的數字，跟五年級一班的一樣。 | Chuyên gia tới rồi. Con số của họ giống hệt của lớp năm một. | Đừng coi thường sự cẩn thận của trẻ em.
-2 你來了！水比去年乾淨了！你看！ | Cô tới rồi! Nước sạch hơn năm ngoái rồi! Cô nhìn này!
+2 你來了！水比去年乾淨了！你看！ | Cô tới rồi! Nước sạch hơn năm ngoái rồi! Cô nhìn nè!
 - 真的！我看到小魚了！ | Thật ạ! Tôi thấy cá con rồi! | 對！上個月回來的！ | Đúng! Về từ tháng trước!
 - 孩子們可以喝了嗎？ | Tụi trẻ uống được chưa ạ? | 還不行，可是快了。 | Chưa được, nhưng sắp rồi.
 - 我覺得還是有一點臭啊。 | Tôi thấy vẫn hơi hôi. | 慢慢來，河病了三年啊。 | Từ từ thôi, dòng sông bệnh ba năm rồi mà. | Hãy nhìn thấy sự thay đổi mà mọi người đã cố gắng.
@@ -293,7 +293,7 @@
 1 以柔姐！有人寄這個給我！沒有寫名字！是學校屋頂的檢查報告，數字好像不對！我應該馬上寫嗎？還是報警？還是當作沒看到？ | Chị Dĩ Nhu! Có người gửi cho em cái này! Không ghi tên! Là báo cáo kiểm tra mái trường học, con số hình như không đúng! Em viết luôn ạ? Hay báo cảnh sát? Hay coi như không thấy?
 - 先坐下來，喝一口水。然後告訴我：你看到了什麼？ | Ngồi xuống đã, uống ngụm nước. Rồi nói chị nghe: em nhìn thấy gì? | 我看到……日期。三份報告，日期都是同一天。這不可能。 | Em thấy… ngày tháng. Ba bản báo cáo đều cùng một ngày. Không thể nào.
 - 寄信的人選了你，不是我。你想第一個打電話給誰？ | Người gửi chọn em, không phải chị. Em muốn gọi cho ai đầu tiên? | 選了我……先打給學校？不，先去看屋頂。用自己的眼睛。 | Chọn em… gọi cho trường trước ạ? Không, đi xem mái nhà trước. Bằng chính mắt mình.
-- 給我吧，這麼大的新聞，新人處理不來，我自己寫。 | Đưa chị, tin lớn thế này người mới không xử lý nổi đâu, để chị tự viết. | ……好。信封上，寫的是我的名字。……沒關係，給你。 | …Dạ. Trên phong bì ghi tên em. …Không sao, chị cầm đi. | Một năm trước, không ai lấy phong bì khỏi tay bạn.
+- 給我吧，這麼大的新聞，新人處理不來，我自己寫。 | Đưa chị, tin lớn vậy người mới không xử lý nổi đâu, để chị tự viết. | ……好。信封上，寫的是我的名字。……沒關係，給你。 | …Dạ. Trên phong bì ghi tên em. …Không sao, chị cầm đi. | Một năm trước, không ai lấy phong bì khỏi tay bạn.
 2 以柔姐，有一封信！沒有寫是誰寄的！ | Chị Dĩ Nhu, có một lá thư! Không ghi ai gửi!
 - 不要怕，我們一起看。 | Đừng sợ, mình cùng xem. | 好。我的手在抖。 | Dạ. Tay em đang run.
 - 裡面寫了什麼？ | Bên trong viết gì? | 學校的屋頂，好像很危險。 | Mái nhà trường học, hình như nguy hiểm lắm ạ.

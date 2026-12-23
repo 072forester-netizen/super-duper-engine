@@ -84,10 +84,10 @@
 * 你不用現在就告訴我，我可以等。 | Câu nói khi người kia chưa sẵn sàng kể.
 1 ……又是你。我早就知道，你不是在麵包店裡，就是在來麵包店的路上。別說話，聽我說完：第三隻，在我這裡。 | …Lại là cô. Tôi biết ngay, cô không ở tiệm bánh thì cũng đang trên đường tới tiệm bánh. Đừng nói gì, nghe tôi nói hết: con thứ ba ở chỗ tôi.
 - 所以那天半夜，趙太太去找您，不只是為了喝茶。 | Vậy đêm hôm đó bà Triệu tới tìm cô không chỉ để uống trà. | 她不知道！她只說捨不得。是我看到兔子，才認出來的。 | Bà ấy không biết! Bà chỉ bảo không nỡ. Là tôi nhìn con thỏ rồi mới nhận ra.
-- 您本來想賣掉它。為什麼現在抱著它站在這裡？ | Cô vốn định bán nó. Sao giờ lại ôm nó đứng đây? | 烤箱壞了，我需要錢。可是走到門口，我的腳不動了。 | Lò nướng hỏng, tôi cần tiền. Nhưng tới cửa thì chân tôi không bước nổi.
+- 您本來想賣掉它。為什麼現在抱著它站在這裡？ | Cô vốn định bán nó. Sao giờ lại ôm nó đứng đây? | 烤箱壞了，我需要錢。可是走到門口，我的腳不動了。 | Lò nướng hư, tôi cần tiền. Nhưng tới cửa thì chân tôi không bước nổi.
 - 太好了，三隻都有了，我們一起賣，賺很多錢！ | Tốt quá, đủ ba con rồi, mình bán chung, lãi to! | ……我還以為，你會是那個勸我不要賣的人。 | …Tôi cứ tưởng cô sẽ là người khuyên tôi đừng bán. | Cô ấy đang do dự vì tình cảm. Nói tới tiền là đẩy cô ấy đi sai hướng.
 2 是你啊……對，我有第三隻玉兔。這是我奶奶的。 | Là cô à… ừ, tôi có con thỏ ngọc thứ ba. Của bà nội tôi.
-- 您為什麼要賣掉它？ | Sao cô lại muốn bán nó? | 店裡的機器壞了，我沒有錢修。 | Máy trong tiệm hỏng, tôi không có tiền sửa.
+- 您為什麼要賣掉它？ | Sao cô lại muốn bán nó? | 店裡的機器壞了，我沒有錢修。 | Máy trong tiệm hư, tôi không có tiền sửa.
 - 先不要賣。有人一直在找您。 | Khoan bán đã. Có người vẫn luôn tìm cô. | 找我？誰會找一個做麵包的？ | Tìm tôi? Ai lại tìm một người làm bánh?
 - 給我吧，我幫您丟掉。 | Đưa tôi, tôi vứt giúp cô. | 丟掉？你瘋了嗎？ | Vứt đi? Cô điên à? | Đó là di vật của bà cô ấy.
 3 我搬到這條街十二年，每天看著對面那隻兔子，從來沒說過一句話。我怕一說出來，就會有人問：「那你們當年為什麼不來找我們？」 | Tôi dọn tới phố này mười hai năm, ngày nào cũng nhìn con thỏ bên kia đường, chưa từng nói một câu. Tôi sợ nói ra thì có người hỏi: "Vậy năm xưa sao các người không tìm chúng tôi?"
@@ -163,7 +163,7 @@
 2 你跟那個女孩說了什麼？手錶又停了。 | Cậu nói gì với cô gái đó? Đồng hồ lại dừng rồi.
 - 我什麼都沒說，她今天要去唱歌。 | Cháu không nói gì cả, hôm nay bạn ấy đi hát. | 唱歌……你要小心，不要幫太多。 | Đi hát… cậu phải cẩn thận, đừng giúp nhiều quá.
 - 對不起。我應該怎麼做？ | Cháu xin lỗi. Cháu nên làm gì ạ? | 聽她說，不要替她決定。 | Nghe cô ấy nói, đừng quyết định thay cô ấy.
-- 我說我是從未來來的，她很高興。 | Cháu bảo cháu từ tương lai tới, bạn ấy vui lắm. | 你、你說了？！完了！ | Cậu, cậu nói rồi?! Hỏng rồi! | Đây chính là điều bị cấm.
+- 我說我是從未來來的，她很高興。 | Cháu bảo cháu từ tương lai tới, bạn ấy vui lắm. | 你、你說了？！完了！ | Cậu, cậu nói rồi?! Chết rồi! | Đây chính là điều bị cấm.
 3 我當年回答的那個問題是：「我們會在一起嗎？」我說：「會。」後來她就不努力了，反正會。結果，沒有。 | Câu hỏi năm đó tôi trả lời là: "Mình sẽ ở bên nhau chứ?" Tôi nói: "Có." Sau đó cô ấy không cố gắng nữa, đằng nào cũng sẽ có. Kết quả là không.
 - 所以不是不能說，是說了，她就不用自己走了。 | Vậy không phải là không được nói, mà nói ra rồi thì cô ấy không tự đi nữa. | ……三十年了，你是第一個聽懂的。 | …Ba mươi năm rồi, cậu là người đầu tiên nghe hiểu.
 - 她現在在哪裡？您還有見過她嗎？ | Bà ấy giờ ở đâu ạ? Ông còn gặp lại bà không? | 每個月。她拿手錶來修。她不記得我了。 | Tháng nào cũng gặp. Bà ấy mang đồng hồ tới sửa. Bà ấy không nhớ tôi nữa.
@@ -212,7 +212,7 @@
 ^ 7 16:00
 1 唱片公司要她下個星期去台北試唱。……我應該讓她去嗎？你說。你好像什麼都知道。 | Hãng đĩa mời nó tuần sau lên Đài Bắc hát thử. …Tôi có nên cho nó đi không? Cậu nói đi. Hình như cái gì cậu cũng biết.
 2 有人請她去台北唱歌。我很高興，也很擔心。 | Có người mời nó lên Đài Bắc hát. Tôi rất vui, cũng rất lo.
-3 她媽媽當年也收到過一張這樣的名片。我把它收起來了，沒有告訴她。這一次，我不想再收一次。 | Năm xưa mẹ nó cũng từng nhận một tấm danh thiếp như thế này. Tôi cất đi, không nói với bà ấy. Lần này tôi không muốn cất thêm lần nữa.
+3 她媽媽當年也收到過一張這樣的名片。我把它收起來了，沒有告訴她。這一次，我不想再收一次。 | Năm xưa mẹ nó cũng từng nhận một tấm danh thiếp như vầy. Tôi cất đi, không nói với bà ấy. Lần này tôi không muốn cất thêm lần nữa.
 
 # ================ Khởi nghiệp 2
 % mo2 tc | Một trăm ly đầu tiên | B1–B2 | 0
@@ -227,35 +227,35 @@
 ! 不如 | không bằng, chi bằng | 與別人比，不如跟自己比 | so với người khác, chi bằng so với chính mình
 
 @tc1 aman | Quán "Tiệm giày", sáng khai trương | Sự cố trước giờ mở cửa. | ok>tc2+1 ok>tc3 bad
-~ Chín giờ sáng thứ Bảy. Tấm biển cũ đã được lau sạch: "Tiệm giày". Bên kia đường, chuỗi trà sữa khổng lồ cũng khai trương đúng hôm nay, có cả múa lân.
+~ Chín giờ sáng thứ Bảy. Tấm bảng cũ đã được lau sạch: "Tiệm giày". Bên kia đường, chuỗi trà sữa khổng lồ cũng khai trương đúng hôm nay, có cả múa lân.
 ^ 6 9:00
-1 完了完了！封口機壞了！還有一個小時就開幕，沒有封口，外帶怎麼辦？對面還在舞獅！ | Hỏng rồi hỏng rồi! Máy dán miệng ly hỏng! Còn một tiếng nữa là khai trương, không dán được thì khách mang đi làm sao? Bên kia còn đang múa lân!
+1 完了完了！封口機壞了！還有一個小時就開幕，沒有封口，外帶怎麼辦？對面還在舞獅！ | Chết rồi, chết rồi! Máy dán miệng ly hư! Còn một tiếng nữa là khai trương, không dán được thì khách mang đi làm sao? Bên kia còn đang múa lân!
 - 今天改用蓋子。跟客人說：「可以馬上喝，比較香。」 | Hôm nay đổi sang dùng nắp. Nói với khách: "Uống ngay được, thơm hơn." | 對！越香越好賣！蓋子……我去跟麵店借！ | Đúng! Càng thơm càng dễ bán! Nắp… mình sang quán mì mượn!
 - 先打電話給修理師傅，我來寫「今天只能內用」的牌子。 | Gọi thợ sửa trước, mình viết biển "hôm nay chỉ uống tại quán". | 內用？我們只有四張椅子耶。……好，站著喝也很帥。 | Uống tại quán? Mình có bốn cái ghế thôi đó. …Được, đứng uống cũng ngầu.
 - 沒關係，今天就不要開門了，我們也去對面看舞獅吧。 | Không sao, hôm nay khỏi mở cửa, mình cũng sang bên kia xem múa lân đi. | 我們的牛奶只能放到今天啊！ | Sữa của mình chỉ để được tới hôm nay thôi! | Khai trương thì phải tìm cách xoay xở, không bỏ cuộc.
-2 機器壞了！客人十點就要來了，怎麼辦？ | Máy hỏng rồi! Mười giờ khách tới, làm sao đây?
+2 機器壞了！客人十點就要來了，怎麼辦？ | Máy hư rồi! Mười giờ khách tới, làm sao đây?
 - 別緊張，我們先用蓋子。 | Đừng cuống, mình dùng nắp trước. | 好，我去買蓋子！ | Được, mình đi mua nắp!
 - 你打電話，我來準備茶。 | Cậu gọi điện, mình chuẩn bị trà. | 好，師傅說中午可以來。 | Được, thợ bảo trưa tới được.
-- 把機器賣掉，我們就有錢了。 | Bán cái máy đi là mình có tiền. | 壞掉的機器誰要買？ | Máy hỏng ai mua? | Hãy tìm cách thay thế để kịp mở cửa.
+- 把機器賣掉，我們就有錢了。 | Bán cái máy đi là mình có tiền. | 壞掉的機器誰要買？ | Máy hư ai mua? | Hãy tìm cách thay thế để kịp mở cửa.
 3 我昨天晚上做了一個夢：我們賣了一百杯，結果有九十九個人說不好喝。剩下那一個，是我媽。 | Tối qua mình nằm mơ: mình bán một trăm ly, chín mươi chín người bảo dở. Còn lại một người là mẹ mình.
 - 那我們今天的目標很清楚：第二個說好喝的人。 | Vậy mục tiêu hôm nay rõ rồi: người thứ hai khen ngon. | 哈……第二個。好，只要有一個人喜歡，就值得。 | Ha… người thứ hai. Được, chỉ cần có một người thích là đáng.
 - 你媽媽今天會來嗎？我想請她喝第一杯。 | Hôm nay mẹ cậu có tới không? Mình muốn mời bác ly đầu tiên. | 她已經在門口了，還帶了十二個阿姨。 | Mẹ mình đứng ở cửa rồi, còn dẫn theo mười hai cô nữa.
 - 夢都是相反的，所以你媽媽會說不好喝。 | Mơ thì ngược với thật, vậy là mẹ cậu sẽ bảo dở. | 你可不可以只說前面那一句就好？ | Cậu chỉ nói nửa câu đầu thôi được không? | Bạn ấy đang lo. Hãy cho bạn ấy một mục tiêu nhỏ.
 
 @tc2 xuemei | Quán "Tiệm giày", mười giờ mười | Khách hàng đầu tiên không quen. | ok>tc4+1 ok>tc4 bad
-~ Mười hai cô đã uống xong và về. Quán lại trống. Rồi một học sinh trường bên cạnh dừng trước cửa, nhìn tấm biển, nhìn bạn, nhìn lại tấm biển.
+~ Mười hai cô đã uống xong và về. Quán lại trống. Rồi một học sinh trường bên cạnh dừng trước cửa, nhìn tấm bảng, nhìn bạn, nhìn lại tấm bảng.
 ^ 6 10:40
 1 請問……你們是賣鞋子的嗎？我的鞋帶斷了。可是裡面怎麼聞起來像咖啡？ | Cho hỏi… mình bán giày ạ? Dây giày em bị đứt. Nhưng sao bên trong có mùi như cà phê?
 - 我們賣奶茶，不過這裡有以前留下來的鞋帶，送你。 | Tụi anh bán trà sữa, nhưng ở đây còn dây giày ngày trước để lại, tặng em. | 真的嗎？……那我買一杯！最奇怪的那一種！ | Thật ạ? …Vậy em mua một ly! Loại lạ nhất ấy!
 - 這裡以前是鞋店。你坐一下，先喝一口再決定。 | Chỗ này ngày trước là tiệm giày. Em ngồi chút, uống thử một ngụm rồi quyết. | 不好喝可以不付錢嗎？……咦，等一下，這個好喝耶。 | Dở thì không trả tiền được không ạ? …Ơ, khoan, cái này ngon này.
-- 你看清楚一點，這裡一雙鞋子都沒有，你的眼睛怎麼了？ | Nhìn kỹ chút đi, ở đây không có đôi giày nào, mắt em sao vậy? | 可是你們招牌寫「鞋店」啊！……算了，我去對面。 | Nhưng biển ghi "tiệm giày" mà! …Thôi, em sang bên kia. | Khách nhầm là vì tấm biển của bạn. Hãy biến nhầm lẫn thành câu chuyện.
+- 你看清楚一點，這裡一雙鞋子都沒有，你的眼睛怎麼了？ | Nhìn kỹ chút đi, ở đây không có đôi giày nào, mắt em sao vậy? | 可是你們招牌寫「鞋店」啊！……算了，我去對面。 | Nhưng biển ghi "tiệm giày" mà! …Thôi, em sang bên kia. | Khách nhầm là vì tấm bảng của bạn. Hãy biến nhầm lẫn thành câu chuyện.
 2 你好，這裡賣什麼？我看不懂招牌。 | Chào anh, ở đây bán gì ạ? Em không hiểu cái biển.
 - 我們賣奶茶。你要不要喝喝看？ | Tụi anh bán trà sữa. Em uống thử nha? | 好！有沒有小杯的？ | Dạ! Có ly nhỏ không ạ?
 - 賣有咖啡的奶茶。今天有優惠，第二杯便宜十塊。 | Bán trà sữa có cà phê. Hôm nay có ưu đãi, ly thứ hai rẻ hơn mười đồng. | 那我買兩杯，一杯給我同學。 | Vậy em mua hai ly, một ly cho bạn em.
 - 我也看不懂，不是我寫的。 | Anh cũng không hiểu, không phải anh viết. | 那這是你的店嗎？ | Vậy đây có phải quán của anh không? | Hãy giới thiệu quán của mình rõ ràng, vui vẻ.
-3 對面買一送一，還送氣球。我同學都在那邊。你給我一個理由，為什麼我要當第一個走進來的人？ | Bên kia mua một tặng một, còn tặng bóng bay. Bạn em ở bên đó hết. Anh cho em một lý do vì sao em phải là người đầu tiên bước vào đây?
+3 對面買一送一，還送氣球。我同學都在那邊。你給我一個理由，為什麼我要當第一個走進來的人？ | Bên kia mua một tặng một, còn tặng bong bóng. Bạn em ở bên đó hết. Anh cho em một lý do vì sao em phải là người đầu tiên bước vào đây?
 - 因為第一個走進來的人，可以幫這杯飲料取名字。 | Vì người đầu tiên bước vào được đặt tên cho món này. | 真的？我取什麼都可以？……那叫「第七節課」！ | Thật ạ? Em đặt gì cũng được? …Vậy gọi là "Tiết thứ bảy"!
-- 沒有氣球。可是你四點放學很累的時候，這裡有椅子。 | Không có bóng bay. Nhưng bốn giờ tan học mệt rũ thì ở đây có ghế. | ……你怎麼知道我最想要的是椅子？ | …Sao anh biết thứ em muốn nhất là cái ghế?
+- 沒有氣球。可是你四點放學很累的時候，這裡有椅子。 | Không có bong bóng. Nhưng bốn giờ tan học mệt rũ thì ở đây có ghế. | ……你怎麼知道我最想要的是椅子？ | …Sao anh biết thứ em muốn nhất là cái ghế?
 - 因為對面排隊的人實在太多了，你自己一個人擠不進去。 | Vì bên kia người xếp hàng đông quá, một mình em chen không nổi. | 我擠得進去啊，我很瘦。拜拜。 | Em chen được mà, em gầy lắm. Tạm biệt anh. | Cần cho khách thấy điểm riêng của quán, không phải chê bên kia đông.
 
 @tc3 ouyang | Trước cửa quán, giờ trưa | Chủ nhà tới lấy ly của điều tám. | ok>tc4+1 ok>tc4 bad

@@ -3,7 +3,7 @@
 V('s1', 'A2', ('下雨了！你找誰？', 'Trời mưa rồi! Cháu tìm ai?'), [
   ('阿姨好，我是明安。我今天來住這裡。', 'Cháu chào cô, cháu là Minh An. Hôm nay cháu tới ở đây.', '啊，是你！', 'A, là cháu à!'),
   ('我的房間呢？', 'Phòng của tôi đâu?', '哎唷，等一下！你是誰？', 'Ui cha, khoan đã! Cháu là ai?', 'Gặp người lớn lần đầu nên chào 阿姨好 và nói tên trước khi hỏi.'), None])
-V('s1', 'B2', ('哎唷，這麼晚了，外頭又是風又是雨的，你怎麼拖著行李站在這裡？要找哪一位啊？', 'Ui cha, trễ thế này, ngoài kia vừa gió vừa mưa, sao cháu kéo hành lý đứng đây? Cần tìm ai vậy?'), [
+V('s1', 'B2', ('哎唷，這麼晚了，外頭又是風又是雨的，你怎麼拖著行李站在這裡？要找哪一位啊？', 'Ui cha, trễ vậy, ngoài kia vừa gió vừa mưa, sao cháu kéo hành lý đứng đây? Cần tìm ai vậy?'), [
   ('阿姨您好，我是之前跟您聯絡過的明安，不好意思，飛機誤點，所以晚到了。', 'Cháu chào cô, cháu là Minh An từng liên lạc với cô, xin lỗi cô, chuyến bay bị chậm nên cháu tới trễ.', '平安到就好，誤點又不是你的錯！', 'Tới nơi bình an là tốt rồi, máy bay chậm có phải lỗi của cháu đâu!'),
   ('我是明安，已經付過訂金了，麻煩直接帶我去房間。', 'Tôi là Minh An, đã trả tiền cọc rồi, phiền dẫn tôi thẳng lên phòng.', '哎唷，先別急啦，進來擦乾再說嘛。', 'Ui cha, đừng vội, vào lau khô đã rồi nói.', 'Có 麻煩 nhưng cả câu vẫn như ra lệnh. Nên chào 您好 và xin lỗi vì tới trễ.'),
   ('我想買您的房子，請問怎麼賣？', 'Tôi muốn mua nhà của cô, bán thế nào ạ?', '哎唷，阿姨是租房子給人，不是賣房子啦！', 'Ui cha, cô cho thuê nhà chứ có bán nhà đâu!', '租 là thuê hoặc cho thuê, 買 là mua, 賣 là bán.')])
@@ -185,11 +185,11 @@ V('p11', 'B2', ('台北是垃圾費隨袋徵收，一定要用專用垃圾袋；
   ('那油膩的便當盒要算回收，還是算一般垃圾？', 'Vậy hộp cơm dính mỡ tính là đồ tái chế hay rác thường ạ?', '問得好！洗乾淨就能回收，懶得洗才算一般垃圾。', 'Hỏi hay lắm! Rửa sạch thì tái chế được, lười rửa mới tính là rác thường.'),
   ('了解，用多少袋就付多少錢，這個制度滿公平的。', 'Cháu hiểu rồi, dùng bao nhiêu túi trả bấy nhiêu tiền, chế độ này khá công bằng.', '對嘛！你比以前的房客還有概念！', 'Đúng vậy! Cháu còn biết cách phân loại hơn mấy người thuê trước!'),
   ('廚餘就是廚房裡多餘的人嗎？', 'Rác bếp là người thừa trong bếp ạ?', '哎唷，是吃剩的東西啦！', 'Ui cha, là đồ ăn thừa ấy!', '廚餘 là thức ăn thừa, rác bếp.')])
-V('p12', 'A2', ('喂？對不起，這麼晚打電話。我是何小蓮。你找我嗎？', 'A lô? Xin lỗi, gọi trễ thế này. Chị là Hà Tiểu Liên. Em tìm chị à?'), [
+V('p12', 'A2', ('喂？對不起，這麼晚打電話。我是何小蓮。你找我嗎？', 'A lô? Xin lỗi, gọi trễ vậy. Chị là Hà Tiểu Liên. Em tìm chị à?'), [
   ('您好！有一位老先生，每個星期五都在等您。', 'Chào chị! Có một ông cụ, thứ Sáu nào cũng chờ chị.', '……每個星期五？', '…Thứ Sáu nào cũng vậy?'),
   ('您好！我可以去台南找您嗎？', 'Chào chị! Em tới Đài Nam gặp chị được không?', '來台南？……好。', 'Tới Đài Nam? …Được.'),
   ('您為什麼不回家？', 'Sao chị không về nhà?', '……對不起。我現在不想說。', '…Xin lỗi. Giờ chị không muốn nói.', 'Hỏi thẳng như vậy nghe giống trách móc. Hãy kể điều bạn biết trước.')],
-  alt=('喂？對不起，這麼晚打電話。你找到我的筆記本了嗎？', 'A lô? Xin lỗi, gọi trễ thế này. Em tìm thấy cuốn sổ của chị à?'))
+  alt=('喂？對不起，這麼晚打電話。你找到我的筆記本了嗎？', 'A lô? Xin lỗi, gọi trễ vậy. Em tìm thấy cuốn sổ của chị à?'))
 V('p12', 'B2', ('喂？……抱歉，這個時間打擾你。我是何小蓮。同事說，你打過電話來……我猶豫了很久，才敢撥這個號碼。', 'A lô? …Xin lỗi vì làm phiền giờ này. Chị là Hà Tiểu Liên. Đồng nghiệp nói em đã gọi tới… chị do dự rất lâu mới dám bấm số này.'), [
   ('謝謝您願意打來。這五年，有位老先生每個星期五都替您留著一個空杯子。', 'Cảm ơn chị đã chịu gọi. Năm năm nay, thứ Sáu nào cũng có một ông cụ để dành cho chị một chiếc tách trống.', '……空杯子。他還記得……', '…Chiếc tách trống. Ông ấy vẫn nhớ…'),
   ('有些話在電話裡說不清楚，如果您不介意，我想到台南當面交給您。', 'Có những lời nói qua điện thoại không rõ được, nếu chị không ngại, em muốn tới Đài Nam trao tận tay chị.', '……你願意，為了一本筆記本，跑這麼遠？', '…Em chịu đi xa vậy, chỉ vì một cuốn sổ sao?'),
@@ -292,7 +292,7 @@ V('t1', 'A2', ('明安，我到台北了。人很多，我有一點怕。', 'Min
   alt=('明安，是我。你給他信了，可是……我想自己來。', 'Minh An, là chị. Em đã đưa thư cho ông, nhưng… chị muốn tự mình tới.'))
 V('t1', 'B2', ('明安……我出站了。五年沒回來，連出口都改了，我站在這裡，兩隻腳像生了根一樣。', 'Minh An… chị ra khỏi ga rồi. Năm năm không về, đến cửa ra cũng đổi, chị đứng đây, hai chân như mọc rễ.'), [
   ('不急，您慢慢來。我就在大門口的鐘下面，哪裡都不去。', 'Không vội, chị cứ từ từ. Em ở ngay dưới đồng hồ cửa chính, không đi đâu cả.', '鐘下面……啊，我看見你了。', 'Dưới đồng hồ… a, chị thấy em rồi.'),
-  ('您旁邊有什麼明顯的標誌嗎？站著別動，我去接您。', 'Cạnh chị có biển hiệu gì dễ thấy không? Chị đứng yên nha, em tới đón.', '有一個……很大的「3」。謝謝你，明安。', 'Có một… chữ "3" rất to. Cảm ơn em, Minh An.'),
+  ('您旁邊有什麼明顯的標誌嗎？站著別動，我去接您。', 'Cạnh chị có bảng hiệu gì dễ thấy không? Chị đứng yên nha, em tới đón.', '有一個……很大的「3」。謝謝你，明安。', 'Có một… chữ "3" rất to. Cảm ơn em, Minh An.'),
   ('生了根？您的腳要不要看醫生？', 'Mọc rễ? Chân chị có cần đi khám không?', '呵……不是的。我只是，不敢往前走。', 'Hì… không phải. Chỉ là, chị không dám bước tới.', '像生了根一樣 là ví von: chân không nhấc nổi vì hồi hộp.')],
   alt=('明安……是我。信雖然交給你了，可是我想了一夜，有些話，還是得自己說。', 'Minh An… là chị. Tuy đã đưa thư cho em, nhưng chị nghĩ cả đêm, có những lời vẫn phải tự mình nói.'))
 V('t2', 'A2', ('這條街和以前一樣。那家麵店還在。', 'Con phố này vẫn như xưa. Quán mì đó vẫn còn.'), [
@@ -308,7 +308,7 @@ V('t3', 'A2', ('你是小蓮嗎？！真的是你嗎？', 'Cháu là Tiểu Liê
   ('阿姨，請先不要告訴何爺爺。', 'Cô ơi, cô khoan nói với ông Hà nha.', '好好好，阿姨不說！', 'Được được được, cô không nói!'),
   ('不是，她是我媽媽。', 'Không, đây là mẹ cháu.', '哎唷，不要騙阿姨！我認識小蓮！', 'Ui cha, đừng lừa cô! Cô biết Tiểu Liên mà!', 'Cô Lâm nhận ra chị ấy rồi. Hãy xác nhận: 對，小蓮姐回來了.')])
 V('t3', 'B2', ('哎唷！我是不是老花眼了？站在那裡的……該不會是小蓮吧？！', 'Ui cha! Hay là mắt cô lão rồi? Người đứng kia… không lẽ là Tiểu Liên?!'), [
-  ('您的眼睛好得很，真的是小蓮姐，她回來了。', 'Mắt cô còn tốt lắm, đúng là chị Tiểu Liên, chị ấy về rồi.', '哎唷，瘦成這樣，在外面都沒好好吃飯吧！晚上那鍋湯，給我喝到見底！', 'Ui cha, gầy thế này, ở ngoài chẳng ăn uống tử tế gì! Nồi canh tối nay phải uống tới cạn đáy cho cô!'),
+  ('您的眼睛好得很，真的是小蓮姐，她回來了。', 'Mắt cô còn tốt lắm, đúng là chị Tiểu Liên, chị ấy về rồi.', '哎唷，瘦成這樣，在外面都沒好好吃飯吧！晚上那鍋湯，給我喝到見底！', 'Ui cha, gầy vậy, ở ngoài chẳng ăn uống tử tế gì! Nồi canh tối nay phải uống tới cạn đáy cho cô!'),
   ('阿姨，拜託先替我們保密，想給何爺爺一個驚喜。', 'Cô ơi, xin cô giữ kín giúp tụi cháu, muốn cho ông Hà một bất ngờ.', '放心，阿姨的嘴巴最緊了！……哎唷，我眼淚怎麼一直流啦。', 'Yên tâm, miệng cô kín lắm!… Ui cha, sao nước mắt cô cứ chảy thế này.'),
   ('阿姨，您真的老了，連人都認不出來。', 'Cô ơi, cô già thật rồi, đến người cũng không nhận ra.', '哎唷，沒大沒小！阿姨明明一眼就認出來了！', 'Ui cha, hỗn nào! Cô rõ ràng nhận ra ngay từ cái nhìn đầu!', '老花眼 là lời cô tự đùa vì quá bất ngờ. Chê người lớn tuổi già là 沒大沒小 (hỗn).')])
 V('t4', 'A2', ('等一下……我很緊張。我要說什麼？', 'Khoan… chị hồi hộp quá. Chị phải nói gì?'), [

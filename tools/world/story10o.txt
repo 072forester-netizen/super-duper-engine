@@ -17,7 +17,7 @@
 ^ 6 20:00
 1 學長，我叫小棉。儘管很怕，我還是來了。學校的老師說，如果第一個晚上遇到你，就問你一句話：「今天晚上，要先找誰？」……她說你會知道答案。學長，要先找誰？ | Đàn anh, em tên Tiểu Miên. Mặc dù rất sợ, em vẫn tới. Cô giáo ở trường bảo nếu đêm đầu tiên gặp anh thì hỏi anh một câu: "Đêm nay phải tìm ai trước?" …Cô bảo anh sẽ biết câu trả lời. Đàn anh, phải tìm ai trước ạ?
 = ytdB | 學長，我叫小棉。儘管很怕，我還是來了。學姊說，她把抽屜裡的筆記都給你了，所以要我直接問你：「今天晚上，要先找誰？」……學長，要先找誰？ | Đàn anh, em tên Tiểu Miên. Mặc dù rất sợ, em vẫn tới. Đàn chị bảo chị đã cho anh hết sổ ghi chép trong ngăn kéo, nên bảo em hỏi thẳng anh: "Đêm nay phải tìm ai trước?" …Đàn anh, phải tìm ai trước ạ?
-- 安靜的那一個。會罵你的，通常還有力氣。 | Người im lặng. Người còn mắng được em thường vẫn còn sức. | 跟老師說的，一字不差。……她還說，你回答的時候，會先笑一下。真的耶。 | Giống cô nói không sai một chữ. …Cô còn bảo lúc trả lời anh sẽ cười trước. Đúng thật này.
+- 安靜的那一個。會罵你的，通常還有力氣。 | Người im lặng. Người còn mắng được em thường vẫn còn sức. | 跟老師說的，一字不差。……她還說，你回答的時候，會先笑一下。真的耶。 | Giống cô nói không sai một chữ. …Cô còn bảo lúc trả lời anh sẽ cười trước. Đúng thật nè.
 - 先找你自己。你的手在後面抖，對不對？伸出來，我看看。 | Tìm chính em trước. Tay em đang run ở sau lưng đúng không? Đưa ra anh xem. | ……（她把手伸出來）你不會叫我回家吧？ | …(Cô đưa tay ra) Anh sẽ không bảo em về nhà chứ?
 - 當然是先找聲音最大的，免得他們一直抱怨。 | Tất nhiên là tìm người to tiếng nhất trước, kẻo họ cứ phàn nàn mãi. | 可是老師說……（她翻了一下筆記本，又偷偷地看了你一眼） | Nhưng cô giáo nói… (Cô lật sổ, rồi lén nhìn bạn một cái) | Đó đúng là điều đàn chị dạy bạn không nên làm.
 2 學長好！我是新來的。請多多指教！ | Chào đàn anh! Em là người mới. Mong anh chỉ bảo!
@@ -42,7 +42,7 @@
 - 請幫我發毛毯，謝謝！ | Chú phát mền giúp cháu, cảm ơn chú! | 好！一人一條，不要搶！ | Được! Mỗi người một cái, đừng tranh!
 - 請您陪那位奶奶說話。 | Chú nói chuyện với bà cụ kia giúp cháu. | 沒問題！奶奶，您好啊！ | Không vấn đề gì! Chào bà ạ!
 - 請您幫我開刀，好嗎？ | Chú mổ giúp cháu nha? | 開刀？！我只會切水果！ | Mổ á?! Tôi chỉ biết cắt trái cây! | Ông là tình nguyện viên, không phải bác sĩ.
-3 我老婆以前最怕打雷。剛才那一聲，我差點又站起來罵人。後來旁邊一個小朋友抓住我的手，說：「叔叔，你也怕嗎？」……我說，對，我也怕。說出來，就不抖了。你說怪不怪？ | Bà nhà tôi ngày trước sợ sấm nhất. Vừa nãy một tiếng ầm, tôi suýt lại đứng lên chửi. Rồi một đứa nhỏ bên cạnh nắm tay tôi, bảo: "Chú ơi, chú cũng sợ à?" …Tôi bảo ừ, chú cũng sợ. Nói ra xong là hết run. Cậu bảo có lạ không?
+3 我老婆以前最怕打雷。剛才那一聲，我差點又站起來罵人。後來旁邊一個小朋友抓住我的手，說：「叔叔，你也怕嗎？」……我說，對，我也怕。說出來，就不抖了。你說怪不怪？ | Bà nhà tôi ngày trước sợ sấm nhất. Hồi nãy một tiếng ầm, tôi suýt lại đứng lên chửi. Rồi một đứa nhỏ bên cạnh nắm tay tôi, bảo: "Chú ơi, chú cũng sợ à?" …Tôi bảo ừ, chú cũng sợ. Nói ra xong là hết run. Cậu bảo có lạ không?
 - 不怪。您今天晚上，救了一個怕打雷的孩子。 | Không lạ đâu ạ. Đêm nay chú đã cứu một đứa trẻ sợ sấm. | 是他救我吧。……好啦，我去換他喝熱水，你忙你的！ | Nó cứu tôi thì có. …Thôi, tôi đi lấy nước nóng cho nó, cậu làm việc của cậu đi!
 - 她如果看到您現在這樣，一定會坐在您旁邊。 | Nếu cô ấy thấy chú bây giờ, chắc chắn sẽ ngồi cạnh chú. | ……這把椅子，我都幫她留著。（他拍了拍旁邊那張，空的） | …Cái ghế này tôi vẫn để dành cho bà ấy. (Ông vỗ vỗ cái ghế trống bên cạnh)
 - 大人怎麼會怕打雷呢？您是在跟我開玩笑的吧？ | Người lớn sao lại sợ sấm được? Chú đang đùa cháu phải không? | 開玩笑，對，開玩笑的。（他又去排椅子了，排得很大聲） | Đùa, phải, đùa đó. (Ông lại đi xếp ghế, xếp rất to tiếng) | Ông vừa làm được điều khó nhất: thừa nhận mình sợ.
@@ -51,7 +51,7 @@
 ~ Cổng cấp cứu mở, nước mưa tràn vào. Một người đàn ông mặc áo mưa công trường, lưng cõng một bà cụ, phía sau là năm người nữa khiêng một cánh cửa làm cáng. Trên cổ tay anh có một sợi dây đỏ. Anh cười khi thấy bạn.
 ^ 6 21:00
 1 柏宇。我是阿迪。現在，有名字，有證件，有工作。工地倒了，十二個人，我都有數。這個阿嬤，住旁邊，她說沒事，可是她很冷，不說話了。……這次，換我送人來。先看誰？ | Bách Vũ. Tôi là A Địch. Bây giờ có tên, có giấy tờ, có việc làm. Công trường sập, mười hai người, tôi đếm cả rồi. Bà này nhà ở bên cạnh, bà bảo không sao, nhưng bà lạnh lắm, không nói nữa. …Lần này tới lượt tôi đưa người tới. Khám ai trước?
-- 先看阿嬤，她不說話了。阿迪，其他十一個，誰最安靜？ | Bà cụ trước, bà không nói nữa rồi. A Địch, mười một người còn lại, ai im lặng nhất? | 那個，穿綠色的。他剛才一直叫，現在，不叫了。快！ | Người kia, mặc áo xanh lá. Vừa nãy anh ta cứ kêu, giờ không kêu nữa. Nhanh!
+- 先看阿嬤，她不說話了。阿迪，其他十一個，誰最安靜？ | Bà cụ trước, bà không nói nữa rồi. A Địch, mười một người còn lại, ai im lặng nhất? | 那個，穿綠色的。他剛才一直叫，現在，不叫了。快！ | Người kia, mặc áo xanh lá. Hồi nãy anh ta cứ kêu, giờ không kêu nữa. Nhanh!
 - 阿嬤優先。你做得很好，你數過人，又看得出誰不對。 | Ưu tiên bà cụ. Anh làm tốt lắm, anh đếm người, lại nhìn ra ai không ổn. | 你教我的。你那天，也是這樣看我。阿嬤，不怕，到了。 | Anh dạy tôi mà. Hôm đó anh cũng nhìn tôi như vậy. Bà ơi, đừng sợ, tới nơi rồi.
 - 請大家都先去填資料、拿號碼，然後按照順序慢慢來。 | Mọi người đi điền thông tin, lấy số trước, theo thứ tự từ từ thôi. | 號碼？……柏宇，那天，我沒有號碼。你還是，先救我。 | Số? …Bách Vũ, hôm đó tôi không có số. Anh vẫn cứu tôi trước. | Cấp cứu theo mức độ nguy hiểm, không theo số thứ tự.
 2 柏宇！是我，阿迪！我們需要幫忙！ | Bách Vũ! Tôi đây, A Địch! Chúng tôi cần giúp!
@@ -156,7 +156,7 @@
 - 你還是自己去官府自首比較好，免得連累我們這間店。 | Ngươi nên tự tới quan phủ đầu thú thì hơn, kẻo liên lụy tới quán này. | 連累。……你說得對。等屋頂蓋好，我就去。（他不再說話了） | Liên lụy. …Ngươi nói đúng. Lợp xong mái ta sẽ đi. (Hắn không nói gì nữa) | Hắn vừa vui vẻ kể về cuộc đời mới của mình.
 
 @kie3 baiyi | Trước tấm biển mới | Chàng viết chữ bằng đũa bếp. | ok>kie4+1 ok>kie4 bad
-~ Tấm biển cũ đã cháy một nửa. Công tử áo trắng, giờ mặc áo chàm, trải một tấm gỗ mới dưới đất, tay cầm chổi quét sơn. Bên cạnh là sáu tấm viết hỏng.
+~ Tấm biển cũ đã cháy một nửa. Công tử áo trắng, giờ mặc áo chàm, trải một tấm gỗ mới dưới đất, tay cầm chổi quét sơn. Bên cạnh là sáu tấm viết hư.
 ^ 3 14:00
 1 舊的牌子只剩「放下」兩個字，後面都燒掉了。我寫了六塊，都不對。寫「放下兵器，才有飯吃」，太硬；寫「歡迎光臨」，太輕。掌櫃的，你爹的規矩，如今是你的了。你想寫什麼？ | Tấm biển cũ chỉ còn hai chữ "bỏ xuống", phía sau cháy hết rồi. Ta viết sáu tấm đều không đúng. Viết "bỏ binh khí xuống mới có cơm ăn" thì cứng quá; viết "hoan nghênh quý khách" thì nhẹ quá. Chưởng quầy, luật của cha ngươi nay là của ngươi rồi. Ngươi muốn viết gì?
 - 就留「放下」兩個字。放下什麼，讓每個客人自己想。 | Cứ để hai chữ "bỏ xuống" thôi. Bỏ xuống cái gì, để mỗi vị khách tự nghĩ. | 放下。……（他把刷子也放下了）那就不用寫了。它早就寫好了，是火替你寫的。 | Bỏ xuống. …(Chàng đặt cả cái chổi sơn xuống) Vậy khỏi phải viết. Nó viết xong từ lâu rồi, lửa viết thay ngươi.
@@ -206,9 +206,9 @@
 
 @kieA laozhang2 | Nhà bếp, một năm sau | Người rửa chén mới | Một năm sau. Trong bếp có hai ông già. Một người thái củ cải, không cần nhìn. Một người rửa chén, không nói gì. Giữa hai người là một cái chén, chén thứ năm, tối nào cũng được rót đầy.
 ^ 7 21:00
-1 小姐，他今天打破了兩個碗。我說：「扣錢。」他說：「我沒有錢。」我說：「那就再洗一年。」……他笑了。我看不見，可是我聽得出來。贖罪這種事，原來聲音，跟洗碗差不多。 | Tiểu thư, hôm nay hắn làm vỡ hai cái chén. Lão bảo: "Trừ tiền." Hắn nói: "Ta không có tiền." Lão bảo: "Vậy thì rửa thêm một năm nữa." …Hắn cười. Lão không nhìn thấy, nhưng lão nghe ra. Chuyện chuộc tội, hóa ra tiếng cũng giống tiếng rửa chén thôi.
+1 小姐，他今天打破了兩個碗。我說：「扣錢。」他說：「我沒有錢。」我說：「那就再洗一年。」……他笑了。我看不見，可是我聽得出來。贖罪這種事，原來聲音，跟洗碗差不多。 | Tiểu thư, hôm nay hắn làm bể hai cái chén. Lão bảo: "Trừ tiền." Hắn nói: "Ta không có tiền." Lão bảo: "Vậy thì rửa thêm một năm nữa." …Hắn cười. Lão không nhìn thấy, nhưng lão nghe ra. Chuyện chuộc tội, hóa ra tiếng cũng giống tiếng rửa chén thôi.
 2 今天客人很多。小姐，快去端麵！ | Hôm nay đông khách lắm. Tiểu thư, mau đi bưng mì!
-3 剛才有個少年客人問我：「聽說這裡藏著一把無名劍？」我說：「有啊。」把蘿蔔端給他。他吃完了，說：「好吃，劍呢？」……小姐，何必再找劍呢？你爹說得對，他吃完，就不想要了。 | Vừa nãy có một vị khách thiếu niên hỏi lão: "Nghe nói ở đây giấu một thanh Vô Danh kiếm?" Lão bảo: "Có chứ", rồi bưng củ cải cho nó. Nó ăn xong nói: "Ngon quá, kiếm đâu?" …Tiểu thư, việc gì phải đi tìm kiếm nữa? Cha cô nói đúng, nó ăn xong là không muốn nữa.
+3 剛才有個少年客人問我：「聽說這裡藏著一把無名劍？」我說：「有啊。」把蘿蔔端給他。他吃完了，說：「好吃，劍呢？」……小姐，何必再找劍呢？你爹說得對，他吃完，就不想要了。 | Hồi nãy có một vị khách thiếu niên hỏi lão: "Nghe nói ở đây giấu một thanh Vô Danh kiếm?" Lão bảo: "Có chứ", rồi bưng củ cải cho nó. Nó ăn xong nói: "Ngon quá, kiếm đâu?" …Tiểu thư, việc gì phải đi tìm kiếm nữa? Cha cô nói đúng, nó ăn xong là không muốn nữa.
 
 @kieB heiyi | Sân sau, mùa mưa đầu tiên | Tiểu Mãn trồng hành | Mùa mưa đầu tiên trên sa mạc sau hai mươi năm. Sân sau xanh rì. Tiểu Mãn ngồi dưới mái hiên mới, đúng chỗ đứa trẻ năm xưa từng khóc, trong lòng ôm một cái rổ.
 ^ 2 16:00
@@ -261,7 +261,7 @@
 3 我以前覺得，留在這裡的人，是因為不敢回去。我就是。……可是昨天晚上，我問自己：「如果家裡的門是開著的，你還想在這裡嗎？」我想了很久，說：「想。」你看，這次，是真的。 | Trước đây mình thấy người ở lại đây là vì không dám về. Mình chính là vậy. …Nhưng tối qua mình tự hỏi: "Nếu cửa nhà vẫn mở thì mày có còn muốn ở đây không?" Mình nghĩ rất lâu rồi nói: "Muốn." Cậu xem, lần này là thật.
 - 那你跟我說好，門開著，你也要常常打電話回去。 | Vậy hứa với mình, cửa vẫn mở thì cậu cũng phải hay gọi về nhà. | 說好了。……剛剛打過了。我媽說：「你什麼時候學會唱歌的？」 | Hứa rồi. …Vừa gọi xong. Mẹ mình hỏi: "Con học hát từ bao giờ vậy?"
 - 聽你這樣說，我好像也知道該怎麼問我自己了。 | Nghe cậu nói vậy, hình như mình cũng biết phải tự hỏi mình thế nào rồi. | 問吧。小聲一點，它們在睡覺。……你看，我說話像曙光號了。 | Hỏi đi. Khẽ thôi, chúng đang ngủ. …Cậu xem, mình nói chuyện giống trạm Thự Quang rồi.
-- 可是一個人住在太空裡，你不覺得自己有一點可憐嗎？ | Ở một mình trong vũ trụ, cậu không thấy hơi đáng thương à? | 可憐？……我剛才，本來很高興的。 | Đáng thương? …Vừa nãy mình vốn đang vui lắm. | Cô đã tìm được câu trả lời thật của mình.
+- 可是一個人住在太空裡，你不覺得自己有一點可憐嗎？ | Ở một mình trong vũ trụ, cậu không thấy hơi đáng thương à? | 可憐？……我剛才，本來很高興的。 | Đáng thương? …Hồi nãy mình vốn đang vui lắm. | Cô đã tìm được câu trả lời thật của mình.
 
 @sae3 xiaoba | Khoang số ba | Tiểu Bát và người bạn cùng phòng. | ok>sae4+1 ok>sae4 bad
 ~ Khoang số ba bây giờ có rèm cửa, do trạm trưởng may bằng vải dù. Trên tường có hai cái đèn nhỏ: một xanh, một vàng. Đèn vàng nói rất chậm. Đèn xanh thì nói giúp nó khi nó quên chữ.

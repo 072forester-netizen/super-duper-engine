@@ -284,7 +284,7 @@ Một ly cà phê giá 150 đồng, nông dân nhận được thường chưa �
 
 # c2-may-tinh-co|Quyền được sửa chữa
 家電壞了，維修費竟比買新的還貴，許多人只好[忍痛/忍受 殘忍 頭痛]丟棄。這種現象並非偶然：部分廠商[故意/無意間 善意 滿意]採用特殊螺絲，或拒絕出售零件，以[縮短/拉長 延續 保養]產品的壽命，刺激買氣。近年來，歐盟推動「維修權」立法，[要求/請求 哀求 需求]業者在十年內持續供應零件，並公開維修手冊。民間也[興起/引起 提起 看起]「修理咖啡館」，由志工免費教民眾動手修繕。這不只是為了省錢，更是對用過即丟的消費文化提出[反思/反感 反射 反目]。一臺修好的收音機，[承載/承認 搭載 記載]的是人與物之間逐漸失去的情感。
-Đồ điện hỏng, phí sửa còn mắc hơn mua mới, nhiều người đành đau lòng vứt đi. Hiện tượng này không phải ngẫu nhiên: một số hãng cố ý dùng ốc đặc biệt hoặc không chịu bán linh kiện để rút ngắn tuổi thọ sản phẩm, kích thích mua sắm. Gần đây EU thúc đẩy luật "quyền sửa chữa", yêu cầu doanh nghiệp cung cấp linh kiện liên tục trong mười năm và công khai sổ tay sửa chữa. Dân gian cũng dấy lên "quán cà phê sửa đồ", tình nguyện viên dạy miễn phí người dân tự sửa. Việc này không chỉ để tiết kiệm mà còn là suy ngẫm lại văn hóa dùng xong vứt. Một chiếc radio sửa xong mang theo cả tình cảm giữa người và vật, thứ đang mất dần.
+Đồ điện hư, phí sửa còn mắc hơn mua mới, nhiều người đành đau lòng vứt đi. Hiện tượng này không phải ngẫu nhiên: một số hãng cố ý dùng ốc đặc biệt hoặc không chịu bán linh kiện để rút ngắn tuổi thọ sản phẩm, kích thích mua sắm. Gần đây EU thúc đẩy luật "quyền sửa chữa", yêu cầu doanh nghiệp cung cấp linh kiện liên tục trong mười năm và công khai sổ tay sửa chữa. Dân gian cũng dấy lên "quán cà phê sửa đồ", tình nguyện viên dạy miễn phí người dân tự sửa. Việc này không chỉ để tiết kiệm mà còn là suy ngẫm lại văn hóa dùng xong vứt. Một chiếc radio sửa xong mang theo cả tình cảm giữa người và vật, thứ đang mất dần.
 
 # c2-hoi-hoa|Người mù ngắm tranh
 美術館一向禁止觸摸作品，視障者因此長期被[摒除/清除 解除 廢除]在藝術之外。五年前，一位策展人決定打破這項[慣例/例如 舉例 比例]，利用立體列印技術，把名畫轉化為[凹凸/平滑 光滑 尖銳]不平的浮雕，再配合語音導覽，讓參觀者用指尖「看」畫。起初有評論家[質疑/深信 遲疑 疑似]，這種複製品破壞了原作的神韻。可是，當一位失明三十年的老先生摸到畫中女子的微笑，[不禁/不僅 不許 不曾]熱淚盈眶時，所有的批評都顯得[蒼白/雪白 坦白 潔白]無力。藝術的價值，或許不在於它有多麼[神聖/神經 神祕 聖誕]不可侵犯，而在於它能觸動多少人的心。
@@ -360,7 +360,7 @@ Người du lịch một mình ngày càng nhiều, khách sạn cũng bắt đ�
 植物從土壤中[吸收]養分。|吸引 呼吸 回收|Cây hút dưỡng chất từ đất.
 雙方的合約即將[到期]，必須重新簽訂。|過期 定期 假期|Hợp đồng hai bên sắp đến hạn, phải ký lại.
 這盒牛奶已經[過期]了，不能喝。|到期 定期 長期|Hộp sữa này đã quá hạn, không uống được.
-車子需要[定期]保養，才不會出問題。|過期 到期 日期|Xe cần bảo dưỡng định kỳ mới không hỏng hóc.
+車子需要[定期]保養，才不會出問題。|過期 到期 日期|Xe cần bảo dưỡng định kỳ mới không hư hóc.
 他的行為已經[觸犯]了法律。|冒犯 遵守 侵犯|Hành vi của anh ta đã phạm pháp.
 未經同意拆別人的信，是[侵犯]隱私的行為。|觸犯 保障 維護|Tự ý bóc thư người khác là hành vi xâm phạm riêng tư.
 她對花粉[過敏]，春天總是打噴嚏。|敏感 敏捷 靈敏|Cô ấy dị ứng phấn hoa, mùa xuân toàn hắt hơi.
@@ -381,9 +381,9 @@ Người du lịch một mình ngày càng nhiều, khách sạn cũng bắt đ�
 噪音的危害長期被[低估/高估 預估 評估]。根據世界衛生組織的資料，長年住在機場附近的居民，罹患心臟病的[機率/效率 匯率 速率]明顯高於一般人。即使在睡夢中，耳朵仍會接收聲音，使身體[處在/好在 實在 自在]緊張狀態。更不公平的是，低收入家庭往往因租金考量而[不得不/捨不得 怪不得 恨不得]住在高架橋旁。近來，歐洲有些城市劃設「寧靜區」，[限制/限量 控訴 開放]車速並鼓勵種樹，成效良好。安靜不應該是有錢人的[特權/特徵 權威 特產]，而是每個人的基本需求。下次按喇叭之前，也許可以先[停頓/停止 停車 整頓]一秒，想想牆後熟睡的嬰兒。
 Tác hại của tiếng ồn lâu nay bị đánh giá thấp. Theo tài liệu WHO, cư dân sống lâu năm gần sân bay có xác suất mắc bệnh tim cao hơn rõ so với người thường. Dù trong giấc ngủ, tai vẫn nhận âm thanh, khiến cơ thể ở trạng thái căng thẳng. Bất công hơn, hộ thu nhập thấp vì tiền thuê mà buộc phải sống cạnh cầu vượt. Gần đây một số thành phố châu Âu lập "khu yên tĩnh", hạn chế tốc độ và khuyến khích trồng cây, hiệu quả tốt. Yên tĩnh không nên là đặc quyền của người giàu mà là nhu cầu cơ bản của mỗi người. Lần sau trước khi bấm còi, có lẽ nên dừng một giây, nghĩ tới em bé ngủ say sau bức tường.
 
-# c2-chu-viet-tay|Nghề viết biển hiệu
+# c2-chu-viet-tay|Nghề viết bảng hiệu
 走在老街上，偶爾還能[看見/偏見 預見 罕見]手寫的招牌。七十二歲的林師傅是鎮上最後一位寫招牌的人。電腦字體[問世/去世 逝世 出世]之後，同行紛紛轉業，只有他不肯放下毛筆。他說，機器印的字整齊[劃一/萬一 唯一 專一]，卻沒有溫度；手寫的字則會隨店家的性格而[變化/美化 惡化 簡化]：麵店的字要飽滿，茶行的字要清瘦。去年，一位設計系學生把他的字[收錄/收購 錄取 登陸]成數位字型，意外大受歡迎。林師傅起先[擔憂/分擔 無憂 期盼]這是最後一根稻草，後來卻發現，許多年輕人因此上門拜師。科技有時不是傳統的敵人，[反倒/倒閉 倒數 反正]是它的一雙翅膀。
-Đi trên phố cổ, thỉnh thoảng vẫn thấy biển hiệu viết tay. Bác Lâm bảy mươi hai tuổi là người viết biển cuối cùng của thị trấn. Từ khi phông chữ máy tính ra đời, đồng nghiệp lần lượt đổi nghề, chỉ bác không chịu buông bút lông. Bác nói chữ máy in đều tăm tắp nhưng không có hơi ấm; chữ viết tay thì thay đổi theo tính cách từng tiệm: chữ quán mì phải đầy đặn, chữ tiệm trà phải thanh mảnh. Năm ngoái một sinh viên thiết kế thu chữ của bác thành phông số, bất ngờ rất được ưa chuộng. Bác Lâm ban đầu lo đây là cọng rơm cuối cùng, sau lại thấy nhiều người trẻ nhờ vậy tìm đến bái sư. Công nghệ đôi khi không phải kẻ thù của truyền thống mà lại là đôi cánh của nó.
+Đi trên phố cổ, thỉnh thoảng vẫn thấy bảng hiệu viết tay. Bác Lâm bảy mươi hai tuổi là người viết biển cuối cùng của thị trấn. Từ khi phông chữ máy tính ra đời, đồng nghiệp lần lượt đổi nghề, chỉ bác không chịu buông bút lông. Bác nói chữ máy in đều tăm tắp nhưng không có hơi ấm; chữ viết tay thì thay đổi theo tính cách từng tiệm: chữ quán mì phải đầy đặn, chữ tiệm trà phải thanh mảnh. Năm ngoái một sinh viên thiết kế thu chữ của bác thành phông số, bất ngờ rất được ưa chuộng. Bác Lâm ban đầu lo đây là cọng rơm cuối cùng, sau lại thấy nhiều người trẻ nhờ vậy tìm đến bái sư. Công nghệ đôi khi không phải kẻ thù của truyền thống mà lại là đôi cánh của nó.
 
 # c2-gia-dinh-moi|Bữa cơm tối
 社會學者長期追蹤一千個家庭，發現每週至少一起吃五次晚餐的孩子，學業表現[優於/鑑於 限於 屬於]同齡者，情緒也較穩定。關鍵並不在菜色是否[豐盛/豐收 盛大 旺盛]，而在餐桌上的交談。大人聊工作上的煩惱，小孩說學校的趣事，彼此的世界因此有了[交集/交換 收集 集合]。遺憾的是，隨著工時拉長，全家[圍坐/圍牆 包圍 靜坐]一桌的機會愈來愈少；就算坐在一起，也各自[盯著/閉著 蓋著 背著]手機。研究團隊建議，不必強求天天團聚，只要每週有幾次關掉螢幕、[專心/擔心 粗心 傷心]聽彼此說話，效果同樣可觀。一頓簡單的飯，或許就是最[划算/打算 預算 計算]的教育投資。

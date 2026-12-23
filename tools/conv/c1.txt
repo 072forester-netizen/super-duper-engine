@@ -125,7 +125,7 @@ m 範圍是清楚了，但妳得先回答自己，知道了這件事，對別人
 # c1-13 C1 d
 m 最近有個業者找我代言減肥食品，開的價碼滿高的。=Gần đây có hãng mời tôi quảng cáo thực phẩm giảm cân, giá khá cao.
 f 你是營養師，這種東西有沒有效，你比誰都清楚吧？=Anh là chuyên gia dinh dưỡng, thứ này có hiệu quả không, anh rõ hơn ai hết chứ?
-m 所以我才頭痛啊。接了，等於砸自己的招牌；不接，又有點可惜。=Vậy nên tôi mới đau đầu. Nhận thì khác gì tự đập biển hiệu của mình; không nhận thì hơi tiếc.
+m 所以我才頭痛啊。接了，等於砸自己的招牌；不接，又有點可惜。=Vậy nên tôi mới đau đầu. Nhận thì khác gì tự đập bảng hiệu của mình; không nhận thì hơi tiếc.
 f 招牌砸了，以後就算有再多錢，也掛不回去了。=Biển hiệu đập rồi thì sau này có bao nhiêu tiền cũng không treo lại được đâu.
 ? 這位先生為什麼猶豫？=Sao anh ấy do dự?
 * 怕影響自己的專業名聲=Sợ hại uy tín nghề nghiệp
@@ -137,7 +137,7 @@ f 招牌砸了，以後就算有再多錢，也掛不回去了。=Biển hiệu 
 * 不要接這個代言=Đừng nhận hợp đồng này
 - 要求更高的價碼=Đòi giá cao hơn
 - 先自己試吃看看=Tự ăn thử trước
-- 換一個新的招牌=Đổi biển hiệu mới
+- 換一個新的招牌=Đổi bảng hiệu mới
 ! 招牌砸了…掛不回去: mất uy tín thì tiền không mua lại được.
 # c1-14 C1 p 廣播節目
 f 我們常把「同理心」掛在嘴邊，可是朋友難過的時候，很多人第一句話就是「你要往好處想」。這句話聽起來像安慰，其實是在催促對方趕快好起來，好讓自己不必面對那個尷尬的場面。真正的陪伴，有時候只是安靜地坐在旁邊，什麼都不說。=Chúng ta hay nói tới "sự đồng cảm", nhưng khi bạn buồn, câu đầu tiên của nhiều người là "hãy nghĩ tích cực lên". Câu ấy nghe như an ủi, thật ra là giục người ta mau ổn lại, để mình khỏi đối mặt tình huống khó xử. Đồng hành thật sự đôi khi chỉ là ngồi yên bên cạnh, không nói gì.

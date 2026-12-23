@@ -32,7 +32,7 @@ CH['an3'] = dict(start='r1', nodes=dict(
    OK('我是明安，前幾天打過電話來。', 'Tôi là Minh An, mấy hôm trước có gọi tới.', 'r6', ('啊，是您！她從早上就一直在等您呢。', 'A, là quý khách ạ! Chị ấy đợi quý khách từ sáng đó ạ.')),
    OFF('我不找書，我找人。快一點。', 'Tôi không tìm sách, tôi tìm người. Nhanh lên.', ('……好的，請問您要找哪一位呢？', '…Dạ, quý khách cần gặp ai ạ?'), 'Đúng ngữ pháp nhưng gắt. Đã hẹn trước thì nói 我跟……約了三點.')],
    nat=('你好，我跟小蓮約三點。', 'Khi nói nhanh có thể bỏ 了: 約三點.')),
- r6=T('lian', SACH, '你就是……明安？謝謝你，跑這麼遠。', 'Em là… Minh An? Cảm ơn em, đi xa thế này.', 'Chào chị ấy và đưa cuốn sổ.', [
+ r6=T('lian', SACH, '你就是……明安？謝謝你，跑這麼遠。', 'Em là… Minh An? Cảm ơn em, đi xa vậy.', 'Chào chị ấy và đưa cuốn sổ.', [
    OK('您好，這是您的筆記本，還給您。', 'Chào chị, đây là cuốn sổ của chị, em trả lại chị.', 'r7', ('……謝謝。我以為，再也看不到它了。', '…Cảm ơn em. Chị cứ tưởng không bao giờ thấy lại nó nữa.')),
    OK('不遠，能見到您，我很高興。', 'Không xa đâu ạ, được gặp chị em vui lắm.', 'r7', ('……我也是。只是，有一點緊張。', '…Chị cũng vậy. Chỉ là, hơi hồi hộp.')),
    BAD('對啊，好遠，好累，好貴。', 'Đúng đó, xa quá, mệt quá, mắc quá.', ('……對不起。讓你這麼辛苦。', '…Xin lỗi em. Để em vất vả vậy.'), 'Khi được cảm ơn, người Đài Loan thường đáp nhẹ: 不會, 不遠, 沒關係. Than thở làm người ta áy náy.')],
@@ -73,7 +73,7 @@ CH['an4'] = dict(start='t1', nodes=dict(
  t3=T('lin', TRO, '哎唷！這是……小蓮嗎？！阿姨有沒有看錯啊？', 'Ui cha! Đây là… Tiểu Liên phải không?! Cô có nhìn nhầm không đó?', 'Trả lời cô Lâm.', [
    OK('阿姨，您沒看錯，小蓮姐回來了。', 'Cô không nhìn nhầm đâu, chị Tiểu Liên về rồi ạ.', 't4', ('哎唷，瘦了瘦了！吃飽了沒？晚上有湯，一定要喝啦！', 'Ui cha, gầy đi rồi! Ăn cơm chưa? Tối nay có canh, nhất định phải ăn đó!')),
    OK('阿姨，先別告訴何爺爺，好嗎？', 'Cô ơi, đừng nói với ông Hà vội nha?', 't4', ('好好好，阿姨什麼都沒看到啦！', 'Được được được, cô chẳng nhìn thấy gì hết!')),
-   BAD('阿姨，您看到鬼了。', 'Cô ơi, cô thấy ma rồi.', ('哎唷！不可以亂說這種話啦！', 'Ui cha! Không được nói linh tinh vậy!'), 'Người lớn tuổi ở Đài Loan kiêng nói tới ma quỷ 鬼, nhất là buổi tối.')],
+   BAD('阿姨，您看到鬼了。', 'Cô ơi, cô thấy ma rồi.', ('哎唷！不可以亂說這種話啦！', 'Ui cha! Không được nói bậy vậy!'), 'Người lớn tuổi ở Đài Loan kiêng nói tới ma quỷ 鬼, nhất là buổi tối.')],
    nat=('對啊阿姨，小蓮姐回來了啦。', 'Thêm 啦 cuối câu báo tin vui, nghe thân như người nhà.')),
  t4=T('lian', PHO, '等一下……我的手在發抖。第一句話，我該說什麼？', 'Khoan… tay chị đang run. Câu đầu tiên, chị nên nói gì?', 'Gợi ý cho chị một câu.', [
    OK('說「爸，我回來了」就夠了。', 'Nói "Ba, con về rồi" là đủ ạ.', 't5', ('「爸……我回來了。」……好，我試試看。', '"Ba… con về rồi."… Được, chị thử xem.'), rel=2),
@@ -162,7 +162,7 @@ CH['hai4'] = dict(start='v1', nodes=dict(
    OK('好重！來，我們一起抬。', 'Nặng quá! Nào, mình cùng khiêng.', 'v3', ('一、二、三！……好，安全送到！', 'Một, hai, ba!… Rồi, giao tới nơi an toàn!')),
    BAD('我們沒有點外送，請拿走。', 'Tụi em không đặt đồ, anh mang đi đi.', ('咦？可是地址寫這裡耶，月河咖啡館。', 'Ơ? Nhưng địa chỉ ghi ở đây mà, quán Nguyệt Hà.'), 'Canh này cô Lâm gửi tới. Chưa chắc thì hỏi: 請問是誰送的？')],
    nat=('辛苦了，放這邊就可以了。', '辛苦了 là câu cửa miệng khi nhận hàng ở Đài Loan.')),
- v3=T('ke', QUAN, '人怎麼這麼多？我說過會再來，我來了。拿鐵！', 'Sao đông thế này? Tôi đã bảo sẽ quay lại, tôi tới rồi đây. Latte!', 'Đón vị khách cũ.', [
+ v3=T('ke', QUAN, '人怎麼這麼多？我說過會再來，我來了。拿鐵！', 'Sao đông vậy? Tôi đã bảo sẽ quay lại, tôi tới rồi đây. Latte!', 'Đón vị khách cũ.', [
    OK('好久不見！半糖少冰，對嗎？', 'Lâu rồi không gặp chị! Nửa đường ít đá, đúng không ạ?', 'v4', ('……你還記得？好啦，今天不趕時間。', '…Bạn vẫn nhớ à? Thôi được, hôm nay tôi không vội.'), rel=2),
    OK('謝謝您來！今天人多，要等十分鐘，可以嗎？', 'Cảm ơn chị đã tới! Hôm nay đông, phải đợi mười phút, được không ạ?', 'v4', ('十分鐘？可以可以。先說清楚就好嘛。', 'Mười phút? Được được. Nói rõ trước vậy là được mà.')),
    BAD('您又趕時間了嗎？真可憐。', 'Chị lại vội nữa à? Tội nghiệp ghê.', ('可憐？你說誰可憐？', 'Tội nghiệp? Bạn nói ai tội nghiệp?'), '真可憐 là "thật đáng thương", nói với khách nghe như coi thường. Nói 您辛苦了.')],
@@ -323,9 +323,9 @@ CH['giao'] = dict(start='g1', nodes=dict(
    OK('對不起，是我騎太快了，湯的錢我退給您。', 'Xin lỗi chị, tại tôi chạy nhanh quá, tiền canh tôi trả lại chị.', 'g7', ('……算了，你也不是故意的。騎慢一點！', '…Thôi, bạn cũng đâu cố ý. Chạy chậm thôi!'), rel=2),
    OK('真的很抱歉，我馬上幫您聯絡店家。', 'Thật sự xin lỗi chị, tôi liên hệ quán giúp chị ngay.', 'g7', ('好，快打。……其實，還剩一半啦。', 'Được, gọi nhanh đi. …Thật ra vẫn còn một nửa.')),
    BAD('沒關係，還可以喝。', 'Không sao, vẫn uống được mà.', ('沒關係？這句話是我說的吧！', 'Không sao? Câu đó phải là tôi nói chứ!'), '沒關係 là lời của người được xin lỗi. Người làm đổ thì phải nói 對不起.')]),
- g7=T('lin', PHO, '少年仔！騎那麼快幹嘛？雨這麼大，進來躲一下啦！', 'Này cậu kia! Chạy nhanh vậy làm gì? Mưa to thế này, vào trú một lát đi!', 'Đáp lại lòng tốt của cô.', [
+ g7=T('lin', PHO, '少年仔！騎那麼快幹嘛？雨這麼大，進來躲一下啦！', 'Này cậu kia! Chạy nhanh vậy làm gì? Mưa to vậy, vào trú một lát đi!', 'Đáp lại lòng tốt của cô.', [
    OK('謝謝阿姨，我還有一單，送完再來。', 'Cảm ơn cô, cháu còn một đơn, giao xong cháu quay lại ạ.', 'g8', ('哎唷，那這件雨衣拿去，拿去拿去！', 'Ui cha, vậy cầm cái áo mưa này đi, cầm đi cầm đi!'), rel=2),
-   OK('好，那我躲五分鐘就好，謝謝阿姨。', 'Dạ, vậy cháu trú năm phút thôi, cảm ơn cô.', 'g8', ('坐坐坐！吃飽了沒？這裡有餅乾啦！', 'Ngồi ngồi ngồi! Ăn cơm chưa? Có bánh quy đây này!')),
+   OK('好，那我躲五分鐘就好，謝謝阿姨。', 'Dạ, vậy cháu trú năm phút thôi, cảm ơn cô.', 'g8', ('坐坐坐！吃飽了沒？這裡有餅乾啦！', 'Ngồi ngồi ngồi! Ăn cơm chưa? Có bánh quy đây nè!')),
    BAD('您為什麼罵我？', 'Sao cô mắng cháu?', ('哎唷，阿姨是擔心你啦！', 'Ui cha, cô lo cho cháu mà!'), '幹嘛 với giọng này là lo lắng, không phải mắng.')],
    nat=('謝謝阿姨，我趕這一單，等等回來！', '等等回來: "lát nữa quay lại", 等等 thân hơn 等一下.')),
  g8=T('he', PHO, '年輕人啊……月河咖啡館，是往這邊走嗎？我好像……走錯了。', 'Cháu ơi… quán Nguyệt Hà đi hướng này phải không? Hình như ông… đi nhầm rồi.', 'Giúp ông cụ.', [

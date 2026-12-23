@@ -27,7 +27,7 @@
 考完試了，現在覺得很[輕鬆]。|緊張 辛苦 熱鬧|Thi xong rồi, giờ thấy nhẹ cả người.
 爸爸每天工作十二個小時，非常[辛苦]。|輕鬆 有趣 涼快|Ba làm mười hai tiếng mỗi ngày, vô cùng vất vả.
 樹下很[涼快]，我們坐一會吧。|炎熱 辛苦 熱鬧|Dưới gốc cây mát lắm, mình ngồi một lát đi.
-牛奶已經[壞]了，不要喝。|便宜 新鮮 健康|Sữa hỏng rồi, đừng uống.
+牛奶已經[壞]了，不要喝。|便宜 新鮮 健康|Sữa hư rồi, đừng uống.
 這條魚今天早上才抓到，很[新鮮]。|舊 髒 笨|Con cá này sáng nay mới bắt, rất tươi.
 多運動、少喝酒，身體才會[健康]。|便宜 新鮮 安靜|Vận động nhiều, uống ít rượu thì cơ thể mới khỏe.
 這條褲子太長，我想換[短]一點的。|高 重 胖|Quần này dài quá, tôi muốn đổi cái ngắn hơn.
@@ -45,7 +45,7 @@
 你去那裡的[經驗]怎麼樣？可以說給我們聽嗎？|地址 顏色 年紀|Trải nghiệm của bạn ở đó thế nào? Kể cho chúng tôi nghe được không?
 我對中國[文化]很有興趣。|地址 鑰匙 樓梯|Tôi rất hứng thú với văn hóa Trung Quốc.
 我對游泳沒有[興趣]。|意思 習慣 成績|Tôi không có hứng thú với bơi lội.
-電梯壞了，我們走[樓梯]吧。|馬路 門口 橋|Thang máy hỏng rồi, mình đi cầu thang bộ đi.
+電梯壞了，我們走[樓梯]吧。|馬路 門口 橋|Thang máy hư rồi, mình đi cầu thang bộ đi.
 坐[電梯]到八樓比較快。|飛機 火車 腳踏車|Đi thang máy lên tầng tám nhanh hơn.
 我要去[郵局]寄信。|機場 超市 旅館|Tôi phải ra bưu điện gửi thư.
 飛機三點起飛，我們一點要到[機場]。|車站 郵局 旅館|Ba giờ máy bay cất cánh, một giờ mình phải tới sân bay.
@@ -88,7 +88,7 @@
 我們在路上[迷路]了，找了一個小時才到。|堵車 停車 加油|Chúng tôi bị lạc đường, tìm một tiếng mới tới.
 現在是上下班時間，路上一定會[塞車]。|迷路 停車 開車|Bây giờ là giờ cao điểm, chắc chắn đường sẽ kẹt xe.
 這裡不能[停車]，警察會來開單。|上車 塞車 走路|Chỗ này không được đậu xe, cảnh sát sẽ phạt.
-請[換]一雙新的給我，這雙是壞的。|賣 送 借|Đổi cho tôi đôi mới, đôi này bị hỏng.
+請[換]一雙新的給我，這雙是壞的。|賣 送 借|Đổi cho tôi đôi mới, đôi này bị hư.
 我跟圖書館[借]了三本書，下星期要還。|送 買 賣|Tôi mượn thư viện ba quyển sách, tuần sau phải trả.
 你借的錢什麼時候要[還]我？|借 賣 換|Tiền bạn mượn khi nào trả tôi?
 信用卡可以[付錢]，也可以領錢。|打折 排隊 點菜|Thẻ tín dụng trả tiền được, rút tiền cũng được.
@@ -402,7 +402,7 @@ Lớp tôi có bạn mới tên David, là người Mỹ. Bạn ấy nói tiến
 進門以前請脫鞋，可以穿[拖鞋]。|雨衣 手套 外套|Trước khi vào nhà xin cởi giày, có thể đi dép.
 外面有點冷，你帶一件[外套]吧。|泳衣 拖鞋 短褲|Ngoài trời hơi lạnh, bạn mang theo áo khoác đi.
 請用[湯匙]喝湯。|刀子 叉子 筷子|Xin dùng muỗng để ăn canh.
-冷氣壞了，我們只好開[電風扇]。|洗衣機 電燈 電視|Máy lạnh hỏng, chúng tôi đành bật quạt điện.
+冷氣壞了，我們只好開[電風扇]。|洗衣機 電燈 電視|Máy lạnh hư, chúng tôi đành bật quạt điện.
 房間好熱，可以開[冷氣]嗎？|電燈 電視 音樂|Phòng nóng quá, bật máy lạnh được không?
 下課的時候，教室裡有很多[笑聲]。|雨聲 門鈴 風聲|Giờ ra chơi, trong lớp có nhiều tiếng cười.
 我喜歡在晚上聽[音樂]，心情會變好。|故事書 風景 照片|Tôi thích nghe nhạc buổi tối, tâm trạng sẽ tốt lên.
@@ -444,7 +444,7 @@ Lớp tôi có bạn mới tên David, là người Mỹ. Bạn ấy nói tiến
 買東西以前，最好先[比較]一下價錢。|參加 邀請 照顧|Trước khi mua đồ, tốt nhất nên so sánh giá trước.
 他常常[遲到]，老闆很不高興。|準時 早到 用功|Anh ấy hay đi trễ, ông chủ rất không vui.
 弟弟的書和衣服到處都是，桌子也很[亂]。|乾淨 新 亮|Sách và quần áo của em trai vứt khắp nơi, bàn cũng rất bừa.
-燈壞了，房間裡好[暗]，看不清楚。|亮 熱 吵|Đèn hỏng, trong phòng tối quá, nhìn không rõ.
+燈壞了，房間裡好[暗]，看不清楚。|亮 熱 吵|Đèn hư, trong phòng tối quá, nhìn không rõ.
 你的手好[冰]，是不是太冷了？|燙 重 香|Tay bạn lạnh ngắt, có phải lạnh quá không?
 湯很[燙]，等一下再喝。|冰 淡 酸|Canh nóng lắm, đợi chút hãy uống.
 我[從來]不喝酒，所以不知道味道怎麼樣。|剛才 馬上 後來|Tôi chưa bao giờ uống rượu nên không biết vị ra sao.

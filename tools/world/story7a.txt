@@ -96,8 +96,8 @@
 
 @naA fang | Cửa hàng tiện lợi | Đôi giày đi bộ | Trong hộp là một đôi giày thể thao và một mẩu giấy: "Ba đừng chỉ ngồi văn phòng nữa. Con hẹn ba đi bộ." Ba giờ sáng, điện thoại ông rung lên lần đầu tiên.
 ^ 2 3:00
-1 她回我了！她說：「爸，星期天有空嗎？」年輕人，你看，你看！ | Nó trả lời tôi rồi! Nó bảo: "Ba ơi, Chủ nhật ba rảnh không?" Cậu ơi, xem này, xem này!
-2 她說：「爸，星期天見！」你看，你看！ | Nó bảo: "Ba ơi, Chủ nhật gặp nha!" Xem này, xem này!
+1 她回我了！她說：「爸，星期天有空嗎？」年輕人，你看，你看！ | Nó trả lời tôi rồi! Nó bảo: "Ba ơi, Chủ nhật ba rảnh không?" Cậu ơi, xem nè, xem nè!
+2 她說：「爸，星期天見！」你看，你看！ | Nó bảo: "Ba ơi, Chủ nhật gặp nha!" Xem này, xem nè!
 3 她說尺寸不合可以換。合，怎麼會不合！她連我穿幾號都還記得！ | Nó bảo không vừa thì đổi được. Vừa chứ, sao không vừa! Nó còn nhớ cả cỡ giày của tôi!
 @naB mi | Cửa hàng tiện lợi | Chuyến tàu đầu tiên | Năm giờ rưỡi, ông Phương đi thẳng hàng ra cửa, ôm gói hàng trước ngực. Trên quầy, ông để lại tiền trà và một tờ giấy: "Tôi không say."
 ^ 2 7:00
@@ -133,7 +133,7 @@
 - 奶奶，我餓了。我們一起吃吧。 | Bà ơi, cháu đói rồi. Mình cùng ăn đi ạ. | 你餓了？……好，你吃，我看你吃。 | Cô đói à? …Được, cô ăn đi, tôi nhìn cô ăn.
 - 奶奶，您教我做菜，好嗎？ | Bà ơi, bà dạy cháu nấu ăn nha? | 你不會做菜？過來，我教你。 | Cô không biết nấu? Lại đây, tôi dạy.
 - 好，那我都吃完了。 | Dạ, vậy cháu ăn hết nha. | 哼，你一口都沒給我留？ | Hừ, cô không chừa cho tôi miếng nào? | Mục đích là để bà ăn. Rủ bà: 我們一起吃吧.
-3 叫我兒子不用費心了，我這把年紀，少吃一頓死不了。倒是你，瘦成這樣，還來照顧別人？ | Bảo con trai tôi khỏi phải bận lòng, tuổi tôi bớt một bữa không chết được. Còn cô, gầy thế kia mà đi chăm người khác?
+3 叫我兒子不用費心了，我這把年紀，少吃一頓死不了。倒是你，瘦成這樣，還來照顧別人？ | Bảo con trai tôi khỏi phải bận lòng, tuổi tôi bớt một bữa không chết được. Còn cô, gầy vậy mà đi chăm người khác?
 - 就是因為瘦，才需要人盯著我吃。您願意監督我嗎？ | Chính vì gầy nên cháu mới cần người trông cho ăn. Bà giám sát cháu được không ạ? | 監督你？……坐下。先喝湯，再吃飯。 | Giám sát cô? …Ngồi xuống. Uống canh trước, rồi ăn cơm.
 - 我媽媽也常這樣念我。聽您說話，我有點想家了。 | Mẹ cháu cũng hay mắng cháu vậy. Nghe bà nói cháu hơi nhớ nhà. | 想家啊……鍋子在下面，去煮點熱的。 | Nhớ nhà à… nồi ở dưới kia, đi nấu gì nóng nóng đi.
 - 死不了就好，那這些飯沒有人吃，我就全部倒掉了。 | Không chết là được, vậy chỗ cơm này không ai ăn, cháu đổ hết nha. | 倒掉？那是米！你知道以前多苦嗎？ | Đổ đi? Đó là gạo! Cô biết ngày xưa khổ thế nào không? | Câu này vô tâm, lại lãng phí. 少吃一頓死不了 chỉ là lời dỗi.
@@ -143,11 +143,11 @@
 ^ 1 9:50
 1 你看什麼？我吃了，吃完了。 | Nhìn gì? Tôi uống rồi, uống xong rồi.
 - 奶奶，您不喜歡這個藥，是不是吃了不舒服？ | Bà ơi, bà không thích thuốc này, có phải uống vào khó chịu không ạ? | ……吃了頭暈。說了也沒人聽。 | …Uống vào chóng mặt. Nói ra cũng có ai nghe.
-- 沒看什麼。您要不要聽音樂？ | Có gì đâu ạ. Bà nghe nhạc không? | 音樂？那台收音機壞了十年了。 | Nhạc? Cái radio ấy hỏng mười năm rồi.
+- 沒看什麼。您要不要聽音樂？ | Có gì đâu ạ. Bà nghe nhạc không? | 音樂？那台收音機壞了十年了。 | Nhạc? Cái radio ấy hư mười năm rồi.
 - 您騙人！藥還在您手上，我要打電話給您兒子！ | Bà nói dối! Thuốc vẫn trong tay bà, cháu gọi cho con trai bà đây! | 打啊！你打啊！出去！ | Gọi đi! Gọi đi! Ra ngoài! | Nói thẳng 您騙人 làm bà mất mặt. Hỏi lý do trước: 是不是吃了不舒服？
 2 我吃藥了！你不要看我！ | Tôi uống thuốc rồi! Đừng có nhìn tôi!
 - 奶奶，吃藥會不舒服嗎？ | Bà ơi, uống thuốc có khó chịu không ạ? | 會……頭很暈，想睡覺。 | Có… chóng mặt lắm, buồn ngủ.
-- 好，我不看。我們聽歌吧！ | Dạ, cháu không nhìn. Mình nghe hát đi ạ! | 聽歌？收音機壞了。 | Nghe hát? Radio hỏng rồi.
+- 好，我不看。我們聽歌吧！ | Dạ, cháu không nhìn. Mình nghe hát đi ạ! | 聽歌？收音機壞了。 | Nghe hát? Radio hư rồi.
 - 藥很好吃，我也想吃。 | Thuốc ngon lắm, cháu cũng muốn uống. | 藥不可以亂吃！你不懂啊？ | Thuốc không uống bừa được! Cô không biết à? | 亂吃藥 là uống thuốc bừa bãi, rất nguy hiểm.
 3 別用那種眼神看我。藥是我的，身體也是我的，我心裡有數。 | Đừng nhìn tôi bằng ánh mắt đó. Thuốc là của tôi, người cũng là của tôi, tôi tự biết.
 - 我相信您有數。只是突然停藥有風險，是哪裡不舒服嗎？ | Cháu tin bà tự biết. Chỉ là dừng thuốc đột ngột thì nguy hiểm, bà khó chịu ở đâu ạ? | 站起來天旋地轉的。我怕跌倒，更怕給人添麻煩。 | Đứng lên là trời đất quay cuồng. Tôi sợ té, càng sợ làm phiền người ta.
@@ -181,7 +181,7 @@
 - 他唱得好聽嗎？ | Ông hát hay không ạ? | 不好聽！可是我喜歡。 | Dở lắm! Nhưng tôi thích.
 - 奶奶，我們一起唱吧！ | Bà ơi, mình cùng hát đi ạ! | 你會唱嗎？我教你。 | Cô biết hát không? Tôi dạy cho.
 - 這首歌很舊，換一首吧。 | Bài này cũ quá, đổi bài khác đi ạ. | 不要換！我要聽這首！ | Đừng đổi! Tôi muốn nghe bài này! | Bài hát gắn với kỷ niệm của bà. Hãy hỏi thêm về ông.
-3 他走了以後，我就沒再開過這台收音機。不是壞了，是我不敢聽。 | Từ khi ông ấy đi, tôi chưa mở lại cái radio này. Không phải hỏng, mà tôi không dám nghe.
+3 他走了以後，我就沒再開過這台收音機。不是壞了，是我不敢聽。 | Từ khi ông ấy đi, tôi chưa mở lại cái radio này. Không phải hư, mà tôi không dám nghe.
 - 不敢聽，是因為捨不得吧。今天您願意聽，我很高興。 | Không dám nghe là vì không nỡ, phải không ạ. Hôm nay bà chịu nghe, cháu mừng lắm. | 捨不得……你這孩子，會說話。 | Không nỡ… cô bé này khéo nói.
 - 如果他還在，看到您把藥包進衛生紙，會說什麼呢？ | Nếu ông còn đây, thấy bà gói thuốc vào khăn giấy thì ông sẽ nói gì ta? | ……他會罵我。罵得整條街都聽得到。 | …Ông ấy sẽ mắng tôi. Mắng cả phố nghe thấy.
 - 他走了？去哪裡玩了？等他回來，我們一起聽吧。 | Ông đi rồi ạ? Đi chơi đâu? Đợi ông về mình cùng nghe nha. | 孩子……他不會回來了。 | Cô bé à… ông ấy không về nữa. | 走了 nói về người thân ở đây là đã qua đời.
@@ -234,11 +234,11 @@
 ~ Máy số ba chạy. Cứ mười giây lại có một tiếng "cạch" rất nhỏ. Chị Thu ở máy bên nghiêng đầu.
 ^ 4 9:15
 1 阿強，你也聽到了？機器跟人一樣，咳嗽就是生病了。 | Cường, em cũng nghe thấy à? Máy cũng như người, ho là bệnh đó.
-- 秋姐，您聽得出來是哪裡的問題嗎？ | Chị Thu, chị nghe ra được là hỏng ở đâu không? | 右邊，裡面那顆螺絲鬆了。我猜的，要打開才知道。 | Bên phải, con ốc bên trong bị lỏng. Chị đoán thôi, phải mở ra mới biết.
+- 秋姐，您聽得出來是哪裡的問題嗎？ | Chị Thu, chị nghe ra được là hư ở đâu không? | 右邊，裡面那顆螺絲鬆了。我猜的，要打開才知道。 | Bên phải, con ốc bên trong bị lỏng. Chị đoán thôi, phải mở ra mới biết.
 - 組長叫我繼續做，我該怎麼辦？ | Tổ trưởng bảo em cứ làm tiếp, em nên làm sao đây? | 先寫下來。時間、聲音、幾號機，都寫。 | Ghi lại đã. Giờ, tiếng kêu, máy số mấy, ghi hết.
 - 咳嗽了？那我們給它吃一點感冒藥就好了。 | Ho rồi ạ? Vậy mình cho nó uống ít thuốc cảm là khỏi. | 哈，你還有心情開玩笑。小心手。 | Ha, em còn tâm trạng đùa hả. Cẩn thận cái tay. | Chị ví von thôi. Máy "ho" thì cần kiểm tra, hãy hỏi 是哪裡的問題.
 2 阿強，你聽，機器有聲音。它生病了。 | Cường, em nghe đi, máy có tiếng. Nó bệnh rồi.
-- 哪裡壞了？ | Hỏng ở đâu ạ? | 右邊。裡面有東西鬆了。 | Bên phải. Bên trong có cái gì lỏng rồi.
+- 哪裡壞了？ | Hư ở đâu ạ? | 右邊。裡面有東西鬆了。 | Bên phải. Bên trong có cái gì lỏng rồi.
 - 我應該怎麼做？ | Em nên làm gì ạ? | 先寫下來：幾點，幾號機。 | Ghi lại đã: mấy giờ, máy số mấy.
 - 我沒有生病，謝謝。 | Em không bệnh, cảm ơn chị. | 不是你，是機器！ | Không phải em, là cái máy! | 它 là "nó" (cái máy), không phải 你.
 3 二十年前我也聽過這個聲音。那天大家都說趕貨要緊，結果……你看我這隻手。 | Hai mươi năm trước chị cũng từng nghe tiếng này. Hôm đó ai cũng bảo kịp hàng mới quan trọng, kết quả là… em nhìn bàn tay chị này.
@@ -275,7 +275,7 @@
 3 我在這裡十五年，從來沒有開過天窗！你一個新來的，憑什麼叫我停線？ | Tôi ở đây mười lăm năm, chưa từng lỡ đơn nào! Cậu mới vào, dựa vào đâu mà bảo tôi dừng dây chuyền?
 - 憑我站在機器前面，出事的第一個就是我。 | Dựa vào việc em đứng ngay trước máy, có chuyện thì em là người đầu tiên. | …… | ……
 - 規定上寫，發現危險，任何人都可以按停止鈕。 | Quy định có ghi, phát hiện nguy hiểm thì bất cứ ai cũng được bấm nút dừng ạ. | ……規定是我貼的。好，打開！ | …Quy định đó là tôi dán. Được, mở ra!
-- 這裡這麼熱，早就應該開天窗了，打開比較涼快啊。 | Ở đây nóng thế này, đáng lẽ phải mở cửa sổ trời từ lâu rồi, mở ra cho mát chứ ạ. | 開天窗是交不出貨！你聽不懂嗎？ | Là không giao được hàng! Cậu không hiểu à? | 開天窗 nghĩa bóng: lỡ hẹn, không giao được việc.
+- 這裡這麼熱，早就應該開天窗了，打開比較涼快啊。 | Ở đây nóng vậy, đáng lẽ phải mở cửa sổ trời từ lâu rồi, mở ra cho mát chứ ạ. | 開天窗是交不出貨！你聽不懂嗎？ | Là không giao được hàng! Cậu không hiểu à? | 開天窗 nghĩa bóng: lỡ hẹn, không giao được việc.
 
 @nc5 hong | Xưởng số ba | Tổ trưởng ghé tai nghe. Nói tiếp cho đúng lúc. | ok>nc6+2 ok>nc6 bad
 ~ Tổ trưởng cúi sát máy. Năm giây. "Cạch." Mười giây. "Cạch, cạch." Mặt anh đổi sắc.
@@ -301,7 +301,7 @@
 - 有。這是秋姐教我記的，每個時間都在上面。 | Có ạ. Chị Thu dạy em ghi, giờ nào cũng có trên này. | 寫得很完整。這位秋姐，在哪裡？ | Ghi rất đầy đủ. Chị Thu này ở đâu?
 - 有，我從小就喜歡音樂，買了很多紀錄。 | Có, từ bé tôi đã thích âm nhạc, mua nhiều "ghi chép" lắm. | 我說的是檢查紀錄，不是唱片。 | Tôi nói ghi chép kiểm tra, không phải đĩa hát. | 紀錄 là ghi chép, biên bản. Đĩa nhạc là 唱片.
 2 你好，這台機器怎麼了？你有寫下來嗎？ | Chào anh, máy này sao vậy? Anh có ghi lại không?
-- 有。螺絲壞了，組長說要停。 | Có ạ. Ốc hỏng, tổ trưởng bảo phải dừng. | 很好。做得對。 | Tốt lắm. Làm đúng.
+- 有。螺絲壞了，組長說要停。 | Có ạ. Ốc hư, tổ trưởng bảo phải dừng. | 很好。做得對。 | Tốt lắm. Làm đúng.
 - 有，在這裡。是秋姐教我的。 | Có, ở đây ạ. Chị Thu dạy em. | 寫得很清楚。秋姐是誰？ | Ghi rõ lắm. Chị Thu là ai?
 - 有，我會寫中文。 | Có, em biết viết tiếng Trung. | 很好，可是我想看機器的。 | Tốt, nhưng tôi muốn xem của máy mà. | 寫下來 ở đây là ghi lại chuyện của máy.
 3 我查過三十家工廠，機器停著通常只有兩個原因：出過事，或是怕我看到。你們是哪一種？ | Tôi kiểm tra ba mươi nhà máy rồi, máy dừng thường chỉ có hai lý do: đã xảy ra chuyện, hoặc sợ tôi nhìn thấy. Các anh thuộc loại nào?
@@ -309,7 +309,7 @@
 - 是有人二十年前付過代價，所以我們學會了提早停。 | Là có người hai mươi năm trước đã trả giá, nên chúng tôi học được cách dừng sớm. | 我想見見這個人。 | Tôi muốn gặp người đó.
 - 都不是，現在一點半，機器跟我們一樣，正在睡午覺。 | Đều không phải, giờ là một rưỡi, máy cũng như chúng tôi, đang ngủ trưa. | 我不會把這句話寫進報告。 | Tôi sẽ không viết câu này vào báo cáo đâu. | Với thanh tra nên nói sự thật kèm ghi chép.
 
-@ncA hong | Xưởng số ba | Hai ngàn cái, sáu giờ kém mười | Hàng ra trễ năm mươi phút. Khách không hủy đơn, chỉ hỏi máy nào hỏng. Trên nút dừng khẩn cấp có một tờ giấy mới: "Ai cũng được bấm. Hồng."
+@ncA hong | Xưởng số ba | Hai ngàn cái, sáu giờ kém mười | Hàng ra trễ năm mươi phút. Khách không hủy đơn, chỉ hỏi máy nào hư. Trên nút dừng khẩn cấp có một tờ giấy mới: "Ai cũng được bấm. Hồng."
 ^ 4 17:50
 1 阿強！明天早上，你來開早會！教大家怎麼聽機器！聽到沒有？ | Cường! Sáng mai cậu chủ trì họp đầu ca! Dạy mọi người cách nghe máy! Nghe rõ chưa?
 2 阿強！你今天做得對！謝謝！聽到沒有？ | Cường! Hôm nay cậu làm đúng! Cảm ơn! Nghe rõ chưa?
@@ -327,7 +327,7 @@
 1 過來。你聞。這鍋湯，少了什麼？ | Lại đây. Con ngửi đi. Nồi nước này thiếu gì?
 - 好像少了一點薑的味道。 | Hình như thiếu một chút mùi gừng ạ. | 嗯。鼻子還可以。薑在你後面。 | Ừm. Mũi tạm được. Gừng ở sau lưng con.
 - 我聞不出來。師傅，您可以教我嗎？ | Con không ngửi ra. Thầy dạy con được không ạ? | 不會就說不會，這樣最好。再聞一次。 | Không biết thì nói không biết, vậy là tốt nhất. Ngửi lại đi.
-- 少了一個碗，昨天晚上我洗的時候打破了。 | Thiếu một cái chén ạ, tối qua lúc rửa con làm vỡ mất. | 我問湯，你說碗。洗碗洗傻了？ | Ta hỏi nước dùng, con nói chén. Rửa chén lú rồi à? | 少了什麼 hỏi về mùi vị của nước dùng.
+- 少了一個碗，昨天晚上我洗的時候打破了。 | Thiếu một cái chén ạ, tối qua lúc rửa con làm bể mất. | 我問湯，你說碗。洗碗洗傻了？ | Ta hỏi nước dùng, con nói chén. Rửa chén lú rồi à? | 少了什麼 hỏi về mùi vị của nước dùng.
 2 過來，你喝喝看。好喝嗎？ | Lại đây, con uống thử xem. Ngon không?
 - 好喝，可是有一點淡。 | Ngon ạ, nhưng hơi nhạt. | 對。加鹽，一點點。 | Đúng. Thêm muối, một chút thôi.
 - 很好喝！師傅，怎麼做的？ | Ngon lắm ạ! Thầy ơi, nấu thế nào ạ? | 想學？先看，再做。 | Muốn học? Nhìn đã, rồi hẵng làm.
@@ -349,7 +349,7 @@
 - 師傅，您坐，我去拿藥。 | Thầy ngồi đi, con đi lấy thuốc. | 藥在上面，白色的盒子。 | Thuốc ở trên kia, hộp màu trắng.
 - 師傅，湯很燙，好喝。 | Thầy ơi, canh nóng lắm, ngon ạ. | 現在是說這個的時候嗎？ | Bây giờ là lúc nói chuyện đó à? | Người bị bỏng cần nước lạnh ngay.
 3 別大驚小怪。廚師的手，哪有不留疤的。……怪了，手指怎麼不聽話。 | Đừng làm quá lên. Tay đầu bếp ai mà chẳng có sẹo. …Lạ thật, sao ngón tay không nghe lời.
-- 疤可以留，手不能廢。先沖水，我馬上叫車送您去醫院。 | Sẹo thì để được, tay thì không thể hỏng. Thầy xả nước trước, con gọi xe đưa thầy đi viện ngay. | 你敢命令我？……好，聽你一次。 | Con dám ra lệnh cho ta? …Được, nghe con một lần.
+- 疤可以留，手不能廢。先沖水，我馬上叫車送您去醫院。 | Sẹo thì để được, tay thì không thể hư. Thầy xả nước trước, con gọi xe đưa thầy đi viện ngay. | 你敢命令我？……好，聽你一次。 | Con dám ra lệnh cho ta? …Được, nghe con một lần.
 - 手指不聽話，就讓我當您的手吧。您說，我做。 | Ngón tay không nghe lời thì để con làm tay cho thầy. Thầy nói, con làm. | ……圍裙綁好。綁緊一點。 | …Buộc tạp dề vào. Buộc chặt vào.
 - 不聽話？那您罵它們一下。 | Không nghe lời ạ? Vậy thầy mắng chúng đi. | 我想罵的是你。 | Ta muốn mắng con thì có. | 手指不聽話 là ngón tay không cử động được, dấu hiệu bỏng nặng.
 
@@ -418,7 +418,7 @@
 1 這碗湯，像有人在下雨天幫你留了一盞燈。三十年的味道，還在。 | Tô nước dùng này như có ai để dành cho bạn một ngọn đèn trong ngày mưa. Hương vị ba mươi năm vẫn còn đây.
 2 真好喝。這個味道，我記得。跟以前一樣。 | Ngon thật. Vị này tôi nhớ. Vẫn y như xưa.
 3 手藝會老，味道不會，只要有人願意接過去。我想，今天我親眼看到了。 | Tay nghề sẽ già, hương vị thì không, miễn là có người chịu đón lấy. Tôi nghĩ hôm nay mình đã tận mắt thấy điều đó.
-@ndB lv | Bếp quán mì | Hai giọt nước mắm | Ông Cố viết: "Quán mì này sắp có món thứ hai." Tuần sau, trên tường có thêm một tấm biển gỗ nhỏ: 阿福麵 (Mì A Phúc).
+@ndB lv | Bếp quán mì | Hai giọt nước mắm | Ông Cố viết: "Quán mì này sắp có món thứ hai." Tuần sau, trên tường có thêm một tấm bảng gỗ nhỏ: 阿福麵 (Mì A Phúc).
 ^ 5 21:00
 1 碗，明天我請人洗。你，五點到。帶你的魚露來。 | Chén, mai ta thuê người rửa. Còn con, năm giờ có mặt. Mang nước mắm của con tới.
 2 明天你不用洗碗了。你來煮麵。 | Mai con không phải rửa chén nữa. Con tới nấu mì.
@@ -431,12 +431,12 @@
 1 乖，不怕喔……你，過來。這隻貓沒有人陪，先幫牠量體重。 | Ngoan, đừng sợ nha… Cô, lại đây. Con mèo này không có ai đi cùng, cân cho nó trước đã.
 - 好，四公斤半。牠很乖，也很乾淨。 | Dạ, bốn ký rưỡi ạ. Nó ngoan lắm, cũng sạch nữa. | 乾淨，就是有人養。查一下晶片。 | Sạch tức là có người nuôi. Tra con chip đi.
 - 牠好像很緊張，我可以先陪牠一下嗎？ | Hình như nó căng thẳng lắm, cháu ở với nó một chút trước được không ạ? | 可以。你，還不錯。 | Được. Cô, cũng khá đó.
-- 好，我六十公斤。 | Dạ, cháu sáu mươi cân. | 我問貓。不是問你。 | Tôi hỏi con mèo. Không hỏi cô. | 幫牠量體重 là cân cho nó (con mèo). 牠 dùng cho động vật.
+- 好，我六十公斤。 | Dạ, cháu sáu mươi ký. | 我問貓。不是問你。 | Tôi hỏi con mèo. Không hỏi cô. | 幫牠量體重 là cân cho nó (con mèo). 牠 dùng cho động vật.
 2 乖乖……你，看一下，這隻貓幾公斤？ | Ngoan nào… Cô, xem đi, con mèo này mấy ký?
 - 四公斤半。牠很可愛！ | Bốn ký rưỡi ạ. Nó dễ thương quá! | 嗯。牠也很健康。 | Ừm. Nó cũng khỏe mạnh.
 - 等一下，牠有一點怕。 | Khoan đã ạ, nó hơi sợ. | 好，慢慢來。乖，不怕喔。 | Được, từ từ. Ngoan, đừng sợ nha.
-- 一隻。 | Một con ạ. | 我知道是一隻。我問幾公斤。 | Tôi biết là một con. Tôi hỏi mấy cân. | 幾公斤 hỏi cân nặng, 幾隻 mới hỏi số con.
-3 乖，沒事了喔……你，過來。毛這麼亮，指甲也剪過，不像流浪貓。你覺得呢？ | Ngoan, ổn rồi nha… Cô, lại đây. Lông bóng thế này, móng cũng được cắt, không giống mèo hoang. Cô thấy sao?
+- 一隻。 | Một con ạ. | 我知道是一隻。我問幾公斤。 | Tôi biết là một con. Tôi hỏi mấy ký. | 幾公斤 hỏi cân nặng, 幾隻 mới hỏi số con.
+3 乖，沒事了喔……你，過來。毛這麼亮，指甲也剪過，不像流浪貓。你覺得呢？ | Ngoan, ổn rồi nha… Cô, lại đây. Lông bóng vậy, móng cũng được cắt, không giống mèo hoang. Cô thấy sao?
 - 我覺得是走失的，主人現在一定急壞了。 | Cháu nghĩ là mèo lạc, chủ nó bây giờ chắc cuống lên rồi. | 同意。發文找主人，別寫鼻子上有黑點。 | Đồng ý. Đăng tin tìm chủ, đừng viết chuyện đốm đen trên mũi.
 - 盒子裡有毯子，放牠的人應該很捨不得。 | Trong hộp có mền, người để nó lại chắc không nỡ lắm. | 你看得很細。先別急著下結論。 | Cô nhìn kỹ đó. Khoan vội kết luận.
 - 指甲剪得真不錯，在哪裡剪的？我也想去剪個頭髮。 | Móng cắt đẹp thật, cắt ở đâu vậy ạ? Cháu cũng muốn đi cắt tóc. | 這裡只剪貓的。 | Ở đây chỉ cắt cho mèo. | Bác sĩ muốn nghe suy đoán về con mèo, không phải chuyện làm đẹp.

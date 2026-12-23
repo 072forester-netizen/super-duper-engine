@@ -7,7 +7,7 @@ V('b1', 'A2', ('嘿，你是新來的阿寶吧？我是小傑，我坐在你旁�
 V('b1', 'B2', ('嘿，你就是人事說的那個阿寶吧？我是小傑，坐你隔壁，影印機卡紙、咖啡機鬧脾氣，找我就對了啦！', 'Ê, cậu là A Bảo mà phòng nhân sự nói phải không? Mình là Tiểu Kiệt, ngồi sát bên, máy photo kẹt giấy, máy cà phê dở chứng, cứ tìm mình!'), [
   ('久仰久仰！我初來乍到，還請你多多關照。', 'Nghe danh đã lâu! Mình mới chân ướt chân ráo, mong cậu giúp đỡ nhiều.', '哇，你講話好正式喔！放輕鬆，安啦！', 'Oa, cậu nói chuyện trang trọng ghê! Thoải mái đi, yên tâm!'),
   ('我不喝咖啡，也不影印，應該不用找你。', 'Mình không uống cà phê, cũng không photo, chắc không cần tìm cậu.', '拜託，給點面子嘛！', 'Trời ơi, nể mặt mình chút đi chứ!', 'Đồng nghiệp ngỏ ý giúp mà từ chối thẳng thì dễ mất lòng. Đáp: 還請你多多關照.'),
-  ('咖啡機為什麼生氣？你罵它了嗎？', 'Sao máy cà phê giận? Cậu mắng nó à?', '哈哈，「鬧脾氣」是說它常常壞掉啦！', 'Ha ha, "dở chứng" là nói nó hay hỏng đó!', '鬧脾氣 vốn là giận dỗi. Nói với máy móc thì là hay trục trặc.')])
+  ('咖啡機為什麼生氣？你罵它了嗎？', 'Sao máy cà phê giận? Cậu mắng nó à?', '哈哈，「鬧脾氣」是說它常常壞掉啦！', 'Ha ha, "dở chứng" là nói nó hay hư đó!', '鬧脾氣 vốn là giận dỗi. Nói với máy móc thì là hay trục trặc.')])
 V('b2', 'A2', ('跟你說，九點半要開會，還有十分鐘。陳經理不喜歡別人晚到！', 'Nói cậu nghe, chín rưỡi họp, còn mười phút. Trưởng phòng Trần không thích người khác tới trễ!'), [
   ('謝謝你告訴我！在幾樓？', 'Cảm ơn cậu cho mình biết! Ở tầng mấy?', '五樓！跟我走！', 'Tầng năm! Đi theo mình!'),
   ('我要帶什麼嗎？', 'Mình cần mang gì không?', '帶電腦就好。你先聽就可以了。', 'Mang máy tính là được. Cậu cứ nghe trước đã.'),
@@ -155,7 +155,7 @@ V('c8', 'A2', ('那邊有一張椅子，是我女兒的。你可以寫這張椅�
   ('可以，我寫在第一頁。', 'Được ạ, cháu viết ở trang đầu.', '第一頁啊……謝謝你，孩子。', 'Trang đầu à… cảm ơn cháu.'),
   ('可以，我也會說給大家聽。', 'Được ạ, cháu cũng sẽ kể cho mọi người nghe.', '好孩子……那就麻煩你了。', 'Cháu ngoan… vậy phiền cháu nha.'),
   ('可以，椅子多少錢？', 'Được ạ, ghế bao nhiêu tiền?', '呵呵……孩子，那張椅子，不賣的。', 'Hà hà… cháu à, chiếc ghế đó không bán.', 'Ông nói về nỗi nhớ con, không phải giá đồ đạc.')])
-V('c8', 'B2', ('窗邊那張椅子，坐墊都磨破了，老闆說要換，我不肯……那是我女兒的位子。這種小事，你們的報告，容得下嗎？', 'Chiếc ghế cạnh cửa sổ kia, đệm mòn rách cả rồi, ông chủ bảo thay mà ông không chịu… đó là chỗ của con gái ông. Chuyện nhỏ thế này, báo cáo của các cháu có chứa nổi không?'), [
+V('c8', 'B2', ('窗邊那張椅子，坐墊都磨破了，老闆說要換，我不肯……那是我女兒的位子。這種小事，你們的報告，容得下嗎？', 'Chiếc ghế cạnh cửa sổ kia, đệm mòn rách cả rồi, ông chủ bảo thay mà ông không chịu… đó là chỗ của con gái ông. Chuyện nhỏ vậy, báo cáo của các cháu có chứa nổi không?'), [
   ('容得下。我會把它放在第一頁，讓所有人先看見它。', 'Chứa được ạ. Cháu sẽ để nó ở trang đầu, cho mọi người thấy nó trước tiên.', '第一頁啊……那爺爺得去配副新眼鏡，好好看一看。', 'Trang đầu à… vậy ông phải đi cắt cặp kính mới, xem cho kỹ.'),
   ('數字裝不下的東西，我會親口說給他們聽。', 'Những gì con số không chứa hết, cháu sẽ tự miệng kể cho họ nghe.', '好孩子……有你這句話，爺爺就放心了。', 'Cháu ngoan… có câu này của cháu là ông yên lòng rồi.'),
   ('破了就該換，不然客人坐了會受傷。', 'Rách thì phải thay, kẻo khách ngồi bị thương.', '……是啊，是該換了。只是，再等等吧。', '…Ừ, đúng là nên thay. Chỉ là, chờ thêm chút nữa.', 'Nói đúng về cái ghế, nhưng bỏ lỡ điều ông muốn nói: ông giữ ghế để đợi con.')])
@@ -244,7 +244,7 @@ V('d8', 'A2', ('先做一年。做不好，就不做了。誰來做？', 'Làm t
   ('我來做。', 'Tôi làm.', '好。', 'Được.'),
   ('我來做，也想請陳經理幫我。', 'Tôi làm, và cũng muốn nhờ trưởng phòng Trần giúp ạ.', '陳經理，你說呢？', 'Trưởng phòng Trần, ông thấy sao?'),
   ('小傑來做。', 'Tiểu Kiệt làm ạ.', '小傑？後面那位一直說「不要」的？', 'Tiểu Kiệt? Cái cậu phía sau cứ nói "đừng" suốt đó hả?', 'Đẩy việc cho người khác ngay trước mặt sếp là mất điểm. 我來做 là đủ.')])
-V('d8', 'B2', ('這樣吧，先試辦一年，達不到目標就喊停，沒有第二次機會。這個責任，誰來扛？', 'Thế này đi, làm thử một năm, không đạt mục tiêu là dừng, không có cơ hội thứ hai. Trách nhiệm này ai gánh?'), [
+V('d8', 'B2', ('這樣吧，先試辦一年，達不到目標就喊停，沒有第二次機會。這個責任，誰來扛？', 'Vầy đi, làm thử một năm, không đạt mục tiêu là dừng, không có cơ hội thứ hai. Trách nhiệm này ai gánh?'), [
   ('方案是我提的，責任當然由我來扛。', 'Phương án do tôi nêu, trách nhiệm tất nhiên do tôi gánh.', '乾脆。我喜歡。', 'Dứt khoát. Tôi thích.'),
   ('我來扛，但我經驗不足，希望能請陳經理從旁指導。', 'Tôi gánh, nhưng tôi còn thiếu kinh nghiệm, mong được trưởng phòng Trần chỉ dẫn bên cạnh.', '懂得找對的人幫忙，也是本事。陳經理？', 'Biết tìm đúng người giúp cũng là bản lĩnh. Trưởng phòng Trần?'),
   ('責任重不重？太重的話，兩個人一起搬。', 'Trách nhiệm có nặng không? Nặng quá thì hai người cùng khiêng.', '……我問的是，出了事誰負責。', '…Tôi hỏi là có chuyện thì ai chịu trách nhiệm.', '扛責任 = gánh trách nhiệm (nghĩa bóng), không phải khiêng đồ.')])
