@@ -1804,7 +1804,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     const parts = fillParts(q); let i = 0;
     return q.zh.split('＿').map((s, k) => (raw ? s : esc(s)) + (k < q.zh.split('＿').length - 1 ? f(parts[i] !== undefined ? parts[i] : '', i++) : '')).join('');
   }
-  // câu nằm ở tệp riêng, chỉ tải khi vào trò này (3500 câu, không để trang chủ mở chậm)
+  // câu nằm ở tệp riêng, chỉ tải khi vào trò này (4500 câu, không để trang chủ mở chậm)
   let flP = null;
   const flLoad = () => flP || (flP = fetch(dataUrl('data/fill.json'), SITE.ver ? {} : { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error('fill'); return r.json(); })
     .then((d) => { Object.assign(DATA.drill, d); }).catch((e) => { flP = null; throw e; }));
