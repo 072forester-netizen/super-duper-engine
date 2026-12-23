@@ -245,7 +245,7 @@
 = nhbB | 我爸那天打著鼓等主唱，等了三個小時。今天，我媽把他的照片放在電視旁邊。小虹，我不想讓他再等一次。 | Hôm đó ba tôi vừa đánh trống vừa đợi ca sĩ, đợi ba tiếng. Hôm nay mẹ đặt ảnh ba cạnh ti vi. Tiểu Hồng, tôi không muốn để ba phải đợi thêm lần nữa.
 - 不用跟她說。因為今天的鼓，一定是你打的。 | Không cần nói. Vì trống hôm nay nhất định là anh đánh. | ……你說了喔。慢半拍，也要讓我打喔。 | …Cô nói rồi đó nha. Chậm nửa nhịp cũng phải để tôi đánh đó.
 - 如果他們不讓你打，我唱歌的時候，就停下來等你。 | Nếu họ không cho anh đánh, lúc hát tôi sẽ dừng lại đợi anh. | 在電視上停？三百萬人耶！……你瘋了。謝謝。 | Dừng trên ti vi? Ba triệu người đó! …Cô điên rồi. Cảm ơn.
-- 反正電視上聽起來都一樣，你媽媽應該不會發現吧。 | Đằng nào trên ti vi nghe cũng như nhau, chắc mẹ anh không nhận ra đâu. | 她會。她一聽就知道，那個人沒有慢半拍。 | Mẹ sẽ nhận ra. Vừa nghe là mẹ biết ngay người đó không chậm nửa nhịp. | Trống của bạn ấy không ai thay được.
+- 反正電視上聽起來都一樣，你媽媽應該不會發現吧。 | Dù gì trên ti vi nghe cũng như nhau, chắc mẹ anh không nhận ra đâu. | 她會。她一聽就知道，那個人沒有慢半拍。 | Mẹ sẽ nhận ra. Vừa nghe là mẹ biết ngay người đó không chậm nửa nhịp. | Trống của bạn ấy không ai thay được.
 
 @nhc2 jingji | Đài truyền hình, hành lang | Người quản lý giải thích. | ok>nhc4 ok>nhc4+1 bad
 ~ Người quản lý đang nói điện thoại bằng ba giọng khác nhau. Thấy bạn, anh giơ một ngón tay, cúp máy, và cười nụ cười thứ tư.
@@ -258,7 +258,7 @@
 - 不可以，我們是四個人。 | Không được, tụi tôi có bốn người. | 四個人……好，我去問問看。 | Bốn người… được, để tôi đi hỏi.
 - 為什麼？您上次說四個人。 | Sao lại vậy? Lần trước anh nói bốn người. | 對，可是導播不喜歡。 | Đúng, nhưng đạo diễn không thích.
 - 可以，可是我不會一個人回家。 | Được, nhưng tôi không biết về nhà một mình. | 我會叫車送你回家。 | Tôi sẽ gọi xe đưa cô về. | Bạn đã nói: chúng tôi là một ban nhạc.
-3 你以為我喜歡這樣嗎？十五年前，我就是站在旁邊的那三個人之一。我是貝斯手。主唱上去的時候，回頭看了我一眼。那一眼，我現在還在還債。 | Cô tưởng tôi thích thế này sao? Mười lăm năm trước, tôi chính là một trong ba người đứng bên cạnh. Tôi chơi bass. Lúc ca sĩ bước lên, cậu ấy ngoái lại nhìn tôi một cái. Cái nhìn đó tôi vẫn đang trả nợ tới giờ.
+3 你以為我喜歡這樣嗎？十五年前，我就是站在旁邊的那三個人之一。我是貝斯手。主唱上去的時候，回頭看了我一眼。那一眼，我現在還在還債。 | Cô tưởng tôi thích như vầy sao? Mười lăm năm trước, tôi chính là một trong ba người đứng bên cạnh. Tôi chơi bass. Lúc ca sĩ bước lên, cậu ấy ngoái lại nhìn tôi một cái. Cái nhìn đó tôi vẫn đang trả nợ tới giờ.
 - 那您今天可以還了。讓三個人，不用站在旁邊。 | Vậy hôm nay anh trả được rồi. Để ba người không phải đứng bên cạnh nữa. | ……你真的很會殺價。好，給我十分鐘。 | …Cô biết trả giá thật đó. Được, cho tôi mười phút.
 - 他回頭看您的時候，您有對他笑嗎？ | Lúc cậu ấy ngoái nhìn, anh có cười với cậu ấy không? | 有。我笑得比誰都大。……所以，他就真的走了。 | Có. Tôi cười to hơn ai hết. …Vậy nên cậu ấy đi thật.
 - 那不就對了嗎？您現在也過得很好，他們以後也會好的。 | Vậy chẳng phải đúng rồi sao? Giờ anh cũng sống tốt, sau này họ cũng sẽ ổn thôi. | 過得很好。……你看我這條領帶，它勒得很緊的。 | Sống tốt. …Cô nhìn cái cà vạt này đi, nó thít chặt lắm. | Anh ấy vẫn còn tiếc ban nhạc cũ.
@@ -343,7 +343,7 @@
 = thbA | 自動失物櫃來了。「您好，請輸入物品編號。」小寧，那位短髮小姐，如果遇到的是它，現在應該還在月台外面。公司說要比一個月。你怕不怕？ | Tủ đồ thất lạc tự động tới rồi. "Xin chào, mời nhập mã số món đồ." Tiểu Ninh, cô tóc ngắn ấy mà gặp phải nó thì chắc giờ vẫn đứng ngoài sân ga. Công ty bảo so một tháng. Cô có sợ không?
 - 不怕。找東西它比較快，找人，我們比較快。 | Không ạ. Tìm đồ thì nó nhanh hơn, tìm người thì mình nhanh hơn. | 找人。……我們不是失物招領嗎？嗯，好像早就不是了。 | Tìm người. …Mình là quầy đồ thất lạc mà? Ừ, hình như từ lâu không phải nữa rồi.
 - 有一點。不過，我們先教它說「早安」吧。 | Hơi hơi ạ. Nhưng mình dạy nó nói "chào buổi sáng" trước đi. | 你跟我想的一樣。我剛剛教了，它說：「編號錯誤。」 | Cô nghĩ giống tôi. Tôi vừa dạy xong, nó nói: "Mã số không đúng."
-- 怕也沒有用，我今天就開始找新的工作好了，您呢？ | Sợ cũng vô ích, hôm nay tôi bắt đầu tìm việc mới vậy, còn ông? | 我？我六十四歲了。這個杯子，還沒有人來領。我再等一下。 | Tôi à? Tôi sáu mươi tư rồi. Cái ly này chưa ai tới nhận. Tôi đợi thêm chút nữa. | Trưởng phòng muốn biết bạn có còn muốn cố không.
+- 怕也沒有用，我今天就開始找新的工作好了，您呢？ | Sợ cũng vô ích, hôm nay tôi bắt đầu tìm việc mới vậy, còn ông? | 我？我六十四歲了。這個杯子，還沒有人來領。我再等一下。 | Tôi à? Tôi sáu mươi bốn rồi. Cái ly này chưa ai tới nhận. Tôi đợi thêm chút nữa. | Trưởng phòng muốn biết bạn có còn muốn cố không.
 2 小寧，這是新的機器。你會用嗎？ | Tiểu Ninh, đây là cái máy mới. Cô biết dùng không?
 = thbA | 小寧，這是新的機器。它不會陪人走路，可是很快。你會用嗎？ | Tiểu Ninh, đây là cái máy mới. Nó không biết đi cùng người ta, nhưng nhanh lắm. Cô biết dùng không?
 - 不會，我可以學。 | Không ạ, nhưng tôi học được. | 好，我們一起學。 | Được, mình cùng học.
@@ -428,6 +428,6 @@
 
 @thcB xingqisan | Quầy đồ thất lạc, cuối giờ | Tên của con chim | Ông không về ngay. Ông ngồi lại, cầm bút, điền tờ đơn thứ năm trăm bảy mươi. Lần này, ông không ghi "một cây dù".
 ^ 6 17:30
-1 「姓名：林小燕。特徵：笑的時候，頭會往左邊歪。走失日期：十一年前，星期三。」……小寧，這樣寫，可以嗎？ | "Họ tên: Lâm Tiểu Yến. Đặc điểm: lúc cười đầu nghiêng sang trái. Ngày đi lạc: mười một năm trước, thứ Tư." …Tiểu Ninh, viết thế này được không?
+1 「姓名：林小燕。特徵：笑的時候，頭會往左邊歪。走失日期：十一年前，星期三。」……小寧，這樣寫，可以嗎？ | "Họ tên: Lâm Tiểu Yến. Đặc điểm: lúc cười đầu nghiêng sang trái. Ngày đi lạc: mười một năm trước, thứ Tư." …Tiểu Ninh, viết như vầy được không?
 2 我想寫她的名字。可以借我筆嗎？ | Tôi muốn viết tên bà ấy. Cho tôi mượn bút được không?
 3 寫完以後，我發現一件事。我一直說「傘掉了」，因為傘可以找。人的名字寫下來，就真的不能再騙自己了。……可是，心裡好像，比較不下雨了。 | Viết xong tôi nhận ra một điều. Tôi cứ nói "mất dù", vì dù thì tìm được. Viết tên người ra rồi thì thật sự không lừa mình được nữa. …Nhưng trong lòng hình như bớt mưa rồi.

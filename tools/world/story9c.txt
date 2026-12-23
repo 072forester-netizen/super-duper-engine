@@ -53,7 +53,7 @@
 - 時代不一樣了，現在沒有回訊息就是不喜歡了啦。 | Thời khác rồi bà, giờ không trả lời tin nhắn tức là hết thích rồi. | 是嗎？那貓一輩子沒回過我，我是不是該難過？ | Vậy à? Con mèo cả đời chưa trả lời bà lần nào, bà có nên buồn không? | Suy diễn từ một lần trả lời chậm chỉ làm mình khổ.
 2 你怎麼了？跟他吵架了嗎？ | Cháu sao vậy? Cãi nhau với cậu ấy à?
 - 沒有，只是他很忙，我有點想他。 | Không ạ, chỉ là anh ấy bận, cháu hơi nhớ. | 那就告訴他，你想他。 | Vậy nói cho cậu ấy biết là cháu nhớ.
-- 還沒，可是我快要生氣了。 | Chưa ạ, nhưng cháu sắp giận rồi. | 先喝茶，再生氣。 | Uống trà đã rồi hẵng giận.
+- 還沒，可是我快要生氣了。 | Chưa ạ, nhưng cháu sắp giận rồi. | 先喝茶，再生氣。 | Uống trà đã rồi hãy giận.
 - 對，我想換一個男朋友。 | Dạ, cháu muốn đổi bạn trai khác. | 換？他又不是書！ | Đổi? Cậu ấy có phải quyển sách đâu! | Mới hơi buồn đã đòi đổi người thì vội quá.
 3 我先生走了以後，我才發現，他有一封信寫了沒寄。上面說：「今天跟你吵架，是我不對，可是我不想先說。」我晚了八年才看到。 | Ông nhà bà mất rồi bà mới phát hiện có một lá thư ông viết mà không gửi. Trong thư nói: "Hôm nay cãi nhau với em là anh sai, nhưng anh không muốn nói trước." Bà đọc được nó trễ mất tám năm.
 - 那我今天晚上就先說。不管是誰對，誰不對。 | Vậy tối nay cháu sẽ nói trước. Bất kể ai đúng ai sai. | 去吧。貓的晚飯，我來。你先去打電話。 | Đi đi. Bữa tối của mèo để bà lo. Cháu đi gọi điện đã.
@@ -235,8 +235,8 @@
 - 真的嗎？我們先查清楚再說。 | Thật ạ? Mình tra cho rõ đã. | 好，不能只看一張紙。 | Được, không thể chỉ dựa vào một tờ giấy.
 - 總編輯已經知道了嗎？ | Tổng biên tập biết chưa ạ? | 還沒有。你跟我一起去說。 | Chưa. Cô đi nói cùng tôi.
 - 社長好有錢喔，我好羨慕。 | Chủ báo giàu ghê, tôi hâm mộ quá. | 你知道這些錢是從哪裡來的嗎？ | Cô có biết tiền đó từ đâu ra không? | Đây là chuyện nghiêm trọng: chủ báo có phần trong nhà máy.
-3 我在這棟樓三十四年。社長每年過年，都會親自下來，跟我說一聲「辛苦了」。你說，一個人可以同時是好老闆，和名單上的最後一行嗎？ | Tôi ở tòa nhà này ba mươi tư năm. Tết nào chủ báo cũng đích thân xuống đây nói với tôi một câu "vất vả rồi". Cô nói xem, một người có thể vừa là ông chủ tốt, vừa là dòng cuối của danh sách không?
-= tfB | 工廠老闆說：「他比我怕你。」我在這棟樓三十四年，社長每年過年都會下來，跟我說「辛苦了」。你說，一個人可以同時是這兩種人嗎？ | Ông chủ nhà máy nói: "Người đó sợ cô hơn tôi." Tôi ở tòa nhà này ba mươi tư năm, Tết nào chủ báo cũng xuống nói với tôi "vất vả rồi". Cô nói xem, một người có thể cùng lúc là cả hai kiểu người đó không?
+3 我在這棟樓三十四年。社長每年過年，都會親自下來，跟我說一聲「辛苦了」。你說，一個人可以同時是好老闆，和名單上的最後一行嗎？ | Tôi ở tòa nhà này ba mươi bốn năm. Tết nào chủ báo cũng đích thân xuống đây nói với tôi một câu "vất vả rồi". Cô nói xem, một người có thể vừa là ông chủ tốt, vừa là dòng cuối của danh sách không?
+= tfB | 工廠老闆說：「他比我怕你。」我在這棟樓三十四年，社長每年過年都會下來，跟我說「辛苦了」。你說，一個人可以同時是這兩種人嗎？ | Ông chủ nhà máy nói: "Người đó sợ cô hơn tôi." Tôi ở tòa nhà này ba mươi bốn năm, Tết nào chủ báo cũng xuống nói với tôi "vất vả rồi". Cô nói xem, một người có thể cùng lúc là cả hai kiểu người đó không?
 - 可以。所以我們寫的時候，兩行都要寫。 | Có thể. Nên lúc viết, mình phải viết cả hai dòng. | 兩行都寫……連「辛苦了」也寫？好。這樣才像真的人。 | Viết cả hai dòng… cả câu "vất vả rồi" nữa? Được. Vậy mới giống người thật.
 - 我不知道。但是他應該有機會，自己回答這個問題。 | Tôi không biết. Nhưng ông ấy nên có cơ hội tự trả lời câu hỏi này. | 對。查證，也包括去敲那扇最貴的門。 | Đúng. Kiểm chứng cũng gồm cả việc gõ cánh cửa mắc nhất.
 - 不可能。會說「辛苦了」的人，一定不會做這種事的。 | Không thể nào. Người biết nói "vất vả rồi" chắc chắn không làm chuyện như vậy. | 我二十年前寫錯那個數字，就是因為我這樣想。 | Hai mươi năm trước tôi viết sai con số đó chính vì nghĩ như vậy. | Ấn tượng tốt không thay được chứng cứ.
@@ -276,7 +276,7 @@
 @tl4 shezhang | Phòng chủ báo, tầng chín | Người trong tấm ảnh trên tường. | ok>tl5+1 ok>tl5+1 bad
 ~ Chủ báo bảy mươi mốt tuổi, gầy, mặc áo len sờn khuỷu. Ông đã đặt sẵn ba cái ghế, và một phong bì.
 ^ 1 14:00
-1 我等你們三天了。老霍第一天就知道，對不對？他過年收了三十四次「辛苦了」，今天換他來跟我說。……坐吧，問你們該問的。 | Tôi đợi các cô ba ngày rồi. Lão Hoắc biết từ ngày đầu, đúng không? Ông ấy nhận ba mươi tư lần "vất vả rồi" dịp Tết, hôm nay tới lượt ông ấy nói với tôi. …Ngồi đi, hỏi những gì các cô phải hỏi.
+1 我等你們三天了。老霍第一天就知道，對不對？他過年收了三十四次「辛苦了」，今天換他來跟我說。……坐吧，問你們該問的。 | Tôi đợi các cô ba ngày rồi. Lão Hoắc biết từ ngày đầu, đúng không? Ông ấy nhận ba mươi bốn lần "vất vả rồi" dịp Tết, hôm nay tới lượt ông ấy nói với tôi. …Ngồi đi, hỏi những gì các cô phải hỏi.
 - 您賣掉股份的那一天，知不知道水有問題？ | Ngày ông bán cổ phần, ông có biết nước có vấn đề không? | ……知道。前一天晚上，有人打電話給我。我只問了股價。 | …Biết. Tối hôm trước có người gọi cho tôi. Tôi chỉ hỏi giá cổ phiếu.
 - 社長，這次的採訪會錄音，您說的每一句都可能刊登。 | Thưa ông, buổi phỏng vấn này có ghi âm, câu nào ông nói cũng có thể được đăng. | 很好。你沒有因為我是老闆，就忘記說這一句。 | Tốt lắm. Cô không vì tôi là chủ mà quên nói câu này.
 - 社長，您對我們一直很好，我們相信您一定不知道。 | Thưa ông, ông luôn tốt với chúng tôi, chúng tôi tin chắc là ông không biết. | 不要這樣幫我。你這樣幫我，就是在害這份報紙。 | Đừng giúp tôi kiểu đó. Giúp tôi vậy là hại tờ báo này. | Tự trả lời thay người được phỏng vấn là lỗi nặng của nhà báo.
@@ -304,7 +304,7 @@
 3 我當總編輯九年，每天晚上都問自己同一個問題：「如果出錯，誰會受傷？」今天第一次，答案是我們自己。……奇怪，我反而不緊張。 | Tôi làm tổng biên tập chín năm, tối nào cũng tự hỏi cùng một câu: "Nếu sai thì ai bị tổn thương?" Hôm nay lần đầu tiên câu trả lời là chính chúng ta. …Lạ thật, tôi lại không căng thẳng.
 - 因為這一次，我們跟那三個村子，站在同一邊的風險裡。 | Vì lần này chúng ta với ba ngôi làng đó đứng cùng một phía của rủi ro. | 同一邊。……好，無論如何都要寫。按下去吧。 | Cùng một phía. …Được, dù thế nào cũng phải viết. Bấm đi.
 - 那就在最後加一句：發現錯誤，請您打電話告訴我們。 | Vậy cuối bài thêm một câu: phát hiện sai sót, xin gọi điện cho chúng tôi. | 加上去。寫我的分機。不要寫總機，寫我的。 | Thêm vào. Ghi số máy lẻ của tôi. Đừng ghi tổng đài, ghi số của tôi.
-- 不緊張就好，反正明天倒的是報社，又不是我們。 | Không căng thẳng là tốt, đằng nào mai sập là tòa báo, có phải chúng ta đâu. | 你看看這個房間。報社，就是這些人。 | Cô nhìn căn phòng này đi. Tòa báo chính là những người này. | Tòa báo không phải tòa nhà, mà là những người đang đứng quanh bạn.
+- 不緊張就好，反正明天倒的是報社，又不是我們。 | Không căng thẳng là tốt, dù gì mai sập là tòa báo, có phải chúng ta đâu. | 你看看這個房間。報社，就是這些人。 | Cô nhìn căn phòng này đi. Tòa báo chính là những người này. | Tòa báo không phải tòa nhà, mà là những người đang đứng quanh bạn.
 
 @tlA laojizhe | Tòa soạn, tầng hầm, sáng hôm sau | Hai ngàn cuộc điện thoại | Tám giờ sáng, điện thoại bắt đầu reo và không ngừng lại. Người hủy báo có, người mắng có. Rồi một giọng bà cụ hỏi: "Tôi muốn đặt mười năm, có được không?"
 ^ 2 8:00

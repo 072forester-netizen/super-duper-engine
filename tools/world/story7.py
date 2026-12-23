@@ -69,7 +69,7 @@ W['roles'] += [
  dict(id='tien', g='m', zh='超商店員 · 小武', vi='Nhân viên cửa hàng tiện lợi', ds='Vũ trực ca đêm một mình, với một gói hàng bảy ngày không ai nhận.', chs=['tien']),
  dict(id='cham', g='f', zh='看護 · 阿蘭', vi='Người chăm sóc người già', ds='Lan chăm một cụ bà không chịu ăn, không chịu uống thuốc.', chs=['cham']),
  dict(id='xuong', g='m', zh='作業員 · 阿強', vi='Công nhân nhà máy', ds='Cường nghe thấy tiếng lạ trong máy, đúng ngày phải giao hàng gấp.', chs=['xuong']),
- dict(id='bep', g='m', zh='學徒 · 阿福', vi='Phụ bếp quán mì', ds='Phúc mới rửa chén ba tháng thì thầy bị bỏng tay, và nhà phê bình bước vào.', chs=['bep']),
+ dict(id='bep', g='m', zh='學徒 · 阿福', vi='Phụ bếp quán mì', ds='Phúc mới rửa chén ba tháng thì thầy bị phỏng tay, và nhà phê bình bước vào.', chs=['bep']),
  dict(id='thuy', g='f', zh='動物醫院助理 · 小春', vi='Trợ lý bệnh viện thú y', ds='Xuân có một con mèo và hai người chủ.', chs=['thuy']),
  dict(id='dan', g='f', zh='導遊 · 阿玉', vi='Hướng dẫn viên du lịch', ds='Ngọc dẫn đoàn lên Cửu Phần: đi hai mươi người, đếm lại còn mười chín.', chs=['dan']),
  dict(id='tra', g='m', zh='茶園工人 · 阿山', vi='Người hái trà trên núi', ds='Sơn phải chọn: hái ngay trong sương, hay chờ thêm một ngày.', chs=['tra']),

@@ -38,7 +38,7 @@
 - 我不想坐，我想喝水。 | Tôi không muốn ngồi, tôi muốn uống nước. | 水在那裡買。火車的位子呢？ | Nước mua ở đằng kia. Vậy còn chỗ ngồi trên tàu? | 坐 là ngồi. Cô hỏi muốn ngồi chỗ nào trên tàu.
 3 只剩靠窗的了，不過旁邊是廁所，有人不喜歡。您可以接受嗎？ | Chỉ còn chỗ cửa sổ, nhưng cạnh nhà vệ sinh, có người không thích. Anh chấp nhận được không?
 - 沒關係，看得到海就好。 | Không sao, ngắm được biển là được. | 您真好說話。七車十二號，四百四十塊。 | Anh dễ tính thật. Toa bảy số mười hai, bốn trăm bốn mươi đồng.
-- 可以，反正只坐兩個多小時。 | Được, đằng nào cũng chỉ ngồi hơn hai tiếng. | 對啊，睡一下就到了。七車十二號，四百四十塊。 | Đúng rồi, ngủ một giấc là tới. Toa bảy số mười hai, bốn trăm bốn mươi đồng.
+- 可以，反正只坐兩個多小時。 | Được, dù gì cũng chỉ ngồi hơn hai tiếng. | 對啊，睡一下就到了。七車十二號，四百四十塊。 | Đúng rồi, ngủ một giấc là tới. Toa bảy số mười hai, bốn trăm bốn mươi đồng.
 - 不用了，我剛剛已經上過廁所了。 | Khỏi ạ, tôi vừa đi vệ sinh rồi. | 不是請您上廁所，是位子在廁所旁邊。 | Không phải mời anh đi vệ sinh, là chỗ ngồi ở cạnh nhà vệ sinh ạ. | 可以接受嗎 là "chấp nhận được không". Đáp lại 可以 hoặc 沒關係.
 
 @qa3 bian | Ga Đài Bắc, trước sân ga | Mua cơm hộp thật nhanh. | ok>qa4 ok>qa4+1 bad

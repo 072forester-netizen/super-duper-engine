@@ -34,7 +34,7 @@
 1 你走路不看前面的嗎？差一點打到我的頭……不對，是差一點打到你的頭。你找誰？ | Cậu đi đường không nhìn phía trước à? Suýt nữa đập vào đầu tôi… không, đập vào đầu cậu chứ. Cậu tìm ai?
 - 我找第九個人。剛才那個罐子，你打得到第二次嗎？ | Mình tìm người thứ chín. Cái lon vừa rồi, cậu ném trúng lần hai được không? | 哼。（她沒有看，丟出去，「噹！」）夠了嗎？ | Hừ. (Cô ấy không nhìn, ném luôn, "keng!") Đủ chưa?
 - 好準！你以前打過棒球嗎？你叫什麼名字？ | Chuẩn quá! Trước cậu từng chơi bóng chày à? Cậu tên gì? | 沒有。我叫小雨，上個禮拜轉來的。我只打罐子。 | Không. Tôi tên Tiểu Vũ, tuần trước mới chuyển tới. Tôi chỉ ném lon thôi.
-- 你在學校丟石頭，我要去告訴老師，你叫什麼名字？ | Cậu ném đá trong trường, mình phải đi méc thầy cô, cậu tên gì? | 去啊。反正我下個學期可能又轉走了。 | Đi đi. Đằng nào học kỳ sau chắc tôi lại chuyển trường. | Bạn vừa tìm thấy một tay ném tuyệt vời, đừng dọa bạn ấy.
+- 你在學校丟石頭，我要去告訴老師，你叫什麼名字？ | Cậu ném đá trong trường, mình phải đi méc thầy cô, cậu tên gì? | 去啊。反正我下個學期可能又轉走了。 | Đi đi. Dù gì học kỳ sau chắc tôi lại chuyển trường. | Bạn vừa tìm thấy một tay ném tuyệt vời, đừng dọa bạn ấy.
 2 對不起，你沒事吧？ | Xin lỗi, cậu không sao chứ?
 - 我沒事。你好厲害！ | Mình không sao. Cậu giỏi quá! | 還好啦，我常常練習。 | Cũng thường thôi, tôi hay tập mà.
 - 沒事！你喜歡棒球嗎？ | Không sao! Cậu thích bóng chày không? | 喜歡看，沒有打過。 | Thích xem, chưa chơi bao giờ.
@@ -168,7 +168,7 @@
 @daa4 laoge | Phòng đèn, ba giờ sáng | Ngọn đèn tắt. | ok>daa5+1 ok>daa5 bad
 ~ Ba giờ sáng ngày rằm. Bạn tỉnh giấc vì tối. Tối hoàn toàn. Bạn chạy lên một trăm lẻ tám bậc thang. Lão Cát đứng cạnh công tắc, tay cầm đồng hồ bấm giờ.
 ^ 6 3:01
-1 不要動，不要開燈。還有兩分鐘。……你明明睡了，怎麼上來了？ | Đừng động vào, đừng bật đèn. Còn hai phút nữa. …Rõ ràng cậu ngủ rồi mà, sao lại lên đây?
+1 不要動，不要開燈。還有兩分鐘。……你明明睡了，怎麼上來了？ | Đừng động vào, đừng mở đèn. Còn hai phút nữa. …Rõ ràng cậu ngủ rồi mà, sao lại lên đây?
 - 燈停了，我就上來了。您教我的，第一條規定。 | Đèn tắt thì cháu lên. Bác dạy cháu mà, quy định thứ nhất. | ……對。是我自己定的。站在那裡，看海，不要說話。 | …Đúng. Chính tôi đặt ra. Đứng đó, nhìn ra biển, đừng nói gì.
 - （安靜地站到他旁邊，看著黑黑的海） | (Lặng lẽ đứng cạnh bác, nhìn ra mặt biển đen) | ……（兩分鐘以後，燈亮了。他的眼睛是濕的） | …(Hai phút sau đèn sáng. Mắt bác ướt)
 - 您在做什麼？這樣很危險，我要打電話給公司！ | Bác làm gì vậy? Nguy hiểm lắm, cháu phải gọi cho công ty! | 打吧。等你找到訊號，三分鐘已經過了。 | Gọi đi. Đợi cậu tìm được sóng thì ba phút đã qua rồi. | Hãy quan sát trước khi kết tội.
@@ -179,7 +179,7 @@
 3 這個燈明明沒壞，卻在每個月十五號停三分鐘。那三分鐘，附近一定沒有船，我查過。你要寫進記錄，就寫吧。我不怪你。 | Ngọn đèn này rõ ràng không hư, vậy mà rằm nào cũng dừng ba phút. Ba phút đó chắc chắn quanh đây không có thuyền, tôi kiểm tra rồi. Cậu muốn ghi vào nhật ký thì cứ ghi. Tôi không trách.
 - 我會寫。可是我想先知道，那三分鐘是給誰的。 | Cháu sẽ ghi. Nhưng cháu muốn biết trước, ba phút đó dành cho ai. | 給誰的……三十八年，你是第一個這樣問的。 | Dành cho ai… ba mươi tám năm, cậu là người đầu tiên hỏi vậy.
 - 您查了三十八年的船。這不是忘記規定，是記得很清楚。 | Bác kiểm tra thuyền suốt ba mươi tám năm. Vậy không phải quên quy định, mà là nhớ rất rõ. | ……你去睡吧。明天的玻璃，我幫你擦一半。 | …Cậu đi ngủ đi. Kính ngày mai tôi lau giúp một nửa.
-- 好，那我當作沒看到，反正您明年就退休了。 | Dạ, vậy cháu coi như không thấy, đằng nào sang năm bác cũng nghỉ hưu. | 沒看到。守燈的人，不可以說這三個字。 | Không thấy. Người gác đèn không được nói mấy chữ này. | Bác cần sự thành thật, không cần sự làm ngơ.
+- 好，那我當作沒看到，反正您明年就退休了。 | Dạ, vậy cháu coi như không thấy, dù gì sang năm bác cũng nghỉ hưu. | 沒看到。守燈的人，不可以說這三個字。 | Không thấy. Người gác đèn không được nói mấy chữ này. | Bác cần sự thành thật, không cần sự làm ngơ.
 
 @daa5 laoge | Bàn ghi nhật ký, năm giờ sáng | Dòng nhật ký đầu tiên của bạn. | ok>daaA+2 ok>daaB+1 bad
 ~ Trời hửng. Cuốn nhật ký mở ra trước mặt. Bạn lật lại những trang cũ: ba mươi tám năm, ngày mười lăm nào cũng có một dòng y hệt nhau: "Mọi thứ bình thường. Có gió."
@@ -220,7 +220,7 @@
 + 節拍 | nhịp
 ! 不但…還… | không những… còn… | 不但沒錢，還要自己帶椅子 | không những không có tiền còn phải tự mang ghế
 ! 難怪 | thảo nào | 難怪沒人要跟我一起玩 | thảo nào chẳng ai chịu chơi cùng tôi
-! 反正 | đằng nào thì, dù sao thì | 反正沒有人認識我們 | dù sao cũng chẳng ai biết mình
+! 反正 | dù gì thì, dù sao thì | 反正沒有人認識我們 | dù sao cũng chẳng ai biết mình
 
 @nha1 agu | Tiệm giặt tự động, mười giờ đêm | Người gõ nhịp lên máy giặt. | ok>nha2+1 ok>nha2 bad
 ~ Bạn là Tiểu Hồng (小虹), ban ngày làm ở quầy thu ngân. Đêm nào bạn cũng ra tiệm giặt tự động viết lời bài hát, vì ở đó ồn đều đều. Hôm nay có người gõ hai chiếc đũa lên nắp máy giặt, và gõ rất hay, chỉ là chậm nửa nhịp.
@@ -319,7 +319,7 @@
 % that1 tha | Cây dù không có thật | B1 | 0
 + 失物招領 | quầy trả đồ thất lạc
 + 登記 | đăng ký, ghi vào sổ
-+ 保管 | giữ hộ, bảo quản
++ 保管 | giữ giùm, bảo quản
 + 雨傘 | cây dù
 + 證明 | chứng minh
 + 形容 | miêu tả

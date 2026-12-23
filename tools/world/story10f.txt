@@ -181,7 +181,7 @@
 2 把劍給我，我就走。你願意嗎？ | Đưa kiếm cho ta, ta sẽ đi. Con bằng lòng không?
 - 劍的事慢慢說。請先進來坐。 | Chuyện kiếm từ từ nói. Mời ngài vào ngồi đã. | 不必了。我只要劍。 | Không cần. Ta chỉ cần kiếm.
 - 不願意。這裡不能帶刀進來。 | Không ạ. Ở đây không được mang đao vào. | 小姑娘，膽子不小。 | Tiểu cô nương, gan không nhỏ.
-- 願意啊，反正我今天沒有事。 | Bằng lòng, đằng nào hôm nay ta không bận gì. | 那劍呢？拿來啊！ | Vậy kiếm đâu? Mang ra đây! | Đừng hứa điều bạn không có.
+- 願意啊，反正我今天沒有事。 | Bằng lòng, dù gì hôm nay ta không bận gì. | 那劍呢？拿來啊！ | Vậy kiếm đâu? Mang ra đây! | Đừng hứa điều bạn không có.
 3 你爹是個好人，可惜，太相信規矩。江湖上，規矩是給拿不動刀的人看的。你一個女子，一個瞎子，三個通緝犯，憑什麼跟老夫談規矩？ | Cha con là người tốt, chỉ tiếc quá tin vào quy củ. Trên giang hồ, quy củ là để cho kẻ không cầm nổi đao xem. Một nữ tử, một kẻ mù, ba tên bị truy nã, dựa vào đâu mà nói quy củ với lão phu?
 - 憑您到現在，還沒有踏進這扇門。您不是不想，是不敢。 | Dựa vào việc tới giờ ngài vẫn chưa bước qua cánh cửa này. Không phải ngài không muốn, mà là không dám. | ……（三十匹馬都很安靜，只有香在燒）三天。老夫給你三天。 | …(Ba mươi con ngựa đều im phăng phắc, chỉ có nén nhang đang cháy) Ba ngày. Lão phu cho ngươi ba ngày.
 - 憑這三十一張椅子。您的人坐下來一個，您就輸了一個。 | Dựa vào ba mươi mốt cái ghế này. Người của ngài ngồi xuống một người là ngài thua một người. | （最後面，一個年輕的騎士，偷偷下了馬）……誰准你下馬的？！ | (Tít phía sau, một kỵ sĩ trẻ lén xuống ngựa) …Ai cho ngươi xuống ngựa?!
@@ -264,9 +264,9 @@
 - 您想太多了，那都是四十年前的事，跟我們沒有關係。 | Ông nghĩ nhiều quá, chuyện bốn mươi năm trước rồi, không liên quan tới chúng ta. | 沒有關係。……我當年的長官，也是這樣說的。 | Không liên quan. …Cấp trên của tôi năm đó cũng nói đúng như vậy. | Ông vừa hé lộ một bí mật quan trọng.
 
 @sab3 zhiwu | Khoang vườn | Khoai lang hay rau xanh. | ok>sab4+1 ok>sab4 bad
-~ Trong vườn dễ thở hơn hẳn. Nhà thực vật học đã bật hết đèn, lá xanh tới chói mắt. Mắt cô đỏ hoe. Trên tay là cái kéo.
+~ Trong vườn dễ thở hơn hẳn. Nhà thực vật học đã mở hết đèn, lá xanh tới chói mắt. Mắt cô đỏ hoe. Trên tay là cái kéo.
 ^ 1 7:40
-1 我可以把燈全部打開，讓植物多做一點氧氣，可是這樣電不夠，另外一半就得放棄。番薯，還是青菜？四百天，我每一棵都取了名字。你幫我選，拜託。 | Mình có thể bật hết đèn để cây tạo thêm oxy, nhưng vậy thì không đủ điện, phải bỏ một nửa còn lại. Khoai lang hay rau xanh? Bốn trăm ngày, cây nào mình cũng đặt tên. Cậu chọn giúp mình đi, xin cậu đó.
+1 我可以把燈全部打開，讓植物多做一點氧氣，可是這樣電不夠，另外一半就得放棄。番薯，還是青菜？四百天，我每一棵都取了名字。你幫我選，拜託。 | Mình có thể mở hết đèn để cây tạo thêm oxy, nhưng vậy thì không đủ điện, phải bỏ một nửa còn lại. Khoai lang hay rau xanh? Bốn trăm ngày, cây nào mình cũng đặt tên. Cậu chọn giúp mình đi, xin cậu đó.
 - 先不要剪。給我兩個小時，也許問題根本不在這裡。 | Khoan cắt đã. Cho mình hai tiếng, có khi vấn đề chẳng nằm ở đây. | 兩個小時……好。我先把剪刀，藏到我自己找不到的地方。 | Hai tiếng… được. Để mình giấu cái kéo vào chỗ chính mình cũng không tìm ra.
 - 我們一起選，才不會只有你一個人記得。葉子大的，先留。 | Mình cùng chọn, để không phải chỉ một mình cậu nhớ. Cây lá to thì giữ trước. | 葉子大的……是番薯。（她對著青菜，一棵一棵說了對不起） | Lá to… là khoai lang. (Cô xin lỗi từng cây rau một)
 - 植物而已，全部剪掉也沒關係，地球上到處都買得到啊。 | Cây thôi mà, cắt hết cũng được, dưới Trái Đất mua đâu chẳng có. | 地球。……語晨，你現在呼吸的這一口，是阿綠做的。 | Trái Đất. …Ngữ Thần, hơi thở cậu vừa hít vào là do bé Lục làm ra đó. | Cây trong vườn đang giữ mạng cho cả trạm.
@@ -275,7 +275,7 @@
 - 沒問題！要開多久？ | Không vấn đề gì! Bật bao lâu? | 越久越好！ | Càng lâu càng tốt!
 - 太亮了，我想睡覺。 | Sáng quá, mình muốn ngủ. | 現在不能睡！我們需要氧氣！ | Giờ không ngủ được! Chúng ta cần oxy! | Cây cần ánh sáng để tạo oxy.
 3 你知道嗎，剛才我蹲在這裡，發現它們的葉子，今天全部朝著同一個方向，不是燈，也不是地球。是那面牆。牆的後面，是第三艙。 | Cậu biết không, vừa rồi mình ngồi đây, phát hiện hôm nay lá của chúng đều quay về cùng một hướng, không phải phía đèn, cũng không phải Trái Đất. Mà là bức tường kia. Sau bức tường là khoang số ba.
-- 植物朝著光長。換句話說，第三艙裡面，現在有燈。 | Cây mọc về phía ánh sáng. Nói cách khác, trong khoang ba bây giờ có đèn. | 可是第三艙……二十年來，從來沒有開過燈啊。 | Nhưng khoang ba… hai mươi năm nay chưa bật đèn lần nào mà.
+- 植物朝著光長。換句話說，第三艙裡面，現在有燈。 | Cây mọc về phía ánh sáng. Nói cách khác, trong khoang ba bây giờ có đèn. | 可是第三艙……二十年來，從來沒有開過燈啊。 | Nhưng khoang ba… hai mươi năm nay chưa mở đèn lần nào mà.
 - 你又比電腦早發現了。走，帶一片葉子，我們去問那面牆。 | Cậu lại phát hiện sớm hơn máy tính rồi. Đi, mang theo một chiếc lá, mình tới hỏi bức tường đó. | （她小心地摘下一片）阿綠，借一下。你來帶路。 | (Cô cẩn thận hái một chiếc) Bé Lục, cho mượn chút nha. Em dẫn đường đi.
 - 可能是風吹的吧，你太累了，先去休息一下比較好。 | Chắc do gió thổi thôi, cậu mệt quá rồi, đi nghỉ một lát thì hơn. | 風？語晨，這裡的風，是你自己設定的，朝另外一邊。 | Gió? Ngữ Thần, gió ở đây do chính cậu cài đặt, thổi về hướng khác. | Lá cây vừa chỉ ra nơi cần tìm.
 

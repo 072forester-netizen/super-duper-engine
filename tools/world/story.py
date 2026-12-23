@@ -271,10 +271,10 @@ CH['an'] = dict(start='s1', nodes=dict(
    nat=('還沒耶，剛下飛機。', 'Thêm 耶 ở cuối câu nghe mềm và gần gũi hơn.')),
  s4=N('hem', 'lin', 'calm', '來來來，阿姨跟你說。房租一個月八千五，水費包在裡面，電費另外算。', 'Nào nào, cô bảo này. Tiền nhà một tháng 8.500, đã gồm tiền nước, tiền điện tính riêng.', 'Bạn chưa rõ tiền điện. Hỏi lại cho chắc.', [
    O('ok', '請問電費怎麼算？', 'Cho cháu hỏi tiền điện tính thế nào ạ?', 's5', rel=1),
-   O('off', '電費是什麼？', 'Tiền điện là gì?', r=('哎唷，就是你開燈、吹冷氣要付的錢啊。', 'Ui cha, là tiền cháu trả khi bật đèn, bật máy lạnh đó.'), why='Câu này hỏi "tiền điện là cái gì". Muốn hỏi cách tính thì dùng 怎麼算.', mood='worry'),
+   O('off', '電費是什麼？', 'Tiền điện là gì?', r=('哎唷，就是你開燈、吹冷氣要付的錢啊。', 'Ui cha, là tiền cháu trả khi mở đèn, mở máy lạnh đó.'), why='Câu này hỏi "tiền điện là cái gì". Muốn hỏi cách tính thì dùng 怎麼算.', mood='worry'),
    O('bad', '所以電費也包在裡面，對嗎？', 'Vậy tiền điện cũng gồm trong đó rồi, đúng không ạ?', r=('沒有沒有，包水不包電啦。', 'Không không, gồm nước chứ không gồm điện đâu.'), why='另外算 nghĩa là tính riêng. Cô nói tiền nước gồm trong tiền nhà (包在裡面), còn tiền điện thì không.', mood='worry')],
    nat=('那電費怎麼算？', 'Đang nói chuyện liền mạch thì mở đầu bằng 那 (vậy thì) là tự nhiên nhất.')),
- s5=N('hem', 'lin', 'calm', '看電表，一度五塊。還有啊，晚上十一點以後要小聲一點，樓下的爺爺很早睡喔。', 'Xem đồng hồ điện, một số năm đồng. Còn nữa này, sau 11 giờ đêm phải nhỏ tiếng, ông cụ lầu dưới ngủ sớm đó.', 'Cho cô biết bạn đã hiểu.', [
+ s5=N('hem', 'lin', 'calm', '看電表，一度五塊。還有啊，晚上十一點以後要小聲一點，樓下的爺爺很早睡喔。', 'Xem đồng hồ điện, một số năm đồng. Còn nữa này, sau 11 giờ đêm phải nhỏ tiếng, ông cụ lầu dưới ngủ sớm đó.', 'Cho cô biết là bạn đã hiểu.', [
    O('ok', '好，十一點以後我會安靜一點。', 'Dạ, sau 11 giờ cháu sẽ giữ yên lặng.', 's6', rel=1),
    O('off', '我十一點睡覺。', 'Cháu ngủ lúc 11 giờ.', r=('哎唷，你幾點睡都可以，小聲就好啦。', 'Ui cha, cháu ngủ mấy giờ cũng được, nhỏ tiếng là được.'), why='Cô không hỏi giờ ngủ của bạn. Cô nhờ bạn giữ yên lặng, nên đáp là mình sẽ làm theo.'),
    O('bad', '爺爺為什麼不晚一點睡？', 'Sao ông không ngủ trễ hơn?', r=('明安啊，不可以這樣說話喔。', 'Minh An à, không được nói vậy nha.'), why='Câu này nghe như đòi người lớn tuổi phải đổi vì mình, khá vô lễ.', rel=-2, mood='worry')],

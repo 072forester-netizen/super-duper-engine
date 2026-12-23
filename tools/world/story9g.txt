@@ -17,7 +17,7 @@
 ^ 5 16:00
 1 緣分不見了！颱風晚上就來，連貓也不見了！我在京都買了一個新的碗給牠，才剛放在地上，回頭就……孩子，我的腿在發抖。 | Duyên Phận mất rồi! Tối nay bão tới mà ngay cả con mèo cũng biến mất! Bà mua ở Kyoto cho nó cái chén mới, vừa đặt xuống đất, quay lại thì… cháu ơi, chân bà đang run.
 - 您先坐下。牠最怕什麼聲音，最喜歡躲在哪裡？ | Bà ngồi xuống đã. Nó sợ tiếng gì nhất, thích trốn ở đâu nhất ạ? | 怕打雷。喜歡……有書的地方，還有，藍色的衣服。 | Sợ sấm. Thích… chỗ nào có sách, với cả áo màu xanh.
-- 我去找。您留在這裡，把燈打開，說不定牠自己會回來。 | Cháu đi tìm. Bà ở lại đây bật đèn lên, biết đâu nó tự về. | 燈開著，門也開著。……你要小心，風已經大了。 | Đèn bật, cửa cũng mở. …Cháu cẩn thận nha, gió to rồi đó.
+- 我去找。您留在這裡，把燈打開，說不定牠自己會回來。 | Cháu đi tìm. Bà ở lại đây mở đèn lên, biết đâu nó tự về. | 燈開著，門也開著。……你要小心，風已經大了。 | Đèn bật, cửa cũng mở. …Cháu cẩn thận nha, gió to rồi đó.
 - 貓會自己回來的，您不用擔心，我們先把書收好吧。 | Mèo sẽ tự về thôi, bà đừng lo, mình cất sách trước đi. | 書可以再買。牠陪了我十一年。 | Sách mua lại được. Nó ở với bà mười một năm rồi. | Với bà, con mèo là người nhà.
 2 貓不見了！外面要下大雨了！ | Con mèo mất rồi! Ngoài kia sắp mưa to!
 - 我幫您找，牠幾點不見的？ | Cháu tìm giúp bà, nó mất từ mấy giờ ạ? | 大概半個小時以前。 | Khoảng nửa tiếng trước.
@@ -48,9 +48,9 @@
 ~ Mẹ anh tới, mặc áo mưa vàng, tay cầm đèn pin, phía sau là một ông cụ cũng mặc áo mưa vàng. Bác giơ cao một con cá.
 ^ 5 18:30
 1 群組裡一說，我就來了！這是老周，跳舞的那個！我們有魚、有手電筒、有四個不好的膝蓋！你說，我們找哪裡？ | Trong nhóm vừa báo là bác tới ngay! Đây là ông Chu, bạn khiêu vũ đó! Tụi bác có cá, có đèn pin, có bốn cái đầu gối yếu! Cháu nói đi, tìm chỗ nào?
-- 阿姨，您和周伯伯找有屋頂的地方，樓梯我來爬。 | Bác với bác Chu tìm những chỗ có mái che, cầu thang để cháu leo. | 好！老周，你左邊，我右邊！跳舞的時候也是這樣！ | Được! Ông Chu, ông bên trái, tôi bên phải! Lúc khiêu vũ cũng thế này!
+- 阿姨，您和周伯伯找有屋頂的地方，樓梯我來爬。 | Bác với bác Chu tìm những chỗ có mái che, cầu thang để cháu leo. | 好！老周，你左邊，我右邊！跳舞的時候也是這樣！ | Được! Ông Chu, ông bên trái, tôi bên phải! Lúc khiêu vũ cũng như vầy!
 - 謝謝您。牠怕打雷，喜歡書。附近還有哪裡有書？ | Cháu cảm ơn bác. Nó sợ sấm, thích sách. Quanh đây còn chỗ nào có sách ạ? | 書……三樓！你家！你的書不是最多嗎？ | Sách… tầng ba! Nhà cháu! Chẳng phải sách cháu nhiều nhất à?
-- 雨這麼大，阿姨您來做什麼？您這樣我還要照顧您。 | Mưa to vậy bác tới làm gì ạ? Thế này cháu còn phải lo cho bác. | ……我只是想幫忙。老周，我們去旁邊站。 | …Bác chỉ muốn giúp. Ông Chu, mình đứng sang bên đi. | Bác tới vì coi bạn là người nhà.
+- 雨這麼大，阿姨您來做什麼？您這樣我還要照顧您。 | Mưa to vậy bác tới làm gì ạ? Như vầy cháu còn phải lo cho bác. | ……我只是想幫忙。老周，我們去旁邊站。 | …Bác chỉ muốn giúp. Ông Chu, mình đứng sang bên đi. | Bác tới vì coi bạn là người nhà.
 2 我們來幫你找貓！牠叫什麼名字？ | Tụi bác tới tìm mèo giúp cháu! Nó tên gì ta?
 - 牠叫緣分！謝謝您！ | Nó tên Duyên Phận ạ! Cháu cảm ơn bác! | 緣分！緣分！有魚喔！ | Duyên Phận! Duyên Phận! Có cá này!
 - 阿姨，小心地上的水。 | Bác ơi, cẩn thận nước dưới đất. | 沒關係，我穿了雨鞋。 | Không sao, bác đi ủng rồi.
@@ -95,7 +95,7 @@
 
 @tvA qiao | Căn hộ mới, một ngày mưa | Ô thứ tư | Trên tường căn hộ mới là tờ giấy cũ, giờ có bốn ô. Trong ô thứ tư, bà chủ tiệm sách đã đóng một dấu son hình bàn chân mèo. Trên thảm, một con mèo con đang cắn hai cái ô gãy.
 ^ 7 16:00
-1 我回來了！……今天的問題很簡單：晚上吃什麼？明天的問題也是。後天也是。你會不會覺得無聊？ | Mình về rồi đây! …Câu hỏi hôm nay dễ thôi: tối ăn gì? Câu hỏi ngày mai cũng vậy. Ngày kia cũng vậy. Bạn có thấy chán không?
+1 我回來了！……今天的問題很簡單：晚上吃什麼？明天的問題也是。後天也是。你會不會覺得無聊？ | Mình về rồi đây! …Câu hỏi hôm nay dễ thôi: tối ăn gì? Câu hỏi ngày mai cũng vậy. Ngày mốt cũng vậy. Bạn có thấy chán không?
 2 我回來了！外面下雨了，你看窗戶！ | Mình về rồi đây! Ngoài kia mưa rồi, bạn nhìn cửa sổ kìa!
 3 小貓的名字，我想了一個：「傳錯」。每次有人問為什麼，我們就可以把故事，從頭再說一次。 | Tên con mèo con mình nghĩ ra rồi: "Gửi Nhầm". Mỗi lần có người hỏi vì sao, mình lại được kể câu chuyện từ đầu một lần nữa.
 
@@ -139,7 +139,7 @@
 1 我到這裡。後面的路，你們認識了。……風的味道變了，下午會有雪。你們幾點要到山頂？幾點一定要回頭？說給我聽。 | Tôi tới đây thôi. Đường phía sau các cậu quen rồi. …Mùi gió đổi rồi, chiều sẽ có tuyết. Các cậu định mấy giờ tới đỉnh? Mấy giờ nhất định phải quay đầu? Nói tôi nghe.
 - 本來是一點回頭。既然您說會下雪，就改成十二點。 | Vốn là một giờ quay đầu. Bác đã bảo sẽ có tuyết thì đổi thành mười hai giờ. | 改了。……二十年前那個人，沒有改。你們會平安的。 | Đổi rồi. …Người hai mươi năm trước không đổi. Các cậu sẽ bình an.
 - 十二點半到，一點回頭。您覺得這樣來得及嗎？ | Mười hai rưỡi tới, một giờ quay đầu. Bác thấy vậy có kịp không ạ? | 太晚。雪不會看你的手錶。早一個小時。 | Trễ quá. Tuyết không xem đồng hồ của cậu đâu. Sớm hơn một tiếng.
-- 不一定，看情況，反正天黑以前下來就可以了吧。 | Chưa chắc ạ, còn tùy, đằng nào xuống trước khi trời tối là được. | 看情況。山上死的人，都是「看情況」的。 | Còn tùy. Người chết trên núi toàn là "còn tùy" cả. | Giờ quay đầu phải định trước, không để tới lúc đó mới tính.
+- 不一定，看情況，反正天黑以前下來就可以了吧。 | Chưa chắc ạ, còn tùy, dù gì xuống trước khi trời tối là được. | 看情況。山上死的人，都是「看情況」的。 | Còn tùy. Người chết trên núi toàn là "còn tùy" cả. | Giờ quay đầu phải định trước, không để tới lúc đó mới tính.
 2 我不上去了。下午可能會下雪，你們要早點回來。 | Tôi không lên nữa. Chiều có thể có tuyết, các cậu phải về sớm.
 - 好，我們十二點就回頭。 | Dạ, mười hai giờ tụi cháu quay đầu. | 很好。我在這裡等。 | Tốt lắm. Tôi đợi ở đây.
 - 謝謝您帶我們到這裡。 | Cảm ơn bác đã dẫn tụi cháu tới đây. | 不客氣。山認識你們了。 | Có gì đâu. Núi biết các cậu rồi.
@@ -154,7 +154,7 @@
 ^ 6 10:00
 1 你們到哪裡了？……我在煮湯，小可的媽媽在切菜。我們兩個，切了十個人的菜。孩子，你跟我說說，你現在看到什麼？ | Các cháu tới đâu rồi? …Bác đang nấu canh, mẹ Tiểu Khả đang thái rau. Hai bác thái rau cho mười người ăn. Cháu à, kể bác nghe, giờ cháu đang nhìn thấy gì?
 - 左邊是雲，右邊是一整片櫻花。小林的背包，在我肩膀上。 | Bên trái là mây, bên phải là cả một dải hoa anh đào. Ba lô của Tiểu Lâm ở trên vai cháu. | 雲在左邊……他寫過。本子第十二頁：「雲在左邊，就快到了。」 | Mây ở bên trái… nó từng viết. Trang mười hai trong sổ: "Mây ở bên trái là sắp tới rồi."
-- 我把電話放在風裡，您聽。……這是山上的聲音。 | Cháu để điện thoại ra gió, bác nghe nha. …Đây là âm thanh trên núi. | ……（很久沒有說話）聽到了。他以前也這樣，讓我聽。 | …(Rất lâu không nói gì) Nghe thấy rồi. Ngày trước nó cũng cho bác nghe thế này.
+- 我把電話放在風裡，您聽。……這是山上的聲音。 | Cháu để điện thoại ra gió, bác nghe nha. …Đây là âm thanh trên núi. | ……（很久沒有說話）聽到了。他以前也這樣，讓我聽。 | …(Rất lâu không nói gì) Nghe thấy rồi. Ngày trước nó cũng cho bác nghe như vầy.
 - 都是樹和石頭，沒有什麼特別的，等一下再打給您。 | Toàn cây với đá, chẳng có gì đặc biệt, lát nữa cháu gọi lại cho bác nha. | ……好。你們忙。湯，我再熱著。 | …Ừ. Các cháu bận. Canh bác cứ hâm nóng. | Bà đang nhờ mắt của bạn để leo ngọn núi này.
 2 你們還好嗎？累不累？冷不冷？ | Các cháu ổn không? Có mệt không? Có lạnh không?
 - 很好！這裡好漂亮！ | Ổn ạ! Ở đây đẹp lắm! | 太好了，慢慢走喔。 | Tốt quá, đi từ từ nha.
@@ -223,7 +223,7 @@
 ! 未必 | chưa chắc | 贏了未必就是結束 | thắng chưa chắc đã là kết thúc
 
 @tx1 zongbian | Tòa soạn, một năm sau | Hai bức thư cùng một ngày. | ok>tx2+1 ok>tx3 bad
-~ Một năm sau. Tòa soạn còn chín người, và hai vạn một ngàn độc giả làm chủ. Hôm nay có hai bức thư: phán quyết của tòa, và thiệp mời dự lễ trao giải báo chí.
+~ Một năm sau. Tòa soạn còn chín người, và hai mươi mốt ngàn độc giả làm chủ. Hôm nay có hai bức thư: phán quyết của tòa, và thiệp mời dự lễ trao giải báo chí.
 ^ 1 10:00
 1 判決出來了：工廠要負責清理兩條河，十年。同一天，頒獎典禮請你上台。以柔，頭版只有一個位置，你要放哪一個？ | Phán quyết có rồi: nhà máy phải chịu trách nhiệm làm sạch hai con sông, mười năm. Cùng ngày, lễ trao giải mời cô lên sân khấu. Dĩ Nhu, trang nhất chỉ có một chỗ, cô muốn đặt cái nào?
 - 放判決。得獎的事，請放在第十二版，天氣的下面。 | Đặt phán quyết. Chuyện nhận giải xin để ở trang mười hai, dưới mục thời tiết. | 天氣的下面。……老霍說你會這樣講，我輸了一杯咖啡。 | Dưới mục thời tiết. …Lão Hoắc bảo cô sẽ nói vậy, tôi thua một ly cà phê.

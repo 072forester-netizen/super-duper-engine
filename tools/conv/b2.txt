@@ -53,7 +53,7 @@ m 除非是颱風，要不然我們照常出發。=Trừ phi có bão, còn khô
 - 天氣太冷=Khi trời quá lạnh
 ! 除非A，要不然B: chỉ khi có A (bão) mới không đi.
 # b2-07 B2 d
-m 房價漲成這樣，我看我這輩子是別想買房子了。=Giá nhà tăng thế này, tôi thấy đời này khỏi mơ mua nhà.
+m 房價漲成這樣，我看我這輩子是別想買房子了。=Giá nhà tăng cỡ này, tôi thấy đời này khỏi mơ mua nhà.
 f 租房子有什麼不好？想搬就搬，壓力也小。=Thuê nhà có gì không tốt? Muốn dọn là dọn, áp lực cũng nhỏ.
 ? 這位小姐的看法是什麼？=Quan điểm của cô ấy là gì?
 * 租房子也有好處=Thuê nhà cũng có cái lợi

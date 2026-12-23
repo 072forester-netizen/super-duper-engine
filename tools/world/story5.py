@@ -22,12 +22,12 @@ CH['thue'] = dict(start='za1', nodes=dict(
  za4=T('ye', DT, '這間很搶手，早上已經有三個人問了！您什麼時候方便看房？', 'Phòng này đắt khách lắm, sáng nay đã có ba người hỏi rồi! Khi nào chị tiện đi xem ạ?', 'Hẹn giờ xem phòng.', [
    OK('今天下班以後，六點半可以嗎？', 'Hôm nay sau giờ làm, sáu rưỡi được không?', 'za5', ('六點半！沒問題，我在樓下等您！', 'Sáu rưỡi! Không vấn đề gì, em đợi chị dưới nhà!')),
    OK('我今天晚上就有空，越早越好。', 'Tối nay tôi rảnh luôn, càng sớm càng tốt.', 'za5', ('那就六點半！我先跟房東拿鑰匙！', 'Vậy sáu rưỡi nha! Em lấy chìa khóa của chủ nhà trước!')),
-   BAD('我很方便，走路就到了。', 'Tôi tiện lắm, đi bộ là tới.', ('呵呵，我是問「時間」啦！', 'Hi hi, em hỏi "thời gian" cơ ạ!'), '什麼時候方便 hỏi lúc nào bạn rảnh. Hãy trả lời bằng một giờ cụ thể.')]),
+   BAD('我很方便，走路就到了。', 'Tôi tiện lắm, đi bộ là tới.', ('呵呵，我是問「時間」啦！', 'Hi hi, em hỏi "thời gian" mà chị!'), '什麼時候方便 hỏi lúc nào bạn rảnh. Hãy trả lời bằng một giờ cụ thể.')]),
  za5=T('ye', PHONG3, '請進請進！您看，採光多好！', 'Mời vào, mời vào! Chị xem, ánh sáng tự nhiên tốt chưa kìa!', 'Đáp lại lời quảng cáo.', [
    OK('現在是晚上，好像看不出來吧？', 'Bây giờ là buổi tối, hình như đâu có nhìn ra được?', 'za6', ('呃……我是說「燈」的光，也很好！', 'Ờ… ý em là ánh sáng "đèn", cũng tốt mà!'), rel=2),
    OK('請問白天太陽照得進來嗎？', 'Cho hỏi ban ngày nắng có chiếu vào được không?', 'za6', ('早上會！這扇窗戶是朝東的。', 'Buổi sáng có ạ! Cửa sổ này hướng Đông.')),
-   BAD('對，彩色很好，我喜歡紅色。', 'Đúng, màu sắc đẹp, tôi thích màu đỏ.', ('紅色？呵呵，我說的是「採光」喔。', 'Màu đỏ? Hi hi, em nói "ánh sáng tự nhiên" cơ ạ.'), '採光 là ánh sáng tự nhiên trong phòng. 彩色 là nhiều màu. Hai từ nghe gần giống nhau.')],
-   nar='Ngoài cửa sổ trời đã tối đen. Tiểu Diệp bật hết mọi ngọn đèn trong phòng.'),
+   BAD('對，彩色很好，我喜歡紅色。', 'Đúng, màu sắc đẹp, tôi thích màu đỏ.', ('紅色？呵呵，我說的是「採光」喔。', 'Màu đỏ? Hi hi, em nói "ánh sáng tự nhiên" mà chị.'), '採光 là ánh sáng tự nhiên trong phòng. 彩色 là nhiều màu. Hai từ nghe gần giống nhau.')],
+   nar='Ngoài cửa sổ trời đã tối đen. Tiểu Diệp mở hết mọi ngọn đèn trong phòng.'),
  za6=T('ye', PHONG3, '冷氣、冰箱都有，洗衣機在頂樓。您還想看哪裡？', 'Máy lạnh, tủ lạnh có đủ, máy giặt ở sân thượng. Chị còn muốn xem chỗ nào ạ?', 'Kiểm tra căn phòng.', [
    OK('我可以開水龍頭，看看水夠不夠大嗎？', 'Tôi mở vòi nước xem nước chảy có mạnh không, được không?', 'za7', ('當然可以！……哇，很會看房喔！', 'Tất nhiên được ạ! …Ôi, chị biết xem nhà ghê!'), rel=2),
    OK('牆角這塊黑黑的是什麼？', 'Chỗ đen đen ở góc tường này là gì vậy?', 'za7', ('喔，那個……以前漏過水，房東說修好了啦。', 'À, cái đó… trước từng bị thấm nước, chủ nhà bảo sửa xong rồi ạ.'), rel=2),
@@ -93,13 +93,13 @@ CH['thue2'] = dict(start='zb1', nodes=dict(
    OK('好香喔！奶奶要不要進來坐一下？', 'Thơm quá! Bà có vào ngồi chơi một lát không ạ?', 'zbB', ('你說什麼？……喔，坐！好好好！', 'Cháu nói gì? …À, ngồi! Được được được!'), rel=2),
    OFF('不用。', 'Không cần.', ('喔……不用啊。那奶奶拿回去了。', 'À… không cần à. Vậy bà mang về vậy.'), 'Hai chữ này quá cụt với người lớn tuổi. Muốn từ chối: 謝謝奶奶，我剛吃飽.')],
    nar='Năm giờ chiều. Thùng đồ cuối cùng vừa vào phòng thì có tiếng gõ cửa: cốc, cốc, cốc.', nat=('哇，謝謝奶奶，您太客氣了！', '您太客氣了: câu nhận quà quen thuộc, vừa cảm ơn vừa khiêm tốn.')),
- zbA=E('wu', HANH, '碗還得這麼乾淨！明天奶奶再煮紅豆湯！', 'Bát trả sạch vậy! Mai bà lại nấu chè đậu đỏ!', 'Chiếc chén đi qua đi lại', 'Từ hôm đó, chiếc chén sứ hoa xanh cứ đi qua đi lại giữa hai căn phòng. Chưa lần nào nó đi mà rỗng.'),
+ zbA=E('wu', HANH, '碗還得這麼乾淨！明天奶奶再煮紅豆湯！', 'Chén trả sạch vậy! Mai bà lại nấu chè đậu đỏ!', 'Chiếc chén đi qua đi lại', 'Từ hôm đó, chiếc chén sứ hoa xanh cứ đi qua đi lại giữa hai căn phòng. Chưa lần nào nó đi mà rỗng.'),
  zbB=E('wu', PHONG3, '這個房間啊，以前是我兒子的書房喔。', 'Căn phòng này ấy, hồi trước là phòng học của con trai bà đó.', 'Phòng học cũ', 'Bà Ngô vuốt nhẹ khung cửa sổ. Trên mép gỗ có mấy vạch bút chì đo chiều cao, vạch cuối cùng đề năm lớp sáu.')))
 
 # ---------------------------------------------------------------- 3. Hàng xóm ồn
 CH['thue3'] = dict(start='zc1', nodes=dict(
- zc1=T('an', SMS, '阿梅？這麼晚了，你怎麼還沒睡？', 'Mai à? Trễ thế này rồi, sao bạn còn chưa ngủ?', 'Kể chuyện tiếng ồn.', [
-   OK('有人一直在放音樂，我睡不著。', 'Có ai cứ bật nhạc suốt, mình không ngủ được.', 'zc2', ('現在？都十一點半了耶……', 'Bây giờ á? Mười một giờ rưỡi rồi mà…')),
+ zc1=T('an', SMS, '阿梅？這麼晚了，你怎麼還沒睡？', 'Mai à? Trễ vầy rồi, sao bạn còn chưa ngủ?', 'Kể chuyện tiếng ồn.', [
+   OK('有人一直在放音樂，我睡不著。', 'Có ai cứ mở nhạc suốt, mình không ngủ được.', 'zc2', ('現在？都十一點半了耶……', 'Bây giờ á? Mười một giờ rưỡi rồi mà…')),
    OK('我被吵醒了，好像是樓上的聲音。', 'Mình bị ồn làm tỉnh, hình như là tiếng ở trên lầu.', 'zc2', ('樓上啊……那個，你知道是誰住的嗎？', 'Trên lầu à… À, bạn có biết ai ở đó không?')),
    BAD('因為我睡著了。', 'Vì mình ngủ mất rồi.', ('咦？睡著了……還可以傳訊息嗎？', 'Ơ? Ngủ mất rồi… mà vẫn nhắn tin được à?'), '睡著 là đã ngủ được. Không ngủ được là 睡不著.')],
    nar='Đêm thứ ba ở phòng mới. Đúng mười một giờ, có tiếng nhạc cũ vọng vào phòng bạn.', nat=('不知道誰在放音樂，吵得我睡不著。', '吵得我睡不著: ồn tới mức mình không ngủ được.')),
@@ -127,7 +127,7 @@ CH['thue3'] = dict(start='zc1', nodes=dict(
    BAD('我是從越南來的。', 'Mình từ Việt Nam tới.', ('哈哈，我是說「聲音」從哪裡來啦！', 'Ha ha, mình nói "tiếng nhạc" từ đâu tới mà!'), 'Chủ ngữ ở đây là 聲音 (tiếng động), không phải bạn.')]),
  zc7=T('kai', SMS, '十一點了！怎麼樣，聽到了嗎？', 'Mười một giờ rồi! Sao, nghe thấy chưa?', 'Báo điều bạn nghe được.', [
    OK('聽到了，是隔壁奶奶的收音機！', 'Nghe thấy rồi, là đài radio của bà phòng bên!', 'zc8', ('真的是奶奶！破案了！', 'Đúng là bà cụ! Phá án rồi!')),
-   OK('是一首很老的歌，奶奶還跟著唱。', 'Là một bài hát rất xưa, bà còn hát theo nữa.', 'zc8', ('也太可愛了吧……這樣誰敢去罵她啊？', 'Đáng yêu quá đi… thế này ai dám mắng bà chứ?'), rel=2),
+   OK('是一首很老的歌，奶奶還跟著唱。', 'Là một bài hát rất xưa, bà còn hát theo nữa.', 'zc8', ('也太可愛了吧……這樣誰敢去罵她啊？', 'Đáng yêu quá đi… như vầy ai dám mắng bà chứ?'), rel=2),
    BAD('我聽說了，是奶奶。', 'Mình nghe nói rồi, là bà cụ.', ('聽說？誰跟你說的？你不是在現場嗎？', 'Nghe nói? Ai nói với bạn? Chẳng phải bạn đang ở hiện trường sao?'), '聽說 là nghe người khác kể. Tự tai mình nghe thấy là 聽到.')],
    nar='Bạn áp tai vào tường. Tiếng hát xưa vọng qua từ phòng bà Ngô.'),
  zc8=T('wu', HANH, '你說什麼？大聲一點！奶奶耳朵不好。', 'Cháu nói gì? Nói to lên! Tai bà kém lắm.', 'Mở lời với bà, nói chậm và rõ.', [
@@ -176,8 +176,8 @@ CH['thue4'] = dict(start='zd1', nodes=dict(
    nar='Tối thứ Năm. Tin nhắn cuối của ông La vẫn chỉ có ba chữ: "再想想" (để nghĩ thêm).', nat=('他一直說再想想，都過五天了。', '都過五天了: "đã năm ngày rồi đó", 都 tỏ ý sốt ruột.')),
  zd6=T('lin', DT, '那你要怎麼寫？念給阿姨聽聽看。', 'Vậy cháu định viết thế nào? Đọc cho cô nghe thử.', 'Soạn tin nhắn đòi cọc.', [
    OK('「羅先生您好，我已經搬走了，請您在月底以前退還押金，謝謝。」', '"Chào ông La, tôi đã dọn đi rồi, xin ông trả lại tiền cọc trước cuối tháng, cảm ơn ông."', 'zd7', ('有日期，有禮貌，很好！傳出去！', 'Có ngày, có phép tắc, tốt lắm! Gửi đi!')),
-   OK('「羅先生，月底以前如果沒有結果，我會申請調解。」', '"Ông La, nếu trước cuối tháng không có kết quả, tôi sẽ xin hòa giải."', 'zd7', ('哎唷，有氣勢！這樣他就會怕了啦！', 'Ui cha, có khí thế! Thế này là ông ấy sợ ngay!'), rel=2),
-   BAD('「快還錢！不還的話，你就慘了！」', '"Trả tiền mau! Không trả thì ông thảm rồi!"', ('不行不行！這樣變成你在恐嚇他了啦！', 'Không được không được! Thế này thành ra cháu đe dọa ông ấy đó!'), 'Lời đe dọa có thể khiến chính bạn gặp rắc rối. Viết rõ sự việc, số tiền, hạn chót là đủ.')]),
+   OK('「羅先生，月底以前如果沒有結果，我會申請調解。」', '"Ông La, nếu trước cuối tháng không có kết quả, tôi sẽ xin hòa giải."', 'zd7', ('哎唷，有氣勢！這樣他就會怕了啦！', 'Ui cha, có khí thế! Như vầy là ông ấy sợ ngay!'), rel=2),
+   BAD('「快還錢！不還的話，你就慘了！」', '"Trả tiền mau! Không trả thì ông thảm rồi!"', ('不行不行！這樣變成你在恐嚇他了啦！', 'Không được không được! Như vầy thành ra cháu đe dọa ông ấy đó!'), 'Lời đe dọa có thể khiến chính bạn gặp rắc rối. Viết rõ sự việc, số tiền, hạn chót là đủ.')]),
  zd7=T('luo', SMS, '看到了。不必去調解吧，那麼麻煩。', 'Tôi thấy rồi. Không cần hòa giải đâu, phiền phức vậy.', 'Chọn cách giải quyết.', [
    OK('我也不想麻煩，那我們見面談，好嗎？', 'Tôi cũng không muốn phiền, vậy mình gặp nói chuyện được không ạ?', 'zd8', ('好。星期六下午兩點，月河咖啡。', 'Được. Hai giờ chiều thứ Bảy, cà phê Nguyệt Hà.')),
    OK('我覺得請別人幫忙看，對我們都公平。', 'Tôi thấy nhờ người khác xem giúp thì công bằng cho cả hai.', 'zd9', ('……公平。好，那就去。', '…Công bằng. Được, vậy thì đi.')),

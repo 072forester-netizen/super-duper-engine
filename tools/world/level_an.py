@@ -17,17 +17,17 @@ V('s2', 'B2', ('哎唷，原來是明安啊！我還以為你今天不來了呢�
   ('我餓不餓，跟房租有關係嗎？', 'Tôi đói hay không có liên quan tới tiền nhà không?', '哎唷，當然沒關係，阿姨只是心疼你啦！', 'Ui cha, đương nhiên không liên quan, cô chỉ thương cháu thôi!', 'Hỏi ăn chưa, đói không là cách người Đài Loan hỏi thăm. Đáp 還沒 hoặc 吃過了，讓您費心了.')])
 V('s4', 'A2', ('房租一個月八千五。水不用錢，電要錢。', 'Tiền nhà một tháng tám ngàn rưỡi. Nước không mất tiền, điện mất tiền.'), [
   ('電要多少錢？', 'Điện bao nhiêu tiền ạ?', '來，阿姨告訴你。', 'Nào, để cô nói cho.'),
-  ('電是什麼？', 'Điện là gì ạ?', '就是開燈、開冷氣要用的啊！', 'Là cái để bật đèn, bật máy lạnh đó!', 'Câu này hỏi "điện là gì". Muốn hỏi giá thì nói 電要多少錢？'),
+  ('電是什麼？', 'Điện là gì ạ?', '就是開燈、開冷氣要用的啊！', 'Là cái để mở đèn, mở máy lạnh đó!', 'Câu này hỏi "điện là gì". Muốn hỏi giá thì nói 電要多少錢？'),
   ('水和電都不用錢，對嗎？', 'Nước và điện đều không mất tiền, đúng không ạ?', '不對！水不用錢，電要錢。', 'Không đúng! Nước không mất tiền, điện mất tiền.', '水不用錢，電要錢: chỉ có nước là miễn phí.')])
-V('s4', 'B2', ('來，先把話說清楚。房租每個月八千五，押金兩個月，水費和網路都包含在內，電費按電表另計。', 'Nào, nói rõ trước đã. Tiền nhà mỗi tháng tám ngàn rưỡi, cọc hai tháng, nước và mạng đều gồm trong đó, điện tính riêng theo công tơ.'), [
+V('s4', 'B2', ('來，先把話說清楚。房租每個月八千五，押金兩個月，水費和網路都包含在內，電費按電表另計。', 'Nào, nói rõ trước đã. Tiền nhà mỗi tháng tám ngàn rưỡi, cọc hai tháng, nước và mạng đều gồm trong đó, điện tính riêng theo đồng hồ điện.'), [
   ('請問電費一度多少錢？是每個月結算一次嗎？', 'Cho cháu hỏi điện một số bao nhiêu tiền? Mỗi tháng tính một lần ạ?', '你很細心喔，這樣很好！', 'Cháu kỹ tính đó, vậy là tốt!'),
-  ('電表長什麼樣子？', 'Công tơ điện trông thế nào ạ?', '哎唷，門口牆上那個就是啦，重點是怎麼算錢吧？', 'Ui cha, cái trên tường ngoài cửa ấy, quan trọng là tính tiền thế nào chứ?', 'Hỏi vậy không sai nhưng chưa trúng ý. Với 另計 (tính riêng), điều cần hỏi là 一度多少錢.'),
-  ('既然都包含在內，那我冷氣可以整天開著囉？', 'Đã gồm hết rồi thì cháu bật máy lạnh cả ngày được chứ ạ?', '不行不行！電費是另計的，開整天你會哭喔！', 'Không được không được! Điện tính riêng, bật cả ngày là cháu khóc đó!', '另計 (= 另外計算) là tính riêng. Chỉ có nước và mạng 包含在內.')])
+  ('電表長什麼樣子？', 'Đồng hồ điện trông thế nào ạ?', '哎唷，門口牆上那個就是啦，重點是怎麼算錢吧？', 'Ui cha, cái trên tường ngoài cửa ấy, quan trọng là tính tiền thế nào chứ?', 'Hỏi vậy không sai nhưng chưa trúng ý. Với 另計 (tính riêng), điều cần hỏi là 一度多少錢.'),
+  ('既然都包含在內，那我冷氣可以整天開著囉？', 'Đã gồm hết rồi thì cháu mở máy lạnh cả ngày được chứ ạ?', '不行不行！電費是另計的，開整天你會哭喔！', 'Không được không được! Điện tính riêng, bật cả ngày là cháu khóc đó!', '另計 (= 另外計算) là tính riêng. Chỉ có nước và mạng 包含在內.')])
 V('s5', 'A2', ('一度五塊。晚上十一點以後，請小聲一點。爺爺要睡覺。', 'Một số năm đồng. Sau mười một giờ đêm, nhớ nhỏ tiếng nha. Ông cụ cần ngủ.'), [
   ('好，我會小聲。', 'Dạ, cháu sẽ nhỏ tiếng.', '很好，很好！', 'Tốt lắm, tốt lắm!'),
   ('我也想睡覺。', 'Cháu cũng muốn ngủ.', '哎唷，你可以睡，小聲就好。', 'Ui cha, cháu cứ ngủ, nhỏ tiếng là được.', 'Cô nhờ bạn giữ yên lặng. Hãy đáp là mình sẽ làm: 好，我會小聲.'),
   ('爺爺不要睡，好嗎？', 'Ông đừng ngủ nha?', '明安，不可以這樣說喔。', 'Minh An, không được nói vậy đâu.')])
-V('s5', 'B2', ('看電表，一度五塊，每個月月底結算。還有，這棟樓隔音不太好，十一點以後盡量別洗衣服，樓下的爺爺睡得淺。', 'Xem công tơ, một số năm đồng, cuối tháng tính. Còn nữa, tòa nhà này cách âm không tốt, sau mười một giờ cố đừng giặt đồ, ông cụ lầu dưới ngủ tỉnh lắm.'), [
+V('s5', 'B2', ('看電表，一度五塊，每個月月底結算。還有，這棟樓隔音不太好，十一點以後盡量別洗衣服，樓下的爺爺睡得淺。', 'Xem đồng hồ điện, một số năm đồng, cuối tháng tính. Còn nữa, tòa nhà này cách âm không tốt, sau mười một giờ cố đừng giặt đồ, ông cụ lầu dưới ngủ tỉnh lắm.'), [
   ('沒問題，我會注意音量，盡量不打擾到其他人。', 'Không vấn đề gì ạ, cháu sẽ để ý âm lượng, cố không làm phiền người khác.', '懂事！阿姨就知道沒看錯人。', 'Hiểu chuyện! Cô biết ngay là không nhìn nhầm người.'),
   ('我習慣半夜洗衣服，應該沒關係吧？', 'Cháu quen giặt đồ nửa đêm, chắc không sao chứ ạ?', '哎唷，阿姨剛剛才說爺爺睡得淺嘛。', 'Ui cha, cô vừa nói ông cụ ngủ tỉnh mà.', '盡量別…… là lời nhắc lịch sự nhưng là quy định thật. Nên đáp là mình sẽ để ý.'),
   ('睡得淺是他自己的問題，叫他戴耳塞吧。', 'Ngủ tỉnh là chuyện của ông ấy, bảo ông ấy đeo nút tai đi.', '明安啊，大家住在一起，要互相體諒。', 'Minh An à, ở chung với nhau phải thông cảm cho nhau.', '睡得淺 là ngủ không sâu. Đẩy việc cho người lớn tuổi nghe rất vô lễ. 互相體諒 là thông cảm lẫn nhau.')])
@@ -113,7 +113,7 @@ V('p2', 'B2', ('明安同學，請你用幾句話，讓大家認識你。除了�
   pre=[('各位同學，早安！九點整，我們準時開始。', 'Chào buổi sáng các em! Đúng chín giờ, ta bắt đầu đúng giờ.'), ('今天班上多了一位新成員，請大家用掌聲歡迎。', 'Hôm nay lớp có thêm thành viên mới, mời các em vỗ tay chào đón.')])
 V('p3', 'A2', ('很好。你為什麼學中文？', 'Tốt lắm. Vì sao em học tiếng Trung?'), [
   ('因為我想在台灣工作。', 'Vì em muốn làm việc ở Đài Loan.', '很好！那我們要多練習說話。', 'Tốt lắm! Vậy mình phải luyện nói nhiều.'),
-  ('因為我很喜歡台灣。', 'Vì em rất thích Đài Loan.', '太好了！下個月我們一起去看廟會。', 'Tuyệt quá! Tháng sau mình cùng đi xem hội chùa.'),
+  ('因為我很喜歡台灣。', 'Vì em rất thích Đài Loan.', '太好了！下個月我們一起去看廟會。', 'Tuyệt quá! Tháng sau mình cùng đi xem hội đền.'),
   ('我在學校學中文。', 'Em học tiếng Trung ở trường.', '注意喔，老師問的是「為什麼」，不是「在哪裡」。', 'Chú ý nha, cô hỏi "vì sao", không phải "ở đâu".', '為什麼 hỏi lý do, đáp bằng 因為……. 在哪裡 mới hỏi nơi chốn.')])
 V('p3', 'B2', ('學語言的路很長，中間一定會有想放棄的時候。是什麼讓你決定學中文的？', 'Đường học ngôn ngữ dài lắm, chắc chắn có lúc muốn bỏ cuộc. Điều gì khiến em quyết định học tiếng Trung?'), [
   ('我希望將來能在台灣發展，語言是我給自己的第一個挑戰。', 'Em mong sau này phát triển ở Đài Loan, ngôn ngữ là thử thách đầu tiên em đặt cho mình.', '很務實，也很有志氣！那我們從面試的對話開始練習。', 'Rất thực tế, lại có chí! Vậy ta bắt đầu luyện từ hội thoại phỏng vấn.'),
@@ -126,14 +126,14 @@ V('p4', 'A2', ('十二點了，我好餓！你的中文很好！我們一起吃�
 V('p4', 'B2', ('欸，我的肚子已經在抗議了！你剛剛自我介紹也太流利了吧，偷偷練多久？走，邊吃邊聊！', 'Ê, bụng mình biểu tình rồi! Hồi nãy bạn giới thiệu trôi chảy quá, lén luyện bao lâu vậy? Đi, vừa ăn vừa nói!'), [
   ('過獎了，我在飛機上背了一整路。走吧，我也餓壞了！', 'Bạn quá khen, mình học thuộc suốt chuyến bay đó. Đi thôi, mình cũng đói lả rồi!', '哈哈，誠實給過！自助餐走起，一百塊吃到撐！', 'Ha ha, thật thà, cho qua! Đi ăn cơm tự chọn, một trăm đồng ăn no căng!'),
   ('謝謝誇獎，不過我中午得去銀行一趟，改天讓我請你。', 'Cảm ơn bạn khen, nhưng trưa nay mình phải ra ngân hàng, hôm khác để mình mời.', 'OK啊，這頓我記住了喔！', 'OK, bữa này mình ghi nhớ nha!'),
-  ('流利是應該的，你們都沒練習嗎？', 'Trôi chảy là đương nhiên, các bạn không luyện à?', '呃……你這樣很容易沒朋友耶。', 'Ờ… bạn thế này dễ không có bạn lắm đó.', 'Đáp lời khen bằng câu dạy đời rất dễ mất lòng. Nói 過獎了 hoặc 哪裡哪裡.')])
+  ('流利是應該的，你們都沒練習嗎？', 'Trôi chảy là đương nhiên, các bạn không luyện à?', '呃……你這樣很容易沒朋友耶。', 'Ờ… bạn nói vậy dễ không có bạn lắm đó.', 'Đáp lời khen bằng câu dạy đời rất dễ mất lòng. Nói 過獎了 hoặc 哪裡哪裡.')])
 V('p5', 'A2', ('這本筆記本很舊！是你的嗎？', 'Cuốn sổ này cũ quá! Của bạn à?'), [
   ('不是，是以前住那裡的人的。我想找她。', 'Không, của người từng ở đó. Mình muốn tìm cô ấy.', '真的嗎？我幫你！', 'Thật à? Mình giúp bạn!'),
   ('不要問！', 'Đừng hỏi!', '喔……好。', 'Ồ… được.', '不要問 rất gắt. Chưa muốn kể thì nói 對不起，現在不方便說.'),
   ('對，我很舊。', 'Đúng, mình cũ lắm.', '哈哈，我是說筆記本很舊！', 'Ha ha, mình nói cuốn sổ cũ mà!', '舊 là cũ, dùng cho đồ vật. Câu hỏi là cuốn sổ có phải của bạn không.')],
   alt=('這張照片是誰的筆記本？', 'Tấm ảnh này là sổ của ai vậy?'))
 V('p5', 'B2', ('欸，這本筆記本很有年代感耶，該不會是什麼藏寶圖吧？', 'Ê, cuốn sổ này đậm mùi thời gian ghê, không lẽ là bản đồ kho báu gì đó?'), [
-  ('比藏寶圖還珍貴。是之前的房客留下的，我想物歸原主。', 'Quý hơn bản đồ kho báu. Là khách trọ trước để lại, mình muốn trả về cho chủ cũ.', '哇塞，這劇情我可以！算我一份！', 'Uầy, cốt truyện này mình duyệt! Cho mình một chân!'),
+  ('比藏寶圖還珍貴。是之前的房客留下的，我想物歸原主。', 'Quý hơn bản đồ kho báu. Là khách trọ trước để lại, mình muốn trả về cho chủ cũ.', '哇塞，這劇情我可以！算我一份！', 'Trời, cốt truyện này mình duyệt! Cho mình tham gia với!'),
   ('這是別人的隱私，你少管閒事。', 'Đây là chuyện riêng của người khác, bạn bớt lo chuyện bao đồng đi.', '喔，OK……我只是好奇而已啦。', 'Ồ, OK… mình chỉ tò mò thôi.', '少管閒事 rất nặng lời. Muốn giữ kín thì nói 這是別人的東西，我不太方便說.'),
   ('對，裡面有地圖，可是沒有寶。', 'Đúng, bên trong có bản đồ, nhưng không có báu.', '真的假的？我看看……沒有啊，都是字耶！', 'Thật hay đùa? Cho mình xem… đâu có, toàn chữ mà!', '藏寶圖 chỉ là lời đùa vì cuốn sổ trông cũ. Hãy nói cuốn sổ là của ai.')],
   alt=('欸，你手機桌布這本筆記本很有故事喔，誰的啊？', 'Ê, cuốn sổ trong ảnh nền điện thoại của bạn có vẻ nhiều chuyện lắm, của ai vậy?'))
@@ -196,7 +196,7 @@ V('p12', 'B2', ('喂？……抱歉，這個時間打擾你。我是何小蓮。
   ('您知不知道，您這樣做有多不孝？', 'Chị có biết chị làm vậy bất hiếu thế nào không?', '……我知道。這句話，我對自己說過很多次。', '…Chị biết. Câu đó chị đã tự nói với mình nhiều lần.', '不孝 (bất hiếu) là lời rất nặng. Bạn chưa biết hết chuyện, hãy kể điều mình thấy và để chị ấy quyết định.')],
   alt=('喂？……抱歉，這個時間打擾你。同事一字不漏地告訴我了……我的筆記本，真的還在嗎？', 'A lô? …Xin lỗi vì làm phiền giờ này. Đồng nghiệp đã nhắn lại không sót chữ nào… cuốn sổ của chị, thật sự vẫn còn sao?'))
 V('eE', 'A2', ('他還在等？……我以為，爸爸不想見我了。', 'Ông ấy vẫn chờ? …Chị cứ tưởng ba không muốn gặp chị nữa.'))
-V('eE', 'B2', ('……他還在等？這五年，我連經過台北都不敢下車。我以為……爸爸早就當作沒有我這個女兒了。', '…Ông ấy vẫn chờ? Năm năm nay, đi ngang Đài Bắc chị còn không dám xuống tàu. Chị cứ tưởng… ba đã coi như không có đứa con gái này từ lâu.'))
+V('eE', 'B2', ('……他還在等？這五年，我連經過台北都不敢下車。我以為……爸爸早就當作沒有我這個女兒了。', '…Ông ấy vẫn chờ? Năm năm nay, đi ngang Đài Bắc chị cũng không dám xuống tàu. Chị cứ tưởng… ba đã coi như không có đứa con gái này từ lâu.'))
 V('eF', 'A2', ('好。星期六下午三點，我在書店等你。', 'Được. Ba giờ chiều thứ Bảy, chị đợi em ở tiệm sách.'))
 V('eF', 'B2', ('……好。星期六下午三點，我在書店等你。這一次……我不會再逃走了。', '…Được. Ba giờ chiều thứ Bảy, chị đợi em ở tiệm sách. Lần này… chị sẽ không trốn đi nữa.'))
 # ---------------------------------------------------------------- Chuyến tàu đi Đài Nam
@@ -252,7 +252,7 @@ V('r7', 'A2', ('我寫的都是咖啡。以前，我想開咖啡館。', 'Chị 
   ('後來呢？為什麼沒有開？', 'Rồi sao ạ? Vì sao chị không mở?', '爸爸說開店很累，他要我當老師。', 'Ba nói mở quán mệt lắm, ông muốn chị làm cô giáo.'),
   ('您喜歡月河咖啡館嗎？', 'Chị thích quán Nguyệt Hà không ạ?', '……很喜歡。那是我最喜歡的店。', '…Thích lắm. Đó là quán chị thích nhất.'),
   ('您爸爸不好。', 'Ba chị không tốt.', '……不要這樣說他。', '…Đừng nói ông ấy như vậy.', 'Đừng chê người nhà của người khác. Hỏi 後來呢？ là đủ.')])
-V('r7', 'B2', ('這些年，我一頁都不敢翻。裡面記的，全是咖啡的味道……那時候，我一心想開一家自己的咖啡館。', 'Bao năm nay, chị không dám giở một trang nào. Trong đó ghi toàn mùi vị cà phê… hồi đó, chị một lòng muốn mở quán của riêng mình.'), [
+V('r7', 'B2', ('這些年，我一頁都不敢翻。裡面記的，全是咖啡的味道……那時候，我一心想開一家自己的咖啡館。', 'Bao năm nay, chị không dám lật một trang nào. Trong đó ghi toàn mùi vị cà phê… hồi đó, chị một lòng muốn mở quán của riêng mình.'), [
   ('是什麼讓您放棄了這個夢想？', 'Điều gì khiến chị từ bỏ giấc mơ ấy ạ?', '爸爸說，開店太不穩定，女孩子當老師最好。我們誰都不肯讓步。', 'Ba nói mở quán bấp bênh lắm, con gái làm cô giáo là tốt nhất. Hai cha con chẳng ai chịu nhường.'),
   ('從字裡行間看得出來，您真的很懂咖啡。', 'Đọc từng dòng là thấy chị thật sự hiểu cà phê.', '……已經很久，沒有人這樣跟我說了。', '…Lâu lắm rồi, không ai nói với chị như vậy.'),
   ('父母總是這樣，毀了孩子的夢想。', 'Cha mẹ lúc nào cũng vậy, phá nát giấc mơ của con.', '……他不是壞人。他只是，怕我吃苦。', '…Ông không phải người xấu. Ông chỉ sợ chị khổ.', 'Kết tội cha mẹ người khác khiến họ phải bênh vực. Hỏi mở: 是什麼讓您……？')])
@@ -299,7 +299,7 @@ V('t2', 'A2', ('這條街和以前一樣。那家麵店還在。', 'Con phố n�
   ('您以前常來嗎？', 'Trước đây chị hay tới không?', '小時候，爸爸每個星期五帶我來吃麵。', 'Hồi nhỏ, thứ Sáu nào ba cũng dẫn chị tới ăn mì.'),
   ('您餓不餓？要吃麵嗎？', 'Chị có đói không? Ăn mì nha?', '我現在吃不下。等一下吧。', 'Giờ chị ăn không nổi. Lát nữa nha.'),
   ('您老了。', 'Chị già rồi.', '……呵，你很誠實。', '…Hì, em thật thà ghê.')])
-V('t2', 'B2', ('我以為這條街早就變得認不出來了……結果，連麵店招牌缺的那一角，都還是老樣子。', 'Chị cứ tưởng con phố này đã đổi tới không nhận ra… ai ngờ, đến góc sứt của biển quán mì vẫn y như cũ.'), [
+V('t2', 'B2', ('我以為這條街早就變得認不出來了……結果，連麵店招牌缺的那一角，都還是老樣子。', 'Chị cứ tưởng con phố này đã đổi tới không nhận ra… ai ngờ, đến góc sứt của bảng hiệu quán mì vẫn y như cũ.'), [
   ('看來您對這家店，有很深的感情。', 'Xem ra chị có tình cảm rất sâu với quán này.', '小時候考不好，爸爸不罵我，只帶我來這裡吃麵。', 'Hồi nhỏ thi không tốt, ba không mắng, chỉ dẫn chị tới đây ăn mì.'),
   ('時間還早，要不要先進去坐一下，緩一緩？', 'Còn sớm, mình vào ngồi một lát cho bình tâm nha?', '還是不要……我怕一坐下來，就沒有勇氣了。', 'Thôi… chị sợ ngồi xuống rồi là hết can đảm.'),
   ('缺一角？那應該請老闆賠您一塊錢。', 'Sứt một góc? Vậy phải bảo ông chủ đền chị một đồng.', '呵……不是錢的「一角」啦。', 'Hì… không phải "một hào" tiền đâu.', '一角 ở đây là một góc. 角 cũng là đơn vị tiền (một hào), dễ nhầm.')])
@@ -309,7 +309,7 @@ V('t3', 'A2', ('你是小蓮嗎？！真的是你嗎？', 'Cháu là Tiểu Liê
   ('不是，她是我媽媽。', 'Không, đây là mẹ cháu.', '哎唷，不要騙阿姨！我認識小蓮！', 'Ui cha, đừng lừa cô! Cô biết Tiểu Liên mà!', 'Cô Lâm nhận ra chị ấy rồi. Hãy xác nhận: 對，小蓮姐回來了.')])
 V('t3', 'B2', ('哎唷！我是不是老花眼了？站在那裡的……該不會是小蓮吧？！', 'Ui cha! Hay là mắt cô lão rồi? Người đứng kia… không lẽ là Tiểu Liên?!'), [
   ('您的眼睛好得很，真的是小蓮姐，她回來了。', 'Mắt cô còn tốt lắm, đúng là chị Tiểu Liên, chị ấy về rồi.', '哎唷，瘦成這樣，在外面都沒好好吃飯吧！晚上那鍋湯，給我喝到見底！', 'Ui cha, gầy vậy, ở ngoài chẳng ăn uống tử tế gì! Nồi canh tối nay phải uống tới cạn đáy cho cô!'),
-  ('阿姨，拜託先替我們保密，想給何爺爺一個驚喜。', 'Cô ơi, xin cô giữ kín giúp tụi cháu, muốn cho ông Hà một bất ngờ.', '放心，阿姨的嘴巴最緊了！……哎唷，我眼淚怎麼一直流啦。', 'Yên tâm, miệng cô kín lắm!… Ui cha, sao nước mắt cô cứ chảy thế này.'),
+  ('阿姨，拜託先替我們保密，想給何爺爺一個驚喜。', 'Cô ơi, xin cô giữ kín giúp tụi cháu, muốn cho ông Hà một bất ngờ.', '放心，阿姨的嘴巴最緊了！……哎唷，我眼淚怎麼一直流啦。', 'Yên tâm, miệng cô kín lắm!… Ui cha, sao nước mắt cô cứ chảy hoài vậy.'),
   ('阿姨，您真的老了，連人都認不出來。', 'Cô ơi, cô già thật rồi, đến người cũng không nhận ra.', '哎唷，沒大沒小！阿姨明明一眼就認出來了！', 'Ui cha, hỗn nào! Cô rõ ràng nhận ra ngay từ cái nhìn đầu!', '老花眼 là lời cô tự đùa vì quá bất ngờ. Chê người lớn tuổi già là 沒大沒小 (hỗn).')])
 V('t4', 'A2', ('等一下……我很緊張。我要說什麼？', 'Khoan… chị hồi hộp quá. Chị phải nói gì?'), [
   ('說「爸，我回來了」。', 'Chị nói "Ba, con về rồi".', '「爸，我回來了。」……好。', '"Ba, con về rồi." …Được.'),
@@ -343,7 +343,7 @@ V('t7', 'A2', ('……爸，我回來了。', '…Ba, con về rồi.'), [
   ('你們為什麼哭？', 'Sao hai người lại khóc?', '……沒事。讓我們，坐一下。', '…Không sao. Để hai cha con ngồi một chút.', 'Có lúc nên để họ yên. Nói 你們說話吧 rồi lui ra.')])
 V('t7', 'B2', ('……爸。對不起，路上，耽擱了五年。', '…Ba. Con xin lỗi, dọc đường, con chậm mất năm năm.'), [
   ('我去看看廚房要不要幫忙，兩位慢慢聊。', 'Cháu xem bếp có cần giúp không, hai người cứ thong thả nói chuyện.', '……明安，這份恩情，我一輩子都不會忘。', '…Minh An, ơn này cả đời chị không quên.'),
-  ('何爺爺，這本筆記本，每一頁都是寫給您的信。', 'Ông Hà ơi, cuốn sổ này, mỗi trang đều là một bức thư viết cho ông.', '……爸，我學會泡你喜歡的那種咖啡了。', '…Ba, con học được cách pha loại cà phê bố thích rồi.'),
+  ('何爺爺，這本筆記本，每一頁都是寫給您的信。', 'Ông Hà ơi, cuốn sổ này, mỗi trang đều là một bức thư viết cho ông.', '……爸，我學會泡你喜歡的那種咖啡了。', '…Ba, con học được cách pha loại cà phê ba thích rồi.'),
   ('五年都塞在路上？交通也太差了吧。', 'Kẹt đường tận năm năm? Giao thông tệ quá vậy.', '……呵。是啊，塞了好久。', '…Hì. Ừ, kẹt lâu lắm.', '路上耽擱了五年 là cách nói thay cho năm năm xa nhà. Đùa lúc này dễ phá vỡ khoảnh khắc.')])
 V('t8', 'A2', ('這個杯子等了你五年。咖啡冷了，可是你回來了。', 'Cái tách này chờ con năm năm. Cà phê nguội rồi, nhưng con đã về.'), [
   ('我去買兩杯熱的！', 'Cháu đi mua hai ly nóng!', '好，好……要熱的。', 'Được, được… lấy loại nóng.'),
