@@ -6,25 +6,25 @@
   <meta name="theme-color" content="#081020">
   <meta name="description" content="Trò chơi học tiếng Trung phồn thể theo cấp TOCFL, có bảng xếp hạng.">
   <title>華語遊戲 · Trò chơi tiếng Trung</title>
-  <link rel="icon" href="logo.svg?v=2.24.0" type="image/svg+xml">
+  <link rel="icon" href="logo.svg?v=2.25.0" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icon-180.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <script src="../games/view.js?v=2.24.0"></script>
-  <link rel="stylesheet" href="../css/fonts.css?v=2.24.0">
+  <script src="../games/view.js?v=2.25.0"></script>
+  <link rel="stylesheet" href="../css/fonts.css?v=2.25.0">
   <link rel="preload" href="../fonts/NotoSerifTC-500-a.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../css/style.css?v=2.24.0">
-  <link rel="stylesheet" href="../css/reward.css?v=2.24.0">
-  <link rel="stylesheet" href="../games/games.css?v=2.24.0">
-  <link rel="stylesheet" href="../games/scenes.css?v=2.24.0">
-  <link rel="stylesheet" href="../games/lobby.css?v=2.24.0">
-  <link rel="stylesheet" href="../games/play.css?v=2.24.0">
-  <link rel="stylesheet" href="../games/motion.css?v=2.24.0">
-  <link rel="stylesheet" href="../games/pages.css?v=2.24.0">
-  <link rel="stylesheet" href="../games/desk.css?v=2.24.0">
+  <link rel="stylesheet" href="../css/style.css?v=2.25.0">
+  <link rel="stylesheet" href="../css/reward.css?v=2.25.0">
+  <link rel="stylesheet" href="../games/games.css?v=2.25.0">
+  <link rel="stylesheet" href="../games/scenes.css?v=2.25.0">
+  <link rel="stylesheet" href="../games/lobby.css?v=2.25.0">
+  <link rel="stylesheet" href="../games/play.css?v=2.25.0">
+  <link rel="stylesheet" href="../games/motion.css?v=2.25.0">
+  <link rel="stylesheet" href="../games/pages.css?v=2.25.0">
+  <link rel="stylesheet" href="../games/desk.css?v=2.25.0">
   <script>
     /* Web CHỈ có trò chơi (bản 2.0, đánh số riêng với web học). Dùng chung mã với /games nhưng lưu riêng ('choi.*'), không nối sang web học.
        api: địa chỉ Cloudflare Worker xếp hạng + đồng bộ (server/README.md). Để trống = chỉ lưu trên máy. */
-    window.GAME_SITE = { solo: true, talk2: true, base: '../games/', ver: '2.24.0', api: 'https://hoa-ngu-xep-hang.072forester.workers.dev' };
+    window.GAME_SITE = { solo: true, talk2: true, base: '../games/', ver: '2.25.0', api: 'https://hoa-ngu-xep-hang.072forester.workers.dev' };
   </script>
 </head>
 <body class="gm">
@@ -47,15 +47,15 @@
     <a href="#/rank"><span class="zh">榜</span>Hạng</a>
     <a href="#/sync"><span class="zh">我</span>Tôi</a>
   </nav>
-  <script src="../js/reward.js?v=2.24.0"></script>
-  <script src="../js/native.js?v=2.24.0"></script>
-  <script src="../js/flip.js?v=2.24.0"></script>
-  <script src="../games/emblem.js?v=2.24.0"></script>
-  <script src="../games/motion.js?v=2.24.0"></script>
-  <script src="../games/lobby.js?v=2.24.0"></script>
-  <script src="../games/scene.js?v=2.24.0"></script>
-  <script src="../games/audio.js?v=2.24.0"></script>
-  <script src="../games/games.js?v=2.24.0"></script>
+  <script src="../js/reward.js?v=2.25.0"></script>
+  <script src="../js/native.js?v=2.25.0"></script>
+  <script src="../js/flip.js?v=2.25.0"></script>
+  <script src="../games/emblem.js?v=2.25.0"></script>
+  <script src="../games/motion.js?v=2.25.0"></script>
+  <script src="../games/lobby.js?v=2.25.0"></script>
+  <script src="../games/scene.js?v=2.25.0"></script>
+  <script src="../games/audio.js?v=2.25.0"></script>
+  <script src="../games/games.js?v=2.25.0"></script>
   <script>
     /* Chơi được khi mất mạng và mở nhanh từ lần sau: choi/sw.js (tách với sw.js của web học) */
     if ('serviceWorker' in navigator && isSecureContext) addEventListener('load', () => navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then((r) => r.active.postMessage('fill')).catch(() => {}));
