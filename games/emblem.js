@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.11.0 · Huy hiệu hạng (người dùng 2026-12-21: "hình nền là biểu tượng rank, càng lên cao hiệu ứng càng đẹp").
+/* 遊記 v5.11.0 · Huy hiệu hạng (người dùng 2026-12-21: "hình nền là biểu tượng rank, càng lên cao hiệu ứng càng đẹp").
    Bản 2 (người dùng: bản 1 "quê"): kim loại cắt mặt sắc cạnh, đá quý giữa, không chữ, không dải băng.
    Mỗi mặt cắt tô một màu theo hướng ánh sáng (trên trái), nên khối trông như kim loại đúc. Tự vẽ, không chép hình trò chơi nào.
    Bậc càng cao càng thêm lưỡi cánh, mào, mặt dây, vòng hào quang. Hiệu ứng động ở games.css (.em-bg.rN). */

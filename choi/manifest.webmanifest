@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "華語遊戲 · Trò chơi tiếng Trung",
-  "short_name": "華語遊戲",
+  "name": "遊記 · Du Ký",
+  "short_name": "遊記",
   "description": "12 trò chơi học tiếng Trung phồn thể theo cấp TOCFL, có xếp hạng và đấu trực tiếp.",
   "start_url": "./",
   "scope": "./",
