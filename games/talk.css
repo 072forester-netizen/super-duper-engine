@@ -30,8 +30,9 @@ body:has(.tw) .dock { transform: translate(-50%, 160%); visibility: hidden; }
 .tw-town .tr { fill: none; stroke: color-mix(in srgb, var(--s2) 40%, #0f2c26); stroke-width: 3; }
 .tw-town .ln { fill: none; stroke: color-mix(in srgb, var(--s2) 12%, #081020); stroke-width: 2.5; }
 .tw-town .sn { fill: color-mix(in srgb, var(--s2) 36%, #a87a48); } .tw-town .be { fill: #ffe2a0; opacity: calc(.32 * var(--nt)); } .tw-town .sp { fill: color-mix(in srgb, var(--s2) 24%, #2f62a8); } .tw-town .pn { fill: #2c6fa6; stroke: #9fd4ff; stroke-width: 3; } .tw-town .bk { fill: none; stroke: #081020; stroke-width: 4; }
+.tw-town .pk { fill: color-mix(in srgb, var(--s2) 18%, #f0a3b4); } .tw-town .fr { fill: #f0662c; } .tw-town .fl { fill: #ffd27a; } .tw-town .rg { fill: none; stroke: color-mix(in srgb, var(--s3) 60%, #8ea6b8); stroke-width: 9; } .tw-town path.rg { stroke-width: 4; }
 /* ngoài vũ trụ không có ban ngày: trời đen, không mặt trời; quầy dưới ga ở dưới lòng đất nên cũng không */
-.tw-sky[data-k="space"] { --s1: #03060f !important; --s2: #0a1430 !important; --s3: #1c3a6e !important; --nt: 1 !important; } .tw-sky:is([data-k="space"], [data-k="lost"]) > .tw-orb, .tw-sky:is([data-k="space"], [data-k="lost"]) > .tw-riv::before { display: none; }
+.tw-sky[data-k^="sp"] { --s1: #03060f !important; --s2: #0a1430 !important; --s3: #1c3a6e !important; --nt: 1 !important; } .tw-sky:is([data-k^="sp"], [data-k="lost"]) > .tw-orb, .tw-sky:is([data-k^="sp"], [data-k="lost"]) > .tw-riv::before { display: none; }
 /* trong truyện, mặt trời mặt trăng không lên tới hàng giờ và nơi chốn */
 .tw-play > .tw-sky > .tw-orb { top: calc(var(--hy) - var(--sh) * (var(--hy) - 104px)); } .low > .tw-sky > .tw-orb { opacity: .12; } :is(.tw-home, .tw-end) > .tw-sky > .tw-orb { transition: opacity .4s; }
 /* mưa: hai lớp sợi thẳng trên một khung nghiêng, mỗi lớp rơi đúng một ô nền rồi lặp nên không thấy chỗ nối. Chỉ đổi transform. */
