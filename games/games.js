@@ -890,6 +890,23 @@
     const rest = fast ? said.then(() => id === nxN && nap(Math.max(600, Math.min(NEXT_OK, NEXT_MS - (Date.now() - t0))))) : Promise.resolve(wait).then(() => id === nxN && nap(NEXT_MS));
     Promise.all([rest, wait]).then(turn);
   }
+  /* Chạm lại đáp án đúng (2.38.0; ForesterX 2026-12-23: "thay vì ấn nút tiếp có thể chỉ cần ấn thêm một lần vào đáp án đúng để tiếp tục"):
+     sai hoặc hết giờ thì nút Câu tiếp nhường chỗ cho lời nhắc, chạm đáp án đúng mới đi tiếp, không tự sang câu. Tắt ở trang Tôi (G.retap = false).
+     next: nút đi tiếp đã gắn việc, hit: ô đáp án đúng. Trả về false khi đang tắt hoặc trò không có ô đáp án, trò gọi autoNext() như thường. */
+  const retapOn = () => G.retap !== false;
+  let rtHit = null;   // ô đang chờ chạm lại, phím số cũng chọn được
+  function retap(next, hit) {
+    const b = $(next), el = $(hit);
+    if (!retapOn() || !b || !el) return false;
+    nxStop();
+    const t0 = Date.now(), acts = b.parentNode;
+    acts.classList.add('rt');
+    acts.insertAdjacentHTML('beforeend', `<p class="rt-tip" role="status">Chạm lại đáp án đúng để ${b.textContent === 'Xem kết quả' ? 'xem kết quả' : 'đi tiếp'}</p>`);
+    el.classList.add('rt-hit'); el.parentNode.classList.add('rt-box'); rtHit = el;
+    // ô đúng có thể vừa trượt vào dưới ngón tay: bỏ qua cú chạm đúp của lần chọn sai
+    el.addEventListener('click', () => { if (rtHit !== el || Date.now() - t0 < 400) return; rtHit = null; sfx('tap'); b.click(); });
+    return true;
+  }
   /* Nút Dừng giữa ván (2.35.0): đã trả lời câu nào thì chốt ván như lúc hết mạng, điểm và kỷ lục được giữ.
      Chưa trả lời câu nào thì về màn bắt đầu; đang đấu thì Dừng vẫn là Đầu hàng (startScreen gọi duelQuit). */
   function stopRun(began, finish, view) {
@@ -1020,6 +1037,7 @@
     if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play, #cv-say, #ag-say'); return; }
     if (hitKey(e, 'g.clear')) { press('#or-clear'); return; }
     if (hitKey(e, 'g.stop')) { press('.gm-hud [id$="-stop"]'); return; }
+    if (rtHit && rtHit.isConnected) { if (optIdx(e, 6) === [...rtHit.parentNode.children].indexOf(rtHit)) { e.preventDefault(); e.stopImmediatePropagation(); rtHit.click(); } return; }
     // trò không tự bắt phím: Nghe chọn chữ, Nghe số, Học bộ thủ, Ôn câu sai (các trò khác tự bắt g.o1–g.o5)
     const box = $('#ls-opts, #nm-opts, #rd-opts, #ag-opts');
     const i = box ? optIdx(e, 4) : -1;
@@ -1692,7 +1710,10 @@
     app.innerHTML = `${back('#/', 'Trò chơi')}
       <div class="pg pg-me-page"><section class="card pg-id">${heroHtml().replace(/<a class="lb-edit"[^]*?<\/a>/, '')}</section><div class="gm-syncp">
       <div class="card gm-sform"><h3 class="gm-side-h">Trình độ TOCFL</h3><p class="ab-two">${['l', 'r'].map((k) => `<span>${AB_NAME[k][0]} ${AB_NAME[k][1]} ${abShort(k)}</span>`).join('')}</p><a class="btn" href="#/level">Xem trình độ</a></div>
-      ${sizeCard()}<div class="card gm-sform"><h3 class="gm-side-h">Tên hiện trên bảng xếp hạng</h3>
+      ${sizeCard()}<div class="card gm-sform"><h3 class="gm-side-h">Khi trả lời sai</h3>
+        <p class="note">Chạm lại đáp án đúng giúp nhớ lâu hơn. Áp dụng cho các trò chọn đáp án.</p>
+        <div class="gm-picks" id="rt-pick">${[[1, 'Chạm lại đáp án đúng'], [0, 'Dùng nút Câu tiếp']].map(([v, l]) => `<button class="gm-pick${retapOn() === !!v ? ' on' : ''}" data-v="${v}" aria-pressed="${retapOn() === !!v}">${l}</button>`).join('')}</div></div>
+      <div class="card gm-sform"><h3 class="gm-side-h">Tên hiện trên bảng xếp hạng</h3>
         <p class="note">Chỉ là biệt danh. Đừng dùng tên thật, số điện thoại hay email.</p>
         <div class="gm-srow"><input id="sy-name" maxlength="16" value="${esc(m.name)}" autocomplete="off"><button class="btn primary" id="sy-save">Lưu tên</button></div>
         <p class="note" id="sy-rn">Mỗi tháng chỉ đổi tên được 1 lần.</p>
@@ -1714,6 +1735,10 @@
         <div class="em-pick" id="em-pick">${TIER_ALL.map((t) => `<button data-v="${t[2]}"${tLv(t[2]) > tLv(G.tier) ? ' disabled' : ''} class="${G.bgEm === t[2] ? 'on' : ''}">${Emblem.svg(t[2], { id: 'k' })}<span>${esc(t[1])}</span></button>`).join('')}</div>
         <button class="btn" id="em-try">Xem thử màn thăng hạng</button></div>` : ''}</div></div>`;
     footNote(); sizeWire();
+    $('#rt-pick').addEventListener('click', (e) => {
+      const x = e.target.closest('[data-v]'); if (!x) return; sfx('tap'); G.retap = x.dataset.v === '1'; saveG();
+      $$('#rt-pick button').forEach((b) => { b.classList.toggle('on', b === x); b.setAttribute('aria-pressed', String(b === x)); });
+    });
     $('#lf-pick').addEventListener('click', (e) => {
       const x = e.target.closest('[data-v]'); if (!x || x.disabled) return; sfx('tap'); G.lifeIcon = x.dataset.v; saveG();
       document.querySelectorAll('#lf-pick button').forEach((b) => { const on = b === x; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
@@ -2030,7 +2055,7 @@
         }
         const all = $('.fl-all'); if (all) all.addEventListener('toggle', () => nxStop());   // mở nghĩa cả đoạn ra đọc thì không tự sang câu
         Scene.light(streak); sayAns(fillLine(q, (p) => p, true, true));
-        autoNext('#fl-next', ok && n + 1 < qs.length, true);   // sai thì đứng lại cho đọc, bấm Câu tiếp mới đi
+        if (ok || !retap('#fl-next', '#fl-opts .hit')) autoNext('#fl-next', ok && n + 1 < qs.length, true);   // sai thì đứng lại cho đọc
       }
       $('#fl-opts').addEventListener('click', (e) => { const b = e.target.closest('.fl-o'); if (b) answer(+b.dataset.k); });
       onKeyFill = (e) => { const k = optIdx(e, opts.length); if (k >= 0) answer(k); };
@@ -2504,7 +2529,7 @@
         const go = lives > 0;
         $('#nm-acts').innerHTML = endBtn('nm-next', go, true);
         $('#nm-next').addEventListener('click', () => { if (go) { n++; show(); } else finish(); });
-        sayAns(accent(q.zh)); autoNext('#nm-next', go, ok);
+        sayAns(accent(q.zh)); if (ok || !retap('#nm-next', '#nm-opts .hit')) autoNext('#nm-next', go, ok);
       }
     }
     /* Bảng giờ lật số ở sân ga (người dùng 2026-12-19: nền động theo lúc chơi): vào câu mới các ô số lật rào rào rồi dừng
@@ -2663,7 +2688,7 @@
         const go = lives > 0 && n + 1 < qs.length;
         $('#op-acts').innerHTML = endBtn('op-next', go, true);
         $('#op-next').addEventListener('click', go ? next : finish);
-        autoNext('#op-next', go, good);
+        if (good || !retap('#op-next', '#op-opts .hit')) autoNext('#op-next', go, good);
         showIn($('#op-out'));
       }
       $('#op-opts').addEventListener('click', (e) => { const b = e.target.closest('.op-o'); if (b) pick2(+b.dataset.i); });
@@ -3404,7 +3429,7 @@
       const go = lives > 0 && n + 1 < qs.length;
       $('#pt-acts').innerHTML = endBtn('pt-next', go, true);
       $('#pt-next').addEventListener('click', () => { if (go) { n++; show(); } else finish(); });
-      autoNext('#pt-next', go, ok, wait);
+      if (ok || !retap('#pt-next', '#sd-opts .snd')) autoNext('#pt-next', go, ok, wait);   // chỉ Tìm bộ gợi âm có một ô đúng để chạm lại
     };
     const bind = (at, y) => { fitFull(); Scene.at($(at), y); $('#pt-stop').addEventListener('click', () => stopRun(right || lives < L0, finish, viewParts)); };
 
@@ -3743,7 +3768,7 @@
         $('#rd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : b ? 'Chưa đúng.' : 'Hết giờ.'}</b>${radCard(q)}</div>`;
         $('#rd-acts').innerHTML = `<button class="btn primary" id="rd-next">${n + 1 < qs.length ? 'Thẻ tiếp' : 'Xem kết quả'}</button>`;
         $('#rd-next').addEventListener('click', () => { n++; if (n < qs.length) show(); else finish(); });
-        sayAns(/[\u4e00-\u9fff]/.test(radMain(q)) ? radMain(q) : ''); autoNext('#rd-next', n + 1 < qs.length, ok);
+        sayAns(/[\u4e00-\u9fff]/.test(radMain(q)) ? radMain(q) : ''); if (ok || !retap('#rd-next', '#rd-opts .hit')) autoNext('#rd-next', n + 1 < qs.length, ok);
       }
     }
     function finish() {
@@ -3843,7 +3868,7 @@
         const go = lives > 0 && n + 1 < N;
         $('#ls-acts').innerHTML = endBtn('ls-next', go, true, 'Từ tiếp');
         $('#ls-next').addEventListener('click', () => { if (go) { n++; showQ(); } else finish(); });
-        sayAns(w.hz); autoNext('#ls-next', go, ok);
+        sayAns(w.hz); if (ok || !retap('#ls-next', '#ls-opts .hit')) autoNext('#ls-next', go, ok);
       }
     }
     function finish() {
@@ -4327,7 +4352,7 @@
         const more = queue.length > 0;
         $('#ag-acts').innerHTML = endBtn('ag-next', true, more);
         $('#ag-next').addEventListener('click', () => { if (more) show(); else finish(); });
-        showIn($('#ag-out')); sayAns(q.say); autoNext('#ag-next', ok);   // câu từng sai nên giữ 5 giây; sai thì đứng lại cho đọc
+        showIn($('#ag-out')); sayAns(q.say); if (ok || !retap('#ag-next', '#ag-opts .hit')) autoNext('#ag-next', ok);   // câu từng sai nên giữ 5 giây; sai thì đứng lại cho đọc
       }
     }
     function finish() {
