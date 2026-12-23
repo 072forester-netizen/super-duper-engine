@@ -65,11 +65,13 @@
   const NOTE_GAP = [0, 3, 7], NOTE_OUT = 3, nowS = () => Math.floor(Date.now() / 1000);
   function note(game, k, ok, x, due) {
     const id = game + ':' + k, r = G.note[id], d = today();
+    if (due == null) abAdd(game, String(k), ok, x);
     if (!ok) { G.note[id] = [0, due || d, nowS()].concat(x || (r && r[3]) || []); return; }
     if (!r || r[0] >= NOTE_OUT || r[1] > d) return;
     const st = r[0] + 1;
     G.note[id] = st >= NOTE_OUT ? [NOTE_OUT, 0, nowS()] : [st, d + NOTE_GAP[st], nowS()].concat(r[3] || []);
   }
+  G.abil = Object.assign({ a: [], h: {} }, G.abil);
   G.note = G.note || {};
   G.again = G.again || { n: 10, d: 0 };   // d: ngày gần nhất đã xong ván ôn
   (function pruneNote() {   // sổ giữ tối đa 500 câu gần đây nhất
@@ -145,6 +147,7 @@
     if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;
     if (G.seen) o.seen = G.seen;
     o.note = G.note; o.again = { d: G.again.d };
+    o.abil = { a: G.abil.a, h: G.abil.h };
     if (G.week) o.week = G.week;
     const C = SITE.solo ? null : readJSON('tocfl.canh', null);   // 景 Khung cảnh 3D: cả bản tiến độ, bản nào lưu sau (t) thì thắng
     if (C && C.t) o.canh = C;
@@ -174,6 +177,7 @@
     // sổ lỗi chung: từng câu theo máy đổi nó sau
     Object.entries(R.note || {}).forEach(([k, v]) => { const l = G.note[k]; if (Array.isArray(v) && (!l || v[2] > l[2])) G.note[k] = v; });
     if (R.again) max(G.again, 'd', R.again.d);
+    if (R.abil) abMerge(R.abil);
     if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
       const b = (sec('pairs').best = sec('pairs').best || {});
       Object.entries(R.pairs.best || {}).forEach(([x, v]) => { if (v && (!b[x] || v < b[x])) b[x] = v; });
@@ -895,7 +899,7 @@
     // nhạc sảnh chơi liền qua các trang ngoài ván; vào hoặc rời ván thì đổi bản
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
     else { v(arg); window.scrollTo(0, 0); }
   }
@@ -1177,7 +1181,7 @@
       o.opts.find((x) => x.id === box.dataset.op).set(b.dataset.v); saveG();
       const tm = $('#gm-time'); if (tm && o.time) tm.innerHTML = o.time();
     }));
-    $('#gm-go').addEventListener('click', () => { Sound.fresh(); sfx('go'); if (DUEL.on) duelOff(); if (SITE.solo) Motion.start(); Rank.begin(); o.go(); });
+    $('#gm-go').addEventListener('click', () => { Sound.fresh(); sfx('go'); if (DUEL.on) duelOff(); if (SITE.solo) Motion.start(); Rank.begin(); abFrom = abNow(); o.go(); });
     const vsb = $('#gm-vsgo');
     if (vsb) vsb.addEventListener('click', () => {
       sfx('tap');
@@ -1197,7 +1201,7 @@
       Object.assign(DUEL, { on: true, ff: false, oppFF: false, code: P.code, game: P.game, seen: {}, ok: DUEL.mix ? DUEL.ok : 0, n: DUEL.mix ? DUEL.n : 0, vs: P.vs, round: P.round == null ? null : P.round });
       /* Hỗn hợp (người dùng 2026-12-21): tắt pinyin và nghĩa tiếng Việt, nhạc dàn nhạc gay cấn tăng dần */
       if (P.round != null) { document.documentElement.classList.add('duel-mix'); applySettings(); }
-      DUEL.seed = P.seed; seedRand(P.seed); Rank.begin(); vsShow(); o.go();
+      DUEL.seed = P.seed; seedRand(P.seed); Rank.begin(); vsShow(); abFrom = abNow(); o.go();
     }
   }
   function resultScreen(o) {
@@ -1205,13 +1209,13 @@
         <div class="gm-em xl c${o.c}">${esc(o.zh)}</div>
         ${o.stars != null ? `<div class="tp-stars big">${[1, 2, 3].map((k) => `<i class="${k <= o.stars ? 'on' : ''}"></i>`).join('')}</div>` : ''}
         <div class="gm-big">${esc(o.big)}</div>
-        <p class="gm-desc">${o.sub}</p>${o.extra || ''}
+        <p class="gm-desc">${o.sub}</p>${o.extra || ''}${abLine()}
         <button class="btn primary gm-go" id="gm-again">${esc(o.againLabel || 'Chơi lại')}</button>
         <a class="btn gm-go2" href="${o.home || '#/'}">${esc(o.homeLabel || 'Trò khác')}</a>
         ${SITE.solo && o.big ? '<a class="btn gm-go2" href="#/rank">Xem xếp hạng</a>' : ''}
       </div>
       ${o.list ? `<h2 class="gm-h2">${esc(o.listTitle)}</h2><div class="card gm-review">${o.list}<p class="note">${esc(o.listNote)}</p></div>` : ''}`;
-    $('#gm-again').addEventListener('click', () => { Rank.begin(); o.again(); });
+    $('#gm-again').addEventListener('click', () => { Rank.begin(); abFrom = abNow(); o.again(); });
     if (DUEL.done && DUEL.mix && DUEL.done.round != null && DUEL.done.round < DUEL.mix.list.length - 1) {
       const d = DUEL.done, M = DUEL.mix, nx = d.round + 1; DUEL.done = null;
       app.innerHTML = `${Lobby.dawn('low', nx / M.list.length)}<div class="gm-start gm-lobby pg-round"><div class="pg-steps">${M.list.map((g, i) => `<i class="${i < nx ? 'on' : i === nx ? 'now' : ''}"></i>`).join('')}</div><h1>Xong vòng ${nx}/${M.list.length}</h1>
@@ -1420,11 +1424,8 @@
   }
   function statsCard() {
     const st = skillStats(), avg = Math.round(st.reduce((a, x) => a + x[2], 0) / st.length), top = st.slice().sort((a, b) => b[2] - a[2]), low = top[top.length - 1];
-    /* Sức mạnh theo thang tổng điểm TOCFL (người dùng 2026-12-21): Nghe 0–80 + Đọc 0–80 = 0–160.
-       Nghe = kỹ năng Nghe + Thanh điệu; Đọc = Từ vựng, Ngữ pháp, Chữ Hán, Giao tiếp. Chỉ là ước lượng từ trò chơi, không phải điểm thi. */
-    const v = (k) => st[k][2], lis = Math.round(((v(0) + v(1)) / 2) * 0.8), rea = Math.round(((v(2) + v(3) + v(4) + v(5)) / 4) * 0.8);
-    return `<section class="card lb-stats"><div class="lb-sh"><h2 class="lb-h">Chỉ số</h2><div class="lb-pow"><small>Sức mạnh</small><b>${lis + rea}<small>/160</small></b></div></div>
-      <div class="lb-toc"><span>聽 Nghe <b>${lis}</b>/80</span><span>讀 Đọc <b>${rea}</b>/80</span></div>
+    return `<section class="card lb-stats"><div class="lb-sh"><h2 class="lb-h">Chỉ số</h2><div class="lb-pow"><small>Trình độ TOCFL</small><b>${abAll() || 'Chưa đo'}</b></div></div>
+      <a class="lb-toc ab-go" href="#/level" aria-label="Xem trang Trình độ">${['l', 'r'].map((k) => `<span>${AB_NAME[k][0]} ${AB_NAME[k][1]} ${abShort(k)}${k === 'r' ? ic('next') : ''}</span>`).join('')}</a>
       ${radarSvg(st)}
       <p class="note lb-tip">${avg ? `Mạnh nhất: <b>${esc(top[0][1])}</b> ${top[0][2]} · Cần luyện: <b>${esc(low[1])}</b> ${low[2]}` : 'Chơi vài ván để biểu đồ hiện chỉ số của bạn.'}</p></section>`;
   }
@@ -1568,6 +1569,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     const code = m.code ? m.code.replace(/^(.{5})/, '$1-') : '';
     app.innerHTML = `${back('#/', 'Trò chơi')}
       <div class="pg pg-me-page"><section class="card pg-id">${heroHtml().replace(/<a class="lb-edit"[^]*?<\/a>/, '')}</section><div class="gm-syncp">
+      <div class="card gm-sform"><h3 class="gm-side-h">Trình độ TOCFL</h3><p class="ab-two">${['l', 'r'].map((k) => `<span>${AB_NAME[k][0]} ${AB_NAME[k][1]} ${abShort(k)}</span>`).join('')}</p><a class="btn" href="#/level">Xem trình độ</a></div>
       ${sizeCard()}<div class="card gm-sform"><h3 class="gm-side-h">Tên hiện trên bảng xếp hạng</h3>
         <p class="note">Chỉ là biệt danh. Đừng dùng tên thật, số điện thoại hay email.</p>
         <div class="gm-srow"><input id="sy-name" maxlength="16" value="${esc(m.name)}" autocomplete="off"><button class="btn primary" id="sy-save">Lưu tên</button></div>
@@ -3739,10 +3741,11 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   // điểm tối thiểu từng cấp của phần nghe (tocfl.edu.tw, bài thi thích ứng trên máy tính)
   const CV_CUT = [[355, 'A1', '入門級'], [435, 'A2', '基礎級'], [480, 'B1', '進階級'], [555, 'B2', '高階級'], [600, 'C1', '流利級'], [655, 'C2', '精通級']];
   const CV_HARD = [0, 325, 405, 455, 525, 580, 635], CV_MIN = 8;   // độ khó của bài từng cấp trên cùng thang điểm; ít nhất 8 câu mới tính điểm
+  const CV_RATE = [0, 0.82, 0.88, 0.94, 1, 1, 1];           // tốc độ đọc theo cấp
   const CV_KIND = { 廣播: 'Thông báo', 校園廣播: 'Thông báo ở trường', 留言: 'Lời nhắn', 新聞: 'Tin tức', 新聞分析: 'Phân tích tin tức', 新聞評論: 'Bình luận tin tức', 評論: 'Bình luận', 天氣報告: 'Dự báo thời tiết',
     廣播節目: 'Chương trình phát thanh', 演講: 'Bài nói chuyện', 說明會: 'Buổi giải thích', 介紹: 'Bài giới thiệu', 導覽: 'Hướng dẫn tham quan', 廣告: 'Quảng cáo', 訪談: 'Phỏng vấn', 一段話: 'Một người kể' };
-  const cvRow = (s) => CV_CUT.filter((c) => s >= c[0]).pop();
-  const cvLevel = (s) => (cvRow(s) || [0, 'dưới A1'])[1];
+  const cvRow = (s, C = CV_CUT) => C.filter((c) => s >= c[0]).pop();
+  const cvLevel = (s, C) => (cvRow(s, C) || [0, 'dưới A1'])[1];
   let cvP = null;
   const cvLoad = () => cvP || (cvP = fetch(dataUrl('data/conv.json'), SITE.ver ? {} : { cache: 'no-cache' }).then((r) => { if (!r.ok) throw new Error('conv'); return r.json(); })
     .then((d) => { DATA.conv = d.units; }).catch((e) => { cvP = null; throw e; }));
@@ -3805,10 +3808,10 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   })();
 
   // thang điểm: vạch của từng cấp và chỗ mình đang đứng
-  function cvScale(s) {
-    const lo = 300, hi = 700, x = (v) => ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * 100).toFixed(1), now = cvLevel(s);
-    return `<div class="cv-scale" role="img" aria-label="${s} trên 700, cấp ${now}"><div class="cv-bar"><i style="--x:${x(s)}%"></i>${CV_CUT.map((c) => `<u style="--x:${x(c[0])}%"></u>`).join('')}</div>
-      <div class="cv-marks">${CV_CUT.map((c, i) => `<span class="${c[1] === now ? 'on' : ''}" style="--x:${x((c[0] + (CV_CUT[i + 1] || [hi])[0]) / 2)}%"><b>${c[1]}</b><small>${c[0]}</small></span>`).join('')}</div></div>`;
+  function cvScale(s, C = CV_CUT) {
+    const lo = 300, hi = 700, x = (v) => ((Math.max(lo, Math.min(hi, v)) - lo) / (hi - lo) * 100).toFixed(1), now = cvLevel(s, C);
+    return `<div class="cv-scale" role="img" aria-label="${s} trên 700, cấp ${now}"><div class="cv-bar"><i style="--x:${x(s)}%"></i>${C.map((c) => `<u style="--x:${x(c[0])}%"></u>`).join('')}</div>
+      <div class="cv-marks">${C.map((c, i) => `<span class="${c[1] === now ? 'on' : ''}" style="--x:${x((c[0] + (C[i + 1] || [hi])[0]) / 2)}%"><b>${c[1]}</b><small>${c[0]}</small></span>`).join('')}</div></div>`;
   }
 
   function viewConv() {
@@ -3832,7 +3835,6 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     music('conv');
     const meter = () => `<span class="cv-lv" role="img" aria-label="Độ khó ${Math.round(hard() * 100)} phần trăm"><i style="--v:${hard().toFixed(3)}"></i></span>`;
     const hard = () => Math.max(0.06, Math.min(1, (aim - 310) / (640 - 310)));
-    const RATE = [0, 0.82, 0.88, 0.94, 1, 1, 1];
     function pick() {
       const left = LEN - n, d = today();
       const cost = (x) => {
@@ -3850,7 +3852,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     const nextUnit = () => { u = pick(); if (n >= LEN || !u) { finish(); return; } used.add(u.id); kinds = [u.k, kinds[0]]; show(); };
 
     function show() {
-      const Q = u.q, from = n + 1, talk = u.s.map((l) => ({ t: l[1], man: l[0] === 'm', rate: RATE[u.lv] })), who = [...new Set(u.s.map((l) => l[0]))];
+      const Q = u.q, from = n + 1, talk = u.s.map((l) => ({ t: l[1], man: l[0] === 'm', rate: CV_RATE[u.lv] })), who = [...new Set(u.s.map((l) => l[0]))];
       const res = []; let opts = [], heard = false;
       cleanup = quit;
       app.innerHTML = `<div class="gm-full ls-full v2 cv-full">
@@ -4211,6 +4213,255 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     show();
   }
 
+  /* =====================================================================
+     測 Trình độ TOCFL (2.30.0; người dùng 2026-12-23 "hệ thống sẽ dựa vào đúng, sai của người chơi áp dụng điểm TOCFL để tính nghe và đọc,
+     người chơi nằm mức độ mấy", rồi "Ok được" với đề xuất năm phần)
+     Mọi câu trả lời đi qua note() được ghi vào G.abil.a = [giờ, mã câu, trò, cấp 1–7, đúng 1 | sai 0, có pinyin trợ giúp 1 | 0].
+     Từ đó ước hai điểm riêng trên thang 700 của bài thi thích ứng (tocfl.edu.tw/tocfl/index.php/test/cat/list/3): Nghe và Đọc.
+     - Câu khó đúng thì tăng nhiều, câu dễ sai thì giảm nhiều; câu mới nặng hơn câu cũ (AB_FADE), giữ 120 câu gần nhất mỗi kỹ năng.
+     - Dưới AB_MIN câu thì chưa xếp cấp. Muốn được xếp cấp X phải đã trả lời ít nhất AB_PROOF câu từ cấp X trở lên.
+     - Ván Ôn câu sai không tính (đã biết đáp án). Gặp lại một câu trong cùng ngày cũng không tính; ngày khác thì thay kết quả cũ.
+     - Độ khó từng cấp và trọng số từng trò là ước lượng của Claude, chưa chỉnh bằng điểm thi thật.
+     Không tính: Bắt thanh điệu, Lật cặp, Ghép bộ thủ, Học bộ thủ (đề TOCFL nghe, đọc không hỏi) và truyện phố Nguyệt Hà.
+     ===================================================================== */
+  const AB_CUT = { l: CV_CUT, r: [[355, 'A1', '入門級'], [450, 'A2', '基礎級'], [490, 'B1', '進階級'], [570, 'B2', '高階級'], [610, 'C1', '流利級'], [690, 'C2', '精通級']] };
+  const AB_HARD = { l: CV_HARD.concat(665), r: [0, 325, 415, 465, 540, 590, 650, 685] };   // độ khó câu cấp A1…C2+ trên thang của từng kỹ năng
+  const AB_NAME = { l: ['聽', 'Nghe'], r: ['讀', 'Đọc'] };
+  const AB_MIN = 10, AB_PROOF = 4, AB_KEEP = 120, AB_FADE = 0.985;
+  // trò: [kỹ năng, trọng số, xác suất đoán mò trúng, có hiện pinyin khi đang hỏi]
+  const AB_GAME = { conv: ['l', 1, .22], listen: ['l', .5, .25], nums: ['l', .4, .25], fill: ['r', 1, .25], order: ['r', .7, .03, 1], opp: ['r', .6, .25, 1], measure: ['r', .5, .25, 1], talk: ['r', .6, .33, 1], chain: ['r', .3, .5] };
+  const abHash = (t) => { let h = 5381; for (let i = 0; i < t.length; i++) h = (Math.imul(h, 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
+  // cấp của một câu từ khóa trong sổ; 0 = không biết (dữ liệu chưa tải hoặc câu đã bỏ)
+  function abLv(g, k, x) {
+    const n = (v) => (typeof v === 'number' ? v : Math.max(0, TOC.indexOf(v))), D = DATA.drill || {}, of = (o) => (o ? n(o.lv) : 0);
+    switch (g) {
+      case 'listen': case 'chain': return of(agWord(k));
+      case 'conv': return of((DATA.conv || []).find((u) => u.id === k.slice(0, k.lastIndexOf(':'))));
+      case 'nums': return x ? [0, 1, 2, 2, 3][x.lv] || 0 : 0;   // Dễ, Vừa, Khó, Rất khó
+      case 'fill': return of(k.startsWith('p:') ? (D.fpass || []).find((p) => p.id === k.slice(2, k.lastIndexOf(':'))) : (D.fill || []).find((q) => q.zh + '|' + q.a === k));
+      case 'order': return of(DATA.sents.find((q) => q.zh === k));
+      case 'measure': return of(D.liang.nouns.find((q) => (q.k || q.hz) === k));
+      case 'opp': return of(D.fan.w[k.slice(1).split('|')[0]]);
+      case 'talk': return of(DATA.talk.sits.find((q) => q.id === k.split(':')[0]));
+      default: return 0;
+    }
+  }
+  const abSkill = (r) => (AB_GAME[r[2]] || [])[0], abDay = (t) => Math.floor((t - new Date(t * 1000).getTimezoneOffset() * 60) / 86400);
+  const abOrder = (a, b) => a[0] - b[0] || (a[1] < b[1] ? -1 : 1);
+  function abTrim() {
+    const left = { l: AB_KEEP, r: AB_KEEP };
+    G.abil.a = G.abil.a.sort(abOrder).reverse().filter((r) => left[abSkill(r)]-- > 0).reverse();
+  }
+  function abAdd(g, k, ok, x) {
+    const S = AB_GAME[g], lv = S && abLv(g, k, x); if (!lv) return;
+    const id = abHash(g + ':' + k), A = G.abil.a, i = A.findIndex((r) => r[1] === id), t = nowS();
+    if (i >= 0) { if (abDay(A[i][0]) === abDay(t)) return; A.splice(i, 1); }
+    const py = S[3] ? !document.documentElement.classList.contains('no-pinyin') : g === 'listen' && (G.listen || {}).show === 'py';
+    A.push([t, id, g, lv, ok ? 1 : 0, py ? 1 : 0]); abTrim(); abLog();
+  }
+  // mỗi ngày giữ điểm cuối ngày, để vẽ đường tiến bộ
+  function abLog() {
+    const l = abEst('l'), r = abEst('r'), H = G.abil.h; if (l.s || r.s) H[today()] = [l.s || 0, r.s || 0];
+    Object.keys(H).sort((a, b) => a - b).slice(0, -120).forEach((d) => delete H[d]);
+  }
+  function abMerge(R) {
+    const by = new Map(); G.abil.a.concat(Array.isArray(R.a) ? R.a.filter((r) => Array.isArray(r) && AB_GAME[r[2]]) : []).forEach((r) => { const o = by.get(r[1]); if (!o || r[0] > o[0]) by.set(r[1], r); });
+    G.abil.a = [...by.values()]; abTrim();
+    Object.entries(R.h || {}).forEach(([d, v]) => { if (+d < today() && !G.abil.h[d]) G.abil.h[d] = v; }); abLog();
+  }
+  /* Điểm một kỹ năng: { n: số câu, s: điểm (0 = chưa đủ câu), sd: sai số, lv: 0–6, cap: cấp kế đang thiếu câu làm bằng chứng, need: còn thiếu mấy câu } */
+  function abScore(rows, k) {
+    const C = AB_CUT[k], n = rows.length; if (n < AB_MIN) return { n, s: 0, lv: -1 };
+    const ev = rows.map((r, i) => { const S = AB_GAME[r[2]]; return [AB_HARD[k][r[3]], r[4], S[1] * (r[5] ? .5 : 1) * AB_FADE ** (n - 1 - i), S[2]]; });
+    let w = 0, m = 0, v = 0; const P = [];
+    for (let t = 150; t <= 760; t += 5) {
+      let q = -((t - 440) ** 2) / (2 * 130 ** 2);
+      for (const [b, ok, wt, c] of ev) { const p = c + (1 - c) / (1 + Math.exp((b - t) / 50)); q += wt * Math.log(ok ? p : 1 - p); }
+      P.push([t, q]);
+    }
+    const top = Math.max(...P.map((p) => p[1]));
+    P.forEach((p) => { p[1] = Math.exp(p[1] - top); w += p[1]; m += p[0] * p[1]; });
+    m /= w; P.forEach(([t, p]) => { v += (t - m) ** 2 * p; });
+    let s = Math.max(190, Math.min(700, Math.round(m))), lv = C.filter((c) => s >= c[0]).length, cap = 0, need = 0;
+    const proof = (x) => rows.filter((r) => r[3] >= x).length;
+    while (lv > 0 && proof(lv) < AB_PROOF) { cap = lv; need = AB_PROOF - proof(lv); lv--; s = C[lv][0] - 1; }
+    return { n, s, sd: Math.max(10, Math.round(Math.sqrt(v / w) / 5) * 5), lv, cap, need };
+  }
+  const abEst = (k) => abScore(G.abil.a.filter((r) => abSkill(r) === k), k);
+  const abNow = () => ({ l: abEst('l'), r: abEst('r') });
+  const abLvName = (lv) => (lv > 0 ? CV_CUT[lv - 1][1] : 'dưới A1');
+  // cấp chung = cấp của kỹ năng thấp hơn; chưa đo đủ hai kỹ năng thì chưa có
+  function abAll() { const { l, r } = abNow(); return l.s && r.s ? abLvName(Math.min(l.lv, r.lv)) : ''; }
+  function abShort(k) { const e = abEst(k); return e.s ? `<b>${e.s}</b> ${abLvName(e.lv)}` : `<b>${e.n}</b>/${AB_MIN} câu`; }
+  let abFrom = null;
+  // dòng cuối màn kết quả: điểm chung thay đổi thế nào sau ván này
+  function abLine() {
+    const a = abFrom, b = abNow(); abFrom = null; if (!a) return '';
+    const out = ['l', 'r'].filter((k) => b[k].n && (b[k].n !== a[k].n || b[k].s !== a[k].s)).map((k) => {
+      const d = b[k].s - a[k].s, up = a[k].s && b[k].lv > a[k].lv;
+      return `<span>${AB_NAME[k][0]} ${AB_NAME[k][1]} ${abShort(k)}${a[k].s && d ? `, ${d > 0 ? 'tăng' : 'giảm'} ${Math.abs(d)}` : ''}${up ? ', lên cấp' : ''}</span>`;
+    });
+    return out.length ? `<a class="lb-toc ab-go" href="#/level"><small>Trình độ TOCFL</small>${out.join('')}</a>` : '';
+  }
+  // lần đầu có bản này: lấy các câu đã trả lời trong 7 ngày qua ở sổ "câu đã gặp" (cũ hơn thì chỉ còn câu sai, lấy vào sẽ lệch)
+  function abSeed() {
+    if (G.abil.on) return;
+    const ids = []; Object.entries(G.seen || {}).forEach(([g, S]) => { if (AB_GAME[g] && g !== 'nums') Object.entries(S).forEach(([k, r]) => { if (Array.isArray(r) && today() - r[0] < REST && !k.startsWith('p:')) ids.push([g, g === 'conv' ? k + ':0' : k, r]); }); });
+    agLoad(ids.map(([g, k]) => g + ':' + k)).then((lost) => {
+      if (lost.size) return;   // mất mạng: lần mở sau làm lại
+      const have = new Set(G.abil.a.map((r) => r[1]));
+      ids.forEach(([g, k, r]) => { const id = abHash(g + ':' + k), lv = abLv(g, k); if (lv && !have.has(id)) G.abil.a.push([r[0] * 86400, id, g, lv, r[1] ? 1 : 0, AB_GAME[g][3] && G.pinyin ? 1 : 0]); });
+      abTrim(); abLog(); G.abil.on = 1; saveG();
+      const old = $('.lb-stats'); if (old && G.abil.a.length) old.outerHTML = statsCard();
+    });
+  }
+
+  // đường tiến bộ của một kỹ năng: điểm cuối mỗi ngày có chơi
+  function abChart(k) {
+    const i = k === 'l' ? 0 : 1, H = Object.entries(G.abil.h).map(([d, v]) => [+d, v[i]]).filter((r) => r[1]).sort((a, b) => a[0] - b[0]).slice(-30); if (H.length < 2) return '<p class="note">Chơi từ hai ngày trở lên thì ở đây có đường tiến bộ.</p>';
+    const all = H.map((r) => r[1]), lo = Math.floor((Math.min(...all) - 15) / 50) * 50, hi = Math.min(700, Math.ceil((Math.max(...all) + 15) / 50) * 50), d0 = H[0][0], d1 = H[H.length - 1][0], e = H[H.length - 1];
+    const x = (d) => 48 + (d - d0) / (d1 - d0) * 336, y = (s) => 16 + (hi - s) / (hi - lo) * 128, day = (d) => { const t = new Date(d * 864e5); return t.getUTCDate() + '/' + (t.getUTCMonth() + 1); };
+    const grid = AB_CUT[k].filter((c) => c[0] > lo && c[0] < hi).map((c) => `<line x1="48" x2="384" y1="${y(c[0])}" y2="${y(c[0])}"/><text x="40" y="${y(c[0]) + 5}" text-anchor="end">${c[1]}</text>`).join('');
+    return `<svg class="ab-svg ${k}" viewBox="0 0 400 176" role="img" aria-label="Điểm từ ${all[0]} ngày ${day(d0)} tới ${e[1]} ngày ${day(d1)}">${grid}<text x="48" y="170">${day(d0)}</text><text x="384" y="170" text-anchor="end">${day(d1)}</text>
+      <polyline points="${H.map(([d, s]) => x(d).toFixed(1) + ',' + y(s).toFixed(1)).join(' ')}"/><circle cx="${x(e[0]).toFixed(1)}" cy="${y(e[1]).toFixed(1)}" r="5"/></svg>`;
+  }
+  const AB_HELP = { l: [['conv', '播', 'Nghe hội thoại'], ['listen', '聽', 'Nghe chọn chữ'], ['nums', '數', 'Nghe số']], r: [['fill', '填', 'Điền từ'], ['order', '句', 'Xếp câu'], ['opp', '反', 'Trái nghĩa']] };
+  /* Con đường từ A1 tới C2: các mốc cách đều, hai điểm sáng Nghe và Đọc đứng đúng chỗ giữa hai mốc; càng lên cao trời càng sáng.
+     Vị trí lần xem trước nhớ ở G.abil.at (từng máy) để điểm sáng đi từ chỗ cũ tới chỗ mới. */
+  const abPos = (k, s) => { const C = AB_CUT[k].map((c) => c[0]), a = [190].concat(C, 730), i = Math.max(1, a.findIndex((v) => v > s)); return Math.max(.08, Math.min(.92, (i - 1 + (s - a[i - 1]) / (a[i] - a[i - 1])) / 6.6)); };
+  const abY = (u) => 74 - 56 * u ** 1.5;
+  function abPath(E) {
+    const at = {}; ['l', 'r'].forEach((k) => { if (E[k].s) at[k] = abPos(k, E[k].s); });
+    const pts = Array.from({ length: 41 }, (_, i) => `${i * 2.5},${abY(i / 40).toFixed(2)}`).join(' '), top = Math.max(0, ...Object.values(at));
+    return `<div class="ab-sky" id="ab-sky" style="--sun:${top.toFixed(2)}" role="img" aria-label="${['l', 'r'].map((k) => `${AB_NAME[k][1]}: ${E[k].s ? abLvName(E[k].lv) : 'chưa đo'}`).join(', ')}">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,100 ${pts} 100,100"/><polyline points="${pts}"/></svg>
+      ${CV_CUT.map((c, i) => `<i class="${(i + 1) / 6.6 <= top ? 'on' : ''}" style="--x:${((i + 1) / 6.6 * 100).toFixed(1)}%;--y:${abY((i + 1) / 6.6).toFixed(1)}%"><b>${c[1]}</b></i>`).join('')}
+      ${Object.entries(at).map(([k, u]) => `<span class="ab-dot ${k}" data-k="${k}" style="--x:${(u * 100).toFixed(1)}%;--y:${abY(u).toFixed(1)}%"><b>${AB_NAME[k][1]}</b></span>`).join('')}</div>`;
+  }
+  function abTravel(E) {
+    const box = $('#ab-sky'), was = G.abil.at || {}; if (!box) return;
+    const now = {}; $$('.ab-dot', box).forEach((el) => {
+      const k = el.dataset.k, u = now[k] = abPos(k, E[k].s), a = was[k] == null ? .08 : was[k]; if (Math.abs(u - a) < .004 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const W = box.clientWidth, H = box.clientHeight;
+      el.animate(Array.from({ length: 25 }, (_, i) => { const v = a + (u - a) * i / 24; return { transform: `translate(${((v - u) * W).toFixed(1)}px, ${((abY(v) - abY(u)) / 100 * H).toFixed(1)}px)` }; }), { duration: 1400, delay: 200, fill: 'backwards', easing: 'cubic-bezier(.22, 1, .36, 1)' });
+    });
+    if (JSON.stringify(now) !== JSON.stringify(was)) { G.abil.at = now; saveG(); }
+  }
+  function viewLevel(arg) {
+    if (arg === 'do') { viewPlace(); return; }
+    const E = abNow(), all = abAll(), low = Math.min(E.l.lv, E.r.lv), zh = all && low > 0 ? CV_CUT[low - 1][2] : '';
+    const skill = (k) => {
+      const e = E[k], C = AB_CUT[k], up = C[e.lv], a = [190].concat(C.map((c) => c[0])), base = a[Math.max(0, e.lv)];
+      const tip = !e.s ? `Thêm <b>${AB_MIN - e.n}</b> câu nữa để xếp cấp`
+        : e.cap ? `Thêm <b>${e.need}</b> câu từ cấp ${abLvName(e.cap)} trở lên để xét lên cấp`
+          : up ? `Còn <b>${up[0] - e.s}</b> điểm tới ${up[1]}` : 'Bạn đã ở cấp cao nhất';
+      return `<details class="card ab-card ${k}" data-k="${k}"><summary><span class="ab-h"><span class="zh no-tone">${AB_NAME[k][0]}</span> ${AB_NAME[k][1]}</span>
+        ${e.s ? `<span class="ab-pt"><b>${abLvName(e.lv)}</b><span>${e.s}<small>/700</small></span></span>` : `<span class="ab-pt"><b>${e.n}</b><span><small>/${AB_MIN} câu</small></span></span>`}
+        <span class="ab-bar"><i style="--x:${(!e.s ? e.n / AB_MIN * 100 : up ? (e.s - base) / (up[0] - base) * 100 : 100).toFixed(0)}%"></i></span><span class="ab-tip"><span>${tip}</span>${e.s ? `<small>sai số ±${e.sd}</small>` : ''}</span><span class="note ab-more">Tiến bộ và câu hay sai</span></summary>
+        <div class="ab-in">${abChart(k)}<h3>Câu hay sai gần đây</h3><div class="gm-review" data-bad="${k}"><p class="note">Đang tải…</p></div></div></details>`;
+    };
+    // kỹ năng cần kéo lên: cái thấp cấp hơn; cùng cấp thì cái còn xa cấp kế hơn; chưa đo thì đo trước
+    const far = (k) => (E[k].s ? E[k].lv * 1000 - ((AB_CUT[k][E[k].lv] || [E[k].s])[0] - E[k].s) : -1e6 + E[k].n), weak = far('l') <= far('r') ? 'l' : 'r', nm = AB_NAME[weak][1].toLowerCase();
+    const next = E[weak].s ? Math.min(6, Math.max(1, E[weak].lv + 1)) : 0, H = AB_HELP[weak];
+    app.innerHTML = `${back('#/', 'Trò chơi')}
+      <div class="pg pg-level"><section class="card ab-top"><div class="ab-now"><h1>Trình độ TOCFL</h1>
+          ${all ? `<p class="ab-big">${all}${zh ? ` <span class="zh no-tone">${zh}</span>` : ''}</p><p class="note">Cấp chung lấy theo kỹ năng thấp hơn</p>` : '<p>Làm bài đo nhanh 20 câu, hoặc cứ chơi các trò, web tự tính từ câu đúng và câu sai của bạn.</p>'}</div>
+        ${abPath(E)}<a class="btn${all ? '' : ' primary'}" href="#/level/do">${all ? 'Đo lại 20 câu' : 'Đo nhanh 20 câu'}</a></section>
+      ${skill('l')}${skill('r')}
+      <section class="card pg-card ab-how"><h2>Hôm nay nên luyện ${nm}</h2>
+        <p>${!next ? `Web chưa đủ câu ${nm} để xếp cấp.` : weak === 'l' ? 'Trò này tự chọn bài hợp sức nghe của bạn, đúng thì khó dần.' : `Chọn câu cấp ${TOC[next]} để điểm đọc đi lên.`}</p>
+        <a class="btn${all ? ' primary' : ''}" id="ab-play" href="#/${H[0][0]}"><span class="zh no-tone">${H[0][1]}</span> ${H[0][2]}${weak === 'r' && next ? ' ' + TOC[next] : ''}</a>
+        <div class="ab-help">${H.slice(1).map(([g, z, t]) => `<a class="btn" href="#/${g}"><span class="zh no-tone">${z}</span> ${t}</a>`).join('')}</div>
+        <details class="gm-how"><summary>Cách tính điểm</summary><p class="note gm-note">Thang 700 và mốc từng cấp lấy theo bài thi TOCFL thích ứng trên máy tính. Đúng câu khó thì tăng nhiều, sai câu dễ thì giảm nhiều, câu mới nặng hơn câu cũ. Câu có pinyin trợ giúp chỉ tính một nửa, vì đề thi không có pinyin. Nghe tính từ Nghe hội thoại, Nghe chọn chữ, Nghe số. Đọc tính từ Điền từ, Xếp câu, Trái nghĩa đồng nghĩa, Lượng từ, Nối chữ, phần luyện theo chủ đề của Giao tiếp. Bắt thanh điệu, Lật cặp, bộ thủ, truyện phố Nguyệt Hà và ván Ôn câu sai không tính. Đây là điểm máy ước từ trò chơi, không phải điểm thi thật.</p></details></section></div>`;
+    abTravel(E);
+    if (weak === 'r' && next) $('#ab-play').addEventListener('click', () => { G.fill.lv = TOC[next]; saveG(); });
+    $$('.ab-card').forEach((c) => c.addEventListener('toggle', () => {
+      const k = c.dataset.k, ids = agOpen().filter((id) => (AB_GAME[agCut(id)[0]] || [])[0] === k).sort((a, b) => G.note[a][0] - G.note[b][0] || G.note[b][2] - G.note[a][2]).slice(0, 6);
+      agLoad(ids).then((lost) => {
+        const el = $(`[data-bad="${k}"]`); if (!el) return;
+        el.innerHTML = ids.map((id) => { const [g, key] = agCut(id), q = lost.has(g) ? null : AGQ[g](key, G.note[id][3]); return q ? q.row : ''; }).join('') || `<p class="note">${lost.size ? 'Chưa tải được, kiểm tra mạng rồi mở lại.' : 'Chưa có câu sai nào.'}</p>`;
+      });
+    }, { once: true }));
+  }
+
+  /* Đo nhanh: 10 câu đọc rồi 10 câu nghe, tự khó dần. Đúng thì câu sau khó hơn, sai thì dễ lại; không mạng, không xếp hạng. */
+  const PLACE_N = 10;
+  function viewPlace() {
+    const voice = !!window.speechSynthesis;
+    startScreen({
+      zh: '測', c: 1, title: 'Đo nhanh trình độ', desc: `${PLACE_N} câu đọc${voice ? `, rồi ${PLACE_N} câu nghe` : ''}. Đúng thì câu sau khó hơn, sai thì dễ lại. Làm xong có điểm và cấp TOCFL cho từng kỹ năng.`,
+      opts: [], time: () => `Khoảng ${voice ? 10 : 4} phút`,
+      note: `Không biết thì cứ chọn đại hoặc để hết giờ, máy đã tính cả phần đoán mò. ${voice ? 'Phần nghe cần bật âm lượng, mỗi bài chỉ đọc một lần. ' : 'Máy này chưa có giọng đọc tiếng Trung nên chỉ đo được phần đọc. '}Câu sai tự vào sổ Ôn câu sai.`,
+      go: () => agLoad(['fill:', 'conv:']).then((lost) => {
+        if (!/^#\/level\/do/.test(location.hash)) return;
+        if (lost.size) { app.innerHTML = '<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Câu Hỏi.</p><p class="note">ℹ: Kiểm tra mạng rồi mở lại trang này.</p><p><a href="#/">Về trang trò chơi</a></p></div>'; return; }
+        playPlace(voice);
+      })
+    });
+  }
+  function playPlace(voice) {
+    const plan = voice ? ['r', 'l'] : ['r'], used = new Set(), done = { r: 0, l: 0 }, right = { r: 0, l: 0 }, wrong = [], LEN = plan.length * PLACE_N;
+    let part = 0, ck = null, tmr = 0, ended = false, mute = false, aim = 0;
+    const from = { l: abEst('l'), r: abEst('r') };
+    const quit = () => { if (ck) ck.stop(); clearTimeout(tmr); clearTimeout(nxT); Cast.stop(); cleanup = null; };
+    const begin = () => { const e = from[plan[part]]; aim = e.s ? Math.max(340, Math.min(620, e.s - 20)) : 420; };
+    // câu gần độ khó đang nhắm nhất, ưu tiên câu chưa từng gặp
+    function pick(k) {
+      const H = AB_HARD[k], seen = seenOf(k === 'r' ? 'fill' : 'conv'), old = new Set(G.abil.a.map((r) => r[1]));
+      const list = k === 'r' ? DATA.drill.fill.map((q) => [q.zh + '|' + q.a, TOC.indexOf(q.lv), q]) : DATA.conv.filter((u) => u.q.length === 1).map((u) => [u.id, u.lv, u]);
+      let best = null, cost = 1e9;
+      for (const [id, lv, x] of list) {
+        if (used.has(id)) continue;
+        const c = Math.abs(H[lv] - aim) + Math.random() * 24 + (seen[id] || old.has(abHash(k === 'r' ? 'fill:' + id : 'conv:' + id + ':0')) ? 60 : 0);
+        if (c < cost) { cost = c; best = [id, lv, x]; }
+      }
+      return best;
+    }
+    music('conv');
+    function show() {
+      const k = plan[part], hit = pick(k); if (!hit) { finish(); return; }
+      const [id, lv, x] = hit, g = k === 'r' ? 'fill' : 'conv', key = k === 'r' ? id : id + ':0', q = AGQ[g](key), opts = shuffle(q.opts), no = done.r + done.l + 1;
+      used.add(id); cleanup = quit; let over = false, open = k === 'r';
+      app.innerHTML = `<div class="gm-full ls-full v2 ag-full">
+        ${hudBar('ab-stop', [['Câu', `<b>${no}</b><small>/${LEN}</small>`], ['Đúng', `<b>${right.r + right.l}</b>`], ['Phần', `<b>${AB_NAME[k][1]}</b>`]])}
+        ${arena('again', `${Scene.html('again', Scene.lit(no / LEN * 6))}${timeBar('ab-clock')}
+        <div class="card or-q fl-q ag-q"><p class="ag-from"><span>${AB_NAME[k][1]}</span></p>${k === 'l' ? `<span class="ag-ear ab-ear" aria-hidden="true">${ic('vol')}</span>` : ''}${q.head || ''}<p class="note ag-ask">${esc(k === 'l' ? 'Nghe một lần rồi chọn đáp án' : q.ask)}</p></div>
+        <div class="ls-opts ag-opts ${q.cls || ''}${k === 'l' ? ' wait' : ''}" id="ag-opts">${opts.map(([h], i) => `<button class="ls-opt ag-o" data-i="${i}">${h}</button>`).join('')}</div>`)}
+        <div class="or-acts" id="ab-acts"></div></div>`;
+      fitFull(); Scene.at($('#ag-opts'), 0, -60);
+      $('#ab-stop').addEventListener('click', finish);
+      $('#ag-opts').addEventListener('click', (e) => { const b = e.target.closest('.ag-o'); if (b && open) answer(+b.dataset.i); });
+      const start = () => { if (!over && $('#ab-clock')) { open = true; $('#ag-opts').classList.remove('wait'); ck = clock('ab-clock', q.sec, () => answer(-1)); } };
+      ck = null;
+      if (k === 'r') start();
+      else Cast.run(x.s.map((l) => ({ t: l[1], man: l[0] === 'm', rate: CV_RATE[lv] })).concat(x.q[0].q ? { t: x.q[0].q[0], man: false, rate: .95 } : []), { end: start, dead: () => { if (!over) { over = true; mute = true; finish(); } } });
+      function answer(i) {
+        if (over) return; over = true; if (ck) ck.stop(); Cast.stop();
+        const ok = i >= 0 && !!opts[i][1];
+        note(g, key, ok); seenOf(g)[id] = [today(), ok ? 1 : 0]; saveG();
+        done[k]++; if (ok) right[k]++; else wrong.push(q.row);
+        // bước đầu dài, về sau ngắn dần, để mười câu đủ đi từ A1 tới C2
+        const step = Math.max(16, 72 - done[k] * 7); aim = Math.max(325, Math.min(AB_HARD[k][k === 'l' ? 6 : 7], aim + (ok ? step : -step)));
+        $$('.ag-o').forEach((b, j) => b.classList.add(opts[j][1] ? 'hit' : j === i ? 'wrong' : 'off')); $('#ag-opts').classList.add('done');
+        if (q.gap) $$('.ag-q .fl-gap').forEach((b, j) => { b.textContent = [].concat(q.gap)[j] || ''; b.classList.add(ok ? 'ok' : 'bad'); });
+        sfx(ok ? 'ok' : 'bad'); deskPush(q.hist[0], q.hist[1], ok);
+        tmr = setTimeout(() => { if (done[k] >= PLACE_N) { part++; if (part >= plan.length) { finish(); return; } begin(); } show(); }, 1500);
+      }
+    }
+    function finish() {
+      if (ended) return; ended = true; quit(); lastSong = null; Music.stop();
+      const E = abNow(), n = done.r + done.l, all = abAll(), full = n >= LEN;
+      resultScreen({
+        zh: '測', c: 1, big: all || `${right.r + right.l}/${n}`, win: full,
+        sub: ['r', 'l'].map((k) => (E[k].s ? `${AB_NAME[k][1]} <b>${E[k].s}</b>/700, cấp <b>${abLvName(E[k].lv)}</b>, sai số khoảng ±${E[k].sd}` : `${AB_NAME[k][1]}: mới có ${E[k].n}/${AB_MIN} câu nên chưa xếp cấp`)).join('<br>'),
+        extra: `<p class="note cv-foot">${mute ? 'Máy chưa đọc được tiếng Trung nên phần nghe chưa đo. Hãy bật âm lượng, mở bằng Chrome và cài giọng tiếng Trung (Đài Loan). ' : full ? '' : 'Bài đo dừng giữa chừng, các câu đã trả lời vẫn được tính. '}Chơi thêm các trò thì điểm càng sát. Đây là điểm máy ước, không phải điểm thi thật.</p>`,
+        againLabel: 'Đo lại', again: () => playPlace(voice), home: '#/level', homeLabel: 'Xem trang Trình độ',
+        listTitle: 'Câu chưa đúng', listNote: wrong.length ? 'Các câu này đã vào sổ Ôn câu sai.' : 'Không sai câu nào.', list: n ? wrong.join('') || ' ' : ''
+      });
+    }
+    begin(); show();
+  }
+
   /* ---------- khởi động ---------- */
   /* v5.16.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
      Lần đầu mở /choi, gộp kỷ lục + câu đã gặp của trang /games cũ (cùng tên miền nên đọc được 'tocfl.games') để không mất tiến trình. */
@@ -4226,7 +4477,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     ['pointerup', 'keydown'].forEach((ev) => addEventListener(ev, () => { if (G.sound !== false || G.music !== false) try { Sound.ctx(); } catch (e) { /* bỏ qua */ } }, { once: true }));
   }
   window.addEventListener('hashchange', route);
-  Promise.all([load(), SITE.solo && Lobby.load(dataUrl('data/lobby.json'))]).then(() => { route(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
+  Promise.all([load(), SITE.solo && Lobby.load(dataUrl('data/lobby.json'))]).then(() => { route(); abSeed(); Sync.start(); emPaint(); tierCheck(); }).catch((e) => {
     app.innerHTML = `<div class="card"><p><b>LỖI:</b> Không Tải Được Trò Chơi.</p><p class="note">Kiểm tra mạng rồi tải lại trang. (${esc(e.message)})</p></div>`;
   });
 })();
