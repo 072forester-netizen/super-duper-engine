@@ -312,7 +312,7 @@
 - 如果我忘記了，請您提醒我。您最會提醒人了。 | Nếu tôi quên thì nhờ anh nhắc. Anh giỏi nhắc người ta nhất mà. | ……好。這個工作，我接。 | …Được. Việc này tôi nhận.
 - 一百個人？真的有那麼多嗎？那我要先換一個號碼了。 | Một trăm người? Nhiều vậy thật à? Vậy tôi phải đổi số trước đã. | ……我問的是椅子。你回答的，是電話。 | …Tôi hỏi về cái ghế. Cô trả lời về điện thoại. | Anh ấy đang hỏi bạn có quên bạn bè không.
 
-@nhcA agu | Căn hộ của mẹ A Cổ, mười giờ đêm | Ảnh cạnh ti vi | Buổi diễn xong. Cả bốn người kéo về nhà A Cổ. Hai mươi mấy người họ hàng vỗ tay. Mẹ anh không vỗ tay, bà đang đứng trước ti vi, chỉnh lại tấm hình cho thẳng.
+@nhcA agu | Căn hộ của mẹ A Cổ, mười giờ đêm | Hình cạnh ti vi | Buổi diễn xong. Cả bốn người kéo về nhà A Cổ. Hai mươi mấy người họ hàng vỗ tay. Mẹ anh không vỗ tay, bà đang đứng trước ti vi, chỉnh lại tấm hình cho thẳng.
 ^ 6 22:00
 1 我媽說，她聽到第一聲鼓，就知道是我。她還說，旁邊有人，也慢了半拍，是我爸。……小虹，那張合約，你有拿出來。謝謝你。可是，你自己想簽嗎？ | Mẹ bảo nghe tiếng trống đầu tiên là biết tôi. Mẹ còn bảo bên cạnh có người cũng chậm nửa nhịp, là ba tôi. …Tiểu Hồng, tờ hợp đồng đó cô đã lấy ra. Cảm ơn cô. Nhưng tự cô có muốn ký không?
 2 今天好開心！大家都看到我們了！ | Hôm nay vui quá! Mọi người đều thấy tụi mình rồi!

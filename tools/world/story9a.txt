@@ -601,7 +601,7 @@
 1 今天早上有人寄了一張照片到報社：你家的門口。沒有寫字。以柔，這是威脅。我知道你壓力很大，你現在停下來，沒有人會怪你。 | Sáng nay có người gửi một tấm hình tới tòa soạn: cửa nhà cô. Không viết chữ nào. Dĩ Nhu, đây là lời đe dọa. Tôi biết cô chịu áp lực lớn, giờ cô dừng lại, không ai trách cô cả.
 - 我會怕。所以請先報警，然後讓我把這篇寫完。 | Tôi sợ chứ. Nên xin báo cảnh sát trước, rồi để tôi viết xong bài này. | 已經報了。今天晚上你住報社，老霍睡門口。 | Báo rồi. Tối nay cô ở tòa soạn, lão Hoắc ngủ ở cửa.
 - 有人威脅，表示我們問對了問題。資料我已經備份給您了。 | Có người đe dọa nghĩa là mình hỏi đúng câu. Tài liệu tôi đã sao lưu gửi anh rồi. | 收到了。我也傳給了另外兩家報社。他們不可能寄三張照片。 | Nhận được rồi. Tôi cũng gửi cho hai tòa báo khác. Họ không thể gửi đủ ba tấm hình.
-- 照片拍得好看嗎？我家門口最近剛種了花。 | Ảnh chụp có đẹp không? Cửa nhà tôi vừa trồng hoa xong. | 我不是在跟你開玩笑！你現在在哪裡？ | Tôi không đùa với cô! Giờ cô đang ở đâu? | Đe dọa phóng viên là việc nghiêm trọng, phải báo cảnh sát.
+- 照片拍得好看嗎？我家門口最近剛種了花。 | Hình chụp có đẹp không? Cửa nhà tôi vừa trồng hoa xong. | 我不是在跟你開玩笑！你現在在哪裡？ | Tôi không đùa với cô! Giờ cô đang ở đâu? | Đe dọa phóng viên là việc nghiêm trọng, phải báo cảnh sát.
 2 有人知道你住在哪裡。我很擔心你的安全。 | Có người biết cô sống ở đâu. Tôi lo cho an toàn của cô.
 - 我會小心。請幫我告訴警察。 | Tôi sẽ cẩn thận. Xin báo cảnh sát giúp tôi. | 好，我馬上打電話。 | Được, tôi gọi ngay.
 - 我有點害怕，可是我不想停。 | Tôi hơi sợ, nhưng tôi không muốn dừng. | 我知道。所以我們一起寫。 | Tôi biết. Nên mình cùng viết.
@@ -625,7 +625,7 @@
 - 我想要一杯咖啡，不加糖。 | Tôi muốn một ly cà phê không đường. | 很簡單。那就不要寫了，好嗎？ | Đơn giản thôi. Vậy đừng viết nữa nha? | Đừng để ông ta lái câu chuyện. Hãy nói điều bạn thật sự cần.
 3 我給了三千個人工作，蓋了兩所醫院。你們寫的時候，這些會放在哪裡？第幾段？還是根本不寫？ | Tôi cho ba ngàn người việc làm, xây hai bệnh viện. Lúc các cô viết, những thứ này đặt ở đâu? Đoạn thứ mấy? Hay là không viết luôn?
 - 第二段。第一段，是醫院裡住了誰。 | Đoạn thứ hai. Đoạn thứ nhất là ai đang nằm trong bệnh viện đó. | ……（他轉過身，看著窗外的河，很久沒有說話） | …(Ông quay lưng, nhìn dòng sông ngoài cửa sổ, rất lâu không nói gì)
-- 都會寫。好的不能抵掉壞的，壞的也不會抹掉好的。 | Đều sẽ viết. Cái tốt không bù được cái xấu, cái xấu cũng không xóa đi cái tốt. | 兩邊都寫……這樣的報導，我反而不知道怎麼告你。 | Viết cả hai bên… bài báo như vậy, tôi lại không biết kiện cô kiểu gì.
+- 都會寫。好的不能抵掉壞的，壞的也不會抹掉好的。 | Đều sẽ viết. Cái tốt không bù được cái xấu, cái xấu cũng không xóa đi cái tốt. | 兩邊都寫……這樣的報導，我反而不知道怎麼告你。 | Viết cả hai bên… bài báo như vậy, tôi lại không biết phải kiện cô sao đây.
 - 不寫，因為我們的版面不夠，只能寫壞的。 | Không viết, vì trang báo không đủ chỗ, chỉ viết cái xấu thôi. | 謝謝。這句話，我的律師會很喜歡。 | Cảm ơn. Câu này luật sư của tôi sẽ thích lắm. | Bài báo công bằng phải ghi cả hai mặt.
 
 @tfA xiaozhang | Trường tiểu học thượng nguồn | Mười lăm chữ ký | Ba tờ báo cùng đăng một ngày. Cuối bài là thư ngỏ của ba ngôi làng. Lần này lá thư có chữ ký: mười lăm cái, chữ của thầy hiệu trưởng ở trên cùng.
