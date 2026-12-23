@@ -1,0 +1,489 @@
+# rb-01 B1 文
+| 我每天下班以後都會去公園慢跑。剛開始的時候，跑十分鐘就覺得很累，可是我告訴自己不能放棄。現在我一次可以跑一個小時，睡得比以前好，也很少感冒了。同事看到我的改變，都說想跟我一起跑。
+= Ngày nào tan làm tôi cũng ra công viên chạy bộ. Hồi mới đầu, chạy mười phút là thấy mệt, nhưng tôi tự nhủ không được bỏ cuộc. Bây giờ mỗi lần tôi chạy được một tiếng, ngủ ngon hơn trước, cũng ít bị cảm. Đồng nghiệp thấy tôi thay đổi, ai cũng nói muốn chạy chung.
+? 慢跑給「我」帶來什麼好處？=Chạy bộ đem lại lợi ích gì cho "tôi"? @ct
+* 身體變得比較健康
+- 工作做得比以前快
+- 認識了很多新朋友
+- 下班的時間變早了
+! 睡得比以前好，也很少感冒了: ngủ ngon, ít bệnh.
+# rb-02 B1 公告
+[] 停水通知
+[] 因為要換新的水管，本大樓下星期三上午九點到下午四點停水。
+[] 請各位住戶先準備好需要用的水。
+[] 停水的時候，請把水龍頭關好。
+[] 如果有問題，請打電話給管理員陳先生。
+= Thông báo cúp nước. Vì phải thay ống nước mới, tòa nhà này cúp nước từ chín giờ sáng tới bốn giờ chiều thứ Tư tuần sau. Mời các hộ trữ sẵn nước cần dùng. Lúc cúp nước, nhớ khóa kỹ vòi nước. Có thắc mắc xin gọi ông Trần quản lý.
+? 為什麼要停水？=Vì sao cúp nước? @ld
+* 要換水管
+- 水不乾淨
+- 住戶沒付水費
+- 水龍頭壞了
+! 因為要換新的水管.
+? 看到這個通知以後，住戶應該做什麼？=Đọc thông báo xong, các hộ nên làm gì? @ct
+* 先存一些水
+- 買新的水龍頭
+- 星期三不要出門
+- 打電話約時間換水管
+! 請各位住戶先準備好需要用的水.
+# rb-03 B1 信
+| 親愛的房東太太：
+| 您好！我是住在五樓的學生阿玉。浴室的燈從上個星期開始就一直閃，昨天晚上終於不亮了。我自己換過燈泡，但是沒有用，可能是電線有問題。我怕有危險，不敢再碰。請問您方便找人來看一下嗎？我這個星期四和星期五下午都在家。謝謝您！
+= Kính gửi bà chủ nhà: Chào bà! Con là A Ngọc, học sinh ở tầng năm. Đèn phòng tắm từ tuần trước cứ chớp hoài, tối hôm qua thì tắt hẳn. Con đã tự thay bóng đèn mà không được, chắc dây điện có vấn đề. Con sợ nguy hiểm nên không dám đụng nữa. Bà tìm người tới coi giùm được không ạ? Chiều thứ Năm và thứ Sáu tuần này con đều ở nhà. Cảm ơn bà!
+? 阿玉為什麼寫這封信？=Vì sao A Ngọc viết thư này? @td
+* 想請房東找人修燈
+- 想告訴房東她要搬家
+- 想跟房東借新的燈泡
+- 想問房東什麼時候在家
+! 請問您方便找人來看一下嗎？
+? 阿玉覺得燈為什麼不亮？=A Ngọc nghĩ vì sao đèn không sáng? @ld
+* 電線可能壞了
+- 燈泡太舊了
+- 她忘了付電費
+- 浴室裡的水太多
+! Thay bóng rồi vẫn không được, 可能是電線有問題.
+# rb-04 B1 廣告
+[] 週末農場一日遊
+[] 時間：每星期六、日，早上八點出發，下午五點回到台北車站
+[] 內容：採水果、餵小羊、學做果醬
+[] 費用：大人 1,200 元，六歲到十二歲的孩子 800 元，六歲以下不用錢
+[] （包括車費和午餐，做好的果醬可以帶回家）
+[] 三天以前取消，可以退全部的錢
+= Tour nông trại một ngày cuối tuần. Thời gian: thứ Bảy, Chủ nhật hằng tuần, tám giờ sáng đi, năm giờ chiều về tới ga Đài Bắc. Nội dung: hái trái cây, cho cừu con ăn, học làm mứt. Chi phí: người lớn 1.200 đồng, trẻ từ sáu tới mười hai tuổi 800 đồng, dưới sáu tuổi miễn phí (gồm tiền xe và bữa trưa, mứt làm xong được đem về). Hủy trước ba ngày được hoàn toàn bộ tiền.
+? 一對夫妻帶一個十歲和一個四歲的孩子參加，一共要付多少錢？=Hai vợ chồng đem một bé mười tuổi và một bé bốn tuổi, tổng cộng trả bao nhiêu? @sl
+* 三千兩百元
+- 兩千四百元
+- 四千元
+- 三千六百元
+! 1.200 × 2 + 800 = 3.200. Bé bốn tuổi 不用錢.
+? 關於這個活動，下面哪一個是對的？=Về hoạt động này, câu nào đúng? @ct
+* 不必自己準備午餐
+- 果醬要另外花錢買
+- 星期五也可以參加
+- 前一天取消可以退錢
+! 費用包括車費和午餐. Hủy phải trước ba ngày.
+# rb-05 B1 文
+| 我從小就怕狗，因為七歲那年被鄰居的狗咬過。上個月，我的好朋友要出國兩個星期，問我能不能照顧她的狗「豆豆」。我本來想拒絕，可是她實在找不到別人，我只好答應。第一天我連門都不敢開，沒想到豆豆一直安安靜靜地坐在門口等我。慢慢地，我敢摸牠了，也開始帶牠去散步。朋友回來那天，我竟然有點捨不得。
+= Tôi sợ chó từ nhỏ, vì năm bảy tuổi bị chó nhà hàng xóm cắn. Tháng trước bạn thân tôi đi nước ngoài hai tuần, hỏi tôi chăm giùm con chó "Đậu Đậu" được không. Ban đầu tôi tính từ chối, nhưng bạn thật sự kiếm không ra ai khác nên tôi đành nhận lời. Ngày đầu tôi còn không dám mở cửa, không ngờ Đậu Đậu cứ ngồi yên trước cửa chờ tôi. Dần dần tôi dám sờ nó, rồi bắt đầu dắt nó đi dạo. Hôm bạn về, tôi lại thấy hơi tiếc.
+? 「我」為什麼答應照顧豆豆？=Vì sao "tôi" nhận chăm Đậu Đậu? @ld
+* 因為朋友找不到別人幫忙
+- 因為「我」一直想養狗
+- 因為豆豆很安靜
+- 因為朋友給「我」錢
+! 她實在找不到別人，我只好答應.
+? 最後「我」對豆豆的感覺怎麼樣？=Cuối cùng "tôi" thấy sao về Đậu Đậu? @td
+* 不想跟牠分開
+- 覺得牠很麻煩
+- 還是非常怕牠
+- 擔心牠會生病
+! 有點捨不得: hơi tiếc, không muốn xa nó.
+# rb-06 B1 文
+| 很多人以為喝咖啡只會讓人睡不著，其實沒那麼簡單。同樣一杯咖啡，有的人下午喝了，晚上就睡不好；有的人晚飯後喝，照樣睡得很香。這是因為每個人的身體不一樣。醫生建議，如果你不知道自己是哪一種人，最好下午兩點以後就別再喝了。
+= Nhiều người tưởng uống cà phê chỉ làm mất ngủ, thật ra không đơn giản vậy. Cùng một ly cà phê, có người uống buổi chiều là tối ngủ không ngon; có người uống sau bữa tối vẫn ngủ say như thường. Đó là vì cơ thể mỗi người khác nhau. Bác sĩ khuyên nếu bạn không biết mình thuộc loại nào thì sau hai giờ chiều tốt nhất đừng uống nữa.
+? 這段話主要想說明什麼？=Đoạn này chủ yếu muốn nói gì? @yc
+* 咖啡對每個人的影響不同
+- 喝咖啡對身體非常不好
+- 晚飯後喝咖啡比較好睡
+- 醫生都不喜歡喝咖啡
+! 每個人的身體不一樣 là ý chính.
+? 醫生的建議是給誰的？=Lời khuyên của bác sĩ dành cho ai? @ct
+* 不清楚自己喝了會不會失眠的人
+- 每天都喝很多咖啡的人
+- 晚上喝咖啡也睡得好的人
+- 從來沒喝過咖啡的人
+! 如果你不知道自己是哪一種人.
+# rb-07 B1 表
+[] 社區中心夏季課程
+[] 課程｜時間｜費用｜備註
+[] 水彩畫｜週一 19:00–21:00｜2,000 元｜材料費另計
+[] 瑜伽｜週三 18:30–19:30｜1,500 元｜請自備墊子
+[] 家常菜｜週六 10:00–12:00｜2,500 元｜含材料費
+[] 吉他入門｜週日 14:00–16:00｜1,800 元｜可借吉他
+[] 兩個人一起報名，每人打九折
+= Các lớp mùa hè của trung tâm khu phố. Vẽ màu nước: thứ Hai 19:00–21:00, 2.000 đồng, tiền vật liệu tính riêng. Yoga: thứ Tư 18:30–19:30, 1.500 đồng, tự đem thảm. Món ăn gia đình: thứ Bảy 10:00–12:00, 2.500 đồng, gồm tiền nguyên liệu. Guitar nhập môn: Chủ nhật 14:00–16:00, 1.800 đồng, có cho mượn đàn. Hai người đăng ký chung, mỗi người giảm 10%.
+? 方先生平日要加班到九點，又不想自己買東西帶去，他可以上哪些課？=Ông Phương ngày thường tăng ca tới chín giờ, lại không muốn tự mua đồ đem theo, ông học được lớp nào? @sl
+* 家常菜和吉他入門
+- 水彩畫和瑜伽
+- 瑜伽和家常菜
+- 只有吉他入門
+! Chỉ học được cuối tuần: thứ Bảy (含材料費) và Chủ nhật (可借吉他).
+? 兩個朋友一起報名瑜伽，一個人要付多少錢？=Hai người bạn cùng đăng ký yoga, mỗi người trả bao nhiêu? @sl
+* 1,350 元
+- 1,500 元
+- 2,700 元
+- 1,200 元
+! 打九折 là còn 90%: 1.500 × 0,9 = 1.350.
+# rb-08 B1 文
+| 昨天我跟太太去一家新開的餐廳吃飯。菜的味道還不錯，不過等了快一個小時才上菜。我們問服務生，他只說「快好了」，連一句對不起都沒說。結帳的時候又多算了我們一杯飲料。太太說，菜再好吃，她也不會再去了。
+= Hôm qua tôi với vợ đi ăn ở một nhà hàng mới mở. Món ăn cũng khá, nhưng chờ gần một tiếng mới có đồ ăn. Hỏi thì phục vụ chỉ nói "sắp xong rồi", một câu xin lỗi cũng không có. Lúc tính tiền còn tính dư một ly nước. Vợ tôi nói món có ngon mấy cũng không quay lại nữa.
+? 太太對這家餐廳的什麼不滿意？=Vợ không hài lòng điều gì ở nhà hàng? @td
+* 服務
+- 菜的味道
+- 店裡的環境
+- 餐廳的位置
+! Chờ lâu, không xin lỗi, tính dư tiền: đều là phục vụ. 菜的味道還不錯.
+? 根據這段話，下面哪一個是對的？=Theo đoạn này, câu nào đúng? @ct
+* 餐廳把錢算錯了
+- 他們沒吃到菜就走了
+- 服務生跟他們說了對不起
+- 他們點了太多飲料
+! 結帳的時候又多算了我們一杯飲料.
+# rb-09 B1 便條
+| 阿德：
+| 你的包裹我幫你收了，放在客廳的櫃子上。另外，你冰箱裡的牛奶昨天就過期了，我怕你喝了會肚子痛，已經丟掉了。明天早上水電師傅會來修廚房的水龍頭，可是我八點就要出門，能不能麻煩你在家等他？他說大概十點到。
+| 室友 小光
+= A Đức: Tôi nhận giùm bưu kiện của bạn rồi, để trên tủ phòng khách. Với lại sữa trong tủ lạnh của bạn hết hạn từ hôm qua, tôi sợ bạn uống đau bụng nên bỏ rồi. Sáng mai thợ điện nước tới sửa vòi nước nhà bếp mà tám giờ tôi phải đi, bạn ở nhà chờ thợ giùm được không? Chú ấy nói khoảng mười giờ tới. Bạn cùng nhà, Tiểu Quang
+? 小光請阿德做什麼事？=Tiểu Quang nhờ A Đức làm gì? @td
+* 明天在家等人來修東西
+- 去買一瓶新的牛奶
+- 去郵局拿他的包裹
+- 八點叫他起床
+! 能不能麻煩你在家等他？ Người đó là 水電師傅.
+? 小光為什麼把牛奶丟了？=Vì sao Tiểu Quang bỏ sữa đi? @ld
+* 牛奶已經不能喝了
+- 冰箱已經放不下了
+- 他自己不喜歡喝
+- 阿德叫他丟的
+! 過期了: quá hạn rồi.
+# rb-10 B1 文
+| 我們班有一個同學叫大偉，他上課很少說話，下課也總是一個人坐著。大家都以為他不喜歡我們。有一次校外教學，我的錢包掉進河裡，大偉二話不說就下水幫我撿。後來我才知道，他剛從國外搬回來，中文說得不太好，怕說錯了被笑，所以才不敢開口。
+= Lớp tôi có một bạn tên Đại Vĩ, trong giờ ít nói, ra chơi cũng luôn ngồi một mình. Ai cũng tưởng bạn không thích tụi tôi. Một lần đi học ngoại khóa, bóp tiền của tôi rớt xuống sông, Đại Vĩ không nói tiếng nào liền xuống nước lượm giùm. Sau này tôi mới biết bạn vừa từ nước ngoài dọn về, tiếng Trung chưa giỏi, sợ nói sai bị cười nên mới không dám mở miệng.
+? 大偉為什麼很少說話？=Vì sao Đại Vĩ ít nói? @ld
+* 他對自己的中文沒有信心
+- 他不喜歡班上的同學
+- 他覺得同學太吵了
+- 他的身體不舒服
+! 中文說得不太好，怕說錯了被笑.
+? 「二話不說」在這裡的意思是什麼？=Ở đây 二話不說 nghĩa là gì? @nt
+* 馬上就去做
+- 說了兩句話
+- 不想幫忙
+- 不會說話
+! 二話不說: không do dự, làm liền.
+# rb-11 B1 文
+| 「共享雨傘」最近在大城市越來越常見。只要用手機掃一下，就能從捷運站借一把傘，用完還到任何一站都可以。第一個小時不用錢，之後每小時五元。這個服務對常忘記帶傘的人很方便，不過也有人借了就不還，公司只好規定，超過三天沒還，要付兩百元。
+= "Dù dùng chung" gần đây càng lúc càng phổ biến ở thành phố lớn. Chỉ cần quét điện thoại là mượn được một cây dù ở ga tàu điện, dùng xong trả ở ga nào cũng được. Giờ đầu miễn phí, sau đó mỗi giờ năm đồng. Dịch vụ này tiện cho người hay quên đem dù, nhưng cũng có người mượn rồi không trả, nên công ty đành quy định quá ba ngày chưa trả thì phải trả hai trăm đồng.
+? 借了傘三個小時以後還，要付多少錢？=Mượn dù ba tiếng rồi trả thì tốn bao nhiêu? @sl
+* 十元
+- 十五元
+- 五元
+- 不用付錢
+! Giờ đầu miễn phí, còn hai giờ × 5 đồng = 10 đồng.
+? 公司為什麼規定要付兩百元？=Vì sao công ty đặt ra mức hai trăm đồng? @ld
+* 因為有人借了傘不還
+- 因為雨傘的價錢變貴了
+- 因為下雨天借的人太多
+- 因為有人把傘還錯地方
+! 有人借了就不還，公司只好規定….
+# rb-12 B1 文
+| 我爺爺今年八十歲，上個月才開始學用手機。一開始他常按錯，氣得說不學了。我教他用手機看孫女的照片，他馬上又有了興趣。現在他每天早上都會傳一張「早安」的圖片給全家人。雖然有時候一天傳好幾張，但是爸爸說，收到圖片就知道爺爺今天很好，比什麼都重要。
+= Ông nội tôi năm nay tám mươi tuổi, tháng trước mới bắt đầu học xài điện thoại. Lúc đầu ông hay bấm lộn, tức quá nói không học nữa. Tôi chỉ ông coi hình cháu gái trên điện thoại, ông liền thích lại. Bây giờ sáng nào ông cũng gửi một tấm hình "chào buổi sáng" cho cả nhà. Tuy có khi một ngày gửi mấy tấm, nhưng ba tôi nói nhận được hình là biết hôm nay ông khỏe, điều đó quan trọng hơn hết.
+? 爸爸收到圖片的時候，覺得怎麼樣？=Ba nhận được hình thì thấy sao? @td
+* 很放心
+- 很無聊
+- 很生氣
+- 很奇怪
+! 收到圖片就知道爺爺今天很好: yên tâm.
+? 爺爺後來為什麼願意學手機？=Vì sao sau đó ông chịu học điện thoại? @ld
+* 他發現可以看到孫女的照片
+- 他想買一支新的手機
+- 他想每天跟朋友聊天
+- 爸爸叫他一定要學
+! 我教他用手機看孫女的照片，他馬上又有了興趣.
+# rb-13 B1 說明
+[] 自助洗衣機使用方法
+[] 1. 把衣服放進去，關好門。
+[] 2. 選擇水的溫度：毛衣請選「冷水」。
+[] 3. 投入硬幣（一次 40 元，機器不找錢）。
+[] 4. 按「開始」。大約三十五分鐘以後完成。
+[] ※ 洗衣粉由機器自動加入，請不要自己放。
+[] ※ 洗完請馬上拿走。超過二十分鐘，店員會把衣服放到籃子裡。
+= Cách dùng máy giặt tự phục vụ. 1. Bỏ đồ vào, đóng kỹ cửa. 2. Chọn nhiệt độ nước: áo len xin chọn "nước lạnh". 3. Bỏ tiền xu (một lần 40 đồng, máy không thối tiền). 4. Bấm "Bắt đầu", khoảng ba mươi lăm phút là xong. Bột giặt máy tự thêm, xin đừng tự bỏ vào. Giặt xong xin lấy đồ liền, quá hai mươi phút nhân viên sẽ bỏ đồ vào giỏ.
+? 用這台洗衣機以前，應該先準備什麼？=Trước khi dùng máy này nên chuẩn bị gì? @sl
+* 剛好四十元的零錢
+- 自己的洗衣粉
+- 一個放衣服的籃子
+- 一桶熱水
+! 機器不找錢 nên phải có đúng 40 đồng tiền xu.
+? 如果衣服洗好了沒有人拿，會怎麼樣？=Nếu giặt xong mà không ai lấy thì sao? @ct
+* 店員會幫忙拿出來
+- 機器會再洗一次
+- 要再付四十元
+- 衣服會被丟掉
+! 店員會把衣服放到籃子裡.
+# rb-14 B1 文
+| 我以前總覺得早起是一件很痛苦的事。去年換了工作，公司很遠，我不得不五點半起床。第一個月我每天都想睡回去，後來卻發現，清晨的城市跟白天完全不一樣：路上沒有車，空氣很涼，賣早餐的阿姨還記得我愛喝什麼。現在就算放假，我也會自己醒過來。
+= Hồi trước tôi luôn thấy dậy sớm là chuyện khổ sở. Năm ngoái đổi việc, công ty rất xa, tôi buộc phải dậy lúc năm rưỡi. Tháng đầu ngày nào tôi cũng muốn ngủ lại, nhưng rồi phát hiện thành phố lúc sáng sớm hoàn toàn khác ban ngày: đường không có xe, không khí mát, dì bán đồ ăn sáng còn nhớ tôi thích uống gì. Bây giờ dù là ngày nghỉ tôi cũng tự thức dậy.
+? 「我」對早起的看法有什麼改變？=Cách nghĩ của "tôi" về việc dậy sớm thay đổi thế nào? @yc
+* 從不喜歡變成習慣
+- 從喜歡變成討厭
+- 一直都覺得很痛苦
+- 一直都很喜歡
+! 以前覺得痛苦, 現在就算放假也會自己醒過來.
+? 「我」去年為什麼開始早起？=Vì sao năm ngoái "tôi" bắt đầu dậy sớm? @ld
+* 新公司離家很遠
+- 想去公園運動
+- 想吃阿姨的早餐
+- 晚上睡不著覺
+! 公司很遠，我不得不五點半起床.
+# rb-15 B2 文
+| 現代人買東西越來越方便，手指點一下，隔天東西就送到家。然而，方便的背後也有代價。為了避免商品在運送途中受損，商家往往用了好幾層的包裝；一個小小的耳機，可能裝在一個大得離譜的紙箱裡。根據統計，網路購物產生的包裝垃圾，是到店裡購買的四倍以上。
+| 近來有些業者開始推出「循環包裝」，消費者收到商品後，把袋子投入便利商店的回收箱，業者清潔後再重複使用。雖然目前參加的店家還不多，消費者也嫌多一道手續麻煩，但至少踏出了第一步。
+= Người thời nay mua đồ càng lúc càng tiện, bấm một cái là hôm sau hàng tới nhà. Nhưng đằng sau sự tiện lợi cũng có cái giá. Để hàng khỏi hư khi vận chuyển, người bán thường gói mấy lớp; một cái tai nghe nhỏ xíu có thể nằm trong thùng giấy lớn quá mức. Theo thống kê, rác bao bì từ mua hàng qua mạng gấp hơn bốn lần so với mua tại tiệm. Gần đây có doanh nghiệp bắt đầu đưa ra "bao bì tuần hoàn": người mua nhận hàng xong bỏ túi vào thùng thu hồi ở cửa hàng tiện lợi, doanh nghiệp làm sạch rồi dùng lại. Tuy hiện giờ chưa nhiều tiệm tham gia, người mua cũng ngại thêm một bước phiền phức, nhưng ít ra đã đi được bước đầu tiên.
+? 第一段主要在說明什麼？=Đoạn một chủ yếu nói gì? @yc
+* 網路購物造成大量的垃圾
+- 網路購物的東西容易壞
+- 到店裡買東西比較便宜
+- 包裝漂亮的商品賣得比較好
+! 方便的背後也有代價: cái giá là rác bao bì gấp bốn lần.
+? 「循環包裝」目前遇到什麼問題？="Bao bì tuần hoàn" hiện gặp vấn đề gì? @ct
+* 有些消費者覺得不方便
+- 清潔袋子的費用太高
+- 便利商店不願意配合
+- 袋子容易讓商品受損
+! 消費者也嫌多一道手續麻煩.
+? 作者對「循環包裝」的態度怎麼樣？=Thái độ của tác giả với "bao bì tuần hoàn" ra sao? @td
+* 肯定它是好的開始
+- 認為它完全沒有用
+- 覺得它比紙箱更浪費
+- 擔心它會取代便利商店
+! 但至少踏出了第一步: dù còn hạn chế vẫn là khởi đầu tốt.
+# rb-16 B2 文
+| 許多父母擔心孩子整天玩手機，於是乾脆禁止。心理學家林文惠卻提醒，禁止往往只有短期的效果，孩子反而可能偷偷使用，甚至因此說謊。她建議父母先問自己：孩子放下手機以後，有什麼事情可以做？如果家裡沒有人陪他聊天，也沒有其他有趣的活動，手機自然成了最好的朋友。與其限制時間，不如陪孩子找到手機以外的樂趣。
+= Nhiều cha mẹ lo con chơi điện thoại suốt ngày nên cấm luôn. Nhưng nhà tâm lý học Lâm Văn Huệ nhắc rằng cấm thường chỉ có tác dụng ngắn hạn, ngược lại con có thể lén xài, thậm chí vì vậy mà nói dối. Bà khuyên cha mẹ tự hỏi trước: sau khi bỏ điện thoại xuống, con có chuyện gì để làm? Nếu ở nhà không ai trò chuyện với con, cũng không có hoạt động thú vị nào khác, điện thoại đương nhiên thành người bạn tốt nhất. Thay vì giới hạn thời gian, chi bằng cùng con tìm niềm vui ngoài điện thoại.
+? 林文惠認為禁止孩子玩手機可能會怎麼樣？=Theo bà Lâm Văn Huệ, cấm con chơi điện thoại có thể dẫn tới gì? @ct
+* 孩子會瞞著父母使用
+- 孩子會交到更多朋友
+- 孩子的成績會進步
+- 孩子很快就不想玩了
+! 孩子反而可能偷偷使用，甚至因此說謊. 瞞著 = 偷偷.
+? 林文惠最可能同意下面哪一種做法？=Bà Lâm Văn Huệ nhiều khả năng đồng ý cách nào nhất? @sl
+* 週末帶孩子一起去騎車
+- 規定孩子一天只能玩一小時
+- 等孩子長大以後再買手機
+- 檢查孩子手機裡的訊息
+! 不如陪孩子找到手機以外的樂趣.
+# rb-17 B2 新聞
+| 【本報訊】一項針對兩千名上班族的調查顯示，超過六成的受訪者曾在下班後收到工作訊息，其中近一半的人表示「不敢不回」。專家指出，長期處於「隨時待命」的狀態，容易造成失眠與焦慮。目前已有部分企業規定，除非是緊急狀況，晚上八點以後主管不得傳送訊息給員工。實施半年後，員工請病假的天數減少了兩成，工作效率也沒有下降。
+= (Tin bổn báo) Một khảo sát hai ngàn nhân viên văn phòng cho thấy hơn 60% người được hỏi từng nhận tin nhắn công việc sau giờ làm, trong đó gần một nửa nói "không dám không trả lời". Chuyên gia chỉ ra rằng ở lâu trong trạng thái "lúc nào cũng chực sẵn" dễ gây mất ngủ và lo âu. Hiện đã có một số doanh nghiệp quy định, trừ khi khẩn cấp, sau tám giờ tối quản lý không được nhắn tin cho nhân viên. Sau nửa năm áp dụng, số ngày nghỉ bệnh giảm 20%, hiệu suất làm việc cũng không giảm.
+? 根據調查，下面哪一個是對的？=Theo khảo sát, câu nào đúng? @ct
+* 大部分的人下班後收過工作訊息
+- 大部分的人收到訊息都不回
+- 只有一半的人用手機工作
+- 每家企業都有新的規定
+! 超過六成的受訪者 là hơn 60%, tức phần lớn.
+? 企業實施新規定以後，結果怎麼樣？=Sau khi áp dụng quy định mới, kết quả ra sao? @ct
+* 員工生病請假的情形變少了
+- 員工的工作時間變長了
+- 公司的工作效率變差了
+- 主管請假的天數變多了
+! 請病假的天數減少了兩成.
+? 「隨時待命」的意思最接近下面哪一個？=「隨時待命」 gần nghĩa với câu nào nhất? @nt
+* 任何時候都要準備工作
+- 可以自由決定上班時間
+- 一直等著公司發薪水
+- 每天都要準時上班
+! 隨時 = bất cứ lúc nào; 待命 = chờ lệnh.
+# rb-18 B2 文
+| 父親過世以後，我在他的抽屜裡找到一本舊筆記本。我以為裡面會是什麼重要的事，翻開一看，全是一些瑣碎的紀錄：「三月五日，女兒說學校的便當太鹹。」「九月十二日，女兒考試沒考好，買了紅豆湯。」「一月二十日，女兒電話裡聲音沙啞，記得寄枇杷膏。」
+| 父親平常話不多，我們通電話總是講不到三分鐘。我曾經埋怨他不關心我，那天下午，我坐在地板上，一頁一頁地看到天黑。
+= Sau khi ba mất, tôi tìm thấy một cuốn sổ cũ trong hộc tủ của ông. Tôi tưởng trong đó ghi chuyện gì quan trọng, mở ra thì toàn ghi chép lặt vặt: "Ngày 5 tháng 3, con gái nói cơm hộp ở trường mặn quá." "Ngày 12 tháng 9, con gái thi không tốt, mua chè đậu đỏ." "Ngày 20 tháng 1, giọng con gái trong điện thoại bị khàn, nhớ gửi cao tỳ bà." Ba bình thường ít nói, tụi tôi nói điện thoại chưa bao giờ quá ba phút. Tôi từng trách ba không quan tâm mình. Chiều hôm đó, tôi ngồi dưới sàn, coi từng trang cho tới khi trời tối.
+? 筆記本裡寫的是什麼？=Trong cuốn sổ viết gì? @ct
+* 女兒生活中的小事
+- 父親工作上的安排
+- 父親寫給女兒的信
+- 家裡每個月花的錢
+! 瑣碎的紀錄, chuyện nào cũng là 女兒….
+? 看完筆記本以後，「我」最可能明白了什麼？=Coi xong cuốn sổ, "tôi" có lẽ đã hiểu ra điều gì? @sl
+* 父親其實一直很在乎她
+- 父親的身體早就不好了
+- 父親不喜歡打電話給她
+- 父親希望她回家工作
+! Ba ít nói nhưng nhớ từng chuyện nhỏ của con; trước đây cô 埋怨他不關心我.
+? 「瑣碎」在文章裡的意思是什麼？=「瑣碎」 trong bài nghĩa là gì? @nt
+* 細小而零散
+- 讓人難過
+- 非常神祕
+- 寫得很亂
+! 瑣碎: lặt vặt, vụn vặt.
+# rb-19 B2 文
+| 為什麼超市總是把牛奶和雞蛋放在最裡面？答案跟我們的錢包有關。這些是幾乎每個家庭都需要的東西，放在最深處，客人就必須穿過整間店才拿得到，一路上自然會看到許多原本沒打算買的商品。同樣的道理，收銀台旁邊擺的多半是糖果、電池這類小東西，因為排隊的時候，人最容易順手多拿一樣。專家建議，想省錢的人出門前最好寫下購物清單，而且千萬別餓著肚子去買菜。
+= Vì sao siêu thị luôn để sữa với trứng ở tuốt trong cùng? Câu trả lời liên quan tới cái bóp của chúng ta. Đây là thứ hầu như nhà nào cũng cần, để chỗ sâu nhất thì khách buộc phải đi xuyên cả tiệm mới lấy được, dọc đường đương nhiên thấy nhiều món vốn không tính mua. Cùng lý do đó, cạnh quầy tính tiền phần lớn bày đồ nhỏ như kẹo, pin, vì lúc xếp hàng người ta dễ tiện tay lấy thêm một món nhất. Chuyên gia khuyên ai muốn tiết kiệm thì trước khi đi nên viết danh sách mua hàng, và tuyệt đối đừng đi chợ lúc bụng đói.
+? 超市把牛奶放在最裡面的目的是什麼？=Siêu thị để sữa ở trong cùng nhằm mục đích gì? @td
+* 讓客人多看到其他商品
+- 讓牛奶保持新鮮
+- 讓客人排隊的時間變短
+- 讓店員整理起來更輕鬆
+! 一路上自然會看到許多原本沒打算買的商品.
+? 為什麼收銀台旁邊常放小東西？=Vì sao cạnh quầy tính tiền hay để đồ nhỏ? @ld
+* 客人等待時容易多買
+- 小東西比較容易被偷
+- 收銀台旁邊的空間不夠
+- 小孩子喜歡在那裡玩
+! 排隊的時候，人最容易順手多拿一樣.
+? 根據文章可以推論，餓著肚子去買菜會怎麼樣？=Có thể suy ra đi chợ lúc đói sẽ thế nào? @sl
+* 買得比需要的多
+- 忘記帶購物清單
+- 買到不新鮮的食物
+- 沒有力氣拿東西
+! Lời khuyên dành cho 想省錢的人, nên đói bụng thì dễ mua dư.
+# rb-20 B2 文
+| 台灣的鐵路便當已有七十多年的歷史。早期火車速度慢，從台北到高雄要坐上大半天，乘客一定得在車上吃飯，於是便當就成了旅途中的重要角色。當年的便當用圓形的鐵盒裝，吃完由服務員收回，洗乾淨再用。後來因為回收不易，才改成現在的紙盒和木盒。
+| 如今高鐵一個多小時就能到達南部，照理說，便當的需求應該會下降，銷售量卻不減反增。許多人甚至沒有要搭車，也特地到車站排隊。對他們來說，打開盒子聞到的，不只是排骨的香味，更是小時候跟家人出遠門的記憶。
+= Cơm hộp đường sắt của Đài Loan có hơn bảy mươi năm lịch sử. Hồi đầu xe lửa chạy chậm, từ Đài Bắc tới Cao Hùng phải ngồi hơn nửa ngày, hành khách nhất định phải ăn trên xe, nên cơm hộp thành vai quan trọng của chuyến đi. Cơm hộp hồi đó đựng trong hộp thiếc tròn, ăn xong nhân viên thu lại, rửa sạch dùng tiếp. Sau vì khó thu hồi mới đổi thành hộp giấy, hộp gỗ như bây giờ. Nay tàu cao tốc chỉ hơn một tiếng là tới miền Nam, đáng lẽ nhu cầu cơm hộp phải giảm, vậy mà lượng bán không giảm lại tăng. Nhiều người thậm chí không đi xe cũng cố ý ra ga xếp hàng. Với họ, thứ ngửi thấy khi mở hộp không chỉ là mùi sườn thơm, mà còn là ký ức đi xa cùng gia đình hồi nhỏ.
+? 早期的鐵路便當為什麼重要？=Vì sao cơm hộp đường sắt hồi xưa quan trọng? @ld
+* 坐車的時間很長
+- 車站附近沒有餐廳
+- 價錢比別的便當便宜
+- 鐵盒可以帶回家用
+! 從台北到高雄要坐上大半天，一定得在車上吃飯.
+? 便當盒為什麼從鐵盒改成紙盒？=Vì sao đổi hộp thiếc thành hộp giấy? @ld
+* 鐵盒不容易收回來
+- 鐵盒拿起來太重
+- 紙盒裝得比較多
+- 乘客覺得鐵盒不乾淨
+! 因為回收不易.
+? 根據第二段，許多人為什麼特地去買鐵路便當？=Theo đoạn hai, vì sao nhiều người cố ý đi mua? @sl
+* 懷念從前的時光
+- 喜歡坐高鐵旅行
+- 覺得排隊很有趣
+- 便當的種類變多了
+! 更是小時候跟家人出遠門的記憶: vì hoài niệm.
+# rb-21 B2 信
+| 編輯您好：
+| 我是貴刊多年的讀者。上一期〈老房子的新生命〉一文，介紹了幾間由老屋改建的咖啡館，照片很美，我卻越看越不安。文章只提到觀光客增加、店面生意興隆，卻沒有提到原來的住戶因為房租上漲而被迫離開。我就在那條街上長大，現在連買一把青菜都得走到兩公里外。
+| 我不是反對改變，只是希望媒體在報導的時候，也能聽聽留不下來的人怎麼說。
+| 讀者 周明德 敬上
+= Chào ban biên tập: Tôi là độc giả lâu năm của quý báo. Bài "Sức sống mới của những căn nhà cũ" kỳ trước giới thiệu vài quán cà phê sửa từ nhà cũ, hình rất đẹp, nhưng tôi càng coi càng bất an. Bài chỉ nói khách du lịch tăng, tiệm buôn bán phát đạt, mà không nhắc tới cư dân cũ buộc phải dọn đi vì tiền nhà tăng. Tôi lớn lên ngay trên con đường đó, giờ muốn mua bó rau cũng phải đi bộ hai cây số. Tôi không phản đối thay đổi, chỉ mong khi đưa tin truyền thông cũng nghe thử những người không ở lại được nói gì. Độc giả Châu Minh Đức kính thư
+? 周先生寫這封信的主要目的是什麼？=Mục đích chính của ông Châu khi viết thư là gì? @td
+* 指出文章沒有報導的一面
+- 感謝雜誌介紹他的咖啡館
+- 建議雜誌多登一些照片
+- 請雜誌幫他找便宜的房子
+! 文章只提到…，卻沒有提到…: bài thiếu một mặt.
+? 根據這封信，老街現在有什麼改變？=Theo thư, con đường cũ giờ thay đổi thế nào? @sl
+* 買日常用品變得不方便
+- 觀光客越來越少
+- 房租比以前便宜
+- 咖啡館一家一家關門
+! 現在連買一把青菜都得走到兩公里外.
+? 周先生對「改變」的態度是什麼？=Thái độ của ông Châu với "thay đổi" là gì? @td
+* 可以接受，但要照顧到每個人
+- 完全反對，希望恢復原來的樣子
+- 非常支持，希望觀光客更多
+- 不在乎，因為他已經搬走了
+! 我不是反對改變，只是希望…也能聽聽留不下來的人怎麼說.
+# rb-22 B2 文
+| 「我沒有時間」大概是現代人最常說的一句話。但時間管理專家發現，如果請人把一整週做的事情每半小時記一次，多數人都會嚇一跳：原來每天花在滑手機的時間，加起來竟然超過兩個小時。
+| 因此，問題常常不是時間不夠，而是時間被切得太碎。專家建議採用「番茄鐘」：專心工作二十五分鐘，再休息五分鐘，中間不看任何訊息。這個方法看起來簡單，真正困難的，是忍住那五秒鐘想拿起手機的衝動。
+= "Tôi không có thời gian" chắc là câu người thời nay nói nhiều nhất. Nhưng chuyên gia quản lý thời gian phát hiện, nếu nhờ người ta ghi lại việc làm cả tuần cứ nửa tiếng một lần, đa số sẽ giật mình: thì ra thời gian lướt điện thoại mỗi ngày cộng lại hơn hai tiếng. Vậy nên vấn đề thường không phải thiếu thời gian mà là thời gian bị cắt quá vụn. Chuyên gia khuyên dùng "đồng hồ cà chua": tập trung làm hai mươi lăm phút rồi nghỉ năm phút, ở giữa không coi bất cứ tin nhắn nào. Cách này coi đơn giản, cái thật sự khó là nhịn được cơn thèm cầm điện thoại trong năm giây đó.
+? 多數人記錄了一週的事情以後，為什麼嚇一跳？=Ghi lại một tuần xong, vì sao đa số giật mình? @ld
+* 沒想到用手機的時間那麼長
+- 發現自己睡得太少
+- 沒想到工作那麼多
+- 發現記錄非常花時間
+! 原來每天花在滑手機的時間…竟然超過兩個小時.
+? 作者認為「番茄鐘」最難的地方是什麼？=Theo tác giả, chỗ khó nhất của "đồng hồ cà chua" là gì? @ct
+* 控制自己不去看手機
+- 找到安靜的工作地方
+- 每次只能休息五分鐘
+- 記住每個步驟的時間
+! 真正困難的，是忍住…想拿起手機的衝動.
+? 這篇文章最適合的題目是什麼？=Tựa nào hợp với bài nhất? @yc
+* 時間都到哪裡去了
+- 手機的發明與歷史
+- 番茄的健康吃法
+- 為什麼上班族常失眠
+! Bài bắt đầu từ câu "không có thời gian" rồi chỉ ra thời gian mất vào đâu.
+# rb-23 B2 文
+| 研究人員請兩組學生準備考試。第一組把課文從頭到尾讀四遍；第二組只讀一遍，然後闔上書，試著寫出記得的內容，重複三次。考前，第一組很有信心，認為自己一定考得比較好；第二組則普遍覺得沒把握。
+| 一個星期以後的考試結果正好相反，第二組記得的內容比第一組多出一半。研究人員解釋，反覆閱讀會讓人對文字感到熟悉，誤以為已經學會了；而努力回想的過程雖然吃力，卻能真正加強記憶。
+= Các nhà nghiên cứu nhờ hai nhóm sinh viên chuẩn bị thi. Nhóm một đọc bài từ đầu tới cuối bốn lần; nhóm hai chỉ đọc một lần rồi gấp sách, thử viết ra nội dung còn nhớ, lặp lại ba lần. Trước khi thi, nhóm một rất tự tin, nghĩ mình chắc chắn làm tốt hơn; nhóm hai thì phần lớn thấy không chắc. Kết quả thi một tuần sau lại ngược hẳn, nhóm hai nhớ nhiều hơn nhóm một tới một nửa. Nhà nghiên cứu giải thích, đọc đi đọc lại làm người ta thấy chữ quen mắt nên tưởng lầm là đã thuộc; còn quá trình cố nhớ lại tuy vất vả nhưng thật sự làm trí nhớ chắc hơn.
+? 第二組學生怎麼準備考試？=Nhóm hai chuẩn bị thi thế nào? @ct
+* 讀完以後靠記憶寫下來
+- 把課文讀了四遍
+- 跟第一組一起討論
+- 一邊看書一邊抄寫
+! 闔上書，試著寫出記得的內容. Không phải vừa coi vừa chép.
+? 考試以前，兩組學生的想法怎麼樣？=Trước khi thi, hai nhóm nghĩ sao? @ct
+* 第一組比較有信心
+- 第二組比較有信心
+- 兩組都覺得沒問題
+- 兩組都覺得很擔心
+! 第一組很有信心；第二組則普遍覺得沒把握.
+? 根據這個研究，學習新詞的時候應該怎麼做？=Theo nghiên cứu này, học từ mới nên làm sao? @sl
+* 蓋住解釋，自己想想意思
+- 把同一頁多看幾次
+- 考試前一天才開始背
+- 選自己已經熟悉的詞
+! 努力回想 mới thật sự 加強記憶.
+? 「沒把握」的意思是什麼？=「沒把握」 nghĩa là gì? @nt
+* 不確定能不能做好
+- 不想參加考試
+- 沒有時間準備
+- 不知道考試的時間
+! 沒把握: không chắc chắn.
+# rb-24 B2 新聞
+| 為了吸引年輕人回鄉，東部某鄉公所推出「一元租屋」計畫：將十二間閒置的公家宿舍整修後，以每月一元的租金提供給四十歲以下、願意在當地工作或創業的人，為期兩年。消息一公布，短短三天就收到兩百多份申請。
+| 不過，也有居民提出質疑：兩年之後，補助結束，這些年輕人還會留下來嗎？對此，鄉長坦承沒有把握，但他說：「只要有兩三個人留下來，這裡的小學就不必關門了。」
+= Để thu hút người trẻ về quê, một ủy ban xã miền Đông đưa ra chương trình "thuê nhà một đồng": sửa lại mười hai căn ký túc xá công bỏ trống rồi cho người dưới bốn mươi tuổi, chịu làm việc hoặc khởi nghiệp tại chỗ thuê với giá mỗi tháng một đồng, thời hạn hai năm. Tin vừa đưa ra, chỉ ba ngày đã nhận hơn hai trăm đơn. Tuy nhiên cũng có cư dân thắc mắc: hai năm sau hết trợ cấp, mấy người trẻ này còn ở lại không? Trước câu hỏi này, xã trưởng thừa nhận không dám chắc, nhưng ông nói: "Chỉ cần có hai ba người ở lại thì trường tiểu học ở đây khỏi phải đóng cửa."
+? 誰可以申請這個計畫？=Ai được nộp đơn? @ct
+* 三十五歲、想在當地開店的人
+- 五十歲、在當地長大的人
+- 二十歲、想去都市工作的人
+- 三十歲、只想週末來住的人
+! Dưới bốn mươi tuổi và 願意在當地工作或創業.
+? 有些居民擔心什麼？=Một số cư dân lo điều gì? @ct
+* 年輕人兩年後就離開
+- 房子整修得不夠好
+- 申請的人數太少
+- 租金以後會越來越貴
+! 兩年之後…這些年輕人還會留下來嗎？
+? 從鄉長的話可以知道什麼？=Từ lời xã trưởng có thể biết gì? @sl
+* 當地的學生人數很少
+- 他對計畫非常有信心
+- 他希望年輕人當老師
+- 小學已經關門了
+! Vài người ở lại là trường khỏi đóng cửa, nghĩa là học sinh đang quá ít.
+# rb-25 B2 文
+| 我學做陶的第一年，老師從來不稱讚我。每次我把作品拿給他看，他只是轉一轉，說：「還可以再薄一點。」有一天，我終於做出一個連自己都捨不得放下的碗，心想這次他總該滿意了吧。老師看了很久，然後問我：「你打算用它裝什麼？」
+| 我愣住了。我只想著做一個漂亮的碗，卻從沒想過它是要拿來用的。從那天起，我做每一件東西之前，都會先問自己這個問題。
+= Năm đầu tôi học làm gốm, thầy chưa bao giờ khen tôi. Lần nào tôi đưa tác phẩm cho thầy coi, thầy chỉ xoay xoay rồi nói: "Còn mỏng thêm được chút nữa." Một hôm, tôi rốt cuộc làm ra một cái chén mà chính mình cũng không nỡ buông tay, nghĩ bụng lần này chắc thầy phải vừa ý. Thầy nhìn rất lâu rồi hỏi: "Con tính dùng nó đựng gì?" Tôi sững người. Tôi chỉ nghĩ làm một cái chén đẹp mà chưa từng nghĩ nó làm ra là để dùng. Từ hôm đó, trước khi làm món gì tôi cũng tự hỏi mình câu này trước.
+? 老師的問題讓「我」明白了什麼？=Câu hỏi của thầy làm "tôi" hiểu ra điều gì? @sl
+* 做東西要先想到它的用處
+- 碗越薄越受人喜歡
+- 做陶需要很長的時間
+- 老師其實很喜歡那個碗
+! 我只想著做一個漂亮的碗，卻從沒想過它是要拿來用的.
+? 做好那個碗的時候，「我」本來以為老師會怎麼樣？=Lúc làm xong cái chén, "tôi" tưởng thầy sẽ thế nào? @td
+* 稱讚他做得好
+- 叫他重新再做
+- 把碗買下來
+- 教他做別的東西
+! 心想這次他總該滿意了吧.
+# rb-26 B2 說明
+[] 電動機車電池交換站　使用須知
+[] 1. 打開車廂，取出電量低於 20% 的電池，插入閃綠燈的空格。
+[] 2. 機器確認後會自動推出兩顆充滿電的電池，請在 30 秒內取出，超過時間會自動鎖上。
+[] 3. 若電池溫度過高，機器會亮紅燈，請等候約十分鐘再試。
+[] 4. 月租方案每月可騎 300 公里，超過部分每公里加收 3 元。
+[] ※ 下雨時可正常使用，但請先擦乾電池接頭。
+= Trạm đổi pin xe máy điện, điều cần biết. 1. Mở cốp, lấy pin còn dưới 20% ra, cắm vào ô trống chớp đèn xanh. 2. Máy xác nhận xong sẽ tự đẩy ra hai cục pin đầy, xin lấy ra trong 30 giây, quá giờ máy tự khóa. 3. Nếu pin quá nóng, máy sáng đèn đỏ, xin chờ khoảng mười phút rồi thử lại. 4. Gói tháng được chạy 300 km, phần vượt tính thêm 3 đồng mỗi km. Trời mưa vẫn dùng bình thường nhưng xin lau khô đầu nối pin trước.
+? 機器亮紅燈表示什麼？=Máy sáng đèn đỏ nghĩa là gì? @ct
+* 電池太熱了
+- 電池已經充滿了
+- 插錯了空格
+- 下雨不能使用
+! 若電池溫度過高，機器會亮紅燈.
+? 月租方案的客人這個月騎了 350 公里，要多付多少錢？=Khách gói tháng chạy 350 km thì trả thêm bao nhiêu? @sl
+* 150 元
+- 50 元
+- 300 元
+- 1,050 元
+! Vượt 50 km × 3 đồng = 150 đồng.
+? 換電池的時候，下面哪一個是對的？=Khi đổi pin, câu nào đúng? @ct
+* 新電池推出來以後要趕快拿
+- 要等舊電池完全沒電才能換
+- 每次只能換一顆電池
+- 下雨天機器會停止服務
+! 請在 30 秒內取出，超過時間會自動鎖上.
