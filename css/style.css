@@ -825,3 +825,14 @@ kbd.key.dup { border-color: var(--warn); background: var(--warn-soft); }
 @keyframes fx-out { to { transform: translateY(100%); } }
 @keyframes fx-in { from { transform: translateY(-100%); } }
 @media (prefers-reduced-motion: reduce) { .fx-d i.in, .fx-d i.out { animation: none; } .fx-d i.out { display: none; } }
+
+/* v5.18.1 · điện thoại hẹp (360px): thanh trên một dòng, bảy tab không chạm nhau, nút chữ dài được xuống dòng */
+@media (max-width: 400px) {
+  .topbar { padding-inline: 12px; gap: 8px; }
+  .brand { font-size: 15px; white-space: nowrap; }
+  .top-actions { gap: 4px; }
+  .top-actions .chip { min-width: 32px; padding: 4px; white-space: nowrap; }
+  #btn-pinyin { padding-inline: 8px; }
+  .tabbar a { font-size: 11px; letter-spacing: -.02em; white-space: nowrap; }
+  .btns .btn { white-space: normal; min-width: 0; }
+}

@@ -257,6 +257,21 @@ words = json.loads((D / 'tbcl.json').read_text(encoding='utf-8'))['words']
 _tv = json.loads((D / 'tbcl_vi.json').read_text(encoding='utf-8'))
 vi, CV = _tv['meanings'], set(_tv.get('cvdict', []))
 W7 = {}
+
+
+def bien(py):
+    """Âm đọc thật trong từ: "yīdìng  (變) yídìng" → "yídìng"."""
+    return py.split('(變)')[-1].strip()
+
+
+def py_of(x, hz, py):
+    """Pinyin của đúng dạng x khi mục từ gộp nhiều dạng: 牆壁／牆 = qiángbì / qiáng."""
+    forms, pys = [re.sub(r'[\d*]', '', f) for f in re.split('[/／]', hz)], py.split(' / ')
+    x2 = {x, x.replace('臺', '台')}
+    i = next((k for k, f in enumerate(forms) if f in x2), 0) if len(forms) == len(pys) else 0
+    return bien(pys[i])
+
+
 for seq, hz, py, lv, star in words:
     # 'A／B' + 'a / b' là hai cách viết; '筆1' = từ đồng âm thứ 1
     hs, ps = hz.split('／'), py.split(' / ')
@@ -388,7 +403,7 @@ for (a, b), kind in sorted(auto.items()):
     fan.append({'k': kind, 'a': a, 'b': b, 'lv': min(max(W7[a]['lv'], W7[b]['lv']), 7), 'auto': 1})
 nauto = len(auto)
 fw = sorted({x for f in fan for x in (f['a'], f['b'])})
-fwords = {h: {'py': W7[h]['py'], 'vi': W7[h]['vi'], 'lv': W7[h]['lv']} for h in fw}
+fwords = {h: {'py': bien(W7[h]['py']), 'vi': W7[h]['vi'], 'lv': W7[h]['lv']} for h in fw}
 # --- 量 ---
 valid = {}
 for m, *_rest in LIANG:
@@ -407,11 +422,11 @@ for n, ms in valid.items():
     if n not in main: continue
     if n not in W:
         miss.append(n); continue
-    nouns.append({'hz': n, 'py': W[n]['py'], 'vi': W[n]['vi'], 'lv': min(W[n]['lv'], 4), 'a': main[n], 'ok': ms})
+    nouns.append({'hz': n, 'py': bien(W[n]['py']), 'vi': W[n]['vi'], 'lv': min(W[n]['lv'], 4), 'a': main[n], 'ok': ms})
 for m, _py, _v, cl, ns in LIANG_C:
     for n in ns.split():
         w = W7.get(n) or dict(zip(('py', 'vi', 'lv'), EXTRA_C[n]))
-        nouns.append({'hz': n, 'k': n + '|' + m, 'py': w['py'], 'vi': w['vi'] or EXTRA_C.get(n, ('', '', 0))[1], 'lv': max(min(w['lv'], 7), cl), 'a': [m], 'ok': valid[n]})
+        nouns.append({'hz': n, 'k': n + '|' + m, 'py': bien(w['py']), 'vi': w['vi'] or EXTRA_C.get(n, ('', '', 0))[1], 'lv': max(min(w['lv'], 7), cl), 'a': [m], 'ok': valid[n]})
 cls = [{'m': m, 'py': py, 'vi': v} for m, py, v, _ in LIANG]
 cls_lv = {}
 for x in nouns:
@@ -589,8 +604,7 @@ for seq, hz, py, *_ in json.loads((D / 'tbcl.json').read_text(encoding='utf-8'))
         x = re.sub(r'[\d*]', '', x)
         x = x.replace('台', '臺') if x.replace('台', '臺') in fw else x
         if x in fw and x not in fgl and tvi.get(str(seq)):
-            alt = re.search(r'\(變\) (.+)', py)
-            fgl[x] = [alt[1] if alt else py.split(' / ')[0], '; '.join(tvi[str(seq)].split('; ')[:2])]
+            fgl[x] = [py_of(x, hz, py), '; '.join(tvi[str(seq)].split('; ')[:2])]
 assert not fw - set(fgl), f'thiếu nghĩa: {sorted(fw - set(fgl))}'
 fgl = {w: fgl[w] for w in sorted(fw)}
 
