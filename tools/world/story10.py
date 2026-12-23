@@ -1,5 +1,5 @@
 """Mười truyện dài mới, mỗi truyện 5 chương (người dùng yêu cầu 2026-12-23). Được story.py nạp sau story9.py; vai() ở story8.py, them() ở story9.py.
-Lời thoại: story10a.txt (chương 1, band A), story10b.txt (chương 1, band B), story10c.txt (chương 1, band C); cách viết ở đầu story7.py. Tiền tố nút ba chữ: hai chữ của truyện + a..e theo chương."""
+Lời thoại: story10a.txt (chương 1, band A), story10b.txt (chương 1, band B), story10c.txt (chương 1, band C); story10d.txt, story10e.txt, story10f.txt (chương 2, band A, B, C); cách viết ở đầu story7.py. Tiền tố nút ba chữ: hai chữ của truyện + a..e theo chương."""
 dung('story10a.txt'); dung('story10b.txt'); dung('story10c.txt')
 P('chelao', '車行老闆', 'chē háng lǎo bǎn', 'chú chủ tiệm xe đạp', '車', 'g', 'm', [.82, .96], 'Xuề xòa, yêu đồ cũ: 老車好, 東西都是真的.')
 P('shandian', '閃電哥', 'Shǎn diàn gē', 'anh Tia Chớp', '閃', 'y', 'm', [1.12, 1.28], 'Nói nhanh như đạp xe, câu nào cũng có con số.')
@@ -53,3 +53,20 @@ vai('yta', 'm', 'C', '急診護理師 · 柏宇', 'Y tá phòng cấp cứu', 'M
 vai('kiem', 'f', 'C', '客棧掌櫃 · 沈青', 'Chủ khách điếm giang hồ', 'Bỏ binh khí xuống mới có cơm ăn. Đêm nay ba kiếm khách tới vì cùng một thanh kiếm.', 'kiem1')
 vai('sao', 'f', 'C', '太空站工程師 · 語晨', 'Kỹ sư trạm vũ trụ', 'Đồng hồ trên trạm nhanh mười một phút, và có ai đó đang đếm số trong bóng tối.', 'sao1')
 W['facts'] += [['yta1', 'xuejie', 'Năm nào Tết cũng nhận một thùng quýt.'], ['yta2', 'dashu', 'Sợ cái ghế chờ hơn sợ đau.'], ['kia1', 'daoke', 'Từng được mời một bình rượu ngoài tuyết mà không biết ai mời.'], ['kia4', 'heiyi', 'Người duy nhất tới tay không.'], ['saa2', 'zhanzhang', 'Tháng sau con gái cưới.'], ['saa3', 'zhiwu', 'Bốn trăm ngày trồng khoai lang ngoài Trái Đất.'], ['saa4', 'dimian', 'Đêm mưa vẫn mở cửa sổ cho trạm nghe.']]
+
+# ---- Chương 2
+dung('story10d.txt'); dung('story10e.txt'); dung('story10f.txt')
+P('youju', '郵局先生', 'yóu jú xiān shēng', 'anh nhân viên bưu điện', '郵', 'g', 'm', [.94, .94], 'Chậm rãi, lịch sự, quý một con dấu đúng ngày.')
+P('huadian', '花店阿姨', 'huā diàn ā yí', 'bà chủ tiệm hoa', '花', 'r', 'f', [.86, .88], 'Nhớ hoa trước, nhớ người sau, hay thở dài rồi cười.')
+P('louxia', '樓下鄰居', 'lóu xià lín jū', 'anh hàng xóm tầng dưới, y tá ca đêm', '樓', 'b', 'm', [.92, .9], 'Mệt mỏi mà tử tế, bực cũng nói 麻煩你.')
+P('siji', '公車司機', 'gōng chē sī jī', 'bác tài tuyến 307', '司', 'o', 'm', [.76, .98], 'Bộc trực, giấu lòng tốt sau câu 沒有啦.')
+P('zhuguan', '主管', 'zhǔ guǎn', 'sếp quản lý nhà máy', '主', 'v', 'm', [.84, 1.04], 'Oang oang, dễ cảm động, sợ nghe 沒關係.')
+P('guanjun', '冠軍隊長', 'guàn jūn duì zhǎng', 'đội trưởng đội vô địch', '冠', 'v', 'm', [.98, .96], 'Điềm tĩnh, tôn trọng đối thủ, hỏi thẳng.')
+P('mianbei', '秀英奶奶', 'Xiù yīng nǎi nai', 'bà Tú Anh, bà cụ ôm chăn', '英', 'o', 'f', [.82, .9], 'Càu nhàu, đanh đá, cho cam thay lời khen.')
+P('jingji', '經紀人', 'jīng jì rén', 'người quản lý nghệ sĩ', '經', 'b', 'm', [.96, 1.02], 'Trơn tru, thực tế, có một nỗi buồn cũ.')
+P('duanfa', '短髮小姐', 'duǎn fǎ xiǎo jiě', 'cô tóc ngắn', '短', 'g', 'f', [1.0, .92], 'Ngập ngừng, tự giễu mình, nói thật từng chút một.')
+P('wuming', '紅繩子先生', 'hóng shéng zi xiān shēng', 'anh Dây Đỏ, người vô danh', '繩', 'r', 'm', [.94, .7], 'Từng chữ một, câu cụt, lặp 沒事 khi sợ.')
+P('shegong', '社工', 'shè gōng', 'cô nhân viên xã hội', '社', 'y', 'f', [1.04, 1.14], 'Nhanh, thẳng, nói rõ điều gì không bảo đảm được.')
+P('mengzhu', '盟主', 'méng zhǔ', 'minh chủ võ lâm', '盟', 'g', 'm', [.66, .78], 'Ấm như cha, tự xưng 老夫, lời nào cũng có dao.')
+for x in 'vong cun lopdem bong dao nhac that yta kiem sao'.split(): them(x, x + '2')
+W['facts'] += [['vob4', 'huadian', 'Mỗi năm giữ một cành mai cho người đưa thư im lặng.'], ['cub1', 'louxia', 'Làm y tá ca đêm, từng có một con chó.'], ['cub5', 'siji', 'Từng lái chậm lại để Bánh Bao khỏi thất vọng.'], ['ldb4', 'zhuguan', 'Sợ nhất nghe công nhân nói "không sao".'], ['bob4', 'huowang', 'Trận đầu tiên từng thua ba mươi không.'], ['dab2', 'laoge', 'Ba mươi tám năm trước ngủ quên đúng đêm có thuyền lạc.'], ['nhb2', 'lingjie', 'Từng nổi tiếng ba tháng, rồi tám năm không nghe nhạc mình.'], ['nhb4', 'mianbei', 'Tên thật là Tú Anh, tới giặt tấm chăn của chồng.'], ['thb4', 'duanfa', 'Mơ phục chế thuyền gỗ như bố.'], ['thb5', 'xingqisan', 'Mười một năm trước cãi nhau với vợ, để quên ô trên tàu.'], ['ytb3', 'nina', 'Làm phiên dịch tình nguyện cho bệnh viện lúc nửa đêm.'], ['ytb5', 'shegong', 'Chín năm làm nghề, biết là giúp không bao giờ hết.'], ['kib3', 'heiyi', 'Tên thật là Tiểu Mãn, đổi tên để báo thù.'], ['kib5', 'laozhang2', 'Từng là đồ đệ của minh chủ.'], ['sab2', 'zhanzhang', 'Biết bí mật trong cuộc ghi âm cuối của trạm Thự Quang.'], ['sab3', 'zhiwu', 'Đặt tên cho từng cây trong vườn.']]

@@ -95,6 +95,17 @@ def py(z):
         if c == '中' and z[i + 1:i + 3] == '「獎': p[i] = 'zhòng'
         if c == '著' and z[i - 2:i] == '睡不': p[i] = 'zháo'
         if c == '還' and (b == '了' or b in ('。', '…') or z[i - 2:i + 2] == '方便還喔' or z[i - 1:i + 2] == '不還？' or b == '給' or z[i - 1:i + 3] == '就還你們' or a == '退' or b and b in '錢押鑰價' or z[i - 2:i + 1] in ('洗好再還', '好再還') or a == '不' and b != '是' or a + b in ('就你', '錢我', '會您', '個你', '會我', '部我', '部你', '他我', '沒你') or z[i - 1:i + 3] == '碗還得這'): p[i] = 'huán'
+        if c == '量' and b in ('血', '過') and a != '力' or c == '量' and a == '先' and b == '血': p[i] = 'liáng'
+        if c == '種' and b == '在': p[i] = 'zhòng'
+        if c == '得' and (z[i - 1:i + 2] in ('買得到', '想得到', '用得到') and z[i - 2:i - 1] != '我'): p[i] = 'de'
+        if c == '得' and z[i - 1:i + 3] in ('就得放棄', '我得說實'): p[i] = 'děi'
+        if c == '當' and (z[i - 1:i + 2] in ('，當老', '就當您')): p[i] = 'dàng'
+        if c == '調' and b == '成': p[i] = 'tiáo'
+        if c == '還' and b == '看': p[i] = 'hái'
+        if c == '長' and b == '頭' and z[i + 2:i + 3] == '髮': p[i] = 'cháng'
+        if c == '空' and b == '著' and z[i + 2:i + 3] == '手': p[i] = 'kōng'
+        if c == '著' and a == '空': p[i] = 'zhe'
+        if c == '轉' and (z[i + 1:i + 5] in ('了一千', '到天亮') or z[i - 2:i] == '棉被' or z[i - 2:i] == '外面' or z[i + 1:i + 3] == '三圈'): p[i] = 'zhuàn'
     s = ' '.join(x.strip() for x in p if x.strip())
     s = re.sub(r'\s+([，。？！、；：」』])', r'\1', s); s = re.sub(r'([「『])\s*', r'\1', s); s = re.sub(r'… …', '……', s)
     for a, b in {'，': ', ', '。': '. ', '？': '? ', '！': '! ', '……': '… ', '…': '…', '、': ', ', '「': '“', '」': '”', '『': '‘', '』': '’', '：': ': ', '；': '; '}.items(): s = s.replace(a, b)
