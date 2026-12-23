@@ -25,7 +25,7 @@ CH = """
 吃|chī|口+乞|lr|1|ăn
 喝|hē|口+曷|lr|1|uống
 唱|chàng|口+昌|lr|1|hát
-吧|ba|口+巴|lr|1|nhé, đi (trợ từ)
+吧|ba|口+巴|lr|1|nha, đi (trợ từ)
 嗎|ma|口+馬|lr|1|không? (trợ từ hỏi)
 吵|chǎo|口+少|lr|1|ồn ào
 呢|ne|口+尼|lr|1|thì sao? (trợ từ)
@@ -82,7 +82,7 @@ CH = """
 誰|shéi|言+隹|lr|-|ai
 讓|ràng|言+襄|lr|1|để, cho, nhường
 議|yì|言+義|lr|1|bàn, nghị
-晚|wǎn|日+免|lr|1|tối, muộn
+晚|wǎn|日+免|lr|1|tối, trễ
 時|shí|日+寺|lr|1|giờ, lúc
 晴|qíng|日+青|lr|1|trời nắng
 昨|zuó|日+乍|lr|1|hôm qua
@@ -181,7 +181,7 @@ CH = """
 鴨|yā|甲+鳥|lr|0|vịt
 雞|jī|奚+隹|lr|0|gà
 外|wài|夕+卜|lr|-|ngoài
-被|bèi|衤+皮|lr|1|bị; chăn
+被|bèi|衤+皮|lr|1|bị; mền
 褲|kù|衤+庫|lr|1|quần
 短|duǎn|矢+豆|lr|1|ngắn
 知|zhī|矢+口|lr|-|biết
@@ -253,9 +253,9 @@ CH = """
 貨|huò|化+貝|tb|0|hàng hóa
 費|fèi|弗+貝|tb|0|phí
 盒|hé|合+皿|tb|0|hộp
-盤|pán|般+皿|tb|0|đĩa, mâm
+盤|pán|般+皿|tb|0|dĩa, mâm
 照|zhào|昭+灬|tb|0|chiếu; chụp (ảnh)
-爸|bà|父+巴|tb|1|bố
+爸|bà|父+巴|tb|1|ba
 爺|yé|父+耶|tb|1|ông nội
 拿|ná|合+手|tb|-|cầm, lấy
 看|kàn|手+目|tb|-|nhìn, xem
@@ -312,8 +312,8 @@ CH = """
 站|zhàn|立+占|lr|1|đứng; trạm
 張|zhāng|弓+長|lr|1|tấm, trương (lượng từ)
 孩|hái|子+亥|lr|1|trẻ con
-杯|bēi|木+不|lr|1|cốc, ly
-碗|wǎn|石+宛|lr|1|bát, chén
+杯|bēi|木+不|lr|1|ly
+碗|wǎn|石+宛|lr|1|chén
 枝|zhī|木+支|lr|1|cành; cây (lượng từ bút)
 豬|zhū|豕+者|lr|1|heo
 嘴|zuǐ|口+觜|lr|1|miệng
@@ -353,7 +353,7 @@ CH = """
 棒|bàng|木+奉|lr|1|gậy; giỏi
 但|dàn|亻+旦|lr|1|nhưng
 聊|liáo|耳+卯|lr|-|tán gẫu
-呀|ya|口+牙|lr|1|à, nhỉ (trợ từ)
+呀|ya|口+牙|lr|1|à, ha (trợ từ)
 搬|bān|扌+般|lr|1|dọn, khiêng
 笨|bèn|竹+本|tb|1|ngốc
 淋|lín|氵+林|lr|1|dầm (mưa)
@@ -388,7 +388,7 @@ CH = """
 渴|kě|氵+曷|lr|1|khát
 藍|lán|艹+監|tb|1|xanh lam
 饅|mán|飠+曼|lr|1|bánh bao (饅頭)
-帽|mào|巾+冒|lr|1|mũ
+帽|mào|巾+冒|lr|1|nón
 啤|pí|口+卑|lr|1|bia (啤酒)
 裙|qún|衤+君|lr|1|váy
 酸|suān|酉+夋|lr|1|chua
@@ -433,7 +433,7 @@ CH = """
 婆|pó|波+女|tb|0|bà
 查|chá|木+旦|tb|-|tra
 底|dǐ|广+氐|out|1|đáy
-肥|féi|月+巴|lr|-|béo, mập
+肥|féi|月+巴|lr|-|mập, béo
 趕|gǎn|走+旱|out|1|đuổi kịp
 涼|liáng|氵+京|lr|1|mát
 汗|hàn|氵+干|lr|1|mồ hôi
@@ -484,7 +484,7 @@ CH = """
 腐|fǔ|府+肉|tb|0|hủ (豆腐)
 漿|jiāng|將+水|tb|0|nước (豆漿)
 茄|qié|艹+加|tb|1|cà
-皂|zào|白+七|tb|-|xà phòng (肥皂)
+皂|zào|白+七|tb|-|xà bông (肥皂)
 梨|lí|利+木|tb|0|lê
 捷|jié|扌+疌|lr|1|nhanh (捷運)
 橘|jú|木+矞|lr|-|quýt
@@ -506,7 +506,7 @@ CH = """
 李|lǐ|木+子|tb|-|mận; họ Lý
 膏|gāo|高+月|tb|0|cao, kem
 鑰|yào|釒+龠|lr|1|chìa khóa (鑰匙)
-髒|zāng|骨+葬|lr|1|bẩn
+髒|zāng|骨+葬|lr|1|dơ
 括|kuò|扌+舌|lr|-|bao gồm
 倍|bèi|亻+咅|lr|1|lần, gấp
 層|céng|尸+曾|tb|1|tầng
@@ -519,7 +519,7 @@ CH = """
 拼|pīn|扌+并|lr|1|ghép
 淺|qiǎn|氵+戔|lr|1|nông, nhạt
 蚊|wén|虫+文|lr|1|muỗi
-汙|wū|氵+于|lr|1|bẩn
+汙|wū|氵+于|lr|1|dơ
 染|rǎn|氿+木|tb|-|nhuộm, nhiễm
 擇|zé|扌+睪|lr|1|chọn (選擇)
 陰|yīn|阝+侌|lr|1|âm u
@@ -689,7 +689,7 @@ CH = """
 氣|qì|气+米|out|0|khí, hơi
 禮|lǐ|礻+豊|lr|1|lễ
 麵|miàn|麥+面|lr|1|mì
-球|qiú|王+求|lr|1|quả bóng
+球|qiú|王+求|lr|1|trái bóng
 然|rán|肰+灬|tb|0|như vậy
 體|tǐ|骨+豊|lr|-|thân thể
 雙|shuāng|雔+又|tb|-|đôi
@@ -697,7 +697,7 @@ CH = """
 它|tā|宀+匕|tb|-|nó (vật)
 甜|tián|舌+甘|lr|-|ngọt
 玩|wán|王+元|lr|1|chơi
-萬|wàn|艹+禺|tb|-|vạn, mười nghìn
+萬|wàn|艹+禺|tb|-|vạn, mười ngàn
 像|xiàng|亻+象|lr|1|giống
 些|xiē|此+二|tb|0|một vài
 週|zhōu|辶+周|out|1|tuần
@@ -723,7 +723,7 @@ CH = """
 姨|yí|女+夷|lr|1|dì
 淇|qí|氵+其|lr|1|kỳ (冰淇淋)
 伯|bó|亻+白|lr|1|bác
-匙|chí|是+匕|lr|0|cái thìa
+匙|chí|是+匕|lr|0|cái muỗng
 臭|chòu|自+犬|tb|-|hôi
 罐|guàn|缶+雚|lr|1|lon, hũ
 踏|tà|足+沓|lr|1|đạp, giẫm
@@ -771,7 +771,7 @@ CH = """
 盜|dào|次+皿|tb|-|trộm cắp
 滴|dī|氵+啇|lr|1|giọt, nhỏ giọt
 抵|dǐ|扌+氐|lr|1|chống lại; tới nơi
-跌|diē|足+失|lr|-|ngã, té xuống
+跌|diē|足+失|lr|-|té, ngã
 盯|dīng|目+丁|lr|1|nhìn chằm chằm
 凍|dòng|冫+東|lr|1|đông lạnh
 抖|dǒu|扌+斗|lr|1|run rẩy
@@ -793,7 +793,7 @@ CH = """
 混|hùn|氵+昆|lr|1|trộn lẫn
 獲|huò|犭+蒦|lr|1|thu được
 肩|jiān|戶+月|tb|-|bờ vai
-撿|jiǎn|扌+僉|lr|-|nhặt lên
+撿|jiǎn|扌+僉|lr|-|lượm lên
 駕|jià|加+馬|tb|0|lái (xe)
 箭|jiàn|竹+前|tb|1|mũi tên
 撫|fǔ|扌+無|lr|-|vỗ về
@@ -873,7 +873,7 @@ BS = {
  '魚': ('ngư', 'cá'), '鳥': ('điểu', 'chim'), '隹': ('chuy', 'chim đuôi ngắn'), '夕': ('tịch', 'buổi chiều'), '衤': ('y', 'áo quần'),
  '矢': ('thỉ', 'mũi tên'), '石': ('thạch', 'đá'), '攵': ('phộc', 'đánh, làm'), '斤': ('cân', 'cái rìu'), '欠': ('khiếm', 'há miệng'),
  '頁': ('hiệt', 'cái đầu'), '彡': ('sam', 'lông, nét vẽ'), '宀': ('miên', 'mái nhà'), '艹': ('thảo', 'cỏ'), '田': ('điền', 'ruộng'),
- '雨': ('vũ', 'mưa'), '竹': ('trúc', 'tre'), '貝': ('bối', 'vỏ sò, tiền'), '罒': ('võng', 'lưới'), '皿': ('mãnh', 'bát đĩa'),
+ '雨': ('vũ', 'mưa'), '竹': ('trúc', 'tre'), '貝': ('bối', 'vỏ sò, tiền'), '罒': ('võng', 'lưới'), '皿': ('mãnh', 'chén dĩa'),
  '父': ('phụ', 'cha'), '小': ('tiểu', 'nhỏ'), '大': ('đại', 'lớn'), '八': ('bát', 'tám, chia ra'), '門': ('môn', 'cửa'),
  '囗': ('vi', 'vây quanh'), '辶': ('sước', 'đi, chạy'), '廴': ('dẫn', 'bước dài'), '广': ('nghiễm', 'mái hiên, nhà'),
  '戶': ('hộ', 'cửa một cánh'), '疒': ('nạch', 'bệnh'), '走': ('tẩu', 'đi, chạy'), '勹': ('bao', 'bao bọc'), '匚': ('phương', 'cái hộp'),
@@ -915,7 +915,7 @@ BS = {
  '多': ('đa', 'nhiều'),
  '可': ('khả', 'có thể'),
  '每': ('mỗi', 'mỗi'),
- '巷': ('hạng', 'ngõ hẻm'),
+ '巷': ('hạng', 'hẻm, ngõ'),
  '射': ('xạ', 'bắn'),
  '斥': ('xích', 'quở trách, đuổi'),
  '襄': ('tương', 'giúp đỡ'),
@@ -966,7 +966,7 @@ BS = {
  '丂': ('khảo', 'hơi thở bị nghẽn'),
  '票': ('phiếu', 'vé'),
  '系': ('hệ', 'nối, hệ thống'),
- '俞': ('du', 'vâng, đồng ý'),
+ '俞': ('du', 'dạ, đồng ý'),
  '既': ('ký', 'đã'),
  '矞': ('duật', 'mây lành'),
  '并': ('tịnh', 'gộp lại'),
@@ -1002,7 +1002,7 @@ BS = {
  '埶': ('nghệ', 'trồng cây'),
  '壴': ('trú', 'cái trống'),
  '故': ('cố', 'cũ; cố ý'),
- '冃': ('mạo', 'cái mũ'),
+ '冃': ('mạo', 'cái nón, mũ'),
  '耂': ('lão', 'già'),
  '豊': ('lễ', 'đồ tế lễ'),
  '雔': ('trù', 'đôi chim'),
@@ -1040,7 +1040,7 @@ BS2 = {
  '刑': ('hình', 'hình phạt'), '列': ('liệt', 'hàng, xếp hàng'), '利': ('lợi', 'lợi ích; sắc bén'), '到': ('đáo', 'đến, tới'),
  '則': ('tắc', 'quy tắc; thì'), '前': ('tiền', 'phía trước'), '包': ('bao', 'gói, bọc; túi'), '匋': ('đào', 'đồ gốm'),
  '匍': ('bồ', 'bò sát đất'), '化': ('hóa', 'biến đổi'), '北': ('bắc', 'phía bắc'), '匱': ('quỹ', 'cái hòm; thiếu'),
- '卂': ('tấn', 'bay nhanh'), '千': ('thiên', 'nghìn (1.000)'), '卒': ('tốt', 'lính; kết thúc'), '卦': ('quái', 'quẻ bói'),
+ '卂': ('tấn', 'bay nhanh'), '千': ('thiên', 'ngàn (1.000)'), '卒': ('tốt', 'lính; kết thúc'), '卦': ('quái', 'quẻ bói'),
  '即': ('tức', 'tức là, ngay'), '原': ('nguyên', 'nguồn gốc, ban đầu'), '厭': ('yếm', 'chán, ghét'), '及': ('cập', 'kịp, đến; và'),
  '反': ('phản', 'ngược lại'), '受': ('thụ', 'nhận, chịu'), '叚': ('giả', 'mượn (vay mượn)'), '叟': ('tẩu', 'ông già'),
  '古': ('cổ', 'xưa, cũ'), '召': ('triệu', 'gọi đến'), '号': ('hiệu', 'số, dấu hiệu'), '司': ('ty', 'quản lý, coi sóc'),
@@ -1096,12 +1096,12 @@ PART_RO = {
  '上': 'trên, phía trên', '主': 'chủ, người chủ', '也': 'cũng (cũng vậy)', '亻': 'người (con người)', '人': 'người (con người)', '佰': 'trăm (100)',
  '倉': 'kho (kho thóc)', '兄': 'anh (anh trai)', '兌': 'đổi (trao đổi)', '刀': 'dao (con dao)', '刂': 'dao (con dao)', '分': 'chia (chia ra)',
  '力': 'sức (sức lực)', '加': 'thêm (cộng vào)', '勿': 'chớ (đừng)', '十': 'mười (số 10)', '卑': 'thấp (thấp hèn)', '卜': 'bói (xem bói)',
- '去': 'đi (rời khỏi)', '叔': 'chú (em của bố)', '取': 'lấy (nhận lấy)', '口': 'miệng (cái miệng)', '呆': 'ngốc (đờ đẫn)', '土': 'đất (bùn đất)',
+ '去': 'đi (rời khỏi)', '叔': 'chú (em của ba)', '取': 'lấy (nhận lấy)', '口': 'miệng (cái miệng)', '呆': 'ngốc (đờ đẫn)', '土': 'đất (bùn đất)',
  '多': 'nhiều (số lượng)', '大': 'lớn (to)', '奉': 'dâng (kính dâng)', '子': 'con (con cái)', '寺': 'chùa (ngôi chùa)', '射': 'bắn (bắn cung)',
  '小': 'nhỏ (bé)', '少': 'ít (số lượng)', '帛': 'lụa (tơ lụa)', '开': 'mở (dạng giản)', '我': 'tôi (ngôi thứ nhất)', '手': 'tay (bàn tay)',
  '扌': 'tay (bàn tay)', '斬': 'chém (chặt đứt)', '既': 'đã (đã rồi)', '早': 'sớm (buổi sớm)', '曰': 'nói (rằng)', '林': 'rừng (rừng cây)',
  '此': 'này (cái này)', '每': 'mỗi (mỗi một)', '水': 'nước (dòng nước)', '氵': 'nước (dòng nước)', '泉': 'suối (suối nước)', '火': 'lửa (ngọn lửa)',
- '灬': 'lửa (ngọn lửa)', '父': 'cha (bố)', '田': 'ruộng (đồng ruộng)', '疒': 'bệnh (ốm đau)', '目': 'mắt (con mắt)', '石': 'đá (hòn đá)',
+ '灬': 'lửa (ngọn lửa)', '父': 'cha (ba)', '田': 'ruộng (đồng ruộng)', '疒': 'bệnh (đau ốm)', '目': 'mắt (con mắt)', '石': 'đá (hòn đá)',
  '票': 'vé (tấm vé)', '禾': 'lúa (cây lúa)', '立': 'đứng (đứng thẳng)', '竹': 'tre (cây tre, trúc)', '罒': 'lưới (tấm lưới)', '罙': 'sâu (sâu thẳm)',
  '羊': 'dê (con dê, cừu)', '耂': 'già (người già)', '而': 'râu (râu cằm); mà', '耳': 'tai (lỗ tai)', '至': 'đến (tới nơi)', '舌': 'lưỡi (cái lưỡi)',
  '艹': 'cỏ (cây cỏ)', '貳': 'hai (số 2)', '賣': 'bán (bán hàng)', '足': 'chân (bàn chân)', '車': 'xe (xe cộ)', '門': 'cửa (cánh cửa)',
@@ -1225,7 +1225,7 @@ RAD = {
  1: ('一', 'nhất', 'một'), 2: ('丨', 'cổn', 'nét sổ'), 3: ('丶', 'chủ', 'điểm'), 4: ('丿', 'phiệt', 'nét phẩy'), 5: ('乙', 'ất', 'can Ất'), 6: ('亅', 'quyết', 'nét móc'),
  7: ('二', 'nhị', 'hai'), 8: ('亠', 'đầu', 'nắp'), 9: ('人 (亻)', 'nhân', 'người'), 10: ('儿', 'nhân', 'người đi'), 11: ('入', 'nhập', 'vào'), 12: ('八', 'bát', 'tám'),
  13: ('冂', 'quynh', 'vùng xa'), 14: ('冖', 'mịch', 'trùm'), 15: ('冫', 'băng', 'băng, lạnh'), 16: ('几', 'kỷ', 'ghế'), 17: ('凵', 'khảm', 'há miệng'), 18: ('刀 (刂)', 'đao', 'dao'),
- 19: ('力', 'lực', 'sức'), 20: ('勹', 'bao', 'bao bọc'), 21: ('匕', 'chủy', 'cái thìa'), 22: ('匚', 'phương', 'cái hộp'), 23: ('匸', 'hệ', 'che giấu'), 24: ('十', 'thập', 'mười'),
+ 19: ('力', 'lực', 'sức'), 20: ('勹', 'bao', 'bao bọc'), 21: ('匕', 'chủy', 'cái muỗng'), 22: ('匚', 'phương', 'cái hộp'), 23: ('匸', 'hệ', 'che giấu'), 24: ('十', 'thập', 'mười'),
  25: ('卜', 'bốc', 'bói'), 26: ('卩', 'tiết', 'đốt tre'), 27: ('厂', 'hán', 'sườn núi'), 28: ('厶', 'khư', 'riêng tư'), 29: ('又', 'hựu', 'tay; lại'), 30: ('口', 'khẩu', 'miệng'),
  31: ('囗', 'vi', 'vây quanh'), 32: ('土', 'thổ', 'đất'), 33: ('士', 'sĩ', 'kẻ sĩ'), 35: ('夊', 'tuy', 'đi chậm'), 36: ('夕', 'tịch', 'buổi chiều'), 37: ('大', 'đại', 'lớn'),
  38: ('女', 'nữ', 'phụ nữ'), 39: ('子', 'tử', 'con'), 40: ('宀', 'miên', 'mái nhà'), 41: ('寸', 'thốn', 'tấc'), 42: ('小', 'tiểu', 'nhỏ'), 43: ('尢', 'uông', 'yếu'),
@@ -1239,7 +1239,7 @@ RAD = {
  85: ('水 (氵)', 'thủy', 'nước'), 86: ('火 (灬)', 'hỏa', 'lửa'), 87: ('爪', 'trảo', 'móng vuốt'), 88: ('父', 'phụ', 'cha'), 90: ('爿', 'tường', 'mảnh gỗ'), 91: ('片', 'phiến', 'tấm'),
  93: ('牛', 'ngưu', 'trâu bò'), 94: ('犬 (犭)', 'khuyển', 'chó, thú'), 95: ('玄', 'huyền', 'đen huyền'), 96: ('玉 (王)', 'ngọc', 'ngọc'), 97: ('瓜', 'qua', 'dưa'), 98: ('瓦', 'ngõa', 'ngói'),
  99: ('甘', 'cam', 'ngọt'), 100: ('生', 'sinh', 'sinh ra'), 101: ('用', 'dụng', 'dùng'), 102: ('田', 'điền', 'ruộng'), 104: ('疒', 'nạch', 'bệnh'), 105: ('癶', 'bát', 'gạt ra'),
- 106: ('白', 'bạch', 'trắng'), 107: ('皮', 'bì', 'da'), 108: ('皿', 'mãnh', 'bát đĩa'), 109: ('目', 'mục', 'mắt'), 110: ('矛', 'mâu', 'cây mâu'), 111: ('矢', 'thỉ', 'mũi tên'),
+ 106: ('白', 'bạch', 'trắng'), 107: ('皮', 'bì', 'da'), 108: ('皿', 'mãnh', 'chén dĩa'), 109: ('目', 'mục', 'mắt'), 110: ('矛', 'mâu', 'cây mâu'), 111: ('矢', 'thỉ', 'mũi tên'),
  112: ('石', 'thạch', 'đá'), 113: ('示 (礻)', 'kỳ', 'thần, cúng bái'), 115: ('禾', 'hòa', 'lúa'), 116: ('穴', 'huyệt', 'hang'), 117: ('立', 'lập', 'đứng'), 118: ('竹', 'trúc', 'tre'),
  119: ('米', 'mễ', 'gạo'), 120: ('糸 (糹)', 'mịch', 'sợi tơ'), 122: ('网 (罒)', 'võng', 'lưới'), 123: ('羊', 'dương', 'dê'), 124: ('羽', 'vũ', 'lông vũ'), 125: ('老', 'lão', 'già'),
  126: ('而', 'nhi', 'mà'), 128: ('耳', 'nhĩ', 'tai'), 129: ('聿', 'duật', 'cây bút'), 130: ('肉 (月)', 'nhục', 'thịt, cơ thể'), 131: ('臣', 'thần', 'bề tôi'), 132: ('自', 'tự', 'mũi; tự mình'),

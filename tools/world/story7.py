@@ -69,18 +69,18 @@ W['roles'] += [
  dict(id='tien', g='m', zh='超商店員 · 小武', vi='Nhân viên cửa hàng tiện lợi', ds='Vũ trực ca đêm một mình, với một gói hàng bảy ngày không ai nhận.', chs=['tien']),
  dict(id='cham', g='f', zh='看護 · 阿蘭', vi='Người chăm sóc người già', ds='Lan chăm một cụ bà không chịu ăn, không chịu uống thuốc.', chs=['cham']),
  dict(id='xuong', g='m', zh='作業員 · 阿強', vi='Công nhân nhà máy', ds='Cường nghe thấy tiếng lạ trong máy, đúng ngày phải giao hàng gấp.', chs=['xuong']),
- dict(id='bep', g='m', zh='學徒 · 阿福', vi='Phụ bếp quán mì', ds='Phúc mới rửa bát ba tháng thì thầy bị bỏng tay, và nhà phê bình bước vào.', chs=['bep']),
+ dict(id='bep', g='m', zh='學徒 · 阿福', vi='Phụ bếp quán mì', ds='Phúc mới rửa chén ba tháng thì thầy bị bỏng tay, và nhà phê bình bước vào.', chs=['bep']),
  dict(id='thuy', g='f', zh='動物醫院助理 · 小春', vi='Trợ lý bệnh viện thú y', ds='Xuân có một con mèo và hai người chủ.', chs=['thuy']),
  dict(id='dan', g='f', zh='導遊 · 阿玉', vi='Hướng dẫn viên du lịch', ds='Ngọc dẫn đoàn lên Cửu Phần: đi hai mươi người, đếm lại còn mười chín.', chs=['dan']),
  dict(id='tra', g='m', zh='茶園工人 · 阿山', vi='Người hái trà trên núi', ds='Sơn phải chọn: hái ngay trong sương, hay chờ thêm một ngày.', chs=['tra']),
- dict(id='sach', g='f', zh='圖書館志工 · 小雪', vi='Tình nguyện viên thư viện', ds='Tuyết nhận một cuốn sách trả muộn ba mươi năm, bên trong có một lá thư.', chs=['sach']),
+ dict(id='sach', g='f', zh='圖書館志工 · 小雪', vi='Tình nguyện viên thư viện', ds='Tuyết nhận một cuốn sách trả trễ ba mươi năm, bên trong có một lá thư.', chs=['sach']),
  dict(id='phim', g='m', zh='臨時演員 · 阿龍', vi='Diễn viên quần chúng', ds='Long được thuê để đi ngang ống kính, rồi bỗng có một câu thoại.', chs=['phim']),
  dict(id='banh', g='f', zh='攤販 · 阿月', vi='Chủ xe bánh mì Việt', ds='Nguyệt đẩy xe bánh mì ra chợ, ngay cạnh sạp bánh hành nổi tiếng nhất phố.', chs=['banh'])]
-W['chs'].update(tien=['Gói hàng ngày thứ bảy', 'A2–B1'], cham=['Bài hát trong radio', 'A2–B1'], xuong=['Tiếng lạ trong máy', 'B1'], bep=['Bát mì của người học việc', 'B1'], thuy=['Một con mèo, hai cái tên', 'A2–B1'],
- dan=['Người thứ hai mươi', 'B1'], tra=['Trước khi sương tan', 'B1–B2'], sach=['Trả muộn ba mươi năm', 'B1–B2'], phim=['Người đi ngang ống kính', 'B1'], banh=['Ổ bánh mì đầu tiên', 'A2–B1'])
+W['chs'].update(tien=['Gói hàng ngày thứ bảy', 'A2–B1'], cham=['Bài hát trong radio', 'A2–B1'], xuong=['Tiếng lạ trong máy', 'B1'], bep=['Tô mì của người học việc', 'B1'], thuy=['Một con mèo, hai cái tên', 'A2–B1'],
+ dan=['Người thứ hai mươi', 'B1'], tra=['Trước khi sương tan', 'B1–B2'], sach=['Trả trễ ba mươi năm', 'B1–B2'], phim=['Người đi ngang ống kính', 'B1'], banh=['Ổ bánh mì đầu tiên', 'A2–B1'])
 P('tu', '阿土哥', 'Ā Tǔ gē', 'anh Thổ, tài xế xe buýt', '土', 'o', 'm', [.8, .84], 'Thong thả, hay nói 免緊張啦, 有夠……. Thuộc mọi khúc cua.')
 P('mei', '美美', 'Měi Měi', 'chị Mỹ Mỹ, khách mê chụp ảnh', '美', 'r', 'f', [1.36, 1.24], 'Lặp tiếng gọi: 導遊導遊, 再一張, 等一下. Cảnh nào cũng phải có mình.')
-P('ge', '葛伯伯', 'Gé bó bo', 'bác Cát, khách đội mũ rơm', '葛', 'y', 'm', [.8, .8], 'Đang nói thì trôi về ngày xưa: 你知道嗎, 六十年前.')
+P('ge', '葛伯伯', 'Gé bó bo', 'bác Cát, khách đội nón rơm', '葛', 'y', 'm', [.8, .8], 'Đang nói thì trôi về ngày xưa: 你知道嗎, 六十年前.')
 P('xu', '許小茶', 'Xǔ Xiǎo Chá', 'Tiểu Trà, cháu gái cụ Hứa', '茶', 'g', 'f', [1.3, 1.26], 'Kiểu phát trực tiếp: 各位觀眾, 家人們, 愛心按起來. Tắt máy thì nói nhỏ.')
 P('xua', '許阿公', 'Xǔ ā gōng', 'cụ Hứa, chủ vườn trà', '許', 'b', 'm', [.7, .76], 'Câu ngắn, ví von với trời đất: 山說今晚, 穩也是一種味道.')
 P('jin', '金老闆', 'Jīn lǎo bǎn', 'ông chủ Kim, thương lái trà', '金', 'y', 'm', [.92, 1.06], 'Mặc cả như kết thân: 老實講啦, 這樣好了, 交個朋友.')
@@ -110,7 +110,7 @@ W['facts'] += [['na5', 'fang', 'Ngày trước năm nào cũng quên sinh nhật
  ['nc2', 'qiu', 'Hai mươi năm trước từng nghe thấy tiếng máy ấy.'], ['ncA', 'hong', 'Dán giấy: ai cũng được bấm nút dừng.'], ['nc6', 'ji', 'Đã kiểm tra ba mươi nhà máy.'],
  ['nd6', 'lv', 'Giữ một hũ sốt bí mật ba mươi năm.'], ['ndB', 'lv', 'Treo thêm một tấm biển: 阿福麵 (Mì A Phúc).'], ['nd5', 'gu', 'Viết chuyên mục ẩm thực hai mươi năm.'], ['nd3', 'min', 'Nhớ rõ từng bài phê bình của ông Cố.'],
  ['ne2', 'du', 'Không bao giờ khóc, chỉ có bụi và phấn hoa.'], ['ne6', 'jian', 'Vẫn quen dọn hai cái chén.'], ['ne4', 'bai', 'Biết dỗ mèo, không biết an ủi người.'],
- ['nf4', 'ge', 'Bố ông từng đào vàng ở Cửu Phần.'], ['nfA', 'mei', 'Có một ngày không chụp tấm nào cho mình.'], ['nf1', 'tu', 'Lái đường núi ba mươi năm.'],
+ ['nf4', 'ge', 'Ba ông từng đào vàng ở Cửu Phần.'], ['nfA', 'mei', 'Có một ngày không chụp tấm nào cho mình.'], ['nf1', 'tu', 'Lái đường núi ba mươi năm.'],
  ['ng2', 'xua', 'Nghe núi, không nghe dự báo thời tiết.'], ['ng5', 'xu', 'Phát trực tiếp vì sợ không ai nhớ ngọn núi này.'], ['ng4', 'jin', 'Ngửi một cái là biết trà hái vội.'],
  ['nh1', 'wenx', 'Nói "suỵt" ở thư viện hai mươi năm.'], ['nh3', 'tang', 'Năm nào cũng thay bìa bọc cho cuốn sách mượn.'], ['nhB', 'qi', 'Đọc tới trang 117 thì về nhà ôm mẹ.'],
  ['ni5', 'xia', 'Lâu rồi không ăn cơm cùng mọi người.'], ['niA', 'mo', 'Hỏi tên bạn, không hỏi con số.'], ['ni1', 'bu', 'Nói gì cũng như qua bộ đàm.'],

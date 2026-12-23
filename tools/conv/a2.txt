@@ -27,24 +27,24 @@ m 我可以用信用卡付錢嗎？=Tôi trả bằng thẻ tín dụng được
 - 我忘了帶錢。=Tôi quên mang tiền.
 ! Hỏi 可以…嗎 thì đáp được hay không. 只收現金 = không nhận thẻ.
 # a2-05 A2 r
-f 你等很久了吧？對不起，路上塞車。=Bạn đợi lâu rồi nhỉ? Xin lỗi, đường kẹt xe.
+f 你等很久了吧？對不起，路上塞車。=Bạn đợi lâu rồi ha? Xin lỗi, đường kẹt xe.
 * 沒關係，我也剛到。=Không sao, tôi cũng vừa đến.
 - 不客氣，慢走。=Không có gì, đi cẩn thận.
 - 我的車在樓下。=Xe tôi ở dưới lầu.
 - 我不想開車。=Tôi không muốn lái xe.
-! Người kia xin lỗi vì đến muộn, đáp 沒關係. 不客氣 dùng khi được cảm ơn.
+! Người kia xin lỗi vì đến trễ, đáp 沒關係. 不客氣 dùng khi được cảm ơn.
 # a2-06 A2 d
 m 妳怎麼沒來上課？=Sao bạn không đi học?
 f 我早上起來頭很痛，去看醫生了。=Sáng dậy tôi đau đầu quá nên đi khám.
 ? 這位小姐為什麼沒去上課？=Sao cô ấy không đi học?
 * 她不舒服=Cô ấy không khỏe
-- 她起得太晚=Dậy quá muộn
+- 她起得太晚=Dậy quá trễ
 - 她忘了時間=Quên giờ
 - 她要去看朋友=Phải đi thăm bạn
 ! 頭很痛，去看醫生 = không khỏe (不舒服).
 # a2-07 A2 d
 f 這雙鞋有三十八號的嗎？=Đôi này có cỡ 38 không?
-m 三十八號賣完了，三十九號要不要試試看？=Cỡ 38 bán hết rồi, chị thử cỡ 39 nhé?
+m 三十八號賣完了，三十九號要不要試試看？=Cỡ 38 bán hết rồi, chị thử cỡ 39 nha?
 ? 這家店現在怎麼樣？=Cửa hàng hiện thế nào?
 * 沒有三十八號的鞋=Không còn cỡ 38
 - 沒有三十九號的鞋=Không còn cỡ 39
@@ -61,7 +61,7 @@ f 火車站很近，走路十分鐘就到了，不用坐車。=Ga gần lắm, �
 - 騎車去=Đi xe máy, xe đạp
 ! 走路十分鐘就到了，不用坐車.
 # a2-09 A2 d
-f 你週末要跟我們去爬山嗎？=Cuối tuần đi leo núi với bọn mình không?
+f 你週末要跟我們去爬山嗎？=Cuối tuần đi leo núi với tụi mình không?
 m 我很想去，可是下星期一要考試。=Muốn đi lắm, nhưng thứ Hai tuần sau thi rồi.
 ? 這位先生週末可能會做什麼？=Cuối tuần anh ấy có thể sẽ làm gì?
 * 在家念書=Ở nhà học bài
@@ -89,12 +89,12 @@ m 我等一下就整理，先讓我把功課寫完。=Lát con dọn, cho con l�
 ! 先讓我把功課寫完: đang làm bài, 等一下 (lát nữa) mới dọn phòng.
 # a2-12 A2 d
 m 請問這個包裹寄到高雄要幾天？=Cho hỏi gói này gửi tới Cao Hùng mất mấy ngày?
-f 平信三天，快一點的明天就到，不過比較貴。=Gửi thường ba ngày, gửi nhanh thì mai tới, nhưng đắt hơn.
+f 平信三天，快一點的明天就到，不過比較貴。=Gửi thường ba ngày, gửi nhanh thì mai tới, nhưng mắc hơn.
 ? 這段對話可能在哪裡？=Cuộc nói chuyện này có thể ở đâu?
 * 郵局=Bưu điện
 - 銀行=Ngân hàng
 - 車站=Nhà ga
-- 書店=Hiệu sách
+- 書店=Tiệm sách
 ! 包裹 (bưu kiện), 寄 (gửi), 平信 (gửi thường) đều là chuyện ở bưu điện.
 # a2-13 A2 d
 f 我昨天買的牛奶呢？=Sữa tôi mua hôm qua đâu rồi?
@@ -106,7 +106,7 @@ m 啊，我以為是我的，早上喝掉了。我再去買一瓶給妳。=Á, t
 - 昨天忘了買=Hôm qua quên mua
 ! 我以為是我的 = tôi tưởng nhầm là của tôi; 喝掉了 = uống hết rồi.
 # a2-14 A2 d
-m 妳弟弟比妳高很多耶！=Em trai bạn cao hơn bạn nhiều nhỉ!
+m 妳弟弟比妳高很多耶！=Em trai bạn cao hơn bạn nhiều ha!
 f 對啊，他才十五歲，已經一百八十公分了。=Ừ, nó mới 15 tuổi mà đã 1 mét 80 rồi.
 ? 關於弟弟，哪一個是對的？=Câu nào đúng về em trai?
 * 他長得很高=Cậu ấy rất cao
@@ -121,7 +121,7 @@ m 車站後面有一家，又便宜又乾淨，就是房間小了一點。=Sau g
 * 房間不大=Phòng không lớn
 - 不太乾淨=Không sạch lắm
 - 離車站很遠=Xa ga
-- 價錢太貴=Giá quá đắt
+- 價錢太貴=Giá quá mắc
 ! 就是… ở đây nêu một điểm trừ: 房間小了一點.
 # a2-16 A2 d
 m 妳要去哪裡？我開車送妳。=Bạn đi đâu? Tôi lái xe đưa bạn đi.
@@ -134,10 +134,10 @@ f 不用麻煩了，我朋友已經在樓下等我了。=Khỏi phiền anh, b�
 ! 不用麻煩了 là từ chối lịch sự; bạn cô ấy đang chờ dưới lầu.
 # a2-17 A2 d
 f 你看，我買了三件衣服，才花了五百塊！=Xem này, mua ba cái áo mà mới hết 500 đồng!
-m 真的嗎？在哪裡買的？我也想去看看。=Thật à? Mua ở đâu thế? Tôi cũng muốn đi xem.
+m 真的嗎？在哪裡買的？我也想去看看。=Thật à? Mua ở đâu vậy? Tôi cũng muốn đi xem.
 ? 這位先生覺得這些衣服怎麼樣？=Anh ấy thấy mấy cái áo này thế nào?
 * 很便宜=Rất rẻ
-- 太貴了=Quá đắt
+- 太貴了=Quá mắc
 - 不好看=Không đẹp
 - 太多了=Nhiều quá
 ! 才花了五百塊 cho thấy rẻ, nên anh ấy cũng muốn đi mua.
@@ -186,7 +186,7 @@ f 各位客人您好，本店將在十分鐘以後關門，還沒結帳的客人
 - 商店十點開門=Cửa hàng mở lúc 10 giờ
 ! 十分鐘以後關門 = sắp đóng cửa. 十分鐘 là mười phút, không phải mười giờ.
 # a2-23 A2 p 留言
-m 小林，我是大偉。明天的籃球比賽改到下午四點了，地方一樣，在學校體育館。記得帶水！=Tiểu Lâm, Đại Vỹ đây. Trận bóng rổ ngày mai đổi sang 4 giờ chiều, chỗ vẫn vậy, ở nhà thi đấu của trường. Nhớ mang nước nhé!
+m 小林，我是大偉。明天的籃球比賽改到下午四點了，地方一樣，在學校體育館。記得帶水！=Tiểu Lâm, Đại Vỹ đây. Trận bóng rổ ngày mai đổi sang 4 giờ chiều, chỗ vẫn vậy, ở nhà thi đấu của trường. Nhớ mang nước nha!
 ? 明天的比賽有什麼改變？=Trận đấu ngày mai thay đổi gì?
 * 時間=Thời gian
 - 地點=Địa điểm
@@ -194,7 +194,7 @@ m 小林，我是大偉。明天的籃球比賽改到下午四點了，地方一
 - 比賽的球場=Sân đấu
 ! 改到下午四點 = đổi giờ; 地方一樣 = địa điểm không đổi.
 # a2-24 A2 p 天氣報告
-f 明天早上北部會下雨，出門的時候別忘了帶傘。下午雨會停，但是晚上會比今天冷，請多穿一件衣服。=Sáng mai miền Bắc có mưa, ra ngoài đừng quên mang ô. Chiều mưa tạnh, nhưng tối sẽ lạnh hơn hôm nay, xin mặc thêm áo.
+f 明天早上北部會下雨，出門的時候別忘了帶傘。下午雨會停，但是晚上會比今天冷，請多穿一件衣服。=Sáng mai miền Bắc có mưa, ra ngoài đừng quên mang dù. Chiều mưa tạnh, nhưng tối sẽ lạnh hơn hôm nay, xin mặc thêm áo.
 ? 明天晚上的天氣怎麼樣？=Tối mai thời tiết thế nào?
 * 比今天晚上冷=Lạnh hơn tối nay
 - 會下大雨=Mưa to

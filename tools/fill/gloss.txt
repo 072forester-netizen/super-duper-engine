@@ -1,5 +1,5 @@
 河粉|héfěn|phở
-一千|yìqiān|một nghìn
+一千|yìqiān|một ngàn
 三百|sānbǎi|ba trăm
 兩百|liǎngbǎi|hai trăm
 五十|wǔshí|năm mươi
@@ -17,7 +17,7 @@
 穿的|chuān de|đồ mặc
 聽的|tīng de|cái để nghe
 坐下|zuò xià|ngồi xuống
-坐火車|zuò huǒchē|đi tàu hỏa
+坐火車|zuò huǒchē|đi xe lửa
 坐船|zuò chuán|đi thuyền, đi tàu thủy
 坐飛機|zuò fēijī|đi máy bay
 塊錢|kuài qián|đồng (tiền)
@@ -31,7 +31,7 @@
 您好|nín hǎo|xin chào (lịch sự)
 旁|páng|bên cạnh
 牛肉|niúròu|thịt bò
-豬肉|zhūròu|thịt lợn
+豬肉|zhūròu|thịt heo
 雞肉|jīròu|thịt gà
 雞蛋|jīdàn|trứng gà
 台|tái|cái, chiếc (máy móc)
@@ -42,7 +42,7 @@
 左邊|zuǒbiān|bên trái
 後面|hòumiàn|phía sau
 手錶|shǒubiǎo|đồng hồ đeo tay
-火車站|huǒchēzhàn|ga tàu hỏa
+火車站|huǒchēzhàn|ga xe lửa
 一路平安|yílù píng'ān|lên đường bình an
 生日快樂|shēngrì kuàilè|chúc mừng sinh nhật
 新年快樂|xīnnián kuàilè|chúc mừng năm mới
@@ -59,7 +59,7 @@
 付錢|fù qián|trả tiền
 做法|zuòfǎ|cách làm
 刷牙|shuā yá|đánh răng
-右轉|yòu zhuǎn|rẽ phải
+右轉|yòu zhuǎn|quẹo phải
 吃藥|chī yào|uống thuốc
 忘了|wàng le|quên rồi
 看了|kàn le|xem rồi
@@ -240,7 +240,7 @@
 拆成|chāichéng|chia thành
 拉近|lājìn|kéo gần
 拿起|náqǐ|cầm lên
-撿起|jiǎnqǐ|nhặt lên
+撿起|jiǎnqǐ|lượm lên
 易碎|yìsuì|dễ vỡ
 求助無門|qiúzhù wú mén|không biết kêu ai
 混用|hùnyòng|dùng lẫn lộn
@@ -1117,7 +1117,7 @@
 散去|sànqù|tản đi
 斤斤|jīnjīn|so đo từng chút
 斷續|duànxù|ngắt quãng
-斷電|duàndiàn|mất điện
+斷電|duàndiàn|cúp điện
 旁門|pángmén|cửa ngách, lối không chính thống
 早到|zǎodào|đến sớm
 明文|míngwén|bằng văn bản rõ ràng
@@ -1338,7 +1338,7 @@
 繫|jì|thắt, buộc
 缺|quē|thiếu
 錄|lù|thu (âm, hình)
-頂|dǐng|cái (lượng từ cho mũ)
+頂|dǐng|cái (lượng từ cho nón)
 束|shù|bó (lượng từ cho hoa)
 有助|yǒuzhù|giúp ích
 連|lián|đến cả, ngay cả
@@ -1362,7 +1362,7 @@
 持平|chípíng|giữ nguyên mức
 提煉|tíliàn|tinh luyện, chiết xuất
 搖身一變|yáo shēn yí biàn|thoắt cái biến thành
-有條不紊|yǒu tiáo bú wèn|ngăn nắp, đâu ra đấy
+有條不紊|yǒu tiáo bú wèn|ngăn nắp, đâu ra đó
 束手無策|shù shǒu wú cè|bó tay không có cách
 珍藏|zhēncáng|cất giữ như của quý
 琢磨|zhuómó|trau chuốt, suy ngẫm

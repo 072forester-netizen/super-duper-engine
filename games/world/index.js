@@ -1,5 +1,5 @@
 /* Sinh bởi tools/split-story.js từ story.js, đừng sửa tay. Chương có h là chưa tải nội dung. */
-window.STORY = {"an":{"h":"44ac473223","start":"s1","nodes":{"s1":{"who":"lin","at":[5,1200],"bg":"hem"},"s2":{"who":"lin","bg":"hem","o":[{"set":"doi"}]},"s4":{"who":"lin","bg":"hem"},"s5":{"who":"lin","bg":"hem"},"s6":{"who":null,"at":[5,1215],"bg":"phong"},"s7":{"who":"lin","bg":"phong","o":[{"set":"ho"},{"set":"ho"}]},"s8":{"who":"qing","at":[5,1230],"bg":"quan"},"s9":{"who":"qing","bg":"quan"},"s10":{"who":"zhou","at":[5,1238],"bg":"quan"},"s11":{"who":"zhou","bg":"quan","o":[{"set":"manh"}]},"s12":{"who":"he","at":[5,1246],"bg":"quan"},"eA":{"who":"he","bg":"quan","end":1},"eB":{"who":"he","bg":"quan","end":1}}},"hai":{"h":"6c85e65638","start":"w1","nodes":{"w1":{"who":"zhou","at":[5,1085],"bg":"quan"},"w2":{"who":"zhou","bg":"quan"},"w3":{"who":"qing","bg":"quan"},"w4":{"who":"he","at":[5,1110],"bg":"quan"},"w5":{"who":"he","bg":"quan","o":[{"set":"cho"}]},"w5b":{"who":"qing","bg":"quan","o":[{"set":"cho"}]},"w6":{"who":"an","at":[5,1230],"bg":"quan"},"w7":{"who":"an","bg":"quan","o":[{"set":"manh"}]},"w8":{"who":"zhou","at":[5,1240],"bg":"quan"},"w9":{"who":"zhou","at":[5,1256],"bg":"quan"},"eC":{"who":"he","bg":"quan","end":1},"eD":{"who":"he","bg":"quan","end":1}}},"an2":{"h":"12dbed26a3","start":"p1","nodes":{"p1":{"who":"xiang","at":[2,530],"pl":"Lớp tiếng Hoa","bg":"quan"},"p2":{"who":"wang","at":[2,540],"pl":"Lớp tiếng Hoa","bg":"quan","pre":[{"who":"wang"},{"who":"wang"}]},"p3":{"who":"wang","pl":"Lớp tiếng Hoa","bg":"quan","o":[{"set":"muctieu"}]},"p4":{"who":"xiang","at":[2,730],"pl":"Cổng trường","bg":"quan"},"p5":{"who":"xiang","pl":"Cổng trường","bg":"quan"},"p6":{"who":"xiang","pl":"Cổng trường","bg":"quan"},"p7":{"who":"shu","at":[2,900],"pl":"Gọi điện tới Đài Nam","bg":"quan"},"p8":{"who":"shu","pl":"Gọi điện tới Đài Nam","bg":"quan"},"p9":{"who":"shu","pl":"Gọi điện tới Đài Nam","bg":"quan","o":[{"set":"nhan"}]},"p10":{"who":"lin","at":[2,1165],"pl":"Nhà trọ","bg":"quan"},"p11":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"p12":{"who":"lian","at":[2,1420],"pl":"Điện thoại","bg":"quan"},"eE":{"who":"lian","pl":"Điện thoại","bg":"quan","end":1},"eF":{"who":"lian","pl":"Điện thoại","bg":"quan","end":1}}},"hai2":{"h":"3712436bef","start":"q1","nodes":{"q1":{"who":"zhou","at":[6,570],"pl":"Quán Nguyệt Hà","bg":"quan"},"q2":{"who":"ke","at":[6,705],"pl":"Quán Nguyệt Hà","bg":"quan"},"q3":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan"},"q4":{"who":"ke","at":[6,728],"pl":"Quán Nguyệt Hà","bg":"quan"},"q5":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"khach"}]},"q6":{"who":"chen","at":[6,860],"pl":"Quán Nguyệt Hà","bg":"quan"},"q7":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"thang"}]},"q8":{"who":"chen","pl":"Quán Nguyệt Hà","bg":"quan"},"q9":{"who":"zhou","at":[6,1290],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ykien"}]},"q10":{"who":"qing","at":[6,1300],"pl":"Tin nhắn","bg":"quan"},"q11":{"who":"zhou","at":[6,1312],"pl":"Quán Nguyệt Hà","bg":"quan"},"eG":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eH":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao":{"h":"39f60756a3","start":"b1","nodes":{"b1":{"who":"jie","at":[1,540],"pl":"Công ty Thần Quang","bg":"quan"},"b2":{"who":"jie","at":[1,560],"pl":"Công ty Thần Quang","bg":"quan"},"b3":{"who":"chen","at":[1,570],"pl":"Công ty Thần Quang","bg":"quan","pre":[{"who":"chen"},{"who":"chen"}],"o":[{"set":"hientruong"}]},"b4":{"who":"chen","at":[1,615],"pl":"Công ty Thần Quang","bg":"quan"},"b5":{"who":"jie","at":[1,700],"pl":"Tin nhắn","bg":"quan"},"b6":{"who":"qing","at":[3,900],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"thatlong"}]},"b7":{"who":"zhou","at":[3,910],"pl":"Quán Nguyệt Hà","bg":"quan"},"b8":{"who":"zhou","at":[3,930],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ghi"}]},"b9":{"who":"jie","at":[3,1020],"pl":"Điện thoại","bg":"quan"},"b10":{"who":"chen","at":[5,960],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"yhay"}]},"b11":{"who":"chen","at":[5,980],"pl":"Công ty Thần Quang","bg":"quan"},"eI":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1},"eJ":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"an3":{"h":"19e36bf35f","start":"r1","nodes":{"r1":{"who":"xiang","at":[6,580],"pl":"Tin nhắn","bg":"quan"},"r2":{"who":"zhan","at":[6,615],"pl":"Ga Đài Bắc","bg":"quan"},"r3":{"who":"zhan","pl":"Ga Đài Bắc","bg":"quan"},"r4":{"who":"zhan","at":[6,755],"pl":"Ga cao tốc Đài Nam","bg":"quan"},"r5":{"who":"shu","at":[6,890],"pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r6":{"who":"lian","at":[6,900],"pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r7":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r8":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan","o":[{"set":"hieu"}]},"r9":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"r10":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan"},"eK":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan","end":1},"eL":{"who":"lian","pl":"Hiệu sách Nam Môn, Đài Nam","bg":"quan","end":1}}},"an4":{"h":"fcad57a6ad","start":"t1","nodes":{"t1":{"who":"lian","at":[5,1090],"pl":"Điện thoại","bg":"quan"},"t2":{"who":"lian","at":[5,1115],"pl":"Phố Nguyệt Hà","bg":"quan","o":[{"set":"mi"}]},"t3":{"who":"lin","at":[5,1125],"pl":"Nhà trọ","bg":"quan"},"t4":{"who":"lian","at":[5,1136],"pl":"Phố Nguyệt Hà","bg":"quan"},"t5":{"who":"hai","at":[5,1145],"pl":"Quán Nguyệt Hà","bg":"quan"},"t6":{"who":"he","at":[5,1150],"pl":"Quán Nguyệt Hà","bg":"quan"},"t7":{"who":"lian","pl":"Quán Nguyệt Hà","bg":"quan"},"t8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan"},"eM":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eN":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"hai3":{"h":"373913a71b","start":"u1","nodes":{"u1":{"who":"zhou","at":[7,600],"pl":"Quán Nguyệt Hà","bg":"quan"},"u2":{"who":"lin","at":[7,840],"pl":"Nhà trọ","bg":"quan"},"u3":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"u4":{"who":"lin","pl":"Nhà trọ","bg":"quan","o":[{"set":"sua"}]},"u5":{"who":"bao","at":[7,1200],"pl":"Tin nhắn","bg":"quan"},"u6":{"who":"bao","pl":"Tin nhắn","bg":"quan","o":[{"set":"chuyen"}]},"u7":{"who":"qing","at":[1,630],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"anh"}]},"u8":{"who":"zhou","at":[1,660],"pl":"Quán Nguyệt Hà","bg":"quan"},"u9":{"who":"lin","at":[1,1140],"pl":"Nhà trọ","bg":"quan"},"eO":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1},"eP":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1}}},"hai4":{"h":"703329fc2e","start":"v1","nodes":{"v1":{"who":"qing","at":[5,990],"pl":"Quán Nguyệt Hà","bg":"quan"},"v2":{"who":"de","at":[5,1078],"pl":"Quán Nguyệt Hà","bg":"quan"},"v3":{"who":"ke","at":[5,1125],"pl":"Quán Nguyệt Hà","bg":"quan"},"v4":{"who":"zhou","at":[5,1140],"pl":"Quán Nguyệt Hà","bg":"quan"},"v5":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan"},"v6":{"who":"chen","at":[5,1170],"pl":"Quán Nguyệt Hà","bg":"quan"},"v7":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan"},"v8":{"who":"lin","at":[5,1215],"pl":"Quán Nguyệt Hà","bg":"quan"},"v9":{"who":"lin","pl":"Quán Nguyệt Hà","bg":"quan"},"eQ":{"who":"lin","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eR":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao2":{"h":"099756dadf","start":"c1","nodes":{"c1":{"who":"jie","at":[1,545],"pl":"Công ty Thần Quang","bg":"quan"},"c2":{"who":"chen","at":[1,600],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"khaosat"}]},"c3":{"who":"lin","at":[2,600],"pl":"Phố Nguyệt Hà","bg":"quan"},"c4":{"who":"lin","pl":"Phố Nguyệt Hà","bg":"quan","o":[{"set":"nguoi"}]},"c5":{"who":"zhou","at":[2,840],"pl":"Quán Nguyệt Hà","bg":"quan"},"c6":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"khachquen"}]},"c7":{"who":"he","at":[2,870],"pl":"Quán Nguyệt Hà","bg":"quan"},"c8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ghe"}]},"c9":{"who":"jie","at":[3,1230],"pl":"Công ty Thần Quang","bg":"quan"},"c10":{"who":"chen","at":[3,1270],"pl":"Công ty Thần Quang","bg":"quan"},"eS":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1},"eT":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"bao3":{"h":"24fd1568a4","start":"d1","nodes":{"d1":{"who":"jie","at":[1,520],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"gatdau"}]},"d2":{"who":"gm","at":[1,540],"pl":"Công ty Thần Quang","bg":"quan"},"d3":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d4":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d5":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"d6":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d7":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d8":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"eU":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan","end":1},"eV":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"giao":{"h":"a1402f97a0","start":"g1","nodes":{"g1":{"who":"hai","at":[4,680],"pl":"Quán Nguyệt Hà","bg":"quan"},"g2":{"who":"hai","pl":"Quán Nguyệt Hà","bg":"quan"},"g3":{"who":"guard","at":[4,705],"pl":"Công ty Thần Quang","bg":"quan"},"g4":{"who":"jie","at":[4,710],"pl":"Điện thoại","bg":"quan"},"g5":{"who":"ke","at":[4,790],"pl":"Điện thoại","bg":"quan"},"g6":{"who":"ke","at":[4,800],"pl":"Phố Nguyệt Hà","bg":"quan"},"g7":{"who":"lin","at":[4,1060],"pl":"Phố Nguyệt Hà","bg":"quan"},"g8":{"who":"he","at":[4,1100],"pl":"Phố Nguyệt Hà","bg":"quan"},"g9":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan"},"eW":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1},"eX":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1}}},"giao2":{"h":"6be1d0ef73","start":"h1","nodes":{"h1":{"who":"lin","at":[5,1045],"pl":"Nhà trọ","bg":"quan"},"h2":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"h3":{"who":"guard","at":[5,1060],"pl":"Phố Nguyệt Hà","bg":"quan"},"h4":{"who":"guard","pl":"Phố Nguyệt Hà","bg":"quan"},"h5":{"who":"he","at":[5,1090],"pl":"Điện thoại","bg":"quan"},"h6":{"who":"he","at":[5,1105],"pl":"Phố Nguyệt Hà","bg":"quan"},"h7":{"who":"hai","at":[5,1130],"pl":"Quán Nguyệt Hà","bg":"quan"},"h8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan"},"eY":{"who":"qing","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eZ":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"song1":{"h":"24d6ce420d","start":"k1","nodes":{"k1":{"who":"lin","at":[1,540],"pl":"Nhà trọ","bg":"quan"},"k2":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"k3":{"who":"hu","at":[1,580],"pl":"Phòng khám","bg":"quan"},"k4":{"who":"hu","pl":"Phòng khám","bg":"quan","o":[{"set":"tuphi"}]},"k5":{"who":"yi","at":[1,605],"pl":"Phòng khám","bg":"quan"},"k6":{"who":"yi","pl":"Phòng khám","bg":"quan"},"k7":{"who":"hu","at":[1,620],"pl":"Phòng khám","bg":"quan"},"k8":{"who":"xiang","at":[1,735],"pl":"Tin nhắn","bg":"quan"},"fA":{"who":"wang","pl":"Tin nhắn","bg":"quan","end":1},"fB":{"who":"xiang","at":[1,1120],"pl":"Nhà trọ","bg":"quan","end":1}}},"song2":{"h":"f2a52ef4a6","start":"l1","nodes":{"l1":{"who":"guard2","at":[3,810],"pl":"Ngân hàng","bg":"quan"},"l2":{"who":"hang","at":[3,835],"pl":"Ngân hàng","bg":"quan"},"l3":{"who":"hang","pl":"Ngân hàng","bg":"quan"},"l4":{"who":"hang","pl":"Ngân hàng","bg":"quan"},"l5":{"who":"hang","pl":"Ngân hàng","bg":"quan","o":[{"set":"lua"}]},"l6":{"who":"lua","at":[5,970],"pl":"Điện thoại","bg":"quan"},"l7":{"who":"lin","at":[5,980],"pl":"Nhà trọ","bg":"quan"},"fC":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1},"fD":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1}}},"song3":{"h":"742c65fe1b","start":"m1","nodes":{"m1":{"who":"xiang","at":[6,1140],"pl":"Chợ đêm","bg":"quan","o":[{"set":"cay"}]},"m2":{"who":"tan","pl":"Chợ đêm","bg":"quan"},"m3":{"who":"xiang","pl":"Chợ đêm","bg":"quan"},"m4":{"who":"tan2","at":[6,1180],"pl":"Chợ đêm","bg":"quan"},"m5":{"who":"xiang","at":[6,1205],"pl":"Chợ đêm","bg":"quan"},"m6":{"who":"tan","at":[6,1215],"pl":"Chợ đêm","bg":"quan"},"m7":{"who":"tan","pl":"Chợ đêm","bg":"quan"},"fE":{"who":"xiang","pl":"Chợ đêm","bg":"quan","end":1},"fF":{"who":"tan","pl":"Chợ đêm","bg":"quan","end":1}}},"song4":{"h":"ed976866ee","start":"n1","nodes":{"n1":{"who":"jie","at":[2,590],"pl":"Công ty Thần Quang","bg":"quan"},"n2":{"who":"chen","at":[2,600],"pl":"Công ty Thần Quang","bg":"quan"},"n3":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n4":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n5":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n6":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n7":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"fG":{"who":"chen","at":[3,930],"pl":"Điện thoại","bg":"quan","end":1},"fH":{"who":"jie","at":[3,930],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue":{"h":"2103c1e173","start":"za1","nodes":{"za1":{"who":"an","at":[3,730],"pl":"Tin nhắn","bg":"quan"},"za2":{"who":"an","pl":"Tin nhắn","bg":"quan"},"za3":{"who":"ye","at":[3,760],"pl":"Điện thoại","bg":"quan"},"za4":{"who":"ye","pl":"Điện thoại","bg":"quan"},"za5":{"who":"ye","at":[3,1110],"pl":"Phòng cho thuê","bg":"quan"},"za6":{"who":"ye","pl":"Phòng cho thuê","bg":"quan"},"za7":{"who":"ye","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"bot"}]},"za8":{"who":"wu","at":[3,1135],"pl":"Hành lang tầng ba","bg":"quan"},"za9":{"who":"ye","pl":"Hành lang tầng ba","bg":"quan"},"zaA":{"who":"ye","at":[4,750],"pl":"Tin nhắn","bg":"quan","end":1},"zaB":{"who":"ye","at":[4,570],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue2":{"h":"3b14062ed1","start":"zb1","nodes":{"zb1":{"who":"lin","at":[6,560],"pl":"Điện thoại","bg":"quan"},"zb2":{"who":"luo","at":[6,600],"pl":"Phòng cho thuê","bg":"quan"},"zb3":{"who":"luo","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"hua"}]},"zb4":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb5":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb6":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb7":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb8":{"who":"luo","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"anh"},{"set":"ghi"}]},"zb9":{"who":"wu","at":[6,1020],"pl":"Hành lang tầng ba","bg":"quan"},"zbA":{"who":"wu","pl":"Hành lang tầng ba","bg":"quan","end":1},"zbB":{"who":"wu","at":[6,1030],"pl":"Phòng cho thuê","bg":"quan","end":1}}},"thue3":{"h":"b66d95b2f5","start":"zc1","nodes":{"zc1":{"who":"an","at":[5,1410],"pl":"Tin nhắn","bg":"quan"},"zc2":{"who":"an","pl":"Tin nhắn","bg":"quan"},"zc3":{"who":"kai","at":[6,600],"pl":"Cửa nhà tầng bốn","bg":"quan"},"zc4":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc5":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc6":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc7":{"who":"kai","at":[6,1380],"pl":"Tin nhắn","bg":"quan"},"zc8":{"who":"wu","at":[7,570],"pl":"Hành lang tầng ba","bg":"quan"},"zc9":{"who":"wu","pl":"Hành lang tầng ba","bg":"quan"},"zc10":{"who":"kai","at":[7,590],"pl":"Hành lang tầng ba","bg":"quan"},"zcA":{"who":"wu","at":[7,1380],"pl":"Hành lang tầng ba","bg":"quan","end":1},"zcB":{"who":"wu","at":[2,960],"pl":"Hành lang tầng ba","bg":"quan","end":1}}},"thue4":{"h":"11a9fb082d","start":"zd1","nodes":{"zd1":{"who":"luo","at":[1,1140],"pl":"Điện thoại","bg":"quan"},"zd2":{"who":"luo","pl":"Điện thoại","bg":"quan"},"zd3":{"who":"luo","at":[6,600],"pl":"Phòng cho thuê","bg":"quan"},"zd4":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zd5":{"who":"lin","at":[4,1170],"pl":"Điện thoại","bg":"quan"},"zd6":{"who":"lin","pl":"Điện thoại","bg":"quan"},"zd7":{"who":"luo","at":[4,1210],"pl":"Tin nhắn","bg":"quan"},"zd8":{"who":"luo","at":[6,840],"pl":"Quán Nguyệt Hà","bg":"quan"},"zd9":{"who":"tiao","at":[2,600],"pl":"Văn phòng quận","bg":"quan"},"zd10":{"who":"tiao","pl":"Văn phòng quận","bg":"quan"},"zdA":{"who":"luo","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"zdB":{"who":"luo","pl":"Điện thoại","bg":"quan","end":1},"zdC":{"who":"luo","pl":"Văn phòng quận","bg":"quan","end":1}}},"an5":{"h":"b167d3cd38","start":"ya1","nodes":{"ya1":{"who":"lin","at":[3,1020],"pl":"Nhà trọ","bg":"quan"},"ya2":{"who":"xiang","at":[3,1210],"pl":"Tin nhắn","bg":"quan"},"ya3":{"who":"lin","at":[3,1230],"pl":"Tin nhắn","bg":"quan","o":[{"set":"pindien"}]},"ya4":{"who":"lin","at":[4,840],"pl":"Nhà trọ","bg":"quan"},"ya5":{"who":"he","at":[4,860],"pl":"Điện thoại","bg":"quan"},"ya6":{"who":"lin","at":[4,1050],"pl":"Nhà trọ","bg":"quan"},"ya7":{"who":"xiang","at":[5,480],"pl":"Phố Nguyệt Hà","bg":"quan"},"yaA":{"who":"lin","pl":"Phố Nguyệt Hà","bg":"quan","end":1},"yaB":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1}}},"hai5":{"h":"06eed6cf70","start":"yb1","nodes":{"yb1":{"who":"qing","at":[2,580],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb2":{"who":"qing","pl":"Quán Nguyệt Hà","bg":"quan"},"yb3":{"who":"zhou","at":[2,595],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb4":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan"},"yb5":{"who":"pan","at":[5,900],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb6":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"yb7":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"yb8":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"ybA":{"who":"pan","at":[5,1260],"pl":"Tin nhắn","bg":"quan","end":1},"ybB":{"who":"zhou","at":[5,1260],"pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao4":{"h":"a5316e3aeb","start":"yc1","nodes":{"yc1":{"who":"jie","at":[4,1055],"pl":"Công ty Thần Quang","bg":"quan"},"yc2":{"who":"jie","at":[4,1085],"pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc3":{"who":"chen","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc4":{"who":"gm","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc5":{"who":"jie","at":[4,1170],"pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc6":{"who":"jie","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc7":{"who":"chen","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc8":{"who":"chen","at":[4,1280],"pl":"Trước cửa nhà hàng","bg":"quan"},"ycA":{"who":"chen","at":[5,540],"pl":"Tin nhắn","bg":"quan","end":1},"ycB":{"who":"jie","at":[4,1430],"pl":"Tin nhắn","bg":"quan","end":1}}},"giao3":{"h":"c703eebb93","start":"yd1","nodes":{"yd1":{"who":"lan","at":[2,1090],"pl":"Ngã tư","bg":"quan"},"yd2":{"who":"lan","pl":"Ngã tư","bg":"quan"},"yd3":{"who":"jing","at":[2,1105],"pl":"Ngã tư","bg":"quan","o":[{"set":"camera"}]},"yd4":{"who":"jing","pl":"Ngã tư","bg":"quan"},"yd5":{"who":"ke","at":[2,1115],"pl":"Điện thoại","bg":"quan"},"yd6":{"who":"jing","pl":"Ngã tư","bg":"quan"},"yd7":{"who":"lan","at":[5,1140],"pl":"Tin nhắn","bg":"quan"},"yd8":{"who":"lan","at":[7,900],"pl":"Quán Nguyệt Hà","bg":"quan"},"ydA":{"who":"lan","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"ydB":{"who":"lan","at":[3,720],"pl":"Tin nhắn","bg":"quan","end":1}}},"song5":{"h":"954f8d42da","start":"ye1","nodes":{"ye1":{"who":"hu","at":[2,730],"pl":"Tin nhắn","bg":"quan"},"ye2":{"who":"lin","at":[2,1140],"pl":"Nhà trọ","bg":"quan"},"ye3":{"who":"fa","at":[6,900],"pl":"Tiệm cắt tóc","bg":"quan"},"ye4":{"who":"fa","at":[6,940],"pl":"Tiệm cắt tóc","bg":"quan"},"ye5":{"who":"hang","at":[6,1080],"pl":"Nhà hàng tiệc cưới","bg":"quan"},"ye6":{"who":"guard2","pl":"Nhà hàng tiệc cưới","bg":"quan"},"ye7":{"who":"hu","at":[6,1185],"pl":"Nhà hàng tiệc cưới","bg":"quan"},"yeA":{"who":"guard2","pl":"Nhà hàng tiệc cưới","bg":"quan","end":1},"yeB":{"who":"hu","at":[7,600],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue5":{"h":"87b27725f6","start":"yf1","nodes":{"yf1":{"who":"wen","at":[7,840],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf2":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf3":{"who":"wen","at":[5,1260],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf4":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf5":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf6":{"who":"wen","at":[3,1200],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf7":{"who":"wen","at":[5,1410],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf8":{"who":"wu","at":[7,600],"pl":"Điện thoại","bg":"quan"},"yfA":{"who":"wen","at":[7,1080],"pl":"Căn hộ ở Cao Hùng","bg":"quan","end":1},"yfB":{"who":"wu","pl":"Điện thoại","bg":"quan","end":1}}},"tien":{"h":"72d65c5df9","start":"na1","nodes":{"na1":{"who":"mi","at":[1,1380],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na2":{"who":"dou","at":[1,1430],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na3":{"who":"fang","at":[2,90],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na4":{"who":"fang","pl":"Cửa hàng tiện lợi","bg":"quan"},"na5":{"who":"fang","pl":"Cửa hàng tiện lợi","bg":"quan"},"na6":{"who":"fang","at":[2,130],"pl":"Cửa hàng tiện lợi","bg":"quan"},"naA":{"who":"fang","at":[2,180],"pl":"Cửa hàng tiện lợi","bg":"quan","end":1},"naB":{"who":"mi","at":[2,420],"pl":"Cửa hàng tiện lợi","bg":"quan","end":1}}},"cham":{"h":"cefdba5a40","start":"nb1","nodes":{"nb1":{"who":"cuix","at":[1,480],"pl":"Nhà bà Thôi","bg":"quan"},"nb2":{"who":"cui","at":[1,550],"pl":"Nhà bà Thôi","bg":"quan"},"nb3":{"who":"cui","at":[1,590],"pl":"Nhà bà Thôi","bg":"quan"},"nb4":{"who":"hu","at":[1,620],"pl":"Phòng khám","bg":"quan"},"nb5":{"who":"cui","at":[1,620],"pl":"Nhà bà Thôi","bg":"quan"},"nb6":{"who":"cui","at":[1,990],"pl":"Nhà bà Thôi","bg":"quan"},"nbA":{"who":"cui","at":[7,600],"pl":"Bờ biển","bg":"quan","end":1},"nbB":{"who":"cuix","at":[1,1140],"pl":"Nhà bà Thôi","bg":"quan","end":1}}},"xuong":{"h":"9677c7f7be","start":"nc1","nodes":{"nc1":{"who":"hong","at":[4,450],"pl":"Xưởng số ba","bg":"quan"},"nc2":{"who":"qiu","at":[4,555],"pl":"Xưởng số ba","bg":"quan"},"nc3":{"who":"hong","at":[4,660],"pl":"Xưởng số ba","bg":"quan"},"nc4":{"who":"hong","at":[4,665],"pl":"Xưởng số ba","bg":"quan"},"nc5":{"who":"hong","at":[4,666],"pl":"Xưởng số ba","bg":"quan"},"nc6":{"who":"ji","at":[4,810],"pl":"Xưởng số ba","bg":"quan"},"ncA":{"who":"hong","at":[4,1070],"pl":"Xưởng số ba","bg":"quan","end":1},"ncB":{"who":"qiu","at":[4,1070],"pl":"Xưởng số ba","bg":"quan","end":1}}},"bep":{"h":"b57f11b985","start":"nd1","nodes":{"nd1":{"who":"lv","at":[5,300],"pl":"Bếp quán mì","bg":"quan"},"nd2":{"who":"lv","at":[5,660],"pl":"Bếp quán mì","bg":"quan"},"nd3":{"who":"min","at":[5,680],"pl":"Quán mì","bg":"quan"},"nd4":{"who":"lv","pl":"Bếp quán mì","bg":"quan"},"nd5":{"who":"gu","pl":"Quán mì","bg":"quan"},"nd6":{"who":"lv","at":[5,705],"pl":"Bếp quán mì","bg":"quan"},"ndA":{"who":"gu","at":[5,730],"pl":"Quán mì","bg":"quan","end":1},"ndB":{"who":"lv","at":[5,1260],"pl":"Bếp quán mì","bg":"quan","end":1}}},"thuy":{"h":"fe62075061","start":"ne1","nodes":{"ne1":{"who":"bai","at":[6,540],"pl":"Bệnh viện thú y","bg":"quan"},"ne2":{"who":"du","at":[6,630],"pl":"Bệnh viện thú y","bg":"quan"},"ne3":{"who":"jian","at":[6,645],"pl":"Bệnh viện thú y","bg":"quan"},"ne4":{"who":"bai","pl":"Bệnh viện thú y","bg":"quan"},"ne5":{"who":"du","pl":"Bệnh viện thú y","bg":"quan"},"ne6":{"who":"jian","at":[6,680],"pl":"Bệnh viện thú y","bg":"quan"},"neA":{"who":"du","at":[7,1080],"pl":"Bệnh viện thú y","bg":"quan","end":1},"neB":{"who":"jian","at":[7,900],"pl":"Nhà bà Giản","bg":"quan","end":1}}},"dan":{"h":"d72ae65359","start":"nf1","nodes":{"nf1":{"who":"tu","at":[7,510],"pl":"Xe buýt du lịch","bg":"quan"},"nf2":{"who":"mei","at":[7,620],"pl":"Phố cổ Cửu Phần","bg":"quan"},"nf3":{"who":"tu","at":[7,690],"pl":"Phố cổ Cửu Phần","bg":"quan"},"nf4":{"who":"ge","at":[7,704],"pl":"Con dốc phía trên phố cổ","bg":"quan"},"nf5":{"who":"mei","at":[7,695],"pl":"Trước quán trà","bg":"quan"},"nf6":{"who":"ge","at":[7,725],"pl":"Nhà đá cũ","bg":"quan"},"nfA":{"who":"mei","at":[7,760],"pl":"Xe buýt du lịch","bg":"quan","end":1},"nfB":{"who":"tu","at":[7,790],"pl":"Trước căn nhà đá","bg":"quan","end":1}}},"tra":{"h":"03086d2243","start":"ng1","nodes":{"ng1":{"who":"xu","at":[3,300],"pl":"Vườn trà trên núi","bg":"quan"},"ng2":{"who":"xua","at":[3,340],"pl":"Vườn trà trên núi","bg":"quan"},"ng3":{"who":"xua","at":[3,370],"pl":"Vườn trà trên núi","bg":"quan"},"ng4":{"who":"jin","at":[3,840],"pl":"Sân phơi trà","bg":"quan"},"ng5":{"who":"xu","at":[4,120],"pl":"Vườn trà trên núi","bg":"quan"},"ng6":{"who":"xua","at":[4,380],"pl":"Vườn trà trên núi","bg":"quan"},"ngA":{"who":"xua","at":[4,420],"pl":"Hiên nhà cụ Hứa","bg":"quan","end":1},"ngB":{"who":"xu","at":[4,420],"pl":"Sân phơi trà","bg":"quan","end":1}}},"sach":{"h":"29b4a2db4f","start":"nh1","nodes":{"nh1":{"who":"wenx","at":[2,840],"pl":"Thư viện","bg":"quan"},"nh2":{"who":"qi","at":[2,880],"pl":"Thư viện","bg":"quan"},"nh3":{"who":"tang","at":[2,930],"pl":"Thư viện","bg":"quan"},"nh4":{"who":"wenx","at":[2,945],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nh5":{"who":"tang","at":[2,945],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nh6":{"who":"tang","at":[2,970],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nhA":{"who":"wenx","at":[2,1160],"pl":"Thư viện","bg":"quan","end":1},"nhB":{"who":"qi","at":[3,960],"pl":"Thư viện","bg":"quan","end":1}}},"phim":{"h":"4098362c7e","start":"ni1","nodes":{"ni1":{"who":"bu","at":[1,360],"pl":"Phim trường","bg":"quan"},"ni2":{"who":"mo","at":[1,435],"pl":"Phim trường","bg":"quan"},"ni3":{"who":"xia","at":[1,600],"pl":"Góc nghỉ","bg":"quan"},"ni4":{"who":"bu","at":[1,690],"pl":"Phim trường","bg":"quan"},"ni5":{"who":"xia","at":[1,615],"pl":"Góc nghỉ","bg":"quan"},"ni6":{"who":"mo","at":[1,780],"pl":"Phim trường","bg":"quan"},"niA":{"who":"mo","at":[1,810],"pl":"Phim trường","bg":"quan","end":1},"niB":{"who":"xia","at":[1,1230],"pl":"Rạp chiếu phim","bg":"quan","end":1}}},"banh":{"h":"aeafee24f2","start":"nj1","nodes":{"nj1":{"who":"shen","at":[6,390],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj2":{"who":"ju","at":[6,480],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj3":{"who":"ding","at":[6,600],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj4":{"who":"ju","at":[6,615],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj5":{"who":"shen","at":[6,610],"pl":"Sạp bánh hành","bg":"quan"},"nj6":{"who":"shen","at":[6,780],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"njA":{"who":"ding","at":[7,420],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan","end":1},"njB":{"who":"ju","at":[7,480],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan","end":1}}},"tau1":{"h":"1806cbd21d","start":"qa1","nodes":{"qa1":{"who":"shou","at":[6,450],"pl":"Ga Đài Bắc","bg":"quan"},"qa2":{"who":"shou","pl":"Ga Đài Bắc","bg":"quan"},"qa3":{"who":"bian","at":[6,480],"pl":"Ga Đài Bắc, trước sân ga","bg":"quan"},"qa4":{"who":"jia","at":[6,490],"pl":"Trên tàu, toa bảy","bg":"quan"},"qa5":{"who":"jia","at":[6,560],"pl":"Trên tàu, gần Nghi Lan","bg":"quan"},"qa6":{"who":"jia","at":[6,600],"pl":"Trên tàu, gần Hoa Liên","bg":"quan"},"qa7":{"who":"lieche","at":[6,605],"pl":"Trên tàu, gần Hoa Liên","bg":"quan"},"qaA":{"who":"jia","at":[6,630],"pl":"Ga Hoa Liên","bg":"quan","end":1},"qaB":{"who":"jia","at":[6,630],"pl":"Ga Hoa Liên","bg":"quan","end":1}}},"tau2":{"h":"e8a6fd08f0","start":"qb1","nodes":{"qb1":{"who":"lan2","at":[6,750],"pl":"Nhà trọ gần biển","bg":"quan"},"qb2":{"who":"lan2","pl":"Nhà trọ gần biển","bg":"quan"},"qb3":{"who":"du2","at":[6,990],"pl":"Đường ra biển","bg":"quan"},"qb4":{"who":"du2","at":[6,900],"pl":"Chợ Hoa Liên","bg":"quan"},"qb5":{"who":"du2","at":[6,1050],"pl":"Bờ biển Hoa Liên","bg":"quan"},"qb6":{"who":"lan2","at":[6,1200],"pl":"Nhà trọ gần biển","bg":"quan"},"qbA":{"who":"lan2","at":[7,330],"pl":"Bờ biển Hoa Liên, bình minh","bg":"quan","end":1},"qbB":{"who":"lan2","at":[7,600],"pl":"Nhà trọ gần biển, sáng Chủ nhật","bg":"quan","end":1}}},"qua1":{"h":"bfceb47f20","start":"qc1","nodes":{"qc1":{"who":"zhou","at":[7,840],"pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc2":{"who":"zhou","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc3":{"who":"zhou","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc4":{"who":"zhou","pl":"Phòng thử đồ","bg":"quan"},"qc5":{"who":"zhou","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc6":{"who":"zhou","pl":"Quầy thu ngân","bg":"quan"},"qcA":{"who":"mama","at":[3,1140],"pl":"Nhà của 小玲, tuần sau","bg":"quan","end":1},"qcB":{"who":"mama","at":[3,1140],"pl":"Nhà của 小玲, tuần sau","bg":"quan","end":1}}},"qua2":{"h":"e9e601e0a7","start":"qd1","nodes":{"qd1":{"who":"bao2","at":[6,1230],"pl":"Cửa hàng bách hóa, cửa chính","bg":"quan"},"qd2":{"who":"pai","at":[6,1236],"pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd3":{"who":"jin2","at":[6,1244],"pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd4":{"who":"jin2","pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd5":{"who":"jin2","pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd6":{"who":"jin2","at":[6,1250],"pl":"Quầy dịch vụ, giờ đóng cửa","bg":"quan"},"qdA":{"who":"mama","at":[6,1320],"pl":"Nhà của 小玲, tối hôm đó","bg":"quan","end":1},"qdB":{"who":"pai","at":[6,1265],"pl":"Trước cửa hàng bách hóa","bg":"quan","end":1}}},"hoi1":{"h":"b338b145aa","start":"qe1","nodes":{"qe1":{"who":"chun","at":[3,730],"pl":"Sân trường, ngày hội câu lạc bộ","bg":"quan"},"qe2":{"who":"ling","at":[3,760],"pl":"Góc cuối sân trường","bg":"quan"},"qe3":{"who":"ling","pl":"Góc cuối sân trường","bg":"quan"},"qe4":{"who":"ling","pl":"Góc cuối sân trường","bg":"quan"},"qe5":{"who":"chun","at":[3,1260],"pl":"Sân thượng khu giảng đường","bg":"quan"},"qeA":{"who":"ling","at":[3,1300],"pl":"Sân thượng khu giảng đường","bg":"quan","end":1},"qeB":{"who":"ling","at":[3,1320],"pl":"Sân thượng khu giảng đường","bg":"quan","end":1}}},"nuong1":{"h":"b7f61994da","start":"qf1","nodes":{"qf1":{"who":"gao","at":[5,1020],"pl":"Cầu thang chung cư","bg":"quan"},"qf2":{"who":"yuan","at":[5,1140],"pl":"Sân thượng","bg":"quan"},"qf3":{"who":"yuan","pl":"Sân thượng","bg":"quan"},"qf4":{"who":"yuan","pl":"Sân thượng","bg":"quan"},"qf5":{"who":"gao","at":[5,1230],"pl":"Sân thượng","bg":"quan"},"qfA":{"who":"gao","at":[5,1320],"pl":"Sân thượng, khuya","bg":"quan","end":1},"qfB":{"who":"gao","at":[6,540],"pl":"Cầu thang chung cư, sáng hôm sau","bg":"quan","end":1}}},"nguyu1":{"h":"863cedcaab","start":"qg1","nodes":{"qg1":{"who":"jia2","at":[2,960],"pl":"Quán cà phê gần trường","bg":"quan"},"qg2":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg3":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg4":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg5":{"who":"jia2","at":[2,1030],"pl":"Quán cà phê gần trường","bg":"quan"},"qgA":{"who":"jia2","at":[2,1260],"pl":"Tin nhắn, tối hôm đó","bg":"quan","end":1},"qgB":{"who":"jia2","at":[2,1080],"pl":"Nhà của 佳佳, tuần sau","bg":"quan","end":1}}},"duhoc1":{"h":"4bf84dfd27","start":"ra1","nodes":{"ra1":{"who":"pan2","at":[5,1170],"pl":"Phòng khách nhà họ Phan","bg":"quan"},"ra2":{"who":"ba2","at":[5,1210],"pl":"Bàn ăn nhà họ Phan","bg":"quan"},"ra3":{"who":"jie2","pl":"Bếp nhà họ Phan","bg":"quan"},"ra4":{"who":"ba2","pl":"Bàn ăn nhà họ Phan","bg":"quan"},"ra5":{"who":"pan2","at":[5,1320],"pl":"Ban công nhà họ Phan","bg":"quan"},"raA":{"who":"pan2","at":[6,540],"pl":"Sân bay Đào Viên, một năm sau","bg":"quan","end":1},"raB":{"who":"pan2","at":[7,720],"pl":"Bàn ăn nhà họ Phan, Chủ nhật","bg":"quan","end":1}}},"vuon1":{"h":"ccf972d338","start":"rb1","nodes":{"rb1":{"who":"li2","at":[1,600],"pl":"Văn phòng khu phố","bg":"quan"},"rb2":{"who":"ma2","pl":"Tiệm sửa xe của anh Mã","bg":"quan"},"rb3":{"who":"shen2","at":[1,900],"pl":"Mảnh đất cuối ngõ","bg":"quan"},"rb4":{"who":"li2","at":[5,1140],"pl":"Hội trường khu phố, tối thứ Sáu","bg":"quan"},"rb5":{"who":"ma2","pl":"Hội trường khu phố","bg":"quan"},"rbA":{"who":"shen2","at":[6,480],"pl":"Mảnh đất cuối ngõ, ba tháng sau","bg":"quan","end":1},"rbB":{"who":"li2","at":[5,1260],"pl":"Hội trường khu phố, chín giờ tối","bg":"quan","end":1}}},"khoe1":{"h":"30b71e1a4e","start":"rc1","nodes":{"rc1":{"who":"ding2","at":[1,740],"pl":"Văn phòng, giờ nghỉ trưa","bg":"quan"},"rc2":{"who":"yao","at":[1,1050],"pl":"Hiệu thuốc dưới công ty","bg":"quan"},"rc3":{"who":"ding2","at":[1,900],"pl":"Văn phòng, ba giờ chiều","bg":"quan"},"rc4":{"who":"yao","pl":"Hiệu thuốc dưới công ty","bg":"quan"},"rc5":{"who":"ding2","at":[1,740],"pl":"Văn phòng, một tuần sau","bg":"quan"},"rcA":{"who":"ding2","at":[6,420],"pl":"Bờ sông, ba tháng sau","bg":"quan","end":1},"rcB":{"who":"yao","at":[1,1050],"pl":"Hiệu thuốc dưới công ty, một tháng sau","bg":"quan","end":1}}},"thang1":{"h":"c2e13a6acf","start":"rd1","nodes":{"rd1":{"who":"mei3","at":[5,1380],"pl":"Nhà của 阿正","bg":"quan"},"rd2":{"who":"mapo","at":[6,640],"pl":"Nhà hàng, trước giờ tiệc","bg":"quan"},"rd3":{"who":"yuemu","pl":"Nhà hàng, trước giờ tiệc","bg":"quan"},"rd4":{"who":"mapo","pl":"Nhà hàng, góc phòng","bg":"quan"},"rd5":{"who":"mei3","at":[6,720],"pl":"Nhà hàng, giữa tiệc","bg":"quan"},"rdA":{"who":"mapo","at":[6,840],"pl":"Nhà hàng, cuối tiệc","bg":"quan","end":1},"rdB":{"who":"yuemu","at":[6,840],"pl":"Nhà hàng, cuối tiệc","bg":"quan","end":1}}},"taxi1":{"h":"7f437a4a98","start":"re1","nodes":{"re1":{"who":"lu2","at":[6,60],"pl":"Taxi, khu văn phòng","bg":"quan"},"re2":{"who":"xiaomei","at":[6,150],"pl":"Taxi, trước cửa hàng tiện lợi","bg":"quan"},"re3":{"who":"xiaomei","pl":"Taxi, đường ven sông","bg":"quan"},"re4":{"who":"xiaomei","pl":"Taxi, đường ven sông","bg":"quan"},"re5":{"who":"jizhe2","at":[6,270],"pl":"Taxi, chợ đầu mối","bg":"quan"},"reA":{"who":"baba","at":[6,420],"pl":"Bệnh viện, bảy giờ sáng","bg":"quan","end":1},"reB":{"who":"baba","at":[6,420],"pl":"Bệnh viện, bảy giờ sáng","bg":"quan","end":1}}},"trinh1":{"h":"f8b4c3d86f","start":"rf1","nodes":{"rf1":{"who":"zhao","at":[1,480],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan"},"rf2":{"who":"luf","pl":"Tiệm đồ cổ, kho phía sau","bg":"quan"},"rf3":{"who":"bing","pl":"Tiệm bánh đối diện","bg":"quan"},"rf4":{"who":"zhaot","at":[1,660],"pl":"Tầng hai, nhà họ Triệu","bg":"quan"},"rf5":{"who":"zhao","at":[1,840],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan"},"rfA":{"who":"zhaot","at":[1,900],"pl":"Tầng hai, nhà họ Triệu","bg":"quan","end":1},"rfB":{"who":"zhao","at":[1,960],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan","end":1}}},"xuyen1":{"h":"5f856b6963","start":"rg1","nodes":{"rg1":{"who":"chezhang","at":[6,960],"pl":"Chuyến xe buýt lạ","bg":"quan"},"rg2":{"who":"xiaoqin","at":[6,1000],"pl":"Phố trước ga, năm 1980","bg":"quan"},"rg3":{"who":"xiaoqin","pl":"Tiệm băng đĩa","bg":"quan"},"rg4":{"who":"zahuo","pl":"Tiệm tạp hóa","bg":"quan"},"rg5":{"who":"xiubiao","at":[6,1200],"pl":"Tiệm sửa đồng hồ sau ga","bg":"quan"},"rgA":{"who":"xiubiao","at":[6,1388],"pl":"Tiệm sửa đồng hồ, nửa đêm","bg":"quan","end":1},"rgB":{"who":"xiaoqin","at":[6,1410],"pl":"Phố trước ga, nửa đêm","bg":"quan","end":1}}},"mo1":{"h":"7a286f47c8","start":"rh1","nodes":{"rh1":{"who":"ouyang","at":[2,600],"pl":"Mặt bằng trống cạnh trường học","bg":"quan"},"rh2":{"who":"aman","at":[2,1200],"pl":"Căn phòng trọ của bạn","bg":"quan"},"rh3":{"who":"aman","pl":"Căn phòng trọ của bạn","bg":"quan"},"rh4":{"who":"aman","at":[2,1430],"pl":"Căn phòng trọ, nửa đêm","bg":"quan"},"rh5":{"who":"ouyang","at":[3,595],"pl":"Mặt bằng trống cạnh trường học","bg":"quan"},"rhA":{"who":"aman","at":[3,1080],"pl":"Quán chưa có tên","bg":"quan","end":1},"rhB":{"who":"ouyang","at":[3,1080],"pl":"Quán chưa có tên","bg":"quan","end":1}}},"yeu1":{"h":"fa36d0dbd2","start":"ri1","nodes":{"ri1":{"who":"qiao","at":[4,1410],"pl":"Điện thoại, số lạ","bg":"quan"},"ri2":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, số lạ","bg":"quan"},"ri3":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, ba tuần sau","bg":"quan"},"ri4":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, ba tuần sau","bg":"quan"},"ri5":{"who":"wenmao","at":[6,960],"pl":"Hiệu sách cũ dưới nhà","bg":"quan"},"riA":{"who":"qiao","at":[6,1020],"pl":"Hiệu sách cũ, năm giờ chiều","bg":"quan","end":1},"riB":{"who":"wenmao","at":[6,1080],"pl":"Hiệu sách cũ, giờ đóng cửa","bg":"quan","end":1}}},"nui1":{"h":"fc23db56c2","start":"rj1","nodes":{"rj1":{"who":"guan","at":[6,840],"pl":"Đường mòn Ngọc Sơn","bg":"quan"},"rj2":{"who":"ke","pl":"Sau tảng đá lớn","bg":"quan"},"rj3":{"who":"guan","at":[6,910],"pl":"Trong sương, cây số bảy","bg":"quan"},"rj4":{"who":"ke","at":[6,1040],"pl":"Hốc đá, chạng vạng","bg":"quan"},"rj5":{"who":"guan","at":[6,1380],"pl":"Hốc đá, nửa đêm","bg":"quan"},"rjA":{"who":"guan","at":[7,380],"pl":"Hốc đá, bình minh","bg":"quan","end":1},"rjB":{"who":"ke","at":[7,380],"pl":"Hốc đá, bình minh","bg":"quan","end":1}}},"toa1":{"h":"f4c3d721f9","start":"sa1","nodes":{"sa1":{"who":"zongbian","at":[1,540],"pl":"Tòa soạn, phòng tổng biên tập","bg":"quan"},"sa2":{"who":"gongren","at":[1,750],"pl":"Quán mì cạnh nhà máy","bg":"quan"},"sa3":{"who":"laojizhe","pl":"Tòa soạn, góc hút thuốc cũ","bg":"quan"},"sa4":{"who":"gongren","at":[1,1110],"pl":"Bờ sông sau nhà máy","bg":"quan"},"sa5":{"who":"fayanren","at":[3,960],"pl":"Nhà máy, phòng tiếp khách","bg":"quan"},"saA":{"who":"zongbian","at":[3,1135],"pl":"Tòa soạn, bảy giờ kém năm","bg":"quan","end":1},"saB":{"who":"fayanren","at":[3,1260],"pl":"Nhà máy, ngoài cổng","bg":"quan","end":1}}},"radio1":{"h":"7f635621d0","start":"sb1","nodes":{"sb1":{"who":"zhizuo","at":[4,1240],"pl":"Đài phát thanh, phòng điều khiển","bg":"quan"},"sb2":{"who":"ludao","at":[4,1260],"pl":"Đài phát thanh, phòng thu","bg":"quan"},"sb3":{"who":"ludao","pl":"Đài phát thanh, phòng thu","bg":"quan"},"sb4":{"who":"zhizuo","pl":"Đài phát thanh, giờ phát nhạc","bg":"quan"},"sb5":{"who":"ludao","at":[4,1315],"pl":"Đài phát thanh, phút cuối","bg":"quan"},"sbA":{"who":"ludao","at":[4,1330],"pl":"Trước cửa đài phát thanh","bg":"quan","end":1},"sbB":{"who":"zhizuo","at":[4,1410],"pl":"Đài phát thanh, sau giờ phát","bg":"quan","end":1}}},"hop1":{"h":"16d6ee87b3","start":"sc1","nodes":{"sc1":{"who":"dongshi","at":[2,420],"pl":"Công ty sữa, phòng họp tầng mười","bg":"quan"},"sc2":{"who":"pinguan","pl":"Công ty sữa, phòng kiểm nghiệm","bg":"quan"},"sc3":{"who":"dongshi","at":[2,525],"pl":"Hậu trường họp báo","bg":"quan"},"sc4":{"who":"jiazhang","at":[2,480],"pl":"Bệnh viện, hành lang khoa nhi","bg":"quan"},"sc5":{"who":"jizhe3","at":[2,560],"pl":"Họp báo, hàng ghế đầu","bg":"quan"},"scA":{"who":"pinguan","at":[5,600],"pl":"Công ty sữa, một tháng sau","bg":"quan","end":1},"scB":{"who":"jiazhang","at":[2,1020],"pl":"Bệnh viện, cổng chính","bg":"quan","end":1}}},"ai1":{"h":"f88ab889c2","start":"sd1","nodes":{"sd1":{"who":"gongcheng","at":[3,600],"pl":"Công ty khởi nghiệp, tầng mười hai","bg":"quan"},"sd2":{"who":"ayiyh","at":[4,900],"pl":"Căn hộ của người dùng","bg":"quan"},"sd3":{"who":"xiaoan","pl":"Căn hộ của người dùng, trên màn hình","bg":"quan"},"sd4":{"who":"erzi","at":[4,1260],"pl":"Gọi điện quốc tế","bg":"quan"},"sd5":{"who":"zhixing","at":[5,600],"pl":"Công ty khởi nghiệp, phòng họp kính","bg":"quan"},"sdA":{"who":"gongcheng","at":[1,600],"pl":"Công ty khởi nghiệp, ba tháng sau","bg":"quan","end":1},"sdB":{"who":"ayiyh","at":[7,900],"pl":"Căn hộ của người dùng","bg":"quan","end":1}}},"lop1":{"h":"e2c69a4c3a","start":"se1","nodes":{"se1":{"who":"yuanzhang","at":[1,570],"pl":"Viện dưỡng lão, phòng viện trưởng","bg":"quan"},"se2":{"who":"dudu","at":[3,540],"pl":"Phòng nắng, thứ Tư đầu tiên","bg":"quan"},"se3":{"who":"linnai","pl":"Phòng nắng, cạnh cửa sổ","bg":"quan"},"se4":{"who":"liye","pl":"Phòng nắng, góc cờ","bg":"quan"},"se5":{"who":"yuanzhang","at":[3,960],"pl":"Viện dưỡng lão, sau giờ tan học","bg":"quan"},"seA":{"who":"linnai","at":[5,600],"pl":"Phòng nắng, mùa xuân","bg":"quan","end":1},"seB":{"who":"liye","at":[3,990],"pl":"Phòng nắng, góc cờ","bg":"quan","end":1}}},"nha1":{"h":"776fe2032b","start":"sf1","nodes":{"sf1":{"who":"wuzhu","at":[2,540],"pl":"Nhà gỗ trong hẻm, chín mươi tuổi","bg":"quan"},"sf2":{"who":"wuzhu","pl":"Trong nhà gỗ, gian bếp","bg":"quan"},"sf3":{"who":"jianshang","pl":"Ngoài cổng, chiếc xe đen bóng","bg":"quan"},"sf4":{"who":"nver","at":[3,600],"pl":"Trong nhà gỗ, ngày hôm sau","bg":"quan"},"sf5":{"who":"weiyuan","at":[4,840],"pl":"Phòng họp hội đồng thẩm định","bg":"quan"},"sfA":{"who":"wuzhu","at":[7,600],"pl":"Nhà gỗ trong hẻm, một năm sau","bg":"quan","end":1},"sfB":{"who":"jianshang","at":[6,720],"pl":"Nhà gỗ trong hẻm, ngày khai trương","bg":"quan","end":1}}},"dich1":{"h":"ce99f14937","start":"sg1","nodes":{"sg1":{"who":"linzong","at":[3,520],"pl":"Khách sạn, sảnh chờ thang máy","bg":"quan"},"sg2":{"who":"fangjie","at":[3,550],"pl":"Phòng họp, phút thứ mười","bg":"quan"},"sg3":{"who":"linzong","at":[3,620],"pl":"Hành lang, giờ giải lao","bg":"quan"},"sg4":{"who":"fangjie","at":[3,580],"pl":"Phòng họp, bà Phương đứng dậy","bg":"quan"},"sg5":{"who":"fangjie","at":[3,700],"pl":"Phòng họp, bản hợp đồng cuối","bg":"quan"},"sgA":{"who":"linzong","at":[3,780],"pl":"Khách sạn, bữa trưa","bg":"quan","end":1},"sgB":{"who":"fangjie","at":[1,600],"pl":"Bình Dương, xưởng gỗ, ba tháng sau","bg":"quan","end":1}}},"khi1":{"h":"1cc5dfc020","start":"sh1","nodes":{"sh1":{"who":"zhuren","at":[5,60],"pl":"Trung tâm khí tượng, ca đêm","bg":"quan"},"sh2":{"who":"shizhang","at":[5,220],"pl":"Điện thoại khẩn, ba giờ bốn mươi","bg":"quan"},"sh3":{"who":"chuanzhang","at":[5,240],"pl":"Bến cảng, bốn giờ sáng","bg":"quan"},"sh4":{"who":"zhubo","at":[5,360],"pl":"Trường quay, sáu giờ sáng","bg":"quan"},"sh5":{"who":"zhuren","at":[5,840],"pl":"Trung tâm khí tượng, hai giờ chiều","bg":"quan"},"shA":{"who":"chuanzhang","at":[6,420],"pl":"Bến cảng, sáng hôm sau","bg":"quan","end":1},"shB":{"who":"zhuren","at":[6,480],"pl":"Trung tâm khí tượng, sáng hôm sau","bg":"quan","end":1}}},"hoa1":{"h":"58faf4b41d","start":"si1","nodes":{"si1":{"who":"guanzhang","at":[1,840],"pl":"Bảo tàng, phòng phục chế","bg":"quan"},"si2":{"who":"yanjiu","at":[1,1320],"pl":"Bảo tàng, phòng chụp tia X","bg":"quan"},"si3":{"who":"sunnv","at":[2,600],"pl":"Căn hộ nhỏ, cháu gái họa sĩ","bg":"quan"},"si4":{"who":"shoucang","at":[2,900],"pl":"Biệt thự nhà sưu tầm","bg":"quan"},"si5":{"who":"guanzhang","at":[3,1260],"pl":"Bảo tàng, đêm trước khai mạc","bg":"quan"},"siA":{"who":"sunnv","at":[4,600],"pl":"Bảo tàng, ngày khai mạc","bg":"quan","end":1},"siB":{"who":"shoucang","at":[4,1080],"pl":"Bảo tàng, sau giờ đóng cửa","bg":"quan","end":1}}},"luat1":{"h":"e2d0c455fb","start":"sj1","nodes":{"sj1":{"who":"beigao","at":[1,600],"pl":"Phòng gặp luật sư","bg":"quan"},"sj2":{"who":"guanli","at":[1,1080],"pl":"Khu căn hộ, quầy bảo vệ","bg":"quan"},"sj3":{"who":"jiancha","at":[1,960],"pl":"Tòa án, cầu thang","bg":"quan"},"sj4":{"who":"wuzhu2","at":[3,540],"pl":"Tòa án, phòng xử số ba","bg":"quan"},"sj5":{"who":"faguan","at":[3,660],"pl":"Tòa án, phòng xử số ba","bg":"quan"},"sjA":{"who":"beigao","at":[3,900],"pl":"Trước cổng tòa án","bg":"quan","end":1},"sjB":{"who":"jiancha","at":[3,840],"pl":"Tòa án, cầu thang","bg":"quan","end":1}}},"trinh2":{"h":"2911527cc8","start":"ta1","nodes":{"ta1":{"who":"qin","at":[1,900],"pl":"Phòng trà trên gác","bg":"quan"},"ta2":{"who":"yushi","at":[2,570],"pl":"Xưởng ngọc trong hẻm sâu","bg":"quan"},"ta3":{"who":"paimai","at":[2,600],"pl":"Nhà đấu giá Kim Hồ","bg":"quan"},"ta4":{"who":"zhaot","at":[3,840],"pl":"Tầng hai, nhà họ Triệu","bg":"quan"},"ta5":{"who":"bing","at":[4,1170],"pl":"Cửa sau nhà đấu giá","bg":"quan"},"taA":{"who":"zhaot","at":[4,1260],"pl":"Tầng hai, nhà họ Triệu","bg":"quan","end":1},"taB":{"who":"qin","at":[5,720],"pl":"Phòng trà trên gác","bg":"quan","end":1}}},"xuyen2":{"h":"520a7dc82c","start":"tb1","nodes":{"tb1":{"who":"xiaoqin","at":[7,480],"pl":"Phố trước ga, sáng Chủ nhật","bg":"quan"},"tb2":{"who":"linjing","at":[7,660],"pl":"Đồn cảnh sát đầu phố","bg":"quan"},"tb3":{"who":"xiubiao","at":[7,630],"pl":"Tiệm sửa đồng hồ sau ga","bg":"quan"},"tb4":{"who":"xiaoqin","at":[7,830],"pl":"Hậu trường hội trường","bg":"quan"},"tb5":{"who":"linjing","at":[7,850],"pl":"Hàng ghế cuối hội trường","bg":"quan"},"tbA":{"who":"xiaoqin","at":[7,1020],"pl":"Quán mì trước ga","bg":"quan","end":1},"tbB":{"who":"linjing","at":[7,960],"pl":"Hội trường, sau cuộc thi","bg":"quan","end":1}}},"mo2":{"h":"0b6bdb9597","start":"tc1","nodes":{"tc1":{"who":"aman","at":[6,540],"pl":"Quán \"Tiệm giày\", sáng khai trương","bg":"quan"},"tc2":{"who":"xuemei","at":[6,640],"pl":"Quán \"Tiệm giày\", mười giờ mười","bg":"quan"},"tc3":{"who":"ouyang","at":[6,720],"pl":"Trước cửa quán, giờ trưa","bg":"quan"},"tc4":{"who":"aman","at":[6,970],"pl":"Quán \"Tiệm giày\", bốn giờ chiều","bg":"quan"},"tc5":{"who":"dianzhang","at":[6,1200],"pl":"Trước cửa quán, giờ đóng cửa","bg":"quan"},"tcA":{"who":"aman","at":[6,1260],"pl":"Quán \"Tiệm giày\", sau giờ đóng cửa","bg":"quan","end":1},"tcB":{"who":"dianzhang","at":[6,1230],"pl":"Trước cửa quán, giờ đóng cửa","bg":"quan","end":1}}},"yeu2":{"h":"01dd552850","start":"td1","nodes":{"td1":{"who":"qiao","at":[3,1050],"pl":"Hiệu sách cũ, cơn mưa đầu tiên","bg":"quan"},"td2":{"who":"wenmao","at":[3,1100],"pl":"Hiệu sách cũ, quầy trà","bg":"quan"},"td3":{"who":"qiao","at":[3,1110],"pl":"Mái hiên hiệu sách","bg":"quan"},"td4":{"who":"qiao","at":[3,1140],"pl":"Trạm xe buýt trong mưa","bg":"quan"},"td5":{"who":"qiaoma","at":[7,720],"pl":"Bếp nhà bạn trai chưa chính thức","bg":"quan"},"tdA":{"who":"qiao","at":[6,540],"pl":"Ga cao tốc, một tháng sau","bg":"quan","end":1},"tdB":{"who":"qiaoma","at":[7,750],"pl":"Bếp nhà anh ấy, một tháng sau","bg":"quan","end":1}}},"nui2":{"h":"87a95b049e","start":"te1","nodes":{"te1":{"who":"guan","at":[7,420],"pl":"Trước chỗ đường sập","bg":"quan"},"te2":{"who":"lieren","at":[7,570],"pl":"Rừng thông, bếp lửa nhỏ","bg":"quan"},"te3":{"who":"ke","at":[7,540],"pl":"Bờ suối, nước chảy xiết","bg":"quan"},"te4":{"who":"lieren","at":[7,720],"pl":"Vách đá bên suối","bg":"quan"},"te5":{"who":"guan","at":[7,780],"pl":"Cuối con đường thợ săn","bg":"quan"},"teA":{"who":"lieren","at":[7,960],"pl":"Làng dưới chân núi","bg":"quan","end":1},"teB":{"who":"ke","at":[7,1020],"pl":"Trạm y tế trong làng","bg":"quan","end":1}}},"toa2":{"h":"693ea5bf03","start":"tf1","nodes":{"tf1":{"who":"laojizhe","at":[1,570],"pl":"Tòa soạn, tầng hầm","bg":"quan"},"tf2":{"who":"xiaozhang","at":[1,840],"pl":"Trường tiểu học thượng nguồn","bg":"quan"},"tf3":{"who":"fayanren","at":[1,1260],"pl":"Phòng hồ sơ nhà máy, ban đêm","bg":"quan"},"tf4":{"who":"zongbian","at":[2,480],"pl":"Điện thoại, đường về thành phố","bg":"quan"},"tf5":{"who":"laoban2","at":[3,600],"pl":"Văn phòng ông chủ, tầng cao nhất","bg":"quan"},"tfA":{"who":"xiaozhang","at":[4,480],"pl":"Trường tiểu học thượng nguồn","bg":"quan","end":1},"tfB":{"who":"laoban2","at":[3,1020],"pl":"Bờ sông thượng nguồn","bg":"quan","end":1}}},"trinh3":{"h":"721ec09b03","start":"tg1","nodes":{"tg1":{"who":"zhaot","at":[6,440],"pl":"Tàu đi Hoa Liên","bg":"quan"},"tg2":{"who":"apo","at":[6,660],"pl":"Con ngõ cạnh nền nhà cũ","bg":"quan"},"tg3":{"who":"qin","at":[6,690],"pl":"Nền nhà cháy, dưới cây long não","bg":"quan"},"tg4":{"who":"zhao","at":[6,840],"pl":"Quán nước trước ga Hoa Liên","bg":"quan"},"tg5":{"who":"zhaot","at":[6,930],"pl":"Dưới cây long não","bg":"quan"},"tgA":{"who":"zhaot","at":[6,1050],"pl":"Dưới cây long não, chiều muộn","bg":"quan","end":1},"tgB":{"who":"apo","at":[6,1060],"pl":"Con ngõ cạnh nền nhà cũ, chiều muộn","bg":"quan","end":1}}},"xuyen3":{"h":"d0cfb320d4","start":"th1","nodes":{"th1":{"who":"zahuo","at":[2,390],"pl":"Kho tiệm tạp hóa, sáng sớm","bg":"quan"},"th2":{"who":"xiaoqin","at":[2,540],"pl":"Trên tàu lên Đài Bắc","bg":"quan"},"th3":{"who":"linjing","at":[2,470],"pl":"Sân ga, trước giờ tàu chạy","bg":"quan"},"th4":{"who":"luyin","at":[2,840],"pl":"Phòng thu của hãng đĩa, Đài Bắc","bg":"quan"},"th5":{"who":"xiubiao","at":[2,1380],"pl":"Sân ga đêm","bg":"quan"},"thA":{"who":"xiaoqin","at":[2,1388],"pl":"Sân ga đêm, mười một giờ tám phút","bg":"quan","end":1},"thB":{"who":"xiubiao","at":[2,1390],"pl":"Sân ga đêm, sau khi xe đi","bg":"quan","end":1}}},"mo3":{"h":"aac928e21c","start":"ti1","nodes":{"ti1":{"who":"aman","at":[1,480],"pl":"Quán \"Tiệm giày\", sáng thứ Hai","bg":"quan"},"ti2":{"who":"ouyang","at":[1,660],"pl":"Tầng trên quán, nhà ông chủ","bg":"quan"},"ti3":{"who":"xuemei","at":[1,740],"pl":"Góc quán, giờ ra chơi","bg":"quan"},"ti4":{"who":"dianzhang","at":[1,1320],"pl":"Cửa sau quán, sau giờ làm","bg":"quan"},"ti5":{"who":"jingli","at":[4,570],"pl":"Quán \"Tiệm giày\", trước giờ mở cửa","bg":"quan"},"tiA":{"who":"xuemei","at":[4,1200],"pl":"Chiếc bàn dài, tám giờ tối","bg":"quan","end":1},"tiB":{"who":"ouyang","at":[4,720],"pl":"Trước cửa quán, buổi trưa","bg":"quan","end":1}}},"yeu3":{"h":"3f77400571","start":"tj1","nodes":{"tj1":{"who":"qiao","at":[3,740],"pl":"Điện thoại, giờ nghỉ trưa","bg":"quan"},"tj2":{"who":"qiaoma","at":[7,660],"pl":"Bếp nhà mẹ anh ấy","bg":"quan"},"tj3":{"who":"wenmao","at":[3,1210],"pl":"Hiệu sách cũ, tối thứ Tư","bg":"quan"},"tj4":{"who":"qiao","at":[7,1390],"pl":"Điện thoại, gần nửa đêm","bg":"quan"},"tj5":{"who":"qiao","at":[6,580],"pl":"Ga Tả Doanh, Cao Hùng, sáng thứ Bảy","bg":"quan"},"tjA":{"who":"qiao","at":[6,1040],"pl":"Bờ biển Tây Tử Loan, hoàng hôn","bg":"quan","end":1},"tjB":{"who":"qiaoma","at":[6,1200],"pl":"Nhóm chat ba người","bg":"quan","end":1}}},"nui3":{"h":"6c0f5a2934","start":"tk1","nodes":{"tk1":{"who":"guan","at":[6,600],"pl":"Thị trấn dưới chân núi, trước một cánh cửa xanh","bg":"quan"},"tk2":{"who":"linma","at":[6,620],"pl":"Phòng khách nhà cửa xanh","bg":"quan"},"tk3":{"who":"ke","at":[6,615],"pl":"Tiệm tạp hóa đầu ngõ","bg":"quan"},"tk4":{"who":"guan","at":[6,720],"pl":"Phòng khách nhà cửa xanh, trưa","bg":"quan"},"tk5":{"who":"linma","at":[6,780],"pl":"Căn phòng nhìn ra núi","bg":"quan"},"tkA":{"who":"linma","at":[6,1200],"pl":"Cửa sổ nhìn ra núi, buổi tối","bg":"quan","end":1},"tkB":{"who":"guan","at":[6,1050],"pl":"Sân ga thị trấn, chiều muộn","bg":"quan","end":1}}},"toa3":{"h":"bbe3a08216","start":"tl1","nodes":{"tl1":{"who":"laojizhe","at":[1,390],"pl":"Tòa soạn, tầng hầm, sáng sớm","bg":"quan"},"tl2":{"who":"zongbian","at":[1,540],"pl":"Phòng tổng biên tập, cửa đóng","bg":"quan"},"tl3":{"who":"fayanren","at":[1,630],"pl":"Quán cà phê gần tòa án","bg":"quan"},"tl4":{"who":"shezhang","at":[1,840],"pl":"Phòng chủ báo, tầng chín","bg":"quan"},"tl5":{"who":"zongbian","at":[1,1380],"pl":"Tòa soạn, một tiếng trước khi khóa trang","bg":"quan"},"tlA":{"who":"laojizhe","at":[2,480],"pl":"Tòa soạn, tầng hầm, sáng hôm sau","bg":"quan","end":1},"tlB":{"who":"shezhang","at":[2,450],"pl":"Nghĩa trang mỏ than cũ, sáng sớm","bg":"quan","end":1}}},"trinh4":{"h":"1111caf433","start":"tm1","nodes":{"tm1":{"who":"qin","at":[1,540],"pl":"Văn phòng thám tử, tầng trên tiệm giặt","bg":"quan"},"tm2":{"who":"yushi","at":[1,840],"pl":"Xưởng ngọc trong hẻm sâu","bg":"quan"},"tm3":{"who":"paimai","at":[1,660],"pl":"Nhà đấu giá Kim Hồ","bg":"quan"},"tm4":{"who":"bing","at":[2,180],"pl":"Tiệm bánh, ba giờ sáng","bg":"quan"},"tm5":{"who":"yushi","at":[2,960],"pl":"Xưởng ngọc, đèn sáng","bg":"quan"},"tmA":{"who":"yushi","at":[2,1260],"pl":"Xưởng ngọc, đêm khuya","bg":"quan","end":1},"tmB":{"who":"bing","at":[2,1320],"pl":"Con hẻm sau xưởng ngọc, đêm","bg":"quan","end":1}}},"xuyen4":{"h":"f73c36acb3","start":"tn1","nodes":{"tn1":{"who":"waipo","at":[3,960],"pl":"Bếp nhà bà ngoại, hiện tại","bg":"quan"},"tn2":{"who":"xiubiao2","at":[4,600],"pl":"Tiệm sửa đồng hồ sau ga, hiện tại","bg":"quan"},"tn3":{"who":"xiaoyuma","at":[3,1140],"pl":"Phòng khách nhà bà ngoại","bg":"quan"},"tn4":{"who":"luyin2","at":[5,900],"pl":"Tiệm đĩa cũ, Đài Bắc","bg":"quan"},"tn5":{"who":"waipo","at":[6,1170],"pl":"Phòng khách nhà bà, tối thứ Bảy","bg":"quan"},"tnA":{"who":"waipo","at":[6,1320],"pl":"Phòng khách nhà bà, đêm","bg":"quan","end":1},"tnB":{"who":"xiaoyuma","at":[6,1290],"pl":"Bếp nhà bà ngoại, đêm","bg":"quan","end":1}}},"mo4":{"h":"5323f5e5e5","start":"to1","nodes":{"to1":{"who":"xuemei","at":[2,1020],"pl":"Quán \"Tiệm giày\", giờ tan trường","bg":"quan"},"to2":{"who":"weisheng","at":[3,480],"pl":"Bếp quán, sáng hôm sau","bg":"quan"},"to3":{"who":"aman","at":[3,30],"pl":"Quán, nửa đêm","bg":"quan"},"to4":{"who":"dianzhang","at":[3,900],"pl":"Quán, chiều thứ Tư","bg":"quan"},"to5":{"who":"weisheng","at":[6,600],"pl":"Quán \"Tiệm giày\", thứ Bảy, cửa bếp mở","bg":"quan"},"toA":{"who":"xuemei","at":[6,1250],"pl":"Chiếc bàn dài, chín giờ tối","bg":"quan","end":1},"toB":{"who":"aman","at":[6,1290],"pl":"Quán, sau giờ đóng cửa","bg":"quan","end":1}}},"yeu4":{"h":"160c54c026","start":"tp1","nodes":{"tp1":{"who":"qiao","at":[5,780],"pl":"Quán cà phê trong ga, Đài Bắc","bg":"quan"},"tp2":{"who":"xiama","at":[5,820],"pl":"Cuộc gọi video với mẹ bạn","bg":"quan"},"tp3":{"who":"wenmao","at":[5,1020],"pl":"Hiệu sách cũ","bg":"quan"},"tp4":{"who":"qiaoma","at":[5,1260],"pl":"Nhóm chat \"Không được nói không sao\"","bg":"quan"},"tp5":{"who":"qiao","at":[7,1090],"pl":"Sân ga cao tốc, chiều muộn","bg":"quan"},"tpA":{"who":"qiao","at":[7,1290],"pl":"Điện thoại, trên tàu","bg":"quan","end":1},"tpB":{"who":"wenmao","at":[1,480],"pl":"Hiệu sách cũ, sáng thứ Hai","bg":"quan","end":1}}},"nui4":{"h":"3dc0c94c39","start":"tq1","nodes":{"tq1":{"who":"ke","at":[6,360],"pl":"Công viên, sáu giờ sáng","bg":"quan"},"tq2":{"who":"shenqing","at":[1,600],"pl":"Văn phòng Vườn quốc gia","bg":"quan"},"tq3":{"who":"linma","at":[7,900],"pl":"Điện thoại, chiều Chủ nhật","bg":"quan"},"tq4":{"who":"guan","at":[2,660],"pl":"Phòng khám xương khớp","bg":"quan"},"tq5":{"who":"lieren","at":[5,1140],"pl":"Làng dưới chân núi, đêm trước ngày đi","bg":"quan"},"tqA":{"who":"guan","at":[6,240],"pl":"Trước nhà người thợ săn, bốn giờ sáng","bg":"quan","end":1},"tqB":{"who":"ke","at":[6,240],"pl":"Trước nhà người thợ săn, bốn giờ sáng","bg":"quan","end":1}}},"toa4":{"h":"2019270065","start":"tr1","nodes":{"tr1":{"who":"zongbian","at":[1,540],"pl":"Tòa soạn, sáng thứ Hai","bg":"quan"},"tr2":{"who":"xiaozhang","at":[2,960],"pl":"Trường tiểu học thượng nguồn, giờ tan học","bg":"quan"},"tr3":{"who":"gongren2","at":[2,1080],"pl":"Cổng nhà máy, giờ đổi ca","bg":"quan"},"tr4":{"who":"fayanren","at":[4,560],"pl":"Hành lang tòa án","bg":"quan"},"tr5":{"who":"laojizhe","at":[4,930],"pl":"Bậc thềm tòa án, chiều muộn","bg":"quan"},"trA":{"who":"laojizhe","at":[4,1050],"pl":"Phòng xử án, sau khi tan tòa","bg":"quan","end":1},"trB":{"who":"gongren2","at":[4,1020],"pl":"Bậc thềm tòa án, chiều muộn","bg":"quan","end":1}}},"trinh5":{"h":"7241f3bc1e","start":"ts1","nodes":{"ts1":{"who":"paimai","at":[5,1090],"pl":"Phòng triển lãm Kim Hồ, đêm Trung thu","bg":"quan"},"ts2":{"who":"qin","at":[5,1100],"pl":"Cửa sau phòng triển lãm","bg":"quan"},"ts3":{"who":"zhao","at":[5,1100],"pl":"Hành lang phòng triển lãm","bg":"quan"},"ts4":{"who":"apo","at":[5,1115],"pl":"Khu vườn sau phòng triển lãm","bg":"quan"},"ts5":{"who":"zhaot","at":[5,1140],"pl":"Khu vườn, bảy giờ tối","bg":"quan"},"tsA":{"who":"zhaot","at":[5,1230],"pl":"Khu vườn, đêm trăng tròn","bg":"quan","end":1},"tsB":{"who":"qin","at":[6,540],"pl":"Văn phòng thám tử, sáng hôm sau","bg":"quan","end":1}}},"xuyen5":{"h":"77a7521f3a","start":"tt1","nodes":{"tt1":{"who":"xiaoyuma","at":[6,540],"pl":"Nhà bà ngoại, sáng ngày thi","bg":"quan"},"tt2":{"who":"waipo","at":[6,840],"pl":"Hậu trường nhà văn hóa","bg":"quan"},"tt3":{"who":"xiubiao2","at":[6,690],"pl":"Tiệm sửa đồng hồ, buổi trưa","bg":"quan"},"tt4":{"who":"waipo","at":[6,910],"pl":"Trên sân khấu","bg":"quan"},"tt5":{"who":"waipo","at":[6,1020],"pl":"Ghế đá trước nhà văn hóa","bg":"quan"},"ttA":{"who":"waipo","at":[6,1388],"pl":"Bếp nhà bà ngoại, buổi tối","bg":"quan","end":1},"ttB":{"who":"xiubiao2","at":[6,1389],"pl":"Sân ga cũ, mười một giờ tám phút","bg":"quan","end":1}}},"mo5":{"h":"6f48c14d24","start":"tu1","nodes":{"tu1":{"who":"aman","at":[4,1290],"pl":"Quán \"Tiệm giày\", trước ngày tròn một năm","bg":"quan"},"tu2":{"who":"dianzhang","at":[4,900],"pl":"Sau quầy, giờ vắng khách","bg":"quan"},"tu3":{"who":"jingli","at":[4,960],"pl":"Trước cửa quán","bg":"quan"},"tu4":{"who":"ouyang","at":[5,600],"pl":"Tầng trên quán","bg":"quan"},"tu5":{"who":"aman","at":[6,1140],"pl":"Quán \"Tiệm giày\", tối tròn một năm","bg":"quan"},"tuA":{"who":"aman","at":[6,1430],"pl":"Quán \"Tiệm giày\", nửa đêm","bg":"quan","end":1},"tuB":{"who":"dianzhang","at":[7,600],"pl":"Quán \"Đợi một chút\", bờ sông","bg":"quan","end":1}}},"yeu5":{"h":"e857b5dcf9","start":"tv1","nodes":{"tv1":{"who":"wenmao","at":[5,960],"pl":"Hiệu sách cũ, trước cơn bão","bg":"quan"},"tv2":{"who":"qiao","at":[5,1060],"pl":"Điện thoại, ga cao tốc","bg":"quan"},"tv3":{"who":"qiaoma","at":[5,1110],"pl":"Hẻm sau hiệu sách, mưa bắt đầu nặng hạt","bg":"quan"},"tv4":{"who":"lan2x","at":[5,1230],"pl":"Cầu thang tầng ba","bg":"quan"},"tv5":{"who":"qiao","at":[5,1270],"pl":"Hiệu sách cũ, nến","bg":"quan"},"tvA":{"who":"qiao","at":[7,960],"pl":"Căn hộ mới, một ngày mưa","bg":"quan","end":1},"tvB":{"who":"wenmao","at":[6,540],"pl":"Hiệu sách cũ, sáng sau bão","bg":"quan","end":1}}},"nui5":{"h":"16b7c815d6","start":"tw1","nodes":{"tw1":{"who":"ke","at":[6,380],"pl":"Rừng thông, sáu giờ sáng","bg":"quan"},"tw2":{"who":"lieren","at":[6,570],"pl":"Ngã ba cuối cùng","bg":"quan"},"tw3":{"who":"linma","at":[6,600],"pl":"Điện thoại vệ tinh, mười giờ sáng","bg":"quan"},"tw4":{"who":"guan","at":[6,710],"pl":"Hai trăm mét dưới đỉnh","bg":"quan"},"tw5":{"who":"guan","at":[6,720],"pl":"Tảng đá phẳng, hai trăm mét dưới đỉnh","bg":"quan"},"twA":{"who":"linma","at":[6,1080],"pl":"Nhà cửa xanh, sáu giờ tối","bg":"quan","end":1},"twB":{"who":"ke","at":[6,480],"pl":"Chân núi, một tháng sau","bg":"quan","end":1}}},"toa5":{"h":"eeb3403a5d","start":"tx1","nodes":{"tx1":{"who":"zongbian","at":[1,600],"pl":"Tòa soạn, một năm sau","bg":"quan"},"tx2":{"who":"xiaozhang","at":[2,600],"pl":"Bờ sông thượng nguồn","bg":"quan"},"tx3":{"who":"xinren","at":[1,900],"pl":"Tòa soạn, bàn cạnh cửa sổ","bg":"quan"},"tx4":{"who":"laojizhe","at":[5,960],"pl":"Tầng hầm, ngày cuối cùng của lão Hoắc","bg":"quan"},"tx5":{"who":"xinren","at":[1,540],"pl":"Tòa soạn, chín giờ sáng thứ Hai","bg":"quan"},"txA":{"who":"laojizhe","at":[1,570],"pl":"Cổng tòa soạn, chín giờ rưỡi","bg":"quan","end":1},"txB":{"who":"zongbian","at":[1,1430],"pl":"Tòa soạn, nửa đêm","bg":"quan","end":1}}},"vong1":{"h":"fb9026ddfc","start":"voa1","nodes":{"voa1":{"who":"chelao","at":[6,390],"pl":"Tiệm xe đạp, Đài Bắc","bg":"quan"},"voa2":{"who":"chelao","at":[6,410],"pl":"Tiệm xe đạp, Đài Bắc","bg":"quan"},"voa3":{"who":"shandian","at":[6,600],"pl":"Đường ven sông, Tân Bắc","bg":"quan"},"voa4":{"who":"guiyi","at":[6,900],"pl":"Miếu nhỏ ven đường, Đào Viên","bg":"quan"},"voa5":{"who":"xiaohe","at":[6,1020],"pl":"Miếu nhỏ ven đường, Đào Viên","bg":"quan"},"voaA":{"who":"xiaohe","at":[6,1260],"pl":"Tân Trúc, trước một ngôi nhà nhỏ","bg":"quan","end":1},"voaB":{"who":"guiyi","at":[6,1140],"pl":"Miếu nhỏ ven đường, Đào Viên","bg":"quan","end":1}}},"cun1":{"h":"9d65c09568","start":"cua1","nodes":{"cua1":{"who":"shoushou","at":[7,840],"pl":"Trung tâm cứu hộ động vật","bg":"quan"},"cua2":{"who":"shoushou","at":[7,860],"pl":"Hành lang trung tâm","bg":"quan"},"cua3":{"who":"yisheng2","at":[7,910],"pl":"Phòng khám của trung tâm","bg":"quan"},"cua4":{"who":"shoushou","at":[7,940],"pl":"Quầy đăng ký","bg":"quan"},"cua5":{"who":"linju2","at":[7,1050],"pl":"Trước cửa nhà bạn","bg":"quan"},"cuaA":{"who":"linju2","at":[7,1380],"pl":"Trước cửa nhà bạn","bg":"quan","end":1},"cuaB":{"who":"shoushou","at":[7,1260],"pl":"Điện thoại, chín giờ tối","bg":"quan","end":1}}},"lopdem1":{"h":"a10fab1529","start":"lda1","nodes":{"lda1":{"who":"yelao","at":[1,1145],"pl":"Phòng học 203, bảy giờ tối","bg":"quan"},"lda2":{"who":"tianzhong","at":[1,1155],"pl":"Phòng học 203","bg":"quan"},"lda3":{"who":"yelao","at":[1,1170],"pl":"Phòng học 203","bg":"quan"},"lda4":{"who":"nina","at":[1,1200],"pl":"Hành lang, giờ nghỉ","bg":"quan"},"lda5":{"who":"yelao","at":[1,1260],"pl":"Phòng học 203, chín giờ tối","bg":"quan"},"ldaA":{"who":"menwei","at":[2,400],"pl":"Cổng nhà máy, sáng hôm sau","bg":"quan","end":1},"ldaB":{"who":"tianzhong","at":[1,1290],"pl":"Trạm xe buýt, chín giờ rưỡi","bg":"quan","end":1}}},"bong1":{"h":"84b01c53a4","start":"boa1","nodes":{"boa1":{"who":"zhutou","at":[1,940],"pl":"Sân bóng trường làng, Hoa Liên","bg":"quan"},"boa2":{"who":"xiaoyu2","at":[2,740],"pl":"Sân sau trường","bg":"quan"},"boa3":{"who":"huowang","at":[2,990],"pl":"Tiệm tạp hóa đầu làng","bg":"quan"},"boa4":{"who":"zhutou","at":[4,960],"pl":"Sân bóng, chiều thứ Năm","bg":"quan"},"boa5":{"who":"xiaoyu2","at":[4,1070],"pl":"Sân bóng, hoàng hôn","bg":"quan"},"boaA":{"who":"zhutou","at":[5,1019],"pl":"Phòng giáo vụ, năm giờ kém một phút","bg":"quan","end":1},"boaB":{"who":"huowang","at":[4,1200],"pl":"Tiệm tạp hóa, tối thứ Năm","bg":"quan","end":1}}},"dao1":{"h":"1179f6af12","start":"daa1","nodes":{"daa1":{"who":"chuanfu","at":[3,540],"pl":"Trên thuyền ra đảo","bg":"quan"},"daa2":{"who":"laoge","at":[3,620],"pl":"Cửa hải đăng","bg":"quan"},"daa3":{"who":"afeng","at":[5,730],"pl":"Quán ăn duy nhất trên đảo","bg":"quan"},"daa4":{"who":"laoge","at":[6,181],"pl":"Phòng đèn, ba giờ sáng","bg":"quan"},"daa5":{"who":"laoge","at":[6,300],"pl":"Bàn ghi nhật ký, năm giờ sáng","bg":"quan"},"daaA":{"who":"laoge","at":[6,365],"pl":"Phòng đèn, bình minh","bg":"quan","end":1},"daaB":{"who":"afeng","at":[6,720],"pl":"Quán ăn, bữa trưa","bg":"quan","end":1}}},"nhac1":{"h":"840db6983b","start":"nha1","nodes":{"nha1":{"who":"agu","at":[2,1320],"pl":"Tiệm giặt tự động, mười giờ đêm","bg":"quan"},"nha2":{"who":"lingjie","at":[2,1390],"pl":"Quán ăn khuya","bg":"quan"},"nha3":{"who":"xiaobei","at":[3,1320],"pl":"Cửa sau quán, đêm hôm sau","bg":"quan"},"nha4":{"who":"agu","at":[6,1200],"pl":"Tiệm giặt tự động","bg":"quan"},"nha5":{"who":"lingjie","at":[7,1135],"pl":"Tiệm giặt, năm phút trước giờ diễn","bg":"quan"},"nhaA":{"who":"agu","at":[7,1160],"pl":"Tiệm giặt, bảy giờ tối","bg":"quan","end":1},"nhaB":{"who":"xiaobei","at":[1,60],"pl":"Tin nhắn, một giờ sáng","bg":"quan","end":1}}},"that1":{"h":"41b12d09f8","start":"tha1","nodes":{"tha1":{"who":"kezhang","at":[3,540],"pl":"Ga Đài Bắc, tầng hầm hai","bg":"quan"},"tha2":{"who":"xuesheng2","at":[3,680],"pl":"Quầy đồ thất lạc","bg":"quan"},"tha3":{"who":"saozi","at":[3,840],"pl":"Quầy đồ thất lạc","bg":"quan"},"tha4":{"who":"xingqisan","at":[3,960],"pl":"Quầy đồ thất lạc, bốn giờ chiều","bg":"quan"},"tha5":{"who":"kezhang","at":[3,1080],"pl":"Quầy đồ thất lạc, giờ đóng cửa","bg":"quan"},"thaA":{"who":"saozi","at":[4,530],"pl":"Quầy đồ thất lạc, sáng thứ Năm","bg":"quan","end":1},"thaB":{"who":"xuesheng2","at":[3,1210],"pl":"Tin nhắn, tám giờ tối","bg":"quan","end":1}}},"yta1":{"h":"46f69258f1","start":"yta1","nodes":{"yta1":{"who":"xuejie","at":[5,1380],"pl":"Phòng cấp cứu, mười một giờ đêm","bg":"quan"},"yta2":{"who":"dashu","at":[5,1405],"pl":"Khu chờ","bg":"quan"},"yta3":{"who":"anjing","at":[5,1412],"pl":"Khu chờ, ghế thứ ba","bg":"quan"},"yta4":{"who":"zhuyi","at":[5,1416],"pl":"Phòng hồi sức","bg":"quan"},"yta5":{"who":"nverr","at":[6,190],"pl":"Hành lang, ba giờ sáng","bg":"quan"},"ytaA":{"who":"xuejie","at":[6,430],"pl":"Cổng sau bệnh viện, bảy giờ sáng","bg":"quan","end":1},"ytaB":{"who":"dashu","at":[6,300],"pl":"Quầy phân loại, năm giờ sáng","bg":"quan","end":1}}},"kiem1":{"h":"1e3c49e5d4","start":"kia1","nodes":{"kia1":{"who":"daoke","at":[1,1050],"pl":"Khách điếm Vô Phong, hoàng hôn","bg":"quan"},"kia2":{"who":"baiyi","at":[1,1090],"pl":"Đại sảnh khách điếm","bg":"quan"},"kia3":{"who":"laozhang2","at":[1,1140],"pl":"Nhà bếp","bg":"quan"},"kia4":{"who":"heiyi","at":[1,1200],"pl":"Mái nhà","bg":"quan"},"kia5":{"who":"daoke","at":[1,1380],"pl":"Đại sảnh, nửa đêm","bg":"quan"},"kiaA":{"who":"baiyi","at":[2,330],"pl":"Đại sảnh, rạng sáng","bg":"quan","end":1},"kiaB":{"who":"laozhang2","at":[2,300],"pl":"Nhà bếp, rạng sáng","bg":"quan","end":1}}},"sao1":{"h":"c2a4bff48a","start":"saa1","nodes":{"saa1":{"who":"xiaoba","at":[1,349],"pl":"Trạm \"Gia Nam\", khoang ngủ","bg":"quan"},"saa2":{"who":"zhanzhang","at":[1,390],"pl":"Khoang điều khiển","bg":"quan"},"saa3":{"who":"zhiwu","at":[1,460],"pl":"Khoang vườn","bg":"quan"},"saa4":{"who":"dimian","at":[1,510],"pl":"Phòng liên lạc","bg":"quan"},"saa5":{"who":"xiaoba","at":[1,1260],"pl":"Khoang điều khiển, đêm","bg":"quan"},"saaA":{"who":"dimian","at":[1,1439],"pl":"Phòng liên lạc, nửa đêm","bg":"quan","end":1},"saaB":{"who":"zhanzhang","at":[1,1420],"pl":"Khoang điều khiển, nửa đêm","bg":"quan","end":1}}},"vong2":{"h":"cc602832b6","start":"vob1","nodes":{"vob1":{"who":"xiaohe","at":[7,780],"pl":"Đường tỉnh, gần Miêu Lật","bg":"quan"},"vob2":{"who":"youju","at":[1,600],"pl":"Bưu điện nhỏ, Đài Trung","bg":"quan"},"vob3":{"who":"shandian","at":[7,900],"pl":"Cửa hàng tiện lợi ven đường","bg":"quan"},"vob4":{"who":"huadian","at":[1,840],"pl":"Tiệm hoa cũ cạnh chợ","bg":"quan"},"vob5":{"who":"xiaohe","at":[1,1020],"pl":"Trước tiệm hoa, chiều muộn","bg":"quan"},"vobA":{"who":"huadian","at":[2,360],"pl":"Tiệm hoa, sáu giờ sáng","bg":"quan","end":1},"vobB":{"who":"shandian","at":[1,1260],"pl":"Nhà nghỉ cho người đi xe đạp","bg":"quan","end":1}}},"cun2":{"h":"50a0e9ad91","start":"cub1","nodes":{"cub1":{"who":"louxia","at":[7,360],"pl":"Cầu thang, sáu giờ sáng","bg":"quan"},"cub2":{"who":"linju2","at":[1,990],"pl":"Cửa nhà bạn","bg":"quan"},"cub3":{"who":"siji","at":[1,1030],"pl":"Trạm xe buýt 307","bg":"quan"},"cub4":{"who":"shoushou","at":[1,1060],"pl":"Điện thoại, trạm xe buýt","bg":"quan"},"cub5":{"who":"siji","at":[1,1140],"pl":"Trạm xe buýt 307, chạng vạng","bg":"quan"},"cubA":{"who":"linju2","at":[1,1172],"pl":"Trạm xe buýt 307, bảy giờ rưỡi","bg":"quan","end":1},"cubB":{"who":"louxia","at":[1,1380],"pl":"Bệnh viện thành phố, đêm khuya","bg":"quan","end":1}}},"lopdem2":{"h":"44e83fac75","start":"ldb1","nodes":{"ldb1":{"who":"zhuguan","at":[3,360],"pl":"Điện thoại, sáu giờ sáng","bg":"quan"},"ldb2":{"who":"menwei","at":[3,440],"pl":"Cổng nhà máy","bg":"quan"},"ldb3":{"who":"nina","at":[3,730],"pl":"Tin nhắn, giờ nghỉ trưa","bg":"quan"},"ldb4":{"who":"zhuguan","at":[3,1020],"pl":"Văn phòng quản lý","bg":"quan"},"ldb5":{"who":"yelao","at":[1,1170],"pl":"Lớp học, tối thứ Hai","bg":"quan"},"ldbA":{"who":"zhuguan","at":[5,1050],"pl":"Xưởng, cuối tuần","bg":"quan","end":1},"ldbB":{"who":"tianzhong","at":[1,1300],"pl":"Trạm xe buýt, tối thứ Hai","bg":"quan","end":1}}},"bong2":{"h":"1615441822","start":"bob1","nodes":{"bob1":{"who":"zhutou","at":[6,860],"pl":"Khu ghế dự bị, hiệp năm","bg":"quan"},"bob2":{"who":"guanjun","at":[6,930],"pl":"Giữa sân, đổi bên","bg":"quan"},"bob3":{"who":"xiaoyu2","at":[6,970],"pl":"Sau nhà thể chất, sau trận","bg":"quan"},"bob4":{"who":"huowang","at":[6,1140],"pl":"Tiệm tạp hóa, tối thứ Bảy","bg":"quan"},"bob5":{"who":"zhutou","at":[7,360],"pl":"Sân bóng, sáu giờ sáng","bg":"quan"},"bobA":{"who":"xiaoyu2","at":[7,380],"pl":"Sân bóng, sáu giờ hai mươi","bg":"quan","end":1},"bobB":{"who":"huowang","at":[7,570],"pl":"Sân bóng, sau buổi tập","bg":"quan","end":1}}},"dao2":{"h":"161119db8e","start":"dab1","nodes":{"dab1":{"who":"laoge","at":[4,1145],"pl":"Phòng đèn, bảy giờ tối","bg":"quan"},"dab2":{"who":"laoge","at":[4,1230],"pl":"Phòng đèn, tám giờ rưỡi","bg":"quan"},"dab3":{"who":"afeng","at":[4,1180],"pl":"Quán ăn trên đảo, thắp nến","bg":"quan"},"dab4":{"who":"afeng","at":[4,1260],"pl":"Trường học cũ, chín giờ tối","bg":"quan"},"dab5":{"who":"chuanfu","at":[4,1330],"pl":"Bến thuyền, mười giờ đêm","bg":"quan"},"dabA":{"who":"laoge","at":[4,1430],"pl":"Phòng đèn, nửa đêm","bg":"quan","end":1},"dabB":{"who":"afeng","at":[4,1380],"pl":"Quán ăn, mười một giờ đêm","bg":"quan","end":1}}},"nhac2":{"h":"71f94b8608","start":"nhb1","nodes":{"nhb1":{"who":"agu","at":[3,680],"pl":"Quầy thu ngân siêu thị, giờ làm","bg":"quan"},"nhb2":{"who":"lingjie","at":[3,1330],"pl":"Quán ăn khuya, đông nghịt","bg":"quan"},"nhb3":{"who":"xiaobei","at":[3,750],"pl":"Tin nhắn, giờ nghỉ trưa","bg":"quan"},"nhb4":{"who":"mianbei","at":[4,960],"pl":"Tiệm giặt, chiều thứ Năm","bg":"quan"},"nhb5":{"who":"jingji","at":[4,1260],"pl":"Tiệm giặt, giờ đóng cửa","bg":"quan"},"nhbA":{"who":"lingjie","at":[4,1300],"pl":"Vỉa hè trước tiệm giặt","bg":"quan","end":1},"nhbB":{"who":"agu","at":[5,120],"pl":"Tin nhắn, hai giờ sáng","bg":"quan","end":1}}},"that2":{"h":"848c5cd289","start":"thb1","nodes":{"thb1":{"who":"saozi","at":[1,550],"pl":"Quầy đồ thất lạc, sáng thứ Hai","bg":"quan"},"thb2":{"who":"duanfa","at":[1,570],"pl":"Quầy đồ thất lạc","bg":"quan"},"thb3":{"who":"kezhang","at":[1,600],"pl":"Quầy đồ thất lạc, mười giờ","bg":"quan"},"thb4":{"who":"duanfa","at":[1,665],"pl":"Quầy đồ thất lạc, mười một giờ","bg":"quan"},"thb5":{"who":"xingqisan","at":[3,960],"pl":"Quầy đồ thất lạc, thứ Tư, bốn giờ chiều","bg":"quan"},"thbA":{"who":"duanfa","at":[3,1050],"pl":"Sân ga tuyến sân bay, năm giờ rưỡi","bg":"quan","end":1},"thbB":{"who":"kezhang","at":[3,1090],"pl":"Quầy đồ thất lạc, giờ đóng cửa","bg":"quan","end":1}}},"yta2":{"h":"024b1bbdd8","start":"ytb1","nodes":{"ytb1":{"who":"xuejie","at":[2,125],"pl":"Cổng cấp cứu, hai giờ sáng","bg":"quan"},"ytb2":{"who":"zhuyi","at":[2,134],"pl":"Phòng hồi sức","bg":"quan"},"ytb3":{"who":"nina","at":[2,140],"pl":"Điện thoại, hai giờ hai mươi sáng","bg":"quan"},"ytb4":{"who":"wuming","at":[2,540],"pl":"Phòng hồi tỉnh, chín giờ sáng","bg":"quan"},"ytb5":{"who":"shegong","at":[2,570],"pl":"Hành lang, chín giờ rưỡi","bg":"quan"},"ytbA":{"who":"wuming","at":[3,900],"pl":"Phòng bệnh, chiều hôm sau","bg":"quan","end":1},"ytbB":{"who":"xuejie","at":[3,460],"pl":"Phòng nghỉ nhân viên","bg":"quan","end":1}}},"kiem2":{"h":"f71732b4fb","start":"kib1","nodes":{"kib1":{"who":"baiyi","at":[4,480],"pl":"Mái nhà, giờ Thìn","bg":"quan"},"kib2":{"who":"daoke","at":[4,500],"pl":"Đại sảnh, cửa đóng chặt","bg":"quan"},"kib3":{"who":"heiyi","at":[4,500],"pl":"Sân sau, cạnh giếng","bg":"quan"},"kib4":{"who":"mengzhu","at":[4,540],"pl":"Trước cổng khách điếm","bg":"quan"},"kib5":{"who":"laozhang2","at":[4,1320],"pl":"Nhà bếp, đêm","bg":"quan"},"kibA":{"who":"baiyi","at":[5,30],"pl":"Đại sảnh, canh ba","bg":"quan","end":1},"kibB":{"who":"daoke","at":[5,330],"pl":"Trước cổng khách điếm, rạng sáng","bg":"quan","end":1}}},"sao2":{"h":"98340b9837","start":"sab1","nodes":{"sab1":{"who":"xiaoba","at":[1,420],"pl":"Khoang điều khiển, sáng","bg":"quan"},"sab2":{"who":"zhanzhang","at":[1,450],"pl":"Khoang ngủ","bg":"quan"},"sab3":{"who":"zhiwu","at":[1,460],"pl":"Khoang vườn","bg":"quan"},"sab4":{"who":"xiaoba","at":[1,560],"pl":"Khoang số ba, trước cửa","bg":"quan"},"sab5":{"who":"dimian","at":[1,660],"pl":"Phòng liên lạc","bg":"quan"},"sabA":{"who":"xiaoba","at":[1,1380],"pl":"Khoang số ba, đêm","bg":"quan","end":1},"sabB":{"who":"zhiwu","at":[1,1350],"pl":"Khoang vườn, đêm","bg":"quan","end":1}}},"vong3":{"h":"e9895b91f6","start":"voc1","nodes":{"voc1":{"who":"shiyu","at":[3,600],"pl":"Đài Nam, cái cổng có hai con cá đá","bg":"quan"},"voc2":{"who":"shandian","at":[5,660],"pl":"Đường ven biển, Hằng Xuân","bg":"quan"},"voc3":{"who":"xiaohe","at":[5,900],"pl":"Ven đường, cách trấn bốn cây số","bg":"quan"},"voc4":{"who":"xiuche","at":[5,1020],"pl":"Tiệm sửa xe ở Hằng Xuân","bg":"quan"},"voc5":{"who":"xiaohe","at":[6,360],"pl":"Mũi đất phía nam, bình minh","bg":"quan"},"vocA":{"who":"xiaohe","at":[6,450],"pl":"Đường ven biển, hướng bắc","bg":"quan","end":1},"vocB":{"who":"xiuche","at":[6,400],"pl":"Tiệm sửa xe, lúc chia tay","bg":"quan","end":1}}},"cun3":{"h":"1564ce1bf7","start":"cuc1","nodes":{"cuc1":{"who":"louxia","at":[7,510],"pl":"Cầu thang, sáng Chủ nhật","bg":"quan"},"cuc2":{"who":"linju2","at":[7,780],"pl":"Nhà bạn, chuẩn bị đồ","bg":"quan"},"cuc3":{"who":"huli","at":[7,870],"pl":"Viện dưỡng lão, quầy tiếp tân","bg":"quan"},"cuc4":{"who":"baoye","at":[7,900],"pl":"Vườn hoa viện dưỡng lão","bg":"quan"},"cuc5":{"who":"baoye","at":[7,990],"pl":"Vườn hoa, bốn giờ rưỡi","bg":"quan"},"cucA":{"who":"baoye","at":[7,1020],"pl":"Cổng viện dưỡng lão, năm giờ chiều","bg":"quan","end":1},"cucB":{"who":"huli","at":[7,1040],"pl":"Viện dưỡng lão, quầy tiếp tân","bg":"quan","end":1}}},"lopdem3":{"h":"f87cacb75f","start":"ldc1","nodes":{"ldc1":{"who":"yelao","at":[1,1150],"pl":"Lớp học, tối thứ Hai","bg":"quan"},"ldc2":{"who":"maicai","at":[6,510],"pl":"Chợ sáng, hàng rau","bg":"quan"},"ldc3":{"who":"nina","at":[6,550],"pl":"Chợ sáng, quầy gia vị","bg":"quan"},"ldc4":{"who":"luka","at":[6,660],"pl":"Bếp của trường","bg":"quan"},"ldc5":{"who":"tianzhong","at":[6,740],"pl":"Bếp của trường, bữa trưa","bg":"quan"},"ldcA":{"who":"maicai","at":[6,780],"pl":"Cửa bếp của trường","bg":"quan","end":1},"ldcB":{"who":"yelao","at":[6,840],"pl":"Hành lang trường, chiều thứ Bảy","bg":"quan","end":1}}},"bong3":{"h":"7619f59618","start":"boc1","nodes":{"boc1":{"who":"zhutou","at":[3,990],"pl":"Sân bóng, chiều thứ Tư","bg":"quan"},"boc2":{"who":"duishou","at":[3,1080],"pl":"Tiệm tạp hóa đầu làng","bg":"quan"},"boc3":{"who":"lingdui","at":[3,1030],"pl":"Phòng giáo vụ","bg":"quan"},"boc4":{"who":"xiaoyu2","at":[3,1170],"pl":"Sân bóng, trời tối","bg":"quan"},"boc5":{"who":"huowang","at":[3,1260],"pl":"Nhà sau tiệm tạp hóa","bg":"quan"},"bocA":{"who":"huowang","at":[4,660],"pl":"Bệnh viện, phòng chờ","bg":"quan","end":1},"bocB":{"who":"xiaoyu2","at":[3,1380],"pl":"Tin nhắn, mười một giờ đêm","bg":"quan","end":1}}},"dao3":{"h":"7e7dbadc23","start":"dac1","nodes":{"dac1":{"who":"laoge","at":[5,1380],"pl":"Phòng đèn, đêm mười bốn","bg":"quan"},"dac2":{"who":"fangjian","at":[6,540],"pl":"Cửa hải đăng, sáng rằm","bg":"quan"},"dac3":{"who":"chuanfu","at":[7,183],"pl":"Bến thuyền, ba giờ sáng","bg":"quan"},"dac4":{"who":"erhai","at":[7,240],"pl":"Bãi đá Hắc Tiêu, bốn giờ sáng","bg":"quan"},"dac5":{"who":"laoge","at":[7,280],"pl":"Bãi đá Hắc Tiêu, trời hửng","bg":"quan"},"dacA":{"who":"afeng","at":[7,390],"pl":"Quán ăn trên đảo, bữa sáng","bg":"quan","end":1},"dacB":{"who":"fangjian","at":[7,480],"pl":"Bàn ghi nhật ký, tám giờ sáng","bg":"quan","end":1}}},"nhac3":{"h":"511085a635","start":"nhc1","nodes":{"nhc1":{"who":"agu","at":[6,840],"pl":"Đài truyền hình, hậu trường","bg":"quan"},"nhc2":{"who":"jingji","at":[6,860],"pl":"Đài truyền hình, hành lang","bg":"quan"},"nhc3":{"who":"lingjie","at":[6,870],"pl":"Đài truyền hình, phòng trang điểm","bg":"quan"},"nhc4":{"who":"xiaobei","at":[6,1120],"pl":"Đài truyền hình, dưới gầm cầu thang","bg":"quan"},"nhc5":{"who":"jingji","at":[6,1199],"pl":"Cánh gà sân khấu","bg":"quan"},"nhcA":{"who":"agu","at":[6,1320],"pl":"Căn hộ của mẹ A Cổ, mười giờ đêm","bg":"quan","end":1},"nhcB":{"who":"lingjie","at":[6,1390],"pl":"Xe buýt đêm","bg":"quan","end":1}}},"that3":{"h":"105076e123","start":"thc1","nodes":{"thc1":{"who":"kezhang","at":[6,540],"pl":"Quầy đồ thất lạc, sáng thứ Bảy","bg":"quan"},"thc2":{"who":"milu","at":[6,630],"pl":"Quầy đồ thất lạc","bg":"quan"},"thc3":{"who":"saozi","at":[6,635],"pl":"Nhà ga, tầng một","bg":"quan"},"thc4":{"who":"xingqisan","at":[6,670],"pl":"Quầy đồ thất lạc, hôm nay không phải thứ Tư","bg":"quan"},"thc5":{"who":"miluma","at":[6,710],"pl":"Quầy đồ thất lạc, mười hai giờ kém","bg":"quan"},"thcA":{"who":"kezhang","at":[6,1080],"pl":"Quầy đồ thất lạc, giờ đóng cửa","bg":"quan","end":1},"thcB":{"who":"xingqisan","at":[6,1050],"pl":"Quầy đồ thất lạc, cuối giờ","bg":"quan","end":1}}},"yta3":{"h":"dbfa8cfb1b","start":"ytc1","nodes":{"ytc1":{"who":"xuejie","at":[1,560],"pl":"Phòng nghỉ nhân viên, sáng thứ Hai","bg":"quan"},"ytc2":{"who":"yuanzhang3","at":[1,600],"pl":"Phòng họp, mười giờ","bg":"quan"},"ytc3":{"who":"zhuyi","at":[1,590],"pl":"Hành lang trước phòng họp","bg":"quan"},"ytc4":{"who":"wangtai","at":[1,620],"pl":"Phòng họp, mười giờ hai mươi","bg":"quan"},"ytc5":{"who":"yuanzhang3","at":[1,660],"pl":"Phòng họp, mười một giờ","bg":"quan"},"ytcA":{"who":"wangtai","at":[6,1320],"pl":"Hành lang cấp cứu, tối thứ Bảy","bg":"quan","end":1},"ytcB":{"who":"xuejie","at":[1,735],"pl":"Sân thượng bệnh viện, trưa","bg":"quan","end":1}}},"kiem3":{"h":"b7cbf3d001","start":"kic1","nodes":{"kic1":{"who":"baiyi","at":[6,540],"pl":"Trước cổng khách điếm, sáng ngày thứ ba","bg":"quan"},"kic2":{"who":"laozhang2","at":[6,550],"pl":"Trước cổng khách điếm","bg":"quan"},"kic3":{"who":"daoke","at":[6,550],"pl":"Đại sảnh, bên cửa sổ","bg":"quan"},"kic4":{"who":"mengzhu","at":[6,570],"pl":"Trước cổng khách điếm, nhang cháy quá nửa","bg":"quan"},"kic5":{"who":"heiyi","at":[6,580],"pl":"Trước cổng khách điếm, nhang sắp tàn","bg":"quan"},"kicA":{"who":"laozhang2","at":[6,720],"pl":"Nhà bếp, trưa","bg":"quan","end":1},"kicB":{"who":"baiyi","at":[6,1100],"pl":"Mái nhà, hoàng hôn","bg":"quan","end":1}}},"sao3":{"h":"8b7763f214","start":"sac1","nodes":{"sac1":{"who":"xiaoba","at":[2,420],"pl":"Khoang điều khiển, sáng hôm sau","bg":"quan"},"sac2":{"who":"xunai","at":[2,510],"pl":"Phòng liên lạc","bg":"quan"},"sac3":{"who":"zhiwu","at":[2,510],"pl":"Khoang số ba","bg":"quan"},"sac4":{"who":"shuguang","at":[2,580],"pl":"Khoang số ba, tần số cũ","bg":"quan"},"sac5":{"who":"zhanzhang","at":[2,657],"pl":"Khoang điều khiển","bg":"quan"},"sacA":{"who":"xiaoba","at":[2,1320],"pl":"Khoang số ba, tối","bg":"quan","end":1},"sacB":{"who":"dimian","at":[2,1420],"pl":"Phòng liên lạc, tối","bg":"quan","end":1}}},"vong4":{"h":"f6cd8584a4","start":"vod1","nodes":{"vod1":{"who":"shandian","at":[1,660],"pl":"Đường núi, đoạn dốc dài nhất","bg":"quan"},"vod2":{"who":"xiaohe","at":[1,840],"pl":"Đỉnh dốc, một trạm nghỉ cũ","bg":"quan"},"vod3":{"who":"shandian","at":[1,750],"pl":"Trạm xe buýt ven núi","bg":"quan"},"vod4":{"who":"linlaoshi","at":[3,930],"pl":"Hoa Liên, trường tiểu học ven biển","bg":"quan"},"vod5":{"who":"linlaoshi","at":[3,1050],"pl":"Sân trường, hoàng hôn","bg":"quan"},"vodA":{"who":"xiaohe","at":[3,1200],"pl":"Sân trường, tối","bg":"quan","end":1},"vodB":{"who":"shandian","at":[3,1290],"pl":"Nhà nghỉ ven biển, đêm","bg":"quan","end":1}}},"cun4":{"h":"54a11a65d9","start":"cud1","nodes":{"cud1":{"who":"huli","at":[3,600],"pl":"Viện dưỡng lão, phòng trực","bg":"quan"},"cud2":{"who":"yisheng2","at":[3,900],"pl":"Phòng khám thú y","bg":"quan"},"cud3":{"who":"linju2","at":[5,1020],"pl":"Sân chung cư, chậu nước to","bg":"quan"},"cud4":{"who":"linai","at":[6,840],"pl":"Tầng hai viện dưỡng lão, thứ Bảy","bg":"quan"},"cud5":{"who":"baoye","at":[6,895],"pl":"Hành lang tầng hai, gần ba giờ","bg":"quan"},"cudA":{"who":"huli","at":[6,960],"pl":"Bảng tin viện dưỡng lão","bg":"quan","end":1},"cudB":{"who":"louxia","at":[6,1200],"pl":"Cầu thang chung cư, tối thứ Bảy","bg":"quan","end":1}}},"lopdem4":{"h":"7467d398ed","start":"ldd1","nodes":{"ldd1":{"who":"yelao","at":[1,1140],"pl":"Lớp học, tối thứ Hai","bg":"quan"},"ldd2":{"who":"zhuguan","at":[2,730],"pl":"Nhà máy, giờ nghỉ trưa","bg":"quan"},"ldd3":{"who":"maicai","at":[3,300],"pl":"Chợ sáng, năm giờ","bg":"quan"},"ldd4":{"who":"tianzhong","at":[1,1130],"pl":"Cửa lớp học, tối thứ Hai tuần sau","bg":"quan"},"ldd5":{"who":"yelao","at":[1,1140],"pl":"Lớp học, bảy giờ tối","bg":"quan"},"lddA":{"who":"menwei","at":[2,450],"pl":"Cổng nhà máy, sáng thứ Ba","bg":"quan","end":1},"lddB":{"who":"yelao","at":[1,1260],"pl":"Cửa lớp, chín giờ tối","bg":"quan","end":1}}},"bong4":{"h":"c64939899a","start":"bod1","nodes":{"bod1":{"who":"huowang","at":[6,540],"pl":"Khu ghế dự bị, trước trận bán kết","bg":"quan"},"bod2":{"who":"zhutou","at":[6,660],"pl":"Hiệp bảy, khu ghế dự bị","bg":"quan"},"bod3":{"who":"xiaoyuba","at":[6,640],"pl":"Khán đài, hàng cuối","bg":"quan"},"bod4":{"who":"xiaoyu2","at":[6,690],"pl":"Giữa sân, hiệp tám","bg":"quan"},"bod5":{"who":"zhutou","at":[6,730],"pl":"Giữa sân, hiệp chín, hai người ra","bg":"quan"},"bodA":{"who":"huowang","at":[6,740],"pl":"Khu ghế dự bị, sau trận đấu","bg":"quan","end":1},"bodB":{"who":"xiaoyuba","at":[6,780],"pl":"Bãi đỗ xe, chiều","bg":"quan","end":1}}},"dao4":{"h":"9f55f722b6","start":"dad1","nodes":{"dad1":{"who":"laoge","at":[1,540],"pl":"Phòng đèn, tháng mười một","bg":"quan"},"dad2":{"who":"afeng","at":[3,1140],"pl":"Quán ăn trên đảo, tối","bg":"quan"},"dad3":{"who":"erhai","at":[2,960],"pl":"Bãi đá dưới hải đăng","bg":"quan"},"dad4":{"who":"zhuguan2","at":[5,840],"pl":"Bến thuyền","bg":"quan"},"dad5":{"who":"zhuguan2","at":[6,0],"pl":"Phòng đèn, nửa đêm","bg":"quan"},"dadA":{"who":"fangjian","at":[6,420],"pl":"Bến thuyền, sáng hôm sau","bg":"quan","end":1},"dadB":{"who":"laoge","at":[6,300],"pl":"Phòng đèn, rạng sáng","bg":"quan","end":1}}},"nhac4":{"h":"edb67fc732","start":"nhd1","nodes":{"nhd1":{"who":"jingji","at":[2,900],"pl":"Phòng thu trong thành phố","bg":"quan"},"nhd2":{"who":"mianbei","at":[3,1260],"pl":"Tiệm giặt, chín giờ tối","bg":"quan"},"nhd3":{"who":"lingjie","at":[3,1350],"pl":"Quán ăn, giờ đóng cửa","bg":"quan"},"nhd4":{"who":"xiaobei","at":[4,300],"pl":"Bến tàu, trước bình minh","bg":"quan"},"nhd5":{"who":"agu","at":[4,420],"pl":"Trước cửa nhà A Cổ, bảy giờ sáng","bg":"quan"},"nhdA":{"who":"lingjie","at":[4,460],"pl":"Dưới lầu nhà A Cổ","bg":"quan","end":1},"nhdB":{"who":"jingji","at":[4,900],"pl":"Tin nhắn, chiều hôm đó","bg":"quan","end":1}}},"that4":{"h":"ea57c952dc","start":"thd1","nodes":{"thd1":{"who":"kezhang","at":[1,540],"pl":"Quầy đồ thất lạc, sáng thứ Hai","bg":"quan"},"thd2":{"who":"cangku","at":[1,840],"pl":"Nhà kho cũ của đường sắt","bg":"quan"},"thd3":{"who":"saozi","at":[1,720],"pl":"Phòng nghỉ nhân viên vệ sinh","bg":"quan"},"thd4":{"who":"cangku","at":[1,1080],"pl":"Trong kho, sáu giờ chiều","bg":"quan"},"thd5":{"who":"kezhang","at":[2,1050],"pl":"Quầy đồ thất lạc, chiều thứ Ba","bg":"quan"},"thdA":{"who":"duanfa","at":[2,1080],"pl":"Bưu thiếp từ Na Uy","bg":"quan","end":1},"thdB":{"who":"saozi","at":[2,1380],"pl":"Sân ga, đêm thứ Ba","bg":"quan","end":1}}},"yta4":{"h":"71149dca94","start":"ytd1","nodes":{"ytd1":{"who":"xuejie","at":[5,1140],"pl":"Phòng nghỉ nhân viên, bảy giờ tối","bg":"quan"},"ytd2":{"who":"xuejie","at":[5,1155],"pl":"Phòng nghỉ nhân viên, cửa đóng","bg":"quan"},"ytd3":{"who":"juzi","at":[5,1290],"pl":"Quầy thông tin bệnh viện","bg":"quan"},"ytd4":{"who":"xuejie","at":[5,1380],"pl":"Hành lang cấp cứu, mười một giờ đêm","bg":"quan"},"ytd5":{"who":"xuejie","at":[6,270],"pl":"Sân thượng bệnh viện, trước bình minh","bg":"quan"},"ytdA":{"who":"juzi","at":[6,400],"pl":"Ga tàu, sáng sớm","bg":"quan","end":1},"ytdB":{"who":"xuejie","at":[1,450],"pl":"Bàn phân loại, một tháng sau","bg":"quan","end":1}}},"kiem4":{"h":"b712158387","start":"kid1","nodes":{"kid1":{"who":"baiyi","at":[7,1080],"pl":"Mái nhà, hoàng hôn","bg":"quan"},"kid2":{"who":"laozhang2","at":[7,1140],"pl":"Sân sau, cạnh giếng","bg":"quan"},"kid3":{"who":"qishi","at":[7,1140],"pl":"Chuồng ngựa","bg":"quan"},"kid4":{"who":"mengzhu","at":[7,1230],"pl":"Trước cổng khách điếm, đêm","bg":"quan"},"kid5":{"who":"heiyi","at":[7,1260],"pl":"Sân trước, lửa bén mái","bg":"quan"},"kidA":{"who":"qishi","at":[1,300],"pl":"Trước cổng khách điếm, rạng sáng","bg":"quan","end":1},"kidB":{"who":"laozhang2","at":[1,330],"pl":"Nhà bếp giữa đống tro","bg":"quan","end":1}}},"sao4":{"h":"de8bc5ed85","start":"sad1","nodes":{"sad1":{"who":"suguan","at":[4,540],"pl":"Phòng liên lạc","bg":"quan"},"sad2":{"who":"zhanzhang","at":[4,840],"pl":"Khoang để đồ du hành","bg":"quan"},"sad3":{"who":"xiaoba","at":[4,840],"pl":"Khoang điều khiển","bg":"quan"},"sad4":{"who":"shuguang","at":[4,1140],"pl":"Trước cửa trạm Thự Quang","bg":"quan"},"sad5":{"who":"shuguang","at":[4,1220],"pl":"Khoang điều khiển của trạm Thự Quang","bg":"quan"},"sadA":{"who":"xunai","at":[4,1380],"pl":"Phòng liên lạc, đêm","bg":"quan","end":1},"sadB":{"who":"xiaoba","at":[4,1300],"pl":"Tàu con thoi trên đường về","bg":"quan","end":1}}},"vong5":{"h":"e0c55dbc9f","start":"voe1","nodes":{"voe1":{"who":"xiaohe","at":[4,360],"pl":"Đường ven biển, sáu giờ sáng","bg":"quan"},"voe2":{"who":"xiaomei3","at":[4,600],"pl":"Ngôi làng nhỏ ven biển","bg":"quan"},"voe3":{"who":"xiaomei3","at":[4,615],"pl":"Dưới gốc mai","bg":"quan"},"voe4":{"who":"xiaomei3","at":[4,630],"pl":"Dưới gốc mai","bg":"quan"},"voe5":{"who":"xiaomei3","at":[4,690],"pl":"Dưới gốc mai, gần trưa","bg":"quan"},"voeA":{"who":"xiaohe","at":[4,900],"pl":"Đường ven biển, chiều","bg":"quan","end":1},"voeB":{"who":"chelao","at":[5,600],"pl":"Tiệm xe đạp, Đài Bắc, hai tuần sau","bg":"quan","end":1}}},"cun5":{"h":"eeae75e73b","start":"cue1","nodes":{"cue1":{"who":"linju2","at":[5,990],"pl":"Công viên, mùa thu","bg":"quan"},"cue2":{"who":"siji","at":[5,1140],"pl":"Đầu xe, tuyến 307","bg":"quan"},"cue3":{"who":"shoushou","at":[5,1080],"pl":"Trung tâm cứu hộ","bg":"quan"},"cue4":{"who":"baoye","at":[6,960],"pl":"Cổng viện dưỡng lão, bốn giờ chiều thứ Bảy","bg":"quan"},"cue5":{"who":"baoye","at":[6,1020],"pl":"Trạm xe buýt, đúng năm giờ","bg":"quan"},"cueA":{"who":"linju2","at":[7,1020],"pl":"Cửa nhà bạn, mùa đông","bg":"quan","end":1},"cueB":{"who":"baoye","at":[6,1170],"pl":"Vườn hoa viện dưỡng lão, tối","bg":"quan","end":1}}},"lopdem5":{"h":"6c0f3a7e31","start":"lde1","nodes":{"lde1":{"who":"yelao","at":[5,1170],"pl":"Lớp học, một ngày trước cuộc thi","bg":"quan"},"lde2":{"who":"luka","at":[5,1230],"pl":"Bếp của trường, buổi tập cuối","bg":"quan"},"lde3":{"who":"zhuguan","at":[5,1020],"pl":"Nhà máy, chiều thứ Sáu","bg":"quan"},"lde4":{"who":"tianzhong","at":[6,640],"pl":"Hậu trường thư viện thành phố","bg":"quan"},"lde5":{"who":"yelao","at":[6,650],"pl":"Trên sân khấu","bg":"quan"},"ldeA":{"who":"yelao","at":[1,1140],"pl":"Cửa lớp học, tối thứ Hai, ba tháng sau","bg":"quan","end":1},"ldeB":{"who":"menwei","at":[1,450],"pl":"Cổng nhà máy, sáng thứ Hai","bg":"quan","end":1}}},"bong5":{"h":"e5c37bff5b","start":"boe1","nodes":{"boe1":{"who":"xiaoyu2","at":[7,360],"pl":"Sân bóng của làng, sáu giờ sáng","bg":"quan"},"boe2":{"who":"guanjun","at":[7,560],"pl":"Đường vào sân, trước trận đấu","bg":"quan"},"boe3":{"who":"huowang","at":[7,540],"pl":"Phòng thay đồ","bg":"quan"},"boe4":{"who":"zhutou","at":[7,710],"pl":"Hiệp tám, bên gôn hai","bg":"quan"},"boe5":{"who":"huowang","at":[7,735],"pl":"Hiệp chín, bên vạch đánh","bg":"quan"},"boeA":{"who":"huowang","at":[1,360],"pl":"Bức tường của trường","bg":"quan","end":1},"boeB":{"who":"xiaoyu2","at":[7,1080],"pl":"Sân bóng của làng, hoàng hôn","bg":"quan","end":1}}},"dao5":{"h":"b3d7e98295","start":"dae1","nodes":{"dae1":{"who":"chuanfu","at":[4,480],"pl":"Bến thuyền, sáng 31 tháng 12","bg":"quan"},"dae2":{"who":"erhai","at":[4,720],"pl":"Bếp của hải đăng, trưa","bg":"quan"},"dae3":{"who":"zhuguan2","at":[4,900],"pl":"Lớp học hải đăng, chiều","bg":"quan"},"dae4":{"who":"laoge","at":[4,1260],"pl":"Phòng đèn, chín giờ tối","bg":"quan"},"dae5":{"who":"laoge","at":[4,1437],"pl":"Phòng đèn, mười một giờ năm mươi bảy phút","bg":"quan"},"daeA":{"who":"afeng","at":[1,660],"pl":"Quán ăn trên đảo, mùa xuân","bg":"quan","end":1},"daeB":{"who":"laoge","at":[2,1263],"pl":"Phòng đèn, rằm tháng Giêng","bg":"quan","end":1}}},"nhac5":{"h":"c2cf082f59","start":"nhe1","nodes":{"nhe1":{"who":"daobo","at":[4,840],"pl":"Phòng họp đài truyền hình","bg":"quan"},"nhe2":{"who":"agu","at":[6,1020],"pl":"Tiệm giặt, thứ Bảy, năm giờ chiều","bg":"quan"},"nhe3":{"who":"mianbei","at":[6,960],"pl":"Nhà bà Tú Anh, chiều thứ Bảy","bg":"quan"},"nhe4":{"who":"xiaobei","at":[6,1170],"pl":"Xe của đài truyền hình, bảy giờ rưỡi tối","bg":"quan"},"nhe5":{"who":"lingjie","at":[6,1259],"pl":"Tiệm giặt, tám giờ năm mươi chín phút","bg":"quan"},"nheA":{"who":"mianbei","at":[6,1305],"pl":"Tiệm giặt, chín giờ bốn mươi lăm","bg":"quan","end":1},"nheB":{"who":"jingji","at":[7,10],"pl":"Tiệm giặt, nửa đêm","bg":"quan","end":1}}},"that5":{"h":"d6664ab432","start":"the1","nodes":{"the1":{"who":"xingqisan","at":[3,900],"pl":"Quầy đồ thất lạc, thứ Tư, ba giờ chiều","bg":"quan"},"the2":{"who":"xingqisan","at":[3,920],"pl":"Quầy đồ thất lạc","bg":"quan"},"the3":{"who":"saozi","at":[3,890],"pl":"Sân ga số hai","bg":"quan"},"the4":{"who":"xingqisan","at":[3,960],"pl":"Quầy đồ thất lạc, bốn giờ chiều","bg":"quan"},"the5":{"who":"kezhang","at":[3,1080],"pl":"Quầy đồ thất lạc, sáu giờ","bg":"quan"},"theA":{"who":"xingqisan","at":[3,900],"pl":"Quầy đồ thất lạc, thứ Tư tuần sau","bg":"quan","end":1},"theB":{"who":"duanfa","at":[5,600],"pl":"Quầy đồ thất lạc, một ngày mưa","bg":"quan","end":1}}},"yta5":{"h":"1121cececb","start":"yte1","nodes":{"yte1":{"who":"xiaomian","at":[6,1200],"pl":"Phòng cấp cứu, tám giờ tối","bg":"quan"},"yte2":{"who":"dashu","at":[6,1260],"pl":"Khu chờ","bg":"quan"},"yte3":{"who":"wuming","at":[6,1260],"pl":"Cổng cấp cứu, trong mưa","bg":"quan"},"yte4":{"who":"zhuyi","at":[6,1320],"pl":"Sảnh cấp cứu, mười giờ","bg":"quan"},"yte5":{"who":"xuejie","at":[6,1380],"pl":"Cổng cấp cứu, mười một giờ đêm","bg":"quan"},"yteA":{"who":"xuejie","at":[7,320],"pl":"Sân thượng bệnh viện, bình minh","bg":"quan","end":1},"yteB":{"who":"xiaomian","at":[7,420],"pl":"Bàn phân loại, sáng Chủ nhật","bg":"quan","end":1}}},"kiem5":{"h":"077b66c852","start":"kie1","nodes":{"kie1":{"who":"laozhang2","at":[3,600],"pl":"Nhà bếp, ngày lợp mái","bg":"quan"},"kie2":{"who":"daoke","at":[3,840],"pl":"Trên mái nhà mới","bg":"quan"},"kie3":{"who":"baiyi","at":[3,840],"pl":"Trước tấm biển mới","bg":"quan"},"kie4":{"who":"mengzhu","at":[3,1080],"pl":"Trước cổng khách điếm, hoàng hôn","bg":"quan"},"kie5":{"who":"heiyi","at":[3,1260],"pl":"Đại sảnh, đêm khai trương lại","bg":"quan"},"kieA":{"who":"laozhang2","at":[7,1260],"pl":"Nhà bếp, một năm sau","bg":"quan","end":1},"kieB":{"who":"heiyi","at":[2,960],"pl":"Sân sau, mùa mưa đầu tiên","bg":"quan","end":1}}},"sao5":{"h":"e4f481f62d","start":"sae1","nodes":{"sae1":{"who":"zhanzhang","at":[7,360],"pl":"Khoang ngủ, sáng ngày cuối cùng","bg":"quan"},"sae2":{"who":"zhiwu","at":[7,540],"pl":"Khoang vườn","bg":"quan"},"sae3":{"who":"xiaoba","at":[7,540],"pl":"Khoang số ba","bg":"quan"},"sae4":{"who":"dimian","at":[7,900],"pl":"Phòng liên lạc, chiều","bg":"quan"},"sae5":{"who":"zhanzhang","at":[7,1260],"pl":"Trước cửa khoang, chín giờ tối","bg":"quan"},"saeA":{"who":"zhanzhang","at":[3,889],"pl":"Trái Đất, lễ cưới, chiều","bg":"quan","end":1},"saeB":{"who":"xiaoba","at":[3,360],"pl":"Trạm Gia Nam, sáng thứ Tư","bg":"quan","end":1}}}};
+window.STORY = {"an":{"h":"d96933701d","start":"s1","nodes":{"s1":{"who":"lin","at":[5,1200],"bg":"hem"},"s2":{"who":"lin","bg":"hem","o":[{"set":"doi"}]},"s4":{"who":"lin","bg":"hem"},"s5":{"who":"lin","bg":"hem"},"s6":{"who":null,"at":[5,1215],"bg":"phong"},"s7":{"who":"lin","bg":"phong","o":[{"set":"ho"},{"set":"ho"}]},"s8":{"who":"qing","at":[5,1230],"bg":"quan"},"s9":{"who":"qing","bg":"quan"},"s10":{"who":"zhou","at":[5,1238],"bg":"quan"},"s11":{"who":"zhou","bg":"quan","o":[{"set":"manh"}]},"s12":{"who":"he","at":[5,1246],"bg":"quan"},"eA":{"who":"he","bg":"quan","end":1},"eB":{"who":"he","bg":"quan","end":1}}},"hai":{"h":"6dae61ec9b","start":"w1","nodes":{"w1":{"who":"zhou","at":[5,1085],"bg":"quan"},"w2":{"who":"zhou","bg":"quan"},"w3":{"who":"qing","bg":"quan"},"w4":{"who":"he","at":[5,1110],"bg":"quan"},"w5":{"who":"he","bg":"quan","o":[{"set":"cho"}]},"w5b":{"who":"qing","bg":"quan","o":[{"set":"cho"}]},"w6":{"who":"an","at":[5,1230],"bg":"quan"},"w7":{"who":"an","bg":"quan","o":[{"set":"manh"}]},"w8":{"who":"zhou","at":[5,1240],"bg":"quan"},"w9":{"who":"zhou","at":[5,1256],"bg":"quan"},"eC":{"who":"he","bg":"quan","end":1},"eD":{"who":"he","bg":"quan","end":1}}},"an2":{"h":"2917537401","start":"p1","nodes":{"p1":{"who":"xiang","at":[2,530],"pl":"Lớp tiếng Hoa","bg":"quan"},"p2":{"who":"wang","at":[2,540],"pl":"Lớp tiếng Hoa","bg":"quan","pre":[{"who":"wang"},{"who":"wang"}]},"p3":{"who":"wang","pl":"Lớp tiếng Hoa","bg":"quan","o":[{"set":"muctieu"}]},"p4":{"who":"xiang","at":[2,730],"pl":"Cổng trường","bg":"quan"},"p5":{"who":"xiang","pl":"Cổng trường","bg":"quan"},"p6":{"who":"xiang","pl":"Cổng trường","bg":"quan"},"p7":{"who":"shu","at":[2,900],"pl":"Gọi điện tới Đài Nam","bg":"quan"},"p8":{"who":"shu","pl":"Gọi điện tới Đài Nam","bg":"quan"},"p9":{"who":"shu","pl":"Gọi điện tới Đài Nam","bg":"quan","o":[{"set":"nhan"}]},"p10":{"who":"lin","at":[2,1165],"pl":"Nhà trọ","bg":"quan"},"p11":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"p12":{"who":"lian","at":[2,1420],"pl":"Điện thoại","bg":"quan"},"eE":{"who":"lian","pl":"Điện thoại","bg":"quan","end":1},"eF":{"who":"lian","pl":"Điện thoại","bg":"quan","end":1}}},"hai2":{"h":"a40f427e95","start":"q1","nodes":{"q1":{"who":"zhou","at":[6,570],"pl":"Quán Nguyệt Hà","bg":"quan"},"q2":{"who":"ke","at":[6,705],"pl":"Quán Nguyệt Hà","bg":"quan"},"q3":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan"},"q4":{"who":"ke","at":[6,728],"pl":"Quán Nguyệt Hà","bg":"quan"},"q5":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"khach"}]},"q6":{"who":"chen","at":[6,860],"pl":"Quán Nguyệt Hà","bg":"quan"},"q7":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"thang"}]},"q8":{"who":"chen","pl":"Quán Nguyệt Hà","bg":"quan"},"q9":{"who":"zhou","at":[6,1290],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ykien"}]},"q10":{"who":"qing","at":[6,1300],"pl":"Tin nhắn","bg":"quan"},"q11":{"who":"zhou","at":[6,1312],"pl":"Quán Nguyệt Hà","bg":"quan"},"eG":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eH":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao":{"h":"f8764b90c4","start":"b1","nodes":{"b1":{"who":"jie","at":[1,540],"pl":"Công ty Thần Quang","bg":"quan"},"b2":{"who":"jie","at":[1,560],"pl":"Công ty Thần Quang","bg":"quan"},"b3":{"who":"chen","at":[1,570],"pl":"Công ty Thần Quang","bg":"quan","pre":[{"who":"chen"},{"who":"chen"}],"o":[{"set":"hientruong"}]},"b4":{"who":"chen","at":[1,615],"pl":"Công ty Thần Quang","bg":"quan"},"b5":{"who":"jie","at":[1,700],"pl":"Tin nhắn","bg":"quan"},"b6":{"who":"qing","at":[3,900],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"thatlong"}]},"b7":{"who":"zhou","at":[3,910],"pl":"Quán Nguyệt Hà","bg":"quan"},"b8":{"who":"zhou","at":[3,930],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ghi"}]},"b9":{"who":"jie","at":[3,1020],"pl":"Điện thoại","bg":"quan"},"b10":{"who":"chen","at":[5,960],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"yhay"}]},"b11":{"who":"chen","at":[5,980],"pl":"Công ty Thần Quang","bg":"quan"},"eI":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1},"eJ":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"an3":{"h":"e87a76e488","start":"r1","nodes":{"r1":{"who":"xiang","at":[6,580],"pl":"Tin nhắn","bg":"quan"},"r2":{"who":"zhan","at":[6,615],"pl":"Ga Đài Bắc","bg":"quan"},"r3":{"who":"zhan","pl":"Ga Đài Bắc","bg":"quan"},"r4":{"who":"zhan","at":[6,755],"pl":"Ga cao tốc Đài Nam","bg":"quan"},"r5":{"who":"shu","at":[6,890],"pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan"},"r6":{"who":"lian","at":[6,900],"pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan"},"r7":{"who":"lian","pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan"},"r8":{"who":"lian","pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan","o":[{"set":"hieu"}]},"r9":{"who":"lian","pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan"},"r10":{"who":"lian","pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan"},"eK":{"who":"lian","pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan","end":1},"eL":{"who":"lian","pl":"Tiệm sách Nam Môn, Đài Nam","bg":"quan","end":1}}},"an4":{"h":"3fa311bf63","start":"t1","nodes":{"t1":{"who":"lian","at":[5,1090],"pl":"Điện thoại","bg":"quan"},"t2":{"who":"lian","at":[5,1115],"pl":"Phố Nguyệt Hà","bg":"quan","o":[{"set":"mi"}]},"t3":{"who":"lin","at":[5,1125],"pl":"Nhà trọ","bg":"quan"},"t4":{"who":"lian","at":[5,1136],"pl":"Phố Nguyệt Hà","bg":"quan"},"t5":{"who":"hai","at":[5,1145],"pl":"Quán Nguyệt Hà","bg":"quan"},"t6":{"who":"he","at":[5,1150],"pl":"Quán Nguyệt Hà","bg":"quan"},"t7":{"who":"lian","pl":"Quán Nguyệt Hà","bg":"quan"},"t8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan"},"eM":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eN":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"hai3":{"h":"af13ff4190","start":"u1","nodes":{"u1":{"who":"zhou","at":[7,600],"pl":"Quán Nguyệt Hà","bg":"quan"},"u2":{"who":"lin","at":[7,840],"pl":"Nhà trọ","bg":"quan"},"u3":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"u4":{"who":"lin","pl":"Nhà trọ","bg":"quan","o":[{"set":"sua"}]},"u5":{"who":"bao","at":[7,1200],"pl":"Tin nhắn","bg":"quan"},"u6":{"who":"bao","pl":"Tin nhắn","bg":"quan","o":[{"set":"chuyen"}]},"u7":{"who":"qing","at":[1,630],"pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"anh"}]},"u8":{"who":"zhou","at":[1,660],"pl":"Quán Nguyệt Hà","bg":"quan"},"u9":{"who":"lin","at":[1,1140],"pl":"Nhà trọ","bg":"quan"},"eO":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1},"eP":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1}}},"hai4":{"h":"b1e866349a","start":"v1","nodes":{"v1":{"who":"qing","at":[5,990],"pl":"Quán Nguyệt Hà","bg":"quan"},"v2":{"who":"de","at":[5,1078],"pl":"Quán Nguyệt Hà","bg":"quan"},"v3":{"who":"ke","at":[5,1125],"pl":"Quán Nguyệt Hà","bg":"quan"},"v4":{"who":"zhou","at":[5,1140],"pl":"Quán Nguyệt Hà","bg":"quan"},"v5":{"who":"ke","pl":"Quán Nguyệt Hà","bg":"quan"},"v6":{"who":"chen","at":[5,1170],"pl":"Quán Nguyệt Hà","bg":"quan"},"v7":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan"},"v8":{"who":"lin","at":[5,1215],"pl":"Quán Nguyệt Hà","bg":"quan"},"v9":{"who":"lin","pl":"Quán Nguyệt Hà","bg":"quan"},"eQ":{"who":"lin","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eR":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao2":{"h":"ad8d6a7f4e","start":"c1","nodes":{"c1":{"who":"jie","at":[1,545],"pl":"Công ty Thần Quang","bg":"quan"},"c2":{"who":"chen","at":[1,600],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"khaosat"}]},"c3":{"who":"lin","at":[2,600],"pl":"Phố Nguyệt Hà","bg":"quan"},"c4":{"who":"lin","pl":"Phố Nguyệt Hà","bg":"quan","o":[{"set":"nguoi"}]},"c5":{"who":"zhou","at":[2,840],"pl":"Quán Nguyệt Hà","bg":"quan"},"c6":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"khachquen"}]},"c7":{"who":"he","at":[2,870],"pl":"Quán Nguyệt Hà","bg":"quan"},"c8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","o":[{"set":"ghe"}]},"c9":{"who":"jie","at":[3,1230],"pl":"Công ty Thần Quang","bg":"quan"},"c10":{"who":"chen","at":[3,1270],"pl":"Công ty Thần Quang","bg":"quan"},"eS":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1},"eT":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"bao3":{"h":"9a14efbca2","start":"d1","nodes":{"d1":{"who":"jie","at":[1,520],"pl":"Công ty Thần Quang","bg":"quan","o":[{"set":"gatdau"}]},"d2":{"who":"gm","at":[1,540],"pl":"Công ty Thần Quang","bg":"quan"},"d3":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d4":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d5":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"d6":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d7":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"d8":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan"},"eU":{"who":"gm","pl":"Công ty Thần Quang","bg":"quan","end":1},"eV":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan","end":1}}},"giao":{"h":"39c39913ee","start":"g1","nodes":{"g1":{"who":"hai","at":[4,680],"pl":"Quán Nguyệt Hà","bg":"quan"},"g2":{"who":"hai","pl":"Quán Nguyệt Hà","bg":"quan"},"g3":{"who":"guard","at":[4,705],"pl":"Công ty Thần Quang","bg":"quan"},"g4":{"who":"jie","at":[4,710],"pl":"Điện thoại","bg":"quan"},"g5":{"who":"ke","at":[4,790],"pl":"Điện thoại","bg":"quan"},"g6":{"who":"ke","at":[4,800],"pl":"Phố Nguyệt Hà","bg":"quan"},"g7":{"who":"lin","at":[4,1060],"pl":"Phố Nguyệt Hà","bg":"quan"},"g8":{"who":"he","at":[4,1100],"pl":"Phố Nguyệt Hà","bg":"quan"},"g9":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan"},"eW":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1},"eX":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1}}},"giao2":{"h":"0707a94ca5","start":"h1","nodes":{"h1":{"who":"lin","at":[5,1045],"pl":"Nhà trọ","bg":"quan"},"h2":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"h3":{"who":"guard","at":[5,1060],"pl":"Phố Nguyệt Hà","bg":"quan"},"h4":{"who":"guard","pl":"Phố Nguyệt Hà","bg":"quan"},"h5":{"who":"he","at":[5,1090],"pl":"Điện thoại","bg":"quan"},"h6":{"who":"he","at":[5,1105],"pl":"Phố Nguyệt Hà","bg":"quan"},"h7":{"who":"hai","at":[5,1130],"pl":"Quán Nguyệt Hà","bg":"quan"},"h8":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan"},"eY":{"who":"qing","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"eZ":{"who":"he","pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"song1":{"h":"54d9798e3f","start":"k1","nodes":{"k1":{"who":"lin","at":[1,540],"pl":"Nhà trọ","bg":"quan"},"k2":{"who":"lin","pl":"Nhà trọ","bg":"quan"},"k3":{"who":"hu","at":[1,580],"pl":"Phòng khám","bg":"quan"},"k4":{"who":"hu","pl":"Phòng khám","bg":"quan","o":[{"set":"tuphi"}]},"k5":{"who":"yi","at":[1,605],"pl":"Phòng khám","bg":"quan"},"k6":{"who":"yi","pl":"Phòng khám","bg":"quan"},"k7":{"who":"hu","at":[1,620],"pl":"Phòng khám","bg":"quan"},"k8":{"who":"xiang","at":[1,735],"pl":"Tin nhắn","bg":"quan"},"fA":{"who":"wang","pl":"Tin nhắn","bg":"quan","end":1},"fB":{"who":"xiang","at":[1,1120],"pl":"Nhà trọ","bg":"quan","end":1}}},"song2":{"h":"1653baca10","start":"l1","nodes":{"l1":{"who":"guard2","at":[3,810],"pl":"Ngân hàng","bg":"quan"},"l2":{"who":"hang","at":[3,835],"pl":"Ngân hàng","bg":"quan"},"l3":{"who":"hang","pl":"Ngân hàng","bg":"quan"},"l4":{"who":"hang","pl":"Ngân hàng","bg":"quan"},"l5":{"who":"hang","pl":"Ngân hàng","bg":"quan","o":[{"set":"lua"}]},"l6":{"who":"lua","at":[5,970],"pl":"Điện thoại","bg":"quan"},"l7":{"who":"lin","at":[5,980],"pl":"Nhà trọ","bg":"quan"},"fC":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1},"fD":{"who":"lin","pl":"Nhà trọ","bg":"quan","end":1}}},"song3":{"h":"80a22b7d1f","start":"m1","nodes":{"m1":{"who":"xiang","at":[6,1140],"pl":"Chợ đêm","bg":"quan","o":[{"set":"cay"}]},"m2":{"who":"tan","pl":"Chợ đêm","bg":"quan"},"m3":{"who":"xiang","pl":"Chợ đêm","bg":"quan"},"m4":{"who":"tan2","at":[6,1180],"pl":"Chợ đêm","bg":"quan"},"m5":{"who":"xiang","at":[6,1205],"pl":"Chợ đêm","bg":"quan"},"m6":{"who":"tan","at":[6,1215],"pl":"Chợ đêm","bg":"quan"},"m7":{"who":"tan","pl":"Chợ đêm","bg":"quan"},"fE":{"who":"xiang","pl":"Chợ đêm","bg":"quan","end":1},"fF":{"who":"tan","pl":"Chợ đêm","bg":"quan","end":1}}},"song4":{"h":"5e72cd0632","start":"n1","nodes":{"n1":{"who":"jie","at":[2,590],"pl":"Công ty Thần Quang","bg":"quan"},"n2":{"who":"chen","at":[2,600],"pl":"Công ty Thần Quang","bg":"quan"},"n3":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n4":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n5":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n6":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"n7":{"who":"chen","pl":"Công ty Thần Quang","bg":"quan"},"fG":{"who":"chen","at":[3,930],"pl":"Điện thoại","bg":"quan","end":1},"fH":{"who":"jie","at":[3,930],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue":{"h":"2900def066","start":"za1","nodes":{"za1":{"who":"an","at":[3,730],"pl":"Tin nhắn","bg":"quan"},"za2":{"who":"an","pl":"Tin nhắn","bg":"quan"},"za3":{"who":"ye","at":[3,760],"pl":"Điện thoại","bg":"quan"},"za4":{"who":"ye","pl":"Điện thoại","bg":"quan"},"za5":{"who":"ye","at":[3,1110],"pl":"Phòng cho thuê","bg":"quan"},"za6":{"who":"ye","pl":"Phòng cho thuê","bg":"quan"},"za7":{"who":"ye","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"bot"}]},"za8":{"who":"wu","at":[3,1135],"pl":"Hành lang tầng ba","bg":"quan"},"za9":{"who":"ye","pl":"Hành lang tầng ba","bg":"quan"},"zaA":{"who":"ye","at":[4,750],"pl":"Tin nhắn","bg":"quan","end":1},"zaB":{"who":"ye","at":[4,570],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue2":{"h":"7565f0b73d","start":"zb1","nodes":{"zb1":{"who":"lin","at":[6,560],"pl":"Điện thoại","bg":"quan"},"zb2":{"who":"luo","at":[6,600],"pl":"Phòng cho thuê","bg":"quan"},"zb3":{"who":"luo","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"hua"}]},"zb4":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb5":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb6":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb7":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zb8":{"who":"luo","pl":"Phòng cho thuê","bg":"quan","o":[{"set":"anh"},{"set":"ghi"}]},"zb9":{"who":"wu","at":[6,1020],"pl":"Hành lang tầng ba","bg":"quan"},"zbA":{"who":"wu","pl":"Hành lang tầng ba","bg":"quan","end":1},"zbB":{"who":"wu","at":[6,1030],"pl":"Phòng cho thuê","bg":"quan","end":1}}},"thue3":{"h":"e974aa7ea7","start":"zc1","nodes":{"zc1":{"who":"an","at":[5,1410],"pl":"Tin nhắn","bg":"quan"},"zc2":{"who":"an","pl":"Tin nhắn","bg":"quan"},"zc3":{"who":"kai","at":[6,600],"pl":"Cửa nhà tầng bốn","bg":"quan"},"zc4":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc5":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc6":{"who":"kai","pl":"Cửa nhà tầng bốn","bg":"quan"},"zc7":{"who":"kai","at":[6,1380],"pl":"Tin nhắn","bg":"quan"},"zc8":{"who":"wu","at":[7,570],"pl":"Hành lang tầng ba","bg":"quan"},"zc9":{"who":"wu","pl":"Hành lang tầng ba","bg":"quan"},"zc10":{"who":"kai","at":[7,590],"pl":"Hành lang tầng ba","bg":"quan"},"zcA":{"who":"wu","at":[7,1380],"pl":"Hành lang tầng ba","bg":"quan","end":1},"zcB":{"who":"wu","at":[2,960],"pl":"Hành lang tầng ba","bg":"quan","end":1}}},"thue4":{"h":"694d9a555f","start":"zd1","nodes":{"zd1":{"who":"luo","at":[1,1140],"pl":"Điện thoại","bg":"quan"},"zd2":{"who":"luo","pl":"Điện thoại","bg":"quan"},"zd3":{"who":"luo","at":[6,600],"pl":"Phòng cho thuê","bg":"quan"},"zd4":{"who":"luo","pl":"Phòng cho thuê","bg":"quan"},"zd5":{"who":"lin","at":[4,1170],"pl":"Điện thoại","bg":"quan"},"zd6":{"who":"lin","pl":"Điện thoại","bg":"quan"},"zd7":{"who":"luo","at":[4,1210],"pl":"Tin nhắn","bg":"quan"},"zd8":{"who":"luo","at":[6,840],"pl":"Quán Nguyệt Hà","bg":"quan"},"zd9":{"who":"tiao","at":[2,600],"pl":"Văn phòng quận","bg":"quan"},"zd10":{"who":"tiao","pl":"Văn phòng quận","bg":"quan"},"zdA":{"who":"luo","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"zdB":{"who":"luo","pl":"Điện thoại","bg":"quan","end":1},"zdC":{"who":"luo","pl":"Văn phòng quận","bg":"quan","end":1}}},"an5":{"h":"dbb05488bb","start":"ya1","nodes":{"ya1":{"who":"lin","at":[3,1020],"pl":"Nhà trọ","bg":"quan"},"ya2":{"who":"xiang","at":[3,1210],"pl":"Tin nhắn","bg":"quan"},"ya3":{"who":"lin","at":[3,1230],"pl":"Tin nhắn","bg":"quan","o":[{"set":"pindien"}]},"ya4":{"who":"lin","at":[4,840],"pl":"Nhà trọ","bg":"quan"},"ya5":{"who":"he","at":[4,860],"pl":"Điện thoại","bg":"quan"},"ya6":{"who":"lin","at":[4,1050],"pl":"Nhà trọ","bg":"quan"},"ya7":{"who":"xiang","at":[5,480],"pl":"Phố Nguyệt Hà","bg":"quan"},"yaA":{"who":"lin","pl":"Phố Nguyệt Hà","bg":"quan","end":1},"yaB":{"who":"he","pl":"Phố Nguyệt Hà","bg":"quan","end":1}}},"hai5":{"h":"5801a3be1f","start":"yb1","nodes":{"yb1":{"who":"qing","at":[2,580],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb2":{"who":"qing","pl":"Quán Nguyệt Hà","bg":"quan"},"yb3":{"who":"zhou","at":[2,595],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb4":{"who":"zhou","pl":"Quán Nguyệt Hà","bg":"quan"},"yb5":{"who":"pan","at":[5,900],"pl":"Quán Nguyệt Hà","bg":"quan"},"yb6":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"yb7":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"yb8":{"who":"pan","pl":"Quán Nguyệt Hà","bg":"quan"},"ybA":{"who":"pan","at":[5,1260],"pl":"Tin nhắn","bg":"quan","end":1},"ybB":{"who":"zhou","at":[5,1260],"pl":"Quán Nguyệt Hà","bg":"quan","end":1}}},"bao4":{"h":"56e6db2864","start":"yc1","nodes":{"yc1":{"who":"jie","at":[4,1055],"pl":"Công ty Thần Quang","bg":"quan"},"yc2":{"who":"jie","at":[4,1085],"pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc3":{"who":"chen","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc4":{"who":"gm","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc5":{"who":"jie","at":[4,1170],"pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc6":{"who":"jie","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc7":{"who":"chen","pl":"Nhà hàng tiệc tất niên","bg":"quan"},"yc8":{"who":"chen","at":[4,1280],"pl":"Trước cửa nhà hàng","bg":"quan"},"ycA":{"who":"chen","at":[5,540],"pl":"Tin nhắn","bg":"quan","end":1},"ycB":{"who":"jie","at":[4,1430],"pl":"Tin nhắn","bg":"quan","end":1}}},"giao3":{"h":"5593168d26","start":"yd1","nodes":{"yd1":{"who":"lan","at":[2,1090],"pl":"Ngã tư","bg":"quan"},"yd2":{"who":"lan","pl":"Ngã tư","bg":"quan"},"yd3":{"who":"jing","at":[2,1105],"pl":"Ngã tư","bg":"quan","o":[{"set":"camera"}]},"yd4":{"who":"jing","pl":"Ngã tư","bg":"quan"},"yd5":{"who":"ke","at":[2,1115],"pl":"Điện thoại","bg":"quan"},"yd6":{"who":"jing","pl":"Ngã tư","bg":"quan"},"yd7":{"who":"lan","at":[5,1140],"pl":"Tin nhắn","bg":"quan"},"yd8":{"who":"lan","at":[7,900],"pl":"Quán Nguyệt Hà","bg":"quan"},"ydA":{"who":"lan","pl":"Quán Nguyệt Hà","bg":"quan","end":1},"ydB":{"who":"lan","at":[3,720],"pl":"Tin nhắn","bg":"quan","end":1}}},"song5":{"h":"dfd94c73e5","start":"ye1","nodes":{"ye1":{"who":"hu","at":[2,730],"pl":"Tin nhắn","bg":"quan"},"ye2":{"who":"lin","at":[2,1140],"pl":"Nhà trọ","bg":"quan"},"ye3":{"who":"fa","at":[6,900],"pl":"Tiệm cắt tóc","bg":"quan"},"ye4":{"who":"fa","at":[6,940],"pl":"Tiệm cắt tóc","bg":"quan"},"ye5":{"who":"hang","at":[6,1080],"pl":"Nhà hàng tiệc cưới","bg":"quan"},"ye6":{"who":"guard2","pl":"Nhà hàng tiệc cưới","bg":"quan"},"ye7":{"who":"hu","at":[6,1185],"pl":"Nhà hàng tiệc cưới","bg":"quan"},"yeA":{"who":"guard2","pl":"Nhà hàng tiệc cưới","bg":"quan","end":1},"yeB":{"who":"hu","at":[7,600],"pl":"Tin nhắn","bg":"quan","end":1}}},"thue5":{"h":"c58173da05","start":"yf1","nodes":{"yf1":{"who":"wen","at":[7,840],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf2":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf3":{"who":"wen","at":[5,1260],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf4":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf5":{"who":"wen","pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf6":{"who":"wen","at":[3,1200],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf7":{"who":"wen","at":[5,1410],"pl":"Căn hộ ở Cao Hùng","bg":"quan"},"yf8":{"who":"wu","at":[7,600],"pl":"Điện thoại","bg":"quan"},"yfA":{"who":"wen","at":[7,1080],"pl":"Căn hộ ở Cao Hùng","bg":"quan","end":1},"yfB":{"who":"wu","pl":"Điện thoại","bg":"quan","end":1}}},"tien":{"h":"5e57a2516f","start":"na1","nodes":{"na1":{"who":"mi","at":[1,1380],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na2":{"who":"dou","at":[1,1430],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na3":{"who":"fang","at":[2,90],"pl":"Cửa hàng tiện lợi","bg":"quan"},"na4":{"who":"fang","pl":"Cửa hàng tiện lợi","bg":"quan"},"na5":{"who":"fang","pl":"Cửa hàng tiện lợi","bg":"quan"},"na6":{"who":"fang","at":[2,130],"pl":"Cửa hàng tiện lợi","bg":"quan"},"naA":{"who":"fang","at":[2,180],"pl":"Cửa hàng tiện lợi","bg":"quan","end":1},"naB":{"who":"mi","at":[2,420],"pl":"Cửa hàng tiện lợi","bg":"quan","end":1}}},"cham":{"h":"83eafd6700","start":"nb1","nodes":{"nb1":{"who":"cuix","at":[1,480],"pl":"Nhà bà Thôi","bg":"quan"},"nb2":{"who":"cui","at":[1,550],"pl":"Nhà bà Thôi","bg":"quan"},"nb3":{"who":"cui","at":[1,590],"pl":"Nhà bà Thôi","bg":"quan"},"nb4":{"who":"hu","at":[1,620],"pl":"Phòng khám","bg":"quan"},"nb5":{"who":"cui","at":[1,620],"pl":"Nhà bà Thôi","bg":"quan"},"nb6":{"who":"cui","at":[1,990],"pl":"Nhà bà Thôi","bg":"quan"},"nbA":{"who":"cui","at":[7,600],"pl":"Bờ biển","bg":"quan","end":1},"nbB":{"who":"cuix","at":[1,1140],"pl":"Nhà bà Thôi","bg":"quan","end":1}}},"xuong":{"h":"bf31368cde","start":"nc1","nodes":{"nc1":{"who":"hong","at":[4,450],"pl":"Xưởng số ba","bg":"quan"},"nc2":{"who":"qiu","at":[4,555],"pl":"Xưởng số ba","bg":"quan"},"nc3":{"who":"hong","at":[4,660],"pl":"Xưởng số ba","bg":"quan"},"nc4":{"who":"hong","at":[4,665],"pl":"Xưởng số ba","bg":"quan"},"nc5":{"who":"hong","at":[4,666],"pl":"Xưởng số ba","bg":"quan"},"nc6":{"who":"ji","at":[4,810],"pl":"Xưởng số ba","bg":"quan"},"ncA":{"who":"hong","at":[4,1070],"pl":"Xưởng số ba","bg":"quan","end":1},"ncB":{"who":"qiu","at":[4,1070],"pl":"Xưởng số ba","bg":"quan","end":1}}},"bep":{"h":"a7d922c1e9","start":"nd1","nodes":{"nd1":{"who":"lv","at":[5,300],"pl":"Bếp quán mì","bg":"quan"},"nd2":{"who":"lv","at":[5,660],"pl":"Bếp quán mì","bg":"quan"},"nd3":{"who":"min","at":[5,680],"pl":"Quán mì","bg":"quan"},"nd4":{"who":"lv","pl":"Bếp quán mì","bg":"quan"},"nd5":{"who":"gu","pl":"Quán mì","bg":"quan"},"nd6":{"who":"lv","at":[5,705],"pl":"Bếp quán mì","bg":"quan"},"ndA":{"who":"gu","at":[5,730],"pl":"Quán mì","bg":"quan","end":1},"ndB":{"who":"lv","at":[5,1260],"pl":"Bếp quán mì","bg":"quan","end":1}}},"thuy":{"h":"3c0d93f4ff","start":"ne1","nodes":{"ne1":{"who":"bai","at":[6,540],"pl":"Bệnh viện thú y","bg":"quan"},"ne2":{"who":"du","at":[6,630],"pl":"Bệnh viện thú y","bg":"quan"},"ne3":{"who":"jian","at":[6,645],"pl":"Bệnh viện thú y","bg":"quan"},"ne4":{"who":"bai","pl":"Bệnh viện thú y","bg":"quan"},"ne5":{"who":"du","pl":"Bệnh viện thú y","bg":"quan"},"ne6":{"who":"jian","at":[6,680],"pl":"Bệnh viện thú y","bg":"quan"},"neA":{"who":"du","at":[7,1080],"pl":"Bệnh viện thú y","bg":"quan","end":1},"neB":{"who":"jian","at":[7,900],"pl":"Nhà bà Giản","bg":"quan","end":1}}},"dan":{"h":"d9e7c6984b","start":"nf1","nodes":{"nf1":{"who":"tu","at":[7,510],"pl":"Xe buýt du lịch","bg":"quan"},"nf2":{"who":"mei","at":[7,620],"pl":"Phố cổ Cửu Phần","bg":"quan"},"nf3":{"who":"tu","at":[7,690],"pl":"Phố cổ Cửu Phần","bg":"quan"},"nf4":{"who":"ge","at":[7,704],"pl":"Con dốc phía trên phố cổ","bg":"quan"},"nf5":{"who":"mei","at":[7,695],"pl":"Trước quán trà","bg":"quan"},"nf6":{"who":"ge","at":[7,725],"pl":"Nhà đá cũ","bg":"quan"},"nfA":{"who":"mei","at":[7,760],"pl":"Xe buýt du lịch","bg":"quan","end":1},"nfB":{"who":"tu","at":[7,790],"pl":"Trước căn nhà đá","bg":"quan","end":1}}},"tra":{"h":"4b2fc8947d","start":"ng1","nodes":{"ng1":{"who":"xu","at":[3,300],"pl":"Vườn trà trên núi","bg":"quan"},"ng2":{"who":"xua","at":[3,340],"pl":"Vườn trà trên núi","bg":"quan"},"ng3":{"who":"xua","at":[3,370],"pl":"Vườn trà trên núi","bg":"quan"},"ng4":{"who":"jin","at":[3,840],"pl":"Sân phơi trà","bg":"quan"},"ng5":{"who":"xu","at":[4,120],"pl":"Vườn trà trên núi","bg":"quan"},"ng6":{"who":"xua","at":[4,380],"pl":"Vườn trà trên núi","bg":"quan"},"ngA":{"who":"xua","at":[4,420],"pl":"Hiên nhà cụ Hứa","bg":"quan","end":1},"ngB":{"who":"xu","at":[4,420],"pl":"Sân phơi trà","bg":"quan","end":1}}},"sach":{"h":"24525f8b70","start":"nh1","nodes":{"nh1":{"who":"wenx","at":[2,840],"pl":"Thư viện","bg":"quan"},"nh2":{"who":"qi","at":[2,880],"pl":"Thư viện","bg":"quan"},"nh3":{"who":"tang","at":[2,930],"pl":"Thư viện","bg":"quan"},"nh4":{"who":"wenx","at":[2,945],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nh5":{"who":"tang","at":[2,945],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nh6":{"who":"tang","at":[2,970],"pl":"Phòng nhỏ phía sau","bg":"quan"},"nhA":{"who":"wenx","at":[2,1160],"pl":"Thư viện","bg":"quan","end":1},"nhB":{"who":"qi","at":[3,960],"pl":"Thư viện","bg":"quan","end":1}}},"phim":{"h":"f5ec0f8385","start":"ni1","nodes":{"ni1":{"who":"bu","at":[1,360],"pl":"Phim trường","bg":"quan"},"ni2":{"who":"mo","at":[1,435],"pl":"Phim trường","bg":"quan"},"ni3":{"who":"xia","at":[1,600],"pl":"Góc nghỉ","bg":"quan"},"ni4":{"who":"bu","at":[1,690],"pl":"Phim trường","bg":"quan"},"ni5":{"who":"xia","at":[1,615],"pl":"Góc nghỉ","bg":"quan"},"ni6":{"who":"mo","at":[1,780],"pl":"Phim trường","bg":"quan"},"niA":{"who":"mo","at":[1,810],"pl":"Phim trường","bg":"quan","end":1},"niB":{"who":"xia","at":[1,1230],"pl":"Rạp chiếu phim","bg":"quan","end":1}}},"banh":{"h":"f2dc508365","start":"nj1","nodes":{"nj1":{"who":"shen","at":[6,390],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj2":{"who":"ju","at":[6,480],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj3":{"who":"ding","at":[6,600],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj4":{"who":"ju","at":[6,615],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"nj5":{"who":"shen","at":[6,610],"pl":"Sạp bánh hành","bg":"quan"},"nj6":{"who":"shen","at":[6,780],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan"},"njA":{"who":"ding","at":[7,420],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan","end":1},"njB":{"who":"ju","at":[7,480],"pl":"Chợ sáng phố Nguyệt Hà","bg":"quan","end":1}}},"tau1":{"h":"ca2048ad4d","start":"qa1","nodes":{"qa1":{"who":"shou","at":[6,450],"pl":"Ga Đài Bắc","bg":"quan"},"qa2":{"who":"shou","pl":"Ga Đài Bắc","bg":"quan"},"qa3":{"who":"bian","at":[6,480],"pl":"Ga Đài Bắc, trước sân ga","bg":"quan"},"qa4":{"who":"jia","at":[6,490],"pl":"Trên tàu, toa bảy","bg":"quan"},"qa5":{"who":"jia","at":[6,560],"pl":"Trên tàu, gần Nghi Lan","bg":"quan"},"qa6":{"who":"jia","at":[6,600],"pl":"Trên tàu, gần Hoa Liên","bg":"quan"},"qa7":{"who":"lieche","at":[6,605],"pl":"Trên tàu, gần Hoa Liên","bg":"quan"},"qaA":{"who":"jia","at":[6,630],"pl":"Ga Hoa Liên","bg":"quan","end":1},"qaB":{"who":"jia","at":[6,630],"pl":"Ga Hoa Liên","bg":"quan","end":1}}},"tau2":{"h":"e359bbdf10","start":"qb1","nodes":{"qb1":{"who":"lan2","at":[6,750],"pl":"Nhà trọ gần biển","bg":"quan"},"qb2":{"who":"lan2","pl":"Nhà trọ gần biển","bg":"quan"},"qb3":{"who":"du2","at":[6,990],"pl":"Đường ra biển","bg":"quan"},"qb4":{"who":"du2","at":[6,900],"pl":"Chợ Hoa Liên","bg":"quan"},"qb5":{"who":"du2","at":[6,1050],"pl":"Bờ biển Hoa Liên","bg":"quan"},"qb6":{"who":"lan2","at":[6,1200],"pl":"Nhà trọ gần biển","bg":"quan"},"qbA":{"who":"lan2","at":[7,330],"pl":"Bờ biển Hoa Liên, bình minh","bg":"quan","end":1},"qbB":{"who":"lan2","at":[7,600],"pl":"Nhà trọ gần biển, sáng Chủ nhật","bg":"quan","end":1}}},"qua1":{"h":"be566f2d56","start":"qc1","nodes":{"qc1":{"who":"zhou3","at":[7,840],"pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc2":{"who":"zhou3","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc3":{"who":"zhou3","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc4":{"who":"zhou3","pl":"Phòng thử đồ","bg":"quan"},"qc5":{"who":"zhou3","pl":"Cửa hàng bách hóa, tầng ba","bg":"quan"},"qc6":{"who":"zhou3","pl":"Quầy thu ngân","bg":"quan"},"qcA":{"who":"mama","at":[3,1140],"pl":"Nhà của Linh, tuần sau","bg":"quan","end":1},"qcB":{"who":"mama","at":[3,1140],"pl":"Nhà của Linh, tuần sau","bg":"quan","end":1}}},"qua2":{"h":"2b9e12305f","start":"qd1","nodes":{"qd1":{"who":"bao2","at":[6,1230],"pl":"Cửa hàng bách hóa, cửa chính","bg":"quan"},"qd2":{"who":"pai","at":[6,1236],"pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd3":{"who":"jin2","at":[6,1244],"pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd4":{"who":"jin2","pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd5":{"who":"jin2","pl":"Quầy dịch vụ, tầng năm","bg":"quan"},"qd6":{"who":"jin2","at":[6,1250],"pl":"Quầy dịch vụ, giờ đóng cửa","bg":"quan"},"qdA":{"who":"mama","at":[6,1320],"pl":"Nhà của Linh, tối hôm đó","bg":"quan","end":1},"qdB":{"who":"pai","at":[6,1265],"pl":"Trước cửa hàng bách hóa","bg":"quan","end":1}}},"hoi1":{"h":"601bc2467c","start":"qe1","nodes":{"qe1":{"who":"chun","at":[3,730],"pl":"Sân trường, ngày hội câu lạc bộ","bg":"quan"},"qe2":{"who":"ling","at":[3,760],"pl":"Góc cuối sân trường","bg":"quan"},"qe3":{"who":"ling","pl":"Góc cuối sân trường","bg":"quan"},"qe4":{"who":"ling","pl":"Góc cuối sân trường","bg":"quan"},"qe5":{"who":"chun","at":[3,1260],"pl":"Sân thượng khu giảng đường","bg":"quan"},"qeA":{"who":"ling","at":[3,1300],"pl":"Sân thượng khu giảng đường","bg":"quan","end":1},"qeB":{"who":"ling","at":[3,1320],"pl":"Sân thượng khu giảng đường","bg":"quan","end":1}}},"nuong1":{"h":"f375eaf256","start":"qf1","nodes":{"qf1":{"who":"gao","at":[5,1020],"pl":"Cầu thang chung cư","bg":"quan"},"qf2":{"who":"yuan","at":[5,1140],"pl":"Sân thượng","bg":"quan"},"qf3":{"who":"yuan","pl":"Sân thượng","bg":"quan"},"qf4":{"who":"yuan","pl":"Sân thượng","bg":"quan"},"qf5":{"who":"gao","at":[5,1230],"pl":"Sân thượng","bg":"quan"},"qfA":{"who":"gao","at":[5,1320],"pl":"Sân thượng, khuya","bg":"quan","end":1},"qfB":{"who":"gao","at":[6,540],"pl":"Cầu thang chung cư, sáng hôm sau","bg":"quan","end":1}}},"nguyu1":{"h":"0cd9389873","start":"qg1","nodes":{"qg1":{"who":"jia2","at":[2,960],"pl":"Quán cà phê gần trường","bg":"quan"},"qg2":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg3":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg4":{"who":"jia2","pl":"Quán cà phê gần trường","bg":"quan"},"qg5":{"who":"jia2","at":[2,1030],"pl":"Quán cà phê gần trường","bg":"quan"},"qgA":{"who":"jia2","at":[2,1260],"pl":"Tin nhắn, tối hôm đó","bg":"quan","end":1},"qgB":{"who":"jia2","at":[2,1080],"pl":"Nhà của Giai Giai, tuần sau","bg":"quan","end":1}}},"duhoc1":{"h":"8e211d65fd","start":"ra1","nodes":{"ra1":{"who":"pan2","at":[5,1170],"pl":"Phòng khách nhà họ Phan","bg":"quan"},"ra2":{"who":"ba2","at":[5,1210],"pl":"Bàn ăn nhà họ Phan","bg":"quan"},"ra3":{"who":"jie2","pl":"Bếp nhà họ Phan","bg":"quan"},"ra4":{"who":"ba2","pl":"Bàn ăn nhà họ Phan","bg":"quan"},"ra5":{"who":"pan2","at":[5,1320],"pl":"Ban công nhà họ Phan","bg":"quan"},"raA":{"who":"pan2","at":[6,540],"pl":"Sân bay Đào Viên, một năm sau","bg":"quan","end":1},"raB":{"who":"pan2","at":[7,720],"pl":"Bàn ăn nhà họ Phan, Chủ nhật","bg":"quan","end":1}}},"vuon1":{"h":"ff5984b9dd","start":"rb1","nodes":{"rb1":{"who":"li2","at":[1,600],"pl":"Văn phòng khu phố","bg":"quan"},"rb2":{"who":"ma2","pl":"Tiệm sửa xe của anh Mã","bg":"quan"},"rb3":{"who":"shen2","at":[1,900],"pl":"Mảnh đất cuối hẻm","bg":"quan"},"rb4":{"who":"li2","at":[5,1140],"pl":"Hội trường khu phố, tối thứ Sáu","bg":"quan"},"rb5":{"who":"ma2","pl":"Hội trường khu phố","bg":"quan"},"rbA":{"who":"shen2","at":[6,480],"pl":"Mảnh đất cuối hẻm, ba tháng sau","bg":"quan","end":1},"rbB":{"who":"li2","at":[5,1260],"pl":"Hội trường khu phố, chín giờ tối","bg":"quan","end":1}}},"khoe1":{"h":"f6c7f8181f","start":"rc1","nodes":{"rc1":{"who":"ding2","at":[1,740],"pl":"Văn phòng, giờ nghỉ trưa","bg":"quan"},"rc2":{"who":"yao","at":[1,1050],"pl":"Tiệm thuốc dưới công ty","bg":"quan"},"rc3":{"who":"ding2","at":[1,900],"pl":"Văn phòng, ba giờ chiều","bg":"quan"},"rc4":{"who":"yao","pl":"Tiệm thuốc dưới công ty","bg":"quan"},"rc5":{"who":"ding2","at":[1,740],"pl":"Văn phòng, một tuần sau","bg":"quan"},"rcA":{"who":"ding2","at":[6,420],"pl":"Bờ sông, ba tháng sau","bg":"quan","end":1},"rcB":{"who":"yao","at":[1,1050],"pl":"Tiệm thuốc dưới công ty, một tháng sau","bg":"quan","end":1}}},"thang1":{"h":"4c8bed8cfd","start":"rd1","nodes":{"rd1":{"who":"mei3","at":[5,1380],"pl":"Nhà của Chính","bg":"quan"},"rd2":{"who":"mapo","at":[6,640],"pl":"Nhà hàng, trước giờ tiệc","bg":"quan"},"rd3":{"who":"yuemu","pl":"Nhà hàng, trước giờ tiệc","bg":"quan"},"rd4":{"who":"mapo","pl":"Nhà hàng, góc phòng","bg":"quan"},"rd5":{"who":"mei3","at":[6,720],"pl":"Nhà hàng, giữa tiệc","bg":"quan"},"rdA":{"who":"mapo","at":[6,840],"pl":"Nhà hàng, cuối tiệc","bg":"quan","end":1},"rdB":{"who":"yuemu","at":[6,840],"pl":"Nhà hàng, cuối tiệc","bg":"quan","end":1}}},"taxi1":{"h":"7409295308","start":"re1","nodes":{"re1":{"who":"lu2","at":[6,60],"pl":"Taxi, khu văn phòng","bg":"quan"},"re2":{"who":"xiaomei","at":[6,150],"pl":"Taxi, trước cửa hàng tiện lợi","bg":"quan"},"re3":{"who":"xiaomei","pl":"Taxi, đường ven sông","bg":"quan"},"re4":{"who":"xiaomei","pl":"Taxi, đường ven sông","bg":"quan"},"re5":{"who":"jizhe2","at":[6,270],"pl":"Taxi, chợ đầu mối","bg":"quan"},"reA":{"who":"baba","at":[6,420],"pl":"Bệnh viện, bảy giờ sáng","bg":"quan","end":1},"reB":{"who":"baba","at":[6,420],"pl":"Bệnh viện, bảy giờ sáng","bg":"quan","end":1}}},"trinh1":{"h":"a45b17cf2c","start":"rf1","nodes":{"rf1":{"who":"zhao","at":[1,480],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan"},"rf2":{"who":"luf","pl":"Tiệm đồ cổ, kho phía sau","bg":"quan"},"rf3":{"who":"bing","pl":"Tiệm bánh đối diện","bg":"quan"},"rf4":{"who":"zhaot","at":[1,660],"pl":"Tầng hai, nhà họ Triệu","bg":"quan"},"rf5":{"who":"zhao","at":[1,840],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan"},"rfA":{"who":"zhaot","at":[1,900],"pl":"Tầng hai, nhà họ Triệu","bg":"quan","end":1},"rfB":{"who":"zhao","at":[1,960],"pl":"Tiệm đồ cổ họ Triệu","bg":"quan","end":1}}},"xuyen1":{"h":"8ba707de80","start":"rg1","nodes":{"rg1":{"who":"chezhang","at":[6,960],"pl":"Chuyến xe buýt lạ","bg":"quan"},"rg2":{"who":"xiaoqin","at":[6,1000],"pl":"Phố trước ga, năm 1980","bg":"quan"},"rg3":{"who":"xiaoqin","pl":"Tiệm băng dĩa","bg":"quan"},"rg4":{"who":"zahuo","pl":"Tiệm tạp hóa","bg":"quan"},"rg5":{"who":"xiubiao","at":[6,1200],"pl":"Tiệm sửa đồng hồ sau ga","bg":"quan"},"rgA":{"who":"xiubiao","at":[6,1388],"pl":"Tiệm sửa đồng hồ, nửa đêm","bg":"quan","end":1},"rgB":{"who":"xiaoqin","at":[6,1410],"pl":"Phố trước ga, nửa đêm","bg":"quan","end":1}}},"mo1":{"h":"e814cdbcf8","start":"rh1","nodes":{"rh1":{"who":"ouyang","at":[2,600],"pl":"Mặt bằng trống cạnh trường học","bg":"quan"},"rh2":{"who":"aman","at":[2,1200],"pl":"Căn phòng trọ của bạn","bg":"quan"},"rh3":{"who":"aman","pl":"Căn phòng trọ của bạn","bg":"quan"},"rh4":{"who":"aman","at":[2,1430],"pl":"Căn phòng trọ, nửa đêm","bg":"quan"},"rh5":{"who":"ouyang","at":[3,595],"pl":"Mặt bằng trống cạnh trường học","bg":"quan"},"rhA":{"who":"aman","at":[3,1080],"pl":"Quán chưa có tên","bg":"quan","end":1},"rhB":{"who":"ouyang","at":[3,1080],"pl":"Quán chưa có tên","bg":"quan","end":1}}},"yeu1":{"h":"b655a904da","start":"ri1","nodes":{"ri1":{"who":"qiao","at":[4,1410],"pl":"Điện thoại, số lạ","bg":"quan"},"ri2":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, số lạ","bg":"quan"},"ri3":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, ba tuần sau","bg":"quan"},"ri4":{"who":"qiao","at":[5,1320],"pl":"Điện thoại, ba tuần sau","bg":"quan"},"ri5":{"who":"wenmao","at":[6,960],"pl":"Tiệm sách cũ dưới nhà","bg":"quan"},"riA":{"who":"qiao","at":[6,1020],"pl":"Tiệm sách cũ, năm giờ chiều","bg":"quan","end":1},"riB":{"who":"wenmao","at":[6,1080],"pl":"Tiệm sách cũ, giờ đóng cửa","bg":"quan","end":1}}},"nui1":{"h":"fed15e0380","start":"rj1","nodes":{"rj1":{"who":"guan","at":[6,840],"pl":"Đường mòn Ngọc Sơn","bg":"quan"},"rj2":{"who":"ke3","pl":"Sau tảng đá lớn","bg":"quan"},"rj3":{"who":"guan","at":[6,910],"pl":"Trong sương, cây số bảy","bg":"quan"},"rj4":{"who":"ke3","at":[6,1040],"pl":"Hốc đá, chạng vạng","bg":"quan"},"rj5":{"who":"guan","at":[6,1380],"pl":"Hốc đá, nửa đêm","bg":"quan"},"rjA":{"who":"guan","at":[7,380],"pl":"Hốc đá, bình minh","bg":"quan","end":1},"rjB":{"who":"ke3","at":[7,380],"pl":"Hốc đá, bình minh","bg":"quan","end":1}}},"toa1":{"h":"5fbfde697c","start":"sa1","nodes":{"sa1":{"who":"zongbian","at":[1,540],"pl":"Tòa soạn, phòng tổng biên tập","bg":"quan"},"sa2":{"who":"gongren","at":[1,750],"pl":"Quán mì cạnh nhà máy","bg":"quan"},"sa3":{"who":"laojizhe","pl":"Tòa soạn, góc hút thuốc cũ","bg":"quan"},"sa4":{"who":"gongren","at":[1,1110],"pl":"Bờ sông sau nhà máy","bg":"quan"},"sa5":{"who":"fayanren","at":[3,960],"pl":"Nhà máy, phòng tiếp khách","bg":"quan"},"saA":{"who":"zongbian","at":[3,1135],"pl":"Tòa soạn, bảy giờ kém năm","bg":"quan","end":1},"saB":{"who":"fayanren","at":[3,1260],"pl":"Nhà máy, ngoài cổng","bg":"quan","end":1}}},"radio1":{"h":"6aa6a131ac","start":"sb1","nodes":{"sb1":{"who":"zhizuo","at":[4,1240],"pl":"Đài phát thanh, phòng điều khiển","bg":"quan"},"sb2":{"who":"ludao","at":[4,1260],"pl":"Đài phát thanh, phòng thu","bg":"quan"},"sb3":{"who":"ludao","pl":"Đài phát thanh, phòng thu","bg":"quan"},"sb4":{"who":"zhizuo","pl":"Đài phát thanh, giờ phát nhạc","bg":"quan"},"sb5":{"who":"ludao","at":[4,1315],"pl":"Đài phát thanh, phút cuối","bg":"quan"},"sbA":{"who":"ludao","at":[4,1330],"pl":"Trước cửa đài phát thanh","bg":"quan","end":1},"sbB":{"who":"zhizuo","at":[4,1410],"pl":"Đài phát thanh, sau giờ phát","bg":"quan","end":1}}},"hop1":{"h":"e97f7474a9","start":"sc1","nodes":{"sc1":{"who":"dongshi","at":[2,420],"pl":"Công ty sữa, phòng họp tầng mười","bg":"quan"},"sc2":{"who":"pinguan","pl":"Công ty sữa, phòng kiểm nghiệm","bg":"quan"},"sc3":{"who":"dongshi","at":[2,525],"pl":"Hậu trường họp báo","bg":"quan"},"sc4":{"who":"jiazhang","at":[2,480],"pl":"Bệnh viện, hành lang khoa nhi","bg":"quan"},"sc5":{"who":"jizhe3","at":[2,560],"pl":"Họp báo, hàng ghế đầu","bg":"quan"},"scA":{"who":"pinguan","at":[5,600],"pl":"Công ty sữa, một tháng sau","bg":"quan","end":1},"scB":{"who":"jiazhang","at":[2,1020],"pl":"Bệnh viện, cổng chính","bg":"quan","end":1}}},"ai1":{"h":"0dfbe729c2","start":"sd1","nodes":{"sd1":{"who":"gongcheng","at":[3,600],"pl":"Công ty khởi nghiệp, tầng mười hai","bg":"quan"},"sd2":{"who":"ayiyh","at":[4,900],"pl":"Căn hộ của người dùng","bg":"quan"},"sd3":{"who":"xiaoan","pl":"Căn hộ của người dùng, trên màn hình","bg":"quan"},"sd4":{"who":"erzi","at":[4,1260],"pl":"Gọi điện quốc tế","bg":"quan"},"sd5":{"who":"zhixing","at":[5,600],"pl":"Công ty khởi nghiệp, phòng họp kính","bg":"quan"},"sdA":{"who":"gongcheng","at":[1,600],"pl":"Công ty khởi nghiệp, ba tháng sau","bg":"quan","end":1},"sdB":{"who":"ayiyh","at":[7,900],"pl":"Căn hộ của người dùng","bg":"quan","end":1}}},"lop1":{"h":"ffc9a0b221","start":"se1","nodes":{"se1":{"who":"yuanzhang","at":[1,570],"pl":"Viện dưỡng lão, phòng viện trưởng","bg":"quan"},"se2":{"who":"dudu","at":[3,540],"pl":"Phòng nắng, thứ Tư đầu tiên","bg":"quan"},"se3":{"who":"linnai","pl":"Phòng nắng, cạnh cửa sổ","bg":"quan"},"se4":{"who":"liye","pl":"Phòng nắng, góc cờ","bg":"quan"},"se5":{"who":"yuanzhang","at":[3,960],"pl":"Viện dưỡng lão, sau giờ tan học","bg":"quan"},"seA":{"who":"linnai","at":[5,600],"pl":"Phòng nắng, mùa xuân","bg":"quan","end":1},"seB":{"who":"liye","at":[3,990],"pl":"Phòng nắng, góc cờ","bg":"quan","end":1}}},"nha1":{"h":"2636458eb1","start":"sf1","nodes":{"sf1":{"who":"wuzhu","at":[2,540],"pl":"Nhà gỗ trong hẻm, chín mươi tuổi","bg":"quan"},"sf2":{"who":"wuzhu","pl":"Trong nhà gỗ, gian bếp","bg":"quan"},"sf3":{"who":"jianshang","pl":"Ngoài cổng, chiếc xe đen bóng","bg":"quan"},"sf4":{"who":"nver","at":[3,600],"pl":"Trong nhà gỗ, ngày hôm sau","bg":"quan"},"sf5":{"who":"weiyuan","at":[4,840],"pl":"Phòng họp hội đồng thẩm định","bg":"quan"},"sfA":{"who":"wuzhu","at":[7,600],"pl":"Nhà gỗ trong hẻm, một năm sau","bg":"quan","end":1},"sfB":{"who":"jianshang","at":[6,720],"pl":"Nhà gỗ trong hẻm, ngày khai trương","bg":"quan","end":1}}},"dich1":{"h":"337b5fb93b","start":"sg1","nodes":{"sg1":{"who":"linzong","at":[3,520],"pl":"Khách sạn, sảnh chờ thang máy","bg":"quan"},"sg2":{"who":"fangjie","at":[3,550],"pl":"Phòng họp, phút thứ mười","bg":"quan"},"sg3":{"who":"linzong","at":[3,620],"pl":"Hành lang, giờ giải lao","bg":"quan"},"sg4":{"who":"fangjie","at":[3,580],"pl":"Phòng họp, bà Phương đứng dậy","bg":"quan"},"sg5":{"who":"fangjie","at":[3,700],"pl":"Phòng họp, bản hợp đồng cuối","bg":"quan"},"sgA":{"who":"linzong","at":[3,780],"pl":"Khách sạn, bữa trưa","bg":"quan","end":1},"sgB":{"who":"fangjie","at":[1,600],"pl":"Bình Dương, xưởng gỗ, ba tháng sau","bg":"quan","end":1}}},"khi1":{"h":"7904670fc0","start":"sh1","nodes":{"sh1":{"who":"zhuren","at":[5,60],"pl":"Trung tâm khí tượng, ca đêm","bg":"quan"},"sh2":{"who":"shizhang","at":[5,220],"pl":"Điện thoại khẩn, ba giờ bốn mươi","bg":"quan"},"sh3":{"who":"chuanzhang","at":[5,240],"pl":"Bến cảng, bốn giờ sáng","bg":"quan"},"sh4":{"who":"zhubo","at":[5,360],"pl":"Trường quay, sáu giờ sáng","bg":"quan"},"sh5":{"who":"zhuren","at":[5,840],"pl":"Trung tâm khí tượng, hai giờ chiều","bg":"quan"},"shA":{"who":"chuanzhang","at":[6,420],"pl":"Bến cảng, sáng hôm sau","bg":"quan","end":1},"shB":{"who":"zhuren","at":[6,480],"pl":"Trung tâm khí tượng, sáng hôm sau","bg":"quan","end":1}}},"hoa1":{"h":"57b8337d71","start":"si1","nodes":{"si1":{"who":"guanzhang","at":[1,840],"pl":"Bảo tàng, phòng phục chế","bg":"quan"},"si2":{"who":"yanjiu","at":[1,1320],"pl":"Bảo tàng, phòng chụp tia X","bg":"quan"},"si3":{"who":"sunnv","at":[2,600],"pl":"Căn hộ nhỏ, cháu gái họa sĩ","bg":"quan"},"si4":{"who":"shoucang","at":[2,900],"pl":"Biệt thự nhà sưu tầm","bg":"quan"},"si5":{"who":"guanzhang","at":[3,1260],"pl":"Bảo tàng, đêm trước khai mạc","bg":"quan"},"siA":{"who":"sunnv","at":[4,600],"pl":"Bảo tàng, ngày khai mạc","bg":"quan","end":1},"siB":{"who":"shoucang","at":[4,1080],"pl":"Bảo tàng, sau giờ đóng cửa","bg":"quan","end":1}}},"luat1":{"h":"2d2651a897","start":"sj1","nodes":{"sj1":{"who":"beigao","at":[1,600],"pl":"Phòng gặp luật sư","bg":"quan"},"sj2":{"who":"guanli","at":[1,1080],"pl":"Khu căn hộ, quầy bảo vệ","bg":"quan"},"sj3":{"who":"jiancha","at":[1,960],"pl":"Tòa án, cầu thang","bg":"quan"},"sj4":{"who":"wuzhu2","at":[3,540],"pl":"Tòa án, phòng xử số ba","bg":"quan"},"sj5":{"who":"faguan","at":[3,660],"pl":"Tòa án, phòng xử số ba","bg":"quan"},"sjA":{"who":"beigao","at":[3,900],"pl":"Trước cổng tòa án","bg":"quan","end":1},"sjB":{"who":"jiancha","at":[3,840],"pl":"Tòa án, cầu thang","bg":"quan","end":1}}},"trinh2":{"h":"06bb7a1763","start":"ta1","nodes":{"ta1":{"who":"qin","at":[1,900],"pl":"Phòng trà trên gác","bg":"quan"},"ta2":{"who":"yushi","at":[2,570],"pl":"Xưởng ngọc trong hẻm sâu","bg":"quan"},"ta3":{"who":"paimai","at":[2,600],"pl":"Nhà đấu giá Kim Hồ","bg":"quan"},"ta4":{"who":"zhaot","at":[3,840],"pl":"Tầng hai, nhà họ Triệu","bg":"quan"},"ta5":{"who":"bing","at":[4,1170],"pl":"Cửa sau nhà đấu giá","bg":"quan"},"taA":{"who":"zhaot","at":[4,1260],"pl":"Tầng hai, nhà họ Triệu","bg":"quan","end":1},"taB":{"who":"qin","at":[5,720],"pl":"Phòng trà trên gác","bg":"quan","end":1}}},"xuyen2":{"h":"6033b5a559","start":"tb1","nodes":{"tb1":{"who":"xiaoqin","at":[7,480],"pl":"Phố trước ga, sáng Chủ nhật","bg":"quan"},"tb2":{"who":"linjing","at":[7,660],"pl":"Đồn cảnh sát đầu phố","bg":"quan"},"tb3":{"who":"xiubiao","at":[7,630],"pl":"Tiệm sửa đồng hồ sau ga","bg":"quan"},"tb4":{"who":"xiaoqin","at":[7,830],"pl":"Hậu trường hội trường","bg":"quan"},"tb5":{"who":"linjing","at":[7,850],"pl":"Hàng ghế cuối hội trường","bg":"quan"},"tbA":{"who":"xiaoqin","at":[7,1020],"pl":"Quán mì trước ga","bg":"quan","end":1},"tbB":{"who":"linjing","at":[7,960],"pl":"Hội trường, sau cuộc thi","bg":"quan","end":1}}},"mo2":{"h":"a3d7c604ed","start":"tc1","nodes":{"tc1":{"who":"aman","at":[6,540],"pl":"Quán \"Tiệm giày\", sáng khai trương","bg":"quan"},"tc2":{"who":"xuemei","at":[6,640],"pl":"Quán \"Tiệm giày\", mười giờ mười","bg":"quan"},"tc3":{"who":"ouyang","at":[6,720],"pl":"Trước cửa quán, giờ trưa","bg":"quan"},"tc4":{"who":"aman","at":[6,970],"pl":"Quán \"Tiệm giày\", bốn giờ chiều","bg":"quan"},"tc5":{"who":"dianzhang","at":[6,1200],"pl":"Trước cửa quán, giờ đóng cửa","bg":"quan"},"tcA":{"who":"aman","at":[6,1260],"pl":"Quán \"Tiệm giày\", sau giờ đóng cửa","bg":"quan","end":1},"tcB":{"who":"dianzhang","at":[6,1230],"pl":"Trước cửa quán, giờ đóng cửa","bg":"quan","end":1}}},"yeu2":{"h":"1ab46fb91d","start":"td1","nodes":{"td1":{"who":"qiao","at":[3,1050],"pl":"Tiệm sách cũ, cơn mưa đầu tiên","bg":"quan"},"td2":{"who":"wenmao","at":[3,1100],"pl":"Tiệm sách cũ, quầy trà","bg":"quan"},"td3":{"who":"qiao","at":[3,1110],"pl":"Mái hiên tiệm sách","bg":"quan"},"td4":{"who":"qiao","at":[3,1140],"pl":"Trạm xe buýt trong mưa","bg":"quan"},"td5":{"who":"qiaoma","at":[7,720],"pl":"Bếp nhà bạn trai chưa chính thức","bg":"quan"},"tdA":{"who":"qiao","at":[6,540],"pl":"Ga cao tốc, một tháng sau","bg":"quan","end":1},"tdB":{"who":"qiaoma","at":[7,750],"pl":"Bếp nhà anh ấy, một tháng sau","bg":"quan","end":1}}},"nui2":{"h":"84b038e30a","start":"te1","nodes":{"te1":{"who":"guan","at":[7,420],"pl":"Trước chỗ đường sập","bg":"quan"},"te2":{"who":"lieren","at":[7,570],"pl":"Rừng thông, bếp lửa nhỏ","bg":"quan"},"te3":{"who":"ke3","at":[7,540],"pl":"Bờ suối, nước chảy xiết","bg":"quan"},"te4":{"who":"lieren","at":[7,720],"pl":"Vách đá bên suối","bg":"quan"},"te5":{"who":"guan","at":[7,780],"pl":"Cuối con đường thợ săn","bg":"quan"},"teA":{"who":"lieren","at":[7,960],"pl":"Làng dưới chân núi","bg":"quan","end":1},"teB":{"who":"ke3","at":[7,1020],"pl":"Trạm y tế trong làng","bg":"quan","end":1}}},"toa2":{"h":"10ac3440fb","start":"tf1","nodes":{"tf1":{"who":"laojizhe","at":[1,570],"pl":"Tòa soạn, tầng hầm","bg":"quan"},"tf2":{"who":"xiaozhang","at":[1,840],"pl":"Trường tiểu học thượng nguồn","bg":"quan"},"tf3":{"who":"fayanren","at":[1,1260],"pl":"Phòng hồ sơ nhà máy, ban đêm","bg":"quan"},"tf4":{"who":"zongbian","at":[2,480],"pl":"Điện thoại, đường về thành phố","bg":"quan"},"tf5":{"who":"laoban2","at":[3,600],"pl":"Văn phòng ông chủ, tầng cao nhất","bg":"quan"},"tfA":{"who":"xiaozhang","at":[4,480],"pl":"Trường tiểu học thượng nguồn","bg":"quan","end":1},"tfB":{"who":"laoban2","at":[3,1020],"pl":"Bờ sông thượng nguồn","bg":"quan","end":1}}},"trinh3":{"h":"841961c0d3","start":"tg1","nodes":{"tg1":{"who":"zhaot","at":[6,440],"pl":"Tàu đi Hoa Liên","bg":"quan"},"tg2":{"who":"apo","at":[6,660],"pl":"Con hẻm cạnh nền nhà cũ","bg":"quan"},"tg3":{"who":"qin","at":[6,690],"pl":"Nền nhà cháy, dưới cây long não","bg":"quan"},"tg4":{"who":"zhao","at":[6,840],"pl":"Quán nước trước ga Hoa Liên","bg":"quan"},"tg5":{"who":"zhaot","at":[6,930],"pl":"Dưới cây long não","bg":"quan"},"tgA":{"who":"zhaot","at":[6,1050],"pl":"Dưới cây long não, xế chiều","bg":"quan","end":1},"tgB":{"who":"apo","at":[6,1060],"pl":"Con hẻm cạnh nền nhà cũ, xế chiều","bg":"quan","end":1}}},"xuyen3":{"h":"f5b9770094","start":"th1","nodes":{"th1":{"who":"zahuo","at":[2,390],"pl":"Kho tiệm tạp hóa, sáng sớm","bg":"quan"},"th2":{"who":"xiaoqin","at":[2,540],"pl":"Trên tàu lên Đài Bắc","bg":"quan"},"th3":{"who":"linjing","at":[2,470],"pl":"Sân ga, trước giờ tàu chạy","bg":"quan"},"th4":{"who":"luyin","at":[2,840],"pl":"Phòng thu của hãng đĩa, Đài Bắc","bg":"quan"},"th5":{"who":"xiubiao","at":[2,1380],"pl":"Sân ga đêm","bg":"quan"},"thA":{"who":"xiaoqin","at":[2,1388],"pl":"Sân ga đêm, mười một giờ tám phút","bg":"quan","end":1},"thB":{"who":"xiubiao","at":[2,1390],"pl":"Sân ga đêm, sau khi xe đi","bg":"quan","end":1}}},"mo3":{"h":"c1374c38c8","start":"ti1","nodes":{"ti1":{"who":"aman","at":[1,480],"pl":"Quán \"Tiệm giày\", sáng thứ Hai","bg":"quan"},"ti2":{"who":"ouyang","at":[1,660],"pl":"Lầu trên quán, nhà ông chủ","bg":"quan"},"ti3":{"who":"xuemei","at":[1,740],"pl":"Góc quán, giờ ra chơi","bg":"quan"},"ti4":{"who":"dianzhang","at":[1,1320],"pl":"Cửa sau quán, sau giờ làm","bg":"quan"},"ti5":{"who":"jingli","at":[4,570],"pl":"Quán \"Tiệm giày\", trước giờ mở cửa","bg":"quan"},"tiA":{"who":"xuemei","at":[4,1200],"pl":"Chiếc bàn dài, tám giờ tối","bg":"quan","end":1},"tiB":{"who":"ouyang","at":[4,720],"pl":"Trước cửa quán, buổi trưa","bg":"quan","end":1}}},"yeu3":{"h":"5af0c2810b","start":"tj1","nodes":{"tj1":{"who":"qiao","at":[3,740],"pl":"Điện thoại, giờ nghỉ trưa","bg":"quan"},"tj2":{"who":"qiaoma","at":[7,660],"pl":"Bếp nhà mẹ anh ấy","bg":"quan"},"tj3":{"who":"wenmao","at":[3,1210],"pl":"Tiệm sách cũ, tối thứ Tư","bg":"quan"},"tj4":{"who":"qiao","at":[7,1390],"pl":"Điện thoại, gần nửa đêm","bg":"quan"},"tj5":{"who":"qiao","at":[6,580],"pl":"Ga Tả Doanh, Cao Hùng, sáng thứ Bảy","bg":"quan"},"tjA":{"who":"qiao","at":[6,1040],"pl":"Bờ biển Tây Tử Loan, hoàng hôn","bg":"quan","end":1},"tjB":{"who":"qiaoma","at":[6,1200],"pl":"Nhóm chat ba người","bg":"quan","end":1}}},"nui3":{"h":"f4244f9570","start":"tk1","nodes":{"tk1":{"who":"guan","at":[6,600],"pl":"Thị trấn dưới chân núi, trước một cánh cửa xanh","bg":"quan"},"tk2":{"who":"linma","at":[6,620],"pl":"Phòng khách nhà cửa xanh","bg":"quan"},"tk3":{"who":"ke3","at":[6,615],"pl":"Tiệm tạp hóa đầu hẻm","bg":"quan"},"tk4":{"who":"guan","at":[6,720],"pl":"Phòng khách nhà cửa xanh, trưa","bg":"quan"},"tk5":{"who":"linma","at":[6,780],"pl":"Căn phòng nhìn ra núi","bg":"quan"},"tkA":{"who":"linma","at":[6,1200],"pl":"Cửa sổ nhìn ra núi, buổi tối","bg":"quan","end":1},"tkB":{"who":"guan","at":[6,1050],"pl":"Sân ga thị trấn, xế chiều","bg":"quan","end":1}}},"toa3":{"h":"a9b9cf0eba","start":"tl1","nodes":{"tl1":{"who":"laojizhe","at":[1,390],"pl":"Tòa soạn, tầng hầm, sáng sớm","bg":"quan"},"tl2":{"who":"zongbian","at":[1,540],"pl":"Phòng tổng biên tập, cửa đóng","bg":"quan"},"tl3":{"who":"fayanren","at":[1,630],"pl":"Quán cà phê gần tòa án","bg":"quan"},"tl4":{"who":"shezhang","at":[1,840],"pl":"Phòng chủ báo, tầng chín","bg":"quan"},"tl5":{"who":"zongbian","at":[1,1380],"pl":"Tòa soạn, một tiếng trước khi khóa trang","bg":"quan"},"tlA":{"who":"laojizhe","at":[2,480],"pl":"Tòa soạn, tầng hầm, sáng hôm sau","bg":"quan","end":1},"tlB":{"who":"shezhang","at":[2,450],"pl":"Nghĩa trang mỏ than cũ, sáng sớm","bg":"quan","end":1}}},"trinh4":{"h":"bef50f2176","start":"tm1","nodes":{"tm1":{"who":"qin","at":[1,540],"pl":"Văn phòng thám tử, lầu trên tiệm giặt","bg":"quan"},"tm2":{"who":"yushi","at":[1,840],"pl":"Xưởng ngọc trong hẻm sâu","bg":"quan"},"tm3":{"who":"paimai","at":[1,660],"pl":"Nhà đấu giá Kim Hồ","bg":"quan"},"tm4":{"who":"bing","at":[2,180],"pl":"Tiệm bánh, ba giờ sáng","bg":"quan"},"tm5":{"who":"yushi","at":[2,960],"pl":"Xưởng ngọc, đèn sáng","bg":"quan"},"tmA":{"who":"yushi","at":[2,1260],"pl":"Xưởng ngọc, đêm khuya","bg":"quan","end":1},"tmB":{"who":"bing","at":[2,1320],"pl":"Con hẻm sau xưởng ngọc, đêm","bg":"quan","end":1}}},"xuyen4":{"h":"207079dd3f","start":"tn1","nodes":{"tn1":{"who":"waipo","at":[3,960],"pl":"Bếp nhà bà ngoại, hiện tại","bg":"quan"},"tn2":{"who":"xiubiao2","at":[4,600],"pl":"Tiệm sửa đồng hồ sau ga, hiện tại","bg":"quan"},"tn3":{"who":"xiaoyuma","at":[3,1140],"pl":"Phòng khách nhà bà ngoại","bg":"quan"},"tn4":{"who":"luyin2","at":[5,900],"pl":"Tiệm đĩa cũ, Đài Bắc","bg":"quan"},"tn5":{"who":"waipo","at":[6,1170],"pl":"Phòng khách nhà bà, tối thứ Bảy","bg":"quan"},"tnA":{"who":"waipo","at":[6,1320],"pl":"Phòng khách nhà bà, đêm","bg":"quan","end":1},"tnB":{"who":"xiaoyuma","at":[6,1290],"pl":"Bếp nhà bà ngoại, đêm","bg":"quan","end":1}}},"mo4":{"h":"e68d4cfdbf","start":"to1","nodes":{"to1":{"who":"xuemei","at":[2,1020],"pl":"Quán \"Tiệm giày\", giờ tan trường","bg":"quan"},"to2":{"who":"weisheng","at":[3,480],"pl":"Bếp quán, sáng hôm sau","bg":"quan"},"to3":{"who":"aman","at":[3,30],"pl":"Quán, nửa đêm","bg":"quan"},"to4":{"who":"dianzhang","at":[3,900],"pl":"Quán, chiều thứ Tư","bg":"quan"},"to5":{"who":"weisheng","at":[6,600],"pl":"Quán \"Tiệm giày\", thứ Bảy, cửa bếp mở","bg":"quan"},"toA":{"who":"xuemei","at":[6,1250],"pl":"Chiếc bàn dài, chín giờ tối","bg":"quan","end":1},"toB":{"who":"aman","at":[6,1290],"pl":"Quán, sau giờ đóng cửa","bg":"quan","end":1}}},"yeu4":{"h":"0d627d4c5c","start":"tp1","nodes":{"tp1":{"who":"qiao","at":[5,780],"pl":"Quán cà phê trong ga, Đài Bắc","bg":"quan"},"tp2":{"who":"xiama","at":[5,820],"pl":"Cuộc gọi video với mẹ bạn","bg":"quan"},"tp3":{"who":"wenmao","at":[5,1020],"pl":"Tiệm sách cũ","bg":"quan"},"tp4":{"who":"qiaoma","at":[5,1260],"pl":"Nhóm chat \"Không được nói không sao\"","bg":"quan"},"tp5":{"who":"qiao","at":[7,1090],"pl":"Sân ga cao tốc, xế chiều","bg":"quan"},"tpA":{"who":"qiao","at":[7,1290],"pl":"Điện thoại, trên tàu","bg":"quan","end":1},"tpB":{"who":"wenmao","at":[1,480],"pl":"Tiệm sách cũ, sáng thứ Hai","bg":"quan","end":1}}},"nui4":{"h":"5a709fc142","start":"tq1","nodes":{"tq1":{"who":"ke3","at":[6,360],"pl":"Công viên, sáu giờ sáng","bg":"quan"},"tq2":{"who":"shenqing","at":[1,600],"pl":"Văn phòng Vườn quốc gia","bg":"quan"},"tq3":{"who":"linma","at":[7,900],"pl":"Điện thoại, chiều Chủ nhật","bg":"quan"},"tq4":{"who":"guan","at":[2,660],"pl":"Phòng khám xương khớp","bg":"quan"},"tq5":{"who":"lieren","at":[5,1140],"pl":"Làng dưới chân núi, đêm trước ngày đi","bg":"quan"},"tqA":{"who":"guan","at":[6,240],"pl":"Trước nhà người thợ săn, bốn giờ sáng","bg":"quan","end":1},"tqB":{"who":"ke3","at":[6,240],"pl":"Trước nhà người thợ săn, bốn giờ sáng","bg":"quan","end":1}}},"toa4":{"h":"1641bd857b","start":"tr1","nodes":{"tr1":{"who":"zongbian","at":[1,540],"pl":"Tòa soạn, sáng thứ Hai","bg":"quan"},"tr2":{"who":"xiaozhang","at":[2,960],"pl":"Trường tiểu học thượng nguồn, giờ tan học","bg":"quan"},"tr3":{"who":"gongren2","at":[2,1080],"pl":"Cổng nhà máy, giờ đổi ca","bg":"quan"},"tr4":{"who":"fayanren","at":[4,560],"pl":"Hành lang tòa án","bg":"quan"},"tr5":{"who":"laojizhe","at":[4,930],"pl":"Bậc thềm tòa án, xế chiều","bg":"quan"},"trA":{"who":"laojizhe","at":[4,1050],"pl":"Phòng xử án, sau khi tan tòa","bg":"quan","end":1},"trB":{"who":"gongren2","at":[4,1020],"pl":"Bậc thềm tòa án, xế chiều","bg":"quan","end":1}}},"trinh5":{"h":"a189584eb2","start":"ts1","nodes":{"ts1":{"who":"paimai","at":[5,1090],"pl":"Phòng triển lãm Kim Hồ, đêm Trung thu","bg":"quan"},"ts2":{"who":"qin","at":[5,1100],"pl":"Cửa sau phòng triển lãm","bg":"quan"},"ts3":{"who":"zhao","at":[5,1100],"pl":"Hành lang phòng triển lãm","bg":"quan"},"ts4":{"who":"apo","at":[5,1115],"pl":"Khu vườn sau phòng triển lãm","bg":"quan"},"ts5":{"who":"zhaot","at":[5,1140],"pl":"Khu vườn, bảy giờ tối","bg":"quan"},"tsA":{"who":"zhaot","at":[5,1230],"pl":"Khu vườn, đêm trăng tròn","bg":"quan","end":1},"tsB":{"who":"qin","at":[6,540],"pl":"Văn phòng thám tử, sáng hôm sau","bg":"quan","end":1}}},"xuyen5":{"h":"0352a6f5d9","start":"tt1","nodes":{"tt1":{"who":"xiaoyuma","at":[6,540],"pl":"Nhà bà ngoại, sáng ngày thi","bg":"quan"},"tt2":{"who":"waipo","at":[6,840],"pl":"Hậu trường nhà văn hóa","bg":"quan"},"tt3":{"who":"xiubiao2","at":[6,690],"pl":"Tiệm sửa đồng hồ, buổi trưa","bg":"quan"},"tt4":{"who":"waipo","at":[6,910],"pl":"Trên sân khấu","bg":"quan"},"tt5":{"who":"waipo","at":[6,1020],"pl":"Ghế đá trước nhà văn hóa","bg":"quan"},"ttA":{"who":"waipo","at":[6,1388],"pl":"Bếp nhà bà ngoại, buổi tối","bg":"quan","end":1},"ttB":{"who":"xiubiao2","at":[6,1389],"pl":"Sân ga cũ, mười một giờ tám phút","bg":"quan","end":1}}},"mo5":{"h":"b4649999d3","start":"tu1","nodes":{"tu1":{"who":"aman","at":[4,1290],"pl":"Quán \"Tiệm giày\", trước ngày tròn một năm","bg":"quan"},"tu2":{"who":"dianzhang","at":[4,900],"pl":"Sau quầy, giờ vắng khách","bg":"quan"},"tu3":{"who":"jingli","at":[4,960],"pl":"Trước cửa quán","bg":"quan"},"tu4":{"who":"ouyang","at":[5,600],"pl":"Lầu trên quán","bg":"quan"},"tu5":{"who":"aman","at":[6,1140],"pl":"Quán \"Tiệm giày\", tối tròn một năm","bg":"quan"},"tuA":{"who":"aman","at":[6,1430],"pl":"Quán \"Tiệm giày\", nửa đêm","bg":"quan","end":1},"tuB":{"who":"dianzhang","at":[7,600],"pl":"Quán \"Đợi một chút\", bờ sông","bg":"quan","end":1}}},"yeu5":{"h":"54d003df7c","start":"tv1","nodes":{"tv1":{"who":"wenmao","at":[5,960],"pl":"Tiệm sách cũ, trước cơn bão","bg":"quan"},"tv2":{"who":"qiao","at":[5,1060],"pl":"Điện thoại, ga cao tốc","bg":"quan"},"tv3":{"who":"qiaoma","at":[5,1110],"pl":"Hẻm sau tiệm sách, mưa bắt đầu nặng hạt","bg":"quan"},"tv4":{"who":"lan2x","at":[5,1230],"pl":"Cầu thang tầng ba","bg":"quan"},"tv5":{"who":"qiao","at":[5,1270],"pl":"Tiệm sách cũ, nến","bg":"quan"},"tvA":{"who":"qiao","at":[7,960],"pl":"Căn hộ mới, một ngày mưa","bg":"quan","end":1},"tvB":{"who":"wenmao","at":[6,540],"pl":"Tiệm sách cũ, sáng sau bão","bg":"quan","end":1}}},"nui5":{"h":"051ed14011","start":"tw1","nodes":{"tw1":{"who":"ke3","at":[6,380],"pl":"Rừng thông, sáu giờ sáng","bg":"quan"},"tw2":{"who":"lieren","at":[6,570],"pl":"Ngã ba cuối cùng","bg":"quan"},"tw3":{"who":"linma","at":[6,600],"pl":"Điện thoại vệ tinh, mười giờ sáng","bg":"quan"},"tw4":{"who":"guan","at":[6,710],"pl":"Hai trăm mét dưới đỉnh","bg":"quan"},"tw5":{"who":"guan","at":[6,720],"pl":"Tảng đá phẳng, hai trăm mét dưới đỉnh","bg":"quan"},"twA":{"who":"linma","at":[6,1080],"pl":"Nhà cửa xanh, sáu giờ tối","bg":"quan","end":1},"twB":{"who":"ke3","at":[6,480],"pl":"Chân núi, một tháng sau","bg":"quan","end":1}}},"toa5":{"h":"3fb7f2a515","start":"tx1","nodes":{"tx1":{"who":"zongbian","at":[1,600],"pl":"Tòa soạn, một năm sau","bg":"quan"},"tx2":{"who":"xiaozhang","at":[2,600],"pl":"Bờ sông thượng nguồn","bg":"quan"},"tx3":{"who":"xinren","at":[1,900],"pl":"Tòa soạn, bàn cạnh cửa sổ","bg":"quan"},"tx4":{"who":"laojizhe","at":[5,960],"pl":"Tầng hầm, ngày cuối cùng của lão Hoắc","bg":"quan"},"tx5":{"who":"xinren","at":[1,540],"pl":"Tòa soạn, chín giờ sáng thứ Hai","bg":"quan"},"txA":{"who":"laojizhe","at":[1,570],"pl":"Cổng tòa soạn, chín giờ rưỡi","bg":"quan","end":1},"txB":{"who":"zongbian","at":[1,1430],"pl":"Tòa soạn, nửa đêm","bg":"quan","end":1}}},"vong1":{"h":"1f66c773e2","start":"voa1","nodes":{"voa1":{"who":"chelao","at":[6,390],"pl":"Tiệm xe đạp, Đài Bắc","bg":"quan"},"voa2":{"who":"chelao","at":[6,410],"pl":"Tiệm xe đạp, Đài Bắc","bg":"quan"},"voa3":{"who":"shandian","at":[6,600],"pl":"Đường ven sông, Tân Bắc","bg":"quan"},"voa4":{"who":"guiyi","at":[6,900],"pl":"Miếu nhỏ ven đường, Đào Viên","bg":"quan"},"voa5":{"who":"xiaohe","at":[6,1020],"pl":"Miếu nhỏ ven đường, Đào Viên","bg":"quan"},"voaA":{"who":"xiaohe","at":[6,1260],"pl":"Tân Trúc, trước một ngôi nhà nhỏ","bg":"quan","end":1},"voaB":{"who":"guiyi","at":[6,1140],"pl":"Miếu nhỏ ven đường, Đào Viên","bg":"quan","end":1}}},"cun1":{"h":"209a6b896b","start":"cua1","nodes":{"cua1":{"who":"shoushou","at":[7,840],"pl":"Trung tâm cứu hộ động vật","bg":"quan"},"cua2":{"who":"shoushou","at":[7,860],"pl":"Hành lang trung tâm","bg":"quan"},"cua3":{"who":"yisheng2","at":[7,910],"pl":"Phòng khám của trung tâm","bg":"quan"},"cua4":{"who":"shoushou","at":[7,940],"pl":"Quầy đăng ký","bg":"quan"},"cua5":{"who":"linju2","at":[7,1050],"pl":"Trước cửa nhà bạn","bg":"quan"},"cuaA":{"who":"linju2","at":[7,1380],"pl":"Trước cửa nhà bạn","bg":"quan","end":1},"cuaB":{"who":"shoushou","at":[7,1260],"pl":"Điện thoại, chín giờ tối","bg":"quan","end":1}}},"lopdem1":{"h":"c13bf0a240","start":"lda1","nodes":{"lda1":{"who":"yelao","at":[1,1145],"pl":"Phòng học 203, bảy giờ tối","bg":"quan"},"lda2":{"who":"tianzhong","at":[1,1155],"pl":"Phòng học 203","bg":"quan"},"lda3":{"who":"yelao","at":[1,1170],"pl":"Phòng học 203","bg":"quan"},"lda4":{"who":"nina","at":[1,1200],"pl":"Hành lang, giờ nghỉ","bg":"quan"},"lda5":{"who":"yelao","at":[1,1260],"pl":"Phòng học 203, chín giờ tối","bg":"quan"},"ldaA":{"who":"menwei","at":[2,400],"pl":"Cổng nhà máy, sáng hôm sau","bg":"quan","end":1},"ldaB":{"who":"tianzhong","at":[1,1290],"pl":"Trạm xe buýt, chín giờ rưỡi","bg":"quan","end":1}}},"bong1":{"h":"ae9116a04d","start":"boa1","nodes":{"boa1":{"who":"zhutou","at":[1,940],"pl":"Sân bóng trường làng, Hoa Liên","bg":"quan"},"boa2":{"who":"xiaoyu2","at":[2,740],"pl":"Sân sau trường","bg":"quan"},"boa3":{"who":"huowang","at":[2,990],"pl":"Tiệm tạp hóa đầu làng","bg":"quan"},"boa4":{"who":"zhutou","at":[4,960],"pl":"Sân bóng, chiều thứ Năm","bg":"quan"},"boa5":{"who":"xiaoyu2","at":[4,1070],"pl":"Sân bóng, hoàng hôn","bg":"quan"},"boaA":{"who":"zhutou","at":[5,1019],"pl":"Phòng giáo vụ, năm giờ kém một phút","bg":"quan","end":1},"boaB":{"who":"huowang","at":[4,1200],"pl":"Tiệm tạp hóa, tối thứ Năm","bg":"quan","end":1}}},"dao1":{"h":"7ada0a6676","start":"daa1","nodes":{"daa1":{"who":"chuanfu","at":[3,540],"pl":"Trên thuyền ra đảo","bg":"quan"},"daa2":{"who":"laoge","at":[3,620],"pl":"Cửa hải đăng","bg":"quan"},"daa3":{"who":"afeng","at":[5,730],"pl":"Quán ăn duy nhất trên đảo","bg":"quan"},"daa4":{"who":"laoge","at":[6,181],"pl":"Phòng đèn, ba giờ sáng","bg":"quan"},"daa5":{"who":"laoge","at":[6,300],"pl":"Bàn ghi nhật ký, năm giờ sáng","bg":"quan"},"daaA":{"who":"laoge","at":[6,365],"pl":"Phòng đèn, bình minh","bg":"quan","end":1},"daaB":{"who":"afeng","at":[6,720],"pl":"Quán ăn, bữa trưa","bg":"quan","end":1}}},"nhac1":{"h":"55d360bb65","start":"nha1","nodes":{"nha1":{"who":"agu","at":[2,1320],"pl":"Tiệm giặt tự động, mười giờ đêm","bg":"quan"},"nha2":{"who":"lingjie","at":[2,1390],"pl":"Quán ăn khuya","bg":"quan"},"nha3":{"who":"xiaobei","at":[3,1320],"pl":"Cửa sau quán, đêm hôm sau","bg":"quan"},"nha4":{"who":"agu","at":[6,1200],"pl":"Tiệm giặt tự động","bg":"quan"},"nha5":{"who":"lingjie","at":[7,1135],"pl":"Tiệm giặt, năm phút trước giờ diễn","bg":"quan"},"nhaA":{"who":"agu","at":[7,1160],"pl":"Tiệm giặt, bảy giờ tối","bg":"quan","end":1},"nhaB":{"who":"xiaobei","at":[1,60],"pl":"Tin nhắn, một giờ sáng","bg":"quan","end":1}}},"that1":{"h":"9a48086d65","start":"tha1","nodes":{"tha1":{"who":"kezhang","at":[3,540],"pl":"Ga Đài Bắc, tầng hầm hai","bg":"quan"},"tha2":{"who":"xuesheng2","at":[3,680],"pl":"Quầy đồ thất lạc","bg":"quan"},"tha3":{"who":"saozi","at":[3,840],"pl":"Quầy đồ thất lạc","bg":"quan"},"tha4":{"who":"xingqisan","at":[3,960],"pl":"Quầy đồ thất lạc, bốn giờ chiều","bg":"quan"},"tha5":{"who":"kezhang","at":[3,1080],"pl":"Quầy đồ thất lạc, giờ đóng cửa","bg":"quan"},"thaA":{"who":"saozi","at":[4,530],"pl":"Quầy đồ thất lạc, sáng thứ Năm","bg":"quan","end":1},"thaB":{"who":"xuesheng2","at":[3,1210],"pl":"Tin nhắn, tám giờ tối","bg":"quan","end":1}}},"yta1":{"h":"608072b991","start":"yta1","nodes":{"yta1":{"who":"xuejie","at":[5,1380],"pl":"Phòng cấp cứu, mười một giờ đêm","bg":"quan"},"yta2":{"who":"dashu","at":[5,1405],"pl":"Khu chờ","bg":"quan"},"yta3":{"who":"anjing","at":[5,1412],"pl":"Khu chờ, ghế thứ ba","bg":"quan"},"yta4":{"who":"zhuyi","at":[5,1416],"pl":"Phòng hồi sức","bg":"quan"},"yta5":{"who":"nverr","at":[6,190],"pl":"Hành lang, ba giờ sáng","bg":"quan"},"ytaA":{"who":"xuejie","at":[6,430],"pl":"Cổng sau bệnh viện, bảy giờ sáng","bg":"quan","end":1},"ytaB":{"who":"dashu","at":[6,300],"pl":"Quầy phân loại, năm giờ sáng","bg":"quan","end":1}}},"kiem1":{"h":"51d0e08ef7","start":"kia1","nodes":{"kia1":{"who":"daoke","at":[1,1050],"pl":"Khách điếm Vô Phong, hoàng hôn","bg":"quan"},"kia2":{"who":"baiyi","at":[1,1090],"pl":"Đại sảnh khách điếm","bg":"quan"},"kia3":{"who":"laozhang2","at":[1,1140],"pl":"Nhà bếp","bg":"quan"},"kia4":{"who":"heiyi","at":[1,1200],"pl":"Mái nhà","bg":"quan"},"kia5":{"who":"daoke","at":[1,1380],"pl":"Đại sảnh, nửa đêm","bg":"quan"},"kiaA":{"who":"baiyi","at":[2,330],"pl":"Đại sảnh, rạng sáng","bg":"quan","end":1},"kiaB":{"who":"laozhang2","at":[2,300],"pl":"Nhà bếp, rạng sáng","bg":"quan","end":1}}},"sao1":{"h":"b1b1ebae42","start":"saa1","nodes":{"saa1":{"who":"xiaoba","at":[1,349],"pl":"Trạm \"Gia Nam\", khoang ngủ","bg":"quan"},"saa2":{"who":"zhanzhang","at":[1,390],"pl":"Khoang điều khiển","bg":"quan"},"saa3":{"who":"zhiwu","at":[1,460],"pl":"Khoang vườn","bg":"quan"},"saa4":{"who":"dimian","at":[1,510],"pl":"Phòng liên lạc","bg":"quan"},"saa5":{"who":"xiaoba","at":[1,1260],"pl":"Khoang điều khiển, đêm","bg":"quan"},"saaA":{"who":"dimian","at":[1,1439],"pl":"Phòng liên lạc, nửa đêm","bg":"quan","end":1},"saaB":{"who":"zhanzhang","at":[1,1420],"pl":"Khoang điều khiển, nửa đêm","bg":"quan","end":1}}},"vong2":{"h":"c870e3dc51","start":"vob1","nodes":{"vob1":{"who":"xiaohe","at":[7,780],"pl":"Đường tỉnh, gần Miêu Lật","bg":"quan"},"vob2":{"who":"youju","at":[1,600],"pl":"Bưu điện nhỏ, Đài Trung","bg":"quan"},"vob3":{"who":"shandian","at":[7,900],"pl":"Cửa hàng tiện lợi ven đường","bg":"quan"},"vob4":{"who":"huadian","at":[1,840],"pl":"Tiệm hoa cũ cạnh chợ","bg":"quan"},"vob5":{"who":"xiaohe","at":[1,1020],"pl":"Trước tiệm hoa, xế chiều","bg":"quan"},"vobA":{"who":"huadian","at":[2,360],"pl":"Tiệm hoa, sáu giờ sáng","bg":"quan","end":1},"vobB":{"who":"shandian","at":[1,1260],"pl":"Nhà nghỉ cho người đi xe đạp","bg":"quan","end":1}}},"cun2":{"h":"2661ee552a","start":"cub1","nodes":{"cub1":{"who":"louxia","at":[7,360],"pl":"Cầu thang, sáu giờ sáng","bg":"quan"},"cub2":{"who":"linju2","at":[1,990],"pl":"Cửa nhà bạn","bg":"quan"},"cub3":{"who":"siji","at":[1,1030],"pl":"Trạm xe buýt 307","bg":"quan"},"cub4":{"who":"shoushou","at":[1,1060],"pl":"Điện thoại, trạm xe buýt","bg":"quan"},"cub5":{"who":"siji","at":[1,1140],"pl":"Trạm xe buýt 307, chạng vạng","bg":"quan"},"cubA":{"who":"linju2","at":[1,1172],"pl":"Trạm xe buýt 307, bảy giờ rưỡi","bg":"quan","end":1},"cubB":{"who":"louxia","at":[1,1380],"pl":"Bệnh viện thành phố, đêm khuya","bg":"quan","end":1}}},"lopdem2":{"h":"b3a11b76e5","start":"ldb1","nodes":{"ldb1":{"who":"zhuguan","at":[3,360],"pl":"Điện thoại, sáu giờ sáng","bg":"quan"},"ldb2":{"who":"menwei","at":[3,440],"pl":"Cổng nhà máy","bg":"quan"},"ldb3":{"who":"nina","at":[3,730],"pl":"Tin nhắn, giờ nghỉ trưa","bg":"quan"},"ldb4":{"who":"zhuguan","at":[3,1020],"pl":"Văn phòng quản lý","bg":"quan"},"ldb5":{"who":"yelao","at":[1,1170],"pl":"Lớp học, tối thứ Hai","bg":"quan"},"ldbA":{"who":"zhuguan","at":[5,1050],"pl":"Xưởng, cuối tuần","bg":"quan","end":1},"ldbB":{"who":"tianzhong","at":[1,1300],"pl":"Trạm xe buýt, tối thứ Hai","bg":"quan","end":1}}},"bong2":{"h":"72a14827e2","start":"bob1","nodes":{"bob1":{"who":"zhutou","at":[6,860],"pl":"Khu ghế dự bị, hiệp năm","bg":"quan"},"bob2":{"who":"guanjun","at":[6,930],"pl":"Giữa sân, đổi bên","bg":"quan"},"bob3":{"who":"xiaoyu2","at":[6,970],"pl":"Sau nhà thể chất, sau trận","bg":"quan"},"bob4":{"who":"huowang","at":[6,1140],"pl":"Tiệm tạp hóa, tối thứ Bảy","bg":"quan"},"bob5":{"who":"zhutou","at":[7,360],"pl":"Sân bóng, sáu giờ sáng","bg":"quan"},"bobA":{"who":"xiaoyu2","at":[7,380],"pl":"Sân bóng, sáu giờ hai mươi","bg":"quan","end":1},"bobB":{"who":"huowang","at":[7,570],"pl":"Sân bóng, sau buổi tập","bg":"quan","end":1}}},"dao2":{"h":"98fb028ae6","start":"dab1","nodes":{"dab1":{"who":"laoge","at":[4,1145],"pl":"Phòng đèn, bảy giờ tối","bg":"quan"},"dab2":{"who":"laoge","at":[4,1230],"pl":"Phòng đèn, tám giờ rưỡi","bg":"quan"},"dab3":{"who":"afeng","at":[4,1180],"pl":"Quán ăn trên đảo, thắp nến","bg":"quan"},"dab4":{"who":"afeng","at":[4,1260],"pl":"Trường học cũ, chín giờ tối","bg":"quan"},"dab5":{"who":"chuanfu","at":[4,1330],"pl":"Bến thuyền, mười giờ đêm","bg":"quan"},"dabA":{"who":"laoge","at":[4,1430],"pl":"Phòng đèn, nửa đêm","bg":"quan","end":1},"dabB":{"who":"afeng","at":[4,1380],"pl":"Quán ăn, mười một giờ đêm","bg":"quan","end":1}}},"nhac2":{"h":"1aa2a83abe","start":"nhb1","nodes":{"nhb1":{"who":"agu","at":[3,680],"pl":"Quầy thu ngân siêu thị, giờ làm","bg":"quan"},"nhb2":{"who":"lingjie","at":[3,1330],"pl":"Quán ăn khuya, đông nghịt","bg":"quan"},"nhb3":{"who":"xiaobei","at":[3,750],"pl":"Tin nhắn, giờ nghỉ trưa","bg":"quan"},"nhb4":{"who":"mianbei","at":[4,960],"pl":"Tiệm giặt, chiều thứ Năm","bg":"quan"},"nhb5":{"who":"jingji","at":[4,1260],"pl":"Tiệm giặt, giờ đóng cửa","bg":"quan"},"nhbA":{"who":"lingjie","at":[4,1300],"pl":"Vỉa hè trước tiệm giặt","bg":"quan","end":1},"nhbB":{"who":"agu","at":[5,120],"pl":"Tin nhắn, hai giờ sáng","bg":"quan","end":1}}},"that2":{"h":"dea7846635","start":"thb1","nodes":{"thb1":{"who":"saozi","at":[1,550],"pl":"Quầy đồ thất lạc, sáng thứ Hai","bg":"quan"},"thb2":{"who":"duanfa","at":[1,570],"pl":"Quầy đồ thất lạc","bg":"quan"},"thb3":{"who":"kezhang","at":[1,600],"pl":"Quầy đồ thất lạc, mười giờ","bg":"quan"},"thb4":{"who":"duanfa","at":[1,665],"pl":"Quầy đồ thất lạc, mười một giờ","bg":"quan"},"thb5":{"who":"xingqisan","at":[3,960],"pl":"Quầy đồ thất lạc, thứ Tư, bốn giờ chiều","bg":"quan"},"thbA":{"who":"duanfa","at":[3,1050],"pl":"Sân ga tuyến sân bay, năm giờ rưỡi","bg":"quan","end":1},"thbB":{"who":"kezhang","at":[3,1090],"pl":"Quầy đồ thất lạc, giờ đóng cửa","bg":"quan","end":1}}},"yta2":{"h":"f3273bd1a3","start":"ytb1","nodes":{"ytb1":{"who":"xuejie","at":[2,125],"pl":"Cổng cấp cứu, hai giờ sáng","bg":"quan"},"ytb2":{"who":"zhuyi","at":[2,134],"pl":"Phòng hồi sức","bg":"quan"},"ytb3":{"who":"nina","at":[2,140],"pl":"Điện thoại, hai giờ hai mươi sáng","bg":"quan"},"ytb4":{"who":"wuming","at":[2,540],"pl":"Phòng hồi tỉnh, chín giờ sáng","bg":"quan"},"ytb5":{"who":"shegong","at":[2,570],"pl":"Hành lang, chín giờ rưỡi","bg":"quan"},"ytbA":{"who":"wuming","at":[3,900],"pl":"Phòng bệnh, chiều hôm sau","bg":"quan","end":1},"ytbB":{"who":"xuejie","at":[3,460],"pl":"Phòng nghỉ nhân viên","bg":"quan","end":1}}},"kiem2":{"h":"ffa17d3c2b","start":"kib1","nodes":{"kib1":{"who":"baiyi","at":[4,480],"pl":"Mái nhà, giờ Thìn","bg":"quan"},"kib2":{"who":"daoke","at":[4,500],"pl":"Đại sảnh, cửa đóng chặt","bg":"quan"},"kib3":{"who":"heiyi","at":[4,500],"pl":"Sân sau, cạnh giếng","bg":"quan"},"kib4":{"who":"mengzhu","at":[4,540],"pl":"Trước cổng khách điếm","bg":"quan"},"kib5":{"who":"laozhang2","at":[4,1320],"pl":"Nhà bếp, đêm","bg":"quan"},"kibA":{"who":"baiyi","at":[5,30],"pl":"Đại sảnh, canh ba","bg":"quan","end":1},"kibB":{"who":"daoke","at":[5,330],"pl":"Trước cổng khách điếm, rạng sáng","bg":"quan","end":1}}},"sao2":{"h":"39e65085b1","start":"sab1","nodes":{"sab1":{"who":"xiaoba","at":[1,420],"pl":"Khoang điều khiển, sáng","bg":"quan"},"sab2":{"who":"zhanzhang","at":[1,450],"pl":"Khoang ngủ","bg":"quan"},"sab3":{"who":"zhiwu","at":[1,460],"pl":"Khoang vườn","bg":"quan"},"sab4":{"who":"xiaoba","at":[1,560],"pl":"Khoang số ba, trước cửa","bg":"quan"},"sab5":{"who":"dimian","at":[1,660],"pl":"Phòng liên lạc","bg":"quan"},"sabA":{"who":"xiaoba","at":[1,1380],"pl":"Khoang số ba, đêm","bg":"quan","end":1},"sabB":{"who":"zhiwu","at":[1,1350],"pl":"Khoang vườn, đêm","bg":"quan","end":1}}},"vong3":{"h":"1f0882bd59","start":"voc1","nodes":{"voc1":{"who":"shiyu","at":[3,600],"pl":"Đài Nam, cái cổng có hai con cá đá","bg":"quan"},"voc2":{"who":"shandian","at":[5,660],"pl":"Đường ven biển, Hằng Xuân","bg":"quan"},"voc3":{"who":"xiaohe","at":[5,900],"pl":"Ven đường, cách trấn bốn cây số","bg":"quan"},"voc4":{"who":"xiuche","at":[5,1020],"pl":"Tiệm sửa xe ở Hằng Xuân","bg":"quan"},"voc5":{"who":"xiaohe","at":[6,360],"pl":"Mũi đất phía nam, bình minh","bg":"quan"},"vocA":{"who":"xiaohe","at":[6,450],"pl":"Đường ven biển, hướng bắc","bg":"quan","end":1},"vocB":{"who":"xiuche","at":[6,400],"pl":"Tiệm sửa xe, lúc chia tay","bg":"quan","end":1}}},"cun3":{"h":"1d3f6f862e","start":"cuc1","nodes":{"cuc1":{"who":"louxia","at":[7,510],"pl":"Cầu thang, sáng Chủ nhật","bg":"quan"},"cuc2":{"who":"linju2","at":[7,780],"pl":"Nhà bạn, chuẩn bị đồ","bg":"quan"},"cuc3":{"who":"huli","at":[7,870],"pl":"Viện dưỡng lão, quầy tiếp tân","bg":"quan"},"cuc4":{"who":"baoye","at":[7,900],"pl":"Vườn hoa viện dưỡng lão","bg":"quan"},"cuc5":{"who":"baoye","at":[7,990],"pl":"Vườn hoa, bốn giờ rưỡi","bg":"quan"},"cucA":{"who":"baoye","at":[7,1020],"pl":"Cổng viện dưỡng lão, năm giờ chiều","bg":"quan","end":1},"cucB":{"who":"huli","at":[7,1040],"pl":"Viện dưỡng lão, quầy tiếp tân","bg":"quan","end":1}}},"lopdem3":{"h":"b1b86aa3bf","start":"ldc1","nodes":{"ldc1":{"who":"yelao","at":[1,1150],"pl":"Lớp học, tối thứ Hai","bg":"quan"},"ldc2":{"who":"maicai","at":[6,510],"pl":"Chợ sáng, hàng rau","bg":"quan"},"ldc3":{"who":"nina","at":[6,550],"pl":"Chợ sáng, quầy gia vị","bg":"quan"},"ldc4":{"who":"luka","at":[6,660],"pl":"Bếp của trường","bg":"quan"},"ldc5":{"who":"tianzhong","at":[6,740],"pl":"Bếp của trường, bữa trưa","bg":"quan"},"ldcA":{"who":"maicai","at":[6,780],"pl":"Cửa bếp của trường","bg":"quan","end":1},"ldcB":{"who":"yelao","at":[6,840],"pl":"Hành lang trường, chiều thứ Bảy","bg":"quan","end":1}}},"bong3":{"h":"5ee4b0e3ff","start":"boc1","nodes":{"boc1":{"who":"zhutou","at":[3,990],"pl":"Sân bóng, chiều thứ Tư","bg":"quan"},"boc2":{"who":"duishou","at":[3,1080],"pl":"Tiệm tạp hóa đầu làng","bg":"quan"},"boc3":{"who":"lingdui","at":[3,1030],"pl":"Phòng giáo vụ","bg":"quan"},"boc4":{"who":"xiaoyu2","at":[3,1170],"pl":"Sân bóng, trời tối","bg":"quan"},"boc5":{"who":"huowang","at":[3,1260],"pl":"Nhà sau tiệm tạp hóa","bg":"quan"},"bocA":{"who":"huowang","at":[4,660],"pl":"Bệnh viện, phòng chờ","bg":"quan","end":1},"bocB":{"who":"xiaoyu2","at":[3,1380],"pl":"Tin nhắn, mười một giờ đêm","bg":"quan","end":1}}},"dao3":{"h":"ec161dceb5","start":"dac1","nodes":{"dac1":{"who":"laoge","at":[5,1380],"pl":"Phòng đèn, đêm mười bốn","bg":"quan"},"dac2":{"who":"fangjian","at":[6,540],"pl":"Cửa hải đăng, sáng rằm","bg":"quan"},"dac3":{"who":"chuanfu","at":[7,183],"pl":"Bến thuyền, ba giờ sáng","bg":"quan"},"dac4":{"who":"erhai","at":[7,240],"pl":"Bãi đá Hắc Tiêu, bốn giờ sáng","bg":"quan"},"dac5":{"who":"laoge","at":[7,280],"pl":"Bãi đá Hắc Tiêu, trời hửng","bg":"quan"},"dacA":{"who":"afeng","at":[7,390],"pl":"Quán ăn trên đảo, bữa sáng","bg":"quan","end":1},"dacB":{"who":"fangjian","at":[7,480],"pl":"Bàn ghi nhật ký, tám giờ sáng","bg":"quan","end":1}}},"nhac3":{"h":"c52a60f327","start":"nhc1","nodes":{"nhc1":{"who":"agu","at":[6,840],"pl":"Đài truyền hình, hậu trường","bg":"quan"},"nhc2":{"who":"jingji","at":[6,860],"pl":"Đài truyền hình, hành lang","bg":"quan"},"nhc3":{"who":"lingjie","at":[6,870],"pl":"Đài truyền hình, phòng trang điểm","bg":"quan"},"nhc4":{"who":"xiaobei","at":[6,1120],"pl":"Đài truyền hình, dưới gầm cầu thang","bg":"quan"},"nhc5":{"who":"jingji","at":[6,1199],"pl":"Cánh gà sân khấu","bg":"quan"},"nhcA":{"who":"agu","at":[6,1320],"pl":"Căn hộ của mẹ A Cổ, mười giờ đêm","bg":"quan","end":1},"nhcB":{"who":"lingjie","at":[6,1390],"pl":"Xe buýt đêm","bg":"quan","end":1}}},"that3":{"h":"fd172e10e1","start":"thc1","nodes":{"thc1":{"who":"kezhang","at":[6,540],"pl":"Quầy đồ thất lạc, sáng thứ Bảy","bg":"quan"},"thc2":{"who":"milu","at":[6,630],"pl":"Quầy đồ thất lạc","bg":"quan"},"thc3":{"who":"saozi","at":[6,635],"pl":"Nhà ga, tầng một","bg":"quan"},"thc4":{"who":"xingqisan","at":[6,670],"pl":"Quầy đồ thất lạc, hôm nay không phải thứ Tư","bg":"quan"},"thc5":{"who":"miluma","at":[6,710],"pl":"Quầy đồ thất lạc, mười hai giờ kém","bg":"quan"},"thcA":{"who":"kezhang","at":[6,1080],"pl":"Quầy đồ thất lạc, giờ đóng cửa","bg":"quan","end":1},"thcB":{"who":"xingqisan","at":[6,1050],"pl":"Quầy đồ thất lạc, cuối giờ","bg":"quan","end":1}}},"yta3":{"h":"b775ea1a4b","start":"ytc1","nodes":{"ytc1":{"who":"xuejie","at":[1,560],"pl":"Phòng nghỉ nhân viên, sáng thứ Hai","bg":"quan"},"ytc2":{"who":"yuanzhang3","at":[1,600],"pl":"Phòng họp, mười giờ","bg":"quan"},"ytc3":{"who":"zhuyi","at":[1,590],"pl":"Hành lang trước phòng họp","bg":"quan"},"ytc4":{"who":"wangtai","at":[1,620],"pl":"Phòng họp, mười giờ hai mươi","bg":"quan"},"ytc5":{"who":"yuanzhang3","at":[1,660],"pl":"Phòng họp, mười một giờ","bg":"quan"},"ytcA":{"who":"wangtai","at":[6,1320],"pl":"Hành lang cấp cứu, tối thứ Bảy","bg":"quan","end":1},"ytcB":{"who":"xuejie","at":[1,735],"pl":"Sân thượng bệnh viện, trưa","bg":"quan","end":1}}},"kiem3":{"h":"67bd8b3b1c","start":"kic1","nodes":{"kic1":{"who":"baiyi","at":[6,540],"pl":"Trước cổng khách điếm, sáng ngày thứ ba","bg":"quan"},"kic2":{"who":"laozhang2","at":[6,550],"pl":"Trước cổng khách điếm","bg":"quan"},"kic3":{"who":"daoke","at":[6,550],"pl":"Đại sảnh, bên cửa sổ","bg":"quan"},"kic4":{"who":"mengzhu","at":[6,570],"pl":"Trước cổng khách điếm, nhang cháy quá nửa","bg":"quan"},"kic5":{"who":"heiyi","at":[6,580],"pl":"Trước cổng khách điếm, nhang sắp tàn","bg":"quan"},"kicA":{"who":"laozhang2","at":[6,720],"pl":"Nhà bếp, trưa","bg":"quan","end":1},"kicB":{"who":"baiyi","at":[6,1100],"pl":"Mái nhà, hoàng hôn","bg":"quan","end":1}}},"sao3":{"h":"92c50ddd8d","start":"sac1","nodes":{"sac1":{"who":"xiaoba","at":[2,420],"pl":"Khoang điều khiển, sáng hôm sau","bg":"quan"},"sac2":{"who":"xunai","at":[2,510],"pl":"Phòng liên lạc","bg":"quan"},"sac3":{"who":"zhiwu","at":[2,510],"pl":"Khoang số ba","bg":"quan"},"sac4":{"who":"shuguang","at":[2,580],"pl":"Khoang số ba, tần số cũ","bg":"quan"},"sac5":{"who":"zhanzhang","at":[2,657],"pl":"Khoang điều khiển","bg":"quan"},"sacA":{"who":"xiaoba","at":[2,1320],"pl":"Khoang số ba, tối","bg":"quan","end":1},"sacB":{"who":"dimian","at":[2,1420],"pl":"Phòng liên lạc, tối","bg":"quan","end":1}}},"vong4":{"h":"f155d9f4fb","start":"vod1","nodes":{"vod1":{"who":"shandian","at":[1,660],"pl":"Đường núi, đoạn dốc dài nhất","bg":"quan"},"vod2":{"who":"xiaohe","at":[1,840],"pl":"Đỉnh dốc, một trạm nghỉ cũ","bg":"quan"},"vod3":{"who":"shandian","at":[1,750],"pl":"Trạm xe buýt ven núi","bg":"quan"},"vod4":{"who":"linlaoshi","at":[3,930],"pl":"Hoa Liên, trường tiểu học ven biển","bg":"quan"},"vod5":{"who":"linlaoshi","at":[3,1050],"pl":"Sân trường, hoàng hôn","bg":"quan"},"vodA":{"who":"xiaohe","at":[3,1200],"pl":"Sân trường, tối","bg":"quan","end":1},"vodB":{"who":"shandian","at":[3,1290],"pl":"Nhà nghỉ ven biển, đêm","bg":"quan","end":1}}},"cun4":{"h":"d6fb97d4da","start":"cud1","nodes":{"cud1":{"who":"huli","at":[3,600],"pl":"Viện dưỡng lão, phòng trực","bg":"quan"},"cud2":{"who":"yisheng2","at":[3,900],"pl":"Phòng khám thú y","bg":"quan"},"cud3":{"who":"linju2","at":[5,1020],"pl":"Sân chung cư, chậu nước to","bg":"quan"},"cud4":{"who":"linai","at":[6,840],"pl":"Tầng hai viện dưỡng lão, thứ Bảy","bg":"quan"},"cud5":{"who":"baoye","at":[6,895],"pl":"Hành lang tầng hai, gần ba giờ","bg":"quan"},"cudA":{"who":"huli","at":[6,960],"pl":"Bảng tin viện dưỡng lão","bg":"quan","end":1},"cudB":{"who":"louxia","at":[6,1200],"pl":"Cầu thang chung cư, tối thứ Bảy","bg":"quan","end":1}}},"lopdem4":{"h":"950376b8a3","start":"ldd1","nodes":{"ldd1":{"who":"yelao","at":[1,1140],"pl":"Lớp học, tối thứ Hai","bg":"quan"},"ldd2":{"who":"zhuguan","at":[2,730],"pl":"Nhà máy, giờ nghỉ trưa","bg":"quan"},"ldd3":{"who":"maicai","at":[3,300],"pl":"Chợ sáng, năm giờ","bg":"quan"},"ldd4":{"who":"tianzhong","at":[1,1130],"pl":"Cửa lớp học, tối thứ Hai tuần sau","bg":"quan"},"ldd5":{"who":"yelao","at":[1,1140],"pl":"Lớp học, bảy giờ tối","bg":"quan"},"lddA":{"who":"menwei","at":[2,450],"pl":"Cổng nhà máy, sáng thứ Ba","bg":"quan","end":1},"lddB":{"who":"yelao","at":[1,1260],"pl":"Cửa lớp, chín giờ tối","bg":"quan","end":1}}},"bong4":{"h":"6b926dcb25","start":"bod1","nodes":{"bod1":{"who":"huowang","at":[6,540],"pl":"Khu ghế dự bị, trước trận bán kết","bg":"quan"},"bod2":{"who":"zhutou","at":[6,660],"pl":"Hiệp bảy, khu ghế dự bị","bg":"quan"},"bod3":{"who":"xiaoyuba","at":[6,640],"pl":"Khán đài, hàng cuối","bg":"quan"},"bod4":{"who":"xiaoyu2","at":[6,690],"pl":"Giữa sân, hiệp tám","bg":"quan"},"bod5":{"who":"zhutou","at":[6,730],"pl":"Giữa sân, hiệp chín, hai người ra","bg":"quan"},"bodA":{"who":"huowang","at":[6,740],"pl":"Khu ghế dự bị, sau trận đấu","bg":"quan","end":1},"bodB":{"who":"xiaoyuba","at":[6,780],"pl":"Bãi đậu xe, chiều","bg":"quan","end":1}}},"dao4":{"h":"f7fe80a849","start":"dad1","nodes":{"dad1":{"who":"laoge","at":[1,540],"pl":"Phòng đèn, tháng mười một","bg":"quan"},"dad2":{"who":"afeng","at":[3,1140],"pl":"Quán ăn trên đảo, tối","bg":"quan"},"dad3":{"who":"erhai","at":[2,960],"pl":"Bãi đá dưới hải đăng","bg":"quan"},"dad4":{"who":"zhuguan2","at":[5,840],"pl":"Bến thuyền","bg":"quan"},"dad5":{"who":"zhuguan2","at":[6,0],"pl":"Phòng đèn, nửa đêm","bg":"quan"},"dadA":{"who":"fangjian","at":[6,420],"pl":"Bến thuyền, sáng hôm sau","bg":"quan","end":1},"dadB":{"who":"laoge","at":[6,300],"pl":"Phòng đèn, rạng sáng","bg":"quan","end":1}}},"nhac4":{"h":"1bb50daa0a","start":"nhd1","nodes":{"nhd1":{"who":"jingji","at":[2,900],"pl":"Phòng thu trong thành phố","bg":"quan"},"nhd2":{"who":"mianbei","at":[3,1260],"pl":"Tiệm giặt, chín giờ tối","bg":"quan"},"nhd3":{"who":"lingjie","at":[3,1350],"pl":"Quán ăn, giờ đóng cửa","bg":"quan"},"nhd4":{"who":"xiaobei","at":[4,300],"pl":"Bến tàu, trước bình minh","bg":"quan"},"nhd5":{"who":"agu","at":[4,420],"pl":"Trước cửa nhà A Cổ, bảy giờ sáng","bg":"quan"},"nhdA":{"who":"lingjie","at":[4,460],"pl":"Dưới lầu nhà A Cổ","bg":"quan","end":1},"nhdB":{"who":"jingji","at":[4,900],"pl":"Tin nhắn, chiều hôm đó","bg":"quan","end":1}}},"that4":{"h":"e994a68a5d","start":"thd1","nodes":{"thd1":{"who":"kezhang","at":[1,540],"pl":"Quầy đồ thất lạc, sáng thứ Hai","bg":"quan"},"thd2":{"who":"cangku","at":[1,840],"pl":"Nhà kho cũ của đường sắt","bg":"quan"},"thd3":{"who":"saozi","at":[1,720],"pl":"Phòng nghỉ nhân viên vệ sinh","bg":"quan"},"thd4":{"who":"cangku","at":[1,1080],"pl":"Trong kho, sáu giờ chiều","bg":"quan"},"thd5":{"who":"kezhang","at":[2,1050],"pl":"Quầy đồ thất lạc, chiều thứ Ba","bg":"quan"},"thdA":{"who":"duanfa","at":[2,1080],"pl":"Bưu thiếp từ Na Uy","bg":"quan","end":1},"thdB":{"who":"saozi","at":[2,1380],"pl":"Sân ga, đêm thứ Ba","bg":"quan","end":1}}},"yta4":{"h":"6560c3bd54","start":"ytd1","nodes":{"ytd1":{"who":"xuejie","at":[5,1140],"pl":"Phòng nghỉ nhân viên, bảy giờ tối","bg":"quan"},"ytd2":{"who":"xuejie","at":[5,1155],"pl":"Phòng nghỉ nhân viên, cửa đóng","bg":"quan"},"ytd3":{"who":"juzi","at":[5,1290],"pl":"Quầy thông tin bệnh viện","bg":"quan"},"ytd4":{"who":"xuejie","at":[5,1380],"pl":"Hành lang cấp cứu, mười một giờ đêm","bg":"quan"},"ytd5":{"who":"xuejie","at":[6,270],"pl":"Sân thượng bệnh viện, trước bình minh","bg":"quan"},"ytdA":{"who":"juzi","at":[6,400],"pl":"Ga tàu, sáng sớm","bg":"quan","end":1},"ytdB":{"who":"xuejie","at":[1,450],"pl":"Bàn phân loại, một tháng sau","bg":"quan","end":1}}},"kiem4":{"h":"e393cf8b4a","start":"kid1","nodes":{"kid1":{"who":"baiyi","at":[7,1080],"pl":"Mái nhà, hoàng hôn","bg":"quan"},"kid2":{"who":"laozhang2","at":[7,1140],"pl":"Sân sau, cạnh giếng","bg":"quan"},"kid3":{"who":"qishi","at":[7,1140],"pl":"Chuồng ngựa","bg":"quan"},"kid4":{"who":"mengzhu","at":[7,1230],"pl":"Trước cổng khách điếm, đêm","bg":"quan"},"kid5":{"who":"heiyi","at":[7,1260],"pl":"Sân trước, lửa bén mái","bg":"quan"},"kidA":{"who":"qishi","at":[1,300],"pl":"Trước cổng khách điếm, rạng sáng","bg":"quan","end":1},"kidB":{"who":"laozhang2","at":[1,330],"pl":"Nhà bếp giữa đống tro","bg":"quan","end":1}}},"sao4":{"h":"c4b9d75ed6","start":"sad1","nodes":{"sad1":{"who":"suguan","at":[4,540],"pl":"Phòng liên lạc","bg":"quan"},"sad2":{"who":"zhanzhang","at":[4,840],"pl":"Khoang để đồ du hành","bg":"quan"},"sad3":{"who":"xiaoba","at":[4,840],"pl":"Khoang điều khiển","bg":"quan"},"sad4":{"who":"shuguang","at":[4,1140],"pl":"Trước cửa trạm Thự Quang","bg":"quan"},"sad5":{"who":"shuguang","at":[4,1220],"pl":"Khoang điều khiển của trạm Thự Quang","bg":"quan"},"sadA":{"who":"xunai","at":[4,1380],"pl":"Phòng liên lạc, đêm","bg":"quan","end":1},"sadB":{"who":"xiaoba","at":[4,1300],"pl":"Tàu con thoi trên đường về","bg":"quan","end":1}}},"vong5":{"h":"3d3955a0a6","start":"voe1","nodes":{"voe1":{"who":"xiaohe","at":[4,360],"pl":"Đường ven biển, sáu giờ sáng","bg":"quan"},"voe2":{"who":"xiaomei3","at":[4,600],"pl":"Ngôi làng nhỏ ven biển","bg":"quan"},"voe3":{"who":"xiaomei3","at":[4,615],"pl":"Dưới gốc mai","bg":"quan"},"voe4":{"who":"xiaomei3","at":[4,630],"pl":"Dưới gốc mai","bg":"quan"},"voe5":{"who":"xiaomei3","at":[4,690],"pl":"Dưới gốc mai, gần trưa","bg":"quan"},"voeA":{"who":"xiaohe","at":[4,900],"pl":"Đường ven biển, chiều","bg":"quan","end":1},"voeB":{"who":"chelao","at":[5,600],"pl":"Tiệm xe đạp, Đài Bắc, hai tuần sau","bg":"quan","end":1}}},"cun5":{"h":"2e9f54c503","start":"cue1","nodes":{"cue1":{"who":"linju2","at":[5,990],"pl":"Công viên, mùa thu","bg":"quan"},"cue2":{"who":"siji","at":[5,1140],"pl":"Đầu xe, tuyến 307","bg":"quan"},"cue3":{"who":"shoushou","at":[5,1080],"pl":"Trung tâm cứu hộ","bg":"quan"},"cue4":{"who":"baoye","at":[6,960],"pl":"Cổng viện dưỡng lão, bốn giờ chiều thứ Bảy","bg":"quan"},"cue5":{"who":"baoye","at":[6,1020],"pl":"Trạm xe buýt, đúng năm giờ","bg":"quan"},"cueA":{"who":"linju2","at":[7,1020],"pl":"Cửa nhà bạn, mùa đông","bg":"quan","end":1},"cueB":{"who":"baoye","at":[6,1170],"pl":"Vườn hoa viện dưỡng lão, tối","bg":"quan","end":1}}},"lopdem5":{"h":"89dd229764","start":"lde1","nodes":{"lde1":{"who":"yelao","at":[5,1170],"pl":"Lớp học, một ngày trước cuộc thi","bg":"quan"},"lde2":{"who":"luka","at":[5,1230],"pl":"Bếp của trường, buổi tập cuối","bg":"quan"},"lde3":{"who":"zhuguan","at":[5,1020],"pl":"Nhà máy, chiều thứ Sáu","bg":"quan"},"lde4":{"who":"tianzhong","at":[6,640],"pl":"Hậu trường thư viện thành phố","bg":"quan"},"lde5":{"who":"yelao","at":[6,650],"pl":"Trên sân khấu","bg":"quan"},"ldeA":{"who":"yelao","at":[1,1140],"pl":"Cửa lớp học, tối thứ Hai, ba tháng sau","bg":"quan","end":1},"ldeB":{"who":"menwei","at":[1,450],"pl":"Cổng nhà máy, sáng thứ Hai","bg":"quan","end":1}}},"bong5":{"h":"449290038e","start":"boe1","nodes":{"boe1":{"who":"xiaoyu2","at":[7,360],"pl":"Sân bóng của làng, sáu giờ sáng","bg":"quan"},"boe2":{"who":"guanjun","at":[7,560],"pl":"Đường vào sân, trước trận đấu","bg":"quan"},"boe3":{"who":"huowang","at":[7,540],"pl":"Phòng thay đồ","bg":"quan"},"boe4":{"who":"zhutou","at":[7,710],"pl":"Hiệp tám, bên gôn hai","bg":"quan"},"boe5":{"who":"huowang","at":[7,735],"pl":"Hiệp chín, bên vạch đánh","bg":"quan"},"boeA":{"who":"huowang","at":[1,360],"pl":"Bức tường của trường","bg":"quan","end":1},"boeB":{"who":"xiaoyu2","at":[7,1080],"pl":"Sân bóng của làng, hoàng hôn","bg":"quan","end":1}}},"dao5":{"h":"c61be5dd64","start":"dae1","nodes":{"dae1":{"who":"chuanfu","at":[4,480],"pl":"Bến thuyền, sáng 31 tháng 12","bg":"quan"},"dae2":{"who":"erhai","at":[4,720],"pl":"Bếp của hải đăng, trưa","bg":"quan"},"dae3":{"who":"zhuguan2","at":[4,900],"pl":"Lớp học hải đăng, chiều","bg":"quan"},"dae4":{"who":"laoge","at":[4,1260],"pl":"Phòng đèn, chín giờ tối","bg":"quan"},"dae5":{"who":"laoge","at":[4,1437],"pl":"Phòng đèn, mười một giờ năm mươi bảy phút","bg":"quan"},"daeA":{"who":"afeng","at":[1,660],"pl":"Quán ăn trên đảo, mùa xuân","bg":"quan","end":1},"daeB":{"who":"laoge","at":[2,1263],"pl":"Phòng đèn, rằm tháng Giêng","bg":"quan","end":1}}},"nhac5":{"h":"771b6c61a9","start":"nhe1","nodes":{"nhe1":{"who":"daobo","at":[4,840],"pl":"Phòng họp đài truyền hình","bg":"quan"},"nhe2":{"who":"agu","at":[6,1020],"pl":"Tiệm giặt, thứ Bảy, năm giờ chiều","bg":"quan"},"nhe3":{"who":"mianbei","at":[6,960],"pl":"Nhà bà Tú Anh, chiều thứ Bảy","bg":"quan"},"nhe4":{"who":"xiaobei","at":[6,1170],"pl":"Xe của đài truyền hình, bảy giờ rưỡi tối","bg":"quan"},"nhe5":{"who":"lingjie","at":[6,1259],"pl":"Tiệm giặt, tám giờ năm mươi chín phút","bg":"quan"},"nheA":{"who":"mianbei","at":[6,1305],"pl":"Tiệm giặt, chín giờ bốn mươi lăm","bg":"quan","end":1},"nheB":{"who":"jingji","at":[7,10],"pl":"Tiệm giặt, nửa đêm","bg":"quan","end":1}}},"that5":{"h":"3b262a6886","start":"the1","nodes":{"the1":{"who":"xingqisan","at":[3,900],"pl":"Quầy đồ thất lạc, thứ Tư, ba giờ chiều","bg":"quan"},"the2":{"who":"xingqisan","at":[3,920],"pl":"Quầy đồ thất lạc","bg":"quan"},"the3":{"who":"saozi","at":[3,890],"pl":"Sân ga số hai","bg":"quan"},"the4":{"who":"xingqisan","at":[3,960],"pl":"Quầy đồ thất lạc, bốn giờ chiều","bg":"quan"},"the5":{"who":"kezhang","at":[3,1080],"pl":"Quầy đồ thất lạc, sáu giờ","bg":"quan"},"theA":{"who":"xingqisan","at":[3,900],"pl":"Quầy đồ thất lạc, thứ Tư tuần sau","bg":"quan","end":1},"theB":{"who":"duanfa","at":[5,600],"pl":"Quầy đồ thất lạc, một ngày mưa","bg":"quan","end":1}}},"yta5":{"h":"981d396119","start":"yte1","nodes":{"yte1":{"who":"xiaomian","at":[6,1200],"pl":"Phòng cấp cứu, tám giờ tối","bg":"quan"},"yte2":{"who":"dashu","at":[6,1260],"pl":"Khu chờ","bg":"quan"},"yte3":{"who":"wuming","at":[6,1260],"pl":"Cổng cấp cứu, trong mưa","bg":"quan"},"yte4":{"who":"zhuyi","at":[6,1320],"pl":"Sảnh cấp cứu, mười giờ","bg":"quan"},"yte5":{"who":"xuejie","at":[6,1380],"pl":"Cổng cấp cứu, mười một giờ đêm","bg":"quan"},"yteA":{"who":"xuejie","at":[7,320],"pl":"Sân thượng bệnh viện, bình minh","bg":"quan","end":1},"yteB":{"who":"xiaomian","at":[7,420],"pl":"Bàn phân loại, sáng Chủ nhật","bg":"quan","end":1}}},"kiem5":{"h":"b2c3e9aaa6","start":"kie1","nodes":{"kie1":{"who":"laozhang2","at":[3,600],"pl":"Nhà bếp, ngày lợp mái","bg":"quan"},"kie2":{"who":"daoke","at":[3,840],"pl":"Trên mái nhà mới","bg":"quan"},"kie3":{"who":"baiyi","at":[3,840],"pl":"Trước tấm biển mới","bg":"quan"},"kie4":{"who":"mengzhu","at":[3,1080],"pl":"Trước cổng khách điếm, hoàng hôn","bg":"quan"},"kie5":{"who":"heiyi","at":[3,1260],"pl":"Đại sảnh, đêm khai trương lại","bg":"quan"},"kieA":{"who":"laozhang2","at":[7,1260],"pl":"Nhà bếp, một năm sau","bg":"quan","end":1},"kieB":{"who":"heiyi","at":[2,960],"pl":"Sân sau, mùa mưa đầu tiên","bg":"quan","end":1}}},"sao5":{"h":"1e5b22a6fc","start":"sae1","nodes":{"sae1":{"who":"zhanzhang","at":[7,360],"pl":"Khoang ngủ, sáng ngày cuối cùng","bg":"quan"},"sae2":{"who":"zhiwu","at":[7,540],"pl":"Khoang vườn","bg":"quan"},"sae3":{"who":"xiaoba","at":[7,540],"pl":"Khoang số ba","bg":"quan"},"sae4":{"who":"dimian","at":[7,900],"pl":"Phòng liên lạc, chiều","bg":"quan"},"sae5":{"who":"zhanzhang","at":[7,1260],"pl":"Trước cửa khoang, chín giờ tối","bg":"quan"},"saeA":{"who":"zhanzhang","at":[3,889],"pl":"Trái Đất, lễ cưới, chiều","bg":"quan","end":1},"saeB":{"who":"xiaoba","at":[3,360],"pl":"Trạm Gia Nam, sáng thứ Tư","bg":"quan","end":1}}}};
 window.storyAt = (k, lv) => {
   const c = window.STORY[k], nodes = {};
   Object.keys(c.nodes).forEach((i) => {
@@ -72,17 +72,17 @@ window.WORLD = {
    "say": "Vui và nhanh: 哇, 超……的, 耶, 喔."
   },
   "zhou": {
-   "zh": "周小姐",
-   "py": "Zhōu xiǎo jiě",
-   "vi": "chị Chu, bán quần áo",
+   "zh": "周老闆",
+   "py": "Zhōu lǎo bǎn",
+   "vi": "ông Chu, chủ quán cà phê",
    "ch": "周",
-   "col": "r",
-   "g": "f",
+   "col": "b",
+   "g": "m",
    "tone": [
-    1.24,
-    1.16
+    0.5,
+    0.9
    ],
-   "say": "Gọi khách là 親愛的, câu nào cũng khen."
+   "say": "Câu cụt, không thêm 啦 hay 喔. Nói ít, nghĩ nhiều."
   },
   "he": {
    "zh": "何爺爺",
@@ -139,7 +139,7 @@ window.WORLD = {
   "shu": {
    "zh": "書店店員",
    "py": "shū diàn diàn yuán",
-   "vi": "nhân viên hiệu sách",
+   "vi": "nhân viên tiệm sách",
    "ch": "書",
    "col": "g",
    "g": "f",
@@ -163,17 +163,17 @@ window.WORLD = {
    "say": "Nhỏ, ngập ngừng, hay bỏ lửng ……"
   },
   "ke": {
-   "zh": "小可",
-   "py": "Xiǎo Kě",
-   "vi": "Tiểu Khả, lần đầu leo núi",
-   "ch": "可",
-   "col": "r",
+   "zh": "客人",
+   "py": "kè rén",
+   "vi": "chị khách vội",
+   "ch": "客",
+   "col": "o",
    "g": "f",
    "tone": [
-    1.2,
-    0.96
+    1.1,
+    1.22
    ],
-   "say": "Hay nói 沒關係 khi có chuyện, sợ làm phiền người khác."
+   "say": "Gấp gáp, bỏ bớt chữ, lặp lại: 快點快點, 算了算了."
   },
   "chen": {
    "zh": "陳經理",
@@ -347,7 +347,7 @@ window.WORLD = {
   "tan": {
    "zh": "臭豆腐老闆",
    "py": "chòu dòu fǔ lǎo bǎn",
-   "vi": "chủ sạp đậu phụ thối",
+   "vi": "chủ sạp đậu hũ thối",
    "ch": "臭",
    "col": "o",
    "g": "m",
@@ -412,7 +412,7 @@ window.WORLD = {
   "kai": {
    "zh": "阿凱",
    "py": "Ā Kǎi",
-   "vi": "A Khải, tầng trên, chơi trống",
+   "vi": "A Khải, lầu trên, chơi trống",
    "ch": "凱",
    "col": "r",
    "g": "m",
@@ -451,7 +451,7 @@ window.WORLD = {
   "lan": {
    "zh": "藍小姐",
    "py": "Lán xiǎo jiě",
-   "vi": "cô Lam, người lái ô tô",
+   "vi": "cô Lam, người lái xe hơi",
    "ch": "藍",
    "col": "b",
    "g": "f",
@@ -711,7 +711,7 @@ window.WORLD = {
   "ge": {
    "zh": "葛伯伯",
    "py": "Gé bó bo",
-   "vi": "bác Cát, khách đội mũ rơm",
+   "vi": "bác Cát, khách đội nón rơm",
    "ch": "葛",
    "col": "y",
    "g": "m",
@@ -955,6 +955,19 @@ window.WORLD = {
    ],
    "say": "Hay kêu 耶, nói thẳng, cười to."
   },
+  "zhou3": {
+   "zh": "周小姐",
+   "py": "Zhōu xiǎo jiě",
+   "vi": "chị Chu, bán quần áo",
+   "ch": "周",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.24,
+    1.16
+   ],
+   "say": "Gọi khách là 親愛的, câu nào cũng khen."
+  },
   "mama": {
    "zh": "小玲媽媽",
    "py": "Xiǎo Líng mā ma",
@@ -1036,7 +1049,7 @@ window.WORLD = {
   "gao": {
    "zh": "高先生",
    "py": "Gāo xiān shēng",
-   "vi": "chú Cao tầng dưới",
+   "vi": "chú Cao lầu dưới",
    "ch": "高",
    "col": "b",
    "g": "m",
@@ -1088,7 +1101,7 @@ window.WORLD = {
   "ba2": {
    "zh": "潘爸爸",
    "py": "Pān bà ba",
-   "vi": "bố của Triết",
+   "vi": "ba của Triết",
    "ch": "爸",
    "col": "b",
    "g": "m",
@@ -1257,7 +1270,7 @@ window.WORLD = {
   "baba": {
    "zh": "老吉",
    "py": "Lǎo Jí",
-   "vi": "bố của Cát, tài xế taxi",
+   "vi": "ba của Cát, tài xế taxi",
    "ch": "吉",
    "col": "o",
    "g": "m",
@@ -1413,7 +1426,7 @@ window.WORLD = {
   "wenmao": {
    "zh": "書店奶奶",
    "py": "shū diàn nǎi nai",
-   "vi": "bà chủ hiệu sách cũ",
+   "vi": "bà chủ tiệm sách cũ",
    "ch": "書",
    "col": "o",
    "g": "f",
@@ -1435,6 +1448,19 @@ window.WORLD = {
     0.96
    ],
    "say": "Mệnh lệnh ngắn, rõ, có số: 十分鐘, 每十步."
+  },
+  "ke3": {
+   "zh": "小可",
+   "py": "Xiǎo Kě",
+   "vi": "Tiểu Khả, lần đầu leo núi",
+   "ch": "可",
+   "col": "r",
+   "g": "f",
+   "tone": [
+    1.2,
+    0.96
+   ],
+   "say": "Hay nói 沒關係 khi có chuyện, sợ làm phiền người khác."
   },
   "zongbian": {
    "zh": "紀總編",
@@ -1972,7 +1998,7 @@ window.WORLD = {
   "linjing": {
    "zh": "林警官",
    "py": "Lín jǐng guān",
-   "vi": "bố của Tú Cầm, cảnh sát Lâm",
+   "vi": "ba của Tú Cầm, cảnh sát Lâm",
    "ch": "警",
    "col": "g",
    "g": "m",
@@ -2175,7 +2201,7 @@ window.WORLD = {
     0.98,
     0.88
    ],
-   "say": "Buồn ngủ như bố, giữ lời hứa rất chặt."
+   "say": "Buồn ngủ như ba, giữ lời hứa rất chặt."
   },
   "weisheng": {
    "zh": "衛生局人員",
@@ -2765,7 +2791,7 @@ window.WORLD = {
   "louxia": {
    "zh": "樓下鄰居",
    "py": "lóu xià lín jū",
-   "vi": "anh hàng xóm tầng dưới, y tá ca đêm",
+   "vi": "anh hàng xóm lầu dưới, y tá ca đêm",
    "ch": "樓",
    "col": "b",
    "g": "m",
@@ -2817,7 +2843,7 @@ window.WORLD = {
   "mianbei": {
    "zh": "秀英奶奶",
    "py": "Xiù yīng nǎi nai",
-   "vi": "bà Tú Anh, bà cụ ôm chăn",
+   "vi": "bà Tú Anh, bà cụ ôm mền",
    "ch": "英",
    "col": "o",
    "g": "f",
@@ -3129,7 +3155,7 @@ window.WORLD = {
   "xiaoyuba": {
    "zh": "小雨爸爸",
    "py": "Xiǎo Yǔ bà ba",
-   "vi": "bố của Tiểu Vũ",
+   "vi": "ba của Tiểu Vũ",
    "ch": "爸",
    "col": "g",
    "g": "m",
@@ -3155,7 +3181,7 @@ window.WORLD = {
   "cangku": {
    "zh": "倉庫先生",
    "py": "cāng kù xiān shēng",
-   "vi": "ông giữ kho ô hỏng",
+   "vi": "ông giữ kho dù hỏng",
    "ch": "倉",
    "col": "o",
    "g": "m",
@@ -3163,7 +3189,7 @@ window.WORLD = {
     0.76,
     0.86
    ],
-   "say": "Thợ sửa ô cũ, không vứt cái gì bao giờ."
+   "say": "Thợ sửa dù cũ, không vứt cái gì bao giờ."
   },
   "juzi": {
    "zh": "橘子太太",
@@ -3355,7 +3381,7 @@ window.WORLD = {
    "g": "m",
    "zh": "學徒 · 阿福",
    "vi": "Phụ bếp quán mì",
-   "ds": "Phúc mới rửa bát ba tháng thì thầy bị bỏng tay, và nhà phê bình bước vào.",
+   "ds": "Phúc mới rửa chén ba tháng thì thầy bị bỏng tay, và nhà phê bình bước vào.",
    "chs": [
     "bep"
    ]
@@ -3395,7 +3421,7 @@ window.WORLD = {
    "g": "f",
    "zh": "圖書館志工 · 小雪",
    "vi": "Tình nguyện viên thư viện",
-   "ds": "Tuyết nhận một cuốn sách trả muộn ba mươi năm, bên trong có một lá thư.",
+   "ds": "Tuyết nhận một cuốn sách trả trễ ba mươi năm, bên trong có một lá thư.",
    "chs": [
     "sach"
    ]
@@ -3438,7 +3464,7 @@ window.WORLD = {
    "band": "A",
    "zh": "打工族 · 小玲",
    "vi": "Cô gái đi mua quà",
-   "ds": "Linh có hai nghìn đồng, một người mẹ không bao giờ nói mình thích gì, và bảy ngày để đổi hàng.",
+   "ds": "Linh có hai ngàn đồng, một người mẹ không bao giờ nói mình thích gì, và bảy ngày để đổi hàng.",
    "chs": [
     "qua1",
     "qua2"
@@ -3515,7 +3541,7 @@ window.WORLD = {
    "g": "m",
    "band": "B",
    "zh": "新手爸爸 · 阿正",
-   "vi": "Người bố mới",
+   "vi": "Người cha mới",
    "ds": "Mai là tiệc đầy tháng, hai bà đã có hai cái tên, còn em bé thì chưa có tên nào.",
    "chs": [
     "thang1"
@@ -3527,7 +3553,7 @@ window.WORLD = {
    "band": "B",
    "zh": "代班司機 · 阿吉",
    "vi": "Tài xế taxi đêm",
-   "ds": "Cát lái xe thay bố đang nằm viện: bốn cuốc xe, bốn câu chuyện, trước khi trời sáng.",
+   "ds": "Cát lái xe thay ba đang nằm viện: bốn cuốc xe, bốn câu chuyện, trước khi trời sáng.",
    "chs": [
     "taxi1"
    ]
@@ -3568,7 +3594,7 @@ window.WORLD = {
    "band": "B",
    "zh": "創業者 · 阿哲",
    "vi": "Người mở quán trà sữa",
-   "ds": "Triết có bốn trăm nghìn tiền tiết kiệm, một công thức lạ, và tám đối thủ trên cùng con phố.",
+   "ds": "Triết có bốn trăm ngàn tiền tiết kiệm, một công thức lạ, và tám đối thủ trên cùng con phố.",
    "chs": [
     "mo1",
     "mo2",
@@ -3598,7 +3624,7 @@ window.WORLD = {
    "band": "B",
    "zh": "登山者 · 阿峰",
    "vi": "Người leo núi",
-   "ds": "Sương dâng ở cây số bảy của Ngọc Sơn. Ba người, một tấm chăn, tám phần trăm pin.",
+   "ds": "Sương dâng ở cây số bảy của Ngọc Sơn. Ba người, một tấm mền, tám phần trăm pin.",
    "chs": [
     "nui1",
     "nui2",
@@ -3817,7 +3843,7 @@ window.WORLD = {
    "band": "B",
    "zh": "失物招領 · 小寧",
    "vi": "Người giữ đồ thất lạc",
-   "ds": "Thứ Tư nào cũng có một người tới hỏi một cái ô mà ai cũng biết là không có.",
+   "ds": "Thứ Tư nào cũng có một người tới hỏi một cây dù mà ai cũng biết là không có.",
    "chs": [
     "that1",
     "that2",
@@ -3994,7 +4020,7 @@ window.WORLD = {
    "B1"
   ],
   "bep": [
-   "Bát mì của người học việc",
+   "Tô mì của người học việc",
    "B1"
   ],
   "thuy": [
@@ -4010,7 +4036,7 @@ window.WORLD = {
    "B1–B2"
   ],
   "sach": [
-   "Trả muộn ba mươi năm",
+   "Trả trễ ba mươi năm",
    "B1–B2"
   ],
   "phim": [
@@ -4054,7 +4080,7 @@ window.WORLD = {
    "B1"
   ],
   "vuon1": [
-   "Mảnh đất cuối ngõ",
+   "Mảnh đất cuối hẻm",
    "B1"
   ],
   "khoe1": [
@@ -4138,7 +4164,7 @@ window.WORLD = {
    "B1–B2"
   ],
   "mo2": [
-   "Một trăm cốc đầu tiên",
+   "Một trăm ly đầu tiên",
    "B1–B2"
   ],
   "yeu2": [
@@ -4162,7 +4188,7 @@ window.WORLD = {
    "B1–B2"
   ],
   "mo3": [
-   "Hai mươi đồng một cốc",
+   "Hai mươi đồng một ly",
    "B1–B2"
   ],
   "yeu3": [
@@ -4250,7 +4276,7 @@ window.WORLD = {
    "B1"
   ],
   "that1": [
-   "Cái ô không có thật",
+   "Cây dù không có thật",
    "B1"
   ],
   "yta1": [
@@ -4286,7 +4312,7 @@ window.WORLD = {
    "B1"
   ],
   "nhac2": [
-   "Ba trăm nghìn lượt xem",
+   "Ba trăm ngàn lượt xem",
    "B1"
   ],
   "that2": [
@@ -4358,7 +4384,7 @@ window.WORLD = {
    "A2"
   ],
   "bong4": [
-   "Quả thứ tám mươi",
+   "Trái thứ tám mươi",
    "B1"
   ],
   "dao4": [
@@ -4370,7 +4396,7 @@ window.WORLD = {
    "B1"
   ],
   "that4": [
-   "Cái ô màu xanh",
+   "Cây dù màu xanh",
    "B1"
   ],
   "yta4": [
@@ -4455,12 +4481,12 @@ window.WORLD = {
   [
    "p6",
    "lian",
-   "Làm ở hiệu sách cạnh Khổng Miếu, Đài Nam."
+   "Làm ở tiệm sách cạnh Khổng Miếu, Đài Nam."
   ],
   [
    "eE",
    "lian",
-   "Là con gái ông Hà. Tưởng bố không muốn gặp mình nữa."
+   "Là con gái ông Hà. Tưởng ba không muốn gặp mình nữa."
   ],
   [
    "eF",
@@ -4560,12 +4586,12 @@ window.WORLD = {
   [
    "r8",
    "lian",
-   "Bỏ đi sau một trận cãi nhau với bố."
+   "Bỏ đi sau một trận cãi nhau với ba."
   ],
   [
    "mi",
    "lian",
-   "Hồi nhỏ, thứ Sáu nào cũng được bố dẫn đi ăn mì."
+   "Hồi nhỏ, thứ Sáu nào cũng được ba dẫn đi ăn mì."
   ],
   [
    "t7",
@@ -4600,7 +4626,7 @@ window.WORLD = {
   [
    "u3",
    "lin",
-   "Căn nhà là của bố cô để lại, mái đang dột."
+   "Căn nhà là của ba cô để lại, mái đang dột."
   ],
   [
    "nguoi",
@@ -4635,7 +4661,7 @@ window.WORLD = {
   [
    "v7",
    "zhou",
-   "Nói cứng thế thôi, ai nợ cà phê cũng nhớ mà không đòi."
+   "Nói cứng vậy thôi, ai nợ cà phê cũng nhớ mà không đòi."
   ],
   [
    "u7",
@@ -4655,7 +4681,7 @@ window.WORLD = {
   [
    "r5",
    "shu",
-   "Đồng nghiệp của Tiểu Liên ở hiệu sách."
+   "Đồng nghiệp của Tiểu Liên ở tiệm sách."
   ],
   [
    "g1",
@@ -4675,7 +4701,7 @@ window.WORLD = {
   [
    "v2",
    "de",
-   "Chở cả nồi súp bằng xe máy mà không đổ giọt nào."
+   "Chở cả nồi canh bằng xe máy mà không đổ giọt nào."
   ],
   [
    "g3",
@@ -4685,7 +4711,7 @@ window.WORLD = {
   [
    "h3",
    "guard",
-   "Thuộc mọi ngõ ngách quanh phố Nguyệt Hà."
+   "Thuộc mọi hẻm ngách quanh phố Nguyệt Hà."
   ],
   [
    "d2",
@@ -4715,7 +4741,7 @@ window.WORLD = {
   [
    "k8",
    "xiang",
-   "Chép bài hộ khi bạn ốm."
+   "Chép bài hộ khi bạn bệnh."
   ],
   [
    "m5",
@@ -4755,7 +4781,7 @@ window.WORLD = {
   [
    "m6",
    "tan",
-   "Nhặt được ví thì giữ lại chờ người mất."
+   "Lượm được ví thì giữ lại chờ người mất."
   ],
   [
    "m4",
@@ -4915,7 +4941,7 @@ window.WORLD = {
   [
    "ydB",
    "lan",
-   "Rủ cả khu phố viết \"慢慢來，安全第一\" cho người giao hàng."
+   "Rủ cả khu phố viết \"慢慢來，安全第一\" (Cứ từ từ, an toàn là trên hết) cho người giao hàng."
   ],
   [
    "yd6",
@@ -5020,7 +5046,7 @@ window.WORLD = {
   [
    "ndB",
    "lv",
-   "Treo thêm một tấm biển: 阿福麵."
+   "Treo thêm một tấm biển: 阿福麵 (Mì A Phúc)."
   ],
   [
    "nd5",
@@ -5050,7 +5076,7 @@ window.WORLD = {
   [
    "nf4",
    "ge",
-   "Bố ông từng đào vàng ở Cửu Phần."
+   "Ba ông từng đào vàng ở Cửu Phần."
   ],
   [
    "nfA",
@@ -5130,7 +5156,7 @@ window.WORLD = {
   [
    "qb1",
    "lan2",
-   "Con chó của anh tên là 沒關係."
+   "Con chó của anh tên là 沒關係 (Không Sao)."
   ],
   [
    "qb4",
@@ -5240,7 +5266,7 @@ window.WORLD = {
   [
    "rg3",
    "xiaoqin",
-   "Muốn làm ca sĩ, bố không cho."
+   "Muốn làm ca sĩ, ba không cho."
   ],
   [
    "rg5",
@@ -5269,7 +5295,7 @@ window.WORLD = {
   ],
   [
    "rj4",
-   "ke",
+   "ke3",
    "Đi leo núi vì xem ảnh trên mạng."
   ],
   [
@@ -5370,7 +5396,7 @@ window.WORLD = {
   [
    "td3",
    "qiao",
-   "Luôn che ô nghiêng về phía người khác."
+   "Luôn che dù nghiêng về phía người khác."
   ],
   [
    "te2",
@@ -5430,7 +5456,7 @@ window.WORLD = {
   [
    "tj5",
    "qiao",
-   "Che hai cái ô giữa trời nắng để bạn dễ tìm."
+   "Che hai cây dù giữa trời nắng để bạn dễ tìm."
   ],
   [
    "tk2",
@@ -5550,7 +5576,7 @@ window.WORLD = {
   [
    "voa4",
    "guiyi",
-   "Nhớ một người đưa thư chỉ uống một cốc nước."
+   "Nhớ một người đưa thư chỉ uống một ly nước."
   ],
   [
    "cua4",
@@ -5605,7 +5631,7 @@ window.WORLD = {
   [
    "tha4",
    "xingqisan",
-   "Tìm một cái ô xanh có con chim khắc suốt mười một năm."
+   "Tìm một cây dù xanh có con chim khắc suốt mười một năm."
   ],
   [
    "tha3",
@@ -5685,17 +5711,17 @@ window.WORLD = {
   [
    "nhb4",
    "mianbei",
-   "Tên thật là Tú Anh, tới giặt tấm chăn của chồng."
+   "Tên thật là Tú Anh, tới giặt tấm mền của chồng."
   ],
   [
    "thb4",
    "duanfa",
-   "Mơ phục chế thuyền gỗ như bố."
+   "Mơ phục chế thuyền gỗ như ba."
   ],
   [
    "thb5",
    "xingqisan",
-   "Mười một năm trước cãi nhau với vợ, để quên ô trên tàu."
+   "Mười một năm trước cãi nhau với vợ, để quên dù trên tàu."
   ],
   [
    "ytb3",
@@ -5820,12 +5846,12 @@ window.WORLD = {
   [
    "dad4",
    "zhuguan2",
-   "Có bố là người gác đèn, một năm về nhà hai lần."
+   "Có ba là người gác đèn, một năm về nhà hai lần."
   ],
   [
    "nhd3",
    "agu",
-   "Bán bộ trống của bố để khỏi ngồi đợi."
+   "Bán bộ trống của ba để khỏi ngồi đợi."
   ],
   [
    "nhd4",
@@ -5890,7 +5916,7 @@ window.WORLD = {
   [
    "dae3",
    "zhuguan2",
-   "Bố viết nhật ký ba mươi mốt năm không trống ngày nào."
+   "Ba viết nhật ký ba mươi mốt năm không trống ngày nào."
   ],
   [
    "nhe3",
@@ -5925,7 +5951,7 @@ window.WORLD = {
   [
    "kie3",
    "baiyi",
-   "Tên thật là A Phúc, thích cơm rang trứng."
+   "Tên thật là A Phúc, thích cơm chiên trứng."
   ],
   [
    "kie4",
@@ -6022,7 +6048,7 @@ window.AGAIN_DATA = [
       "r": [
        "呃……我沒有那麼多錢耶。",
        "È… wǒ méi yǒu nà me duō qián ye.",
-       "Ờ… mình đâu có nhiều tiền thế."
+       "Ờ… mình đâu có nhiều tiền vậy."
       ]
      }
     ]
@@ -6057,7 +6083,7 @@ window.AGAIN_DATA = [
       "r": [
        "那我自己帶麵包好了！",
        "Nà wǒ zì jǐ dài miàn bāo hǎo le!",
-       "Thế mình tự mang bánh mì vậy!"
+       "Vậy mình tự mang bánh mì vậy!"
       ]
      },
      {
@@ -6126,7 +6152,7 @@ window.AGAIN_DATA = [
     "l": [
      "星期天要包水餃啦！你可不可以來？",
      "Xīng qí tiān yào bāo shuǐ jiǎo la! Nǐ kě bù kě yǐ lái?",
-     "Chủ nhật gói sủi cảo đấy! Cháu tới được không?"
+     "Chủ nhật gói sủi cảo đó! Cháu tới được không?"
     ],
     "o": [
      {
@@ -6139,7 +6165,7 @@ window.AGAIN_DATA = [
       "r": [
        "好好好，要多吃一點喔！",
        "Hǎo hǎo hǎo, yào duō chī yì diǎn o!",
-       "Tốt tốt tốt, phải ăn nhiều vào nhé!"
+       "Tốt tốt tốt, phải ăn nhiều vào nha!"
       ]
      },
      {
@@ -6152,7 +6178,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，阿姨不是要租房間啦！",
        "Āi yō, ā yí bú shì yào zū fáng jiān la!",
-       "Ối dào, cô có thuê phòng đâu!"
+       "Ui cha, cô có thuê phòng đâu!"
       ]
      }
     ]
@@ -6175,7 +6201,7 @@ window.AGAIN_DATA = [
       "r": [
        "太棒了，您運氣真好，我也是！",
        "Tài bàng le, nín yùn qì zhēn hǎo, wǒ yě shì!",
-       "Tuyệt quá, bạn may thật, tôi cũng thế!"
+       "Tuyệt quá, bạn may thật, tôi cũng vậy!"
       ]
      },
      {
@@ -6221,7 +6247,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，嚇死阿姨了啦！",
        "Āi yō, xià sǐ ā yí le la!",
-       "Ối dào, làm cô hết hồn!"
+       "Ui cha, làm cô hết hồn!"
       ]
      },
      {
@@ -6234,7 +6260,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，鑰匙會走路喔？",
        "Āi yō, yào shi huì zǒu lù o?",
-       "Ối dào, chìa khóa biết đi à?"
+       "Ui cha, chìa khóa biết đi à?"
       ]
      }
     ]
@@ -6270,7 +6296,7 @@ window.AGAIN_DATA = [
       "r": [
        "那個……是你找到工作吧？",
        "Nà ge… shì nǐ zhǎo dào gōng zuò ba?",
-       "Ờm… là bạn tìm được việc chứ nhỉ?"
+       "Ờm… là bạn tìm được việc chứ ha?"
       ]
      }
     ]
@@ -6290,7 +6316,7 @@ window.AGAIN_DATA = [
     "l": [
      "你怎麼一直流汗？奶奶看了好擔心！",
      "Nǐ zěn me yì zhí liú hàn? Nǎi nǎi kàn le hǎo dān xīn!",
-     "Sao cháu cứ đổ mồ hôi thế? Bà nhìn mà lo quá!"
+     "Sao cháu cứ đổ mồ hôi vậy? Bà nhìn mà lo quá!"
     ],
     "o": [
      {
@@ -6339,7 +6365,7 @@ window.AGAIN_DATA = [
       "r": [
        "這樣喔，快拿去修啦！",
        "Zhè yàng o, kuài ná qù xiū la!",
-       "Thế à, mau mang đi sửa đi!"
+       "Vậy à, mau mang đi sửa đi!"
       ]
      },
      {
@@ -6352,7 +6378,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，你哪裡壞了啦？",
        "Āi yō, nǐ nǎ lǐ huài le la?",
-       "Ối dào, cháu hỏng chỗ nào?"
+       "Ui cha, cháu hỏng chỗ nào?"
       ]
      }
     ]
@@ -6372,7 +6398,7 @@ window.AGAIN_DATA = [
     "l": [
      "不好意思，我買的外套太小，店員把錢還我了。這個中文怎麼說？",
      "Bù hǎo yì si, wǒ mǎi de wài tào tài xiǎo, diàn yuán bǎ qián huán wǒ le. Zhè ge zhōng wén zěn me shuō?",
-     "Xin lỗi, áo khoác mình mua bị nhỏ, nhân viên trả lại tiền cho mình. Tiếng Trung nói thế nào nhỉ?"
+     "Xin lỗi, áo khoác mình mua bị nhỏ, nhân viên trả lại tiền cho mình. Tiếng Trung nói thế nào ta?"
     ],
     "o": [
      {
@@ -6385,7 +6411,7 @@ window.AGAIN_DATA = [
       "r": [
        "原來如此，謝謝！",
        "Yuán lái rú cǐ, xiè xie!",
-       "Ra là vậy, cảm ơn nhé!"
+       "Ra là vậy, cảm ơn nha!"
       ]
      },
      {
@@ -6491,7 +6517,7 @@ window.AGAIN_DATA = [
     "l": [
      "真的假的？昨天電影那麼好看，你怎麼不知道結局？",
      "Zhēn de jiǎ de? Zuó tiān diàn yǐng nà me hǎo kàn, nǐ zěn me bù zhī dào jié jú?",
-     "Thật hay đùa? Phim hôm qua hay thế mà sao bạn không biết đoạn kết?"
+     "Thật hay đùa? Phim hôm qua hay vậy mà sao bạn không biết đoạn kết?"
     ],
     "o": [
      {
@@ -6517,7 +6543,7 @@ window.AGAIN_DATA = [
       "r": [
        "睡不著？那你應該看完了吧！",
        "Shuì bú zháo? Nà nǐ yīng gāi kàn wán le ba!",
-       "Không ngủ được? Thế thì phải xem hết rồi chứ!"
+       "Không ngủ được? Vậy thì phải xem hết rồi chứ!"
       ]
      }
     ]
@@ -6565,7 +6591,7 @@ window.AGAIN_DATA = [
       "r": [
        "六號？哎唷，飯都壞掉了啦！",
        "Liù hào? Āi yō, fàn dōu huài diào le la!",
-       "Mùng sáu? Ối dào, cơm thiu mất rồi!"
+       "Mùng sáu? Ui cha, cơm thiu mất rồi!"
       ]
      }
     ]
@@ -6719,7 +6745,7 @@ window.AGAIN_DATA = [
       "r": [
        "關門有聲音喔？是下個月才關啦！",
        "Guān mén yǒu shēng yīn o? Shì xià ge yuè cái guān la!",
-       "Đóng tiệm mà có tiếng à? Tháng sau mới đóng cơ!"
+       "Đóng tiệm mà có tiếng à? Tháng sau mới đóng lận!"
       ]
      }
     ]
@@ -6729,7 +6755,7 @@ window.AGAIN_DATA = [
  {
   "id": "yang",
   "name": "養寵物 nuôi thú ≠ 照顧老人 chăm người già",
-  "note": "養 dùng cho thú cưng, cây, con nhỏ. Với người lớn tuổi hoặc người ốm dùng 照顧.",
+  "note": "養 dùng cho thú cưng, cây, con nhỏ. Với người lớn tuổi hoặc người bệnh dùng 照顧.",
   "on": [
    "為什麼不能養老人家？"
   ],
@@ -6739,7 +6765,7 @@ window.AGAIN_DATA = [
     "l": [
      "你朋友怎麼每個週末都回家啦？",
      "Nǐ péng you zěn me měi ge zhōu mò dōu huí jiā la?",
-     "Sao bạn cháu cuối tuần nào cũng về nhà thế?"
+     "Sao bạn cháu cuối tuần nào cũng về nhà vậy?"
     ],
     "o": [
      {
@@ -6765,7 +6791,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，爺爺不是寵物啦！",
        "Āi yō, yé ye bú shì chǒng wù la!",
-       "Ối dào, ông đâu phải thú cưng!"
+       "Ui cha, ông đâu phải thú cưng!"
       ]
      }
     ]
@@ -6835,7 +6861,7 @@ window.AGAIN_DATA = [
       "r": [
        "好的，為您準備三本歷史書。",
        "Hǎo de, wèi nín zhǔn bèi sān běn lì shǐ shū.",
-       "Vâng, xin chuẩn bị cho bạn ba cuốn lịch sử."
+       "Dạ, xin chuẩn bị cho bạn ba cuốn lịch sử."
       ]
      },
      {
@@ -6871,7 +6897,7 @@ window.AGAIN_DATA = [
       "r": [
        "超酷的耶！幫我的蛋糕拍照！",
        "Chāo kù de ye! Bāng wǒ de dàn gāo pāi zhào!",
-       "Ngầu quá! Chụp bánh cho mình nhé!"
+       "Ngầu quá! Chụp bánh cho mình nha!"
       ]
      },
      {
@@ -6940,7 +6966,7 @@ window.AGAIN_DATA = [
     "l": [
      "年輕人啊……碗裡的湯，還有嗎？",
      "Nián qīng rén a… wǎn lǐ de tāng, hái yǒu ma?",
-     "Cháu trẻ à… canh trong bát, còn không?"
+     "Cháu trẻ à… canh trong chén, còn không?"
     ],
     "o": [
      {
@@ -6966,7 +6992,7 @@ window.AGAIN_DATA = [
       "r": [
        "孩子，怎麼了……出了什麼事？",
        "Hái zi, zěn me le… chū le shén me shì?",
-       "Cháu à, sao thế… có chuyện gì?"
+       "Cháu à, sao vậy… có chuyện gì?"
       ]
      }
     ]
@@ -6999,7 +7025,7 @@ window.AGAIN_DATA = [
       "r": [
        "聰明！這樣就好了啦！",
        "Cōng míng! Zhè yàng jiù hǎo le la!",
-       "Thông minh! Thế là được rồi!"
+       "Thông minh! Vậy là được rồi!"
       ]
      },
      {
@@ -7012,7 +7038,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，你跑去人家家裡喔？",
        "Āi yō, nǐ pǎo qù rén jiā jiā lǐ o?",
-       "Ối dào, cháu tới tận nhà người ta à?"
+       "Ui cha, cháu tới tận nhà người ta à?"
       ]
      }
     ]
@@ -7069,7 +7095,7 @@ window.AGAIN_DATA = [
     "l": [
      "哇，你的雨傘超好看！從哪裡買的？",
      "Wā, nǐ de yǔ sǎn chāo hǎo kàn! Cóng nǎ lǐ mǎi de?",
-     "Oa, ô của bạn đẹp quá! Mua ở đâu vậy?"
+     "Oa, dù của bạn đẹp quá! Mua ở đâu vậy?"
     ],
     "o": [
      {
@@ -7095,7 +7121,7 @@ window.AGAIN_DATA = [
       "r": [
        "我是問雨傘啦！",
        "Wǒ shì wèn yǔ sǎn la!",
-       "Mình hỏi cái ô cơ!"
+       "Mình hỏi cây dù mà!"
       ]
      }
     ]
@@ -7118,7 +7144,7 @@ window.AGAIN_DATA = [
       "r": [
        "好的，為您查一下價錢。",
        "Hǎo de, wèi nín chá yí xià jià qián.",
-       "Vâng, để tôi kiểm tra giá cho bạn."
+       "Dạ, để tôi kiểm tra giá cho bạn."
       ]
      },
      {
@@ -7201,7 +7227,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，那你多吃一點蛋！",
        "Āi yō, nà nǐ duō chī yì diǎn dàn!",
-       "Ối dào, thế cháu ăn nhiều trứng vào!"
+       "Ui cha, vậy cháu ăn nhiều trứng vào!"
       ]
      },
      {
@@ -7296,7 +7322,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，就是不能打啊！",
        "Āi yō, jiù shì bù néng dǎ a!",
-       "Ối dào, đang không gọi được mà!"
+       "Ui cha, đang không gọi được mà!"
       ]
      }
     ]
@@ -7379,7 +7405,7 @@ window.AGAIN_DATA = [
       "r": [
        "哈哈，我是問哪一天啦！",
        "Hā hā, wǒ shì wèn nǎ yì tiān la!",
-       "Ha ha, mình hỏi hôm nào cơ!"
+       "Ha ha, mình hỏi hôm nào mà!"
       ]
      }
     ]
@@ -7400,7 +7426,7 @@ window.AGAIN_DATA = [
     "l": [
      "哎唷，好幾個月沒看到你了啦！",
      "Āi yō, hǎo jǐ ge yuè méi kàn dào nǐ le la!",
-     "Ối dào, mấy tháng rồi không thấy cháu!"
+     "Ui cha, mấy tháng rồi không thấy cháu!"
     ],
     "o": [
      {
@@ -7426,7 +7452,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，你不是在這裡嗎？",
        "Āi yō, nǐ bú shì zài zhè lǐ ma?",
-       "Ối dào, cháu chẳng đang ở đây à?"
+       "Ui cha, cháu chẳng đang ở đây à?"
       ]
      }
     ]
@@ -7436,7 +7462,7 @@ window.AGAIN_DATA = [
     "l": [
      "年輕人啊……你怎麼，一直找東西？",
      "Nián qīng rén a… nǐ zěn me, yì zhí zhǎo dōng xi?",
-     "Cháu trẻ à… sao cháu… cứ tìm gì thế?"
+     "Cháu trẻ à… sao cháu… cứ tìm gì vậy?"
     ],
     "o": [
      {
@@ -7472,7 +7498,7 @@ window.AGAIN_DATA = [
     "l": [
      "救命！你怎麼把整個包包都倒出來了？",
      "Jiù mìng! Nǐ zěn me bǎ zhěng ge bāo bāo dōu dào chū lái le?",
-     "Cứu với! Sao bạn đổ hết cả túi ra thế?"
+     "Cứu với! Sao bạn đổ hết cả túi ra vậy?"
     ],
     "o": [
      {
@@ -7520,7 +7546,7 @@ window.AGAIN_DATA = [
     "l": [
      "你昨天說要來吃飯，阿姨等到九點耶！",
      "Nǐ zuó tiān shuō yào lái chī fàn, ā yí děng dào jiǔ diǎn ye!",
-     "Hôm qua cháu bảo tới ăn cơm, cô chờ tới chín giờ đấy!"
+     "Hôm qua cháu bảo tới ăn cơm, cô chờ tới chín giờ đó!"
     ],
     "o": [
      {
@@ -7533,7 +7559,7 @@ window.AGAIN_DATA = [
       "r": [
        "好啦，下次要先打電話喔。",
        "Hǎo la, xià cì yào xiān dǎ diàn huà o.",
-       "Được rồi, lần sau nhớ gọi trước nhé."
+       "Được rồi, lần sau nhớ gọi trước nha."
       ]
      },
      {
@@ -7556,7 +7582,7 @@ window.AGAIN_DATA = [
     "l": [
      "對不起啊……爺爺，把你的報紙，拿走了。",
      "Duì bù qǐ a… yé ye, bǎ nǐ de bào zhǐ, ná zǒu le.",
-     "Xin lỗi nhé… ông… cầm mất tờ báo của cháu rồi."
+     "Xin lỗi nha… ông… cầm mất tờ báo của cháu rồi."
     ],
     "o": [
      {
@@ -7582,7 +7608,7 @@ window.AGAIN_DATA = [
       "r": [
        "你怎麼……也說對不起呢？",
        "Nǐ zěn me… yě shuō duì bù qǐ ne?",
-       "Sao cháu… cũng xin lỗi thế?"
+       "Sao cháu… cũng xin lỗi vậy?"
       ]
      }
     ]
@@ -7612,7 +7638,7 @@ window.AGAIN_DATA = [
       "l": [
        "謝謝，慢走！",
        "Xiè xie, màn zǒu!",
-       "Cảm ơn, đi cẩn thận nhé!"
+       "Cảm ơn, đi cẩn thận nha!"
       ],
       "r": [
        "其實我很緊張，謝謝你。",
@@ -7653,7 +7679,7 @@ window.AGAIN_DATA = [
       "r": [
        "謝啦，我跟他說！",
        "Xiè la, wǒ gēn tā shuō!",
-       "Cảm ơn nhé, để tôi bảo nó!"
+       "Cảm ơn nha, để tôi bảo nó!"
       ]
      },
      {
@@ -7661,7 +7687,7 @@ window.AGAIN_DATA = [
       "l": [
        "謝謝，慢走！",
        "Xiè xie, màn zǒu!",
-       "Cảm ơn, đi cẩn thận nhé!"
+       "Cảm ơn, đi cẩn thận nha!"
       ],
       "r": [
        "人家才剛進門就叫他走喔？",
@@ -7731,7 +7757,7 @@ window.AGAIN_DATA = [
       "l": [
        "好，我大聲一點說。",
        "Hǎo, wǒ dà shēng yì diǎn shuō.",
-       "Vâng, cháu nói to hơn."
+       "Dạ, cháu nói to hơn."
       ],
       "r": [
        "嗯……現在，聽到了。",
@@ -7744,12 +7770,12 @@ window.AGAIN_DATA = [
       "l": [
        "好，我小聲一點說。",
        "Hǎo, wǒ xiǎo shēng yì diǎn shuō.",
-       "Vâng, cháu nói nhỏ hơn."
+       "Dạ, cháu nói nhỏ hơn."
       ],
       "r": [
        "什麼……？更聽不到了啊。",
        "Shén me…? Gèng tīng bú dào le a.",
-       "Gì cơ…? Càng không nghe thấy."
+       "Gì…? Càng không nghe thấy."
       ]
      }
     ]
@@ -7795,7 +7821,7 @@ window.AGAIN_DATA = [
       "r": [
        "不好意思，那不是更冰嗎？",
        "Bù hǎo yì si, nà bú shì gèng bīng ma?",
-       "Xin lỗi, thế chẳng phải lạnh hơn sao?"
+       "Xin lỗi, vậy chẳng phải lạnh hơn sao?"
       ]
      }
     ]
@@ -7853,7 +7879,7 @@ window.AGAIN_DATA = [
     "l": [
      "幫阿姨買一碗麵，阿姨在家等，不出門啦！",
      "Bāng ā yí mǎi yì wǎn miàn, ā yí zài jiā děng, bù chū mén la!",
-     "Mua giúp cô bát mì, cô chờ ở nhà, không ra ngoài đâu!"
+     "Mua giúp cô tô mì, cô chờ ở nhà, không ra ngoài đâu!"
     ],
     "o": [
      {
@@ -7861,12 +7887,12 @@ window.AGAIN_DATA = [
       "l": [
        "好，我外帶一碗。",
        "Hǎo, wǒ wài dài yì wǎn.",
-       "Vâng, cháu mua mang về một bát."
+       "Dạ, cháu mua mang về một tô."
       ],
       "r": [
        "謝謝你，要加辣喔！",
        "Xiè xie nǐ, yào jiā là o!",
-       "Cảm ơn cháu, nhớ thêm cay nhé!"
+       "Cảm ơn cháu, nhớ thêm cay nha!"
       ]
      },
      {
@@ -7874,12 +7900,12 @@ window.AGAIN_DATA = [
       "l": [
        "好，我內用一碗。",
        "Hǎo, wǒ nèi yòng yì wǎn.",
-       "Vâng, cháu ăn tại quán một bát."
+       "Dạ, cháu ăn tại quán một tô."
       ],
       "r": [
        "哎唷，那是你吃還是阿姨吃？",
        "Āi yō, nà shì nǐ chī hái shì ā yí chī?",
-       "Ối dào, thế cháu ăn hay cô ăn?"
+       "Ui cha, vậy cháu ăn hay cô ăn?"
       ]
      }
     ]
@@ -7980,7 +8006,7 @@ window.AGAIN_DATA = [
       "l": [
        "好，我轉告他七點到。",
        "Hǎo, wǒ zhuǎn gào tā qī diǎn dào.",
-       "Vâng, cháu chuyển lời là bảy giờ tới."
+       "Dạ, cháu chuyển lời là bảy giờ tới."
       ],
       "r": [
        "謝謝你，湯也有你的！",
@@ -7993,12 +8019,12 @@ window.AGAIN_DATA = [
       "l": [
        "好，我決定七點到。",
        "Hǎo, wǒ jué dìng qī diǎn dào.",
-       "Vâng, cháu quyết định bảy giờ tới."
+       "Dạ, cháu quyết định bảy giờ tới."
       ],
       "r": [
        "哎唷，是阿姨要去，不是你決定啦！",
        "Āi yō, shì ā yí yào qù, bú shì nǐ jué dìng la!",
-       "Ối dào, cô đi chứ có phải cháu quyết đâu!"
+       "Ui cha, cô đi chứ có phải cháu quyết đâu!"
       ]
      }
     ]
@@ -8008,7 +8034,7 @@ window.AGAIN_DATA = [
  {
   "id": "maibudao",
   "name": "買不到 hết hàng ≠ 買不起 không đủ tiền",
-  "note": "買不到 là hết hàng hoặc không có chỗ bán. 買不起 là đắt quá, không đủ tiền.",
+  "note": "買不到 là hết hàng hoặc không có chỗ bán. 買不起 là mắc quá, không đủ tiền.",
   "on": [
    "超市賣完了，我買不起。"
   ],
@@ -8031,7 +8057,7 @@ window.AGAIN_DATA = [
       "r": [
        "我也是！好難過喔！",
        "Wǒ yě shì! Hǎo nán guò o!",
-       "Mình cũng thế! Buồn quá!"
+       "Mình cũng vậy! Buồn quá!"
       ]
      },
      {
@@ -8044,7 +8070,7 @@ window.AGAIN_DATA = [
       "r": [
        "不是太貴，是賣完了啦！",
        "Bú shì tài guì, shì mài wán le la!",
-       "Không phải đắt, là hết vé rồi!"
+       "Không phải mắc, là hết vé rồi!"
       ]
      }
     ]
@@ -8062,7 +8088,7 @@ window.AGAIN_DATA = [
       "l": [
        "太貴了，我買不起。",
        "Tài guì le, wǒ mǎi bù qǐ.",
-       "Đắt quá, mình không đủ tiền mua."
+       "Mắc quá, mình không đủ tiền mua."
       ],
       "r": [
        "我也是，我們坐公車吧。",
@@ -8075,7 +8101,7 @@ window.AGAIN_DATA = [
       "l": [
        "太貴了，我買不到。",
        "Tài guì le, wǒ mǎi bú dào.",
-       "Đắt quá, mình không tìm được chỗ mua."
+       "Mắc quá, mình không tìm được chỗ mua."
       ],
       "r": [
        "店裡還有很多台耶！",
@@ -8113,7 +8139,7 @@ window.AGAIN_DATA = [
       "r": [
        "好主意，賣一千塊好了！",
        "Hǎo zhǔ yì, mài yì qiān kuài hǎo le!",
-       "Ý hay, bán một nghìn tệ vậy!"
+       "Ý hay, bán một ngàn tệ vậy!"
       ]
      },
      {
@@ -8126,7 +8152,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，那本來就是我的啦！",
        "Āi yō, nà běn lái jiù shì wǒ de la!",
-       "Ối dào, nó vốn là của cô mà!"
+       "Ui cha, nó vốn là của cô mà!"
       ]
      }
     ]
@@ -8136,7 +8162,7 @@ window.AGAIN_DATA = [
     "l": [
      "牛奶快沒有了！客人馬上要來耶！",
      "Niú nǎi kuài méi yǒu le! Kè rén mǎ shàng yào lái ye!",
-     "Sữa sắp hết rồi! Khách sắp tới ngay đấy!"
+     "Sữa sắp hết rồi! Khách sắp tới ngay đó!"
     ],
     "o": [
      {
@@ -8195,7 +8221,7 @@ window.AGAIN_DATA = [
       "r": [
        "好吃就再來一碗啦！",
        "Hǎo chī jiù zài lái yì wǎn la!",
-       "Ngon thì thêm bát nữa đi!"
+       "Ngon thì thêm chén nữa đi!"
       ]
      },
      {
@@ -8208,7 +8234,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，你是用眼睛吃的喔？",
        "Āi yō, nǐ shì yòng yǎn jīng chī de o?",
-       "Ối dào, cháu ăn bằng mắt à?"
+       "Ui cha, cháu ăn bằng mắt à?"
       ]
      }
     ]
@@ -8218,7 +8244,7 @@ window.AGAIN_DATA = [
     "l": [
      "拜託，昨天那部電影到底怎麼樣？我要買票！",
      "Bài tuō, zuó tiān nà bù diàn yǐng dào dǐ zěn me yàng? Wǒ yào mǎi piào!",
-     "Xin đấy, bộ phim hôm qua rốt cuộc thế nào? Mình sắp mua vé!"
+     "Xin đó, bộ phim hôm qua rốt cuộc thế nào? Mình sắp mua vé!"
     ],
     "o": [
      {
@@ -8253,7 +8279,7 @@ window.AGAIN_DATA = [
  },
  {
   "id": "tejia",
-  "name": "特價 giảm giá ≠ 特別貴 đắt đặc biệt",
+  "name": "特價 giảm giá ≠ 特別貴 mắc đặc biệt",
   "note": "特價 là giá khuyến mãi, rẻ hơn 原價 (giá gốc).",
   "on": [
    "特價？那是不是特別貴的意思？"
@@ -8285,12 +8311,12 @@ window.AGAIN_DATA = [
       "l": [
        "不要，今天比較貴。",
        "Bú yào, jīn tiān bǐ jiào guì.",
-       "Đừng ạ, hôm nay đắt hơn."
+       "Đừng ạ, hôm nay mắc hơn."
       ],
       "r": [
        "哎唷，特價是便宜啦！",
        "Āi yō, tè jià shì pián yi la!",
-       "Ối dào, 特價 là rẻ mà!"
+       "Ui cha, 特價 là rẻ mà!"
       ]
      }
     ]
@@ -8300,7 +8326,7 @@ window.AGAIN_DATA = [
     "l": [
      "救命！那雙鞋原價三千，現在特價。你猜多少？",
      "Jiù mìng! Nà shuāng xié yuán jià sān qiān, xiàn zài tè jià. Nǐ cāi duō shǎo?",
-     "Cứu với! Đôi giày đó giá gốc ba nghìn, giờ 特價. Đoán xem bao nhiêu?"
+     "Cứu với! Đôi giày đó giá gốc ba ngàn, giờ 特價. Đoán xem bao nhiêu?"
     ],
     "o": [
      {
@@ -8308,7 +8334,7 @@ window.AGAIN_DATA = [
       "l": [
        "兩千塊嗎？",
        "Liǎng qiān kuài ma?",
-       "Hai nghìn à?"
+       "Hai ngàn à?"
       ],
       "r": [
        "答對了！我已經買了！",
@@ -8321,12 +8347,12 @@ window.AGAIN_DATA = [
       "l": [
        "四千塊嗎？",
        "Sì qiān kuài ma?",
-       "Bốn nghìn à?"
+       "Bốn ngàn à?"
       ],
       "r": [
        "那是漲價！我快瘋了！",
        "Nà shì zhǎng jià! Wǒ kuài fēng le!",
-       "Thế là tăng giá! Mình điên mất!"
+       "Vậy là tăng giá! Mình điên mất!"
       ]
      }
     ]
@@ -8359,7 +8385,7 @@ window.AGAIN_DATA = [
       "r": [
        "好，幫你加蛋！",
        "Hǎo, bāng nǐ jiā dàn!",
-       "Được, cho thêm trứng nhé!"
+       "Được, cho thêm trứng nha!"
       ]
      },
      {
@@ -8390,7 +8416,7 @@ window.AGAIN_DATA = [
       "l": [
        "只有我一個人。",
        "Zhǐ yǒu wǒ yí ge rén.",
-       "Chỉ có mình mình thôi."
+       "Chỉ có mình tôi thôi."
       ],
       "r": [
        "好，加我兩個！",
@@ -8441,7 +8467,7 @@ window.AGAIN_DATA = [
       "r": [
        "好，不要忘記喔！",
        "Hǎo, bú yào wàng jì o!",
-       "Được, đừng quên nhé!"
+       "Được, đừng quên nha!"
       ]
      },
      {
@@ -8454,7 +8480,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，太晚了，會罰錢啦！",
        "Āi yō, tài wǎn le, huì fá qián la!",
-       "Ối dào, muộn quá, bị phạt tiền đấy!"
+       "Ui cha, trễ quá, bị phạt tiền đó!"
       ]
      }
     ]
@@ -8536,7 +8562,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，還是什麼啦？選一個！",
        "Āi yō, hái shì shén me la? Xuǎn yí ge!",
-       "Ối dào, hay là gì? Chọn một đi!"
+       "Ui cha, hay là gì? Chọn một đi!"
       ]
      }
     ]
@@ -8567,7 +8593,7 @@ window.AGAIN_DATA = [
       "l": [
        "對，我會來。",
        "Duì, wǒ huì lái.",
-       "Vâng, cháu sẽ tới ạ."
+       "Dạ, cháu sẽ tới ạ."
       ],
       "r": [
        "早上，還是下午？",
@@ -8582,7 +8608,7 @@ window.AGAIN_DATA = [
  {
   "id": "sibai",
   "name": "四千八 4.800 ≠ 四百八 480",
-  "note": "四千八 là 4.800, 四百八 là 480. Nhìn chữ 千 (nghìn) hay 百 (trăm).",
+  "note": "四千八 là 4.800, 四百八 là 480. Nhìn chữ 千 (ngàn) hay 百 (trăm).",
   "on": [
    "所以一天的收入是四百八，對嗎？",
    "那一天是四百八十塊，對嗎？"
@@ -8601,12 +8627,12 @@ window.AGAIN_DATA = [
       "l": [
        "一千二。",
        "Yì qiān èr.",
-       "Một nghìn hai ạ."
+       "Một ngàn hai ạ."
       ],
       "r": [
        "對，阿姨也是這樣算！",
        "Duì, ā yí yě shì zhè yàng suàn!",
-       "Đúng, cô cũng tính thế!"
+       "Đúng, cô cũng tính vậy!"
       ]
      },
      {
@@ -8619,7 +8645,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，那只能買一個啦！",
        "Āi yō, nà zhǐ néng mǎi yí ge la!",
-       "Ối dào, thế chỉ mua được một hộp thôi!"
+       "Ui cha, vậy chỉ mua được một hộp thôi!"
       ]
      }
     ]
@@ -8637,7 +8663,7 @@ window.AGAIN_DATA = [
       "l": [
        "三千五。",
        "Sān qiān wǔ.",
-       "Ba nghìn rưỡi ạ."
+       "Ba ngàn rưỡi ạ."
       ],
       "r": [
        "嗯。對。",
@@ -8689,7 +8715,7 @@ window.AGAIN_DATA = [
       "r": [
        "對啦，小心走喔！",
        "Duì la, xiǎo xīn zǒu o!",
-       "Đúng rồi, đi cẩn thận nhé!"
+       "Đúng rồi, đi cẩn thận nha!"
       ]
      },
      {
@@ -8712,7 +8738,7 @@ window.AGAIN_DATA = [
     "l": [
      "電梯出來右轉！不要走錯！你怎麼走？",
      "Diàn tī chū lái yòu zhuǎn! Bú yào zǒu cuò! Nǐ zěn me zǒu?",
-     "Ra thang máy rẽ phải! Đừng đi nhầm! Anh đi thế nào?"
+     "Ra thang máy quẹo phải! Đừng đi nhầm! Anh đi thế nào?"
     ],
     "o": [
      {
@@ -8785,7 +8811,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，醫生說的是飯「後」啦！",
        "Āi yō, yī shēng shuō de shì fàn “hòu” la!",
-       "Ối dào, bác sĩ bảo là \"sau\" ăn mà!"
+       "Ui cha, bác sĩ bảo là \"sau\" ăn mà!"
       ]
      }
     ]
@@ -8842,7 +8868,7 @@ window.AGAIN_DATA = [
     "l": [
      "你的聲音怪怪的，哪裡不舒服啦？",
      "Nǐ de shēng yīn guài guài de, nǎ lǐ bù shū fú la?",
-     "Giọng cháu lạ thế, khó chịu ở đâu?"
+     "Giọng cháu lạ vậy, khó chịu ở đâu?"
     ],
     "o": [
      {
@@ -8868,7 +8894,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，頭大不用睡覺啦！",
        "Āi yō, tóu dà bú yòng shuì jiào la!",
-       "Ối dào, đầu to thì cần gì ngủ!"
+       "Ui cha, đầu to thì cần gì ngủ!"
       ]
      }
     ]
@@ -8878,7 +8904,7 @@ window.AGAIN_DATA = [
     "l": [
      "救命，我吃了三碗冰，現在好難過！你猜我怎麼了？",
      "Jiù mìng, wǒ chī le sān wǎn bīng, xiàn zài hǎo nán guò! Nǐ cāi wǒ zěn me le?",
-     "Cứu với, mình ăn ba bát đá bào, giờ khó chịu quá! Đoán xem mình bị sao?"
+     "Cứu với, mình ăn ba tô đá bào, giờ khó chịu quá! Đoán xem mình bị sao?"
     ],
     "o": [
      {
@@ -8904,7 +8930,7 @@ window.AGAIN_DATA = [
       "r": [
        "拜託！是痛，不是胖！",
        "Bài tuō! Shì tòng, bú shì pàng!",
-       "Xin đấy! Là đau, không phải béo!"
+       "Xin đó! Là đau, không phải mập!"
       ]
      }
     ]
@@ -8950,7 +8976,7 @@ window.AGAIN_DATA = [
       "r": [
        "哎唷，免費怎麼還要錢啦！",
        "Āi yō, miǎn fèi zěn me hái yào qián la!",
-       "Ối dào, miễn phí sao còn tốn tiền!"
+       "Ui cha, miễn phí sao còn tốn tiền!"
       ]
      }
     ]
@@ -9019,7 +9045,7 @@ window.AGAIN_DATA = [
       "r": [
        "好，那阿姨煮雞湯！",
        "Hǎo, nà ā yí zhǔ jī tāng!",
-       "Được, thế cô nấu canh gà!"
+       "Được, vậy cô nấu canh gà!"
       ]
      },
      {
@@ -9042,7 +9068,7 @@ window.AGAIN_DATA = [
     "l": [
      "欸，你一看到貓就打噴嚏，是怎麼了？",
      "Èi, nǐ yí kàn dào māo jiù dǎ pēn tì, shì zěn me le?",
-     "Ê, cứ thấy mèo là bạn hắt hơi, sao thế?"
+     "Ê, cứ thấy mèo là bạn hắt hơi, sao vậy?"
     ],
     "o": [
      {
@@ -9160,7 +9186,7 @@ window.AGAIN_DATA = [
  {
   "id": "kuaile",
   "name": "新婚快樂 cưới ≠ 生日快樂 sinh nhật",
-  "note": "Cưới: 新婚快樂. Sinh nhật: 生日快樂. Người ốm: 早日康復. Tiễn đi xa: 一路順風.",
+  "note": "Cưới: 新婚快樂. Sinh nhật: 生日快樂. Người bệnh: 早日康復. Tiễn đi xa: 一路順風.",
   "on": [
    "祝你們一路順風！",
    "祝你們早日康復！",
@@ -9185,7 +9211,7 @@ window.AGAIN_DATA = [
       "r": [
        "她一定很開心，謝啦！",
        "Tā yí dìng hěn kāi xīn, xiè la!",
-       "Chị ấy chắc chắn vui lắm, cảm ơn nhé!"
+       "Chị ấy chắc chắn vui lắm, cảm ơn nha!"
       ]
      },
      {
@@ -9198,7 +9224,7 @@ window.AGAIN_DATA = [
       "r": [
        "結婚又不是生病！",
        "Jié hūn yòu bú shì shēng bìng!",
-       "Cưới chứ có phải ốm đâu!"
+       "Cưới chứ có phải bệnh đâu!"
       ]
      }
     ]
@@ -9290,7 +9316,7 @@ window.AGAIN_DATA = [
     "l": [
      "拜託，你怎麼戴帽子上班？",
      "Bài tuō, nǐ zěn me dài mào zi shàng bān?",
-     "Xin đấy, sao bạn đội mũ đi làm?"
+     "Xin đó, sao bạn đội nón đi làm?"
     ],
     "o": [
      {

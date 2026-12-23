@@ -48,3 +48,9 @@ Dùng giọng Google của máy (speechSynthesis, zh-TW), chỉ hai giọng: nh�
 Người dùng bảo tạm ngưng thu giọng từng người. Gói 9 chương đã thu: thư mục dự án `tocfl-content/games/giong-thu-san/`. Cách dùng khi bật lại:
 `python tools/world/voice.py THƯ_MỤC_MÔ_HÌNH [chương ...]` thu cả chương thành `games/world/voice/<chương>.mp3` và ghi bảng tra `games/world/voice.js`: `window.VOICE[chương]["người|câu chữ Hán"] = [byte đầu, số byte, mã]` (người chơi, chữ trong sổ, từ vựng: người là chuỗi rỗng). Cắt đúng đoạn byte đó ra Blob `audio/mpeg` là phát được. Khung chat tìm trong bảng này trước, không có mới dùng giọng của máy. App Claude trên Android và WebView không có giọng của máy.
 Giọng từng người ở `CAST`. Mô hình Kokoro v1.1-zh, giấy phép Apache 2.0.
+
+## Giọng tiếng Việt (người dùng chọn 2026-12-23: miền Nam)
+
+Dùng cho mọi bản dịch của các trò: ba, dạ, nha, ha, ly, chén (cơm), tô (mì, canh), dĩa, muỗng, dù, nón, mền, trái (cam), trái cây, heo, đậu hũ, mắc, trễ, bệnh, té, dơ, lượm, quẹo, đậu xe, kẹt xe, xe lửa, xe hơi, máy lạnh, cúp điện, hẻm, tiệm sách, tụi mình, hồi nãy, vậy (thay "thế"), đó (thay "đấy"), ngàn.
+Tầng có số giữ chữ "tầng" (二樓 = tầng hai), vì "lầu hai" ở miền Nam là tầng ba; "trên lầu / dưới lầu" thì dùng được.
+Đổi tên nơi chốn của cảnh thì phải sửa cả bảng PLACE trong games/talk.js.

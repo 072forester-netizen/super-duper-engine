@@ -70,14 +70,14 @@ f 不是，她是護士，在醫院工作。=Không, nó là y tá, làm ở b�
 - 商店=Cửa hàng
 ! 在醫院工作 nghĩa là làm việc ở bệnh viện.
 # a1-10 A1 d
-f 外面下雨了，你有雨傘嗎？=Ngoài trời mưa rồi, bạn có ô không?
-m 沒有，我的在家裡。=Không, ô của tôi ở nhà.
-? 這位先生的雨傘在哪裡？=Ô của anh ấy ở đâu?
+f 外面下雨了，你有雨傘嗎？=Ngoài trời mưa rồi, bạn có dù không?
+m 沒有，我的在家裡。=Không, dù của tôi ở nhà.
+? 這位先生的雨傘在哪裡？=Dù của anh ấy ở đâu?
 * 在家裡=Ở nhà
 - 在學校=Ở trường
 - 在車上=Trên xe
 - 在外面=Ở bên ngoài
-! 我的在家裡 = cái (ô) của tôi ở nhà.
+! 我的在家裡 = cái (dù) của tôi ở nhà.
 # a1-11 A1 d
 m 這是妳的手機嗎？=Đây là điện thoại của bạn à?
 f 不是，我的是白色的，那是王小姐的。=Không, của tôi màu trắng, kia là của cô Vương.
@@ -88,7 +88,7 @@ f 不是，我的是白色的，那是王小姐的。=Không, của tôi màu tr
 - 老師的=Của giáo viên
 ! Cô gái nói 那是王小姐的.
 # a1-12 A1 d
-f 你要不要吃蛋糕？我自己做的。=Ăn bánh kem không? Tôi tự làm đấy.
+f 你要不要吃蛋糕？我自己做的。=Ăn bánh kem không? Tôi tự làm đó.
 m 謝謝，可是我剛吃飽，等一下再吃。=Cảm ơn, nhưng tôi vừa ăn no, lát nữa ăn.
 ? 這位先生為什麼現在不吃蛋糕？=Sao bây giờ anh ấy không ăn bánh?
 * 他吃飽了=Anh ấy no rồi
@@ -97,7 +97,7 @@ m 謝謝，可是我剛吃飽，等一下再吃。=Cảm ơn, nhưng tôi vừa 
 - 他沒有時間=Anh ấy không có thời gian
 ! 我剛吃飽 = tôi vừa ăn no.
 # a1-13 A1 d
-m 我們星期天去看海，好不好？=Chủ nhật mình đi ngắm biển nhé?
+m 我們星期天去看海，好不好？=Chủ nhật mình đi ngắm biển nha?
 f 好啊！可是星期天我要去奶奶家，星期六可以嗎？=Được! Nhưng Chủ nhật tôi phải qua nhà bà, thứ Bảy được không?
 ? 這位小姐想什麼時候去看海？=Cô ấy muốn đi ngắm biển khi nào?
 * 星期六=Thứ Bảy
@@ -126,8 +126,8 @@ f 會一點，但是我的英文比較好。=Biết một chút, nhưng tiếng 
 # a1-16 A1 p 留言
 f 媽媽，我是小美。今天學校有活動，我八點才會到家。你們先吃飯，不用等我。=Mẹ ơi, con là Tiểu Mỹ. Hôm nay trường có hoạt động, 8 giờ con mới về tới nhà. Cả nhà ăn trước đi, không cần đợi con.
 ? 小美想告訴媽媽什麼？=Tiểu Mỹ muốn báo mẹ điều gì?
-* 她今天會晚一點回家=Hôm nay về muộn
+* 她今天會晚一點回家=Hôm nay cô ấy về trễ một chút
 - 她今天不去學校=Hôm nay không đến trường
 - 她想在家吃晚飯=Muốn ăn tối ở nhà
 - 她八點要去學校=8 giờ phải đến trường
-! 八點才會到家: 才 cho biết như vậy là muộn, nên bảo cả nhà 不用等我.
+! 八點才會到家: 才 cho biết như vậy là trễ, nên bảo cả nhà 不用等我.

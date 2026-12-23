@@ -8,7 +8,7 @@ import numpy as np, sherpa_onnx, opencc
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'games', 'world')
 OUT = os.path.join(R, 'voice')
 # người: (số giọng, tốc độ). '' là người chơi và chữ trong sổ. Chọn theo độ cao đo được, không ai trùng ai.
-CAST = {'': (21, .95), 'an': (75, .92), 'lin': (13, 1.0), 'qing': (36, 1.08), 'zhou': (68, .88), 'he': (63, .74), 'xiang': (77, 1.1), 'wang': (10, .88), 'shu': (44, 1.0), 'lian': (57, .8),
+CAST = {'': (21, .95), 'an': (75, .92), 'lin': (13, 1.0), 'qing': (36, 1.08), 'zhou': (68, .88), 'zhou3': (13, 1.08), 'ke3': (12, 1.0), 'he': (63, .74), 'xiang': (77, 1.1), 'wang': (10, .88), 'shu': (44, 1.0), 'lian': (57, .8),
         'ke': (12, 1.2), 'chen': (101, .95), 'jie': (87, 1.14), 'hai': (98, 1.03), 'bao': (81, .92), 'de': (69, 1.1), 'zhan': (20, .95), 'guard': (60, .88), 'gm': (29, .88), 'hu': (27, .95),
         'yi': (58, 1.0), 'guard2': (95, .92), 'hang': (14, .92), 'lua': (89, 1.16), 'tan': (71, 1.12), 'tan2': (22, 1.14)}
 def load():
