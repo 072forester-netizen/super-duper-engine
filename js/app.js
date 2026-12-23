@@ -1137,7 +1137,7 @@
         if (window.RW && ids.length) {
           const got = mode === 'learn' ? ids.length : right;
           RW.celebrate(got, ids.length, mode === 'learn' ? 'Học xong ' + ids.length + ' từ mới!' : 'Xong bộ thẻ!',
-            mode === 'learn' ? 'Chuỗi ' + streak() + ' ngày' : 'Nhớ ' + right + '/' + ids.length + ' · chuỗi ' + streak() + ' ngày');
+            mode === 'learn' ? (streak() ? 'Chuỗi ' + streak() + ' ngày' : 'Ngày mai nhớ ôn lại nha') : 'Nhớ ' + right + '/' + ids.length + (streak() ? ' · chuỗi ' + streak() + ' ngày' : ''));
         }
         return;
       }
@@ -1427,6 +1427,20 @@
 
   /* ---------- Liên từ ---------- */
   const cjParts = (pair) => pair.split('…');
+  /* Cặp liên từ có thể thay nhau trong câu (因為…所以 và 由於…因此, 如果…就 và 只要…就): không làm đáp án sai cho nhau.
+     Khóa = cặp đang hỏi, giá trị = các cặp không được đứng chung. Cặp mới chưa có trong bảng thì phải soát rồi thêm. */
+  const CJ_NEAR = {
+    cj16: 'cj18 cj26', cj17: 'cj18 cj26', cj18: 'cj17', cj24: 'cj17 cj25', cj25: 'cj17 cj24', cj26: 'cj17 cj18',
+    cj01: 'cj19 cj11 cj04 cj05 cj07 cj08 cj03 cj23', cj19: 'cj01 cj11 cj04 cj05 cj07 cj08 cj03 cj23',
+    cj02: 'cj22 cj09 cj03 cj14 cj23', cj22: 'cj02 cj09 cj03 cj14 cj23 cj04 cj05 cj07 cj08 cj11',
+    cj04: 'cj01 cj19 cj05 cj07 cj08 cj11 cj09 cj10 cj22', cj07: 'cj01 cj19 cj04 cj05 cj08 cj11 cj09 cj10 cj22 cj13', cj08: 'cj01 cj19 cj04 cj05 cj07 cj11 cj09 cj10 cj22 cj13',
+    cj05: 'cj01 cj19 cj03 cj04 cj07 cj08 cj09 cj11 cj12 cj13 cj14 cj20 cj21 cj22 cj23', cj11: 'cj01 cj19 cj04 cj05 cj07 cj08 cj09 cj22',
+    cj09: 'cj01 cj19 cj02 cj22 cj04 cj05 cj07 cj08 cj10 cj11 cj21', cj10: 'cj09 cj22 cj04 cj05 cj07 cj08 cj11',
+    cj03: 'cj01 cj19 cj02 cj22 cj09 cj11 cj14 cj23', cj23: 'cj01 cj19 cj02 cj22 cj03 cj04 cj07 cj09 cj11 cj14', cj14: 'cj01 cj19 cj02 cj22 cj03 cj04 cj05 cj07 cj09 cj12 cj13 cj20 cj21 cj23',
+    cj12: 'cj03 cj04 cj05 cj07 cj08 cj09 cj13 cj14 cj20 cj21 cj22 cj23', cj13: 'cj03 cj04 cj05 cj07 cj08 cj09 cj12 cj14 cj20 cj21 cj23',
+    cj20: 'cj02 cj22 cj03 cj04 cj05 cj07 cj08 cj09 cj11 cj12 cj13 cj14 cj21 cj23', cj21: 'cj01 cj19 cj02 cj22 cj03 cj04 cj05 cj07 cj08 cj09 cj11 cj12 cj13 cj14 cj20 cj23'
+  };
+  const cjFar = (all, c) => { const no = new Set((CJ_NEAR[c.id] || '').split(' ')); return all.filter((x) => x.id !== c.id && !no.has(x.id)); };
   function cjQuestions(pairs, n) {
     const all = DATA.conjunctions.pairs;
     const qs = [];
@@ -1436,11 +1450,13 @@
         const single = !c.pair.includes('…');
         let opts;
         if (c.options) opts = c.options.slice();
-        else opts = [c.pair].concat(shuffle(all.filter((x) => x.id !== c.id && !x.options && x.pair.includes('…') !== single).map((x) => x.pair)).slice(0, 3));
+        else opts = [c.pair].concat(shuffle(cjFar(all, c).filter((x) => !x.options && x.pair.includes('…') !== single).map((x) => x.pair)).slice(0, 3));
         qs.push({ type: 'fill', c, zh: f.zh, vi: f.vi, answer: f.answer, options: shuffle(opts) });
       });
       c.match.forEach((m) => {
-        const others = shuffle(all.filter((x) => x.id !== c.id).flatMap((x) => x.match.map((y) => y.b))).slice(0, 3);
+        // nửa sau của câu nhiễu phải có từ nối không đi được với nửa đầu: cặp với cặp; liên từ đơn thì dùng nửa sau của 而是, 不如, 另一方面
+        const pool = c.pair.includes('…') && c.id !== 'cj06' ? cjFar(all, c).filter((x) => x.pair.includes('…') && x.id !== 'cj06') : all.filter((x) => ['cj14', 'cj20', 'cj23'].includes(x.id));
+        const others = shuffle(pool.flatMap((x) => x.match.map((y) => y.b))).slice(0, 3);
         qs.push({ type: 'match', c, a: m.a, answer: m.b, options: shuffle(others.concat([m.b])) });
       });
     });
@@ -1606,6 +1622,7 @@
     });
     return { known: k, by };
   }
+  const pyKey = (py) => String(py).toLowerCase().replace(/\(變\)/g, '/').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z/]/g, '');
   function viewBank(parts, q) {
     const lv = Number(q.get('lv')) || 3;
     const only = q.get('f') || 'todo';
@@ -1614,6 +1631,7 @@
     const inReview = (hz) => S.items['b-' + hz] || Object.values(DATA.wordById).some((w) => w.hanzi === hz && S.items[w.id] && S.items[w.id].status !== 'chua_hoc');
     const ownTheme = {};
     DATA.vocab.words.forEach((w) => { ownTheme[w.hanzi] = w.theme; });
+    const themeName = Object.fromEntries(DATA.vocab.themes.map((t) => [t.id, t.title_vi]));
     let rows = DATA.tbcl.words.filter((r) => r[3] === lv);
     if (only === 'todo') rows = rows.filter((r) => !bankForms(r[1]).some((f) => known.has(f)));
     const lvBtn = (n) => `<button class="${n === lv ? 'on' : ''}" data-lv="${n}">${TOC_LV[n]}<br><small>cấp ${n}</small></button>`;
@@ -1631,9 +1649,9 @@
         const hz = r[1], main = bankForms(hz)[0];
         const k = bankForms(hz).some((f) => known.has(f));
         const rv = inReview(main);
-        return `<div class="row space bank-row li-row" data-s="${esc(hz + ' ' + r[2] + ' ' + bankMeaning(r))}">
+        return `<div class="row space bank-row li-row" data-s="${esc(hz + ' ' + r[2] + ' ' + bankMeaning(r))}" data-p="${esc(pyKey(r[2]))}">
           <span class="grow"><span class="zh sz-s">${esc(bankForms(hz).join('／'))}</span>${r[4] ? '<sup class="note">*</sup>' : ''} <span class="py">${esc(bankPy(r[2]))}</span>
-            ${ownTheme[main] ? ` <a class="note" href="#/vocab/${ownTheme[main]}">${ownTheme[main]}</a>` : ''}
+            ${ownTheme[main] ? ` <a class="note" href="#/vocab/${ownTheme[main]}">${esc(themeName[ownTheme[main]] || 'Trong bộ từ')}</a>` : ''}
             <br><span class="bank-vi">${esc(bankMeaning(r))}</span></span>
           ${sayBtn(main)}
           ${k ? '<span class="badge da_vung">Đã biết</span>' : `<button class="btn small" data-k="${esc(main)}">Biết</button>${rv ? '<span class="badge moi">Đang ôn</span>' : ownTheme[main] ? '' : `<button class="btn small primary" data-add="${esc(main)}" data-py="${esc(bankPy(r[2]).split(' / ')[0])}" data-vi="${esc(bankMeaning(r))}">+ Ôn</button>`}`}
@@ -1643,8 +1661,9 @@
     $$('[data-lv]', app).forEach((b) => b.addEventListener('click', () => go({ lv: b.dataset.lv })));
     $$('[data-f]', app).forEach((b) => b.addEventListener('click', () => go({ f: b.dataset.f })));
     $('#bank-q').addEventListener('input', (e) => {
-      const t = e.target.value.trim().toLowerCase();
-      $$('.bank-row', app).forEach((r) => { r.style.display = !t || r.dataset.s.toLowerCase().includes(t) ? '' : 'none'; });
+      // gõ pinyin không dấu cũng ra: "chi", "chifan", "chi fan"
+      const t = e.target.value.trim().toLowerCase(), p = /^[a-zü' ]+$/.test(t) ? pyKey(t.replace(/v/g, 'u')) : '';
+      $$('.bank-row', app).forEach((r) => { r.style.display = !t || r.dataset.s.toLowerCase().includes(t) || (p && r.dataset.p.split('/').some((x) => x.startsWith(p))) ? '' : 'none'; });
     });
     $('#bank-list').addEventListener('click', (e) => {
       const b = e.target.closest('button');
@@ -2482,7 +2501,8 @@
     return p.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   };
   function sentencePy(zh) {
-    return Hanzi.segment(zh).map((s) => s.han ? (s.word && s.word.pinyin ? s.word.pinyin : Hanzi.guessPinyin(s.text)) : s.text.trim()).filter(Boolean).join(' ');
+    return Hanzi.segment(zh).map((s) => s.han ? (s.word && s.word.pinyin ? s.word.pinyin : Hanzi.guessPinyin(s.text)) : s.text.trim()).filter(Boolean).join(' ')
+      .replace(/ +([，。！？、；：」』）])/g, '$1').replace(/ruǎn míng/g, 'Ruǎn Míng');   // tên riêng viết hoa
   }
   function compareSpeech(target, heard) {
     const T = Array.from(target).filter(Hanzi.isHan), H = Array.from(heard).filter(Hanzi.isHan);
@@ -2939,7 +2959,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.18.0';
+  const APP_VERSION = 'v5.18.1';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);

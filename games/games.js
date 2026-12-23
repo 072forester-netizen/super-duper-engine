@@ -314,7 +314,7 @@
     async function call(path, opt = {}) {
       const m = me(), h = { 'Content-Type': 'application/json' };
       if (m.code) h.Authorization = 'Bearer ' + m.code;
-      const r = await fetch(API + path, { method: opt.method || 'GET', headers: h, body: opt.body ? JSON.stringify(opt.body) : undefined });
+      const r = await fetch(API + path, { method: opt.method || 'GET', headers: h, body: opt.body ? JSON.stringify(opt.body) : undefined }).catch(() => { throw new Error('Chưa kết nối được máy chủ, hãy kiểm tra mạng'); });
       let j = null; try { j = await r.json(); } catch (e) { /* trống */ }
       if (!r.ok) { const e = new Error((j && j.error) || 'Máy chủ lỗi ' + r.status); e.data = j; throw e; }
       return j;
@@ -880,6 +880,7 @@
     let more = 12;   // người chơi bấm nghe lại đáp án: chờ đọc hết, tối đa 6 giây
     const turn = () => {
       if (id !== nxN || !b || !b.isConnected) return;
+      if (awayAt) { nap(500).then(turn); return; }   // đang khóa máy: chờ mở ra rồi mới sang câu
       if (more-- > 0 && window.speechSynthesis && speechSynthesis.speaking) { nap(500).then(turn); return; }
       b.click();
     };
@@ -892,6 +893,9 @@
     nxStop(); if (window.speechSynthesis) speechSynthesis.cancel();
     if (began && (!DUEL.on || DUEL.oppFF)) finish(); else view();
   }
+
+  // 一 đổi thanh theo chữ sau: trước thanh 4 (và 個) là yí, trước thanh khác là yì
+  const yi = (py) => (/^[^āáǎēéěīíǐōóǒūúǔǖǘǚ]*[àèìòùǜ]/.test(py.normalize('NFC')) || /^ge\b/.test(py) ? 'yí' : 'yì');
 
   /* ---------- dữ liệu ---------- */
   const DATA = {};
@@ -914,9 +918,49 @@
   function fitFull() { const t = $('.topbar'); document.body.style.setProperty('--tb', (t ? t.offsetHeight : 61) + 'px'); }
   if (!SITE.solo) window.addEventListener('resize', fitFull); // /choi: Motion theo dõi thanh trên
 
+  /* ---------- giờ của ván, thẻ màn (2.36.1) ----------
+     gnow(): đồng hồ của mọi trò. Khóa máy hay chuyển ứng dụng thì giờ đứng lại, mở ra chạy tiếp; đang đấu thì giờ vẫn chạy cho công bằng.
+     hold(): dùng quanh việc làm trễ (tải dữ liệu, setTimeout chốt ván). Đã sang màn khác thì trả về false, việc cũ không được vẽ đè lên. */
+  let away = 0, awayAt = 0;
+  const gnow = () => (awayAt || performance.now()) - away;
+  const asleep = () => { if (document.hidden && !DUEL.on) awayAt = awayAt || performance.now(); else if (awayAt) { away += performance.now() - awayAt; awayAt = 0; } };
+  document.addEventListener('visibilitychange', asleep);
+  let turnNo = 0;
+  const hold = () => { const id = ++turnNo; return () => id === turnNo; };
+  const finishIn = (ms, finish) => { const here = hold(); setTimeout(() => { if (here()) finish(); }, ms); };
+  // tải xong mới vào ván; bấm Bắt đầu mà mạng chậm thì nút báo đang tải
+  function loadThen(p, go, title) {
+    const here = hold(), b = $('#gm-go, #gm-again'), t = b && b.textContent, slow = setTimeout(() => { if (b && here()) { b.disabled = true; b.textContent = 'Đang tải…'; } }, 250);
+    return p.then(() => { clearTimeout(slow); if (here()) go(); }, () => {
+      clearTimeout(slow); if (b) { b.disabled = false; b.textContent = t; }
+      if (here()) app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> ${title}</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`;
+    });
+  }
+
   /* ---------- điều hướng ---------- */
-  let cleanup = null;
-  function route() {
+  let cleanup = null, quitAt = 0;
+  /* Nút Quay lại của điện thoại giữa ván (2.36.1): làm như nút Dừng, điểm được chốt và hiện kết quả; Quay lại lần nữa mới rời trò.
+     Đang đấu: lần đầu chỉ nhắc, bấm lần nữa trong 4 giây mới là đầu hàng. Trả về true thì ở lại màn này. */
+  function backInRun(e) {
+    const stop = $('.gm-full:not(.xm) > .gm-hud [id$="-stop"]'), from = e && e.oldURL ? new URL(e.oldURL).hash : '';
+    if (!stop || /^(pr|rd)-/.test(stop.id) || !from || from === location.hash) return false;   // trong ván không có link nào, đổi địa chỉ là Quay lại
+    if (DUEL.on && !DUEL.oppFF) {
+      if (performance.now() - quitAt < 4000) return false;
+      quitAt = performance.now(); history.pushState(null, '', from);
+      const old = $('.gm-ask'); if (old) old.remove();
+      document.body.insertAdjacentHTML('beforeend', '<div class="gm-ask" role="alert">Bấm Quay lại lần nữa là đầu hàng</div>');
+      const el = $('.gm-ask'); setTimeout(() => el.remove(), 4000);
+      return true;
+    }
+    if (!deskHist.length) return false;   // chưa trả lời câu nào: không có gì để giữ
+    stop.click();
+    if (!$('.gm-res')) return false;
+    history.pushState(null, '', from);
+    return true;
+  }
+  function route(e) {
+    if (backInRun(e)) return;
+    hold(); const ask = $('.gm-ask'); if (ask) ask.remove();
     if (cleanup) { cleanup(); cleanup = null; }
     keyCapture = null; deskHist = []; nxStop();
     if (DUEL.on) duelQuit(false); // rời trận giữa chừng = đầu hàng
@@ -1154,14 +1198,14 @@
   // chạy thanh giờ trong #id; hết giờ → onEnd(). Rời màn (thanh bị gỡ) thì tự dừng.
   function clock(id, sec, onEnd) {
     const el = $('#' + id), bar = el && el.querySelector('i'), T = sec * 1000;
-    let tm = 0, tEnd = performance.now() + T;
+    let tm = 0, tEnd = gnow() + T;
     secLeft(el, 1, sec);
-    const left = () => Math.max(0, (tEnd - performance.now()) / T);
+    const left = () => Math.max(0, (tEnd - gnow()) / T);
     const stop = () => { clearInterval(tm); tm = 0; };
     /* cộng giây khi trả lời đúng (người dùng 2026-12-19, tùy trò: chỉ trò tính giờ cả lượt). Thanh không vượt quá đầy. */
     const add = (s2) => {
       if (!tm) return;
-      tEnd = Math.min(performance.now() + T, tEnd + s2 * 1000);
+      tEnd = Math.min(gnow() + T, tEnd + s2 * 1000);
       const row = el && el.parentNode; if (!row) return;
       const p = document.createElement('span'); p.className = 'gm-plus' + (s2 < 0 ? ' cut' : ''); p.textContent = (s2 < 0 ? '−' : '+') + Math.abs(s2) + ' giây';
       row.appendChild(p); setTimeout(() => p.remove(), 1200);
@@ -1176,8 +1220,8 @@
     tm = run();
     // dừng đồng hồ cả ván trong lúc đọc đáp án và chờ sang câu (Nối chữ)
     let rest = 0;
-    const pause = () => { if (!tm) return; rest = tEnd - performance.now(); stop(); };
-    const resume = () => { if (tm || !rest) return; tEnd = performance.now() + rest; rest = 0; tm = run(); };
+    const pause = () => { if (!tm) return; rest = tEnd - gnow(); stop(); };
+    const resume = () => { if (tm || !rest) return; tEnd = gnow() + rest; rest = 0; tm = run(); };
     return { stop, left, add, pause, resume };
   }
   const secTxt = (s) => (s >= 60 ? `${Math.floor(s / 60)} phút${s % 60 ? ' ' + (s % 60) + ' giây' : ''}` : `${s} giây`);
@@ -1185,6 +1229,7 @@
   /* ---------- màn bắt đầu & màn kết quả dùng chung cho mọi trò ---------- */
   // opts: [{ id, label, items: [[giá trị, nhãn]], cur, set(v) }]
   function startScreen(o) {
+    hold();
     if (DUEL.on) duelQuit(); // bấm Dừng giữa trận đấu = bỏ cuộc (Hỗn hợp: mọi vòng còn lại 0 điểm)
     if (o.life) o.opts = o.opts.concat([lifeOpt(o.life)]);
     const html = `${SITE.solo ? '' : back(o.back || '#/', 'Trò chơi')}
@@ -1207,7 +1252,7 @@
       o.opts.find((x) => x.id === box.dataset.op).set(b.dataset.v); saveG();
       const tm = $('#gm-time'); if (tm && o.time) tm.innerHTML = o.time();
     }));
-    $('#gm-go').addEventListener('click', () => { Sound.fresh(); sfx('go'); if (DUEL.on) duelOff(); if (SITE.solo) Motion.start(); Rank.begin(); abFrom = abNow(); o.go(); });
+    $('#gm-go').addEventListener('click', () => { Sound.fresh(); sfx('go'); if (DUEL.on) duelOff(); if (SITE.solo) Motion.start(); Rank.begin(); abFrom = abNow(); deskHist = []; o.go(); });
     const vsb = $('#gm-vsgo');
     if (vsb) vsb.addEventListener('click', () => {
       sfx('tap');
@@ -1231,6 +1276,7 @@
     }
   }
   function resultScreen(o) {
+    hold(); deskHist = [];
     app.innerHTML = `${SITE.solo ? Lobby.dawn('low', o.stars == null ? 1 : o.stars / 3) : ''}<div class="gm-start gm-res">
         <div class="gm-em xl c${o.c}">${esc(o.zh)}</div>
         ${o.stars != null ? `<div class="tp-stars big">${[1, 2, 3].map((k) => `<i class="${k <= o.stars ? 'on' : ''}"></i>`).join('')}</div>` : ''}
@@ -1733,7 +1779,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       $('#ms-opts').innerHTML = opts.map((m, k) => `<button class="ls-opt ms-o" data-k="${k}"><span class="zh no-tone">${esc(m)}</span><span class="ls-py">${esc(CL[m] ? CL[m].py : '')}</span></button>`).join('');
     }
     function flash(html) { const f = $('#ms-flash'); f.className = 'tn-flash show'; f.innerHTML = html; }
-    const line = (n, m) => `<span class="zh">一${esc(m)}${esc(n.hz)}</span> <span class="tn-py">yì ${esc(CL[m] ? CL[m].py : '')} ${esc(n.py)}</span><span class="note">${esc(n.vi)}${CL[m] ? ' · ' + esc(m) + ': ' + esc(CL[m].vi) : ''}</span>`;
+    const line = (n, m) => `<span class="zh">一${esc(m)}${esc(n.hz)}</span> <span class="tn-py">${yi(CL[m] ? CL[m].py : '')} ${esc(CL[m] ? CL[m].py : '')} ${esc(n.py)}</span><span class="note">${esc(n.vi)}${CL[m] ? ' · ' + esc(m) + ': ' + esc(CL[m].vi) : ''}</span>`;
     function loseLife(why) {
       lives--; combo = 0; lifeUI(lives, L0); $('#ms-combo').textContent = 0; Scene.light(0);
       const n = cur.n;
@@ -1744,7 +1790,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       flash(`${line(n, cur.ans)}<span class="note">${esc(why)}</span>`);
       word.classList.add('hit');
       sayAns('一' + cur.ans + n.hz, 1); pause = voiceOn() ? 1800 : 1500;
-      if (lives <= 0) { over = true; setTimeout(finish, 1200); }
+      if (lives <= 0) { over = true; finishIn(1200, finish); }
     }
     function press(k) {
       if (!cur || pause > 0 || over) return;
@@ -1855,8 +1901,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       time: () => (G.fill.lv === 'all' ? 'Mỗi câu 12–26 giây tùy cấp của câu' : `Mỗi câu <b>${TIME.fill(G.fill.lv, { zh: '', a: '' })} giây</b>`) + ' · đoạn văn có thêm giờ đọc',
       note: 'Đúng và kịp giờ thì chơi tiếp không giới hạn; sai hoặc hết giờ mất một mạng, hết mạng là hết ván. Đúng được 10 điểm, cộng thêm điểm theo thời gian còn lại (tối đa +10). Câu sai gặp lại ở ván sau. Máy tính: phím 1–4.',
       duel: 'fill',
-      go: () => flLoad().then(() => { if (DUEL.on) seedRand(DUEL.seed); playFill(G.fill.lv || 'A2', G.fill.src || 'all'); },   // đấu: gieo lại sau khi tải để hai máy ra cùng câu
-        () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Câu Điền Từ.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
+      go: () => loadThen(flLoad(), () => { if (DUEL.on) seedRand(DUEL.seed); playFill(G.fill.lv || 'A2', G.fill.src || 'all'); }, 'Chưa Tải Được Câu Điền Từ.')   // đấu: gieo lại sau khi tải để hai máy ra cùng câu
     });
   }
   function playFill(lv, src) {
@@ -1901,12 +1946,12 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         else showIn(gap);
       }
       $('#fl-stop').addEventListener('click', () => { clearInterval(timer); finish(); });
-      t0 = performance.now();
+      t0 = gnow();
       const bar = $('#fl-clock i'); secLeft(bar.parentNode, 1, T / 1000);
       sayNo(n + 1);
       clearInterval(timer);
       timer = setInterval(() => {
-        const left = Math.max(0, 1 - (performance.now() - t0) / T);
+        const left = Math.max(0, 1 - (gnow() - t0) / T);
         if (bar) { bar.style.transform = `scaleX(${left.toFixed(3)})`; clockTint(bar.parentNode, left, T / 1000); secLeft(bar.parentNode, left, T / 1000); }
         if (left <= 0 && !done) answer(-1);
       }, 100);
@@ -1914,7 +1959,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       function answer(k) {
         if (done) return; done = true; clearInterval(timer);
         const pick = k >= 0 ? opts[k] : null, ok = pick === q.a;
-        const left = Math.max(0, 1 - (performance.now() - t0) / T);
+        const left = Math.max(0, 1 - (gnow() - t0) / T);
         const parts = fillParts(q); document.querySelectorAll('.fl-gap').forEach((gap) => { gap.textContent = parts[+gap.dataset.i] || ''; gap.classList.add(ok ? 'ok' : 'bad'); });
         $$('#fl-opts .fl-o').forEach((x) => { const o = opts[+x.dataset.k]; x.classList.add(o === q.a ? 'hit' : (o === pick ? 'wrong' : 'off')); });
         if (!q.p) { $('#fl-vi').innerHTML = `${lvTag(q.lv)}${esc(q.vi)}`; mark('fill', fk(q), ok); } else {
@@ -1990,7 +2035,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       best: b ? `Kỷ lục ${TOC[G.chain.lv] || ''}: <b>${b}</b> từ` : '',
       note: 'Chữ bạn chọn có thể đứng trước hoặc đứng sau chữ ở giữa. Mỗi lượt có nhiều ô đúng, mỗi ô dẫn sang một đường khác. Số bước cạnh chữ Đích cho biết bạn đang tới gần hay đi xa. Nối đúng được cộng giờ, càng về sau cộng càng ít; tới Đích được cộng nhiều. Chọn sai mất 3 giây và đứt chuỗi, sai hai lần thì xem đáp án rồi đi tiếp. Mỗi từ chỉ dùng một lần. Cấp A1 đến B1 có mượn vài từ của cấp kế trên để đường đi không bị cụt. Từ chọn sai gặp lại ở ván sau. Máy tính: phím 1–6.',
       duel: 'chain',
-      go: () => Promise.all([needLv(G.chain.lv || 2), chLoad()]).then(() => playChain(G.chain.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Dữ Liệu Nối Chữ.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
+      go: () => loadThen(Promise.all([needLv(G.chain.lv || 2), chLoad()]), () => playChain(G.chain.lv || 2), 'Chưa Tải Được Dữ Liệu Nối Chữ.')
     });
   }
 
@@ -2399,11 +2444,11 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       const play = (rate) => { const st = $('.ls-stage'); st.classList.remove('on'); void st.offsetWidth; st.classList.add('on'); speak(accent(q.zh), rate || q.rate); };
       $('#nm-play').addEventListener('click', () => play());
       $('#nm-slow').addEventListener('click', () => play(0.55));
-      setTimeout(() => sayNo(n + 1, () => { if (!$('#nm-clock') || ck) return; play(); t0 = Date.now(); ck = clock('nm-clock', TIME.nums(lv, q.k), () => pick(null)); }), 350);
+      setTimeout(() => sayNo(n + 1, () => { if (!$('#nm-clock') || ck || done) return; play(); t0 = gnow(); ck = clock('nm-clock', TIME.nums(lv, q.k), () => pick(null)); }), 350);
       $('#nm-opts').addEventListener('click', (e) => { const el = e.target.closest('.nm-o'); if (el && t0) pick(el); });
       function pick(el) {
         if (done) return; done = true; if (ck) ck.stop();
-        const o = el ? opts[+el.dataset.i] : null, ok = o === q.a, fast = Date.now() - t0 < 5000;
+        const o = el ? opts[+el.dataset.i] : null, ok = o === q.a, fast = gnow() - t0 < 5000;
         $$('.nm-o').forEach((x) => x.classList.add(opts[+x.dataset.i] === q.a ? 'hit' : 'off'));
         if (!ok && el) el.classList.add('wrong');
         sfx(ok ? 'ok' : 'bad');
@@ -2550,12 +2595,12 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       fitFull();
       sky(q.k === 't', n ? qs[n - 1].k === 't' : q.k === 't');
       $('#op-stop').addEventListener('click', () => stopRun(right || lives < L0, finish, viewOpp));
-      const t0 = Date.now();
+      const t0 = gnow();
       const ck = clock('op-clock', TIME.opp(lv, kind), () => pick2(-1));
       sayNo(n + 1);
       function pick2(i) {
         if (done) return; done = true; ck.stop();
-        const o = i >= 0 ? opts[i] : null, good = ok.includes(o), fast = Date.now() - t0 < 4000;
+        const o = i >= 0 ? opts[i] : null, good = ok.includes(o), fast = gnow() - t0 < 4000;
         $$('.op-o').forEach((x) => x.classList.add(opts[+x.dataset.i] === a ? 'hit' : 'off'));
         if (i >= 0 && !good) $(`.op-o[data-i="${i}"]`).classList.add('wrong');
         sfx(good ? 'ok' : 'bad');
@@ -2619,7 +2664,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       best: G.tones.best ? `Kỷ lục <b>${G.tones.best}</b> điểm` : '',
       note: 'Cấp theo danh sách từ TOCFL (1–2 ≈ A, 3–4 ≈ B1). Máy tính: phím số 1–5.',
       duel: 'tones',
-      go: () => needLv(G.tones.lv || 2).then(() => playTones(G.tones.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
+      go: () => loadThen(needLv(G.tones.lv || 2), () => playTones(G.tones.lv || 2), 'Chưa Tải Được Từ Cấp C.')
     });
   }
 
@@ -2662,7 +2707,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       flash(`<span class="tn-fl"><span class="zh">${toneHz(w)}</span><span class="tn-ms">${toneMarks(w)}</span></span><span class="tn-py">${esc(w.py)}</span><span class="note">${esc(why)}</span>`);
       word.classList.add('hit');
       sayAns(w.hz, 1); pause = voiceOn() ? 1400 : 1100;
-      if (lives <= 0) { over = true; setTimeout(finish, 900); }
+      if (lives <= 0) { over = true; finishIn(900, finish); }
     }
     function press(t) {
       if (!cur || pause > 0 || over) return;
@@ -2990,13 +3035,13 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
           <div class="ls-opts tk-opts" id="tk-opts">${opts.map((o, k) => `<button class="ls-opt tk-o" data-k="${k}"><span class="zh no-tone">${esc(o[0])}</span><span class="ls-py py-line">${esc(o[1])}</span></button>`).join('')}</div>
           `;
         let lock = false;
-        const t0 = Date.now(), T = TIME.taipei(sc.lv);
+        const t0 = gnow(), T = TIME.taipei(sc.lv);
         const ck = clock('tk-clock', T, () => pick(-1));
         $('#tk-opts').addEventListener('click', (e) => { const b = e.target.closest('.tk-o'); if (b) pick(+b.dataset.k); });
         keyT = (e) => { const k = optIdx(e, 3); if (k >= 0) pick(k); };
         function pick(k) {
           if (lock) return; lock = true; ck.stop(); keyT = null;
-          const o = k >= 0 ? opts[k] : null, ok = o === good, left = Math.max(0, 1 - (Date.now() - t0) / (T * 1000));
+          const o = k >= 0 ? opts[k] : null, ok = o === good, left = Math.max(0, 1 - (gnow() - t0) / (T * 1000));
           $$('#tk-opts .tk-o').forEach((x) => x.classList.add(opts[+x.dataset.k] === good ? 'hit' : 'off'));
           if (o && !ok) $(`#tk-opts .tk-o[data-k="${k}"]`).classList.add('wrong');
           mark('talk', key, ok);
@@ -3075,7 +3120,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       time: () => `Cả ván <b>${secTxt(TIME.pairs(G.pairs.lv || 2, G.pairs.mode || 'vi'))}</b> · hết giờ là thua`,
       note: 'Từ lấy theo danh sách TOCFL. Kỷ lục tính riêng cho từng kiểu ghép và cấp.',
       duel: 'pairs',
-      go: () => needLv(G.pairs.lv || 2).then(() => playPairs(G.pairs.mode || 'vi', G.pairs.lv || 2), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
+      go: () => loadThen(needLv(G.pairs.lv || 2), () => playPairs(G.pairs.mode || 'vi', G.pairs.lv || 2), 'Chưa Tải Được Từ Cấp C.')
     });
   }
 
@@ -3102,7 +3147,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     $('#pr-grid').addEventListener('click', (e) => {
       const b = e.target.closest('.pr-card'); if (!b || lock || over || b.classList.contains('up')) return;
       if (!t0) {
-        t0 = Date.now();
+        t0 = gnow() || 1;
         tick = setInterval(() => { const el = $('#pr-t'); if (el && prCk) el.textContent = fmtT(prCk.left() * LIM); }, 250);
         prCk = clock('pr-clock', LIM / 1000, () => { if (found < 8) { over = true; finish(); } });
       }
@@ -3116,7 +3161,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       if (x.p === y.p) {
         found++; $('#pr-f').textContent = found; sfx('ok'); Scene.light(found); if (prCk && found < 8) prCk.add(TIME.bonus.pairs);
         setTimeout(() => pair.forEach((el) => el.classList.add('got')), 250);
-        if (found === 8) setTimeout(finish, 700);
+        if (found === 8) finishIn(700, finish);
       } else {
         lock = true;
         [x, y].forEach((c2) => { wrongBy[c2.p] = (wrongBy[c2.p] || 0) + 1; });
@@ -3127,14 +3172,14 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     function finish() {
       if (lock === 'end') return; lock = 'end';
       clearInterval(tick); cleanup = null; lastSong = null; Music.stop();
-      const ms = Date.now() - t0, key = mode + lv, prev = G.pairs.best[key] || 0, rec = !over && (!prev || ms < prev);
+      const ms = Math.round(gnow() - t0), key = mode + lv, prev = G.pairs.best[key] || 0, rec = !over && (!prev || ms < prev);
       if (rec) G.pairs.best[key] = ms; scoreRun('pairs', key, over ? 0 : ms); saveG();
       const missed = words.filter((w, i) => (wrongBy[i] || 0) >= 2);
       words.forEach((w, i) => mark('pairs', w.hz, !missed.includes(w) && (!over || (wrongBy[i] || 0) === 0)));
       const stars = over ? 0 : moves <= 12 ? 3 : moves <= 18 ? 2 : 1;
       resultScreen({
         zh: '對', c: 2, big: over ? `${found}/8` : fmtT(ms), stars, win: rec,
-        sub: over ? `Hết giờ · tìm được ${found}/8 cặp sau ${moves} lượt lật` : `${moves} lượt lật · ${rec ? (prev ? 'Nhanh hơn kỷ lục cũ ' + fmtT(prev) + '!' : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + fmtT(prev)}`,
+        sub: over ? `Hết giờ · tìm được ${found}/8 cặp sau ${moves} lượt lật` : `${moves} lượt lật · ${rec ? (prev ? (fmtT(prev) === fmtT(ms) ? 'Kỷ lục mới, nhanh hơn chưa tới một giây!' : 'Nhanh hơn kỷ lục cũ ' + fmtT(prev) + '!') : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + fmtT(prev)}`,
         again: () => playPairs(mode, lv),
         listTitle: over ? 'Từ trong ván' : 'Từ vừa ghép', listNote: missed.length ? 'Ván sau sẽ gặp lại các từ bạn lật nhầm nhiều lần.' : 'Không có từ nào bị nhầm nhiều lần.',
         list: words.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
@@ -3315,7 +3360,10 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     };
     const bind = (at, y) => { fitFull(); Scene.at($(at), y); $('#pt-stop').addEventListener('click', () => stopRun(right || lives < L0, finish, viewParts)); };
 
-    function show() { sayNo(n + 1); if (mode === 'build') loadStrokes().then(() => showBuild(qs[n])); else ({ fam: showFam, sound: showSound })[mode](qs[n]); }
+    function show() { sayNo(n + 1); if (mode === 'build') {
+      const here = hold(), slow = setTimeout(() => { if (here() && !STK) { app.innerHTML = `<div class="gm-full pt-full v2">${hud()}<div class="boot" role="status"><span>Đang tải nét chữ…</span></div></div>`; bind('.boot'); } }, 250);
+      loadStrokes().then(() => { clearTimeout(slow); if (here()) showBuild(qs[n]); });
+    } else ({ fam: showFam, sound: showSound })[mode](qs[n]); }
 
     /* --- 拼 Ghép chữ: chạm đúng bộ phận → nét của bộ đó viết dần trên ô ly; đủ bộ → cả chữ viết lại đúng thứ tự nét --- */
     function showBuild(q) {
@@ -3683,7 +3731,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       time: () => `Mỗi từ <b>${TIME.listen(G.listen.lv || 2, G.listen.show || 'hz')} giây</b> (cấp cao ít giờ hơn; hiện pinyin bớt 2 giây)`,
       note: window.speechSynthesis ? 'Cần bật âm lượng. Từ nghe nhầm sẽ gặp lại ở ván sau.' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được.',
       duel: 'listen',
-      go: () => needLv(G.listen.lv || 2).then(() => playListen(G.listen.lv || 2, G.listen.show || 'hz'), () => { app.innerHTML = `<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Từ Cấp C.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>`; })
+      go: () => loadThen(needLv(G.listen.lv || 2), () => playListen(G.listen.lv || 2, G.listen.show || 'hz'), 'Chưa Tải Được Từ Cấp C.')
     });
   }
 
@@ -3710,6 +3758,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     music('listen');
     const light = () => Math.min(streak, 6) / 6; // đúng liên tiếp thì trời sáng dần
     function showQ() {
+      t0 = 0;   // chưa đọc từ thì chưa cho chọn
       const w = words[n], os = lsOpts(w, pool);
       let done = false;
       app.innerHTML = `<div class="gm-full ls-full v2">
@@ -3726,11 +3775,11 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       $('#ls-play').addEventListener('click', () => play());
       $('#ls-slow').addEventListener('click', () => play(0.55));
       let ck = null;
-      setTimeout(() => sayNo(n + 1, () => { if (!$('#ls-clock') || ck) return; play(); t0 = Date.now(); ck = clock('ls-clock', TIME.listen(lv, show), () => pick(null)); }), 350);
+      setTimeout(() => sayNo(n + 1, () => { if (!$('#ls-clock') || ck || done) return; play(); t0 = gnow(); ck = clock('ls-clock', TIME.listen(lv, show), () => pick(null)); }), 350);
       $('#ls-opts').addEventListener('click', (e) => { const el = e.target.closest('.ls-opt'); if (el && t0) pick(el); });
       function pick(el) {
         if (done) return; done = true; if (ck) ck.stop();
-        const o = el ? os[+el.dataset.i] : null, ok = o === w, fast = Date.now() - t0 < 5000;
+        const o = el ? os[+el.dataset.i] : null, ok = o === w, fast = gnow() - t0 < 5000;
         $$('.ls-opt').forEach((x) => { const oo = os[+x.dataset.i]; x.classList.add(oo === w ? 'hit' : 'off'); x.insertAdjacentHTML('beforeend', show === 'py' ? '' : `<span class="ls-py">${esc(oo.py)}</span>`); });
         if (!ok && el) el.classList.add('wrong');
         $('#ls-opts').classList.add('done'); sfx(ok ? 'ok' : 'bad');
@@ -3856,7 +3905,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       best: L ? `Lần gần nhất: <b>${L.s}</b>/700 (${esc(cvLevel(L.s))}) · Cao nhất: <b>${G.conv.best.all || L.s}</b>` : '',
       time: () => `Mỗi câu <b>${TIME.conv} giây</b> sau khi đọc xong câu hỏi, cả ván khoảng ${{ 12: 7, 20: 12, 35: 20 }[G.conv.len] || 12} phút`,
       note: window.speechSynthesis ? 'Bật âm lượng. Bài chỉ đọc một lần, bốn đáp án hiện sẵn để đọc trước. Trả lời xong mới xem được lời thoại, pinyin, nghĩa và nghe lại từng câu. Càng nhiều câu thì điểm càng sát. Bài làm sai sẽ gặp lại ở ván sau.' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được.',
-      go: () => cvLoad().then(() => playConv(G.conv.len || 20), () => { app.innerHTML = '<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Bài Nghe.</p><p class="note">ℹ: Kiểm tra mạng rồi chọn lại trò.</p><p><a href="#/">Về trang trò chơi</a></p></div>'; })
+      go: () => loadThen(cvLoad(), () => playConv(G.conv.len || 20), 'Chưa Tải Được Bài Nghe.')
     });
   }
 
@@ -4036,7 +4085,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       const L = DATA.drill.liang, n = L.nouns.find((x) => (x.k || x.hz) === k); if (!n) return null;
       const cl = (m) => L.cls.find((c) => c.m === m) || { py: '', vi: '' }, a = shuffle(n.a)[0];
       const bad = shuffle(L.cls.filter((c) => c.m !== '個' && !n.ok.includes(c.m) && c.lv <= n.lv + 1)).slice(0, 3).map((c) => c.m);
-      const row = agRow(`一${esc(a)}${esc(n.hz)}`, `yì ${cl(a).py} ${n.py}`, `${esc(n.vi)} · ${esc(a)}: ${esc(cl(a).vi)}`, '一' + a + n.hz);
+      const row = agRow(`一${esc(a)}${esc(n.hz)}`, `${yi(cl(a).py)} ${cl(a).py} ${n.py}`, `${esc(n.vi)} · ${esc(a)}: ${esc(cl(a).vi)}`, '一' + a + n.hz);
       return { lv: n.lv, sec: TIME.again.measure, head: `<p class="fl-zh zh no-tone">一<span class="fl-gap"></span>${esc(n.hz)}</p><p class="note">${esc(n.vi)}</p>`, ask: 'Chọn lượng từ', gap: a,
         opts: [[a, 1]].concat(bad.map((m) => [m, 0])).map(([m, ok]) => [zhOpt(m, cl(m).py), ok]), out: row, row, say: '一' + a + n.hz, hist: ['一' + a + n.hz, n.vi] };
     },
@@ -4167,8 +4216,9 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   }
   function playAgain(N) {
     const deal = agDeal(N);
+    const here = hold();
     agLoad(deal).then((lost) => {
-      if (!/^#\/again/.test(location.hash)) return;
+      if (!here()) return;
       const list = deal.filter((id) => {
         const [g, k] = agCut(id); if (lost.has(g)) return false;
         if (AGQ[g](k, G.note[id][3])) return true;
@@ -4510,7 +4560,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   /* 考 Kỳ thi TOCFL: phòng thi, chấm điểm, kết quả nằm ở games/exam.js */
   if (window.Exam) EX = window.Exam({
     $, $$, app, esc, G, saveG, DATA, shuffle, today, note, lvTag, sayBtn, ic, back, Cast, clock, timeBar, startScreen, seenOf, dataUrl, cvLoad, flLoad, fitFull, hitKey, optIdx, zhOpt, abLine,
-    AB_CUT, AB_HARD, CV_RATE, CV_KIND, TOC, ns: NS, quiet: () => { lastSong = null; Music.stop(); }, onLeave: (f) => { cleanup = f; }
+    AB_CUT, AB_HARD, CV_RATE, CV_KIND, TOC, ns: NS, gnow, quiet: () => { lastSong = null; Music.stop(); }, onLeave: (f) => { cleanup = f; }
   });
 
   /* ---------- khởi động ---------- */

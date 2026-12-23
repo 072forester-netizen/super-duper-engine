@@ -18,6 +18,8 @@
 .v2 .ga-in .gm-clockrow .gm-clock.mid i { background: var(--g-gold); }
 .v2 .ga-in .gm-clockrow .gm-clock.low i { background: var(--g-red); }
 .v2 .ga-in .gm-clockrow .gm-sec, .v2 .ga-in .gm-clockrow .gm-clock:is(.mid, .low) + .gm-sec { min-width: 32px; padding: 0; background: none; box-shadow: none; font-family: var(--disp); font-size: var(--fs-2); }
+/* đoạn văn dài cuộn dưới thanh giờ: thanh có nền đặc để chữ không lẫn vào số giây (2.36.1) */
+.v2:not(.desk) .ga-in:has(.fl-ps) .gm-clockrow { background: var(--g-night); border-radius: var(--r-m); box-shadow: 0 0 0 8px var(--g-night); }
 /* hàng nút luôn có chỗ sẵn để ô chọn không bị đẩy lên */
 .v2 > .or-acts { min-height: 52px; }
 .v2 > .or-acts .btn { min-height: 52px; }

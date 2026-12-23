@@ -66,6 +66,7 @@ def py(zh):
     txt = re.sub(r'\s+', ' ', txt).strip()
     txt = re.sub(r'([,.?!:;])(?=[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü0-9])', r'\1 ', txt)
     txt = re.sub(r'([.?!] )([a-zāáǎàēéěèīíǐìōóǒòūúǔùü])', lambda m: m.group(1) + m.group(2).upper(), txt)
+    txt = txt.replace('ruǎn míng', 'Ruǎn Míng')   # tên riêng
     return txt[:1].upper() + txt[1:]
 
 def line(s, why=None):

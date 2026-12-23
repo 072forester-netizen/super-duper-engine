@@ -1,7 +1,7 @@
 {
   "version": 1,
   "updated": "2026-12-10",
-  "how_to_use_vi": "Lần 1: chỉ nghe (TTS đọc 'zh'), không xem chữ, trả lời trong 10 giây/câu như thi CAT. Lần 2: hiện chữ Hán (ẩn pinyin). Lần 3: hiện pinyin + nghĩa để kiểm tra.",
+  "how_to_use_vi": "Lần 1: chỉ nghe máy đọc, không xem chữ, trả lời trong 10 giây/câu như thi CAT. Lần 2: hiện chữ Hán (ẩn pinyin). Lần 3: hiện pinyin + nghĩa để kiểm tra.",
   "scripts": [
     {
       "id": "l01",

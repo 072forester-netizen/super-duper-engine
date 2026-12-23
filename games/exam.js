@@ -249,10 +249,10 @@ window.Exam = (K) => {
     function read() {
       clear();
       const L = list(), us = units(L); let n = Math.max(0, us.findIndex((u) => u.some((y) => y.i === R.i))), end = 0, tick = 0, told = R.left < 300;
-      const left = () => Math.max(0, (end - performance.now()) / 1000);
+      const left = () => Math.max(0, (end - K.gnow()) / 1000);
       const draw = () => { const el = $('#xm-time'); if (el) { el.textContent = mmss(R.left); el.classList.toggle('low', R.left < 300); } };
       const run = () => {
-        end = performance.now() + R.left * 1000; let c = 0;
+        end = K.gnow() + R.left * 1000; let c = 0;
         tick = setInterval(() => {
           R.left = left(); draw(); if (++c % 20 === 0) keep();
           if (!told && R.left < 300) { told = true; const s = $('#xm-say'); if (s) s.textContent = 'Còn 5 phút'; }

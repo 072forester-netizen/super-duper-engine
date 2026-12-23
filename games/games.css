@@ -871,6 +871,9 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 /* ---------- v5.11.0: Đấu trực tiếp (phẳng; viên đối thủ nổi trên sân chơi) ---------- */
 .gm-vs { position: fixed; z-index: 5; bottom: calc(4px + env(safe-area-inset-bottom, 0px)); left: 50%; transform: translateX(-50%); padding: 4px 12px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); font-size: var(--fs-4); white-space: nowrap; pointer-events: none; }
 .gm-vs .zh, .gm-vs b { color: var(--g-gold); }
+/* viên đối thủ có hàng riêng ở đáy, không nằm lên ô chọn (2.36.1) */
+body:has(> .gm-vs) .gm-full:not(.desk) { padding-bottom: calc(44px + env(safe-area-inset-bottom, 0px)); }
+.gm-ask { position: fixed; z-index: 60; top: calc(12px + env(safe-area-inset-top, 0px)); left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32px); padding: 12px 16px; border-radius: var(--r-l); background: var(--g-red); color: #fff; font-weight: 600; text-align: center; }
 .gm-vsres { margin-bottom: 12px; display: grid; gap: 8px; }
 .gm-vshead { font-size: var(--fs-1); font-weight: 700; text-align: center; }
 .gm-vshead.win { color: var(--g-gold); }
@@ -1126,6 +1129,21 @@ html.solo body.gm .chip { border-color: color-mix(in srgb, var(--tier-lt) 25%, t
 .tk-full .tk-o { min-height: 48px; padding: 8px 16px; }
 .tk-fb { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .tk-new, .tk-typing i { animation: none; } }
+/* điện thoại xoay ngang: lời thoại bên trái, ba câu chọn bên phải, thấy đủ không phải cuộn (2.36.1) */
+@media (min-width: 560px) and (max-height: 500px) {
+  body:has(.tk-full:not(.desk)) .topbar { position: fixed; right: 0; left: auto; z-index: 6; width: auto; padding: 4px calc(16px + env(safe-area-inset-right)) 4px 0; border: 0; background: none; }
+  body:has(.tk-full:not(.desk)) .topbar .brand { display: none; }
+  .gm-full.tk-full:not(.desk) { top: 0; max-width: none; gap: 4px; padding: 4px calc(16px + env(safe-area-inset-right)) 4px calc(16px + env(safe-area-inset-left)); }
+  .gm-full.tk-full:not(.desk) > .gm-hud { width: calc(100% - 232px); min-height: 44px; }
+  .gm-full.tk-full:not(.desk) .ga-in { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); grid-template-rows: auto minmax(0, 1fr); gap: 4px 16px; padding: 4px 0; }
+  .gm-full.tk-full:not(.desk) :is(.tk-sc .gm-em, .tk-q) { display: none; }
+  .gm-full.tk-full:not(.desk) .tk-chat { grid-column: 1; grid-row: 2; }
+  .gm-full.tk-full:not(.desk) #tk-ask { grid-column: 2; grid-row: 1 / span 2; max-height: 100%; padding: 0; }
+  .gm-full.tk-full:not(.desk) .gm-clockrow { padding: 0 0 0 16px; margin-bottom: 4px; }
+  .gm-full.tk-full:not(.desk) .tk-o { min-height: 44px; padding: 4px 12px; }
+  .gm-full.tk-full:not(.desk) .tk-o .zh { font-size: var(--fs-2); line-height: 1.3; } .gm-full.tk-full:not(.desk) .tk-o .ls-py { font-size: var(--fs-5); line-height: 1.3; }
+  .gm-full.tk-full:not(.desk) > .or-acts:empty { display: none; }
+}
 /* v5.15.1: câu đúng chờ người chơi bấm "nói lại" sau khi sai */
 .tk-redo { outline: 2px solid var(--g-gold); outline-offset: 3px; animation: tk-nudge 1.8s ease-in-out infinite; }
 .tk-redo .note { color: var(--g-ink-2); }
