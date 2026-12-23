@@ -197,7 +197,7 @@ m 小林，我是大偉。明天的籃球比賽改到下午四點了，地方一
 f 明天早上北部會下雨，出門的時候別忘了帶傘。下午雨會停，但是晚上會比今天冷，請多穿一件衣服。=Sáng mai miền Bắc có mưa, ra ngoài đừng quên mang dù. Chiều mưa tạnh, nhưng tối sẽ lạnh hơn hôm nay, xin mặc thêm áo.
 ? 明天晚上的天氣怎麼樣？=Tối mai thời tiết thế nào?
 * 比今天晚上冷=Lạnh hơn tối nay
-- 會下大雨=Mưa to
+- 會下大雨=Mưa lớn
 - 跟今天一樣=Giống hôm nay
 - 比早上熱=Nóng hơn buổi sáng
 ! Mưa buổi sáng, tạnh buổi chiều; tối thì 比今天冷.
@@ -214,7 +214,7 @@ m 小姐，妳的錢包掉了！=Chị ơi, rơi ví kìa!
 f 啊！真的耶，太謝謝你了，裡面有我全部的證件。=Á! Đúng thật, cảm ơn anh nhiều quá, trong đó có toàn bộ giấy tờ của tôi.
 ? 這位先生做了什麼？=Anh ấy đã làm gì?
 * 告訴她錢包掉了=Báo cho cô ví bị rơi
-- 向她借錢=Vay tiền cô ấy
+- 向她借錢=Mượn tiền cô ấy
 - 幫她買錢包=Mua ví giúp cô
 - 找到自己的證件=Tìm thấy giấy tờ của mình
 ! 妳的錢包掉了 = ví của chị rơi rồi.

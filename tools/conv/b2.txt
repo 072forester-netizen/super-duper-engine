@@ -125,7 +125,7 @@ m 他說暫時不用，先做三個月的物理治療，看看恢復的情形再
 - 馬上安排開刀=Sắp xếp mổ ngay
 ! 暫時不用…再決定: chưa chốt, tùy tình hình hồi phục.
 # b2-15 B2 d
-m 公司要派我去越南工作兩年，薪水多三成。=Công ty muốn cử anh sang Việt Nam làm hai năm, lương thêm ba phần mười.
+m 公司要派我去越南工作兩年，薪水多三成。=Công ty muốn cử anh sang Việt Nam làm hai năm, lương thêm ba mươi phần trăm.
 f 錢是其次，你有沒有想過孩子轉學的問題？=Tiền là thứ yếu, anh đã nghĩ chuyện con chuyển trường chưa?
 ? 這位小姐最在意什麼？=Cô ấy để tâm nhất điều gì?
 * 孩子的教育=Việc học của con
@@ -143,12 +143,12 @@ m 光靠一個人當然看不出來，但要是每個人都這麼想，就真的
 - 應該分得簡單一點=Nên phân loại đơn giản hơn
 ! 要是每個人都這麼想，就真的沒用了: phản đối thái độ "một mình tôi làm có ích gì".
 # b2-17 B2 d
-m 妳的攝影作品得獎了，怎麼看起來不太高興？=Tác phẩm ảnh của bạn được giải, sao trông không vui?
+m 妳的攝影作品得獎了，怎麼看起來不太高興？=Tác phẩm nhiếp ảnh của bạn được giải, sao trông không vui?
 f 得獎的那張是我隨手拍的，花了半年拍的反而沒人注意。=Tấm được giải là tôi chụp bừa, còn tấm bỏ nửa năm chụp lại chẳng ai để ý.
 ? 這位小姐為什麼不太高興？=Sao cô ấy không vui lắm?
 * 用心的作品沒有受到重視=Tác phẩm tâm huyết không được chú ý
 - 她沒有得到第一名=Không được giải nhất
-- 得獎的照片其實不是她拍的=Ảnh được giải thật ra không phải cô chụp
+- 得獎的照片其實不是她拍的=Hình được giải thật ra không phải cô chụp
 - 比賽花了太多錢=Tốn quá nhiều tiền dự thi
 ! 反而 (ngược lại): tấm chụp nửa năm không ai để ý.
 # b2-18 B2 d
@@ -177,7 +177,7 @@ m 每天看著數字上上下下，飯都吃不好，不如早點賣掉，晚上
 - 已經賺夠錢了=Đã kiếm đủ tiền
 - 需要錢買房子=Cần tiền mua nhà
 - 聽了朋友的建議=Nghe lời bạn khuyên
-! 飯都吃不好, 睡得著: vì căng thẳng, không phải vì lãi lỗ.
+! 飯都吃不好, 睡得著: vì căng thẳng, không phải vì lời lỗ.
 # b2-21 B2 d
 m 妳怎麼把工作辭了去開咖啡店？風險很大耶。=Sao bạn bỏ việc đi mở quán cà phê? Rủi ro lắm đó.
 f 與其老了以後後悔沒試過，不如趁現在還輸得起的時候拚一次。=Thà bây giờ còn thua được thì liều một phen, còn hơn già rồi hối hận vì chưa thử.
@@ -233,7 +233,7 @@ m 一開始是很失落，後來想想，多出來的時間剛好可以把作品
 - 認為主辦單位不負責=Cho rằng ban tổ chức vô trách nhiệm
 ! 一開始…後來想想…: thái độ đã đổi sang tích cực.
 # b2-27 B2 d
-m 房東說下個月開始電費要另外算，一度六塊半。=Chủ nhà bảo từ tháng sau tiền điện tính riêng, 6,5 đồng một số.
+m 房東說下個月開始電費要另外算，一度六塊半。=Chủ nhà bảo từ tháng sau tiền điện tính riêng, 6,5 đồng một ký.
 f 合約上不是寫房租包含水電嗎？=Hợp đồng chẳng phải ghi tiền nhà gồm cả điện nước sao?
 m 對啊，所以我打算把合約影印一份給他看，要是他還堅持，就請房屋糾紛的單位來調解。=Đúng vậy, nên tôi định photo hợp đồng cho ông ấy xem, nếu vẫn khăng khăng thì nhờ cơ quan hòa giải tranh chấp nhà đất.
 f 先好好說，說不定他只是記錯了。=Cứ nói nhẹ nhàng trước đã, biết đâu ông ấy chỉ nhớ nhầm.
@@ -269,7 +269,7 @@ m 這樣就不一樣了，有好處大家才會用心。=Vậy thì khác, có l
 # b2-29 B2 d
 m 我看妳每天都帶便當，是為了省錢嗎？=Thấy ngày nào em cũng mang cơm, để tiết kiệm à?
 f 省錢只是順便，主要是我對花生過敏，外面的菜常常不知道加了什麼。=Tiết kiệm chỉ là tiện thể, chủ yếu là em dị ứng đậu phộng, đồ ngoài nhiều khi không biết họ cho gì.
-m 難怪上次聚餐妳一直問服務生。那下次部門吃飯，我先幫妳跟餐廳確認。=Thảo nào lần liên hoan trước em cứ hỏi phục vụ. Vậy lần tới bộ phận đi ăn, anh hỏi nhà hàng trước cho em.
+m 難怪上次聚餐妳一直問服務生。那下次部門吃飯，我先幫妳跟餐廳確認。=Hèn chi lần ăn chung trước em cứ hỏi phục vụ. Vậy lần tới bộ phận đi ăn, anh hỏi nhà hàng trước cho em.
 f 真的嗎？那太好了，每次問東問西，我都覺得很不好意思。=Thật ạ? Vậy thì tốt quá, lần nào cũng hỏi này hỏi nọ em ngại lắm.
 ? 這位小姐帶便當的主要原因是什麼？=Lý do chính cô ấy mang cơm là gì?
 * 怕吃到會過敏的東西=Sợ ăn phải thứ gây dị ứng
@@ -298,7 +298,7 @@ f 親愛的旅客您好，歡迎搭乘本班飛機。由於目的地上空天候
 - 自己想辦法過去=Tự tìm cách đi
 ! 改降高雄機場，並安排接駁車送各位前往台北.
 # b2-31 B2 p 新聞
-m 根據最新調查，國內有超過六成的上班族會在下班以後繼續回覆工作訊息，其中近一半的人表示「不回會覺得不安」。專家指出，長期處在這種狀態，即使人在家裡，大腦也得不到真正的休息，建議公司明定下班後的聯絡規則。=Theo khảo sát mới nhất, hơn sáu phần mười người đi làm trong nước vẫn trả lời tin nhắn công việc sau giờ làm, trong đó gần một nửa nói "không trả lời thì bất an". Chuyên gia chỉ ra rằng sống mãi trong trạng thái này thì dù ở nhà não cũng không thật sự nghỉ, và khuyên công ty quy định rõ việc liên lạc sau giờ làm.
+m 根據最新調查，國內有超過六成的上班族會在下班以後繼續回覆工作訊息，其中近一半的人表示「不回會覺得不安」。專家指出，長期處在這種狀態，即使人在家裡，大腦也得不到真正的休息，建議公司明定下班後的聯絡規則。=Theo khảo sát mới nhất, hơn sáu mươi phần trăm người đi làm trong nước vẫn trả lời tin nhắn công việc sau giờ làm, trong đó gần một nửa nói "không trả lời thì bất an". Chuyên gia chỉ ra rằng sống mãi trong trạng thái này thì dù ở nhà não cũng không thật sự nghỉ, và khuyên công ty quy định rõ việc liên lạc sau giờ làm.
 ? 這段新聞主要在說什麼？=Bản tin chủ yếu nói về điều gì?
 * 上班族下班後仍無法放鬆=Người đi làm tan ca vẫn không thư giãn được
 - 上班族加班的薪水太低=Lương tăng ca quá thấp
@@ -312,10 +312,10 @@ m 根據最新調查，國內有超過六成的上班族會在下班以後繼續
 - 員工要更快回覆訊息=Nhân viên nên trả lời nhanh hơn
 ! 建議公司明定下班後的聯絡規則: lời khuyên dành cho công ty, không phải nhân viên.
 # b2-32 B2 p 一段話
-f 我剛當老師的時候，學生一吵，我就提高聲音，結果全班越來越吵，我的喉嚨也壞了。有一位老前輩告訴我，學生吵的時候，你反而要把聲音放小。我半信半疑地試了一次，沒想到學生為了聽清楚，自己就安靜下來了。=Hồi mới làm giáo viên, học sinh ồn là tôi nói to lên, kết quả cả lớp càng ồn, cổ họng tôi cũng hư. Một bậc đàn anh bảo tôi: lúc học sinh ồn, cô phải nói nhỏ lại. Tôi nửa tin nửa ngờ thử một lần, không ngờ học sinh vì muốn nghe rõ mà tự im lặng.
+f 我剛當老師的時候，學生一吵，我就提高聲音，結果全班越來越吵，我的喉嚨也壞了。有一位老前輩告訴我，學生吵的時候，你反而要把聲音放小。我半信半疑地試了一次，沒想到學生為了聽清楚，自己就安靜下來了。=Hồi mới làm giáo viên, học sinh ồn là tôi nói lớn lên, kết quả cả lớp càng ồn, cổ họng tôi cũng hư. Một giáo viên lớn tuổi bảo tôi: lúc học sinh ồn, cô phải nói nhỏ lại. Tôi nửa tin nửa ngờ thử một lần, không ngờ học sinh vì muốn nghe rõ mà tự im lặng.
 ? 老前輩建議她怎麼做？=Người đi trước khuyên cô làm gì?
 * 說話小聲一點=Nói nhỏ lại
-- 說話大聲一點=Nói to lên
+- 說話大聲一點=Nói lớn lên
 - 請學生出去=Mời học sinh ra ngoài
 - 停下來不說話=Dừng lại không nói
 ! 反而要把聲音放小 = ngược lại phải hạ giọng.
@@ -340,7 +340,7 @@ m 很多人以為學外語一定要有環境，所以花大錢出國。其實我
 - 花錢出國念書=Bỏ tiền du học
 ! 真正重要的是你願不願意開口 = có chịu mở miệng nói hay không.
 # b2-34 B2 p 導覽
-f 各位現在看到的這棟紅磚建築，原本是日治時期的酒廠，民國七十幾年停工以後，荒廢了十幾年。當時差一點就要拆掉蓋停車場，後來是一群藝術工作者在這裡演出，引起大家的注意，才保留下來，變成今天的文化園區。=Tòa nhà gạch đỏ quý vị đang thấy vốn là xưởng rượu thời Nhật trị, sau khi ngừng hoạt động vào những năm 1980 thì bỏ hoang hơn mười năm. Lúc ấy suýt bị phá để xây bãi đậu xe, sau nhờ một nhóm nghệ sĩ biểu diễn ở đây gây chú ý nên mới được giữ lại, thành khu văn hóa hôm nay.
+f 各位現在看到的這棟紅磚建築，原本是日治時期的酒廠，民國七十幾年停工以後，荒廢了十幾年。當時差一點就要拆掉蓋停車場，後來是一群藝術工作者在這裡演出，引起大家的注意，才保留下來，變成今天的文化園區。=Tòa nhà gạch đỏ quý vị đang thấy vốn là xưởng rượu thời Nhật trị, sau khi ngừng hoạt động vào những năm 1980 thì bỏ hoang hơn mười năm. Lúc đó suýt bị phá để xây bãi đậu xe, sau nhờ một nhóm nghệ sĩ biểu diễn ở đây gây chú ý nên mới được giữ lại, thành khu văn hóa hôm nay.
 ? 這棟建築最早是做什麼用的？=Ban đầu tòa nhà dùng làm gì?
 * 做酒的地方=Nơi làm rượu
 - 停車的地方=Bãi đậu xe
@@ -370,20 +370,20 @@ m 大家常說「失敗是成功之母」，但是如果只是一直失敗，卻
 # b2-36 B2 d
 f 你的網路商店開得怎麼樣了？=Shop online của anh thế nào rồi?
 m 訂單是越來越多，可是退貨也多，算一算根本沒賺什麼。=Đơn thì ngày càng nhiều, nhưng trả hàng cũng nhiều, tính ra chẳng lời bao nhiêu.
-f 會不會是照片跟實際的東西差太多？=Có khi nào ảnh khác hàng thật nhiều quá không?
+f 會不會是照片跟實際的東西差太多？=Có khi nào hình khác hàng thật nhiều quá không?
 m 有可能，我當初為了好看，每張都修得很亮。=Có thể, hồi đầu cho đẹp nên tấm nào tôi cũng chỉnh sáng lên.
 ? 這位先生的網路商店有什麼問題？=Shop của anh ấy gặp vấn đề gì?
 * 退貨的客人太多=Khách trả hàng quá nhiều
 - 沒有人下訂單=Không ai đặt hàng
 - 東西賣得太貴=Bán quá mắc
-- 照片拍得不夠好看=Ảnh chụp chưa đủ đẹp
+- 照片拍得不夠好看=Hình chụp chưa đủ đẹp
 ! 訂單越來越多，可是退貨也多.
 ? 客人退貨可能是因為什麼？=Khách trả hàng có thể vì sao?
-* 東西跟照片不一樣=Hàng không giống ảnh
+* 東西跟照片不一樣=Hàng không giống hình
 - 商品送得太慢=Giao quá chậm
 - 商品的顏色太亮=Màu hàng quá sáng
 - 付錢不方便=Thanh toán bất tiện
-! Ảnh được chỉnh sáng nên khác hàng thật; bản thân hàng không quá sáng.
+! Hình được chỉnh sáng nên khác hàng thật; bản thân hàng không quá sáng.
 # b2-37 B2 d
 m 這次選班長，妳為什麼不出來選？大家都很支持妳。=Lần bầu lớp trưởng này sao bạn không ra ứng cử? Mọi người ủng hộ bạn lắm.
 f 我這個人，做事可以，要我站在前面指揮大家，還是算了吧。=Tôi ấy à, làm việc thì được, chứ bắt đứng trước chỉ huy mọi người thì thôi vậy.
@@ -403,9 +403,9 @@ m 我當然沒意見，問題是我媽那一關恐怕過不了。=Anh thì đư�
 - 他媽媽不能參加=Mẹ anh không dự được
 ! 那一關過不了 = không qua được cửa ải đó, tức mẹ khó đồng ý.
 # b2-39 B2 d
-m 這家新創公司去年還差點倒閉，今年怎麼突然賺錢了？=Công ty khởi nghiệp này năm ngoái suýt phá sản, sao năm nay tự nhiên có lãi?
+m 這家新創公司去年還差點倒閉，今年怎麼突然賺錢了？=Công ty khởi nghiệp này năm ngoái suýt phá sản, sao năm nay tự nhiên có lời?
 f 他們放棄了原來的產品，把客服用的那套軟體拿出來賣，沒想到大受歡迎。=Họ bỏ sản phẩm cũ, đem phần mềm dùng cho chăm sóc khách hàng ra bán, không ngờ được ưa chuộng.
-? 這家公司為什麼開始賺錢？=Vì sao công ty bắt đầu có lãi?
+? 這家公司為什麼開始賺錢？=Vì sao công ty bắt đầu có lời?
 * 改賣自己用的軟體=Chuyển sang bán phần mềm mình dùng
 - 原來的產品終於紅了=Sản phẩm cũ cuối cùng nổi tiếng
 - 請了更好的客服人員=Thuê chăm sóc khách hàng giỏi hơn

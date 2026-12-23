@@ -36,7 +36,7 @@ m 說穿了，不過是再耗下去誰也占不到便宜，各退一步，總比
 ! 誰也占不到便宜, 划算: tính toán lợi hại, không phải tình cảm.
 # c2-05 C2 d
 m 有人批評您的建築過於樸素，放在鬧區裡毫不起眼。=Có người chê kiến trúc của bà quá mộc mạc, đặt giữa khu sầm uất chẳng ai để ý.
-f 那正合我意。建築是給人住的，不是給人拍照的。要是路過的人第一眼就注意到它，我反倒要檢討自己是不是喧賓奪主了。=Vậy lại đúng ý tôi. Nhà là để người ở, không phải để chụp ảnh. Nếu người đi qua để ý nó ngay cái nhìn đầu, tôi lại phải xem mình có lấn át cảnh chung không.
+f 那正合我意。建築是給人住的，不是給人拍照的。要是路過的人第一眼就注意到它，我反倒要檢討自己是不是喧賓奪主了。=Vậy lại đúng ý tôi. Nhà là để người ở, không phải để chụp hình. Nếu người đi qua để ý nó ngay cái nhìn đầu, tôi lại phải xem mình có lấn át cảnh chung không.
 m 可是業主難道不希望自己的房子受人矚目？=Nhưng chủ đầu tư chẳng lẽ không muốn nhà mình được chú ý?
 f 所以我接案之前，總要先跟業主喝上幾次茶。道不同，不如不要開始。=Vậy nên trước khi nhận việc, tôi luôn uống trà với chủ nhà vài bữa. Không cùng quan điểm thì thà đừng bắt đầu.
 ? 這位建築師的設計理念是什麼？=Quan niệm thiết kế của kiến trúc sư là gì?
@@ -66,7 +66,7 @@ f 網路時代，人人都能發聲，照理說應該更容易聽見不同的意
 - 推薦的內容不夠準確=Gợi ý chưa đủ chính xác
 ! 誤以為全世界都這麼想.
 # c2-07 C2 p 演講
-m 修復古畫，最難的不是把破洞補起來，而是知道什麼時候該停手。年輕的修復師往往技癢，總想讓畫面煥然一新，殊不知那些斑駁本身就是歷史。我師父有一句話，我記了四十年：「修到別人看不出你來過，才算本事。」=Phục chế tranh cổ, khó nhất không phải vá lỗ thủng mà là biết khi nào nên dừng tay. Thợ trẻ thường ngứa nghề, cứ muốn bức tranh mới tinh, đâu biết những vết loang lổ ấy chính là lịch sử. Sư phụ tôi có câu tôi nhớ bốn mươi năm: "Sửa tới mức người ta không nhận ra anh từng đụng tay vào, mới gọi là tài."
+m 修復古畫，最難的不是把破洞補起來，而是知道什麼時候該停手。年輕的修復師往往技癢，總想讓畫面煥然一新，殊不知那些斑駁本身就是歷史。我師父有一句話，我記了四十年：「修到別人看不出你來過，才算本事。」=Phục chế tranh cổ, khó nhất không phải vá lỗ thủng mà là biết khi nào nên dừng tay. Thợ trẻ thường ngứa nghề, cứ muốn bức tranh mới tinh, đâu biết những vết loang lổ đó chính là lịch sử. Sư phụ tôi có câu tôi nhớ bốn mươi năm: "Sửa tới mức người ta không nhận ra anh từng đụng tay vào, mới gọi là tài."
 ? 說話的人認為修復古畫最需要什麼？=Theo người nói, phục chế tranh cổ cần nhất điều gì?
 * 懂得克制=Biết tiết chế
 - 大膽創新=Mạnh dạn đổi mới
@@ -80,7 +80,7 @@ m 修復古畫，最難的不是把破洞補起來，而是知道什麼時候該
 - 修復師應該到處學習=Thợ nên đi học khắp nơi
 ! 看不出你來過 = không thấy dấu tay người phục chế.
 # c2-08 C2 p 新聞分析
-f 央行連續第三季按兵不動，外界原本預期的升息再度落空。分析師指出，通膨雖略有回落，但房市餘溫未退，貿然鬆綁恐怕前功盡棄；反之，若再緊縮，又可能重創已經疲弱的出口。換言之，央行眼下是進退維谷，只能以時間換取空間。=Ngân hàng trung ương quý thứ ba liên tiếp án binh bất động, kỳ vọng tăng lãi suất lại hụt. Chuyên gia chỉ ra lạm phát tuy giảm nhẹ nhưng thị trường nhà đất vẫn còn nóng, nới lỏng vội e công ly; ngược lại, thắt thêm thì có thể đánh nặng vào xuất khẩu vốn đã yếu. Nói cách khác, ngân hàng trung ương đang tiến thoái lưỡng nan, chỉ có thể lấy thời gian đổi không gian.
+f 央行連續第三季按兵不動，外界原本預期的升息再度落空。分析師指出，通膨雖略有回落，但房市餘溫未退，貿然鬆綁恐怕前功盡棄；反之，若再緊縮，又可能重創已經疲弱的出口。換言之，央行眼下是進退維谷，只能以時間換取空間。=Ngân hàng trung ương quý thứ ba liên tiếp án binh bất động, kỳ vọng tăng lãi suất của bên ngoài lại hụt. Chuyên gia chỉ ra lạm phát tuy giảm nhẹ nhưng thị trường nhà đất vẫn còn nóng, nới lỏng vội thì e công sức trước đó đổ sông đổ biển; ngược lại, thắt thêm thì có thể giáng mạnh vào xuất khẩu vốn đã yếu. Nói cách khác, ngân hàng trung ương đang tiến thoái lưỡng nan, chỉ có thể lấy thời gian đổi không gian.
 ? 央行這一次做了什麼決定？=Lần này ngân hàng trung ương quyết định gì?
 * 維持利率不變=Giữ nguyên lãi suất
 - 提高利率=Tăng lãi suất
@@ -103,7 +103,7 @@ m 當年我走投無路的時候，是他拉了我一把。就當是還這份人
 - 害怕對方找他麻煩=Sợ bị gây khó dễ
 ! 還這份人情 = trả ơn; 兩不相欠 = không ai nợ ai.
 # c2-10 C2 p 一段話
-m 母親晚年記性大不如前，常常把我認成舅舅。起初我急著糾正，她便一臉惶恐，像做錯事的孩子。後來我索性將錯就錯，陪她聊起舅舅小時候的事，她笑得前仰後合。我這才明白，她忘了的是名字，可沒忘了要疼的人。=Mẹ tôi về già trí nhớ kém xa trước, hay nhận nhầm tôi thành cậu. Lúc đầu tôi vội sửa, bà liền hoảng hốt như đứa trẻ làm sai. Sau tôi dứt khoát thuận theo cái sai, cùng bà kể chuyện cậu hồi nhỏ, bà cười nghiêng ngả. Khi ấy tôi mới hiểu, bà quên là quên cái tên, chứ không quên người mình thương.
+m 母親晚年記性大不如前，常常把我認成舅舅。起初我急著糾正，她便一臉惶恐，像做錯事的孩子。後來我索性將錯就錯，陪她聊起舅舅小時候的事，她笑得前仰後合。我這才明白，她忘了的是名字，可沒忘了要疼的人。=Mẹ tôi về già trí nhớ kém xa trước, hay nhận nhầm tôi thành cậu. Lúc đầu tôi vội sửa, bà liền hoảng hốt như đứa trẻ làm sai. Sau tôi dứt khoát thuận theo cái sai, cùng bà kể chuyện cậu hồi nhỏ, bà cười nghiêng ngả. Lúc đó tôi mới hiểu, bà quên là quên cái tên, chứ không quên người mình thương.
 ? 說話的人後來怎麼做？=Về sau người nói làm thế nào?
 * 假裝自己是舅舅=Giả làm cậu
 - 請舅舅來陪母親=Mời cậu tới với mẹ
@@ -126,7 +126,7 @@ f 先別急著捧。去年得獎的那位，如今安在？獎項這東西，錦
 - 評審的標準越來越高=Tiêu chuẩn giám khảo ngày càng cao
 ! 雪中送炭難 = giúp lúc khó khăn mới khó; 如今安在 = giờ chẳng thấy đâu.
 # c2-12 C2 p 訪談
-f 很多人問我，開了三十年的書店，在這個沒有人買書的年代，憑什麼撐下來。我總是說，我賣的從來不是書，而是一個讓人可以什麼都不做、卻不覺得愧疚的下午。書不過是個藉口。只要還有人需要這樣的藉口，這盞燈就會繼續亮著。=Nhiều người hỏi tôi, tiệm sách mở ba mươi năm, thời buổi chẳng ai mua sách, dựa vào đâu mà trụ được. Tôi luôn nói thứ tôi bán chưa bao giờ là sách, mà là một buổi chiều người ta có thể chẳng làm gì mà không thấy áy náy. Sách chỉ là cái cớ. Chừng nào còn người cần cái cớ ấy, ngọn đèn này còn sáng.
+f 很多人問我，開了三十年的書店，在這個沒有人買書的年代，憑什麼撐下來。我總是說，我賣的從來不是書，而是一個讓人可以什麼都不做、卻不覺得愧疚的下午。書不過是個藉口。只要還有人需要這樣的藉口，這盞燈就會繼續亮著。=Nhiều người hỏi tôi, tiệm sách mở ba mươi năm, thời buổi chẳng ai mua sách, dựa vào đâu mà trụ được. Tôi luôn nói thứ tôi bán chưa bao giờ là sách, mà là một buổi chiều người ta có thể chẳng làm gì mà không thấy áy náy. Sách chỉ là cái cớ. Chừng nào còn người cần cái cớ đó, ngọn đèn này còn sáng.
 ? 說話的人認為書店提供的是什麼？=Người nói cho rằng tiệm sách mang lại điều gì?
 * 讓人安心休息的空間=Chốn nghỉ ngơi yên lòng
 - 價錢便宜的書籍=Sách giá rẻ

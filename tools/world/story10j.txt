@@ -158,7 +158,7 @@
 - 謝謝您問我。很少有人問，養狗的人好不好。 | Cảm ơn bác sĩ đã hỏi. Ít ai hỏi người nuôi chó có ổn không. | 下次來，我先問你，再問牠。 | Lần sau tới tôi hỏi cô trước, hỏi nó sau.
 - 還好啊，牠如果走了，我再去養一隻新的就好了。 | Ổn mà, nó đi rồi thì em nuôi con mới là được. | ……（包子抬頭看你。醫生沒有說話，摸了摸牠的耳朵） | …(Bánh Bao ngẩng lên nhìn bạn. Bác sĩ không nói gì, xoa tai nó) | Bác sĩ đang hỏi thăm thật lòng.
 
-@cud3 linju2 | Sân chung cư, chậu nước to | Tiểu Hổ phụ trách tắm. | ok>cud4+1 ok>cud4 bad
+@cud3 linju2 | Sân chung cư, chậu nước lớn | Tiểu Hổ phụ trách tắm. | ok>cud4+1 ok>cud4 bad
 ~ Trong sân có một cái chậu, nửa bánh xà bông, và Tiểu Hổ đeo kính bơi. Bánh Bao ngồi trong chậu, ướt sũng, vẻ mặt của một ông cụ bị bắt nhầm.
 ^ 5 17:00
 1 姐姐，包子洗澡的時候好安靜！牠是不是生氣了？我跟牠說，明天牠是「客人」，要乾淨一點。姐姐，如果有奶奶說不要，怎麼辦？ | Chị ơi, lúc tắm Bánh Bao yên lặng lắm! Có phải nó giận không? Em nói với nó mai nó là "khách", phải sạch sẽ. Chị ơi, nếu có bà nào nói không thì sao ạ?
@@ -203,7 +203,7 @@
 - 好，大家請小聲一點。 | Dạ, mọi người nói nhỏ một chút ạ. | （大家都安靜了） | (Mọi người đều im lặng)
 - 不好，還沒有五點呢。 | Không được, đã tới năm giờ đâu ạ. | 牠不用等到五點啦。 | Nó không cần đợi tới năm giờ đâu. | Bánh Bao cần nghỉ ngay.
 3 小姐，你看我。我今天自己走過來的，二十步。護理長說我可以用輪椅，我說不要，我要讓牠看到，我也會走過來找牠。每次，都是牠找我。 | Cô nhìn tôi này. Hôm nay tôi tự đi tới, hai mươi bước. Điều dưỡng trưởng bảo dùng xe lăn cũng được, tôi bảo không, tôi muốn nó thấy tôi cũng biết đi tới tìm nó. Lần nào cũng là nó tìm tôi.
-- 二十步！我們幫您寫在牆上，寫在那張圖以前的地方。 | Hai mươi bước! Tụi cháu viết lên tường cho ông, đúng chỗ tấm hình ngày trước. | 寫在那裡……好，寫大一點，讓牠也看得到。 | Viết ở đó… được, viết to vào, để nó cũng nhìn thấy.
+- 二十步！我們幫您寫在牆上，寫在那張圖以前的地方。 | Hai mươi bước! Tụi cháu viết lên tường cho ông, đúng chỗ tấm hình ngày trước. | 寫在那裡……好，寫大一點，讓牠也看得到。 | Viết ở đó… được, viết lớn vào, để nó cũng nhìn thấy.
 - 牠看到了。您看，牠的尾巴在動。 | Nó thấy rồi ạ. Ông xem, đuôi nó đang động đậy. | 在動……對，這是「知道了」的意思。牠以前也這樣回答我。 | Động đậy… đúng, vậy là "biết rồi". Ngày trước nó cũng trả lời tôi như vậy.
 - 您這樣很危險，以後不要自己走，請坐輪椅。 | Ông làm vậy nguy hiểm lắm, sau này đừng tự đi, ngồi xe lăn ạ. | 危險……（他看看自己的腿，慢慢坐下來）好吧。 | Nguy hiểm… (Ông nhìn chân mình, từ từ ngồi xuống) Thôi được. | Hai mươi bước là điều ông tự hào nhất hôm nay.
 

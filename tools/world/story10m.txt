@@ -123,9 +123,9 @@
 @cue1 linju2 | Công viên, mùa thu | Một tấm thiệp mời. | ok>cue2+1 ok>cue3 bad
 ~ Mùa thu. Bánh Bao tới viện dưỡng lão được hai mươi sáu thứ Bảy. Nó đi chậm hơn, ngủ nhiều hơn, nhưng cứ sáng thứ Bảy là ngồi sẵn ở cửa. Tiểu Hổ lên lớp hai, cao thêm ba phân, chạy tới với một tấm thiệp.
 ^ 5 16:30
-1 姐姐！明天是包爺爺的生日，八十歲！護理長說要辦一個大的！包子也十一歲了，我們一起過好不好？你想送什麼禮物？ | Chị ơi! Mai là sinh nhật ông Bao, tám mươi tuổi! Bà điều dưỡng trưởng bảo phải làm thật to! Bánh Bao cũng mười một tuổi rồi, mình tổ chức chung nha? Chị muốn tặng quà gì?
+1 姐姐！明天是包爺爺的生日，八十歲！護理長說要辦一個大的！包子也十一歲了，我們一起過好不好？你想送什麼禮物？ | Chị ơi! Mai là sinh nhật ông Bao, tám mươi tuổi! Bà điều dưỡng trưởng bảo phải làm thật lớn! Bánh Bao cũng mười một tuổi rồi, mình tổ chức chung nha? Chị muốn tặng quà gì?
 = cudA | 姐姐！我畫的那個尾巴，還在牆上喔！明天是包爺爺的生日，八十歲！包子也十一歲了，我們一起過好不好？你想送什麼禮物？ | Chị ơi! Cái đuôi em vẽ vẫn còn trên tường đó! Mai là sinh nhật ông Bao, tám mươi tuổi! Bánh Bao cũng mười một tuổi rồi, mình tổ chức chung nha? Chị muốn tặng quà gì?
-- 我想請公車司機伯伯，開三零七來接大家。 | Chị muốn nhờ bác tài lái chuyến 307 tới đón mọi người. | 哇！大公車！包爺爺以前每天坐的那台！他一定會哭！ | Oa! Xe buýt to! Đúng chuyến ngày trước ông Bao đi hằng ngày! Ông khóc mất!
+- 我想請公車司機伯伯，開三零七來接大家。 | Chị muốn nhờ bác tài lái chuyến 307 tới đón mọi người. | 哇！大公車！包爺爺以前每天坐的那台！他一定會哭！ | Oa! Xe buýt lớn! Đúng chuyến ngày trước ông Bao đi hằng ngày! Ông khóc mất!
 - 那張公車票，我一直留著。我想放在相框裡送他。 | Tấm vé xe buýt đó chị vẫn giữ. Chị muốn lồng khung tặng ông. | 我來選相框！要有包子的！還要有我的！ | Em chọn khung! Phải có hình Bánh Bao! Phải có cả em nữa!
 - 不用送禮物啦，爺爺年紀大了，什麼都不需要。 | Không cần tặng quà đâu, ông già rồi, chẳng cần gì cả. | 可是我生日的時候，也什麼都不需要，我還是想要禮物啊。 | Nhưng sinh nhật em em cũng chẳng cần gì, em vẫn muốn có quà mà. | Quà là để nói rằng mình nhớ tới người ta.
 2 姐姐，明天是包爺爺的生日！你會來嗎？ | Chị ơi, mai là sinh nhật ông Bao! Chị có tới không?
@@ -305,7 +305,7 @@
 - 「對不起，我的中文不好，我說完了，謝謝大家。」 | "Xin lỗi, tiếng Trung của tôi không tốt, tôi nói xong rồi, cảm ơn mọi người." | （老師沒有拍手。她站起來，大聲說：「還有兩分五十秒！」） | (Cô giáo không vỗ tay. Cô đứng dậy, nói lớn: "Còn hai phút năm mươi giây!") | Mọi người tới để nghe bạn, không phải nghe tiếng Trung hoàn hảo.
 2 （老師在台下，小聲說：「你叫什麼名字？」） | (Dưới sân khấu cô giáo nói khẽ: "Em tên gì?")
 - 大家好，我叫阿力！ | Chào mọi người, tôi tên A Lực! | （大家一起說：「阿力好！」） | (Mọi người cùng nói: "Chào A Lực!")
-- 我是阿力，我是越南人。 | Tôi là A Lực, tôi là người Việt Nam. | （老吳大聲喊：「好！」） | (Bác Ngô hô to: "Hay!")
+- 我是阿力，我是越南人。 | Tôi là A Lực, tôi là người Việt Nam. | （老吳大聲喊：「好！」） | (Bác Ngô hô lớn: "Hay!")
 - 我不知道，請你看我的證件。 | Tôi không biết, xin xem giấy tờ của tôi. | （台下的人都笑了，老師摀住臉） | (Dưới sân khấu ai cũng cười, cô giáo lấy tay che mặt) | Hãy giới thiệu tên mình.
 3 （評審問：「你的中文還有很多錯，為什麼還要站在這裡？」老師沒有說話，她只是笑著，等你。） | (Giám khảo hỏi: "Tiếng Trung của bạn còn nhiều lỗi, sao bạn vẫn đứng ở đây?" Cô giáo không nói gì, cô chỉ mỉm cười, đợi bạn.)
 - 「因為有人在門口等過我。現在，我想在門口，等別人。」 | "Vì từng có người đợi tôi ở cửa. Bây giờ tôi muốn đợi người khác ở cửa." | （評審把筆放下。十七個同學，全部站了起來） | (Giám khảo đặt bút xuống. Mười bảy bạn học đều đứng dậy)

@@ -17,10 +17,10 @@ vai('cun', 'f', 'A', '新主人 · 小悅', 'Người nhận nuôi chó già', '
 vai('lopdem', 'm', 'A', '夜校學生 · 阿力', 'Học viên lớp tiếng Hoa buổi tối', 'Ban ngày Lực nói chuyện với máy móc. Tối thứ Hai, Lực học nói chuyện với người.', 'lopdem1')
 W['facts'] += [['voa3', 'shandian', 'Đi vòng đảo ba lần mà chẳng nhìn thấy gì.'], ['voa4', 'guiyi', 'Nhớ một người đưa thư chỉ uống một ly nước.'], ['cua4', 'shoushou', 'Giữ lại tấm vé xe buýt cũ của Bánh Bao.'], ['cua5', 'linju2', 'Từng sợ tối, giờ dạy lại cách hết sợ.'], ['lda2', 'tianzhong', 'Học tiếng Trung để đọc thư vợ để lại.'], ['lda4', 'nina', 'Từng mời bà cụ ăn sủi cảo mà bà lại đi ngủ.']]
 
-P('zhutou', '阿豪隊長', 'Ā Háo duì zhǎng', 'đội trưởng Hào', '豪', 'r', 'm', [1.14, 1.2], 'Hấp tấp, thật thà, sợ gì cũng hét to.')
+P('zhutou', '阿豪隊長', 'Ā Háo duì zhǎng', 'đội trưởng Hào', '豪', 'r', 'm', [1.14, 1.2], 'Hấp tấp, thật thà, sợ gì cũng hét lớn.')
 P('xiaoyu2', '小雨', 'Xiǎo Yǔ', 'Tiểu Vũ, cô bạn ném lon', '雨', 'b', 'f', [1.06, .96], 'Lạnh, câu ngắn, giấu nỗi sợ bị quên.')
 P('huowang', '林火旺', 'Lín Huǒ wàng', 'ông chủ tiệm tạp hóa', '旺', 'o', 'm', [.7, .86], 'Cộc cằn, chối mọi thứ: 看電視看的.')
-P('chuanfu', '船長伯', 'chuán zhǎng bó', 'bác lái thuyền', '船', 'b', 'm', [.78, 1.08], 'Cười to, nói nửa câu rồi thôi.')
+P('chuanfu', '船長伯', 'chuán zhǎng bó', 'bác lái thuyền', '船', 'b', 'm', [.78, 1.08], 'Cười lớn, nói nửa câu rồi thôi.')
 P('laoge', '老葛', 'Lǎo Gé', 'lão Cát, người gác đèn', '葛', 'g', 'm', [.68, .8], 'Ít lời, việc gì cũng thành quy định, mềm lòng thì quay lưng.')
 P('afeng', '阿鳳姐', 'Ā Fèng jiě', 'cô Phượng, quán ăn trên đảo', '鳳', 'r', 'f', [1.04, 1.1], 'Đếm từng người trên đảo, câu nào cũng 先吃麵.')
 P('agu', '阿鼓', 'Ā Gǔ', 'A Cổ, tay trống', '鼓', 'y', 'm', [1.08, 1.02], 'Sôi nổi, chậm nửa nhịp, hỏi thật lòng.')
@@ -37,7 +37,7 @@ vai('that', 'f', 'B', '失物招領 · 小寧', 'Người giữ đồ thất l�
 W['facts'] += [['boa2', 'xiaoyu2', 'Đã chuyển năm trường, sợ bị quên tên.'], ['boa3', 'huowang', 'Vai phải thấp hơn vai trái, bắt bóng bằng ba ngón tay.'], ['daa4', 'laoge', 'Ba mươi tám năm, đêm rằm nào cũng tắt đèn ba phút.'], ['daa3', 'afeng', 'Nhớ lúc đảo còn sáu trăm mười ba người.'], ['nha1', 'agu', 'Tập trống cùng máy giặt vì chủ nhà cấm.'], ['nha3', 'xiaobei', 'Hai năm nói một trăm câu, viết ba mươi bảy bài hát.'], ['tha4', 'xingqisan', 'Tìm một cây dù xanh có con chim khắc suốt mười một năm.'], ['tha3', 'saozi', 'Quét ga mười chín năm, đọc được chuyện từ đồ rơi.']]
 
 P('xuejie', '護理師學姊', 'hù lǐ shī xué jiě', 'đàn chị y tá', '姊', 'r', 'f', [.98, 1.06], 'Nhanh, gọn, nghiêm, giấu một đêm mười hai năm trước.')
-P('dashu', '紅臉大叔', 'hóng liǎn dà shú', 'ông mặt đỏ', '叔', 'o', 'm', [.78, 1.22], 'Quát to, bên trong là sợ, giữ lời từng phút.')
+P('dashu', '紅臉大叔', 'hóng liǎn dà shú', 'ông mặt đỏ', '叔', 'o', 'm', [.78, 1.22], 'Quát lớn, bên trong là sợ, giữ lời từng phút.')
 P('anjing', '陳阿姨', 'Chén ā yí', 'bà Trần, người im lặng', '陳', 'v', 'f', [.94, .8], 'Lịch sự, sợ làm phiền, câu nào cũng 我沒事.')
 P('zhuyi', '值班醫師', 'zhí bān yī shī', 'bác sĩ trực', '值', 'b', 'm', [.86, 1.16], 'Hỏi dồn, ghét chữ 大概, khen bằng con số.')
 P('nverr', '陳小姐', 'Chén xiǎo jiě', 'con gái bà Trần', '女', 'y', 'f', [1.08, 1.0], 'Hoảng hốt, tự trách, giày hai chiếc khác nhau.')

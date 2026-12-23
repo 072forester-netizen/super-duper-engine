@@ -172,7 +172,7 @@
 - 我想去看海。今天會下雨嗎？ | Em muốn đi ngắm biển. Hôm nay có mưa không anh? | 會下一點雨。你騎腳踏車去吧，很近。 | Có mưa một chút. Em đi xe đạp đi, gần lắm.
 - 我想去買東西吃。 | Em muốn đi mua đồ ăn. | 市場很近，走路十分鐘。帶雨傘喔。 | Chợ gần lắm, đi bộ mười phút. Mang dù nha.
 - 今天下午是星期六。 | Chiều nay là thứ Bảy. | 對，星期六。那你想去哪裡玩？ | Đúng, thứ Bảy. Vậy em muốn đi đâu chơi? | 想去哪裡 là muốn đi đâu, đáp bằng một nơi: 海邊, 市場.
-3 今天比昨天冷，海邊的風又大。你還要出去嗎？要出去的話，早去早回。 | Hôm nay lạnh hơn hôm qua, gió biển lại to. Em vẫn đi ra ngoài à? Nếu đi thì đi sớm về sớm.
+3 今天比昨天冷，海邊的風又大。你還要出去嗎？要出去的話，早去早回。 | Hôm nay lạnh hơn hôm qua, gió biển lại lớn. Em vẫn đi ra ngoài à? Nếu đi thì đi sớm về sớm.
 - 難得來一次，我還是想騎車去看看海。 | Mấy khi tới đây, em vẫn muốn đạp xe đi ngắm biển. | 好，年輕就是不一樣。車在後面，雨衣也帶著。 | Được, trẻ có khác. Xe ở phía sau, mang cả áo mưa theo.
 - 那我改去市場好了，海明天再看也不遲。 | Vậy em đổi sang đi chợ, biển mai ngắm cũng chưa trễ. | 對嘛，海又不會跑掉。雨傘在門口。 | Đúng rồi, biển có chạy mất đâu. Dù ở cửa đó.
 - 早去早回？可是現在已經是下午了，太晚了。 | Đi sớm về sớm? Nhưng giờ đã là buổi chiều rồi, trễ quá rồi. | 不是早上去的意思，是別玩太晚。 | Không phải đi buổi sáng, ý là đừng chơi trễ quá. | 早去早回 là câu dặn: đi rồi về sớm nha.
@@ -599,7 +599,7 @@
 1 有事嗎？我在忙。……你是樓上的吧？晚上走路小聲一點。 | Có việc gì? Tôi đang bận. …Cô ở lầu trên phải không? Tối đi lại khẽ thôi.
 - 對不起，我會注意。晚上我們烤肉，您要不要來？ | Cháu xin lỗi, cháu sẽ để ý. Tối nay tụi cháu nướng thịt, chú tới không ạ? | 烤肉？……我不一定有空。幾點？ | Nướng thịt? …Tôi chưa chắc rảnh. Mấy giờ?
 - 您好，我是新鄰居阿芳。中秋節快樂！ | Cháu chào chú, cháu là hàng xóm mới, tên Phương. Chúc chú Trung thu vui vẻ! | ……你也快樂。我姓高。 | …Cô cũng vui vẻ. Tôi họ Cao.
-- 我走路很大聲，因為我的鞋子很貴。 | Cháu đi to tiếng vì giày cháu mắc lắm. | 貴不貴我不管，十點以後請安靜。 | Mắc rẻ tôi không quan tâm, sau mười giờ xin yên lặng. | Bị nhắc ồn thì xin lỗi trước: 對不起，我會注意.
+- 我走路很大聲，因為我的鞋子很貴。 | Cháu đi lớn tiếng vì giày cháu mắc lắm. | 貴不貴我不管，十點以後請安靜。 | Mắc rẻ tôi không quan tâm, sau mười giờ xin yên lặng. | Bị nhắc ồn thì xin lỗi trước: 對不起，我會注意.
 2 你好，有事嗎？你住樓上，對不對？ | Chào cô, có việc gì? Cô ở lầu trên phải không?
 - 對。今天晚上來烤肉吧！ | Dạ. Tối nay chú lên nướng thịt nha! | 烤肉？幾點？ | Nướng thịt? Mấy giờ?
 - 對，我叫阿芳。您好！ | Dạ, cháu tên Phương. Chào chú ạ! | 你好。我姓高。 | Chào cô. Tôi họ Cao.
@@ -621,7 +621,7 @@
 - 圓圓好，你吃飯了嗎？ | Chào Tròn, em ăn cơm chưa? | 還沒！我要吃很多肉。 | Chưa ạ! Em sẽ ăn nhiều thịt.
 - 月亮好，我叫圓圓。 | Chào trăng, chị tên là Tròn. | 不是，圓圓是我！你叫什麼？ | Không phải, Tròn là em! Chị tên gì? | 圓圓 là tên bé. Hãy nói tên của bạn hoặc hỏi thăm bé.
 3 姊姊，我把柚子的皮當帽子，好看嗎？媽媽說，戴了眼睛會變漂亮，是真的嗎？ | Chị ơi, em lấy vỏ bưởi làm nón, đẹp không? Mẹ bảo đội cái này mắt sẽ đẹp lên, thật không ạ?
-- 是真的，你看你的眼睛，比月亮還亮。 | Thật đó, nhìn mắt em kìa, sáng hơn cả trăng. | 那我也幫你做一個！你的頭比較大，要大柚子。 | Vậy em làm cho chị một cái! Đầu chị lớn hơn, phải bưởi to.
+- 是真的，你看你的眼睛，比月亮還亮。 | Thật đó, nhìn mắt em kìa, sáng hơn cả trăng. | 那我也幫你做一個！你的頭比較大，要大柚子。 | Vậy em làm cho chị một cái! Đầu chị lớn hơn, phải bưởi lớn.
 - 好看！不過，你可以幫我一個忙嗎？ | Đẹp lắm! Mà em giúp chị một việc được không? | 可以！我會數盤子，一、二、三、七！ | Được ạ! Em biết đếm dĩa, một, hai, ba, bảy!
 - 皮不能吃，快點拿下來，丟到垃圾桶。 | Vỏ không ăn được, bỏ xuống mau, vứt vào thùng rác. | 我沒有要吃，這是帽子…… | Em có ăn đâu, đây là cái nón… | 把…當帽子 là dùng làm nón. Bé đang hỏi đẹp không.
 

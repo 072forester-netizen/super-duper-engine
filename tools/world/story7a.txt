@@ -173,7 +173,7 @@
 @nb5 cui | Nhà bà Thôi | Radio kêu trở lại. Gợi chuyện cũ. | ok>nb6 ok>nb6+2 bad
 ~ Bạn thay pin, lau sạch hai đầu nối. Tiếng rè rè, rồi một giọng ca từ rất lâu vang lên. Tay bà khựng lại.
 ^ 1 10:20
-1 這首歌……我結婚那天，他就是唱這首。五音不全，唱得好大聲。 | Bài này… ngày cưới tôi, ông ấy hát đúng bài này. Sai hết cả nốt mà hát rõ to.
+1 這首歌……我結婚那天，他就是唱這首。五音不全，唱得好大聲。 | Bài này… ngày cưới tôi, ông ấy hát đúng bài này. Sai hết cả nốt mà hát rõ lớn.
 - 您先生一定很愛您。他是什麼樣的人？ | Chắc ông thương bà lắm. Ông là người thế nào ạ? | 固執，比我還固執。可是每天幫我把藥放好。 | Bướng, bướng hơn cả tôi. Vậy mà ngày nào cũng để sẵn thuốc cho tôi.
 - 您可以唱給我聽嗎？ | Bà hát cho cháu nghe được không ạ? | 我？老了，不唱了。……就唱一句。 | Tôi? Già rồi, không hát nữa. …Một câu thôi đó.
 - 五音不全？那他只會唱四個音。 | Sai nốt ạ? Vậy ông chỉ biết hát bốn nốt. | 五音不全是說他唱得難聽，傻孩子。 | Là bảo ông ấy hát dở đó, cô bé ngốc à. | 五音不全 là hát sai nhạc, hát dở.
@@ -202,7 +202,7 @@
 - 您兒子一定也不知道。今天晚上，說給他聽吧。 | Chắc con trai bà cũng không biết đâu. Tối nay bà kể cho anh ấy nghe đi. | 他會聽嗎？……你叫他，把手機關掉再來。 | Nó có nghe không? …Cô bảo nó tắt điện thoại rồi hãy tới.
 - 數字很重要，我們再量一次。 | Con số quan trọng lắm, mình đo lại lần nữa ạ. | 量，量，量。你們都一樣。 | Đo, đo, đo. Mấy người ai cũng như nhau. | Bà đang nói mình bị coi như một mớ con số. Hãy hỏi về con người bà.
 
-@nbA cui | Bờ biển | Chiếc nón bay | Chủ nhật, gió thổi bay chiếc nón của bà. Lần này người chạy theo lượm là con trai bà. Bà cười to đến mức quên cả chóng mặt.
+@nbA cui | Bờ biển | Chiếc nón bay | Chủ nhật, gió thổi bay chiếc nón của bà. Lần này người chạy theo lượm là con trai bà. Bà cười lớn đến mức quên cả chóng mặt.
 ^ 7 10:00
 1 阿蘭，你看，海還是一樣。藥？吃了吃了，在車上就吃了。 | Lan à, cô nhìn xem, biển vẫn y như cũ. Thuốc à? Uống rồi uống rồi, uống ngay trên xe rồi.
 2 阿蘭，海好漂亮！我好高興！ | Lan à, biển đẹp quá! Tôi vui quá!
@@ -294,7 +294,7 @@
 - 站很久了，腳有點酸，可以給我椅子嗎？ | Đứng lâu rồi, chân hơi mỏi, cho em cái ghế được không? | 椅子？你差一點就沒命了！ | Ghế? Suýt nữa cậu mất mạng đó! | Lúc nguy hiểm, việc đầu tiên là cho mọi người tránh xa: 先把人撤開.
 
 @nc6 ji | Xưởng số ba | Thanh tra tới đúng lúc. Trả lời thật. | ok>ncA ok>ncB+2 bad
-~ Nắp máy mở ra: con ốc to đã nứt đôi. Đúng lúc ấy, một người đeo thẻ bước vào xưởng.
+~ Nắp máy mở ra: con ốc lớn đã nứt đôi. Đúng lúc ấy, một người đeo thẻ bước vào xưởng.
 ^ 4 13:30
 1 安全檢查。這台為什麼停著？有紀錄嗎？ | Kiểm tra an toàn. Máy này sao lại dừng? Có ghi chép không?
 - 有。是組長決定停機檢查的，螺絲裂了。 | Có ạ. Là tổ trưởng quyết định dừng máy kiểm tra, ốc bị nứt. | 處理正確。下一項。 | Xử lý đúng. Mục tiếp theo.
@@ -333,7 +333,7 @@
 - 很好喝！師傅，怎麼做的？ | Ngon lắm ạ! Thầy ơi, nấu thế nào ạ? | 想學？先看，再做。 | Muốn học? Nhìn đã, rồi hãy làm.
 - 好看。 | Đẹp ạ. | 湯是用喝的，不是用看的。 | Nước dùng để uống, không phải để ngắm. | Khen đồ uống, canh là 好喝. 好看 là đẹp.
 3 洗了三個月的碗，你聞了三個月的湯。你說呢，今天跟昨天，差在哪裡？ | Rửa chén ba tháng, con cũng ngửi nước dùng ba tháng rồi. Con nói xem, hôm nay với hôm qua khác nhau ở đâu?
-- 今天的骨頭比較香，可是火好像大了一點。 | Hôm nay xương thơm hơn, nhưng lửa hình như hơi to ạ. | ……把火關小。以後早上你來聞。 | …Vặn nhỏ lửa đi. Từ nay buổi sáng con tới ngửi.
+- 今天的骨頭比較香，可是火好像大了一點。 | Hôm nay xương thơm hơn, nhưng lửa hình như hơi lớn ạ. | ……把火關小。以後早上你來聞。 | …Vặn nhỏ lửa đi. Từ nay buổi sáng con tới ngửi.
 - 老實說，我說不出差別，只覺得今天更想喝。 | Nói thật là con không nói được khác chỗ nào, chỉ thấy hôm nay thèm uống hơn. | 想喝，就是答案。客人也是這樣。 | Thèm uống chính là câu trả lời. Khách cũng vậy.
 - 差在昨天是星期四，今天是星期五，明天就是週末了。 | Khác ở chỗ hôm qua là thứ Năm, hôm nay là thứ Sáu, mai là cuối tuần rồi ạ. | 湯不看月曆。 | Nước dùng không xem lịch. | 差在哪裡 hỏi mùi vị khác ở đâu, không hỏi ngày.
 
@@ -372,7 +372,7 @@
 ~ Tay quấn gạc, thầy ngồi trên ghế nhựa ở góc bếp, mắt nhắm lại.
 1 麵下鍋了嗎？你聽，水的聲音變小了，現在怎麼辦？ | Mì thả vào nồi chưa? Con nghe đi, tiếng nước nhỏ lại rồi, giờ làm gì?
 - 加一點冷水，再等它滾一次。 | Thêm chút nước lạnh, đợi sôi lại lần nữa ạ. | 對。你有在看我做。 | Đúng. Con có để ý ta làm.
-- 師傅，我把火開大一點，對嗎？ | Thầy ơi, con vặn to lửa một chút, đúng không ạ? | 不問，直接做。你知道答案。 | Đừng hỏi, làm luôn đi. Con biết câu trả lời mà.
+- 師傅，我把火開大一點，對嗎？ | Thầy ơi, con vặn lớn lửa một chút, đúng không ạ? | 不問，直接做。你知道答案。 | Đừng hỏi, làm luôn đi. Con biết câu trả lời mà.
 - 太安靜了，我把音樂開大聲一點。 | Yên ắng quá, con mở nhạc lớn lên một chút. | 我要聽水，不要聽歌。 | Ta muốn nghe nước, không nghe hát. | Thầy nói tiếng nước sôi (水的聲音). Nước yếu thì tăng lửa.
 2 麵放進去了嗎？現在要等幾分鐘？ | Cho mì vào chưa? Giờ phải đợi mấy phút?
 - 放了。三分鐘，對嗎？ | Cho rồi ạ. Ba phút đúng không ạ? | 對。不要走開。 | Đúng. Đừng đi đâu.

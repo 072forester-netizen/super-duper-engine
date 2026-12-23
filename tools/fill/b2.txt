@@ -47,7 +47,7 @@
 [反正]明天放假，晚一點睡沒關係。|反而 反覆 反悔|Dù sao mai cũng nghỉ, ngủ trễ chút không sao.
 這兩種顏色放在一起很不[協調]。|激烈 積極 具體|Hai màu này đặt cạnh nhau rất không hài hòa.
 請你說得[具體]一點，不要只說「還可以」。|抽象 模糊 簡略|Bạn nói cụ thể hơn đi, đừng chỉ nói "cũng tạm".
-照片太[模糊]了，看不清楚是誰。|清晰 具體 鮮豔|Ảnh mờ quá, không nhìn rõ là ai.
+照片太[模糊]了，看不清楚是誰。|清晰 具體 鮮豔|Hình mờ quá, không nhìn rõ là ai.
 她喜歡[鮮豔]的顏色，常穿大紅色。|模糊 平淡 樸素|Cô ấy thích màu sặc sỡ, hay mặc đỏ tươi.
 他的生活很[樸素]，從不買名牌。|奢侈 鮮豔 複雜|Cuộc sống của ông giản dị, không bao giờ mua hàng hiệu.
 一頓飯花一萬塊，太[奢侈]了吧！|樸素 節省 普遍|Một bữa ăn hết mười ngàn, xa xỉ quá!
@@ -132,9 +132,9 @@
 請[提醒]我明天要交報告。|提供 提高 提前|Nhắc tôi mai phải nộp báo cáo nha.
 他在信裡[提到]你，問你好不好。|提高 提前 提醒|Trong thư anh ấy có nhắc tới bạn, hỏi bạn có khỏe không.
 老人的[記憶]力會慢慢變差。|回憶 紀念 紀錄|Trí nhớ người già sẽ kém dần.
-這張照片讓我[回憶]起小時候的生活。|記錄 紀念 忘記|Tấm ảnh này làm tôi nhớ lại cuộc sống thời thơ ấu.
+這張照片讓我[回憶]起小時候的生活。|記錄 紀念 忘記|Tấm hình này làm tôi nhớ lại cuộc sống thời thơ ấu.
 他打破了一百公尺的世界[紀錄]。|記憶 紀念 回憶|Anh ấy phá kỷ lục thế giới 100 mét.
-我們拍張照片做[紀念]吧。|紀錄 記憶 反應|Mình chụp tấm ảnh làm kỷ niệm đi.
+我們拍張照片做[紀念]吧。|紀錄 記憶 反應|Mình chụp tấm hình làm kỷ niệm đi.
 這個字的[發音]跟那個字一樣。|發言 發表 發明|Phát âm của chữ này giống chữ kia.
 他在會議上[發表]了自己的看法。|發明 發生 發現|Anh ấy đã phát biểu quan điểm của mình trong cuộc họp.
 愛迪生[發明]了電燈。|發現 發表 發生|Edison phát minh ra đèn điện.
@@ -153,7 +153,7 @@
 房子的[面積]大約三十坪。|體積 重量 長度|Diện tích căn nhà khoảng ba mươi bình (chừng một trăm mét vuông).
 請你[估計]一下，修理需要多少錢？|設計 統計 計較|Anh ước tính xem sửa mất bao nhiêu tiền?
 朋友之間不要太[計較]錢的事。|估計 計畫 設計|Bạn bè đừng quá so đo chuyện tiền nong.
-這個杯子是用玻璃做的，很容易[破]。|溶化 生鏽 燒焦|Cái ly này làm bằng thủy tinh, rất dễ vỡ.
+這個杯子是用玻璃做的，很容易[破]。|溶化 生鏽 燒焦|Cái ly này làm bằng thủy tinh, rất dễ bể.
 警察追了三條街，終於[逮捕]了那個小偷。|放走 保護 邀請|Cảnh sát đuổi ba con phố, cuối cùng đã bắt được tên trộm.
 他被[判]了三年徒刑。|罵 送 打|Anh ta bị xử ba năm tù.
 父母對孩子的[期望]太高，孩子壓力很大。|失望 絕望 看望|Cha mẹ kỳ vọng quá cao, con cái áp lực lớn.
@@ -161,7 +161,7 @@
 週末我要去醫院[看望]生病的同學。|期望 絕望 失望|Cuối tuần tôi đến bệnh viện thăm bạn bệnh.
 運動可以幫助人[放鬆]心情。|緊張 刺激 破壞|Vận động giúp thư giãn tinh thần.
 雲霄飛車很[刺激]，我一直大叫。|放鬆 平淡 溫柔|Tàu lượn siêu tốc rất mạo hiểm, tôi hét suốt.
-她說話很[溫柔]，從來不大聲。|粗魯 激動 嚴厲|Cô ấy nói năng dịu dàng, không bao giờ to tiếng.
+她說話很[溫柔]，從來不大聲。|粗魯 激動 嚴厲|Cô ấy nói năng dịu dàng, không bao giờ lớn tiếng.
 我們的教練很[嚴厲]，遲到一分鐘也不行。|溫柔 親切 隨和|Huấn luyện viên của chúng tôi rất nghiêm, trễ một phút cũng không được.
 他很[隨和]，什麼都可以，很好相處。|嚴厲 固執 挑剔|Anh ấy dễ tính, gì cũng được, rất dễ sống chung.
 爺爺很[固執]，誰的話都不聽。|隨和 謙虛 開明|Ông rất cố chấp, chẳng nghe lời ai.
@@ -273,7 +273,7 @@ Mạng khiến tin tức lan nhanh hơn nhưng cũng làm tin giả dễ xuất 
 他一個人坐在房間裡[反省]自己的錯誤。|反映 反應 反對|Anh ấy ngồi một mình trong phòng tự kiểm điểm lỗi của mình.
 請把垃圾[分類]以後再丟。|分手 分配 分享|Hãy phân loại rác rồi hãy vứt.
 經理把工作[分配]給每個人。|分類 分手 分別|Giám đốc phân công việc cho từng người.
-她常在網路上[分享]旅行的照片。|分配 分手 享受|Cô ấy hay chia sẻ ảnh du lịch lên mạng.
+她常在網路上[分享]旅行的照片。|分配 分手 享受|Cô ấy hay chia sẻ hình du lịch lên mạng.
 週末我喜歡在家[享受]安靜的時光。|分享 忍受 難受|Cuối tuần tôi thích ở nhà tận hưởng thời gian yên tĩnh.
 樓上的噪音讓我無法[忍受]。|享受 接受 感受|Tiếng ồn ở lầu trên khiến tôi không chịu nổi.
 這種布摸起來很[柔軟]，適合做嬰兒的衣服。|粗 硬 刺|Loại vải này sờ rất mềm, hợp làm quần áo em bé.

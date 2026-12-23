@@ -126,7 +126,7 @@
 到了，請在這裡[下車]。|上車 開車 上班|Tới rồi, mời xuống xe ở đây.
 電腦[壞]了，不能用。|新 快 大|Máy tính hư rồi, không dùng được.
 我的手機沒[電]了。|水 風 雨|Điện thoại tôi hết pin rồi.
-這裡不能[照相]，請把手機收好。|吃飯 走路 說話|Ở đây không được chụp ảnh, xin cất điện thoại đi.|把手機收好 cho biết việc bị cấm là chụp ảnh.
+這裡不能[照相]，請把手機收好。|吃飯 走路 說話|Ở đây không được chụp hình, xin cất điện thoại đi.|把手機收好 cho biết việc bị cấm là chụp hình.
 嘴巴裡有東西的時候，不要[說話]。|睡覺 走路 起床|Khi trong miệng có đồ ăn thì đừng nói chuyện.
 我的中文不好，[可是]我會努力。|因為 所以 如果|Tiếng Trung của tôi không tốt, nhưng tôi sẽ cố gắng.
 [因為]下雨，所以我沒去公園。|所以 可是 如果|Vì trời mưa nên tôi không ra công viên.
@@ -151,7 +151,7 @@
 @g46|我[不]喜歡吃魚。|沒 嗎 太|Tôi không thích ăn cá.
 @g32|老師不[在]教室。|是 有 去|Thầy không có trong lớp.
 @g31|我[有]兩個哥哥。|是 在 會|Tôi có hai anh trai.
-@g38|這件衣服太大[了]，有小一點的嗎？|的 嗎 呢|Cái áo này to quá, có cái nhỏ hơn không?
+@g38|這件衣服太大[了]，有小一點的嗎？|的 嗎 呢|Cái áo này lớn quá, có cái nhỏ hơn không?
 @g39|噓，弟弟[在]睡覺。|是 有 會|Suỵt, em trai đang ngủ.
 @g43|我每個星期打電話[給]媽媽。|跟 在 對|Tuần nào tôi cũng gọi điện cho mẹ.
 @g44|弟弟每天[跟]哥哥一起上學。|給 在 對|Mỗi ngày em trai đi học cùng anh trai.
@@ -195,7 +195,7 @@
 她今天穿了一條紅色的[裙子]。|帽子 手錶 眼鏡|Hôm nay cô ấy mặc một chiếc váy đỏ.
 這雙[鞋子]太小，我的腳很痛。|帽子 褲子 裙子|Đôi giày này chật quá, chân tôi đau.
 我看不清楚黑板上的字，要戴[眼鏡]。|帽子 手錶 鞋子|Tôi nhìn không rõ chữ trên bảng, phải đeo kính.
-太陽很大，你戴[帽子]吧。|手錶 筷子 書包|Nắng to lắm, bạn đội nón đi.
+太陽很大，你戴[帽子]吧。|手錶 筷子 書包|Nắng lớn lắm, bạn đội nón đi.
 [北]邊冷，南邊熱。|上 裡 前|Phía bắc lạnh, phía nam nóng.
 我家右邊是學校，[左邊]是公園。|裡面 以前 以後|Bên phải nhà tôi là trường học, bên trái là công viên.
 請大家看[黑板]，老師在寫字。|電影 公車 房間|Mời cả lớp nhìn lên bảng, thầy đang viết chữ.
@@ -286,7 +286,7 @@
 妹妹在[畫]一隻小貓。|唱 喝 穿|Em gái đang vẽ một con mèo con.
 爺爺[每]天早上都去公園。|這 那 哪|Sáng nào ông cũng ra công viên.
 這是我的電話，有事可以[找]我。|送 賣 教|Đây là số của tôi, có việc cứ tìm tôi.
-這個蘋果很大，我們一人吃一[半]吧。|個 塊 天|Trái táo này to, mình mỗi người ăn một nửa nha.
+這個蘋果很大，我們一人吃一[半]吧。|個 塊 天|Trái táo này lớn, mình mỗi người ăn một nửa nha.
 電影七點[開始]，我們快走吧！|休息 起床 認識|Phim bảy giờ bắt đầu, mình đi nhanh lên!
 我[忘了]他叫什麼名字。|看了 穿了 吃了|Tôi quên mất anh ấy tên gì rồi.
 媽媽[說]今天晚上吃餃子。|寫 喝 坐|Mẹ nói tối nay ăn sủi cảo.
@@ -295,7 +295,7 @@
 @g37|你是新來的學生[吧]？我是這裡的老師。|呢 的 得|Bạn là học sinh mới đến phải không? Tôi là giáo viên ở đây.
 @g31|桌子上[有]一杯水。|在 是 會|Trên bàn có một ly nước.
 @g32|我們[在]教室裡上中文課。|有 是 給|Chúng tôi học tiếng Trung trong lớp học.
-@g46|昨天下雨，我們[沒]去打球。|不 很 太|Hôm qua trời mưa, chúng tôi không đi đánh bóng.
+@g46|昨天下雨，我們[沒]去打球。|不 很 太|Hôm qua trời mưa, chúng tôi không đi chơi bóng.
 @g44|星期天我[跟]家人一起吃飯。|給 在 從|Chủ nhật tôi ăn cơm cùng gia đình.
 
 # a1-mot-ngay|Một ngày của tôi
@@ -316,7 +316,7 @@ Tôi có một người bạn thân tên Tiểu Mỹ. Tiểu Mỹ là người �
 
 # a1-bi-om|Bị bệnh
 昨天我[生病/下課 上班 高興]了，頭很痛，也不想吃東西。媽媽帶我去[醫院/公園 教室 餐廳]看醫生。醫生說：「你感冒了，要多喝[水/酒 咖啡 可樂]，多睡覺。」他給我三天的[藥/書 票 菜]。今天我好多了，明天[可以/不會 不要 沒有]去上課了。
-Hôm qua tôi bị bệnh, đau đầu, cũng không muốn ăn gì. Mẹ đưa tôi đến bệnh viện khám. Bác sĩ nói: "Cháu bị cảm rồi, phải uống nhiều nước, ngủ nhiều." Bác sĩ cho tôi thuốc ba ngày. Hôm nay tôi đỡ nhiều rồi, mai có thể đi học.
+Hôm qua tôi bị bệnh, đau đầu, cũng không muốn ăn gì. Mẹ đưa tôi đến bệnh viện khám. Bác sĩ nói: "Con bị cảm rồi, phải uống nhiều nước, ngủ nhiều." Bác sĩ cho tôi thuốc ba ngày. Hôm nay tôi đỡ nhiều rồi, mai có thể đi học.
 
 # a1-thoi-tiet|Thời tiết
 今天[天氣/時間 電影 生日]很不好。早上外面下[雨/車 課 班]，很冷。我穿了兩件[衣服/鞋子 書包 雨傘]，還是覺得冷。公車來得很[慢/高 貴 新]，我等了二十分鐘。老師說，[明天/昨天 去年 前天]天氣會好一點。
@@ -328,7 +328,7 @@ Hôm nay thời tiết xấu lắm. Buổi sáng ngoài trời mưa, rất lạn
 
 # a1-goi-dien|Gọi điện thoại
 「喂，請問小明在[嗎/呢 吧 的]？」「他不在，他去[打球/生病 起床 下雨]了。請問你是[誰/什麼 哪裡 幾]？」「我是他的同學，我叫王大中。他什麼[時候/以後 地方 小時]回來？」「晚上六點。」「好，我六點再[打/看 寫 做]電話給他。謝謝！」
-"A lô, cho hỏi Tiểu Minh có nhà không ạ?" "Nó không có nhà, nó đi đánh bóng rồi. Cháu là ai?" "Cháu là bạn học của bạn ấy, cháu tên Vương Đại Trung. Khi nào bạn ấy về ạ?" "Sáu giờ tối." "Dạ, sáu giờ cháu gọi lại. Cháu cảm ơn!"
+"A lô, cho hỏi Tiểu Minh có nhà không ạ?" "Nó không có nhà, nó đi chơi bóng rồi. Con là ai?" "Con là bạn học của bạn ấy, con tên Vương Đại Trung. Khi nào bạn ấy về ạ?" "Sáu giờ tối." "Dạ, sáu giờ con gọi lại. Con cảm ơn!"
 
 # a1-hoi-duong|Hỏi đường
 「[請問/謝謝 再見 恭喜]，火車站怎麼走？」「你往前走，看到銀行[以後/以前 時候 昨天]往右走，火車站就在銀行的[後面/上午 裡面 今天]。」「很[遠/高 貴 新]嗎？」「不遠，走路十[分鐘/公斤 塊錢 點半]就到了。」「謝謝你！」
@@ -340,7 +340,7 @@ Lớp tiếng Trung của chúng tôi rất thú vị. Lớp có mười hai h�
 
 # a1-cuoi-tuan|Cuối tuần
 這個[週末/早上 晚上 中午]我不用上課。星期六早上我和室友去公園[運動/睡覺 上班 看病]，下午在家洗衣服。星期天我們坐[火車/電話 椅子 房間]去海邊玩。海邊的風很[大/高 長 胖]，可是很漂亮，我們[照/吃 開 穿]了很多相。
-Cuối tuần này tôi không phải đi học. Sáng thứ Bảy tôi và bạn cùng phòng ra công viên tập thể dục, buổi chiều ở nhà giặt đồ. Chủ nhật chúng tôi đi tàu ra biển chơi. Gió biển rất to nhưng cảnh rất đẹp, chúng tôi chụp nhiều ảnh.
+Cuối tuần này tôi không phải đi học. Sáng thứ Bảy tôi và bạn cùng phòng ra công viên tập thể dục, buổi chiều ở nhà giặt đồ. Chủ nhật chúng tôi đi tàu ra biển chơi. Gió biển rất lớn nhưng cảnh rất đẹp, chúng tôi chụp nhiều hình.
 
 # a1-cho-meo|Chó và mèo
 我家有一[隻/本 張 件]狗，叫小黑，還有一隻貓，叫小白。小黑是[黑/白 紅 藍]色的，小白是白色的。小黑喜歡在外面[跑/寫 唱 開]，小白喜歡在椅子上睡覺。我每天早上[給/跟 是 在]牠們吃東西。我不在家的時候，牠們會在門口[等/問 教 買]我。
@@ -348,7 +348,7 @@ Nhà tôi có một con chó tên Tiểu Hắc, còn có một con mèo tên Ti�
 
 # a1-sinh-nhat|Sinh nhật
 今天是媽媽的[生日/名字 天氣 電話]，我們全家都很高興。爸爸做了很多[菜/書 字 車]，姐姐買了一個大[蛋糕/桌子 電視 雨傘]。我送媽媽一條漂亮的裙子，她馬上[穿/吃 喝 聽]給我們看。晚上我們一起唱歌，一起[吃/看 寫 開]蛋糕。
-Hôm nay là sinh nhật mẹ, cả nhà rất vui. Ba nấu nhiều món, chị mua một cái bánh kem to. Tôi tặng mẹ một chiếc váy đẹp, mẹ mặc luôn cho chúng tôi xem. Buổi tối cả nhà cùng hát, cùng ăn bánh.
+Hôm nay là sinh nhật mẹ, cả nhà rất vui. Ba nấu nhiều món, chị mua một cái bánh kem lớn. Tôi tặng mẹ một chiếc váy đẹp, mẹ mặc luôn cho chúng tôi xem. Buổi tối cả nhà cùng hát, cùng ăn bánh.
 
 # a1-di-xe|Đi học bằng xe buýt
 我家離學校很[遠/近 高 新]，走路要一個半小時，所以我每天坐公車。早上坐車的人很[多/少 長 老]，常常沒有[位子/房間 時間 名字]，我就站著。公車上我喜歡[聽/吃 穿 住]音樂，也喜歡看外面。到學校要三十分鐘，坐一次車十五[塊/點 歲 號]。
@@ -393,14 +393,14 @@ Nước tôi ở phía nam Đài Loan, đi máy bay mất ba tiếng. Ở đó n
 樹上的葉子都是[綠]色的。|黑 藍 紫|Lá trên cây đều màu xanh lá.
 今天天氣很好，天空很[藍]。|綠 黑 紅|Hôm nay thời tiết đẹp, trời rất xanh.
 香蕉的皮是[黃]色的。|藍 黑 紫|Vỏ chuối màu vàng.
-今天是星期二，[後天]是星期四。|昨天 前天 明天|Hôm nay thứ Ba, ngày kia là thứ Năm.
+今天是星期二，[後天]是星期四。|昨天 前天 明天|Hôm nay thứ Ba, ngày mốt là thứ Năm.
 今天是八號，[前天]是六號。|後天 明天 昨天|Hôm nay mùng tám, hôm kia là mùng sáu.
 我今年二十歲，[明年]二十一歲。|去年 昨天 今天|Năm nay tôi hai mươi tuổi, sang năm hai mươi mốt.
 白天可以看到太陽，[晚上]可以看到月亮。|早上 中午 下午|Ban ngày nhìn thấy mặt trời, ban đêm nhìn thấy mặt trăng.
 小貓餓了，我給牠一條[魚]吃。|茶 花 湯|Mèo con đói, tôi cho nó một con cá ăn.
 早餐我吃一個[麵包]，喝一杯牛奶。|果汁 杯子 盤子|Bữa sáng tôi ăn một cái bánh mì, uống một ly sữa.
 我爸爸每天早上都喝一杯[咖啡]。|米飯 牛肉 麵包|Sáng nào ba tôi cũng uống một ly cà phê.
-這個[西瓜]又大又甜，我們一起吃吧。|咖啡 牛奶 湯|Trái dưa hấu này vừa to vừa ngọt, mình cùng ăn đi.
+這個[西瓜]又大又甜，我們一起吃吧。|咖啡 牛奶 湯|Trái dưa hấu này vừa lớn vừa ngọt, mình cùng ăn đi.
 我把書和筆放進[書包]裡。|冰箱 杯子 鞋子|Tôi cho sách và bút vào cặp.
 你有沒有[筆]？我想寫我的名字。|傘 錶 碗|Bạn có bút không? Tôi muốn viết tên mình.
 請給我一張[紙]，我要畫畫。|筆 刀 書|Cho tôi một tờ giấy, tôi muốn vẽ.
@@ -457,14 +457,14 @@ Nước tôi ở phía nam Đài Loan, đi máy bay mất ba tiếng. Ở đó n
 [別]在這裡說話，大家都在看書。|請 想 要|Đừng nói chuyện ở đây, mọi người đang đọc sách.
 我口渴了，我[要]喝水。|別 怕 是|Tôi khát, tôi muốn uống nước.
 我們[先]吃飯，再去看電影吧。|還 又 也|Mình ăn cơm trước rồi đi xem phim nha.
-這個太小了，有沒有[大]一點的？|小 短 少|Cái này nhỏ quá, có cái to hơn chút không?
+這個太小了，有沒有[大]一點的？|小 短 少|Cái này nhỏ quá, có cái lớn hơn chút không?
 我們家有六個人，是一個[大]家庭。|小 矮 新|Nhà tôi có sáu người, là một gia đình lớn.
 他六點就起床了，起得很[早]。|晚 慢 少|Sáu giờ anh ấy đã dậy, dậy rất sớm.
 已經十二點了，太[晚]了，快去睡覺！|早 快 近|Mười hai giờ rồi, trễ quá, mau đi ngủ!
 我晚上和家人一起看[電視]。|電話 冰箱 桌子|Buổi tối tôi xem ti vi cùng gia đình.
 房間裡有一張[床]，晚上我在那裡睡覺。|門 燈 車|Trong phòng có một cái giường, tối tôi ngủ ở đó.
 我的[手錶]壞了，不知道現在幾點。|書包 鞋子 帽子|Đồng hồ của tôi hư rồi, không biết bây giờ mấy giờ.
-這張[照片]裡的人是我爺爺。|桌子 椅子 床|Người trong tấm ảnh này là ông nội tôi.
+這張[照片]裡的人是我爺爺。|桌子 椅子 床|Người trong tấm hình này là ông nội tôi.
 我想去看電影，可是沒買到[票]。|書 飯 車|Tôi muốn đi xem phim nhưng không mua được vé.
 我沒帶[錢]，你可以幫我買嗎？|手 飯 名字|Tôi không mang tiền, bạn mua giúp tôi được không?
 從我家[到]學校，走路要十分鐘。|在 給 跟|Từ nhà tôi đến trường đi bộ mất mười phút.
@@ -485,7 +485,7 @@ Nước tôi ở phía nam Đài Loan, đi máy bay mất ba tiếng. Ở đó n
 坐在你旁邊的那個女孩子是[誰]？|哪 幾 怎麼|Cô gái ngồi cạnh bạn là ai?
 你買了[幾]個蘋果？三個還是四個？|什麼 誰 怎麼|Bạn mua mấy trái táo? Ba hay bốn quả?
 你要[哪]一件？紅的還是白的？|誰 怎麼 多少|Bạn muốn cái nào? Đỏ hay trắng?
-我女兒今年上[小學]，她七歲。|大學 公司 醫院|Con gái tôi năm nay vào tiểu học, cháu bảy tuổi.
+我女兒今年上[小學]，她七歲。|大學 公司 醫院|Con gái tôi năm nay vào tiểu học, bé bảy tuổi.
 她穿著一件白色的[襯衫]。|鞋子 帽子 眼鏡|Cô ấy mặc một chiếc sơ mi trắng.
 我想買兩斤[蘋果]。|衣服 報紙 電影|Tôi muốn mua hai cân táo.
 
@@ -497,19 +497,19 @@ Gần nhà tôi có một quán ăn sáng. Bảy giờ mỗi ngày tôi đều �
 Chủ nhật ba dẫn tôi và em trai đi sở thú. Chúng tôi đi tàu điện ngầm, người rất đông. Em trai thích voi, em nói mũi voi dài thật! Tôi thích gấu trúc nhưng nó đang ngủ, không nhìn chúng tôi. Chúng tôi đi bộ ba tiếng, chân rất đau nhưng rất vui.
 # a1-dien-thoai-moi|Điện thoại mới
 我的舊手機[壞/餓 累 忙]了，不能打電話。昨天下午姐姐跟我去商店[看/聽 坐 吃]新手機。黑色的那個很好看，可是太[貴/便宜 小 慢]了，要三萬塊。我買了白色的，[只/都 很 也]要八千塊。現在我可以用新手機跟朋友[聊天/游泳 吃飯 起床]，也可以[照相/睡覺 洗澡 打球]。
-Điện thoại cũ của tôi hư, không gọi được. Chiều hôm qua chị tôi cùng tôi ra cửa hàng xem điện thoại mới. Cái màu đen đẹp nhưng mắc quá, ba mươi ngàn. Tôi mua cái màu trắng, chỉ tám ngàn. Giờ tôi có thể dùng điện thoại mới nói chuyện với bạn, cũng có thể chụp ảnh.
+Điện thoại cũ của tôi hư, không gọi được. Chiều hôm qua chị tôi cùng tôi ra cửa hàng xem điện thoại mới. Cái màu đen đẹp nhưng mắc quá, ba mươi ngàn. Tôi mua cái màu trắng, chỉ tám ngàn. Giờ tôi có thể dùng điện thoại mới nói chuyện với bạn, cũng có thể chụp hình.
 # a1-mua-dong|Mùa đông
 台灣的冬天[不/沒 別 嗎]常下雪，可是有時候很冷。早上我不想[起床/結婚 下班 上車]，因為外面的[風/花 魚 月亮]很大。媽媽叫我多[穿/洗 賣 開]一件衣服，也叫我喝[熱/冰 舊 遠]湯。晚上我們全家一起吃火鍋，吃完以後就[不冷/不好 不見 不多]了。
-Mùa đông Đài Loan không hay có tuyết nhưng đôi khi rất lạnh. Buổi sáng tôi không muốn dậy vì gió bên ngoài to. Mẹ bảo tôi mặc thêm một cái áo, cũng bảo tôi uống canh nóng. Tối cả nhà cùng ăn lẩu, ăn xong là hết lạnh.
+Mùa đông Đài Loan không hay có tuyết nhưng đôi khi rất lạnh. Buổi sáng tôi không muốn dậy vì gió bên ngoài lớn. Mẹ bảo tôi mặc thêm một cái áo, cũng bảo tôi uống canh nóng. Tối cả nhà cùng ăn lẩu, ăn xong là hết lạnh.
 # a1-ngan-hang|Gửi thư cho bà
 今天下課以後，我去[郵局/餐廳 教室 公園]寄信。這[封/隻 杯 輛]信是寫給奶奶的，她住在河內。奶奶不會用電腦，所以我[寫/讀 聽 唱]信給她。我在信裡放了兩張[照片/椅子 桌子 床]，是我和同學在學校照的。郵局的小姐說，信十天[以後/以前 的時候 旁邊]會到。我希望奶奶看了很[高興/難過 生氣 辛苦]。
-Tan học hôm nay tôi ra bưu điện gửi thư. Thư này viết cho bà nội, bà ở Hà Nội. Bà không biết dùng máy tính nên tôi viết thư cho bà. Tôi để hai tấm ảnh trong thư, ảnh tôi và bạn chụp ở trường. Cô ở bưu điện nói mười ngày sau thư sẽ tới. Tôi mong bà xem xong sẽ vui.
+Tan học hôm nay tôi ra bưu điện gửi thư. Thư này viết cho bà nội, bà ở Hà Nội. Bà không biết dùng máy tính nên tôi viết thư cho bà. Tôi để hai tấm hình trong thư, hình tôi và bạn chụp ở trường. Cô ở bưu điện nói mười ngày sau thư sẽ tới. Tôi mong bà xem xong sẽ vui.
 # a1-hoc-boi|Học bơi
 我不[會/是 有 在]游泳，所以這個夏天我想學。[教/問 找 叫]我們的老師姓林，她很高，也很漂亮。[第一/一共 一起 一點]天我很怕水，不想下去。老師說：「[沒關係/不客氣 對不起 再見]，慢慢來。」現在我可以游二十公尺了，我每個星期去三[次/點 個 號]。
 Tôi không biết bơi nên mùa hè này muốn học. Cô giáo dạy chúng tôi họ Lâm, cô rất cao và xinh. Ngày đầu tôi rất sợ nước, không muốn xuống. Cô nói: "Không sao, cứ từ từ." Bây giờ tôi bơi được hai mươi mét rồi, mỗi tuần tôi đi ba lần.
 # a1-hang-xom|Hàng xóm mới
 我家[樓上/以後 時候 前天]住了一家日本人。先生在銀行[工作/睡覺 游泳 開學]，太太在家[照顧/參加 認識 打開]孩子。他們的兒子叫健太，[跟/給 從 在]我一樣大，都是十歲。他的中文不太好，可是我們[常常/從來 一定 一共]一起打球。昨天他媽媽請我吃日本菜，真[好吃/好聽 難看 聰明]！
 Lầu trên nhà tôi có một gia đình người Nhật. Người chồng làm ở ngân hàng, người vợ ở nhà chăm con. Con trai họ tên Kenta, bằng tuổi tôi, đều mười tuổi. Tiếng Trung của bạn ấy không tốt lắm nhưng chúng tôi hay chơi bóng cùng nhau. Hôm qua mẹ bạn ấy mời tôi ăn món Nhật, ngon thật!
-# a1-quen-o|Hôm nay mưa to
+# a1-quen-o|Hôm nay mưa lớn
 今天早上天氣很好，我沒帶[雨傘/鉛筆 蛋糕 字典]。下午三點，突然[下/上 開 做]大雨了。我在學校門口[等/問 懂 送]了半個小時，雨還是很大。同學小美看到我，[問/聽 怕 看]我：「你家在哪裡？我們一起走[吧/呢 的 了]！」她的雨傘很小，我們的衣服都[濕/餓 舊 短]了，可是我們一直笑。
-Sáng nay thời tiết đẹp nên tôi không mang dù. Ba giờ chiều bỗng mưa to. Tôi đợi ở cổng trường nửa tiếng, mưa vẫn to. Bạn cùng lớp Tiểu Mỹ thấy tôi, hỏi: "Nhà bạn ở đâu? Mình cùng về đi!" Dù của bạn ấy nhỏ, quần áo hai đứa đều ướt nhưng chúng tôi cứ cười mãi.
+Sáng nay thời tiết đẹp nên tôi không mang dù. Ba giờ chiều bỗng mưa lớn. Tôi đợi ở cổng trường nửa tiếng, mưa vẫn lớn. Bạn cùng lớp Tiểu Mỹ thấy tôi, hỏi: "Nhà bạn ở đâu? Mình cùng về đi!" Dù của bạn ấy nhỏ, quần áo hai đứa đều ướt nhưng chúng tôi cứ cười mãi.

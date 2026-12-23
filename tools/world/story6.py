@@ -30,7 +30,7 @@ CH['an5'] = dict(start='ya1', nodes=dict(
    BAD('爺爺，那您快點出去找她。', 'Ông ơi, vậy ông mau ra ngoài tìm cô ấy đi.', ('外面……風很大啊，孩子。', 'Bên ngoài… gió lớn lắm, cháu à.'), 'Trời bão, người già ở trong nhà là an toàn nhất. Hãy nói 您不要出門.')],
    nat=('爺爺，您先待在家裡，別出門喔。', '待在家裡: ở yên trong nhà.')),
  ya6=T('lin', TRO, '風好像變小了。你要出去看看嗎？', 'Gió hình như nhỏ đi rồi. Cháu có định ra ngoài xem không?', 'Quyết định có ra ngoài không.', [
-   OK('先聽新聞怎麼說，再決定吧。', 'Nghe thời sự nói thế nào đã rồi hãy quyết ạ.', 'ya7', ('對對對！有時候風停一下，等一下更大！', 'Đúng đúng đúng! Có khi gió ngừng một lát, lát nữa còn to hơn!'), rel=2),
+   OK('先聽新聞怎麼說，再決定吧。', 'Nghe thời sự nói thế nào đã rồi hãy quyết ạ.', 'ya7', ('對對對！有時候風停一下，等一下更大！', 'Đúng đúng đúng! Có khi gió ngừng một lát, lát nữa còn lớn hơn!'), rel=2),
    OK('不要，我在家陪您煮魚湯。', 'Thôi ạ, cháu ở nhà nấu canh cá với cô.', 'ya7', ('好啊！三條魚，今天通通煮掉！', 'Được đó! Ba con cá, hôm nay nấu hết luôn!'), rel=2),
    OFF('好，我出去拍照。', 'Dạ, cháu ra chụp hình.', ('哎唷，招牌會掉下來耶！等明天啦！', 'Ui cha, bảng hiệu rơi xuống đó! Đợi mai đi!'), 'Gió lặng có thể chỉ là lúc mắt bão đi qua. Chờ thông báo hết bão rồi hãy ra.')]),
  ya7=T('xiang', PHO, '欸，整條街都是樹葉！也太誇張了吧！要從哪裡開始？', 'Ê, cả phố toàn lá cây! Quá trời luôn! Bắt đầu từ đâu đây?', 'Rủ mọi người cùng dọn.', [
@@ -87,7 +87,7 @@ CH['hai5'] = dict(start='yb1', nodes=dict(
 CH['bao4'] = dict(start='yc1', nodes=dict(
  yc1=T('jie', VP, '救命！尾牙六點開始，你怎麼還在打報告？', 'Cứu với! Tiệc tất niên sáu giờ bắt đầu, sao cậu còn ngồi gõ báo cáo?', 'Trả lời đồng nghiệp.', [
    OK('再五分鐘就好，你等我一下！', 'Năm phút nữa là xong, đợi mình một chút!', 'yc2', ('五分鐘？我的肚子等不了那麼久！', 'Năm phút? Bụng mình không đợi được lâu vậy đâu!')),
-   OK('尾牙要穿什麼？我第一次參加。', 'Tiệc tất niên phải mặc gì? Mình dự lần đầu.', 'yc2', ('舒服就好，重點是口袋要大，可以裝獎品！', 'Thoải mái là được, quan trọng là túi phải to để đựng giải thưởng!')),
+   OK('尾牙要穿什麼？我第一次參加。', 'Tiệc tất niên phải mặc gì? Mình dự lần đầu.', 'yc2', ('舒服就好，重點是口袋要大，可以裝獎品！', 'Thoải mái là được, quan trọng là túi phải lớn để đựng giải thưởng!')),
    BAD('我的牙齒不痛，不用去。', 'Răng mình không đau, không cần đi.', ('不是看牙醫！「尾牙」是年底的大餐啦！', 'Có đi khám răng đâu! "Vĩ nha" là bữa tiệc lớn cuối năm mà!'), '尾牙 là tiệc cuối năm công ty mời nhân viên, không liên quan tới răng.')],
    nar='Chiều thứ Năm, cả tầng năm đã tắt đèn. Chỉ còn màn hình của bạn.'),
  yc2=T('jie', TIEC, '等等！不要坐那裡！雞頭正對著那個位子！', 'Khoan! Đừng ngồi chỗ đó! Đầu gà đang chỉ thẳng vào ghế ấy!', 'Hỏi về một tục lệ vui.', [
@@ -113,7 +113,7 @@ CH['bao4'] = dict(start='yc1', nodes=dict(
    BAD('八十八歲！', 'Tám mươi tám tuổi!', ('八十八「歲」？我們公司沒有這麼老的人！', 'Tám mươi tám "tuổi"? Công ty mình làm gì có ai già vậy!'), 'Số thứ tự dùng 號, 歲 là tuổi.')],
    nar='Bạn thò tay vào chiếc thùng đỏ, rút ra một mảnh giấy: 88.'),
  yc7=T('chen', TIEC, '……是我。獎品是什麼？', '…Là tôi. Giải thưởng là gì?', 'Trao giải.', [
-   OK('恭喜經理中獎！是一台大電鍋！', 'Chúc mừng trưởng phòng trúng thưởng! Là một chiếc nồi cơm điện to!', 'yc8', ('電鍋。……十人份的。', 'Nồi cơm điện. …Loại mười người ăn.')),
+   OK('恭喜經理中獎！是一台大電鍋！', 'Chúc mừng trưởng phòng trúng thưởng! Là một chiếc nồi cơm điện lớn!', 'yc8', ('電鍋。……十人份的。', 'Nồi cơm điện. …Loại mười người ăn.')),
    OK('是電鍋，以後您可以煮飯給家人吃。', 'Là nồi cơm điện, sau này ông có thể nấu cơm cho gia đình.', 'yc8', ('……我很久沒有煮飯了。', '…Lâu lắm rồi tôi không nấu cơm.'), rel=2),
    BAD('恭喜經理中毒了！', 'Chúc mừng trưởng phòng trúng độc!', ('……中「獎」。請你注意用詞。', '…Trúng "thưởng". Xin cậu chú ý cách dùng từ.'), '中獎 là trúng thưởng, 中毒 là trúng độc.')]),
  yc8=T('chen', 'Trước cửa nhà hàng', '電鍋，我家已經有了。你一個人住？', 'Nồi cơm điện thì nhà tôi có rồi. Cậu sống một mình à?', 'Ông Trần đứng ôm chiếc nồi. Bạn nói gì?', [

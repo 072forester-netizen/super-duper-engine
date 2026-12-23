@@ -580,7 +580,7 @@
 - 不會受傷的，倒下來的時候跑快一點就好。 | Không bị thương đâu, lúc nó đổ thì chạy nhanh lên là được. | 我爸爸六十五歲了！他怎麼跑？ | Ba tôi sáu mươi lăm rồi! Ông chạy sao nổi? | Nỗi lo về an toàn là chính đáng. Hãy đưa cách giải quyết.
 3 我在台北租了十五年的房子，搬了九次家。每次填資料，「永久地址」那一格，我寫的都是這裡。如果拆了，那一格我要寫什麼？ | Tôi thuê nhà ở Đài Bắc mười lăm năm, chuyển chín lần. Lần nào điền giấy tờ, ô "địa chỉ thường trú" tôi cũng ghi chỗ này. Nếu phá rồi thì ô đó tôi ghi gì?
 - 這句話，妳跟妳爸爸說過嗎？他就在門後面。 | Câu này chị đã nói với ba chưa? Ông đang ở ngay sau cửa. | ……爸？你站在那裡多久了？你怎麼哭了？ | …Ba? Ba đứng đó bao lâu rồi? Sao ba khóc?
-- 所以它值得留下來，不是因為九十年，是因為那一格。 | Vậy nên nó đáng được giữ lại, không phải vì chín mươi năm, mà vì cái ô đó. | 為了一格……好傻的理由。可是我找不到更好的。 | Vì một cái ô… lý do ngốc thật. Nhưng tôi không tìm được lý do nào hay hơn.
+- 所以它值得留下來，不是因為九十年，是因為那一格。 | Vậy nên nó đáng được giữ lại, không phải vì chín mươi năm, mà vì cái dù đó. | 為了一格……好傻的理由。可是我找不到更好的。 | Vì một cái dù… lý do ngốc thật. Nhưng tôi không tìm được lý do nào hay hơn.
 - 妳可以改寫公司的地址啊，這樣收信也比較方便。 | Chị ghi địa chỉ công ty cũng được, nhận thư còn tiện hơn. | 妳真的覺得，我在煩惱收信的問題？ | Cô thật sự nghĩ tôi đang phiền não chuyện nhận thư? | Cô ấy nói về cảm giác có một nơi để thuộc về.
 
 @sf5 weiyuan | Phòng họp hội đồng thẩm định | Ba phút trước hội đồng. | ok>sfA+2 ok>sfB+1 bad

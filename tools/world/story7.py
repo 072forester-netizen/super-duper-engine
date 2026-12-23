@@ -63,7 +63,7 @@ P('lv', '呂師傅', 'Lǚ shī fu', 'thầy Lữ, đầu bếp', '呂', 'r', 'm'
 P('min', '小敏', 'Xiǎo Mǐn', 'Tiểu Mẫn, phục vụ', '敏', 'g', 'f', [1.28, 1.3], 'Hô món nhanh như máy: 三號桌, 五號桌, 來了來了.')
 P('gu', '顧先生', 'Gù xiān shēng', 'ông Cố, nhà phê bình ẩm thực', '顧', 'v', 'm', [.9, .9], 'Tả món ăn như làm thơ: 這碗湯像……, 有意思.')
 P('bai', '白醫師', 'Bái yī shī', 'bác sĩ Bạch, thú y', '白', 'g', 'f', [1.06, .96], 'Dịu dàng với thú, cộc lốc với người: 乖, 不怕喔. 你, 過來.')
-P('du', '杜先生', 'Dù xiān shēng', 'anh Đỗ, thợ khuân vác', '杜', 'o', 'm', [.72, 1.0], 'To con mà mau nước mắt: 嗚, 我的寶貝, 我沒有哭.')
+P('du', '杜先生', 'Dù xiān shēng', 'anh Đỗ, thợ khuân vác', '杜', 'o', 'm', [.72, 1.0], 'Lớn con mà mau nước mắt: 嗚, 我的寶貝, 我沒有哭.')
 P('jian', '簡太太', 'Jiǎn tài tai', 'bà Giản', '簡', 'v', 'f', [1.02, .9], 'Kiểu cách: 我們家的, 這還用說嗎, 麻煩你了.')
 W['roles'] += [
  dict(id='tien', g='m', zh='超商店員 · 小武', vi='Nhân viên cửa hàng tiện lợi', ds='Vũ trực ca đêm một mình, với một gói hàng bảy ngày không ai nhận.', chs=['tien']),
@@ -88,7 +88,7 @@ P('wenx', '溫小姐', 'Wēn xiǎo jiě', 'cô Ôn, thủ thư', '溫', 'v', 'f'
 P('qi', '小齊', 'Xiǎo Qí', 'Tiểu Tề, học sinh cấp ba', '齊', 'b', 'm', [1.14, 1.18], 'Tiếng lóng học trò: 傻眼, 我真的會謝, 神救援.')
 P('tang', '唐先生', 'Táng xiān shēng', 'ông Đường, người trả sách', '唐', 'o', 'm', [.78, .8], 'Lịch sự kiểu xưa: 冒昧打擾了, 內人, 應該的.')
 P('bu', '小布', 'Xiǎo Bù', 'Tiểu Bố, trợ lý trường quay', '布', 'g', 'm', [1.1, 1.3], 'Nói như qua bộ đàm: 呼叫, 收到請回答, 收到收到.')
-P('mo', '莫導演', 'Mò dǎo yǎn', 'đạo diễn Mạc', '莫', 'r', 'm', [.86, 1.16], 'Hô to: 卡！再一次！ Khen thì chỉ nói nhỏ.')
+P('mo', '莫導演', 'Mò dǎo yǎn', 'đạo diễn Mạc', '莫', 'r', 'm', [.86, 1.16], 'Hô lớn: 卡！再一次！ Khen thì chỉ nói nhỏ.')
 P('xia', '夏雨', 'Xià Yǔ', 'Hạ Vũ, diễn viên nổi tiếng', '夏', 'v', 'f', [1.04, .92], 'Lạnh, câu ngắn để giữ khoảng cách. Thân rồi thì hay tự giễu.')
 P('shen', '阿水嬸', 'Ā Shuǐ shěn', 'thím Thủy, sạp bánh hành', '水', 'b', 'f', [.94, 1.04], 'Hay nói mát: 唷, 哼, 我沒有別的意思. Miệng cứng, tay thì cho thêm trứng.')
 P('ju', '小橘', 'Xiǎo Jú', 'Tiểu Quất, khách đầu tiên', '橘', 'o', 'f', [1.4, 1.22], 'Dân mạng: 超讚, 好吃到哭, 格局好大. Thấy gì cũng chụp.')

@@ -362,13 +362,13 @@ Người du lịch một mình ngày càng nhiều, khách sạn cũng bắt đ�
 這盒牛奶已經[過期]了，不能喝。|到期 定期 長期|Hộp sữa này đã quá hạn, không uống được.
 車子需要[定期]保養，才不會出問題。|過期 到期 日期|Xe cần bảo dưỡng định kỳ mới không hư hóc.
 他的行為已經[觸犯]了法律。|冒犯 遵守 侵犯|Hành vi của anh ta đã phạm pháp.
-未經同意拆別人的信，是[侵犯]隱私的行為。|觸犯 保障 維護|Tự ý bóc thư người khác là hành vi xâm phạm riêng tư.
+未經同意拆別人的信，是[侵犯]隱私的行為。|觸犯 保障 維護|Tự ý mở thư người khác là hành vi xâm phạm riêng tư.
 她對花粉[過敏]，春天總是打噴嚏。|敏感 敏捷 靈敏|Cô ấy dị ứng phấn hoa, mùa xuân toàn hắt hơi.
 政治是個[敏感]的話題，最好別在飯桌上談。|過敏 敏捷 靈敏|Chính trị là chủ đề nhạy cảm, tốt nhất đừng bàn trên bàn ăn.
 狗的嗅覺比人類[靈敏]得多。|過敏 遲鈍 笨重|Khứu giác chó thính hơn người nhiều.
 年紀大了，反應變得比較[遲鈍]。|敏捷 靈敏 迅速|Có tuổi rồi, phản ứng trở nên chậm chạp hơn.
 那隻猴子動作[敏捷]，一下子就爬上了樹。|遲鈍 笨重 緩慢|Con khỉ đó nhanh nhẹn, thoắt cái đã leo lên cây.
-老式電視機又大又[笨重]，很難搬動。|輕巧 敏捷 輕便|Tivi đời cũ vừa to vừa nặng nề, rất khó khiêng.
+老式電視機又大又[笨重]，很難搬動。|輕巧 敏捷 輕便|Tivi đời cũ vừa lớn vừa nặng nề, rất khó khiêng.
 他的話中帶有[諷刺]的意味，聽了很不舒服。|讚美 感激 安慰|Lời anh ta có ý châm biếm, nghe rất khó chịu.
 醫療團隊[搶救]了三個小時，總算保住了他的命。|搶劫 搶奪 搶先|Đội ngũ y tế cấp cứu ba tiếng, cuối cùng giữ được mạng anh ấy.
 兩名男子持槍[搶劫]銀行。|搶救 搶先 搶購|Hai người đàn ông cầm súng cướp ngân hàng.

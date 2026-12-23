@@ -311,7 +311,7 @@
 2 早安！你叫什麼名字？我是老吳！ | Chào buổi sáng! Cậu tên gì? Tôi là lão Ngô!
 3 三句？你已經說了五句了。跟你們老師說，作業太少。……對了，你下班以後，要不要一起看球？ | Ba câu? Cậu nói năm câu rồi. Bảo cô giáo cậu là bài tập ít quá. …À, tan ca có muốn xem bóng cùng không?
 
-@ldaB tianzhong | Trạm xe buýt, chín giờ rưỡi | Một câu mỗi trạm | Hai người chung một chuyến xe về. Tanaka mở sổ, viết cho bạn chữ 力 (lực) thật to. Cứ qua một trạm, bác lại hỏi một câu, và bạn trả lời. Tới trạm thứ bảy, cả hai quên xuống xe.
+@ldaB tianzhong | Trạm xe buýt, chín giờ rưỡi | Một câu mỗi trạm | Hai người chung một chuyến xe về. Tanaka mở sổ, viết cho bạn chữ 力 (lực) thật lớn. Cứ qua một trạm, bác lại hỏi một câu, và bạn trả lời. Tới trạm thứ bảy, cả hai quên xuống xe.
 ^ 1 21:30
 1 啊！我們坐過站了！……沒關係，這樣可以多練習三站！ | A! Mình đi quá trạm rồi! …Không sao, vậy là được luyện thêm ba trạm!
 2 晚安，阿力！下個禮拜見！ | Chào nha A Lực! Tuần sau gặp lại!

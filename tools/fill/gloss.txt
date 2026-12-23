@@ -68,7 +68,7 @@
 快要|kuàiyào|sắp
 拿走|názǒu|cầm đi
 洗車|xǐ chē|rửa xe
-照相機|zhàoxiàngjī|máy ảnh
+照相機|zhàoxiàngjī|máy chụp hình
 電視機|diànshìjī|tivi
 衣櫃|yīguì|tủ quần áo
 關上|guānshàng|đóng lại
@@ -83,7 +83,7 @@
 幾個|jǐ ge|mấy cái
 女朋友|nǚpéngyǒu|bạn gái
 恭喜恭喜|gōngxǐ gōngxǐ|chúc mừng chúc mừng
-打破|dǎpò|làm vỡ
+打破|dǎpò|làm bể
 教堂|jiàotáng|nhà thờ
 敲門|qiāo mén|gõ cửa
 每天|měi tiān|mỗi ngày
@@ -114,7 +114,7 @@
 列印|lièyìn|in ra
 加油站|jiāyóuzhàn|trạm xăng
 升職|shēngzhí|thăng chức
-大聲|dàshēng|to tiếng
+大聲|dàshēng|lớn tiếng
 將要|jiāngyào|sắp sửa
 招聘|zhāopìn|tuyển dụng
 櫃檯|guìtái|quầy
@@ -156,7 +156,7 @@
 放走|fàngzǒu|thả đi
 氣人|qìrén|làm người ta bực
 燒焦|shāojiāo|cháy khét
-生鏽|shēngxiù|gỉ sét
+生鏽|shēngxiù|rỉ sét
 看望|kànwàng|thăm hỏi
 長度|chángdù|chiều dài
 隨和|suíhé|dễ tính, hòa nhã
@@ -241,7 +241,7 @@
 拉近|lājìn|kéo gần
 拿起|náqǐ|cầm lên
 撿起|jiǎnqǐ|lượm lên
-易碎|yìsuì|dễ vỡ
+易碎|yìsuì|dễ bể
 求助無門|qiúzhù wú mén|không biết kêu ai
 混用|hùnyòng|dùng lẫn lộn
 湊成|còuchéng|gom thành
@@ -351,7 +351,7 @@
 說得|shuōde|nói (một cách)
 豪雨|háoyǔ|mưa lớn
 趾高氣揚|zhǐ gāo qì yáng|vênh váo
-輕浮|qīngfú|bông lông, lả lơi
+輕浮|qīngfú|lông bông, lả lơi
 轉嫁|zhuǎnjià|đổ sang người khác
 轉讓|zhuǎnràng|chuyển nhượng
 逃犯|táofàn|tội phạm bỏ trốn
@@ -484,7 +484,7 @@
 拾人牙慧|shí rén yá huì|nhai lại lời người khác
 持平不變|chípíng bú biàn|giữ nguyên không đổi
 按圖索驥|àn tú suǒ jì|lần theo chỉ dẫn mà tìm
-捲土重來|juǎn tǔ chóng lái|quay lại làm từ đầu
+捲土重來|juǎn tǔ chóng lái|gây dựng lại rồi quay lại
 撲朔迷離|pū shuò mí lí|mờ mịt khó lường
 據理力爭|jù lǐ lì zhēng|dựa lý mà đấu tranh
 故步自封|gù bù zì fēng|bảo thủ không tiến
@@ -547,7 +547,7 @@
 趨之若鶩|qū zhī ruò wù|đổ xô theo
 逆水行舟|nì shuǐ xíng zhōu|chèo thuyền ngược nước
 遊手好閒|yóu shǒu hào xián|lêu lổng
-避之唯恐不及|bì zhī wéi kǒng bù jí|tránh không kịp
+避之唯恐不及|bì zhī wéi kǒng bù jí|chỉ sợ tránh không kịp
 避重就輕|bì zhòng jiù qīng|né nặng tìm nhẹ
 閃爍其詞|shǎnshuò qí cí|nói lấp lửng
 開花結果|kāihuā jiéguǒ|đơm hoa kết trái
@@ -567,7 +567,7 @@
 俯拾即是|fǔ shí jí shì|nhan nhản khắp nơi
 吝惜|lìnxí|tiếc, keo kiệt
 墜入|zhuìrù|rơi vào
-墜毀|zhuìhuǐ|rơi vỡ (máy bay)
+墜毀|zhuìhuǐ|rơi nát (máy bay)
 壯麗|zhuànglì|tráng lệ
 孰|shú|ai, cái nào
 實際上|shíjìshàng|trên thực tế
@@ -602,8 +602,8 @@
 表面上|biǎomiànshàng|bề ngoài
 裝訂|zhuāngdìng|đóng sách
 複述|fùshù|thuật lại
-誠哉斯言|chéng zāi sī yán|lời ấy đúng thay
-謹訂|jǐndìng|kính định (ngày)
+誠哉斯言|chéng zāi sī yán|lời đó thật đúng
+謹訂|jǐndìng|kính báo (ngày giờ, trong thiệp mời)
 證述|zhèngshù|khai làm chứng
 譽為|yùwéi|được ca ngợi là
 豈有此理|qǐ yǒu cǐ lǐ|thật vô lý
@@ -864,7 +864,7 @@
 馬耳東風|mǎ ěr dōng fēng|nước đổ đầu vịt
 排練|páiliàn|tập dượt
 一遍|yí biàn|một lượt
-不刊之論|bù kān zhī lùn|lời luận không thể sửa
+不刊之論|bù kān zhī lùn|lời bàn xác đáng, không sửa được chữ nào
 不得|bùdé|không được
 劃一|huàyī|đồng nhất, đều tăm tắp
 匯率|huìlǜ|tỷ giá
@@ -912,14 +912,14 @@
 回暖|huínuǎn|ấm trở lại
 愚鈍|yúdùn|ngu đần
 收取|shōuqǔ|thu lấy
-淺白|qiǎnbái|dễ hiểu, nông rõ
+淺白|qiǎnbái|dễ hiểu, rõ ràng
 當機|dàngjī|bị treo máy
 登機|dēngjī|lên máy bay
 結冰|jiébīng|đóng băng
 聰穎|cōngyǐng|thông minh sáng dạ
 虛設|xūshè|đặt ra cho có
 開機|kāijī|bật máy
-領取|lǐngqǔ|lĩnh, nhận
+領取|lǐngqǔ|lãnh, nhận
 驟升|zhòushēng|tăng đột ngột
 驟降|zhòujiàng|giảm đột ngột
 一刀兩斷|yì dāo liǎng duàn|cắt đứt hẳn
@@ -1119,7 +1119,7 @@
 斷續|duànxù|ngắt quãng
 斷電|duàndiàn|cúp điện
 旁門|pángmén|cửa ngách, lối không chính thống
-早到|zǎodào|đến sớm
+早到|zǎodào|tới sớm
 明文|míngwén|bằng văn bản rõ ràng
 昏昏沉沉|hūn hūn chén chén|lơ mơ, nặng đầu
 暖化|nuǎnhuà|ấm lên
@@ -1179,7 +1179,7 @@
 熱線|rèxiàn|đường dây nóng
 燃眉之急|rán méi zhī jí|việc cấp bách
 燈火輝煌|dēng huǒ huī huáng|đèn đuốc sáng trưng
-燙傷|tàngshāng|bỏng
+燙傷|tàngshāng|phỏng
 營業額|yíngyè'é|doanh thu
 爭論不休|zhēng lùn bù xiū|tranh cãi không dứt
 物歸原主|wù guī yuán zhǔ|của về chủ cũ
@@ -1302,7 +1302,7 @@
 重情重義|zhòng qíng zhòng yì|trọng tình nghĩa
 錯字連篇|cuò zì lián piān|đầy lỗi chính tả
 鐵面無私|tiě miàn wú sī|mặt sắt vô tư
-門牌|ménpái|biển số nhà
+門牌|ménpái|bảng số nhà
 閉門|bìmén|đóng cửa
 閱覽|yuèlǎn|đọc, xem
 闖入|chuǎngrù|xông vào

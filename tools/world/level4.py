@@ -66,7 +66,7 @@ V('k8', 'B2', ('欸，你怎麼人間蒸發了？老師點名點到你，全班�
 V('fA', 'A2', ('明安，好好休息。功課不急。', 'Minh An, nghỉ ngơi cho tốt nha. Bài tập không vội.'))
 V('fA', 'B2', ('明安同學，病好了再來，請不要勉強自己。落後的進度，老師會幫你補上。', 'Em Minh An, khỏi hẳn rồi hãy đi học, đừng gắng quá. Bài bị chậm cô sẽ giúp em bù.'))
 V('fB', 'A2', ('粥來了！我買一碗，阿姨也煮了一碗！', 'Cháo tới đây! Mình mua một chén, cô cũng nấu một chén!'))
-V('fB', 'B2', ('欸，粥來了！結果阿姨早就煮了一大鍋，我根本是多此一舉嘛！', 'Ê, cháo tới đây! Ai dè cô đã nấu cả nồi to từ lâu, mình đúng là làm chuyện thừa!'))
+V('fB', 'B2', ('欸，粥來了！結果阿姨早就煮了一大鍋，我根本是多此一舉嘛！', 'Ê, cháo tới đây! Ai dè cô đã nấu cả nồi lớn từ lâu, mình đúng là làm chuyện thừa!'))
 # ---------------------------------------------------------------- Ngân hàng
 V('l1', 'A2', ('您好，您要做什麼？', 'Chào bạn, bạn cần làm gì?'), [
   ('我想開戶。', 'Tôi muốn mở tài khoản.', '好，請到二樓。', 'Dạ, mời lên tầng hai.'),
@@ -132,7 +132,7 @@ V('fD', 'B2', ('喂，一六五嗎？我們要檢舉一通詐騙電話！……�
 V('m1', 'A2', ('這裡就是夜市！你想吃什麼？', 'Đây là chợ đêm! Bạn muốn ăn gì?'), [
   ('你喜歡吃什麼？我也想吃。', 'Bạn thích ăn gì? Mình cũng muốn ăn.', '臭豆腐！很臭，可是很好吃！', 'Đậu hũ thối! Thối lắm, nhưng ngon lắm!'),
   ('我不能吃辣的。', 'Mình không ăn cay được.', '沒關係，有不辣的！', 'Không sao, có món không cay!'),
-  ('我想吃夜市。', 'Mình muốn ăn chợ đêm.', '哈哈，夜市太大了，你吃不完！', 'Ha ha, chợ đêm to quá, bạn ăn không hết đâu!', '夜市 là nơi chốn. Phải nói món: 我想吃臭豆腐, hoặc 我想逛夜市.')])
+  ('我想吃夜市。', 'Mình muốn ăn chợ đêm.', '哈哈，夜市太大了，你吃不完！', 'Ha ha, chợ đêm lớn quá, bạn ăn không hết đâu!', '夜市 là nơi chốn. Phải nói món: 我想吃臭豆腐, hoặc 我想逛夜市.')])
 V('m1', 'B2', ('欸，第一次逛夜市齁？跟著我就對了，保證你扶著牆走出去！', 'Ê, lần đầu dạo chợ đêm chứ gì? Cứ theo mình là đúng, đảm bảo bạn phải vịn tường mà đi ra!'), [
   ('那就交給你了！有沒有觀光客不知道的隱藏版美食？', 'Vậy giao cho bạn đó! Có món ngon ẩn giấu nào khách du lịch không biết không?', '內行！前面那攤臭豆腐，在地人才知道，超讚！', 'Sành đó! Sạp đậu hũ thối phía trước, dân ở đây mới biết, siêu ngon!'),
   ('我腸胃比較敏感，太油太辣的恐怕吃不消。', 'Bụng dạ mình hơi nhạy cảm, đồ dầu quá cay quá e là chịu không nổi.', '沒問題，每一攤都可以調整辣度啦！', 'Không vấn đề gì, sạp nào cũng chỉnh độ cay được mà!'),

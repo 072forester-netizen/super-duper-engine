@@ -205,7 +205,7 @@ FILL = [
     ('B2', 'g95', '＿年輕，多去旅行吧。', '趁', '隨著 關於 由', 'Nhân lúc còn trẻ, đi du lịch nhiều vào.'),
     ('B2', 'g96', '大人都看不懂，＿是小孩？', '何況', '至於 而且 由於', 'Người lớn còn không hiểu, huống hồ trẻ con?'),
     ('B2', 'g98', '這件事非你去＿可。', '不', '沒 別 也', 'Việc này nhất định phải là bạn đi.'),
-    ('B2', 'g99', '下大雨，比賽不得＿取消。', '不', '沒 也 就', 'Mưa to, trận đấu buộc phải hủy.'),
+    ('B2', 'g99', '下大雨，比賽不得＿取消。', '不', '沒 也 就', 'Mưa lớn, trận đấu buộc phải hủy.'),
     ('B2', 'g101', '＿這個問題，我們明天再討論。', '關於', '隨著 趁 由', 'Về vấn đề này, mai chúng ta bàn tiếp.'),
     ('B2', 'g102', '這個消息＿大家很驚訝。', '令', '被 把 由', 'Tin này khiến mọi người rất ngạc nhiên.'),
     ('B2', 'g103', '我負責訂票，＿住的地方，你來找。', '至於', '關於了 隨著 由於是', 'Tôi lo đặt vé, còn chỗ ở thì bạn tìm.'),
@@ -427,7 +427,7 @@ for m, py, v, cl, ns in LIANG_C:
 from grammar_c import GT_C  # noqa: E402  (dùng chung với Xếp câu)
 FILL_C = [
     ('C1', 'c1a', '大家都以為他會遲到，沒想到他＿第一個到。', '竟然', '果然 依然 當然', 'Ai cũng tưởng anh ấy sẽ trễ, không ngờ anh ấy lại tới đầu tiên.'),
-    ('C1', 'c1a', '天氣預報說今天會下雨，下午＿下起了大雨。', '果然', '竟然 反而 偏偏', 'Dự báo nói hôm nay mưa, chiều quả nhiên mưa to.'),
+    ('C1', 'c1a', '天氣預報說今天會下雨，下午＿下起了大雨。', '果然', '竟然 反而 偏偏', 'Dự báo nói hôm nay mưa, chiều quả nhiên mưa lớn.'),
     ('C1', 'c1a', '吃了藥以後，他的病不但沒好，＿更嚴重了。', '反而', '果然 而且 竟然', 'Uống thuốc xong, bệnh anh ấy không những không đỡ mà ngược lại còn nặng hơn.'),
     ('C1', 'c1a', '我今天沒帶傘，＿就下雨了。', '偏偏', '果然 反而 總算', 'Hôm nay tôi không mang dù, vậy mà lại đúng lúc mưa.'),
     ('C1', 'c1a', '這麼簡單的問題，他＿答錯了。', '居然', '果然 終於 依然', 'Câu hỏi dễ vậy mà anh ấy lại trả lời sai.'),
@@ -606,10 +606,11 @@ assert need == set(use), f'fill_use.txt thiếu {sorted(need - set(use))}, thừ
 
 # câu của trò Điền từ để ở tệp riêng, chỉ tải khi vào trò này
 out = {'liang': {'cls': cls, 'nouns': nouns}, 'fan': {'pairs': fan, 'w': fwords}}
+from mien_nam import doi  # noqa: E402  (nghĩa hiện ra theo giọng miền Nam)
 fdst = ROOT / 'games/data/fill.json'
-fdst.write_text(json.dumps({'fill': fill, 'fpass': fpass, 'fw': fgl, 'gt': gt, 'use': use}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+fdst.write_text(json.dumps({'fill': doi(fill), 'fpass': fpass, 'fw': fgl, 'gt': gt, 'use': use}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 dst = ROOT / 'games/data/drill.json'
-dst.write_text(json.dumps(out, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+dst.write_text(json.dumps(doi(out), ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
 print(f'drill.json {dst.stat().st_size} byte, fill.json {fdst.stat().st_size} byte · {len(cls)} lượng từ, {len(nouns)} danh từ (không có trong TOCFL: {" ".join(miss) or "-"})'
       f' · {len(fill)} câu điền ({nc} câu liên từ), {len(fpass)} đoạn văn {sum(len(p["q"]) for p in fpass)} chỗ trống'
       f' · {sum(f["k"] == "t" for f in fan)} cặp trái nghĩa, {sum(f["k"] == "g" for f in fan)} cặp đồng nghĩa, {nauto} cặp tự sinh (thiếu: {" ".join(fmiss) or "-"})')

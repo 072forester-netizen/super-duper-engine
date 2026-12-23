@@ -45,7 +45,7 @@ f 本來是兩點，因為經理的飛機晚到，所以往後延一個半小時
 ! 兩點 + 一個半小時 = 三點半. 往後延 = lùi trễ lại.
 # b1-06 B1 d
 f 你不是說要減肥嗎？怎麼又在喝珍珠奶茶？=Không phải anh nói giảm cân à? Sao lại uống trà sữa trân châu?
-m 我今天走了一萬步，喝一杯應該不會怎麼樣吧。=Hôm nay anh đi một vạn bước rồi, uống một ly chắc không sao đâu.
+m 我今天走了一萬步，喝一杯應該不會怎麼樣吧。=Hôm nay anh đi mười ngàn bước rồi, uống một ly chắc không sao đâu.
 ? 這位先生的意思是什麼？=Ý anh ấy là gì?
 * 運動過了，喝一杯沒關係=Đã vận động, uống một ly không sao
 - 喝奶茶可以減肥=Uống trà sữa giúp giảm cân
@@ -143,11 +143,11 @@ m 大概要四千。老實說，加一點錢就能買新的了。=Khoảng 4.000
 - 買一台舊的=Mua máy cũ
 ! 加一點錢就能買新的了: ngụ ý sửa không đáng, nên mua mới.
 # b1-17 B1 d
-m 妳弟弟考上大學了吧？=Em trai bạn đỗ đại học rồi chứ?
+m 妳弟弟考上大學了吧？=Em trai bạn đậu đại học rồi ha?
 f 差一點！就少了兩分，他決定明年再考一次。=Suýt đậu! Thiếu đúng hai điểm, nó quyết định sang năm thi lại.
 ? 弟弟今年考試的結果怎麼樣？=Kết quả thi năm nay của em trai thế nào?
 * 沒考上=Không đậu
-- 考上了=Đỗ rồi
+- 考上了=Đậu rồi
 - 還不知道=Chưa biết
 - 沒有去考=Không đi thi
 ! 差一點 = suýt nữa. Thiếu hai điểm nên không đậu.
@@ -243,7 +243,7 @@ f 那我還是先試一個月好了，不習慣再說。=Vậy tôi cứ thử m
 ! 先試一個月好了 = thử một tháng trước đã.
 # b1-27 B1 d
 m 妳怎麼買這麼多蔬菜？=Sao bạn mua nhiều rau vậy?
-f 颱風後天就要來了，到時候菜價一定會漲，還不一定買得到。=Ngày kia bão tới rồi, lúc đó giá rau chắc chắn tăng, lại chưa chắc mua được.
+f 颱風後天就要來了，到時候菜價一定會漲，還不一定買得到。=Ngày mốt bão tới rồi, lúc đó giá rau chắc chắn tăng, lại chưa chắc mua được.
 m 有道理，那我也去買一點好了。=Có lý, vậy tôi cũng đi mua một ít.
 ? 這位小姐為什麼買很多蔬菜？=Sao cô ấy mua nhiều rau?
 * 怕颱風來了菜會變貴=Sợ bão tới rau mắc lên
@@ -331,7 +331,7 @@ m 妳會不會覺得我們老闆最近怪怪的？=Bạn có thấy sếp mình 
 f 有啊，以前遲到一分鐘就罵人，昨天我晚了半小時，他居然還對我笑。=Có chứ, trước trễ một phút là mắng, hôm qua tôi trễ nửa tiếng mà ông ấy còn cười với tôi.
 ? 老闆有什麼改變？=Sếp thay đổi thế nào?
 * 變得比較不嚴格=Bớt nghiêm khắc
-- 變得愛生氣=Hay cáu hơn
+- 變得愛生氣=Hay nổi giận hơn
 - 常常遲到=Hay đi trễ
 - 不喜歡說話=Không thích nói chuyện
 ! 居然 (không ngờ) còn cười: trước nghiêm, nay dễ hơn.
@@ -345,8 +345,8 @@ m 我也想解釋，但是她根本不給我機會。=Tôi cũng muốn giải t
 - 說話說得太快=Nói quá nhanh
 ! 根本不給我機會 = hoàn toàn không cho cơ hội giải thích.
 # b1-36 B1 d
-m 我們要不要叫外送？外面雨下得好大。=Mình gọi đồ ăn giao tới không? Ngoài mưa to lắm.
-f 雨這麼大，外送員多危險啊！冰箱裡還有水餃，我來煮。=Mưa to vậy, shipper nguy hiểm lắm! Tủ lạnh còn sủi cảo, để em nấu.
+m 我們要不要叫外送？外面雨下得好大。=Mình gọi đồ ăn giao tới không? Ngoài trời mưa lớn lắm.
+f 雨這麼大，外送員多危險啊！冰箱裡還有水餃，我來煮。=Mưa lớn vậy, shipper nguy hiểm lắm! Tủ lạnh còn sủi cảo, để em nấu.
 ? 他們晚餐會怎麼解決？=Bữa tối họ sẽ giải quyết thế nào?
 * 在家煮水餃=Nấu sủi cảo ở nhà
 - 叫外送=Gọi giao đồ ăn
@@ -355,13 +355,13 @@ f 雨這麼大，外送員多危險啊！冰箱裡還有水餃，我來煮。=M�
 ! Cô ấy lo cho shipper, đề nghị tự nấu 水餃.
 # b1-37 B1 d
 f 你的腳怎麼了？走路一跛一跛的。=Chân anh sao vậy? Đi cà nhắc kìa.
-m 昨天打球的時候被人踩到，不過醫生說休息幾天就好，不用擔心。=Hôm qua đánh bóng bị người ta giẫm phải, nhưng bác sĩ nói nghỉ vài ngày là khỏi, đừng lo.
+m 昨天打球的時候被人踩到，不過醫生說休息幾天就好，不用擔心。=Hôm qua chơi bóng bị người ta đạp trúng, nhưng bác sĩ nói nghỉ vài ngày là khỏi, đừng lo.
 ? 這位先生的腳怎麼受傷的？=Chân anh ấy bị thương thế nào?
-* 打球時被踩到=Bị giẫm khi chơi bóng
+* 打球時被踩到=Bị đạp trúng khi chơi bóng
 - 走路時跌倒=Té khi đi bộ
-- 被車子撞到=Bị xe đâm
+- 被車子撞到=Bị xe đụng
 - 鞋子不合腳=Giày không vừa chân
-! 被人踩到 = bị người ta giẫm lên.
+! 被人踩到 = bị người ta đạp trúng.
 # b1-38 B1 d
 m 聽說妳辭職了？那份工作不是很多人想要嗎？=Nghe nói bạn nghỉ việc rồi? Việc đó bao người muốn mà?
 f 薪水是很高，可是我每天加班到十點，連跟家人吃頓飯的時間都沒有。=Lương thì cao thật, nhưng ngày nào tôi cũng tăng ca tới 10 giờ, đến bữa cơm với gia đình cũng không có thời gian.
@@ -390,7 +390,7 @@ m 很多人說養狗麻煩，天天都要出門散步。可是對我來說，這
 ! 這正好是…最大的好處: người khác thấy phiền, anh lại thấy có lợi.
 ? 養狗以前，他下班以後常做什麼？=Trước khi nuôi chó, tan làm anh thường làm gì?
 * 坐在沙發上=Ngồi sofa
-- 跟鄰居聊天=Tán gẫu với hàng xóm
+- 跟鄰居聊天=Tám chuyện với hàng xóm
 - 出門散步=Ra ngoài đi dạo
 - 去運動=Đi tập thể dục
 ! 以前我下班就坐在沙發上.

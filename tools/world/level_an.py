@@ -71,7 +71,7 @@ V('s10', 'A2', ('……這本筆記本，在哪裡找到的？', '…Cuốn sổ
 V('s10', 'B2', ('……等等。這本筆記本，怎麼會在你手上？', '…Khoan. Cuốn sổ này, sao lại ở trong tay cháu?'), [
   ('是在房間抽屜旁邊的桌上發現的，我今天才剛搬進去。', 'Cháu thấy trên bàn cạnh ngăn kéo trong phòng, hôm nay cháu mới dọn vào.', '……那間房。難怪。', '…Căn phòng đó. Hèn chi.'),
   ('這是我的私人物品，不方便回答。', 'Đây là đồ riêng của cháu, không tiện trả lời.', '是嗎。那上面的字，你唸給我聽。', 'Vậy à. Vậy chữ trên đó, cháu đọc cho chú nghe.', 'Ông nhận ra nét chữ rồi. Nói dối làm ông mất lòng tin, nên kể thật mình tìm thấy ở đâu.'),
-  ('因為我的手比較大，拿得住。', 'Vì tay cháu to hơn nên cầm được.', '……我問的是，你從哪裡得到的。', '…Chú hỏi là, cháu có được nó từ đâu.', '怎麼會在你手上 là "sao lại tới tay cháu", hỏi nguồn gốc chứ không hỏi bàn tay.')])
+  ('因為我的手比較大，拿得住。', 'Vì tay cháu lớn hơn nên cầm được.', '……我問的是，你從哪裡得到的。', '…Chú hỏi là, cháu có được nó từ đâu.', '怎麼會在你手上 là "sao lại tới tay cháu", hỏi nguồn gốc chứ không hỏi bàn tay.')])
 V('s11', 'A2', ('這是小蓮寫的。每個星期五，有一位老先生在這裡等她。', 'Cái này Tiểu Liên viết. Thứ Sáu nào cũng có một ông cụ ở đây chờ cô ấy.'), [
   ('她姓何嗎？阿姨說她五年前走了。', 'Cô ấy họ Hà phải không ạ? Cô Lâm nói cô ấy đi năm năm trước rồi.', '對。那位老先生，也姓何。', 'Đúng. Ông cụ ấy cũng họ Hà.'),
   ('他今天來了嗎？', 'Hôm nay ông ấy có tới không ạ?', '來了。在窗邊。', 'Tới rồi. Cạnh cửa sổ.'),
@@ -259,7 +259,7 @@ V('r7', 'B2', ('這些年，我一頁都不敢翻。裡面記的，全是咖啡�
 V('r8', 'A2', ('那天晚上，我和爸爸吵架。我說，我不回來了。', 'Tối hôm đó, chị cãi nhau với ba. Chị nói, chị không về nữa.'), [
   ('我懂，您一定很難過。', 'Em hiểu, chắc chị buồn lắm.', '……對。真的很難過。', '…Ừ. Buồn lắm.'),
   ('可是，他每個星期五都在等您。', 'Nhưng thứ Sáu nào bác ấy cũng chờ chị.', '……五年，都在等？', '…Năm năm, vẫn chờ?'),
-  ('你們吵得很大聲嗎？', 'Hai người cãi to lắm ạ?', '……嗯。很大聲。', '…Ừ. To lắm.', 'Câu đúng nhưng tò mò không đúng lúc. Người ta đang buồn thì nói 我懂, 您一定很難過.')])
+  ('你們吵得很大聲嗎？', 'Hai người cãi lớn lắm ạ?', '……嗯。很大聲。', '…Ừ. Lớn lắm.', 'Câu đúng nhưng tò mò không đúng lúc. Người ta đang buồn thì nói 我懂, 您一定很難過.')])
 V('r8', 'B2', ('最後一次見面，我們吵得不可開交。我丟下一句「我再也不回來了」，門一關，就是五年。', 'Lần cuối gặp nhau, hai cha con cãi nhau không dứt. Chị ném lại một câu "con không bao giờ về nữa", cánh cửa đóng lại, vậy là năm năm.'), [
   ('人在氣頭上，說的往往不是真心話。', 'Lúc đang giận, điều người ta nói thường không phải lời thật lòng.', '……是啊。可是，說出口的話，收不回來。', '…Ừ. Nhưng lời đã nói ra thì không rút lại được.'),
   ('說不定他也一樣，五年來都在後悔那個晚上。', 'Biết đâu bác ấy cũng vậy, năm năm nay vẫn hối hận về buổi tối đó.', '……他也會後悔嗎？他那麼固執的人……', '…Ông ấy cũng biết hối hận sao? Người cố chấp như vậy…'),
@@ -292,7 +292,7 @@ V('t1', 'A2', ('明安，我到台北了。人很多，我有一點怕。', 'Min
   alt=('明安，是我。你給他信了，可是……我想自己來。', 'Minh An, là chị. Em đã đưa thư cho ông, nhưng… chị muốn tự mình tới.'))
 V('t1', 'B2', ('明安……我出站了。五年沒回來，連出口都改了，我站在這裡，兩隻腳像生了根一樣。', 'Minh An… chị ra khỏi ga rồi. Năm năm không về, đến cửa ra cũng đổi, chị đứng đây, hai chân như mọc rễ.'), [
   ('不急，您慢慢來。我就在大門口的鐘下面，哪裡都不去。', 'Không vội, chị cứ từ từ. Em ở ngay dưới đồng hồ cửa chính, không đi đâu cả.', '鐘下面……啊，我看見你了。', 'Dưới đồng hồ… a, chị thấy em rồi.'),
-  ('您旁邊有什麼明顯的標誌嗎？站著別動，我去接您。', 'Cạnh chị có bảng hiệu gì dễ thấy không? Chị đứng yên nha, em tới đón.', '有一個……很大的「3」。謝謝你，明安。', 'Có một… chữ "3" rất to. Cảm ơn em, Minh An.'),
+  ('您旁邊有什麼明顯的標誌嗎？站著別動，我去接您。', 'Cạnh chị có bảng hiệu gì dễ thấy không? Chị đứng yên nha, em tới đón.', '有一個……很大的「3」。謝謝你，明安。', 'Có một… chữ "3" rất lớn. Cảm ơn em, Minh An.'),
   ('生了根？您的腳要不要看醫生？', 'Mọc rễ? Chân chị có cần đi khám không?', '呵……不是的。我只是，不敢往前走。', 'Hì… không phải. Chỉ là, chị không dám bước tới.', '像生了根一樣 là ví von: chân không nhấc nổi vì hồi hộp.')],
   alt=('明安……是我。信雖然交給你了，可是我想了一夜，有些話，還是得自己說。', 'Minh An… là chị. Tuy đã đưa thư cho em, nhưng chị nghĩ cả đêm, có những lời vẫn phải tự mình nói.'))
 V('t2', 'A2', ('這條街和以前一樣。那家麵店還在。', 'Con phố này vẫn như xưa. Quán mì đó vẫn còn.'), [

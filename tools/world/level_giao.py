@@ -51,7 +51,7 @@ V('g6', 'B2', ('你自己看！湯灑了半碗，飯都泡爛了，我等了四�
 V('g7', 'A2', ('少年仔！騎慢一點！雨很大，快進來坐一下！', 'Này cậu kia! Chạy chậm thôi! Mưa lớn lắm, vào ngồi một lát mau!'), [
   ('謝謝阿姨，我還要送一個便當，等一下再來。', 'Cảm ơn cô, cháu còn phải giao một hộp cơm, lát cháu quay lại.', '哎唷，這件雨衣給你，快穿！', 'Ui cha, cái áo mưa này cho cháu, mặc mau!'),
   ('好，我坐五分鐘，謝謝阿姨。', 'Dạ, cháu ngồi năm phút, cảm ơn cô.', '坐坐坐！吃飽了沒？', 'Ngồi ngồi ngồi! Ăn no chưa?'),
-  ('您為什麼生氣？', 'Sao cô giận ạ?', '哎唷，阿姨沒有生氣，是怕你受傷啦！', 'Ui cha, cô đâu có giận, sợ cháu bị thương thôi!', 'Giọng to nhưng ý là lo lắng: mưa lớn, chạy nhanh nguy hiểm.')])
+  ('您為什麼生氣？', 'Sao cô giận ạ?', '哎唷，阿姨沒有生氣，是怕你受傷啦！', 'Ui cha, cô đâu có giận, sợ cháu bị thương thôi!', 'Giọng lớn nhưng ý là lo lắng: mưa lớn, chạy nhanh nguy hiểm.')])
 V('g7', 'B2', ('喂，少年仔！雨下得跟用倒的一樣，你還騎那麼快，命不要了喔？快進來躲一躲，錢再賺就有啦！', 'Này, cậu kia! Mưa như trút nước mà còn chạy nhanh vậy, không cần mạng à? Vào trú mau, tiền thì kiếm lại được!'), [
   ('謝謝阿姨關心，只差最後一單了，送完一定回來跟您報平安。', 'Cảm ơn cô quan tâm, chỉ còn đơn cuối cùng, giao xong cháu nhất định về báo bình an với cô.', '哎唷，那這件雨衣穿走！破了幾個洞，總比沒有好！', 'Ui cha, vậy mặc áo mưa này đi! Thủng mấy lỗ nhưng có còn hơn không!'),
   ('您說得對，安全第一。那我躲個五分鐘，順便擦擦手機。', 'Cô nói đúng, an toàn là trên hết. Vậy cháu trú năm phút, tiện lau điện thoại.', '這才對嘛！來，毛巾，餅乾，熱茶，都拿去！', 'Vậy mới đúng chứ! Nào, khăn, bánh, trà nóng, cầm hết đi!'),
@@ -97,7 +97,7 @@ V('h3', 'A2', ('少年仔，前面在修路，不可以走喔！', 'Này cậu t
   ('請問，有別的路嗎？', 'Cho cháu hỏi, có đường khác không ạ?', '有啊！前面右轉，看到廟再左轉，兩分鐘就到。', 'Có chứ! Phía trước quẹo phải, thấy miếu thì quẹo trái, hai phút là tới.'),
   ('伯伯，我有熱湯，走哪一條路好？', 'Bác ơi, cháu chở canh nóng, đi đường nào tốt ạ?', '前面右轉，看到廟再左轉，那條路很好走。', 'Phía trước quẹo phải, thấy miếu thì quẹo trái, đường đó dễ đi.'),
   ('那我不送了，湯給您喝。', 'Vậy cháu không giao nữa, canh cho bác uống.', '哈哈，我也想喝，可是人家在等你啦！', 'Ha ha, bác cũng muốn uống, nhưng người ta đang đợi cháu!', 'Đường chính bị chặn thì hỏi đường khác: 有別的路嗎？')])
-V('h3', 'B2', ('少年仔，又是你啊！前面在挖馬路，坑坑洞洞的，禁止通行，你載著那麼大一鍋，過去保證灑光光！', 'Này cậu trai, lại là cháu à! Phía trước đang đào đường, ổ gà ổ voi, cấm đi, cháu chở cái nồi to vậy, qua đó bảo đảm đổ sạch!'), [
+V('h3', 'B2', ('少年仔，又是你啊！前面在挖馬路，坑坑洞洞的，禁止通行，你載著那麼大一鍋，過去保證灑光光！', 'Này cậu trai, lại là cháu à! Phía trước đang đào đường, ổ gà ổ voi, cấm đi, cháu chở cái nồi lớn vậy, qua đó bảo đảm đổ sạch!'), [
   ('好險有您提醒！那要繞哪邊才到得了月河街？', 'May mà có bác nhắc! Vậy phải vòng lối nào mới tới được phố Nguyệt Hà ạ?', '聽好喔！前面右轉，看到廟再左轉，兩分鐘就到。', 'Nghe kỹ nha! Phía trước quẹo phải, thấy miếu thì quẹo trái, hai phút là tới.'),
   ('伯伯，這附近您最熟，哪條路最平穩，湯才不會晃？', 'Bác ơi, khu này bác rành nhất, đường nào êm nhất để canh khỏi sóng sánh ạ?', '問我就對了！前面右轉，看到廟再左轉，那條剛鋪好，平得很！', 'Hỏi bác là đúng rồi! Phía trước quẹo phải, thấy miếu thì quẹo trái, đường đó mới trải, phẳng lắm!'),
   ('沒差，我技術好，直接衝過去。', 'Không sao, tay lái cháu cứng, phóng thẳng qua luôn.', '不行不行！伯伯站在這裡，就是不讓你衝！', 'Không được không được! Bác đứng đây chính là để không cho cháu phóng!', 'Đường 禁止通行 là cấm đi. Tự tin quá mức vừa nguy hiểm vừa làm khó người gác.')])
@@ -141,7 +141,7 @@ V('h8', 'B2', ('年輕人啊，你送了一整天，都是別人的晚餐，自�
   ('……被您這麼一說，肚子真的餓了。今天，我就收工了。', '…Nghe ông nói vậy, bụng đói thật. Hôm nay cháu nghỉ luôn.', '這就對了……人，不能一直在路上啊。', 'Vậy mới đúng… người ta không thể cứ ở ngoài đường mãi.'),
   ('爺爺這份心意我記住了，還差一單，送完馬上回來陪您喝。', 'Tấm lòng của ông cháu ghi nhớ, còn thiếu một đơn, giao xong cháu về uống cùng ông ngay.', '好……湯，爺爺幫你溫著。', 'Được… canh, ông giữ ấm cho cháu.'),
   ('我一停下來就是賠錢，時間就是金錢。', 'Cháu dừng lại là lỗ tiền, thời gian là tiền bạc.', '時間啊……爺爺用五年，才知道它不是錢。', 'Thời gian à… ông mất năm năm mới biết nó không phải là tiền.', '時間就是金錢 đúng với công việc, nhưng ông đang mời bằng tấm lòng. Cảm ơn trước đã.')])
-V('eY', 'A2', ('哇，外送大哥坐下來了耶！來，這碗最大的給你！', 'Oa, anh giao hàng ngồi xuống rồi kìa! Nào, tô to nhất này cho anh!'))
-V('eY', 'B2', ('哇，傳說中停不下來的外送大哥，終於坐下來了耶！來，最大碗、料最多的，通通給你！', 'Oa, anh giao hàng không bao giờ dừng trong truyền thuyết cuối cùng cũng ngồi xuống! Nào, tô to nhất, nhiều đồ nhất, cho anh hết!'))
+V('eY', 'A2', ('哇，外送大哥坐下來了耶！來，這碗最大的給你！', 'Oa, anh giao hàng ngồi xuống rồi kìa! Nào, tô lớn nhất này cho anh!'))
+V('eY', 'B2', ('哇，傳說中停不下來的外送大哥，終於坐下來了耶！來，最大碗、料最多的，通通給你！', 'Oa, anh giao hàng không bao giờ dừng trong truyền thuyết cuối cùng cũng ngồi xuống! Nào, tô lớn nhất, nhiều đồ nhất, cho anh hết!'))
 V('eZ', 'A2', ('好……爺爺等你，這個位子給你。', 'Được… ông đợi cháu, chỗ này cho cháu.'))
 V('eZ', 'B2', ('好……那爺爺幫你留個位子。留位子這件事，爺爺，最有經驗了。', 'Được… vậy ông giữ cho cháu một chỗ. Chuyện giữ chỗ thì ông nhiều kinh nghiệm nhất.'))

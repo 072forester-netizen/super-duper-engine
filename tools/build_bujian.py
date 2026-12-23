@@ -3,7 +3,9 @@ Mỗi dòng: chữ | pinyin | bộ phận A+B | kiểu (lr trái-phải, tb trê
 s = vị trí bộ phận gợi âm (0 hoặc 1) với chữ hình thanh; '-' = hội ý hoặc không rõ âm.
 Claude soạn, tách theo cách phổ biến trong sách dạy chữ phồn thể; không phải bảng chính thức.
 Chạy: python3 -I tools/build_bujian.py  (cần pypinyin để ghi âm đọc của bộ phận)."""
-import json, os
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mien_nam import doi  # noqa: E402  (nghĩa hiện ra theo giọng miền Nam)
 from pypinyin import pinyin
 
 CH = """
@@ -1423,7 +1425,7 @@ for r in out:
     r['cx'] = 1 if n == 2 else 2 if n == 3 else 3
 data['sub'] = sub
 with open(os.path.join(root, 'games/data/bujian.json'), 'w', encoding='utf-8') as f:
-    json.dump(data, f, ensure_ascii=False, separators=(',', ':'))
+    json.dump(doi(data), f, ensure_ascii=False, separators=(',', ':'))
 from collections import Counter
 print('cấu tạo', dict(Counter(r['cx'] for r in out)))
 print('cấp', dict(Counter(r['lv'] for r in out)))
