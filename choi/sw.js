@@ -1,11 +1,11 @@
 /* Web trò chơi /choi 2.0: mở nhanh và chơi khi mất mạng. Tách với sw.js của web học, kho lưu tên 'choi-…'.
    File có ?v=số bản không bao giờ đổi nội dung → lấy ngay từ máy. Trang HTML hỏi mạng trước (tối đa 3 giây) để luôn thấy bản mới.
    Phát hành bản mới: đổi V ở đây, ?v= trong index.html và GAME_SITE.ver (tools/lint-design.js kiểm cho khớp). */
-const V = '2.36.2', CACHE = 'choi-v' + V, Q = '?v=' + V;
+const V = '2.37.0', CACHE = 'choi-v' + V, Q = '?v=' + V;
 const CORE = ['./', 'logo.svg' + Q, 'manifest.webmanifest', 'icon-192.png',
   ...['css/fonts.css', 'css/style.css', 'css/reward.css', 'js/reward.js', 'js/native.js', 'js/flip.js',
-    'games/games.css', 'games/scenes.css', 'games/lobby.css', 'games/play.css', 'games/motion.css', 'games/pages.css', 'games/desk.css', 'games/view.js', 'games/emblem.js', 'games/motion.js', 'games/lobby.js', 'games/scene.js', 'games/audio.js', 'games/exam.js', 'games/exam.css', 'games/games.js', 'games/talk.js', 'games/talk.css',
-    'games/data/games.json', 'games/data/talk.json', 'games/data/bujian.json', 'games/data/drill.json', 'games/data/chain.json', 'games/data/conv.json', 'games/data/lobby.json'].map((f) => '../' + f + Q),
+    'games/games.css', 'games/scenes.css', 'games/lobby.css', 'games/play.css', 'games/motion.css', 'games/pages.css', 'games/desk.css', 'games/view.js', 'games/emblem.js', 'games/motion.js', 'games/lobby.js', 'games/scene.js', 'games/audio.js', 'games/exam.js', 'games/exam.css', 'games/day.js', 'games/day.css', 'games/games.js', 'games/talk.js', 'games/talk.css',
+    'games/data/games.json', 'games/data/talk.json', 'games/data/bujian.json', 'games/data/drill.json', 'games/data/chain.json', 'games/data/conv.json', 'games/data/lobby.json', 'games/data/day.json'].map((f) => '../' + f + Q),
   ...['NotoSerifTC-500-a', 'NotoSerifTC-700-a', 'BeVietnamPro-400', 'BeVietnamPro-600', 'BeVietnamPro-700', 'Saira-600', 'Saira-600-vi'].map((f) => `../fonts/${f}.woff2`)];
 // phần nặng (truyện Giao tiếp, từ C1–C2+, nét chữ, chữ hiếm): tải sau, thiếu cũng không chặn cài đặt
 const LATER = ['../games/world/index.js' + Q, '../games/data/fill.json' + Q, '../games/data/exam.json' + Q, '../games/data/words-c.json' + Q, '../games/data/strokes.json' + Q, '../fonts/NotoSerifTC-500-b.woff2', '../fonts/NotoSerifTC-700-b.woff2'];

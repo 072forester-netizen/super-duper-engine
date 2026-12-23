@@ -195,7 +195,7 @@ body:has(.xm) { background: var(--g-night); }
 .ag-q .xm-card, .ag-q .xm-p { font-size: var(--fs-2); text-align: left; } .ag-q .xm-card { text-shadow: none; } .ag-q .xm-pic .xpic { width: min(100%, 200px); }
 
 /* ô ở sảnh: máy tính một hàng riêng trên cùng; điện thoại ba ô rộng chung một hàng để đủ các trò trong một màn */
-@media (min-width: 700px) and (min-height: 501px) { html.solo .lb-tile.wide.full { grid-column: 1 / -1; } html.solo .lb-grid { grid-template-rows: repeat(2, 56px); } }
+@media (min-width: 700px) and (min-height: 501px) { html.solo .lb-grid { grid-template-rows: repeat(2, 56px); } }
 @media (max-width: 699px), (max-height: 500px) {
   html.solo .lb-grid { grid-template-columns: repeat(12, 1fr); } html.solo .lb-tile { grid-column: span 3; } html.solo .lb-tile.wide { grid-column: span 4; }
 }

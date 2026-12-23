@@ -133,7 +133,7 @@ html.solo .pg :is(.gm-srow input) { min-height: 48px; border-radius: var(--r-m);
 @media (min-width: 900px) and (min-height: 501px) { .pg-level { grid-template-columns: 1fr 1fr 1fr; align-items: start; } .ab-top { grid-column: 1 / -1; grid-template-columns: minmax(240px, 1fr) 3fr; column-gap: 32px; } .ab-sky { grid-column: 2; grid-row: 1 / 3; height: clamp(240px, 42dvh, 440px); } .ab-top .btn { align-self: end; } }
 
 /* thanh dưới đang hiện thì nút quay lại thừa: thanh dưới đã có Chơi */
-@media (max-width: 899px) { html.solo main > .back:has(+ :is(.pg-duel, .pg-rank, .pg-me-page, .pg-level)) { display: none; } html.solo body.gm main:has(> .pg) { padding-bottom: 96px; } }
+@media (max-width: 899px) { html.solo main > .back:has(+ :is(.pg-duel, .pg-rank, .pg-me-page, .pg-level, .pg-day)) { display: none; } html.solo body.gm main:has(> .pg) { padding-bottom: 96px; } }
 @media (min-width: 700px) and (max-width: 899px) { html.solo body.gm main:has(> .pg) { max-width: none; padding-inline: 32px; } .pg-games { grid-template-columns: repeat(5, 1fr); } .duo { --h: 280px; } }
 
 /* màn hẹp khi phóng to (games/view.js) */

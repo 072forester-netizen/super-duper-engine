@@ -59,7 +59,7 @@ window.Lobby = (() => {
     const paint = () => {
       const g = list[cur];
       body.innerHTML = `<div class="st-glyph">${glyph(g.zh)}</div><div class="st-txt"><h2>${g.name}</h2><p>${g.desc}</p>
-        <div class="st-row"><a class="btn primary st-go" href="${g.href}">Chơi</a>${g.badge ? `<b class="st-rec">${g.badge}</b>` : ''}</div></div>`;
+        <div class="st-row"><a class="btn primary st-go" href="${g.href}">${g.go || 'Chơi'}</a>${g.badge ? `<b class="st-rec">${g.badge}</b>` : ''}</div></div>`;
       tiles.forEach((t, i) => t && t.classList.toggle('on', i === cur));
       [...dots.children].forEach((d, i) => d.classList.toggle('on', i === cur));
       onPick(g);
