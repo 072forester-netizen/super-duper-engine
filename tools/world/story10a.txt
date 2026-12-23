@@ -62,7 +62,7 @@
 - 對啊，你的衣服真的很丟臉，黃色的。 | Ừ, đồ của anh đúng là ngại thật, màu vàng chóe. | 我是說你的車！我的衣服很貴耶！ | Tôi nói xe của cậu mà! Đồ của tôi mắc lắm đó! | Đừng chê lại. Hãy nói vì sao bạn chọn chiếc xe này.
 
 @voa4 guiyi | Miếu nhỏ ven đường, Đào Viên | Xích xe bị đứt. | ok>voa5+1 ok>voa5 bad
-~ Ba giờ chiều. "Cạch!" Xích đứt. Trời ba mươi tư độ. Trước cổng miếu, một bà cụ đang rửa rau, nhìn bạn như thể bà đã đợi từ trưa.
+~ Ba giờ chiều. "Cạch!" Xích đứt. Trời ba mươi bốn độ. Trước cổng miếu, một bà cụ đang rửa rau, nhìn bạn như thể bà đã đợi từ trưa.
 ^ 6 15:00
 1 少年仔，車子壞了喔？來，先進來坐，喝一杯水。你吃飯了沒有？ | Cậu thanh niên, xe hư rồi à? Vào đây ngồi đã, uống ly nước. Cháu ăn cơm chưa?
 - 還沒有。謝謝您，我真的很餓。 | Chưa ạ. Cảm ơn bà, cháu đói thật. | 餓就吃！這裡的麵不用錢，每個人都可以吃。 | Đói thì ăn! Mì ở đây không mất tiền, ai cũng ăn được.
@@ -70,7 +70,7 @@
 - 我不會做飯，請您自己做吧。 | Cháu không biết nấu cơm, bà tự nấu đi ạ. | 誰叫你做飯？我是要請你吃啦！ | Ai bảo cháu nấu? Bà mời cháu ăn mà! | 吃飯了沒有 là lời hỏi thăm, và là lời mời.
 2 你的車壞了嗎？你要不要喝水？ | Xe cháu hư à? Cháu có uống nước không?
 - 要，謝謝阿姨！ | Có ạ, cháu cảm ơn bà! | 叫我阿桂姨。來，這裡坐。 | Gọi bà là bà Quế. Lại đây ngồi.
-- 謝謝！今天太熱了。 | Cảm ơn bà! Hôm nay nóng quá. | 對啊，三十四度！快喝！ | Ừ, ba mươi tư độ! Uống mau!
+- 謝謝！今天太熱了。 | Cảm ơn bà! Hôm nay nóng quá. | 對啊，三十四度！快喝！ | Ừ, ba mươi bốn độ! Uống mau!
 - 不要，我的車不喝水。 | Không ạ, xe cháu không uống nước. | 是你喝，不是車子喝！ | Cháu uống chứ xe uống à! | Bà mời bạn uống nước.
 3 這台車我看過！很多年以前，有一個郵差也騎綠色的車，每次來都只喝一杯水，不肯吃飯。他是你什麼人？ | Chiếc xe này bà thấy rồi! Nhiều năm trước có một ông đưa thư cũng đi xe màu xanh, lần nào tới cũng chỉ uống một ly nước, không chịu ăn cơm. Ông ấy là gì của cháu?
 - 他是我爺爺！您真的認識他？ | Là ông nội cháu ạ! Bà quen ông thật ạ? | 認識！那你今天要吃兩碗，一碗是他的。 | Quen chứ! Vậy hôm nay cháu phải ăn hai chén, một chén là của ông.

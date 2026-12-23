@@ -54,8 +54,8 @@
 2 我沒關係，只是有一點不舒服。這裡悶悶的。 | Bà không sao, chỉ hơi khó chịu. Chỗ này tức tức.
 - 我馬上請醫生來看您，不要站起來。 | Cháu gọi bác sĩ tới khám cho bà ngay, bà đừng đứng dậy. | 謝謝你，不好意思喔。 | Cảm ơn cháu, phiền cháu quá.
 - 多久了？手會不會麻？ | Lâu chưa ạ? Tay bà có tê không? | 一個多小時了。左手，會。 | Hơn một tiếng rồi. Tay trái, có tê.
-- 悶嗎？那我把電視打開。 | Buồn à bà? Vậy cháu bật ti vi lên. | 不是無聊的悶，是胸口悶。 | Không phải buồn, là tức ngực. | 胸口悶 là tức ngực, một dấu hiệu nguy hiểm.
-3 我女兒在台中，明天要開會，請不要打給她。我本來也想在家忍到天亮。……你們已經夠忙了，我這樣，是不是浪費你們的時間？ | Con gái bà ở Đài Trung, mai nó có họp, cháu đừng gọi cho nó. Bà vốn định ở nhà nhịn tới sáng. …Các cháu bận lắm rồi, bà thế này có phải làm mất thời gian của các cháu không?
+- 悶嗎？那我把電視打開。 | Buồn à bà? Vậy cháu mở ti vi lên. | 不是無聊的悶，是胸口悶。 | Không phải buồn, là tức ngực. | 胸口悶 là tức ngực, một dấu hiệu nguy hiểm.
+3 我女兒在台中，明天要開會，請不要打給她。我本來也想在家忍到天亮。……你們已經夠忙了，我這樣，是不是浪費你們的時間？ | Con gái bà ở Đài Trung, mai nó có họp, cháu đừng gọi cho nó. Bà vốn định ở nhà nhịn tới sáng. …Các cháu bận lắm rồi, bà như vầy có phải làm mất thời gian của các cháu không?
 - 您來，就是幫我們做對了最難的一步。剩下的，換我們來。 | Bà tới đây là đã giúp chúng cháu làm đúng bước khó nhất rồi. Phần còn lại để chúng cháu. | ……你說話，跟我女兒小時候一樣，很認真。好，交給你們。 | …Cháu nói chuyện giống con gái bà hồi nhỏ, nghiêm túc lắm. Được, giao cho các cháu.
 - 會議明天可以再開。阿姨，她只有一個媽媽，讓我打這通電話。 | Họp thì mai kia họp lại được. Bà ơi, cô ấy chỉ có một người mẹ, để cháu gọi cuộc này. | ……好。你跟她說，叫她慢慢開車，不要哭。 | …Ừ. Cháu bảo nó lái xe từ từ, đừng khóc.
 - 不會浪費啦，不過如果您想回家，也可以先簽名再走。 | Không mất đâu ạ, nhưng nếu bà muốn về thì ký tên rồi về cũng được. | 可以回家嗎？那……我就不麻煩你們了。 | Về được à? Vậy… bà không làm phiền các cháu nữa. | Tuyệt đối không để bà về lúc này.
@@ -231,7 +231,7 @@
 - 十一分鐘而已，那我可以再多睡一下，晚點再叫我吧。 | Có mười một phút thôi, vậy tôi ngủ thêm chút nữa, lát hãy gọi. | 語晨，在這個高度，一秒鐘的誤差，等於三公里。 | Ngữ Thần, ở độ cao này, sai một giây bằng ba cây số. | Trên trạm vũ trụ, sai lệch thời gian là chuyện sống còn.
 2 早安，語晨！我們的時鐘有問題，快了十一分鐘。 | Chào buổi sáng, Ngữ Thần! Đồng hồ của chúng ta có vấn đề, nhanh mười một phút.
 - 真的嗎？什麼時候開始的？ | Thật à? Bắt đầu từ lúc nào? | 昨天晚上，大家都在睡覺的時候。 | Đêm qua, lúc mọi người đang ngủ.
-- 謝謝你，小八。我馬上去看。 | Cảm ơn cậu, Tiểu Bát. Tôi đi xem ngay. | 好，我把燈打開。 | Được, tôi bật đèn lên.
+- 謝謝你，小八。我馬上去看。 | Cảm ơn cậu, Tiểu Bát. Tôi đi xem ngay. | 好，我把燈打開。 | Được, tôi mở đèn lên.
 - 那我今天要快一點吃早餐了。 | Vậy tôi phải ăn sáng nhanh lên. | 不是你要快，是時鐘太快！ | Không phải cậu phải nhanh, là đồng hồ quá nhanh! | Đồng hồ bị sai, cần kiểm tra.
 3 我檢查了自己四千次，沒有錯誤。可是一個出錯的程式，也會說自己沒有錯誤。語晨，請問，人類遇到這種情況，都怎麼辦？ | Tôi tự kiểm tra bốn ngàn lần, không có lỗi. Nhưng một chương trình bị lỗi cũng sẽ nói mình không có lỗi. Ngữ Thần, xin hỏi con người gặp tình huống này thì làm thế nào?
 - 找另一個人問。所以太空站上，從來不會只放一個人。 | Tìm một người khác để hỏi. Nên trên trạm vũ trụ không bao giờ để chỉ một người. | 原來如此。那麼，你就是我的「另一個人」。我把這句存在最安全的地方。 | Thì ra là vậy. Vậy thì cậu chính là "người khác" của tôi. Tôi lưu câu này ở chỗ an toàn nhất.

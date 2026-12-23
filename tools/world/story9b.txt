@@ -45,7 +45,7 @@
 3 後來警察說，老二失蹤了。失蹤？我看著她半夜拿著一個小箱子，從我家後門走的。五十年了，沒有人來問我，我也不敢承認。 | Về sau cảnh sát bảo cô hai mất tích. Mất tích ư? Tôi nhìn thấy cô ấy nửa đêm xách cái hòm nhỏ đi ra từ cửa sau nhà tôi. Năm mươi năm rồi không ai tới hỏi, tôi cũng không dám thừa nhận.
 - 您保護了她五十年。現在，她的孫女就站在您面前。 | Bà đã bảo vệ cô ấy năm mươi năm. Giờ cháu gái của cô ấy đang đứng trước mặt bà. | ……這個孩子？唉，鼻子一樣，連抱東西的樣子都一樣。 | …Đứa này ư? Ôi, mũi giống y, đến kiểu ôm đồ cũng giống.
 - 她走的時候，有沒有請您替她轉一句話給誰？ | Lúc đi, cô ấy có nhờ bà chuyển lời cho ai không ạ? | 有。她說：「叫大姐看樹下。」我說了，大姐不肯聽。 | Có. Cô ấy bảo: "Nhắn chị cả xem dưới gốc cây." Tôi nhắn rồi, chị cả không chịu nghe.
-- 您知道的事沒有告訴警察，這樣可能要罰錢喔。 | Bà biết mà không báo cảnh sát, thế này có khi bị phạt tiền đó ạ. | 罰啊！我八十歲了，叫他們來，我請他們吃魚！ | Phạt đi! Tôi tám mươi tuổi rồi, bảo họ tới đây, tôi mời ăn cá! | Bà vừa lấy hết can đảm nói ra bí mật. Đừng dọa bà.
+- 您知道的事沒有告訴警察，這樣可能要罰錢喔。 | Bà biết mà không báo cảnh sát, như vầy có khi bị phạt tiền đó ạ. | 罰啊！我八十歲了，叫他們來，我請他們吃魚！ | Phạt đi! Tôi tám mươi tuổi rồi, bảo họ tới đây, tôi mời ăn cá! | Bà vừa lấy hết can đảm nói ra bí mật. Đừng dọa bà.
 
 @tg3 qin | Nền nhà cháy, dưới cây long não | Ông Tần nhìn thấy điều gì đó. | ok>tg4+1 ok>tg4 bad
 ~ Ông Tần đi một vòng quanh nền gạch, đếm bước chân. Rồi ông dừng lại trước gốc cây, nơi đất có màu khác.
@@ -53,7 +53,7 @@
 1 我奶奶說過，家裡的樹下，藏著一個約定。我一直以為那是哄小孩的故事。偵探小姐，你看這裡的土，是不是有人最近挖過？ | Bà nội tôi từng nói dưới gốc cây trong nhà có giấu một lời hẹn ước. Tôi cứ tưởng đó là chuyện dỗ trẻ con. Cô thám tử, cô xem đất ở đây, có phải gần đây có người đào không?
 - 是新的。腳印很深，這個人很重，或者拿著很重的東西。 | Đất mới. Dấu chân rất sâu, người này nặng, hoặc đang cầm thứ gì nặng. | 有人比我們早到。知道這個地址的，不是只有我們四個嗎？ | Có người tới trước mình. Người biết địa chỉ này chẳng phải chỉ có bốn chúng ta sao?
 - 等一下，先不要挖。我們先拍照，再問問附近的鄰居。 | Khoan, đừng đào vội. Chụp ảnh trước đã, rồi hỏi hàng xóm quanh đây. | 對，我又急了。找了二十年，手自己就伸出去了。 | Phải, tôi lại nóng vội. Tìm hai mươi năm, tay cứ tự thò ra.
-- 可能是狗挖的吧，我們家附近的狗每天都這樣挖。 | Chắc chó đào thôi, chó quanh nhà tôi ngày nào cũng đào thế này. | 狗會用鏟子嗎？你看，這裡是鏟子的痕跡。 | Chó biết dùng xẻng à? Cô xem, đây là vết xẻng. | Hãy nhìn kỹ hiện trường trước khi kết luận.
+- 可能是狗挖的吧，我們家附近的狗每天都這樣挖。 | Chắc chó đào thôi, chó quanh nhà tôi ngày nào cũng đào như vầy. | 狗會用鏟子嗎？你看，這裡是鏟子的痕跡。 | Chó biết dùng xẻng à? Cô xem, đây là vết xẻng. | Hãy nhìn kỹ hiện trường trước khi kết luận.
 2 這棵樹下面好像有東西。你來看看！ | Dưới gốc cây này hình như có gì đó. Cô lại xem đi!
 - 這裡的土是新的，有人來過。 | Đất ở đây mới, có người từng tới. | 誰？誰比我們早來？ | Ai? Ai tới sớm hơn mình?
 - 小心，我先拍一張照片。 | Cẩn thận, để tôi chụp một tấm ảnh trước. | 好，你拍，我等。 | Được, cô chụp đi, tôi đợi.
@@ -135,7 +135,7 @@
 - 我不去，我要在這裡看電視。 | Cháu không đi, cháu ở đây xem tivi. | 電視？我們家沒有電視啊。 | Tivi? Nhà tôi làm gì có tivi. | Cô ấy cần người đi cùng trong ngày quan trọng nhất.
 3 我開店三十年，什麼客人都見過。有人來買東西，有人來躲雨。你是來躲什麼的？……還是，你是來送什麼的？ | Tôi mở tiệm ba mươi năm, khách kiểu gì cũng gặp rồi. Có người tới mua đồ, có người tới trú mưa. Cậu tới để trốn thứ gì? …Hay cậu tới để đưa thứ gì?
 = tbA | 我賣了三十年東西，一眼就看得出誰要走。你把被子摺得這麼整齊，今天晚上，就不回來睡了，對不對？ | Tôi bán hàng ba mươi năm, nhìn một cái là biết ai sắp đi. Cậu gấp mền gọn vậy, tối nay không về ngủ nữa, đúng không?
-- 我本來以為是來躲的。現在覺得，是來聽一首歌的。 | Cháu vốn tưởng mình tới để trốn. Giờ thấy là tới để nghe một bài hát. | 那就聽到最後一句再走。中間走的人，會一直記得。 | Vậy nghe tới câu cuối rồi hẵng đi. Người bỏ về giữa chừng sẽ nhớ mãi.
+- 我本來以為是來躲的。現在覺得，是來聽一首歌的。 | Cháu vốn tưởng mình tới để trốn. Giờ thấy là tới để nghe một bài hát. | 那就聽到最後一句再走。中間走的人，會一直記得。 | Vậy nghe tới câu cuối rồi hãy đi. Người bỏ về giữa chừng sẽ nhớ mãi.
 - 我今天晚上真的要走了。這碗粥，我會一直記得。 | Tối nay cháu phải đi thật rồi. Tô cháo này cháu sẽ nhớ mãi. | 粥有什麼好記的。……鹽在桌上，自己加。 | Cháo có gì mà nhớ. …Muối ở trên bàn, tự thêm đi.
 - 老闆，您問太多了，我只是一個普通的客人而已。 | Bác hỏi nhiều quá, cháu chỉ là một khách hàng bình thường thôi. | 普通的客人，會幫我把整個倉庫掃乾淨嗎？ | Khách bình thường mà quét sạch cả cái kho cho tôi à? | Bác đã cho bạn chỗ ngủ và bữa ăn. Hãy đáp chân thành.
 
@@ -157,7 +157,7 @@
 
 @th3 linjing | Sân ga, trước giờ tàu chạy | Ba cô ấy nhờ một việc. | ok>th4+1 ok>th4 bad
 ^ 2 7:50
-1 我今天要上班，不能去。這個，你拿著。是她媽媽的照片。……她如果唱不出來，你再給她看。唱得出來，就不用說。 | Hôm nay tôi phải đi làm, không đi được. Cái này cậu cầm lấy. Ảnh của mẹ nó. …Nếu nó không hát được thì hẵng đưa nó xem. Hát được thì khỏi nói.
+1 我今天要上班，不能去。這個，你拿著。是她媽媽的照片。……她如果唱不出來，你再給她看。唱得出來，就不用說。 | Hôm nay tôi phải đi làm, không đi được. Cái này cậu cầm lấy. Ảnh của mẹ nó. …Nếu nó không hát được thì hãy đưa nó xem. Hát được thì khỏi nói.
 - 我明白了。您要不要自己寫一句話，放在照片後面？ | Cháu hiểu rồi. Bác có muốn tự viết một câu ở sau tấm ảnh không? | ……筆給我。「唱慢一點。爸。」好了，不要讓她現在看。 | …Đưa bút đây. "Hát chậm thôi. Ba." Xong rồi, đừng cho nó xem bây giờ.
 - 我會看著她，下午一定讓她平安坐上回來的車。 | Cháu sẽ trông cô ấy, chiều nhất định đưa cô ấy lên tàu về bình an. | 她坐四點的車。你呢？……你不坐，對不對？我懂。 | Nó đi tàu bốn giờ. Còn cậu? …Cậu không đi, đúng không? Tôi hiểu.
 - 您就請假一天吧，抓小偷哪有女兒重要，對不對？ | Bác xin nghỉ một ngày đi, bắt trộm sao quan trọng bằng con gái, đúng không? | 我請了二十年的假，都沒請成。你不要再說了。 | Hai mươi năm xin nghỉ tôi chưa lần nào xin được. Cậu đừng nói nữa. | Bác đã rất muốn đi. Trách móc chỉ làm bác đau thêm.
@@ -193,7 +193,7 @@
 1 八分鐘，告別要快一點。上車以後，你會忘記一個人的臉。你可以自己選。不選，車子會幫你選，它通常選你最不想忘的那一個。 | Tám phút, từ biệt nhanh lên. Lên xe rồi cậu sẽ quên mặt một người. Cậu được tự chọn. Không chọn thì chuyến xe chọn hộ, nó thường chọn người cậu không muốn quên nhất.
 - 請讓我忘記二十歲的她。她變老以後的臉，我每天都看得到。 | Xin cho tôi quên cô ấy của tuổi hai mươi. Gương mặt khi cô ấy già đi, ngày nào tôi cũng được thấy. | ……你選了最痛的，可是也選了最對的。手給我。 | …Cậu chọn cái đau nhất, nhưng cũng là cái đúng nhất. Đưa tay đây.
 - 我先把這三天寫下來，字不是臉，車子拿不走吧？ | Tôi viết ba ngày này ra trước, chữ không phải khuôn mặt, xe không lấy đi được chứ? | 四十年了，沒有人想到用寫的！快，還有六分鐘！ | Bốn mươi năm rồi chưa ai nghĩ ra cách viết lại! Mau, còn sáu phút!
-- 那我選您好了，反正我們兩個人才認識三天而已。 | Vậy tôi chọn bác nha, đằng nào hai chúng ta mới quen ba ngày. | 可以啊。不過，下次你來，就沒有人告訴你規則了。 | Được thôi. Nhưng lần sau cậu tới sẽ không có ai nói luật cho cậu nữa. | Ông là người duy nhất biết luật. Quên ông rất nguy hiểm.
+- 那我選您好了，反正我們兩個人才認識三天而已。 | Vậy tôi chọn bác nha, dù gì hai chúng ta mới quen ba ngày. | 可以啊。不過，下次你來，就沒有人告訴你規則了。 | Được thôi. Nhưng lần sau cậu tới sẽ không có ai nói luật cho cậu nữa. | Ông là người duy nhất biết luật. Quên ông rất nguy hiểm.
 2 車快來了。你想忘記誰？你要快一點決定。 | Xe sắp tới. Cậu muốn quên ai? Phải quyết nhanh lên.
 - 我可以先跟她說一句話嗎？ | Tôi nói với cô ấy một câu trước được không? | 可以，只有一句。 | Được, chỉ một câu thôi.
 - 我不想忘記，可是我得回家。 | Tôi không muốn quên, nhưng tôi phải về nhà. | 我知道。大家都是這樣。 | Tôi biết. Ai cũng vậy.
@@ -281,7 +281,7 @@
 @ti4 dianzhang | Cửa sau quán, sau giờ làm | Quản lý bên kia mang tin xấu. | ok>ti5+1 ok>ti5+1 bad
 ~ Mười giờ đêm. Có tiếng gõ cửa sau. Quản lý bên kia đường đứng đó, không mặc đồng phục, tay cầm một thùng giấy đựng ly riêng và một chậu cây nhỏ.
 ^ 1 22:00
-1 我今天辭職了。公司要我去拍你們店裡的空位子，放在網路上，寫「這就是沒有顧客的樣子」。我賣了五年奶茶，沒賣過這個。 | Hôm nay tôi nghỉ việc rồi. Công ty bảo tôi chụp ghế trống trong quán anh, đăng lên mạng, ghi "không có khách hàng trông thế này đây". Tôi bán trà sữa năm năm, chưa từng bán thứ này.
+1 我今天辭職了。公司要我去拍你們店裡的空位子，放在網路上，寫「這就是沒有顧客的樣子」。我賣了五年奶茶，沒賣過這個。 | Hôm nay tôi nghỉ việc rồi. Công ty bảo tôi chụp ghế trống trong quán anh, đăng lên mạng, ghi "không có khách hàng trông như vầy đây". Tôi bán trà sữa năm năm, chưa từng bán thứ này.
 - 謝謝你沒有拍。你先坐下，今天這杯，換我請你。 | Cảm ơn anh đã không chụp. Anh ngồi đã, hôm nay ly này tôi mời. | ……我已經兩年沒有坐著喝過一杯茶了。 | …Hai năm rồi tôi chưa được ngồi uống một ly trà.
 - 你以前想好的那家店，名字叫什麼？你還記得嗎？ | Quán ngày trước anh định mở tên là gì? Anh còn nhớ không? | 「等一下」。因為我媽每次叫我，我都說等一下。 | "Đợi một chút". Vì lần nào mẹ gọi tôi cũng bảo đợi một chút.
 - 真可惜，你應該再忍一下，把他們的祕密都告訴我們。 | Tiếc thật, đáng ra anh nên ráng thêm chút, kể hết bí mật của họ cho tụi tôi. | 我不想從一個壞人，變成另外一邊的壞人。 | Tôi không muốn từ kẻ xấu bên này thành kẻ xấu bên kia. | Anh ấy vừa nghỉ việc để giữ lương tâm. Đừng biến anh thành gián điệp.

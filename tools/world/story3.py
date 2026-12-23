@@ -117,7 +117,7 @@ CH['hai3'] = dict(start='u1', nodes=dict(
  u3=T('lin', TRO, '阿姨跟你們說，那棟房子舊了，屋頂會漏水，修理要很多錢啊。', 'Cô bảo này, căn nhà đó cũ rồi, mái dột, sửa tốn nhiều tiền lắm.', 'Tỏ ý đã hiểu nỗi khó của cô.', [
    OK('原來您是因為修理費才想賣的。', 'Hóa ra cô muốn bán là vì tiền sửa nhà.', 'u4', ('對啊！不然誰想賣啊？那是我爸爸留下來的。', 'Đúng đó! Chứ ai muốn bán? Đó là của ba cô để lại.')),
    OK('請問大概要多少錢呢？', 'Khoảng bao nhiêu tiền ạ?', 'u4', ('三十萬啊！阿姨哪有那麼多錢啦？', 'Ba trăm ngàn đồng đó! Cô lấy đâu ra ngần ấy tiền?')),
-   BAD('漏水很好，可以洗澡。', 'Dột cũng tốt, tắm được luôn.', ('哎唷，你這孩子，阿姨是說真的啦！', 'Ui cha, cái cậu này, cô nói nghiêm túc đó!'), 'Người ta đang kể khó khăn thì đừng đùa. Nói 原來是這樣 hoặc 辛苦您了.')],
+   BAD('漏水很好，可以洗澡。', 'Dột cũng tốt, tắm được luôn.', ('哎唷，你這孩子，阿姨是說真的啦！', 'Ui cha, cái thằng nhỏ này, cô nói thiệt đó!'), 'Người ta đang kể khó khăn thì đừng đùa. Nói 原來是這樣 hoặc 辛苦您了.')],
    nat=('原來是為了修房子喔。', '原來是……喔: "à ra là…", tỏ ý vừa hiểu ra.')),
  u4=T('lin', TRO, '那個陳經理說，月底以前簽約，就多給五十萬。你說，阿姨怎麼辦啊？', 'Cái cậu trưởng phòng Trần bảo ký trước cuối tháng thì thêm năm trăm ngàn. Cháu nói xem, cô phải làm sao?', 'Đề nghị một hướng khác.', [
    OK('如果我們幫您修屋頂，您願意再等等嗎？', 'Nếu tụi cháu giúp cô sửa mái nhà, cô có chịu chờ thêm chút không ạ?', 'u5', ('你們幫阿姨修？哎唷……讓阿姨想一想。', 'Tụi cháu sửa cho cô á? Ui cha… để cô nghĩ đã.'), set='sua', rel=2),
@@ -141,13 +141,13 @@ CH['hai3'] = dict(start='u1', nodes=dict(
  u8=T('zhou', QUAN, '辦活動？……我不會說話。', 'Tổ chức sự kiện?… Chú không biết ăn nói.', 'Động viên ông chủ.', [
    OK('您不用說話，泡咖啡就好，我們來說。', 'Chú không cần nói, pha cà phê là được, để tụi cháu nói.', 'u9', ('……這個，我會。', '…Cái đó thì chú biết làm.')),
    OK('老闆，您的咖啡就會替您說話。', 'Ông chủ ơi, cà phê của chú sẽ nói thay chú.', 'u9', ('……少來。', '…Thôi đi.'), rel=2),
-   BAD('對，您說話很難聽。', 'Dạ, chú nói chuyện khó nghe lắm.', ('……你明天早一點來，洗廁所。', '…Mai cháu tới sớm, cọ nhà vệ sinh.'), '難聽 là khó nghe, thô lỗ. 不會說話 là lời khiêm tốn, nên đáp để người ta yên tâm.')]),
+   BAD('對，您說話很難聽。', 'Dạ, chú nói chuyện khó nghe lắm.', ('……你明天早一點來，洗廁所。', '…Mai cháu tới sớm, chùi nhà vệ sinh.'), '難聽 là khó nghe, thô lỗ. 不會說話 là lời khiêm tốn, nên đáp để người ta yên tâm.')]),
  u9=T('lin', TRO, '辦活動喔？哎唷，好熱鬧。那阿姨能做什麼啊？', 'Tổ chức sự kiện à? Ui cha, vui vậy. Vậy cô làm được gì nào?', 'Mời cô Lâm tham gia.', [
    OK('想請您來坐坐，聽聽大家怎麼說。', 'Tụi cháu muốn mời cô tới ngồi, nghe mọi người kể chuyện ạ.', 'eO', rel=1),
    OK('您煮的湯最有名了，可以麻煩您嗎？', 'Canh cô nấu là nổi tiếng nhất, nhờ cô được không ạ?', 'eP', rel=2),
    BAD('您在家看電視就好。', 'Cô cứ ở nhà xem tivi là được ạ.', ('哎唷，你是嫌阿姨老喔？', 'Ui cha, cháu chê cô già đó hả?'), '……就好 ở đây nghe như gạt cô ra. Muốn mời thì nói 想請您…….')],
    nat=('阿姨的湯超有名的，可以拜託您嗎？', '拜託您 thân hơn 麻煩您 một chút, có ý năn nỉ dễ thương.')),
- eO=E('lin', TRO, '好啦好啦，阿姨去聽聽看。合約嘛……星期五以後再說啦。', 'Được rồi được rồi, cô tới nghe thử. Còn hợp đồng ấy mà… để sau thứ Sáu hẵng nói.', 'Tờ hợp đồng nằm lại trong ngăn kéo', 'Cô Lâm cất cây bút vào hộp. Trên tường nhà cô có một tấm ảnh cũ: chính quán cà phê, ngày khai trương.'),
+ eO=E('lin', TRO, '好啦好啦，阿姨去聽聽看。合約嘛……星期五以後再說啦。', 'Được rồi được rồi, cô tới nghe thử. Còn hợp đồng ấy mà… để sau thứ Sáu hãy nói.', 'Tờ hợp đồng nằm lại trong ngăn kéo', 'Cô Lâm cất cây bút vào hộp. Trên tường nhà cô có một tấm ảnh cũ: chính quán cà phê, ngày khai trương.'),
  eP=E('lin', TRO, '湯喔？哎唷，這個阿姨最會了啦！煮一大鍋，夠不夠？', 'Canh hả? Ui cha, cái này cô giỏi nhất! Nấu một nồi thật to, đủ không?', 'Nồi canh của cô Lâm', 'Cô lôi ra chiếc nồi to nhất phố. Lần cuối nó được dùng là đám cưới của chính cô.')))
 
 # ---------------------------------------------------------------- Nhân viên quán 4
@@ -194,13 +194,13 @@ CH['hai4'] = dict(start='v1', nodes=dict(
  v9=T('lin', QUAN, '那棟房子，阿姨不賣了啦！可是周老闆，你要答應我一件事。', 'Căn nhà đó, cô không bán nữa! Nhưng ông chủ Chu này, ông phải hứa với tôi một việc.', 'Trả lời thay ông chủ.', [
    OK('什麼事？您說，我們一定做到。', 'Việc gì ạ? Cô nói đi, tụi cháu nhất định làm được.', 'eQ', rel=2),
    OK('太好了！我們馬上寫新的合約！', 'Tuyệt quá! Tụi cháu viết hợp đồng mới ngay!', 'eR', rel=2),
-   BAD('不賣？那您會很窮。', 'Không bán? Vậy cô sẽ nghèo lắm.', ('哎唷，你這孩子會不會說話啊！', 'Ui cha, cái cậu này có biết ăn nói không đó!'), '窮 là nghèo. Người ta vừa hy sinh vì mình thì phải cảm ơn trước.')]),
+   BAD('不賣？那您會很窮。', 'Không bán? Vậy cô sẽ nghèo lắm.', ('哎唷，你這孩子會不會說話啊！', 'Ui cha, cái thằng nhỏ này có biết ăn nói không đó!'), '窮 là nghèo. Người ta vừa hy sinh vì mình thì phải cảm ơn trước.')]),
  eQ=E('lin', QUAN, '每個星期五，留一碗熱湯，給沒吃飯的孩子，聽到沒？', 'Mỗi thứ Sáu, để dành một tô canh nóng cho đứa nào chưa ăn cơm, nghe chưa?', 'Luật mới của quán', 'Từ hôm đó, bảng thực đơn có thêm một dòng không ghi giá: 星期五的湯 (Canh thứ Sáu).'),
  eR=E('zhou', QUAN, '新合約，十五年。……謝謝。', 'Hợp đồng mới, mười lăm năm. …Cảm ơn.', 'Thêm mười lăm năm', 'Ông Chu ký tên xong thì quay đi lau tách. Tiểu Tình thì thầm: đó là lần đầu ông nói 謝謝 (cảm ơn) trước mặt nhiều người như vậy.')))
 
 # ---------------------------------------------------------------- Nhân viên văn phòng 2
 CH['bao2'] = dict(start='c1', nodes=dict(
- c1=T('jie', VP, '嘿，聽說你在報告裡寫「不要拆」？拜託，你膽子也太大了吧！', 'Hê, nghe nói trong báo cáo cậu viết "đừng phá"? Trời ạ, cậu gan quá đi!', 'Đáp lại đồng nghiệp.', [
+ c1=T('jie', VP, '嘿，聽說你在報告裡寫「不要拆」？拜託，你膽子也太大了吧！', 'Ê, nghe nói trong báo cáo cậu viết "đừng phá"? Trời ạ, cậu gan quá đi!', 'Đáp lại đồng nghiệp.', [
    OK('我只是把看到的事寫下來。', 'Mình chỉ viết lại những gì đã thấy thôi.', 'c2', ('厲害。我看到的只有便當。', 'Đỉnh. Mình thì chỉ thấy mỗi cơm hộp.')),
    OK('你覺得我做錯了嗎？', 'Cậu thấy mình làm sai à?', 'c2', ('沒有啦，我是佩服你！安啦，我挺你！', 'Đâu có, mình phục cậu ấy chứ! Yên tâm, mình ủng hộ cậu!'), rel=2),
    BAD('我的膽子不大，我很瘦。', 'Gan mình không to, mình gầy lắm.', ('哈哈哈，救命，不是那個意思啦！', 'Ha ha ha, cứu với, có phải nghĩa đó đâu!'), '膽子大 là gan dạ, không nói về cơ thể.')],
@@ -220,9 +220,9 @@ CH['bao2'] = dict(start='c1', nodes=dict(
    BAD('您幾歲？有錢嗎？', 'Cô mấy tuổi? Có tiền không?', ('哎唷！第一題就問這個喔？', 'Ui cha! Câu đầu tiên đã hỏi vậy à?'), '幾歲 dùng cho trẻ nhỏ hoặc người ngang hàng. Hỏi người lớn thì 您今年貴庚, còn tiền bạc thì tránh.')],
    nat=('要是這條街沒了，您最捨不得什麼？', '要是……沒了 nghe đời thường hơn 如果……拆了.')),
  c5=T('zhou', QUAN, '又是你。', 'Lại là cậu.', 'Nói rõ lần này bạn tới làm gì.', [
-   OK('這次不是來買房子的，是來請教您的。', 'Lần này tôi không tới mua nhà, tôi tới xin chú chỉ giáo ạ.', 'c6', ('……請教？說吧。', '…Chỉ giáo? Nói đi.')),
+   OK('這次不是來買房子的，是來請教您的。', 'Lần này cháu không tới mua nhà, cháu tới xin chú chỉ dạy ạ.', 'c6', ('……請教？說吧。', '…Chỉ giáo? Nói đi.')),
    OK('今天我是客人，一杯熱美式，謝謝。', 'Hôm nay cháu là khách, một Americano nóng ạ, cảm ơn chú.', 'c6', ('……坐。', '…Ngồi.'), rel=2),
-   BAD('對，又是我，您高興嗎？', 'Dạ, lại là tôi đây, chú vui không?', ('你看我像高興嗎？', 'Cậu nhìn tôi có giống đang vui không?'), '又是你 thường mang ý "lại là cậu à", không vui. Nên nói ngay lý do mình tới.')]),
+   BAD('對，又是我，您高興嗎？', 'Dạ, lại là cháu đây, chú vui không?', ('你看我像高興嗎？', 'Cậu nhìn tôi có giống đang vui không?'), '又是你 thường mang ý "lại là cậu à", không vui. Nên nói ngay lý do mình tới.')]),
  c6=T('zhou', QUAN, '數字？一天八十杯。一杯六十塊。沒了。', 'Số liệu? Một ngày tám mươi ly. Một ly sáu mươi đồng. Hết.', 'Hỏi thêm cho có ích.', [
    OK('八十杯裡面，有多少是老客人？', 'Trong tám mươi ly, bao nhiêu là khách quen ạ?', 'c7', ('六十杯。名字，我都記得。', 'Sáu mươi ly. Tên từng người, tôi nhớ hết.'), set='khachquen', rel=2),
    OK('所以一天的收入大概是四千八，對嗎？', 'Vậy một ngày thu khoảng bốn ngàn tám, đúng không ạ?', 'c7', ('嗯。算得快。', 'Ừ. Tính nhanh đó.')),
@@ -239,7 +239,7 @@ CH['bao2'] = dict(start='c1', nodes=dict(
  c9=T('jie', VP, '救命，都八點半了，你還在加班？要不要我幫你看一下？', 'Cứu với, tám rưỡi rồi mà cậu còn tăng ca? Có cần mình xem giúp không?', 'Nhận hay từ chối cho khéo.', [
    OK('太好了，你幫我看看哪裡不清楚。', 'Hay quá, cậu xem giúp mình chỗ nào chưa rõ.', 'c10', ('第三頁！字太多了，我看到一半就餓了。', 'Trang ba! Nhiều chữ quá, mình đọc tới nửa là đói rồi.'), rel=2),
    OK('謝謝，你先回家吧，我快寫完了。', 'Cảm ơn, cậu về trước đi, mình sắp viết xong rồi.', 'c10', ('好吧，桌上的泡麵給你，別餓死喔！', 'Thôi được, mì gói trên bàn cho cậu đó, đừng chết đói nha!')),
-   BAD('好，你看我，我很帥。', 'Được, cậu nhìn mình đi, mình đẹp trai lắm.', ('拜託，我是說看報告！', 'Trời ạ, mình nói xem báo cáo mà!'), '幫你看一下 là xem hộ việc của bạn, không phải ngắm bạn.')],
+   BAD('好，你看我，我很帥。', 'Được, cậu nhìn mình đi, mình đẹp trai lắm.', ('拜託，我是說看報告！', 'Trời ạ, mình nói xem báo cáo mà!'), '幫你看一下 là xem giùm việc của bạn, không phải ngắm bạn.')],
    nat=('好啊，那就麻煩你了！', '那就麻煩你了: nhận lời giúp đỡ vừa vui vừa lịch sự.')),
  c10=T('chen', VP, '你還沒走。……這張照片，是從哪裡來的？', 'Cậu chưa về. …Tấm ảnh này, ở đâu ra?', 'Trả lời thật cẩn thận.', [
    OK('是周老闆借我的。照片裡的人，是您嗎？', 'Chú Chu cho tôi mượn. Người trong ảnh, là ông phải không ạ?', 'eS', rel=2),
@@ -251,7 +251,7 @@ CH['bao2'] = dict(start='c1', nodes=dict(
 
 # ---------------------------------------------------------------- Nhân viên văn phòng 3
 CH['bao3'] = dict(start='d1', nodes=dict(
- d1=T('jie', VP, '嘿，今天就是大日子了！你昨天有沒有睡覺啊？黑眼圈超大的！', 'Hê, hôm nay là ngày trọng đại rồi! Tối qua cậu có ngủ không đó? Quầng mắt to đùng!', 'Đáp lại bạn ấy.', [
+ d1=T('jie', VP, '嘿，今天就是大日子了！你昨天有沒有睡覺啊？黑眼圈超大的！', 'Ê, hôm nay là ngày trọng đại rồi! Tối qua cậu có ngủ không đó? Quầng mắt to đùng!', 'Đáp lại bạn ấy.', [
    OK('有一點緊張，你有什麼建議嗎？', 'Hơi run, cậu có lời khuyên gì không?', 'd2', ('拜託，看著我就好，我會一直點頭！', 'Trời ạ, cứ nhìn mình là được, mình sẽ gật đầu liên tục!'), set='gatdau', rel=2),
    OK('睡了三個小時，喝杯咖啡就沒事了。', 'Ngủ ba tiếng, uống ly cà phê là ổn thôi.', 'd2', ('三個小時？救命，你是機器人嗎？', 'Ba tiếng? Cứu với, cậu là robot à?')),
    BAD('黑眼圈是我朋友送的。', 'Quầng mắt là bạn mình tặng.', ('哈哈，那你朋友對你也太差了吧！', 'Ha ha, vậy bạn cậu tệ với cậu quá đó!'), '黑眼圈 là quầng thâm mắt do thiếu ngủ, không phải món quà.')],
@@ -339,7 +339,7 @@ CH['giao'] = dict(start='g1', nodes=dict(
    BAD('您老了，不要一個人出門。', 'Ông già rồi, đừng ra ngoài một mình.', ('……是啊。老了。', '…Ừ. Già rồi.'), 'Nói thẳng 您老了 làm ông buồn. An ủi bằng 我也常常記錯 thì nhẹ hơn nhiều.')],
    nat=('沒事啦爺爺，我也常記錯。我載您回去。', '沒事啦: "không sao đâu ạ", ấm hơn 沒關係.')),
  eW=E('he', PHO, '謝謝你，孩子。明天……明天才是星期五，對吧？', 'Cảm ơn cháu. Mai… mai mới là thứ Sáu, phải không?', 'Đơn hàng không có trên ứng dụng', 'Bạn đưa ông về tận cửa và ghi số mình lên tờ lịch, ngay ô thứ Sáu. Ứng dụng báo bạn giao trễ một đơn. Bạn không thấy tiếc.'),
- eX=E('he', PHO, '有一個號碼……五年沒打了。孩子，你幫爺爺……收著。', 'Có một số… năm năm rồi không gọi. Cháu… giữ hộ ông nha.', 'Số điện thoại trên mẩu giấy', 'Mẩu giấy ghi mã vùng 06, Đài Nam. Bên dưới là một cái tên: Tiểu Liên. Bạn cũng viết số của mình đưa lại cho ông.')))
+ eX=E('he', PHO, '有一個號碼……五年沒打了。孩子，你幫爺爺……收著。', 'Có một số… năm năm rồi không gọi. Cháu… giữ giùm ông nha.', 'Số điện thoại trên mẩu giấy', 'Mẩu giấy ghi mã vùng 06, Đài Nam. Bên dưới là một cái tên: Tiểu Liên. Bạn cũng viết số của mình đưa lại cho ông.')))
 
 # ---------------------------------------------------------------- Người giao hàng 2
 CH['giao2'] = dict(start='h1', nodes=dict(
@@ -353,14 +353,14 @@ CH['giao2'] = dict(start='h1', nodes=dict(
    OK('放心，我今天特別小心。', 'Cô yên tâm, hôm nay cháu cẩn thận đặc biệt.', 'h3', ('好好好，喔對了，安全帽戴好！', 'Được được, à phải rồi, đội nón bảo hiểm cho kỹ!')),
    BAD('我還沒摔倒，您為什麼要罵人？', 'Cháu đã té đâu, sao cô lại mắng?', ('哎唷，這是關心，關心啦！', 'Ui cha, đó là quan tâm, quan tâm đó!'), 'Dọa mắng ở đây là cách thương của người lớn: đừng để bị té nha.')]),
  h3=T('guard', PHO, '少年仔，前面在修路，不能過喔！', 'Cậu trai trẻ, phía trước đang sửa đường, không qua được đâu!', 'Hỏi đường khác.', [
-   OK('請問有沒有別的路可以到月河街？', 'Bác ơi, có đường khác tới phố Nguyệt Hà không ạ?', 'h4', ('有啊！前面右轉，看到廟再左轉，兩分鐘就到。', 'Có chứ! Phía trước quẹo phải, thấy ngôi đền thì quẹo trái, hai phút là tới.')),
-   OK('伯伯，我載了熱湯，哪一條路比較平？', 'Bác ơi, cháu chở canh nóng, đường nào phẳng hơn ạ?', 'h4', ('聰明喔！前面右轉，看到廟再左轉，那條最平。', 'Khôn đó! Phía trước quẹo phải, thấy ngôi đền thì quẹo trái, đường đó phẳng nhất.'), rel=2),
+   OK('請問有沒有別的路可以到月河街？', 'Bác ơi, có đường khác tới phố Nguyệt Hà không ạ?', 'h4', ('有啊！前面右轉，看到廟再左轉，兩分鐘就到。', 'Có chứ! Phía trước quẹo phải, thấy miếu thì quẹo trái, hai phút là tới.')),
+   OK('伯伯，我載了熱湯，哪一條路比較平？', 'Bác ơi, cháu chở canh nóng, đường nào phẳng hơn ạ?', 'h4', ('聰明喔！前面右轉，看到廟再左轉，那條最平。', 'Khôn đó! Phía trước quẹo phải, thấy miếu thì quẹo trái, đường đó phẳng nhất.'), rel=2),
    BAD('那我不送了，湯給您喝。', 'Vậy cháu không giao nữa, canh cho bác uống.', ('哈哈，我也想喝，可是人家在等你啦！', 'Ha ha, bác cũng muốn uống, nhưng người ta đang đợi cháu kìa!'), 'Đường chính bị chặn thì hỏi đường khác: 有沒有別的路？')],
    nar='Bác bảo vệ hôm qua hôm nay đứng chỉ đường giúp tổ dân phố.', nat=('伯伯，那要怎麼繞？', '繞 (rào) là đi vòng. 怎麼繞: "đi vòng thế nào".')),
  h4=T('guard', PHO, '記得住嗎？來，你說一次給伯伯聽。', 'Nhớ nổi không? Nào, cháu nói lại một lần cho bác nghe.', 'Nhắc lại đường đi.', [
-   OK('前面右轉，看到廟再左轉。', 'Phía trước quẹo phải, thấy ngôi đền thì quẹo trái.', 'h5', ('對對對！記性比伯伯好！', 'Đúng đúng đúng! Trí nhớ tốt hơn bác!'), rel=2),
-   BAD('前面左轉，看到廟再右轉。', 'Phía trước quẹo trái, thấy ngôi đền thì quẹo phải.', ('不對不對，你會騎到河裡去啦！', 'Không không, vậy là cháu chạy xuống sông đó!'), '右 là phải, 左 là trái. Bác nói: 前面右轉 trước, rồi mới 左轉.'),
-   BAD('前面右轉，看到廟就進去拜拜。', 'Phía trước quẹo phải, thấy ngôi đền thì vào thắp hương.', ('拜拜也不錯，可是湯會冷掉啦！', 'Thắp hương cũng hay, nhưng canh nguội mất!'), '看到廟再左轉: thấy đền rồi mới quẹo trái. 拜拜 là cúng, thắp hương.')]),
+   OK('前面右轉，看到廟再左轉。', 'Phía trước quẹo phải, thấy miếu thì quẹo trái.', 'h5', ('對對對！記性比伯伯好！', 'Đúng đúng đúng! Trí nhớ tốt hơn bác!'), rel=2),
+   BAD('前面左轉，看到廟再右轉。', 'Phía trước quẹo trái, thấy miếu thì quẹo phải.', ('不對不對，你會騎到河裡去啦！', 'Không không, vậy là cháu chạy xuống sông đó!'), '右 là phải, 左 là trái. Bác nói: 前面右轉 trước, rồi mới 左轉.'),
+   BAD('前面右轉，看到廟就進去拜拜。', 'Phía trước quẹo phải, thấy miếu thì vào thắp hương.', ('拜拜也不錯，可是湯會冷掉啦！', 'Thắp hương cũng hay, nhưng canh nguội mất!'), '看到廟再左轉: thấy miếu rồi mới quẹo trái. 拜拜 là cúng, thắp hương.')]),
  h5=T('he', DT, '喂……年輕人嗎？今天是星期五……可是爺爺的腳，走不動了。', 'A lô… cháu đó hả? Hôm nay là thứ Sáu… mà chân ông, đi không nổi nữa.', 'Bạn làm gì?', [
    OK('您在哪裡？我馬上過去接您。', 'Ông đang ở đâu ạ? Cháu tới đón ông ngay.', 'h6', ('在家門口……坐著呢。不急，不急。', 'Trước cửa nhà… đang ngồi đây. Không vội, không vội.'), rel=2),
    OK('您先坐著別動，要不要叫醫生？', 'Ông cứ ngồi yên đã, có cần gọi bác sĩ không ạ?', 'h6', ('不用，不用……只是老毛病。爺爺想去咖啡館。', 'Không cần, không cần… bệnh cũ thôi. Ông muốn tới quán cà phê.'), rel=2),
@@ -390,7 +390,7 @@ VOC['hai4'] = [('取消', 'hủy'), ('可靠', 'đáng tin'), ('故事', 'câu c
 VOC['bao2'] = [('膽子', 'gan, lòng can đảm'), ('說服', 'thuyết phục'), ('問卷', 'bảng hỏi'), ('調查', 'điều tra, khảo sát'), ('耽誤', 'làm lỡ, làm mất thời gian'), ('捨不得', 'tiếc, không nỡ'), ('收入', 'thu nhập'), ('加班', 'tăng ca')]
 VOC['bao3'] = [('建議', 'đề nghị, lời khuyên'), ('價值', 'giá trị'), ('穩定', 'ổn định'), ('特色', 'nét riêng'), ('補充', 'bổ sung'), ('反對', 'phản đối'), ('溝通', 'trao đổi, giao tiếp'), ('方案', 'phương án')]
 VOC['giao'] = [('外送', 'giao đồ ăn'), ('登記', 'đăng ký, ghi tên'), ('分開', 'tách riêng'), ('大廳', 'sảnh'), ('巷子', 'con hẻm'), ('聯絡', 'liên lạc'), ('雨衣', 'áo mưa'), ('故意', 'cố ý')]
-VOC['giao2'] = [('綁', 'buộc'), ('摔倒', 'té'), ('轉', 'rẽ, quay'), ('廟', 'đền, miếu'), ('安全帽', 'nón bảo hiểm'), ('放心', 'yên tâm'), ('接', 'đón, nhận'), ('擔心', 'lo lắng')]
+VOC['giao2'] = [('綁', 'buộc'), ('摔倒', 'té'), ('轉', 'quẹo, xoay'), ('廟', 'miếu, đền'), ('安全帽', 'nón bảo hiểm'), ('放心', 'yên tâm'), ('接', 'đón, nhận'), ('擔心', 'lo lắng')]
 
 AT3 = {'an3': dict(r1='6 9:40', r2='6 10:15', r4='6 12:35', r5='6 14:50', r6='6 15:00'),
  'an4': dict(t1='5 18:10', t2='5 18:35', t3='5 18:45', t4='5 18:56', t5='5 19:05', t6='5 19:10'),

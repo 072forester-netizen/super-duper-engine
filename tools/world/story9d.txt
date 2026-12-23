@@ -60,7 +60,7 @@
 - 我家不需要櫃子，謝謝。 | Nhà tôi không cần tủ, cảm ơn. | 這個櫃子，沒有鎖喔。 | Cái tủ này không có khóa đâu đó. | Tủ không có khóa chính là thứ bạn đang tìm.
 3 我在這裡六年，看過很多人賣掉父母的東西。拿到錢的時候，沒有一個人在笑。這一張，我把日期往後寫了三天。我從來沒做過這種事。 | Tôi ở đây sáu năm, thấy nhiều người bán đồ của cha mẹ. Lúc cầm tiền không ai cười cả. Tờ này tôi ghi lùi ngày lại ba hôm. Tôi chưa từng làm chuyện như vậy.
 - 三天夠了。如果有人問您，就說是我讓您為難的。 | Ba ngày là đủ. Nếu có ai hỏi, cô cứ bảo là tôi làm khó cô. | 不用。這三天，是我自己決定的。……感覺還不錯。 | Không cần. Ba ngày này là tôi tự quyết. …Cảm giác cũng không tệ.
-- 這樣您會有麻煩。我去找那個人，請他自己拿回去。 | Thế này cô sẽ gặp rắc rối. Để tôi tìm người đó, nhờ anh ta tự rút về. | 自己拿回去……對，那樣就不用改日期了。快去。 | Tự rút về… đúng, vậy thì khỏi phải sửa ngày. Đi mau.
+- 這樣您會有麻煩。我去找那個人，請他自己拿回去。 | Như vầy cô sẽ gặp rắc rối. Để tôi tìm người đó, nhờ anh ta tự rút về. | 自己拿回去……對，那樣就不用改日期了。快去。 | Tự rút về… đúng, vậy thì khỏi phải sửa ngày. Đi mau.
 - 您改日期是違反規定的，我是偵探，應該要說出來。 | Cô sửa ngày là vi phạm quy định, tôi là thám tử, phải nói ra. | ……那我去把它改回來。櫃子，今天就會賣掉。 | …Vậy tôi đi sửa lại. Cái tủ hôm nay sẽ bán luôn. | Cô ấy vừa mạo hiểm để cho gia đình ấy một cơ hội.
 
 @tm4 bing | Tiệm bánh, ba giờ sáng | Cô thợ bánh không ngủ được. | ok>tm5+1 ok>tm5+1 bad

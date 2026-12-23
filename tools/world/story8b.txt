@@ -171,7 +171,7 @@
 - 大家都喜歡這裡，我們一起想辦法。 | Ai cũng thích nơi này, mình cùng nghĩ cách. | 好，一起想辦法！ | Được, cùng nghĩ cách!
 - 大家想要回家，我也想要。 | Mọi người muốn về nhà, cháu cũng muốn. | 等一下！還沒開始呢！ | Khoan đã! Đã bắt đầu đâu! | Hãy kể lại ý kiến hai bên bạn nghe được.
 3 各位居民，投票以前，先請阿秀報告。三個月沒坐在一起了，今天至少要把話聽完，拜託大家。 | Thưa bà con, trước khi bỏ phiếu xin mời Tú báo cáo. Ba tháng rồi không ngồi cùng nhau, hôm nay ít nhất hãy nghe hết lời nhau, xin mọi người.
-- 我整理成一張表，左邊是時間，右邊是需要，請看。 | Cháu lập thành một bảng, bên trái là thời gian, bên phải là nhu cầu, mời mọi người xem. | 哎唷，這樣一看，兩邊幾乎沒有重疊。 | Ối, nhìn thế này thì hai bên gần như không chồng lên nhau.
+- 我整理成一張表，左邊是時間，右邊是需要，請看。 | Cháu lập thành một bảng, bên trái là thời gian, bên phải là nhu cầu, mời mọi người xem. | 哎唷，這樣一看，兩邊幾乎沒有重疊。 | Ối, nhìn như vầy thì hai bên gần như không chồng lên nhau.
 - 與其吵架，不如一起想辦法。我先說說大家的難處。 | Thay vì cãi nhau, chi bằng cùng nghĩ cách. Cháu xin nói cái khó của mỗi bên trước. | 「難處」，這個詞用得好。大家都有難處。 | "Cái khó", từ này dùng hay. Ai cũng có cái khó.
 - 三個月不說話也很好，環境比較安靜，很環保。 | Ba tháng không nói chuyện cũng hay, môi trường yên tĩnh hơn, rất xanh. | ……沒有人笑，阿秀，你還是看稿子吧。 | …Không ai cười cả, Tú à, cháu cứ nhìn giấy mà đọc đi. | Không khí đang căng, đùa kiểu này không hợp.
 
@@ -317,7 +317,7 @@
 ^ 5 23:00
 1 她終於睡了。這個月，她不是哭，就是睡，我不是餵奶，就是洗衣服。阿正，明天的客人到底有幾個？ | Con ngủ rồi. Cả tháng nay con không khóc thì ngủ, em không cho bú thì giặt đồ. Chính, mai rốt cuộc có mấy khách?
 - 三十個。你別擔心，菜我都訂好了，你去睡吧。 | Ba mươi. Em đừng lo, món ăn anh đặt hết rồi, em ngủ đi. | 三十個……好，至少不用我煮。你也睡一下。 | Ba mươi… được, ít nhất em không phải nấu. Anh cũng chợp mắt đi.
-- 辛苦你了。衣服給我，今天晚上換我顧她。 | Em vất vả rồi. Đưa đồ cho anh, đêm nay tới lượt anh trông con. | ……你剛才說的話，比什麼禮物都好。 | …Câu anh vừa nói còn hơn mọi món quà.
+- 辛苦你了。衣服給我，今天晚上換我顧她。 | Em vất vả rồi. Đưa đồ cho anh, đêm nay tới lượt anh giữ con. | ……你剛才說的話，比什麼禮物都好。 | …Câu anh vừa nói còn hơn mọi món quà.
 - 客人只有一個，就是我們剛滿月的女兒啊。 | Chỉ có một khách thôi, là cô con gái vừa đầy tháng của mình. | 她是主角，不是客人！明天誰會來？ | Con là nhân vật chính, có phải khách đâu! Mai ai tới? | Vợ hỏi số khách để chuẩn bị. Hãy trả lời con số và đỡ việc cho vợ.
 2 我好累。明天有多少客人？ | Em mệt quá. Mai có bao nhiêu khách?
 - 三十個人。你先睡，我來準備。 | Ba mươi người. Em ngủ trước đi, để anh chuẩn bị. | 謝謝你。菜訂了嗎？ | Cảm ơn anh. Đặt món chưa?
@@ -641,7 +641,7 @@
 - 我迷路了。請問哪裡可以打電話？ | Tôi lạc đường. Cho hỏi ở đâu gọi điện được? | 那邊有公用電話，一塊錢可以講三分鐘。 | Đằng kia có điện thoại công cộng, một đồng nói được ba phút.
 - 我是從未來來的，你們以後都會很老。 | Tôi từ tương lai tới, sau này các cô đều già hết. | ……媽！這裡有一個怪人！ | …Mẹ ơi! Ở đây có người kỳ quặc! | Nói toạc ra như vậy chẳng ai tin, lại còn làm người ta sợ.
 2 你的褲子破了！我幫你，好不好？ | Quần anh rách rồi! Tôi giúp anh nha?
-- 謝謝，不用。這樣比較好看。 | Cảm ơn, không cần. Thế này đẹp hơn. | 破的好看？你真有趣。 | Rách mà đẹp á? Anh thú vị thật.
+- 謝謝，不用。這樣比較好看。 | Cảm ơn, không cần. Như vầy đẹp hơn. | 破的好看？你真有趣。 | Rách mà đẹp á? Anh thú vị thật.
 - 謝謝。請問，哪裡有電話？ | Cảm ơn. Cho hỏi điện thoại ở đâu? | 在那邊。你有一塊錢嗎？ | Đằng kia. Anh có một đồng không?
 - 好，你的褲子也給我。 | Được, đưa cả quần của cô cho tôi. | 你、你說什麼？！不要臉！ | Anh, anh nói gì?! Vô duyên! | Đòi quần của người ta là rất thất lễ. Chỉ cần cảm ơn hoặc từ chối.
 3 我在這條街上長大，誰來誰走我都知道，就是沒看過你。你不會是逃兵吧？還是跟家裡吵架了？ | Tôi lớn lên trên phố này, ai đến ai đi tôi đều biết, chỉ chưa thấy anh bao giờ. Anh không phải lính đào ngũ chứ? Hay cãi nhau với gia đình?
@@ -723,7 +723,7 @@
 ~ Sáng thứ Ba. Bạn là Triết (阿哲), vừa nghỉ việc văn phòng với bốn trăm ngàn tiền tiết kiệm. Trước mặt là một căn bảy mét vuông, có mùi ẩm và một cái biển cũ: "Tiệm giày".
 ^ 2 10:00
 1 一個月兩萬五，押金兩個月。這個店面昨天有三個人來看過，再不決定就來不及了喔。 | Mỗi tháng hai mươi lăm ngàn, cọc hai tháng. Mặt bằng này hôm qua có ba người tới xem, không quyết nữa là không kịp đâu.
-- 這裡空了半年，隔壁說的。兩萬可以嗎？ | Chỗ này bỏ trống nửa năm rồi, hàng xóm nói vậy. Hai mươi ngàn được không? | ……隔壁的嘴真大。好啦，兩萬二，不能再少了。 | …Hàng xóm lắm mồm thật. Thôi được, hai mươi hai ngàn, không bớt được nữa.
+- 這裡空了半年，隔壁說的。兩萬可以嗎？ | Chỗ này bỏ trống nửa năm rồi, hàng xóm nói vậy. Hai mươi ngàn được không? | ……隔壁的嘴真大。好啦，兩萬二，不能再少了。 | …Hàng xóm nhiều chuyện thật. Thôi được, hai mươi hai ngàn, không bớt được nữa.
 - 我很喜歡，可是要先看看水管跟電。 | Tôi thích lắm, nhưng phải xem ống nước và điện trước đã. | 你是第一個先看水管的人。內行喔。 | Cậu là người đầu tiên xem ống nước trước. Rành đó.
 - 三個人來看？那我請他們一起喝茶吧。 | Ba người tới xem? Vậy tôi mời họ cùng uống trà nha. | 你要租店面，還是要交朋友？ | Cậu muốn thuê mặt bằng hay muốn kết bạn? | Câu "có ba người tới xem" là để ép bạn quyết nhanh. Hãy bình tĩnh mặc cả.
 2 這個店一個月兩萬五千塊。你要租嗎？ | Cửa tiệm này mỗi tháng hai mươi lăm ngàn. Cậu thuê không?
@@ -748,7 +748,7 @@
 - 因為我的名字很好聽。 | Vì tên mình nghe hay. | 名字好聽，茶不一定好喝啊。 | Tên hay thì trà chưa chắc ngon. | Hãy nói về đồ uống: có gì khác những quán kia.
 3 我不是要潑你冷水。十家新店，有六家撐不過一年，這是真的。你辭職的時候，有沒有想過最壞的情況？ | Mình không định dội nước lạnh. Mười quán mới thì sáu quán không trụ quá một năm, thật đó. Lúc nghỉ việc cậu có nghĩ tới tình huống xấu nhất không?
 - 想過，最壞就是賠光存款。至於味道，我有信心。 | Nghĩ rồi, xấu nhất là mất sạch tiền tiết kiệm. Còn về hương vị thì mình tự tin. | ……你想清楚了。那我只剩一個問題：缺不缺會計？ | …Cậu nghĩ kỹ rồi. Vậy mình chỉ còn một câu hỏi: có thiếu kế toán không?
-- 所以我才需要你，你負責想最壞的，我負責想最好的。 | Vì vậy mình mới cần cậu, cậu lo nghĩ điều xấu nhất, mình lo nghĩ điều tốt nhất. | 哈！這個分工，我從小就在做了。 | Ha! Phân công này mình làm từ bé rồi.
+- 所以我才需要你，你負責想最壞的，我負責想最好的。 | Vì vậy mình mới cần cậu, cậu lo nghĩ điều xấu nhất, mình lo nghĩ điều tốt nhất. | 哈！這個分工，我從小就在做了。 | Ha! Phân công này mình làm từ nhỏ rồi.
 - 你沒有潑我啊，你看，我的衣服從早上到現在都是乾的。 | Cậu có dội vào mình đâu, nhìn nè, áo mình từ sáng tới giờ vẫn khô nguyên mà. | ……你有時候真的讓我很擔心。 | …Có lúc cậu làm mình lo thật đó. | 潑冷水 là nói lời làm nản lòng, không phải dội nước thật.
 
 @rh3 aman | Căn phòng trọ của bạn | Tính giá một ly. | ok>rh5 ok>rh5+1 bad
@@ -930,7 +930,7 @@
 1 霧來得太快了。離山屋還有兩公里，往回走是五公里。萬一有人受傷，怎麼辦？你們的體力怎麼樣？老實說。 | Sương tới nhanh quá. Cách nhà nghỉ hai cây số, quay lại thì năm cây. Nhỡ có người bị thương thì sao? Thể lực hai đứa thế nào? Nói thật.
 - 我還可以，可是小可的臉色不太好，先休息吧。 | Em vẫn ổn, nhưng sắc mặt Tiểu Khả không tốt lắm, nghỉ chút đã. | 你有注意到，很好。十分鐘，喝水，穿外套，保暖最重要。 | Em để ý được là tốt. Mười phút, uống nước, mặc áo khoác, giữ ấm là quan trọng nhất.
 - 往前走吧，兩公里，天黑以前到得了。 | Đi tiếp đi, hai cây số, trước khi trời tối là tới. | 可以，但是三個人要綁在一起走，千萬不要分開。 | Được, nhưng ba người phải buộc dây đi cùng, tuyệt đối đừng tách ra.
-- 我跑得很快，我先去山屋幫大家開燈。 | Em chạy nhanh lắm, để em tới nhà nghỉ bật đèn trước. | 不行！在山上，千萬不要一個人走！ | Không được! Trên núi tuyệt đối đừng đi một mình! | Trong sương mù, tách đoàn là điều nguy hiểm nhất.
+- 我跑得很快，我先去山屋幫大家開燈。 | Em chạy nhanh lắm, để em tới nhà nghỉ mở đèn trước. | 不行！在山上，千萬不要一個人走！ | Không được! Trên núi tuyệt đối đừng đi một mình! | Trong sương mù, tách đoàn là điều nguy hiểm nhất.
 2 霧很大。你們累不累？要休息還是繼續走？ | Sương dày quá. Hai đứa mệt không? Nghỉ hay đi tiếp?
 - 休息一下吧，小可很累了。 | Nghỉ một lát đi, Tiểu Khả mệt rồi. | 好，喝水，穿衣服。 | Được, uống nước, mặc thêm áo.
 - 繼續走，天快黑了。 | Đi tiếp thôi, trời sắp tối rồi. | 好，我們一起走，不要分開。 | Được, mình đi cùng nhau, đừng tách ra.
@@ -999,7 +999,7 @@
 - 我們一起唱歌吧！ | Mình cùng hát đi! | 好，唱大聲一點，才不會冷。 | Được, hát to lên cho đỡ lạnh.
 - 我很累，我先睡，晚安。 | Em mệt quá, em ngủ trước, chúc ngủ ngon. | 不可以！阿峰！眼睛張開！ | Không được! Phong! Mở mắt ra! | Lạnh vậy mà ngủ thiếp đi là rất nguy hiểm.
 3 我帶隊二十年，只有一次沒把人全部帶回來。我從來沒跟別人說過。今天晚上，我不想再有第二次。……換你說，你怕什麼？ | Anh dẫn đoàn hai mươi năm, chỉ một lần không đưa được mọi người về đủ. Anh chưa từng kể với ai. Đêm nay anh không muốn có lần thứ hai. …Tới lượt em, em sợ gì?
-- 我怕沉默。所以隊長，請您把那個人的故事說完。 | Em sợ sự im lặng. Nên anh kể hết chuyện về người đó đi. | ……他叫小林，跟你一樣，很愛說話。那天，也是這種霧。 | …Cậu ấy tên Tiểu Lâm, hay nói như em vậy. Hôm đó cũng sương thế này.
+- 我怕沉默。所以隊長，請您把那個人的故事說完。 | Em sợ sự im lặng. Nên anh kể hết chuyện về người đó đi. | ……他叫小林，跟你一樣，很愛說話。那天，也是這種霧。 | …Cậu ấy tên Tiểu Lâm, hay nói như em vậy. Hôm đó cũng sương như vầy.
 - 我怕天亮以前就放棄。所以我們約定，每個小時報一次名字。 | Em sợ bỏ cuộc trước khi trời sáng. Nên mình giao hẹn, cứ mỗi tiếng xưng tên một lần. | 好約定。關。……小可？……阿峰？很好，都在。 | Giao hẹn hay đó. Quan. …Tiểu Khả? …Phong? Tốt, đủ cả.
 - 我什麼都不怕，您也不要想那麼多，都過去了。 | Em chẳng sợ gì cả, anh cũng đừng nghĩ nhiều, qua rồi. | ……對某些人來說，不會過去的。 | …Với một số người, chuyện đó không bao giờ qua. | Anh ấy vừa kể nỗi ám ảnh lớn nhất đời mình. Hãy lắng nghe.
 

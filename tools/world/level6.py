@@ -6,7 +6,7 @@ V('ya1', 'A2', ('明天有颱風！你買吃的了嗎？', 'Mai có bão! Cháu 
   ('買了，我明天要去公園吃。', 'Mua rồi ạ, mai cháu ra công viên ăn.', '公園？哎唷，明天不能出去啦！', 'Công viên? Ui cha, mai không ra ngoài được đâu!')])
 V('ya1', 'B2', ('哎唷，氣象局說是強烈颱風耶！你該買的、該收的，都弄好了沒有？', 'Ui cha, cục khí tượng bảo là bão mạnh đó! Thứ cần mua, thứ cần cất, cháu làm xong hết chưa?'), [
   ('正要去買，除了食物和水，還有什麼容易忽略的？', 'Cháu đang định đi mua, ngoài đồ ăn và nước, còn thứ gì dễ bỏ sót không ạ?', '電池啦！每次停電大家才想到！', 'Pin đó! Lần nào cúp điện mọi người mới nhớ ra!'),
-  ('陽台的花盆我搬進來了，不過我還是很不安。', 'Chậu hoa ngoài ban công cháu bê vào rồi, nhưng cháu vẫn thấy bất an.', '會怕才會小心，這樣很好啦！', 'Biết sợ mới biết cẩn thận, vậy là tốt!'),
+  ('陽台的花盆我搬進來了，不過我還是很不安。', 'Chậu hoa ngoài ban công cháu đem vào rồi, nhưng cháu vẫn thấy bất an.', '會怕才會小心，這樣很好啦！', 'Biết sợ mới biết cẩn thận, vậy là tốt!'),
   ('都弄好了，窗戶全部打開，比較通風。', 'Xong hết rồi ạ, cháu mở toang cửa sổ cho thoáng.', '打開？哎唷，快去關起來啦！', 'Mở á? Ui cha, mau đi đóng lại!', 'Trước bão phải đóng chặt cửa sổ: 把窗戶關好.')])
 V('ya2', 'A2', ('欸！明天不用上課！我們去看海，好不好？', 'Ê! Mai không phải đi học! Mình đi ngắm biển nha?'), [
   ('不好，有颱風，很危險。', 'Không được, có bão, nguy hiểm lắm.', '好吧……你說得對。', 'Thôi được… bạn nói đúng.'),
@@ -19,18 +19,18 @@ V('ya2', 'B2', ('欸！剛剛宣布明天停班停課！趁風還沒來，要不
 V('ya3', 'A2', ('你在超市嗎？還有水跟麵嗎？', 'Cháu ở siêu thị à? Còn nước và mì không?'), [
   ('有水，沒有麵了。', 'Có nước, hết mì rồi ạ.', '好，買水！麵，阿姨家裡有！', 'Được, mua nước! Mì thì nhà cô có!'),
   ('有水，我也買了電池！', 'Có nước ạ, cháu cũng mua pin rồi!', '哎唷，你好棒！電池很重要啦！', 'Ui cha, cháu giỏi quá! Pin quan trọng lắm!'),
-  ('有，超市有很多人。', 'Có ạ, siêu thị có nhiều người lắm.', '阿姨問的是東西，不是人啦！', 'Cô hỏi đồ cơ, không phải người!', 'Cô hỏi còn nước và mì không. Đáp 有水，沒有麵了.')])
+  ('有，超市有很多人。', 'Có ạ, siêu thị có nhiều người lắm.', '阿姨問的是東西，不是人啦！', 'Cô hỏi đồ mà, có hỏi người đâu!', 'Cô hỏi còn nước và mì không. Đáp 有水，沒有麵了.')])
 V('ya3', 'B2', ('你在超市喔？聽說架子都被搬空了，能買到什麼就先買什麼啦！', 'Cháu đang ở siêu thị à? Nghe nói kệ bị khuân sạch rồi, mua được gì thì cứ mua cái đó!'), [
   ('蔬菜漲了一倍，泡麵也被搶光了，幸好還有水。', 'Rau tăng giá gấp đôi, mì gói cũng bị giành hết, may mà còn nước ạ.', '每次都這樣！不要買菜，阿姨有高麗菜！', 'Lần nào cũng vậy! Đừng mua rau, cô có bắp cải!'),
   ('我跟一位先生同時伸手，結果他把最後一包電池讓給我了！', 'Cháu với một chú cùng thò tay, cuối cùng chú ấy nhường gói pin cuối cùng cho cháu!', '哎唷，好人耶！有電池就安心了啦！', 'Ui cha, người tốt quá! Có pin là yên tâm rồi!'),
-  ('架子太重了，我搬不動。', 'Cái kệ nặng quá, cháu khuân không nổi.', '哎唷，誰叫你搬架子啦！', 'Ui cha, ai bảo cháu khuân cái kệ!', '架子被搬空 nghĩa là hàng trên kệ bị mua hết, không phải bê cái kệ đi.')])
+  ('架子太重了，我搬不動。', 'Cái kệ nặng quá, cháu khuân không nổi.', '哎唷，誰叫你搬架子啦！', 'Ui cha, ai bảo cháu khuân cái kệ!', '架子被搬空 nghĩa là hàng trên kệ bị mua hết, không phải khiêng cái kệ đi.')])
 V('ya4', 'A2', ('哎唷！沒有電了！好黑喔！', 'Ui cha! Cúp điện rồi! Tối quá!'), [
   ('阿姨，等一下，我有燈！', 'Cô ơi, đợi một chút, cháu có đèn!', '好亮！還好你買了電池！', 'Sáng quá! May mà cháu mua pin!'),
   ('阿姨，請坐，不要走。', 'Cô ơi, cô ngồi đi, đừng đi lại.', '好好好，阿姨不走。', 'Được được được, cô không đi.'),
   ('沒關係，等一下就有電了。', 'Không sao ạ, lát nữa là có điện.', '希望啦！冰箱裡有魚耶！', 'Mong là vậy! Trong tủ lạnh có cá đó!'), None])
 V('ya4', 'B2', ('哎唷！怎麼突然黑漆漆的？保險絲燒掉了，還是整條街都停電啦？', 'Ui cha! Sao tự nhiên tối đen vậy? Cháy cầu chì, hay là cả phố cúp điện?'), [
-  ('整條街都停了。別慌，手電筒跟新電池我都放在手邊。', 'Cả phố mất ạ. Cô đừng hoảng, đèn pin với pin mới cháu để ngay bên tay.', '你想得真周到！比阿姨還可靠啦！', 'Cháu nghĩ chu đáo thật! Đáng tin hơn cả cô!'),
-  ('您先別亂走，免得撞到桌角，我用手機照著您。', 'Cô đừng đi lung tung kẻo va vào góc bàn, cháu lấy điện thoại soi cho cô.', '好好好，阿姨這把年紀，摔不起啦！', 'Được được được, tuổi cô thế này rồi, té không nổi đâu!'),
+  ('整條街都停了。別慌，手電筒跟新電池我都放在手邊。', 'Cả phố cúp điện hết ạ. Cô đừng hoảng, đèn pin với pin mới cháu để ngay bên tay.', '你想得真周到！比阿姨還可靠啦！', 'Cháu nghĩ chu đáo thật! Đáng tin hơn cả cô!'),
+  ('您先別亂走，免得撞到桌角，我用手機照著您。', 'Cô đừng đi lung tung kẻo va vào góc bàn, cháu lấy điện thoại soi cho cô.', '好好好，阿姨這把年紀，摔不起啦！', 'Được được được, tuổi cô vầy rồi, té không nổi đâu!'),
   ('對面也黑了，應該是線路出問題，等搶修就好。', 'Bên kia cũng tối rồi, chắc là đường dây có vấn đề, đợi người ta sửa gấp là được ạ.', '那冰箱先不要開，冷氣才不會跑掉！', 'Vậy thì đừng mở tủ lạnh, cho hơi lạnh khỏi thoát!'),
   ('那我們點蠟燭，睡覺的時候也不要吹掉。', 'Vậy mình thắp nến, lúc ngủ cũng đừng thổi tắt.', '哎唷，睡著了會火災耶！', 'Ui cha, ngủ quên là cháy nhà đó!', 'Nến cháy lúc không ai trông rất nguy hiểm. Cúp điện nên dùng 手電筒.')])
 V('ya5', 'A2', ('年輕人啊……爺爺家，沒有電。小蓮，還沒回來。', 'Cháu à… nhà ông… không có điện. Tiểu Liên… chưa về.'), [
@@ -44,10 +44,10 @@ V('ya5', 'B2', ('年輕人啊……小蓮的火車停駛了。屋裡黑黑的，
 V('ya6', 'A2', ('沒有風了。你想出去嗎？', 'Hết gió rồi. Cháu muốn ra ngoài không?'), [
   ('等一下，先看新聞。', 'Khoan đã ạ, xem thời sự trước.', '對！等一下可能還有風！', 'Đúng! Lát nữa có thể lại có gió!'),
   ('不要，我想跟您煮飯。', 'Không ạ, cháu muốn nấu cơm với cô.', '好啊！今天吃魚！', 'Được đó! Hôm nay ăn cá!'),
-  ('好，我要出去玩。', 'Dạ, cháu muốn ra ngoài chơi.', '哎唷，還不行啦！明天再去！', 'Ui cha, chưa được đâu! Mai hẵng đi!')])
+  ('好，我要出去玩。', 'Dạ, cháu muốn ra ngoài chơi.', '哎唷，還不行啦！明天再去！', 'Ui cha, chưa được đâu! Mai rồi hãy đi!')])
 V('ya6', 'B2', ('奇怪，風一下子全停了，連鳥都在叫。颱風是不是走了啊？', 'Lạ ha, gió bỗng ngừng hẳn, chim còn hót nữa. Có phải bão đi rồi không?'), [
-  ('說不定是颱風眼，還是等警報解除再出門比較保險。', 'Biết đâu là mắt bão, đợi dỡ cảnh báo rồi hãy ra ngoài cho chắc ạ.', '颱風眼！對啦，阿姨小時候就被騙過！', 'Mắt bão! Đúng rồi, hồi bé cô bị lừa rồi đó!'),
-  ('不管走了沒有，那三條魚再不煮就要壞了。', 'Đi hay chưa thì ba con cá kia không nấu là hư mất ạ.', '你比阿姨還會過日子！來，開火！', 'Cháu còn khéo vun vén hơn cả cô! Nào, bật bếp!'),
+  ('說不定是颱風眼，還是等警報解除再出門比較保險。', 'Biết đâu là mắt bão, đợi dỡ cảnh báo rồi hãy ra ngoài cho chắc ạ.', '颱風眼！對啦，阿姨小時候就被騙過！', 'Mắt bão! Đúng rồi, hồi nhỏ cô bị lừa rồi đó!'),
+  ('不管走了沒有，那三條魚再不煮就要壞了。', 'Đi hay chưa thì ba con cá kia không nấu là hư mất ạ.', '你比阿姨還會過日子！來，開火！', 'Cháu còn biết lo toan hơn cả cô! Nào, bật bếp!'),
   ('走了，我親眼看到它走出巷子。', 'Đi rồi ạ, chính mắt cháu thấy nó đi ra khỏi hẻm.', '哎唷，颱風又不是人！先聽新聞啦！', 'Ui cha, bão có phải người đâu! Nghe thời sự trước đã!', 'Câu đùa vui, nhưng chưa chắc bão đã qua. Nên 等警報解除再出門.')])
 V('ya7', 'A2', ('欸，路上好多樹葉！我們要做什麼？', 'Ê, trên đường nhiều lá quá! Mình phải làm gì?'), [
   ('路上的樹枝很大，我們一起搬。', 'Cành cây trên đường to quá, mình cùng khiêng.', 'OK！一、二、三！', 'OK! Một, hai, ba!'),
@@ -55,7 +55,7 @@ V('ya7', 'A2', ('欸，路上好多樹葉！我們要做什麼？', 'Ê, trên �
   ('我們去買樹葉。', 'Mình đi mua lá cây.', '買？這裡已經很多了耶！', 'Mua? Ở đây nhiều lắm rồi mà!', 'Lá đầy đường thì phải 掃 (quét), không phải 買 (mua).')])
 V('ya7', 'B2', ('欸，招牌掉了兩塊，樹也倒了一棵，也太慘了吧！我們該從哪裡著手？', 'Ê, rơi hai cái bảng hiệu, đổ một cái cây, thảm quá đi! Mình nên bắt tay từ đâu?'), [
   ('先清出一條路，讓救護車跟垃圾車進得來。', 'Dọn ra một lối đi trước, cho xe cứu thương với xe rác vào được.', '有道理！大家來，一起喊一、二、三！', 'Có lý! Mọi người ơi, cùng hô một, hai, ba!'),
-  ('這裡人手夠了，我去看看獨居的老人家，先從何爺爺開始。', 'Ở đây đủ người rồi, mình đi xem mấy cụ ở một mình, bắt đầu từ ông Hà.', '也太貼心了吧！手套給你，小心玻璃！', 'Chu đáo quá đi! Găng tay đây, cẩn thận kính bể!'),
+  ('這裡人手夠了，我去看看獨居的老人家，先從何爺爺開始。', 'Ở đây đủ người rồi, mình đi xem mấy ông bà cụ ở một mình, bắt đầu từ ông Hà.', '也太貼心了吧！手套給你，小心玻璃！', 'Chu đáo quá đi! Găng tay đây, cẩn thận kính bể!'),
   ('先拍一百張照片，掃地的事讓別人做。', 'Chụp trăm tấm ảnh trước đã, quét dọn để người khác làm.', '欸，大家都在看你耶……', 'Ê, mọi người đang nhìn bạn kìa…', 'Cả phố đang dọn mà chỉ đứng chụp thì khó coi. Nhận một việc cụ thể trước.')])
 V('yaA', 'A2', ('大家辛苦了！來喝魚湯啦！', 'Mọi người vất vả rồi! Lại uống canh cá nào!'))
 V('yaA', 'B2', ('來來來，趁熱喝！颱風把樹吹倒了，可沒把我們這條街吹散啦！', 'Lại đây lại đây, uống lúc còn nóng! Bão thổi đổ cây, chứ có thổi tan được con phố của mình đâu!'))
@@ -76,12 +76,12 @@ V('yb2', 'A2', ('她說：「咖啡不熱，我等了很久。」', 'Chị ấy 
   ('她不對，咖啡很熱。', 'Chị ấy sai, cà phê nóng lắm.', '可是……你沒有喝她的咖啡耶。', 'Nhưng mà… bạn có uống ly của chị ấy đâu.')])
 V('yb2', 'B2', ('她說：「拿鐵端來時早就涼了，店員聊得開心，根本沒人理我。」', 'Chị ấy viết: "Latte bưng ra thì đã nguội từ lâu, nhân viên tán gẫu vui vẻ, chẳng ai thèm để ý tới tôi."'), [
   ('把那天的訂單調出來，看看是哪個環節出了問題。', 'Lấy đơn hôm đó ra, xem khâu nào có vấn đề.', '有了！星期六三點十分，拿鐵一杯，三點四十才送！', 'Có rồi! Thứ Bảy ba giờ mười, một latte, ba giờ bốn mươi mới mang ra!'),
-  ('那杯是我端的。我以為她在等朋友，就沒有先送。', 'Cốc đó mình bưng. Mình tưởng chị ấy đang đợi bạn nên không mang ra trước.', '原來是這樣……你是好意，但她不知道耶。', 'Hóa ra là vậy… bạn có ý tốt, nhưng chị ấy đâu biết.'),
+  ('那杯是我端的。我以為她在等朋友，就沒有先送。', 'Ly đó mình bưng. Mình tưởng chị ấy đang đợi bạn nên không mang ra trước.', '原來是這樣……你是好意，但她不知道耶。', 'Hóa ra là vậy… bạn có ý tốt, nhưng chị ấy đâu biết.'),
   ('一個人來喝咖啡，本來就會覺得寂寞。', 'Đi uống cà phê một mình thì vốn dĩ sẽ thấy cô đơn.', '這樣講好像是她的問題耶……', 'Nói vậy cứ như là lỗi của chị ấy…', 'Đừng chuyển sang cảm xúc của khách. Hãy tìm khâu sai của quán.')])
 V('yb3', 'A2', ('我看了。你要說什麼？', 'Chú xem rồi. Cháu định nói gì?'), [
   ('先說對不起，下次我們會快一點。', 'Nói xin lỗi trước, lần sau mình sẽ nhanh hơn ạ.', '嗯。寫。', 'Ừm. Viết.'),
   ('請她再來，我給她一杯熱的。', 'Mời chị ấy tới lần nữa, cháu pha cho một ly nóng.', '嗯。我請客。', 'Ừm. Chú mời.'),
-  ('不要說話，她會忘記。', 'Đừng nói gì, chị ấy sẽ quên thôi.', '她會忘。別人會看到。', 'Cô ta quên. Người khác vẫn thấy.', 'Im lặng thì người đọc sau tưởng quán không quan tâm. Nên trả lời.')])
+  ('不要說話，她會忘記。', 'Đừng nói gì, chị ấy sẽ quên thôi.', '她會忘。別人會看到。', 'Cô ấy quên. Người khác vẫn thấy.', 'Im lặng thì người đọc sau tưởng quán không quan tâm. Nên trả lời.')])
 V('yb3', 'B2', ('看到了。躲不掉。你打算怎麼處理？', 'Thấy rồi. Không trốn được. Cháu tính xử lý thế nào?'), [
   ('坦白承認疏失，並且說明我們改了哪些流程。', 'Thẳng thắn nhận sơ suất, rồi nói rõ mình đã sửa những khâu nào.', '嗯。不找藉口。好。', 'Ừm. Không viện cớ. Tốt.'),
   ('與其辯解，不如邀她回來，用一杯咖啡證明。', 'Thay vì biện bạch, chi bằng mời chị ấy quay lại, chứng minh bằng một ly cà phê.', '嗯。豆子我挑。', 'Ừm. Hạt để chú chọn.'),
@@ -116,7 +116,7 @@ V('yb7', 'A2', ('我說你們不好，你們不生氣嗎？', 'Tôi chê quán, 
 V('yb7', 'B2', ('別家收到一顆星，不是裝沒看到，就是罵回來。你們怎麼這麼客氣？', 'Quán khác nhận một sao, không giả vờ không thấy thì cũng mắng lại. Sao quán cậu lịch sự vậy?'), [
   ('因為您寫的是事實，我們沒有理由反駁。', 'Vì điều chị viết là sự thật, chúng tôi không có lý do gì để cãi.', '……難怪街上的人都說這家店有人情味。', '…Thảo nào người trong phố đều bảo quán này có tình người.'),
   ('願意花時間批評的客人，其實是在幫我們的忙。', 'Vị khách chịu bỏ thời gian góp ý, thật ra là đang giúp chúng tôi.', '這句話，我可以引用嗎？', 'Câu này tôi trích lại được không?'),
-  ('我們罵過了，只是您沒聽到。', 'Chúng tôi mắng rồi, chỉ là chị không nghe thấy thôi.', '哈，你還真敢說。', 'Ha, cậu cũng dám nói thật.', 'Đùa kiểu này với khách khó tính rất dễ hư. Hãy nói điều bạn trân trọng.')])
+  ('我們罵過了，只是您沒聽到。', 'Chúng tôi mắng rồi, chỉ là chị không nghe thấy thôi.', '哈，你還真敢說。', 'Ha, cậu cũng dám nói thật.', 'Đùa kiểu này với khách khó tính rất dễ mất lòng. Hãy nói điều bạn trân trọng.')])
 V('yb8', 'A2', ('你們有什麼好吃的甜點？', 'Quán có món ngọt nào ngon?'), [
   ('檸檬蛋糕，有一點酸，很好吃。', 'Bánh chanh ạ, hơi chua một chút, ngon lắm.', '好，我要一塊。', 'Được, cho tôi một miếng.'),
   ('布丁！小晴剛做好的。', 'Pudding ạ! Tiểu Tình vừa làm xong.', '剛做好的？好，我要這個。', 'Vừa làm xong? Được, tôi lấy cái này.'),
@@ -130,19 +130,19 @@ V('ybA', 'B2', ('「從一顆星到五顆星，中間隔著一杯願意重做的
 V('ybB', 'A2', ('五顆星。很好。……去洗杯子。', 'Năm sao. Tốt. …Đi rửa ly đi.'))
 V('ybB', 'B2', ('五顆星。別得意。明天的客人，還沒喝到咖啡。', 'Năm sao. Đừng đắc ý. Khách ngày mai vẫn chưa được uống cà phê.'))
 # ---------------------------------------------------------------- Tiệc tất niên
-V('yc1', 'A2', ('救命！六點要吃尾牙！你還在工作？', 'Cứu với! Sáu giờ ăn tiệc tất niên! Bạn còn làm việc à?'), [
+V('yc1', 'A2', ('救命！六點要吃尾牙！你還在工作？', 'Cứu với! Sáu giờ ăn tiệc tất niên! Cậu còn làm việc à?'), [
   ('快好了，等我五分鐘！', 'Sắp xong rồi, đợi mình năm phút!', '五分鐘？我好餓！', 'Năm phút? Mình đói lắm!'),
   ('尾牙是什麼？我第一次去。', 'Tiệc 尾牙 là gì? Mình đi lần đầu.', '老闆請大家吃飯，還有禮物！', 'Sếp mời mọi người ăn cơm, còn có quà nữa!'), None])
-V('yc1', 'B2', ('救命！一年就這麼一次尾牙，你居然還在跟報告奮鬥？', 'Cứu với! Một năm mới có một lần tiệc tất niên, vậy mà bạn còn vật lộn với báo cáo?'), [
+V('yc1', 'B2', ('救命！一年就這麼一次尾牙，你居然還在跟報告奮鬥？', 'Cứu với! Một năm mới có một lần tiệc tất niên, vậy mà cậu còn vật lộn với báo cáo?'), [
   ('剩最後一段結論，寫完我立刻關機！', 'Còn đoạn kết luận cuối cùng, viết xong là mình tắt máy ngay!', '結論就寫「我餓了」，走啦！', 'Kết luận cứ viết "tôi đói rồi", đi thôi!'),
-  ('我是新人，想先請教你，尾牙有什麼規矩嗎？', 'Mình là người mới, muốn hỏi bạn trước, tiệc tất niên có quy tắc gì không?', '有！第一，吃飽。第二，抽大獎。第三，不要坐錯位子！', 'Có! Một là ăn no. Hai là trúng giải to. Ba là đừng ngồi nhầm chỗ!'),
+  ('我是新人，想先請教你，尾牙有什麼規矩嗎？', 'Mình là người mới, muốn hỏi cậu trước, tiệc tất niên có quy tắc gì không?', '有！第一，吃飽。第二，抽大獎。第三，不要坐錯位子！', 'Có! Một là ăn no. Hai là trúng giải to. Ba là đừng ngồi nhầm chỗ!'),
   ('奮鬥？我沒有跟任何人打架。', 'Vật lộn? Mình có đánh nhau với ai đâu.', '是「努力工作」的意思啦！我快瘋了！', 'Nghĩa là "làm việc cật lực" mà! Mình điên mất!', '奮鬥 là phấn đấu, nỗ lực. 打架 mới là đánh nhau.')])
-V('yc2', 'A2', ('等等！不要坐那裡！雞在看你！', 'Khoan! Đừng ngồi đó! Con gà đang nhìn bạn kìa!'), [
+V('yc2', 'A2', ('等等！不要坐那裡！雞在看你！', 'Khoan! Đừng ngồi đó! Con gà đang nhìn cậu kìa!'), [
   ('雞為什麼看我？', 'Sao con gà lại nhìn mình?', '以前的人說，雞看誰，誰就沒有工作了！', 'Người xưa bảo gà nhìn ai thì người đó mất việc!'),
-  ('謝謝！我坐你旁邊，好嗎？', 'Cảm ơn! Mình ngồi cạnh bạn nha?', '安啦！來，這裡肉最多！', 'Yên tâm! Lại đây, chỗ này nhiều thịt nhất!'), None])
-V('yc2', 'B2', ('等等！你有沒有看到雞頭的方向？坐下去就等於遞辭呈啊！', 'Khoan! Bạn có thấy hướng cái đầu gà không? Ngồi xuống là như nộp đơn thôi việc đó!'), [
-  ('這個習俗我聽過，不過現在應該只是開玩笑吧？', 'Tục này mình có nghe, nhưng giờ chắc chỉ là đùa thôi chứ?', '是玩笑，但是你看，經理偷偷把盤子轉走了！', 'Là đùa, nhưng bạn xem kìa, trưởng phòng lén xoay cái dĩa đi rồi!'),
-  ('多虧你提醒，不然我明天就得找工作了。', 'May nhờ bạn nhắc, không thì mai mình phải đi tìm việc.', '安啦！要走也是我先走，我偷吃了兩塊！', 'Yên tâm! Có đi thì mình đi trước, mình ăn vụng hai miếng rồi!'),
+  ('謝謝！我坐你旁邊，好嗎？', 'Cảm ơn! Mình ngồi cạnh cậu nha?', '安啦！來，這裡肉最多！', 'Yên tâm! Lại đây, chỗ này nhiều thịt nhất!'), None])
+V('yc2', 'B2', ('等等！你有沒有看到雞頭的方向？坐下去就等於遞辭呈啊！', 'Khoan! Cậu có thấy hướng cái đầu gà không? Ngồi xuống là như nộp đơn thôi việc đó!'), [
+  ('這個習俗我聽過，不過現在應該只是開玩笑吧？', 'Tục này mình có nghe, nhưng giờ chắc chỉ là đùa thôi chứ?', '是玩笑，但是你看，經理偷偷把盤子轉走了！', 'Là đùa, nhưng cậu xem kìa, trưởng phòng lén xoay cái dĩa đi rồi!'),
+  ('多虧你提醒，不然我明天就得找工作了。', 'May nhờ cậu nhắc, không thì mai mình phải đi tìm việc.', '安啦！要走也是我先走，我偷吃了兩塊！', 'Yên tâm! Có đi thì mình đi trước, mình ăn vụng hai miếng rồi!'),
   ('那我把雞頭吃掉，問題就解決了。', 'Vậy mình ăn luôn cái đầu gà là xong chuyện.', '不行！第一個動筷子的要是總經理！', 'Không được! Người động đũa đầu tiên phải là tổng giám đốc!', 'Ở tiệc công ty nên đợi sếp hoặc người lớn tuổi động đũa trước.')])
 V('yc3', 'A2', ('阿寶，謝謝你今年的努力。來，喝一杯。', 'A Bảo, cảm ơn cậu đã cố gắng năm nay. Nào, uống một ly.'), [
   ('謝謝經理。我要騎車，我喝茶，好嗎？', 'Cảm ơn trưởng phòng. Tôi phải chạy xe, tôi uống trà được không ạ?', '騎車不能喝酒。你做得對。', 'Chạy xe thì không được uống rượu. Cậu làm đúng.'),
@@ -163,17 +163,17 @@ V('yc5', 'A2', ('現在請阿寶來抽獎！先跟大家說幾句話！', 'Giờ
   ('祝大家新年快樂！', 'Chúc mọi người năm mới vui vẻ!', '好！大家拍手！', 'Hay! Mọi người vỗ tay!'),
   ('大家好，我有一點緊張。', 'Chào mọi người, tôi hơi hồi hộp.', '哈哈，沒關係！抽吧！', 'Ha ha, không sao! Bốc đi!'), None])
 V('yc5', 'B2', ('各位來賓！接下來最刺激的時刻，有請阿寶上台！來，先炒熱一下氣氛！', 'Thưa quý vị! Tiếp theo là giây phút gay cấn nhất, xin mời A Bảo lên sân khấu! Nào, khuấy động không khí trước đã!'), [
-  ('祝各位業績長紅，體重不要跟著漲！', 'Chúc mọi người doanh số tăng đều, còn cân nặng thì đừng tăng theo!', '哇！全場笑翻了！主持棒給你啦！', 'Oa! Cả hội trường cười lăn! Trao luôn micro cho bạn!'),
+  ('祝各位業績長紅，體重不要跟著漲！', 'Chúc mọi người doanh số tăng đều, còn cân nặng thì đừng tăng theo!', '哇！全場笑翻了！主持棒給你啦！', 'Oa! Cả hội trường cười lăn! Trao luôn micro cho cậu!'),
   ('我不太會說話，那就把時間留給大獎吧！', 'Tôi không khéo nói lắm, vậy xin nhường thời gian cho giải lớn!', '高招！大家最愛聽的就是這一句！', 'Cao tay! Mọi người thích nghe nhất chính là câu này!'),
-  ('氣氛很熱，請把冷氣開強一點。', 'Không khí nóng quá, xin bật máy lạnh mạnh lên.', '不是那種熱啦！我快瘋了！', 'Không phải nóng kiểu đó! Mình điên mất!', '炒熱氣氛 là làm không khí sôi động, không liên quan tới nhiệt độ.')])
+  ('氣氛很熱，請把冷氣開強一點。', 'Không khí nóng quá, xin mở máy lạnh mạnh lên.', '不是那種熱啦！我快瘋了！', 'Không phải nóng kiểu đó! Mình điên mất!', '炒熱氣氛 là làm không khí sôi động, không liên quan tới nhiệt độ.')])
 V('yc6', 'A2', ('幾號？幾號？快說！', 'Số mấy? Số mấy? Nói mau!'), [
   ('八十八號！是誰？', 'Số tám mươi tám! Là ai?', '八十八！誰有八十八？', 'Tám mươi tám! Ai có số tám mươi tám?'),
   ('我看看……是八十八號。', 'Để tôi xem… là số tám mươi tám.', '八十八號！請上台！', 'Số tám mươi tám! Mời lên sân khấu!'),
   ('八十八塊！', 'Tám mươi tám đồng!', '八十八「塊」？獎品這麼便宜！', 'Tám mươi tám "đồng"? Giải thưởng rẻ vậy!', '塊 dùng cho tiền. Số thứ tự dùng 號.')])
 V('yc6', 'B2', ('抽出來了！各位手上的號碼看仔細，幸運兒到底是幾號？', 'Bốc ra rồi! Mọi người nhìn kỹ con số trên tay, người may mắn rốt cuộc là số mấy?'), [
   ('兩個八，八十八號！恭喜這位得主！', 'Hai con tám, số tám mươi tám! Chúc mừng người trúng giải!', '八十八！怎麼沒有人站起來？', 'Tám mươi tám! Sao không ai đứng lên?'),
-  ('為了公平，我再確認一次：八十八號，沒有念錯。', 'Để công bằng, tôi xác nhận lại lần nữa: số tám mươi tám, không đọc nhầm.', '欸，經理怎麼低著頭在看口袋……', 'Ơ, sao trưởng phòng cúi đầu nhìn túi áo thế kia…'),
-  ('這個號碼就是我自己，不好意思。', 'Số này chính là của tôi, ngại quá.', '你的是十二號！我看到了！別鬧了！', 'Của bạn là số mười hai! Mình thấy rồi! Đừng đùa nữa!', 'Đọc đúng con số trên giấy: 八十八號.')])
+  ('為了公平，我再確認一次：八十八號，沒有念錯。', 'Để công bằng, tôi xác nhận lại lần nữa: số tám mươi tám, không đọc nhầm.', '欸，經理怎麼低著頭在看口袋……', 'Ơ, sao trưởng phòng cúi đầu nhìn túi áo kìa…'),
+  ('這個號碼就是我自己，不好意思。', 'Số này chính là của tôi, ngại quá.', '你的是十二號！我看到了！別鬧了！', 'Của cậu là số mười hai! Mình thấy rồi! Đừng đùa nữa!', 'Đọc đúng con số trên giấy: 八十八號.')])
 V('yc7', 'A2', ('……八十八號是我。是什麼禮物？', '…Số tám mươi tám là tôi. Quà gì vậy?'), [
   ('恭喜經理！是電鍋，很大！', 'Chúc mừng trưởng phòng! Là nồi cơm điện, to lắm!', '電鍋。……真的很大。', 'Nồi cơm điện. …To thật.'),
   ('是電鍋，您可以在家煮飯。', 'Là nồi cơm điện, ông có thể nấu cơm ở nhà.', '……我很久沒煮飯了。', '…Lâu rồi tôi không nấu cơm.'),
@@ -185,7 +185,7 @@ V('yc7', 'B2', ('……是我的號碼。我從來沒有中過獎。獎品是？
 V('yc8', 'A2', ('我家有電鍋了。你一個人住嗎？', 'Nhà tôi có nồi cơm điện rồi. Cậu sống một mình à?'), [
   ('對，我不會煮飯，常常吃麵。', 'Dạ, tôi không biết nấu cơm, thường ăn mì.', '常常。……這樣對身體不好。', 'Thường xuyên. …Vậy không tốt cho sức khỏe.'),
   ('小傑很愛吃，您可以送他。', 'Tiểu Kiệt thích ăn lắm, ông có thể tặng cậu ấy.', '小傑。……好主意。', 'Tiểu Kiệt. …Ý hay.'),
-  ('不是，我跟電鍋一起住。', 'Không, tôi sống cùng nồi cơm điện.', '……你有電鍋？那就不用送了。', '…Cậu có nồi rồi? Vậy khỏi tặng.', 'Đáp 一個人住 hoặc 跟家人一起住. Nói đùa thế này thì mất quà.')])
+  ('不是，我跟電鍋一起住。', 'Không, tôi sống cùng nồi cơm điện.', '……你有電鍋？那就不用送了。', '…Cậu có nồi rồi? Vậy khỏi tặng.', 'Đáp 一個人住 hoặc 跟家人一起住. Nói đùa vậy thì mất quà.')])
 V('yc8', 'B2', ('這麼大的東西，放在我家只會積灰塵。你平常三餐怎麼解決？', 'Thứ to vậy để ở nhà tôi chỉ tổ bám bụi. Bình thường ba bữa cậu giải quyết thế nào?'), [
   ('不瞞您說，加班的日子，我都靠泡麵撐過去。', 'Không giấu gì ông, những ngày tăng ca tôi toàn cầm cự bằng mì gói.', '是我讓你加班的。……這個，你拿去。', 'Là tôi bắt cậu tăng ca. …Cái này cậu cầm lấy.'),
   ('我還好，倒是小傑，月底常常只吃白吐司。', 'Tôi thì ổn, chứ Tiểu Kiệt cuối tháng toàn ăn bánh mì trắng.', '白吐司。……他為什麼不早說？', 'Bánh mì trắng. …Sao cậu ta không nói sớm?'),
@@ -199,7 +199,7 @@ V('yd1', 'A2', ('對不起對不起！你還好嗎？', 'Xin lỗi xin lỗi! An
   ('我的腳有一點痛。', 'Chân tôi hơi đau.', '有血！怎麼辦怎麼辦！', 'Có máu! Làm sao đây làm sao đây!'),
   ('我沒事。你呢？', 'Tôi không sao. Còn cô?', '我也沒事……你人好好喔。', 'Em cũng không sao… Anh tốt bụng quá.'),
   ('不好，我的餐點很貴。', 'Không ổn, đồ ăn của tôi mắc lắm.', '我是問你的身體啦！', 'Em hỏi người anh mà!', 'Cô ấy hỏi người có sao không. Trước hết nói về cơ thể: 我的腳有一點痛.')])
-V('yd1', 'B2', ('對不起對不起！我轉彎沒注意後面，你別亂動，有沒有傷到哪裡？', 'Xin lỗi xin lỗi! Em rẽ mà không để ý phía sau, anh đừng cử động, có bị thương chỗ nào không?'), [
+V('yd1', 'B2', ('對不起對不起！我轉彎沒注意後面，你別亂動，有沒有傷到哪裡？', 'Xin lỗi xin lỗi! Em quẹo mà không để ý phía sau, anh đừng cử động, có bị thương chỗ nào không?'), [
   ('骨頭應該沒斷，不過膝蓋擦傷了一大塊。', 'Xương chắc không gãy, nhưng đầu gối trầy một mảng to.', '一大塊！怎麼辦怎麼辦，我車上有衛生紙！', 'Một mảng to! Làm sao đây làm sao đây, trên xe em có khăn giấy!'),
   ('我還能站。倒是你，臉色好白，先坐下來。', 'Tôi còn đứng được. Cô thì mặt trắng bệch, ngồi xuống trước đã.', '嗚……應該是我照顧你才對吧……', 'Hu… đáng ra em phải lo cho anh mới đúng…'),
   ('傷到我的心了。', 'Tổn thương trái tim tôi rồi.', '心臟？！我馬上叫救護車！', 'Tim á?! Em gọi xe cấp cứu ngay!', '傷心 là đau lòng. Lúc va chạm mà nói đùa về tim thì người ta tưởng thật.')])
@@ -208,7 +208,7 @@ V('yd2', 'A2', ('我很怕……我要打電話給誰？', 'Em sợ quá… em p
   ('不要怕。我們先拍車子的照片。', 'Đừng sợ. Mình chụp ảnh xe trước.', '好……我拍，我拍。', 'Dạ… em chụp, em chụp.'),
   ('打給你的朋友，一起吃飯。', 'Gọi cho bạn cô, cùng đi ăn.', '現在吃飯？！你撞到頭了嗎？', 'Ăn bây giờ?! Anh bị đập đầu à?', 'Có va chạm thì gọi 110. Có người bị thương nặng thì gọi 119.')])
 V('yd2', 'B2', ('我腦袋一片空白……是不是應該先把車開到旁邊？後面的人一直按喇叭！', 'Đầu em trống rỗng… có phải nên lái xe vào lề trước không? Người phía sau cứ bấm còi!'), [
-  ('先別動，把警示燈打開，報了警再說。', 'Khoan đã, bật đèn cảnh báo lên, báo cảnh sát rồi tính.', '警示燈、警示燈……是這個！好了！', 'Đèn cảnh báo, đèn cảnh báo… cái này! Xong!'),
+  ('先別動，把警示燈打開，報了警再說。', 'Khoan đã, mở đèn cảnh báo lên, báo cảnh sát rồi tính.', '警示燈、警示燈……是這個！好了！', 'Đèn cảnh báo, đèn cảnh báo… cái này! Xong!'),
   ('先把現場拍清楚，四個角度都要，再移車也不遲。', 'Chụp hiện trường cho rõ trước, đủ bốn góc, rồi dời xe cũng chưa trễ.', '四個角度……你怎麼這麼有經驗？', 'Bốn góc… sao anh có kinh nghiệm vậy?'),
   ('腦袋空白的話，畫一點東西上去吧。', 'Đầu trống rỗng thì vẽ gì đó lên đi.', '……蛤？你是不是有腦震盪？', '…Hả? Có phải anh bị chấn động não không?', '腦袋一片空白 là hoảng tới mức không nghĩ được gì.')])
 V('yd3', 'A2', ('您好，請給我看駕照。發生什麼事？', 'Chào anh, cho tôi xem bằng lái. Có chuyện gì vậy?'), [
@@ -225,7 +225,7 @@ V('yd4', 'A2', ('那時候是紅燈還是綠燈？您騎多快？', 'Lúc đó �
   ('綠燈。多快，我不知道。', 'Đèn xanh. Nhanh cỡ nào thì tôi không biết.', '沒關係，不知道就說不知道。', 'Không sao, không biết thì nói không biết.'),
   ('我騎得比她快。', 'Tôi chạy nhanh hơn cô ấy.', '請說數字，大概幾公里？', 'Xin nói con số, khoảng mấy cây số?', 'Câu này không cho biết đèn gì, tốc độ bao nhiêu, mà còn dễ gây hiểu lầm.')])
 V('yd4', 'B2', ('請您回想一下，通過路口時的燈號，還有煞車前的車速。', 'Xin anh nhớ lại đèn tín hiệu khi qua giao lộ, và tốc độ trước khi thắng.'), [
-  ('影片右下角有時速，三十一，燈號也拍到了，是綠燈。', 'Góc phải dưới video có ghi tốc độ, ba mươi mốt, đèn cũng quay được, là đèn xanh.', '證據完整，這樣責任就好釐清了。', 'Chứng cứ đầy đủ, thế này thì dễ làm rõ trách nhiệm.'),
+  ('影片右下角有時速，三十一，燈號也拍到了，是綠燈。', 'Góc phải dưới video có ghi tốc độ, ba mươi mốt, đèn cũng quay được, là đèn xanh.', '證據完整，這樣責任就好釐清了。', 'Chứng cứ đầy đủ, như vầy thì dễ làm rõ trách nhiệm.'),
   ('綠燈剛亮不久，我才起步，頂多三十公里。', 'Đèn xanh vừa bật, tôi mới lăn bánh, nhiều nhất ba mươi cây số.', '起步不久，三十以內。我記錄了。', 'Vừa lăn bánh, trong vòng ba mươi. Tôi ghi rồi.'),
   ('確定是綠燈。至於車速，我只能說不快，不想隨便猜。', 'Chắc chắn là đèn xanh. Còn tốc độ, tôi chỉ có thể nói là không nhanh, không muốn đoán bừa.', '這樣回答很負責任，我們會再比對。', 'Trả lời vậy là có trách nhiệm, chúng tôi sẽ đối chiếu thêm.'),
   ('反正錯的不是我，燈號不重要。', 'Dù sao người sai không phải tôi, đèn gì không quan trọng.', '很重要。責任就是靠這個判斷的。', 'Rất quan trọng. Trách nhiệm được phán đoán nhờ cái này.', 'Đèn tín hiệu là căn cứ chính. Hãy trả lời đúng câu hỏi, đừng tự kết luận ai sai.')])
@@ -250,7 +250,7 @@ V('yd7', 'A2', ('阿德先生，車子修好了嗎？多少錢？', 'Anh Đức 
   ('修好了，一百萬。', 'Sửa xong rồi, một triệu.', '一、一百萬？！', 'Một, một triệu?!', 'Đừng đùa về số tiền bồi thường. Nói đúng con số và gửi 收據.')])
 V('yd7', 'B2', ('阿德先生，修車費、醫藥費，還有你那幾天沒辦法工作的損失，請全部算給我。', 'Anh Đức ơi, tiền sửa xe, tiền thuốc, cả phần thu nhập mất mấy hôm anh không đi làm được, xin anh tính hết cho em.'), [
   ('單據我都整理好了，一共五千六，一毛都沒有多算。', 'Giấy tờ tôi sắp xếp xong rồi, tổng cộng năm ngàn sáu, không tính dư một hào.', '連計算過程都有……謝謝你這麼清楚。', 'Có cả cách tính luôn… cảm ơn anh rõ ràng như vậy.'),
-  ('你先通知保險公司，理賠的部分由他們處理，你負擔會輕一點。', 'Cô báo công ty bảo hiểm trước, phần bồi thường để họ xử lý, gánh nặng của cô sẽ nhẹ hơn.', '你居然替我省錢……我真的很抱歉。', 'Anh lại còn tiết kiệm hộ em… em thật sự xin lỗi.'),
+  ('你先通知保險公司，理賠的部分由他們處理，你負擔會輕一點。', 'Cô báo công ty bảo hiểm trước, phần bồi thường để họ xử lý, gánh nặng của cô sẽ nhẹ hơn.', '你居然替我省錢……我真的很抱歉。', 'Anh lại còn tiết kiệm giùm em… em thật sự xin lỗi.'),
   ('損失很大，我要你負責我的一輩子。', 'Tổn thất lớn lắm, tôi muốn cô chịu trách nhiệm cả đời tôi.', '……你在求婚嗎？', '…Anh đang cầu hôn à?', '負責一輩子 nghe như cầu hôn. Bàn bồi thường thì chỉ nói các khoản có giấy tờ.')])
 V('yd8', 'A2', ('我寫好了。你看一下，可以嗎？', 'Em viết xong rồi. Anh xem thử, được không ạ?'), [
   ('錢跟日期都對，我簽名。', 'Tiền và ngày đều đúng, tôi ký tên.', '太好了……我今天可以睡覺了。', 'Tốt quá… hôm nay em ngủ được rồi.'),
@@ -268,7 +268,7 @@ V('ydB', 'B2', ('以後我每次點餐，備註都會寫：「寧可晚到，也
 V('ye1', 'A2', ('明安，我是診所的護理師。星期六我結婚，您要來嗎？', 'Minh An ơi, mình là y tá ở phòng khám. Thứ Bảy mình cưới, bạn tới nha?'), [
   ('恭喜！我要去！', 'Chúc mừng! Mình sẽ đi!', '太好了！晚上六點，好嗎？', 'Tốt quá! Sáu giờ tối, được không ạ?'),
   ('恭喜！新郎是誰？', 'Chúc mừng! Chú rể là ai?', '呵呵，您認識他！星期六六點見！', 'Hì hì, bạn quen anh ấy đó! Sáu giờ thứ Bảy gặp nha!'),
-  ('我不要，我還沒有女朋友。', 'Thôi, mình chưa có bạn gái.', '呵呵，是我結婚，不是您結婚喔。', 'Hì hì, mình cưới cơ, không phải bạn cưới.', 'Cô ấy mời bạn tới dự đám cưới của cô ấy: 您要來嗎？')])
+  ('我不要，我還沒有女朋友。', 'Thôi, mình chưa có bạn gái.', '呵呵，是我結婚，不是您結婚喔。', 'Hì hì, mình cưới mà, đâu phải bạn cưới.', 'Cô ấy mời bạn tới dự đám cưới của cô ấy: 您要來嗎？')])
 V('ye1', 'B2', ('明安，好久不見，身體都好了嗎？跟您分享一個喜訊，我下週六要步入禮堂了！', 'Minh An ơi, lâu rồi không gặp, bạn khỏe hẳn chưa? Chia sẻ với bạn một tin vui, thứ Bảy tới mình bước vào lễ đường!'), [
   ('太為您高興了！這麼重要的日子，我一定準時出席。', 'Mừng cho bạn quá! Ngày quan trọng vậy, mình nhất định có mặt đúng giờ.', '謝謝您！晚上六點入席，地圖我等一下傳給您。', 'Cảm ơn bạn! Sáu giờ tối vào tiệc, lát nữa mình gửi bản đồ cho bạn.'),
   ('恭喜！是哪位幸運的先生，能娶到這麼溫柔的護理師？', 'Chúc mừng! Anh nào may mắn cưới được cô y tá dịu dàng vậy?', '呵呵，先賣個關子。您見到他，一定會嚇一跳！', 'Hì hì, để mình giữ bí mật đã. Gặp anh ấy, bạn nhất định sẽ giật mình!'),
@@ -294,7 +294,7 @@ V('ye4', 'A2', ('好了！你看，喜歡嗎？', 'Xong rồi! Bạn xem, thích
 V('ye4', 'B2', ('大功告成！鏡子給你，前後左右都檢查一下，不滿意我再調整！', 'Hoàn thành! Gương đây, kiểm tra trước sau trái phải đi, chưa ưng thì tôi chỉnh tiếp!'), [
   ('層次剪得很自然，整個人都清爽起來了！', 'Tầng tóc cắt rất tự nhiên, cả người thấy nhẹ nhõm hẳn!', '齁，這句話比小費還讓我開心！', 'Hờ, câu này còn làm tôi vui hơn tiền boa!'),
   ('右邊的鬢角好像沒有對齊，麻煩再微調一下。', 'Tóc mai bên phải hình như chưa cân, phiền anh chỉnh lại một chút.', '眼睛真利！來，兩秒鐘！', 'Mắt tinh thật! Nào, hai giây!'),
-  ('不滿意，因為我本來就長這樣。', 'Chưa ưng, vì mặt tôi vốn đã thế này rồi.', '齁，臉我沒辦法，頭髮可以啦！', 'Hờ, mặt thì tôi chịu, tóc thì được!', 'Đùa về mình thì vui, nhưng thợ cần nhận xét về tóc: 右邊再短一點.')])
+  ('不滿意，因為我本來就長這樣。', 'Chưa ưng, vì mặt tôi vốn đã như vầy rồi.', '齁，臉我沒辦法，頭髮可以啦！', 'Hờ, mặt thì tôi chịu, tóc thì được!', 'Đùa về mình thì vui, nhưng thợ cần nhận xét về tóc: 右邊再短一點.')])
 V('ye5', 'A2', ('您好，您是新郎的朋友，還是新娘的朋友？', 'Chào quý khách, quý khách là bạn chú rể hay bạn cô dâu ạ?'), [
   ('我是新娘的朋友。這是紅包。', 'Tôi là bạn cô dâu. Đây là phong bì mừng.', '謝謝您。……咦？您來過我們銀行嗎？', 'Cảm ơn quý khách. …Ơ? Quý khách từng tới ngân hàng chúng tôi phải không?'),
   ('新娘的朋友。我要寫名字嗎？', 'Bạn cô dâu ạ. Tôi có phải viết tên không?', '請寫在這裡。……我在銀行看過您的名字！', 'Mời viết ở đây. …Tôi từng thấy tên quý khách ở ngân hàng!'), None])
@@ -325,10 +325,10 @@ V('yeB', 'B2', ('您那句話，我們寫下來貼在冰箱上了。喜餅請趁
 V('yf1', 'A2', ('嗨！你是阿梅嗎？我是小雯！家裡有一點亂，嘿嘿。', 'Hi! Cậu là Mai à? Mình là Tiểu Văn! Nhà hơi bừa, hì hì.'), [
   ('你好！很高興認識你。', 'Chào cậu! Rất vui được quen cậu.', '我也很高興！快進來嘛！', 'Mình cũng vui! Vào nhanh đi!'),
   ('沒關係，我可以幫你打掃。', 'Không sao, mình giúp cậu quét dọn được.', '真的喔？好啦，等一下嘛。', 'Thật à? Được rồi, lát nữa nha.'), None])
-V('yf1', 'B2', ('嗨嗨！終於等到新室友了！先說聲抱歉，我本來要收的，結果……就變這樣了，嘿嘿。', 'Hi hi! Cuối cùng cũng đợi được bạn cùng nhà mới! Xin lỗi trước nha, mình định dọn rồi, mà kết quả… thành ra thế này, hì hì.'), [
+V('yf1', 'B2', ('嗨嗨！終於等到新室友了！先說聲抱歉，我本來要收的，結果……就變這樣了，嘿嘿。', 'Hi hi! Cuối cùng cũng đợi được bạn cùng nhà mới! Xin lỗi trước nha, mình định dọn rồi, mà kết quả… thành ra như vầy, hì hì.'), [
   ('別放在心上，搬家本來就很突然。以後請多關照。', 'Đừng để bụng, chuyển nhà vốn đột ngột mà. Sau này mong cậu giúp đỡ.', '你講話好像大人喔！我們會很合的啦！', 'Cậu nói chuyện như người lớn ấy! Mình sẽ hợp nhau thôi!'),
   ('要不要趁現在一起收一收？收完我請你喝飲料。', 'Hay nhân lúc này mình cùng dọn luôn? Dọn xong mình mời cậu uống nước.', '有飲料？好啦好啦，我去拿掃把！', 'Có nước uống? Được rồi được rồi, mình đi lấy chổi!'),
-  ('原來你平常就是這樣過日子的。', 'Hóa ra bình thường cậu sống thế này.', '呃……怎麼聽起來像在罵我？', 'Ờ… sao nghe như đang mắng mình vậy?', 'Câu này nghe như chê bai. Người ta đã xin lỗi trước thì đáp 別放在心上.')])
+  ('原來你平常就是這樣過日子的。', 'Hóa ra bình thường cậu sống như vầy.', '呃……怎麼聽起來像在罵我？', 'Ờ… sao nghe như đang mắng mình vậy?', 'Câu này nghe như chê bai. Người ta đã xin lỗi trước thì đáp 別放在心上.')])
 V('yf2', 'A2', ('冰箱有上面跟下面，你要哪裡？', 'Tủ lạnh có ngăn trên và ngăn dưới, cậu lấy chỗ nào?'), [
   ('我用下面，謝謝。', 'Mình dùng ngăn dưới, cảm ơn.', '好耶！那上面是我的！', 'Hay quá! Vậy ngăn trên là của mình!'),
   ('都可以。我們寫名字，好嗎？', 'Chỗ nào cũng được. Mình ghi tên nha?', '寫名字喔？好啦好啦。', 'Ghi tên à? Được rồi được rồi.'),
@@ -361,7 +361,7 @@ V('yf5', 'B2', ('醜話說在前頭喔，叫我追垃圾車，我寧可餓三天
   ('那就各做各擅長的：垃圾歸我，廚房歸你。', 'Vậy ai làm việc nấy giỏi: rác phần mình, bếp phần cậu.', '成交！廚房我最會了，尤其是吃的部分，嘿嘿。', 'Chốt! Bếp mình giỏi nhất, nhất là phần ăn, hì hì.'),
   ('每個人都有討厭的家事，輪流做才不會有人吃虧。', 'Ai cũng có việc nhà mình ghét, thay phiên thì mới không ai thiệt.', '講得好有道理，我好想反駁可是沒辦法。', 'Nói có lý quá, mình muốn cãi mà không cãi được.'),
   ('你不醜啊，不用擔心。', 'Cậu có xấu đâu, đừng lo.', '哈哈，「醜話」不是說我醜啦！', 'Ha ha, "xú thoại" đâu phải nói mình xấu!', '醜話說在前頭 là nói trước điều khó nghe để sau khỏi trách nhau.')])
-V('yf6', 'A2', ('電費好貴！你每天都開冷氣嗎？', 'Tiền điện mắc quá! Ngày nào cậu cũng bật máy lạnh à?'), [
+V('yf6', 'A2', ('電費好貴！你每天都開冷氣嗎？', 'Tiền điện mắc quá! Ngày nào cậu cũng mở máy lạnh à?'), [
   ('沒有，我白天不在家。我們看帳單吧。', 'Không, ban ngày mình không ở nhà. Mình xem hóa đơn đi.', '……啊，是我。我忘記關了，嘿嘿。', '…A, là mình. Mình quên tắt, hì hì.'),
   ('太熱了。以後我們少開一點，好嗎？', 'Nóng quá mà. Sau này mình bật ít đi nha?', '好啦，我們用電風扇。', 'Được rồi, mình dùng quạt.'), None])
 V('yf6', 'B2', ('電費三千八！上個月才兩千耶！我們家是不是有人偷偷在開冷凍工廠？', 'Tiền điện ba ngàn tám! Tháng trước mới hai ngàn mà! Có phải nhà mình có ai lén mở xưởng đông lạnh không?'), [
@@ -384,7 +384,7 @@ V('yf8', 'B2', ('阿梅啊！奶奶學會打電話了！你走了以後，隔壁
   ('有，我室友雖然迷糊，心地卻很好，我們常一起吃飯。', 'Có ạ, bạn cùng nhà cháu tuy đãng trí nhưng tốt bụng lắm, tụi cháu hay ăn cơm cùng nhau.', '迷糊好啊！迷糊的人，才不會計較！', 'Đãng trí là tốt! Người đãng trí thì không so đo!'),
   ('說真的，每次煮綠豆湯，我都會想起您敲門的聲音。', 'Nói thật ạ, lần nào nấu chè đậu xanh cháu cũng nhớ tiếng bà gõ cửa.', '唉呀……你這孩子，奶奶的眼睛又不聽話了。', 'Ôi chao… con bé này, mắt bà lại không nghe lời rồi.'),
   ('照應？不用，我會用手機照相。', 'Đỡ đần? Không cần ạ, cháu biết chụp ảnh bằng điện thoại.', '哈哈，不是照相，是有沒有人照顧你啦！', 'Ha ha, không phải chụp ảnh, là có ai chăm lo cho cháu không mà!', '照應 là đỡ đần, chăm lo. 照相 là chụp ảnh.')])
-V('yfA', 'A2', ('碗洗好了！我買了兩個布丁，都給你！', 'Bát rửa xong rồi! Mình mua hai cái pudding, cho cậu cả!'))
+V('yfA', 'A2', ('碗洗好了！我買了兩個布丁，都給你！', 'Chén rửa xong rồi! Mình mua hai cái pudding, cho cậu cả!'))
 V('yfA', 'B2', ('報告室長！碗洗好了，地也拖了，布丁兩個，一個都沒有偷吃！', 'Báo cáo trưởng phòng! Chén rửa xong, sàn cũng lau rồi, hai cái pudding, chưa ăn vụng cái nào!'))
 V('yfB', 'A2', ('下個月奶奶去高雄找你！奶奶帶湯給你們喝！', 'Tháng sau bà xuống Cao Hùng tìm cháu! Bà mang chè cho hai đứa uống!'))
 V('yfB', 'B2', ('奶奶票都買好了！八十歲第一次坐高鐵，就是為了送一鍋湯給你！', 'Bà mua vé xong rồi! Tám mươi tuổi lần đầu đi tàu cao tốc, chỉ để mang cho cháu một nồi chè!'))

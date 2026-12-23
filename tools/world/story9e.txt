@@ -57,7 +57,7 @@
 - 不想，我看到字就想睡覺。 | Không ạ, cháu nhìn thấy chữ là buồn ngủ. | 你每天都在這裡看書啊！ | Ngày nào cháu chẳng đọc sách ở đây! | Đây là cơ hội hợp với bạn, đừng từ chối bừa.
 3 我年輕的時候也有一個機會，在日本。我沒去，告訴大家是為了他。其實是我害怕。這件事，我到現在才說出來，對他真不公平。 | Hồi trẻ bà cũng có một cơ hội, ở Nhật. Bà không đi, nói với mọi người là vì ông ấy. Thật ra là bà sợ. Chuyện này tới giờ bà mới nói ra, thật bất công với ông ấy.
 - 謝謝您告訴我。那我要問自己：我是想去，還是害怕？ | Cảm ơn bà đã kể. Vậy cháu phải tự hỏi: mình muốn đi, hay mình sợ? | 問對了。答案不用告訴我，告訴你自己就好。 | Hỏi đúng rồi. Không cần nói đáp án cho bà, nói với chính cháu là được.
-- 您現在也可以去日本看看。書店，我幫您看三天。 | Bây giờ bà vẫn có thể sang Nhật xem mà. Tiệm sách cháu trông giúp ba hôm. | 我？……貓，你聽到沒有？有人要趕我們去旅行。 | Bà á? …Mèo ơi, nghe thấy chưa? Có người đuổi mình đi du lịch kìa.
+- 您現在也可以去日本看看。書店，我幫您看三天。 | Bây giờ bà vẫn có thể sang Nhật xem mà. Tiệm sách cháu coi giùm ba hôm. | 我？……貓，你聽到沒有？有人要趕我們去旅行。 | Bà á? …Mèo ơi, nghe thấy chưa? Có người đuổi mình đi du lịch kìa.
 - 都過去了，說不說都一樣，他也不會知道了嘛。 | Qua cả rồi, nói hay không cũng vậy, ông ấy có biết nữa đâu ạ. | 我知道啊。我說，是因為我想知道。 | Bà biết chứ. Bà nói ra vì chính bà muốn biết. | Bà đang trao cho bạn bài học thật lòng nhất.
 
 @tp4 qiaoma | Nhóm chat "Không được nói không sao" | Bác có ý kiến. | ok>tp5+1 ok>tp5+1 bad
@@ -66,7 +66,7 @@
 1 我聽說你們在想以後的事！我先說我的條件：不准為了我決定！我會自己坐公車，會自己看醫生，還交了一個跳舞的朋友！ | Bác nghe nói các con đang tính chuyện sau này! Bác nói điều kiện của bác trước: không được vì bác mà quyết định! Bác tự đi xe buýt được, tự đi khám được, lại còn kết bạn với một người khiêu vũ!
 - 跳舞的朋友？阿姨，這個消息比我們的重要多了！ | Bạn khiêu vũ? Bác ơi, tin này quan trọng hơn chuyện tụi cháu nhiều! | 哎呀，就是朋友啦！……他跳得不錯，膝蓋也不好。 | Ôi, bạn bè thôi mà! …Ông ấy nhảy cũng được, đầu gối cũng yếu.
 - 好，我們答應您。可是您不舒服的時候，一定要說喔。 | Dạ, tụi cháu hứa với bác. Nhưng lúc nào khó chịu bác nhất định phải nói đó nha. | 規則是我定的，我當然會說！今天：膝蓋三分痛。 | Luật do bác đặt ra, tất nhiên bác sẽ nói! Hôm nay: đầu gối đau ba phần.
-- 阿姨，您這樣我們壓力更大，您可以不要說話嗎？ | Bác ơi, bác thế này tụi cháu càng áp lực, bác đừng nói gì được không? | ……（已讀。那條魚的圖片，被收回了） | …(Đã xem. Tấm hình con cá bị thu hồi) | Bác đang cố gỡ gánh nặng cho hai người.
+- 阿姨，您這樣我們壓力更大，您可以不要說話嗎？ | Bác ơi, bác như vầy tụi cháu càng áp lực, bác đừng nói gì được không? | ……（已讀。那條魚的圖片，被收回了） | …(Đã xem. Tấm hình con cá bị thu hồi) | Bác đang cố gỡ gánh nặng cho hai người.
 2 你們不要擔心我！你們自己決定就好！ | Các con đừng lo cho bác! Các con tự quyết là được!
 - 謝謝阿姨，您對我們真好。 | Cảm ơn bác, bác tốt với tụi cháu quá. | 你們好，我就好。 | Các con tốt là bác tốt.
 - 我們會常常回來吃飯。 | Tụi cháu sẽ hay về ăn cơm. | 好！我煮七道菜！ | Được! Bác nấu bảy món!
@@ -202,7 +202,7 @@
 ^ 6 4:00
 1 從前面報數！……一，二。三，在我前面背著。四，是我。都到齊了。走吧。 | Điểm số từ đầu hàng! …Một, hai. Ba, đang được cõng phía trước anh. Bốn là anh. Đủ cả rồi. Đi thôi.
 2 我走最後面。你們慢慢走，我看著你們！ | Anh đi cuối. Các em cứ đi từ từ, anh nhìn các em!
-3 從後面看，原來是這樣。二十五年，我只看過路，沒有看過你們的背影。……不要回頭，我沒有哭，是頭燈太亮。 | Hóa ra nhìn từ phía sau là thế này. Hai mươi lăm năm anh chỉ nhìn đường, chưa từng nhìn bóng lưng các em. …Đừng ngoái lại, anh không khóc đâu, tại đèn sáng quá.
+3 從後面看，原來是這樣。二十五年，我只看過路，沒有看過你們的背影。……不要回頭，我沒有哭，是頭燈太亮。 | Hóa ra nhìn từ phía sau là như vầy. Hai mươi lăm năm anh chỉ nhìn đường, chưa từng nhìn bóng lưng các em. …Đừng ngoái lại, anh không khóc đâu, tại đèn sáng quá.
 
 @tqB ke3 | Trước nhà người thợ săn, bốn giờ sáng | Cuộc gọi lúc bốn giờ | Trước khi đi, Tiểu Khả gọi một cuộc. Ở đầu kia, hai người mẹ đang ngồi cùng nhau, bên một ấm trà. Họ đã nói chuyện suốt đêm.
 ^ 6 4:00
@@ -244,7 +244,7 @@
 1 有一個五年級的孩子，三年來每天記錄自己什麼時候肚子痛。律師說，這本日記比十個大人作證都有力。可是她才十一歲。我該讓她上法庭嗎？ | Có một em lớp năm, ba năm nay ngày nào cũng ghi mình đau bụng lúc nào. Luật sư bảo cuốn nhật ký này có sức nặng hơn mười người lớn làm chứng. Nhưng em ấy mới mười một tuổi. Tôi có nên để em ra tòa không?
 - 請先問她，也問她的父母。日記可以代替她去，對不對？ | Xin hỏi em ấy trước, hỏi cả ba mẹ em. Cuốn nhật ký có thể đi thay em, đúng không ạ? | 日記代替她……對，出庭的可以是字，不一定是人。 | Nhật ký đi thay… đúng, ra tòa có thể là chữ, không nhất thiết là người.
 - 大人站在那裡都會發抖，何況是一個孩子。有別的辦法嗎？ | Người lớn đứng đó còn run, huống chi là một đứa trẻ. Có cách nào khác không ạ? | 律師說可以用錄影，旁邊坐著她信任的人。她說，她選我。 | Luật sư bảo có thể ghi hình, bên cạnh ngồi người em tin. Em bảo em chọn tôi.
-- 當然要，十一歲的孩子哭，法官一定會很感動的。 | Tất nhiên phải để, đứa trẻ mười một tuổi khóc thì quan tòa chắc chắn cảm động. | 你把她的眼淚，當成證據了。這不像你。 | Cô coi nước mắt của em là chứng cứ rồi. Thế này không giống cô. | Không được dùng nỗi đau của trẻ em làm công cụ.
+- 當然要，十一歲的孩子哭，法官一定會很感動的。 | Tất nhiên phải để, đứa trẻ mười một tuổi khóc thì quan tòa chắc chắn cảm động. | 你把她的眼淚，當成證據了。這不像你。 | Cô coi nước mắt của em là chứng cứ rồi. Như vầy không giống cô. | Không được dùng nỗi đau của trẻ em làm công cụ.
 2 有一個學生想幫忙。她寫了三年的日記。 | Có một học sinh muốn giúp. Em ấy viết nhật ký ba năm rồi.
 - 她真勇敢。她自己願意嗎？ | Em ấy dũng cảm quá. Bản thân em có muốn không ạ? | 願意，可是她很怕看到很多人。 | Muốn, nhưng em sợ nhìn thấy đông người.
 - 她的爸爸媽媽知道嗎？ | Ba mẹ em có biết không ạ? | 知道，他們今天會來學校。 | Biết, hôm nay họ sẽ tới trường.
@@ -273,7 +273,7 @@
 @tr4 fayanren | Hành lang tòa án | Mười phút trước khi ra làm chứng. | ok>tr5+1 ok>tr5+1 bad
 ~ Hành lang tòa án lạnh và dài. Người phát ngôn cũ ngồi ghế gỗ, hai tay cầm một xấp giấy, ba trăm bản thông cáo. Cô không trang điểm.
 ^ 4 9:20
-1 我以前進這種地方，手裡拿的都是別人寫好的話。今天沒有稿子，只有這三百篇。等一下我如果說不出來，你會怎麼寫我？ | Ngày trước vào những nơi thế này, trong tay tôi luôn là lời người khác viết sẵn. Hôm nay không có bản thảo, chỉ có ba trăm bài này. Lát nữa nếu tôi không nói nên lời, cô sẽ viết về tôi thế nào?
+1 我以前進這種地方，手裡拿的都是別人寫好的話。今天沒有稿子，只有這三百篇。等一下我如果說不出來，你會怎麼寫我？ | Ngày trước vào những nơi như vầy, trong tay tôi luôn là lời người khác viết sẵn. Hôm nay không có bản thảo, chỉ có ba trăm bài này. Lát nữa nếu tôi không nói nên lời, cô sẽ viết về tôi thế nào?
 - 我會寫：「她沉默了一分鐘。」沉默，也是您自己的話。 | Tôi sẽ viết: "Chị ấy im lặng một phút." Im lặng cũng là lời của chính chị. | 我自己的沉默……以前，我連沉默都是公司的。 | Sự im lặng của chính tôi… ngày trước đến im lặng tôi cũng là của công ty.
 - 您不用說得漂亮。從第一篇的日期開始念，就可以了。 | Chị không cần nói cho hay. Bắt đầu đọc từ ngày tháng của bài đầu tiên là được. | 從日期開始。……九月三號。好，我記得那天在下雨。 | Bắt đầu từ ngày tháng. …Mùng ba tháng Chín. Được, tôi nhớ hôm đó trời mưa.
 - 您放心，我會幫您寫得很好聽，像您以前寫的那樣。 | Chị yên tâm, tôi sẽ viết cho chị thật hay, giống như ngày trước chị viết. | 不要。我就是為了不要那樣，才坐在這裡的。 | Đừng. Chính vì không muốn vậy nữa nên tôi mới ngồi đây. | Chị ấy cần sự thật, không cần tô điểm.

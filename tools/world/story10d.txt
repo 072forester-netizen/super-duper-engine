@@ -29,7 +29,7 @@
 = voaB | 阿桂姨說，累了隨時可以回去她那裡。我媽媽說，坐火車回家吧。……老實說，我有一點想去車站。 | Bà Quế bảo mệt thì lúc nào cũng quay lại chỗ bà được. Mẹ mình bảo đi tàu về đi. …Nói thật, mình hơi muốn ra ga.
 - 想去就去，沒有人會笑你。不過，雨停了再決定，好嗎？ | Muốn đi thì đi, không ai cười bạn đâu. Nhưng đợi tạnh mưa rồi hãy quyết định nha? | ……好。雨停了再說。你看，那邊的天已經有一點亮了。 | …Được. Tạnh mưa rồi tính. Bạn xem, trời bên kia sáng lên một chút rồi.
 - 我也想過。第一天晚上，我差一點就回台北了。 | Mình cũng từng nghĩ vậy. Đêm đầu tiên suýt nữa mình về Đài Bắc. | 真的？你看起來什麼都不怕！……那我再騎一天。 | Thật à? Nhìn bạn cứ như không sợ gì! …Vậy mình đạp thêm một ngày nữa.
-- 你去坐火車好了，反正你騎得那麼慢，我一個人比較快。 | Bạn đi tàu đi, đằng nào bạn đạp chậm vậy, mình đi một mình nhanh hơn. | ……我慢，是因為我在等你的老車耶。 | …Mình chậm là vì mình đợi cái xe cũ của bạn đó. | Bạn đồng hành đang nản, đừng làm bạn ấy tổn thương.
+- 你去坐火車好了，反正你騎得那麼慢，我一個人比較快。 | Bạn đi tàu đi, dù gì bạn đạp chậm vậy, mình đi một mình nhanh hơn. | ……我慢，是因為我在等你的老車耶。 | …Mình chậm là vì mình đợi cái xe cũ của bạn đó. | Bạn đồng hành đang nản, đừng làm bạn ấy tổn thương.
 
 @vob2 youju | Bưu điện nhỏ, Đài Trung | Hỏi một địa chỉ cũ. | ok>vob4+1 ok>vob4 bad
 ~ Hôm sau, Đài Trung. Trong sổ của ông có dấu của đúng bưu điện này. Anh nhân viên nhìn tấm bưu thiếp qua mặt kính, rồi tháo kính ra lau.
@@ -45,7 +45,7 @@
 3 我在這裡工作三十年，常常有人來寄信，很少有人來「送」信。你爺爺是郵差？那他為什麼沒有送到這一張？ | Tôi làm ở đây ba mươi năm, người tới gửi thư thì nhiều, người tới "giao" thư thì hiếm. Ông của bạn là người đưa thư à? Vậy sao ông lại không giao tấm này?
 - 我不知道。也許這張是他自己寫的。 | Em không biết. Có lẽ tấm này là do chính ông viết. | 自己寫的……難怪沒有郵票。郵差不好意思跟同事買吧。 | Tự ông viết… thảo nào không có tem. Chắc người đưa thư ngại mua tem của đồng nghiệp.
 - 所以我才想問小梅。她可能知道答案。 | Vậy nên em mới muốn hỏi cô Tiểu Mai. Có thể cô ấy biết câu trả lời. | 好。那這個章，我今天幫他蓋。日期寫今天，可以嗎？ | Được. Vậy cái dấu này hôm nay tôi đóng giúp ông. Ghi ngày hôm nay, được không?
-- 他可能太忙，忘記了吧，反正現在也不重要了。 | Chắc ông bận quá nên quên thôi, đằng nào giờ cũng không quan trọng nữa. | 不重要？那你為什麼騎一百多公里來這裡？ | Không quan trọng? Vậy sao bạn đạp hơn trăm cây số tới đây? | Tấm bưu thiếp là lý do của cả chuyến đi.
+- 他可能太忙，忘記了吧，反正現在也不重要了。 | Chắc ông bận quá nên quên thôi, dù gì giờ cũng không quan trọng nữa. | 不重要？那你為什麼騎一百多公里來這裡？ | Không quan trọng? Vậy sao bạn đạp hơn trăm cây số tới đây? | Tấm bưu thiếp là lý do của cả chuyến đi.
 
 @vob3 shandian | Cửa hàng tiện lợi ven đường | Tia Chớp ngồi bệt dưới đất. | ok>vob4+1 ok>vob4 bad
 ~ Trước cửa hàng tiện lợi có một người mặc đồ vàng ngồi bệt dưới đất, chân duỗi thẳng, tay cầm túi đá. Chiếc xe mắc tiền dựng bên cạnh, sạch bong.

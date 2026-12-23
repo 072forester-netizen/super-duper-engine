@@ -11,7 +11,7 @@ CH['song1'] = dict(start='k1', nodes=dict(
  k2=T('lin', TRO, '三十八度半！要去看醫生啦。巷口那家診所很不錯，要不要阿姨陪你去？', 'Ba mươi tám độ rưỡi! Phải đi khám thôi. Phòng khám đầu hẻm tốt lắm, có cần cô đi cùng không?', 'Nhận lời hoặc từ chối khéo.', [
    OK('謝謝阿姨，我可以自己去，您不用擔心。', 'Cảm ơn cô, cháu tự đi được, cô đừng lo ạ.', 'k3', ('那外套穿好，看完打電話給阿姨喔！', 'Vậy mặc áo khoác vào, khám xong gọi cho cô nha!')),
    OK('那就麻煩阿姨了，我怕聽不懂醫生說的話。', 'Vậy phiền cô ạ, cháu sợ nghe không hiểu bác sĩ nói.', 'k3', ('走走走！不懂就問，醫生人很好啦！', 'Đi đi đi! Không hiểu thì hỏi, bác sĩ tốt lắm!'), rel=2),
-   BAD('我不要看醫生，醫生不好看。', 'Cháu không muốn ngắm bác sĩ, bác sĩ không đẹp.', ('哎唷，不是叫你看他帥不帥啦！', 'Ui cha, có bảo cháu xem ông ấy đẹp trai không đâu!'), '看醫生 là đi khám bệnh, không phải ngắm bác sĩ.')]),
+   BAD('我不要看醫生，醫生不好看。', 'Cháu không muốn ngắm bác sĩ, bác sĩ không đẹp.', ('哎唷，不是叫你看他帥不帥啦！', 'Ui cha, đâu có kêu cháu coi ông ấy đẹp trai hay không!'), '看醫生 là đi khám bệnh, không phải ngắm bác sĩ.')]),
  k3=T('hu', PK, '您好，掛號嗎？第一次來？', 'Chào bạn, đăng ký khám à? Lần đầu tới phải không?', 'Đăng ký ở quầy.', [
    OK('對，第一次來，我想看感冒。', 'Dạ, lần đầu ạ, tôi muốn khám cảm.', 'k4', ('好，這張初診單麻煩填一下。', 'Dạ, phiền bạn điền tờ khám lần đầu này.')),
    OK('對，請問需要什麼證件？', 'Dạ, cho hỏi cần giấy tờ gì ạ?', 'k4', ('健保卡，或是居留證、護照都可以。', 'Thẻ bảo hiểm y tế, hoặc thẻ cư trú, hộ chiếu đều được.')),
@@ -48,7 +48,7 @@ CH['song2'] = dict(start='l1', nodes=dict(
  l1=T('guard2', NH, '您好，請問要辦什麼？先抽號碼牌喔。', 'Chào bạn, bạn cần làm gì? Lấy số thứ tự trước nha.', 'Nói việc bạn cần làm.', [
    OK('我想開戶，請問要抽哪一個？', 'Tôi muốn mở tài khoản, lấy số nào ạ?', 'l2', ('開戶按這個，在二樓，前面還有五個人。', 'Mở tài khoản bấm nút này, ở tầng hai, phía trước còn năm người.')),
    OK('我是留學生，第一次來開戶。', 'Tôi là du học sinh, lần đầu tới mở tài khoản.', 'l2', ('來來來，我幫你按，二樓喔。', 'Lại đây, tôi bấm giúp, tầng hai nha.'), rel=2),
-   BAD('我要打開窗戶。', 'Tôi muốn mở cửa sổ.', ('窗戶？冷氣開著呢，不能開喔。', 'Cửa sổ? Đang bật máy lạnh, không mở được đâu.'), '開戶 là mở tài khoản. 開窗戶 mới là mở cửa sổ.')],
+   BAD('我要打開窗戶。', 'Tôi muốn mở cửa sổ.', ('窗戶？冷氣開著呢，不能開喔。', 'Cửa sổ? Đang mở máy lạnh, không mở được đâu.'), '開戶 là mở tài khoản. 開窗戶 mới là mở cửa sổ.')],
    nar='Thứ Tư. Bạn cần tài khoản để nhận học bổng.', nat=('您好，我要開戶。', '我要…… ở quầy dịch vụ là bình thường, không hề cộc.')),
  l2=T('hang', NH, '您好，六十八號。請給我您的居留證和護照。', 'Chào quý khách số sáu mươi tám. Xin cho tôi thẻ cư trú và hộ chiếu.', 'Đưa giấy tờ.', [
    OK('在這裡。請問需要印章嗎？', 'Đây ạ. Có cần con dấu không ạ?', 'l3', ('有印章最好，沒有的話，簽名也可以。', 'Có con dấu thì tốt nhất, không có thì ký tên cũng được.'), rel=2),
@@ -95,7 +95,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
  m3=T('xiang', CHO, '怎麼樣？敢吃嗎？味道如何？', 'Sao rồi? Dám ăn không? Vị thế nào?', 'Tả món ăn.', [
    OK('聞起來很臭，可是吃起來很香！', 'Ngửi thì thối, nhưng ăn thì rất thơm!', 'm4', ('對吧對吧！你是台灣人了啦！', 'Đúng chưa đúng chưa! Bạn thành người Đài Loan rồi!'), rel=2),
    OK('外面脆脆的，裡面軟軟的，好吃！', 'Bên ngoài giòn giòn, bên trong mềm mềm, ngon!', 'm4', ('你可以去當美食主播了吧！', 'Bạn đi làm người dẫn chương trình ẩm thực được đó!'), rel=2),
-   OFF('還可以，沒有我媽媽做的好。', 'Cũng được, không ngon bằng mẹ mình làm.', ('哇，你媽媽會做臭豆腐喔？', 'Oa, mẹ bạn biết làm đậu hũ thối hả?'), 'Người ta háo hức mời, hãy khen một điểm trước rồi hẵng so sánh.')],
+   OFF('還可以，沒有我媽媽做的好。', 'Cũng được, không ngon bằng mẹ mình làm.', ('哇，你媽媽會做臭豆腐喔？', 'Oa, mẹ bạn biết làm đậu hũ thối hả?'), 'Người ta háo hức mời, hãy khen một điểm trước rồi hãy so sánh.')],
    nat=('聞起來臭，吃起來超香！', 'Cặp 聞起來……，吃起來…… là mẫu tả món ăn rất hay.')),
  m4=T('tan2', CHO, '小姐先生看一下喔！這個包包八百，很便宜啦！', 'Anh chị xem đi nào! Cái túi này tám trăm, rẻ lắm!', 'Trả giá cho khéo.', [
    OK('買兩個的話，可以算便宜一點嗎？', 'Nếu mua hai cái thì tính rẻ hơn chút được không?', 'm5', ('兩個喔……好啦，一千四，不能再少了！', 'Hai cái à… thôi được, một ngàn tư, không bớt nữa đâu!'), rel=2),
@@ -109,7 +109,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
  m6=T('tan', CHO, '又來了？臭豆腐吃不夠喔？', 'Lại tới à? Ăn đậu hũ thối chưa đã hả?', 'Hỏi về chiếc ví.', [
    OK('請問您有沒有看到一個黑色的錢包？', 'Cho hỏi anh có thấy một cái ví màu đen không ạ?', 'm7', ('黑色的？裡面有什麼？你說說看。', 'Màu đen? Bên trong có gì? Nói thử xem.')),
    OK('我朋友的錢包不見了，可能掉在這裡。', 'Ví của bạn tôi mất rồi, có thể rơi ở đây.', 'm7', ('喔，有啊！不過我要先問，裡面有什麼？', 'Ồ, có! Nhưng tôi phải hỏi trước, bên trong có gì?')),
-   BAD('你偷了我們的錢包嗎？', 'Anh trộm ví của tụi tôi à?', ('喂！我好心幫你收著，你說我偷？', 'Này! Tôi tốt bụng giữ hộ, bạn lại bảo tôi trộm?'), 'Chưa rõ thì đừng buộc tội. Hỏi trung tính: 有沒有看到……？')],
+   BAD('你偷了我們的錢包嗎？', 'Anh trộm ví của tụi tôi à?', ('喂！我好心幫你收著，你說我偷？', 'Này! Tôi tốt bụng giữ giùm, bạn lại bảo tôi trộm?'), 'Chưa rõ thì đừng buộc tội. Hỏi trung tính: 有沒有看到……？')],
    nat=('老闆，有沒有撿到黑色的錢包？', '撿到 là lượm được, từ khóa khi đi tìm đồ rơi.')),
  m7=T('tan', CHO, '裡面有什麼證件？說對了，就還你們。', 'Bên trong có giấy tờ gì? Nói đúng thì trả các bạn.', 'Tả những thứ trong ví.', [
    OK('有學生證，還有一張悠遊卡，名字是宇翔。', 'Có thẻ sinh viên, và một thẻ EasyCard, tên là Vũ Tường.', 'fE', ('答對了！下次小心一點，錢包比臭豆腐重要啦！', 'Đúng rồi! Lần sau cẩn thận nha, ví quan trọng hơn đậu hũ thối đó!'), rel=2),
@@ -120,7 +120,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
 
 # ---------------------------------------------------------------- 4. Phỏng vấn
 CH['song4'] = dict(start='n1', nodes=dict(
- n1=T('jie', VP, '嘿，你是來面試的吧？別緊張，經理今天心情不錯，他早上笑了一下！', 'Hê, bạn tới phỏng vấn phải không? Đừng căng thẳng, trưởng phòng hôm nay tâm trạng tốt, sáng nay ông ấy cười một cái!', 'Chào và hỏi thêm.', [
+ n1=T('jie', VP, '嘿，你是來面試的吧？別緊張，經理今天心情不錯，他早上笑了一下！', 'Ê, bạn tới phỏng vấn phải không? Đừng căng thẳng, trưởng phòng hôm nay tâm trạng tốt, sáng nay ông ấy cười một cái!', 'Chào và hỏi thêm.', [
    OK('謝謝，我是明安，約了十點面試。', 'Cảm ơn, mình là Minh An, hẹn phỏng vấn lúc mười giờ.', 'n2', ('收到！這邊請，椅子不要坐那張，會搖！', 'Đã rõ! Mời đi lối này, đừng ngồi cái ghế đó, nó lung lay đó!')),
    OK('謝謝，請問有什麼要注意的嗎？', 'Cảm ơn, có gì mình cần lưu ý không?', 'n2', ('有！說重點，還有，千萬不要遲到。你沒遲到，過關！', 'Có! Nói vào trọng tâm, và tuyệt đối đừng tới trễ. Bạn không trễ, qua ải!'), rel=2),
    BAD('我是來面的，牛肉麵。', 'Mình tới ăn mì, mì bò.', ('哈哈哈，救命，你比我還餓！', 'Ha ha ha, cứu với, bạn còn đói hơn cả mình!'), '面試 là phỏng vấn (面 là mặt, gặp mặt). 麵 trong 牛肉麵 là mì, chữ khác.')],
@@ -154,7 +154,7 @@ CH['song4'] = dict(start='n1', nodes=dict(
    BAD('如果不要我，您會後悔。', 'Nếu không nhận tôi, ông sẽ hối hận.', ('我做決定，不靠威脅。', 'Tôi quyết định không dựa vào lời đe dọa.'), 'Câu này nghe như đe dọa. Kết thúc bằng 謝謝您給我這個機會.')],
    nat=('謝謝您今天的時間，期待您的通知。', '期待您的通知: câu kết phỏng vấn trang trọng và rất chuẩn.')),
  fG=E('chen', DT, '恭喜。下星期一，早上九點，請準時。', 'Chúc mừng. Thứ Hai tuần sau, chín giờ sáng, xin đúng giờ.', 'Cuộc gọi sớm hơn hẹn', 'Ông gọi ngay chiều thứ Tư, sớm hai ngày. Tiểu Kiệt kể lại: hôm đó ông Trần cười lần thứ hai.'),
- fH=E('jie', SMS, '嘿，偷偷告訴你，你上了！不要說是我說的，不然我會沒命！', 'Hê, nói nhỏ cho bạn biết, bạn đậu rồi! Đừng bảo là mình nói nha, không là mình mất mạng!', 'Tin mật từ tầng năm', 'Hai phút sau, ông Trần gửi thư báo chính thức. Dòng cuối ghi: "請轉告小傑，我知道了。" (Nhờ nhắn Tiểu Kiệt là tôi biết rồi.)')))
+ fH=E('jie', SMS, '嘿，偷偷告訴你，你上了！不要說是我說的，不然我會沒命！', 'Ê, nói nhỏ cho bạn biết, bạn đậu rồi! Đừng bảo là mình nói nha, không là mình mất mạng!', 'Tin mật từ tầng năm', 'Hai phút sau, ông Trần gửi thư báo chính thức. Dòng cuối ghi: "請轉告小傑，我知道了。" (Nhờ nhắn Tiểu Kiệt là tôi biết rồi.)')))
 
 VOC['song1'] = [('感冒', 'cảm'), ('發燒', 'sốt'), ('喉嚨', 'cổ họng'), ('咳嗽', 'ho'), ('掛號', 'đăng ký khám'), ('過敏', 'dị ứng'), ('藥', 'thuốc'), ('請假', 'xin nghỉ')]
 VOC['song2'] = [('開戶', 'mở tài khoản'), ('證件', 'giấy tờ tùy thân'), ('印章', 'con dấu'), ('目的', 'mục đích'), ('提款', 'rút tiền'), ('密碼', 'mật khẩu'), ('詐騙', 'lừa đảo'), ('確認', 'xác nhận')]
@@ -178,6 +178,6 @@ P('tan', '臭豆腐老闆', 'chòu dòu fǔ lǎo bǎn', 'chủ sạp đậu hũ 
 P('tan2', '包包攤老闆娘', 'bāo bāo tān lǎo bǎn niáng', 'chủ sạp túi', '包', 'r', 'f', [1.0, 1.14], 'Dẻo miệng: 很便宜啦, 交個朋友, 不能再少了.')
 W['roles'].append(dict(id='song', zh='生活篇 · 明安', vi='Đời sống ở Đài Loan', ds='Minh An tự lo mọi việc: đi khám, ra ngân hàng, đi chợ đêm, xin việc.', chs=['song1', 'song2', 'song3', 'song4']))
 W['chs'].update(song1=['Ba mươi tám độ rưỡi', 'A2–B1'], song2=['Mở tài khoản', 'B1'], song3=['Chợ đêm và chiếc ví', 'A2–B1'], song4=['Phỏng vấn', 'B1–B2'])
-W['facts'] += [['k2', 'lin', 'Có nhiệt kế sẵn cho cả khu trọ.'], ['l7', 'lin', 'Từng bị gọi báo "con trai bị bắt", dù cô không có con trai.'], ['k8', 'xiang', 'Chép bài hộ khi bạn bệnh.'], ['m5', 'xiang', 'Hay để quên ví.'],
+W['facts'] += [['k2', 'lin', 'Có nhiệt kế sẵn cho cả khu trọ.'], ['l7', 'lin', 'Từng bị gọi báo "con trai bị bắt", dù cô không có con trai.'], ['k8', 'xiang', 'Chép bài giùm khi bạn bệnh.'], ['m5', 'xiang', 'Hay để quên ví.'],
  ['k3', 'hu', 'Người chỉ bạn cách đăng ký khám.'], ['k5', 'yi', 'Khám ở phòng khám đầu hẻm.'], ['l1', 'guard2', 'Bấm số thứ tự giúp người mới tới.'], ['l5', 'hang', 'Dặn bạn gọi 165 khi nghi bị lừa.'], ['l6', 'lua', 'Kẻ lừa đảo. Đừng bao giờ làm theo.'],
  ['m2', 'tan', 'Nhớ khẩu vị từng khách.'], ['m6', 'tan', 'Lượm được ví thì giữ lại chờ người mất.'], ['m4', 'tan2', 'Giá đầu tiên không bao giờ là giá cuối.'], ['n1', 'jie', 'Đếm số lần trưởng phòng cười.'], ['n6', 'chen', 'Nhắc du học sinh phải có giấy phép mới được làm thêm.'], ['fG', 'chen', 'Báo tin tốt sớm hơn lời hẹn.']]
