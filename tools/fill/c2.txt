@@ -69,7 +69,7 @@
 各家銀行的利率[大同小異]，選哪家都差不多。|天差地遠 截然不同 南轅北轍|Lãi suất các ngân hàng na ná nhau, chọn đâu cũng vậy.
 @c2a|他失敗，[是因為]準備不足，並非運氣不好。|固然 即便 縱使|Anh ấy thất bại là do chuẩn bị chưa đủ, không phải xui.
 @c2a|金錢[固然]重要，但健康更不可忽視。|是因為 不乏 無從|Tiền đương nhiên quan trọng, nhưng sức khỏe càng không thể xem nhẹ.
-@c2a|[即便]明天下大雨，比賽也會照常舉行。|固然 是因為 然而|Cho dù mai mưa to, trận đấu vẫn diễn ra như thường.
+@c2a|[即便]全世界都反對，他也要堅持自己的選擇。|固然 是因為 從而|Dù cả thế giới phản đối, anh ấy vẫn kiên trì lựa chọn của mình.
 @c2a|[縱使]前途困難重重，他也不曾後悔。|固然 是因為 從而|Dẫu con đường phía trước muôn vàn khó khăn, anh ấy cũng chưa từng hối hận.
 @c2b|對於表現優良的員工，公司將[予以]獎勵。|無從 不乏 有所|Với nhân viên có thành tích tốt, công ty sẽ khen thưởng.
 @c2b|這些資料還需要進一步[加以]分析。|無從 不乏 有所|Những tài liệu này còn cần được phân tích thêm.
@@ -78,7 +78,7 @@
 @c2b|證據已被銷毀，真相[無從]得知。|予以 不乏 加以|Chứng cứ đã bị tiêu hủy, không cách nào biết được sự thật.
 @c2c|人生最大的幸福[莫過於]家人平安。|不亞於 無異於 在所難免|Hạnh phúc lớn nhất đời người không gì hơn gia đình bình an.
 @c2c|她的廚藝[不亞於]餐廳的主廚。|莫過於 無異於 在所難免|Tài nấu nướng của cô ấy không thua gì bếp trưởng nhà hàng.
-@c2c|酒後開車[無異於]拿生命開玩笑。|莫過於 固然 在所難免|Lái xe sau khi uống rượu chẳng khác nào đem mạng sống ra đùa.
+@c2c|不看合約就簽字，[無異於]閉著眼睛過馬路。|莫過於 不亞於 在所難免|Không đọc hợp đồng mà ký thì chẳng khác nào nhắm mắt qua đường.
 @c2c|第一次上臺，緊張是[在所難免]的。|莫過於 不亞於 無異於|Lần đầu lên sân khấu, hồi hộp là điều khó tránh.
 @c2d|他深[受]學生愛戴。|為 所 以|Thầy được học sinh vô cùng yêu mến.
 @c2d|這位作家的才華不[為]世人所知。|受 所 以|Tài năng của nhà văn này không được người đời biết đến.
@@ -401,3 +401,123 @@ Nhà xã hội học theo dõi lâu dài một nghìn gia đình, thấy trẻ m
 長期乾旱使這條河幾乎[乾涸]。|氾濫 淹沒 結冰|Hạn hán kéo dài khiến con sông này gần như cạn khô.
 連日豪雨造成河水[氾濫]，低窪地區全部淹水。|乾涸 蒸發 凝結|Mưa lớn nhiều ngày khiến nước sông tràn bờ, vùng trũng ngập hết.
 他在演講中[強調]，教育是國家發展的根本。|忽略 否認 隱瞞|Trong bài nói, ông nhấn mạnh giáo dục là gốc rễ phát triển quốc gia.
+
+兩國領袖在會談中就貿易問題達成了[共識]。|歧見 糾紛 敵意|Lãnh đạo hai nước đạt đồng thuận về vấn đề thương mại trong hội đàm.
+新來的員工剛好[填補]了退休同事留下的空缺。|製造 擴大 暴露|Nhân viên mới vừa khéo lấp chỗ trống mà đồng nghiệp nghỉ hưu để lại.
+這家百年老店[秉持]誠信的原則，從不偷工減料。|違背 拋棄 質疑|Tiệm trăm năm này giữ vững nguyên tắc chữ tín, không bao giờ làm ăn gian dối.
+新政策的成效還有待[觀察]，現在下定論太早。|參觀 看守 瞻仰|Hiệu quả của chính sách mới còn phải theo dõi, kết luận lúc này là quá sớm.
+他的論點缺乏數據[支撐]，難以說服評審。|支配 支出 支付|Luận điểm của anh ấy thiếu số liệu nâng đỡ, khó thuyết phục giám khảo.
+大國往往想[支配]小國的經濟命脈。|支撐 支援 扶植|Nước lớn thường muốn chi phối mạch máu kinh tế của nước nhỏ.
+這座吊橋每年都要[檢修]，以確保行人安全。|檢舉 檢討 檢閱|Cầu treo này năm nào cũng phải kiểm tra bảo dưỡng để bảo đảm an toàn cho người đi bộ.
+他把所有的積蓄都[傾注]在這部電影上。|傾聽 傾斜 傾倒|Anh ấy dồn hết tiền dành dụm vào bộ phim này.
+好的主管懂得[傾聽]部屬的心聲。|傾注 傾斜 傾銷|Cấp trên giỏi biết lắng nghe tiếng lòng của nhân viên.
+地震後，這棟大樓明顯[傾斜]，住戶全部撤離。|傾聽 傾訴 傾注|Sau động đất tòa nhà này nghiêng rõ rệt, toàn bộ cư dân sơ tán.
+她找不到人[傾訴]心事，只好寫在日記裡。|傾倒 傾斜 傾銷|Cô ấy không tìm được ai để giãi bày tâm sự, đành viết vào nhật ký.
+工廠把廢水直接[排入]河中，遭到重罰。|排斥 排列 陷入|Nhà máy xả thẳng nước thải xuống sông, bị phạt nặng.
+談判[陷入]膠著，雙方代表都疲憊不堪。|排入 踏入 列入|Đàm phán rơi vào bế tắc, đại diện hai bên đều mệt rã rời.
+這座古城已被[列入]世界文化遺產。|陷入 落入 捲入|Thành cổ này đã được đưa vào danh sách di sản văn hóa thế giới.
+他無意間[捲入]了一場政治風波。|列入 納入 輸入|Anh ấy vô tình bị cuốn vào một cơn sóng gió chính trị.
+政府把長期照護[納入]保險範圍。|陷入 捲入 闖入|Chính phủ đưa chăm sóc dài hạn vào phạm vi bảo hiểm.
+深夜有人[闖入]民宅，警方正在調查。|納入 列入 融入|Đêm khuya có người đột nhập nhà dân, cảnh sát đang điều tra.
+他的演技[精湛]，把一個瘋子演得活靈活現。|拙劣 平庸 生硬|Diễn xuất của anh ấy tinh xảo, thể hiện một kẻ điên sống động như thật.
+雪地裡的求生經歷[磨練]了他的意志，讓他更堅強。|磨損 磨蹭 折損|Trải nghiệm sinh tồn trong tuyết đã tôi luyện ý chí, khiến anh ấy mạnh mẽ hơn.
+這雙鞋的鞋底已經[磨損]，下雨天容易打滑。|磨練 折磨 琢磨|Đế đôi giày này đã mòn, trời mưa dễ trượt.
+慢性疼痛長年[折磨]著他。|磨練 磨損 滋潤|Cơn đau mạn tính hành hạ ông suốt nhiều năm.
+候選人的[承諾]能否兌現，選民都在看。|謠言 遺言 傳言|Lời hứa của ứng viên có thực hiện được không, cử tri đều đang theo dõi.
+支票因為帳戶餘額不足而無法[兌現]。|挽救 償還 挽回|Tấm séc không thể đổi ra tiền vì tài khoản không đủ số dư.
+他試圖[挽回]這段婚姻，可惜已經太遲。|挽留 兌現 收回|Anh ấy cố cứu vãn cuộc hôn nhân này, tiếc là đã quá muộn.
+總經理再三[挽留]，她還是決定離開公司。|挽回 驅趕 解聘|Tổng giám đốc nhiều lần giữ lại, cô ấy vẫn quyết định rời công ty.
+貧富[懸殊]是這座城市最嚴重的社會問題。|均等 接近 平衡|Chênh lệch giàu nghèo là vấn đề xã hội nghiêm trọng nhất của thành phố này.
+專家警告，這種病毒正在迅速[蔓延]。|消退 萎縮 收斂|Chuyên gia cảnh báo loại virus này đang lan nhanh.
+洪水[消退]之後，街道上滿是泥濘。|蔓延 高漲 湧入|Sau khi nước lũ rút, đường phố đầy bùn lầy.
+觀眾從四面八方[湧入]廣場，等待跨年倒數。|散去 退出 消退|Khán giả từ bốn phương đổ về quảng trường chờ đếm ngược giao thừa.
+他被罵了以後，行為[收斂]了不少。|放肆 囂張 蔓延|Bị mắng xong anh ta bớt ngông hẳn.
+這批貨物的來源[可疑]，海關決定扣留。|可靠 可觀 可貴|Nguồn gốc lô hàng này đáng ngờ, hải quan quyết định giữ lại.
+他靠網路廣告賺進[可觀]的收入，一年就買了房子。|可疑 可憐 微薄|Anh ấy kiếm được thu nhập đáng kể nhờ quảng cáo mạng, một năm đã mua nhà.
+這項報導完全是記者[憑空]捏造的。|如期 如實 據實|Bài báo này hoàn toàn do phóng viên bịa ra từ không khí.
+請[據實]填寫申請表，如有不實將取消資格。|憑空 擅自 隨手|Xin khai đúng sự thật vào đơn, nếu gian dối sẽ bị hủy tư cách.
+小偷被店員[當場]抓住，無法抵賴。|憑空 事後 據實|Tên trộm bị nhân viên bắt tại trận, không thể chối.
+這種商品的市場已經[飽和]，很難再有成長。|空缺 飢餓 短缺|Thị trường mặt hàng này đã bão hòa, khó mà tăng trưởng thêm.
+疫情初期，口罩嚴重[短缺]，民眾大排長龍。|飽和 過剩 充足|Đầu dịch, khẩu trang thiếu trầm trọng, dân xếp hàng dài.
+產能[過剩]使鋼鐵價格一路下跌。|短缺 不足 匱乏|Dư thừa công suất khiến giá thép giảm mãi.
+他的發言[偏離]了主題，主席只好打斷他。|貼近 切中 緊扣|Phát biểu của anh ấy chệch khỏi chủ đề, chủ tọa đành ngắt lời.
+這篇評論[切中]問題的要害，令人信服。|偏離 迴避 忽略|Bài bình luận này đánh trúng điểm mấu chốt của vấn đề, khiến người ta tin phục.
+他對過去的事始終[耿耿於懷]，無法原諒對方。|拋諸腦後 一笑置之 毫不在意|Anh ấy trước sau canh cánh chuyện cũ, không thể tha thứ cho đối phương.
+面對網友的批評，她[一笑置之]，照常過日子。|耿耿於懷 暴跳如雷 斤斤計較|Trước lời chê của cư dân mạng, cô ấy cười cho qua, vẫn sống như thường.
+他對小錢也[斤斤計較]，朋友都不愛跟他吃飯。|慷慨解囊 一擲千金 一笑置之|Tiền lẻ anh ta cũng so đo từng chút, bạn bè chẳng thích đi ăn cùng.
+看到災民的處境，許多企業[慷慨解囊]。|斤斤計較 一毛不拔 趁火打劫|Thấy cảnh nạn nhân, nhiều doanh nghiệp hào phóng quyên góp.
+有些商人在缺水期間[趁火打劫]，把水價抬高三倍。|慷慨解囊 樂善好施 見義勇為|Một số thương nhân thừa nước đục thả câu lúc thiếu nước, đẩy giá nước lên gấp ba.
+他[見義勇為]，跳進河裡救起溺水的孩子。|見死不救 見利忘義 趁火打劫|Anh ấy thấy việc nghĩa liền làm, nhảy xuống sông cứu đứa bé đuối nước.
+為了一筆獎金就出賣朋友，真是[見利忘義]。|見義勇為 重情重義 大公無私|Vì một khoản thưởng mà bán đứng bạn, đúng là thấy lợi quên nghĩa.
+他工作[兢兢業業]，三十年來從未出錯。|敷衍了事 馬馬虎虎 漫不經心|Ông làm việc cần mẫn cẩn trọng, ba mươi năm chưa từng sai sót.
+這份報告錯字連篇，一看就知道是[敷衍了事]。|兢兢業業 一絲不苟 盡心盡力|Báo cáo này đầy lỗi chính tả, nhìn là biết làm qua loa cho xong.
+她做實驗[一絲不苟]，每個數據都核對三遍。|敷衍了事 粗心大意 丟三落四|Cô ấy làm thí nghiệm không chút cẩu thả, số liệu nào cũng đối chiếu ba lần.
+爺爺年紀大了，常常[丟三落四]，出門總忘了帶鑰匙。|一絲不苟 過目不忘 有條不紊|Ông nội lớn tuổi rồi, hay quên trước quên sau, ra ngoài toàn quên chìa khóa.
+他有[過目不忘]的本領，看一遍就能背出整篇文章。|丟三落四 走馬看花 目不識丁|Anh ấy có tài nhìn qua là nhớ, đọc một lượt là thuộc cả bài.
+旅行團行程太趕，我們只能[走馬看花]。|流連忘返 細細品味 過目不忘|Lịch trình đoàn quá gấp, chúng tôi chỉ có thể cưỡi ngựa xem hoa.
+湖邊的風景太美，遊客們都[流連忘返]。|走馬看花 望而卻步 歸心似箭|Cảnh bên hồ quá đẹp, du khách đều lưu luyến quên về.
+離家三年，他[歸心似箭]，一下飛機就直奔車站。|流連忘返 裹足不前 樂不思蜀|Xa nhà ba năm, anh ấy nóng lòng về như tên bắn, vừa xuống máy bay đã chạy thẳng ra ga.
+高昂的學費讓許多學生[望而卻步]。|躍躍欲試 趨之若鶩 流連忘返|Học phí cao khiến nhiều sinh viên chùn bước.
+看到別人玩滑翔傘，他也[躍躍欲試]。|望而卻步 興致缺缺 退避三舍|Thấy người khác chơi dù lượn, anh ấy cũng háo hức muốn thử.
+兩人[情投意合]，交往半年就決定結婚。|貌合神離 話不投機 勢不兩立|Hai người tâm đầu ý hợp, quen nửa năm đã quyết định cưới.
+他們表面上恩愛，其實早已[貌合神離]。|情投意合 如膠似漆 心心相印|Bề ngoài họ ân ái, thật ra từ lâu đã bằng mặt không bằng lòng.
+這間公司規模雖小，卻[五臟俱全]，各部門都有。|一無所有 千瘡百孔 空空如也|Công ty này tuy nhỏ nhưng đủ cả ngũ tạng, bộ phận nào cũng có.
+戰火過後，這座城市[滿目瘡痍]。|繁花似錦 燈火輝煌 欣欣向榮|Sau chiến hỏa, thành phố này tan hoang khắp nơi.
+春天的陽明山[百花齊放]，遊客絡繹不絕。|滿目瘡痍 寸草不生 白雪皚皚|Núi Dương Minh mùa xuân trăm hoa đua nở, du khách nườm nượp.
+他說謊時[面不改色]，連警察都差點相信。|面紅耳赤 支支吾吾 驚慌失措|Lúc nói dối anh ta mặt không biến sắc, đến cảnh sát cũng suýt tin.
+兩人為了一點小事吵得[面紅耳赤]。|面不改色 和顏悅色 心平氣和|Hai người cãi nhau đỏ mặt tía tai vì chuyện cỏn con.
+老師即使批評學生，也總是[和顏悅色]。|聲色俱厲 面紅耳赤 咬牙切齒|Thầy dù phê bình học sinh vẫn luôn ôn hòa vui vẻ.
+提起當年陷害他的人，他恨得[咬牙切齒]。|和顏悅色 眉開眼笑 心花怒放|Nhắc đến kẻ năm xưa hãm hại mình, ông hận đến nghiến răng.
+聽到錄取的消息，她[心花怒放]，當場跳了起來。|咬牙切齒 垂頭喪氣 愁眉苦臉|Nghe tin trúng tuyển, cô ấy vui như mở cờ, nhảy cẫng lên tại chỗ.
+生意不好，老闆整天[愁眉苦臉]。|眉開眼笑 心花怒放 容光煥發|Buôn bán ế ẩm, ông chủ suốt ngày mặt mày ủ rũ.
+這個計畫[勢在必行]，沒有商量的餘地。|可有可無 遙遙無期 不了了之|Kế hoạch này nhất định phải làm, không có chỗ thương lượng.
+經費沒有著落，開工日期[遙遙無期]。|指日可待 近在眼前 勢在必行|Kinh phí chưa có, ngày khởi công còn xa vời.
+只剩最後一道測試，成功[指日可待]。|遙遙無期 渺茫 化為泡影|Chỉ còn bài kiểm tra cuối, thành công chỉ là chuyện một sớm một chiều.
+合夥人捲款潛逃，他的創業夢[化為泡影]。|指日可待 美夢成真 開花結果|Người hùn vốn ôm tiền bỏ trốn, giấc mơ khởi nghiệp của anh ấy tan thành bong bóng.
+他[歸納]了三百份問卷，找出五個主要原因。|歸還 銷毀 遺失|Anh ấy tổng hợp ba trăm phiếu khảo sát, tìm ra năm nguyên nhân chính.
+這條法律的漏洞讓不肖業者有[可乘之機]。|後顧之憂 立足之地 一席之地|Lỗ hổng của luật này cho kẻ kinh doanh gian dối cơ hội lợi dụng.
+公司提供托兒服務，讓員工沒有[後顧之憂]。|可乘之機 當務之急 燃眉之急|Công ty có dịch vụ giữ trẻ, để nhân viên không phải lo hậu phương.
+[當務之急]是把受困的人救出來，責任以後再追究。|後顧之憂 一席之地 美中不足|Việc cấp bách trước mắt là cứu người mắc kẹt, trách nhiệm để sau hãy truy.
+這間旅館什麼都好，[美中不足]的是離車站太遠。|當務之急 錦上添花 十全十美|Khách sạn này cái gì cũng tốt, điểm chưa hoàn hảo là cách ga quá xa.
+憑著實力，她終於在樂壇占有[一席之地]。|後顧之憂 可乘之機 燃眉之急|Nhờ thực lực, cuối cùng cô ấy có một chỗ đứng trong làng nhạc.
+這筆貸款解決了公司的[燃眉之急]。|一席之地 可乘之機 弦外之音|Khoản vay này giải quyết việc khẩn cấp của công ty.
+他只說「再考慮看看」，你聽不出[弦外之音]嗎？|燃眉之急 當務之急 立足之地|Anh ấy chỉ nói "để xem lại đã", bạn không nghe ra ẩn ý sao?
+評審一致認為她的作品[別出心裁]，把首獎頒給她。|了無新意 平淡無奇 老調重彈|Ban giám khảo nhất trí tác phẩm của cô ấy độc đáo sáng tạo, trao giải nhất cho cô.
+他的演講[老調重彈]，聽眾紛紛打起瞌睡。|別出心裁 振奮人心 耳目一新|Bài nói của ông vẫn là điệp khúc cũ, thính giả thi nhau ngủ gật.
+重新裝潢後的圖書館讓人[耳目一新]。|老調重彈 似曾相識 大失所望|Thư viện sau khi trang trí lại khiến người ta thấy mới mẻ hẳn.
+這部續集劇情空洞，讓影迷[大失所望]。|耳目一新 拍手叫好 大開眼界|Phần tiếp theo này cốt truyện rỗng tuếch, khiến người hâm mộ thất vọng não nề.
+第一次參觀太空博物館，孩子們[大開眼界]。|大失所望 目光短淺 孤陋寡聞|Lần đầu tham quan bảo tàng vũ trụ, bọn trẻ được mở rộng tầm mắt.
+他把公司的失敗[歸因]於市場變化，而不是自己的決策。|歸還 歸順 歸屬|Anh ấy quy nguyên nhân thất bại của công ty cho biến động thị trường, chứ không phải quyết sách của mình.
+@c2a|這個辦法[固然]省錢，卻太花時間。|即便 縱使 是因為|Cách này cố nhiên tiết kiệm, nhưng quá tốn thời gian.
+@c2a|[縱使]前方困難重重，他也絕不回頭。|固然 是因為 雖然如此|Dù phía trước muôn vàn khó khăn, anh ấy cũng quyết không quay đầu.
+換了教練以後，球隊的表現[有所]提升。|不乏 無從 予以|Từ khi đổi huấn luyện viên, phong độ của đội có phần nâng lên.
+@c2b|資料全被燒毀，真相已[無從]查起。|有所 不乏 加以|Tư liệu cháy sạch, sự thật không còn biết tra từ đâu.
+@c2b|違反規定者，學校將[予以]處分。|不乏 有所 無從|Người vi phạm quy định sẽ bị trường xử lý kỷ luật.
+把密碼寫在提款卡上，[無異於]把錢送給小偷。|莫過於 不亞於 在所難免|Viết mật khẩu lên thẻ rút tiền chẳng khác nào dâng tiền cho kẻ trộm.
+@c2c|對父母來說，最大的安慰[莫過於]子女平安。|不亞於 無異於 在所難免|Với cha mẹ, niềm an ủi lớn nhất không gì bằng con cái bình an.
+@c2d|他的勇氣[為]後人所敬佩。|受 讓 由|Lòng dũng cảm của ông được người đời sau kính phục.
+
+# c2-ban-do-metro|Bản đồ tàu điện
+一九三三年，倫敦地鐵公布了一張前所未見的路線圖。設計者貝克是一名[默默無聞/家喻戶曉 惡名昭彰 位高權重]的繪圖員，他大膽[捨棄/遵循 誇大 測量]了真實的距離與方位，只用垂直、水平和四十五度的線條來[呈現/遮蔽 扭轉 封鎖]車站之間的關係。主管起初認為這張圖過於[激進/保守 陳舊 瑣碎]，不肯採用；不料試印之後，乘客[爭相/無從 不屑 勉強]索取，很快便一張不剩。貝克明白，在地底下的乘客並不[在意/隱瞞 懷念 決定]自己離泰晤士河多遠，他們只想知道該在哪裡換車。好的設計，往往始於弄清楚什麼可以[省略/增添 炫耀 複製]。
+Năm 1933, tàu điện ngầm London công bố một bản đồ tuyến chưa từng thấy. Người thiết kế là Beck, một họa viên vô danh; ông mạnh dạn bỏ khoảng cách và phương hướng thực, chỉ dùng đường dọc, ngang và 45 độ để thể hiện quan hệ giữa các ga. Ban đầu cấp trên cho rằng bản đồ quá cấp tiến, không chịu dùng; không ngờ in thử xong, hành khách tranh nhau xin, chẳng mấy chốc hết sạch. Beck hiểu rằng hành khách dưới lòng đất không quan tâm mình cách sông Thames bao xa, họ chỉ muốn biết đổi tàu ở đâu. Thiết kế tốt thường bắt đầu từ việc làm rõ cái gì có thể lược bỏ.
+# c2-hieu-ung-gia-duoc|Hiệu ứng giả dược
+醫學上有一種耐人尋味的現象：病人服下毫無藥效的糖片，症狀卻真的獲得[緩解/惡化 延續 隱瞞]，這就是所謂的「安慰劑效應」。它並非病人的[錯覺/天賦 直覺 偏好]，腦部掃描顯示，期待本身就能[促使/阻礙 禁止 避免]大腦釋放止痛物質。更令人費解的是，藥片的顏色、價格，甚至醫師的語氣，都會[左右/無關 平息 違反]效果的強弱。正因如此，新藥上市前必須與安慰劑進行[對照/對抗 對立 對稱]試驗，才能證明療效並非出於心理作用。不過，安慰劑終究有其[極限/極端 起點 底線]：它可以減輕疼痛，卻無法使腫瘤縮小。以此[取代/輔助 配合 推廣]正規治療，後果不堪設想。
+Y học có một hiện tượng đáng ngẫm: bệnh nhân uống viên đường không hề có dược tính mà triệu chứng thật sự thuyên giảm, đó là "hiệu ứng giả dược". Đây không phải ảo giác của bệnh nhân; quét não cho thấy bản thân sự kỳ vọng có thể khiến não tiết chất giảm đau. Khó hiểu hơn, màu, giá viên thuốc, thậm chí giọng điệu bác sĩ đều chi phối độ mạnh yếu của hiệu quả. Chính vì vậy thuốc mới trước khi ra thị trường phải thử nghiệm đối chứng với giả dược mới chứng minh được hiệu quả không phải do tâm lý. Nhưng rốt cuộc giả dược có giới hạn: nó giảm được đau nhưng không làm khối u nhỏ lại. Dùng nó thay cho điều trị chính quy thì hậu quả khôn lường.
+# c2-luat-ngu-trua|Ngủ trưa ở công sở
+在許多歐美企業，上班時間趴在桌上睡覺會被視為[怠惰/勤奮 忠誠 謹慎]；但在台灣，午休關燈小睡卻是[司空見慣/絕無僅有 聞所未聞 大逆不道]的景象。近年來，睡眠研究逐漸為午睡[平反/定罪 催眠 守夜]：二十分鐘左右的小睡，能[顯著/未必 偶然 徒然]提升下午的警覺度與記憶力，某些科技公司甚至添購了睡眠艙。然而，午睡也不是[愈/既 若 才]長愈好，一旦超過半小時，人便會進入深睡期，醒來反而[昏昏沉沉/神清氣爽 精神抖擻 耳聰目明]。此外，夜間失眠者應該[避免/鼓勵 保證 延長]午睡，以免形成惡性循環。
+Ở nhiều công ty Âu Mỹ, gục xuống bàn ngủ trong giờ làm bị coi là lười nhác; nhưng ở Đài Loan, tắt đèn chợp mắt giờ nghỉ trưa lại là cảnh quá quen thuộc. Những năm gần đây nghiên cứu giấc ngủ dần minh oan cho ngủ trưa: chợp mắt khoảng hai mươi phút có thể tăng rõ rệt độ tỉnh táo và trí nhớ buổi chiều, vài công ty công nghệ thậm chí còn mua khoang ngủ. Tuy nhiên ngủ trưa không phải càng dài càng tốt, hễ quá nửa tiếng là vào giấc sâu, tỉnh dậy lại lơ mơ nặng đầu. Ngoài ra người mất ngủ ban đêm nên tránh ngủ trưa để khỏi thành vòng luẩn quẩn.
+# c2-tranh-gia|Kẻ làm tranh giả
+二戰結束後，荷蘭畫家米格倫被控把國寶級名畫賣給納粹高官，面臨叛國重罪。為了保命，他說出一個令法庭[譁然/安心 肅靜 麻木]的祕密：那幅畫是他自己偽造的。沒有人相信，因為最[權威/外行 青澀 冷門]的鑑定家都曾為它背書。於是，米格倫在警方[監視/包庇 縱容 掩護]下，當場再畫了一幅。真相大白之後，他一夕之間從叛國賊[搖身一變/一如往常 原封不動 束手無策]，成了愚弄納粹的英雄。這樁奇案[凸顯/抹去 遮掩 平息]了一個難題：同一幅畫，昨天人人[讚嘆/唾罵 忽視 質疑]，今天卻一文不值。我們欣賞的，究竟是畫面本身，還是畫家的名字？
+Sau Thế chiến II, họa sĩ Hà Lan Meegeren bị cáo buộc bán danh họa tầm quốc bảo cho quan chức cấp cao Quốc xã, đối mặt trọng tội phản quốc. Để giữ mạng, ông nói ra một bí mật khiến tòa xôn xao: bức tranh đó do chính ông làm giả. Không ai tin, vì những nhà giám định uy tín nhất từng bảo chứng cho nó. Thế là dưới sự giám sát của cảnh sát, Meegeren vẽ thêm một bức ngay tại chỗ. Khi sự thật sáng tỏ, chỉ một đêm ông từ kẻ phản quốc biến thành anh hùng lừa được Quốc xã. Kỳ án này làm nổi bật một câu hỏi khó: cùng một bức tranh, hôm qua ai cũng trầm trồ, hôm nay lại không đáng một xu. Thứ ta thưởng thức rốt cuộc là bản thân bức tranh hay tên họa sĩ?
+# c2-tra-gia|Tiền tệ địa phương
+奧地利小鎮沃格爾在經濟大蕭條期間[發行/回收 偽造 囤積]過一種奇特的貨幣：每過一個月，鈔票就會自動貶值百分之一。這個看似荒謬的設計，用意在於[鼓勵/阻止 懲罰 諷刺]居民儘快把錢花掉，而不是藏在床底下。結果出乎意料地[奏效/落空 失靈 難堪]：商店生意回溫，失業的工人被[雇來/趕出 抓去 騙到]修橋鋪路，連積欠多年的稅金都有人主動[繳清/拖欠 逃漏 索討]。消息傳開，上百個城鎮準備[仿效/抵制 嘲笑 廢止]，中央銀行卻擔心貨幣大權旁落，下令禁止。這場為期一年多的實驗就此[告終/啟動 萌芽 延續]，至今仍是經濟學課堂上津津樂道的案例。
+Thị trấn nhỏ Wörgl ở Áo trong thời Đại suy thoái từng phát hành một loại tiền kỳ lạ: cứ qua một tháng, tờ tiền tự mất giá một phần trăm. Thiết kế có vẻ phi lý này nhằm khuyến khích dân tiêu tiền thật nhanh thay vì giấu dưới gầm giường. Kết quả hiệu nghiệm ngoài dự đoán: cửa hàng ấm lại, công nhân thất nghiệp được thuê sửa cầu làm đường, đến thuế nợ nhiều năm cũng có người chủ động nộp đủ. Tin lan ra, cả trăm thị trấn chuẩn bị làm theo, nhưng ngân hàng trung ương lo mất quyền phát hành tiền nên ra lệnh cấm. Cuộc thử nghiệm hơn một năm chấm dứt từ đó, đến nay vẫn là ví dụ được nhắc thích thú trong lớp kinh tế học.
+# c2-ga-tau-cu|Tiếng rao đêm
+小時候，每到深夜，巷口總會[傳來/壓低 消失 隱藏]「燒肉粽」的叫賣聲。那聲音拖得長長的，在寂靜的冬夜裡格外[清晰/模糊 刺耳 喧鬧]。母親偶爾心軟，會讓我披上外套下樓去買，回來時一家人圍著熱氣，連空氣都是[香/冷 苦 硬]的。如今，便利商店徹夜燈火通明，想吃什麼隨時都有，那聲音也就漸漸[絕跡/氾濫 響亮 流行]了。前幾天整理舊物，我[赫然/依舊 難免 未曾]發現父親生前錄下的一捲帶子，按下播放鍵，竟是當年的叫賣聲。我坐在地板上，[久久/匆匆 一向 偶爾]不能自已。原來有些滋味，不在舌尖，而在耳邊。
+Hồi nhỏ, cứ đến khuya là đầu ngõ lại vọng tới tiếng rao "bánh ú nóng đây". Tiếng kéo dài lê thê, trong đêm đông tĩnh mịch nghe rõ lạ thường. Mẹ thỉnh thoảng mềm lòng, cho tôi khoác áo xuống mua, về tới nơi cả nhà quây quanh hơi nóng, đến không khí cũng thơm. Giờ đây cửa hàng tiện lợi sáng đèn thâu đêm, muốn ăn gì lúc nào cũng có, tiếng rao ấy dần tuyệt tích. Mấy hôm trước dọn đồ cũ, tôi bỗng thấy một cuộn băng bố thu lúc sinh thời, bấm nút phát, hóa ra là tiếng rao năm xưa. Tôi ngồi trên sàn, hồi lâu không kìm được lòng. Thì ra có những hương vị không ở đầu lưỡi mà ở bên tai.
+# c2-ai-viet-van|Kỳ thi viết và máy
+當機器幾秒鐘就能寫出一篇四平八穩的文章，學校還有必要教寫作嗎？有教師主張[全面/局部 暗自 變相]禁用，考試一律改回手寫；也有人認為此舉無異於掩耳盜鈴，不如教學生[善用/濫用 拒用 誤用]工具。筆者以為，問題的[癥結/附錄 表象 插曲]不在工具，而在於我們如何理解寫作。若寫作只是產出文字，機器確實[綽綽有餘/力不從心 望洋興嘆 一籌莫展]；然而，寫作更是整理思緒的過程，在反覆[推敲/抄錄 朗誦 背誦]之間，人才逐漸弄清楚自己真正想說什麼。跳過這個過程，交出的作業或許[無懈可擊/漏洞百出 錯字連篇 不堪入目]，腦袋卻始終是空的。
+Khi máy chỉ mất vài giây là viết ra một bài văn tròn trịa, trường học còn cần dạy viết không? Có giáo viên chủ trương cấm toàn diện, thi cử nhất loạt quay về viết tay; cũng có người cho rằng làm vậy chẳng khác nào bịt tai trộm chuông, chi bằng dạy học sinh dùng công cụ cho khéo. Người viết cho rằng mấu chốt không nằm ở công cụ mà ở cách ta hiểu việc viết. Nếu viết chỉ là tạo ra chữ thì máy thừa sức; thế nhưng viết còn là quá trình sắp xếp ý nghĩ, giữa những lần gọt giũa cân nhắc, người ta mới dần rõ mình thật sự muốn nói gì. Bỏ qua quá trình ấy, bài nộp có thể không chê vào đâu được, nhưng cái đầu thì vẫn rỗng.
+# c2-chim-di-cu|Chim di cư và ánh đèn
+每年春秋兩季，數以億計的候鳥在夜色中[遷徙/棲息 繁殖 覓食]，仰賴星光與地磁辨識方向。然而，城市裡徹夜不熄的燈光卻使牠們[迷失/鎖定 開闢 指明]方向，在高樓之間不停盤旋，直到體力[耗盡/充沛 恢復 儲備]，或一頭撞上玻璃帷幕。為此，北美數十座城市[發起/取消 拖延 抵制]「熄燈行動」，呼籲大樓在遷徙高峰期關掉不必要的照明。芝加哥一座展覽館[響應/違抗 冷落 質問]之後，撞擊而死的鳥隨之[銳減/激增 持平 倍增]。這項措施幾乎不需成本，還能節省電費，可謂[一舉兩得/得不償失 顧此失彼 進退兩難]。
+Mỗi năm vào xuân và thu, hàng trăm triệu chim di cư bay trong đêm, dựa vào ánh sao và từ trường để nhận hướng. Thế nhưng ánh đèn thâu đêm ở thành phố khiến chúng lạc hướng, cứ lượn vòng giữa các cao ốc cho đến kiệt sức hoặc đâm đầu vào vách kính. Vì thế hàng chục thành phố Bắc Mỹ phát động "chiến dịch tắt đèn", kêu gọi các tòa nhà tắt đèn không cần thiết vào cao điểm di cư. Sau khi một trung tâm triển lãm ở Chicago hưởng ứng, số chim chết vì va đập giảm mạnh theo. Biện pháp này gần như không tốn chi phí lại tiết kiệm tiền điện, có thể nói một công đôi việc.

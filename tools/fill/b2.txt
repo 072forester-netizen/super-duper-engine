@@ -193,10 +193,10 @@
 @g104|這次的活動[由]學生會負責。|被 把 令|Hoạt động lần này do hội sinh viên phụ trách.
 @g106|他從來[沒]騙過我。|不 就 也|Anh ấy chưa bao giờ lừa tôi.
 @g107|大家都在笑，他[卻]哭了。|就 才 再|Mọi người đều cười, anh ấy lại khóc.
-@g109|他之所以成功，[是]因為他從不放棄。|就 才 也|Sở dĩ anh ấy thành công là vì không bao giờ bỏ cuộc.
+@g109|這條路之所以塞車，[是]因為前面在施工。|就 才 也|Sở dĩ đường này kẹt xe là vì phía trước đang thi công.
 @g110|氣象報告說會下雨，下午[果然]下了。|竟然 居然 偏偏|Dự báo nói sẽ mưa, chiều quả nhiên mưa.
 @g111|那家店服務太差，我再[也]不去了。|就 才 又|Tiệm đó phục vụ quá tệ, tôi không bao giờ đến nữa.
-@g112|今天的風景美[極]了！|很 太 最|Phong cảnh hôm nay đẹp tuyệt!
+@g112|聽到你要來的消息，我們高興[極]了！|再 更 太|Nghe tin bạn sắp đến, chúng tôi vui vô cùng!
 @g113|個個學生[都]很認真。|才 就 又|Học sinh nào cũng chăm chỉ.
 @g114|這正是我[所]擔心的問題。|被 把 由|Đây chính là vấn đề tôi lo.
 @g116|他動不動[就]請假，老闆很不高興。|才 都 再|Anh ấy hở ra là xin nghỉ, sếp rất không vui.
@@ -290,3 +290,111 @@ Mạng khiến tin tức lan nhanh hơn nhưng cũng làm tin giả dễ xuất 
 醫生說這種病只要早期[治療]，就能完全好起來。|隱瞞 忽視 傳染|Bác sĩ nói bệnh này chỉ cần chữa sớm là khỏi hoàn toàn.
 這個城市的[交通]很發達，有三條捷運線。|空氣 治安 氣候|Giao thông thành phố này rất phát triển, có ba tuyến metro.
 你應該把這些資料[整理]好再交出去。|破壞 浪費 忽略|Bạn nên sắp xếp những tài liệu này cho xong rồi hãy nộp.
+
+公司管理出了問題，決定[聘請]一位顧問來幫忙。|開除 埋怨 拜見|Quản lý công ty có vấn đề, quyết định mời một cố vấn đến giúp.
+他因為偷公司的錢，被老闆[開除]了。|聘請 表揚 升職|Anh ta bị ông chủ đuổi việc vì ăn cắp tiền công ty.
+消防隊員救了一家人，受到市長[表揚]。|開除 審問 埋怨|Lính cứu hỏa cứu một gia đình, được thị trưởng biểu dương.
+這個座位是[專門]留給老人和孕婦的。|順便 紛紛 輪流|Chỗ này dành riêng cho người già và phụ nữ mang thai.
+電梯[暫時]不能使用，下午就會修好。|永遠 專門 從來|Thang máy tạm thời không dùng được, chiều sẽ sửa xong.
+她的笑容我[永遠]不會忘記。|暫時 剛剛 順便|Nụ cười của cô ấy tôi mãi mãi không quên.
+這件事很[敏感]，開會時最好不要提。|普通 輕鬆 新鮮|Chuyện này nhạy cảm, lúc họp tốt nhất đừng nhắc tới.
+這座城市的夜景非常[迷人]，吸引很多攝影師。|嚇人 煩人 傷人|Cảnh đêm thành phố này rất mê hoặc, thu hút nhiều nhiếp ảnh gia.
+這種植物[耐]旱，一個月澆一次水就夠了。|怕 缺 愛|Loại cây này chịu hạn, một tháng tưới một lần là đủ.
+他把失敗的原因[歸咎]於運氣不好。|獻給 歸還 歸類|Anh ta đổ nguyên nhân thất bại cho vận xui.
+請在三十天內[歸還]借用的器材。|歸咎 歸納 購買|Xin trả lại thiết bị đã mượn trong vòng ba mươi ngày.
+老師把同學的意見[歸納]成三點。|歸還 歸咎 分散|Thầy tóm ý kiến của các bạn thành ba điểm.
+大雨過後，山路[中斷]，遊客被困在山上。|開通 繼續 接通|Sau mưa lớn đường núi bị cắt đứt, du khách kẹt trên núi.
+新的捷運線下個月正式[通車]。|塞車 停車 超車|Tuyến tàu điện mới chính thức thông xe tháng sau.
+市政府把舊工廠[改造]成藝術中心。|製造 改善 創造|Chính quyền thành phố cải tạo nhà máy cũ thành trung tâm nghệ thuật.
+這位作家[創造]了一個可愛的卡通人物。|改造 建造 仿造|Nhà văn này sáng tạo ra một nhân vật hoạt hình dễ thương.
+他對這份工作[投入]了大量的時間。|投票 退出 收回|Anh ấy dồn rất nhiều thời gian cho công việc này.
+因為受傷，她不得不[退出]比賽。|投入 加入 參與|Vì chấn thương, cô ấy buộc phải rút khỏi cuộc thi.
+歡迎社區居民一起[參與]種樹活動。|退出 妨礙 逃離|Hoan nghênh cư dân cùng tham gia hoạt động trồng cây.
+這家公司的產品[銷售]到二十多個國家。|消費 採購 儲存|Sản phẩm công ty này được bán sang hơn hai mươi nước.
+週年慶期間，百貨公司的[營業額]增加了三成。|人行道 平均分 出生率|Trong dịp kỷ niệm, doanh thu của trung tâm thương mại tăng ba mươi phần trăm.
+年輕人不想生孩子，[出生率]一年比一年低。|營業額 氣溫 失業率|Người trẻ không muốn sinh con, tỷ lệ sinh năm sau thấp hơn năm trước.
+經濟不好，工作難找，[失業率]不斷上升。|出生率 薪水 就業率|Kinh tế kém, việc khó tìm, tỷ lệ thất nghiệp không ngừng tăng.
+他[堅決]不接受這個不公平的條件。|隨便 勉強 稍微|Anh ấy kiên quyết không chấp nhận điều kiện bất công này.
+兩隊實力差不多，比賽非常[精彩]。|單調 平淡 順暢|Hai đội ngang sức, trận đấu rất hay.
+每天吃一樣的東西，生活太[單調]了。|精彩 豐富 忙碌|Ngày nào cũng ăn một thứ, cuộc sống đơn điệu quá.
+連假結束，高速公路的車流終於恢復[順暢]。|精彩 擁擠 單調|Kỳ nghỉ dài kết thúc, dòng xe trên cao tốc cuối cùng thông suốt trở lại.
+上下班時間，捷運車廂裡非常[擁擠]。|順暢 空曠 寬敞|Giờ cao điểm trong toa tàu điện ngầm rất chật chội.
+這間客廳很[寬敞]，可以坐二十個人。|擁擠 狹窄 黑暗|Phòng khách này rộng rãi, ngồi được hai mươi người.
+他做事很有[效率]，一個上午就完成三份報告。|壓力 困難 問題|Anh ấy làm việc rất hiệu suất, một buổi sáng xong ba bản báo cáo.
+面對[挑戰]，他從來不害怕。|獎金 掌聲 假期|Đối mặt thử thách, anh ấy chưa bao giờ sợ.
+演出結束，全場響起熱烈的[掌聲]。|哭聲 噪音 雷聲|Buổi diễn kết thúc, cả khán phòng vang tiếng vỗ tay nồng nhiệt.
+附近在蓋大樓，每天都有很大的[噪音]。|掌聲 香味 音樂|Gần đây đang xây cao ốc, ngày nào cũng ồn ào.
+員工表現好，年底可以領到一筆[獎金]。|罰款 債務 稅金|Nhân viên làm tốt, cuối năm được nhận một khoản tiền thưởng.
+他做生意失敗，欠了一大筆[債]。|獎 利潤 存款|Anh ấy làm ăn thất bại, nợ một khoản lớn.
+這兩個字的意思很[接近]，但是用法不一樣。|親近 遙遠 相反|Nghĩa hai từ này rất gần nhau nhưng cách dùng khác.
+他的老家在一個[遙遠]的小島上，坐船要兩天。|附近 接近 熱鬧|Quê anh ấy ở một hòn đảo nhỏ xa xôi, đi thuyền mất hai ngày.
+法律[禁止]在室內公共場所吸菸，違者罰款。|鼓勵 允許 要求|Pháp luật cấm hút thuốc nơi công cộng trong nhà, ai vi phạm bị phạt.
+沒有主人的[允許]，不可以隨便進去。|命令 抱怨 懷疑|Không có sự cho phép của chủ nhà thì không được tùy tiện vào.
+這條小路是[通往]海邊的捷徑。|來自 遠離 避開|Con đường nhỏ này là lối tắt dẫn ra biển.
+為了[避開]車潮，我們一大早就出門。|通往 迎接 製造|Để tránh dòng xe, chúng tôi đi từ sáng sớm.
+全國人民都忙著[迎接]新年。|避開 離別 拒絕|Cả nước đang bận rộn đón năm mới.
+這個廣告太[誇張]了，喝一杯茶不可能瘦十公斤。|誠懇 平凡 謙虛|Quảng cáo này phóng đại quá, uống một ly trà không thể gầy đi mười ký.
+他[誠懇]地向大家說明自己的錯誤。|誇張 驕傲 冷淡|Anh ấy chân thành giải thích lỗi của mình với mọi người.
+她對客人的態度很[冷淡]，問什麼都不回答。|親切 誠懇 周到|Thái độ của cô ấy với khách rất lạnh nhạt, hỏi gì cũng không đáp.
+旅館的服務很[周到]，還準備了孩子的牙刷。|冷淡 粗魯 隨便|Dịch vụ khách sạn rất chu đáo, còn chuẩn bị cả bàn chải cho trẻ em.
+他講話很[粗魯]，常常得罪別人。|周到 禮貌 文雅|Anh ta nói năng thô lỗ, hay làm mất lòng người khác.
+這座廟有三百年的歷史，[保存]得很完整。|保溫 保險 保證|Ngôi chùa này có ba trăm năm lịch sử, được gìn giữ rất nguyên vẹn.
+這件古董有一點[損壞]，所以價錢比較低。|完整 進步 成熟|Món đồ cổ này hơi hư hỏng nên giá thấp hơn.
+他雖然只有十五歲，想法卻很[成熟]。|幼稚 年輕 損壞|Cậu ấy mới mười lăm tuổi nhưng suy nghĩ rất chín chắn.
+都三十歲了還跟孩子搶玩具，真[幼稚]。|成熟 聰明 穩重|Ba mươi tuổi rồi còn giành đồ chơi với trẻ con, thật trẻ con.
+太陽能是一種乾淨的[能源]。|垃圾 污染 災害|Năng lượng mặt trời là một loại năng lượng sạch.
+這個國家的天然[資源]很豐富，有石油也有煤礦。|人才 災害 節日|Tài nguyên thiên nhiên nước này rất phong phú, có cả dầu mỏ lẫn than.
+颱風和地震都是自然[災害]。|資源 景觀 規律|Bão và động đất đều là thiên tai.
+高科技公司最缺的就是[人才]。|觀眾 噪音 災害|Thứ công ty công nghệ cao thiếu nhất là nhân tài.
+他[模仿]名人說話，像得讓大家都笑了。|介紹 欺騙 訪問|Anh ấy bắt chước người nổi tiếng nói, giống đến mức ai cũng cười.
+請你[描述]一下那個人的長相和穿著。|隱瞞 猜測 畫圖|Xin bạn miêu tả ngoại hình và cách ăn mặc của người đó.
+他怕家人擔心，[隱瞞]了自己生病的事。|描述 公布 宣布|Anh ấy sợ gia đình lo nên giấu chuyện mình bị bệnh.
+考試結果明天早上會在網站上[公布]。|隱瞞 發明 掛號|Kết quả thi sáng mai sẽ công bố trên trang web.
+醫生說這種病可以[預防]，只要按時打疫苗。|預習 預訂 預告|Bác sĩ nói bệnh này có thể phòng ngừa, chỉ cần tiêm vắc-xin đúng hạn.
+連假的旅館最好兩個月前就[預訂]。|預防 預習 預測|Khách sạn dịp nghỉ dài tốt nhất nên đặt trước hai tháng.
+這家餐廳的位子有限，[建議]您先打電話。|命令 警告 拒絕|Nhà hàng này chỗ có hạn, đề nghị quý khách gọi điện trước.
+他在演講中[引用]了一句古詩。|使用 利用 應用|Trong bài diễn thuyết anh ấy trích dẫn một câu thơ cổ.
+我們可以[利用]週末的時間學游泳。|引用 浪費 錯過|Chúng ta có thể tận dụng cuối tuần để học bơi.
+請把這些產品按照大小[排列]好。|分開 排除 安慰|Xin xếp các sản phẩm này theo kích cỡ.
+他說話常常[離題]，大家不知道他想說什麼。|切題 請教 發言|Anh ấy nói hay lạc đề, mọi người không biết anh muốn nói gì.
+這項政策[符合]多數人的需要，所以很受支持。|違背 妨礙 忽略|Chính sách này đáp ứng nhu cầu của đa số nên rất được ủng hộ.
+很多人只看價錢，[忽略]了品質。|注意 重視 符合|Nhiều người chỉ nhìn giá mà bỏ qua chất lượng.
+他是個有錢人，[擁有]三家餐廳和兩間旅館。|享用 失去 缺少|Ông ấy là người giàu, sở hữu ba nhà hàng và hai khách sạn.
+戰爭讓許多孩子[失去]了父母。|擁有 忘記 離婚|Chiến tranh khiến nhiều đứa trẻ mất cha mẹ.
+她用三年的時間[累積]了豐富的教學經驗。|消耗 損失 減輕|Cô ấy dùng ba năm tích lũy kinh nghiệm dạy học phong phú.
+跑步一個小時大約可以[消耗]六百大卡。|累積 吸收 製造|Chạy bộ một tiếng có thể tiêu hao khoảng sáu trăm calo.
+吃了藥以後，疼痛[減輕]了不少。|加重 累積 擴大|Uống thuốc xong cơn đau giảm đi không ít.
+這家咖啡店生意好，老闆打算[擴大]店面。|縮小 關閉 減輕|Quán cà phê này đắt khách, ông chủ định mở rộng mặt bằng.
+他的[觀念]很傳統，認為男人不該做家事。|外表 語言 動作|Quan niệm của ông ấy rất truyền thống, cho rằng đàn ông không nên làm việc nhà.
+不能只看一個人的[外表]，內心更重要。|觀念 個性 能力|Không thể chỉ nhìn vẻ ngoài một người, nội tâm quan trọng hơn.
+舞者的每個[動作]都很優美。|觀念 理由 規則|Mỗi động tác của vũ công đều rất uyển chuyển.
+他們因為價值觀不同，最後選擇[離婚]。|訂婚 求婚 團圓|Vì khác biệt quan điểm sống, cuối cùng họ chọn ly hôn.
+中秋節是一家人[團圓]的日子。|離婚 分手 競爭|Trung thu là ngày cả gia đình đoàn tụ.
+我們[目前]還沒有開分店的計畫。|目標 從前 當時|Hiện nay chúng tôi chưa có kế hoạch mở chi nhánh.
+這個問題[值得]大家好好思考。|不如 懶得 捨得|Vấn đề này đáng để mọi người suy nghĩ kỹ.
+天氣太熱，我[懶得]出門，就叫外送。|值得 捨得 恨不得|Trời nóng quá, tôi lười ra ngoài nên gọi giao đồ ăn.
+@g113|他每個週末[都]去看外婆。|才 卻 再|Cuối tuần nào anh ấy cũng đi thăm bà ngoại.
+@g94|[隨著]年紀增長，他的脾氣變好了。|趁著 為了 除了|Theo tuổi tác tăng lên, tính anh ấy tốt hơn.
+旅行的費用[由]公司負擔，員工不用出錢。|被 把 讓|Chi phí chuyến đi do công ty chịu, nhân viên không phải trả.
+@g107|大家都很緊張，他[卻]睡著了。|就 才 都|Mọi người đều căng thẳng, anh ấy lại ngủ mất.
+@g101|[關於]付款方式，請看第三頁。|由於 為了 除了|Về cách thanh toán, xin xem trang ba.
+@g95|[趁]店裡沒客人，我們快吃飯吧。|從 隨 往|Tranh thủ lúc quán vắng khách, mình ăn cơm nhanh đi.
+
+# b2-cay-xang-vong-do|Phạt người đi bộ dùng điện thoại
+為了減少交通意外，市政府[打算/捨得 忍受 後悔]從明年起，對過馬路時低頭看手機的行人罰款三百元。消息一[公布/隱瞞 解決 刪除]，立刻引起熱烈討論。贊成的人[認為/以為 假裝 懷疑]，這樣做可以保護行人，也能讓駕駛人安心。反對的人則說，真正的[問題/好處 理由 收穫]是車子開得太快，政府應該先管理車輛，[而不是/也不是 就是 還是]處罰走路的人。一位學者指出，罰款只能[短暫/永久 徹底 完全]改變行為，想要長期有效，還是得靠教育。
+Để giảm tai nạn giao thông, chính quyền thành phố dự định từ năm sau phạt ba trăm đồng người đi bộ cúi nhìn điện thoại khi qua đường. Tin vừa công bố lập tức gây bàn luận sôi nổi. Người tán thành cho rằng làm vậy bảo vệ được người đi bộ, cũng khiến tài xế yên tâm. Người phản đối thì nói vấn đề thật sự là xe chạy quá nhanh, chính phủ nên quản lý xe trước chứ không phải phạt người đi bộ. Một học giả chỉ ra phạt tiền chỉ thay đổi hành vi trong thời gian ngắn, muốn hiệu quả lâu dài vẫn phải dựa vào giáo dục.
+# b2-ong-mat|Nuôi ong trên mái khách sạn
+你知道嗎？台北有一家旅館在屋頂上養了三萬隻蜜蜂！負責人說，[當初/如今 將來 至今]只是想讓客人吃到新鮮的蜂蜜，沒想到效果比[想像/想念 看起 說明]中好。城市裡的花其實[種類/價格 溫度 產品]很多，而且很少用農藥，所以蜂蜜的味道特別[豐富/單調 嚴重 緊張]。有些住客一開始很[害怕/期待 佩服 滿足]，擔心被叮，旅館因此安排了導覽，讓大家穿上保護衣近距離[觀察/監視 檢舉 照顧]。現在，這個導覽已經成了旅館最受[歡迎/批評 影響 處罰]的活動。
+Bạn có biết không? Ở Đài Bắc có một khách sạn nuôi ba mươi nghìn con ong trên mái nhà! Người phụ trách nói ban đầu chỉ muốn cho khách ăn mật ong tươi, không ngờ hiệu quả tốt hơn tưởng tượng. Hoa trong thành phố thật ra có nhiều loại, lại ít dùng thuốc trừ sâu nên vị mật đặc biệt phong phú. Lúc đầu một số khách rất sợ, lo bị đốt, khách sạn vì thế sắp xếp tham quan có hướng dẫn, cho mọi người mặc đồ bảo hộ quan sát ở cự ly gần. Giờ đây nó đã thành hoạt động được ưa chuộng nhất của khách sạn.
+# b2-mua-sam-online|Vì sao mua sắm trên mạng dễ quá tay
+半夜睡不著，拿起手機滑一滑，不知不覺就買了一堆東西，你是不是也有這樣的[經驗/規則 證據 專業]？心理學家發現，人在疲倦的時候，[判斷/呼吸 消化 語言]力會下降，特別容易衝動。購物網站也很[了解/反對 忽視 尊敬]這一點，常在深夜推出「限時特價」，讓人覺得現在不買就[吃虧/賺錢 省事 過期]了。專家[建議/禁止 命令 拒絕]，看到喜歡的東西先放進購物車，[等/趁 讓 靠]到第二天早上再決定。你會發現，至少有一半的東西其實根本不[需要/後悔 方便 流行]。
+Nửa đêm không ngủ được, cầm điện thoại lướt một lúc, chẳng hay đã mua cả đống đồ, bạn có từng trải qua vậy không? Các nhà tâm lý phát hiện khi mệt, khả năng phán đoán giảm, đặc biệt dễ bốc đồng. Các trang mua sắm cũng rất hiểu điều này, hay tung "giá sốc giới hạn giờ" vào đêm khuya, khiến ta thấy không mua ngay là thiệt. Chuyên gia khuyên thấy món mình thích thì cho vào giỏ trước, đợi sáng hôm sau hãy quyết định. Bạn sẽ thấy ít nhất một nửa số đó thật ra chẳng cần.
+# b2-tinh-nguyen-vien|Tình nguyện viên ở bệnh viện
+退休以後，林先生每星期三天到醫院當[志工/病人 顧客 房客]。他的工作看起來很簡單，就是幫病人推輪椅、[指引/禁止 測量 追趕]方向。不過他說，最重要的其實是「聽」。很多老人家獨自來看病，心裡很[不安/得意 興奮 滿意]，只要有人願意陪他們說說話，表情就會[放鬆/嚴肅 僵硬 難看]下來。有一次，一位老太太握著他的手說：「你比醫生還有用！」林先生笑說，他本來以為自己是去幫助別人，[結果/否則 除非 儘管]得到最多的反而是自己。他還打算[說服/逼迫 阻止 警告]以前的同事一起加入。
+Sau khi về hưu, ông Lâm mỗi tuần ba ngày đến bệnh viện làm tình nguyện viên. Việc của ông trông đơn giản: đẩy xe lăn cho bệnh nhân, chỉ đường. Nhưng ông nói quan trọng nhất thật ra là "lắng nghe". Nhiều cụ già đi khám một mình, trong lòng bất an, chỉ cần có người chịu trò chuyện là nét mặt giãn ra. Có lần một bà cụ nắm tay ông nói: "Ông còn có ích hơn bác sĩ!" Ông Lâm cười nói vốn tưởng mình đi giúp người khác, kết quả người nhận được nhiều nhất lại là mình. Ông còn định thuyết phục đồng nghiệp cũ cùng tham gia.
+# b2-ghe-cong-vien|Chiếc ghế công viên
+設計一張公園的椅子，需要考慮什麼？設計師陳小姐說，她花了三個月[觀察/假裝 忘記 閱讀]大家怎麼坐。她發現，老人站起來的時候需要扶手，年輕媽媽[則/卻不 而且 才能]希望旁邊有地方放娃娃車。有些公園為了不讓人躺下睡覺，[故意/順便 不小心 難免]把椅子做得很不舒服，她並不[同意/反對 後悔 拒絕]這種做法。她認為，公共空間應該對每個人都[友善/危險 陌生 嚴格]。她設計的椅子又寬又穩，下雨過後水也很快就[流/升 滿 冒]掉。
+Thiết kế một chiếc ghế công viên cần cân nhắc gì? Nhà thiết kế Trần nói cô bỏ ba tháng quan sát mọi người ngồi thế nào. Cô thấy người già khi đứng dậy cần tay vịn, còn các bà mẹ trẻ thì mong bên cạnh có chỗ để xe nôi. Một số công viên để người ta không nằm ngủ nên cố ý làm ghế thật khó chịu, cô không đồng ý cách làm này. Cô cho rằng không gian công cộng nên thân thiện với mọi người. Ghế cô thiết kế vừa rộng vừa vững, mưa xong nước cũng thoát rất nhanh.
+# b2-nhan-vien-giao-hang|Một ngày của người giao hàng
+早上七點，阿豪已經把一百二十個包裹[搬/拆 藏 丟]上車。身為快遞員，他最怕的不是下雨，[而是/就是 還是 或是]沒有人在家。「跑第二趟，等於[白/直 快 正]花時間。」所以他會先傳簡訊，[確定/懷疑 阻止 假裝]客人方便的時間。有些客人不太禮貌，不過也有人會準備冷飲給他，讓他覺得很[溫暖/尷尬 可惜 失望]。晚上八點，最後一件送完，他的腳已經快走不動了。「累是累，」他說，「可是看到大家收到東西時[期待/失望 生氣 無聊]的表情，就覺得[值得/倒楣 麻煩 後悔]了。」
+Bảy giờ sáng A Hào đã chất một trăm hai mươi kiện hàng lên xe. Là nhân viên giao hàng, điều anh sợ nhất không phải trời mưa mà là không có ai ở nhà. "Chạy chuyến thứ hai coi như phí công." Nên anh nhắn tin trước để xác định giờ khách tiện. Có khách không lịch sự lắm, nhưng cũng có người chuẩn bị đồ uống lạnh cho anh, khiến anh thấy rất ấm lòng. Tám giờ tối giao xong kiện cuối, chân anh gần như không bước nổi. "Mệt thì có mệt," anh nói, "nhưng thấy vẻ mong chờ của mọi người khi nhận đồ là thấy đáng rồi."

@@ -183,7 +183,7 @@
 @c1d|請寫下電話，[以便]日後聯絡。|以免 以至於 一旦|Xin ghi số điện thoại để tiện liên lạc sau này.
 @c1d|出門前檢查門窗，[以免]小偷進來。|以便 以至於 一旦|Trước khi ra ngoài kiểm tra cửa, kẻo trộm vào.
 @c1d|他太專心看書，[以至於]沒聽見電話響。|以便 以免 一旦|Anh ấy đọc sách chăm chú đến nỗi không nghe chuông điện thoại.
-@c1d|[一旦]養成壞習慣，就很難改掉。|以便 以免 以至於|Một khi đã thành thói quen xấu thì rất khó bỏ.
+@c1d|[一旦]錯過申請時間，就只能等明年了。|以免 以便 以至於|Một khi lỡ hạn nộp đơn thì chỉ còn cách đợi sang năm.
 @c1e|對學生[而言]，這本字典很實用。|至於 基於 關於|Đối với học sinh, cuốn từ điển này rất hữu dụng.
 @c1e|[基於]安全考量，活動延期舉行。|至於 而言 對於|Vì lý do an toàn, hoạt động được dời lại.
 @c1e|我只管品質，[至於]價格，請問經理。|基於 而言 對|Tôi chỉ lo chất lượng, còn giá cả xin hỏi giám đốc.
@@ -392,3 +392,133 @@ Giai Linh học công nghệ thông tin ở đại học, tốt nghiệp xong kh
 她的努力終於得到主管的[肯定]。|否定 懷疑 忽視|Nỗ lực của cô ấy cuối cùng được cấp trên công nhận.
 夜裡氣溫[驟降]，登山客差點凍傷。|驟升 上漲 回暖|Đêm nhiệt độ giảm đột ngột, người leo núi suýt bị bỏng lạnh.
 這項新技術已經[申請]專利，別人不能隨便使用。|放棄 拒絕 違反|Kỹ thuật mới này đã đăng ký bằng sáng chế, người khác không được tùy tiện dùng.
+
+新總經理上任後，立刻著手[改革]公司的制度。|抄寫 懷念 隱瞞|Tổng giám đốc mới nhậm chức liền bắt tay cải cách chế độ công ty.
+這項工程的經費嚴重[不足]，只好暫停。|充足 過剩 富裕|Kinh phí công trình này thiếu nghiêm trọng, đành tạm dừng.
+他在會議上[提議]把上班時間延後半小時。|提醒 提煉 提取|Trong cuộc họp anh ấy đề nghị lùi giờ làm nửa tiếng.
+老師傅把畢生的技藝[傳授]給年輕人。|傳染 傳說 轉賣|Người thợ già truyền lại tay nghề cả đời cho lớp trẻ.
+這幅畫的色彩十分[協調]，看起來很舒服。|衝突 雜亂 刺眼|Màu sắc bức tranh này rất hài hòa, nhìn rất dễ chịu.
+他從不[炫富]，沒有人知道他是大老闆。|節儉 謙虛 吃苦|Ông ấy không bao giờ khoe của, chẳng ai biết ông là ông chủ lớn.
+兩位候選人在電視上展開激烈的[辯論]。|結論 理論 輿論|Hai ứng viên tranh luận gay gắt trên truyền hình.
+經過多次實驗，研究人員得出了[結論]。|辯論 議論 評論|Sau nhiều lần thí nghiệm, các nhà nghiên cứu rút ra kết luận.
+社會[輿論]對政府造成很大的壓力。|結論 理論 辯護|Dư luận xã hội gây áp lực lớn cho chính phủ.
+光有[理論]是不夠的，還要動手實踐。|輿論 辯論 爭論|Chỉ có lý thuyết thì không đủ, còn phải bắt tay thực hành.
+這條河是兩個縣市的[界線]。|視線 路線 熱線|Con sông này là ranh giới giữa hai huyện thị.
+大樓擋住了我們的[視線]，看不到煙火。|界線 光線 毛線|Tòa nhà cao che mất tầm nhìn, chúng tôi không xem được pháo hoa.
+房間的[光線]太暗，看書會傷眼睛。|視線 界線 專線|Ánh sáng trong phòng quá tối, đọc sách sẽ hại mắt.
+這家公司的股票一上午就[暴跌]了三成。|暴漲 上升 回升|Cổ phiếu công ty này chỉ một buổi sáng đã lao dốc ba mươi phần trăm.
+請勿在圖書館內[喧嘩]。|沉默 閱覽 安靜|Xin đừng làm ồn trong thư viện.
+面對記者的追問，他始終保持[沉默]。|喧嘩 吵鬧 激動|Trước sự truy hỏi của phóng viên, anh ấy trước sau giữ im lặng.
+他[沉迷]於線上遊戲，成績一落千丈。|精通 排斥 沉默|Nó đắm chìm trong game online, thành tích tụt dốc không phanh.
+小時候的夢想終於[實現]，他激動得說不出話來。|破滅 落空 中止|Ước mơ thuở nhỏ cuối cùng thành sự thật, anh ấy xúc động không nói nên lời.
+投資失敗，他一夜致富的美夢徹底[破滅]。|成真 實現 延續|Đầu tư thất bại, giấc mộng giàu sau một đêm của anh ta tan vỡ hoàn toàn.
+這座橋年久失修，隨時可能[倒塌]。|倒退 倒閉 倒數|Cây cầu này lâu năm không sửa, có thể sập bất cứ lúc nào.
+受到疫情影響，許多小店紛紛[倒閉]。|倒塌 倒退 開張|Do dịch bệnh, nhiều tiệm nhỏ lần lượt đóng cửa phá sản.
+新餐廳明天[開張]，前一百名客人半價。|倒閉 開除 歇業|Nhà hàng mới ngày mai khai trương, một trăm khách đầu tiên giảm nửa giá.
+他說話很[幽默]，常逗得大家哈哈大笑。|嚴肅 沉重 乏味|Anh ấy nói chuyện hài hước, hay chọc mọi người cười ha hả.
+法庭上的氣氛十分[嚴肅]，沒有人敢出聲。|輕鬆 幽默 歡樂|Không khí tòa án rất nghiêm trang, không ai dám lên tiếng.
+她用[顫抖]的手打開那封信。|堅定 有力 靈活|Cô ấy mở bức thư đó bằng bàn tay run rẩy.
+他[猶豫]了很久，還是下不了決心。|果斷 堅持 確定|Anh ấy do dự rất lâu mà vẫn không quyết được.
+主管做決定非常[果斷]，從不拖泥帶水。|猶豫 遲疑 膽小|Cấp trên quyết định rất dứt khoát, không bao giờ dây dưa.
+這間民宿[鄰近]海邊，走路三分鐘就到。|遠離 隔絕 脫離|Homestay này gần sát bờ biển, đi bộ ba phút là tới.
+他們[不惜]花大錢，也要請名師來教孩子。|捨不得 不肯 不敢|Họ không tiếc chi nhiều tiền để mời thầy giỏi về dạy con.
+沒有充分的證據，不要隨便[指責]別人。|讚美 感謝 信任|Không có chứng cứ đầy đủ thì đừng tùy tiện chỉ trích người khác.
+這項發現[推翻]了過去的理論，教科書必須重寫。|證實 沿用 支持|Phát hiện này lật đổ lý thuyết trước đây, sách giáo khoa phải viết lại.
+科學家用新的實驗[證實]了他的假設是對的。|推翻 否認 懷疑|Các nhà khoa học dùng thí nghiệm mới chứng thực giả thuyết của ông là đúng.
+他[否認]自己跟這件案子有關，說當天人在國外。|承認 坦承 證實|Anh ta phủ nhận mình liên quan vụ án, nói hôm đó đang ở nước ngoài.
+由於氣候異常，今年稻米[歉收]。|豐收 盛產 增產|Do khí hậu bất thường, năm nay lúa mất mùa.
+今年風調雨順，農民迎來了大[豐收]。|歉收 災情 虧損|Năm nay mưa thuận gió hòa, nông dân đón vụ được mùa lớn.
+公司連續三年[虧損]，不得不關閉分店。|獲利 盈餘 成長|Công ty thua lỗ ba năm liền, buộc phải đóng chi nhánh.
+這本小說的情節[曲折]，讓人猜不到結局。|簡單 平淡 直接|Tình tiết tiểu thuyết này ly kỳ khúc khuỷu, khiến người ta không đoán được kết cục.
+他的動作十分[熟練]，三分鐘就換好輪胎。|笨拙 生硬 遲緩|Động tác của anh ấy rất thành thạo, ba phút là thay xong lốp xe.
+長期坐著不動，對健康[有害]。|有益 有助 有利|Ngồi lâu không vận động có hại cho sức khỏe.
+適量運動對心臟[有益]。|有害 有毒 有罪|Vận động vừa phải có ích cho tim.
+警方正在[追蹤]嫌犯的去向。|追求 追悼 追加|Cảnh sát đang truy vết tung tích nghi phạm.
+人人都有[追求]幸福的權利。|追蹤 追趕 追究|Ai cũng có quyền theo đuổi hạnh phúc.
+事故發生後，家屬要求[追究]醫院的責任。|追求 追隨 追加|Sau sự cố, gia đình yêu cầu truy cứu trách nhiệm bệnh viện.
+她[獨自]一人撫養三個孩子，非常辛苦。|各自 互相 輪流|Cô ấy một mình nuôi ba đứa con, vô cùng vất vả.
+下課後，同學們[各自]回家了。|獨自 親自 私自|Tan học, các bạn ai về nhà nấy.
+總統[親自]到災區探望居民。|各自 自動 互相|Tổng thống đích thân tới vùng thiên tai thăm người dân.
+員工不得[私自]把公司文件帶回家。|親自 互相 各自|Nhân viên không được tự ý mang tài liệu công ty về nhà.
+門前有感應器，人一靠近門就會[自動]打開。|私自 親自 被迫|Trước cửa có cảm biến, người lại gần là cửa tự động mở.
+他向銀行[借貸]了五百萬買房子。|捐贈 退還 存款|Anh ấy vay ngân hàng năm triệu để mua nhà.
+這項計畫的[可行性]很低，需要重新評估。|好奇心 創造力 同情心|Tính khả thi của kế hoạch này rất thấp, cần đánh giá lại.
+請先[評估]風險，再決定要不要投資。|忽略 承擔 製造|Xin đánh giá rủi ro trước rồi hãy quyết định có đầu tư hay không.
+作者在書中[揭露]了這個行業的黑暗面，業者十分不滿。|掩蓋 美化 隱藏|Tác giả vạch trần mặt tối của ngành này trong sách, giới kinh doanh rất bất bình.
+他企圖[掩蓋]事實，結果還是被發現了。|揭露 公開 說明|Anh ta tìm cách che đậy sự thật, cuối cùng vẫn bị phát hiện.
+孩子的[好奇心]是學習最大的動力。|虛榮心 同情心 自尊心|Sự tò mò của trẻ là động lực học tập lớn nhất.
+別當眾罵孩子，這樣會傷他的[自尊心]。|好奇心 企圖心 公德心|Đừng mắng con trước đám đông, như vậy sẽ tổn thương lòng tự trọng của nó.
+隨地亂丟垃圾是沒有[公德心]的行為。|自尊心 好奇心 虛榮心|Vứt rác bừa bãi là hành vi thiếu ý thức công cộng.
+這部紀錄片讓我對海洋生態有了更深的[認識]。|誤會 偏見 陌生|Bộ phim tài liệu này giúp tôi hiểu sâu hơn về sinh thái biển.
+很多人對外籍移工存有[偏見]，其實根本不了解他們。|了解 敬意 好感|Nhiều người có định kiến với lao động nước ngoài, thật ra chẳng hiểu gì về họ.
+這道菜的做法並不複雜，[關鍵]在於火候。|結果 開關 缺點|Cách làm món này không phức tạp, mấu chốt ở độ lửa.
+雙方[僵持]了一整天，誰也不肯讓步。|妥協 合作 讓步|Hai bên giằng co cả ngày, không ai chịu nhường.
+為了儘快達成協議，雙方各自[妥協]了一些。|僵持 堅持 對抗|Để sớm đạt thỏa thuận, hai bên đều nhượng bộ một ít.
+他[擅自]更改合約內容，引起客戶不滿。|依法 按時 照常|Anh ta tự tiện sửa nội dung hợp đồng, khiến khách hàng bất mãn.
+颱風天很多店都關了，只有這家便利商店[照常]營業。|擅自 停止 暫緩|Ngày bão nhiều tiệm đóng cửa, chỉ cửa hàng tiện lợi này vẫn mở như thường.
+他把房間[收拾]得一塵不染。|弄亂 堆滿 破壞|Anh ấy dọn phòng sạch không một hạt bụi.
+她的穿著很[得體]，給面試官留下好印象。|邋遢 隨便 寒酸|Cô ấy ăn mặc đúng mực, để lại ấn tượng tốt với người phỏng vấn.
+這款手機的電池可以[持續]使用兩天。|斷續 重複 陸續|Pin điện thoại này dùng liên tục được hai ngày.
+客人[陸續]抵達，不到半小時就坐滿了。|持續 始終 永久|Khách lần lượt đến, chưa đầy nửa tiếng đã ngồi kín.
+這種藥不可以[空腹]吃，一定要先吃點東西。|飯後 睡前 按時|Thuốc này không được uống lúc bụng đói, nhất định phải ăn chút gì trước.
+他[謹記]父親的話，做人要誠實。|忘卻 忽視 違反|Anh ấy khắc ghi lời cha, làm người phải thành thật.
+政府[補助]低收入家庭的孩子上學。|徵收 處罰 剝削|Chính phủ trợ cấp cho con em gia đình thu nhập thấp đi học.
+地震過後，居民互相[扶持]，一起重建家園。|排斥 競爭 埋怨|Sau động đất, người dân nương tựa nhau cùng xây lại quê hương.
+他一時[衝動]，說了很多傷人的話。|冷靜 理智 清醒|Anh ấy nhất thời bốc đồng, nói nhiều lời làm tổn thương người khác.
+遇到緊急狀況，最重要的是保持[冷靜]。|慌張 衝動 激動|Gặp tình huống khẩn cấp, quan trọng nhất là giữ bình tĩnh.
+這兩家餐廳[相隔]不到一百公尺。|相反 相當 相信|Hai nhà hàng này cách nhau chưa đến một trăm mét.
+他的收入[相當]於普通員工的三倍。|相隔 相反 相對|Thu nhập của anh ấy tương đương ba lần nhân viên bình thường.
+溫室氣體是造成全球[暖化]的主要原因。|美化 老化 綠化|Khí nhà kính là nguyên nhân chính gây nóng lên toàn cầu.
+市政府在馬路兩旁種樹，努力[綠化]環境。|暖化 惡化 老化|Chính quyền trồng cây hai bên đường, nỗ lực phủ xanh môi trường.
+水管已經[老化]，常常漏水。|綠化 美化 現代化|Đường ống nước đã xuống cấp, hay rò rỉ.
+這封信的[語氣]很客氣，但其實是在拒絕我們。|語法 字跡 信封|Giọng điệu bức thư này rất lịch sự, nhưng thật ra là đang từ chối chúng ta.
+醫生的筆跡很[潦草]，護士常常要打電話去問。|工整 清晰 端正|Chữ bác sĩ rất ngoáy, y tá hay phải gọi điện hỏi lại.
+機器人可以[取代]部分重複性的工作。|取笑 取消 領取|Robot có thể thay thế một phần công việc lặp đi lặp lại.
+請不要[取笑]別人的口音。|取代 取得 爭取|Xin đừng chế giễu giọng nói của người khác.
+他努力[爭取]到國外進修的機會。|爭吵 爭論 取笑|Anh ấy nỗ lực giành được cơ hội đi tu nghiệp nước ngoài.
+雨下個不停，比賽[被迫]延到下週。|主動 自願 樂意|Mưa không ngớt, trận đấu buộc phải dời sang tuần sau.
+他[一口氣]跑上十樓，喘得不得了。|一輩子 一會兒 一陣子|Anh ấy chạy một mạch lên tầng mười, thở không ra hơi.
+等了[老半天]，公車終於來了。|一轉眼 一瞬間 一口氣|Đợi cả buổi trời, xe buýt cuối cùng cũng tới.
+[一轉眼]，孩子都上大學了，時間過得真快。|老半天 一口氣 一路上|Thoáng cái con cái đã vào đại học, thời gian trôi nhanh thật.
+他只會[紙上談兵]，真的要做就不行了。|腳踏實地 身體力行 說到做到|Anh ta chỉ giỏi bàn trên giấy, đến lúc làm thật thì không được.
+他對人很大方，對自己卻[省吃儉用]。|大手大腳 揮金如土 花天酒地|Anh ấy hào phóng với người khác, nhưng với bản thân lại ăn tiêu dè sẻn.
+這種手機很[普遍]，幾乎人手一支。|罕見 稀有 特殊|Loại điện thoại này rất phổ biến, gần như mỗi người một chiếc.
+找工作時不要[眼高手低]，先從基層做起。|腳踏實地 虛心學習 全力以赴|Khi tìm việc đừng mắt cao tay thấp, hãy bắt đầu từ cấp cơ sở.
+兩個好朋友[無話不談]，什麼祕密都告訴對方。|無話可說 互不相識 沉默不語|Hai người bạn thân chuyện gì cũng nói, bí mật nào cũng kể nhau nghe.
+氣象局警告這週會有強烈寒流，昨晚[果然]冷得要命。|居然 反而 偏偏|Cục khí tượng cảnh báo tuần này có đợt rét mạnh, tối qua quả nhiên rét căm căm.
+@c1b|他只是忘了回訊息，你[不至於]這麼生氣吧？|難免 未免 果然|Anh ấy chỉ quên trả lời tin nhắn, bạn đâu đến nỗi giận thế chứ?
+@c1c|他先學會了基本語法，[進而]開始閱讀原文小說。|何況 以免 否則|Anh ấy học được ngữ pháp cơ bản trước, rồi tiến tới đọc tiểu thuyết nguyên tác.
+請把檔案重新命名，[以便]日後查找。|以免 以至於 從而|Xin đặt lại tên tập tin để sau này tiện tra tìm.
+@c1d|他太專心看書，[以至於]坐過了站。|以便 以免 一旦|Anh ấy mải đọc sách đến nỗi đi quá trạm.
+[基於]保護個人隱私的原則，我們不能提供他的住址。|至於 而言 甚至|Dựa trên nguyên tắc bảo vệ riêng tư, chúng tôi không thể cung cấp địa chỉ của anh ấy.
+他從小就很[獨立]，十五歲就一個人到外地讀書。|依賴 膽怯 嬌氣|Anh ấy từ nhỏ đã tự lập, mười lăm tuổi một mình đi học xa.
+老闆[授權]我處理這件事，我可以直接做決定。|禁止 懇求 頂替|Ông chủ ủy quyền cho tôi xử lý việc này, tôi có thể trực tiếp quyết định.
+新產品上市以來，[銷路]一直很好，工廠天天加班。|出路 退路 套路|Từ khi ra mắt, sản phẩm mới bán rất chạy, nhà máy ngày nào cũng tăng ca.
+他是這個領域的[權威]，大家都很尊重他的意見。|外行 新手 學徒|Ông là chuyên gia hàng đầu lĩnh vực này, ai cũng tôn trọng ý kiến của ông.
+我對投資完全是[外行]，不敢給你建議。|權威 專家 高手|Tôi hoàn toàn là dân ngoại đạo về đầu tư, không dám góp ý cho bạn.
+這部機器[耗電]，用一個月電費就多了兩千塊。|省電 發電 斷電|Cái máy này tốn điện, dùng một tháng tiền điện tăng thêm hai nghìn.
+他因為[過度]疲勞，在辦公室暈倒了。|適度 毫無 輕微|Anh ấy vì mệt quá độ mà ngất trong văn phòng.
+這條山路十分[陡]，爬起來很吃力。|平坦 寬闊 筆直|Con đường núi này rất dốc, leo rất tốn sức.
+她把孩子[託付]給鄰居照顧半天。|推託 囑咐 吩咐|Cô ấy gửi con cho hàng xóm trông nửa ngày.
+
+# c1-tieng-on-va-tap-trung|Nhạc nền khi làm việc
+有些人工作時一定要聽音樂，有些人卻覺得音樂會[分散/集中 培養 提升]注意力，到底誰對？研究顯示，答案[取決/在乎 歸功 忠]於工作的性質。如果做的是重複性高、不太需要動腦的事，節奏輕快的音樂能提振精神，[減輕/加深 引起 延長]疲勞感。[相反/同樣 總之 例如]地，閱讀或寫作時，有歌詞的歌會與文字爭奪大腦的資源，使理解力[下降/加強 恢復 穩定]。折衷的辦法是選擇沒有歌詞的音樂，或是雨聲、海浪聲。當然，每個人的習慣[不盡/未免 不只 不料]相同，最好的方法還是自己試試看。
+Có người làm việc nhất định phải nghe nhạc, có người lại thấy nhạc làm phân tán chú ý, rốt cuộc ai đúng? Nghiên cứu cho thấy câu trả lời tùy vào tính chất công việc. Nếu làm việc lặp lại nhiều, ít phải động não, nhạc nhịp nhanh nhẹ có thể nâng tinh thần, giảm cảm giác mệt. Ngược lại, khi đọc hoặc viết, bài hát có lời sẽ tranh tài nguyên của não với chữ, khiến khả năng hiểu giảm. Cách dung hòa là chọn nhạc không lời, hoặc tiếng mưa, tiếng sóng. Tất nhiên thói quen mỗi người không hoàn toàn giống nhau, cách tốt nhất vẫn là tự thử.
+# c1-ngon-ngu-co-the|Ngôn ngữ cơ thể
+溝通不只靠語言。我們的眼神、手勢和姿勢，往往比嘴上說的話更[誠實/虛假 複雜 大聲]。例如，一個人嘴裡說「我沒事」，卻一直低著頭、[迴避/注視 吸引 尋找]你的目光，多半是心裡有事。不過，解讀肢體語言時要格外[謹慎/粗心 得意 熱情]，因為同一個動作在不同文化中，[含意/外表 速度 價格]可能完全相反。在大多數國家，點頭[代表/違反 避免 等待]同意，但在保加利亞，點頭卻是「不」的意思。因此，與其憑一個小動作就[斷定/隱瞞 答應 拒絕]對方的想法，不如多觀察、多詢問。
+Giao tiếp không chỉ dựa vào lời nói. Ánh mắt, cử chỉ và tư thế của ta thường thành thật hơn lời ngoài miệng. Ví dụ, một người miệng nói "tôi không sao" mà cứ cúi đầu, tránh ánh mắt bạn thì đa phần trong lòng có chuyện. Nhưng khi giải mã ngôn ngữ cơ thể phải đặc biệt cẩn trọng, vì cùng một động tác ở các nền văn hóa khác nhau, hàm ý có thể hoàn toàn ngược lại. Ở đa số nước, gật đầu biểu thị đồng ý, nhưng ở Bulgaria gật đầu lại có nghĩa là "không". Vì vậy thay vì dựa vào một động tác nhỏ mà kết luận suy nghĩ của đối phương, chi bằng quan sát nhiều, hỏi nhiều.
+# c1-lang-nghe-doi-chua|Làng gốm
+這個小鎮曾經以製作陶器[聞名/謀生 自豪 感嘆]全國。三十年前，鎮上有兩百多座窯，日夜冒著白煙。然而，塑膠製品普及之後，陶器的銷量大幅[下滑/攀升 擴充 翻倍]，年輕人紛紛離開，老師傅也[陸續/互相 輪流 盡快]退休。直到十年前，幾位返鄉的青年開設了陶藝教室，讓遊客親手捏一個屬於自己的杯子，小鎮才重新[恢復/失去 打破 遺忘]了活力。他們還與設計師合作，[開發/淘汰 拆除 沒收]出適合現代家庭的餐具。「傳統不是放在博物館裡給人看的，」其中一位說，「能[融入/脫離 干擾 拒絕]生活，才活得下去。」
+Thị trấn nhỏ này từng nổi tiếng cả nước nhờ làm gốm. Ba mươi năm trước, ở đây có hơn hai trăm lò nung, ngày đêm nhả khói trắng. Thế nhưng sau khi đồ nhựa phổ biến, lượng bán đồ gốm giảm mạnh, người trẻ lũ lượt bỏ đi, thợ già cũng lần lượt nghỉ hưu. Mãi đến mười năm trước, vài thanh niên về quê mở lớp gốm, cho du khách tự tay nặn chiếc cốc của mình, thị trấn mới lấy lại sức sống. Họ còn hợp tác với nhà thiết kế, phát triển bộ đồ ăn hợp với gia đình hiện đại. "Truyền thống không phải để trong bảo tàng cho người ta xem," một người nói, "hòa được vào đời sống thì mới sống tiếp được."
+# c1-dat-muc-tieu|Vì sao kế hoạch năm mới thất bại
+每到新年，許多人都會立下一堆目標：減重、存錢、學外語。[然而/因此 況且 此外]根據統計，超過八成的人撐不過二月。失敗的主因並不是意志力[薄弱/堅強 旺盛 充沛]，而是目標定得太[模糊/具體 詳細 實際]。「多運動」聽起來很好，卻沒有告訴你什麼時候、做什麼、做多久。心理學家建議把大目標[拆/合 藏 堆]成小步驟，並且和已有的習慣[連結/衝突 比較 對立]起來，例如刷完牙之後做十下深蹲。另外，偶爾一天沒做到也不必[自責/自滿 自信 自誇]，重要的是第二天繼續。
+Mỗi dịp năm mới, nhiều người đặt ra cả đống mục tiêu: giảm cân, tiết kiệm, học ngoại ngữ. Thế nhưng theo thống kê, hơn tám mươi phần trăm không trụ qua tháng hai. Nguyên nhân chính không phải ý chí yếu mà là mục tiêu đặt quá mơ hồ. "Vận động nhiều hơn" nghe rất hay nhưng không cho bạn biết khi nào, làm gì, làm bao lâu. Các nhà tâm lý khuyên chia mục tiêu lớn thành các bước nhỏ, và gắn với thói quen sẵn có, ví dụ đánh răng xong làm mười cái squat. Ngoài ra, thỉnh thoảng một ngày không làm được cũng không cần tự trách, quan trọng là hôm sau tiếp tục.
+# c1-nuoc-hoa-ky-uc|Mùi hương trong cửa hàng
+走進某些服飾店或飯店，你可能會注意到一股淡淡的香味。這並不是[偶然/必然 刻意 規律]，而是商家精心設計的「氣味行銷」。嗅覺與大腦中掌管情緒的區域直接相連，因此氣味比圖像更容易[喚起/壓抑 遮住 清除]回憶。實驗發現，在有香味的賣場裡，顧客[停留/消失 移動 失蹤]的時間平均多了兩成，對商品的評價也比較高。不過，香味若是太[濃/淡 舊 薄]，反而會讓人頭痛，甚至[掉頭/抬頭 低頭 點頭]就走。此外，也有人對香精過敏，因此不少醫院和學校已經[明文/暗中 偷偷 隨意]禁止使用香水。
+Bước vào một số cửa hàng quần áo hay khách sạn, có thể bạn để ý thấy một mùi thơm thoang thoảng. Đó không phải ngẫu nhiên mà là "tiếp thị mùi hương" được thiết kế công phu. Khứu giác nối trực tiếp với vùng não quản cảm xúc, nên mùi hương dễ gợi ký ức hơn hình ảnh. Thí nghiệm cho thấy trong cửa hàng có mùi thơm, thời gian khách nán lại trung bình nhiều hơn hai mươi phần trăm, đánh giá sản phẩm cũng cao hơn. Nhưng nếu mùi quá nồng thì lại khiến người ta đau đầu, thậm chí quay lưng bỏ đi. Ngoài ra có người dị ứng hương liệu, nên không ít bệnh viện và trường học đã có quy định bằng văn bản cấm dùng nước hoa.
+# c1-gia-lam-viec-nha|Lập trình cho trẻ em
+近年來，程式設計成了熱門的才藝課，有些幼稚園[甚至/反而 未必 何況]開始教孩子寫程式。支持者認為，寫程式能[培養/削弱 限制 忽略]邏輯思考，未來找工作也更有優勢。反對者則[質疑/讚揚 保證 慶幸]，這麼小的孩子連字都還沒認全，真的有必要嗎？教育學者林教授的看法比較[中立/極端 偏激 任性]。她表示，工具會不斷更新，今天學的語言十年後可能已經[過時/流行 準時 普及]；真正帶得走的，是遇到錯誤時願意一再[嘗試/放棄 逃避 抱怨]的態度。而這種態度，玩積木、做菜也學得到。
+Những năm gần đây lập trình trở thành lớp năng khiếu ăn khách, có nhà trẻ thậm chí bắt đầu dạy trẻ viết chương trình. Người ủng hộ cho rằng lập trình rèn tư duy logic, sau này tìm việc cũng có lợi thế. Người phản đối thì đặt nghi vấn: trẻ nhỏ thế này còn chưa biết hết mặt chữ, có thật sự cần không? Quan điểm của giáo sư giáo dục Lâm trung lập hơn. Bà nói công cụ sẽ liên tục đổi mới, ngôn ngữ học hôm nay mười năm sau có thể đã lỗi thời; thứ thật sự mang theo được là thái độ sẵn sàng thử lại nhiều lần khi gặp lỗi. Mà thái độ ấy, chơi xếp hình, nấu ăn cũng học được.
+# c1-cau-ca-dao|Quán ăn không thực đơn
+巷子裡有一家只有八個座位的小店，沒有招牌，也沒有菜單。客人坐下來，老闆娘先問：「今天過得怎麼樣？」然後[依/憑空 除 替]當天的食材和客人的心情做菜。加班到深夜的上班族，常會得到一碗[熱騰騰/冷冰冰 硬邦邦 空蕩蕩]的雞湯；剛失戀的學生，則會吃到特別甜的布丁。有人勸她擴大營業，她總是[婉拒/答謝 爽快 懇求]：「人一多，我就記不住每個人的[口味/口號 口音 口罩]了。」去年她生病住院，熟客們[自發/被迫 勉為其難 奉命]排班幫忙顧店。她出院那天，桌上擺著一張大家[合寫/抄襲 退回 刪改]的卡片：「今天過得怎麼樣？」
+Trong ngõ có một quán nhỏ chỉ tám chỗ ngồi, không biển hiệu, không thực đơn. Khách ngồi xuống, bà chủ hỏi trước: "Hôm nay thế nào?" rồi nấu theo nguyên liệu trong ngày và tâm trạng của khách. Dân văn phòng tăng ca đến khuya thường được một bát canh gà nóng hổi; cậu sinh viên vừa thất tình thì được ăn bánh pudding đặc biệt ngọt. Có người khuyên bà mở rộng, bà luôn khéo từ chối: "Đông người là tôi không nhớ nổi khẩu vị từng người." Năm ngoái bà ốm nằm viện, khách quen tự nguyện chia ca trông quán. Hôm bà xuất viện, trên bàn đặt tấm thiệp mọi người viết chung: "Hôm nay thế nào?"
