@@ -573,7 +573,7 @@
   }
   function sceneCredit(sc, dark) {
     const c = sc.cr.length > 1 ? [sc.cr[dark ? 1 : 0]] : sc.cr;
-    return 'Ảnh: ' + c.map(([t, a, l, f]) => `<a href="${f}" target="_blank" rel="noopener">${esc(t)}, ${esc(a)}</a> · ${esc(l)}`).join(' · ');
+    return 'Hình: ' + c.map(([t, a, l, f]) => `<a href="${f}" target="_blank" rel="noopener">${esc(t)}, ${esc(a)}</a> · ${esc(l)}`).join(' · ');
   }
   /* v3.5.0 Cỡ chữ (nút Aa): 5 mức, mỗi máy nhớ riêng; chỉ chữ to lên, khoảng cách giữ nguyên */
   const TXT = {
@@ -629,7 +629,7 @@
     return { later };
   })();
   const UI_DEF = { alpha: 72, blur: 10, zoom: window.matchMedia('(min-width: 960px)').matches ? 115 : 100, width: 1180 };
-  const BG_LABEL = { draw: 'núi vẽ', photo: 'ảnh thật', off: 'tắt' };
+  const BG_LABEL = { draw: 'núi vẽ', photo: 'hình thật', off: 'tắt' };
 
   const stLabel = (st) => String(DATA.tracker.status_values[st] || st).split(' (')[0];
 
@@ -746,7 +746,7 @@
     if (plan.type === 'study') {
       const th = DATA.themeById[plan.theme];
       const set = DATA.setById[plan.set];
-      out.push({ key: 'new_vocab', title_vi: LITE_WORDS + ' từ mới', extra: th ? th.title_zh + ' · ' + th.title_vi : '', detail_vi: 'Lật thẻ, đọc to mỗi từ một lần.', minutes: 2, href: '#/vocab/' + plan.theme + '?cards=1&n=' + LITE_WORDS });
+      out.push({ key: 'new_vocab', title_vi: LITE_WORDS + ' từ mới', extra: th ? th.title_zh + ' · ' + th.title_vi : '', detail_vi: 'Lật thẻ, đọc lớn mỗi từ một lần.', minutes: 2, href: '#/vocab/' + plan.theme + '?cards=1&n=' + LITE_WORDS });
       out.push({ key: 'writing', title_vi: '1 câu ngữ pháp', extra: set ? set.title_vi : '', detail_vi: 'Làm câu đầu tiên của bộ bài hôm nay.', minutes: 1, href: '#/write/' + plan.set + '?n=1' });
     } else if (plan.type === 'mock') {
       out.push({ key: 'mock_vocab', title_vi: 'Kiểm tra 10 từ của tuần', detail_vi: 'Trắc nghiệm nhìn chữ chọn nghĩa.', minutes: 3, href: '#/quiz/' + plan.themes.join(',') + '?n=10' });
@@ -1345,7 +1345,7 @@
           ${out ? `<p class="note">Đã hỏi hết từ. Từ đúng sẽ quay lại sau ${SPEED_REST} ngày.</p>` : ''}
           <div class="btns jc"><button class="btn primary" id="sp-again">Chơi lại</button><a class="btn" href="#/">Về Hôm nay</a></div></div>`;
         $('#sp-again').addEventListener('click', play);
-        if (rec && window.RW) RW.celebrate(score, Math.max(score, n), 'Kỷ lục mới!', prev ? 'Hơn kỷ lục cũ ' + (score - prev) + ' từ.' : 'Lần sau thử vượt con số này nhé.');
+        if (rec && window.RW) RW.celebrate(score, Math.max(score, n), 'Kỷ lục mới!', prev ? 'Hơn kỷ lục cũ ' + (score - prev) + ' từ.' : 'Lần sau thử vượt con số này nha.');
       }
       next();
     }
@@ -1869,7 +1869,7 @@
     const tb = new DataView(await file.slice(file.size - tail).arrayBuffer());
     let e = -1;
     for (let i = tail - 22; i >= 0; i--) if (tb.getUint32(i, true) === 0x06054b50) { e = i; break; }
-    if (e < 0) throw new Error('File zip bị hỏng hoặc chưa tải xong');
+    if (e < 0) throw new Error('File zip bị hư hoặc chưa tải xong');
     const count = tb.getUint16(e + 10, true), cdSize = tb.getUint32(e + 12, true), cdOff = tb.getUint32(e + 16, true);
     const cd = new DataView(await file.slice(cdOff, cdOff + cdSize).arrayBuffer());
     const dec = new TextDecoder();
@@ -2085,7 +2085,7 @@
   }
   async function importPack(file) {
     let d;
-    try { d = JSON.parse((await file.text()).replace(/^\uFEFF/, '')); } catch (e) { throw new Error('File nội dung bị hỏng hoặc chưa tải xong (' + e.message + ')'); }
+    try { d = JSON.parse((await file.text()).replace(/^\uFEFF/, '')); } catch (e) { throw new Error('File nội dung bị hư hoặc chưa tải xong (' + e.message + ')'); }
     if (!d || d.type !== 'tocfl-pack' || !d.books) throw new Error('Không phải file gói nội dung');
     const cur = (await loadPack()) || { type: 'tocfl-pack', version: d.version, books: {} };
     let n = 0;
@@ -2572,7 +2572,7 @@
           save();
         }
       };
-      rec.onerror = (e) => { toastErr(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? new Err('Chưa cho phép dùng micro.', 'Cho phép micro trong cài đặt trình duyệt rồi thử lại.') : e.error === 'no-speech' ? new Err('Không nghe thấy tiếng.', 'Nói to và rõ hơn rồi thử lại.') : new Err('Không nhận dạng được giọng nói (' + e.error + ').', 'Thử lại sau.')); };
+      rec.onerror = (e) => { toastErr(e.error === 'not-allowed' || e.error === 'service-not-allowed' ? new Err('Chưa cho phép dùng micro.', 'Cho phép micro trong cài đặt trình duyệt rồi thử lại.') : e.error === 'no-speech' ? new Err('Không nghe thấy tiếng.', 'Nói lớn và rõ hơn rồi thử lại.') : new Err('Không nhận dạng được giọng nói (' + e.error + ').', 'Thử lại sau.')); };
       rec.onend = () => { listening = false; if (location.hash.startsWith('#/speak')) draw(); };
       try { rec.start(); } catch (e) { listening = false; toastErr(new Err('Không Mở Được Micro.', 'Cho phép dùng micro rồi thử lại.')); draw(); }
     }
@@ -2871,7 +2871,7 @@
         const sb = stampBook(), nx = SCENES.find((x) => x.lock === sb.unlocked + 1);
         return `<h2 data-nav="印章本">Sổ con dấu 印章本</h2><div class="card stampbook">
           <div class="sb-row">${[0, 1, 2, 3, 4, 5, 6].map((k) => `<span class="sb-slot ${k < sb.run ? 'on' : ''}">${k < sb.run ? '<b class="no-tone">好</b>' : k + 1}</span>`).join('')}</div>
-          <p class="note mb-0">${nx ? `Thêm <b>${7 - sb.run}</b> ngày học xong liền nhau để mở phong cảnh <b>${esc(nx.name)}</b>.` : 'Đã mở hết phong cảnh. Giữ chuỗi dấu nhé!'} Tổng: ${sb.total} con dấu · đã mở ${Math.min(sb.unlocked, SCENES.filter((x) => x.lock).length)}/${SCENES.filter((x) => x.lock).length} cảnh thưởng.</p>
+          <p class="note mb-0">${nx ? `Thêm <b>${7 - sb.run}</b> ngày học xong liền nhau để mở phong cảnh <b>${esc(nx.name)}</b>.` : 'Đã mở hết phong cảnh. Giữ chuỗi dấu nha!'} Tổng: ${sb.total} con dấu · đã mở ${Math.min(sb.unlocked, SCENES.filter((x) => x.lock).length)}/${SCENES.filter((x) => x.lock).length} cảnh thưởng.</p>
           ${nx ? `<div class="sb-next"><img src="${nx.td}" alt="" loading="lazy"><span>${ic('lock')} ${esc(nx.name)}</span></div>` : ''}</div>`;
       })()}
 
@@ -2939,7 +2939,7 @@
   }
 
   /* ---------- Cài đặt (v1.11) ---------- */
-  const APP_VERSION = 'v5.17.2';
+  const APP_VERSION = 'v5.18.0';
   function viewSettings() {
     const ui = Object.assign({}, UI_DEF, S.settings.ui);
     setTimeout(() => { const t = $('#set-txt'); if (t) t.addEventListener('click', (e) => { const x = e.target.closest('[data-txt]'); if (x) { TXT.set(parseFloat(x.dataset.txt)); t.innerHTML = TXT.html(); } }); }, 0);
@@ -2953,7 +2953,7 @@
       <div class="card">
         <div class="row space set-row"><b>Cỡ chữ</b><span id="set-txt">${TXT.html()}</span></div>
         <div class="row space set-row"><b>Sáng / tối</b>${seg('theme', [['auto', 'Theo máy'], ['light', 'Sáng'], ['dark', 'Tối']])}</div>
-        <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Ảnh thật'], ['off', 'Tắt']])}</div>
+        <div class="row space set-row"><b>Phông cảnh</b>${seg('bg', [['draw', 'Núi vẽ'], ['photo', 'Hình thật'], ['off', 'Tắt']])}</div>
         ${S.settings.bg === 'photo' ? (() => {
           const dk = document.documentElement.dataset.theme === 'dark', cur = S.settings.scene || 'tuyetson';
           return `<div class="scn-grid" role="radiogroup" aria-label="Chọn cảnh">${SCENES.map((x) => scnOpen(x) ? `<button class="scn ${cur === x.id ? 'on' : ''}" data-scene="${x.id}" role="radio" aria-checked="${cur === x.id}"><img src="${dk && x.tn ? x.tn : x.td}" alt="" loading="lazy"><span>${esc(x.name)}</span></button>`
@@ -3247,7 +3247,7 @@
     { id: 'tone', g: 1, name: 'Bật/tắt màu thanh điệu', def: ['t'] },
     { id: 'look', g: 1, name: 'Bật/tắt tra từ', def: ['l'] },
     { id: 'theme', g: 1, name: 'Sáng / tối', def: ['s'] },
-    { id: 'big', g: 1, name: 'Chữ to hơn', def: ['=', '+'] },
+    { id: 'big', g: 1, name: 'Chữ lớn hơn', def: ['=', '+'] },
     { id: 'small', g: 1, name: 'Chữ nhỏ hơn', def: ['-'] },
   ];
   const KEY_NOPE = ['Shift', 'Control', 'Alt', 'AltGraph', 'Meta', 'OS', 'Fn', 'CapsLock', 'NumLock', 'ScrollLock', 'Dead', 'Process', 'Unidentified', 'Compose'];

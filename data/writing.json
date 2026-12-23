@@ -379,7 +379,7 @@
           "prompt": "他八點___起床，所以遲到了。",
           "answer": "才",
           "answer_pinyin": "Tā bā diǎn cái qǐchuáng, suǒyǐ chídào le.",
-          "explain_vi": "才 = muộn hơn mong đợi ('mãi 8 giờ mới dậy')."
+          "explain_vi": "才 = trễ hơn mong đợi ('mãi 8 giờ mới dậy')."
         },
         {
           "id": "w10-2",
@@ -644,7 +644,7 @@
           "prompt": "雨越下___大。",
           "answer": "越",
           "answer_pinyin": "Yǔ yuè xià yuè dà.",
-          "explain_vi": "越 A 越 B: mưa càng lúc càng to."
+          "explain_vi": "越 A 越 B: mưa càng lúc càng lớn."
         },
         {
           "id": "w16-3",
@@ -1623,7 +1623,7 @@
         {
           "id": "w44-3",
           "type": "translate",
-          "prompt": "Tôi sống cùng bố mẹ.",
+          "prompt": "Tôi sống cùng ba mẹ.",
           "answer": "我跟爸媽一起住。",
           "answer_pinyin": "Wǒ gēn bàmā yìqǐ zhù.",
           "explain_vi": "跟爸媽一起 + 住."
@@ -1783,7 +1783,7 @@
         {
           "id": "w49-3",
           "type": "translate",
-          "prompt": "Quyển sách này đắt bằng quyển kia.",
+          "prompt": "Quyển sách này mắc bằng quyển kia.",
           "answer": "這本書跟那本一樣貴。",
           "answer_pinyin": "Zhè běn shū gēn nà běn yíyàng guì.",
           "explain_vi": "A 跟 B 一樣 + 貴."
@@ -2142,7 +2142,7 @@
         {
           "id": "w60-3",
           "type": "translate",
-          "prompt": "Học sinh không nên đi học muộn.",
+          "prompt": "Học sinh không nên đi học trễ.",
           "answer": "學生不應該遲到。",
           "answer_pinyin": "Xuéshēng bù yīnggāi chídào.",
           "explain_vi": "不應該 + V."
@@ -2270,7 +2270,7 @@
         {
           "id": "w64-3",
           "type": "translate",
-          "prompt": "Muộn rồi, bạn về nhà thì hơn.",
+          "prompt": "Trễ rồi, bạn về nhà thì hơn.",
           "answer": "太晚了，你還是回家吧。",
           "answer_pinyin": "Tài wǎn le, nǐ háishì huíjiā ba.",
           "explain_vi": "還是 + V + 吧."
@@ -2593,10 +2593,10 @@
         {
           "id": "w74-3",
           "type": "translate",
-          "prompt": "Thế nào tôi cũng không ngủ được.",
+          "prompt": "Làm cách nào tôi cũng không ngủ được.",
           "answer": "我怎麼都睡不著。",
           "answer_pinyin": "Wǒ zěnme dōu shuì bù zháo.",
-          "explain_vi": "怎麼都 + 不/V不 = thế nào cũng không."
+          "explain_vi": "怎麼都 + 不/V不 = cách nào cũng không."
         }
       ]
     },
@@ -2913,7 +2913,7 @@
         {
           "id": "w84-3",
           "type": "translate",
-          "prompt": "Ngày hôm nay vừa nóng vừa ẩm.",
+          "prompt": "Hôm nay vừa nóng vừa ẩm.",
           "answer": "今天又熱又濕。",
           "answer_pinyin": "Jīntiān yòu rè yòu shī.",
           "explain_vi": "又熱又濕.",
@@ -3236,7 +3236,7 @@
         {
           "id": "w94-3",
           "type": "translate",
-          "prompt": "Cùng với việc học tiếng Trung, tôi càng hiểu văn hóa Đài Loan.",
+          "prompt": "Cùng với việc học tiếng Trung, tôi ngày càng hiểu văn hóa Đài Loan hơn.",
           "answer": "隨著學習中文，我越來越了解台灣文化。",
           "answer_pinyin": "Suízhe xuéxí Zhōngwén, wǒ yuè lái yuè liǎojiě Táiwān wénhuà.",
           "explain_vi": "隨著…，越來越…."
@@ -3332,7 +3332,7 @@
         {
           "id": "w97-3",
           "type": "translate",
-          "prompt": "Tôi đọc đọc rồi bỗng hiểu ra.",
+          "prompt": "Tôi đang đọc thì bỗng hiểu ra.",
           "answer": "我看著看著就明白了。",
           "answer_pinyin": "Wǒ kàn zhe kàn zhe jiù míngbái le.",
           "explain_vi": "V著V著就…."
@@ -3396,7 +3396,7 @@
         {
           "id": "w99-3",
           "type": "translate",
-          "prompt": "Xe hỏng, tôi buộc phải đi bộ về nhà.",
+          "prompt": "Xe hư, tôi buộc phải đi bộ về nhà.",
           "answer": "車壞了，我不得不走路回家。",
           "answer_pinyin": "Chē huài le, wǒ bùdébù zǒulù huíjiā.",
           "explain_vi": "不得不 + V."
@@ -3463,7 +3463,7 @@
         {
           "id": "w101-3",
           "type": "translate",
-          "prompt": "Đối với người mới học, ngữ điệu rất khó.",
+          "prompt": "Đối với người mới học, thanh điệu rất khó.",
           "answer": "對於初學者來說，聲調很難。",
           "answer_pinyin": "Duìyú chūxuézhě lái shuō, shēngdiào hěn nán.",
           "explain_vi": "對於 + đối tượng (+ 來說).",
@@ -3629,7 +3629,7 @@
         {
           "id": "w106-3",
           "type": "translate",
-          "prompt": "Bố tôi xưa nay không hút thuốc.",
+          "prompt": "Ba tôi xưa nay không hút thuốc.",
           "answer": "我爸爸從來不抽菸。",
           "answer_pinyin": "Wǒ bàba cónglái bù chōuyān.",
           "explain_vi": "Thói quen: 從來不."
@@ -3792,7 +3792,7 @@
         {
           "id": "w111-3",
           "type": "translate",
-          "prompt": "Tôi sẽ không bao giờ đến muộn nữa.",
+          "prompt": "Tôi sẽ không bao giờ đến trễ nữa.",
           "answer": "我再也不遲到了。",
           "answer_pinyin": "Wǒ zài yě bù chídào le.",
           "explain_vi": "再也不 + V + 了."
@@ -3955,7 +3955,7 @@
         {
           "id": "w116-3",
           "type": "translate",
-          "prompt": "Bạn ấy hơi tí là than mệt.",
+          "prompt": "Anh ấy hơi một chút là than mệt.",
           "answer": "他動不動就說累。",
           "answer_pinyin": "Tā dòngbúdòng jiù shuō lèi.",
           "explain_vi": "動不動就 + V."
@@ -3987,7 +3987,7 @@
         {
           "id": "w117-3",
           "type": "translate",
-          "prompt": "So với nghe, đọc dễ hơn đối với tôi.",
+          "prompt": "So với phần nghe, phần đọc đối với tôi dễ hơn.",
           "answer": "跟聽力相比，閱讀對我來說比較容易。",
           "answer_pinyin": "Gēn tīnglì xiāngbǐ, yuèdú duì wǒ lái shuō bǐjiào róngyì.",
           "explain_vi": "跟…相比，… 比較 + Adj."

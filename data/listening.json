@@ -13,31 +13,31 @@
           "speaker": "女",
           "zh": "你的報告寫完了嗎？星期五要交喔。",
           "pinyin": "Nǐ de bàogào xiě wán le ma? Xīngqíwǔ yào jiāo o.",
-          "vi": "Báo cáo của cậu viết xong chưa? Thứ Sáu phải nộp đó."
+          "vi": "Bài báo cáo của bạn viết xong chưa? Thứ Sáu phải nộp đó."
         },
         {
           "speaker": "男",
           "zh": "還沒，我這幾天都在複習，下星期一要考試。",
           "pinyin": "Hái méi, wǒ zhè jǐ tiān dōu zài fùxí, xià xīngqíyī yào kǎoshì.",
-          "vi": "Chưa, mấy hôm nay tớ toàn ôn bài, thứ Hai tuần sau thi."
+          "vi": "Chưa, mấy bữa nay mình toàn ôn bài, thứ Hai tuần sau thi rồi."
         },
         {
           "speaker": "女",
           "zh": "我上次成績不太好，這次一定要進步。",
           "pinyin": "Wǒ shàng cì chéngjī bú tài hǎo, zhè cì yídìng yào jìnbù.",
-          "vi": "Lần trước điểm tớ không tốt lắm, lần này nhất định phải tiến bộ."
+          "vi": "Lần trước điểm mình không cao lắm, lần này nhất định phải tiến bộ."
         },
         {
           "speaker": "男",
           "zh": "我們一起去圖書館吧，在家我沒辦法專心。",
           "pinyin": "Wǒmen yìqǐ qù túshūguǎn ba, zài jiā wǒ méi bànfǎ zhuānxīn.",
-          "vi": "Mình cùng đi thư viện đi, ở nhà tớ không tập trung được."
+          "vi": "Tụi mình cùng đi thư viện đi, ở nhà mình không tập trung được."
         },
         {
           "speaker": "女",
           "zh": "好啊，我下午三點以後有空。",
           "pinyin": "Hǎo a, wǒ xiàwǔ sān diǎn yǐhòu yǒu kòng.",
-          "vi": "Được, sau 3 giờ chiều tớ rảnh."
+          "vi": "Được đó, sau 3 giờ chiều mình rảnh."
         },
         {
           "speaker": "男",
@@ -189,7 +189,7 @@
           "speaker": "女",
           "zh": "打八折是九百六？還是有點貴。可以再便宜一點嗎？",
           "pinyin": "Dǎ bā zhé shì jiǔbǎi liù? Háishì yǒudiǎn guì. Kěyǐ zài piányí yìdiǎn ma?",
-          "vi": "Giảm 20% là 960? Vẫn hơi đắt. Bớt thêm chút được không?"
+          "vi": "Giảm 20% là 960? Vẫn hơi mắc. Bớt thêm chút được không?"
         },
         {
           "speaker": "男",
@@ -256,7 +256,7 @@
           "speaker": "男",
           "zh": "醫生，我發燒兩天了，晚上一直咳嗽。",
           "pinyin": "Yīshēng, wǒ fāshāo liǎng tiān le, wǎnshàng yìzhí késòu.",
-          "vi": "Bác sĩ, tôi sốt hai ngày rồi, buổi tối ho liên tục."
+          "vi": "Bác sĩ ơi, tôi sốt hai ngày rồi, buổi tối cứ ho hoài."
         },
         {
           "speaker": "女",
@@ -274,7 +274,7 @@
           "speaker": "女",
           "zh": "最近是不是常常熬夜？",
           "pinyin": "Zuìjìn shì bú shì chángcháng áoyè?",
-          "vi": "Gần đây có hay thức khuya không?"
+          "vi": "Dạo này anh có hay thức khuya không?"
         },
         {
           "speaker": "男",
@@ -286,7 +286,7 @@
           "speaker": "女",
           "zh": "這是感冒。藥一天吃三次，飯後吃。多喝水、早點睡，身體才會恢復。",
           "pinyin": "Zhè shì gǎnmào. Yào yì tiān chī sān cì, fàn hòu chī. Duō hē shuǐ, zǎo diǎn shuì, shēntǐ cái huì huīfù.",
-          "vi": "Đây là cảm. Thuốc uống ngày 3 lần, sau ăn. Uống nhiều nước, ngủ sớm thì mới khỏe lại được."
+          "vi": "Bị cảm thôi. Thuốc uống ngày 3 lần, uống sau khi ăn. Uống nhiều nước, ngủ sớm thì mới mau khỏe lại."
         }
       ],
       "questions": [
@@ -408,7 +408,7 @@
           "speaker": "女",
           "zh": "他說附近的房子都漲了。我們要不要搬家？",
           "pinyin": "Tā shuō fùjìn de fángzi dōu zhǎng le. Wǒmen yào bú yào bānjiā?",
-          "vi": "Ông ấy nói nhà quanh đây đều tăng. Mình có nên chuyển nhà không?"
+          "vi": "Ông ấy nói nhà quanh đây đều tăng. Tụi mình có nên chuyển nhà không?"
         },
         {
           "speaker": "男",
@@ -420,13 +420,13 @@
           "speaker": "女",
           "zh": "可是這裡的鄰居晚上很吵，我常常睡不著。",
           "pinyin": "Kěshì zhèlǐ de línjū wǎnshàng hěn chǎo, wǒ chángcháng shuì bù zháo.",
-          "vi": "Nhưng hàng xóm ở đây buổi tối ồn lắm, tớ hay mất ngủ."
+          "vi": "Nhưng hàng xóm ở đây buổi tối ồn lắm, mình hay mất ngủ."
         },
         {
           "speaker": "男",
           "zh": "好吧，那我們這個週末先去看看別的房子。",
           "pinyin": "Hǎo ba, nà wǒmen zhège zhōumò xiān qù kànkàn bié de fángzi.",
-          "vi": "Thôi được, vậy cuối tuần này mình đi xem nhà khác trước."
+          "vi": "Thôi được, vậy cuối tuần này tụi mình đi coi thử nhà khác trước."
         }
       ],
       "questions": [
@@ -468,44 +468,44 @@
     {
       "id": "l07",
       "theme": "t07",
-      "title_vi": "An ủi bạn thi trượt",
+      "title_vi": "An ủi bạn thi rớt",
       "type": "dialogue",
       "lines": [
         {
           "speaker": "男",
           "zh": "你怎麼了？看起來不太高興。",
           "pinyin": "Nǐ zěnme le? Kàn qǐlái bú tài gāoxìng.",
-          "vi": "Cậu sao thế? Trông không vui lắm."
+          "vi": "Bạn sao vậy? Trông không được vui."
         },
         {
           "speaker": "女",
           "zh": "我華語考試沒考過，差三分。我好失望。",
           "pinyin": "Wǒ Huáyǔ kǎoshì méi kǎo guò, chà sān fēn. Wǒ hǎo shīwàng.",
-          "vi": "Tớ thi tiếng Hoa không đậu, thiếu 3 điểm. Thất vọng quá."
+          "vi": "Mình thi tiếng Hoa không đậu, thiếu 3 điểm. Thất vọng quá."
         },
         {
           "speaker": "男",
           "zh": "差三分而已，已經很厲害了！你才學一年多。",
           "pinyin": "Chà sān fēn éryǐ, yǐjīng hěn lìhài le! Nǐ cái xué yì nián duō.",
-          "vi": "Chỉ thiếu 3 điểm thôi, giỏi lắm rồi! Cậu mới học hơn một năm."
+          "vi": "Chỉ thiếu 3 điểm thôi, giỏi lắm rồi! Bạn mới học hơn một năm mà."
         },
         {
           "speaker": "女",
           "zh": "我很後悔考前沒有多做練習。",
           "pinyin": "Wǒ hěn hòuhuǐ kǎo qián méiyǒu duō zuò liànxí.",
-          "vi": "Tớ rất hối hận trước khi thi không luyện đề nhiều hơn."
+          "vi": "Mình hối hận quá, trước khi thi không luyện tập nhiều hơn."
         },
         {
           "speaker": "男",
           "zh": "你放心，下次一定可以。我陪你一起練習聽力。",
           "pinyin": "Nǐ fàngxīn, xià cì yídìng kěyǐ. Wǒ péi nǐ yìqǐ liànxí tīnglì.",
-          "vi": "Yên tâm, lần sau chắc chắn được. Tớ luyện nghe cùng cậu."
+          "vi": "Bạn yên tâm, lần sau chắc chắn được. Mình luyện nghe chung với bạn."
         },
         {
           "speaker": "女",
           "zh": "謝謝你，聽你這麼說，我好感動。",
           "pinyin": "Xièxie nǐ, tīng nǐ zhème shuō, wǒ hǎo gǎndòng.",
-          "vi": "Cảm ơn cậu, nghe cậu nói vậy tớ cảm động lắm."
+          "vi": "Cảm ơn bạn, nghe bạn nói vậy mình cảm động lắm."
         }
       ],
       "questions": [
@@ -554,31 +554,31 @@
           "speaker": "女",
           "zh": "星期六晚上是我的生日，我想邀請你來我家吃飯。",
           "pinyin": "Xīngqíliù wǎnshàng shì wǒ de shēngrì, wǒ xiǎng yāoqǐng nǐ lái wǒ jiā chīfàn.",
-          "vi": "Tối thứ Bảy là sinh nhật tớ, tớ muốn mời cậu đến nhà ăn cơm."
+          "vi": "Tối thứ Bảy là sinh nhật mình, mình muốn mời bạn tới nhà ăn cơm."
         },
         {
           "speaker": "男",
           "zh": "謝謝！可是星期六我要打工，到九點才下班。",
           "pinyin": "Xièxie! Kěshì xīngqíliù wǒ yào dǎgōng, dào jiǔ diǎn cái xiàbān.",
-          "vi": "Cảm ơn! Nhưng thứ Bảy tớ đi làm thêm, 9 giờ mới tan."
+          "vi": "Cảm ơn! Nhưng thứ Bảy mình đi làm thêm, tới 9 giờ mới tan."
         },
         {
           "speaker": "女",
           "zh": "那太可惜了。要不然你下班以後再來？我們會玩到很晚。",
           "pinyin": "Nà tài kěxí le. Yàobùrán nǐ xiàbān yǐhòu zài lái? Wǒmen huì wán dào hěn wǎn.",
-          "vi": "Tiếc quá. Hay là tan làm cậu đến? Bọn tớ chơi đến khuya."
+          "vi": "Tiếc quá. Hay là tan làm rồi bạn tới? Tụi mình chơi tới khuya lận."
         },
         {
           "speaker": "男",
           "zh": "好啊，我一下班就過去。要帶什麼嗎？",
           "pinyin": "Hǎo a, wǒ yí xiàbān jiù guòqù. Yào dài shénme ma?",
-          "vi": "Được, tan làm là tớ qua liền. Có cần mang gì không?"
+          "vi": "Được, tan làm là mình qua liền. Có cần đem theo gì không?"
         },
         {
           "speaker": "女",
           "zh": "不用，人來就好。收到我的地址，記得回覆我喔。",
           "pinyin": "Búyòng, rén lái jiù hǎo. Shōudào wǒ de dìzhǐ, jìde huífù wǒ o.",
-          "vi": "Không cần, đến là được. Nhận được địa chỉ thì nhớ trả lời tớ nhé."
+          "vi": "Không cần đâu, bạn tới là vui rồi. Nhận được địa chỉ thì nhớ trả lời mình nha."
         }
       ],
       "questions": [
@@ -718,7 +718,7 @@
           "speaker": "主播",
           "zh": "請大家出門記得多穿一點衣服、帶雨傘。",
           "pinyin": "Qǐng dàjiā chūmén jìde duō chuān yìdiǎn yīfú, dài yǔsǎn.",
-          "vi": "Mọi người ra ngoài nhớ mặc thêm áo, mang ô."
+          "vi": "Mọi người ra ngoài nhớ mặc thêm áo và mang theo dù."
         },
         {
           "speaker": "主播",
@@ -834,25 +834,25 @@
           "speaker": "男",
           "zh": "小陳，明天早上的會議延後了，改到下午兩點。",
           "pinyin": "Xiǎo Chén, míngtiān zǎoshàng de huìyì yánhòu le, gǎi dào xiàwǔ liǎng diǎn.",
-          "vi": "Tiểu Trần, cuộc họp sáng mai dời rồi, đổi sang 2 giờ chiều."
+          "vi": "Tiểu Trần, cuộc họp sáng mai dời lại rồi, đổi sang 2 giờ chiều."
         },
         {
           "speaker": "女",
           "zh": "下午兩點？我三點要去機場接客戶，恐怕來不及。",
           "pinyin": "Xiàwǔ liǎng diǎn? Wǒ sān diǎn yào qù jīchǎng jiē kèhù, kǒngpà láibùjí.",
-          "vi": "2 giờ chiều à? 3 giờ em phải ra sân bay đón khách, sợ không kịp."
+          "vi": "2 giờ chiều à? 3 giờ em phải ra sân bay đón khách hàng, sợ không kịp."
         },
         {
           "speaker": "男",
           "zh": "會議大概一個小時，你可以提前走。",
           "pinyin": "Huìyì dàgài yí ge xiǎoshí, nǐ kěyǐ tíqián zǒu.",
-          "vi": "Họp khoảng một tiếng, em có thể về sớm."
+          "vi": "Họp khoảng một tiếng thôi, em có thể đi trước."
         },
         {
           "speaker": "女",
           "zh": "好，那我先把報告準備好。會議地點有改嗎？",
           "pinyin": "Hǎo, nà wǒ xiān bǎ bàogào zhǔnbèi hǎo. Huìyì dìdiǎn yǒu gǎi ma?",
-          "vi": "Vâng, vậy em chuẩn bị báo cáo trước. Địa điểm họp có đổi không ạ?"
+          "vi": "Dạ, vậy em chuẩn bị báo cáo trước. Địa điểm họp có đổi không ạ?"
         },
         {
           "speaker": "男",

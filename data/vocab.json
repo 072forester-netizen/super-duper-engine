@@ -479,7 +479,7 @@
       "example": {
         "zh": "老師要我們下星期交一份報告。",
         "pinyin": "Lǎoshī yào wǒmen xià xīngqí jiāo yí fèn bàogào.",
-        "vi": "Thầy yêu cầu tuần sau chúng tôi nộp một bài báo cáo."
+        "vi": "Thầy yêu cầu thứ Hai tuần sau chúng tôi nộp một bài báo cáo."
       },
       "tbcl_level": 3
     },
@@ -659,7 +659,7 @@
       "example": {
         "zh": "我的同事都很照顧我。",
         "pinyin": "Wǒ de tóngshì dōu hěn zhàogù wǒ.",
-        "vi": "Đồng nghiệp đều rất quan tâm tôi."
+        "vi": "Đồng nghiệp ai cũng quan tâm, giúp đỡ tôi."
       },
       "tbcl_level": 4
     },
@@ -839,7 +839,7 @@
       "example": {
         "zh": "這家的東西雖然貴，但是品質很好。",
         "pinyin": "Zhè jiā de dōngxī suīrán guì, dànshì pǐnzhí hěn hǎo.",
-        "vi": "Đồ ở tiệm này tuy đắt nhưng chất lượng rất tốt."
+        "vi": "Đồ ở tiệm này tuy mắc nhưng chất lượng rất tốt."
       },
       "tbcl_level": 4
     },
@@ -1019,7 +1019,7 @@
       "example": {
         "zh": "早餐要吃得有營養一點。",
         "pinyin": "Zǎocān yào chī de yǒu yíngyǎng yìdiǎn.",
-        "vi": "Bữa sáng nên ăn đủ dinh dưỡng một chút."
+        "vi": "Bữa sáng nên ăn cho có dinh dưỡng một chút."
       },
       "tbcl_level": 5
     },
@@ -1199,7 +1199,7 @@
       "example": {
         "zh": "台北的房租越來越貴了。",
         "pinyin": "Táiběi de fángzū yuè lái yuè guì le.",
-        "vi": "Tiền thuê nhà ở Đài Bắc ngày càng đắt."
+        "vi": "Tiền thuê nhà ở Đài Bắc ngày càng mắc."
       },
       "tbcl_level": 2
     },
@@ -1214,7 +1214,7 @@
       "example": {
         "zh": "冷氣壞了，我得打電話給房東。",
         "pinyin": "Lěngqì huài le, wǒ děi dǎ diànhuà gěi fángdōng.",
-        "vi": "Máy lạnh hỏng rồi, tôi phải gọi cho chủ nhà."
+        "vi": "Máy lạnh hư rồi, tôi phải gọi cho chủ nhà."
       },
       "tbcl_level": 2
     },
@@ -1274,7 +1274,7 @@
       "example": {
         "zh": "週末我都會把房間打掃乾淨。",
         "pinyin": "Zhōumò wǒ dōu huì bǎ fángjiān dǎsǎo gānjìng.",
-        "vi": "Cuối tuần tôi đều dọn phòng sạch sẽ."
+        "vi": "Cuối tuần nào tôi cũng dọn phòng sạch sẽ."
       },
       "tbcl_level": 4
     },
@@ -1334,7 +1334,7 @@
       "example": {
         "zh": "洗衣機壞了，房東說明天會找人來修理。",
         "pinyin": "Xǐyījī huài le, fángdōng shuō míngtiān huì zhǎo rén lái xiūlǐ.",
-        "vi": "Máy giặt hỏng, chủ nhà nói mai sẽ gọi người tới sửa."
+        "vi": "Máy giặt hư, chủ nhà nói mai sẽ gọi người tới sửa."
       },
       "tbcl_level": 4
     },
@@ -1349,7 +1349,7 @@
       "example": {
         "zh": "我沒考過，爸媽一定很失望。",
         "pinyin": "Wǒ méi kǎo guò, bàmā yídìng hěn shīwàng.",
-        "vi": "Tôi thi trượt, bố mẹ chắc chắn rất thất vọng."
+        "vi": "Tôi thi rớt, ba mẹ chắc chắn rất thất vọng."
       },
       "tbcl_level": 4
     },
@@ -1390,11 +1390,11 @@
       "pinyin": "xiànmù",
       "hanviet": "tiện mộ",
       "pos": "V",
-      "meaning_vi": "ngưỡng mộ, thèm muốn (được như ai)",
+      "meaning_vi": "ngưỡng mộ, ao ước (được như ai)",
       "example": {
         "zh": "我很羨慕你說中文說得那麼流利。",
         "pinyin": "Wǒ hěn xiànmù nǐ shuō Zhōngwén shuō de nàme liúlì.",
-        "vi": "Tôi rất ngưỡng mộ bạn nói tiếng Trung lưu loát như vậy."
+        "vi": "Bạn nói tiếng Trung lưu loát như vậy, tôi ngưỡng mộ lắm."
       },
       "tbcl_level": 5
     },
@@ -1529,7 +1529,7 @@
       "example": {
         "zh": "今天我沒空，我們改天再約吧。",
         "pinyin": "Jīntiān wǒ méi kòng, wǒmen gǎitiān zài yuē ba.",
-        "vi": "Hôm nay tôi không rảnh, hôm khác mình hẹn nhé."
+        "vi": "Hôm nay tôi không rảnh, hôm khác mình hẹn nha."
       },
       "tbcl_level": 4
     },
@@ -1574,7 +1574,7 @@
       "example": {
         "zh": "他請我幫忙，我不好意思拒絕。",
         "pinyin": "Tā qǐng wǒ bāngmáng, wǒ bù hǎoyìsi jùjué.",
-        "vi": "Anh ấy nhờ tôi giúp, tôi ngại không nỡ từ chối."
+        "vi": "Anh ấy nhờ tôi giúp, tôi ngại nên không từ chối được."
       },
       "tbcl_level": 4
     },
@@ -1859,7 +1859,7 @@
       "example": {
         "zh": "天氣預報說明天會下大雨。",
         "pinyin": "Tiānqì yùbào shuō míngtiān huì xià dàyǔ.",
-        "vi": "Dự báo thời tiết nói mai sẽ mưa to."
+        "vi": "Dự báo thời tiết nói mai sẽ mưa lớn."
       },
       "tbcl_level": null
     },
@@ -2174,7 +2174,7 @@
       "example": {
         "zh": "台灣的火車通常都很準時。",
         "pinyin": "Táiwān de huǒchē tōngcháng dōu hěn zhǔnshí.",
-        "vi": "Tàu hỏa ở Đài Loan thường rất đúng giờ."
+        "vi": "Xe lửa ở Đài Loan thường rất đúng giờ."
       },
       "tbcl_level": 4
     },
@@ -2305,7 +2305,7 @@
       "pinyin": "lìxí",
       "hanviet": "lợi tức",
       "pos": "N",
-      "meaning_vi": "tiền lãi",
+      "meaning_vi": "tiền lời, lãi",
       "example": {
         "zh": "現在銀行的利息很低。",
         "pinyin": "Xiànzài yínháng de lìxí hěn dī.",
@@ -2459,7 +2459,7 @@
       "example": {
         "zh": "跑完步流了很多汗。",
         "pinyin": "Pǎo wán bù liú le hěn duō hàn.",
-        "vi": "Chạy xong ra rất nhiều mồ hôi."
+        "vi": "Chạy bộ xong đổ rất nhiều mồ hôi."
       },
       "tbcl_level": 3
     },
@@ -2560,7 +2560,7 @@
       "pinyin": "jiéhūn",
       "hanviet": "kết hôn",
       "pos": "V-sep",
-      "meaning_vi": "kết hôn",
+      "meaning_vi": "kết hôn, cưới",
       "example": {
         "zh": "我姐姐明年要結婚了。",
         "pinyin": "Wǒ jiějie míngnián yào jiéhūn le.",
@@ -2800,11 +2800,11 @@
       "pinyin": "huài",
       "hanviet": "hoại",
       "pos": "Vs",
-      "meaning_vi": "hỏng, xấu",
+      "meaning_vi": "hư, xấu",
       "example": {
         "zh": "我的電腦壞了，得拿去修。",
         "pinyin": "Wǒ de diànnǎo huài le, děi ná qù xiū.",
-        "vi": "Máy tính tôi hỏng rồi, phải mang đi sửa."
+        "vi": "Máy tính tôi hư rồi, phải đem đi sửa."
       },
       "tbcl_level": 2
     },
@@ -2830,11 +2830,11 @@
       "pinyin": "pāizhào",
       "hanviet": "phách chiếu",
       "pos": "V-sep",
-      "meaning_vi": "chụp ảnh",
+      "meaning_vi": "chụp hình",
       "example": {
         "zh": "博物館裡面不可以拍照。",
         "pinyin": "Bówùguǎn lǐmiàn bù kěyǐ pāizhào.",
-        "vi": "Trong bảo tàng không được chụp ảnh."
+        "vi": "Trong bảo tàng không được chụp hình."
       },
       "tbcl_level": 3
     },
@@ -2879,7 +2879,7 @@
       "example": {
         "zh": "我們去餐廳慶祝她的生日吧。",
         "pinyin": "Wǒmen qù cāntīng qìngzhù tā de shēngrì ba.",
-        "vi": "Chúng ta đi nhà hàng mừng sinh nhật cô ấy nhé."
+        "vi": "Chúng ta đi nhà hàng mừng sinh nhật cô ấy nha."
       },
       "tbcl_level": 4
     },
@@ -2950,7 +2950,7 @@
       "pinyin": "rènào",
       "hanviet": "nhiệt náo",
       "pos": "Vs",
-      "meaning_vi": "náo nhiệt",
+      "meaning_vi": "náo nhiệt, đông vui",
       "example": {
         "zh": "夜市晚上很熱鬧。",
         "pinyin": "Yèshì wǎnshàng hěn rènào.",
@@ -2965,11 +2965,11 @@
       "pinyin": "bàibai",
       "hanviet": "bái bái",
       "pos": "V",
-      "meaning_vi": "cúng bái, đi lễ (Đài Loan)",
+      "meaning_vi": "cúng bái, đi cúng (Đài Loan)",
       "example": {
         "zh": "初一我們要去廟裡拜拜。",
         "pinyin": "Chūyī wǒmen yào qù miào lǐ bàibai.",
-        "vi": "Mùng một chúng tôi đi chùa lễ."
+        "vi": "Mùng một chúng tôi đi chùa cúng."
       },
       "tbcl_level": 4
     },
@@ -3029,7 +3029,7 @@
       "example": {
         "zh": "爸媽反對我一個人去旅行。",
         "pinyin": "Bàmā fǎnduì wǒ yí ge rén qù lǚxíng.",
-        "vi": "Bố mẹ phản đối tôi đi du lịch một mình."
+        "vi": "Ba mẹ phản đối tôi đi du lịch một mình."
       },
       "tbcl_level": 4
     },
@@ -3059,7 +3059,7 @@
       "example": {
         "zh": "我們下課以後再討論吧。",
         "pinyin": "Wǒmen xià kè yǐhòu zài tǎolùn ba.",
-        "vi": "Tan học rồi chúng ta thảo luận tiếp nhé."
+        "vi": "Tan học rồi chúng ta thảo luận tiếp nha."
       },
       "tbcl_level": 3
     },
@@ -3119,7 +3119,7 @@
       "example": {
         "zh": "我喜歡吃台灣小吃，例如臭豆腐和滷肉飯。",
         "pinyin": "Wǒ xǐhuān chī Táiwān xiǎochī, lìrú chòudòufu hàn lǔròufàn.",
-        "vi": "Tôi thích đồ ăn vặt Đài Loan, ví dụ đậu phụ thối và cơm thịt kho."
+        "vi": "Tôi thích đồ ăn vặt Đài Loan, ví dụ đậu hũ thối và cơm thịt kho."
       },
       "tbcl_level": 3
     },
@@ -3134,7 +3134,7 @@
       "example": {
         "zh": "我相信你一定考得過。",
         "pinyin": "Wǒ xiāngxìn nǐ yídìng kǎo de guò.",
-        "vi": "Tôi tin bạn nhất định thi đỗ."
+        "vi": "Tôi tin bạn nhất định thi đậu."
       },
       "tbcl_level": 2
     },
@@ -3209,7 +3209,7 @@
       "example": {
         "zh": "這台手機有一年保固。",
         "pinyin": "Zhè tái shǒujī yǒu yì nián bǎogù.",
-        "vi": "Chiếc điện thoại này bảo hành một năm."
+        "vi": "Chiếc điện thoại này được bảo hành một năm."
       },
       "tbcl_level": null
     },
@@ -3224,7 +3224,7 @@
       "example": {
         "zh": "東西壞了，店家要賠給你。",
         "pinyin": "Dōngxi huài le, diànjiā yào péi gěi nǐ.",
-        "vi": "Đồ bị hỏng thì cửa hàng phải đền cho bạn."
+        "vi": "Đồ bị hư thì cửa hàng phải đền cho bạn."
       },
       "tbcl_level": 5
     },
@@ -3404,7 +3404,7 @@
       "example": {
         "zh": "我看不懂這張地圖。",
         "pinyin": "Wǒ kàn bù dǒng zhè zhāng dìtú.",
-        "vi": "Tôi không hiểu tấm bản đồ này."
+        "vi": "Tôi coi không hiểu tấm bản đồ này."
       },
       "tbcl_level": 2
     },
@@ -3449,7 +3449,7 @@
       "example": {
         "zh": "這個電視節目很好笑。",
         "pinyin": "Zhè ge diànshì jiémù hěn hǎoxiào.",
-        "vi": "Chương trình TV này rất buồn cười."
+        "vi": "Chương trình tivi này mắc cười lắm."
       },
       "tbcl_level": 4
     },
@@ -3494,7 +3494,7 @@
       "example": {
         "zh": "演唱會的票一下子就賣完了。",
         "pinyin": "Yǎnchànghuì de piào yíxiàzi jiù mài wán le.",
-        "vi": "Vé concert loáng cái đã bán hết."
+        "vi": "Vé concert thoáng cái đã bán hết."
       },
       "tbcl_level": null
     },
@@ -3569,7 +3569,7 @@
       "example": {
         "zh": "這首歌現在很流行。",
         "pinyin": "Zhè shǒu gē xiànzài hěn liúxíng.",
-        "vi": "Bài hát này bây giờ rất thịnh hành."
+        "vi": "Bài hát này bây giờ đang rất thịnh hành."
       },
       "tbcl_level": 3
     },
@@ -3760,7 +3760,7 @@
       "pinyin": "zhōngyú",
       "hanviet": "chung ư",
       "pos": "Adv",
-      "meaning_vi": "cuối cùng thì",
+      "meaning_vi": "cuối cùng (cũng)",
       "example": {
         "zh": "等了一個小時，公車終於來了。",
         "pinyin": "Děng le yí ge xiǎoshí, gōngchē zhōngyú lái le.",
@@ -3779,7 +3779,7 @@
       "example": {
         "zh": "外面突然下起大雨來。",
         "pinyin": "Wàimiàn túrán xià qǐ dà yǔ lái.",
-        "vi": "Bên ngoài đột nhiên đổ mưa to."
+        "vi": "Bên ngoài đột nhiên đổ mưa lớn."
       },
       "tbcl_level": 4
     },
@@ -3809,7 +3809,7 @@
       "example": {
         "zh": "功課我差不多寫完了。",
         "pinyin": "Gōngkè wǒ chàbùduō xiě wán le.",
-        "vi": "Bài tập tôi gần làm xong rồi."
+        "vi": "Bài tập tôi làm gần xong rồi."
       },
       "tbcl_level": 2
     },
@@ -3824,7 +3824,7 @@
       "example": {
         "zh": "他幾乎每天都遲到。",
         "pinyin": "Tā jīhū měitiān dōu chídào.",
-        "vi": "Anh ấy hầu như ngày nào cũng đến muộn."
+        "vi": "Anh ấy hầu như ngày nào cũng đến trễ."
       },
       "tbcl_level": 4
     },
@@ -3899,7 +3899,7 @@
       "example": {
         "zh": "這裡交通方便，而且房租不貴。",
         "pinyin": "Zhèlǐ jiāotōng fāngbiàn, érqiě fángzū bú guì.",
-        "vi": "Ở đây đi lại tiện, hơn nữa tiền nhà không đắt."
+        "vi": "Ở đây đi lại tiện, hơn nữa tiền nhà không mắc."
       },
       "tbcl_level": 3
     },
@@ -3929,7 +3929,7 @@
       "example": {
         "zh": "我沒帶傘，結果全身都濕了。",
         "pinyin": "Wǒ méi dài sǎn, jiéguǒ quánshēn dōu shī le.",
-        "vi": "Tôi không mang ô, kết quả ướt hết người."
+        "vi": "Tôi không mang dù, kết quả ướt hết cả người."
       },
       "tbcl_level": 3
     },
@@ -3989,7 +3989,7 @@
       "example": {
         "zh": "快一點，否則會遲到。",
         "pinyin": "Kuài yìdiǎn, fǒuzé huì chídào.",
-        "vi": "Nhanh lên, không thì sẽ muộn."
+        "vi": "Nhanh lên, không thì sẽ trễ."
       },
       "tbcl_level": 4
     },
@@ -4019,7 +4019,7 @@
       "example": {
         "zh": "他忙得甚至沒時間吃飯。",
         "pinyin": "Tā máng de shènzhì méi shíjiān chī fàn.",
-        "vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn."
+        "vi": "Anh ấy bận đến mức thậm chí không có thời gian ăn cơm."
       },
       "tbcl_level": 4
     },
