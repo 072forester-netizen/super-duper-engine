@@ -9,16 +9,16 @@ f 對方的財報漏洞百出，換成是你，你敢貿然點頭嗎？=Báo cá
 ! 漏洞百出 = đầy sơ hở; 貿然點頭 = gật đầu thiếu suy xét.
 # c1-02 C1 d
 f 他在記者會上道歉了，你怎麼看起來還是不以為然？=Ông ấy xin lỗi ở họp báo rồi, sao trông anh vẫn không phục?
-m 從頭到尾只說「造成誤會」，連自己做錯什麼都避而不談，這算哪門子道歉？=Từ đầu tới cuối chỉ nói "gây hiểu lầm", đến mình sai gì cũng né, thế mà gọi là xin lỗi à?
+m 從頭到尾只說「造成誤會」，連自己做錯什麼都避而不談，這算哪門子道歉？=Từ đầu tới cuối chỉ nói "gây hiểu lầm", đến mình sai gì cũng né, vậy mà gọi là xin lỗi à?
 ? 這位先生對這次道歉有什麼看法？=Anh ấy nghĩ gì về lời xin lỗi này?
 * 缺乏誠意=Thiếu thành ý
-- 來得太晚=Đến quá muộn
+- 來得太晚=Đến quá trễ
 - 十分感人=Rất cảm động
 - 沒有必要=Không cần thiết
 ! 避而不談 = né không nói; 哪門子道歉 = xin lỗi kiểu gì, ý chê.
 # c1-03 C1 d
 m 妳那本小說不是早就寫完了，怎麼遲遲不出版？=Tiểu thuyết của chị viết xong lâu rồi mà, sao mãi chưa xuất bản?
-f 編輯希望我把結局改得圓滿一點，說這樣才有市場，我實在過不了自己這一關。=Biên tập muốn tôi sửa kết thúc cho có hậu, bảo thế mới bán được, tôi thật không vượt qua nổi chính mình.
+f 編輯希望我把結局改得圓滿一點，說這樣才有市場，我實在過不了自己這一關。=Biên tập muốn tôi sửa kết thúc cho có hậu, bảo vậy mới bán được, tôi thật không vượt qua nổi chính mình.
 ? 這位小姐為什麼還沒出書？=Sao cô ấy chưa ra sách?
 * 不願意為了市場改變作品=Không muốn sửa tác phẩm vì thị trường
 - 還沒有想出滿意的結局=Chưa nghĩ ra kết thúc vừa ý
@@ -45,7 +45,7 @@ f 立意是好的，但要是發電還是靠燒煤，說穿了只是把汙染從
 ! 說穿了 = nói trắng ra: ô nhiễm chỉ đổi chỗ, chưa mất.
 # c1-06 C1 d
 f 你當主管這麼多年，最怕遇到什麼樣的部屬？=Làm quản lý bao năm, anh sợ nhất gặp cấp dưới kiểu gì?
-m 不怕能力差的，怕的是報喜不報憂的，等到紙包不住火，往往已經來不及了。=Không sợ người kém năng lực, chỉ sợ người báo tin vui mà giấu tin xấu, tới khi giấy không gói được lửa thì thường đã muộn.
+m 不怕能力差的，怕的是報喜不報憂的，等到紙包不住火，往往已經來不及了。=Không sợ người kém năng lực, chỉ sợ người báo tin vui mà giấu tin xấu, tới khi giấy không gói được lửa thì thường đã trễ.
 ? 這位先生最怕哪一種部屬？=Anh ấy sợ kiểu cấp dưới nào nhất?
 * 有問題卻不說的人=Có vấn đề mà không nói
 - 工作能力不足的人=Thiếu năng lực làm việc
@@ -54,8 +54,8 @@ m 不怕能力差的，怕的是報喜不報憂的，等到紙包不住火，往
 ! 報喜不報憂 = chỉ báo tin tốt; 紙包不住火 = không giấu được nữa.
 # c1-07 C1 d
 m 這幅畫放在拍賣會上，竟然以估價的三倍成交。=Bức tranh này lên sàn đấu giá, không ngờ chốt gấp ba giá ước tính.
-f 收藏圈本來就是這樣，買的與其說是畫，不如說是畫家的名氣。=Giới sưu tầm vốn thế, cái họ mua, nói là tranh thì chi bằng nói là danh tiếng họa sĩ.
-? 這位小姐認為這幅畫為什麼這麼貴？=Cô ấy cho rằng vì sao bức tranh đắt thế?
+f 收藏圈本來就是這樣，買的與其說是畫，不如說是畫家的名氣。=Giới sưu tầm vốn vậy, cái họ mua, nói là tranh thì chi bằng nói là danh tiếng họa sĩ.
+? 這位小姐認為這幅畫為什麼這麼貴？=Cô ấy cho rằng vì sao bức tranh mắc vậy?
 * 畫家很有名=Họa sĩ nổi tiếng
 - 畫得非常好=Vẽ rất đẹp
 - 年代很久遠=Niên đại rất lâu
@@ -92,7 +92,7 @@ m 錢少有錢少的辦法，學生自己做的佈景，說不定比花錢租來
 m 我們把試用期從三個月延長到半年，是不是比較保險？=Mình kéo thời gian thử việc từ ba tháng lên nửa năm, có phải chắc ăn hơn không?
 f 對公司是保險，可是好的人才手上往往不只一個機會，你確定人家願意等？=Với công ty thì chắc, nhưng nhân tài giỏi thường có không chỉ một cơ hội, anh chắc người ta chịu đợi không?
 m 那不然，三個月後先調一次薪，讓人家看到誠意。=Hay là sau ba tháng tăng lương một lần, cho người ta thấy thành ý.
-f 這還差不多，不過標準要先寫清楚，別到時候各說各話。=Thế còn tạm được, nhưng tiêu chuẩn phải ghi rõ trước, đừng để đến lúc đó mỗi người nói một kiểu.
+f 這還差不多，不過標準要先寫清楚，別到時候各說各話。=Vậy còn tạm được, nhưng tiêu chuẩn phải ghi rõ trước, đừng để đến lúc đó mỗi người nói một kiểu.
 ? 這位小姐一開始擔心什麼？=Ban đầu cô ấy lo gì?
 * 優秀的人會去別的公司=Người giỏi sẽ sang công ty khác
 - 公司要付更多的薪水=Công ty phải trả thêm lương
@@ -125,7 +125,7 @@ m 範圍是清楚了，但妳得先回答自己，知道了這件事，對別人
 # c1-13 C1 d
 m 最近有個業者找我代言減肥食品，開的價碼滿高的。=Gần đây có hãng mời tôi quảng cáo thực phẩm giảm cân, giá khá cao.
 f 你是營養師，這種東西有沒有效，你比誰都清楚吧？=Anh là chuyên gia dinh dưỡng, thứ này có hiệu quả không, anh rõ hơn ai hết chứ?
-m 所以我才頭痛啊。接了，等於砸自己的招牌；不接，又有點可惜。=Thế nên tôi mới đau đầu. Nhận thì khác gì tự đập biển hiệu của mình; không nhận thì hơi tiếc.
+m 所以我才頭痛啊。接了，等於砸自己的招牌；不接，又有點可惜。=Vậy nên tôi mới đau đầu. Nhận thì khác gì tự đập biển hiệu của mình; không nhận thì hơi tiếc.
 f 招牌砸了，以後就算有再多錢，也掛不回去了。=Biển hiệu đập rồi thì sau này có bao nhiêu tiền cũng không treo lại được đâu.
 ? 這位先生為什麼猶豫？=Sao anh ấy do dự?
 * 怕影響自己的專業名聲=Sợ hại uy tín nghề nghiệp
@@ -228,7 +228,7 @@ f 不是不在意，而是我寧可他考六十分，知道自己錯在哪裡，
 - 讀書的時間=Thời gian học
 ! 寧可A也不要B: chọn A = biết mình sai ở đâu.
 # c1-21 C1 p 新聞
-f 市府昨天宣布，明年起全面禁止夜市使用一次性餐具，改由業者提供可重複清洗的碗盤。攤商反應兩極，有人認為能提升形象，也有人擔心攤位小、沒有地方洗。對此，環保局回應，將設置集中清洗中心，並補助第一年一半的費用。=Hôm qua chính quyền thành phố công bố từ năm sau cấm hoàn toàn đồ ăn dùng một lần ở chợ đêm, đổi sang chủ sạp cung cấp bát đĩa rửa dùng lại được. Phản ứng của các sạp chia hai cực, người cho là nâng hình ảnh, người lo sạp nhỏ không có chỗ rửa. Sở Môi trường đáp sẽ lập trung tâm rửa tập trung và trợ cấp một nửa chi phí năm đầu.
+f 市府昨天宣布，明年起全面禁止夜市使用一次性餐具，改由業者提供可重複清洗的碗盤。攤商反應兩極，有人認為能提升形象，也有人擔心攤位小、沒有地方洗。對此，環保局回應，將設置集中清洗中心，並補助第一年一半的費用。=Hôm qua chính quyền thành phố công bố từ năm sau cấm hoàn toàn đồ ăn dùng một lần ở chợ đêm, đổi sang chủ sạp cung cấp chén dĩa rửa dùng lại được. Phản ứng của các sạp chia hai cực, người cho là nâng hình ảnh, người lo sạp nhỏ không có chỗ rửa. Sở Môi trường đáp sẽ lập trung tâm rửa tập trung và trợ cấp một nửa chi phí năm đầu.
 ? 攤商對新規定的反應怎麼樣？=Các sạp phản ứng thế nào với quy định mới?
 * 有人贊成，有人擔心=Người tán thành, người lo
 - 全部都反對=Tất cả đều phản đối
@@ -236,7 +236,7 @@ f 市府昨天宣布，明年起全面禁止夜市使用一次性餐具，改由
 - 完全不關心=Hoàn toàn không quan tâm
 ! 反應兩極 = phản ứng chia hai cực.
 ? 環保局怎麼解決沒有地方洗碗的問題？=Sở Môi trường giải quyết việc thiếu chỗ rửa thế nào?
-* 設立統一洗碗的地方=Lập nơi rửa bát chung
+* 設立統一洗碗的地方=Lập nơi rửa chén chung
 - 發給每個攤位一台洗碗機=Phát mỗi sạp một máy rửa
 - 允許小攤位用免洗餐具=Cho sạp nhỏ dùng đồ một lần
 - 把小攤位換到大的地方=Chuyển sạp nhỏ sang chỗ lớn

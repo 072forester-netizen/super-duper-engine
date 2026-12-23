@@ -178,7 +178,7 @@
       "id": "g10",
       "title_vi": "才 và 就",
       "pattern": "Thời gian + 就 + V (了) · Thời gian + 才 + V",
-      "explain_vi": "就: sớm, nhanh, dễ hơn mong đợi (thường có 了). 才: muộn, chậm, khó hơn mong đợi (không dùng 了).",
+      "explain_vi": "就: sớm, nhanh, dễ hơn mong đợi (thường có 了). 才: trễ, chậm, khó hơn mong đợi (không dùng 了).",
       "examples": [
         {
           "zh": "他八點就來了。",
@@ -202,12 +202,12 @@
         {
           "zh": "今天太晚了，明天再來吧。",
           "pinyin": "Jīntiān tài wǎn le, míngtiān zài lái ba.",
-          "vi": "Hôm nay muộn quá, mai lại đến nhé."
+          "vi": "Hôm nay trễ quá, mai lại đến nha."
         },
         {
           "zh": "他昨天又遲到了。",
           "pinyin": "Tā zuótiān yòu chídào le.",
-          "vi": "Hôm qua anh ấy lại đến muộn."
+          "vi": "Hôm qua anh ấy lại đến trễ."
         }
       ],
       "level": "A2"
@@ -473,7 +473,7 @@
         {
           "zh": "你吃過臭豆腐嗎？",
           "pinyin": "Nǐ chī guò chòudòufu ma?",
-          "vi": "Bạn ăn đậu phụ thối bao giờ chưa?"
+          "vi": "Bạn ăn đậu hũ thối bao giờ chưa?"
         }
       ],
       "level": "A2"
@@ -640,7 +640,7 @@
         {
           "zh": "今天很熱。",
           "pinyin": "Jīntiān hěn rè.",
-          "vi": "Hôm nay nóng."
+          "vi": "Hôm nay rất nóng."
         },
         {
           "zh": "這家店的東西非常便宜。",
@@ -692,12 +692,12 @@
       "level": "A1",
       "title_vi": "吧: rủ rê, đoán chừng",
       "pattern": "Câu + 吧",
-      "explain_vi": "吧 cuối câu làm câu mềm đi: rủ \"…đi\" (我們走吧), hoặc đoán và muốn xác nhận \"chắc là… nhỉ\" (你是學生吧？).",
+      "explain_vi": "吧 cuối câu làm câu mềm đi: rủ \"…đi\" (我們走吧), hoặc đoán và muốn xác nhận \"chắc là… ha\" (你是學生吧？).",
       "examples": [
         {
           "zh": "我們一起吃飯吧！",
           "pinyin": "Wǒmen yìqǐ chīfàn ba!",
-          "vi": "Chúng ta cùng ăn cơm nhé!"
+          "vi": "Chúng ta cùng ăn cơm nha!"
         },
         {
           "zh": "你是新來的吧？",
@@ -716,7 +716,7 @@
         {
           "zh": "這件衣服太貴了！",
           "pinyin": "Zhè jiàn yīfú tài guì le!",
-          "vi": "Cái áo này đắt quá!"
+          "vi": "Cái áo này mắc quá!"
         },
         {
           "zh": "我今天不太舒服。",
@@ -892,7 +892,7 @@
         {
           "zh": "我下個月就要回國了。",
           "pinyin": "Wǒ xià ge yuè jiù yào huíguó le.",
-          "vi": "Tháng sau tôi sắp về nước rồi."
+          "vi": "Tháng sau là tôi về nước rồi."
         }
       ]
     },
@@ -930,7 +930,7 @@
         {
           "zh": "弟弟跟爸爸一樣高。",
           "pinyin": "Dìdi gēn bàba yíyàng gāo.",
-          "vi": "Em trai cao bằng bố."
+          "vi": "Em trai cao bằng ba."
         }
       ]
     },
@@ -1115,7 +1115,7 @@
         {
           "zh": "這件衣服有一點貴。",
           "pinyin": "Zhè jiàn yīfú yǒu yìdiǎn guì.",
-          "vi": "Cái áo này hơi đắt."
+          "vi": "Cái áo này hơi mắc."
         },
         {
           "zh": "可以便宜一點嗎？",
@@ -1462,7 +1462,7 @@
         {
           "zh": "對學生來說，這個價錢有點貴。",
           "pinyin": "Duì xuéshēng lái shuō, zhège jiàqián yǒudiǎn guì.",
-          "vi": "Với học sinh, giá này hơi đắt."
+          "vi": "Với học sinh, giá này hơi mắc."
         }
       ]
     },
@@ -1490,12 +1490,12 @@
       "level": "B1",
       "title_vi": "差一點(就): suýt nữa",
       "pattern": "差一點(就) + V (了) · 差一點沒 + V",
-      "explain_vi": "Việc suýt xảy ra nhưng không xảy ra. Với việc không mong muốn, 差一點 và 差一點沒 cùng nghĩa (suýt ngã). Với việc mong muốn, 差一點就 = tiếc là suýt được.",
+      "explain_vi": "Việc suýt xảy ra nhưng không xảy ra. Với việc không mong muốn, 差一點 và 差一點沒 cùng nghĩa (suýt té). Với việc mong muốn, 差一點就 = tiếc là suýt được.",
       "examples": [
         {
           "zh": "我差一點就遲到了。",
           "pinyin": "Wǒ chà yìdiǎn jiù chídào le.",
-          "vi": "Tôi suýt nữa thì đến muộn."
+          "vi": "Tôi suýt nữa thì đến trễ."
         },
         {
           "zh": "他差一點就考上了。",
@@ -1666,7 +1666,7 @@
         {
           "zh": "我喜歡打球、游泳什麼的。",
           "pinyin": "Wǒ xǐhuān dǎ qiú, yóuyǒng shénme de.",
-          "vi": "Tôi thích chơi bóng, bơi lội các kiểu."
+          "vi": "Tôi thích những thứ như chơi bóng, bơi lội."
         },
         {
           "zh": "超市裡有水果、蔬菜、肉等等。",
@@ -1680,7 +1680,7 @@
       "level": "B1",
       "title_vi": "剛 và 剛才: vừa mới",
       "pattern": "剛 + V (phó từ, trước động từ) · 剛才 (danh từ thời gian, đứng đầu câu được)",
-      "explain_vi": "剛 là phó từ: đứng sau chủ ngữ, trước động từ, câu thường không có 了 (我剛到). 剛才 = lúc nãy, là từ chỉ thời gian, đứng trước hoặc sau chủ ngữ, có thể đi với 了 và với 不/沒.",
+      "explain_vi": "剛 là phó từ: đứng sau chủ ngữ, trước động từ, câu thường không có 了 (我剛到). 剛才 = hồi nãy, là từ chỉ thời gian, đứng trước hoặc sau chủ ngữ, có thể đi với 了 và với 不/沒.",
       "examples": [
         {
           "zh": "我剛到家。",
@@ -1690,7 +1690,7 @@
         {
           "zh": "剛才有人找你。",
           "pinyin": "Gāngcái yǒu rén zhǎo nǐ.",
-          "vi": "Lúc nãy có người tìm bạn."
+          "vi": "Hồi nãy có người tìm bạn."
         }
       ]
     },
@@ -1766,7 +1766,7 @@
         {
           "zh": "這麼簡單的事，難道你也不會做嗎？",
           "pinyin": "Zhème jiǎndān de shì, nándào nǐ yě bú huì zuò ma?",
-          "vi": "Việc đơn giản thế, lẽ nào bạn cũng không làm được?"
+          "vi": "Việc đơn giản vậy, lẽ nào bạn cũng không làm được?"
         }
       ]
     },
@@ -1813,7 +1813,7 @@
       "level": "B2",
       "title_vi": "何況: huống hồ",
       "pattern": "A 都/也…，何況 B (呢)？",
-      "explain_vi": "Vế trước nêu trường hợp dễ hơn mà đã vậy, vế sau 何況 nêu trường hợp khó hơn thì càng như thế: 大人都覺得難，何況小孩？",
+      "explain_vi": "Vế trước nêu trường hợp dễ hơn mà đã vậy, vế sau 何況 nêu trường hợp khó hơn thì càng như vậy: 大人都覺得難，何況小孩？",
       "examples": [
         {
           "zh": "大人都搬不動，何況孩子呢？",
@@ -1837,7 +1837,7 @@
         {
           "zh": "他聽著聽著就睡著了。",
           "pinyin": "Tā tīng zhe tīng zhe jiù shuìzháo le.",
-          "vi": "Anh ấy nghe nghe rồi ngủ thiếp đi."
+          "vi": "Anh ấy đang nghe thì ngủ thiếp đi lúc nào không hay."
         },
         {
           "zh": "她說著說著哭了起來。",
@@ -1861,7 +1861,7 @@
         {
           "zh": "你病得這麼重，非去醫院不可。",
           "pinyin": "Nǐ bìng de zhème zhòng, fēi qù yīyuàn bùkě.",
-          "vi": "Bạn ốm nặng thế, nhất định phải đi viện."
+          "vi": "Bạn bệnh nặng vậy, nhất định phải đi viện."
         }
       ]
     },
@@ -2174,12 +2174,12 @@
       "level": "B2",
       "title_vi": "不見得 / 未必: chưa chắc",
       "pattern": "S + 不見得/未必 + V/Adj",
-      "explain_vi": "Phủ định nhẹ, không chắc là đúng: 貴的不見得好 (đắt chưa chắc đã tốt). 未必 trang trọng hơn.",
+      "explain_vi": "Phủ định nhẹ, không chắc là đúng: 貴的不見得好 (mắc chưa chắc đã tốt). 未必 trang trọng hơn.",
       "examples": [
         {
           "zh": "貴的東西不見得好。",
           "pinyin": "Guì de dōngxī bú jiànde hǎo.",
-          "vi": "Đồ đắt chưa chắc đã tốt."
+          "vi": "Đồ mắc chưa chắc đã tốt."
         },
         {
           "zh": "他說的未必是真的。",

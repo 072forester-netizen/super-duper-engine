@@ -13,8 +13,8 @@ KHÔNG đổi mã đoạn văn và câu đã phát hành: lịch gặp lại c�
 GRAM = """
 A1|g46|昨天太累了，我＿寫功課。|沒|不 很 嗎|Hôm qua mệt quá, tôi không làm bài tập.
 A1|g27|你明天有課＿？|嗎|的 過 得|Mai bạn có tiết học không?
-A1|g30|爸爸在家，媽媽＿？|呢|嗎 吧 的|Bố ở nhà, còn mẹ thì sao?
-A1|g37|時間不早了，我們走＿！|吧|嗎 呢 過|Muộn rồi, mình đi thôi!
+A1|g30|爸爸在家，媽媽＿？|呢|嗎 吧 的|Ba ở nhà, còn mẹ thì sao?
+A1|g37|時間不早了，我們走＿！|吧|嗎 呢 過|Trễ rồi, mình đi thôi!
 A1|g04|我有＿個妹妹。|兩|二 雙 第|Tôi có hai em gái.
 A1|g33|我和弟弟＿喜歡打籃球。|都|再 的 呢|Tôi và em trai đều thích chơi bóng rổ.
 A1|g33|姐姐是老師，哥哥＿是老師。|也|再 呢 的|Chị tôi là giáo viên, anh tôi cũng là giáo viên.
@@ -24,10 +24,10 @@ A1|g31|我家附近＿一個公園。|有|在 會 去|Gần nhà tôi có một 
 A1|g43|我＿朋友買了一杯茶。|給|在 對 從|Tôi mua cho bạn một ly trà.
 A1|g44|週末我常常＿朋友一起打球。|跟|給 對 從|Cuối tuần tôi hay chơi bóng cùng bạn.
 A1|g36|他＿說三種語言。|會|有 是 在|Anh ấy biết nói ba thứ tiếng.
-A2|g25|我沒吃＿臭豆腐。|過|著 得 的|Tôi chưa từng ăn đậu phụ thối.
+A2|g25|我沒吃＿臭豆腐。|過|著 得 的|Tôi chưa từng ăn đậu hũ thối.
 A2|g09|她唱歌唱＿真好聽。|得|的 地 過|Cô ấy hát hay thật.
 A2|g07|弟弟＿我高五公分。|比|跟 對 離|Em trai cao hơn tôi năm phân.
-A2|g11|我沒聽清楚，請你＿說一次。|再|又 才 也|Tôi nghe chưa rõ, bạn nói lại một lần nữa nhé.
+A2|g11|我沒聽清楚，請你＿說一次。|再|又 才 也|Tôi nghe chưa rõ, bạn nói lại một lần nữa nha.
 A2|g11|他＿忘了帶鑰匙，這是這個月第三次了。|又|再 才 還是|Anh ấy lại quên mang chìa khóa, đây là lần thứ ba trong tháng.
 A2|g55|這裡＿機場遠不遠？|離|從 往 對|Chỗ này cách sân bay có xa không?
 A2|g54|＿星期一到星期五我都要上課。|從|離 對 往|Từ thứ hai đến thứ sáu tôi đều phải đi học.
@@ -43,12 +43,12 @@ B1|g10|我等了一個小時，公車＿來。|才|就 再 又|Tôi đợi cả 
 B1|g17|雨越下＿大。|越|更 最 很|Mưa càng lúc càng to.
 B1|g24|牆上掛＿一張地圖。|著|得 完 到|Trên tường treo một tấm bản đồ.
 B1|g70|聽到這個消息，大家都高興得跳了＿。|起來|下去 過去 回去|Nghe tin này, mọi người mừng đến nhảy cẫng lên.
-B1|g75|再這樣吃＿，你會變胖的。|下去|起來 出來 過去|Cứ ăn tiếp thế này bạn sẽ béo lên đấy.
+B1|g75|再這樣吃＿，你會變胖的。|下去|起來 出來 過去|Cứ ăn tiếp thế này bạn sẽ mập lên đó.
 B1|g76|你看得＿這是誰的字嗎？|出來|下去 過去 回去|Bạn nhận ra đây là chữ của ai không?
 B1|g84|他又高＿帥。|又|也 再 很|Anh ấy vừa cao vừa đẹp trai.
 B1|g89|麵包＿出爐，還是熱的。|剛|剛才 曾經 從來|Bánh mì vừa ra lò, còn nóng.
 B1|g92|雨下得太大，我們＿待在家裡。|只好|除了 雖然 隨著|Mưa to quá, chúng tôi đành ở nhà.
-B2|g94|＿年紀增加，他越來越注重健康。|隨著|關於 至於 對於|Cùng với tuổi tác tăng lên, anh ấy ngày càng chú trọng sức khỏe.
+B2|g94|＿年紀增加，他越來越注重健康。|隨著|關於 至於 對於|Càng có tuổi, anh ấy càng chú trọng sức khỏe.
 B2|g95|＿還沒下雨，我們快回家吧。|趁|隨著 關於 由|Nhân lúc trời chưa mưa, mình mau về nhà thôi.
 B2|g101|＿這次旅行的費用，請看附件。|關於|隨著 趁 令|Về chi phí chuyến đi lần này, xin xem tệp đính kèm.
 B2|g102|他的表現＿人失望。|令|被 把 由|Thể hiện của anh ấy khiến người ta thất vọng.
@@ -66,16 +66,16 @@ A1|我們學校有很多外國＿。|學生|生日 天氣 時間|Trường tôi 
 A1|我覺得很＿，想睡覺。|累|高 新 貴|Tôi thấy mệt, muốn ngủ.|想睡覺 cho biết người nói đang mệt.
 A1|這個包包要五百＿。|塊|本 杯 歲|Cái túi này giá năm trăm đồng.|Nói giá tiền: số + 塊.
 A1|我媽媽今年四十五＿。|歲|塊 年 號|Mẹ tôi năm nay bốn mươi lăm tuổi.|今年 + số + 歲 là nói tuổi.
-A1|外面在下雨，你要帶＿。|雨傘|椅子 桌子 電視|Ngoài trời đang mưa, bạn nhớ mang ô.|下雨 thì cần 雨傘.
+A1|外面在下雨，你要帶＿。|雨傘|椅子 桌子 電視|Ngoài trời đang mưa, bạn nhớ mang dù.|下雨 thì cần 雨傘.
 A1|我不＿他叫什麼名字。|知道|喜歡 覺得 歡迎|Tôi không biết anh ấy tên gì.|Sau chỗ trống là một câu hỏi (叫什麼名字) nên dùng 知道.
-A1|太貴了！可以＿一點嗎？|便宜|漂亮 高興 好吃|Đắt quá! Bớt một chút được không?|Chê 貴 thì xin 便宜 một chút.
-A1|對不起，我＿了十分鐘，公車太慢。|遲到|起床 認識 喜歡|Xin lỗi, tôi đến muộn mười phút, xe buýt chậm quá.|Xin lỗi vì 公車太慢, vậy là đến muộn.
-A1|弟弟生病了，今天要去看＿。|醫生|老師 朋友 電影|Em trai bị ốm, hôm nay phải đi khám bác sĩ.|生病 thì 看醫生.
+A1|太貴了！可以＿一點嗎？|便宜|漂亮 高興 好吃|Mắc quá! Bớt một chút được không?|Chê 貴 thì xin 便宜 một chút.
+A1|對不起，我＿了十分鐘，公車太慢。|遲到|起床 認識 喜歡|Xin lỗi, tôi đến trễ mười phút, xe buýt chậm quá.|Xin lỗi vì 公車太慢, vậy là đến trễ.
+A1|弟弟生病了，今天要去看＿。|醫生|老師 朋友 電影|Em trai bị bệnh, hôm nay phải đi khám bác sĩ.|生病 thì 看醫生.
 A1|這個字怎麼＿？我不會說。|念|吃 坐 買|Chữ này đọc thế nào? Tôi không biết nói.|字 và 不會說 cho biết là hỏi cách đọc.
-A1|我坐＿去台北，很快。|火車|商店 房間 電話|Tôi đi tàu hỏa đến Đài Bắc, rất nhanh.|坐 + phương tiện + 去 + nơi chốn.
+A1|我坐＿去台北，很快。|火車|商店 房間 電話|Tôi đi xe lửa đến Đài Bắc, rất nhanh.|坐 + phương tiện + 去 + nơi chốn.
 A1|請＿，老師馬上來。|等一下|再見 沒關係 不客氣|Xin đợi một chút, thầy cô tới ngay.|馬上來 nghĩa là sắp tới, nên mời người ta đợi.
 A1|他是我哥哥，我是他＿。|弟弟|爸爸 先生 媽媽|Anh ấy là anh trai tôi, tôi là em trai anh ấy.|哥哥 đi cặp với 弟弟.
-A1|我家有五個＿：爸爸、媽媽、哥哥、妹妹和我。|人|家 店 房間|Nhà tôi có năm người: bố, mẹ, anh, em gái và tôi.|Phần sau dấu hai chấm kể tên từng người.
+A1|我家有五個＿：爸爸、媽媽、哥哥、妹妹和我。|人|家 店 房間|Nhà tôi có năm người: ba, mẹ, anh, em gái và tôi.|Phần sau dấu hai chấm kể tên từng người.
 A1|這是我的＿，你可以打電話給我。|手機號碼|生日 名字 照片|Đây là số di động của tôi, bạn có thể gọi cho tôi.|打電話 thì cần số điện thoại.
 A1|他每天走＿去學校，不坐車。|路|書 門 飯|Ngày nào anh ấy cũng đi bộ đến trường, không đi xe.|走路: đi bộ. Vế sau nói 不坐車.
 A1|今天是星期五，＿是星期六。|明天|昨天 去年 早上|Hôm nay thứ sáu, ngày mai thứ bảy.|Sau 今天 là 明天.
@@ -85,11 +85,11 @@ A1|你好，請問洗手間在＿？|哪裡|什麼 誰 怎麼|Xin chào, cho h�
 A1|我的狗很＿，大家都喜歡牠。|可愛|貴 遠 忙|Con chó của tôi rất đáng yêu, ai cũng thích.|大家都喜歡 vì nó đáng yêu.
 A1|現在是晚上十一點，我要去＿了。|睡覺|上課 起床 吃早飯|Giờ là mười một giờ đêm, tôi đi ngủ đây.|晚上十一點 là giờ đi ngủ.
 A1|這家商店＿很多東西，有水果，也有衣服。|賣|喝 教 坐|Cửa hàng này bán nhiều thứ, có trái cây, có cả quần áo.|Cửa hàng thì bán đồ.
-A1|老師，我可以＿一個問題嗎？|問|吃 找 開|Thưa thầy cô, em hỏi một câu được không?|問問題: đặt câu hỏi.
+A1|老師，我可以＿一個問題嗎？|問|吃 找 開|Thưa thầy, em hỏi một câu được không ạ?|問問題: đặt câu hỏi.
 A2|這家餐廳週末人很多，最好先＿。|訂位|打折 請假 搬家|Nhà hàng này cuối tuần đông, tốt nhất là đặt chỗ trước.|Quán đông (人很多) thì phải giữ chỗ trước.
 A2|我把錢包忘在公車上了，真＿！|倒楣|舒服 方便 熱鬧|Tôi bỏ quên ví trên xe buýt rồi, xui thật!|Mất ví là chuyện xui.
 A2|你感冒了，要多＿，別熬夜。|休息|打工 上網 加班|Bạn bị cảm rồi, phải nghỉ ngơi nhiều, đừng thức khuya.|感冒 và 別熬夜 đều khuyên nghỉ ngơi.
-A2|從這裡一直走，到了紅綠燈往右＿。|轉|停 站 搬|Từ đây đi thẳng, đến đèn giao thông thì rẽ phải.|往右 + 轉: rẽ phải.
+A2|從這裡一直走，到了紅綠燈往右＿。|轉|停 站 搬|Từ đây đi thẳng, đến đèn giao thông thì quẹo phải.|往右 + 轉: quẹo phải.
 A2|這件衣服太小了，我想＿大一點的。|換|教 洗 忘|Cái áo này nhỏ quá, tôi muốn đổi cái to hơn.|Cái cũ nhỏ, muốn lấy cái to hơn là đổi.
 A2|學校附近＿很方便，有捷運也有公車。|交通|天氣 身體 成績|Giao thông gần trường rất tiện, có tàu điện, có cả xe buýt.|捷運, 公車 đều là giao thông.
 A2|他說話太快，我聽不＿。|懂|飽 開 動|Anh ấy nói nhanh quá, tôi nghe không hiểu.|聽 + 不懂: nghe mà không hiểu.
@@ -100,11 +100,11 @@ A2|房間太亂了，快點＿一下。|整理|參觀 練習 介紹|Phòng bừa
 A2|這裡不可以＿照，請把手機收起來。|拍|打 開 畫|Ở đây không được chụp ảnh, xin cất điện thoại đi.|拍照 là cụm cố định.
 A2|我＿搭飛機，所以都坐火車回家。|害怕|習慣 希望 打算|Tôi sợ đi máy bay nên toàn đi tàu về nhà.|所以都坐火車: lý do phải là không muốn bay.
 A2|這個湯有點＿，是不是放太多鹽了？|鹹|甜 酸 辣|Canh này hơi mặn, có phải cho nhiều muối quá không?|鹽 (muối) làm món ăn mặn.
-A2|電影七點開始，我們六點半在門口＿吧。|見面|參加 畢業 出生|Phim bảy giờ bắt đầu, sáu rưỡi mình gặp nhau ở cửa nhé.|Hẹn giờ và nơi chốn là để 見面.
-A2|爸爸的生日快到了，我想送他一個＿。|禮物|機會 問題 辦法|Sắp đến sinh nhật bố, tôi muốn tặng bố một món quà.|生日 và 送 đi với 禮物.
-A2|公司八點上班，他每天都很＿，從來沒遲到過。|準時|隨便 特別 簡單|Công ty tám giờ vào làm, ngày nào anh ấy cũng đúng giờ, chưa từng đến muộn.|沒遲到過 nghĩa là luôn đúng giờ.
+A2|電影七點開始，我們六點半在門口＿吧。|見面|參加 畢業 出生|Phim bảy giờ bắt đầu, sáu rưỡi mình gặp nhau ở cửa nha.|Hẹn giờ và nơi chốn là để 見面.
+A2|爸爸的生日快到了，我想送他一個＿。|禮物|機會 問題 辦法|Sắp đến sinh nhật ba, tôi muốn tặng ba một món quà.|生日 và 送 đi với 禮物.
+A2|公司八點上班，他每天都很＿，從來沒遲到過。|準時|隨便 特別 簡單|Công ty tám giờ vào làm, ngày nào anh ấy cũng đúng giờ, chưa từng đến trễ.|沒遲到過 nghĩa là luôn đúng giờ.
 A2|我的手機沒＿了，可以借我充電器嗎？|電|錢 網路 聲音|Điện thoại tôi hết pin, cho tôi mượn sạc được không?|充電器 (cục sạc) cho biết máy hết pin.
-A2|天氣變冷了，出門要多＿一件外套。|穿|戴 洗 蓋|Trời trở lạnh, ra ngoài nhớ mặc thêm áo khoác.|Áo quần dùng 穿; mũ, kính dùng 戴.
+A2|天氣變冷了，出門要多＿一件外套。|穿|戴 洗 蓋|Trời trở lạnh, ra ngoài nhớ mặc thêm áo khoác.|Áo quần dùng 穿; nón, kính dùng 戴.
 A2|這次考試比上次＿，大家都考得很好。|簡單|認真 難過 複雜|Bài thi lần này dễ hơn lần trước, ai cũng làm tốt.|都考得很好 cho biết đề dễ.
 A2|服務生，我們吃完了，請幫我們＿。|結帳|點菜 排隊 訂位|Anh ơi, chúng tôi ăn xong rồi, tính tiền giúp.|吃完了 thì tính tiền.
 A2|圖書館裡請＿，不要大聲說話。|安靜|熱鬧 乾淨 方便|Trong thư viện xin giữ yên lặng, đừng nói to.|不要大聲說話 = 安靜.
@@ -115,7 +115,7 @@ A2|小孩子還小，不能＿他一個人在家。|讓|被 把 跟|Bé còn nh�
 A2|你的中文說得真＿，學了多久？|流利|方便 新鮮 安全|Bạn nói tiếng Trung trôi chảy thật, học bao lâu rồi?|說得流利: nói trôi chảy.
 A2|這些水果很＿，是今天早上才送來的。|新鮮|流利 年輕 熱心|Trái cây này rất tươi, sáng nay mới giao tới.|今天早上才送來 nên còn tươi.
 A2|我的錢不＿，可以借我一百塊嗎？|夠|少 久 近|Tôi không đủ tiền, cho tôi mượn một trăm được không?|Phải mượn thêm vì không đủ.
-A2|下課以後，我們一起去＿籃球吧。|打|踢 跑 騎|Tan học mình cùng đi chơi bóng rổ nhé.|打籃球, nhưng 踢足球.
+A2|下課以後，我們一起去＿籃球吧。|打|踢 跑 騎|Tan học mình cùng đi chơi bóng rổ nha.|打籃球, nhưng 踢足球.
 A2|姐姐明年要＿婚了，我們都很高興。|結|開 做 買|Sang năm chị tôi kết hôn, cả nhà đều vui.|結婚: kết hôn.
 A2|請問，這個字是什麼＿？|意思|興趣 習慣 辦法|Cho hỏi chữ này nghĩa là gì?|什麼意思: nghĩa là gì.
 A2|我對台灣歷史很有＿，常常去博物館。|興趣|意思 經驗 機會|Tôi rất hứng thú với lịch sử Đài Loan, hay đi bảo tàng.|對…有興趣: hứng thú với…
@@ -128,7 +128,7 @@ A2|搭飛機要帶＿，別忘了。|護照|菜單 地圖 鑰匙|Đi máy bay ph
 A2|我＿好了作業，現在可以出去玩了。|寫|聽 洗 穿|Tôi làm xong bài tập rồi, giờ đi chơi được.|寫作業: làm bài tập.
 B1|各位旅客請注意，開往高雄的列車＿五分鐘。|誤點|準時 超速 塞車|Hành khách chú ý, chuyến tàu đi Cao Hùng trễ năm phút.|Tàu, máy bay trễ giờ dùng 誤點.
 B1|這件事很重要，你要＿考慮一下再決定。|仔細|順便 偶爾 剛好|Việc này quan trọng, bạn phải cân nhắc kỹ rồi hãy quyết.|仔細考慮: cân nhắc kỹ.
-B1|去郵局的時候，＿幫我寄這封信，好嗎？|順便|故意 仔細 難得|Khi đi bưu điện, tiện thể gửi giúp tôi lá thư này nhé?|Đã đi sẵn rồi, làm thêm một việc là 順便.
+B1|去郵局的時候，＿幫我寄這封信，好嗎？|順便|故意 仔細 難得|Khi đi bưu điện, tiện thể gửi giúp tôi lá thư này nha?|Đã đi sẵn rồi, làm thêm một việc là 順便.
 B1|他不是＿弄壞的，你別生氣了。|故意|順便 親自 互相|Cậu ấy không cố ý làm hỏng đâu, bạn đừng giận nữa.|不是故意的: không cố ý.
 B1|這兩個牌子的品質＿，但是價錢差很多。|差不多|不得了 來不及 不一定|Chất lượng hai hãng này ngang nhau nhưng giá chênh nhiều.|但是…差很多 nên vế trước phải là gần giống nhau.
 B1|天氣＿變冷了，出門記得多穿一點。|突然|互相 親自 至少|Trời đột nhiên trở lạnh, ra ngoài nhớ mặc thêm.|Thời tiết đổi bất ngờ dùng 突然.
@@ -136,7 +136,7 @@ B1|老闆＿我加班，我沒辦法跟你們去吃飯了。|要求|拒絕 答�
 B1|他的＿很豐富，做這個工作最合適。|經驗|習慣 方法 環境|Anh ấy nhiều kinh nghiệm, hợp với việc này nhất.|經驗豐富 là cụm cố định.
 B1|你的＿真好，三年前的事還記得。|記憶力|想像力 注意力 影響力|Trí nhớ của bạn tốt thật, chuyện ba năm trước còn nhớ.|還記得 nói về trí nhớ.
 B1|這張桌子的＿太大，房間放不下。|尺寸|顏色 價格 重量|Kích thước cái bàn này lớn quá, phòng không đặt vừa.|放不下 là do to, tức là kích thước.
-B1|這個月房租和水電費＿一萬二。|一共|一直 一定 一樣|Tháng này tiền nhà và điện nước tổng cộng mười hai nghìn.|Cộng nhiều khoản lại dùng 一共.
+B1|這個月房租和水電費＿一萬二。|一共|一直 一定 一樣|Tháng này tiền nhà và điện nước tổng cộng mười hai ngàn.|Cộng nhiều khoản lại dùng 一共.
 B1|因為颱風的＿，今天的飛機都取消了。|影響|經驗 印象 機會|Do ảnh hưởng của bão, hôm nay các chuyến bay đều hủy.|因為…的影響: do ảnh hưởng của…
 B1|第一次見面，他就給我留下很深的＿。|印象|影響 現象 想像|Ngay lần đầu gặp, anh ấy đã để lại ấn tượng sâu sắc.|留下印象: để lại ấn tượng.
 B1|我們應該養成隨手關燈的好＿。|習慣|經驗 條件 規定|Chúng ta nên tập thói quen tiện tay tắt đèn.|養成 + 習慣.
@@ -144,7 +144,7 @@ B1|網路上的消息不一定是真的，不要隨便＿。|相信|拒絕 反�
 B1|爬山的時候要小心，＿不要一個人走太遠。|千萬|到底 幾乎 恐怕|Leo núi phải cẩn thận, tuyệt đối đừng một mình đi quá xa.|千萬不要: tuyệt đối đừng.
 B1|他昨天答應要來，＿到現在還沒出現。|結果|因此 另外 總之|Hôm qua anh ấy hứa sẽ đến, rốt cuộc tới giờ vẫn chưa thấy đâu.|Việc xảy ra khác điều đã hứa: 結果.
 B1|你＿想吃什麼？我們已經討論半個小時了。|到底|果然 幾乎 終於|Rốt cuộc bạn muốn ăn gì? Mình bàn nửa tiếng rồi.|Hỏi dồn, sốt ruột dùng 到底.
-B1|今天路上塞車，我＿趕不上火車。|差點|難怪 千萬 順便|Hôm nay tắc đường, suýt nữa tôi không kịp tàu.|差點 + việc xấu: suýt xảy ra nhưng chưa.
+B1|今天路上塞車，我＿趕不上火車。|差點|難怪 千萬 順便|Hôm nay kẹt xe, suýt nữa tôi không kịp tàu.|差點 + việc xấu: suýt xảy ra nhưng chưa.
 B1|考試的時候太＿，會的題目也寫錯了。|緊張|熱情 安全 豐富|Lúc thi căng thẳng quá, câu biết làm cũng viết sai.|Câu biết làm mà vẫn sai là vì hồi hộp.
 B1|這家店可以用手機＿，不用帶現金。|付款|存錢 換錢 賺錢|Tiệm này trả tiền bằng điện thoại được, không cần mang tiền mặt.|不用帶現金 nói về cách trả tiền.
 B1|他說明天會來參加，＿他改變主意。|除非|既然 不但 否則|Anh ấy nói mai sẽ tham gia, trừ khi đổi ý.|Nêu điều kiện ngoại lệ dùng 除非.
@@ -157,8 +157,8 @@ B1|只剩下兩張票了，要買的話＿快一點。|得|會 能 敢|Chỉ cò
 B1|新來的同事很＿，常常主動幫大家的忙。|熱心|小心 傷心 擔心|Đồng nghiệp mới rất nhiệt tình, hay chủ động giúp mọi người.|主動幫忙 là nhiệt tình giúp đỡ.
 B1|他們兩個人的＿完全不同，一個愛說話，一個很安靜。|個性|身材 年紀 成績|Tính cách hai người hoàn toàn khác nhau, một người thích nói, một người trầm.|愛說話, 安靜 đều là tính cách.
 B1|我們公司＿會說越南語的人，你要不要來試試？|需要|禁止 避免 減少|Công ty tôi cần người biết tiếng Việt, bạn có muốn thử không?|Mời người ta thử việc vì đang cần.
-B1|房東說下個月房租要＿一千塊。|漲|長 提 搬|Chủ nhà nói tháng sau tiền nhà tăng một nghìn.|Giá cả tăng dùng 漲.
-B1|機票太貴了，我們＿坐高鐵吧。|還是|或者 可是 只有|Vé máy bay đắt quá, hay là mình đi tàu cao tốc đi.|還是…吧: gợi ý phương án tốt hơn.
+B1|房東說下個月房租要＿一千塊。|漲|長 提 搬|Chủ nhà nói tháng sau tiền nhà tăng một ngàn.|Giá cả tăng dùng 漲.
+B1|機票太貴了，我們＿坐高鐵吧。|還是|或者 可是 只有|Vé máy bay mắc quá, hay là mình đi tàu cao tốc đi.|還是…吧: gợi ý phương án tốt hơn.
 B1|這部電影很感人，我看到最後＿哭了。|忍不住|來不及 捨不得 差不多|Phim này cảm động, xem đến cuối tôi không kìm được mà khóc.|感人 nên không nhịn được nước mắt.
 B1|他在台灣住了十年，已經＿這裡的生活了。|適應|合適 反應 舒適|Anh ấy sống ở Đài Loan mười năm, đã quen với cuộc sống ở đây.|適應 + 生活, 環境. 合適, 舒適 là tính từ, không mang tân ngữ.
 B1|請把姓名和電話＿在這張表上。|填|貼 畫 印|Xin điền họ tên và số điện thoại vào tờ này.|填表: điền vào tờ khai.
@@ -173,7 +173,7 @@ B1|吃太多甜的東西對身體沒有＿。|好處|好奇 好事 好心|Ăn qu
 B1|我想退掉這件衣服，這是我的＿。|收據|證書 名片 日記|Tôi muốn trả lại cái áo này, đây là hóa đơn của tôi.|Trả hàng thì cần 收據.
 B1|他的手機一直＿，可能在開會。|沒人接|沒人說 沒人買 沒人坐|Điện thoại anh ấy mãi không ai nghe, chắc đang họp.|接電話: nghe điện thoại.
 B1|雖然比賽輸了，但是我們已經＿了。|盡力|努力 吃力 省力|Tuy thua trận, nhưng chúng tôi đã cố hết sức.|已經盡力了: đã làm hết sức mình.
-B1|爸爸退休以後，＿都在種花。|整天|有天 改天 前天|Từ khi nghỉ hưu, bố trồng hoa cả ngày.|都 cho biết suốt cả ngày.
+B1|爸爸退休以後，＿都在種花。|整天|有天 改天 前天|Từ khi nghỉ hưu, ba trồng hoa cả ngày.|都 cho biết suốt cả ngày.
 B1|你最近看起來很累，工作＿很大嗎？|壓力|能力 努力 權力|Dạo này trông bạn mệt, công việc áp lực lắm à?|壓力很大: áp lực lớn.
 B1|這兩件事沒有＿，你不要放在一起說。|關係|關心 關門 有關|Hai việc này không liên quan, bạn đừng nói gộp.|沒有關係: không có liên quan.
 B1|我＿記得把鑰匙放在桌上，怎麼不見了？|明明|漸漸 往往 常常|Tôi nhớ rõ ràng để chìa khóa trên bàn, sao lại biến mất?|明明 + sự thật, vế sau trái ngược.
@@ -192,7 +192,7 @@ B2|政府計畫明年＿新的交通規定。|實施|實現 實驗 實習|Chính
 B2|他努力了十年，終於＿了當醫生的夢想。|實現|實施 表現 發現|Anh ấy nỗ lực mười năm, cuối cùng thực hiện được ước mơ làm bác sĩ.|實現夢想: thực hiện ước mơ.
 B2|消費者可以在七天內＿退貨申請。|提出|提高 提醒 提前|Người tiêu dùng có thể nộp yêu cầu trả hàng trong bảy ngày.|提出申請: nộp đơn, đưa yêu cầu.
 B2|兩家公司經過討論，終於＿了共識。|達成|到達 造成 變成|Sau khi bàn bạc, hai công ty cuối cùng đạt được đồng thuận.|達成共識 là cụm cố định.
-B2|為了＿意外發生，工人都要戴安全帽。|防止|禁止 停止 廢止|Để ngăn tai nạn xảy ra, công nhân đều phải đội mũ bảo hộ.|防止 + việc xấu chưa xảy ra.
+B2|為了＿意外發生，工人都要戴安全帽。|防止|禁止 停止 廢止|Để ngăn tai nạn xảy ra, công nhân đều phải đội nón bảo hộ.|防止 + việc xấu chưa xảy ra.
 B2|這座橋的設計很有特色，＿了不少遊客前來拍照。|吸引|吸收 引起 吸取|Cây cầu thiết kế độc đáo, thu hút nhiều du khách tới chụp ảnh.|吸引 + người + 前來.
 B2|研究＿，每天走路三十分鐘對心臟很好。|顯示|表演 展示 顯然|Nghiên cứu cho thấy đi bộ ba mươi phút mỗi ngày tốt cho tim.|研究顯示: nghiên cứu cho thấy.
 B2|員工對新制度有不少意見，公司正在＿解決。|設法|難免 彷彿 未必|Nhân viên có nhiều ý kiến về chế độ mới, công ty đang tìm cách giải quyết.|設法 + động từ: tìm cách làm gì.
@@ -209,7 +209,7 @@ B2|新手開車上路，＿會緊張。|難免|未免 避免 以免|Người m�
 B2|這份報告的內容很完整，＿缺少最新的數字。|只是|甚至 因此 否則|Báo cáo này nội dung đầy đủ, chỉ là thiếu số liệu mới nhất.|Khen rồi nêu một điểm nhỏ chưa đạt: 只是.
 B2|你最好先了解當地的文化，以免＿不必要的誤會。|產生|生產 出產 製作|Bạn nên tìm hiểu văn hóa địa phương trước, kẻo nảy sinh hiểu lầm không đáng có.|產生誤會. 生產, 出產 dùng cho hàng hóa.
 B2|他在會議中＿了自己的看法，大家都很佩服。|表達|到達 表演 傳送|Trong cuộc họp anh ấy bày tỏ quan điểm, ai cũng nể.|表達看法: bày tỏ quan điểm.
-B2|這款冷氣比舊機型＿三成的電。|節省|缺乏 保存 減輕|Mẫu điều hòa này tiết kiệm ba mươi phần trăm điện so với mẫu cũ.|節省 + 電, 時間, 金錢.
+B2|這款冷氣比舊機型＿三成的電。|節省|缺乏 保存 減輕|Mẫu máy lạnh này tiết kiệm ba mươi phần trăm điện so với mẫu cũ.|節省 + 電, 時間, 金錢.
 B2|偏遠地區醫療資源＿，看病很不方便。|缺乏|充足 豐富 普及|Vùng xa thiếu nguồn lực y tế, khám bệnh rất bất tiện.|很不方便 là hậu quả của thiếu thốn.
 B2|這項調查的＿是十八歲到三十歲的年輕人。|對象|對方 現象 印象|Đối tượng của khảo sát là người trẻ từ 18 đến 30 tuổi.|調查對象: người được khảo sát.
 B2|由於天氣＿，今天所有的船班都停開。|惡劣|優秀 貧窮 嚴格|Do thời tiết xấu, hôm nay mọi chuyến tàu thủy đều ngừng.|天氣惡劣: thời tiết rất xấu.
@@ -229,7 +229,7 @@ B2|這項規定從下個月開始＿，違者罰款。|生效|失效 效果 效�
 B2|飯店的服務很周到，讓我們有賓至如歸的＿。|感受|感染 感冒 感謝|Khách sạn phục vụ chu đáo, khiến chúng tôi có cảm giác như ở nhà.|讓人有…的感受: cho người ta cảm giác…
 B2|這次比賽的＿相當激烈，選手的實力都很強。|競爭|競選 戰爭 爭吵|Cuộc thi lần này cạnh tranh gay gắt, tuyển thủ nào cũng mạnh.|競爭激烈: cạnh tranh gay gắt.
 B2|媒體應該＿報導事實，不能加入個人的想像。|客觀|主觀 樂觀 悲觀|Truyền thông phải đưa sự thật khách quan, không được thêm tưởng tượng cá nhân.|不能加入個人的想像 = khách quan.
-B2|為了配合演出，請各位將手機＿靜音。|調成|組成 完成 贊成|Để phối hợp buổi diễn, xin quý vị chỉnh điện thoại sang im lặng.|調成靜音: chỉnh sang chế độ im lặng.
+B2|為了配合演出，請各位將手機＿靜音。|調成|組成 完成 贊成|Để buổi diễn được trọn vẹn, xin quý vị chuyển điện thoại sang chế độ im lặng.|調成靜音: chỉnh sang chế độ im lặng.
 B2|垃圾處理不當，＿了附近的河水。|污染|傳染 感染 感動|Rác xử lý không đúng cách đã làm ô nhiễm nước sông gần đó.|污染 + nước, không khí; 傳染 + bệnh.
 B2|這位作家的小說曾經被＿成電影。|改編|改善 改進 改正|Tiểu thuyết của nhà văn này từng được chuyển thể thành phim.|小說改編成電影: chuyển thể thành phim.
 B2|雙方的意見有很大的＿，一時無法決定。|分歧|分配 分享 分析|Ý kiến hai bên khác biệt lớn, nhất thời chưa quyết được.|意見分歧: bất đồng ý kiến.
@@ -251,7 +251,7 @@ C1|受到全球景氣低迷的＿，出口大幅衰退。|衝擊|攻擊 目擊 �
 C1|他處事＿，從不輕易下結論。|謹慎|草率 衝動 倉促|Anh ấy làm việc thận trọng, không bao giờ vội kết luận.|從不輕易 = thận trọng.
 C1|歷經三年的＿，這棟古蹟終於重新開放。|修復|修養 進修 修正|Sau ba năm phục dựng, di tích này cuối cùng mở cửa trở lại.|古蹟 thì 修復; 修正 dùng cho văn bản, sai sót.
 C1|政府應＿民間力量，共同推動長期照護。|結合|混合 適合 符合|Chính phủ nên kết hợp sức mạnh dân gian, cùng thúc đẩy chăm sóc dài hạn.|共同 gợi ý kết hợp hai bên.
-C1|網路購物糾紛＿增加，消費者應保留交易紀錄。|日益|日常 終日 往日|Tranh chấp mua hàng trên mạng ngày càng nhiều, người mua nên giữ lại biên lai giao dịch.|日益 + 增加: ngày một tăng.
+C1|網路購物糾紛＿增加，消費者應保留交易紀錄。|日益|日常 終日 往日|Tranh chấp mua hàng trên mạng ngày càng nhiều, người tiêu dùng nên lưu lại lịch sử giao dịch.|日益 + 增加: ngày một tăng.
 C2|面對媒體追問，他始終＿其詞，不肯正面回答。|閃爍|動搖 飄動 閃電|Bị báo chí hỏi dồn, ông ta cứ nói quanh co, không chịu trả lời thẳng.|閃爍其詞: nói lảng, không rõ ràng.
 C2|這項工程＿多年，至今仍未完工。|延宕|延伸 延攬 蔓延|Công trình này trì hoãn nhiều năm, đến nay vẫn chưa xong.|仍未完工 cho biết bị chậm trễ.
 C2|他的論點缺乏證據，根本＿一擊。|不堪|不容 不禁 不惜|Luận điểm của anh ta thiếu chứng cứ, chạm nhẹ là đổ.|不堪一擊 là cụm cố định.
@@ -265,10 +265,10 @@ C2|他為人低調，從不＿自己的成就。|炫耀|照耀 閃耀 榮耀|Anh
 C2+|經過一番努力，他的作品終於＿，在眾多參賽者中獲得首獎。|脫穎而出|半途而廢 名落孫山 一蹶不振|Sau bao nỗ lực, tác phẩm của anh ấy nổi bật lên, giành giải nhất giữa rất nhiều thí sinh.|獲得首獎 nghĩa là vượt lên trên người khác.
 C2+|這兩種理論看似無關，其實＿。|息息相關|毫不相干 南轅北轍 格格不入|Hai lý thuyết này trông không liên quan, thật ra gắn bó mật thiết.|看似無關，其實… cần ý ngược lại.
 C2+|投資前應詳加評估，切勿＿。|人云亦云|未雨綢繆 精打細算 三思而行|Trước khi đầu tư nên đánh giá kỹ, chớ nghe theo người ta.|切勿 (chớ) + điều không nên làm.
-C2+|他對古典文學＿，談起來頭頭是道。|瞭若指掌|一竅不通 一知半解 漠不關心|Ông ấy am hiểu văn học cổ điển như lòng bàn tay, nói đâu ra đấy.|頭頭是道 vì hiểu rất rõ.
+C2+|他對古典文學＿，談起來頭頭是道。|瞭若指掌|一竅不通 一知半解 漠不關心|Ông ấy am hiểu văn học cổ điển như lòng bàn tay, nói đâu ra đó.|頭頭是道 vì hiểu rất rõ.
 C2+|會議上大家＿，提出了許多寶貴的意見。|集思廣益|沉默寡言 各自為政 敷衍了事|Trong cuộc họp mọi người cùng góp ý, đưa ra nhiều ý kiến quý.|許多寶貴的意見 là kết quả của việc góp trí tuệ.
 C2+|老師傅的手藝＿，令人嘆為觀止。|爐火純青|差強人意 乏善可陳 每況愈下|Tay nghề người thợ già đã tới mức điêu luyện, khiến người ta trầm trồ.|嘆為觀止 là khen hết lời. 差強人意 chỉ là tạm được.
-C2+|防災要在平時就做好準備，正所謂「＿」。|未雨綢繆|亡羊補牢 臨渴掘井 守株待兔|Phòng thiên tai phải chuẩn bị từ lúc bình thường, đúng như câu "lo trước khi mưa".|平時就做好準備 = lo trước. 亡羊補牢 là sửa sau khi đã hỏng.
+C2+|防災要在平時就做好準備，正所謂「＿」。|未雨綢繆|亡羊補牢 臨渴掘井 守株待兔|Phòng thiên tai phải chuẩn bị từ lúc bình thường, đúng như câu "phòng bệnh hơn chữa bệnh".|平時就做好準備 = lo trước. 亡羊補牢 là sửa sau khi đã hỏng.
 C2+|此事關係重大，不可＿。|等閒視之|深思熟慮 慎重其事 全力以赴|Việc này hệ trọng, không thể xem thường.|不可 + thái độ sai; ba lựa chọn kia đều là việc nên làm.
 """
 
@@ -283,15 +283,15 @@ Tôi tên A Minh, là người Việt Nam. Tôi học tiếng Trung ở Đài Lo
 
 # A1|a1-di-cho|Đi chợ
 今天是星期六，我和媽媽去市場＿水果。蘋果一＿十五塊，香蕉很＿，一斤二十塊。媽媽買了五個蘋果，＿七十五塊。
-Hôm nay thứ bảy, tôi và mẹ đi chợ mua trái cây. Táo mười lăm đồng một quả, chuối rất rẻ, hai mươi đồng một cân. Mẹ mua năm quả táo, tổng cộng bảy mươi lăm đồng.
+Hôm nay thứ bảy, tôi và mẹ đi chợ mua trái cây. Táo mười lăm đồng một trái, chuối rất rẻ, hai mươi đồng một cân. Mẹ mua năm trái táo, tổng cộng bảy mươi lăm đồng.
 買|穿 寫 喝|Đi chợ để mua; câu sau có 媽媽買了.
-個|本 張 杯|Đếm quả táo dùng 個.
+個|本 張 杯|Đếm trái táo dùng 個.
 便宜|高興 認真 年輕|Nói về giá: 一斤二十塊.
 一共|一起 一樣 一定|5 × 15 = 75, là tổng số tiền.
 
 # A1|a1-gia-dinh|Gia đình
 我家有四個人：爸爸、媽媽、姐姐＿我。爸爸是醫生，在醫院＿。媽媽是老師，她教＿。姐姐今年二十＿，還是大學生。週末我們常常一起＿電影。
-Nhà tôi có bốn người: bố, mẹ, chị gái và tôi. Bố là bác sĩ, làm việc ở bệnh viện. Mẹ là giáo viên, dạy tiếng Anh. Chị năm nay hai mươi tuổi, vẫn là sinh viên. Cuối tuần chúng tôi hay cùng nhau xem phim.
+Nhà tôi có bốn người: ba, mẹ, chị gái và tôi. Ba là bác sĩ, làm việc ở bệnh viện. Mẹ là giáo viên, dạy tiếng Anh. Chị năm nay hai mươi tuổi, vẫn là sinh viên. Cuối tuần chúng tôi hay cùng nhau xem phim.
 和|也 都 很|和 nối hai danh từ cuối của danh sách.
 工作|睡覺 運動 旅行|Bác sĩ thì làm việc ở bệnh viện.
 英文|醫生 電影 學校|教 + môn học.
@@ -303,13 +303,13 @@ Nhà tôi có bốn người: bố, mẹ, chị gái và tôi. Bố là bác sĩ
 Tiểu Mỹ, xin lỗi, hôm nay tôi không đi xem phim cùng bạn được. Tối qua tôi bắt đầu sốt, đầu rất đau, bác sĩ bảo tôi ở nhà nghỉ hai ngày. Vé tôi mua rồi, bạn rủ em gái đi cùng được không? Đợi tôi khỏe rồi sẽ mời bạn đi ăn!
 陪|教 借 給|陪 + người + 去: đi cùng ai.
 發燒|開會 上班 打工|頭很痛 và 醫生 cho biết bị bệnh.
-休息|旅行 加班 練習|Ốm thì ở nhà nghỉ.
+休息|旅行 加班 練習|Bệnh thì ở nhà nghỉ.
 找|離 被 比|找 + người + 一起去: rủ ai đi cùng.
 請|問 教 借|請你吃飯: mời bạn ăn.
 
 # A2|a2-nha-moi|Nhà mới
 我上個月＿到新的房子。這裡＿捷運站很近，走路只要五分鐘。房間雖然不大，＿很乾淨。房東人很好，上次冷氣＿了，他馬上找人來修。我＿在這裡住兩年。
-Tháng trước tôi chuyển đến nhà mới. Chỗ này gần ga tàu điện, đi bộ chỉ năm phút. Phòng tuy không lớn nhưng rất sạch. Chủ nhà tốt bụng, lần trước điều hòa hỏng, ông tìm người đến sửa ngay. Tôi định ở đây hai năm.
+Tháng trước tôi chuyển đến nhà mới. Chỗ này gần ga tàu điện, đi bộ chỉ năm phút. Phòng tuy không lớn nhưng rất sạch. Chủ nhà tốt bụng, lần trước máy lạnh hỏng, ông tìm người đến sửa ngay. Tôi định ở đây hai năm.
 搬|放 拿 帶|搬到 + nhà mới: chuyển nhà.
 離|從 往 對|A 離 B 很近: A gần B.
 但是|所以 因為 或者|雖然…但是.
@@ -345,9 +345,9 @@ Tôi làm thêm ở một cửa hàng tiện lợi, mỗi tuần làm ba ngày. 
 
 # A2|a2-chi-duong|Chỉ đường
 你要來我家嗎？很簡單！你坐捷運到台北車站，從三號出口＿來，然後一直往前走。看到銀行以後往左＿，我家就在郵局的＿。走路＿要十分鐘。如果你找不＿，就打電話給我。
-Bạn sắp đến nhà tôi à? Dễ lắm! Bạn đi tàu điện tới ga Đài Bắc, ra cửa số ba rồi đi thẳng. Thấy ngân hàng thì rẽ trái, nhà tôi đối diện bưu điện. Đi bộ khoảng mười phút. Nếu không tìm thấy thì gọi cho tôi.
+Bạn sắp đến nhà tôi à? Dễ lắm! Bạn đi tàu điện tới ga Đài Bắc, ra cửa số ba rồi đi thẳng. Thấy ngân hàng thì quẹo trái, nhà tôi đối diện bưu điện. Đi bộ khoảng mười phút. Nếu không tìm thấy thì gọi cho tôi.
 出|進 過 回|從…出口 + 出來.
-轉|搬 換 拿|往左轉: rẽ trái.
+轉|搬 換 拿|往左轉: quẹo trái.
 對面|以前 時候 最後|Nơi chốn + 的 + vị trí.
 大概|突然 從來 一樣|Ước chừng thời gian: 大概.
 到|完 懂 會|找不到: tìm không thấy.
@@ -391,8 +391,8 @@ Khai trương! "Trung tâm thể thao Sức Sống" chính thức mở cửa t�
 
 # B1|b1-tiet-kiem-dien|Đời sống
 台灣的夏天又熱又長，很多人整天開冷氣，＿電費越來越高。其實只要把溫度＿在二十六度，再加上電風扇，就會覺得很涼快。另外，出門前＿檢查電燈有沒有關，也能＿不必要的浪費。保護地球不＿做什麼大事，從生活裡的小事做起就可以了。
-Mùa hè Đài Loan vừa nóng vừa dài, nhiều người bật điều hòa cả ngày, vì thế tiền điện ngày càng cao. Thật ra chỉ cần đặt nhiệt độ ở 26 độ, thêm quạt điện là thấy mát. Ngoài ra, trước khi ra ngoài nhớ kiểm tra đã tắt đèn chưa cũng giảm được lãng phí không cần thiết. Bảo vệ trái đất không cần làm việc gì lớn lao, bắt đầu từ việc nhỏ trong đời sống là được.
-因此|不過 否則 另外|Bật điều hòa cả ngày dẫn tới tiền điện cao: quan hệ nhân quả.
+Mùa hè Đài Loan vừa nóng vừa dài, nhiều người bật máy lạnh cả ngày, vì vậy tiền điện ngày càng cao. Thật ra chỉ cần đặt nhiệt độ ở 26 độ, thêm quạt điện là thấy mát. Ngoài ra, trước khi ra ngoài nhớ kiểm tra đã tắt đèn chưa cũng giảm được lãng phí không cần thiết. Bảo vệ trái đất không cần làm việc gì lớn lao, bắt đầu từ việc nhỏ trong đời sống là được.
+因此|不過 否則 另外|Bật máy lạnh cả ngày dẫn tới tiền điện cao: quan hệ nhân quả.
 設定|決定 規定 一定|把溫度設定在…: cài nhiệt độ ở mức…
 記得|覺得 捨得 顯得|記得 + động từ: nhớ làm gì.
 減少|缺少 至少 多少|減少浪費: giảm lãng phí.
@@ -420,7 +420,7 @@ Nhiều người hỏi tôi làm sao học giỏi ngoại ngữ. Tôi cho rằng
 
 # B1|b1-hang-xom|Kể về một người
 我家樓下住著一位老太太，今年八十歲了，＿還很健康。她每天早上五點起床，到公園運動，然後＿去菜市場買菜。有一次我生病了，她＿煮了一鍋雞湯送上來，讓我非常＿。她常說：「遠親不如近鄰，大家要＿幫忙。」能有這樣的鄰居，我覺得自己很＿。
-Dưới nhà tôi có một bà cụ, năm nay tám mươi tuổi, sức khỏe vẫn tốt. Mỗi sáng năm giờ bà dậy, ra công viên tập thể dục, rồi tiện thể đi chợ mua rau. Có lần tôi ốm, bà cất công nấu một nồi canh gà mang lên, làm tôi rất cảm động. Bà hay nói: "Bà con xa không bằng láng giềng gần, mọi người phải giúp đỡ lẫn nhau." Có hàng xóm như vậy, tôi thấy mình thật may mắn.
+Dưới nhà tôi có một bà cụ, năm nay tám mươi tuổi, sức khỏe vẫn tốt. Mỗi sáng năm giờ bà dậy, ra công viên tập thể dục, rồi tiện thể đi chợ mua rau. Có lần tôi bệnh, bà cất công nấu một nồi canh gà mang lên, làm tôi rất cảm động. Bà hay nói: "Bà con xa không bằng láng giềng gần, mọi người phải giúp đỡ lẫn nhau." Có hàng xóm như vậy, tôi thấy mình thật may mắn.
 身體|年紀 成績 天氣|身體 + 健康.
 順便|方便 隨便 故意|Đang ở ngoài, tiện làm thêm một việc.
 特地|差點 難怪 至少|Làm riêng cho ai, có lòng: 特地.
@@ -440,13 +440,13 @@ Xin chào, tuần trước tôi đặt một đôi giày thể thao trên trang 
 
 # B1|b1-mat-dien-thoai|Chuyện cá nhân
 昨天我坐捷運的時候，＿把手機忘在座位上了。發現的時候，車已經開走了，我＿得不知道該怎麼辦。站務員問我手機的顏色和＿，然後打電話到下一站去問。過了二十分鐘，他笑著告訴我：「＿到了！」原來是一位先生撿到，把它＿給站長的。我真的很感謝那位＿的先生。
-Hôm qua đi tàu điện, tôi sơ ý bỏ quên điện thoại trên ghế. Lúc phát hiện thì tàu đã chạy, tôi cuống đến mức không biết làm sao. Nhân viên ga hỏi màu và nhãn hiệu điện thoại, rồi gọi sang ga kế tiếp. Hai mươi phút sau, anh cười bảo tôi: "Tìm được rồi!" Hóa ra một người đàn ông nhặt được và giao cho trưởng ga. Tôi thật sự cảm ơn người tốt bụng ấy.
+Hôm qua đi tàu điện, tôi sơ ý bỏ quên điện thoại trên ghế. Lúc phát hiện thì tàu đã chạy, tôi cuống đến mức không biết làm sao. Nhân viên ga hỏi màu và nhãn hiệu điện thoại, rồi gọi sang ga kế tiếp. Hai mươi phút sau, anh cười bảo tôi: "Tìm được rồi!" Hóa ra một người đàn ông lượm được và giao cho trưởng ga. Tôi thật sự cảm ơn người tốt bụng ấy.
 不小心|不客氣 不好吃 不一樣|不小心 + việc xấu: sơ ý, lỡ.
 急|餓 飽 懶|Mất đồ nên cuống lên: 急得不知道該怎麼辦.
 牌子|心情 聲音 成績|Tả chiếc máy: màu và nhãn hiệu.
 找|看 聽 想|找到了: tìm được rồi.
 交|花 教 抓|交給: giao cho ai.
-好心|傷心 粗心 擔心|Nhặt được mà trả lại là người tốt bụng.
+好心|傷心 粗心 擔心|Lượm được mà trả lại là người tốt bụng.
 
 # B1|b1-tuyen-nguoi|Tuyển dụng
 本店＿服務生兩名，工作時間從下午五點到晚上十點。我們希望您個性活潑、有＿，能跟同事合作。沒有經驗＿沒關係，我們會教您。時薪兩百二十元，＿晚餐。＿的朋友，請帶履歷表到店裡來，＿打電話跟林小姐聯絡。
@@ -480,8 +480,8 @@ Quán ăn nhỏ này nằm trong hẻm, tuy khó tìm nhưng cứ tới giờ ă
 
 # B1|b1-thu-gia-dinh|Thư gửi gia đình
 親愛的爸爸媽媽：你們最近好嗎？我在台灣一切都很好，請不要＿。上個星期我們學校＿了一場文化節，每個國家的學生都要＿自己國家的菜。我做了春捲，＿很受歡迎，一個小時就賣光了！台灣同學一直問我怎麼做，我覺得很＿。放寒假的時候我就會回家，真＿早一點看到你們！
-Bố mẹ yêu quý: dạo này bố mẹ khỏe không? Con ở Đài Loan mọi thứ đều tốt, bố mẹ đừng lo. Tuần trước trường con tổ chức lễ hội văn hóa, học sinh mỗi nước đều phải giới thiệu món ăn nước mình. Con làm chả giò, không ngờ rất được ưa thích, một tiếng là bán hết! Bạn Đài Loan cứ hỏi con cách làm, con thấy rất tự hào. Nghỉ đông con sẽ về nhà, thật mong sớm được gặp bố mẹ!
-擔心|小心 開心 關心|一切都很好 nên bảo bố mẹ đừng lo.
+Ba mẹ yêu quý: dạo này ba mẹ khỏe không? Con ở Đài Loan mọi thứ đều tốt, ba mẹ đừng lo. Tuần trước trường con tổ chức lễ hội văn hóa, học sinh mỗi nước đều phải giới thiệu món ăn nước mình. Con làm chả giò, không ngờ rất được ưa thích, một tiếng là bán hết! Bạn Đài Loan cứ hỏi con cách làm, con thấy rất tự hào. Nghỉ đông con sẽ về nhà, thật mong sớm được gặp ba mẹ!
+擔心|小心 開心 關心|一切都很好 nên bảo ba mẹ đừng lo.
 舉辦|舉手 辦公 參觀|舉辦 + hoạt động: tổ chức.
 介紹|忘記 批評 借用|Giới thiệu món ăn nước mình trong lễ hội văn hóa.
 沒想到|怪不得 不得不 來不及|Kết quả bất ngờ: không ngờ.
@@ -500,7 +500,7 @@ Bố mẹ yêu quý: dạo này bố mẹ khỏe không? Con ở Đài Loan mọ
 
 # B2|b2-lam-tu-xa|Bài báo
 近年來，不少公司＿員工在家工作。支持者認為，遠距工作可以省下通勤時間，工作時間也比較有＿。不過，也有人擔心員工缺乏＿，工作效率會因此下降。此外，在家工作容易使工作與生活的＿變得模糊。專家建議，公司應該＿清楚的規則，員工也要學會安排時間，才能在兩者之間取得＿。
-Những năm gần đây, nhiều công ty cho phép nhân viên làm việc tại nhà. Người ủng hộ cho rằng làm từ xa tiết kiệm thời gian đi lại, giờ giấc cũng linh hoạt hơn. Nhưng cũng có người lo nhân viên thiếu giám sát, hiệu suất vì thế giảm. Ngoài ra, làm ở nhà dễ khiến ranh giới giữa công việc và cuộc sống mờ đi. Chuyên gia khuyên công ty nên đặt ra quy tắc rõ ràng, nhân viên cũng phải học cách sắp xếp thời gian, mới cân bằng được hai bên.
+Những năm gần đây, nhiều công ty cho phép nhân viên làm việc tại nhà. Người ủng hộ cho rằng làm từ xa tiết kiệm thời gian đi lại, giờ giấc cũng linh hoạt hơn. Nhưng cũng có người lo nhân viên thiếu giám sát, hiệu suất vì vậy giảm. Ngoài ra, làm ở nhà dễ khiến ranh giới giữa công việc và cuộc sống mờ đi. Chuyên gia khuyên công ty nên đặt ra quy tắc rõ ràng, nhân viên cũng phải học cách sắp xếp thời gian, mới cân bằng được hai bên.
 允許|禁止 拒絕 懷疑|Câu sau nói lợi ích của làm ở nhà, vậy là cho phép.
 彈性|個性 理性 女性|時間有彈性: giờ giấc linh hoạt.
 監督|污染 衝突 誤會|Không ai trông coi thì hiệu suất giảm.
@@ -530,7 +530,7 @@ Người nuôi thú cưng ngày càng nhiều, nhưng vấn đề động vật 
 
 # B2|b2-trung-thu|Phong tục
 中秋節是台灣重要的傳統節日。除了吃月餅、賞月以外，烤肉也＿了許多家庭的習慣。有人認為，這個習慣＿一九八〇年代的醬油廣告。每到中秋節，街頭巷尾都能＿烤肉的香味。不過，烤肉的煙也會＿空氣品質，有些人因此向環保單位＿。近年來，政府鼓勵民眾到＿的場所烤肉，以減少對鄰居的干擾。
-Trung thu là ngày lễ truyền thống quan trọng của Đài Loan. Ngoài ăn bánh trung thu, ngắm trăng, nướng thịt cũng đã thành thói quen của nhiều gia đình. Có người cho rằng thói quen này bắt nguồn từ quảng cáo nước tương thập niên 1980. Mỗi dịp Trung thu, đầu đường cuối ngõ đều ngửi thấy mùi thịt nướng. Nhưng khói nướng cũng ảnh hưởng chất lượng không khí, có người vì thế khiếu nại với cơ quan môi trường. Gần đây chính phủ khuyến khích người dân nướng ở nơi quy định để bớt làm phiền hàng xóm.
+Trung thu là ngày lễ truyền thống quan trọng của Đài Loan. Ngoài ăn bánh trung thu, ngắm trăng, nướng thịt cũng đã thành thói quen của nhiều gia đình. Có người cho rằng thói quen này bắt nguồn từ quảng cáo nước tương thập niên 1980. Mỗi dịp Trung thu, đầu đường cuối hẻm đều ngửi thấy mùi thịt nướng. Nhưng khói nướng cũng ảnh hưởng chất lượng không khí, có người vì vậy khiếu nại với cơ quan môi trường. Gần đây chính phủ khuyến khích người dân nướng ở nơi quy định để bớt làm phiền hàng xóm.
 成為|作為 認為 以為|Trở thành thói quen: 成為習慣.
 源自|親自 各自 獨自|源自 = bắt nguồn từ.
 聞到|遇到 感到 做到|Mùi thơm (香味) thì ngửi thấy.
@@ -580,7 +580,7 @@ Nhiều người cho rằng ngủ trưa là biểu hiện của lười biếng,
 
 # B2|b2-mang-xa-hoi|Bài báo
 社群網站讓人與人之間的聯絡變得更加＿，卻也帶來了一些隱憂。不少青少年習慣將自己的生活與網路上的照片互相＿，因而感到自卑或焦慮。心理學家指出，網路上的內容多半經過＿，並不能反映真實的生活。家長與其＿禁止孩子上網，不如陪他們一起討論如何＿訊息的真假，並＿每天使用的時間。
-Mạng xã hội làm việc liên lạc giữa người với người thuận tiện hơn, nhưng cũng đem lại vài nỗi lo. Không ít thanh thiếu niên quen so sánh đời mình với ảnh trên mạng, vì thế thấy tự ti hoặc lo âu. Nhà tâm lý học chỉ ra nội dung trên mạng phần lớn đã được chọn lọc, không phản ánh cuộc sống thật. Thay vì cấm hoàn toàn con lên mạng, cha mẹ nên cùng con bàn cách phân biệt tin thật giả, và hạn chế thời gian dùng mỗi ngày.
+Mạng xã hội làm việc liên lạc giữa người với người thuận tiện hơn, nhưng cũng đem lại vài nỗi lo. Không ít thanh thiếu niên quen so sánh đời mình với ảnh trên mạng, vì vậy thấy tự ti hoặc lo âu. Nhà tâm lý học chỉ ra nội dung trên mạng phần lớn đã được chọn lọc, không phản ánh cuộc sống thật. Thay vì cấm hoàn toàn con lên mạng, cha mẹ nên cùng con bàn cách phân biệt tin thật giả, và hạn chế thời gian dùng mỗi ngày.
 便利|權利 順利 勝利|聯絡便利: liên lạc thuận tiện.
 比較|比賽 比喻 比例|Đặt đời mình cạnh ảnh người khác rồi 自卑: so sánh.
 挑選|競選 當選 選舉|Chỉ đăng thứ đã được chọn lọc.
@@ -640,7 +640,7 @@ Trí tuệ nhân tạo phát triển nhanh đang thay đổi cách chúng ta là
 
 # C1|c1-nha-cu|Văn hóa đô thị
 近年來，各地掀起老屋改造的＿。許多＿多年的舊建築，經過設計師的巧手，搖身一變成為咖啡館或書店，既保留了歷史的＿，又為社區注入新的＿。然而，也有學者提醒，老屋再利用不應＿於表面的裝飾，更重要的是保存當地居民的共同＿。
-Những năm gần đây, khắp nơi dấy lên phong trào cải tạo nhà cũ. Nhiều tòa nhà cũ bỏ không nhiều năm, qua bàn tay khéo léo của nhà thiết kế, biến thành quán cà phê hoặc hiệu sách, vừa giữ được dấu vết lịch sử, vừa thổi sức sống mới vào khu phố. Tuy nhiên, có học giả nhắc rằng tái sử dụng nhà cũ không nên bó hẹp ở trang trí bề mặt, quan trọng hơn là gìn giữ ký ức chung của cư dân.
+Những năm gần đây, khắp nơi dấy lên phong trào cải tạo nhà cũ. Nhiều tòa nhà cũ bỏ không nhiều năm, qua bàn tay khéo léo của nhà thiết kế, biến thành quán cà phê hoặc tiệm sách, vừa giữ được dấu vết lịch sử, vừa thổi sức sống mới vào khu phố. Tuy nhiên, có học giả nhắc rằng tái sử dụng nhà cũ không nên bó hẹp ở trang trí bề mặt, quan trọng hơn là gìn giữ ký ức chung của cư dân.
 風潮|風景 風險 風度|掀起風潮: dấy lên phong trào.
 閒置|布置 設置 位置|閒置多年: bỏ không nhiều năm.
 痕跡|奇蹟 筆跡 蹤影|歷史的痕跡: dấu vết lịch sử.
@@ -730,7 +730,7 @@ GLOSS = """
 醫生|yīshēng|bác sĩ
 等一下|děng yíxià|đợi một chút
 弟弟|dìdi|em trai
-爸爸|bàba|bố, ba
+爸爸|bàba|ba
 媽媽|māma|mẹ, má
 手機號碼|shǒujī hàomǎ|số di động
 照片|zhàopiàn|tấm ảnh
@@ -836,7 +836,7 @@ GLOSS = """
 不敢|bùgǎn|không dám
 質量|zhìliàng|khối lượng (vật lý)
 兌換|duìhuàn|quy đổi (tiền, điểm)
-停車|tíngchē|đỗ xe
+停車|tíngchē|đậu xe
 隨|suí|theo
 敬|jìng|kính (敬請 = kính mong)
 禮|lǐ|lễ, phép
@@ -942,7 +942,7 @@ GLOSS = """
 炫耀|xuànyào|khoe khoang
 脫穎而出|tuō yǐng ér chū|nổi bật hơn người
 半途而廢|bàn tú ér fèi|bỏ dở giữa chừng
-一蹶不振|yì jué bú zhèn|vấp ngã rồi không gượng dậy
+一蹶不振|yì jué bú zhèn|vấp té rồi không gượng dậy
 息息相關|xí xí xiāng guān|gắn bó mật thiết
 南轅北轍|nán yuán běi chè|làm ngược với mục đích
 格格不入|gé gé bú rù|lạc lõng, không hòa hợp
@@ -1008,11 +1008,11 @@ GLOSS = """
 看|kàn|xem, nhìn, đọc
 本|běn|quyển (lượng từ)
 張|zhāng|tờ, tấm (lượng từ)
-貴|guì|đắt; quý
+貴|guì|mắc; quý
 當|dāng|khi; làm (nghề)
 著|zhuó / zhe|bắt tay vào (著手, zhuó); trợ từ (zhe)
 降|jiàng|giảm, hạ
-倒|dǎo|ngã, đổ
+倒|dǎo|té, đổ
 花|huā|tiêu (tiền); hoa
 多少|duōshǎo|bao nhiêu
 便宜|piányí|rẻ (giá thấp)

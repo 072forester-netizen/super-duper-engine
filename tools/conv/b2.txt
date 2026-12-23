@@ -8,7 +8,7 @@ f 還不是因為你熬了三個晚上，不然哪有這麼順利？=Chẳng ph�
 - 內容改過很多次=Nội dung sửa nhiều lần
 ! 還不是因為… = chẳng phải vì… sao. Cô khen công anh thức ba đêm.
 # b2-02 B2 d
-f 這家公司開的條件這麼好，你還在猶豫什麼？=Công ty này đưa điều kiện tốt thế, anh còn do dự gì?
+f 這家公司開的條件這麼好，你還在猶豫什麼？=Công ty này đưa điều kiện tốt vậy, anh còn do dự gì?
 m 就是因為好得不像真的，我才想多打聽一下。=Chính vì tốt đến khó tin nên tôi mới muốn hỏi thăm thêm.
 ? 這位先生的態度怎麼樣？=Thái độ của anh ấy thế nào?
 * 有點懷疑=Hơi nghi ngờ
@@ -35,7 +35,7 @@ m 能力是有，就是太愛管小事，連影印紙用幾張都要問。=Năng
 - 很少說話=Ít nói
 ! 能力是有，就是…: thừa nhận có năng lực, rồi chê 太愛管小事.
 # b2-05 B2 d
-m 網路上都說這部電影很感人，結果我看到一半就睡著了。=Trên mạng ai cũng bảo phim này cảm động, thế mà tôi xem nửa chừng đã ngủ.
+m 網路上都說這部電影很感人，結果我看到一半就睡著了。=Trên mạng ai cũng bảo phim này cảm động, vậy mà tôi xem nửa chừng đã ngủ.
 f 我倒覺得是你沒看懂，它的重點在最後十分鐘。=Tôi lại thấy là anh chưa hiểu, điểm chính nằm ở mười phút cuối.
 ? 這位小姐對這部電影的看法是什麼？=Cô ấy nghĩ gì về bộ phim?
 * 看完才知道好在哪裡=Xem hết mới biết hay ở đâu
@@ -134,7 +134,7 @@ f 錢是其次，你有沒有想過孩子轉學的問題？=Tiền là thứ y�
 - 當地的天氣=Khí hậu nơi đó
 ! 錢是其次 = tiền là thứ yếu. Cô lo 孩子轉學.
 # b2-16 B2 d
-f 垃圾分類分得這麼細，真的有用嗎？=Phân loại rác kỹ thế có ích thật không?
+f 垃圾分類分得這麼細，真的有用嗎？=Phân loại rác kỹ vậy có ích thật không?
 m 光靠一個人當然看不出來，但要是每個人都這麼想，就真的沒用了。=Chỉ một người thì đương nhiên không thấy gì, nhưng nếu ai cũng nghĩ vậy thì đúng là vô ích thật.
 ? 這位先生的意思是什麼？=Ý anh ấy là gì?
 * 每個人都應該做=Ai cũng nên làm
@@ -162,7 +162,7 @@ m 說是要說，不過得找個適當的時機，別讓人家覺得我們是去
 ! 說是要說，不過… = đồng ý sẽ nói, nhưng cần 適當的時機.
 # b2-19 B2 d
 m 這篇報導說喝咖啡對心臟好，上個月不是才說不好嗎？=Bài báo này bảo cà phê tốt cho tim, tháng trước chẳng phải vừa nói không tốt sao?
-f 所以啊，看這種新聞，得先看研究是誰出錢做的。=Thế nên đọc tin kiểu này phải xem nghiên cứu do ai bỏ tiền làm.
+f 所以啊，看這種新聞，得先看研究是誰出錢做的。=Vậy nên đọc tin kiểu này phải xem nghiên cứu do ai bỏ tiền làm.
 ? 這位小姐的意思是什麼？=Ý cô ấy là gì?
 * 研究的結果不一定客觀=Kết quả nghiên cứu chưa chắc khách quan
 - 喝咖啡一定對身體好=Uống cà phê chắc chắn tốt
@@ -179,7 +179,7 @@ m 每天看著數字上上下下，飯都吃不好，不如早點賣掉，晚上
 - 聽了朋友的建議=Nghe lời bạn khuyên
 ! 飯都吃不好, 睡得著: vì căng thẳng, không phải vì lãi lỗ.
 # b2-21 B2 d
-m 妳怎麼把工作辭了去開咖啡店？風險很大耶。=Sao bạn bỏ việc đi mở quán cà phê? Rủi ro lắm đấy.
+m 妳怎麼把工作辭了去開咖啡店？風險很大耶。=Sao bạn bỏ việc đi mở quán cà phê? Rủi ro lắm đó.
 f 與其老了以後後悔沒試過，不如趁現在還輸得起的時候拚一次。=Thà bây giờ còn thua được thì liều một phen, còn hơn già rồi hối hận vì chưa thử.
 ? 這位小姐為什麼選擇現在開店？=Sao cô ấy chọn mở quán lúc này?
 * 還年輕，失敗了也沒關係=Còn trẻ, thất bại cũng không sao
@@ -202,7 +202,7 @@ f 附近開了大型商場，年輕人都往那裡跑，老攤販又找不到人
 ? 夜市變冷清的原因是什麼？=Vì sao chợ đêm vắng đi?
 * 客人減少，又沒有人接班=Khách giảm, lại không ai nối nghiệp
 - 政府不准在路邊擺攤了=Chính phủ không cho bày sạp ven đường nữa
-- 東西越賣越貴=Đồ bán ngày càng đắt
+- 東西越賣越貴=Đồ bán ngày càng mắc
 - 攤販都搬去商場=Các sạp dời hết vào trung tâm
 ! Hai lý do: 年輕人都往商場跑 và 找不到人接手.
 # b2-24 B2 d
@@ -235,7 +235,7 @@ m 一開始是很失落，後來想想，多出來的時間剛好可以把作品
 # b2-27 B2 d
 m 房東說下個月開始電費要另外算，一度六塊半。=Chủ nhà bảo từ tháng sau tiền điện tính riêng, 6,5 đồng một số.
 f 合約上不是寫房租包含水電嗎？=Hợp đồng chẳng phải ghi tiền nhà gồm cả điện nước sao?
-m 對啊，所以我打算把合約影印一份給他看，要是他還堅持，就請房屋糾紛的單位來調解。=Đúng thế, nên tôi định photo hợp đồng cho ông ấy xem, nếu vẫn khăng khăng thì nhờ cơ quan hòa giải tranh chấp nhà đất.
+m 對啊，所以我打算把合約影印一份給他看，要是他還堅持，就請房屋糾紛的單位來調解。=Đúng vậy, nên tôi định photo hợp đồng cho ông ấy xem, nếu vẫn khăng khăng thì nhờ cơ quan hòa giải tranh chấp nhà đất.
 f 先好好說，說不定他只是記錯了。=Cứ nói nhẹ nhàng trước đã, biết đâu ông ấy chỉ nhớ nhầm.
 ? 這位先生跟房東之間有什麼問題？=Giữa anh ấy và chủ nhà có vấn đề gì?
 * 房東要多收電費=Chủ nhà muốn thu thêm tiền điện
@@ -245,14 +245,14 @@ f 先好好說，說不定他只是記錯了。=Cứ nói nhẹ nhàng trước 
 ! 電費要另外算, trong khi hợp đồng ghi 包含水電.
 ? 這位小姐建議怎麼做？=Cô ấy khuyên làm gì?
 * 先客氣地溝通=Trao đổi lịch sự trước
-- 馬上找單位調解=Nhờ hòa giải ngay
+- 馬上找單位調解=Tìm ngay cơ quan hòa giải
 - 趕快找新房子=Tìm nhà mới ngay
 - 直接付電費=Trả luôn tiền điện
 ! 先好好說 = nói chuyện tử tế trước đã. Nhờ hòa giải là ý anh kia.
 # b2-28 B2 d
 f 我們社區想把那塊空地改成菜園，你覺得呢？=Khu mình muốn đổi bãi đất trống thành vườn rau, anh thấy sao?
-m 想法很好，但是誰來澆水、誰來管理？去年種的花，不到兩個月就全死了。=Ý hay đấy, nhưng ai tưới, ai quản lý? Hoa trồng năm ngoái chưa đầy hai tháng chết hết.
-f 所以這次我們打算讓住戶認養，一家負責一小塊，收成也歸自己。=Thế nên lần này định cho các hộ nhận chăm, mỗi nhà một khoảnh, thu hoạch cũng thuộc về mình.
+m 想法很好，但是誰來澆水、誰來管理？去年種的花，不到兩個月就全死了。=Ý hay đó, nhưng ai tưới, ai quản lý? Hoa trồng năm ngoái chưa đầy hai tháng chết hết.
+f 所以這次我們打算讓住戶認養，一家負責一小塊，收成也歸自己。=Vậy nên lần này định cho các hộ nhận chăm, mỗi nhà một khoảnh, thu hoạch cũng thuộc về mình.
 m 這樣就不一樣了，有好處大家才會用心。=Vậy thì khác, có lợi thì mọi người mới để tâm.
 ? 這位先生一開始擔心什麼？=Ban đầu anh ấy lo gì?
 * 沒有人負責照顧=Không ai chịu chăm sóc
@@ -270,10 +270,10 @@ m 這樣就不一樣了，有好處大家才會用心。=Vậy thì khác, có l
 m 我看妳每天都帶便當，是為了省錢嗎？=Thấy ngày nào em cũng mang cơm, để tiết kiệm à?
 f 省錢只是順便，主要是我對花生過敏，外面的菜常常不知道加了什麼。=Tiết kiệm chỉ là tiện thể, chủ yếu là em dị ứng đậu phộng, đồ ngoài nhiều khi không biết họ cho gì.
 m 難怪上次聚餐妳一直問服務生。那下次部門吃飯，我先幫妳跟餐廳確認。=Thảo nào lần liên hoan trước em cứ hỏi phục vụ. Vậy lần tới bộ phận đi ăn, anh hỏi nhà hàng trước cho em.
-f 真的嗎？那太好了，每次問東問西，我都覺得很不好意思。=Thật ạ? Thế thì tốt quá, lần nào cũng hỏi này hỏi nọ em ngại lắm.
+f 真的嗎？那太好了，每次問東問西，我都覺得很不好意思。=Thật ạ? Vậy thì tốt quá, lần nào cũng hỏi này hỏi nọ em ngại lắm.
 ? 這位小姐帶便當的主要原因是什麼？=Lý do chính cô ấy mang cơm là gì?
 * 怕吃到會過敏的東西=Sợ ăn phải thứ gây dị ứng
-- 想要多存一點錢=Muốn để dành tiền
+- 想要多存一點錢=Muốn để dành thêm chút tiền
 - 覺得外面的菜又油又鹹=Thấy đồ ngoài vừa dầu vừa mặn
 - 不喜歡跟同事吃飯=Không thích ăn với đồng nghiệp
 ! 省錢只是順便，主要是我對花生過敏.
@@ -340,10 +340,10 @@ m 很多人以為學外語一定要有環境，所以花大錢出國。其實我
 - 花錢出國念書=Bỏ tiền du học
 ! 真正重要的是你願不願意開口 = có chịu mở miệng nói hay không.
 # b2-34 B2 p 導覽
-f 各位現在看到的這棟紅磚建築，原本是日治時期的酒廠，民國七十幾年停工以後，荒廢了十幾年。當時差一點就要拆掉蓋停車場，後來是一群藝術工作者在這裡演出，引起大家的注意，才保留下來，變成今天的文化園區。=Tòa nhà gạch đỏ quý vị đang thấy vốn là xưởng rượu thời Nhật trị, sau khi ngừng hoạt động vào những năm 1980 thì bỏ hoang hơn mười năm. Lúc ấy suýt bị phá để xây bãi đỗ xe, sau nhờ một nhóm nghệ sĩ biểu diễn ở đây gây chú ý nên mới được giữ lại, thành khu văn hóa hôm nay.
+f 各位現在看到的這棟紅磚建築，原本是日治時期的酒廠，民國七十幾年停工以後，荒廢了十幾年。當時差一點就要拆掉蓋停車場，後來是一群藝術工作者在這裡演出，引起大家的注意，才保留下來，變成今天的文化園區。=Tòa nhà gạch đỏ quý vị đang thấy vốn là xưởng rượu thời Nhật trị, sau khi ngừng hoạt động vào những năm 1980 thì bỏ hoang hơn mười năm. Lúc ấy suýt bị phá để xây bãi đậu xe, sau nhờ một nhóm nghệ sĩ biểu diễn ở đây gây chú ý nên mới được giữ lại, thành khu văn hóa hôm nay.
 ? 這棟建築最早是做什麼用的？=Ban đầu tòa nhà dùng làm gì?
 * 做酒的地方=Nơi làm rượu
-- 停車的地方=Bãi đỗ xe
+- 停車的地方=Bãi đậu xe
 - 表演的地方=Nơi biểu diễn
 - 藝術家的家=Nhà của nghệ sĩ
 ! 原本是…酒廠 = vốn là xưởng rượu.
@@ -375,7 +375,7 @@ m 有可能，我當初為了好看，每張都修得很亮。=Có thể, hồi 
 ? 這位先生的網路商店有什麼問題？=Shop của anh ấy gặp vấn đề gì?
 * 退貨的客人太多=Khách trả hàng quá nhiều
 - 沒有人下訂單=Không ai đặt hàng
-- 東西賣得太貴=Bán quá đắt
+- 東西賣得太貴=Bán quá mắc
 - 照片拍得不夠好看=Ảnh chụp chưa đủ đẹp
 ! 訂單越來越多，可是退貨也多.
 ? 客人退貨可能是因為什麼？=Khách trả hàng có thể vì sao?

@@ -27,7 +27,7 @@ LIANG = [
     ('條', 'tiáo', 'vật dài mảnh', '魚 褲子 路 河 裙子 新聞 毛巾 領帶 街 狗'),
     ('隻', 'zhī', 'con vật; một chiếc', '貓 鳥 雞 老虎 熊 狗 手 腳 鴨子 兔子'),
     ('輛', 'liàng', 'xe', '車 汽車 腳踏車 機車 公車 計程車'),
-    ('杯', 'bēi', 'cốc, ly', '茶 咖啡 水 酒 果汁 牛奶 珍珠奶茶 啤酒'),
+    ('杯', 'bēi', 'ly', '茶 咖啡 水 酒 果汁 牛奶 珍珠奶茶 啤酒'),
     ('瓶', 'píng', 'chai', '水 酒 啤酒 果汁 牛奶 可樂'),
     ('雙', 'shuāng', 'đôi', '鞋子 筷子 襪子 手 鞋 眼睛'),
     ('支', 'zhī', 'vật dài cầm tay', '筆 手機 鉛筆 原子筆 牙刷 雨傘'),
@@ -36,9 +36,9 @@ LIANG = [
     ('家', 'jiā', 'cửa hàng, công ty', '公司 餐廳 店 銀行 醫院 商店 飯店 咖啡廳'),
     ('棟', 'dòng', 'tòa nhà', '房子 大樓'),
     ('位', 'wèi', 'người (lịch sự)', '老師 先生 客人 小姐 醫生 太太'),
-    ('碗', 'wǎn', 'bát', '飯 湯 麵 牛肉麵'),
+    ('碗', 'wǎn', 'chén', '飯 湯 麵 牛肉麵'),
     ('塊', 'kuài', 'miếng, cục', '蛋糕 肉 錢 麵包 石頭 手錶'),
-    ('頂', 'dǐng', 'mũ, nón', '帽子'),
+    ('頂', 'dǐng', 'nón', '帽子'),
     ('封', 'fēng', 'thư', '信'),
     ('首', 'shǒu', 'bài hát, bài thơ', '歌 詩'),
     ('部', 'bù', 'phim, máy', '電影 手機 電視劇'),
@@ -132,8 +132,8 @@ FILL = [
     ('A1', 'g33', '我們＿是學生。', '都', '很 太 再', 'Chúng tôi đều là sinh viên.'),
     ('A1', 'g33', '我喜歡喝茶，他＿喜歡喝茶。', '也', '再 呢 對', 'Tôi thích uống trà, anh ấy cũng thích.'),
     ('A1', 'g34', '這家店的麵＿好吃。', '很', '在 對 去', 'Mì của quán này rất ngon.'),
-    ('A1', 'g38', '這件衣服太貴＿！', '了', '的 過 嗎', 'Cái áo này đắt quá!'),
-    ('A1', 'g32', '我爸爸＿銀行工作。', '在', '是 有 對', 'Bố tôi làm việc ở ngân hàng.'),
+    ('A1', 'g38', '這件衣服太貴＿！', '了', '的 過 嗎', 'Cái áo này mắc quá!'),
+    ('A1', 'g32', '我爸爸＿銀行工作。', '在', '是 有 對', 'Ba tôi làm việc ở ngân hàng.'),
     ('A1', 'g31', '桌子上＿一本書。', '有', '在 會 到', 'Trên bàn có một quyển sách.'),
     ('A1', 'g39', '別吵，弟弟正＿睡覺。', '在', '了 過 會', 'Đừng ồn, em trai đang ngủ.'),
     ('A1', 'g43', '我＿媽媽打電話。', '給', '對 在 把', 'Tôi gọi điện cho mẹ.'),
@@ -150,10 +150,10 @@ FILL = [
     ('A2', 'g09', '他中文說＿很好。', '得', '的 地 了', 'Anh ấy nói tiếng Trung rất giỏi.'),
     ('A2', 'g09', '你跑＿太快了！', '得', '的 地 著', 'Bạn chạy nhanh quá!'),
     ('A2', 'g07', '今天＿昨天冷。', '比', '跟 對 從', 'Hôm nay lạnh hơn hôm qua.'),
-    ('A2', 'g07', '這件比那件貴＿。', '一點', '一下 很 太', 'Cái này đắt hơn cái kia một chút.'),
+    ('A2', 'g07', '這件比那件貴＿。', '一點', '一下 很 太', 'Cái này mắc hơn cái kia một chút.'),
     ('A2', 'g59', '今天＿冷，你多穿一點。', '有一點', '一點 一下 比較一點', 'Hôm nay hơi lạnh, bạn mặc thêm áo.'),
     ('A2', 'g11', '這部電影很好看，我想＿看一次。', '再', '又 還是 才', 'Phim này hay, tôi muốn xem lại lần nữa.'),
-    ('A2', 'g11', '他昨天遲到，今天＿遲到了。', '又', '再 才 還是', 'Hôm qua anh ấy đến muộn, hôm nay lại muộn nữa.'),
+    ('A2', 'g11', '他昨天遲到，今天＿遲到了。', '又', '再 才 還是', 'Hôm qua anh ấy đến trễ, hôm nay lại trễ nữa.'),
     ('A2', 'g12', '你是怎麼來＿？', '的', '得 了 地', 'Bạn đến bằng cách nào vậy?'),
     ('A2', 'g05', '＿學中文，他來台灣。', '為了', '所以 對於 關於', 'Để học tiếng Trung, anh ấy đến Đài Loan.'),
     ('A2', 'g47', '快點，電影快要開始＿！', '了', '的 過 著', 'Nhanh lên, phim sắp bắt đầu rồi!'),
@@ -172,7 +172,7 @@ FILL = [
     ('A2', 'g68', '這三家店，這家＿便宜。', '最', '比 跟 得', 'Trong ba quán này, quán này rẻ nhất.'),
     ('A2', 'g14', '雖然很累，＿我很開心。', '但是', '所以 而且 因為', 'Tuy mệt nhưng tôi rất vui.'),
     ('A2', 'g21', '這本書我看＿了，給你。', '完', '過來 起來 下去', 'Quyển sách này tôi đọc xong rồi, cho bạn.'),
-    ('A2', 'g51', '你在樓下嗎？我馬上下＿。', '去', '起 過 開', 'Bạn ở dưới lầu à? Tôi xuống ngay.'),
+    ('A2', 'g51', '你在樓下嗎？我馬上下＿。', '去', '起 過 開', 'Bạn ở dưới nhà à? Tôi xuống ngay.'),
     ('B1', 'g06', '請你＿門關上。', '把', '被 對 從', 'Bạn đóng cửa lại giúp.'),
     ('B1', 'g20', '我的腳踏車＿偷了。', '被', '把 對 讓了', 'Xe đạp của tôi bị trộm rồi.'),
     ('B1', 'g10', '他十點才起床，我六點＿起床了。', '就', '才 再 又', 'Anh ấy 10 giờ mới dậy, tôi 6 giờ đã dậy rồi.'),
@@ -190,7 +190,7 @@ FILL = [
     ('B1', 'g75', '不要停，繼續說＿。', '下去', '起來 出來 過去', 'Đừng dừng, nói tiếp đi.'),
     ('B1', 'g76', '我聽＿了，是你的聲音。', '出來', '起來 下去 過去', 'Tôi nghe ra rồi, là giọng của bạn.'),
     ('B1', 'g77', '對我＿，學漢字最難。', '來說', '說來 而言說 看來說', 'Đối với tôi, học chữ Hán khó nhất.'),
-    ('B1', 'g79', '我差一點＿遲到了。', '就', '才 都 再', 'Tôi suýt nữa thì muộn.'),
+    ('B1', 'g79', '我差一點＿遲到了。', '就', '才 都 再', 'Tôi suýt nữa thì trễ.'),
     ('B1', 'g80', '週末他不是在家，＿是在圖書館。', '就', '才 再 被', 'Cuối tuần anh ấy không ở nhà thì ở thư viện.'),
     ('B1', 'g84', '這家店的菜又便宜＿好吃。', '又', '也 再 還是', 'Món ăn quán này vừa rẻ vừa ngon.'),
     ('B1', 'g86', '我好不＿才找到這家店。', '容易', '簡單 方便 可以', 'Mãi tôi mới tìm được quán này.'),
@@ -210,7 +210,7 @@ FILL = [
     ('B2', 'g102', '這個消息＿大家很驚訝。', '令', '被 把 由', 'Tin này khiến mọi người rất ngạc nhiên.'),
     ('B2', 'g103', '我負責訂票，＿住的地方，你來找。', '至於', '關於了 隨著 由於是', 'Tôi lo đặt vé, còn chỗ ở thì bạn tìm.'),
     ('B2', 'g104', '這件事＿王經理負責。', '由', '被 把 令', 'Việc này do giám đốc Vương phụ trách.'),
-    ('B2', 'g106', '他從來＿遲到過。', '沒', '不是 別 非', 'Anh ấy chưa bao giờ đến muộn.'),
+    ('B2', 'g106', '他從來＿遲到過。', '沒', '不是 別 非', 'Anh ấy chưa bao giờ đến trễ.'),
     ('B2', 'g107', '大家都去了，他＿沒去。', '卻', '才 再 被', 'Mọi người đều đi, anh ấy lại không đi.'),
     ('B2', 'g109', '我之所以學中文，＿因為喜歡台灣。', '是', '被 把 對', 'Sở dĩ tôi học tiếng Trung là vì thích Đài Loan.'),
     ('B2', 'g110', '天氣預報說會下雨，＿下雨了。', '果然', '竟然 居然 突然間', 'Dự báo nói sẽ mưa, quả nhiên mưa thật.'),
@@ -296,9 +296,9 @@ ANT_CH = ('大小 多少 長短 高低 快慢 早晚 新舊 好壞 冷熱 遠近
           '寬窄 厚薄 硬軟 甜苦 南北 東西 內外 生死 有沒 加減 增減 正反 老少 先後 勝敗 成敗 得失 強弱 明暗 難易 美醜 哭笑 借還 '
           '問答 推拉 晴陰 窮富 冬夏 春秋 早遲 動靜 胖瘦 飽餓 乾濕 始終 冷熱').split()
 ANT_VI = ('tăng giảm|mở đóng|vào ra|trước sau|lên xuống|trên dưới|trong ngoài|sáng tối|nhiều ít|lớn nhỏ|to nhỏ|dài ngắn|cao thấp|'
-          'nhanh chậm|sớm muộn|mới cũ|tốt xấu|đúng sai|nóng lạnh|xa gần|đắt rẻ|khó dễ|bận rảnh|nặng nhẹ|sâu nông|thật giả|đen trắng|'
+          'nhanh chậm|sớm muộn|mới cũ|tốt xấu|đúng sai|nóng lạnh|xa gần|mắc rẻ|khó dễ|bận rảnh|nặng nhẹ|sâu nông|thật giả|đen trắng|'
           'rộng hẹp|dày mỏng|cứng mềm|ngọt đắng|thắng thua|thích ghét|nhớ quên|vui buồn|giàu nghèo|đẹp xấu|sống chết|mua bán|'
-          'khóc cười|đứng ngồi|no đói|khô ướt|sạch bẩn|nhập xuất|trái phải|đông tây|nam bắc|mạnh yếu|nam nữ|già trẻ|đầu cuối').split('|')
+          'khóc cười|đứng ngồi|no đói|khô ướt|sạch dơ|nhập xuất|trái phải|đông tây|nam bắc|mạnh yếu|nam nữ|già trẻ|đầu cuối').split('|')
 AUTO_ANT1 = ('低 高|粗 細|亮 暗|強 弱|死 活|恨 愛|外 裡|先 後|涼 熱|提高 降低|結婚 離婚|出生 死亡|鬆 緊|安靜 吵|有趣 無聊|容易 困難|'
              '教 學|生 熟|大方 小氣|努力 懶|快樂 痛苦|和平 戰爭|整體 部分|高興 生氣|接 送')  # Claude soạn, đã dò có trong TOCFL
 AUTO_DENY = set(x for x in """大學 小學|兄弟 弟弟|開心 關心|兒子 女子|新年 老年|母親 父親|伯母 伯父|祖母 祖父|當地 當天|上午 晚上|
@@ -426,12 +426,12 @@ for m, py, v, cl, ns in LIANG_C:
 # Điền ngữ pháp cấp C (v5.14.0, Claude soạn 2026-12-21): (cấp, mã mẫu, câu có ＿, đáp án, nhiễu, nghĩa). Mẫu câu trong GT_C.
 from grammar_c import GT_C  # noqa: E402  (dùng chung với Xếp câu)
 FILL_C = [
-    ('C1', 'c1a', '大家都以為他會遲到，沒想到他＿第一個到。', '竟然', '果然 依然 當然', 'Ai cũng tưởng anh ấy sẽ muộn, không ngờ anh ấy lại tới đầu tiên.'),
+    ('C1', 'c1a', '大家都以為他會遲到，沒想到他＿第一個到。', '竟然', '果然 依然 當然', 'Ai cũng tưởng anh ấy sẽ trễ, không ngờ anh ấy lại tới đầu tiên.'),
     ('C1', 'c1a', '天氣預報說今天會下雨，下午＿下起了大雨。', '果然', '竟然 反而 偏偏', 'Dự báo nói hôm nay mưa, chiều quả nhiên mưa to.'),
     ('C1', 'c1a', '吃了藥以後，他的病不但沒好，＿更嚴重了。', '反而', '果然 而且 竟然', 'Uống thuốc xong, bệnh anh ấy không những không đỡ mà ngược lại còn nặng hơn.'),
-    ('C1', 'c1a', '我今天沒帶傘，＿就下雨了。', '偏偏', '果然 反而 總算', 'Hôm nay tôi không mang ô, thế mà lại đúng lúc mưa.'),
-    ('C1', 'c1a', '這麼簡單的問題，他＿答錯了。', '居然', '果然 終於 依然', 'Câu hỏi dễ thế mà anh ấy lại trả lời sai.'),
-    ('C1', 'c1b', '貴的東西＿比較好，還是要看品質。', '未必', '必然 難免 未免', 'Đồ đắt chưa chắc đã tốt hơn, vẫn phải xem chất lượng.'),
+    ('C1', 'c1a', '我今天沒帶傘，＿就下雨了。', '偏偏', '果然 反而 總算', 'Hôm nay tôi không mang dù, vậy mà lại đúng lúc mưa.'),
+    ('C1', 'c1a', '這麼簡單的問題，他＿答錯了。', '居然', '果然 終於 依然', 'Câu hỏi dễ vậy mà anh ấy lại trả lời sai.'),
+    ('C1', 'c1b', '貴的東西＿比較好，還是要看品質。', '未必', '必然 難免 未免', 'Đồ mắc chưa chắc đã tốt hơn, vẫn phải xem chất lượng.'),
     ('C1', 'c1b', '第一次上台演講，緊張是＿的。', '難免', '未必 不見得 何必', 'Lần đầu lên bục diễn thuyết, căng thẳng là khó tránh.'),
     ('C1', 'c1b', '你這樣說＿太過分了吧？', '未免', '未必 難免 何必', 'Bạn nói vậy chẳng phải hơi quá đáng sao?'),
     ('C1', 'c1b', '他只是感冒，＿要住院吧。', '不至於', '未免 免不了 不得不', 'Anh ấy chỉ cảm thôi, đâu đến mức phải nằm viện.'),
@@ -440,7 +440,7 @@ FILL_C = [
     ('C1', 'c1c', '他忙得不得了，＿連吃飯的時間都沒有。', '甚至', '何況 以便 從而', 'Anh ấy bận khủng khiếp, thậm chí không có thời gian ăn cơm.'),
     ('C1', 'c1c', '這家店太遠了，＿價錢也不便宜，我們換一家吧。', '況且', '甚至 從而 以便', 'Quán này xa quá, hơn nữa giá cũng không rẻ, mình đổi quán khác đi.'),
     ('C1', 'c1c', '政府提高了補助，＿減輕了家庭的負擔。', '從而', '況且 何況 以免', 'Chính phủ tăng trợ cấp, nhờ đó giảm gánh nặng cho các gia đình.'),
-    ('C1', 'c1c', '先了解客戶的需要，＿提出合適的方案。', '進而', '何況 況且 反而', 'Trước tìm hiểu nhu cầu khách hàng, từ đó đưa ra phương án phù hợp.'),
+    ('C1', 'c1c', '先了解客戶的需要，＿提出合適的方案。', '進而', '何況 況且 反而', 'Trước hết tìm hiểu nhu cầu của khách hàng, từ đó đưa ra phương án phù hợp.'),
     ('C1', 'c1d', '請留下電話，＿我們跟您聯絡。', '以便', '以免 以至於 何況', 'Xin để lại số điện thoại để chúng tôi tiện liên lạc với quý vị.'),
     ('C1', 'c1d', '出門前再檢查一次，＿忘了帶東西。', '以免', '以便 以至於 從而', 'Trước khi ra ngoài kiểm tra lại, kẻo quên mang đồ.'),
     ('C1', 'c1d', '他太緊張了，＿連自己的名字都說錯了。', '以至於', '以免 以便 何況', 'Anh ấy căng thẳng quá, đến mức nói sai cả tên mình.'),
@@ -449,7 +449,7 @@ FILL_C = [
     ('C1', 'c1e', '旅行的計畫大家都同意了，＿費用，我們下次再討論。', '至於', '由於 甚至 以便', 'Kế hoạch du lịch mọi người đều đồng ý rồi, còn về chi phí, lần sau bàn tiếp.'),
     ('C1', 'c1e', '＿安全考量，這條路晚上暫時封閉。', '基於', '至於 以便 甚至', 'Vì lý do an toàn, con đường này tạm đóng vào ban đêm.'),
     ('C2', 'c2a', '他之所以成功，＿他從來不放棄。', '是因為', '所以 因此 於是', 'Anh ấy thành công là vì không bao giờ bỏ cuộc.'),
-    ('C2', 'c2a', '這個方法＿有效，但成本太高。', '固然', '既然 果然 居然', 'Phương pháp này hiệu quả thì có, nhưng chi phí quá cao.'),
+    ('C2', 'c2a', '這個方法＿有效，但成本太高。', '固然', '既然 果然 居然', 'Phương pháp này đúng là hiệu quả, nhưng chi phí quá cao.'),
     ('C2', 'c2a', '＿困難再多，我們也要把工作完成。', '即便', '既然 只要 因為', 'Cho dù khó khăn nhiều đến đâu, chúng ta cũng phải hoàn thành công việc.'),
     ('C2', 'c2a', '＿全世界都反對，他也不會改變主意。', '縱使', '既然 只要 由於', 'Dẫu cả thế giới phản đối, anh ấy cũng không đổi ý.'),
     ('C2', 'c2b', '對於違規的行為，公司將＿處罰。', '予以', '加上 有所 不乏', 'Đối với hành vi vi phạm, công ty sẽ xử phạt.'),
@@ -475,7 +475,7 @@ FILL_C = [
     ('C2+', 'c3b', '本店今日公休，＿暫停營業一天。', '故', '倘若 抑或 然而', 'Hôm nay cửa hàng nghỉ, vì vậy tạm ngừng kinh doanh một ngày.'),
     ('C2+', 'c3b', '計畫看起來很完美，＿執行起來困難重重。', '然而', '倘若 故 遂', 'Kế hoạch trông rất hoàn hảo, tuy nhiên thực hiện thì đầy khó khăn.'),
     ('C2+', 'c3b', '您要搭高鐵，＿坐飛機？', '抑或', '然而 遂 故', 'Ông muốn đi tàu cao tốc hay là đi máy bay?'),
-    ('C2+', 'c3c', '這件事的重要性＿置疑。', '毋庸', '殊不知 不得而知 由此可見', 'Tầm quan trọng của việc này không cần phải nghi ngờ.'),
+    ('C2+', 'c3c', '這件事的重要性＿置疑。', '毋庸', '殊不知 不得而知 由此可見', 'Tầm quan trọng của việc này là điều không cần bàn cãi.'),
     ('C2+', 'c3c', '他以為沒人發現，＿大家早就知道了。', '殊不知', '毋庸 由此可見 不得而知', 'Anh ta tưởng không ai phát hiện, nào ngờ mọi người biết từ lâu.'),
     ('C2+', 'c3c', '事故的真正原因，至今仍＿。', '不得而知', '殊不知 毋庸 由此可見', 'Nguyên nhân thực sự của sự cố đến nay vẫn chưa ai biết.'),
     ('C2+', 'c3c', '他每天練習五個小時，＿他對音樂的熱愛。', '由此可見', '殊不知 毋庸 不得而知', 'Mỗi ngày anh ấy luyện năm tiếng, qua đó thấy được tình yêu âm nhạc của anh ấy.'),

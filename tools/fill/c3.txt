@@ -1,15 +1,15 @@
 @c3a|少年[之]夢，未必能圓。|乃 則 亦|Giấc mơ thời trẻ chưa hẳn thành hiện thực.
 @c3a|四海之內[皆]兄弟也。|之 其 則|Trong bốn bể đều là anh em.
-@c3a|己所不欲，勿施於人，此理古今[皆]然。|之 其 乃|Điều mình không muốn chớ làm cho người, lẽ này xưa nay đều thế.
+@c3a|己所不欲，勿施於人，此理古今[皆]然。|之 其 乃|Điều mình không muốn chớ làm cho người, lẽ này xưa nay đều vậy.
 @c3a|物盡[其]用，人盡其才。|之 則 乃|Vật dùng hết công năng, người dùng hết tài.
-@c3a|不進[則]退，學習尤其如此。|之 其 亦|Không tiến ắt lùi, việc học càng như thế.
+@c3a|不進[則]退，學習尤其如此。|之 其 亦|Không tiến ắt lùi, việc học càng như vậy.
 @c3a|人云[亦]云，毫無主見。|之 其 則|Người ta nói sao mình nói vậy, chẳng có chính kiến.
 @c3b|[倘若]有任何疏失，本公司願負全責。|遂 故 抑或|Nếu có bất kỳ sơ suất nào, công ty chúng tôi xin chịu toàn bộ trách nhiệm.
 @c3b|兩人志趣相投，[遂]結為好友。|倘若 抑或 然而|Hai người cùng chí hướng, bèn kết thành bạn thân.
 @c3b|本案證據不足，[故]不予起訴。|倘若 抑或 然而|Vụ án này chứng cứ không đủ, nên không khởi tố.
 @c3b|眾人皆以為勝券在握，[然而]比賽結果出乎意料。|倘若 抑或 遂|Mọi người đều tưởng nắm chắc phần thắng, thế nhưng kết quả trận đấu ngoài dự liệu.
 @c3b|這究竟是天意，[抑或]人為？|倘若 遂 故|Rốt cuộc đây là ý trời hay do con người?
-@c3c|他的貢獻[毋庸]置疑。|殊不知 不得而知 由此可見|Đóng góp của ông ấy không cần phải nghi ngờ.
+@c3c|他的貢獻[毋庸]置疑。|殊不知 不得而知 由此可見|Đóng góp của ông ấy là điều không cần bàn cãi.
 @c3c|許多人以為熬夜可以靠補眠彌補，[殊不知]傷害早已造成。|毋庸 不得而知 由此可見|Nhiều người tưởng thức khuya có thể ngủ bù, nào hay tổn hại đã xảy ra từ lâu.
 @c3c|他當時為何離開，至今仍[不得而知]。|毋庸 殊不知 由此可見|Lúc đó vì sao ông ra đi, đến nay vẫn chưa ai biết.
 @c3c|銷量連年成長，[由此可見]這項策略十分成功。|毋庸 殊不知 不得而知|Doanh số tăng liên tiếp nhiều năm, từ đó thấy chiến lược này rất thành công.
@@ -27,7 +27,7 @@
 結婚四十年，兩老仍[相敬如賓]。|水火不容 反目成仇 形同陌路|Cưới bốn mươi năm, hai cụ vẫn kính trọng nhau như khách.
 為了遺產，兄弟[反目成仇]，再也不往來。|手足情深 相敬如賓 言歸於好|Vì tài sản thừa kế, anh em trở mặt thành thù, không qua lại nữa.
 誤會澄清後，兩人[言歸於好]。|反目成仇 形同陌路 不歡而散|Sau khi hiểu lầm được làm rõ, hai người làm lành.
-雙方在會中大吵一架，[不歡而散]。|言歸於好 皆大歡喜 盡興而歸|Hai bên cãi nhau to trong cuộc họp, ra về không vui.
+雙方在會中大吵一架，[不歡而散]。|言歸於好 皆大歡喜 盡興而歸|Hai bên cãi nhau to trong cuộc họp rồi bỏ về trong bực bội.
 這樣的安排人人都滿意，可謂[皆大歡喜]。|不歡而散 怨聲載道 兩敗俱傷|Cách sắp xếp này ai cũng hài lòng, có thể nói là vui cả làng.
 苛稅使百姓[怨聲載道]。|皆大歡喜 安居樂業 歌功頌德|Thuế nặng khiến dân oán thán khắp nơi.
 削價競爭的結果往往是[兩敗俱傷]。|相得益彰 互利共生 皆大歡喜|Kết quả của cạnh tranh hạ giá thường là cả hai cùng thiệt.
@@ -40,14 +40,14 @@
 他正在氣頭上，你別再[火上加油]了。|雪中送炭 息事寧人 化險為夷|Anh ấy đang nóng, bạn đừng đổ thêm dầu vào lửa.
 在我最困難時，他[雪中送炭]，借了我一筆錢。|落井下石 錦上添花 火上加油|Lúc tôi khó khăn nhất, anh ấy giúp đúng lúc cần, cho tôi vay một khoản.
 別人失意時還[落井下石]，實在可惡。|雪中送炭 拔刀相助 錦上添花|Người ta thất thế còn giậu đổ bìm leo, thật đáng ghét.
-宴會本已熱鬧，歌手的到來更是[錦上添花]。|雪中送炭 落井下石 畫蛇添足|Bữa tiệc vốn đã náo nhiệt, ca sĩ đến lại càng thêm hoa trên gấm.
+宴會本已熱鬧，歌手的到來更是[錦上添花]。|雪中送炭 落井下石 畫蛇添足|Bữa tiệc vốn đã náo nhiệt, ca sĩ đến lại càng như gấm thêm hoa.
 這幅畫已經很完美，再加字反而[畫蛇添足]。|錦上添花 畫龍點睛 恰到好處|Bức tranh này đã hoàn hảo, thêm chữ lại thành vẽ rắn thêm chân.
-結尾這句話有[畫龍點睛]之妙，使全文生動起來。|畫蛇添足 東施效顰 拾人牙慧|Câu kết có cái hay của nét điểm nhãn, làm cả bài sống động.
-盲目模仿別人的風格，只會落得[東施效顰]。|畫龍點睛 獨樹一格 匠心獨具|Mù quáng bắt chước phong cách người khác chỉ thành Đông Thi nhăn mày.
+結尾這句話有[畫龍點睛]之妙，使全文生動起來。|畫蛇添足 東施效顰 拾人牙慧|Câu kết như nét vẽ mắt cho rồng, làm cả bài sống động hẳn lên.
+盲目模仿別人的風格，只會落得[東施效顰]。|畫龍點睛 獨樹一格 匠心獨具|Mù quáng bắt chước phong cách người khác thì chỉ như Đông Thi học Tây Thi nhăn mày, càng thêm khó coi.
 他的書法[獨樹一格]，一看便知是誰寫的。|人云亦云 千篇一律 拾人牙慧|Thư pháp của ông riêng một phong cách, nhìn là biết ai viết.
 這類電視劇的劇情[千篇一律]，觀眾早就看膩了。|獨樹一格 推陳出新 別出心裁|Kịch bản loại phim này rập khuôn, khán giả đã ngán từ lâu.
 老品牌要不斷[推陳出新]，才能吸引年輕顧客。|墨守成規 故步自封 千篇一律|Thương hiệu lâu đời phải liên tục đổi mới mới hút được khách trẻ.
-若一味[故步自封]，終將被時代淘汰。|推陳出新 與時俱進 精益求精|Cứ mãi bảo thủ không tiến thì rồi sẽ bị thời đại đào thải.
+若一味[故步自封]，終將被時代淘汰。|推陳出新 與時俱進 精益求精|Cứ khư khư lối cũ thì sớm muộn cũng bị thời đại đào thải.
 科技日新月異，教師也必須[與時俱進]。|故步自封 墨守成規 抱殘守缺|Công nghệ đổi mới từng ngày, giáo viên cũng phải theo kịp thời đại.
 這位師傅對技藝[精益求精]，從不自滿。|得過且過 敷衍了事 故步自封|Người thợ này luôn trau dồi tay nghề, không bao giờ tự mãn.
 他胸無大志，每天[得過且過]。|精益求精 奮發圖強 力爭上游|Anh ta không có chí lớn, ngày nào hay ngày nấy.
@@ -56,7 +56,7 @@
 破產五年後，他憑著毅力[東山再起]。|一蹶不振 自暴自棄 銷聲匿跡|Năm năm sau khi phá sản, ông nhờ nghị lực mà gây dựng lại.
 那位歌手紅極一時，後來卻[銷聲匿跡]。|家喻戶曉 名噪一時 東山再起|Ca sĩ đó nổi đình nổi đám một thời, sau lại biệt tăm.
 這個民間故事在臺灣[家喻戶曉]，連小孩都會講。|鮮為人知 默默無聞 銷聲匿跡|Truyện dân gian này ở Đài Loan nhà nhà đều biết, trẻ con cũng kể được.
-這段[鮮為人知]的往事，直到日記公開才為外界所知。|家喻戶曉 眾所周知 人盡皆知|Chuyện xưa ít người biết này, tới khi nhật ký công bố bên ngoài mới hay.
+這段[鮮為人知]的往事，直到日記公開才為外界所知。|家喻戶曉 眾所周知 人盡皆知|Chuyện xưa ít người biết này, mãi tới khi cuốn nhật ký được công bố, người ngoài mới biết.
 他[默默無聞]地工作了一輩子，死後才受到肯定。|名揚四海 大張旗鼓 家喻戶曉|Ông lặng lẽ vô danh làm việc cả đời, mất rồi mới được công nhận.
 她一夜之間[聲名大噪]，邀約不斷。|默默無聞 身敗名裂 聲名狼藉|Cô ấy nổi tiếng chỉ sau một đêm, lời mời liên tục.
 貪汙案曝光後，他[身敗名裂]。|名利雙收 聲名大噪 衣錦還鄉|Sau khi vụ tham nhũng bị phơi bày, ông ta thân bại danh liệt.
@@ -65,7 +65,7 @@
 他[白手起家]，從擺地攤做到連鎖企業。|坐享其成 不勞而獲 傾家蕩產|Ông tay trắng dựng nghiệp, từ bán vỉa hè lên thành chuỗi doanh nghiệp.
 別人辛苦工作，他卻只想[坐享其成]。|自食其力 任勞任怨 白手起家|Người khác làm vất vả, anh ta chỉ muốn ngồi hưởng thành quả.
 她畢業後就[自食其力]，不再向家裡拿錢。|坐享其成 寄人籬下 遊手好閒|Tốt nghiệp xong cô ấy tự nuôi thân, không xin tiền nhà nữa.
-父母雙亡後，他只能[寄人籬下]，看人臉色過日子。|自立門戶 衣食無憂 養尊處優|Cha mẹ mất, cậu đành ăn nhờ ở đậu, sống nhìn sắc mặt người ta.
+父母雙亡後，他只能[寄人籬下]，看人臉色過日子。|自立門戶 衣食無憂 養尊處優|Cha mẹ mất, cậu đành ăn nhờ ở đậu, sống phải nhìn sắc mặt người khác.
 他整天[遊手好閒]，靠妻子養活。|任勞任怨 自食其力 奉公守法|Anh ta suốt ngày lêu lổng, sống nhờ vợ nuôi.
 母親[任勞任怨]，把五個孩子拉拔長大。|好逸惡勞 遊手好閒 怨天尤人|Mẹ chịu thương chịu khó, nuôi năm người con khôn lớn.
 遇到挫折不要[怨天尤人]，應先檢討自己。|反躬自省 逆來順受 任勞任怨|Gặp trở ngại đừng oán trời trách người, nên xem lại mình trước.
@@ -75,8 +75,8 @@
 看到動物被虐待，民眾[義憤填膺]。|無動於衷 拍手稱快 心平氣和|Thấy động vật bị ngược đãi, người dân phẫn nộ.
 聽到這麼悲慘的故事，他竟[無動於衷]，照樣有說有笑。|感同身受 熱淚盈眶 痛哭流涕|Nghe câu chuyện bi thảm như vậy, anh ta lại dửng dưng, vẫn nói cười như thường.
 有過相同的經歷，我對你的痛苦[感同身受]。|無動於衷 漠不關心 幸災樂禍|Từng trải qua như vậy, tôi cảm thấu nỗi đau của bạn như chính mình.
-同事失敗，他不但不安慰，還[幸災樂禍]。|感同身受 同病相憐 悲天憫人|Đồng nghiệp thất bại, anh ta không an ủi còn hả hê.
-同為異鄉人，兩人[同病相憐]，很快成為知己。|幸災樂禍 勢不兩立 井水不犯河水|Cùng là người xa xứ, hai người đồng cảnh tương liên, nhanh chóng thành tri kỷ.
+同事失敗，他不但不安慰，還[幸災樂禍]。|感同身受 同病相憐 悲天憫人|Đồng nghiệp thất bại, anh ta chẳng những không an ủi mà còn hả hê.
+同為異鄉人，兩人[同病相憐]，很快成為知己。|幸災樂禍 勢不兩立 井水不犯河水|Cùng là người xa xứ, hai người đồng cảnh ngộ, thương nhau, nhanh chóng thành tri kỷ.
 新政府上任後[百廢待興]，亟須各方人才。|百花齊放 欣欣向榮 蒸蒸日上|Chính phủ mới nhậm chức, trăm việc chờ dựng lại, rất cần nhân tài các giới.
 公司業績[蒸蒸日上]，員工人數也倍增。|江河日下 每況愈下 一落千丈|Doanh thu công ty ngày một đi lên, số nhân viên cũng tăng gấp bội.
 祖父的健康[每況愈下]，已無法下床。|蒸蒸日上 漸入佳境 日起有功|Sức khỏe ông nội ngày một xấu đi, đã không xuống giường được.
@@ -97,7 +97,7 @@
 面對質疑，發言人[避重就輕]，不願正面回應。|一針見血 開誠布公 直言不諱|Trước nghi vấn, người phát ngôn né nặng tìm nhẹ, không chịu trả lời thẳng.
 他向來[直言不諱]，不怕得罪上司。|閃爍其詞 避重就輕 諱莫如深|Ông xưa nay nói thẳng không kiêng dè, không sợ mất lòng cấp trên.
 證人[閃爍其詞]，引起檢察官的懷疑。|直言不諱 坦承不諱 義正詞嚴|Nhân chứng nói năng lấp lửng, khiến công tố viên nghi ngờ.
-他的論述[引經據典]，展現深厚的學養。|信口開河 胡說八道 空口無憑|Lập luận của ông dẫn kinh trích điển, cho thấy học vấn sâu dày.
+他的論述[引經據典]，展現深厚的學養。|信口開河 胡說八道 空口無憑|Lập luận của ông viện dẫn nhiều kinh điển, cho thấy học vấn sâu dày.
 沒有證據就別[信口開河]，以免誤導大眾。|字斟句酌 引經據典 三緘其口|Không có chứng cứ thì đừng nói bừa, kẻo làm công chúng hiểu sai.
 對於併購的傳聞，雙方高層都[三緘其口]。|大肆宣揚 信口開河 侃侃而談|Về tin đồn sáp nhập, lãnh đạo hai bên đều kín như bưng.
 他寫作時[字斟句酌]，一篇短文要改十幾遍。|信口開河 粗製濫造 一揮而就|Khi viết ông cân nhắc từng chữ, một bài ngắn sửa hơn chục lần.
@@ -111,8 +111,8 @@
 高額的保證金令許多廠商[裹足不前]。|勇往直前 趨之若鶩 義無反顧|Tiền đặt cọc cao khiến nhiều hãng chùn bước.
 限量球鞋一開賣，年輕人[趨之若鶩]。|敬而遠之 裹足不前 避之唯恐不及|Giày bản giới hạn vừa mở bán, giới trẻ đổ xô đến.
 他脾氣古怪，同事都對他[敬而遠之]。|趨之若鶩 愛不釋手 一見如故|Tính ông kỳ quặc, đồng nghiệp đều kính mà tránh xa.
-這本圖鑑印刷精美，令人[愛不釋手]。|敬而遠之 棄如敝屣 望而生畏|Cuốn sách tranh này in đẹp, khiến người ta cầm mãi không rời.
-在他的管理下，團隊[井然有序]，毫無混亂。|一盤散沙 烏煙瘴氣 雜亂無章|Dưới sự quản lý của ông, đội ngũ trật tự đâu ra đấy, không hề hỗn loạn.
+這本圖鑑印刷精美，令人[愛不釋手]。|敬而遠之 棄如敝屣 望而生畏|Cuốn sách tranh này in đẹp, khiến người ta không nỡ rời tay.
+在他的管理下，團隊[井然有序]，毫無混亂。|一盤散沙 烏煙瘴氣 雜亂無章|Dưới sự quản lý của ông, đội ngũ trật tự đâu ra đó, không hề hỗn loạn.
 沒有領袖，這群人不過是[一盤散沙]。|眾志成城 萬眾一心 井然有序|Không có người dẫn dắt, nhóm người này chỉ là nắm cát rời.
 只要全民[眾志成城]，再大的災難也能度過。|一盤散沙 各行其是 離心離德|Chỉ cần toàn dân chung một ý chí, tai họa lớn mấy cũng qua được.
 他仗著有後臺，在公司裡[為所欲為]。|循規蹈矩 謹言慎行 安分守己|Ông ta cậy có người chống lưng, tác oai tác quái trong công ty.
@@ -122,11 +122,11 @@
 
 # c3-ngon-ngu-chet|Ngôn ngữ biến mất
 據估計，全球現存約七千種語言，其中近半數將在本世紀末[消亡/陣亡 逃亡 流亡]。一種語言的[式微/輕微 細微 稍微]，往往始於家庭：父母為求子女日後謀職順利，[遂/其 抑 皆]改以強勢語言與之交談，不出三代，母語便[蕩然無存/方興未艾 源遠流長 根深柢固]。有人主張，語言本是溝通的工具，優勝劣敗，無須[惋惜/憐惜 吝惜 珍惜]。然而語言所承載者，豈止是詞彙與語法？草藥的知識、祭儀的歌謠、對山川的命名，[無不/不無 莫非 並非]蘊藏其中。語言一旦斷絕，這些智慧亦將隨之[湮沒/淹水 埋怨 沉迷]。
-Ước tính toàn cầu còn khoảng bảy nghìn ngôn ngữ, gần một nửa sẽ biến mất cuối thế kỷ này. Sự suy tàn của một ngôn ngữ thường bắt đầu từ gia đình: cha mẹ mong con sau này dễ xin việc, bèn đổi sang nói ngôn ngữ mạnh, chưa tới ba đời tiếng mẹ đẻ đã không còn dấu vết. Có người cho rằng ngôn ngữ vốn là công cụ giao tiếp, mạnh được yếu thua, chẳng cần tiếc nuối. Nhưng thứ ngôn ngữ chuyên chở đâu chỉ là từ vựng và ngữ pháp? Tri thức thảo dược, bài ca tế lễ, tên gọi núi sông, không gì không ẩn chứa trong đó. Ngôn ngữ một khi đứt đoạn, trí tuệ ấy cũng theo đó chìm khuất.
+Ước tính toàn cầu còn khoảng bảy ngàn ngôn ngữ, gần một nửa sẽ biến mất cuối thế kỷ này. Sự suy tàn của một ngôn ngữ thường bắt đầu từ gia đình: cha mẹ mong con sau này dễ xin việc, bèn đổi sang nói ngôn ngữ mạnh, chưa tới ba đời tiếng mẹ đẻ đã không còn dấu vết. Có người cho rằng ngôn ngữ vốn là công cụ giao tiếp, mạnh được yếu thua, chẳng cần tiếc nuối. Nhưng thứ ngôn ngữ chuyên chở đâu chỉ là từ vựng và ngữ pháp? Tri thức thảo dược, bài ca tế lễ, tên gọi núi sông, không gì không ẩn chứa trong đó. Ngôn ngữ một khi đứt đoạn, trí tuệ ấy cũng theo đó chìm khuất.
 
 # c3-do-luong|Bẫy chỉ số
 「凡是能衡量的，才能管理。」這句話被許多主管[奉為圭臬/嗤之以鼻 置若罔聞 棄如敝屣]。殊不知，指標一旦成為目標，便[不再/不妨 不愧 不惜]是好的指標。某醫院為縮短候診時間，要求病人入院四小時內必須就醫，結果救護車竟[滯留/收留 遺留 挽留]院外，待有把握準時處理才放行。數字固然[亮麗/壯麗 秀麗 華麗]，病人的處境卻每況愈下。學界亦[難逃/難怪 難為 難得]此弊：為衝高論文篇數，不少學者將一項研究[拆解/排解 調解 和解]成數篇發表。由此觀之，數據應為判斷之輔助，而非判斷之[替代/時代 交代 朝代]。
-"Cái gì đo được mới quản được." Câu này được nhiều cấp quản lý coi là khuôn vàng thước ngọc. Nào hay chỉ số một khi thành mục tiêu thì không còn là chỉ số tốt. Một bệnh viện nhằm rút ngắn thời gian chờ, yêu cầu bệnh nhân vào viện trong bốn tiếng phải được khám, kết quả xe cứu thương lại nằm chờ ngoài viện, khi chắc xử lý kịp mới cho vào. Con số tuy đẹp nhưng hoàn cảnh bệnh nhân ngày một tệ. Giới học thuật cũng khó thoát tệ này: để đẩy số bài báo, không ít học giả chẻ một nghiên cứu thành nhiều bài. Xem thế, số liệu nên hỗ trợ phán đoán, chứ không phải thay thế phán đoán.
+"Cái gì đo được mới quản được." Câu này được nhiều cấp quản lý coi là khuôn vàng thước ngọc. Nào hay chỉ số một khi thành mục tiêu thì không còn là chỉ số tốt. Một bệnh viện nhằm rút ngắn thời gian chờ, yêu cầu bệnh nhân vào viện trong bốn tiếng phải được khám, kết quả xe cứu thương lại nằm chờ ngoài viện, khi chắc xử lý kịp mới cho vào. Con số tuy đẹp nhưng hoàn cảnh bệnh nhân ngày một tệ. Giới học thuật cũng khó thoát tệ này: để đẩy số bài báo, không ít học giả chẻ một nghiên cứu thành nhiều bài. Xem vậy, số liệu nên hỗ trợ phán đoán, chứ không phải thay thế phán đoán.
 
 # c3-rung-xua|Trồng rừng
 植樹造林素來被視為對抗暖化的[良方/地方 大方 官方]，然而，並非所有的樹林皆有益於環境。某些國家為了[趕上/遇上 看上 配上]減碳期限，大量種植單一速生樹種，[表面上/實際上 根本上 理論上]綠意盎然，實則生物多樣性[貧乏/貧窮 缺席 疲乏]，形同「綠色沙漠」。更有甚者，在原為草原之處強行造林，反使地下水位驟降，原生物種[無處容身/無微不至 無理取鬧 無所不在]。專家指出，與其追求株數，不如保護既有的天然林，並[任由/不由 無由 自由]受損的林地自然復育。大自然自有其[節奏/演奏 節省 奏效]，人類所能做的，有時僅是退後一步。
@@ -138,7 +138,7 @@ Trong Thế chiến II, quân đội xem xét máy bay ném bom trở về, th�
 
 # c3-to-tung|Trích phán quyết
 原告主張，被告於簽約時[刻意/無意 樂意 願意]隱瞞房屋漏水之事實，致其受有損害，[爰/孰 焉 豈]依民法請求減少價金。被告則[辯稱/俗稱 自稱 簡稱]，交屋前已口頭告知，原告並未表示異議。經查，被告[未能/未免 未必 未來]提出任何證據以實其說，且仲介人員亦[證述/陳舊 描述 複述]未曾聽聞此事，被告所辯自不足採。[從而/反之 況且 抑或]，原告請求減少價金二十萬元，為有理由，應予[准許/駁回 特許 允諾]。
-Nguyên đơn cho rằng khi ký hợp đồng bị đơn cố ý giấu việc nhà bị dột khiến mình chịu thiệt hại, nên căn cứ Bộ luật Dân sự yêu cầu giảm giá. Bị đơn biện bạch rằng trước khi giao nhà đã nói miệng, nguyên đơn không phản đối. Qua xem xét, bị đơn không đưa ra được chứng cứ nào chứng minh, hơn nữa nhân viên môi giới cũng khai chưa từng nghe việc này, lời biện của bị đơn không đủ để chấp nhận. Do đó, yêu cầu giảm hai trăm nghìn của nguyên đơn là có lý, nên được chấp thuận.
+Nguyên đơn cho rằng khi ký hợp đồng bị đơn cố ý giấu việc nhà bị dột khiến mình chịu thiệt hại, nên căn cứ Bộ luật Dân sự yêu cầu giảm giá. Bị đơn biện bạch rằng trước khi giao nhà đã nói miệng, nguyên đơn không phản đối. Qua xem xét, bị đơn không đưa ra được chứng cứ nào chứng minh, hơn nữa nhân viên môi giới cũng khai chưa từng nghe việc này, lời biện của bị đơn không đủ để chấp nhận. Do đó, yêu cầu giảm hai trăm ngàn của nguyên đơn là có lý, nên được chấp thuận.
 
 # c3-thu-moi|Thư mời dự lễ
 敬啟者：本校創校百年校慶[謹訂/謹慎 預訂 裝訂]於十一月八日上午十時，假大禮堂舉行慶祝典禮。[素仰/素食 信仰 平素]臺端熱心教育，對母校貢獻良多，特此邀請[蒞臨/瀕臨 面臨 降臨]指導，共襄盛舉。典禮後備有茶點，並安排校史館導覽，[敬請/申請 聘請 懇求]撥冗參加。隨函[檢附/吩咐 檢舉 依附]回條一份，請於十月二十日前擲回，俾便安排座席。耑此，[順頌/順便 朗誦 順從]時祺。
@@ -154,11 +154,11 @@ Hiện vật chảy vào các bảo tàng lớn châu Âu thời thuộc địa 
 
 # c3-ky-nang-viet|Viết tay trong thời bàn phím
 自鍵盤普及以來，提筆忘字已成[通病/通風 毛病 溝通]。有論者以為，書寫不過是記錄思想的手段，工具更迭實屬[必然/雖然 偶然 突然]，何須感傷？惟神經科學的研究顯示，手寫時大腦活躍的區域[遠多於/無關於 有賴於 少於]打字。手寫速度較慢，學生聽課時無法逐字抄錄，[勢必/未必 不必 何必]先加以消化、歸納，記憶因而更為深刻。反觀以電腦筆記者，雖[鉅細靡遺/掛一漏萬 言簡意賅 丟三落四]，考試成績卻未見優異。由是觀之，效率與深度往往不可[兼得/兼差 得罪 難得]，如何取捨，端視目的[而定/一定 肯定 而已]。
-Từ khi bàn phím phổ cập, cầm bút quên chữ đã thành bệnh chung. Có người bàn rằng viết chỉ là phương tiện ghi lại tư tưởng, công cụ thay đổi là tất nhiên, việc gì phải buồn? Nhưng nghiên cứu thần kinh cho thấy khi viết tay, vùng não hoạt động nhiều hơn hẳn gõ phím. Viết tay chậm, học sinh nghe giảng không thể chép từng chữ, ắt phải tiêu hóa, quy nạp trước, nhờ đó nhớ sâu hơn. Ngược lại người ghi bằng máy tính tuy đủ từng li từng tí nhưng điểm thi không thấy nổi trội. Xem thế, hiệu suất và chiều sâu thường không thể được cả hai, chọn bỏ ra sao tùy vào mục đích.
+Từ khi bàn phím phổ cập, cầm bút quên chữ đã thành bệnh chung. Có người bàn rằng viết chỉ là phương tiện ghi lại tư tưởng, công cụ thay đổi là tất nhiên, việc gì phải buồn? Nhưng nghiên cứu thần kinh cho thấy khi viết tay, vùng não hoạt động nhiều hơn hẳn gõ phím. Viết tay chậm, học sinh nghe giảng không thể chép từng chữ, ắt phải tiêu hóa, quy nạp trước, nhờ đó nhớ sâu hơn. Ngược lại người ghi bằng máy tính tuy đủ từng li từng tí nhưng điểm thi không thấy nổi trội. Xem vậy, hiệu suất và chiều sâu thường không thể được cả hai, chọn bỏ ra sao tùy vào mục đích.
 
 # c3-kinh-te-chu-y|Kinh tế chú ý
 資訊爆炸的年代，真正[稀缺/充裕 氾濫 過剩]的不是內容，而是人們的注意力。各大平臺無不[絞盡腦汁/漫不經心 袖手旁觀 不假思索]，以無限捲動、即時通知等設計，將使用者牢牢[困住/站住 記住 保住]在螢幕前。其手法[堪比/無比 對比 評比]賭場的吃角子老虎：獎賞何時出現不可預測，反令人[欲罷不能/興味索然 意興闌珊 適可而止]。近來，一批前科技業工程師挺身而出，自承當年的設計[貽害/危機 遺憾 傷亡]無窮，呼籲立法規範。但在制度完備以前，個人[仍須/無須 豈須 何須]自律，畢竟時間一去不返，任誰也無法贖回。
-Thời bùng nổ thông tin, cái thực sự khan hiếm không phải nội dung mà là sự chú ý. Các nền tảng lớn đều vắt óc, dùng thiết kế cuộn vô tận, thông báo tức thời để giam người dùng trước màn hình. Thủ pháp ấy sánh được với máy đánh bạc: phần thưởng xuất hiện lúc nào không đoán được, lại càng khiến người ta muốn dừng không xong. Gần đây một nhóm cựu kỹ sư công nghệ đứng ra, tự nhận thiết kế năm xưa gây hại khôn cùng, kêu gọi lập pháp quy định. Nhưng trước khi chế độ hoàn bị, cá nhân vẫn phải tự kỷ luật, rốt cuộc thời gian đi không trở lại, chẳng ai chuộc về được.
+Thời bùng nổ thông tin, cái thực sự khan hiếm không phải nội dung mà là sự chú ý. Các nền tảng lớn đều vắt óc, dùng thiết kế cuộn vô tận, thông báo tức thời để giam người dùng trước màn hình. Thủ pháp ấy sánh được với máy đánh bạc: phần thưởng xuất hiện lúc nào không đoán được, lại càng khiến người ta muốn dừng cũng không được. Gần đây một nhóm cựu kỹ sư công nghệ đứng ra, tự nhận thiết kế năm xưa gây hại khôn cùng, kêu gọi lập pháp quy định. Nhưng trước khi chế độ hoàn thiện, cá nhân vẫn phải tự kỷ luật, rốt cuộc thời gian đi không trở lại, chẳng ai chuộc về được.
 
 # c3-pho-co-dan|Đô thị hóa hàng loạt
 漫步於世界各大城市，旅人不免心生[似曾相識/煥然一新 耳目一新 大開眼界]之感：同樣的咖啡館、同樣的磚牆與吊燈，[彷彿/何況 縱使 除非]置身同一條街。學者稱此為「均質化」。資本[趨向/趣向 方向 志向]於複製已獲利的模式，地方特色[遂/孰 焉 豈]淪為裝飾。更弔詭的是，業者口口聲聲標榜「在地」，其菜單與擺設卻[大同小異/千變萬化 天壤之別 五花八門]。當原居民因租金飆漲而被迫[遷離/遷就 入住 定居]，所謂在地文化，也就僅存招牌上的兩個字了。城市若失去了自己的[腔調/強調 協調 單調]，旅行還剩下什麼意義？
@@ -170,15 +170,15 @@ Hạt muối ngày nay trên bàn ăn với tay là có, xưa kia lại đủ xo
 
 # c3-dan-so-gia|Xã hội già hóa
 高齡化浪潮[席捲/出席 缺席 退席]全球，各國無不嚴陣以待。論者多從財政著眼，將老人視為[負擔/擔保 負傷 自負]，憂心年金制度難以為繼。此說固非全然無據，卻[忽略/忽然 策略 侵略]了長者所能貢獻的經驗與消費力。日本某小鎮鼓勵八旬老嫗採集樹葉，供高級餐廳[點綴/點名 點心 補綴]料理，年營業額達數億日圓；老人因有事可做，就醫次數亦[銳減/激增 倍增 遞增]。可見問題的[癥結/結局 團結 凍結]，不在年歲，而在社會是否願意[騰出/杜絕 退出 逐出]一個位置，讓人直到最後一刻仍覺得自己有用。
-Làn sóng già hóa quét khắp toàn cầu, các nước đều nghiêm chỉnh chờ đón. Người bàn phần nhiều nhìn từ tài chính, coi người già là gánh nặng, lo chế độ hưu trí khó duy trì. Thuyết ấy không hẳn vô căn cứ nhưng bỏ qua kinh nghiệm và sức tiêu dùng mà người cao tuổi có thể đóng góp. Một thị trấn ở Nhật khuyến khích các cụ bà tám mươi hái lá cây cung cấp cho nhà hàng cao cấp trang trí món ăn, doanh thu mỗi năm mấy trăm triệu yên; người già nhờ có việc làm mà số lần đi khám cũng giảm mạnh. Đủ thấy mấu chốt vấn đề không ở tuổi tác mà ở việc xã hội có chịu dành ra một chỗ, để con người đến phút cuối vẫn thấy mình có ích.
+Làn sóng già hóa quét khắp toàn cầu, các nước đều ráo riết chuẩn bị ứng phó. Người bàn phần nhiều nhìn từ tài chính, coi người già là gánh nặng, lo chế độ hưu trí khó duy trì. Thuyết ấy không hẳn vô căn cứ nhưng bỏ qua kinh nghiệm và sức tiêu dùng mà người cao tuổi có thể đóng góp. Một thị trấn ở Nhật khuyến khích các cụ bà tám mươi hái lá cây cung cấp cho nhà hàng cao cấp trang trí món ăn, doanh thu mỗi năm mấy trăm triệu yên; người già nhờ có việc làm mà số lần đi khám cũng giảm mạnh. Đủ thấy mấu chốt vấn đề không ở tuổi tác mà ở việc xã hội có chịu dành ra một chỗ, để con người đến phút cuối vẫn thấy mình có ích.
 
 # c3-y-duc|Đạo đức gen
 基因編輯技術問世未久，[業已/而已 早晚 向來]引發軒然大波。支持者主張，若能剔除致病基因，[何樂而不為/悔不當初 於心不忍 後悔莫及]？反對者則憂慮，治療與「優化」之間的界線甚為[模糊/分明 清晰 鮮明]，今日修補缺陷，明日[難保/確保 保證 擔保]不會挑選身高與智商。屆時，財富的差距將直接刻入血脈，階級流動更是[遙遙無期/指日可待 近在咫尺 勢在必行]。尤有甚者，被改動的基因會代代相傳，後人[無從/隨從 服從 順從]表示同意，卻須承擔一切後果。科學固可日行千里，倫理的思辨卻不可[置之度外/念念不忘 耿耿於懷 未雨綢繆]。
-Kỹ thuật chỉnh sửa gen ra đời chưa lâu đã gây sóng gió lớn. Người ủng hộ cho rằng nếu loại bỏ được gen gây bệnh thì tội gì không làm? Người phản đối lại lo ranh giới giữa chữa trị và "tối ưu" rất mờ, hôm nay vá khuyết tật, ngày mai khó bảo đảm không chọn chiều cao và IQ. Đến lúc đó, chênh lệch giàu nghèo sẽ khắc thẳng vào huyết mạch, dịch chuyển giai cấp càng xa vời vợi. Hơn nữa gen bị sửa sẽ truyền đời đời, hậu thế không cách nào bày tỏ đồng ý mà phải gánh mọi hậu quả. Khoa học tuy có thể ngày đi ngàn dặm, suy xét đạo đức lại không thể gạt sang một bên.
+Kỹ thuật chỉnh sửa gen ra đời chưa lâu đã gây sóng gió lớn. Người ủng hộ cho rằng nếu loại bỏ được gen gây bệnh thì tội gì không làm? Người phản đối lại lo ranh giới giữa chữa trị và "tối ưu" rất mờ, hôm nay vá khuyết tật, ngày mai khó bảo đảm không chọn chiều cao và IQ. Đến lúc đó, chênh lệch giàu nghèo sẽ khắc thẳng vào dòng máu, dịch chuyển giai cấp càng xa vời vợi. Hơn nữa gen bị sửa sẽ truyền đời đời, hậu thế không cách nào bày tỏ đồng ý mà phải gánh mọi hậu quả. Khoa học tuy có thể ngày đi ngàn dặm, suy xét đạo đức lại không thể gạt sang một bên.
 
 # c3-am-thuc-ky-uc|Hương vị ký ức
 作家筆下的故鄉，往往始於一碗[熱騰騰/冷冰冰 光溜溜 空蕩蕩]的湯麵。離鄉數十載，山川面目早已[模糊/模仿 含糊 規模]，唯獨舌尖的記憶[歷久彌新/轉瞬即逝 曇花一現 過眼雲煙]。有趣的是，若真回到舊地，照原樣煮上一碗，入口卻總覺得[少了什麼/恰如其分 一如往昔 無可挑剔]。並非廚子手藝退步，[而是/即是 可是 凡是]當年同桌的人已然不在。食物所喚起的，與其說是滋味，[毋寧/寧靜 豈止 安寧]說是一段再也無法重返的時光。鄉愁之難解，正在於它所指向的，從來不是地圖上的某個[座標/商標 目標 指標]。
-Quê hương dưới ngòi bút nhà văn thường bắt đầu từ một bát mì nước nóng hổi. Xa quê mấy chục năm, dáng vẻ núi sông đã mờ nhạt, riêng ký ức nơi đầu lưỡi càng lâu càng mới. Thú vị là nếu thật sự về chốn cũ, nấu y như xưa một bát, nếm vào lại luôn thấy thiếu cái gì. Không phải tay nghề đầu bếp kém đi, mà là người cùng bàn năm ấy đã không còn. Thứ món ăn gợi lên, thay vì nói là hương vị, chi bằng nói là quãng thời gian không thể trở lại. Nỗi nhớ quê khó giải chính vì điều nó hướng tới chưa bao giờ là một tọa độ trên bản đồ.
+Quê hương dưới ngòi bút nhà văn thường bắt đầu từ một tô mì nước nóng hổi. Xa quê mấy chục năm, dáng vẻ núi sông đã mờ nhạt, riêng ký ức nơi đầu lưỡi càng lâu càng mới. Thú vị là nếu thật sự về chốn cũ, nấu y như xưa một tô, nếm vào lại luôn thấy thiếu cái gì. Không phải tay nghề đầu bếp kém đi, mà là người cùng bàn năm ấy đã không còn. Thứ món ăn gợi lên, thay vì nói là hương vị, chi bằng nói là quãng thời gian không thể trở lại. Nỗi nhớ quê khó giải chính vì điều nó hướng tới chưa bao giờ là một tọa độ trên bản đồ.
 本案[牽涉]甚廣，恐需數月方能結案。|牽掛 牽絆 牽引|Vụ án liên quan rất rộng, e cần mấy tháng mới kết thúc được.
 外交部對此事表示[遺憾]，並要求對方道歉。|欣慰 榮幸 慶幸|Bộ Ngoại giao bày tỏ lấy làm tiếc về việc này và yêu cầu phía kia xin lỗi.
 雙方於昨日[締結]為姊妹市。|締造 凍結 終結|Hôm qua hai bên kết nghĩa thành phố chị em.
@@ -195,18 +195,18 @@ Quê hương dưới ngòi bút nhà văn thường bắt đầu từ một bát
 這項發明[顛覆]了人們對能源的想像。|廢除 沿襲 迎合|Phát minh này lật đổ hình dung của con người về năng lượng.
 典禮至今仍[沿襲]百年前的形式。|顛覆 摒棄 革除|Nghi lễ đến nay vẫn theo hình thức trăm năm trước.
 我們應當[摒棄]對少數族群的偏見。|沿襲 堅守 助長|Chúng ta nên từ bỏ thành kiến với các nhóm thiểu số.
-過度的獎勵反而會[助長]投機的風氣。|遏止 杜絕 抑制|Thưởng quá mức lại tiếp tay cho thói đầu cơ.
+過度的獎勵反而會[助長]投機的風氣。|遏止 杜絕 抑制|Thưởng quá mức lại tiếp tay cho thói đầu mà.
 政府提高菸稅，希望能[遏止]青少年吸菸。|助長 慫恿 鼓吹|Chính phủ tăng thuế thuốc lá, mong chặn đứng việc thanh thiếu niên hút thuốc.
 他在朋友的[慫恿]下，第一次嘗試賭博。|勸阻 告誡 阻攔|Dưới sự xúi giục của bạn bè, anh ta lần đầu thử cờ bạc.
 父親生前常[告誡]我們，不可貪圖便宜。|慫恿 誘騙 央求|Lúc sinh thời cha thường răn chúng tôi không được tham của rẻ.
 孩子再三[央求]，母親才答應買那個玩具。|告誡 命令 斥責|Con năn nỉ mãi, mẹ mới chịu mua món đồ chơi đó.
-他因遲到而受到上司嚴厲的[斥責]。|央求 嘉許 慰問|Anh ấy vì đi trễ mà bị cấp trên khiển trách nặng.
+他因遲到而受到上司嚴厲的[斥責]。|央求 嘉許 慰問|Anh ấy bị cấp trên khiển trách nặng vì đi trễ.
 總統親自前往災區[慰問]受災民眾。|斥責 質問 盤問|Tổng thống đích thân đến vùng thiên tai thăm hỏi người dân bị nạn.
 警察[盤問]了他一整夜，他始終不肯透露同夥。|慰問 款待 探望|Cảnh sát tra hỏi hắn suốt đêm, hắn vẫn không chịu khai đồng bọn.
 主人以上等的茶葉[款待]遠來的客人。|怠慢 冷落 盤問|Chủ nhà dùng trà thượng hạng tiếp đãi khách từ xa.
 貴客臨門，千萬不可[怠慢]。|款待 逢迎 厚待|Khách quý đến nhà, tuyệt đối không được chậm trễ thất lễ.
 這項古老技藝正面臨[失傳]的危機。|傳承 復興 盛行|Kỹ nghệ cổ xưa này đang đứng trước nguy cơ thất truyền.
-年輕一輩肩負著文化[傳承]的使命。|失傳 沒落 斷絕|Thế hệ trẻ gánh sứ mệnh truyền nối văn hóa.
+年輕一輩肩負著文化[傳承]的使命。|失傳 沒落 斷絕|Thế hệ trẻ gánh vác sứ mệnh kế thừa và truyền lại văn hóa.
 這座昔日繁華的港口如今已經[沒落]。|復興 興盛 崛起|Bến cảng phồn hoa thuở trước nay đã suy tàn.
 新興經濟體的[崛起]改變了世界的版圖。|沒落 衰敗 崩潰|Sự trỗi dậy của các nền kinh tế mới nổi thay đổi bản đồ thế giới.
 長期的壓力使他精神[崩潰]。|崛起 亢奮 飽滿|Áp lực lâu dài khiến ông suy sụp tinh thần.
@@ -220,7 +220,7 @@ Quê hương dưới ngòi bút nhà văn thường bắt đầu từ một bát
 引用詩句時，請註明[出處]。|出路 出入 出身|Khi dẫn câu thơ, xin ghi rõ nguồn.
 他雖[出身]寒微，卻從不自卑。|出處 出路 出入|Tuy xuất thân nghèo hèn, ông chưa từng tự ti.
 面對轉型，傳統產業亟須尋找新的[出路]。|出入 出身 出處|Trước việc chuyển đổi, ngành truyền thống rất cần tìm lối ra mới.
-該名官員因涉嫌收賄而遭[彈劾]。|表揚 擁立 推舉|Quan chức đó vì nghi nhận hối lộ mà bị luận tội.
+該名官員因涉嫌收賄而遭[彈劾]。|表揚 擁立 推舉|Quan chức đó bị luận tội vì bị nghi nhận hối lộ.
 眾人[推舉]他為下一任主席。|彈劾 罷免 開除|Mọi người tiến cử ông làm chủ tịch nhiệm kỳ tới.
 選民連署[罷免]這位失職的市長。|推舉 擁戴 當選|Cử tri ký tên bãi nhiệm vị thị trưởng tắc trách này.
 這項法案在立法院三讀[通過]。|經過 透過 度過|Dự luật này được Viện Lập pháp thông qua ở lần đọc thứ ba.
@@ -235,22 +235,22 @@ Quê hương dưới ngòi bút nhà văn thường bắt đầu từ một bát
 烈日下的雪地反射出[刺眼]的光。|微弱 昏暗 黯淡|Tuyết dưới nắng gắt phản chiếu ánh sáng chói mắt.
 地下室燈光[昏暗]，走路要小心。|耀眼 刺眼 明亮|Đèn tầng hầm lờ mờ, đi lại phải cẩn thận.
 他的處境十分[窘迫]，連房租都付不出來。|寬裕 優渥 闊綽|Hoàn cảnh anh ấy rất túng quẫn, tiền nhà cũng không trả nổi.
-那位富商出手[闊綽]，小費一給就是上萬元。|窘迫 吝嗇 小氣|Vị phú thương đó chi tay hào phóng, tiền boa đưa một lần cả chục nghìn.
+那位富商出手[闊綽]，小費一給就是上萬元。|窘迫 吝嗇 小氣|Vị phú thương đó chi tay hào phóng, tiền boa đưa một lần cả chục ngàn.
 沙漠的氣候[嚴酷]，寸草不生。|宜人 溫和 溼潤|Khí hậu sa mạc khắc nghiệt, một ngọn cỏ cũng không mọc.
 這裡四季如春，氣候[宜人]。|嚴酷 惡劣 酷寒|Nơi đây bốn mùa như xuân, khí hậu dễ chịu.
-他[沉溺]於網路遊戲，荒廢了學業。|厭棄 戒除 疏遠|Cậu ấy chìm đắm trong game mạng, bỏ bê việc học.
+他[沉溺]於網路遊戲，荒廢了學業。|厭棄 戒除 疏遠|Cậu ấy chìm đắm trong trò chơi trực tuyến, bỏ bê việc học.
 在家人的陪伴下，他終於[戒除]酒癮。|沉溺 染上 耽溺|Nhờ gia đình bên cạnh, ông cuối cùng cai được nghiện rượu.
 長久以來的[積怨]，終於在昨晚爆發。|恩惠 默契 情誼|Mối oán tích tụ lâu nay cuối cùng bùng ra tối qua.
 兩人合作多年，早已培養出絕佳的[默契]。|積怨 芥蒂 隔閡|Hai người hợp tác nhiều năm, sớm đã có sự ăn ý tuyệt vời.
 世代之間的[隔閡]，需要靠溝通來消除。|默契 融洽 共鳴|Sự ngăn cách giữa các thế hệ cần giao tiếp để xóa bỏ.
-新的證據[佐證]了他的理論，學界因此逐漸接受。|推翻 牴觸 駁斥|Chứng cứ mới làm chứng cho lý thuyết của ông, giới học thuật dần chấp nhận.
+新的證據[佐證]了他的理論，學界因此逐漸接受。|推翻 牴觸 駁斥|Chứng cứ mới củng cố lý thuyết của ông, giới học thuật dần chấp nhận.
 發言人嚴正[駁斥]了外界不實的指控。|佐證 坦承 承認|Người phát ngôn nghiêm khắc bác bỏ cáo buộc sai sự thật của bên ngoài.
 地方法規不得與憲法相[牴觸]。|佐證 符合 呼應|Quy định địa phương không được trái với hiến pháp.
 結尾與開頭互相[呼應]，結構十分完整。|牴觸 矛盾 脫節|Kết bài và mở bài hô ứng nhau, kết cấu rất hoàn chỉnh.
 學校教育若與社會[脫節]，學生畢業後將難以適應。|接軌 銜接 呼應|Giáo dục nhà trường nếu lệch nhịp với xã hội, học sinh ra trường sẽ khó thích ứng.
 為了與國際[接軌]，公司全面採用英文文件。|脫節 斷交 隔絕|Để hòa nhịp với quốc tế, công ty dùng toàn văn bản tiếng Anh.
 歷經三年的[斡旋]，兩國終於停火。|挑撥 對峙 煽動|Trải qua ba năm trung gian hòa giải, hai nước cuối cùng ngừng bắn.
-有人在背後[挑撥]，使兩人的關係惡化。|斡旋 撮合 調停|Có người chọc gậy sau lưng khiến quan hệ hai người xấu đi.
+有人在背後[挑撥]，使兩人的關係惡化。|斡旋 撮合 調停|Có người đứng sau gièm pha khiến quan hệ hai người xấu đi.
 在媒人的[撮合]下，兩家結成了親家。|挑撥 離間 拆散|Nhờ người mai mối tác hợp, hai nhà thành thông gia.
 他因[煽動]群眾暴動而被捕。|安撫 勸導 慰勞|Ông ta bị bắt vì kích động quần chúng bạo loạn.
 空服員輕聲[安撫]受驚的乘客。|煽動 恐嚇 激怒|Tiếp viên nhẹ giọng trấn an hành khách hoảng sợ.
@@ -286,7 +286,7 @@ Quê hương dưới ngòi bút nhà văn thường bắt đầu từ một bát
 池水靜置一夜，泥沙都[沉澱]到底部了。|揮發 沸騰 漂浮|Nước ao để yên một đêm, bùn cát lắng hết xuống đáy.
 他對音樂有極高的[造詣]，曾多次獲得國際大獎。|造型 造價 造謠|Ông có trình độ âm nhạc rất cao, nhiều lần đoạt giải quốc tế.
 有人在網路上[造謠]，說銀行即將倒閉。|造福 闢謠 造詣|Có người tung tin đồn trên mạng, nói ngân hàng sắp phá sản.
-這條公路將[造福]沿線數十萬居民。|造謠 危害 拖累|Con đường này sẽ mang lại lợi ích cho mấy trăm nghìn cư dân dọc tuyến.
+這條公路將[造福]沿線數十萬居民。|造謠 危害 拖累|Con đường này sẽ mang lại lợi ích cho mấy trăm ngàn cư dân dọc tuyến.
 他畢生[致力]於教育，至死方休。|致使 導致 致歉|Ông cả đời dốc sức cho giáo dục, đến chết mới thôi.
 店家向消費者公開[致歉]，並全額退費。|致力 致使 致敬|Cửa hàng công khai xin lỗi người tiêu dùng và hoàn tiền toàn bộ.
 全場起立，向這位英雄[致敬]。|致歉 致使 致命|Cả hội trường đứng dậy bày tỏ kính trọng vị anh hùng này.
@@ -307,13 +307,13 @@ Người đời đa phần cho rằng bản đồ là tái hiện khách quan, t
 
 # c3-thien-tai|Thiên tài và luyện tập
 坊間盛傳「一萬小時定律」：任何人只要[投入/加入 陷入 輸入]足夠的時間，便能成為大師。此說激勵人心，卻[流於/善於 敢於 樂於]簡化。原始研究所強調的，並非時數，而是[刻意/好意 愜意 隨意]練習，亦即在師長指導下，針對弱點反覆修正。機械式的重複，縱然經年累月，[充其量/不計其數 無論如何 說不定]只是鞏固了既有的錯誤。再者，天賦與際遇的影響亦不容[抹煞/刪去 讚許 遺忘]：缺乏資源的孩子，連起跑線都難以[企及/企圖 普及 涉及]。與其迷信數字，不如坦然承認，成就往往是汗水、機緣與社會條件[交織/交代 交接 交涉]而成的結果。
-Dân gian đồn rộng "quy luật mười nghìn giờ": ai chỉ cần bỏ đủ thời gian là thành bậc thầy. Thuyết này khích lệ lòng người nhưng sa vào giản lược. Điều nghiên cứu gốc nhấn mạnh không phải số giờ mà là luyện tập có chủ đích, tức dưới sự chỉ dẫn của thầy, nhắm vào điểm yếu sửa đi sửa lại. Lặp máy móc dù năm này qua tháng nọ, cùng lắm chỉ củng cố lỗi sẵn có. Hơn nữa, ảnh hưởng của thiên phú và cảnh ngộ cũng không thể xóa bỏ: đứa trẻ thiếu nguồn lực đến vạch xuất phát cũng khó với tới. Thay vì mê tín con số, chi bằng thản nhiên thừa nhận thành tựu thường là kết quả đan xen của mồ hôi, cơ duyên và điều kiện xã hội.
+Dân gian đồn rộng "quy luật mười ngàn giờ": ai chỉ cần bỏ đủ thời gian là thành bậc thầy. Thuyết này khích lệ lòng người nhưng sa vào giản lược. Điều nghiên cứu gốc nhấn mạnh không phải số giờ mà là luyện tập có chủ đích, tức dưới sự chỉ dẫn của thầy, nhắm vào điểm yếu sửa đi sửa lại. Lặp máy móc dù năm này qua tháng nọ, cùng lắm chỉ củng cố lỗi sẵn có. Hơn nữa, ảnh hưởng của thiên phú và cảnh ngộ cũng không thể xóa bỏ: đứa trẻ thiếu nguồn lực đến vạch xuất phát cũng khó với tới. Thay vì mê tín con số, chi bằng thản nhiên thừa nhận thành tựu thường là kết quả đan xen của mồ hôi, cơ duyên và điều kiện xã hội.
 
 此次改革[觸及]既得利益者，阻力可想而知。|觸摸 觸感 觸電|Cải cách lần này đụng tới người có lợi ích sẵn có, trở lực thế nào có thể hình dung.
 他直言進諫，因而[觸怒]了皇帝。|觸及 取悅 安撫|Ông thẳng thắn can gián nên làm hoàng đế nổi giận.
 為了[取悅]客戶，業務員不惜說謊。|觸怒 得罪 怠慢|Để làm vui lòng khách, nhân viên kinh doanh không ngại nói dối.
 祖父留下的[遺囑]引發了家族的爭執。|遺憾 遺址 遺傳|Di chúc ông nội để lại gây ra tranh chấp trong gia tộc.
-考古學家在此處發現一座千年古城的[遺址]。|遺囑 遺傳 遺憾|Nhà khảo cổ phát hiện tại đây di chỉ một tòa thành cổ nghìn năm.
+考古學家在此處發現一座千年古城的[遺址]。|遺囑 遺傳 遺憾|Nhà khảo cổ phát hiện tại đây di chỉ một tòa thành cổ ngàn năm.
 近視有一部分是[遺傳]造成的，父母近視，孩子也容易近視。|遺址 遺囑 遺產|Cận thị một phần do di truyền, cha mẹ cận thì con cũng dễ cận.
 景氣低迷，公司不得不[裁減]人力。|擴充 增派 招募|Kinh tế ảm đạm, công ty buộc phải cắt giảm nhân lực.
 軍方正在[招募]志願役士兵。|裁減 遣返 解僱|Quân đội đang tuyển mộ binh sĩ tình nguyện.
@@ -348,23 +348,23 @@ Dân gian đồn rộng "quy luật mười nghìn giờ": ai chỉ cần bỏ �
 雙方[僵持不下]，會議開到半夜仍無結論。|一拍即合 一見如故 不謀而合|Hai bên giằng co không ai chịu, họp tới nửa đêm vẫn chưa có kết luận.
 兩家公司理念相近，[一拍即合]，當天就簽了約。|僵持不下 不歡而散 各執一詞|Hai công ty quan điểm gần nhau, vừa gặp đã hợp ý, ký hợp đồng ngay trong ngày.
 車禍雙方[各執一詞]，警察只好調閱監視器。|異口同聲 一拍即合 眾口一詞|Hai bên vụ tai nạn ai cũng giữ lời mình, cảnh sát đành xem camera.
-被問到最愛的人，孩子們[異口同聲]地說：「媽媽！」|各執一詞 啞口無言 七嘴八舌|Được hỏi yêu ai nhất, bọn trẻ đồng thanh nói: "Mẹ!"
+被問到最愛的人，孩子們[異口同聲]地說：「媽媽！」|各執一詞 啞口無言 七嘴八舌|Được hỏi yêu ai nhất, tụi trẻ đồng thanh nói: "Mẹ!"
 
 # c3-trung-thu|Bánh trung thu và hộp giấy
 每逢中秋，各式禮盒[充斥/充裕 充當 充電]市面。內裡不過六枚小餅，外頭卻套著鐵盒、緞帶、提袋，層層[包裹/包容 包含 包圍]，宛如俄羅斯娃娃。據環保團體統計，節後一週的廢紙量[較/與 將 被]平日多出三成。業者自有苦衷：送禮講究[體面/體力 體溫 體重]，包裝寒酸，再好的餡料亦乏人問津。某老餅舖反其道而行，改以舊報紙包餅，附上手寫短箋，[未料/預料 資料 照料]大獲好評，訂單應接不暇。店主笑言，禮之輕重，在心不在盒。此話雖是老生常談，在過度包裝的時代，卻有如[當頭棒喝/馬耳東風 拾人牙慧 過眼雲煙]。
-Mỗi dịp Trung thu, đủ loại hộp quà tràn ngập thị trường. Bên trong chỉ sáu chiếc bánh nhỏ, bên ngoài lại bọc hộp thiếc, ruy băng, túi xách, lớp lớp gói ghém như búp bê Nga. Theo thống kê của nhóm môi trường, lượng giấy thải tuần sau lễ nhiều hơn ngày thường ba phần mười. Nhà bán cũng có nỗi khổ: biếu quà phải coi trọng thể diện, bao bì nghèo nàn thì nhân ngon mấy cũng ít ai hỏi. Một tiệm bánh cũ làm ngược lại, gói bánh bằng báo cũ kèm mảnh thư viết tay, không ngờ được khen nức nở, đơn hàng không kịp nhận. Chủ tiệm cười nói quà nặng nhẹ ở tấm lòng chứ không ở cái hộp. Lời ấy tuy là chuyện cũ nói hoài, trong thời đại đóng gói quá mức lại như gậy cảnh tỉnh.
+Mỗi dịp Trung thu, đủ loại hộp quà tràn ngập thị trường. Bên trong chỉ sáu chiếc bánh nhỏ, bên ngoài lại bọc hộp thiếc, ruy băng, túi xách, lớp lớp gói ghém như búp bê Nga. Theo thống kê của nhóm môi trường, lượng giấy thải tuần sau lễ nhiều hơn ngày thường ba mươi phần trăm. Nhà bán cũng có nỗi khổ: biếu quà phải coi trọng thể diện, bao bì nghèo nàn thì nhân ngon mấy cũng ít ai hỏi. Một tiệm bánh cũ làm ngược lại, gói bánh bằng báo cũ kèm mảnh thư viết tay, không ngờ được khen nức nở, đơn hàng không kịp nhận. Chủ tiệm cười nói quà nặng nhẹ ở tấm lòng chứ không ở cái hộp. Lời ấy tuy là chuyện cũ nói hoài, trong thời đại đóng gói quá mức lại như gậy cảnh tỉnh.
 
 # c3-thu-vien-alexandria|Ngọn lửa thư viện
 世人[每每/各個 漸漸 略微]將亞歷山卓圖書館的消失歸咎於一場大火，彷彿千年智慧毀於[一旦/一度 一再 一概]。然而史家考證，其沒落實為漫長的過程：經費逐年[削減/增長 削皮 消遣]，學者遭到驅逐，紙草卷因無人重抄而[腐朽/不朽 茁壯 復甦]。烈焰固然壯觀，[漠視/注視 正視 重視]才是真正的元凶。這段往事對今人不無啟示。我們以為數位檔案永不毀損，殊不知格式更迭、公司倒閉，皆可能使資料[一夕/一向 一概 一致]化為烏有。保存知識，從來不是一勞永逸之事，而須[代代/處處 往往 漸漸]有人願意接手。
-Người đời thường đổ sự biến mất của thư viện Alexandria cho một trận hỏa hoạn, như thể trí tuệ nghìn năm hủy trong một sớm. Nhưng sử gia khảo chứng, sự suy tàn thật ra là quá trình dài: kinh phí mỗi năm bị cắt, học giả bị trục xuất, cuộn papyrus không ai chép lại mà mục nát. Ngọn lửa tuy hoành tráng, sự thờ ơ mới là thủ phạm thật. Chuyện xưa này không phải không gợi mở cho người nay. Ta tưởng tệp số không bao giờ hỏng, nào hay định dạng thay đổi, công ty phá sản đều có thể khiến dữ liệu một đêm hóa hư không. Gìn giữ tri thức chưa bao giờ là chuyện làm một lần xong mãi, mà phải đời đời có người chịu tiếp nhận.
+Người đời thường đổ sự biến mất của thư viện Alexandria cho một trận hỏa hoạn, như thể trí tuệ ngàn năm hủy trong một sớm. Nhưng sử gia khảo chứng, sự suy tàn thật ra là quá trình dài: kinh phí mỗi năm bị cắt, học giả bị trục xuất, cuộn papyrus không ai chép lại mà mục nát. Ngọn lửa tuy hoành tráng, sự thờ ơ mới là thủ phạm thật. Chuyện xưa này không phải không gợi mở cho người nay. Ta tưởng tệp số không bao giờ hỏng, nào hay định dạng thay đổi, công ty phá sản đều có thể khiến dữ liệu một đêm hóa hư không. Gìn giữ tri thức chưa bao giờ là chuyện làm một lần xong mãi, mà phải đời đời có người chịu tiếp nhận.
 
 # c3-xin-loi|Nghệ thuật xin lỗi
 「若有人因此感到不快，我深表歉意。」此類聲明看似[誠懇/虛偽 懇求 蠻橫]，實則將過錯推給了聽者的感受。語言學者稱之為「非道歉」。真正的道歉至少[包含/包圍 包裝 包辦]三個要素：承認具體的過失、不加辯解、提出[彌補/彌漫 隱瞞 遮掩]之道。企業危機處理的案例[顯示/提示 指示 請示]，坦率認錯者，股價回升往往快於百般[推諉/推薦 推廣 推崇]者。何以多數人仍選擇含糊其詞？蓋因認錯意味著[承擔/承包 承諾 分攤]法律責任，亦有損顏面。然則，失去的信任一旦無法挽回，其代價[豈/孰 焉 皆]是區區顏面所能相比？
-"Nếu có ai vì thế mà không vui, tôi xin bày tỏ hối tiếc." Tuyên bố loại này trông thành khẩn, thực ra đẩy lỗi cho cảm nhận của người nghe. Nhà ngôn ngữ gọi là "phi xin lỗi". Lời xin lỗi thật ít nhất gồm ba yếu tố: thừa nhận lỗi cụ thể, không biện minh, đưa ra cách bù đắp. Các ca xử lý khủng hoảng doanh nghiệp cho thấy người thẳng thắn nhận sai thường có giá cổ phiếu hồi nhanh hơn kẻ trăm phương đùn đẩy. Vì sao đa số vẫn chọn nói mập mờ? Bởi nhận sai nghĩa là gánh trách nhiệm pháp lý, cũng tổn hại thể diện. Song le, lòng tin đã mất một khi không cứu vãn được, cái giá ấy há chút thể diện cỏn con sánh nổi?
+"Nếu có ai vì vậy mà không vui, tôi xin bày tỏ hối tiếc." Tuyên bố loại này trông thành khẩn, thực ra đẩy lỗi cho cảm nhận của người nghe. Nhà ngôn ngữ gọi là "lời xin lỗi giả". Lời xin lỗi thật ít nhất gồm ba yếu tố: thừa nhận lỗi cụ thể, không biện minh, đưa ra cách bù đắp. Các ca xử lý khủng hoảng doanh nghiệp cho thấy người thẳng thắn nhận sai thường có giá cổ phiếu hồi nhanh hơn kẻ trăm phương đùn đẩy. Vì sao đa số vẫn chọn nói mập mờ? Bởi nhận sai nghĩa là gánh trách nhiệm pháp lý, cũng tổn hại thể diện. Song le, lòng tin đã mất một khi không cứu vãn được, cái giá ấy há chút thể diện cỏn con sánh nổi?
 
 # c3-du-lich-khong-gian|Du lịch vũ trụ
 昔日僅見於科幻小說的太空旅行，如今已[儼然/突然 茫然 徒然]成為富豪的新玩物。數分鐘的失重體驗，票價動輒[數以/加以 予以 難以]百萬美元計。業者宣稱，此舉將[帶動/帶領 攜帶 帶走]技術革新，造福後世；批評者則反唇相譏，地球尚有數億人[食不果腹/豐衣足食 養尊處優 酒足飯飽]，如此揮霍，情何以堪？平心而論，二者未必全然[對立/對稱 獨立 對照]。飛機問世之初，亦曾被譏為無用的奇技，百年後卻成為尋常百姓的交通工具。然而，今日的火箭每發射一次，所排放的碳便[相當於/不至於 有助於 歸功於]一輛汽車行駛數十年。仰望星空之餘，人類恐怕也不該[忘卻/冷卻 推卻 退卻]腳下這顆唯一的家園。
-Du hành vũ trụ xưa chỉ thấy trong tiểu thuyết khoa học, nay nghiễm nhiên thành món đồ chơi mới của tỷ phú. Vài phút không trọng lực, giá vé động một chút là tính bằng triệu đô. Doanh nghiệp tuyên bố việc này sẽ kéo theo đổi mới kỹ thuật, tạo phúc cho đời sau; người phê bình đáp trả rằng Trái Đất còn mấy trăm triệu người ăn không đủ no, hoang phí thế sao đành? Công bằng mà nói, hai bên chưa hẳn hoàn toàn đối lập. Máy bay lúc mới ra đời cũng từng bị giễu là trò lạ vô dụng, trăm năm sau lại thành phương tiện của dân thường. Nhưng tên lửa ngày nay mỗi lần phóng thải lượng carbon tương đương một ô tô chạy mấy chục năm. Khi ngước nhìn trời sao, con người e cũng không nên quên ngôi nhà duy nhất dưới chân.
+Du hành vũ trụ xưa chỉ thấy trong tiểu thuyết khoa học, nay nghiễm nhiên thành món đồ chơi mới của tỷ phú. Vài phút không trọng lực, giá vé động một chút là tính bằng triệu đô. Doanh nghiệp tuyên bố việc này sẽ kéo theo đổi mới kỹ thuật, tạo phúc cho đời sau; người phê bình đáp trả rằng Trái Đất còn mấy trăm triệu người ăn không đủ no, hoang phí vậy sao đành? Công bằng mà nói, hai bên chưa hẳn hoàn toàn đối lập. Máy bay lúc mới ra đời cũng từng bị giễu là trò lạ vô dụng, trăm năm sau lại thành phương tiện của dân thường. Nhưng tên lửa ngày nay mỗi lần phóng thải lượng carbon tương đương một xe hơi chạy mấy chục năm. Khi ngước nhìn trời sao, con người e cũng không nên quên ngôi nhà duy nhất dưới chân.
 
 # c3-doc-cham|Đọc chậm
 在一切講求速成的年代，「慢讀」似乎顯得[不合時宜/與時俱進 恰逢其時 大勢所趨]。坊間充斥著「十分鐘讀懂一本名著」的影片，觀眾看罷，自以為已[領略/侵略 省略 策略]其精華。然而，文學之妙，往往不在情節，而在字裡行間的[留白/蒼白 告白 坦白]。跳過了鋪陳，便如同只看菜單而不[入口/進口 出口 路口]，何來滋味可言？清人張潮有云：「少年讀書，如隙中窺月；老年讀書，如臺上玩月。」同一本書，隨閱歷[增長/延長 助長 特長]而有不同風景，此非摘要所能[代勞/疲勞 功勞 勤勞]。不妨每日留半小時，關上手機，讓一段文字在心中慢慢[沉澱/沉沒 沉迷 沉默]。
@@ -373,7 +373,7 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 這種說法純屬[無稽之談]，毫無科學根據。|金玉良言 不刊之論 肺腑之言|Cách nói này thuần là chuyện hoang đường, không có căn cứ khoa học.
 這番[肺腑之言]使在場的人都紅了眼眶。|無稽之談 花言巧語 陳腔濫調|Những lời gan ruột này khiến mọi người có mặt đều đỏ mắt.
 她被騙子的[花言巧語]所迷惑，損失了百萬元。|肺腑之言 金玉良言 逆耳忠言|Cô ấy bị lời đường mật của kẻ lừa đảo làm mê muội, mất cả triệu đồng.
-老師的一席話是[金玉良言]，我終身受用。|花言巧語 無稽之談 陳腔濫調|Lời thầy là lời vàng ngọc, tôi hưởng ích cả đời.
+老師的一席話是[金玉良言]，我終身受用。|花言巧語 無稽之談 陳腔濫調|Lời thầy là lời vàng ngọc, cả đời tôi mang theo bên mình.
 他行事光明磊落，不怕別人[說三道四]。|讚不絕口 心服口服 歌功頌德|Anh ấy hành sự quang minh, không sợ người ta đặt điều.
 雙方實力[旗鼓相當]，比賽打到延長賽才分出勝負。|天差地遠 相形見絀 望塵莫及|Hai bên ngang tài ngang sức, trận đấu tới hiệp phụ mới phân thắng bại.
 他的速度之快，令對手[望塵莫及]。|旗鼓相當 不相上下 平分秋色|Tốc độ của anh nhanh đến mức đối thủ theo không kịp.
@@ -390,8 +390,8 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 祖父於昨晚安詳[辭世]，享壽九十二歲。|問世 辭職 告辭|Ông nội đã thanh thản qua đời tối qua, hưởng thọ chín mươi hai tuổi.
 
 他自幼[聰穎]過人，三歲便能背誦唐詩。|愚鈍 遲鈍 笨拙|Ông từ nhỏ thông minh hơn người, ba tuổi đã thuộc thơ Đường.
-此書文字[艱澀]，非有古文基礎者難以讀懂。|淺白 通俗 流暢|Sách này chữ nghĩa khó hiểu, người không có nền cổ văn khó đọc nổi.
-兩國邊境衝突再起，和平協議形同[虛設]。|虛構 虛弱 虛偽|Xung đột biên giới hai nước lại nổi lên, hiệp định hòa bình chẳng khác nào đặt cho có.
+此書文字[艱澀]，非有古文基礎者難以讀懂。|淺白 通俗 流暢|Sách này chữ nghĩa khó hiểu, người không có nền tảng cổ văn khó mà đọc nổi.
+兩國邊境衝突再起，和平協議形同[虛設]。|虛構 虛弱 虛偽|Xung đột biên giới hai nước lại nổi lên, hiệp định hòa bình có cũng như không.
 他為官清廉，死後家中竟[一貧如洗]。|家財萬貫 衣食無憂 豐衣足食|Ông làm quan thanh liêm, chết rồi trong nhà lại nghèo rớt mồng tơi.
 
 先生治學嚴謹，[著述]甚豐，門生遍布海內外。|著落 敘舊 陳述|Tiên sinh nghiên cứu nghiêm cẩn, trước tác rất nhiều, học trò khắp trong ngoài nước.
@@ -401,14 +401,14 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 儘管天候不佳，工程仍[如期]完成。|逾期 屆時 遙遙|Dù thời tiết xấu, công trình vẫn hoàn thành đúng hạn.
 [往昔]繁華的港口，如今只剩幾艘破船。|來日 屆時 即將|Bến cảng phồn hoa thuở trước nay chỉ còn mấy con thuyền nát.
 兩位大師的畫風[迥異]，一個奔放，一個內斂。|雷同 相仿 吻合|Phong cách hai bậc thầy khác hẳn nhau, một phóng khoáng, một kín đáo.
-兩篇論文內容高度[雷同]，校方懷疑有人抄襲。|迥異 相左 牴觸|Nội dung hai luận văn giống nhau cao độ, nhà trường nghi có người đạo văn.
+兩篇論文內容高度[雷同]，校方懷疑有人抄襲。|迥異 相左 牴觸|Nội dung hai luận văn trùng nhau quá nhiều, nhà trường nghi có người đạo văn.
 我們的意見雖然[相左]，仍能彼此尊重。|雷同 一致 吻合|Ý kiến chúng tôi tuy trái nhau nhưng vẫn tôn trọng nhau.
 董事會對收購案[斟酌]再三，才終於簽字。|草率 倉皇 揮霍|Hội đồng quản trị cân nhắc nhiều lần về vụ thâu tóm rồi mới ký.
 他[婉拒]了對方的邀約，理由是身體不適。|欣然 應允 懇求|Ông khéo léo từ chối lời mời với lý do sức khỏe không tốt.
 承蒙各位[鼎力]相助，活動得以圓滿落幕。|袖手 冷眼 無暇|Nhờ các vị hết lòng giúp đỡ, hoạt động đã kết thúc tốt đẹp.
 區區小事，何足[掛齒]。|掛念 掛名 切齒|Chuyện cỏn con, nào đáng nhắc tới.
 初次見面，請多[指教]。|指責 指使 指控|Lần đầu gặp mặt, xin chỉ giáo nhiều cho.
-欣聞貴公司喬遷，[謹]致賀忱。|僅 未 勿|Mừng nghe quý công ty dời trụ sở mới, xin kính gửi lời chúc mừng.
+欣聞貴公司喬遷，[謹]致賀忱。|僅 未 勿|Được tin vui quý công ty chuyển sang trụ sở mới, xin kính gửi lời chúc mừng.
 車廂內請[勿]飲食。|未 毋須 無|Trong toa tàu xin đừng ăn uống.
 本優惠[僅]限會員使用，恕不外借。|謹 皆 勿|Ưu đãi này chỉ dành cho hội viên, xin miễn cho mượn.
 此舉[有損]學校聲譽，校方深表遺憾。|有益 有助 有賴|Việc này tổn hại danh tiếng nhà trường, trường lấy làm tiếc sâu sắc.
@@ -438,17 +438,17 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 關於王朝滅亡的原因，學者們[眾說紛紜]，至今沒有定論。|眾口一詞 噤若寒蟬 不言而喻|Về nguyên nhân vương triều diệt vong, các học giả mỗi người một ý, đến nay chưa có kết luận.
 空氣對人類的重要性[不言而喻]。|眾說紛紜 微不足道 難以置信|Tầm quan trọng của không khí với con người không nói cũng hiểu.
 跟災民所受的苦相比，我這點損失[微不足道]。|不言而喻 舉足輕重 非同小可|So với nỗi khổ của nạn nhân, chút tổn thất này của tôi chẳng đáng kể.
-他在業界[舉足輕重]，一句話就能影響股價。|微不足道 無足輕重 人微言輕|Ông có vị thế trọng yếu trong ngành, một câu nói đủ ảnh hưởng giá cổ phiếu.
+他在業界[舉足輕重]，一句話就能影響股價。|微不足道 無足輕重 人微言輕|Ông có vị thế trọng yếu trong ngành, chỉ một câu nói cũng đủ ảnh hưởng tới giá cổ phiếu.
 核電廠的安全問題[非同小可]，絕不能掉以輕心。|微不足道 無關緊要 司空見慣|Vấn đề an toàn nhà máy điện hạt nhân không phải chuyện nhỏ, tuyệt không được lơ là.
 敵軍實力雖弱，我們仍不可[掉以輕心]。|嚴陣以待 全神貫注 戰戰兢兢|Quân địch tuy yếu, ta vẫn không được xem nhẹ.
-颱風逼近，防災中心[嚴陣以待]。|掉以輕心 高枕無憂 鬆懈怠惰|Bão áp sát, trung tâm phòng chống thiên tai sẵn sàng nghênh chiến.
+颱風逼近，防災中心[嚴陣以待]。|掉以輕心 高枕無憂 鬆懈怠惰|Bão áp sát, trung tâm phòng chống thiên tai đã sẵn sàng ứng phó.
 不要以為買了保險就能[高枕無憂]。|戰戰兢兢 提心吊膽 嚴陣以待|Đừng tưởng mua bảo hiểm rồi là có thể kê cao gối ngủ.
-孩子深夜未歸，父母[提心吊膽]，一夜沒闔眼。|高枕無憂 泰然自若 悠然自得|Con khuya chưa về, bố mẹ nơm nớp lo, cả đêm không chợp mắt.
+孩子深夜未歸，父母[提心吊膽]，一夜沒闔眼。|高枕無憂 泰然自若 悠然自得|Con khuya chưa về, ba mẹ nơm nớp lo, cả đêm không chợp mắt.
 面對槍口，他依然[泰然自若]，令歹徒大感意外。|提心吊膽 魂飛魄散 手足無措|Đối mặt họng súng, ông vẫn thản nhiên như không, khiến tên cướp rất bất ngờ.
-第一次當爸爸，他抱著嬰兒[手足無措]。|泰然自若 駕輕就熟 遊刃有餘|Lần đầu làm bố, anh bế đứa bé mà luống cuống chân tay.
+第一次當爸爸，他抱著嬰兒[手足無措]。|泰然自若 駕輕就熟 遊刃有餘|Lần đầu làm cha, anh bế đứa bé mà luống cuống chân tay.
 主持過上百場晚會，這種場面她早已[駕輕就熟]。|手足無措 力不從心 笨手笨腳|Dẫn cả trăm buổi dạ hội, cảnh này cô đã quen tay thạo việc từ lâu.
 年過八旬，他想再登高山，卻已[力不從心]。|駕輕就熟 遊刃有餘 綽綽有餘|Ngoài tám mươi, ông muốn leo núi cao nữa nhưng lực bất tòng tâm.
-憑他的功力，應付這種小比賽[遊刃有餘]。|力不從心 自顧不暇 左支右絀|Với công lực của anh ấy, đối phó giải nhỏ này thừa sức.
+憑他的功力，應付這種小比賽[遊刃有餘]。|力不從心 自顧不暇 左支右絀|Với trình độ của anh ấy, giải đấu nhỏ này chỉ là chuyện dễ dàng.
 公司連薪水都發不出來，[自顧不暇]，哪有能力捐款？|遊刃有餘 綽綽有餘 樂善好施|Công ty đến lương còn không trả nổi, lo thân chưa xong, lấy đâu ra sức quyên góp?
 這道謎題讓所有人[百思不解]。|一目了然 豁然開朗 不假思索|Câu đố này khiến ai cũng nghĩ mãi không ra.
 圖表設計得清楚，各項數據[一目了然]。|百思不解 眼花撩亂 不知所云|Biểu đồ thiết kế rõ ràng, các số liệu nhìn là hiểu ngay.
@@ -460,7 +460,7 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 這份建言書交上去之後便被[束之高閣]，再也沒人提起。|奉為圭臬 廣為流傳 傾囊相授|Bản kiến nghị nộp lên xong bị xếp xó, không ai nhắc lại nữa.
 這本兵書被歷代將領[奉為圭臬]。|束之高閣 棄如敝屣 一笑置之|Cuốn binh thư này được các tướng lĩnh bao đời coi là khuôn vàng thước ngọc.
 他把公款[據為己有]，最後難逃法網。|物歸原主 傾囊相授 公諸於世|Ông ta chiếm công quỹ làm của riêng, cuối cùng khó thoát lưới pháp luật.
-拾獲的錢包經警方協助，終於[物歸原主]。|據為己有 不翼而飛 下落不明|Chiếc ví nhặt được, nhờ cảnh sát giúp, cuối cùng về với chủ cũ.
+拾獲的錢包經警方協助，終於[物歸原主]。|據為己有 不翼而飛 下落不明|Chiếc ví lượm được, nhờ cảnh sát giúp, cuối cùng về với chủ cũ.
 放在抽屜裡的鑽戒竟然[不翼而飛]。|物歸原主 失而復得 完好如初|Chiếc nhẫn kim cương để trong ngăn kéo bỗng không cánh mà bay.
 遺失多年的家傳玉佩[失而復得]，奶奶喜極而泣。|不翼而飛 得而復失 下落不明|Miếng ngọc gia truyền mất nhiều năm nay tìm lại được, bà mừng đến phát khóc.
 修復後的古畫[完好如初]，看不出曾經破損。|面目全非 殘缺不全 支離破碎|Bức cổ họa sau khi phục chế nguyên vẹn như mới, không thấy dấu từng hư hỏng.
@@ -469,15 +469,15 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 雙方積怨已深，衝突[一觸即發]。|煙消雲散 塵埃落定 風平浪靜|Hai bên oán hận đã sâu, xung đột chạm là nổ.
 多年的誤會在一席話之後[煙消雲散]。|一觸即發 根深蒂固 愈演愈烈|Hiểu lầm nhiều năm tan như mây khói sau một cuộc trò chuyện.
 重男輕女的觀念在某些地方依然[根深蒂固]。|煙消雲散 蕩然無存 曇花一現|Quan niệm trọng nam khinh nữ ở vài nơi vẫn ăn sâu bén rễ.
-歷經戰亂，城內古蹟[蕩然無存]。|根深蒂固 歷歷在目 比比皆是|Trải qua chiến loạn, cổ tích trong thành không còn lại gì.
+歷經戰亂，城內古蹟[蕩然無存]。|根深蒂固 歷歷在目 比比皆是|Trải qua chiến loạn, di tích cổ trong thành không còn lại gì.
 童年的情景至今[歷歷在目]。|蕩然無存 杳無音訊 模糊不清|Cảnh tuổi thơ đến nay vẫn hiện rõ mồn một trước mắt.
 他出海之後便[杳無音訊]，家人苦等了十年。|歷歷在目 音容宛在 書信不斷|Từ khi ra khơi ông bặt vô âm tín, gia đình khổ sở chờ mười năm.
 那位童星的走紅只是[曇花一現]，不久便無人記得。|歷久不衰 根深蒂固 源遠流長|Sự nổi tiếng của sao nhí đó chỉ như hoa quỳnh sớm nở tối tàn, chẳng bao lâu không ai nhớ.
 這首老歌[歷久不衰]，至今仍有人翻唱。|曇花一現 過眼雲煙 轉瞬即逝|Bài hát xưa này bền bỉ theo thời gian, đến nay vẫn có người hát lại.
-兩國的友誼[源遠流長]，可追溯到唐代。|曇花一現 一刀兩斷 轉瞬即逝|Tình hữu nghị hai nước có nguồn sâu dòng dài, truy về tận đời Đường.
+兩國的友誼[源遠流長]，可追溯到唐代。|曇花一現 一刀兩斷 轉瞬即逝|Tình hữu nghị giữa hai nước có từ lâu đời, có thể ngược về tận đời Đường.
 在這裡，教室不足的學校[比比皆是]。|寥若晨星 絕無僅有 蕩然無存|Ở đây, trường thiếu phòng học nhan nhản khắp nơi.
 能登上這座險峰的人[寥若晨星]。|比比皆是 不計其數 多如牛毛|Người leo được lên đỉnh hiểm này hiếm như sao buổi sớm.
-他對部下[賞罰分明]，因此軍紀嚴整。|徇私枉法 朝令夕改 偏聽偏信|Ông thưởng phạt phân minh với thuộc hạ, vì thế quân kỷ nghiêm chỉnh.
+他對部下[賞罰分明]，因此軍紀嚴整。|徇私枉法 朝令夕改 偏聽偏信|Ông thưởng phạt phân minh với thuộc hạ, vì vậy quân kỷ nghiêm chỉnh.
 政策[朝令夕改]，令業者無所適從。|始終如一 賞罰分明 持之有故|Chính sách sáng ban chiều đổi, khiến giới kinh doanh không biết theo đâu.
 法官若[徇私枉法]，司法便失去公信力。|鐵面無私 秉公處理 賞罰分明|Thẩm phán nếu vì tư mà bẻ cong pháp luật thì tư pháp mất uy tín.
 包公[鐵面無私]，連皇親國戚也照樣法辦。|徇私枉法 趨炎附勢 優柔寡斷|Bao Công mặt sắt vô tư, đến hoàng thân quốc thích cũng xử theo phép.
@@ -496,22 +496,22 @@ Trong thời đại cái gì cũng cầu nhanh, "đọc chậm" dường như l�
 
 # c3-kintsugi|Vết nứt mạ vàng
 日本有一種名為「金繼」的修復技藝：陶碗摔破之後，匠人並不[遮掩/展示 強調 凸顯]裂痕，反而以漆黏合，再敷上金粉，使傷口化為一道道閃亮的紋路。相傳十五世紀，將軍足利義政將[心愛/嫌惡 廉價 陌生]的茶碗送往中國修補，寄回時卻只見醜陋的鐵釘橫亙其上，日本工匠[於是/然而 倘若 抑或]另覓他法。這則故事的真偽已難[考證/考慮 考核 考驗]，然而金繼所蘊含的哲理卻[發人深省/令人髮指 不堪一擊 強人所難]：器物的歷史不必抹去，殘缺亦可成為美的一部分。在一個凡事[汰舊換新/敝帚自珍 物盡其用 細水長流]的時代，它提醒我們，有些東西正因為碎過，才[彌足珍貴/一文不值 平淡無奇 可有可無]。
-Nhật Bản có kỹ nghệ phục chế tên "kintsugi": bát gốm vỡ, người thợ không che giấu vết nứt mà dùng sơn gắn lại rồi phủ bột vàng, biến vết thương thành những đường vân lấp lánh. Tương truyền thế kỷ 15, tướng quân Ashikaga Yoshimasa gửi chén trà yêu quý sang Trung Quốc sửa, khi gửi về chỉ thấy những chiếc đinh sắt xấu xí vắt ngang, thợ Nhật bèn tìm cách khác. Chuyện này thật hay không nay khó khảo chứng, nhưng triết lý kintsugi chứa đựng khiến người ta suy ngẫm: lịch sử của đồ vật không cần xóa đi, khiếm khuyết cũng có thể là một phần của cái đẹp. Trong thời đại mọi thứ đều bỏ cũ thay mới, nó nhắc ta rằng có những thứ chính vì từng vỡ mới càng quý.
+Nhật Bản có kỹ nghệ phục chế tên "kintsugi": chén gốm vỡ, người thợ không che giấu vết nứt mà dùng sơn gắn lại rồi phủ bột vàng, biến vết thương thành những đường vân lấp lánh. Tương truyền thế kỷ 15, tướng quân Ashikaga Yoshimasa gửi chén trà yêu quý sang Trung Quốc sửa, khi gửi về chỉ thấy những chiếc đinh sắt xấu xí vắt ngang, thợ Nhật bèn tìm cách khác. Chuyện này thật hay không nay khó khảo chứng, nhưng triết lý kintsugi chứa đựng khiến người ta suy ngẫm: lịch sử của đồ vật không cần xóa đi, khiếm khuyết cũng có thể là một phần của cái đẹp. Trong thời đại mọi thứ đều bỏ cũ thay mới, nó nhắc ta rằng có những thứ chính vì từng vỡ mới càng quý.
 # c3-lich-gregory|Mười ngày biến mất
 一五八二年十月四日的晚上，羅馬人[一如往常/大驚失色 徹夜未眠 倉皇失措]地就寢，醒來時卻已是十月十五日。這並非集體昏睡，而是教宗下令改曆的結果。舊曆每年比實際的太陽年多出十一分鐘，[日積月累/一朝一夕 一時半刻 朝三暮四]，至十六世紀竟已[相差/相仿 相傳 相容]十日，致使復活節的日期愈來愈偏離春分。改革在天主教國家[推行/推辭 推諉 推測]得頗為順利，新教國家卻疑心這是教廷的陰謀，[遲遲/匆匆 欣欣 頻頻]不肯跟進，英國便一直拖到一七五二年才改。由此觀之，連看似客觀的日期，[亦/遂 乃 其]難免受到政治與信仰的[牽制/資助 眷顧 滋養]。
 Tối ngày 4 tháng 10 năm 1582, người La Mã đi ngủ như mọi khi, tỉnh dậy đã là 15 tháng 10. Đó không phải cả đám cùng ngủ mê mà là kết quả giáo hoàng hạ lệnh đổi lịch. Lịch cũ mỗi năm dài hơn năm mặt trời thực tế mười một phút, tích lũy ngày tháng, đến thế kỷ 16 đã chênh mười ngày, khiến ngày Phục sinh càng lúc càng lệch khỏi xuân phân. Cải cách được thi hành khá thuận lợi ở các nước Công giáo, nhưng các nước Tin lành ngờ đây là âm mưu của tòa thánh, mãi không chịu theo, nước Anh kéo tới tận năm 1752 mới đổi. Từ đó thấy, đến ngày tháng tưởng như khách quan cũng khó tránh bị chính trị và tín ngưỡng kìm giữ.
 # c3-im-lang|Bốn phút ba mươi ba giây
 一九五二年，鋼琴家都鐸走上舞臺，掀開琴蓋，然後——什麼也沒彈。這首由約翰．凱吉創作的《四分三十三秒》，全曲不含一個音符，首演當晚便引起[軒然大波/一片祥和 滿堂喝采 相安無事]，有聽眾憤而[離席/入座 鼓掌 駐足]，斥之為騙局。凱吉卻認為，他們[錯失/把握 獨占 珍藏]了重點：世上並無真正的寂靜，風聲、雨聲、觀眾的竊竊私語，[無不/莫非 未嘗 豈能]是音樂。此作[挑戰/恪守 迎合 重申]了人們對音樂的既定想像，也促使後世藝術家重新[審視/漠視 蔑視 敵視]「聆聽」的意義。有人至今仍視之為故弄玄虛，但不可否認，半個多世紀以來，它從未[停止/開始 有意 值得]引發爭論。
-Năm 1952, nghệ sĩ dương cầm Tudor bước lên sân khấu, mở nắp đàn, rồi, chẳng đàn gì cả. Bản "4 phút 33 giây" của John Cage không có lấy một nốt nhạc, ngay đêm công diễn đầu đã gây sóng gió, có thính giả tức giận bỏ về, mắng là trò lừa. Cage lại cho rằng họ đã bỏ lỡ điều cốt yếu: trên đời không có tĩnh lặng thật sự, tiếng gió, tiếng mưa, tiếng khán giả thì thầm, không gì không phải âm nhạc. Tác phẩm này thách thức hình dung định sẵn về âm nhạc, cũng khiến nghệ sĩ đời sau xét lại ý nghĩa của "lắng nghe". Đến nay vẫn có người coi đó là làm ra vẻ huyền bí, nhưng không thể phủ nhận hơn nửa thế kỷ qua nó chưa bao giờ ngừng gây tranh luận.
+Năm 1952, nghệ sĩ dương cầm Tudor bước lên sân khấu, mở nắp đàn, rồi… chẳng đàn gì cả. Bản "4 phút 33 giây" của John Cage không có lấy một nốt nhạc, ngay đêm công diễn đầu đã gây sóng gió, có thính giả tức giận bỏ về, mắng là trò lừa. Cage lại cho rằng họ đã bỏ lỡ điều cốt yếu: trên đời không có tĩnh lặng thật sự, tiếng gió, tiếng mưa, tiếng khán giả thì thầm, không gì không phải âm nhạc. Tác phẩm này thách thức hình dung định sẵn về âm nhạc, cũng khiến nghệ sĩ đời sau xét lại ý nghĩa của "lắng nghe". Đến nay vẫn có người coi đó là làm ra vẻ huyền bí, nhưng không thể phủ nhận hơn nửa thế kỷ qua nó chưa bao giờ ngừng gây tranh luận.
 # c3-thu-tu-chuc|Thư từ chức
 董事長鈞鑒：職自到任以來，[承蒙/倘蒙 飽受 難免]栽培，獲益良多，銘感五內。惟近日家父病重，需人隨侍在側，[幾經/未經 一經 曾經]思量，不得不忍痛請辭，懇請[准予/拒予 免予 不予]於本月底離職。手中業務已[逐一/單一 唯一 萬一]整理成冊，並將於離職前與接任同仁完成[交接/交際 交涉 交易]，以期各項工作順利[銜接/中斷 停擺 脫節]。倉促提出，造成公司困擾，深感[不安/得意 榮幸 欣慰]，尚祈見諒。敬祝 鴻圖大展 職 林家豪 敬上
 Kính gửi Chủ tịch: Từ khi nhậm chức, tôi được ngài dìu dắt, thu hoạch rất nhiều, khắc ghi trong lòng. Nhưng gần đây cha tôi bệnh nặng, cần người ở bên chăm sóc, cân nhắc nhiều lần, tôi đành đau lòng xin từ chức, kính mong cho phép thôi việc vào cuối tháng này. Công việc trong tay đã được sắp xếp từng mục thành tập, và trước khi nghỉ sẽ bàn giao xong với đồng nghiệp tiếp nhận, để các việc được nối tiếp thuận lợi. Đề xuất vội vàng gây phiền cho công ty, tôi rất áy náy, mong ngài lượng thứ. Kính chúc sự nghiệp hưng thịnh. Lâm Gia Hào kính thư.
 # c3-nguoi-la-tren-tau|Nghịch lý con tàu
 古希臘有一艘英雄之船，雅典人為了紀念，世世代代加以保存。木板一旦[腐朽/堅固 嶄新 茂盛]，便換上新的；久而久之，全船竟無一塊原木。於是哲學家們[爭論不休/鴉雀無聲 心照不宣 不約而同]：此船是否仍為當年[那/某 每 何]艘？主張「是」者，著眼於形式與歷史的[延續/斷絕 逆轉 虛構]；主張「否」者，則堅持物質才是[根本/枝節 點綴 皮毛]。後人更添一問：若有人將汰換的舊木板悉數[拼湊/焚毀 棄置 變賣]成另一艘船，孰真孰假？此問看似遊戲，實則切身，人體細胞亦不斷更新，今日之我[何以/難以 足以 藉以]仍是昨日之我？
-Hy Lạp cổ có một con tàu của người anh hùng, dân Athens để tưởng niệm nên đời đời gìn giữ. Tấm ván nào mục thì thay tấm mới; lâu dần cả tàu không còn miếng gỗ gốc nào. Thế là các triết gia tranh cãi không dứt: con tàu này còn là con tàu năm xưa không? Người nói "phải" nhìn vào sự tiếp nối của hình thức và lịch sử; người nói "không" thì khăng khăng vật chất mới là căn bản. Đời sau còn thêm một câu hỏi: nếu có người gom hết ván cũ bị thay ghép thành một con tàu khác thì cái nào thật cái nào giả? Câu hỏi tưởng như trò chơi mà thật ra rất gần ta: tế bào cơ thể cũng không ngừng đổi mới, tôi hôm nay vì sao vẫn là tôi hôm qua?
+Hy Lạp cổ có một con tàu của người anh hùng, dân Athens để tưởng niệm nên đời đời gìn giữ. Tấm ván nào mục thì thay tấm mới; lâu dần cả tàu không còn miếng gỗ gốc nào. Vậy là các triết gia tranh cãi không dứt: con tàu này còn là con tàu năm xưa không? Người nói "phải" nhìn vào sự tiếp nối của hình thức và lịch sử; người nói "không" thì khăng khăng vật chất mới là căn bản. Đời sau còn thêm một câu hỏi: nếu có người gom hết ván cũ bị thay ghép thành một con tàu khác thì cái nào thật cái nào giả? Câu hỏi tưởng như trò chơi mà thật ra rất gần ta: tế bào cơ thể cũng không ngừng đổi mới, tôi hôm nay vì sao vẫn là tôi hôm qua?
 # c3-thuoc-do-hanh-phuc|Thước đo hạnh phúc
 長久以來，國內生產毛額被視為衡量國力的[不二/無稽 多餘 旁門]指標。然而，這項數字[僅/既 未 尚]計算市場上的交易：塞車多耗的汽油使它上升，母親在家照料幼兒卻[分文/斤斤 句句 步步]不計。早在一九六八年，美國參議員羅伯．甘迺迪便[感慨/慶幸 誇耀 推託]，它什麼都能衡量，[唯獨/尤其 包括 除非]不能衡量使人生值得活的事物。不丹則[另闢蹊徑/蕭規曹隨 亦步亦趨 墨守成規]，提出「國民幸福總值」，將文化、環境與心理健康一併納入。此法固然[不乏/毫無 欠缺 杜絕]質疑者，畢竟幸福難以量化，但它至少逼使我們追問：成長，究竟是為了什麼？
 Từ lâu GDP được coi là chỉ số số một để đo sức mạnh quốc gia. Thế nhưng con số này chỉ tính giao dịch trên thị trường: xăng hao thêm vì kẹt xe khiến nó tăng, còn mẹ ở nhà chăm con nhỏ thì không được tính một xu. Ngay từ năm 1968, thượng nghị sĩ Mỹ Robert Kennedy đã cảm khái rằng nó đo được mọi thứ, chỉ riêng những điều khiến đời đáng sống thì không. Bhutan mở lối đi riêng, đưa ra "tổng hạnh phúc quốc dân", gộp cả văn hóa, môi trường và sức khỏe tinh thần. Cách này cố nhiên không thiếu người nghi ngờ, bởi hạnh phúc khó lượng hóa, nhưng ít ra nó buộc ta phải hỏi: rốt cuộc tăng trưởng để làm gì?
 # c3-nguoi-chep-sach|Lỗi của người chép sách
 印刷術普及之前，典籍全仗人手抄寫。抄書人日復一日[伏案/袖手 閉門 臥床]疾書，難免筆誤；後人據誤本再抄，遂[以訛傳訛/去偽存真 有憑有據 追根究柢]。校勘學家的工作，便是比對諸本，[釐清/混淆 顛倒 抹殺]錯誤的源頭，力求還原原貌。有趣的是，他們往往[偏好/排斥 忌諱 迴避]較難懂的版本，因為抄寫者容易將艱澀的字改為淺顯，[鮮少/往往 必定 屢屢]反其道而行。古籍頁邊偶爾也留有抄書人的牢騷，諸如「墨太稀」、「手已凍僵」。這些[無心/刻意 蓄謀 精心]之筆，今日讀來，反倒比正文更[扣人心弦/索然無味 枯燥乏味 冷若冰霜]。
-Trước khi nghề in phổ biến, điển tịch hoàn toàn dựa vào chép tay. Người chép sách ngày này qua ngày khác cắm cúi bên án viết, khó tránh lỗi; người sau chép lại theo bản sai, thế là sai truyền thêm sai. Việc của nhà hiệu đính là so các bản, làm rõ nguồn gốc cái sai, cố khôi phục nguyên trạng. Thú vị là họ thường chuộng bản khó hiểu hơn, vì người chép dễ đổi chữ khó thành chữ dễ, hiếm khi làm ngược lại. Lề sách cổ đôi khi còn lưu lời ca thán của người chép, như "mực loãng quá", "tay cóng rồi". Những nét bút vô tình ấy, nay đọc lại còn lay động hơn cả chính văn.
+Trước khi nghề in phổ biến, điển tịch hoàn toàn dựa vào chép tay. Người chép sách ngày này qua ngày khác cắm cúi bên án viết, khó tránh lỗi; người sau chép lại theo bản sai, vậy là sai truyền thêm sai. Việc của nhà hiệu đính là so các bản, làm rõ nguồn gốc cái sai, cố khôi phục nguyên trạng. Thú vị là họ thường chuộng bản khó hiểu hơn, vì người chép dễ đổi chữ khó thành chữ dễ, hiếm khi làm ngược lại. Lề sách cổ đôi khi còn lưu lời ca thán của người chép, như "mực loãng quá", "tay cóng rồi". Những nét bút vô tình ấy, nay đọc lại còn lay động hơn cả chính văn.

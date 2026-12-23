@@ -1549,7 +1549,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   const sizeCard = () => !hasView ? '' : `<div class="card gm-sform vw"><h3 class="gm-side-h">Màn hình</h3>
         ${SIZES.map(([k, l]) => `<div class="vw-r"><label for="vw-${k}">${l}</label><output id="vw-${k}-o" for="vw-${k}">${View.get(k)}%</output>
           <input type="range" id="vw-${k}" data-k="${k}" min="${View.LIM[k][0]}" max="${View.LIM[k][1]}" step="5" value="${View.get(k)}"></div>`).join('')}
-        <div class="vw-s"><div id="vw-s"><b class="zh" lang="zh-Hant">我們一起去喝茶吧！</b><span class="py">Wǒmen yìqǐ qù hē chá ba!</span><span>Mình cùng đi uống trà nhé!</span></div></div>
+        <div class="vw-s"><div id="vw-s"><b class="zh" lang="zh-Hant">我們一起去喝茶吧！</b><span class="py">Wǒmen yìqǐ qù hē chá ba!</span><span>Mình cùng đi uống trà nha!</span></div></div>
         <div class="gm-srow"><p class="note">Chỉ đổi trên máy này.</p><button class="btn" id="vw-0">Về 100%</button></div></div>`;
   function sizeWire() {
     if (!hasView) return;
@@ -2315,7 +2315,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       time: () => (G.nums.kind === 'mix' || !G.nums.kind ? `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, 'price')}–${TIME.nums(G.nums.lv || 2, 'order')} giây</b> tùy loại số` : `Mỗi câu <b>${TIME.nums(G.nums.lv || 2, G.nums.kind)} giây</b>`),
       best: b ? `Kỷ lục: <b>${b}</b> điểm` : '',
       note: (window.speechSynthesis ? 'Cần bật âm lượng. ' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được. ')
-        + 'Ghi kiểu Đài Loan: NT$1,250 · 下午 3:20 · 12/19（六）tháng trước ngày · 民國115年 · 0912-345-678 · (02)2345-6789 · biển số ABC-1234 (không có số 4, chữ I, O). Mã đọc từng chữ số, chữ cái đọc riêng theo giọng người Đài Loan (F 欸夫, R 阿爾, S 欸似, W 達布六, X 嚓…; đổi ở «Đọc chữ cái»), gạch nối đọc 槓. Dễ: số nhỏ, giờ chẵn/rưỡi, 週六, mã ngắn. Vừa: hàng trăm, phút chẵn 5, 12/19, số bàn 8 số. Khó: hàng nghìn có 零, 早上/中午/下午/晚上, kèm thứ, di động, mã có chữ cái. Rất khó: 萬, nói tắt 一千二 / 兩萬三, 差五分三點, 凌晨, giờ tàu xe 24 giờ, năm Dân Quốc, số máy lẻ 轉, đọc nhanh. Đáp án nhiễu do máy tráo chỗ hay nhầm: 一/七, 六/九, B/D/E/P, M/N, đảo hai ký tự. Câu sai gặp lại ở ván sau; câu đúng 7 ngày sau mới gặp lại.',
+        + 'Ghi kiểu Đài Loan: NT$1,250 · 下午 3:20 · 12/19（六）tháng trước ngày · 民國115年 · 0912-345-678 · (02)2345-6789 · biển số ABC-1234 (không có số 4, chữ I, O). Mã đọc từng chữ số, chữ cái đọc riêng theo giọng người Đài Loan (F 欸夫, R 阿爾, S 欸似, W 達布六, X 嚓…; đổi ở «Đọc chữ cái»), gạch nối đọc 槓. Dễ: số nhỏ, giờ chẵn/rưỡi, 週六, mã ngắn. Vừa: hàng trăm, phút chẵn 5, 12/19, số bàn 8 số. Khó: hàng ngàn có 零, 早上/中午/下午/晚上, kèm thứ, di động, mã có chữ cái. Rất khó: 萬, nói tắt 一千二 / 兩萬三, 差五分三點, 凌晨, giờ tàu xe 24 giờ, năm Dân Quốc, số máy lẻ 轉, đọc nhanh. Đáp án nhiễu do máy tráo chỗ hay nhầm: 一/七, 六/九, B/D/E/P, M/N, đảo hai ký tự. Câu sai gặp lại ở ván sau; câu đúng 7 ngày sau mới gặp lại.',
       duel: 'nums',
       go: () => playNums(G.nums.kind || 'mix', G.nums.lv || 2)
     });
@@ -2681,7 +2681,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       G.tones.runs = (G.tones.runs || 0) + 1; saveG();
       resultScreen({
         zh: '聲', c: 3, big: String(score), win: rec,
-        sub: `${done} từ đúng · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : (G.tones.best ? 'Kỷ lục: ' + G.tones.best : 'Chưa có kỷ lục, thử lại nhé!')}`,
+        sub: `${done} từ đúng · ${rec ? (prev ? 'Phá kỷ lục cũ ' + prev + '!' : 'Kỷ lục đầu tiên!') : (G.tones.best ? 'Kỷ lục: ' + G.tones.best : 'Chưa có kỷ lục, thử lại nha!')}`,
         again: () => playTones(lv),
         listTitle: 'Từ cần ôn', listNote: 'Ván sau sẽ hỏi lại các từ này trước.',
         list: missed.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div>${w.vi ? `<div class="note">${lvTag(w.lv)}${esc(w.vi)}</div>` : ''}</div>${sayBtn(w.hz)}</div>`).join('')
