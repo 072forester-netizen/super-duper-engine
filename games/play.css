@@ -39,6 +39,14 @@
 .v2 .ls-opt.hit .ls-py { color: inherit; }
 .v2 .ls-opt.off:not(.wrong) { opacity: .6; }
 @media (hover: hover) { .v2 .ls-opts:not(.done) .ls-opt:not(.hit, .wrong, .off):hover { background: color-mix(in srgb, var(--lit) 16%, var(--sf-2)); } }
+/* chạm lại đáp án đúng (2.38.0): lời nhắc thay chỗ nút Câu tiếp, ô đúng thở chậm để gọi mắt */
+.or-acts.rt > .btn.primary { display: none; }
+.rt-tip { flex: 1; margin: 0; align-self: center; text-align: center; color: var(--v2-ok); font-weight: 600; }
+.v2 .rt-hit { cursor: pointer; outline: 2px solid var(--v2-ok); outline-offset: 2px; animation: rt-breathe 1.8s ease-in-out infinite; }
+/* điện thoại: lời giải dài thì cuộn sau hàng ô, ô đúng luôn trong tầm tay */
+.v2:not(.desk) .rt-box { position: sticky; bottom: 0; z-index: 2; padding: 8px 0; background: var(--g-night); border-radius: var(--r-l); box-shadow: 0 0 0 4px var(--g-night); }
+@keyframes rt-breathe { 50% { outline-color: transparent; outline-offset: 8px; } }
+@media (prefers-reduced-motion: reduce) { .v2 .rt-hit { animation: none; } }
 html.solo body.gm { --v2-ok: #7fe5bf; --v2-bad: #ff8574; }
 @keyframes v2-in { from { opacity: 0; transform: translateY(16px); } }
 
