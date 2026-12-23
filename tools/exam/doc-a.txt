@@ -1,9 +1,9 @@
 // Phần 1: đọc câu, chọn tranh
 # ra1-01 A1 p1
 ? 我的狗很大，可是牠很怕貓。=Con chó của tôi rất lớn, nhưng nó rất sợ mèo.
-* ~ dog cat ; sweat-droplets
-- ~ dog*2
-- ~ cat mouse
+* ~ dog-face cat-face ; sweat-droplets
+- ~ dog-face*2
+- ~ cat-face mouse-face
 ! Câu có 狗 và 貓.
 # ra1-02 A1 p1
 ? 弟弟正在喝果汁。=Em trai đang uống nước trái cây.
@@ -236,7 +236,7 @@
 ! 你們兩個: Tiểu Lâm và Tiểu Trương; người tăng ca là A Văn.
 // Phần 3: năm câu theo một tranh
 # ra3-01 A2 p3
-~ man woman girl ; birthday-cake wrapped-gift balloon ; cat
+~ man woman girl ; birthday-cake wrapped-gift balloon ; cat-face
 ? 今天是妹妹的生日，爸爸媽媽＿她過生日。=Hôm nay là sinh nhật em gái, ba mẹ mừng sinh nhật cho em.
 * 幫
 - 被

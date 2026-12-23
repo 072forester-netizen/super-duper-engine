@@ -56,7 +56,7 @@
 - 他遲到了=Anh ấy trễ giờ rồi
 ! Miệng ngậm nhiệt kế, có thuốc: 發燒.
 # la1-09 A2 p1
-~ cat chair ; dog
+~ cat-face chair ; dog-face
 ? 貓在哪裡？=Con mèo ở đâu?
 * 在椅子旁邊=Ở bên cạnh cái ghế
 - 在桌子上面=Ở trên bàn
@@ -102,8 +102,8 @@ f 我常去游泳。=Tôi hay đi bơi.
 f 你家的貓是什麼顏色的？=Con mèo nhà bạn màu gì?
 m 是黑色的，很可愛。=Màu đen, dễ thương lắm.
 * ~ black-cat
-- ~ cat
-- ~ dog
+- ~ cat-face
+- ~ dog-face
 ! 黑色 là màu đen.
 # la2-04 A1 p2
 m 我們幾點見面？=Mình gặp nhau lúc mấy giờ?
@@ -317,9 +317,9 @@ f 三個人，爸爸、媽媽和我。=Ba người: ba, mẹ và tôi.
 m 你們家有小狗嗎？=Nhà bạn có nuôi chó không?
 f 沒有，我們有兩隻貓。=Không, nhà tôi có hai con mèo.
 ? 這位小姐家有什麼？=Nhà cô này có con gì?
-* ~ cat*2
-- ~ dog*2
-- ~ cat dog
+* ~ cat-face*2
+- ~ dog-face*2
+- ~ cat-face dog-face
 ! 沒有小狗, 有兩隻貓.
 # la3-12 A2 p3
 f 我們幾點出發？電影七點開始。=Mấy giờ mình đi? Phim bảy giờ bắt đầu.

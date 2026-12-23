@@ -93,6 +93,7 @@
   G.nums = G.nums || { lv: 2, kind: 'mix', best: {} };
   G.opp = G.opp || { lv: 2, kind: 't', best: {} };
   G.conv = G.conv || { len: 20, best: {} };
+  let EX = null;   // 考 Kỳ thi TOCFL (games/exam.js), dựng ở cuối tệp
   /* Bắt thanh điệu, Xếp câu (2.35.0): bl = kỷ lục từng cấp, để Chỉ số tính theo cấp đã đạt kỷ lục chứ không theo nút đang chọn.
      Kỷ lục từ bản cũ không ghi cấp: tìm cấp trong bảng tuần, không có thì lấy cấp đang chọn, ghi lại một lần. */
   function bestLv(g) {
@@ -152,6 +153,7 @@
     if (G.rad) o.rad = { k: G.rad.k || {} };
     ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk', 'conv'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
     if (G.conv.last) o.conv.last = G.conv.last;
+    if (EX) o.exam = EX.out();
     if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;
     if (G.seen) o.seen = G.seen;
     o.note = G.note; o.again = { d: G.again.d };
@@ -184,6 +186,7 @@
     }
     // sổ lỗi chung: từng câu theo máy đổi nó sau
     Object.entries(R.note || {}).forEach(([k, v]) => { const l = G.note[k]; if (Array.isArray(v) && (!l || v[2] > l[2])) G.note[k] = v; });
+    if (R.exam && EX) EX.merge(R.exam);
     if (R.again) max(G.again, 'd', R.again.d);
     if (R.abil) abMerge(R.abil);
     if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
@@ -922,7 +925,7 @@
     // nhạc sảnh chơi liền qua các trang ngoài ván; vào hoặc rời ván thì đổi bản
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, exam: (a) => EX.view(a), level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
     else { v(arg); window.scrollTo(0, 0); }
   }
@@ -1038,7 +1041,7 @@
   function deskLog(game, k, ok) { k = String(k); deskPush(deskText(game, k), deskVi(game, k), ok); }
   function desk() {
     const full = $('.gm-full');
-    if (!full || !DESK.matches) return;
+    if (!full || !DESK.matches || full.classList.contains('xm')) return;
     let side = full.querySelector(':scope > .gm-side');
     if (!side) {
       full.classList.add('desk');
@@ -1073,7 +1076,7 @@
   new MutationObserver(() => desk()).observe(app, { childList: true, subtree: true });
   // kéo cửa sổ hoặc xoay máy qua mốc ba cột: xếp lại tại chỗ, ván đang chơi giữ nguyên (2.0)
   DESK.addEventListener('change', () => {
-    const f = $('.gm-full'); if (!f) { route(); return; }
+    const f = $('.gm-full'); if (!f) { route(); return; } if (f.classList.contains('xm')) return;
     if (DESK.matches) { desk(); return; }
     const out = f.querySelector('.gm-side-out [id$="-out"]'), hud = f.querySelector('.gm-left > .gm-hud');
     if (out && f._out) f._out.replaceWith(out);
@@ -1269,6 +1272,7 @@
       <div class="lb-main">`
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
+        ${EX ? card('#/exam', '考', 'Kỳ thi TOCFL', 'Thi thử Nghe và Đọc như đề thật, có tính giờ, cuối bài chỉ ra phần cần luyện', EX.badge(), 1) : ''}
         ${card('#/conv', '播', 'Nghe hội thoại', 'Nghe đoạn hội thoại, thông báo như đề thi, chọn đáp án trong 10 giây, hết ván tính điểm TOCFL', G.conv.last ? `TOCFL ${G.conv.last.s} · ${cvLevel(G.conv.last.s)}` : '', 1)}
         ${SITE.solo ? card('#/again', '溫', 'Ôn câu sai', agDesc(), agBadge(), 2) : ''}
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
@@ -1668,7 +1672,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const LB = [], GL = SITE.solo ? { tones: '聲', order: '句', pairs: '對', listen: '聽', parts: '部', measure: '量', fill: '填', chain: '接', nums: '數', opp: '反', conv: '播' } : {}; // các trò trên sảnh, theo thứ tự ô
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile${/conv|again/.test(href) ? ' wide' : ''}" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
+    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile${/exam/.test(href) ? ' wide full' : /conv|again/.test(href) ? ' wide' : ''}" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
@@ -4000,7 +4004,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
      Lấy câu tới hạn trong G.note (xem note()), xen kẽ các trò, mỗi câu hỏi lại đúng kiểu của trò gốc nhưng cùng một màn.
      Không có mạng: sai thì cuối ván hỏi lại tới khi đúng, và mai gặp lại. Đúng ngay thì nghỉ 3 ngày, rồi 7 ngày, rồi ra khỏi sổ.
      ===================================================================== */
-  const AG_NAME = Object.assign({}, VS_GAMES, { rad: 'Học bộ thủ', talk: 'Giao tiếp', conv: 'Nghe hội thoại' });
+  const AG_NAME = Object.assign({}, VS_GAMES, { rad: 'Học bộ thủ', talk: 'Giao tiếp', conv: 'Nghe hội thoại', exl: 'Kỳ thi, phần Nghe', exr: 'Kỳ thi, phần Đọc' });
   const agCut = (id) => { const i = id.indexOf(':'); return [id.slice(0, i), id.slice(i + 1)]; };
   const agWord = (hz) => DATA.tones.find((w) => w.hz === hz);
   const agTones = (w) => w.hz.split('').map((ch, i) => `<span class="t${w.tn[i]}">${esc(ch)}</span>`).join('');
@@ -4090,6 +4094,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         opts: q.o.map((o, j) => [zhOpt(o[0]), !j]), out: `${agRow(esc(a[0]), a[1], esc(a[2]), a[0])}<p class="note">${esc(q.why)}</p><div class="cv-t">${u.s.map((l) => agRow(`${l[0] === 'm' ? '男' : '女'}：${esc(l[1])}`, l[2], esc(l[3]), l[1])).join('')}</div>`,
         row: agRow(`${q.q ? esc(q.q[0]) + ' ' : ''}<b>${esc(a[0])}</b>`, '', esc(a[2]), a[0]), say: a[0], hist: [a[0], a[2]] };
     },
+    exl: (k) => EX.again(k), exr: (k) => EX.again(k),   // câu đề thi tự soạn
     rad(k) {
       const n = +k, R = DATA.bjRad[n]; if (!R) return null;
       const m = radMain(n);
@@ -4097,7 +4102,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     }
   };
   // câu còn trong sổ; máy không có giọng đọc thì để dành các câu nghe
-  const agOpen = () => Object.keys(G.note).filter((id) => { const g = agCut(id)[0]; return G.note[id][0] < NOTE_OUT && AGQ[g] && (window.speechSynthesis || !/^(listen|nums|conv)$/.test(g)); });
+  const agOpen = () => Object.keys(G.note).filter((id) => { const g = agCut(id)[0]; return G.note[id][0] < NOTE_OUT && AGQ[g] && (window.speechSynthesis || !/^(listen|nums|conv|exl)$/.test(g)); });
   const agDue = () => agOpen().filter((id) => G.note[id][1] <= today());
   const agSize = () => (+G.again.n === 20 ? 20 : 10);
   const agDone = () => G.again.d === today();
@@ -4120,7 +4125,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   function agLoad(ids) {
     const gs = new Set(ids.map((id) => agCut(id)[0])), lost = new Set(), get = (p, ...g) => p.catch(() => g.forEach((x) => lost.add(x)));
     const far = ids.some((id) => { const [g, k] = agCut(id); return /^(tones|listen|pairs|chain)$/.test(g) && !agWord(k); });
-    return Promise.all([gs.has('fill') && get(flLoad(), 'fill'), gs.has('conv') && get(cvLoad(), 'conv'), gs.has('chain') && get(chLoad(), 'chain'), far && get(needLv(5), 'tones', 'listen', 'pairs', 'chain')]).then(() => lost);
+    return Promise.all([gs.has('fill') && get(flLoad(), 'fill'), gs.has('conv') && get(cvLoad(), 'conv'), (gs.has('exl') || gs.has('exr')) && get(EX.load(), 'exl', 'exr'), gs.has('chain') && get(chLoad(), 'chain'), far && get(needLv(5), 'tones', 'listen', 'pairs', 'chain')]).then(() => lost);
   }
   // câu tới hạn, xen kẽ các trò; bài nghe hội thoại dài nên mỗi ván nhiều nhất hai
   function agDeal(n) {
@@ -4134,7 +4139,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   function agMark(id, ok) {
     const [g, k] = agCut(id), d = today(), part = g === 'conv' || (g === 'fill' && k.startsWith('p:')), base = part ? k.slice(0, k.lastIndexOf(':')) : k;
     note(g, k, ok, null, d + 1);
-    if (g === 'rad') { saveG(); return; }
+    if (g === 'rad' || g === 'exl' || g === 'exr') { saveG(); return; }   // hai kho này không có sổ câu đã gặp
     if (!ok || !part || !agOpen().some((x) => x.startsWith(`${g}:${base}:`))) seenOf(g)[base] = [d, ok ? 1 : 0];
     if (g === 'nums' && ok) G.nums.redo = (G.nums.redo || []).filter((q) => q.k + q.lv + '|' + q.a !== k);
     if (g === 'parts') markK(k, ok);
@@ -4258,7 +4263,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   const AB_NAME = { l: ['聽', 'Nghe'], r: ['讀', 'Đọc'] };
   const AB_MIN = 10, AB_PROOF = 4, AB_KEEP = 120, AB_FADE = 0.985;
   // trò: [kỹ năng, trọng số, xác suất đoán mò trúng, có hiện pinyin khi đang hỏi]
-  const AB_GAME = { conv: ['l', 1, .22], listen: ['l', .5, .25], nums: ['l', .4, .25], fill: ['r', 1, .25], order: ['r', .7, .03, 1], opp: ['r', .6, .25, 1], measure: ['r', .5, .25, 1], talk: ['r', .6, .33, 1], chain: ['r', .3, .5] };
+  const AB_GAME = { conv: ['l', 1, .22], listen: ['l', .5, .25], nums: ['l', .4, .25], exl: ['l', 1, .33], exr: ['r', 1, .25], fill: ['r', 1, .25], order: ['r', .7, .03, 1], opp: ['r', .6, .25, 1], measure: ['r', .5, .25, 1], talk: ['r', .6, .33, 1], chain: ['r', .3, .5] };
   const abHash = (t) => { let h = 5381; for (let i = 0; i < t.length; i++) h = (Math.imul(h, 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); };
   // cấp của một câu từ khóa trong sổ; 0 = không biết (dữ liệu chưa tải hoặc câu đã bỏ)
   function abLv(g, k, x) {
@@ -4266,6 +4271,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     switch (g) {
       case 'listen': case 'chain': return of(agWord(k));
       case 'conv': return of((DATA.conv || []).find((u) => u.id === k.slice(0, k.lastIndexOf(':'))));
+      case 'exl': case 'exr': return EX.lv(k);
       case 'nums': return x ? [0, 1, 2, 2, 3][x.lv] || 0 : 0;   // Dễ, Vừa, Khó, Rất khó
       case 'fill': return of(k.startsWith('p:') ? (D.fpass || []).find((p) => p.id === k.slice(2, k.lastIndexOf(':'))) : (D.fill || []).find((q) => q.zh + '|' + q.a === k));
       case 'order': return of(DATA.sents.find((q) => q.zh === k));
@@ -4411,7 +4417,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         <p>${!next ? `Web chưa đủ câu ${nm} để xếp cấp.` : weak === 'l' ? 'Trò này tự chọn bài hợp sức nghe của bạn, đúng thì khó dần.' : `Chọn câu cấp ${TOC[next]} để điểm đọc đi lên.`}</p>
         <a class="btn${all ? ' primary' : ''}" id="ab-play" href="#/${H[0][0]}"><span class="zh no-tone">${H[0][1]}</span> ${H[0][2]}${W.lv ? ' ' + W.lv : ''}</a>
         <div class="ab-help">${H.slice(1).map(([g, z, t]) => `<a class="btn" href="#/${g}"><span class="zh no-tone">${z}</span> ${t}</a>`).join('')}</div>
-        <details class="gm-how"><summary>Cách tính điểm</summary><p class="note gm-note">Thang 700 và mốc từng cấp lấy theo bài thi TOCFL thích ứng trên máy tính. Đúng câu khó thì tăng nhiều, sai câu dễ thì giảm nhiều, câu mới nặng hơn câu cũ. Câu có pinyin trợ giúp chỉ tính một nửa, vì đề thi không có pinyin. Nghe tính từ Nghe hội thoại, Nghe chọn chữ, Nghe số. Đọc tính từ Điền từ, Xếp câu, Trái nghĩa đồng nghĩa, Lượng từ, Nối chữ, phần luyện theo chủ đề của Giao tiếp. Bắt thanh điệu, Lật cặp, bộ thủ, truyện phố Nguyệt Hà và ván Ôn câu sai không tính. Đây là điểm máy ước từ trò chơi, không phải điểm thi thật.</p></details></section></div>`;
+        <details class="gm-how"><summary>Cách tính điểm</summary><p class="note gm-note">Thang 700 và mốc từng cấp lấy theo bài thi TOCFL thích ứng trên máy tính. Đúng câu khó thì tăng nhiều, sai câu dễ thì giảm nhiều, câu mới nặng hơn câu cũ. Câu có pinyin trợ giúp chỉ tính một nửa, vì đề thi không có pinyin. Nghe tính từ Kỳ thi TOCFL, Nghe hội thoại, Nghe chọn chữ, Nghe số. Đọc tính từ Kỳ thi TOCFL, Điền từ, Xếp câu, Trái nghĩa đồng nghĩa, Lượng từ, Nối chữ, phần luyện theo chủ đề của Giao tiếp. Bắt thanh điệu, Lật cặp, bộ thủ, truyện phố Nguyệt Hà và ván Ôn câu sai không tính. Đây là điểm máy ước từ trò chơi, không phải điểm thi thật.</p></details></section></div>`;
     abTravel(E);
     weakGo($('#ab-play'), W);
     $$('.ab-card').forEach((c) => c.addEventListener('toggle', () => {
@@ -4500,6 +4506,12 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     }
     begin(); show();
   }
+
+  /* 考 Kỳ thi TOCFL: phòng thi, chấm điểm, kết quả nằm ở games/exam.js */
+  if (window.Exam) EX = window.Exam({
+    $, $$, app, esc, G, saveG, DATA, shuffle, today, note, lvTag, sayBtn, ic, back, Cast, clock, timeBar, startScreen, seenOf, dataUrl, cvLoad, flLoad, fitFull, hitKey, optIdx, zhOpt, abLine,
+    AB_CUT, AB_HARD, CV_RATE, CV_KIND, TOC, ns: NS, quiet: () => { lastSong = null; Music.stop(); }, onLeave: (f) => { cleanup = f; }
+  });
 
   /* ---------- khởi động ---------- */
   /* v5.16.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
