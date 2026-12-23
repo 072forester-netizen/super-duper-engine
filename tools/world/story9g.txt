@@ -83,7 +83,7 @@
 1 有一位先生開車上來，讓我坐他的車。最後兩公里，我用走的。兩把傘都壞了。……貓呢？你呢？你、你吃飽了沒？ | Có một chú lái xe lên đây cho mình đi nhờ. Hai cây số cuối mình đi bộ. Hai cây dù đều hư rồi. …Mèo đâu? Bạn thì sao? Bạn, bạn ăn no chưa?
 - 還沒，在等你。貓找到了，你也找到了，都平安。 | Chưa, đang đợi bạn. Mèo tìm được rồi, bạn cũng tìm được rồi, đều bình an cả. | 都平安……我可以坐一下嗎？我的腿好像還在台中。 | Đều bình an… mình ngồi một lát được không? Hình như chân mình còn ở Đài Trung.
 - （拿毛巾蓋在他頭上，然後抱住他，什麼都不說） | (Trùm khăn lên đầu anh, rồi ôm lấy anh, không nói gì) | ……（他的手很冰。過了很久，他小聲地說：到了） | …(Tay anh lạnh ngắt. Rất lâu sau anh nói khẽ: tới rồi)
-- 你看你，全身都是水，不要踩到奶奶的書！快出去！ | Nhìn bạn kìa, ướt nhẹp cả người, đừng giẫm lên sách của bà! Mau ra ngoài! | ……喔，好。對不起。我站在外面就好。 | …Ồ, ừ. Xin lỗi. Mình đứng ngoài là được. | Anh đi cả quãng đường trong bão chỉ để tới được cánh cửa này.
+- 你看你，全身都是水，不要踩到奶奶的書！快出去！ | Nhìn bạn kìa, ướt nhẹp cả người, đừng đạp lên sách của bà! Mau ra ngoài! | ……喔，好。對不起。我站在外面就好。 | …Ồ, ừ. Xin lỗi. Mình đứng ngoài là được. | Anh đi cả quãng đường trong bão chỉ để tới được cánh cửa này.
 2 我到了！貓找到了嗎？你還好嗎？ | Mình tới rồi! Mèo tìm được chưa? Bạn ổn không?
 - 找到了！你快進來！ | Tìm được rồi! Bạn vào mau! | 太好了……我好冷。 | Tốt quá… mình lạnh quá.
 - 我很好。你餓不餓？ | Mình ổn. Bạn đói không? | 很餓！我一天沒吃飯了。 | Đói lắm! Cả ngày mình chưa ăn gì.
@@ -130,7 +130,7 @@
 - 太陽每天都一樣啊。 | Mặt trời ngày nào chẳng vậy. | 今天不一樣！你再看！ | Hôm nay khác! Anh nhìn lại đi! | Đây là khoảnh khắc cả nhóm chờ đợi hai tháng.
 3 走在前面，我才知道隊長以前多孤單。前面什麼人都沒有，後面每一個人，都相信你。這種感覺，好重，又好輕。你走過前面嗎？ | Đi đầu rồi em mới biết ngày trước anh Quan cô đơn thế nào. Phía trước chẳng có ai, phía sau thì ai cũng tin mình. Cảm giác này vừa nặng, vừa nhẹ. Anh đi đầu bao giờ chưa?
 - 還沒。等你累了，就換我。我們輪流孤單，就不孤單了。 | Chưa. Lúc nào em mệt thì đổi anh. Mình thay phiên nhau cô đơn thì hết cô đơn. | 輪流孤單……阿峰，你有時候，說話很像山。 | Thay phiên nhau cô đơn… Phong, có lúc anh nói chuyện giống ngọn núi lắm.
-- 你可以跟隊長說。他走在最後面，一定也想聽到這句話。 | Em nói với anh Quan đi. Anh ấy đi cuối, chắc cũng muốn nghe câu này. | （大聲）隊長！前面很孤單！可是很漂亮！……他揮手了！ | (Hét to) Anh ơi! Đi đầu cô đơn lắm! Nhưng đẹp lắm! …Anh ấy vẫy tay rồi!
+- 你可以跟隊長說。他走在最後面，一定也想聽到這句話。 | Em nói với anh Quan đi. Anh ấy đi cuối, chắc cũng muốn nghe câu này. | （大聲）隊長！前面很孤單！可是很漂亮！……他揮手了！ | (Hét lớn) Anh ơi! Đi đầu cô đơn lắm! Nhưng đẹp lắm! …Anh ấy vẫy tay rồi!
 - 沒有，我覺得走在中間最好，出了事也不用自己負責任。 | Chưa, anh thấy đi giữa là tốt nhất, có chuyện gì cũng khỏi chịu trách nhiệm. | ……你背著小林的背包，還說這種話？ | …Anh mang ba lô của Tiểu Lâm mà còn nói câu đó à? | Tiểu Khả đang chia sẻ sức nặng của lòng tin.
 
 @tw2 lieren | Ngã ba cuối cùng | Người thợ săn dừng bước. | ok>tw4+1 ok>tw4 bad

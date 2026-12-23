@@ -116,7 +116,7 @@ CH['song3'] = dict(start='m1', nodes=dict(
    OK('有大概五百塊，跟一張他的照片。', 'Có khoảng năm trăm đồng, và một tấm hình của bạn ấy.', 'fF', ('哈哈，那張照片很好笑！來，拿去！', 'Ha ha, tấm hình đó buồn cười lắm! Đây, cầm lấy!'), rel=2),
    BAD('有一個人。', 'Có một người.', ('一個人？錢包裡面住人喔？', 'Một người? Trong ví có người ở hả?'), '證件 là giấy tờ tùy thân: 身分證, 學生證, 居留證.')]),
  fE=E('xiang', CHO, '欸，你剛剛超冷靜的！走，珍珠奶茶，我請客！', 'Ê, hồi nãy bạn siêu bình tĩnh luôn! Đi, trà sữa trân châu, mình bao!', 'Ví về, bạn ở lại', 'Hai người ngồi bên lề đường uống trà sữa. Vũ Tường nói: lần đầu có người ngoài lớp học dẫn mình đi tìm đồ bằng tiếng Trung.'),
- fF=E('tan', CHO, '這份臭豆腐送你們！有緣啦，下次再來！', 'Phần đậu hũ này tặng các bạn! Có duyên mà, lần sau lại tới!', 'Phần đậu hũ có duyên', 'Từ hôm đó, mỗi lần bạn đi ngang, ông chủ sạp đều gọi to: "小辣，泡菜多一點！" (Cay ít, nhiều dưa chua!) Cả dãy sạp quay lại nhìn.')))
+ fF=E('tan', CHO, '這份臭豆腐送你們！有緣啦，下次再來！', 'Phần đậu hũ này tặng các bạn! Có duyên mà, lần sau lại tới!', 'Phần đậu hũ có duyên', 'Từ hôm đó, mỗi lần bạn đi ngang, ông chủ sạp đều gọi lớn: "小辣，泡菜多一點！" (Cay ít, nhiều dưa chua!) Cả dãy sạp quay lại nhìn.')))
 
 # ---------------------------------------------------------------- 4. Phỏng vấn
 CH['song4'] = dict(start='n1', nodes=dict(
@@ -174,7 +174,7 @@ P('yi', '醫師', 'yī shī', 'bác sĩ', '醫', 'b', 'm', [.74, .98], 'Hỏi nh
 P('guard2', '保全', 'bǎo quán', 'bảo vệ ngân hàng', '保', 'y', 'm', [.84, .9], 'Đứng cửa chỉ đường, câu nào cũng có 喔.')
 P('hang', '行員', 'háng yuán', 'nhân viên ngân hàng', '行', 'v', 'f', [1.05, .9], 'Chuẩn mực, theo thủ tục: 請問, 提醒您, 了解.')
 P('lua', '不明來電', 'bù míng lái diàn', 'số lạ', '？', 'r', 'm', [.9, 1.18], 'Giả giọng tổng đài, luôn giục 馬上, 不然錢會不見.')
-P('tan', '臭豆腐老闆', 'chòu dòu fǔ lǎo bǎn', 'chủ sạp đậu hũ thối', '臭', 'o', 'm', [.7, 1.12], 'Rao to, vui tính: 來喔來喔, 加好加滿, 有緣啦.')
+P('tan', '臭豆腐老闆', 'chòu dòu fǔ lǎo bǎn', 'chủ sạp đậu hũ thối', '臭', 'o', 'm', [.7, 1.12], 'Rao lớn, vui tính: 來喔來喔, 加好加滿, 有緣啦.')
 P('tan2', '包包攤老闆娘', 'bāo bāo tān lǎo bǎn niáng', 'chủ sạp túi', '包', 'r', 'f', [1.0, 1.14], 'Dẻo miệng: 很便宜啦, 交個朋友, 不能再少了.')
 W['roles'].append(dict(id='song', zh='生活篇 · 明安', vi='Đời sống ở Đài Loan', ds='Minh An tự lo mọi việc: đi khám, ra ngân hàng, đi chợ đêm, xin việc.', chs=['song1', 'song2', 'song3', 'song4']))
 W['chs'].update(song1=['Ba mươi tám độ rưỡi', 'A2–B1'], song2=['Mở tài khoản', 'B1'], song3=['Chợ đêm và chiếc ví', 'A2–B1'], song4=['Phỏng vấn', 'B1–B2'])

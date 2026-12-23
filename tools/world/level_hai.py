@@ -9,7 +9,7 @@ V('w1', 'B2', ('現在是六點零五分。第一天上班就遲到，你有什�
   ('下這麼大的雨，遲到五分鐘也情有可原吧。', 'Mưa lớn vậy, trễ năm phút cũng thông cảm được chứ ạ.', '雨，不是只下在你家。', 'Mưa đâu chỉ rơi ở nhà cháu.', '情有可原 (có thể thông cảm) là lời người khác nói giúp mình. Tự nói thì thành bao biện.'),
   ('沒什麼要說的，開始上班吧。', 'Không có gì để nói, bắt đầu làm thôi.', '……你倒是很乾脆。', '…Cháu cũng thẳng thắn đó.', 'Câu hỏi 你有什麼要說的 là chờ một lời xin lỗi, không phải hỏi chuyện.')])
 V('w2', 'A2', ('好。客人來了，你要說什麼？', 'Được. Khách đến, cháu phải nói gì?'), [
-  ('歡迎光臨！', 'Chào mừng quý khách!', '嗯。大聲一點。', 'Ừ. To hơn chút.'),
+  ('歡迎光臨！', 'Chào mừng quý khách!', '嗯。大聲一點。', 'Ừ. Lớn hơn chút.'),
   ('你是誰？', 'Bạn là ai?', '你是店員，不是警察。', 'Cháu là nhân viên, không phải cảnh sát.', '你是誰 nghe như tra hỏi. Nhân viên chào khách bằng 歡迎光臨.'),
   ('再見！', 'Tạm biệt!', '客人來了，你說再見？', 'Khách vừa đến mà cháu nói tạm biệt?', '再見 nói lúc chia tay. Khách vào thì nói 歡迎光臨.')])
 V('w2', 'B2', ('好。招呼客人，靠的是第一句話。門一開，你該怎麼開口？', 'Được. Tiếp khách là nhờ câu đầu tiên. Cửa vừa mở, cháu nên mở lời thế nào?'), [
@@ -67,7 +67,7 @@ V('w7', 'B2', ('謝謝你，我叫明安。其實……我剛搬進來，就在�
 V('w8', 'A2', ('小聲。何爺爺等了五年。他年紀大了，我怕他太緊張。', 'Nhỏ tiếng. Ông Hà đợi năm năm rồi. Ông lớn tuổi rồi, chú sợ ông hồi hộp quá.'), [
   ('我懂了。我們要怎麼跟他說？', 'Cháu hiểu rồi. Mình nên nói với ông thế nào ạ?', '慢慢說。', 'Nói từ từ.'),
   ('為什麼不跟他說？', 'Sao không nói với ông ạ?', '不是不說。是要好好說。', 'Không phải không nói. Là phải nói cho khéo.', '我怕…… (tôi lo rằng…) là lo cho ông cụ, không phải bảo giấu.'),
-  ('好，我大聲說！', 'Dạ, cháu nói lớn!', '小聲！', 'Nhỏ tiếng!', '小聲 là nhỏ tiếng, 大聲 là to tiếng.')])
+  ('好，我大聲說！', 'Dạ, cháu nói lớn!', '小聲！', 'Nhỏ tiếng!', '小聲 là nhỏ tiếng, 大聲 là lớn tiếng.')])
 V('w8', 'B2', ('小聲點。這幾個字，何爺爺等了整整五年。他年紀大了，突然聽到，我怕他受不了。', 'Nhỏ tiếng thôi. Mấy chữ này, ông Hà đợi tròn năm năm. Ông lớn tuổi rồi, nghe đột ngột, chú sợ ông chịu không nổi.'), [
   ('我明白您的顧慮。那要不要先鋪陳一下，再慢慢提到筆記本？', 'Cháu hiểu điều ông chủ lo. Hay mình dẫn dắt trước, rồi từ từ nhắc tới cuốn sổ?', '嗯。想得周到。', 'Ừ. Nghĩ chu đáo.'),
   ('可是瞞著他，對他不是更不公平嗎？', 'Nhưng giấu ông thì chẳng phải càng bất công với ông sao?', '沒有要瞞。只是，不能急。', 'Không định giấu. Chỉ là không được vội.', 'Ông chủ không định giấu (瞞), ông lo cho sức khỏe ông cụ. Tỏ ý đã hiểu trước rồi hãy góp ý.'),
@@ -253,7 +253,7 @@ V('u9', 'B2', ('辦活動喔？哎唷，這條街好久沒這麼熱鬧了。阿�
 V('eO', 'A2', ('好啦，阿姨去聽聽看。房子的事，星期五以後再說啦。', 'Được rồi, cô đi nghe thử. Chuyện nhà, để sau thứ Sáu hãy nói.'))
 V('eO', 'B2', ('好啦好啦，阿姨就去捧個場。至於簽約的事嘛……等聽完你們怎麼說，再決定也不遲。', 'Được rồi được rồi, cô tới ủng hộ một chuyến. Còn chuyện ký tá… nghe các cháu nói xong rồi quyết cũng chưa trễ.'))
 V('eP', 'A2', ('做湯喔？哎唷，阿姨最會了啦！做很多很多，夠不夠？', 'Nấu canh à? Ui cha, cô giỏi nhất đó! Nấu thật nhiều thật nhiều, đủ không?'))
-V('eP', 'B2', ('煮湯喔？哎唷，你們算是找對人了！阿姨把壓箱底的那個大鍋子搬出來，保證每個人喝到飽！', 'Nấu canh à? Ui cha, các cháu tìm đúng người rồi! Cô lôi cái nồi to cất đáy rương ra, bảo đảm ai cũng uống no!'))
+V('eP', 'B2', ('煮湯喔？哎唷，你們算是找對人了！阿姨把壓箱底的那個大鍋子搬出來，保證每個人喝到飽！', 'Nấu canh à? Ui cha, các cháu tìm đúng người rồi! Cô lôi cái nồi lớn cất đáy rương ra, bảo đảm ai cũng uống no!'))
 # ---------------------------------------------------------------- Đêm Nguyệt Hà
 V('v1', 'A2', ('怎麼辦！燈還沒好，杯子也不夠，七點就要開始了耶！', 'Làm sao đây! Đèn chưa xong, tách cũng không đủ, bảy giờ là bắt đầu rồi!'), [
   ('不要怕，我做燈，你去買杯子。', 'Đừng sợ, mình lo đèn, bạn đi mua tách.', '好！哇，你今天超棒的！', 'Được! Oa, hôm nay bạn đỉnh ghê!'),
@@ -267,9 +267,9 @@ V('v2', 'A2', ('您好，外送！林阿姨的湯，很燙喔，小心！', 'Xin
   ('謝謝！請放在這裡，喝杯水吧。', 'Cảm ơn! Để đây giúp mình, uống ly nước đi.', '謝啦！我還有事，先走囉！', 'Cảm ơn nha! Mình còn việc, đi trước đây!'),
   ('很重吧？我幫你拿。', 'Nặng lắm phải không? Mình cầm giúp.', '謝啦！一、二、三！……好！', 'Cảm ơn! Một, hai, ba! …Xong!'),
   ('我們沒有買湯。', 'Tụi mình có mua canh đâu.', '咦？可是，這裡是月河咖啡館吧？', 'Ủa? Nhưng đây là quán Nguyệt Hà mà?', 'Canh này cô Lâm gửi tới, bạn ấy vừa nói 林阿姨的湯. Hãy cảm ơn và nhận.')])
-V('v2', 'B2', ('您好，外送！林阿姨特製排骨湯，一大鍋，一路上一滴都沒灑出來，小心燙喔！', 'Xin chào, giao hàng! Canh sườn đặc biệt của cô Lâm, một nồi to, dọc đường không đổ một giọt, cẩn thận nóng nha!'), [
+V('v2', 'B2', ('您好，外送！林阿姨特製排骨湯，一大鍋，一路上一滴都沒灑出來，小心燙喔！', 'Xin chào, giao hàng! Canh sườn đặc biệt của cô Lâm, một nồi lớn, dọc đường không đổ một giọt, cẩn thận nóng nha!'), [
   ('一滴都沒灑？太厲害了！歇一會兒，喝杯涼的再走吧。', 'Không đổ một giọt? Giỏi quá! Nghỉ một lát, uống ly mát rồi hãy đi.', '謝啦！心領了，還有個老人家等著我去載，先走囉！', 'Cảm ơn! Xin nhận tấm lòng, còn một cụ già chờ mình tới chở, đi trước đây!'),
-  ('這麼大一鍋，你一個人怎麼搬啊？來，我抬這邊。', 'Nồi to vậy, một mình bạn khiêng sao nổi? Nào, mình khiêng bên này.', '一、二、三，起！……好，安全抵達！', 'Một, hai, ba, lên! …Xong, tới nơi an toàn!'),
+  ('這麼大一鍋，你一個人怎麼搬啊？來，我抬這邊。', 'Nồi lớn vậy, một mình bạn khiêng sao nổi? Nào, mình khiêng bên này.', '一、二、三，起！……好，安全抵達！', 'Một, hai, ba, lên! …Xong, tới nơi an toàn!'),
   ('特製？裡面加了什麼不能說的東西嗎？', 'Đặc chế? Bên trong có thêm thứ gì không nói được à?', '哈哈，加了阿姨的愛心啦！', 'Ha ha, thêm tấm lòng của cô đó!', '特製 = làm riêng, đặc biệt. Hỏi vậy nghe như nghi ngờ món cô Lâm tặng.')])
 V('v3', 'A2', ('人好多！我說過我會再來。我要一杯拿鐵！', 'Đông ghê! Tôi nói sẽ quay lại mà. Cho tôi một latte!'), [
   ('歡迎！冰的，糖少一點，對嗎？', 'Chào mừng! Đá, ít đường, đúng không ạ?', '……你還記得？好啦，今天不急。', '…Cậu còn nhớ à? Được rồi, hôm nay không vội.'),

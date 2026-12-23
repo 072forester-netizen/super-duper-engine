@@ -137,7 +137,7 @@ CH['thue3'] = dict(start='zc1', nodes=dict(
    nat=('奶奶，您晚上都有聽廣播喔？', '廣播: chương trình phát thanh. Người Đài Loan nói 聽廣播 hay 聽收音機 đều được.')),
  zc9=T('wu', HANH, '唉呀……是不是我吵到你睡覺了？怎麼不早說呢！', 'Ôi chao… có phải bà làm cháu mất ngủ không? Sao không nói sớm!', 'Thành thật mà vẫn ấm áp.', [
    OK('有一點。不過沒關係，我們一起想辦法。', 'Có một chút ạ. Nhưng không sao, mình cùng nghĩ cách bà nha.', 'zc10', ('好，好。你這孩子，真乖。', 'Được, được. Con bé này ngoan thật.'), rel=2),
-   OK('那些歌很好聽，只是晚上聲音大了一點。', 'Mấy bài đó hay lắm ạ, chỉ là buổi tối tiếng hơi to một chút.', 'zc10', ('你也喜歡？那奶奶教你唱！', 'Cháu cũng thích à? Vậy bà dạy cháu hát!')),
+   OK('那些歌很好聽，只是晚上聲音大了一點。', 'Mấy bài đó hay lắm ạ, chỉ là buổi tối tiếng hơi lớn một chút.', 'zc10', ('你也喜歡？那奶奶教你唱！', 'Cháu cũng thích à? Vậy bà dạy cháu hát!')),
    OFF('沒有，我每天都睡得很好。', 'Không ạ, ngày nào cháu cũng ngủ rất ngon.', ('可是……你的眼睛黑黑的耶，像熊貓。', 'Nhưng mà… mắt cháu thâm quầng kìa, như gấu trúc ấy.'), 'Giấu đi thì tối nay vẫn ồn. Nói thật mà nhẹ: 有一點，不過沒關係.')]),
  zc10=T('kai', HANH, '我有一個主意！我多一副耳機，送奶奶好不好？', 'Mình có ý này! Mình thừa một cái tai nghe, tặng bà nha?', 'Chọn cách giải quyết.', [
    OK('太好了！我來教奶奶怎麼用。', 'Tuyệt quá! Để mình dạy bà cách dùng.', 'zcA', ('分工合作！我負責充電！', 'Chia nhau mà làm! Mình lo sạc pin!')),

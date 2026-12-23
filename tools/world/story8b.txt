@@ -125,7 +125,7 @@
 - 好，我先問想要公園的人。 | Dạ, cháu hỏi người muốn công viên trước. | 好，去找沈奶奶吧。 | Được, tìm bà Thẩm đi.
 - 好，我把車停在公園裡面。 | Dạ, cháu đậu xe trong công viên. | 現在還沒有公園，也沒有停車場啊。 | Giờ đã có công viên đâu, cũng chưa có bãi đậu xe. | Bác nhờ đi hỏi ý kiến, không phải đi đậu xe.
 3 我當了十二年里長，最怕這種事：兩邊都有道理，也都不肯讓。星期五就要投票了，你口才好，去幫我探探口風吧。 | Tôi làm trưởng khu mười hai năm, sợ nhất chuyện kiểu này: bên nào cũng có lý, mà chẳng bên nào chịu nhường. Thứ Sáu bỏ phiếu rồi, cháu khéo nói, đi thăm dò giúp tôi với.
-- 沒問題。先聽聲音最大的那邊，免得他們說不公平。 | Không vấn đề gì. Cháu nghe bên to tiếng nhất trước, kẻo họ bảo không công bằng. | 聰明，那就是開車行的馬先生。 | Khôn đó, vậy là anh Mã mở tiệm sửa xe.
+- 沒問題。先聽聲音最大的那邊，免得他們說不公平。 | Không vấn đề gì. Cháu nghe bên lớn tiếng nhất trước, kẻo họ bảo không công bằng. | 聰明，那就是開車行的馬先生。 | Khôn đó, vậy là anh Mã mở tiệm sửa xe.
 - 好，我想先找平常沒人問她意見的人。 | Dạ, cháu muốn tìm người bình thường chẳng ai hỏi ý kiến trước. | 你說的是沈奶奶吧。她等人問，等很久了。 | Cháu nói bà Thẩm chứ gì. Bà đợi có người hỏi lâu lắm rồi.
 - 探口風？今天風很小，可能探不到什麼。 | Dò gió ạ? Hôm nay gió nhẹ, chắc chẳng dò được gì. | 不是真的風啦！是問問他們心裡怎麼想。 | Không phải gió thật! Là hỏi xem trong lòng họ nghĩ gì. | 探口風 là thăm dò ý tứ của người khác.
 
@@ -165,7 +165,7 @@
 1 既然大家都來了，就開始吧。阿秀，你先說說這個星期聽到了什麼，不要說誰對誰錯。 | Mọi người đã tới cả rồi thì bắt đầu thôi. Tú, cháu kể xem tuần này nghe được gì, đừng nói ai đúng ai sai.
 - 我聽到的是：車位晚上最缺，老人白天最需要樹。 | Cháu nghe được là: chỗ đậu xe thiếu nhất buổi tối, người già cần cây nhất ban ngày. | 咦？那時間根本不一樣嘛！ | Ơ? Vậy thời gian có trùng nhau đâu!
 - 大家想要的東西不同，可是都愛這條巷子。 | Mỗi người muốn một thứ, nhưng ai cũng yêu con hẻm này. | 好，說得好。有人鼓掌了，繼續。 | Tốt, nói hay lắm. Có người vỗ tay rồi, tiếp đi.
-- 我覺得馬先生聲音太大，所以他一定錯了。 | Cháu thấy anh Mã to tiếng quá nên chắc chắn anh ấy sai. | 我剛剛才說，不要說誰對誰錯啊…… | Tôi vừa bảo đừng nói ai đúng ai sai mà… | Bác trưởng khu dặn không phán ai đúng ai sai. Chỉ kể điều đã nghe.
+- 我覺得馬先生聲音太大，所以他一定錯了。 | Cháu thấy anh Mã lớn tiếng quá nên chắc chắn anh ấy sai. | 我剛剛才說，不要說誰對誰錯啊…… | Tôi vừa bảo đừng nói ai đúng ai sai mà… | Bác trưởng khu dặn không phán ai đúng ai sai. Chỉ kể điều đã nghe.
 2 大家都來了。阿秀，請你先說。大家想要什麼？ | Mọi người tới đủ rồi. Tú, mời cháu nói trước. Mọi người muốn gì?
 - 有人晚上要停車，有人白天要看樹。 | Có người buổi tối cần đậu xe, có người ban ngày muốn ngắm cây. | 一個是晚上，一個是白天？有意思。 | Một bên buổi tối, một bên ban ngày? Thú vị đó.
 - 大家都喜歡這裡，我們一起想辦法。 | Ai cũng thích nơi này, mình cùng nghĩ cách. | 好，一起想辦法！ | Được, cùng nghĩ cách!
@@ -555,7 +555,7 @@
 - 昨天晚上，誰來過這裡？ | Tối qua ai đã tới đây? | 趙太太來過。她很難過，沒說話。 | Bà Triệu có tới. Bà ấy buồn lắm, không nói gì.
 - 我可以看監視器嗎？ | Tôi xem camera được không? | 可以。你看，有一個人拿著盒子。 | Được. Cô xem nè, có người cầm một cái hộp.
 - 我要兩個麵包，不要腳印。 | Tôi lấy hai cái bánh, không lấy dấu chân. | 好，兩個麵包。……你不是偵探嗎？ | Được, hai cái bánh. …Cô không phải thám tử à? | Bạn đang điều tra. Hãy hỏi tối qua ai đã tới.
-3 你們偵探是不是都覺得，有麵粉就是麵包店的人？這條街上，踩過我門口的人，一天有一百個呢。 | Thám tử các cô cứ thấy có bột mì là nghĩ tới người tiệm bánh à? Trên phố này, người giẫm qua cửa nhà tôi mỗi ngày có cả trăm đó.
+3 你們偵探是不是都覺得，有麵粉就是麵包店的人？這條街上，踩過我門口的人，一天有一百個呢。 | Thám tử các cô cứ thấy có bột mì là nghĩ tới người tiệm bánh à? Trên phố này, người đạp qua cửa nhà tôi mỗi ngày có cả trăm đó.
 - 一百個裡面，半夜三點來的有幾個？ | Trong một trăm người đó, mấy người tới lúc ba giờ sáng? | ……厲害。只有一個。她叫我別說的。 | …Cô giỏi đó. Chỉ một người. Bà ấy dặn tôi đừng nói.
 - 我不懷疑您。我在想，是誰走進您的店，又走了回去。 | Tôi không nghi cô. Tôi đang nghĩ ai đã vào tiệm cô rồi lại quay về. | 又走回去……你是說，那雙鞋是從對面來的？ | Quay về… ý cô là đôi giày đó từ bên kia đường sang?
 - 一百個？那我只好把一百個人都抓起來。 | Một trăm người? Vậy tôi đành bắt cả trăm người. | 你開偵探社多久了？……十一天？我就知道。 | Cô mở văn phòng thám tử bao lâu rồi? …Mười một ngày? Tôi biết ngay. | Hãy thu hẹp phạm vi: ai tới vào đúng giờ đó.
@@ -857,7 +857,7 @@
 ^ 5 22:00
 1 「今天的問題：你每天經過、可是從來沒進去過的地方，是哪裡？」 | "Câu hỏi hôm nay: nơi ngày nào bạn cũng đi ngang mà chưa từng bước vào là đâu?"
 - 我家樓下的舊書店，門口有一隻橘色的貓。 | Tiệm sách cũ dưới nhà mình, trước cửa có một con mèo cam. | ……橘色的貓？是不是只有一隻耳朵？ | …Mèo cam? Có phải nó chỉ có một tai không?
-- 一家花店。我怕進去了，不知道要買給誰。 | Một tiệm hoa. Mình sợ vào rồi không biết mua cho ai. | 買給自己啊。……對了，那家花店旁邊，是不是有一棵大樹？ | Mua cho mình chứ. …À này, cạnh tiệm hoa đó có phải có một cái cây to không?
+- 一家花店。我怕進去了，不知道要買給誰。 | Một tiệm hoa. Mình sợ vào rồi không biết mua cho ai. | 買給自己啊。……對了，那家花店旁邊，是不是有一棵大樹？ | Mua cho mình chứ. …À này, cạnh tiệm hoa đó có phải có một cái cây lớn không?
 - 我家的廁所，我每天經過，都沒有進去。 | Nhà vệ sinh nhà mình, ngày nào mình cũng đi ngang mà không vào. | 哈哈哈！那你……還好嗎？ | Ha ha ha! Vậy bạn… ổn không? | Người ta hỏi một nơi khiến bạn tò mò. Trả lời thật thì hay hơn.
 2 「今天的問題：你家附近有什麼？」 | "Câu hỏi hôm nay: gần nhà bạn có gì?"
 - 有一家書店，還有一隻貓。 | Có một tiệm sách, còn có một con mèo. | 什麼顏色的貓？ | Mèo màu gì?
@@ -962,7 +962,7 @@
 - 我吹哨子！三聲，停一下，再三聲。 | Để em thổi còi! Ba tiếng, dừng một chút, lại ba tiếng. | ……聽！左邊有聲音！她在回答我們！ | …Nghe kìa! Bên trái có tiếng! Bạn ấy đang trả lời mình!
 - 她一定先到山屋了，我們快點去吃晚飯。 | Chắc bạn ấy tới nhà nghỉ trước rồi, mình mau đi ăn tối thôi. | 她連路都看不到，怎麼可能先到！ | Bạn ấy còn không thấy đường, sao tới trước được! | Có người lạc thì phải tìm ngay ở nơi thấy lần cuối, không được đoán mò.
 2 小可不見了！你最後在哪裡看到她？ | Tiểu Khả biến mất rồi! Lần cuối em thấy bạn ấy ở đâu?
-- 在那棵大樹旁邊。 | Ở cạnh cái cây to kia. | 好，我們一起回去找。 | Được, mình cùng quay lại tìm.
+- 在那棵大樹旁邊。 | Ở cạnh cái cây lớn kia. | 好，我們一起回去找。 | Được, mình cùng quay lại tìm.
 - 我們大聲叫她的名字吧！ | Mình gọi lớn tên bạn ấy đi! | 小可！小可！……有聲音了！ | Tiểu Khả! Tiểu Khả! …Có tiếng rồi!
 - 我不知道，我在看手機。 | Em không biết, em đang xem điện thoại. | 看手機？這裡沒有訊號！快想！ | Xem điện thoại? Ở đây làm gì có sóng! Nghĩ mau! | Hãy cố nhớ nơi cuối cùng nhìn thấy bạn ấy.
 3 繩子是被解開的，不是斷的。她可能是想撿東西，或者……人冷到一個程度，會做奇怪的事。我們只有二十分鐘的光。 | Dây bị tháo ra, không phải đứt. Có thể bạn ấy muốn lượm gì đó, hoặc… người ta lạnh tới mức nào đó sẽ làm chuyện lạ. Mình chỉ còn hai mươi phút ánh sáng.

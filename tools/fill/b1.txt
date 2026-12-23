@@ -17,7 +17,7 @@
 護照快到期了，我得去[更新]。|發明 複製 刪除|Hộ chiếu sắp hết hạn, tôi phải đi gia hạn.
 請先把檔案[下載]到電腦裡，再打開。|上傳 刪除 列印|Hãy tải tập tin về máy trước rồi mở.
 這份報告我需要紙本，請幫我[列印]出來。|下載 刪除 上傳|Báo cáo này tôi cần bản giấy, in ra giúp tôi.
-我不小心把照片都[刪除]了，現在一張也沒有。|儲存 複製 列印|Tôi lỡ tay xóa hết ảnh, giờ không còn tấm nào.
+我不小心把照片都[刪除]了，現在一張也沒有。|儲存 複製 列印|Tôi lỡ tay xóa hết hình, giờ không còn tấm nào.
 用這個軟體之前，要先[註冊]一個帳號。|刪除 關閉 忘記|Trước khi dùng phần mềm này phải đăng ký tài khoản.
 為了安全，請每三個月換一次[密碼]。|螢幕 鍵盤 耳機|Để an toàn, hãy đổi mật khẩu ba tháng một lần.
 外送員說他已經把餐點放在[櫃檯]了。|天空 屋頂 沙漠|Người giao hàng nói đã để đồ ăn ở quầy lễ tân.
@@ -114,7 +114,7 @@
 昨晚路口發生車禍，幸好沒有人[受傷]。|遲到 迷路 失業|Tối qua ngã tư xảy ra tai nạn, may mà không ai bị thương.
 路上塞車，[幸好]我提早出門，沒有遲到。|可惜 難怪 萬一|Đường kẹt xe, may mà tôi ra khỏi nhà sớm nên không trễ.
 這麼好的機會你沒參加，真[可惜]。|幸好 恭喜 羨慕|Cơ hội tốt vậy mà bạn không tham gia, thật tiếc.
-原來他昨天沒睡，[難怪]今天一直打瞌睡。|可惜 幸好 不管|Thì ra hôm qua anh ấy không ngủ, thảo nào hôm nay cứ gật gù.
+原來他昨天沒睡，[難怪]今天一直打瞌睡。|可惜 幸好 不管|Thì ra hôm qua anh ấy không ngủ, hèn chi hôm nay cứ gật gù.
 帶件外套吧，[萬一]變冷了怎麼辦？|難怪 幸好 究竟|Mang áo khoác đi, lỡ trời lạnh thì sao?
 你[到底]要不要去？快決定！|難怪 萬一 幸好|Rốt cuộc bạn có đi hay không? Quyết nhanh lên!
 這件事[至少]要花三天才能完成。|至今 最近 曾經|Việc này ít nhất phải ba ngày mới xong.
@@ -169,7 +169,7 @@
 高鐵的[速度]很快，一個小時就到了。|溫度 態度 角度|Tốc độ tàu cao tốc rất nhanh, một tiếng là tới.
 我們應該從別人的[角度]想一想。|溫度 速度 高度|Chúng ta nên thử nghĩ từ góc độ của người khác.
 請[按照]說明書的步驟安裝。|為了 除了 關於|Xin lắp đặt theo các bước trong sách hướng dẫn.
-[根據]氣象報告，明天會下大雨。|為了 除了 由於|Theo dự báo thời tiết, mai mưa to.
+[根據]氣象報告，明天會下大雨。|為了 除了 由於|Theo dự báo thời tiết, mai mưa lớn.
 [由於]天氣不好，飛機晚了兩個小時。|為了 按照 不管|Do thời tiết xấu, máy bay chậm hai tiếng.
 這份工作[對於]他來說太容易了。|由於 按照 為了|Công việc này đối với anh ấy quá dễ.
 [不管]多忙，他每天都打電話給媽媽。|雖然 因為 除了|Dù bận đến mấy, ngày nào anh ấy cũng gọi cho mẹ.
@@ -216,11 +216,11 @@ Bây giờ gần như ai cũng có điện thoại, nó mang lại nhiều tiệ
 
 # b1-khieu-nai|Thư gửi cửa hàng
 您好：我上星期在貴公司的網站買了一雙運動鞋，[訂單/菜單 名單 帳號]號碼是八二六五。昨天收到以後，我[發現/希望 忘記 決定]鞋子的顏色跟網站上的照片不一樣，而且左腳的那隻有一點[破/新 輕 乾]。我想[換/買 賣 借]一雙新的，如果沒有現貨，就請[退/付 賺 存]錢給我。請問我應該怎麼做？寄回去的運費由誰[負擔/欣賞 承認 表達]？希望能儘快得到您的回覆，謝謝。
-Kính gửi quý công ty: Tuần trước tôi mua một đôi giày thể thao trên trang web của quý công ty, mã đơn hàng 8265. Hôm qua nhận hàng, tôi phát hiện màu giày khác với ảnh trên web, hơn nữa chiếc bên trái hơi rách. Tôi muốn đổi một đôi mới, nếu không còn hàng thì xin hoàn tiền. Tôi nên làm thế nào? Phí gửi trả do ai chịu? Mong sớm nhận được hồi âm. Xin cảm ơn.
+Kính gửi quý công ty: Tuần trước tôi mua một đôi giày thể thao trên trang web của quý công ty, mã đơn hàng 8265. Hôm qua nhận hàng, tôi phát hiện màu giày khác với hình trên web, hơn nữa chiếc bên trái hơi rách. Tôi muốn đổi một đôi mới, nếu không còn hàng thì xin hoàn tiền. Tôi nên làm thế nào? Phí gửi trả do ai chịu? Mong sớm nhận được hồi âm. Xin cảm ơn.
 
 # b1-di-tau-dao|Đi vòng quanh đảo
 去年夏天，我跟兩個朋友騎腳踏車[環島/回家 上班 留學]，一共花了十二天。出發以前，我們每個週末都去[練習/睡覺 加班 購物]，也查了很多資料。第三天遇到大雨，衣服全溼了，我差一點就想[放棄/成功 慶祝 結婚]。幸好路邊一位老先生請我們進去[躲/淋 下 看]雨，還給我們熱湯喝。最後一天回到臺北的時候，我們都哭了。這次旅行讓我[了解/懷疑 誤會 忽略]，只要不停地往前，再遠的地方也會[到/丟 停 忘]。
-Mùa hè năm ngoái, tôi cùng hai người bạn đạp xe vòng quanh đảo, mất tổng cộng mười hai ngày. Trước khi đi, cuối tuần nào chúng tôi cũng tập, cũng tra nhiều tài liệu. Ngày thứ ba gặp mưa to, quần áo ướt hết, tôi suýt muốn bỏ cuộc. May mà một cụ ông bên đường mời vào trú mưa, còn cho uống canh nóng. Ngày cuối về đến Đài Bắc, chúng tôi đều khóc. Chuyến đi giúp tôi hiểu rằng, chỉ cần không ngừng tiến lên, nơi xa đến mấy cũng tới.
+Mùa hè năm ngoái, tôi cùng hai người bạn đạp xe vòng quanh đảo, mất tổng cộng mười hai ngày. Trước khi đi, cuối tuần nào chúng tôi cũng tập, cũng tra nhiều tài liệu. Ngày thứ ba gặp mưa lớn, quần áo ướt hết, tôi suýt muốn bỏ cuộc. May mà một cụ ông bên đường mời vào trú mưa, còn cho uống canh nóng. Ngày cuối về đến Đài Bắc, chúng tôi đều khóc. Chuyến đi giúp tôi hiểu rằng, chỉ cần không ngừng tiến lên, nơi xa đến mấy cũng tới.
 
 # b1-ve-sinh-rac|Đổ rác ở Đài Loan
 剛到臺灣的外國人，常常對丟垃圾的方式感到[驚訝/驕傲 後悔 寂寞]。這裡的街上很少看得到垃圾桶，垃圾車每天在[固定/奇怪 隨便 傳統]的時間來，還會播放音樂。大家一聽到音樂，就提著垃圾下樓[等/躲 找 騙]。垃圾要先[分類/合併 購買 製造]：紙、塑膠和玻璃可以回收，剩菜也要分開。在臺北，還[必須/不必 曾經 難怪]使用政府規定的垃圾袋。雖然一開始覺得[麻煩/輕鬆 幸運 便宜]，但是街道也因此變得很乾淨。
@@ -245,7 +245,7 @@ Sinh viên có nên đi làm thêm không? Mỗi người một quan điểm. Ng
 他的手機沒電了，所以我[聯絡]不到他。|練習 連續 介紹|Điện thoại anh ấy hết pin nên tôi không liên lạc được.
 這個箱子太重，請你[幫忙]搬一下。|生氣 聊天 請客|Cái thùng này nặng quá, nhờ bạn giúp khiêng một chút.
 這雙鞋子有點[緊]，有沒有大一號的？|鬆 寬 長|Đôi giày này hơi chật, có cỡ lớn hơn một số không?
-外面風很大，把[窗戶]關起來吧。|冰箱 電視 抽屜|Ngoài kia gió to, đóng cửa sổ lại đi.
+外面風很大，把[窗戶]關起來吧。|冰箱 電視 抽屜|Ngoài kia gió lớn, đóng cửa sổ lại đi.
 我把護照放在桌子的[抽屜]裡。|窗戶 牆壁 地板|Tôi để hộ chiếu trong ngăn kéo bàn.
 弟弟把牛奶倒在[地板]上，媽媽正在擦。|天花板 屋頂 抽屜|Em trai làm đổ sữa ra sàn, mẹ đang lau.
 我[平常]七點起床，週末會睡到九點。|突然 剛才 後來|Bình thường tôi dậy lúc bảy giờ, cuối tuần ngủ tới chín giờ.
@@ -274,11 +274,11 @@ Tuần trước tôi chuyển nhà. Phòng cũ tuy rẻ nhưng xa công ty quá,
 
 # b1-quen-o|Cây dù để quên
 昨天下大雨，我坐公車的時候把雨傘[忘/記 送 賣]在座位上了。那把傘是姐姐送我的生日禮物，我很[難過/高興 舒服 滿意]。我打電話到公車公司，服務人員問我雨傘是什麼[顏色/味道 聲音 天氣]，在幾點的車上丟的。他們找了一會兒，說沒有人[送/賣 買 修]回來。沒想到今天早上，同一位司機看到我，馬上從座位後面[拿出/放進 丟掉 收進]那把傘，笑著說：「我知道你今天還會坐這班車。」
-Hôm qua mưa to, lúc đi xe buýt tôi để quên dù trên ghế. Cây dù đó là quà sinh nhật chị tặng, tôi rất buồn. Tôi gọi điện tới công ty xe buýt, nhân viên hỏi dù màu gì, mất trên chuyến mấy giờ. Họ tìm một lúc rồi nói chưa ai đem trả. Không ngờ sáng nay, vẫn bác tài ấy nhìn thấy tôi liền lấy cây dù từ sau ghế ra, cười nói: "Tôi biết hôm nay cậu vẫn đi chuyến này."
+Hôm qua mưa lớn, lúc đi xe buýt tôi để quên dù trên ghế. Cây dù đó là quà sinh nhật chị tặng, tôi rất buồn. Tôi gọi điện tới công ty xe buýt, nhân viên hỏi dù màu gì, mất trên chuyến mấy giờ. Họ tìm một lúc rồi nói chưa ai đem trả. Không ngờ sáng nay, vẫn bác tài đó nhìn thấy tôi liền lấy cây dù từ sau ghế ra, cười nói: "Tôi biết hôm nay cậu vẫn đi chuyến này."
 
 # b1-mua-dien-thoai|Mua điện thoại cho bà
 奶奶的手機用了八年，聲音越來越[小/甜 貴 亮]，常常聽不清楚我們說什麼。上個週末，我陪她去買新的。店員[介紹/練習 照顧 參加]了好幾種最新的手機，可是奶奶覺得太複雜了。最後她選了一支[字/車 桌子 紙]比較大、按鈕比較少的。回到家，我教她怎麼傳照片。她學得很慢，但是很[認真/隨便 緊張 無聊]。晚上我收到她的第一張照片，拍的是她自己的[腳/歌 聲音 名字]！
-Điện thoại của bà dùng tám năm, tiếng càng lúc càng nhỏ, hay không nghe rõ chúng tôi nói gì. Cuối tuần trước tôi đưa bà đi mua cái mới. Nhân viên giới thiệu nhiều loại mới nhất nhưng bà thấy phức tạp quá. Cuối cùng bà chọn cái chữ to, ít nút. Về nhà tôi dạy bà gửi ảnh. Bà học chậm nhưng rất nghiêm túc. Tối đó tôi nhận tấm ảnh đầu tiên của bà, chụp đúng bàn chân bà!
+Điện thoại của bà dùng tám năm, tiếng càng lúc càng nhỏ, hay không nghe rõ chúng tôi nói gì. Cuối tuần trước tôi đưa bà đi mua cái mới. Nhân viên giới thiệu nhiều loại mới nhất nhưng bà thấy phức tạp quá. Cuối cùng bà chọn cái chữ lớn, ít nút. Về nhà tôi dạy bà gửi hình. Bà học chậm nhưng rất nghiêm túc. Tối đó tôi nhận tấm hình đầu tiên của bà, chụp đúng bàn chân bà!
 
 我的電腦[當機]了，剛才寫的報告都不見了。|開機 上網 充電|Máy tính tôi bị treo, báo cáo vừa viết mất hết.
 這件毛衣洗過以後[縮水]了，我穿不下。|流行 打折 過期|Áo len này giặt xong bị co, tôi mặc không vừa.
@@ -288,8 +288,8 @@ Hôm qua mưa to, lúc đi xe buýt tôi để quên dù trên ghế. Cây dù �
 
 請在這張[表格]上填寫你的姓名和生日。|收據 地圖 海報|Xin điền họ tên và ngày sinh vào mẫu đơn này.
 開車的時候一定要[繫]安全帶。|戴 掛 貼|Khi lái xe nhất định phải thắt dây an toàn.
-我把舊照片[整理]成一本相簿。|打掃 檢查 練習|Tôi sắp xếp ảnh cũ thành một quyển album.
-他說話太小聲，請他[大聲]一點。|安靜 客氣 小心|Anh ấy nói nhỏ quá, bảo anh ấy nói to lên một chút.
+我把舊照片[整理]成一本相簿。|打掃 檢查 練習|Tôi sắp xếp hình cũ thành một quyển album.
+他說話太小聲，請他[大聲]一點。|安靜 客氣 小心|Anh ấy nói nhỏ quá, bảo anh ấy nói lớn lên một chút.
 他每天早上都[澆]花，陽台的花開得很漂亮。|摘 剪 吃|Sáng nào anh ấy cũng tưới hoa, hoa ở ban công nở rất đẹp.
 這個杯子是玻璃做的，請[輕輕]地放。|重重 大聲 深深|Cái ly này làm bằng thủy tinh, xin đặt nhẹ nhàng.
 孩子[吹]滅了蛋糕上的蠟燭。|咬 切 推|Đứa bé thổi tắt nến trên bánh kem.
@@ -327,7 +327,7 @@ Hôm qua mưa to, lúc đi xe buýt tôi để quên dù trên ghế. Cây dù �
 我們先[計畫]好路線，再出發。|忘記 錯過 結束|Mình lên kế hoạch đường đi trước rồi hãy xuất phát.
 我起得太晚，[錯過]了七點的火車。|趕上 坐上 等到|Tôi dậy trễ quá, lỡ chuyến tàu bảy giờ.
 還有五分鐘，快跑還[趕得上]最後一班車。|看得懂 記得住 睡得著|Còn năm phút, chạy nhanh vẫn kịp chuyến xe cuối.
-這個箱子太大，車子裡[放不下]。|聽不懂 想不到 吃不飽|Cái thùng này to quá, trong xe để không vừa.
+這個箱子太大，車子裡[放不下]。|聽不懂 想不到 吃不飽|Cái thùng này lớn quá, trong xe để không vừa.
 題目太難了，我[想不出]答案。|放不下 搬不動 睡不著|Đề khó quá, tôi không nghĩ ra đáp án.
 這張沙發很重，我一個人[搬不動]。|想不出 看不清 吃不慣|Cái sofa này nặng, một mình tôi không khiêng nổi.
 我剛來的時候[吃不慣]這裡的菜，現在很喜歡。|搬不動 聽不見 趕不上|Hồi mới tới tôi không quen ăn món ở đây, giờ rất thích.
@@ -383,7 +383,7 @@ Hôm qua mưa to, lúc đi xe buýt tôi để quên dù trên ghế. Cây dù �
 Tốt nghiệp xong tôi một mình làm việc ở Đài Bắc. Lương không thấp nhưng cứ đến cuối tháng là tiền luôn thiếu. Sau đó bạn tôi khuyên ghi lại tiền tiêu mỗi ngày. Ghi một tháng tôi mới phát hiện riêng mua đồ uống đã hết ba ngàn! Giờ tôi tự mang nước, và gửi trước một phần lương mỗi tháng vào ngân hàng. Nửa năm trôi qua, tôi đã có năm mươi ngàn. Tôi định dùng số tiền này đi nghỉ ở Nhật. Thật ra tiết kiệm không khó, quan trọng là tạo thành thói quen.
 # b1-hoc-lai-xe|Học lái xe
 去年我為了換工作，決定去學開車。[教練/導演 記者 廚師]是一位很嚴的先生，我一做錯，他就大聲說話，我常常[緊張/無聊 得意 輕鬆]得忘了要踩哪裡。第一次考試，我因為沒有看後面的車，所以沒[通過/經過 超過 難過]。我本來想[放棄/堅持 繼續 開始]，可是教練說：「你已經進步很多了，再試一次吧。」我聽了很[感動/生氣 失望 害怕]。第二次，我終於拿到了[駕照/護照 收據 履歷]。
-Năm ngoái để đổi việc, tôi quyết định học lái xe. Huấn luyện viên là một ông rất nghiêm, tôi làm sai là ông nói to, tôi hay căng thẳng đến quên phải đạp chỗ nào. Lần thi đầu tôi trượt vì không nhìn xe phía sau. Tôi định bỏ cuộc, nhưng ông nói: "Anh tiến bộ nhiều rồi, thử lại lần nữa đi." Tôi nghe rất cảm động. Lần thứ hai cuối cùng tôi cũng lấy được bằng lái.
+Năm ngoái để đổi việc, tôi quyết định học lái xe. Huấn luyện viên là một ông rất nghiêm, tôi làm sai là ông nói lớn, tôi hay căng thẳng đến quên phải đạp chỗ nào. Lần thi đầu tôi rớt vì không nhìn xe phía sau. Tôi định bỏ cuộc, nhưng ông nói: "Anh tiến bộ nhiều rồi, thử lại lần nữa đi." Tôi nghe rất cảm động. Lần thứ hai cuối cùng tôi cũng lấy được bằng lái.
 # b1-thong-bao-cup-nuoc|Thông báo cúp nước
 各位住戶：因為要[修理/製造 拍攝 搬走]水管，本大樓下星期三早上九點到下午五點[停/漲 送 省]水。請大家[事先/後來 當時 最後]用水桶裝好需要的水。停水的時候，洗衣機和熱水器請不要[使用/打掃 購買 介紹]。恢復供水以後，水一開始可能會有一點黃，請先讓水流幾分鐘再用。若還有其他[問題/答案 成績 機會]，可以到一樓問管理員。給大家添麻煩了，我們很[抱歉/感謝 可惜 羨慕]。
 Kính gửi các hộ: do cần sửa ống nước, tòa nhà sẽ cúp nước từ 9 giờ sáng đến 5 giờ chiều thứ Tư tuần sau. Mọi người vui lòng trữ sẵn nước cần dùng trong xô. Khi cúp nước xin đừng dùng máy giặt và bình nóng lạnh. Sau khi có nước lại, lúc đầu nước có thể hơi vàng, xin để chảy vài phút rồi hãy dùng. Nếu còn vấn đề khác có thể hỏi quản lý ở tầng một. Chúng tôi rất xin lỗi vì làm phiền mọi người.

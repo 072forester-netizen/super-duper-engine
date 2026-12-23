@@ -14,6 +14,7 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from grammar_c import C_SENTS, GT_C  # noqa: E402
+from mien_nam import doi, nghia  # noqa: E402  (nghĩa hiện ra theo giọng miền Nam)
 
 ROOT = Path(__file__).resolve().parent.parent
 D = ROOT / "data"
@@ -223,10 +224,10 @@ if __name__ == "__main__":
     tones, s1 = build_tones()
     sents, s2 = build_sentences()
     o = ROOT / "games" / "data" / "games.json"
-    o.write_text(json.dumps({"note": "Tự sinh bởi tools/build_games.py — đừng sửa tay.", "tones": [t for t in tones if t[3] <= 4], "sentences": sents},
+    o.write_text(json.dumps({"note": "Tự sinh bởi tools/build_games.py — đừng sửa tay.", "tones": [t[:4] + [nghia(t[4])] for t in tones if t[3] <= 4], "sentences": doi(sents)},
                             ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     # từ cấp 5–7 (C1–C2+, v5.4.0) để file riêng, trang chỉ tải khi người chơi chọn cấp cao
     oc = ROOT / "games" / "data" / "words-c.json"
-    oc.write_text(json.dumps({"note": "Tự sinh bởi tools/build_games.py — từ TBCL cấp 5–7.", "tones": [t for t in tones if t[3] >= 5]},
+    oc.write_text(json.dumps({"note": "Tự sinh bởi tools/build_games.py — từ TBCL cấp 5–7.", "tones": [t[:4] + [nghia(t[4])] for t in tones if t[3] >= 5]},
                              ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"tones {len(tones)} (bỏ {s1}) · sentences {len(sents)} (bỏ {s2}) → {o} {o.stat().st_size} bytes · {oc.name} {oc.stat().st_size} bytes")

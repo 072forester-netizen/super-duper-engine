@@ -32,7 +32,7 @@
 多運動、少喝酒，身體才會[健康]。|便宜 新鮮 安靜|Vận động nhiều, uống ít rượu thì cơ thể mới khỏe.
 這條褲子太長，我想換[短]一點的。|高 重 胖|Quần này dài quá, tôi muốn đổi cái ngắn hơn.
 這家飯店很好，[服務]也不錯。|風景 天氣 成績|Khách sạn này tốt, phục vụ cũng được.
-山上的[風景]真美，我照了很多相。|成績 味道 聲音|Phong cảnh trên núi đẹp thật, tôi chụp nhiều ảnh.
+山上的[風景]真美，我照了很多相。|成績 味道 聲音|Phong cảnh trên núi đẹp thật, tôi chụp nhiều hình.
 這個湯的[味道]有點鹹。|風景 聲音 顏色|Canh này vị hơi mặn.
 你喜歡什麼[顏色]？我喜歡藍色。|味道 聲音 樣子|Bạn thích màu gì? Tôi thích màu xanh.
 你的[聲音]怎麼了？感冒了嗎？|顏色 味道 風景|Giọng bạn sao vậy? Bị cảm à?
@@ -77,7 +77,7 @@
 我[剛]到家，還沒吃飯。|就 再 才|Tôi vừa về đến nhà, chưa ăn cơm.
 公車[快要]來了，準備好零錢吧。|昨天 從來 以前|Xe buýt sắp tới rồi, chuẩn bị tiền lẻ đi.
 請你[關]燈，我要睡覺了。|開 拿 搬|Tắt đèn giúp, tôi đi ngủ đây.
-他把照片[掛]在牆上。|吃 穿 戴|Anh ấy treo ảnh lên tường.
+他把照片[掛]在牆上。|吃 穿 戴|Anh ấy treo hình lên tường.
 房間太熱了，把窗戶[打開]吧。|關上 拿走 放下|Phòng nóng quá, mở cửa sổ ra đi.
 你的手[受傷]了，快去看醫生。|感冒 發燒 頭痛|Tay bạn bị thương rồi, mau đi khám đi.
 他[發燒]到三十九度，今天不能上班。|受傷 減肥 運動|Anh ấy sốt tới ba mươi chín độ, hôm nay không đi làm được.
@@ -173,7 +173,7 @@
 書桌太重了，你可以幫我[搬]嗎？|寄 戴 接|Bàn học nặng quá, bạn khiêng giúp tôi được không?
 天氣冷，出門要[戴]手套。|拿 搬 寄|Trời lạnh, ra ngoài phải đeo găng tay.
 我把舊衣服都[丟]了。|吃 念 騎|Tôi vứt hết quần áo cũ rồi.
-他不小心把杯子[打破]了。|打開 打掃 打折|Anh ấy lỡ tay làm vỡ cái ly.
+他不小心把杯子[打破]了。|打開 打掃 打折|Anh ấy lỡ tay làm bể cái ly.
 糟糕！我的錢包[不見]了！|找到 看見 買到|Chết rồi! Ví của tôi mất rồi!
 外面有人在[敲門]，你去看看是誰。|搬家 排隊 點菜|Bên ngoài có người gõ cửa, bạn ra xem ai.
 電話[響]了，快去接。|壞 舊 重|Điện thoại reo kìa, ra nghe mau.
@@ -303,7 +303,7 @@ Nhiều người hỏi tôi học tiếng Trung thế nào. Cách của tôi r�
 
 # a2-bao-bao|Tin bão
 [颱風/春天 太陽 朋友]明天晚上會到臺灣，風和雨都會很[大/高 貴 重]。請大家不要去海邊，也不要去爬山，在外面非常[危險/安靜 輕鬆 熱鬧]。今天請先準備好水和[食物/作業 禮物 功課]，把門和窗戶[關好/打開 洗好 賣完]。後天要不要上班上課，今天晚上八點會在電視上[告訴/認識 歡迎 決定]大家。
-Tối mai bão sẽ tới Đài Loan, gió mưa đều rất lớn. Xin mọi người đừng ra biển, cũng đừng leo núi, ở ngoài trời rất nguy hiểm. Hôm nay hãy chuẩn bị sẵn nước và thức ăn, đóng kỹ cửa và cửa sổ. Ngày kia có đi làm đi học hay không, tám giờ tối nay sẽ thông báo trên tivi.
+Tối mai bão sẽ tới Đài Loan, gió mưa đều rất lớn. Xin mọi người đừng ra biển, cũng đừng leo núi, ở ngoài trời rất nguy hiểm. Hôm nay hãy chuẩn bị sẵn nước và thức ăn, đóng kỹ cửa và cửa sổ. Ngày mốt có đi làm đi học hay không, tám giờ tối nay sẽ thông báo trên tivi.
 
 請問，[洗手間]在哪裡？我想洗手。|書店 教室 銀行|Xin hỏi nhà vệ sinh ở đâu? Tôi muốn rửa tay.
 今天很冷，你要多穿一件[衣服]。|桌子 雨傘 書包|Hôm nay lạnh, bạn phải mặc thêm một cái áo.
@@ -331,7 +331,7 @@ Tối mai bão sẽ tới Đài Loan, gió mưa đều rất lớn. Xin mọi ng
 
 # a2-di-bien|Đi biển
 星期六天氣很好，我和三個同學一起去[海邊/教室 醫院 銀行]玩。我們早上八點坐火車，十點就[到/走 住 回]了。小美喜歡游泳，她一直在水裡；我不會游泳，[所以/可是 因為 雖然]坐在旁邊看書。中午我們吃了又大又新鮮的[魚/花 車 書]。回家的時候大家都很[累/甜 貴 遠]，在火車上就睡著了。
-Thứ bảy trời đẹp, tôi và ba bạn học cùng đi biển chơi. Tám giờ sáng đi tàu, mười giờ là tới. Tiểu Mỹ thích bơi, cứ ở dưới nước suốt; tôi không biết bơi nên ngồi bên cạnh đọc sách. Buổi trưa chúng tôi ăn cá vừa to vừa tươi. Lúc về ai cũng mệt, ngủ luôn trên tàu.
+Thứ bảy trời đẹp, tôi và ba bạn học cùng đi biển chơi. Tám giờ sáng đi tàu, mười giờ là tới. Tiểu Mỹ thích bơi, cứ ở dưới nước suốt; tôi không biết bơi nên ngồi bên cạnh đọc sách. Buổi trưa chúng tôi ăn cá vừa lớn vừa tươi. Lúc về ai cũng mệt, ngủ luôn trên tàu.
 
 # a2-mua-trai-cay|Mua trái cây
 我家附近有一個小市場，那裡的水果又新鮮又[便宜/貴 髒 慢]。今天早上我去[買/賣 喝 穿]西瓜，老闆說：「一個一百塊，兩個一百五。」我家只有兩個人，吃不[完/到 見 好]那麼多，所以我買了一個。老闆人很[好/壞 冷 高]，還送我三個橘子。回家以後，我把西瓜放進[冰箱/書包 衣櫃 浴室]，晚上看電視的時候跟妹妹一起吃。
@@ -359,7 +359,7 @@ Lớp tôi có bạn mới tên David, là người Mỹ. Bạn ấy nói tiến
 
 我把手機放在家裡，忘了[帶]出來。|借 換 戴|Tôi để điện thoại ở nhà, quên mang theo.
 請大家把手[舉]起來。|放 坐 睡|Mời mọi người giơ tay lên.
-他[抱]著孩子上公車，很多人讓座給他。|騎 背 開|Anh ấy bế con lên xe buýt, nhiều người nhường chỗ.
+他[抱]著孩子上公車，很多人讓座給他。|騎 背 開|Anh ấy bồng con lên xe buýt, nhiều người nhường chỗ.
 弟弟走路不看路，[跌倒]了。|起床 出發 上網|Em trai đi không nhìn đường, bị té.
 請你[猜]一猜，這是什麼？|借 搬 騎|Bạn đoán xem đây là cái gì?
 他說的話很好笑，大家都[笑]了。|哭 吵 病|Anh ấy nói chuyện buồn cười, mọi người đều cười.
@@ -419,7 +419,7 @@ Lớp tôi có bạn mới tên David, là người Mỹ. Bạn ấy nói tiến
 我想買這一[套]衣服，外套跟褲子一起買。|頂 雙 杯|Tôi muốn mua bộ này, cả áo khoác lẫn quần.
 這個故事很長，我只看了一[半]。|共 樣 起|Truyện này dài, tôi mới đọc một nửa.
 我的電話號碼[換]了，請記一下新的。|借 丟 還|Số điện thoại của tôi đổi rồi, xin ghi lại số mới.
-哥哥考上大學，爸爸很高興，[請]大家吃飯。|叫做 問 找到|Anh trai đỗ đại học, ba vui, mời mọi người đi ăn.
+哥哥考上大學，爸爸很高興，[請]大家吃飯。|叫做 問 找到|Anh trai đậu đại học, ba vui, mời mọi người đi ăn.
 這件事很[急]，請你馬上告訴他。|慢 遠 懶|Việc này gấp, xin bạn báo cho anh ấy ngay.
 我[差]十塊錢，不能買這本書。|賺 多 付|Tôi thiếu mười đồng, không mua được quyển sách này.
 他在餐廳工作，每個月[賺]四萬塊。|丟 差 花光|Anh ấy làm ở nhà hàng, mỗi tháng kiếm bốn mươi ngàn.
@@ -433,7 +433,7 @@ Lớp tôi có bạn mới tên David, là người Mỹ. Bạn ấy nói tiến
 我小時候住在鄉下，[後來]搬到台北。|然而 如果 剛才|Hồi nhỏ tôi sống ở quê, về sau chuyển lên Đài Bắc.
 昨天有人[打電話]找你，我說你不在。|打掃 打折 打開|Hôm qua có người gọi điện tìm bạn, tôi nói bạn không có nhà.
 週末我們去山上[露營]，晚上睡在帳篷裡。|上班 逛街 游泳|Cuối tuần chúng tôi lên núi cắm trại, tối ngủ trong lều.
-哥哥在公園裡[釣魚]，釣到兩條大的。|爬山 跑步 照相|Anh trai câu cá trong công viên, câu được hai con to.
+哥哥在公園裡[釣魚]，釣到兩條大的。|爬山 跑步 照相|Anh trai câu cá trong công viên, câu được hai con lớn.
 我們坐在一起[討論]這個問題。|放假 開學 刷牙|Chúng tôi ngồi cùng nhau thảo luận vấn đề này.
 老師請我[回答]他的問題。|複習 介紹 打掃|Thầy gọi tôi trả lời câu hỏi của thầy.
 我打算[邀請]全班同學來我家玩。|離開 照顧 練習|Tôi định mời cả lớp đến nhà chơi.

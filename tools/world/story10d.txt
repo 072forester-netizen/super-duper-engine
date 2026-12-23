@@ -59,7 +59,7 @@
 - 要不要去看醫生？ | Có đi khám không? | 要。你可以幫我打電話嗎？ | Có. Cậu gọi điện giúp tôi được không?
 - 我的腿不痛，我很好。 | Chân tôi không đau, tôi khỏe. | 我是說我的腿…… | Tôi nói chân tôi mà… | Anh ấy nói chân mình bị đau.
 3 我以前想，只要騎得快，就不用想別的事。結果腿一停下來，那些事全部都追上來了。你慢慢騎的時候，都在想什麼？ | Trước tôi nghĩ cứ đạp nhanh là khỏi phải nghĩ chuyện khác. Ai ngờ chân vừa dừng, mấy chuyện đó đuổi kịp hết. Lúc đạp chậm cậu nghĩ gì?
-- 想我爺爺。有時候會哭，可是風一吹就乾了。 | Nghĩ tới ông tôi. Có lúc khóc, nhưng gió thổi là khô. | ……我也想哭很久了。這裡風夠不夠大？ | …Tôi cũng muốn khóc lâu rồi. Ở đây gió đủ to không?
+- 想我爺爺。有時候會哭，可是風一吹就乾了。 | Nghĩ tới ông tôi. Có lúc khóc, nhưng gió thổi là khô. | ……我也想哭很久了。這裡風夠不夠大？ | …Tôi cũng muốn khóc lâu rồi. Ở đây gió đủ lớn không?
 - 想下一餐要吃什麼。你要不要跟我們慢慢騎一天？ | Nghĩ bữa sau ăn gì. Anh có muốn đạp chậm với tụi tôi một ngày không? | 慢慢騎一天……我的手錶會以為我死掉了。哈哈，好！ | Đạp chậm một ngày… đồng hồ của tôi sẽ tưởng tôi chết rồi. Ha ha, được!
 - 我什麼都不想，所以我從來不會覺得難過。 | Tôi chẳng nghĩ gì cả, nên tôi không bao giờ thấy buồn. | 真好。……我好像問錯人了。 | Sướng thật. …Hình như tôi hỏi nhầm người. | Anh ấy vừa mở lòng lần đầu tiên.
 
@@ -106,7 +106,7 @@
 ^ 1 21:00
 1 醫生說我不能騎快，只能慢慢騎。所以……我可以跟你們一起走嗎？我負責買早餐！ | Bác sĩ bảo tôi không được đạp nhanh, chỉ được đạp chậm. Nên… tôi đi cùng hai cậu được không? Tôi lo mua bữa sáng!
 2 我可以跟你們去台南嗎？ | Tôi đi Đài Nam với hai cậu được không?
-3 我今天慢慢走去看醫生，才發現台中的路上有好多大樹。我來過三次，三次都不知道。真的有一點丟臉。 | Hôm nay tôi đi bộ chầm chậm tới chỗ bác sĩ, mới biết đường Đài Trung có bao nhiêu là cây to. Tôi tới ba lần, cả ba lần đều không biết. Ngại thật.
+3 我今天慢慢走去看醫生，才發現台中的路上有好多大樹。我來過三次，三次都不知道。真的有一點丟臉。 | Hôm nay tôi đi bộ chầm chậm tới chỗ bác sĩ, mới biết đường Đài Trung có bao nhiêu là cây lớn. Tôi tới ba lần, cả ba lần đều không biết. Ngại thật.
 
 # ================ Nhận nuôi chó 2
 % cun2 cub | Tuyến xe 307 | A2 | -1

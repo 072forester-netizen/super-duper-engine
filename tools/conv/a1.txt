@@ -29,7 +29,7 @@ m 你星期六有空嗎？=Thứ Bảy bạn rảnh không?
 # a1-05 A1 r
 f 你家有幾個人？=Nhà bạn có mấy người?
 * 五個，我有兩個弟弟。=Năm người, tôi có hai em trai.
-- 我家很大。=Nhà tôi rất to.
+- 我家很大。=Nhà tôi rất lớn.
 - 我弟弟在家。=Em trai tôi ở nhà.
 - 我是越南人。=Tôi là người Việt Nam.
 ! 幾個人 hỏi số người, đáp án có số: 五個.

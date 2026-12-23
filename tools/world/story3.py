@@ -148,7 +148,7 @@ CH['hai3'] = dict(start='u1', nodes=dict(
    BAD('您在家看電視就好。', 'Cô cứ ở nhà xem tivi là được ạ.', ('哎唷，你是嫌阿姨老喔？', 'Ui cha, cháu chê cô già đó hả?'), '……就好 ở đây nghe như gạt cô ra. Muốn mời thì nói 想請您…….')],
    nat=('阿姨的湯超有名的，可以拜託您嗎？', '拜託您 thân hơn 麻煩您 một chút, có ý năn nỉ dễ thương.')),
  eO=E('lin', TRO, '好啦好啦，阿姨去聽聽看。合約嘛……星期五以後再說啦。', 'Được rồi được rồi, cô tới nghe thử. Còn hợp đồng ấy mà… để sau thứ Sáu hãy nói.', 'Tờ hợp đồng nằm lại trong ngăn kéo', 'Cô Lâm cất cây bút vào hộp. Trên tường nhà cô có một tấm hình cũ: chính quán cà phê, ngày khai trương.'),
- eP=E('lin', TRO, '湯喔？哎唷，這個阿姨最會了啦！煮一大鍋，夠不夠？', 'Canh hả? Ui cha, cái này cô giỏi nhất! Nấu một nồi thật to, đủ không?', 'Nồi canh của cô Lâm', 'Cô lôi ra chiếc nồi to nhất phố. Lần cuối nó được dùng là đám cưới của chính cô.')))
+ eP=E('lin', TRO, '湯喔？哎唷，這個阿姨最會了啦！煮一大鍋，夠不夠？', 'Canh hả? Ui cha, cái này cô giỏi nhất! Nấu một nồi thật lớn, đủ không?', 'Nồi canh của cô Lâm', 'Cô lôi ra chiếc nồi lớn nhất phố. Lần cuối nó được dùng là đám cưới của chính cô.')))
 
 # ---------------------------------------------------------------- Nhân viên quán 4
 CH['hai4'] = dict(start='v1', nodes=dict(
@@ -157,7 +157,7 @@ CH['hai4'] = dict(start='v1', nodes=dict(
    OK('先把要做的事寫下來，一件一件來。', 'Viết hết việc cần làm ra đã, rồi làm từng việc một.', 'v2', ('對喔！寫下來……哇，只有五件嘛！', 'Ừ ha! Viết ra… oa, có năm việc thôi mà!')),
    BAD('那我們取消吧。', 'Vậy mình hủy đi.', ('蛤？！海報都貼了耶！', 'Hả?! Áp phích dán hết rồi mà!'), '取消 là hủy. Bạn ấy cần người chia việc, không phải bỏ cuộc.')],
    nar='Thứ Sáu. Chiều nay phố Nguyệt Hà rực áp phích vẽ tay.', nat=('冷靜冷靜，我們分工一下。', '分工一下: "mình chia việc nha", rất hay dùng khi làm nhóm.')),
- v2=T('de', QUAN, '您好，外送！林阿姨的湯，一大鍋，小心燙喔！', 'Xin chào, giao hàng đây! Canh của cô Lâm, một nồi to, cẩn thận nóng nha!', 'Nhận hàng.', [
+ v2=T('de', QUAN, '您好，外送！林阿姨的湯，一大鍋，小心燙喔！', 'Xin chào, giao hàng đây! Canh của cô Lâm, một nồi lớn, cẩn thận nóng nha!', 'Nhận hàng.', [
    OK('辛苦了！放這邊就好，喝杯水再走吧。', 'Vất vả cho anh rồi! Để đây là được, uống ly nước rồi hãy đi.', 'v3', ('謝啦！不過我還要去接一個人，先走囉！', 'Cảm ơn nha! Nhưng tôi còn phải đi đón một người, đi trước đây!'), rel=2),
    OK('好重！來，我們一起抬。', 'Nặng quá! Nào, mình cùng khiêng.', 'v3', ('一、二、三！……好，安全送到！', 'Một, hai, ba!… Rồi, giao tới nơi an toàn!')),
    BAD('我們沒有點外送，請拿走。', 'Tụi em không đặt đồ, anh mang đi đi.', ('咦？可是地址寫這裡耶，月河咖啡館。', 'Ơ? Nhưng địa chỉ ghi ở đây mà, quán Nguyệt Hà.'), 'Canh này cô Lâm gửi tới. Chưa chắc thì hỏi: 請問是誰送的？')],
@@ -343,9 +343,9 @@ CH['giao'] = dict(start='g1', nodes=dict(
 
 # ---------------------------------------------------------------- Người giao hàng 2
 CH['giao2'] = dict(start='h1', nodes=dict(
- h1=T('lin', TRO, '阿德啊，阿姨煮了一大鍋湯，要送到咖啡館，你敢不敢接這一單？', 'A Đức à, cô nấu một nồi canh to, cần chở tới quán cà phê, cháu dám nhận đơn này không?', 'Nhận chuyến giao lạ đời.', [
+ h1=T('lin', TRO, '阿德啊，阿姨煮了一大鍋湯，要送到咖啡館，你敢不敢接這一單？', 'A Đức à, cô nấu một nồi canh lớn, cần chở tới quán cà phê, cháu dám nhận đơn này không?', 'Nhận chuyến giao lạ đời.', [
    OK('沒問題，綁緊一點就好。', 'Không vấn đề gì ạ, buộc chặt chút là được.', 'h2', ('好！阿姨這裡有繩子，三條夠不夠？', 'Được! Cô có dây đây, ba sợi đủ không?')),
-   OK('這麼大一鍋？要給幾個人喝啊？', 'Nồi to vậy ạ? Cho mấy người ăn vậy cô?', 'h2', ('整條街的人啊！今天晚上有活動啦！', 'Cả phố chứ mấy! Tối nay có sự kiện mà!')),
+   OK('這麼大一鍋？要給幾個人喝啊？', 'Nồi lớn vậy ạ? Cho mấy người ăn vậy cô?', 'h2', ('整條街的人啊！今天晚上有活動啦！', 'Cả phố chứ mấy! Tối nay có sự kiện mà!')),
    BAD('我不敢，我怕湯。', 'Cháu không dám, cháu sợ canh.', ('哎唷，湯又不會咬你！', 'Ui cha, canh có cắn cháu đâu!'), '敢不敢 là lời thách vui. Nếu ngại vì khó chở thì nói 我怕會灑出來.')],
    nar='Thứ Sáu. Bạn quay lại trả áo mưa, và thấy một chiếc nồi khổng lồ.', nat=('可以啊，綁好就沒問題。', '可以啊: nhận lời nhẹ nhàng, thân mật.')),
  h2=T('lin', TRO, '慢慢騎，湯灑了阿姨不怪你，你摔倒了，阿姨會罵人喔！', 'Chạy từ từ thôi, canh đổ cô không trách, cháu mà té là cô mắng đó!', 'Đáp lại lời dặn.', [
@@ -380,7 +380,7 @@ CH['giao2'] = dict(start='h1', nodes=dict(
    OK('謝謝爺爺，我還有一單，送完就回來。', 'Cảm ơn ông, cháu còn một đơn, giao xong cháu quay lại.', 'eZ', rel=2),
    OFF('不用了，湯是我送的，我看膩了。', 'Thôi ạ, canh là cháu chở tới, cháu nhìn chán rồi.', ('呵呵……看的，跟喝的，不一樣啊。', 'Hà hà… nhìn với uống, khác nhau chứ.'), '膩 là chán ngấy, nghe phụ lòng người mời. Từ chối thì 謝謝，我還有事.')],
    nat=('好啊，那我就不客氣了。', '那我就不客氣了: "vậy cháu xin phép không khách sáo", câu nhận lời mời ăn.')),
- eY=E('qing', QUAN, '哇，外送大哥終於坐下來了耶！來，最大碗的給你！', 'Oa, anh giao hàng cuối cùng cũng ngồi xuống rồi! Đây, tô to nhất cho anh!', 'Người giao hàng được phục vụ', 'Lần đầu tiên hôm nay có người bưng đồ ăn tới cho bạn. Ngoài cửa sổ, hai bóng người đang đứng ngập ngừng dưới đèn lồng.'),
+ eY=E('qing', QUAN, '哇，外送大哥終於坐下來了耶！來，最大碗的給你！', 'Oa, anh giao hàng cuối cùng cũng ngồi xuống rồi! Đây, tô lớn nhất cho anh!', 'Người giao hàng được phục vụ', 'Lần đầu tiên hôm nay có người bưng đồ ăn tới cho bạn. Ngoài cửa sổ, hai bóng người đang đứng ngập ngừng dưới đèn lồng.'),
  eZ=E('he', QUAN, '好……那爺爺幫你，留一個位子。', 'Ừ… vậy ông giữ cho cháu một chỗ.', 'Một chỗ để dành', 'Bạn nổ máy. Qua kính chiếu hậu, bạn thấy một cô gái trẻ và một người phụ nữ tóc ngắn đang bước tới cửa quán.')))
 
 VOC['an3'] = [('單程', 'một chiều'), ('來回', 'khứ hồi'), ('月台', 'sân ga'), ('風景', 'phong cảnh'), ('後悔', 'hối hận'), ('吵架', 'cãi nhau'), ('味道', 'mùi vị'), ('通知', 'thông báo')]

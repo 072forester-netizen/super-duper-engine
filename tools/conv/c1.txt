@@ -27,7 +27,7 @@ f 編輯希望我把結局改得圓滿一點，說這樣才有市場，我實在
 ! 過不了自己這一關 = lương tâm mình không cho phép.
 # c1-04 C1 d
 f 聽說你們部門要導入新的系統，同事的反應怎麼樣？=Nghe nói bộ phận anh sắp đưa hệ thống mới vào, đồng nghiệp phản ứng sao?
-m 表面上配合，私底下怨聲載道，畢竟要把用了十幾年的習慣全部打掉重來。=Ngoài mặt thì phối hợp, sau lưng thì than vãn đầy trời, dù sao cũng phải đập bỏ thói quen mười mấy năm làm lại từ đầu.
+m 表面上配合，私底下怨聲載道，畢竟要把用了十幾年的習慣全部打掉重來。=Ngoài mặt thì phối hợp, sau lưng thì than trời than đất, dù sao cũng phải đập bỏ thói quen mười mấy năm làm lại từ đầu.
 ? 同事對新系統的真正態度是什麼？=Thái độ thật của đồng nghiệp với hệ thống mới?
 * 心裡很不滿=Trong lòng rất bất mãn
 - 非常支持=Rất ủng hộ
@@ -53,7 +53,7 @@ m 不怕能力差的，怕的是報喜不報憂的，等到紙包不住火，往
 - 常常抱怨工作的人=Hay than vãn công việc
 ! 報喜不報憂 = chỉ báo tin tốt; 紙包不住火 = không giấu được nữa.
 # c1-07 C1 d
-m 這幅畫放在拍賣會上，竟然以估價的三倍成交。=Bức tranh này lên sàn đấu giá, không ngờ chốt gấp ba giá ước tính.
+m 這幅畫放在拍賣會上，竟然以估價的三倍成交。=Bức tranh này lên sàn đấu giá, không ngờ bán được gấp ba giá ước tính.
 f 收藏圈本來就是這樣，買的與其說是畫，不如說是畫家的名氣。=Giới sưu tầm vốn vậy, cái họ mua, nói là tranh thì chi bằng nói là danh tiếng họa sĩ.
 ? 這位小姐認為這幅畫為什麼這麼貴？=Cô ấy cho rằng vì sao bức tranh mắc vậy?
 * 畫家很有名=Họa sĩ nổi tiếng
@@ -80,7 +80,7 @@ f 年輕的時候非爭個輸贏不可，現在懂了，很多事睜一隻眼閉
 - 不再跟先生說話=Không nói chuyện với chồng nữa
 ! 睜一隻眼閉一隻眼 = bỏ qua, không xét nét.
 # c1-10 C1 d
-f 這次校慶的經費被砍了一半，節目是不是也得跟著縮水？=Kinh phí lễ kỷ niệm trường bị cắt một nửa, tiết mục chắc cũng phải teo lại?
+f 這次校慶的經費被砍了一半，節目是不是也得跟著縮水？=Kinh phí lễ kỷ niệm trường bị cắt một nửa, tiết mục chắc cũng phải bớt theo?
 m 錢少有錢少的辦法，學生自己做的佈景，說不定比花錢租來的更有味道。=Ít tiền có cách của ít tiền, phông cảnh học sinh tự làm biết đâu còn có hồn hơn đồ thuê.
 ? 這位先生的態度怎麼樣？=Thái độ của anh ấy thế nào?
 * 樂觀面對=Lạc quan đối mặt
@@ -126,7 +126,7 @@ m 範圍是清楚了，但妳得先回答自己，知道了這件事，對別人
 m 最近有個業者找我代言減肥食品，開的價碼滿高的。=Gần đây có hãng mời tôi quảng cáo thực phẩm giảm cân, giá khá cao.
 f 你是營養師，這種東西有沒有效，你比誰都清楚吧？=Anh là chuyên gia dinh dưỡng, thứ này có hiệu quả không, anh rõ hơn ai hết chứ?
 m 所以我才頭痛啊。接了，等於砸自己的招牌；不接，又有點可惜。=Vậy nên tôi mới đau đầu. Nhận thì khác gì tự đập bảng hiệu của mình; không nhận thì hơi tiếc.
-f 招牌砸了，以後就算有再多錢，也掛不回去了。=Biển hiệu đập rồi thì sau này có bao nhiêu tiền cũng không treo lại được đâu.
+f 招牌砸了，以後就算有再多錢，也掛不回去了。=Bảng hiệu đập rồi thì sau này có bao nhiêu tiền cũng không treo lại được đâu.
 ? 這位先生為什麼猶豫？=Sao anh ấy do dự?
 * 怕影響自己的專業名聲=Sợ hại uy tín nghề nghiệp
 - 覺得對方給的錢太少=Thấy tiền trả ít quá
@@ -140,7 +140,7 @@ f 招牌砸了，以後就算有再多錢，也掛不回去了。=Biển hiệu 
 - 換一個新的招牌=Đổi bảng hiệu mới
 ! 招牌砸了…掛不回去: mất uy tín thì tiền không mua lại được.
 # c1-14 C1 p 廣播節目
-f 我們常把「同理心」掛在嘴邊，可是朋友難過的時候，很多人第一句話就是「你要往好處想」。這句話聽起來像安慰，其實是在催促對方趕快好起來，好讓自己不必面對那個尷尬的場面。真正的陪伴，有時候只是安靜地坐在旁邊，什麼都不說。=Chúng ta hay nói tới "sự đồng cảm", nhưng khi bạn buồn, câu đầu tiên của nhiều người là "hãy nghĩ tích cực lên". Câu ấy nghe như an ủi, thật ra là giục người ta mau ổn lại, để mình khỏi đối mặt tình huống khó xử. Đồng hành thật sự đôi khi chỉ là ngồi yên bên cạnh, không nói gì.
+f 我們常把「同理心」掛在嘴邊，可是朋友難過的時候，很多人第一句話就是「你要往好處想」。這句話聽起來像安慰，其實是在催促對方趕快好起來，好讓自己不必面對那個尷尬的場面。真正的陪伴，有時候只是安靜地坐在旁邊，什麼都不說。=Chúng ta hay nói tới "sự đồng cảm", nhưng khi bạn buồn, câu đầu tiên của nhiều người là "hãy nghĩ tích cực lên". Câu đó nghe như an ủi, thật ra là giục người ta mau ổn lại, để mình khỏi đối mặt tình huống khó xử. Đồng hành thật sự đôi khi chỉ là ngồi yên bên cạnh, không nói gì.
 ? 說話的人怎麼看「你要往好處想」這句話？=Người nói nghĩ gì về câu "hãy nghĩ tích cực"?
 * 說的人其實是為了自己=Người nói thật ra vì chính mình
 - 是最有效的安慰方法=Là cách an ủi hiệu quả nhất
@@ -243,7 +243,7 @@ f 市府昨天宣布，明年起全面禁止夜市使用一次性餐具，改由
 ! 將設置集中清洗中心. Phần trợ cấp chỉ là một nửa chi phí năm đầu.
 # c1-22 C1 d
 f 這份市場調查，樣本才兩百人，而且全是在我們自己的門市填的。=Khảo sát thị trường này mẫu mới hai trăm người, lại toàn điền ở cửa hàng của mình.
-m 難怪滿意度高達九成五。拿這種數字去跟總公司報告，等於自己騙自己。=Thảo nào độ hài lòng tới 95 phần trăm. Đem số này báo tổng công ty khác gì tự lừa mình.
+m 難怪滿意度高達九成五。拿這種數字去跟總公司報告，等於自己騙自己。=Hèn chi độ hài lòng tới 95 phần trăm. Đem số này báo tổng công ty khác gì tự lừa mình.
 ? 他們認為這份調查有什麼問題？=Họ cho rằng khảo sát này có vấn đề gì?
 * 調查的對象不夠客觀=Đối tượng khảo sát thiếu khách quan
 - 顧客的滿意度太低=Độ hài lòng quá thấp

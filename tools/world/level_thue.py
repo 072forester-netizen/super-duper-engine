@@ -19,7 +19,7 @@ V('za3', 'A2', ('您好，我是小葉！您想看那間套房嗎？', 'Chào ch
   ('對，一個月多少錢？在哪裡？', 'Đúng, một tháng bao nhiêu tiền? Ở đâu vậy?', '一萬二！離捷運站很近喔！', 'Mười hai ngàn! Gần ga tàu điện lắm ạ!'), None])
 V('za3', 'B2', ('您好，月河房屋小葉為您服務！您詢問的那間套房，條件真的沒話說喔！', 'Chào chị, Tiểu Diệp bên nhà đất Nguyệt Hà xin phục vụ! Căn phòng chị hỏi, điều kiện thật sự không chê vào đâu được!'), [
   ('請問那間還沒租出去吧？我擔心網站沒有更新。', 'Phòng đó chưa cho thuê mất chứ? Tôi lo trang web chưa cập nhật.', '還在還在！剛剛才有人取消，您運氣真好！', 'Còn ạ, còn ạ! Vừa có người hủy xong, chị may thật đó!'),
-  ('照片看起來不錯，不過我想確認實際的坪數跟屋齡。', 'Ảnh trông ổn, nhưng tôi muốn xác nhận diện tích thật và tuổi của căn nhà.', '八坪，屋齡三十年……但是保養得像新的一樣！', 'Tám bình, nhà ba mươi năm… nhưng giữ gìn như mới ạ!'),
+  ('照片看起來不錯，不過我想確認實際的坪數跟屋齡。', 'Hình trông ổn, nhưng tôi muốn xác nhận diện tích thật và tuổi của căn nhà.', '八坪，屋齡三十年……但是保養得像新的一樣！', 'Tám bình, nhà ba mươi năm… nhưng giữ gìn như mới ạ!'),
   ('既然沒話說，那我們就不用說了。', 'Đã không còn gì để nói thì khỏi nói nữa.', '欸欸，別掛電話！我是說「好得沒話說」！', 'Ấy ấy, chị đừng cúp máy! Ý em là "tốt khỏi chê"!', '沒話說 ở đây là khen: tốt tới mức không chê được. Đừng hiểu theo từng chữ.')])
 V('za4', 'A2', ('很多人想看這間！您什麼時候有空？', 'Nhiều người muốn xem phòng này lắm! Khi nào chị rảnh ạ?'), [
   ('今天晚上六點半，可以嗎？', 'Sáu rưỡi tối nay được không?', '可以！我在樓下等您！', 'Được ạ! Em đợi chị dưới nhà!'),
@@ -147,7 +147,7 @@ V('zbB', 'A2', ('以前，我兒子在這個房間念書。', 'Ngày trước, c
 V('zbB', 'B2', ('這間以前是我兒子的書房。他啊，從小就什麼都要算得清清楚楚。', 'Phòng này hồi trước là phòng học của con trai bà. Nó ấy à, từ nhỏ cái gì cũng phải tính cho rõ ràng rành mạch.'))
 # ---------------------------------------------------------------- 3. Tiếng nhạc lúc mười một giờ
 V('zc1', 'A2', ('阿梅，已經很晚了，你怎麼不睡覺？', 'Mai ơi, trễ lắm rồi, sao bạn không ngủ?'), [
-  ('外面有音樂，太大聲了。', 'Bên ngoài có nhạc, to quá.', '現在嗎？都十一點半了耶……', 'Bây giờ hả? Mười một giờ rưỡi rồi mà…'),
+  ('外面有音樂，太大聲了。', 'Bên ngoài có nhạc, lớn quá.', '現在嗎？都十一點半了耶……', 'Bây giờ hả? Mười một giờ rưỡi rồi mà…'),
   ('我聽到樓上有聲音。', 'Mình nghe thấy trên lầu có tiếng động.', '樓上啊……你認識他們嗎？', 'Trên lầu à… Bạn có quen họ không?'),
   ('因為我已經睡覺了。', 'Vì mình ngủ rồi.', '咦？你在睡覺……可是你在傳訊息耶。', 'Ơ? Bạn đang ngủ… nhưng bạn đang nhắn tin mà.', 'Đang nhắn tin tức là chưa ngủ. Nói lý do: 太吵了，我睡不著.')])
 V('zc1', 'B2', ('阿梅？你平常不是十點就睡了嗎？該不會又在加班吧？', 'Mai à? Bình thường mười giờ bạn đã ngủ rồi mà? Chẳng lẽ lại tăng ca à?'), [
@@ -204,11 +204,11 @@ V('zc8', 'A2', ('你說什麼？奶奶聽不到，請大聲一點！', 'Cháu n�
   ('奶奶，您的耳朵不舒服嗎？', 'Bà ơi, tai bà khó chịu ạ?', '老了嘛！聽不清楚，要開大聲一點！', 'Già rồi mà! Nghe không rõ, phải mở to lên!'), None])
 V('zc8', 'B2', ('你說什麼？唉呀，奶奶這對耳朵，十句話只聽得到三句！', 'Cháu nói gì? Ôi chao, đôi tai này của bà, mười câu chỉ nghe được ba!'), [
   ('奶奶，我晚上聽到很懷念的老歌，是您在聽嗎？', 'Bà ơi, buổi tối cháu nghe thấy mấy bài nhạc xưa rất hoài niệm, là bà đang nghe ạ?', '是啊！爺爺走了以後，我每天都聽他最愛的節目。', 'Ừ! Từ khi ông mất, ngày nào bà cũng nghe chương trình ông thích nhất.'),
-  ('奶奶，您的聽力是最近才變差的嗎？有沒有去檢查過？', 'Bà ơi, thính lực của bà mới kém đi gần đây ạ? Bà đã đi khám chưa?', '好幾年囉！檢查？年紀大了都這樣啦，聲音開大就好。', 'Mấy năm rồi! Khám à? Có tuổi ai chẳng vậy, mở tiếng to lên là được.'),
+  ('奶奶，您的聽力是最近才變差的嗎？有沒有去檢查過？', 'Bà ơi, thính lực của bà mới kém đi gần đây ạ? Bà đã đi khám chưa?', '好幾年囉！檢查？年紀大了都這樣啦，聲音開大就好。', 'Mấy năm rồi! Khám à? Có tuổi ai chẳng vậy, mở tiếng lớn lên là được.'),
   ('既然聽不到，那收音機關掉不是更省電？', 'Đã không nghe thấy thì tắt đài đi chẳng phải đỡ tốn điện hơn sao ạ?', '……關掉的話，這個家就太安靜了。', '…Tắt đi thì cái nhà này yên lặng quá.', 'Có lý về tiền điện nhưng vô tâm: chiếc đài là bạn của bà. Hãy hỏi thăm trước.')])
 V('zc9', 'A2', ('唉呀，你晚上睡不好，是因為奶奶嗎？', 'Ôi chao, buổi tối cháu ngủ không ngon là vì bà à?'), [
   ('有一點，可是沒關係，奶奶。', 'Một chút thôi ạ, nhưng không sao đâu bà.', '你真乖。奶奶不知道，對不起喔。', 'Cháu ngoan quá. Bà không biết, xin lỗi cháu nha.'),
-  ('歌很好聽，只是有一點大聲。', 'Hát hay lắm ạ, chỉ là hơi to một chút.', '好聽喔？那奶奶教你唱！', 'Hay à? Vậy bà dạy cháu hát!'), None])
+  ('歌很好聽，只是有一點大聲。', 'Hát hay lắm ạ, chỉ là hơi lớn một chút.', '好聽喔？那奶奶教你唱！', 'Hay à? Vậy bà dạy cháu hát!'), None])
 V('zc9', 'B2', ('唉呀！牆壁這麼薄，我是不是害你好幾天沒睡好？你怎麼都不吭聲呢！', 'Ôi chao! Tường mỏng vậy, có phải bà làm cháu mấy ngày ngủ không ngon không? Sao cháu chẳng nói gì cả!'), [
   ('老實說有受到一點影響，不過一定有兩全其美的辦法。', 'Nói thật là có ảnh hưởng một chút, nhưng nhất định có cách vẹn cả đôi đường ạ.', '兩全其美……好，奶奶聽你的。', 'Vẹn cả đôi đường… được, bà nghe cháu.'),
   ('我不想讓您為難，因為我聽得出來，那些歌對您很重要。', 'Cháu không muốn làm bà khó xử, vì cháu nghe ra được những bài hát đó rất quan trọng với bà.', '你這孩子……說得奶奶眼睛都濕了。', 'Con bé này… nói làm mắt bà ướt cả rồi.'),
@@ -244,7 +244,7 @@ V('zd3', 'A2', ('這裡黑黑的，是你弄的吧？要扣你一個月押金。
   ('您看合約，這裡寫了，以前就有。', 'Ông xem hợp đồng đi ạ, chỗ này ghi rồi, trước đây đã có.', '……是我的名字。沒錯。', '…Là tên của tôi. Không sai.'),
   ('不是我弄的，小葉也知道。', 'Không phải tôi làm, Tiểu Diệp cũng biết ạ.', '小葉？她只會說房間很亮。', 'Tiểu Diệp? Cô ấy chỉ biết nói phòng rất sáng.'), None])
 V('zd3', 'B2', ('地板不錯。但是牆角發黑成這樣，我得重新粉刷，這筆費用要從押金扣一個月。', 'Sàn nhà được. Nhưng góc tường đen vậy, tôi phải sơn lại, khoản này phải trừ một tháng tiền cọc.'), [
-  ('這是入住當天拍的照片，上面有日期，水漬早就存在了。', 'Đây là hình chụp đúng ngày dọn vào, có ngày tháng trên đó, vết nước đã có từ trước rồi ạ.', '……日期沒錯。照片還是我叫你拍的。', '…Ngày tháng không sai. Ảnh còn là tôi bảo cô chụp.'),
+  ('這是入住當天拍的照片，上面有日期，水漬早就存在了。', 'Đây là hình chụp đúng ngày dọn vào, có ngày tháng trên đó, vết nước đã có từ trước rồi ạ.', '……日期沒錯。照片還是我叫你拍的。', '…Ngày tháng không sai. Hình còn là tôi bảo cô chụp.'),
   ('請您翻到合約最後一頁，當初已經註明了這塊水漬。', 'Mời ông lật tới trang cuối hợp đồng, lúc đầu đã ghi chú vết nước này rồi ạ.', '……日期、簽名，都有。是我簽的。', '…Ngày tháng, chữ ký đều có. Là tôi ký.'),
   ('這是舊的漏水痕跡，當初帶看的小葉可以證明。', 'Đây là dấu vết thấm nước cũ, Tiểu Diệp dẫn tôi xem nhà hồi đó có thể làm chứng ạ.', '小葉？牆破個洞，她都會說通風很好。', 'Tiểu Diệp? Tường thủng một lỗ cô ấy cũng bảo là thoáng khí.'),
   ('既然您這麼說，那就扣吧，我不想吵架。', 'Ông đã nói vậy thì trừ đi, tôi không muốn cãi nhau.', '哦？你不說明一下？那我真的扣了。', 'Ồ? Cô không giải thích gì à? Vậy tôi trừ thật đó.', 'Giữ hòa khí không có nghĩa là chịu thiệt. Đưa bằng chứng một cách bình tĩnh.')])

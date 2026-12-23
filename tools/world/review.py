@@ -68,7 +68,7 @@ R('duibuqi', '對不起 xin lỗi ≠ 沒關係 không sao', 'w1.2A2 q4.2A2 g6.2
 R('huanying', '歡迎光臨 đón khách ≠ 慢走 tiễn khách', 'w2.2A2 w2.2B1 w2.2B2', '歡迎光臨 nói khi khách bước vào. 慢走 nói khi khách ra về.',
   ('bao', '老實說，我明天要去幫朋友顧店。客人走的時候，要說什麼？', 'Nói thật, mai tôi đi coi tiệm giùm bạn. Lúc khách ra về thì nói gì?', '謝謝，慢走！', 'Cảm ơn, đi cẩn thận nha!', '歡迎光臨！', 'Kính chào quý khách!', '其實我很緊張，謝謝你。', 'Thật ra tôi hồi hộp lắm, cảm ơn bạn.', '不好意思，那不是進來的時候說的嗎？', 'Xin lỗi, câu đó nói lúc khách vào mà?'),
   ('de', '我表弟第一天在超商上班，有人進門要喊什麼？', 'Em họ tôi ngày đầu làm cửa hàng tiện lợi, có người vào cửa thì hô gì?', '歡迎光臨！', 'Kính chào quý khách!', '謝謝，慢走！', 'Cảm ơn, đi cẩn thận nha!', '謝啦，我跟他說！', 'Cảm ơn nha, để tôi bảo nó!', '人家才剛進門就叫他走喔？', 'Người ta vừa vào mà đã bảo đi à?'))
-R('xiaosheng', '小聲 nhỏ tiếng ≠ 大聲 to tiếng', 'w8.2A2 w8.2B1', '小聲 là nói nhỏ, 大聲 là nói lớn.',
+R('xiaosheng', '小聲 nhỏ tiếng ≠ 大聲 lớn tiếng', 'w8.2A2 w8.2B1', '小聲 là nói nhỏ, 大聲 là nói lớn.',
   ('an', '不好意思，我在圖書館。可以打電話給你嗎？', 'Xin lỗi, mình đang ở thư viện. Gọi điện cho bạn được không?', '可以，但是要小聲一點。', 'Được, nhưng phải nói nhỏ thôi.', '可以，但是要大聲一點。', 'Được, nhưng phải nói lớn lên.', '那個……我還是傳訊息好了。', 'Ờm… thôi mình nhắn tin vậy.', '不好意思，這裡不能大聲……', 'Xin lỗi, ở đây không được nói lớn…'),
   ('he', '年輕人啊……電話裡，爺爺聽不清楚。', 'Cháu trẻ à… trong điện thoại, ông nghe không rõ.', '好，我大聲一點說。', 'Dạ, cháu nói lớn hơn.', '好，我小聲一點說。', 'Dạ, cháu nói nhỏ hơn.', '嗯……現在，聽到了。', 'Ừ… giờ thì nghe rồi.', '什麼……？更聽不到了啊。', 'Gì…? Càng không nghe thấy.'))
 R('qubing', '去冰 bỏ đá', 'q2.2B2', '去 trong 去冰 là "bỏ đi", nên 去冰 là không có đá. 去糖 cũng vậy.',
@@ -114,7 +114,7 @@ R('fanhou', '飯後 sau ăn ≠ 飯前 trước ăn', 'k7.2A2 k7.2B1', '後 là 
   ('xiang', '欸，我的胃藥寫「飯前吃」，我什麼時候要吃？', 'Ê, thuốc dạ dày của mình ghi "飯前吃", vậy mình uống lúc nào?', '吃飯以前吃。', 'Uống trước khi ăn cơm.', '吃完飯再吃。', 'Ăn cơm xong rồi uống.', 'OK，那我先吃藥！', 'OK, vậy mình uống thuốc trước!', '可是上面寫「前」耶！', 'Nhưng trên đó ghi "trước" mà!'))
 R('toutong', '頭痛 đau đầu ≠ 頭很大 đầu to, nhức óc vì rắc rối', 'k1.2A2 k1.2B2', 'Đau chỗ nào thì chỗ đó + 痛: 頭痛, 肚子痛. 頭很大 là đang rối vì chuyện khó.',
   ('lin', '你的聲音怪怪的，哪裡不舒服啦？', 'Giọng cháu lạ vậy, khó chịu ở đâu?', '我頭痛，想睡覺。', 'Cháu đau đầu, muốn ngủ ạ.', '我頭很大，想睡覺。', 'Đầu cháu to, muốn ngủ ạ.', '快去睡，阿姨煮粥給你！', 'Mau đi ngủ, cô nấu cháo cho!', '哎唷，頭大不用睡覺啦！', 'Ui cha, đầu to thì cần gì ngủ!'),
-  ('jie', '救命，我吃了三碗冰，現在好難過！你猜我怎麼了？', 'Cứu với, mình ăn ba tô đá bào, giờ khó chịu quá! Đoán xem mình bị sao?', '你肚子痛嗎？', 'Bạn đau bụng à?', '你肚子大嗎？', 'Bụng bạn to à?', '答對了！我快瘋了！', 'Đúng rồi! Mình điên mất!', '拜託！是痛，不是胖！', 'Xin đó! Là đau, không phải mập!'))
+  ('jie', '救命，我吃了三碗冰，現在好難過！你猜我怎麼了？', 'Cứu với, mình ăn ba tô đá bào, giờ khó chịu quá! Đoán xem mình bị sao?', '你肚子痛嗎？', 'Bạn đau bụng à?', '你肚子大嗎？', 'Bụng bạn lớn à?', '答對了！我快瘋了！', 'Đúng rồi! Mình điên mất!', '拜託！是痛，不是胖！', 'Xin đó! Là đau, không phải mập!'))
 R('mianfei', '免費 miễn phí ≠ 自費 tự trả tiền', 'k4.2B2', '免費 là không mất tiền. 自費 là tự mình trả.',
   ('lin', '里長說健康檢查免費，阿姨要帶多少錢啦？', 'Trưởng phường bảo khám sức khỏe miễn phí, cô phải mang bao nhiêu tiền?', '不用帶錢。', 'Không cần mang tiền ạ.', '要自己付錢。', 'Phải tự trả tiền ạ.', '太好了，阿姨明天就去！', 'Tốt quá, mai cô đi luôn!', '哎唷，免費怎麼還要錢啦！', 'Ui cha, miễn phí sao còn tốn tiền!'),
   ('xiang', '欸，學校旅行寫「午餐自費」，我要準備什麼？', 'Ê, chuyến đi của trường ghi "午餐自費", mình phải chuẩn bị gì?', '準備午餐的錢。', 'Chuẩn bị tiền ăn trưa.', '什麼都不用，午餐免費。', 'Chẳng cần gì, bữa trưa miễn phí.', 'OK，我帶兩百塊！', 'OK, mình mang hai trăm!', '蛤？上面寫的是自費耶！', 'Hả? Trên đó ghi là tự trả mà!'))

@@ -66,7 +66,7 @@
 @tg4 zhao | Quán nước trước ga Hoa Liên | Người chụp hình ở cửa sau. | ok>tg5+1 ok>tg5+1 bad
 ~ Ở quán nước trước ga, một người đàn ông ngồi quay lưng, dưới chân là một cái xẻng còn dính đất và một hộp thiếc. Bạn nhận ra cái gáy ấy: ông Triệu.
 ^ 6 14:00
-1 ……你果然找到我了。照片是我拍的，土也是我挖的。我沒有打開盒子，我發誓。我只是想，在她傷心以前，先看看裡面是什麼。 | …Cô tìm ra tôi thật. Ảnh là tôi chụp, đất cũng là tôi đào. Tôi chưa mở cái hộp, tôi thề. Tôi chỉ nghĩ, trước khi bà ấy đau lòng, mình xem trước bên trong là gì.
+1 ……你果然找到我了。照片是我拍的，土也是我挖的。我沒有打開盒子，我發誓。我只是想，在她傷心以前，先看看裡面是什麼。 | …Cô tìm ra tôi thật. Hình là tôi chụp, đất cũng là tôi đào. Tôi chưa mở cái hộp, tôi thề. Tôi chỉ nghĩ, trước khi bà ấy đau lòng, mình xem trước bên trong là gì.
 - 您想保護她。可是上一次您也是這樣，結果她更難過。 | Ông muốn bảo vệ bà ấy. Nhưng lần trước ông cũng vậy, kết quả bà ấy còn buồn hơn. | ……上一次賣兔子，這一次挖盒子。我怎麼都學不會。 | …Lần trước bán thỏ, lần này đào hộp. Sao tôi học mãi không được.
 - 您沒打開，表示您也知道，第一個看的人應該是她。 | Ông chưa mở tức là ông cũng biết người xem đầu tiên phải là bà ấy. | 我在這裡坐了三個小時，就是在想，要怎麼還給她。 | Tôi ngồi đây ba tiếng, chỉ nghĩ xem trả lại cho bà ấy thế nào.
 - 太好了，那我們先偷偷打開，看完再放回去好不好？ | Hay quá, vậy mình lén mở ra trước, xem xong bỏ lại nha? | 你是偵探還是小偷？……我差一點就說好了。 | Cô là thám tử hay ăn trộm? …Suýt nữa tôi đã đồng ý. | Lén mở hộp là lặp lại đúng sai lầm của ông ấy.
@@ -157,7 +157,7 @@
 
 @th3 linjing | Sân ga, trước giờ tàu chạy | Ba cô ấy nhờ một việc. | ok>th4+1 ok>th4 bad
 ^ 2 7:50
-1 我今天要上班，不能去。這個，你拿著。是她媽媽的照片。……她如果唱不出來，你再給她看。唱得出來，就不用說。 | Hôm nay tôi phải đi làm, không đi được. Cái này cậu cầm lấy. Ảnh của mẹ nó. …Nếu nó không hát được thì hãy đưa nó xem. Hát được thì khỏi nói.
+1 我今天要上班，不能去。這個，你拿著。是她媽媽的照片。……她如果唱不出來，你再給她看。唱得出來，就不用說。 | Hôm nay tôi phải đi làm, không đi được. Cái này cậu cầm lấy. Hình của mẹ nó. …Nếu nó không hát được thì hãy đưa nó xem. Hát được thì khỏi nói.
 - 我明白了。您要不要自己寫一句話，放在照片後面？ | Cháu hiểu rồi. Chú có muốn tự viết một câu ở sau tấm hình không? | ……筆給我。「唱慢一點。爸。」好了，不要讓她現在看。 | …Đưa bút đây. "Hát chậm thôi. Ba." Xong rồi, đừng cho nó xem bây giờ.
 - 我會看著她，下午一定讓她平安坐上回來的車。 | Cháu sẽ trông cô ấy, chiều nhất định đưa cô ấy lên tàu về bình an. | 她坐四點的車。你呢？……你不坐，對不對？我懂。 | Nó đi tàu bốn giờ. Còn cậu? …Cậu không đi, đúng không? Tôi hiểu.
 - 您就請假一天吧，抓小偷哪有女兒重要，對不對？ | Chú xin nghỉ một ngày đi, bắt trộm sao quan trọng bằng con gái, đúng không? | 我請了二十年的假，都沒請成。你不要再說了。 | Hai mươi năm xin nghỉ tôi chưa lần nào xin được. Cậu đừng nói nữa. | Chú đã rất muốn đi. Trách móc chỉ làm chú đau thêm.

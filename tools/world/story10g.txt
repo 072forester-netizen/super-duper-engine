@@ -42,10 +42,10 @@
 2 風好大！我不能騎了！ | Gió lớn quá! Tôi không đạp được nữa!
 = vobB | 風好大！我的腿也有一點痛，怎麼辦？ | Gió lớn quá! Chân tôi cũng hơi đau, làm sao đây?
 - 我們下來走路吧。 | Mình xuống dắt bộ đi. | 好！走路很安全！ | Được! Đi bộ an toàn!
-- 休息一下，喝一點水。 | Nghỉ chút, uống ít nước đi. | 好，坐在大石頭後面！ | Được, ngồi sau tảng đá to kia!
+- 休息一下，喝一點水。 | Nghỉ chút, uống ít nước đi. | 好，坐在大石頭後面！ | Được, ngồi sau tảng đá lớn kia!
 - 沒關係，我們騎快一點吧！ | Không sao, mình đạp nhanh lên! | 快？我會飛到海裡！ | Nhanh hả? Tôi bay xuống biển mất! | Gió lớn thì nên dừng lại.
 3 我昨天打電話給我太太。我們分開半年了。她問我：「你在哪裡？怎麼有聲音？」我說，是風。她說：「你以前都不會停下來跟我說話。」 | Hôm qua tôi gọi cho vợ. Tụi tôi sống riêng nửa năm rồi. Cô ấy hỏi: "Anh ở đâu? Sao có tiếng gì vậy?" Tôi bảo là gió. Cô ấy nói: "Trước đây anh chẳng bao giờ dừng lại nói chuyện với em."
-= vobB | 那天我慢慢走去看醫生，看到好多大樹，就想打電話給我太太。我們分開半年了。昨天我真的打了。她說：「你以前都不會停下來跟我說話。」 | Hôm đó đi bộ chầm chậm tới chỗ bác sĩ, thấy bao nhiêu cây to, tôi đã muốn gọi cho vợ. Tụi tôi sống riêng nửa năm rồi. Hôm qua tôi gọi thật. Cô ấy nói: "Trước đây anh chẳng bao giờ dừng lại nói chuyện với em."
+= vobB | 那天我慢慢走去看醫生，看到好多大樹，就想打電話給我太太。我們分開半年了。昨天我真的打了。她說：「你以前都不會停下來跟我說話。」 | Hôm đó đi bộ chầm chậm tới chỗ bác sĩ, thấy bao nhiêu cây lớn, tôi đã muốn gọi cho vợ. Tụi tôi sống riêng nửa năm rồi. Hôm qua tôi gọi thật. Cô ấy nói: "Trước đây anh chẳng bao giờ dừng lại nói chuyện với em."
 - 那你今天再停一次。這裡的風，很適合打電話。 | Vậy hôm nay anh dừng thêm lần nữa đi. Gió ở đây hợp để gọi điện lắm. | 我怕她不接。……好，我打！你們先走，不要看我！ | Tôi sợ cô ấy không nghe. …Được, tôi gọi! Hai cậu đi trước đi, đừng nhìn tôi!
 - 她沒有掛電話，對不對？她在聽你的風。 | Cô ấy không cúp máy, đúng không? Cô ấy nghe gió của anh đó. | ……對耶。她聽了十分鐘。十分鐘，我可以騎六公里。 | …Ừ ha. Cô ấy nghe mười phút. Mười phút tôi đạp được sáu cây.
 - 半年很久了，你還是找一個也喜歡騎車的新太太吧。 | Nửa năm lâu rồi, anh tìm một cô vợ mới cũng thích đạp xe đi. | 新的？我這台車是新的，可是它不會問我在哪裡。 | Mới? Chiếc xe này của tôi mới đó, nhưng nó đâu biết hỏi tôi đang ở đâu. | Anh ấy còn thương vợ.
@@ -107,7 +107,7 @@
 
 @vocB xiuche | Tiệm sửa xe, lúc chia tay | Con dấu bằng dầu | Chị thợ không lấy tiền. Chị in một dấu vân tay đen dầu vào trang cuối cuốn sổ của ông, cạnh hàng con dấu bưu điện.
 ^ 6 6:40
-1 這是我的章！以後你看到黑黑的這個，就知道恆春有人幫你修過車。快走吧，風等一下又要變大了！ | Đây là con dấu của chị! Sau này nhìn thấy cái đen đen này là biết ở Hằng Xuân có người từng sửa xe cho em. Đi mau đi, lát nữa gió lại to đó!
+1 這是我的章！以後你看到黑黑的這個，就知道恆春有人幫你修過車。快走吧，風等一下又要變大了！ | Đây là con dấu của chị! Sau này nhìn thấy cái đen đen này là biết ở Hằng Xuân có người từng sửa xe cho em. Đi mau đi, lát nữa gió lại lớn đó!
 2 車修好了！路上小心！ | Xe sửa xong rồi! Đi đường cẩn thận!
 3 我爸走了以後，很少有人拿這種車來。昨天晚上，我一邊敲一邊跟他說話。你拿著燈，沒有笑我。謝謝你。 | Từ khi ba chị mất, hiếm ai mang loại xe này tới. Đêm qua chị vừa gõ vừa nói chuyện với ông. Em cầm đèn mà không cười chị. Cảm ơn em.
 
@@ -180,7 +180,7 @@
 1 小姐，你好。……我不是說，不要帶牠來嗎？我這個樣子，牠看到會難過。牠現在的主人是你。牠……吃得好不好？ | Chào cô. …Tôi đã bảo đừng dẫn nó tới mà? Tôi ra nông nỗi này, nó nhìn thấy sẽ buồn. Chủ của nó giờ là cô. Nó… ăn uống tốt không?
 - 吃得很好。可是每天五點，牠都看著門，在等您。 | Ăn tốt lắm ạ. Nhưng cứ năm giờ chiều là nó nhìn cửa, đợi ông. | 五點……（他的手抖了，慢慢伸出來）包子。爺爺，回來晚了。 | Năm giờ… (Tay ông run, từ từ đưa ra) Bánh Bao. Ông về trễ rồi.
 - 爺爺，那天是牠一直叫，叫到有人來救您。 | Ông ơi, hôm đó chính nó sủa mãi, sủa tới khi có người tới cứu ông. | ……是牠？（包子把頭放在他的皮鞋上）是你啊。原來，是你。 | …Là nó? (Bánh Bao đặt đầu lên giày da của ông) Là mày à. Hóa ra là mày.
-- 對啊，牠現在很愛我，已經不太想您了，您可以放心。 | Dạ, giờ nó thương cháu lắm, không nhớ ông mấy nữa đâu, ông yên tâm. | ……那就好。那就好。推我進去吧，風有點大。 | …Vậy thì tốt. Vậy thì tốt. Đẩy tôi vào đi, gió hơi to. | Ông cần biết nó vẫn nhớ ông.
+- 對啊，牠現在很愛我，已經不太想您了，您可以放心。 | Dạ, giờ nó thương cháu lắm, không nhớ ông mấy nữa đâu, ông yên tâm. | ……那就好。那就好。推我進去吧，風有點大。 | …Vậy thì tốt. Vậy thì tốt. Đẩy tôi vào đi, gió hơi lớn. | Ông cần biết nó vẫn nhớ ông.
 2 你好。……牠是，包子嗎？ | Chào cô. …Nó là, Bánh Bao à?
 - 對，牠是包子。牠來看您。 | Dạ, nó là Bánh Bao. Nó tới thăm ông. | 包子……你變瘦了。 | Bánh Bao… mày gầy đi rồi.
 - 是的！您想摸摸牠嗎？ | Dạ! Ông muốn sờ nó không? | 想。……我可以嗎？ | Muốn. …Tôi sờ được à?

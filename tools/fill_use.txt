@@ -4,7 +4,7 @@ g46:沒|沒 + động từ, cuối câu không thêm 了.|Nói việc đã khôn
 g46:不|不 + động từ hoặc tính từ.|Phủ định ý muốn, thói quen, tính chất hoặc việc sắp tới.
 g27:嗎|Câu kể + 嗎？|Hỏi có hay không. Câu đã có 什麼, 誰, 哪裡 thì không thêm 嗎.
 g30:呢|Người hoặc vật + 呢？|Hỏi lại đúng câu vừa nói cho người khác: "còn… thì sao?".
-g37:吧|Câu + 吧, đặt ở cuối.|Rủ rê, đề nghị nhẹ nhàng, hoặc đoán "chắc là… nhỉ?".
+g37:吧|Câu + 吧, đặt ở cuối.|Rủ rê, đề nghị nhẹ nhàng, hoặc đoán "chắc là… ha?".
 g04:兩|兩 + lượng từ + danh từ.|Đếm số lượng "hai cái": 兩杯, 兩個, 兩本.
 g04:二|Đứng trong số, thứ tự, ngày tháng.|Đọc số, số thứ tự, ngày tháng: 十二, 第二, 二月.
 g33:都|Chủ ngữ số nhiều + 都 + động từ.|Nói tất cả đều như vậy.
@@ -53,7 +53,7 @@ g51:去|上/下/進/出/回 + 去.|Di chuyển ra xa người nói. Về phía n
 g06:把|把 + vật + động từ + kết quả.|Nói mình làm gì với một vật cụ thể khiến nó thay đổi.
 g20:被|Vật + 被 (+ người) + động từ + 了.|Nói bị làm gì, thường là chuyện không may.
 g10:就|Thời gian + 就 + động từ (+ 了).|Người nói thấy việc xảy ra sớm hoặc nhanh.
-g10:才|Thời gian + 才 + động từ, không thêm 了.|Người nói thấy việc xảy ra muộn hoặc chậm.
+g10:才|Thời gian + 才 + động từ, không thêm 了.|Người nói thấy việc xảy ra trễ hoặc chậm.
 g15:而且|不但 A，而且 B.|Thêm một ý nữa, thường mạnh hơn ý trước.
 g16:就|一 + động từ 1 + 就 + động từ 2.|Việc sau xảy ra ngay khi việc trước vừa xong.
 g17:越|越來越 + tính từ, không thêm 很.|Nói mức độ tăng dần theo thời gian.

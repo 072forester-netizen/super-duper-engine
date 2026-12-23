@@ -4,7 +4,7 @@
 ^ 7 8:30
 * 各位早安，我是今天的導遊阿玉。 | 各位: "quý vị", mở đầu quen thuộc khi nói trước đông người.
 1 小姐，免緊張啦。山路我開三十年了。你先跟大家打個招呼嘛。 | Cô em, khỏi căng thẳng. Đường núi tôi lái ba mươi năm rồi. Cô chào mọi người một tiếng đi.
-- 大家早安！我是阿玉，今天帶大家去九份。 | Chào buổi sáng mọi người! Em là Ngọc, hôm nay đưa mọi người đi Cửu Phần. | 有夠大聲！這樣就對了。 | To rõ ghê! Vậy là đúng rồi.
+- 大家早安！我是阿玉，今天帶大家去九份。 | Chào buổi sáng mọi người! Em là Ngọc, hôm nay đưa mọi người đi Cửu Phần. | 有夠大聲！這樣就對了。 | Lớn rõ ghê! Vậy là đúng rồi.
 - 大家好，今天請記得我們的號碼：二十個人，一個都不能少。 | Chào mọi người, hôm nay xin nhớ con số của mình: hai mươi người, không thiếu một ai. | 加我二十一個。不過我不會走丟啦。 | Cộng tôi là hai mốt. Mà tôi thì không lạc được đâu.
 - 大家晚安，請睡覺。 | Chúc mọi người ngủ ngon, mời đi ngủ. | 早上八點半，睡什麼覺啦。 | Tám rưỡi sáng, ngủ nghê gì. | Buổi sáng chào 早安. 晚安 nói trước khi đi ngủ.
 2 小姐，不要怕。跟大家說「你好」就好了。 | Cô em, đừng sợ. Nói "xin chào" với mọi người là được.
@@ -67,16 +67,16 @@
 @nf5 mei | Trước quán trà | Dò hình tìm manh mối. | ok>nf6 ok>nf6+2 bad
 ^ 7 11:35
 1 有了有了！第八十三張！我後面那個草帽！等一下，這張我好美！ | Đây rồi đây rồi! Tấm thứ tám mươi ba! Cái nón rơm sau lưng chị! Khoan, tấm này chị đẹp quá!
-- 他站在樓梯上，正在往上走！是幾點拍的？ | Bác ấy đứng trên bậc thang, đang đi lên! Chụp lúc mấy giờ ạ? | 十點四十六分！他旁邊有一棵大樹！ | Mười giờ bốn mươi sáu! Bên cạnh ông ấy có cây to!
+- 他站在樓梯上，正在往上走！是幾點拍的？ | Bác ấy đứng trên bậc thang, đang đi lên! Chụp lúc mấy giờ ạ? | 十點四十六分！他旁邊有一棵大樹！ | Mười giờ bốn mươi sáu! Bên cạnh ông ấy có cây lớn!
 - 太好了，您的照片救了我們！請傳給我。 | Tuyệt quá, hình của chị cứu tụi em rồi! Chị gửi cho em với. | 傳！全部傳！一百二十張都給你！ | Gửi! Gửi hết! Cho em cả một trăm hai mươi tấm!
 - 真的很美，我們再拍一張吧。 | Đẹp thật ạ, mình chụp thêm tấm nữa đi. | 好啊好啊……等等，不是要找人嗎？ | Được được… khoan, không phải đang tìm người sao? | Việc gấp là tìm bác Cát. Hỏi giờ và chỗ chụp: 是幾點拍的？
 2 你看！葛伯伯在我後面！在這張照片裡！ | Em xem nè! Bác Cát ở sau lưng chị! Trong tấm này nè!
-- 他在樓梯上！他往上面走了。 | Bác ấy ở trên cầu thang! Bác ấy đi lên trên rồi. | 對！旁邊有一棵大樹！ | Đúng! Bên cạnh có cây to!
+- 他在樓梯上！他往上面走了。 | Bác ấy ở trên cầu thang! Bác ấy đi lên trên rồi. | 對！旁邊有一棵大樹！ | Đúng! Bên cạnh có cây lớn!
 - 謝謝您！這張照片很重要！ | Cảm ơn chị! Tấm hình này quan trọng lắm! | 我就說拍照很有用吧！ | Chị đã bảo chụp hình có ích mà!
 - 照片裡很小，他出不來。 | Trong hình chật quá, bác ấy không ra được. | 什麼啦！他人在山上啊！ | Gì vậy! Người ta đang ở trên núi mà! | Tấm hình chỉ cho biết ông đã đi hướng nào.
 3 我把亮度調高了！你看，他手上拿著一張舊照片，好像在跟房子比對！不像是迷路耶！ | Chị chỉnh sáng lên rồi! Em xem, tay ông ấy cầm tấm hình cũ, hình như đang so với mấy căn nhà! Không giống đi lạc đâu!
 - 所以他是在找一個地方，也許是以前的家。 | Vậy là bác ấy đang tìm một nơi, có lẽ là nhà cũ. | 天啊，我起雞皮疙瘩了！快去！ | Trời ơi, chị nổi da gà rồi! Đi mau!
-- 您觀察得真仔細。上面的老房子往哪裡走？ | Chị quan sát kỹ thật. Mấy căn nhà cũ phía trên đi lối nào ạ? | 大樹右邊有小路！我本來想去拍的！ | Bên phải cây to có lối nhỏ! Chị vốn định lên chụp!
+- 您觀察得真仔細。上面的老房子往哪裡走？ | Chị quan sát kỹ thật. Mấy căn nhà cũ phía trên đi lối nào ạ? | 大樹右邊有小路！我本來想去拍的！ | Bên phải cây lớn có lối nhỏ! Chị vốn định lên chụp!
 - 亮度太高，對眼睛不好。 | Để sáng quá hại mắt đó ạ. | 現在是擔心眼睛的時候嗎？ | Giờ là lúc lo cho mắt à? | Chi tiết quan trọng là tấm hình cũ trên tay ông (比對: đối chiếu).
 
 @nf6 ge | Nhà đá cũ | Còn hai mươi phút trước giờ xe chạy. | ok>nfA ok>nfB+2 bad
@@ -111,7 +111,7 @@
 ~ Năm giờ sáng thứ Tư, núi còn chìm trong sương. Bạn là Sơn (阿山). Một chiếc điện thoại gắn trên gậy chĩa thẳng vào mặt bạn.
 ^ 3 5:00
 1 各位觀眾早安！這是我們家的採茶高手阿山！來，跟大家說，為什麼要這麼早起？ | Chào buổi sáng các bạn khán giả! Đây là cao thủ hái trà nhà mình, anh Sơn! Nào, nói với mọi người xem sao phải dậy sớm vậy?
-- 因為早上的茶葉最嫩，太陽太大就不好了。 | Vì lá trà buổi sáng non nhất, nắng to là không ngon nữa. | 家人們，聽到沒有？最嫩的！愛心按起來！ | Cả nhà nghe chưa? Non nhất đó! Thả tim đi nào!
+- 因為早上的茶葉最嫩，太陽太大就不好了。 | Vì lá trà buổi sáng non nhất, nắng lớn là không ngon nữa. | 家人們，聽到沒有？最嫩的！愛心按起來！ | Cả nhà nghe chưa? Non nhất đó! Thả tim đi nào!
 - 早安。其實我是被阿公叫起來的。 | Chào buổi sáng. Thật ra tôi bị ông gọi dậy. | 哈哈哈，留言都在笑！阿公也在看喔！ | Ha ha ha, bình luận toàn cười! Ông cũng đang xem đó!
 - 因為我昨天一直看手機，沒有睡覺。 | Vì hôm qua tôi xem điện thoại suốt, không ngủ. | 蛤？那你還爬得上來？ | Hả? Vậy mà anh còn leo lên nổi? | Khán giả hỏi lý do hái trà sớm: 早上的茶葉最嫩.
 2 大家早安！這是阿山！阿山，你幾點起床？ | Chào buổi sáng mọi người! Đây là anh Sơn! Anh Sơn ơi, anh dậy lúc mấy giờ?
@@ -168,7 +168,7 @@
 3 老實講，你們趕著採，外行人看不出來，我鼻子一聞就知道。八百，是看在老交情的份上。 | Nói thật, các cậu hái vội, người ngoài nghề không nhận ra chứ mũi tôi ngửi là biết. Tám trăm là nể tình quen lâu đó.
 - 您說得沒錯，是趕著採的。正因為這樣，今年數量少，別家也許一片都沒有。 | Ông nói đúng, là hái vội. Chính vì vậy năm nay hàng ít, nhà khác có khi không có lá nào. | ……結霜？今晚？你等等，我打個電話。 | …Sương muối? Tối nay? Khoan, để tôi gọi cú điện thoại.
 - 既然是老交情，您更不會讓阿公過不了年吧？ | Đã là chỗ quen lâu, ông càng không để ông cụ không có Tết chứ ạ? | 唉，你這張嘴。好啦，一千。 | Haizz, cái miệng cậu. Thôi được, một ngàn.
-- 您的鼻子真大，難怪聞得到。 | Mũi ông to thật, hèn chi ngửi được. | 我的鼻子是專業，不是大！ | Mũi tôi là chuyên nghiệp, không phải to! | Đang mặc cả thì đừng chọc ngoại hình. Hãy đưa lý do về hàng.
+- 您的鼻子真大，難怪聞得到。 | Mũi ông to thật, hèn chi ngửi được. | 我的鼻子是專業，不是大！ | Mũi tôi là chuyên nghiệp, không phải lớn! | Đang mặc cả thì đừng chọc ngoại hình. Hãy đưa lý do về hàng.
 
 @ng5 xu | Vườn trà trên núi | Đêm canh lửa. Có người muốn bỏ cuộc. | ok>ng6+2 ok>ng6 bad
 ~ Hai giờ sáng. Hai mươi đống lửa nhỏ giữa các luống trà. Tiểu Trà tắt điện thoại, lần đầu tiên không nói với khán giả.
@@ -178,7 +178,7 @@
 - 就算黑掉，樹還在。明年春天會再長出來。 | Dù có đen thì cây vẫn còn. Mùa xuân năm sau lại mọc ra. | 樹還在……阿公也常常這樣說。 | Cây vẫn còn… ông cũng hay nói vậy.
 - 黑掉沒關係，我有帶手電筒，看得到。 | Tối đi cũng không sao, anh có mang đèn pin, nhìn thấy được. | 是茶葉黑掉，不是天黑啦。 | Là lá trà bị đen, không phải trời tối. | 黑掉 ở đây là lá trà cháy đen vì sương muối.
 2 阿山，我好冷，好累。茶會不會死？ | Anh Sơn, em lạnh quá, mệt quá. Trà có chết không?
-- 不會，火還很大。你先休息。 | Không đâu, lửa vẫn to. Em nghỉ trước đi. | 謝謝……那你三點叫我。 | Cảm ơn anh… vậy ba giờ gọi em nha.
+- 不會，火還很大。你先休息。 | Không đâu, lửa vẫn lớn. Em nghỉ trước đi. | 謝謝……那你三點叫我。 | Cảm ơn anh… vậy ba giờ gọi em nha.
 - 我也怕。我們一起等天亮吧。 | Anh cũng sợ. Mình cùng đợi trời sáng đi. | 好，一起。喝口熱茶吧。 | Dạ, cùng nhau. Uống ngụm trà nóng đi.
 - 會，都會死。 | Có, chết hết. | 你怎麼這樣說…… | Sao anh lại nói vậy… | Người đang sợ cần được trấn an. Hãy nói 火還很大 hoặc 一起等.
 3 你知道嗎，我開直播是因為怕。怕阿公老了，沒人記得這座山。可是留言越多，我越覺得，沒有一個人真的在這裡。 | Anh biết không, em phát trực tiếp là vì sợ. Sợ ông già đi, chẳng ai nhớ ngọn núi này. Nhưng bình luận càng nhiều, em càng thấy chẳng có ai thật sự ở đây.
@@ -191,7 +191,7 @@
 ^ 4 6:20
 1 霜來過了。我們的茶，還在。這第一泡，該給誰喝？ | Sương muối đã đi qua. Trà của mình vẫn còn. Ấm đầu tiên này nên mời ai uống?
 - 給您。這是您教我們看天的。 | Mời ông ạ. Là ông dạy tụi cháu nhìn trời. | 給我啊……好。燙。香。 | Cho ông à… được. Nóng. Thơm.
-- 給大家。昨天每個人都有出力。 | Mời mọi người ạ. Hôm qua ai cũng góp sức. | 好。拿大壺來，小杯不夠。 | Được. Lấy ấm to ra đây, chén nhỏ không đủ.
+- 給大家。昨天每個人都有出力。 | Mời mọi người ạ. Hôm qua ai cũng góp sức. | 好。拿大壺來，小杯不夠。 | Được. Lấy ấm lớn ra đây, chén nhỏ không đủ.
 - 給茶樹喝，它們等了一個晚上，一定很渴。 | Mời cây trà ạ, chúng đợi cả đêm, chắc khát lắm. | 用茶澆茶……你昨天真的沒睡。 | Lấy trà tưới trà… hôm qua cháu mất ngủ thật rồi. | 第一泡 là ấm trà pha đầu tiên, dành mời người.
 2 天亮了，茶很好！第一杯，要給誰？ | Trời sáng rồi, trà ngon lắm! Chén đầu tiên cho ai đây?
 - 給您，阿公。謝謝您。 | Mời ông ạ. Cháu cảm ơn ông. | 好……很香。 | Ừ… thơm lắm.
@@ -207,7 +207,7 @@
 1 原來我種的茶，是這個味道。阿山，明年，你還在嗎？ | Hóa ra trà ông trồng có vị như vầy. Sơn, sang năm cháu còn ở đây không?
 2 真好喝。阿山，明年再來，好嗎？ | Ngon thật. Sơn, sang năm lại tới nha?
 3 七十歲才知道自己種的茶是什麼味道，不算晚。還有熱水，再坐一會兒。 | Bảy mươi tuổi mới biết trà mình trồng có vị gì, chưa trễ. Còn nước nóng đó, ngồi thêm một lát.
-@ngB xu | Sân phơi trà | Một cân không bán | Một cái ấm to, mười hai cái chén không cái nào giống cái nào. Trên cửa có tờ giấy mới: "Ấm đầu tiên thuộc về người hái."
+@ngB xu | Sân phơi trà | Một cân không bán | Một cái ấm lớn, mười hai cái chén không cái nào giống cái nào. Trên cửa có tờ giấy mới: "Ấm đầu tiên thuộc về người hái."
 ^ 4 7:00
 1 各位觀眾，今天不賣茶！今天我們自己喝！阿山，看鏡頭，乾杯！ | Các bạn khán giả ơi, hôm nay không bán trà! Hôm nay nhà mình tự uống! Anh Sơn, nhìn ống kính nào, cạn chén!
 2 大家看！這是我們的茶！來，一起喝！ | Mọi người xem nè! Đây là trà nhà mình! Nào, cùng uống!
@@ -229,7 +229,7 @@
 3 噓……在這裡工作，耳朵比嘴巴重要。有些人來還書，其實是想找人說說話。 | Suỵt… làm việc ở đây, đôi tai quan trọng hơn cái miệng. Có người tới trả sách, thật ra là muốn tìm ai đó để trò chuyện.
 - 我明白了。先聽，再處理書。 | Em hiểu rồi ạ. Lắng nghe trước, rồi xử lý sách. | 你跟我想的一樣……坐吧，椅子會響，輕一點。 | Em nghĩ giống chị… ngồi đi, cái ghế hay kêu, nhẹ thôi.
 - 那遇到想說很久的人，該怎麼辦？ | Vậy gặp người muốn nói thật lâu thì làm sao ạ? | 倒杯水，帶他去後面的小房間……那裡可以大聲。 | Rót ly nước, đưa họ vào căn phòng nhỏ phía sau… trong đó nói lớn được.
-- 那我可能不適合，我的耳朵比較小，嘴巴比較大。 | Vậy chắc em không hợp rồi, tai em hơi nhỏ, miệng thì hơi to ạ. | 看得出來……噓。 | Nhìn là biết… suỵt. | 耳朵比嘴巴重要 nghĩa là nên nghe nhiều hơn nói.
+- 那我可能不適合，我的耳朵比較小，嘴巴比較大。 | Vậy chắc em không hợp rồi, tai em hơi nhỏ, miệng thì hơi lớn ạ. | 看得出來……噓。 | Nhìn là biết… suỵt. | 耳朵比嘴巴重要 nghĩa là nên nghe nhiều hơn nói.
 
 @nh2 qi | Thư viện | Cậu học sinh bực vì sách bị mượn mất. | ok>nh3 ok>nh3+2 bad
 ^ 2 14:40

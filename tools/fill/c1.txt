@@ -80,7 +80,7 @@
 請[坦白]告訴我，錢是不是你拿的？|委婉 含蓄 虛偽|Hãy thành thật nói với tôi, tiền có phải bạn lấy không?
 她拒絕人的時候很[委婉]，不會讓人難堪。|直率 粗魯 坦白|Cô ấy từ chối rất khéo, không làm ai khó xử.
 這裡的東西請[隨意]拿，不用客氣。|故意 刻意 執意|Đồ ở đây cứ lấy tự nhiên, đừng ngại.
-下著大雨，他仍[執意]要出門。|隨意 無意 善意|Mưa to mà anh ấy vẫn khăng khăng đòi ra ngoài.
+下著大雨，他仍[執意]要出門。|隨意 無意 善意|Mưa lớn mà anh ấy vẫn khăng khăng đòi ra ngoài.
 這是個[善意]的謊言，他不想讓你擔心。|惡意 執意 隨意|Đây là lời nói dối có thiện ý, anh ấy không muốn bạn lo.
 新產品預計下個月[上市]。|上任 上演 上當|Sản phẩm mới dự kiến tháng sau ra thị trường.
 這部舞臺劇明晚在國家劇院[上演]。|上市 上任 上當|Vở kịch này tối mai công diễn ở Nhà hát Quốc gia.
@@ -101,7 +101,7 @@
 每到連假，風景區總是[人山人海]。|冷冷清清 空無一人 寥寥無幾|Cứ nghỉ dài ngày là khu du lịch lại đông nghịt người.
 雨下個不停，來參加活動的人[寥寥無幾]。|人山人海 絡繹不絕 成千上萬|Mưa mãi không dứt, người đến dự lác đác chẳng mấy ai.
 世界上沒有[十全十美]的人。|一無是處 一事無成 微不足道|Trên đời không có ai hoàn hảo mười phân vẹn mười.
-[原來如此]，難怪他今天沒來。|無論如何 恭喜發財 不好意思|Thì ra là vậy, thảo nào hôm nay anh ấy không đến.
+[原來如此]，難怪他今天沒來。|無論如何 恭喜發財 不好意思|Thì ra là vậy, hèn chi hôm nay anh ấy không đến.
 那家老店在[大街小巷]都有名。|天涯海角 山明水秀 三更半夜|Tiệm lâu đời đó nổi tiếng khắp phố lớn hẻm nhỏ.
 他[三更半夜]打電話來，把全家都吵醒了。|大街小巷 光天化日 千里迢迢|Nửa đêm nửa hôm anh ta gọi điện, làm cả nhà thức giấc.
 奶奶[千里迢迢]從鄉下來看我。|三更半夜 大街小巷 近在眼前|Bà lặn lội đường xa từ quê lên thăm tôi.
@@ -117,7 +117,7 @@
 如果沒有他的[協助]，計畫不可能完成。|妨礙 阻礙 干擾|Nếu không có anh ấy hỗ trợ, kế hoạch không thể hoàn thành.
 請不要把車停在門口，[妨礙]別人進出。|協助 促進 引導|Đừng đậu xe trước cửa, cản trở người khác ra vào.
 運動能[促進]血液循環。|妨礙 阻止 中斷|Vận động thúc đẩy tuần hoàn máu.
-比賽因大雨[中斷]了半小時，後來才繼續。|促進 引導 協助|Trận đấu bị gián đoạn nửa tiếng vì mưa to, sau mới tiếp tục.
+比賽因大雨[中斷]了半小時，後來才繼續。|促進 引導 協助|Trận đấu bị gián đoạn nửa tiếng vì mưa lớn, sau mới tiếp tục.
 這對夫妻因為個性[不合]而離婚。|不宜 不妨 不顧|Cặp vợ chồng này ly hôn vì không hợp tính.
 天氣這麼好，你[不妨]出去走走。|不顧 不合 不至於|Trời đẹp vậy, bạn cứ ra ngoài dạo xem.
 他[不顧]自己的危險，跳下水救人。|不妨 不宜 不合|Anh ấy không màng nguy hiểm, nhảy xuống nước cứu người.
@@ -191,7 +191,7 @@
 導遊[帶領]我們參觀古蹟。|攜帶 帶動 連帶|Hướng dẫn viên dẫn chúng tôi tham quan di tích.
 觀光業[帶動]了地方經濟。|帶領 攜帶 拖累|Du lịch kéo theo kinh tế địa phương phát triển.
 他的失誤[拖累]了整個球隊。|帶動 提升 鼓舞|Sai lầm của anh ấy làm liên lụy cả đội bóng.
-這些照片[勾起]了我的回憶。|舉起 撿起 拿起|Những tấm ảnh này gợi lại ký ức trong tôi.
+這些照片[勾起]了我的回憶。|舉起 撿起 拿起|Những tấm hình này gợi lại ký ức trong tôi.
 他的研究[填補]了這個領域的空白。|擴大 製造 掩蓋|Nghiên cứu của ông lấp khoảng trống trong lĩnh vực này.
 市民對政府的服務感到[滿意]，投訴明顯減少。|反感 憤怒 不滿|Người dân hài lòng với dịch vụ của chính quyền, khiếu nại giảm rõ.
 指紋與現場留下的完全[吻合]，證明他到過那裡。|矛盾 衝突 相反|Dấu vân tay khớp hoàn toàn với hiện trường, chứng tỏ hắn đã tới đó.
@@ -254,7 +254,7 @@ Sự phổ cập thanh toán di động khiến "xã hội không tiền mặt" 
 
 # c1-leo-nui|An toàn leo núi
 臺灣有兩百多座超過三千公尺的高山，近年登山風氣[盛行/衰退 低迷 失傳]，山難的件數也[隨之/反之 總之 因此]增加。許多意外其實可以避免：有人穿著一般球鞋就上山，有人沒有[留意/留戀 留學 收留]天氣變化，還有人為了拍照而[脫離/陷入 遵循 開闢]安全路線。專家提醒，登山前應評估自己的體能，準備足夠的食物和保暖衣物，並將行程[告知/瞞過 告發 請示]家人。如果出現頭痛、想吐等高山症的[症狀/現狀 形狀 獎狀]，最好的方法就是立刻下山，千萬不要[逞強/示弱 認輸 退讓]。
-Đài Loan có hơn hai trăm ngọn núi cao trên ba ngàn mét, những năm gần đây phong trào leo núi thịnh hành, số vụ tai nạn cũng theo đó tăng lên. Nhiều tai nạn thật ra tránh được: có người đi giày thể thao thường lên núi, có người không để ý thời tiết, lại có người vì chụp ảnh mà rời khỏi tuyến an toàn. Chuyên gia nhắc trước khi leo nên đánh giá thể lực, chuẩn bị đủ đồ ăn và áo ấm, báo lịch trình cho gia đình. Nếu có triệu chứng say độ cao như đau đầu, buồn nôn, cách tốt nhất là xuống núi ngay, đừng cố gượng.
+Đài Loan có hơn hai trăm ngọn núi cao trên ba ngàn mét, những năm gần đây phong trào leo núi thịnh hành, số vụ tai nạn cũng theo đó tăng lên. Nhiều tai nạn thật ra tránh được: có người đi giày thể thao thường lên núi, có người không để ý thời tiết, lại có người vì chụp hình mà rời khỏi tuyến an toàn. Chuyên gia nhắc trước khi leo nên đánh giá thể lực, chuẩn bị đủ đồ ăn và áo ấm, báo lịch trình cho gia đình. Nếu có triệu chứng say độ cao như đau đầu, buồn nôn, cách tốt nhất là xuống núi ngay, đừng cố gượng.
 
 # c1-dich-thuat|Dịch máy
 人工智慧翻譯的品質近年突飛猛進，日常對話幾乎可以[即時/當時 歷時 定時]轉換。有人因此[斷言/謠傳 失言 諾言]，譯者這個職業將會消失。但從事文學翻譯多年的陳女士並不[認同/排斥 質疑 否定]。她說，機器能處理文字，卻未必能[捕捉/丟棄 掩埋 複製]作者的幽默與弦外之音。同一個詞，在不同的時代、不同的人口中，意義可能[截然/竟然 雖然 當然]不同。不過她並不排斥新科技，反而利用它來完成[初步/最終 高層 退步]的草稿，把省下來的時間花在推敲字句上。「工具會變，」她說，「但[講究/將就 忽視 馬虎]的精神不會變。」
