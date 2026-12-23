@@ -1,4 +1,4 @@
-/* 華語遊戲 v5.6.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
+/* 遊記 v5.6.1 · "Đêm hội đèn lồng": bảng màu riêng của trang trò chơi, khối 3D bằng CSS (đổ bóng nhiều lớp, phối cảnh).
    Biến, nút, thẻ gốc vẫn lấy từ ../css/style.css; ở đây chỉ đổi màu cho cả trang và thêm phần riêng của từng trò. */
 
 body.gm {
@@ -1008,7 +1008,7 @@ html.solo .topbar { background: rgba(9, 7, 22, .62); -webkit-backdrop-filter: bl
 @keyframes lb-sheen { 0% { background-position: 100% 0; } 35%, 100% { background-position: 0 0; } }
 @keyframes lb-glint { 0%, 30% { opacity: 0; transform: scale(0) rotate(0); } 38% { opacity: 1; transform: scale(1) rotate(45deg); } 48%, 100% { opacity: 0; transform: scale(0) rotate(90deg); } }
 @media (prefers-reduced-motion: reduce) { .lb-brand::before, .lb-brand::after, .lb-brand img { animation: none; } }
-/* v5.12.8 chữ 華語遊戲: luồng sáng chạy từ trái sang phải, từng chữ sáng dần rồi tắt dần (lớp trên), nền vàng đứng yên (lớp dưới) */
+/* v5.12.8 chữ 遊記: luồng sáng chạy từ trái sang phải, từng chữ sáng dần rồi tắt dần (lớp trên), nền vàng đứng yên (lớp dưới) */
 .lb-word { font-family: var(--zh); font-weight: 700; letter-spacing: 2px;
   background: linear-gradient(100deg, transparent 0%, transparent 40%, rgba(255, 246, 210, .7) 45%, #fffbea 50%, rgba(255, 246, 210, .7) 55%, transparent 60%, transparent 100%) no-repeat, linear-gradient(180deg, var(--g-gold) 0%, var(--g-gold-d) 100%);
   background-size: 250% 100%, 100% 100%; background-position: 100% 0, 0 0;
