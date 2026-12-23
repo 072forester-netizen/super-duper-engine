@@ -63,7 +63,7 @@ V('g8', 'A2', ('年輕人啊……月河咖啡館，怎麼走？我好像走錯�
 V('g8', 'B2', ('年輕人啊，打擾你一下……月河咖啡館，不是過了這個路口就到了嗎？我繞來繞去，怎麼每條巷子都長得一樣……', 'Cháu à, làm phiền chút… quán Nguyệt Hà, chẳng phải qua ngã tư này là tới sao? Ông vòng đi vòng lại, sao hẻm nào cũng giống nhau vậy…'), [
   ('下雨天看不清楚，本來就容易繞錯。我陪您走一段吧。', 'Trời mưa nhìn không rõ, vốn dễ đi nhầm mà. Cháu đi với ông một đoạn.', '你還有東西要送吧？……唉，耽誤你了。', 'Cháu còn đồ phải giao mà? …Haiz, làm lỡ việc của cháu.'),
   ('您先到屋簷下，別淋濕了。我查一下，看走哪條比較近。', 'Ông vào dưới mái hiên trước, kẻo ướt. Cháu tra xem đường nào gần hơn.', '這條路，我閉著眼睛都會走的……以前。', 'Con đường này, nhắm mắt ông cũng đi được… hồi trước.'),
-  ('每條巷子都不一樣啊，路牌上寫得很清楚。', 'Hẻm nào cũng khác nhau mà, biển đường ghi rõ lắm.', '是嗎……爺爺的眼睛，不中用了。', 'Vậy à… mắt ông vô dụng rồi.', 'Câu đúng nhưng làm ông thấy mình kém cỏi. Nên đỡ lời: 本來就容易繞錯.')])
+  ('每條巷子都不一樣啊，路牌上寫得很清楚。', 'Hẻm nào cũng khác nhau mà, bảng tên đường ghi rõ lắm.', '是嗎……爺爺的眼睛，不中用了。', 'Vậy à… mắt ông vô dụng rồi.', 'Câu đúng nhưng làm ông thấy mình kém cỏi. Nên đỡ lời: 本來就容易繞錯.')])
 V('g9', 'A2', ('可是今天不是星期五啊。我怎麼……忘記了呢？', 'Nhưng hôm nay đâu phải thứ Sáu. Sao ông lại… quên mất ha?'), [
   ('沒關係，我也常常忘記。我送您回家，好嗎？', 'Không sao ạ, cháu cũng hay quên. Cháu đưa ông về nhà nha?', '好……好。家，我還記得。', 'Được… được. Nhà thì ông còn nhớ.'),
   ('爺爺，有沒有家人的電話？我幫您打。', 'Ông ơi, ông có số điện thoại người nhà không? Cháu gọi giúp.', '電話啊……有一個。', 'Điện thoại à… có một số.'),
@@ -108,7 +108,7 @@ V('h4', 'A2', ('你記得嗎？來，你說一次。', 'Cháu nhớ chưa? Nào,
 V('h4', 'B2', ('年輕人都嘛說「知道了知道了」，一騎出去就忘光光。來，你從頭到尾講一遍給伯伯聽。', 'Người trẻ ai cũng "biết rồi biết rồi", chạy ra là quên sạch. Nào, cháu nói lại từ đầu tới cuối cho bác nghe.'), [
   ('先在前面右轉，一直騎到看見廟，再左轉就到了。', 'Trước hết quẹo phải ở phía trước, chạy tới khi thấy miếu, rồi quẹo trái là tới.', '一字不差！記性比伯伯好一百倍！', 'Không sai một chữ! Trí nhớ tốt hơn bác gấp trăm lần!'),
   ('先在前面左轉，一直騎到看見廟，再右轉就到了。', 'Trước hết quẹo trái ở phía trước, chạy tới khi thấy miếu, rồi quẹo phải là tới.', '左右顛倒了啦！那樣你會騎到河裡去餵魚！', 'Ngược trái phải rồi! Vậy là cháu chạy xuống sông cho cá ăn đó!', '左右顛倒 = lẫn lộn trái phải. Bác nói 前面右轉 trước, rồi mới 左轉.'),
-  ('先右轉，在廟的前一個路口左轉，就到了。', 'Quẹo phải trước, rồi quẹo trái ở ngã tư trước miếu là tới.', '太早了太早了！要看到廟才轉！', 'Sớm quá sớm quá! Phải thấy miếu mới rẽ!', '看到廟再左轉: 再 ở đây là "rồi mới". Rẽ trước khi thấy miếu là sai.')])
+  ('先右轉，在廟的前一個路口左轉，就到了。', 'Quẹo phải trước, rồi quẹo trái ở ngã tư trước miếu là tới.', '太早了太早了！要看到廟才轉！', 'Sớm quá sớm quá! Phải thấy miếu mới quẹo!', '看到廟再左轉: 再 ở đây là "rồi mới". Rẽ trước khi thấy miếu là sai.')])
 V('h5', 'A2', ('喂……年輕人嗎？今天是星期五……可是爺爺的腳很痛，不能走了。', 'A lô… cháu phải không? Hôm nay thứ Sáu… nhưng chân ông đau lắm, không đi được nữa.'), [
   ('您在哪裡？我去接您。', 'Ông đang ở đâu? Cháu tới đón ông.', '在家門口……不急，不急。', 'Ở trước cửa nhà… không vội, không vội.'),
   ('您先坐，要不要看醫生？', 'Ông ngồi trước đã, có cần khám bác sĩ không ạ?', '不用，不用……爺爺想去咖啡館。', 'Không cần, không cần… ông muốn tới quán cà phê.'),
@@ -133,11 +133,11 @@ V('h7', 'B2', ('歡迎光臨！啊，何爺爺！大家看您六點半還沒到�
   ('爺爺膝蓋不太舒服，麻煩拿張有靠背的椅子，再來杯溫水。', 'Đầu gối ông không được khỏe, phiền lấy giúp cái ghế có tựa lưng, thêm ly nước ấm.', '沒問題，馬上來！我扶您，慢慢走，不急！', 'Không vấn đề gì, có ngay! Cháu đỡ ông, đi từ từ, không vội!'),
   ('本日最重要的一件，準時……呃，遲了二十分鐘，請簽收！', 'Món quan trọng nhất hôm nay, đúng giờ… ờ, trễ hai mươi phút, xin ký nhận!', '哈哈，簽收！這一單，我給您打滿分！', 'Ha ha, ký nhận! Đơn này em chấm anh điểm tối đa!'),
   ('急什麼？他又不是小孩。', 'Vội gì? Ông có phải trẻ con đâu.', '呃……大家也是關心爺爺嘛。', 'Ờ… mọi người cũng vì quan tâm ông mà.', 'Mọi người lo thật lòng. Đáp bằng tình hình của ông (膝蓋不太舒服) thì hơn.')])
-V('h8', 'A2', ('年輕人啊，你也坐，喝碗湯再走吧。', 'Cháu trai à, cháu cũng ngồi đi, uống tô canh rồi hãy đi.'), [
+V('h8', 'A2', ('年輕人啊，你也坐，喝碗湯再走吧。', 'Cháu à, cháu cũng ngồi đi, uống tô canh rồi hãy đi.'), [
   ('好，今天我不工作了。', 'Dạ, hôm nay cháu nghỉ làm.', '好，好……坐這邊。', 'Tốt, tốt… ngồi đây.'),
   ('謝謝爺爺，我送完最後一個就回來。', 'Cảm ơn ông, cháu giao nốt cái cuối rồi quay lại.', '好，爺爺等你。', 'Được, ông đợi cháu.'),
   ('不要，我不想喝。', 'Không, cháu không muốn uống.', '……好，好。那，路上小心。', '…Được, được. Vậy, đi đường cẩn thận.', 'Từ chối cụt lủn phụ lòng người mời. Nói 謝謝，我還有事 thì nhẹ hơn.')])
-V('h8', 'B2', ('年輕人啊，你送了一整天，都是別人的晚餐，自己的呢？來，坐下，這碗湯，是你載來的，也該有你的份。', 'Cháu trai à, cháu giao cả ngày toàn là bữa tối của người khác, còn của mình đâu? Nào, ngồi xuống, tô canh này cháu chở tới, cũng nên có phần cháu.'), [
+V('h8', 'B2', ('年輕人啊，你送了一整天，都是別人的晚餐，自己的呢？來，坐下，這碗湯，是你載來的，也該有你的份。', 'Cháu à, cháu giao cả ngày toàn là bữa tối của người khác, còn của mình đâu? Nào, ngồi xuống, tô canh này cháu chở tới, cũng nên có phần cháu.'), [
   ('……被您這麼一說，肚子真的餓了。今天，我就收工了。', '…Nghe ông nói vậy, bụng đói thật. Hôm nay cháu nghỉ luôn.', '這就對了……人，不能一直在路上啊。', 'Vậy mới đúng… người ta không thể cứ ở ngoài đường mãi.'),
   ('爺爺這份心意我記住了，還差一單，送完馬上回來陪您喝。', 'Tấm lòng của ông cháu ghi nhớ, còn thiếu một đơn, giao xong cháu về uống cùng ông ngay.', '好……湯，爺爺幫你溫著。', 'Được… canh, ông giữ ấm cho cháu.'),
   ('我一停下來就是賠錢，時間就是金錢。', 'Cháu dừng lại là lỗ tiền, thời gian là tiền bạc.', '時間啊……爺爺用五年，才知道它不是錢。', 'Thời gian à… ông mất năm năm mới biết nó không phải là tiền.', '時間就是金錢 đúng với công việc, nhưng ông đang mời bằng tấm lòng. Cảm ơn trước đã.')])

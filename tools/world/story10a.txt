@@ -13,7 +13,7 @@
 ! 離 A 很遠 | cách A rất xa | 離這裡很遠 | cách đây rất xa
 
 @voa1 chelao | Tiệm xe đạp, Đài Bắc | Mang chiếc xe cũ đi sửa. | ok>voa2+1 ok>voa2 bad
-~ Sáu giờ rưỡi sáng. Bạn là A Thành (阿誠). Ông nội mất mùa xuân năm nay, để lại một chiếc xe đạp màu xanh lá đậm, nặng như một cái tủ. Bạn muốn đạp nó đi hết một vòng Đài Loan.
+~ Sáu giờ rưỡi sáng. Bạn là A Thành (阿誠). Ông nội mất mùa đông năm ngoái, để lại một chiếc xe đạp màu xanh lá đậm, nặng như một cái tủ. Bạn muốn đạp nó đi hết một vòng Đài Loan.
 ^ 6 6:30
 * 我要去環島。 | 環島 là đi trọn một vòng quanh đảo Đài Loan, giấc mơ của nhiều người trẻ ở đây.
 1 早安！哇，這台腳踏車比我還老！你要去哪裡？ | Chào buổi sáng! Chà, chiếc xe đạp này còn già hơn cả tôi! Cậu định đi đâu?
@@ -32,7 +32,7 @@
 @voa2 chelao | Tiệm xe đạp, Đài Bắc | Tìm thấy một thứ dưới yên xe. | ok>voa3+1 ok>voa3 bad
 ~ Chú chủ tiệm tháo cái yên da cũ. Một túi ni lông nhỏ rơi ra. Bên trong là một cuốn sổ, và một tấm bưu thiếp chưa có dấu bưu điện.
 ^ 6 6:50
-1 你看，椅子下面有一本小本子，還有一張明信片。這是你的嗎？ | Cậu xem này, dưới yên có một cuốn sổ nhỏ, với một tấm bưu thiếp. Của cậu à?
+1 你看，椅子下面有一本小本子，還有一張明信片。這是你的嗎？ | Cậu xem nè, dưới yên có một cuốn sổ nhỏ, với một tấm bưu thiếp. Của cậu à?
 - 不是我的，是爺爺的字！ | Không phải của cháu, là chữ của ông cháu! | 你爺爺的？上面寫：「給小梅。」小梅是誰？ | Của ông cậu? Trên đó viết: "Gửi Tiểu Mai." Tiểu Mai là ai?
 - 我沒看過。可以給我看看嗎？ | Cháu chưa thấy bao giờ. Cho cháu xem được không? | 當然。你看，這裡有地址，可是字不清楚了。 | Tất nhiên. Cậu xem, ở đây có địa chỉ, nhưng chữ mờ rồi.
 - 不用謝，那本書送給你看吧。 | Không cần cảm ơn, cuốn sách đó tặng chú đọc đó. | 這不是書，是你家的東西啊！你快看！ | Đây có phải sách đâu, là đồ của nhà cậu mà! Mau xem đi! | Hãy nhìn kỹ: đây có thể là kỷ vật của ông.
@@ -56,21 +56,21 @@
 - 我要去新竹。你呢？ | Tôi đi Tân Trúc. Còn anh? | 我要去台中！今天！ | Tôi đi Đài Trung! Hôm nay luôn!
 - 沒關係，我喜歡慢慢騎。 | Không sao, tôi thích đạp từ từ. | 慢慢騎？那你明年才到！ | Từ từ á? Vậy sang năm cậu mới tới!
 - 現在是十點，早安。 | Bây giờ là mười giờ, chào buổi sáng. | 早安！可是，你去哪裡？ | Chào buổi sáng! Nhưng cậu đi đâu? | 去哪裡 là đi đâu.
-3 我六天就要騎完全台灣，破自己的紀錄！你騎這麼重的車，不會覺得很丟臉嗎？ | Tôi sẽ đạp hết Đài Loan trong sáu ngày, phá kỷ lục của chính mình! Cậu đi chiếc xe nặng thế này không thấy ngại à?
+3 我六天就要騎完全台灣，破自己的紀錄！你騎這麼重的車，不會覺得很丟臉嗎？ | Tôi sẽ đạp hết Đài Loan trong sáu ngày, phá kỷ lục của chính mình! Cậu đi chiếc xe nặng vậy không thấy ngại à?
 - 不會啊，我不是在比賽，我是來看看的。 | Không, tôi có thi đâu, tôi tới để ngắm mà. | 來看看……我騎過三次，好像什麼都沒看到。 | Tới để ngắm… tôi đi ba lần rồi, hình như chẳng nhìn thấy gì.
 - 這是我爺爺的車，它走過的路比我們都多。 | Đây là xe của ông tôi, nó đi nhiều đường hơn cả hai ta. | 真的喔？……好，我收回剛剛那句話。 | Thật à? …Được, tôi rút lại câu vừa rồi.
 - 對啊，你的衣服真的很丟臉，黃色的。 | Ừ, đồ của anh đúng là ngại thật, màu vàng chóe. | 我是說你的車！我的衣服很貴耶！ | Tôi nói xe của cậu mà! Đồ của tôi mắc lắm đó! | Đừng chê lại. Hãy nói vì sao bạn chọn chiếc xe này.
 
 @voa4 guiyi | Miếu nhỏ ven đường, Đào Viên | Xích xe bị đứt. | ok>voa5+1 ok>voa5 bad
-~ Ba giờ chiều. "Cạch!" Xích đứt. Trời ba mươi tư độ. Trước cổng miếu, một bà cụ đang rửa rau, nhìn bạn như thể bà đã đợi từ trưa.
+~ Ba giờ chiều. "Cạch!" Xích đứt. Trời ba mươi bốn độ. Trước cổng miếu, một bà cụ đang rửa rau, nhìn bạn như thể bà đã đợi từ trưa.
 ^ 6 15:00
-1 少年仔，車子壞了喔？來，先進來坐，喝一杯水。你吃飯了沒有？ | Cậu thanh niên, xe hỏng rồi à? Vào đây ngồi đã, uống ly nước. Cháu ăn cơm chưa?
+1 少年仔，車子壞了喔？來，先進來坐，喝一杯水。你吃飯了沒有？ | Cậu thanh niên, xe hư rồi à? Vào đây ngồi đã, uống ly nước. Cháu ăn cơm chưa?
 - 還沒有。謝謝您，我真的很餓。 | Chưa ạ. Cảm ơn bà, cháu đói thật. | 餓就吃！這裡的麵不用錢，每個人都可以吃。 | Đói thì ăn! Mì ở đây không mất tiền, ai cũng ăn được.
 - 謝謝您！請問，附近有修理腳踏車的地方嗎？ | Cảm ơn bà! Cho cháu hỏi gần đây có chỗ sửa xe đạp không ạ? | 有，可是離這裡很遠。你先吃，我叫我孫子來。 | Có, nhưng cách đây rất xa. Cháu ăn đi đã, bà gọi cháu nội bà tới.
 - 我不會做飯，請您自己做吧。 | Cháu không biết nấu cơm, bà tự nấu đi ạ. | 誰叫你做飯？我是要請你吃啦！ | Ai bảo cháu nấu? Bà mời cháu ăn mà! | 吃飯了沒有 là lời hỏi thăm, và là lời mời.
-2 你的車壞了嗎？你要不要喝水？ | Xe cháu hỏng à? Cháu có uống nước không?
+2 你的車壞了嗎？你要不要喝水？ | Xe cháu hư à? Cháu có uống nước không?
 - 要，謝謝阿姨！ | Có ạ, cháu cảm ơn bà! | 叫我阿桂姨。來，這裡坐。 | Gọi bà là bà Quế. Lại đây ngồi.
-- 謝謝！今天太熱了。 | Cảm ơn bà! Hôm nay nóng quá. | 對啊，三十四度！快喝！ | Ừ, ba mươi tư độ! Uống mau!
+- 謝謝！今天太熱了。 | Cảm ơn bà! Hôm nay nóng quá. | 對啊，三十四度！快喝！ | Ừ, ba mươi bốn độ! Uống mau!
 - 不要，我的車不喝水。 | Không ạ, xe cháu không uống nước. | 是你喝，不是車子喝！ | Cháu uống chứ xe uống à! | Bà mời bạn uống nước.
 3 這台車我看過！很多年以前，有一個郵差也騎綠色的車，每次來都只喝一杯水，不肯吃飯。他是你什麼人？ | Chiếc xe này bà thấy rồi! Nhiều năm trước có một ông đưa thư cũng đi xe màu xanh, lần nào tới cũng chỉ uống một ly nước, không chịu ăn cơm. Ông ấy là gì của cháu?
 - 他是我爺爺！您真的認識他？ | Là ông nội cháu ạ! Bà quen ông thật ạ? | 認識！那你今天要吃兩碗，一碗是他的。 | Quen chứ! Vậy hôm nay cháu phải ăn hai chén, một chén là của ông.
@@ -83,7 +83,7 @@
 * 我們一起走吧。 | …吧 ở cuối câu: lời rủ nhẹ nhàng.
 1 不好意思，請問新竹是往這邊，還是往那邊？我一個人環島，今天是第一天，已經走錯四次了…… | Xin lỗi, cho hỏi Tân Trúc đi hướng này hay hướng kia? Mình đi vòng đảo một mình, hôm nay ngày đầu mà đi nhầm bốn lần rồi…
 - 往那邊。我也要去新竹，我們一起走吧。 | Hướng kia. Mình cũng đi Tân Trúc, mình đi cùng nhau nha. | 真的嗎？太好了！可是我騎得很慢喔。 | Thật à? Tốt quá! Nhưng mình đạp rất chậm đó.
-- 你的地圖拿錯了，上面在下面。你看。 | Bản đồ của bạn cầm ngược rồi, trên thành dưới. Bạn xem này. | 啊！難怪海一直在右邊！謝謝你！ | A! Thảo nào biển cứ ở bên phải! Cảm ơn bạn!
+- 你的地圖拿錯了，上面在下面。你看。 | Bản đồ của bạn cầm ngược rồi, trên thành dưới. Bạn xem nè. | 啊！難怪海一直在右邊！謝謝你！ | A! Thảo nào biển cứ ở bên phải! Cảm ơn bạn!
 - 對，你走錯四次了，明天再走一次。 | Đúng, bạn đi nhầm bốn lần rồi, mai đi lại lần nữa. | 明天？那今天晚上，我睡哪裡？ | Mai á? Vậy tối nay mình ngủ đâu? | Bạn ấy hỏi đường: 往這邊 hay 往那邊.
 2 你好，請問新竹在哪裡？ | Chào bạn, cho mình hỏi Tân Trúc ở đâu?
 - 在那邊。我也去新竹！ | Ở đằng kia. Mình cũng đi Tân Trúc! | 真的嗎？我們一起去，好嗎？ | Thật à? Mình đi cùng nhau được không?

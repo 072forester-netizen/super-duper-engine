@@ -259,7 +259,7 @@ window.AGAIN = (() => {
 '''
 CH = {}
 CH['an'] = dict(start='s1', nodes=dict(
- s1=N('hem', 'lin', 'calm', '哎唷，都八點了，還下這麼大的雨！你找誰啊？', 'Ui cha, tám giờ rồi mà còn mưa to thế này! Cháu tìm ai đó?', 'Cho cô biết bạn là ai và tới đây làm gì.', [
+ s1=N('hem', 'lin', 'calm', '哎唷，都八點了，還下這麼大的雨！你找誰啊？', 'Ui cha, tám giờ rồi mà còn mưa to vậy! Cháu tìm ai đó?', 'Cho cô biết bạn là ai và tới đây làm gì.', [
    O('ok', '阿姨您好，我是明安，今天要搬進來。', 'Cháu chào cô, cháu là Minh An, hôm nay cháu dọn vào.', 's2', rel=2),
    O('off', '我是明安。房間在哪裡？', 'Tôi là Minh An. Phòng ở đâu?', r=('哎唷，先別急啦。你有什麼事啊？', 'Ui cha, từ từ đã nào. Cháu có việc gì vậy?'), why='Đúng ngữ pháp nhưng cộc. Gặp người lớn lần đầu nên chào 您好 và nói lý do mình tới trước khi hỏi.', rel=-1, mood='worry'),
    O('bad', '我要買你的房子。', 'Tôi muốn mua nhà của cô.', r=('買？哎唷，阿姨的房子不賣啦！', 'Mua á? Ui cha, nhà cô không bán đâu!'), why='買 là mua. Thuê nhà là 租房子, dọn vào ở là 搬進來.', rel=-1, mood='worry')],
@@ -271,10 +271,10 @@ CH['an'] = dict(start='s1', nodes=dict(
    nat=('還沒耶，剛下飛機。', 'Thêm 耶 ở cuối câu nghe mềm và gần gũi hơn.')),
  s4=N('hem', 'lin', 'calm', '來來來，阿姨跟你說。房租一個月八千五，水費包在裡面，電費另外算。', 'Nào nào, cô bảo này. Tiền nhà một tháng 8.500, đã gồm tiền nước, tiền điện tính riêng.', 'Bạn chưa rõ tiền điện. Hỏi lại cho chắc.', [
    O('ok', '請問電費怎麼算？', 'Cho cháu hỏi tiền điện tính thế nào ạ?', 's5', rel=1),
-   O('off', '電費是什麼？', 'Tiền điện là gì?', r=('哎唷，就是你開燈、吹冷氣要付的錢啊。', 'Ui cha, là tiền cháu trả khi bật đèn, bật máy lạnh đó.'), why='Câu này hỏi "tiền điện là cái gì". Muốn hỏi cách tính thì dùng 怎麼算.', mood='worry'),
+   O('off', '電費是什麼？', 'Tiền điện là gì?', r=('哎唷，就是你開燈、吹冷氣要付的錢啊。', 'Ui cha, là tiền cháu trả khi mở đèn, mở máy lạnh đó.'), why='Câu này hỏi "tiền điện là cái gì". Muốn hỏi cách tính thì dùng 怎麼算.', mood='worry'),
    O('bad', '所以電費也包在裡面，對嗎？', 'Vậy tiền điện cũng gồm trong đó rồi, đúng không ạ?', r=('沒有沒有，包水不包電啦。', 'Không không, gồm nước chứ không gồm điện đâu.'), why='另外算 nghĩa là tính riêng. Cô nói tiền nước gồm trong tiền nhà (包在裡面), còn tiền điện thì không.', mood='worry')],
    nat=('那電費怎麼算？', 'Đang nói chuyện liền mạch thì mở đầu bằng 那 (vậy thì) là tự nhiên nhất.')),
- s5=N('hem', 'lin', 'calm', '看電表，一度五塊。還有啊，晚上十一點以後要小聲一點，樓下的爺爺很早睡喔。', 'Xem đồng hồ điện, một số năm đồng. Còn nữa này, sau 11 giờ đêm phải nhỏ tiếng, ông cụ lầu dưới ngủ sớm đó.', 'Cho cô biết bạn đã hiểu.', [
+ s5=N('hem', 'lin', 'calm', '看電表，一度五塊。還有啊，晚上十一點以後要小聲一點，樓下的爺爺很早睡喔。', 'Xem đồng hồ điện, một số năm đồng. Còn nữa này, sau 11 giờ đêm phải nhỏ tiếng, ông cụ lầu dưới ngủ sớm đó.', 'Cho cô biết là bạn đã hiểu.', [
    O('ok', '好，十一點以後我會安靜一點。', 'Dạ, sau 11 giờ cháu sẽ giữ yên lặng.', 's6', rel=1),
    O('off', '我十一點睡覺。', 'Cháu ngủ lúc 11 giờ.', r=('哎唷，你幾點睡都可以，小聲就好啦。', 'Ui cha, cháu ngủ mấy giờ cũng được, nhỏ tiếng là được.'), why='Cô không hỏi giờ ngủ của bạn. Cô nhờ bạn giữ yên lặng, nên đáp là mình sẽ làm theo.'),
    O('bad', '爺爺為什麼不晚一點睡？', 'Sao ông không ngủ trễ hơn?', r=('明安啊，不可以這樣說話喔。', 'Minh An à, không được nói vậy nha.'), why='Câu này nghe như đòi người lớn tuổi phải đổi vì mình, khá vô lễ.', rel=-2, mood='worry')],
@@ -368,7 +368,7 @@ CH['hai'] = dict(start='w1', nodes=dict(
    O('ok', '我陪明安一起過去，慢慢跟爺爺說。', 'Cháu đi cùng Minh An ra đó, từ từ nói với ông.', 'eC', rel=2),
    O('ok', '先讓爺爺喝完咖啡，我們下星期五再說。', 'Để ông uống xong cà phê đã, thứ Sáu tuần sau mình hãy nói.', 'eD', rel=1),
    O('bad', '我決定下班了。', 'Cháu quyết định tan làm.', r=('十點才下班。還有一個小時。', 'Mười giờ mới hết ca. Còn một tiếng nữa.'), why='下班 là tan làm. Ông đang hỏi nên nói với ông Hà thế nào.', rel=-1, mood='worry')],
-   nat=('我陪明安過去跟爺爺說好了。', '好了 ở cuối câu: "thế này đi", dùng khi chốt một đề nghị.')),
+   nat=('我陪明安過去跟爺爺說好了。', '好了 ở cuối câu: "vầy đi", dùng khi chốt một đề nghị.')),
  eC=N('quan', 'he', 'happy', '這是小蓮的字啊……來，孩子，坐下來。這個杯子，給你們用。', 'Đây là chữ của Tiểu Liên mà… Lại đây các cháu, ngồi xuống. Tách này, để các cháu dùng.', end=['Chiếc tách không còn trống', 'Lần đầu sau năm năm, có người ngồi vào chiếc ghế đối diện ông Hà. Ông chủ tắt bớt đèn ngoài cửa, không ai giục ai về.']),
  eD=N('quan', 'he', 'calm', '年輕人啊，下星期五見。那個位子……幫爺爺留著。', 'Cháu à, thứ Sáu tuần sau gặp lại. Chỗ ấy… giữ cho ông nha.', end=['Chỗ ngồi bên cửa sổ', 'Ông Hà đội nón, đi vào màn mưa. Dưới đáy chiếc tách trống có một mẩu giấy gấp nhỏ: một địa chỉ ở Đài Nam.'])))
 

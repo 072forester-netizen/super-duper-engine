@@ -79,7 +79,7 @@ f 沒問題，越辣越好！=Không thành vấn đề, càng cay càng ngon!
 - 她想換別的麵=Muốn đổi mì khác
 ! 越…越… = càng… càng…. 越辣越好 = thích cay.
 # a2-11 A2 d
-f 你的房間怎麼這麼亂？=Phòng con sao bừa thế này?
+f 你的房間怎麼這麼亂？=Phòng con sao bừa bộn dữ vậy?
 m 我等一下就整理，先讓我把功課寫完。=Lát con dọn, cho con làm xong bài tập đã.
 ? 這位先生現在在做什麼？=Bây giờ cậu ấy đang làm gì?
 * 寫功課=Làm bài tập
@@ -164,7 +164,7 @@ m 妳為什麼不坐電梯？=Sao bạn không đi thang máy?
 f 我每天坐在辦公室，走樓梯就當作運動。=Ngày nào tôi cũng ngồi văn phòng, đi thang bộ coi như tập thể dục.
 ? 這位小姐為什麼走樓梯？=Sao cô ấy đi thang bộ?
 * 她想多運動=Muốn vận động thêm
-- 電梯壞了=Thang máy hỏng
+- 電梯壞了=Thang máy hư
 - 電梯人太多=Thang máy đông quá
 - 她怕坐電梯=Sợ đi thang máy
 ! 當作運動 = coi như là tập thể dục.

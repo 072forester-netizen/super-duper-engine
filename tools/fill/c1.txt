@@ -21,7 +21,7 @@
 這孩子很[懂事]，會主動幫媽媽做家事。|任性 調皮 淘氣|Đứa trẻ này rất hiểu chuyện, biết chủ động giúp mẹ việc nhà.
 她從小被寵壞了，非常[任性]。|懂事 體貼 成熟|Cô ấy được chiều từ nhỏ nên sinh hư, rất ương bướng.
 剛到國外的時候，我因為[水土不服]一直拉肚子。|一見如故 如魚得水 賓至如歸|Lúc mới ra nước ngoài, tôi lạ nước lạ cái nên đau bụng mãi.
-電腦突然[故障]，資料全沒了。|升級 啟動 保固|Máy tính đột nhiên hỏng, mất hết dữ liệu.
+電腦突然[故障]，資料全沒了。|升級 啟動 保固|Máy tính đột nhiên hư, mất hết dữ liệu.
 這起車禍是我[親眼]看見的。|親口 親手 親耳|Vụ tai nạn này tôi tận mắt nhìn thấy.
 這條圍巾是奶奶[親手]織的。|親眼 親口 親耳|Chiếc khăn này do chính tay bà đan.
 他[親口]答應過我，不會騙人的。|親手 親眼 親耳|Chính miệng anh ấy đã hứa với tôi, không lừa đâu.
@@ -50,7 +50,7 @@
 這篇文章的[觀點]很新穎，引起不少討論。|觀眾 觀光 參觀|Quan điểm của bài viết này rất mới, gây nhiều bàn luận.
 你去超市的時候，[順便]幫我買瓶牛奶。|順利 順序 順從|Lúc đi siêu thị, tiện thể mua giúp tôi chai sữa.
 看到老人跌倒，他[連忙]過去扶。|遲早 逐漸 慢慢|Thấy cụ già té, anh ấy vội chạy tới đỡ.
-這樣下去，公司[遲早]會倒閉。|連忙 早已 趁早|Cứ thế này thì sớm muộn công ty cũng phá sản.
+這樣下去，公司[遲早]會倒閉。|連忙 早已 趁早|Cứ như vầy thì sớm muộn công ty cũng phá sản.
 有病要[趁早]治療，不要拖。|遲早 早晚 早已|Có bệnh phải chữa sớm, đừng để lâu.
 因為材料費上漲，商家不得不[調漲]價格。|壓低 削減 降低|Do chi phí nguyên liệu tăng, cửa hàng buộc phải nâng giá.
 貧富[差距]越來越大，造成許多社會問題。|差錯 誤差 出差|Khoảng cách giàu nghèo ngày càng lớn, gây nhiều vấn đề xã hội.
@@ -119,7 +119,7 @@
 運動能[促進]血液循環。|妨礙 阻止 中斷|Vận động thúc đẩy tuần hoàn máu.
 比賽因大雨[中斷]了半小時，後來才繼續。|促進 引導 協助|Trận đấu bị gián đoạn nửa tiếng vì mưa to, sau mới tiếp tục.
 這對夫妻因為個性[不合]而離婚。|不宜 不妨 不顧|Cặp vợ chồng này ly hôn vì không hợp tính.
-天氣這麼好，你[不妨]出去走走。|不顧 不合 不至於|Trời đẹp thế này, bạn cứ ra ngoài dạo xem.
+天氣這麼好，你[不妨]出去走走。|不顧 不合 不至於|Trời đẹp vậy, bạn cứ ra ngoài dạo xem.
 他[不顧]自己的危險，跳下水救人。|不妨 不宜 不合|Anh ấy không màng nguy hiểm, nhảy xuống nước cứu người.
 剛吃飽[不宜]做激烈的運動。|不妨 不顧 不愧|Vừa ăn no không nên vận động mạnh.
 他[不愧]是冠軍，一出手就贏了。|不宜 不妨 不顧|Anh ấy quả không hổ là nhà vô địch, ra tay là thắng.
@@ -151,7 +151,7 @@
 各國領袖[譴責]這次的恐怖攻擊。|慶祝 讚揚 鼓吹|Lãnh đạo các nước lên án vụ tấn công khủng bố này.
 全國降半旗[哀悼]罹難者。|慶祝 譴責 恭賀|Cả nước treo cờ rủ tưởng niệm nạn nhân.
 請[保持]安全距離，以免追撞。|保養 保留 保管|Xin giữ khoảng cách an toàn để tránh va chạm.
-車子要定期[保養]，才不容易壞。|保持 保留 保管|Xe phải bảo dưỡng định kỳ mới khó hỏng.
+車子要定期[保養]，才不容易壞。|保持 保留 保管|Xe phải bảo dưỡng định kỳ mới khó hư.
 貴重物品請自行[保管]，遺失恕不負責。|保養 保佑 保證|Đồ quý xin tự bảo quản, mất chúng tôi không chịu trách nhiệm.
 奶奶去廟裡拜拜，求神明[保佑]全家平安。|保管 保養 保留|Bà đi chùa cầu thần phật phù hộ cả nhà bình an.
 位子我會幫你[保留]到六點。|保養 保佑 保密|Tôi giữ chỗ cho bạn đến sáu giờ.
@@ -518,7 +518,7 @@ Mỗi dịp năm mới, nhiều người đặt ra cả đống mục tiêu: gi�
 Bước vào một số cửa hàng quần áo hay khách sạn, có thể bạn để ý thấy một mùi thơm thoang thoảng. Đó không phải ngẫu nhiên mà là "tiếp thị mùi hương" được thiết kế công phu. Khứu giác nối trực tiếp với vùng não quản cảm xúc, nên mùi hương dễ gợi ký ức hơn hình ảnh. Thí nghiệm cho thấy trong cửa hàng có mùi thơm, thời gian khách nán lại trung bình nhiều hơn hai mươi phần trăm, đánh giá sản phẩm cũng cao hơn. Nhưng nếu mùi quá nồng thì lại khiến người ta đau đầu, thậm chí quay lưng bỏ đi. Ngoài ra có người dị ứng hương liệu, nên không ít bệnh viện và trường học đã có quy định bằng văn bản cấm dùng nước hoa.
 # c1-gia-lam-viec-nha|Lập trình cho trẻ em
 近年來，程式設計成了熱門的才藝課，有些幼稚園[甚至/反而 未必 何況]開始教孩子寫程式。支持者認為，寫程式能[培養/削弱 限制 忽略]邏輯思考，未來找工作也更有優勢。反對者則[質疑/讚揚 保證 慶幸]，這麼小的孩子連字都還沒認全，真的有必要嗎？教育學者林教授的看法比較[中立/極端 偏激 任性]。她表示，工具會不斷更新，今天學的語言十年後可能已經[過時/流行 準時 普及]；真正帶得走的，是遇到錯誤時願意一再[嘗試/放棄 逃避 抱怨]的態度。而這種態度，玩積木、做菜也學得到。
-Những năm gần đây lập trình trở thành lớp năng khiếu ăn khách, có nhà trẻ thậm chí bắt đầu dạy trẻ viết chương trình. Người ủng hộ cho rằng lập trình rèn tư duy logic, sau này tìm việc cũng có lợi thế. Người phản đối thì đặt nghi vấn: trẻ nhỏ thế này còn chưa biết hết mặt chữ, có thật sự cần không? Quan điểm của giáo sư giáo dục Lâm trung lập hơn. Bà nói công cụ sẽ liên tục đổi mới, ngôn ngữ học hôm nay mười năm sau có thể đã lỗi thời; thứ thật sự mang theo được là thái độ sẵn sàng thử lại nhiều lần khi gặp lỗi. Mà thái độ ấy, chơi xếp hình, nấu ăn cũng học được.
+Những năm gần đây lập trình trở thành lớp năng khiếu ăn khách, có nhà trẻ thậm chí bắt đầu dạy trẻ viết chương trình. Người ủng hộ cho rằng lập trình rèn tư duy logic, sau này tìm việc cũng có lợi thế. Người phản đối thì đặt nghi vấn: trẻ nhỏ vậy còn chưa biết hết mặt chữ, có thật sự cần không? Quan điểm của giáo sư giáo dục Lâm trung lập hơn. Bà nói công cụ sẽ liên tục đổi mới, ngôn ngữ học hôm nay mười năm sau có thể đã lỗi thời; thứ thật sự mang theo được là thái độ sẵn sàng thử lại nhiều lần khi gặp lỗi. Mà thái độ ấy, chơi xếp hình, nấu ăn cũng học được.
 # c1-cau-ca-dao|Quán ăn không thực đơn
 巷子裡有一家只有八個座位的小店，沒有招牌，也沒有菜單。客人坐下來，老闆娘先問：「今天過得怎麼樣？」然後[依/憑空 除 替]當天的食材和客人的心情做菜。加班到深夜的上班族，常會得到一碗[熱騰騰/冷冰冰 硬邦邦 空蕩蕩]的雞湯；剛失戀的學生，則會吃到特別甜的布丁。有人勸她擴大營業，她總是[婉拒/答謝 爽快 懇求]：「人一多，我就記不住每個人的[口味/口號 口音 口罩]了。」去年她生病住院，熟客們[自發/被迫 勉為其難 奉命]排班幫忙顧店。她出院那天，桌上擺著一張大家[合寫/抄襲 退回 刪改]的卡片：「今天過得怎麼樣？」
-Trong hẻm có một quán nhỏ chỉ tám chỗ ngồi, không biển hiệu, không thực đơn. Khách ngồi xuống, bà chủ hỏi trước: "Hôm nay thế nào?" rồi nấu theo nguyên liệu trong ngày và tâm trạng của khách. Dân văn phòng tăng ca đến khuya thường được một tô canh gà nóng hổi; cậu sinh viên vừa thất tình thì được ăn bánh pudding đặc biệt ngọt. Có người khuyên bà mở rộng, bà luôn khéo từ chối: "Đông người là tôi không nhớ nổi khẩu vị từng người." Năm ngoái bà bệnh nằm viện, khách quen tự nguyện chia ca trông quán. Hôm bà xuất viện, trên bàn đặt tấm thiệp mọi người viết chung: "Hôm nay thế nào?"
+Trong hẻm có một quán nhỏ chỉ tám chỗ ngồi, không bảng hiệu, không thực đơn. Khách ngồi xuống, bà chủ hỏi trước: "Hôm nay thế nào?" rồi nấu theo nguyên liệu trong ngày và tâm trạng của khách. Dân văn phòng tăng ca đến khuya thường được một tô canh gà nóng hổi; cậu sinh viên vừa thất tình thì được ăn bánh pudding đặc biệt ngọt. Có người khuyên bà mở rộng, bà luôn khéo từ chối: "Đông người là tôi không nhớ nổi khẩu vị từng người." Năm ngoái bà bệnh nằm viện, khách quen tự nguyện chia ca trông quán. Hôm bà xuất viện, trên bàn đặt tấm thiệp mọi người viết chung: "Hôm nay thế nào?"

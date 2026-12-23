@@ -53,7 +53,7 @@ m 除非是颱風，要不然我們照常出發。=Trừ phi có bão, còn khô
 - 天氣太冷=Khi trời quá lạnh
 ! 除非A，要不然B: chỉ khi có A (bão) mới không đi.
 # b2-07 B2 d
-m 房價漲成這樣，我看我這輩子是別想買房子了。=Giá nhà tăng thế này, tôi thấy đời này khỏi mơ mua nhà.
+m 房價漲成這樣，我看我這輩子是別想買房子了。=Giá nhà tăng cỡ này, tôi thấy đời này khỏi mơ mua nhà.
 f 租房子有什麼不好？想搬就搬，壓力也小。=Thuê nhà có gì không tốt? Muốn dọn là dọn, áp lực cũng nhỏ.
 ? 這位小姐的看法是什麼？=Quan điểm của cô ấy là gì?
 * 租房子也有好處=Thuê nhà cũng có cái lợi
@@ -241,7 +241,7 @@ f 先好好說，說不定他只是記錯了。=Cứ nói nhẹ nhàng trước 
 * 房東要多收電費=Chủ nhà muốn thu thêm tiền điện
 - 房租下個月要漲=Tiền nhà tháng sau tăng
 - 合約已經到期了=Hợp đồng hết hạn
-- 房間的電燈壞了=Đèn phòng hỏng
+- 房間的電燈壞了=Đèn phòng hư
 ! 電費要另外算, trong khi hợp đồng ghi 包含水電.
 ? 這位小姐建議怎麼做？=Cô ấy khuyên làm gì?
 * 先客氣地溝通=Trao đổi lịch sự trước
@@ -312,7 +312,7 @@ m 根據最新調查，國內有超過六成的上班族會在下班以後繼續
 - 員工要更快回覆訊息=Nhân viên nên trả lời nhanh hơn
 ! 建議公司明定下班後的聯絡規則: lời khuyên dành cho công ty, không phải nhân viên.
 # b2-32 B2 p 一段話
-f 我剛當老師的時候，學生一吵，我就提高聲音，結果全班越來越吵，我的喉嚨也壞了。有一位老前輩告訴我，學生吵的時候，你反而要把聲音放小。我半信半疑地試了一次，沒想到學生為了聽清楚，自己就安靜下來了。=Hồi mới làm giáo viên, học sinh ồn là tôi nói to lên, kết quả cả lớp càng ồn, cổ họng tôi cũng hỏng. Một bậc đàn anh bảo tôi: lúc học sinh ồn, cô phải nói nhỏ lại. Tôi nửa tin nửa ngờ thử một lần, không ngờ học sinh vì muốn nghe rõ mà tự im lặng.
+f 我剛當老師的時候，學生一吵，我就提高聲音，結果全班越來越吵，我的喉嚨也壞了。有一位老前輩告訴我，學生吵的時候，你反而要把聲音放小。我半信半疑地試了一次，沒想到學生為了聽清楚，自己就安靜下來了。=Hồi mới làm giáo viên, học sinh ồn là tôi nói to lên, kết quả cả lớp càng ồn, cổ họng tôi cũng hư. Một bậc đàn anh bảo tôi: lúc học sinh ồn, cô phải nói nhỏ lại. Tôi nửa tin nửa ngờ thử một lần, không ngờ học sinh vì muốn nghe rõ mà tự im lặng.
 ? 老前輩建議她怎麼做？=Người đi trước khuyên cô làm gì?
 * 說話小聲一點=Nói nhỏ lại
 - 說話大聲一點=Nói to lên

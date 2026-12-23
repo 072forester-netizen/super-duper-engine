@@ -7,7 +7,7 @@ V('b1', 'A2', ('嘿，你是新來的阿寶吧？我是小傑，我坐在你旁�
 V('b1', 'B2', ('嘿，你就是人事說的那個阿寶吧？我是小傑，坐你隔壁，影印機卡紙、咖啡機鬧脾氣，找我就對了啦！', 'Ê, cậu là A Bảo mà phòng nhân sự nói phải không? Mình là Tiểu Kiệt, ngồi sát bên, máy photo kẹt giấy, máy cà phê dở chứng, cứ tìm mình!'), [
   ('久仰久仰！我初來乍到，還請你多多關照。', 'Nghe danh đã lâu! Mình mới chân ướt chân ráo, mong cậu giúp đỡ nhiều.', '哇，你講話好正式喔！放輕鬆，安啦！', 'Oa, cậu nói chuyện trang trọng ghê! Thoải mái đi, yên tâm!'),
   ('我不喝咖啡，也不影印，應該不用找你。', 'Mình không uống cà phê, cũng không photo, chắc không cần tìm cậu.', '拜託，給點面子嘛！', 'Trời ơi, nể mặt mình chút đi chứ!', 'Đồng nghiệp ngỏ ý giúp mà từ chối thẳng thì dễ mất lòng. Đáp: 還請你多多關照.'),
-  ('咖啡機為什麼生氣？你罵它了嗎？', 'Sao máy cà phê giận? Cậu mắng nó à?', '哈哈，「鬧脾氣」是說它常常壞掉啦！', 'Ha ha, "dở chứng" là nói nó hay hỏng đó!', '鬧脾氣 vốn là giận dỗi. Nói với máy móc thì là hay trục trặc.')])
+  ('咖啡機為什麼生氣？你罵它了嗎？', 'Sao máy cà phê giận? Cậu mắng nó à?', '哈哈，「鬧脾氣」是說它常常壞掉啦！', 'Ha ha, "dở chứng" là nói nó hay hư đó!', '鬧脾氣 vốn là giận dỗi. Nói với máy móc thì là hay trục trặc.')])
 V('b2', 'A2', ('跟你說，九點半要開會，還有十分鐘。陳經理不喜歡別人晚到！', 'Nói cậu nghe, chín rưỡi họp, còn mười phút. Trưởng phòng Trần không thích người khác tới trễ!'), [
   ('謝謝你告訴我！在幾樓？', 'Cảm ơn cậu cho mình biết! Ở tầng mấy?', '五樓！跟我走！', 'Tầng năm! Đi theo mình!'),
   ('我要帶什麼嗎？', 'Mình cần mang gì không?', '帶電腦就好。你先聽就可以了。', 'Mang máy tính là được. Cậu cứ nghe trước đã.'),
@@ -16,7 +16,7 @@ V('b2', 'B2', ('偷偷告訴你，九點半的會，提早五分鐘到才叫準�
   ('幸好有你提醒！那我們現在就上去，會議室在幾樓？', 'May mà có cậu nhắc! Vậy mình lên luôn đi, phòng họp tầng mấy?', '五樓！電梯超慢的，我們走樓梯！', 'Tầng năm! Thang máy chậm lắm, mình đi thang bộ!'),
   ('謝了。除了準時，他還有什麼忌諱嗎？', 'Cảm ơn. Ngoài đúng giờ, ông ấy còn kiêng kỵ gì không?', '講話繞圈子！記住，先講結論，保你平安。', 'Nói vòng vo! Nhớ nha, nói kết luận trước là cậu bình an.'),
   ('他唸什麼？唸課文嗎？', 'Ông ấy đọc gì? Đọc bài khóa à?', '拜託，「被唸」是被罵啦！', 'Trời ơi, "bị đọc" là bị mắng đó!', '唸 còn có nghĩa cằn nhằn, la rầy: 被媽媽唸, 被老闆唸.')])
-V('b3', 'A2', ('阿寶，你覺得呢？請說。', 'A Bảo, cậu thấy sao? Mời nói.'), [
+V('b3', 'A2', ('阿寶，你覺得呢？請說。', 'A Bảo, cậu thấy sao? Cậu nói đi.'), [
   ('我想先去那條街看看，問問那裡的人。', 'Tôi muốn tới con phố đó xem trước, hỏi người ở đó ạ.', '很好。那麼，請你去。', 'Rất tốt. Vậy mời cậu đi.'),
   ('我是新來的，還不太懂，可以先看資料嗎？', 'Tôi mới tới, chưa hiểu lắm, xem tài liệu trước được không ạ?', '可以，請找小傑。看完以後，請去那裡看一看。', 'Được, hãy tìm Tiểu Kiệt. Xem xong thì tới đó xem một chuyến.'),
   ('我沒有想。', 'Tôi không nghĩ gì cả.', '下次開會以前，請先想好。', 'Trước buổi họp sau, hãy nghĩ sẵn.', 'Nghe như không quan tâm. Mới vào thì nói 我還不太懂，想先看看資料.')],
@@ -63,7 +63,7 @@ V('b8', 'A2', ('有一位老先生，每個星期五都在這裡等女兒，等�
   ('謝謝您告訴我，我們都不知道。', 'Cảm ơn chú cho cháu biết, bên cháu không ai biết cả.', '現在，你知道了。', 'Giờ thì cậu biết rồi.'),
   ('他可以去別的咖啡館等。', 'Ông ấy đợi ở quán khác cũng được mà.', '他女兒只知道這一家。', 'Con gái ông ấy chỉ biết quán này.', 'Câu đúng nhưng vô tâm, và bỏ lỡ ý chính của câu chuyện.')])
 V('b8', 'B2', ('窗邊那個位子，五年來每個星期五都坐著同一位老先生，等他離家的女兒。你們把店拆了，將來她要是回頭，該往哪裡找？', 'Chỗ cạnh cửa sổ kia, năm năm nay thứ Sáu nào cũng là cùng một ông cụ ngồi, đợi cô con gái bỏ nhà đi. Các cậu phá quán rồi, mai này nếu cô ấy quay về thì biết tìm ở đâu?'), [
-  ('這樣的事，數字是看不出來的。您願意讓我寫進報告裡嗎？', 'Những chuyện thế này, con số không cho thấy được. Chú có bằng lòng để cháu viết vào báo cáo không ạ?', '寫吧。名字就別提了，給他留點面子。', 'Viết đi. Tên thì đừng nhắc, giữ thể diện cho ông ấy.'),
+  ('這樣的事，數字是看不出來的。您願意讓我寫進報告裡嗎？', 'Những chuyện như vầy, con số không cho thấy được. Chú có bằng lòng để cháu viết vào báo cáo không ạ?', '寫吧。名字就別提了，給他留點面子。', 'Viết đi. Tên thì đừng nhắc, giữ thể diện cho ông ấy.'),
   ('我們在辦公室裡畫圖的時候，從來沒有人想過這一點。', 'Lúc vẽ bản thiết kế trong văn phòng, chưa ai từng nghĩ tới điều này.', '現在，有一個人想過了。', 'Giờ thì có một người nghĩ tới rồi.'),
   ('五年都沒回來，應該是不會回來了吧。', 'Năm năm không về, chắc là không về nữa đâu.', '……這句話，你別在他面前說。', '…Câu đó, cậu đừng nói trước mặt ông ấy.', 'Phán đoán lạnh lùng về nỗi đau của người khác. Hãy ghi nhận câu chuyện trước.')])
 V('b9', 'A2', ('嘿，五點了，怎麼樣？老闆說好了嗎？經理一直問我！', 'Ê, năm giờ rồi, sao rồi? Ông chủ đồng ý chưa? Trưởng phòng cứ hỏi mình!'), [
@@ -75,7 +75,7 @@ V('b9', 'B2', ('嘿，都五點了，戰況如何？老闆有沒有鬆口？經�
   ('差不多了啦，你就跟經理說沒問題。', 'Gần xong rồi, cậu cứ nói với trưởng phòng là ổn.', '拜託，到時候沒簽成，倒楣的是我耶！', 'Trời ơi, tới lúc không ký được thì mình lãnh đủ đó!', 'Báo tin tốt khi chưa có gì chắc chắn sẽ làm hại đồng nghiệp. Nói thật: 還沒鬆口.'),
   ('他的嘴巴很緊，都沒張開。', 'Miệng ông ấy mím chặt, chẳng mở ra.', '哈哈，不是嘴巴，我是問他答不答應啦！', 'Ha ha, không phải cái miệng, mình hỏi ông ấy có đồng ý không mà!', '鬆口 = chịu nhượng bộ, bớt cứng rắn; không phải mở miệng.')])
 V('b10', 'A2', ('四點了，你很準時。我看完你的報告了。你為什麼不想拆咖啡館？', 'Bốn giờ rồi, cậu rất đúng giờ. Tôi đọc xong báo cáo của cậu rồi. Vì sao cậu không muốn phá quán cà phê?'), [
-  ('我們可以把咖啡館放在新大樓裡。', 'Ta có thể đặt quán cà phê trong tòa nhà mới ạ.', '……這個想法很新。請再說。', '…Ý này rất mới. Mời nói tiếp.'),
+  ('我們可以把咖啡館放在新大樓裡。', 'Ta có thể đặt quán cà phê trong tòa nhà mới ạ.', '……這個想法很新。請再說。', '…Ý này rất mới. Cậu nói tiếp đi.'),
   ('因為這家店對那裡的人很重要。', 'Vì quán này rất quan trọng với người ở đó.', '嗯，這一點很重要。', 'Ừm, điểm này quan trọng.'),
   ('因為咖啡很好喝。', 'Vì cà phê ngon.', '只有這樣，不夠。請說重點。', 'Chỉ có vậy thì chưa đủ. Hãy nói trọng điểm.', 'Ý kiến cá nhân chưa đủ thuyết phục cấp trên. Nêu ảnh hưởng: 對……很重要.')])
 V('b10', 'B2', ('四點整，分秒不差。報告我從頭到尾看了兩遍。你明知公司的立場，為什麼還主張保留咖啡館？請說服我。', 'Đúng bốn giờ, không sai một giây. Báo cáo tôi đọc từ đầu tới cuối hai lượt. Biết rõ lập trường công ty, vì sao cậu vẫn chủ trương giữ quán? Hãy thuyết phục tôi.'), [
@@ -84,8 +84,8 @@ V('b10', 'B2', ('四點整，分秒不差。報告我從頭到尾看了兩遍。
   ('因為我自己很喜歡那裡的氣氛。', 'Vì bản thân tôi rất thích không khí ở đó.', '個人喜好，說服不了董事會。請說重點。', 'Sở thích cá nhân không thuyết phục được hội đồng quản trị. Hãy nói trọng điểm.', 'Lý do cần gắn với lợi ích công ty: 賣點 (điểm hút khách), 形象 (hình ảnh).')])
 V('b11', 'A2', ('總經理看了，可能會不高興。', 'Tổng giám đốc xem xong có thể sẽ không vui.'), [
   ('我知道，可是我覺得我是對的。', 'Tôi biết, nhưng tôi thấy mình đúng.', '……好。', '…Được.'),
-  ('那我再寫一個，讓他選。', 'Vậy tôi viết thêm một phương án, để ông ấy chọn.', '……聰明。', '…Thông minh.'),
-  ('他高興不高興，跟我沒關係。', 'Ông ấy vui hay không chẳng liên quan tới tôi.', '有關係。他是總經理。', 'Có liên quan đó. Ông ấy là tổng giám đốc.', '跟我沒關係 nghe rất vô trách nhiệm. Nói 我知道 rồi nêu cách làm của mình.')])
+  ('那我再寫一個，讓他選。', 'Vậy tôi viết thêm một phương án, để bà ấy chọn.', '……聰明。', '…Thông minh.'),
+  ('他高興不高興，跟我沒關係。', 'Bà ấy vui hay không đâu có liên quan tới tôi.', '有關係。他是總經理。', 'Có liên quan đó. Bà ấy là tổng giám đốc.', '跟我沒關係 nghe rất vô trách nhiệm. Nói 我知道 rồi nêu cách làm của mình.')])
 V('b11', 'B2', ('我得提醒你，這份報告一旦往上送，等於是跟總經理唱反調。後果，你想清楚了嗎？', 'Tôi phải nhắc cậu, báo cáo này một khi trình lên thì chẳng khác nào hát ngược giọng với tổng giám đốc. Hậu quả, cậu nghĩ kỹ chưa?'), [
   ('想清楚了。既然是我提出來的，我就會承擔到底。', 'Tôi nghĩ kỹ rồi. Đã là tôi nêu ra thì tôi sẽ chịu trách nhiệm tới cùng.', '……年輕，真好。', '…Tuổi trẻ thật tốt.'),
   ('與其唱反調，不如提供選擇：我準備兩個方案，由他決定。', 'Thay vì hát ngược giọng, chi bằng đưa ra lựa chọn: tôi chuẩn bị hai phương án, để ông ấy quyết.', '……進可攻，退可守。不錯。', '…Tiến có thể đánh, lui có thể giữ. Khá lắm.'),
@@ -112,7 +112,7 @@ V('c2', 'B2', ('總經理是講求證據的人，光憑一腔熱血打動不了�
   ('請問您認為，哪些數據對他最有說服力？', 'Xin hỏi theo ông, số liệu nào thuyết phục ông ấy nhất ạ?', '成本、時程、風險。三項，缺一不可。', 'Chi phí, tiến độ, rủi ro. Ba mục, không thể thiếu mục nào.'),
   ('一腔熱血？我最近有捐血。', '"Bầu máu nóng"? Dạo này tôi có đi hiến máu.', '……我指的是，熱情。', '…Ý tôi là nhiệt tình.', '一腔熱血 = bầu nhiệt huyết. 光憑 = chỉ dựa vào.')])
 V('c3', 'A2', ('哎唷，你是那個公司的人喔？阿姨眼睛不好，不會寫啦。', 'Ui cha, cháu là người công ty đó hả? Mắt cô không tốt, không viết được đâu.'), [
-  ('沒關係，您說，我寫。', 'Không sao ạ, cô nói, cháu viết.', '這樣喔？好啦，你這孩子不錯。', 'Vậy à? Được rồi, thằng bé này khá đó.'),
+  ('沒關係，您說，我寫。', 'Không sao ạ, cô nói, cháu viết.', '這樣喔？好啦，你這孩子不錯。', 'Vậy à? Được rồi, thằng nhỏ này khá đó.'),
   ('很快，三分鐘就好。', 'Nhanh thôi ạ, ba phút là xong.', '三分鐘喔？阿姨很會說話，三分鐘不夠啦！', 'Ba phút à? Cô nói nhiều lắm, ba phút không đủ đâu!'),
   ('您要去看醫生。', 'Cô phải đi khám đi.', '哎唷，不寫了不寫了！', 'Ui cha, không viết nữa không viết nữa!', 'Có thể cô nói mắt kém để từ chối khéo. Đề nghị giúp thì cô mới mở lòng.')])
 V('c3', 'B2', ('哎唷，又是那家公司派來的喔？問卷？字那麼小，密密麻麻的，阿姨老花眼，看了頭就暈，你找別人啦。', 'Ui cha, lại là người công ty đó phái tới à? Bảng hỏi? Chữ nhỏ vậy, chi chít, cô lão thị, nhìn là hoa mắt, cháu tìm người khác đi.'), [
@@ -143,11 +143,11 @@ V('c6', 'B2', ('數據？沒那種東西。一天八十杯上下，一杯六十�
   ('這八十杯當中，熟客大約占幾成？', 'Trong tám mươi ly đó, khách quen chiếm khoảng mấy phần ạ?', '七、八成。誰喝什麼，都在我腦子裡。', 'Bảy, tám phần. Ai uống gì đều ở trong đầu tôi.'),
   ('換句話說，每天的營業額大約是四千八，對嗎？', 'Nói cách khác, doanh thu mỗi ngày khoảng bốn ngàn tám, đúng không ạ?', '嗯。算得比我快。', 'Ừ. Tính nhanh hơn tôi.'),
   ('所以您每天淨賺四千八？真不少！', 'Vậy mỗi ngày chú lãi ròng bốn ngàn tám? Không ít đâu!', '……房租不用付？豆子是天上掉下來的？', '…Tiền nhà không phải trả à? Hạt cà phê từ trên trời rơi xuống à?', '營業額 là doanh thu, 淨賺 là lãi ròng sau khi trừ chi phí. Ông vừa nói phải 扣一扣.')])
-V('c7', 'A2', ('年輕人啊，你在寫什麼？', 'Cháu trai à, cháu đang viết gì vậy?'), [
+V('c7', 'A2', ('年輕人啊，你在寫什麼？', 'Cháu à, cháu đang viết gì vậy?'), [
   ('我在寫這條街的故事，您可以幫我嗎？', 'Cháu đang viết chuyện của con phố này, ông giúp cháu được không ạ?', '故事啊……爺爺有一個。', 'Chuyện à… ông có một câu chuyện.'),
   ('我在寫公司的報告。', 'Cháu đang viết báo cáo cho công ty ạ.', '報告啊……要寫真的事喔。', 'Báo cáo à… phải viết chuyện thật nha.'),
   ('您不要看。', 'Ông đừng nhìn.', '是嗎……對不起，爺爺不看了。', 'Vậy à… xin lỗi, ông không nhìn nữa.', 'Rất lạnh lùng với người lớn tuổi. Muốn từ chối nhẹ thì nói 沒什麼，是工作的事.')])
-V('c7', 'B2', ('年輕人啊，看你眉頭皺了一下午，是在寫什麼了不起的東西嗎？', 'Cháu trai à, thấy cháu nhíu mày cả buổi chiều, đang viết thứ gì ghê gớm lắm sao?'), [
+V('c7', 'B2', ('年輕人啊，看你眉頭皺了一下午，是在寫什麼了不起的東西嗎？', 'Cháu à, thấy cháu nhíu mày cả buổi chiều, đang viết thứ gì ghê gớm lắm sao?'), [
   ('我想把這條街的故事寫進報告裡，可是不知道從何寫起。', 'Cháu muốn viết chuyện con phố này vào báo cáo, mà không biết bắt đầu từ đâu.', '從何寫起啊……不如，從一張椅子寫起吧。', 'Bắt đầu từ đâu à… hay là, bắt đầu từ một chiếc ghế đi.'),
   ('是下個月要交的報告，怎麼寫都覺得少了點什麼。', 'Là báo cáo tháng sau phải nộp, viết thế nào cũng thấy thiếu thiếu gì đó.', '少的，往往是最平常的東西啊……', 'Cái còn thiếu thường là thứ bình thường nhất đó…'),
   ('商業機密，不方便透露。', 'Bí mật kinh doanh, không tiện tiết lộ.', '是嗎……爺爺多嘴了，你忙，你忙。', 'Vậy à… ông lắm lời rồi, cháu cứ bận việc đi.', '商業機密 với một ông cụ hỏi thăm thì quá cứng. Nói 沒什麼，只是工作 là đủ.')])
@@ -155,14 +155,14 @@ V('c8', 'A2', ('那邊有一張椅子，是我女兒的。你可以寫這張椅�
   ('可以，我寫在第一頁。', 'Được ạ, cháu viết ở trang đầu.', '第一頁啊……謝謝你，孩子。', 'Trang đầu à… cảm ơn cháu.'),
   ('可以，我也會說給大家聽。', 'Được ạ, cháu cũng sẽ kể cho mọi người nghe.', '好孩子……那就麻煩你了。', 'Cháu ngoan… vậy phiền cháu nha.'),
   ('可以，椅子多少錢？', 'Được ạ, ghế bao nhiêu tiền?', '呵呵……孩子，那張椅子，不賣的。', 'Hà hà… cháu à, chiếc ghế đó không bán.', 'Ông nói về nỗi nhớ con, không phải giá đồ đạc.')])
-V('c8', 'B2', ('窗邊那張椅子，坐墊都磨破了，老闆說要換，我不肯……那是我女兒的位子。這種小事，你們的報告，容得下嗎？', 'Chiếc ghế cạnh cửa sổ kia, đệm mòn rách cả rồi, ông chủ bảo thay mà ông không chịu… đó là chỗ của con gái ông. Chuyện nhỏ thế này, báo cáo của các cháu có chứa nổi không?'), [
+V('c8', 'B2', ('窗邊那張椅子，坐墊都磨破了，老闆說要換，我不肯……那是我女兒的位子。這種小事，你們的報告，容得下嗎？', 'Chiếc ghế cạnh cửa sổ kia, đệm mòn rách cả rồi, ông chủ bảo thay mà ông không chịu… đó là chỗ của con gái ông. Chuyện nhỏ vậy, báo cáo của các cháu có chứa nổi không?'), [
   ('容得下。我會把它放在第一頁，讓所有人先看見它。', 'Chứa được ạ. Cháu sẽ để nó ở trang đầu, cho mọi người thấy nó trước tiên.', '第一頁啊……那爺爺得去配副新眼鏡，好好看一看。', 'Trang đầu à… vậy ông phải đi cắt cặp kính mới, xem cho kỹ.'),
   ('數字裝不下的東西，我會親口說給他們聽。', 'Những gì con số không chứa hết, cháu sẽ tự miệng kể cho họ nghe.', '好孩子……有你這句話，爺爺就放心了。', 'Cháu ngoan… có câu này của cháu là ông yên lòng rồi.'),
   ('破了就該換，不然客人坐了會受傷。', 'Rách thì phải thay, kẻo khách ngồi bị thương.', '……是啊，是該換了。只是，再等等吧。', '…Ừ, đúng là nên thay. Chỉ là, chờ thêm chút nữa.', 'Nói đúng về cái ghế, nhưng bỏ lỡ điều ông muốn nói: ông giữ ghế để đợi con.')])
 V('c9', 'A2', ('八點半了，你還在工作？要不要我幫你看？', 'Tám rưỡi rồi, cậu vẫn làm việc à? Cần mình xem giúp không?'), [
   ('好啊，謝謝你！哪裡不清楚？', 'Được, cảm ơn cậu! Chỗ nào chưa rõ?', '第三頁！字太多了，我看到一半就餓了。', 'Trang ba! Nhiều chữ quá, mình đọc nửa chừng là đói.'),
   ('謝謝，你先回家吧，我快好了。', 'Cảm ơn, cậu về trước đi, mình sắp xong rồi.', '好吧，這個麵包給你吃！', 'Được rồi, bánh mì này cho cậu!'),
-  ('好，你看我，我很帥。', 'Được, cậu nhìn mình đi, mình đẹp trai lắm.', '拜託，我是說看報告！', 'Trời ơi, mình nói xem báo cáo mà!', '幫你看 là xem hộ việc của bạn, không phải ngắm bạn.')])
+  ('好，你看我，我很帥。', 'Được, cậu nhìn mình đi, mình đẹp trai lắm.', '拜託，我是說看報告！', 'Trời ơi, mình nói xem báo cáo mà!', '幫你看 là xem giùm việc của bạn, không phải ngắm bạn.')])
 V('c9', 'B2', ('救命，都八點半了，整層樓只剩你這盞燈還亮著！要不要我幫你看一看，抓抓錯字也好？', 'Cứu với, tám rưỡi rồi, cả tầng chỉ còn đèn chỗ cậu sáng! Cần mình xem giúp không, bắt lỗi chính tả cũng được?'), [
   ('求之不得！你就假裝是總經理，看不懂的地方儘管挑。', 'Cầu còn không được! Cậu cứ giả làm tổng giám đốc, chỗ nào không hiểu cứ bắt bẻ.', '咳咳……第三頁，字多到像便當裡的飯，菜呢？重點呢？', 'E hèm… trang ba, chữ nhiều như cơm trong hộp, thức ăn đâu? Trọng điểm đâu?'),
   ('心領了，只剩結論沒寫，你早點回去休息。', 'Mình xin nhận tấm lòng, chỉ còn phần kết luận, cậu về nghỉ sớm đi.', '好吧，抽屜裡的泡麵隨你拿，別把自己累垮喔！', 'Thôi được, mì gói trong ngăn kéo cứ lấy, đừng để kiệt sức nha!'),
@@ -171,10 +171,10 @@ V('c10', 'A2', ('你還在。……這張照片，是誰給你的？', 'Cậu v�
   ('是周老闆給我的。這個年輕人，是您嗎？', 'Là ông chủ Chu đưa tôi ạ. Người trẻ này là ông phải không?', '……你看出來了。', '…Cậu nhận ra rồi.'),
   ('是那條街的人給我的。要拿掉嗎？', 'Là người ở con phố đó đưa tôi ạ. Có cần bỏ đi không?', '……不用。', '…Không cần.'),
   ('我不知道，網路上找的。', 'Tôi không biết, tìm trên mạng ạ.', '不知道？報告裡，不可以寫「不知道」。', 'Không biết? Trong báo cáo, không được viết "không biết".', 'Trong công việc phải nêu nguồn rõ ràng: 是周老闆給我的.')])
-V('c10', 'B2', ('這麼晚了，你還沒走。……第一頁這張老照片，月河咖啡館，十五年前。你是從哪裡弄來的？', 'Trễ thế này cậu vẫn chưa về. …Tấm ảnh cũ ở trang đầu này, quán Nguyệt Hà, mười lăm năm trước. Cậu kiếm đâu ra?'), [
+V('c10', 'B2', ('這麼晚了，你還沒走。……第一頁這張老照片，月河咖啡館，十五年前。你是從哪裡弄來的？', 'Trễ vầy rồi mà cậu vẫn chưa về. …Tấm ảnh cũ ở trang đầu này, quán Nguyệt Hà, mười lăm năm trước. Cậu kiếm đâu ra?'), [
   ('周老闆珍藏的，借我掃描。角落裡埋頭看書的那位，跟您很像。', 'Ông chủ Chu cất giữ, cho tôi mượn quét lại. Người cắm cúi đọc sách ở góc rất giống ông.', '……他居然，還留著。', '…Ông ấy vậy mà vẫn còn giữ.'),
   ('是當地居民提供的，我有取得同意。您若覺得不妥，我馬上換掉。', 'Do cư dân ở đó cung cấp, tôi đã xin phép. Nếu ông thấy không ổn, tôi thay ngay.', '……沒有不妥。', '…Không có gì không ổn.'),
-  ('網路上抓的，反正沒人會注意。', 'Lấy trên mạng, đằng nào cũng chẳng ai để ý.', '我注意到了。來源不明的資料，不該出現在報告裡。', 'Tôi để ý đó. Tư liệu không rõ nguồn không nên có trong báo cáo.', '來源不明 = không rõ nguồn gốc. 反正沒人會注意 cho thấy thái độ cẩu thả.')])
+  ('網路上抓的，反正沒人會注意。', 'Lấy trên mạng, dù gì cũng chẳng ai để ý.', '我注意到了。來源不明的資料，不該出現在報告裡。', 'Tôi để ý đó. Tư liệu không rõ nguồn không nên có trong báo cáo.', '來源不明 = không rõ nguồn gốc. 反正沒人會注意 cho thấy thái độ cẩu thả.')])
 V('eS', 'A2', ('……是我。這一頁，不要拿掉。', '…Là tôi. Trang này, đừng bỏ.'))
 V('eS', 'B2', ('……是我。那年冬天，我身上只剩兩百塊，是他讓我坐到打烊。這一頁，請務必保留。', '…Là tôi. Mùa đông năm đó, tôi chỉ còn hai trăm đồng trên người, chính ông ấy cho tôi ngồi tới giờ đóng cửa. Trang này, nhất định phải giữ.'))
 V('eT', 'A2', ('不用拿掉。真的事，就要留下來。', 'Không cần bỏ. Chuyện có thật thì phải giữ lại.'))
@@ -209,9 +209,9 @@ V('d4', 'A2', ('你的報告，哪裡不夠好？', 'Báo cáo của cậu, ch�
   ('錢。第一年賺得不多，所以我寫了第二個辦法。', 'Tiền ạ. Năm đầu lãi không nhiều, nên tôi viết cách thứ hai.', '你準備得很好。我多聽五分鐘。', 'Cậu chuẩn bị tốt lắm. Tôi nghe thêm năm phút.'),
   ('都很好，沒有問題。', 'Đều tốt cả, không có vấn đề gì.', '沒有問題的報告，我沒看過。', 'Báo cáo không có vấn đề gì, tôi chưa thấy bao giờ.', 'Nói không có điểm yếu sẽ mất lòng tin. Nêu một điểm thật, kèm cách xử lý.')])
 V('d4', 'B2', ('換個問題。假如我是反對你的人，我會從哪裡攻擊這份報告？', 'Đổi câu hỏi. Giả sử tôi là người phản đối cậu, tôi sẽ công kích báo cáo này từ chỗ nào?'), [
-  ('您會質疑工期，因為老屋整修變數多，最壞的情況會延後三個月。', 'Ông sẽ nghi ngờ tiến độ, vì sửa nhà cũ nhiều biến số, xấu nhất là chậm ba tháng.', '敢把最壞的情況攤開來講，很好。對策呢？', 'Dám bày ra tình huống xấu nhất, tốt lắm. Đối sách đâu?'),
-  ('您會從第一年的赤字下手，因此我另外擬了一套備案。', 'Ông sẽ ra tay từ khoản lỗ năm đầu, vì vậy tôi soạn sẵn một phương án dự phòng.', '連備案都有。好，飛機可以晚一點。', 'Có cả phương án dự phòng. Được, chuyến bay trễ chút cũng được.'),
-  ('您為什麼要攻擊我？我又沒得罪您。', 'Sao ông lại muốn công kích tôi? Tôi có đắc tội gì với ông đâu.', '……我說的是「假如」。', '…Tôi nói là "giả sử".', '假如 đặt giả định để thử lập luận, không phải tấn công cá nhân.')])
+  ('您會質疑工期，因為老屋整修變數多，最壞的情況會延後三個月。', 'Bà sẽ nghi ngờ tiến độ, vì sửa nhà cũ nhiều biến số, xấu nhất là chậm ba tháng.', '敢把最壞的情況攤開來講，很好。對策呢？', 'Dám bày ra tình huống xấu nhất, tốt lắm. Đối sách đâu?'),
+  ('您會從第一年的赤字下手，因此我另外擬了一套備案。', 'Bà sẽ bắt đầu từ khoản lỗ năm đầu, vì vậy tôi soạn sẵn một phương án dự phòng.', '連備案都有。好，飛機可以晚一點。', 'Có cả phương án dự phòng. Được, chuyến bay trễ chút cũng được.'),
+  ('您為什麼要攻擊我？我又沒得罪您。', 'Sao bà lại muốn công kích tôi? Tôi có làm gì mất lòng bà đâu.', '……我說的是「假如」。', '…Tôi nói là "giả sử".', '假如 đặt giả định để thử lập luận, không phải tấn công cá nhân.')])
 V('d5', 'A2', ('不好意思，我也想說一句。這條街，我也很熟。', 'Xin lỗi, tôi cũng muốn nói một câu. Con phố này, tôi cũng rất quen.'), [
   ('謝謝經理。請您說給大家聽。', 'Cảm ơn trưởng phòng. Mời ông kể cho mọi người nghe ạ.', '好。所以，我覺得阿寶說得對。', 'Được. Vì vậy, tôi thấy A Bảo nói đúng.'),
   ('謝謝經理。我們看第四頁。', 'Cảm ơn trưởng phòng. Ta xem trang bốn ạ.', '請。', 'Mời.'),
@@ -244,7 +244,7 @@ V('d8', 'A2', ('先做一年。做不好，就不做了。誰來做？', 'Làm t
   ('我來做。', 'Tôi làm.', '好。', 'Được.'),
   ('我來做，也想請陳經理幫我。', 'Tôi làm, và cũng muốn nhờ trưởng phòng Trần giúp ạ.', '陳經理，你說呢？', 'Trưởng phòng Trần, ông thấy sao?'),
   ('小傑來做。', 'Tiểu Kiệt làm ạ.', '小傑？後面那位一直說「不要」的？', 'Tiểu Kiệt? Cái cậu phía sau cứ nói "đừng" suốt đó hả?', 'Đẩy việc cho người khác ngay trước mặt sếp là mất điểm. 我來做 là đủ.')])
-V('d8', 'B2', ('這樣吧，先試辦一年，達不到目標就喊停，沒有第二次機會。這個責任，誰來扛？', 'Thế này đi, làm thử một năm, không đạt mục tiêu là dừng, không có cơ hội thứ hai. Trách nhiệm này ai gánh?'), [
+V('d8', 'B2', ('這樣吧，先試辦一年，達不到目標就喊停，沒有第二次機會。這個責任，誰來扛？', 'Vầy đi, làm thử một năm, không đạt mục tiêu là dừng, không có cơ hội thứ hai. Trách nhiệm này ai gánh?'), [
   ('方案是我提的，責任當然由我來扛。', 'Phương án do tôi nêu, trách nhiệm tất nhiên do tôi gánh.', '乾脆。我喜歡。', 'Dứt khoát. Tôi thích.'),
   ('我來扛，但我經驗不足，希望能請陳經理從旁指導。', 'Tôi gánh, nhưng tôi còn thiếu kinh nghiệm, mong được trưởng phòng Trần chỉ dẫn bên cạnh.', '懂得找對的人幫忙，也是本事。陳經理？', 'Biết tìm đúng người giúp cũng là bản lĩnh. Trưởng phòng Trần?'),
   ('責任重不重？太重的話，兩個人一起搬。', 'Trách nhiệm có nặng không? Nặng quá thì hai người cùng khiêng.', '……我問的是，出了事誰負責。', '…Tôi hỏi là có chuyện thì ai chịu trách nhiệm.', '扛責任 = gánh trách nhiệm (nghĩa bóng), không phải khiêng đồ.')])

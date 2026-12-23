@@ -30,7 +30,7 @@ CH['an2'] = dict(start='p1', nodes=dict(
    O('off', '不要問，這是祕密。', 'Đừng hỏi, đây là bí mật.', 'p6', r=('喔，OK……需要幫忙再跟我說啊。', 'Ồ, OK… cần giúp thì nói mình nha.'), why='不要問 rất gắt. Chưa muốn kể thì nói 不好意思，現在不太方便說.'),
    O('bad', '這本書很好看。', 'Cuốn sách này hay lắm.', r=('這是書喔？我覺得比較像日記耶。', 'Đây là sách hả? Mình thấy giống nhật ký hơn.'), why='書 là sách in để đọc, 筆記本 là sổ ghi chép, 日記 là nhật ký.')],
    alt=('eA', '欸，你手機裡這張照片，是誰的筆記本啊？', 'Ê, tấm ảnh trong điện thoại bạn là cuốn sổ của ai vậy?'), nat=('不是，之前的房客留的，我想還給她。', '之前的 và 留的 ngắn hơn 以前的……留下來的.')),
- p6=T('xiang', CONG, '欸欸，你看！這一頁寫著「台南，孔廟旁邊的書店」！', 'Ê ê, nhìn này! Trang này ghi "Đài Nam, tiệm sách cạnh Khổng Miếu"!', 'Bàn xem nên làm gì.', [
+ p6=T('xiang', CONG, '欸欸，你看！這一頁寫著「台南，孔廟旁邊的書店」！', 'Ê ê, nhìn nè! Trang này ghi "Đài Nam, tiệm sách cạnh Khổng Miếu"!', 'Bàn xem nên làm gì.', [
    O('ok', '你可以幫我查一下那家書店的電話嗎？', 'Bạn tra giúp mình số điện thoại tiệm sách đó được không?', 'p7', r=('等我一下，我查查看……有了！你要自己打嗎？', 'Chờ mình chút, để mình tra… có rồi! Bạn tự gọi nha?')),
    O('ok', '你覺得我應該怎麼做？', 'Bạn thấy mình nên làm gì?', 'p7', r=('欸，等等！先打電話問問看，不要直接跑去啦。', 'Ê, khoan! Gọi điện hỏi thử trước, đừng chạy thẳng tới đó.')),
    O('bad', '我現在就坐計程車去台南。', 'Mình bắt taxi đi Đài Nam ngay bây giờ.', r=('從台北坐計程車？太貴了吧！坐高鐵比較快啦。', 'Đi taxi từ Đài Bắc á? Mắc quá trời! Đi tàu cao tốc nhanh hơn.'), why='Câu đúng ngữ pháp, nhưng Đài Bắc cách Đài Nam khoảng 300 km. Đi xa dùng 高鐵 hoặc 火車.')],
@@ -60,11 +60,11 @@ CH['an2'] = dict(start='p1', nodes=dict(
    O('ok', '好，我知道了，瓶子和紙我會分開。', 'Dạ, cháu biết rồi, chai lọ và giấy cháu sẽ để riêng.', 'p12', r=('哎唷，很好很好！比以前的房客還認真。', 'Ui cha, tốt lắm, tốt lắm! Còn chịu khó hơn người thuê trước.')),
    O('bad', '全部一起丟比較快。', 'Vứt chung hết cho nhanh ạ.', r=('不行不行！會被罰錢的啦！', 'Không được, không được! Bị phạt tiền đó!'), why='回收要分開 là phải tách đồ tái chế. 被罰錢 = bị phạt tiền.')],
    nat=('專用垃圾袋哪裡有賣？', '哪裡有賣 (ở đâu có bán) rất hay dùng khi hỏi mua đồ.')),
- p12=T('lian', 'Điện thoại', '喂？……對不起，這麼晚打給你。我是何小蓮。是你……找我嗎？', 'A lô?… Xin lỗi, trễ thế này còn gọi cho em. Chị là Hà Tiểu Liên. Là em… tìm chị à?', 'Bạn chỉ có một cơ hội để nói. Chọn điều muốn nói trước.', [
+ p12=T('lian', 'Điện thoại', '喂？……對不起，這麼晚打給你。我是何小蓮。是你……找我嗎？', 'A lô?… Xin lỗi, trễ vậy còn gọi cho em. Chị là Hà Tiểu Liên. Là em… tìm chị à?', 'Bạn chỉ có một cơ hội để nói. Chọn điều muốn nói trước.', [
    O('ok', '有一位老先生，每個星期五都在咖啡館等您。', 'Có một ông cụ, thứ Sáu nào cũng ngồi ở quán cà phê chờ chị.', 'eE', rel=3),
    O('ok', '您方便的話，我想去台南跟您見面。', 'Nếu chị tiện, em muốn xuống Đài Nam gặp chị.', 'eF', rel=2),
    O('off', '您為什麼五年都不回來？', 'Sao năm năm chị không về?', r=('……對不起。這件事，我不想在電話裡說。', '…Xin lỗi. Chuyện này, chị không muốn nói qua điện thoại.'), why='Hỏi thẳng như trách móc khiến người ta khép lại. Hãy nói điều bạn biết, để chị ấy tự quyết định.', rel=-1)],
-   nar='Gần nửa đêm, điện thoại rung. Một số lạ, mã vùng Đài Nam.', alt=('nhan', '喂？……對不起，這麼晚打給你。同事說，你找到了……我的筆記本？', 'A lô?… Xin lỗi, trễ thế này còn gọi cho em. Đồng nghiệp nói, em tìm thấy… cuốn sổ của chị?'),
+   nar='Gần nửa đêm, điện thoại rung. Một số lạ, mã vùng Đài Nam.', alt=('nhan', '喂？……對不起，這麼晚打給你。同事說，你找到了……我的筆記本？', 'A lô?… Xin lỗi, trễ vậy còn gọi cho em. Đồng nghiệp nói, em tìm thấy… cuốn sổ của chị?'),
    nat=('有位老先生每個星期五都在等您。', '有位…… là cách nói gọn của 有一位…….')),
  eE=E('lian', 'Điện thoại', '……他還在等？我以為……爸爸早就不想見我了。', '…Ông ấy vẫn chờ à? Chị cứ tưởng… ba đã không muốn gặp chị từ lâu rồi.', 'Hóa ra là hai cha con', 'Đầu dây bên kia im lặng, rồi có tiếng khóc rất nhỏ. Ngày xưa hai cha con cãi nhau, ai cũng nghĩ người kia còn giận.'),
  eF=E('lian', 'Điện thoại', '……好。星期六下午三點，我在書店……等你。', '…Được. Ba giờ chiều thứ Bảy, chị ở tiệm sách… chờ em.', 'Một cuộc hẹn ở Đài Nam', 'Bạn ghi giờ hẹn vào lòng bàn tay. Chị ấy cúp máy rất nhanh, như sợ mình sẽ đổi ý.')))
@@ -131,14 +131,14 @@ CH['hai2'] = dict(start='q1', nodes=dict(
 
 VP, SMS = 'Công ty Thần Quang', 'Tin nhắn'
 CH['bao'] = dict(start='b1', nodes=dict(
- b1=T('jie', VP, '嘿，你就是新來的阿寶吧？我是小傑，坐你隔壁，以後請多多照顧啦！', 'Hê, cậu là A Bảo mới vào hả? Mình là Tiểu Kiệt, ngồi cạnh cậu, sau này nhờ cậu chiếu cố nha!', 'Chào đồng nghiệp mới.', [
+ b1=T('jie', VP, '嘿，你就是新來的阿寶吧？我是小傑，坐你隔壁，以後請多多照顧啦！', 'Ê, cậu là A Bảo mới vào hả? Mình là Tiểu Kiệt, ngồi cạnh cậu, sau này nhờ cậu chiếu cố nha!', 'Chào đồng nghiệp mới.', [
    O('ok', '你好，我是阿寶，請多多指教！', 'Chào cậu, mình là A Bảo, mong cậu chỉ giúp nhiều!', 'b2', r=('安啦安啦，有問題就問我！', 'Yên tâm, yên tâm, có gì cứ hỏi mình!')),
    O('off', '對，你要教我。', 'Đúng, cậu phải dạy mình.', r=('哈哈，好啊，不過先讓我喝杯咖啡，不然我會睡著。', 'Ha ha, được thôi, nhưng để mình uống ly cà phê đã, không thì ngủ gật mất.'), why='你要教我 nghe như ra lệnh. Câu quen thuộc khi mới vào làm là 請多多指教.'),
    O('bad', '隔壁是誰？', 'Bên cạnh là ai?', r=('拜託，隔壁就是我啊！', 'Trời ạ, bên cạnh chính là mình đây!'), why='坐你隔壁 = ngồi ngay cạnh cậu. 隔壁 là bên cạnh, sát vách.')],
    nar='Bạn là A Bảo (阿寶), hôm nay bắt đầu đi làm ở một công ty xây dựng tại Đài Bắc.', nat=('你好你好，我是阿寶，再麻煩你了！', '再麻煩你了 là câu nhờ cậy trước, rất thường nghe ở công sở.')),
  b2=T('jie', VP, '跟你說個祕密：九點半要開會，只剩十分鐘了，陳經理最討厭人家遲到！', 'Nói cậu nghe một bí mật: chín rưỡi họp, còn có mười phút thôi, trưởng phòng Trần ghét nhất ai đến trễ!', 'Chuẩn bị cho cuộc họp.', [
    O('ok', '謝謝提醒！會議室在幾樓？', 'Cảm ơn cậu nhắc! Phòng họp ở tầng mấy?', 'b3', r=('五樓！跟我走，不會迷路啦。', 'Tầng năm! Đi theo mình, không lạc đâu.')),
-   O('ok', '我需要準備什麼嗎？', 'Mình có cần chuẩn bị gì không?', 'b3', r=('帶筆電就好。第一次嘛，先聽就對了。', 'Mang laptop là được. Lần đầu mà, cứ nghe là chuẩn rồi.')),
+   O('ok', '我需要準備什麼嗎？', 'Mình có cần chuẩn bị gì không?', 'b3', r=('帶筆電就好。第一次嘛，先聽就對了。', 'Mang laptop là được. Lần đầu mà, cứ nghe là được rồi.')),
    O('bad', '我也討厭陳經理。', 'Mình cũng ghét trưởng phòng Trần.', r=('噓！你完蛋了，他在你後面！', 'Suỵt! Cậu xong rồi, ông ấy đứng sau cậu kìa!'), why='Câu gốc: ông Trần ghét người đến trễ (人家 = người ta), không phải mọi người ghét ông Trần.', rel=-1)],
    nat=('謝啦！會議室在哪？', '謝啦 và 在哪 dùng với đồng nghiệp ngang hàng.')),
  b3=T('chen', VP, '阿寶，你對這個計畫有什麼看法？請說重點。', 'A Bảo, cậu có ý kiến gì về dự án này? Nói vào trọng tâm.', 'Bị hỏi bất ngờ. Trả lời khéo.', [
@@ -171,15 +171,15 @@ CH['bao'] = dict(start='b1', nodes=dict(
    O('ok', '謝謝您告訴我，我們公司都不知道這件事。', 'Cảm ơn chú đã kể, công ty cháu không ai biết chuyện này.', 'b9', r=('現在，你知道了。', 'Giờ thì cậu biết rồi.')),
    O('bad', '他可以換一家咖啡館等。', 'Ông ấy đổi quán khác chờ cũng được mà.', r=('他女兒只知道這一家。', 'Con gái ông ấy chỉ biết mỗi quán này.'), why='換一家 = đổi quán khác. Câu đúng nhưng vô tâm, và bỏ lỡ ý chính của câu chuyện.', rel=-2)],
    nat=('這件事我可以寫在報告裡嗎？', 'Đưa điều đang nói (這件事) lên đầu câu là trật tự rất tự nhiên.')),
- b9=T('jie', 'Điện thoại', '嘿，都五點了，怎麼樣？老闆答應了嗎？經理一直問，我快瘋了！', 'Hê, năm giờ rồi, sao rồi? Ông chủ đồng ý chưa? Trưởng phòng hỏi suốt, mình sắp điên rồi!', 'Báo cáo tình hình cho đồng nghiệp.', [
+ b9=T('jie', 'Điện thoại', '嘿，都五點了，怎麼樣？老闆答應了嗎？經理一直問，我快瘋了！', 'Ê, năm giờ rồi, sao rồi? Ông chủ đồng ý chưa? Trưởng phòng hỏi suốt, mình sắp điên rồi!', 'Báo cáo tình hình cho đồng nghiệp.', [
    O('ok', '還沒，事情比我們想的複雜。', 'Chưa, chuyện phức tạp hơn mình nghĩ.', 'b10', r=('這樣喔……好啦，你先回來再說。', 'Vậy hả… thôi được, cậu về đã rồi nói.')),
    O('off', '應該答應了吧。', 'Chắc là đồng ý rồi.', r=('拜託，「應該」？我要跟經理說耶，到底有沒有？', 'Trời ạ, "chắc là"? Mình phải báo trưởng phòng đó, rốt cuộc có hay không?'), why='Chuyện công việc mà đoán mò dễ gây rắc rối. Nói đúng tình trạng: 還沒 hoặc 他還在考慮.'),
    O('bad', '他答應請我喝咖啡。', 'Ông ấy đồng ý mời mình cà phê.', r=('拜託，我是問買房子的事啦！', 'Trời ạ, mình hỏi chuyện mua nhà mà!'), why='答應 = đồng ý, nhận lời. Tiểu Kiệt hỏi về việc bán quán.')],
    nat=('還沒耶，比想像中複雜。', '比想像中 + tính từ (hơn mình tưởng) dùng được trong rất nhiều chuyện.')),
  b10=T('chen', VP, '四點整，你很準時。報告我看完了。你為什麼建議留下咖啡館？請說明理由。', 'Đúng bốn giờ, cậu rất đúng giờ. Báo cáo tôi xem xong rồi. Vì sao cậu đề nghị giữ quán cà phê? Hãy nêu lý do.', 'Bảo vệ ý kiến của bạn.', [
-   O('ok', '與其拆掉，不如把咖啡館放進新大樓裡。', 'Thay vì phá đi, chi bằng đưa quán cà phê vào trong tòa nhà mới.', 'b11', r=('……這個想法，我是第一次聽到。請繼續說。', '…Ý này, tôi mới nghe lần đầu. Mời nói tiếp.'), rel=2, set='yhay'),
+   O('ok', '與其拆掉，不如把咖啡館放進新大樓裡。', 'Thay vì phá đi, chi bằng đưa quán cà phê vào trong tòa nhà mới.', 'b11', r=('……這個想法，我是第一次聽到。請繼續說。', '…Ý này, tôi mới nghe lần đầu. Cậu nói tiếp đi.'), rel=2, set='yhay'),
    O('ok', '因為它對居民很重要，拆掉會影響公司的形象。', 'Vì nó rất quan trọng với người dân, phá đi sẽ ảnh hưởng hình ảnh công ty.', 'b11', r=('嗯，形象的確非常重要。', 'Ừm, hình ảnh đúng là vô cùng quan trọng.')),
-   O('off', '因為他們的咖啡很好喝。', 'Vì cà phê ở đó rất ngon.', r=('好喝不是理由。請說重點。', 'Ngon không phải lý do. Nói vào trọng tâm.'), why='Ý kiến cá nhân chưa đủ thuyết phục cấp trên. Nêu ảnh hưởng: 對……很重要, 會影響…….')],
+   O('off', '因為他們的咖啡很好喝。', 'Vì cà phê ở đó rất ngon.', r=('好喝不是理由。請說重點。', 'Ngon không phải là lý do. Nói vào trọng tâm.'), why='Ý kiến cá nhân chưa đủ thuyết phục cấp trên. Nêu ảnh hưởng: 對……很重要, 會影響…….')],
    nar='Bạn gửi báo cáo đúng hẹn. Chiều thứ Sáu, trưởng phòng gọi bạn vào.', nat=('與其拆掉，不如留下來，對公司也有好處。', '與其 A，不如 B là mẫu câu B2, rất được việc khi đề xuất.')),
  b11=T('chen', VP, '你知道嗎？上面的人看了，可能會不高興。', 'Cậu có biết không? Cấp trên xem xong có thể sẽ không vui.', 'Quyết định của bạn.', [
    O('ok', '我知道，但是我願意負責。', 'Tôi biết, nhưng tôi sẵn sàng chịu trách nhiệm.', 'eI', rel=3),

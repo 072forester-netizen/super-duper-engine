@@ -60,7 +60,7 @@
 - 我家不需要櫃子，謝謝。 | Nhà tôi không cần tủ, cảm ơn. | 這個櫃子，沒有鎖喔。 | Cái tủ này không có khóa đâu đó. | Tủ không có khóa chính là thứ bạn đang tìm.
 3 我在這裡六年，看過很多人賣掉父母的東西。拿到錢的時候，沒有一個人在笑。這一張，我把日期往後寫了三天。我從來沒做過這種事。 | Tôi ở đây sáu năm, thấy nhiều người bán đồ của cha mẹ. Lúc cầm tiền không ai cười cả. Tờ này tôi ghi lùi ngày lại ba hôm. Tôi chưa từng làm chuyện như vậy.
 - 三天夠了。如果有人問您，就說是我讓您為難的。 | Ba ngày là đủ. Nếu có ai hỏi, cô cứ bảo là tôi làm khó cô. | 不用。這三天，是我自己決定的。……感覺還不錯。 | Không cần. Ba ngày này là tôi tự quyết. …Cảm giác cũng không tệ.
-- 這樣您會有麻煩。我去找那個人，請他自己拿回去。 | Thế này cô sẽ gặp rắc rối. Để tôi tìm người đó, nhờ anh ta tự rút về. | 自己拿回去……對，那樣就不用改日期了。快去。 | Tự rút về… đúng, vậy thì khỏi phải sửa ngày. Đi mau.
+- 這樣您會有麻煩。我去找那個人，請他自己拿回去。 | Như vầy cô sẽ gặp rắc rối. Để tôi tìm người đó, nhờ anh ta tự rút về. | 自己拿回去……對，那樣就不用改日期了。快去。 | Tự rút về… đúng, vậy thì khỏi phải sửa ngày. Đi mau.
 - 您改日期是違反規定的，我是偵探，應該要說出來。 | Cô sửa ngày là vi phạm quy định, tôi là thám tử, phải nói ra. | ……那我去把它改回來。櫃子，今天就會賣掉。 | …Vậy tôi đi sửa lại. Cái tủ hôm nay sẽ bán luôn. | Cô ấy vừa mạo hiểm để cho gia đình ấy một cơ hội.
 
 @tm4 bing | Tiệm bánh, ba giờ sáng | Cô thợ bánh không ngủ được. | ok>tm5+1 ok>tm5+1 bad
@@ -175,7 +175,7 @@
 ~ Địa chỉ dẫn tới một tiệm đĩa cũ dưới tầng hầm. Cô chủ đeo tai nghe quanh cổ, đôi mắt buồn ngủ y hệt một người bạn từng gặp.
 ^ 5 15:00
 1 你找一九八零年的試唱帶？我爸收藏了三百多卷，每一卷都沒有名字。他過世以前說，會有人來找「給一個人聽的」那卷。……是你？ | Anh tìm băng hát thử năm 1980? Ba tôi cất giữ hơn ba trăm cuộn, cuộn nào cũng không ghi tên. Trước khi mất ông bảo sẽ có người tới tìm cuộn "hát cho một người nghe". …Là anh à?
-- 是我。歌手沒有唱最後一句，錄音帶到那裡就停了。 | Là tôi. Ca sĩ không hát câu cuối, cuộn băng dừng ở đó. | ……三百零七號。我一直以為，是我爸錄壞了。 | …Số ba trăm lẻ bảy. Tôi cứ tưởng ba tôi thu hỏng.
+- 是我。歌手沒有唱最後一句，錄音帶到那裡就停了。 | Là tôi. Ca sĩ không hát câu cuối, cuộn băng dừng ở đó. | ……三百零七號。我一直以為，是我爸錄壞了。 | …Số ba trăm lẻ bảy. Tôi cứ tưởng ba tôi thu hư.
 - 我外婆就是那位歌手。我想讓她再聽一次，可以嗎？ | Bà ngoại tôi chính là ca sĩ đó. Tôi muốn bà được nghe lại, có được không ạ? | 她還在？太好了。我爸每年聽一次，都說她應該還在唱。 | Bà còn sống ạ? Tuyệt quá. Năm nào ba tôi cũng nghe một lần, lần nào cũng bảo chắc bà vẫn còn hát.
 - 三百卷太多了，你放第一卷給我聽，差不多就好了。 | Ba trăm cuộn nhiều quá, chị mở cuộn đầu cho tôi nghe, na ná là được. | 差不多？我爸錄了一輩子，沒有一卷是「差不多」。 | Na ná? Ba tôi thu âm cả đời, không cuộn nào là "na ná" cả. | Mỗi cuộn băng là một người khác nhau.
 2 你好，這裡都是舊的錄音帶。你要找哪一個？ | Chào anh, ở đây toàn băng cũ. Anh tìm cuộn nào?
@@ -191,10 +191,10 @@
 ~ Máy cát-xét mượn của tiệm đĩa. Cả nhà ngồi quanh. Tiếng rè. Rồi một giọng hát hai mươi tuổi cất lên, không nhạc đệm. Bà đặt rổ đậu xuống.
 ^ 6 19:30
 * 我們一起聽，好不好？ | Câu rủ nhẹ nhàng khi một người đang xúc động.
-1 這是……這是我？我以為早就丟掉了。你聽，這裡我唱太快了，然後……有人把手放下來。小宇，那個人的手，跟你的手好像。 | Đây là… đây là bà? Bà tưởng vứt đi từ lâu rồi. Cháu nghe này, chỗ này bà hát nhanh quá, rồi… có người hạ tay xuống. Tiểu Vũ, tay người đó giống tay cháu quá.
+1 這是……這是我？我以為早就丟掉了。你聽，這裡我唱太快了，然後……有人把手放下來。小宇，那個人的手，跟你的手好像。 | Đây là… đây là bà? Bà tưởng vứt đi từ lâu rồi. Cháu nghe nè, chỗ này bà hát nhanh quá, rồi… có người hạ tay xuống. Tiểu Vũ, tay người đó giống tay cháu quá.
 - 外婆，要是他在這裡，一定會說：「謝謝您唱給我聽。」 | Bà ơi, nếu người ấy ở đây, nhất định sẽ nói: "Cảm ơn bà đã hát cho cháu nghe." | ……「您」。對，他叫我的時候，偶爾會不小心說「您」。 | …"Bà". Phải rồi, lúc gọi bà, người ấy thỉnh thoảng lỡ miệng gọi "bà".
 - （把手慢慢放下來，就像那天在玻璃外面一樣） | (Từ từ hạ tay xuống, giống như hôm đó ở ngoài lớp kính) | ……（外婆看著你的手，什麼都沒問，只是一直點頭） | …(Bà nhìn tay bạn, không hỏi gì, chỉ gật đầu mãi)
-- 手都長得差不多啦，外婆，您不要自己亂想像了。 | Tay ai chẳng na ná nhau, bà ơi, bà đừng tự tưởng tượng linh tinh. | 是嗎？……大概是我老了。關掉吧，豆子還沒剝完。 | Vậy à? …Chắc bà già rồi. Tắt đi, đậu còn chưa bóc xong. | Không cần nói hết sự thật, nhưng đừng dập tắt điều bà cảm nhận.
+- 手都長得差不多啦，外婆，您不要自己亂想像了。 | Tay ai chẳng na ná nhau, bà ơi, bà đừng tự tưởng tượng lung tung. | 是嗎？……大概是我老了。關掉吧，豆子還沒剝完。 | Vậy à? …Chắc bà già rồi. Tắt đi, đậu còn chưa bóc xong. | Không cần nói hết sự thật, nhưng đừng dập tắt điều bà cảm nhận.
 2 這是我的聲音！我那個時候才二十歲！ | Đây là giọng bà! Hồi đó bà mới hai mươi tuổi!
 - 外婆，您唱得好好聽！ | Bà ơi, bà hát hay quá! | 真的嗎？我好想哭。 | Thật à? Bà muốn khóc quá.
 - 我們再聽一次，好嗎？ | Mình nghe lại lần nữa nha bà? | 好，再聽一次。再一次。 | Ừ, nghe lại lần nữa. Lần nữa.
@@ -313,7 +313,7 @@
 ^ 6 20:50
 1 我媽說，以後星期六她也要來！她問這裡缺不缺人洗杯子。我說，你們可能會請不起她，她很厲害！ | Mẹ em bảo từ nay thứ Bảy mẹ cũng tới! Mẹ hỏi ở đây có thiếu người rửa ly không. Em bảo chắc mọi người không thuê nổi mẹ, mẹ em giỏi lắm!
 2 我媽媽今天陪我寫功課！我們一起喝茶！ | Hôm nay mẹ em ngồi làm bài cùng em! Hai mẹ con uống trà với nhau!
-3 我問媽媽：「你還相信網路上的照片嗎？」她說：「我現在相信看得到廚房的地方。」我覺得這句可以當你們的招牌。 | Em hỏi mẹ: "Mẹ còn tin ảnh trên mạng không?" Mẹ bảo: "Giờ mẹ tin nơi nào nhìn thấy được bếp." Em thấy câu này làm biển hiệu của quán được đó.
+3 我問媽媽：「你還相信網路上的照片嗎？」她說：「我現在相信看得到廚房的地方。」我覺得這句可以當你們的招牌。 | Em hỏi mẹ: "Mẹ còn tin ảnh trên mạng không?" Mẹ bảo: "Giờ mẹ tin nơi nào nhìn thấy được bếp." Em thấy câu này làm bảng hiệu của quán được đó.
 
 @toB aman | Quán, sau giờ đóng cửa | Ba ngàn chữ rút còn bảy | A Mãn xóa bài thanh minh ba ngàn chữ. Trên trang của quán chỉ còn một tấm ảnh cánh cửa bếp dựng vào tường và bảy chữ.
 ^ 6 21:30

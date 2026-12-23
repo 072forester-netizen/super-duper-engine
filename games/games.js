@@ -4214,7 +4214,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   }
 
   /* =====================================================================
-     測 Trình độ TOCFL (2.28.0; người dùng 2026-12-23 "hệ thống sẽ dựa vào đúng, sai của người chơi áp dụng điểm TOCFL để tính nghe và đọc,
+     測 Trình độ TOCFL (2.30.0; người dùng 2026-12-23 "hệ thống sẽ dựa vào đúng, sai của người chơi áp dụng điểm TOCFL để tính nghe và đọc,
      người chơi nằm mức độ mấy", rồi "Ok được" với đề xuất năm phần)
      Mọi câu trả lời đi qua note() được ghi vào G.abil.a = [giờ, mã câu, trò, cấp 1–7, đúng 1 | sai 0, có pinyin trợ giúp 1 | 0].
      Từ đó ước hai điểm riêng trên thang 700 của bài thi thích ứng (tocfl.edu.tw/tocfl/index.php/test/cat/list/3): Nghe và Đọc.
