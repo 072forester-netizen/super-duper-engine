@@ -157,6 +157,7 @@ html.solo .lb-act.main::after { display: none; }
 html.solo .lb-act .zh { opacity: 1; color: var(--lit); }
 @media (hover: hover) { html.solo .lb-home > .lb-act:hover, html.solo .lb-rk > .lb-act:hover { background: var(--sf-2); } }
 html.solo .lb-stats { padding: 16px; }
+html.solo body.gm .lb-weak { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 8px; margin-top: 12px; padding: 8px 12px; line-height: 1.3; text-decoration: none; } .lb-weak span { font-size: var(--fs-4); font-weight: 400; } .lb-tip span { display: inline-block; margin: 0 8px; }
 
 /* ---------- Tấm màn bắt đầu ---------- */
 html.solo:has(#gsheet:not(.out)) { overflow: hidden; }
