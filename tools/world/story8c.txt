@@ -22,7 +22,7 @@
 2 這封信沒有名字，可是內容很重要。你想先做什麼？ | Lá thư này không có tên, nhưng nội dung rất quan trọng. Cô muốn làm gì trước?
 - 我想先查證，看看這些數字是不是真的。 | Tôi muốn kiểm chứng trước, xem các con số có thật không. | 很好。新聞最重要的就是真實。 | Rất tốt. Tin tức quan trọng nhất là sự thật.
 - 我想去工廠附近，問問住在那裡的人。 | Tôi muốn tới gần nhà máy, hỏi người sống ở đó. | 好主意，不過要小心，也要記得錄音。 | Ý hay, nhưng phải cẩn thận, và nhớ ghi âm.
-- 我想馬上放到網路上，讓大家告訴我真假。 | Tôi muốn đăng ngay lên mạng, để mọi người bảo tôi thật hay giả. | 萬一是假的呢？我們要負責任的。 | Nhỡ là giả thì sao? Mình phải chịu trách nhiệm đó. | Tin chưa kiểm chứng thì không được đăng.
+- 我想馬上放到網路上，讓大家告訴我真假。 | Tôi muốn đăng ngay lên mạng, để mọi người bảo tôi thật hay giả. | 萬一是假的呢？我們要負責任的。 | Lỡ là giả thì sao? Mình phải chịu trách nhiệm đó. | Tin chưa kiểm chứng thì không được đăng.
 3 這家工廠養活了半個城市，也買了我們報紙三成的廣告。我不是在暗示什麼，我只是想知道，你有沒有想過這一層。 | Nhà máy này nuôi sống nửa thành phố, và cũng chiếm ba mươi phần trăm quảng cáo trên báo ta. Tôi không ám chỉ gì, chỉ muốn biết cô đã nghĩ tới chuyện đó chưa.
 - 想過。正因為如此，我們更不能讓讀者覺得我們在迴避。 | Có. Chính vì vậy, càng không thể để độc giả thấy ta né tránh. | ……四個月前我錄用你，看來沒看走眼。去查吧。 | …Bốn tháng trước tôi nhận cô, xem ra không nhìn lầm. Đi điều tra đi.
 - 廣告是廣告，新聞是新聞。如果要讓步，請您明說。 | Quảng cáo là quảng cáo, tin tức là tin tức. Nếu phải nhượng bộ, xin anh nói thẳng. | 我不會明說，因為我沒有要讓步。我要的是證據。 | Tôi không nói thẳng, vì tôi không định nhượng bộ. Cái tôi cần là bằng chứng.
@@ -53,7 +53,7 @@
 - 我可以去問附近診所的醫生。 | Tôi có thể hỏi bác sĩ ở phòng khám gần đó. | 對，醫生知道病人有沒有變多。 | Đúng, bác sĩ biết bệnh nhân có tăng không.
 - 我可以請政府給我檢查的資料。 | Tôi có thể xin cơ quan nhà nước tài liệu kiểm tra. | 好，不過要等幾天，今天就去申請。 | Được, nhưng phải đợi vài ngày, hôm nay đi xin luôn.
 - 我可以再問同一個人一次，這樣就有兩次了。 | Tôi hỏi lại đúng người đó lần nữa, vậy là có hai lần. | 兩次，還是同一個人啊！ | Hai lần thì vẫn là một người mà! | Cần một người khác, không phải hỏi lại người cũ.
-3 我三十歲那年，搶了一個獨家，錯了一個數字。那家人搬走了，報紙第二天登了更正，只有拇指那麼大。寧可慢一天，也不能錯一個字。 | Năm ba mươi tuổi tôi giành được một tin độc quyền, sai một con số. Nhà người ta phải dọn đi, hôm sau báo đăng đính chính, chỉ to bằng ngón tay cái. Thà chậm một ngày chứ không được sai một chữ.
+3 我三十歲那年，搶了一個獨家，錯了一個數字。那家人搬走了，報紙第二天登了更正，只有拇指那麼大。寧可慢一天，也不能錯一個字。 | Năm ba mươi tuổi tôi giành được một tin độc quyền, sai một con số. Nhà người ta phải dọn đi, hôm sau báo đăng đính chính, chỉ lớn bằng ngón tay cái. Thà chậm một ngày chứ không được sai một chữ.
 - 更正只有拇指大，錯誤卻是頭版。我會記住這個比例。 | Đính chính bằng ngón cái, còn cái sai thì ở trang nhất. Tôi sẽ nhớ tỷ lệ này. | 記住就好。來，把你的三頁數據，再跟我對一次。 | Nhớ là được. Nào, đối chiếu lại với tôi ba trang số liệu của cô.
 - 您後來，有再見過那家人嗎？ | Sau này anh có gặp lại gia đình đó không? | ……每年寄一張卡片。沒有回過。沒關係，本來就不該有。 | …Năm nào cũng gửi một tấm thiệp. Chưa từng hồi âm. Không sao, vốn không nên có.
 - 數字錯了沒關係，下次改用「大約」就安全了。 | Sai số không sao, lần sau cứ dùng chữ "khoảng" là an toàn. | 「大約」毀掉一家人？你把這句話收回去。 | "Khoảng" mà phá nát một gia đình? Cô rút câu đó lại. | Anh ấy kể một lỗi day dứt cả đời. Đừng coi nhẹ sai số.
@@ -66,7 +66,7 @@
 - 來不及了，我已經把您的名字交給總編輯了。 | Trễ rồi, tôi đã đưa tên ông cho tổng biên tập rồi. | 什麼？！妳答應過我的！ | Cái gì?! Cô đã hứa với tôi rồi mà! | Giữ kín nguồn tin là lời hứa quan trọng nhất của phóng viên.
 2 對不起，我害怕。你不要寫我說的話，好嗎？ | Xin lỗi, tôi sợ. Cô đừng viết lời tôi nói được không?
 - 好，我答應您，我不會寫。 | Được, tôi hứa với ông, tôi sẽ không viết. | 謝謝你。……你晚上十一點，再來這裡看看。 | Cảm ơn cô. …Mười một giờ đêm, cô tới đây xem lại nha.
-- 我明白，您的安全最重要。 | Tôi hiểu, sự an toàn của ông là quan trọng nhất. | 你是好人。我家裡還有一些照片，給你。 | Cô là người tốt. Nhà tôi còn mấy tấm ảnh, đưa cô.
+- 我明白，您的安全最重要。 | Tôi hiểu, sự an toàn của ông là quan trọng nhất. | 你是好人。我家裡還有一些照片，給你。 | Cô là người tốt. Nhà tôi còn mấy tấm hình, đưa cô.
 - 可是您說過了，說過的話就是我的了。 | Nhưng ông nói rồi, lời đã nói thì là của tôi. | 你怎麼可以這樣？我以後不相信記者了。 | Sao cô có thể như vậy? Từ nay tôi không tin phóng viên nữa. | Người ta sợ thì phải tôn trọng. Ép buộc sẽ mất niềm tin.
 3 我那些老同事，如果工廠關了，三千個家庭要怎麼辦？妳寫完一篇報導，明天就去寫別的了，我們還得在這裡過日子。 | Mấy đồng nghiệp già của tôi, nếu nhà máy đóng cửa thì ba ngàn gia đình biết làm sao? Cô viết xong một bài, mai đi viết chuyện khác, còn chúng tôi vẫn phải sống ở đây.
 - 您說得對，所以報導的目的不是關廠，是讓它改。 | Ông nói đúng, nên mục đích bài báo không phải đóng nhà máy, mà để nó thay đổi. | 讓它改……要是真能這樣，我就不用半夜睡不著了。 | Để nó thay đổi… nếu được thật vậy thì tôi không phải mất ngủ nửa đêm nữa.
@@ -139,7 +139,7 @@
 - 您說得對，那我們先進一段二十分鐘的廣告吧。 | Ông nói đúng, vậy mình vào quảng cáo hai mươi phút trước nha. | 二十分鐘？那我可以回家洗個澡再來。 | Hai mươi phút? Vậy tôi về tắm rồi quay lại được. | Hãy hỏi một câu chưa ai từng hỏi, thay vì trốn.
 2 又是訪問。大家都問一樣的問題，我累了。 | Lại phỏng vấn. Ai cũng hỏi những câu giống nhau, tôi mệt rồi.
 - 我想問一個不一樣的：電影裡的椅子是誰的？ | Tôi muốn hỏi một câu khác: cái ghế trong phim là của ai? | 你看到了那把椅子？……很少人看到。 | Cô thấy cái ghế đó à? …Ít người thấy lắm.
-- 您累了，那我們先聽一首歌，好嗎？ | Ông mệt rồi, vậy mình nghe một bài hát trước nha? | 好。放一首老歌，我父親喜歡老歌。 | Được. Bật một bài cũ, cha tôi thích nhạc cũ.
+- 您累了，那我們先聽一首歌，好嗎？ | Ông mệt rồi, vậy mình nghe một bài hát trước nha? | 好。放一首老歌，我父親喜歡老歌。 | Được. Mở một bài cũ, cha tôi thích nhạc cũ.
 - 您的電影很有名，請問您叫什麼名字？ | Phim của ông rất nổi tiếng, xin hỏi ông tên gì ạ? | 你請我來，卻不知道我的名字？ | Cô mời tôi tới mà lại không biết tên tôi? | Hỏi tên khách mời ngay trên sóng là rất thất lễ.
 3 我一直覺得，訪問是一種很奇怪的暴力：一個人拿著燈照另一個人，還要他說「好亮，謝謝」。妳不這麼認為嗎？ | Tôi vẫn thấy phỏng vấn là một kiểu bạo lực kỳ lạ: một người cầm đèn rọi vào người kia, còn bắt họ nói "sáng quá, cảm ơn". Cô không nghĩ vậy à?
 - 那我們把燈關了。今晚是廣播，誰也看不見誰。 | Vậy mình tắt đèn đi. Tối nay là phát thanh, chẳng ai thấy ai cả. | ……關燈說話。我小時候，父親都是這樣跟我說話的。 | …Tắt đèn nói chuyện. Hồi nhỏ cha tôi toàn nói chuyện với tôi như vậy.
@@ -174,7 +174,7 @@
 3 她在電話裡哼了一段曲子，跟導演第一部片的配樂一模一樣。那段配樂，資料上寫的是「作者不詳」。我手都在抖。 | Bà ngân nga trong điện thoại một đoạn, y hệt nhạc phim đầu tay của đạo diễn. Đoạn nhạc đó, trong tư liệu ghi là "không rõ tác giả". Tay em run hết cả.
 - 把她的電話留下來。不管播不播，這都比節目重要。 | Giữ số điện thoại của bà lại. Dù phát hay không, chuyện này quan trọng hơn chương trình. | ……我做了八年節目，第一次聽到有人這樣說。 | …Em làm chương trình tám năm, lần đầu nghe có người nói vậy.
 - 先不要告訴聽眾，讓我用這段曲子，輕輕地問他。 | Khoan cho thính giả biết, để chị dùng đoạn nhạc này hỏi ông ấy thật khẽ. | 好。我把她哼的那段，放在妳左邊的耳機裡。 | Được. Em đưa đoạn bà ngân nga vào tai nghe bên trái của chị.
-- 手在抖就先去睡吧，剩下的節目我放錄音帶。 | Tay run thì đi ngủ đi, phần còn lại chị bật băng ghi sẵn. | 現在？！全台灣可能只有這一次機會！ | Bây giờ á?! Cả Đài Loan có thể chỉ có một cơ hội này thôi! | Em ấy run vì xúc động, không phải vì buồn ngủ.
+- 手在抖就先去睡吧，剩下的節目我放錄音帶。 | Tay run thì đi ngủ đi, phần còn lại chị mở băng ghi sẵn. | 現在？！全台灣可能只有這一次機會！ | Bây giờ hả?! Cả Đài Loan có thể chỉ có một cơ hội này thôi! | Em ấy run vì xúc động, không phải vì buồn ngủ.
 
 @sb5 ludao | Đài phát thanh, phút cuối | Lời kết của chương trình. | ok>sbA+1 ok>sbB+1 bad
 ^ 4 21:55
@@ -200,7 +200,7 @@
 
 @sbB zhizuo | Đài phát thanh, sau giờ phát | Năm phút im lặng | Tổng đài sáng đèn suốt đêm. Ba trăm người gọi tới, không ai hỏi về phim. Họ gọi để kể về cha mình.
 ^ 4 23:30
-1 台長打來了，他說……節目留著。然後他問我，有沒有我爸的電話，因為他弄丟了他爸的。我也聽不懂。 | Giám đốc đài gọi tới, ông ấy bảo… giữ chương trình. Rồi ông ấy kể chuyện ba ông ấy, em nghe cũng chẳng hiểu lắm.
+1 台長打來了，他說……節目留著。然後他問我，有沒有我爸的電話，因為他弄丟了他爸的。我也聽不懂。 | Giám đốc đài gọi tới, ông ấy bảo… giữ chương trình. Rồi ông ấy hỏi em có số điện thoại của ba em không, vì ông ấy làm mất số của ba ông ấy rồi. Em nghe cũng chẳng hiểu.
 2 三百個人打電話來！台長說，我們的節目不會停了！ | Ba trăm người gọi tới! Giám đốc bảo chương trình của mình không bị cắt nữa!
 3 我把今晚的錄音聽了一遍。那五秒鐘的沉默，我一秒都捨不得剪。以前我總以為，做廣播就是不能停下來。 | Em nghe lại bản ghi tối nay. Năm giây im lặng đó, em không nỡ cắt một giây nào. Trước đây em cứ tưởng làm phát thanh là không được dừng.
 
@@ -226,7 +226,7 @@
 2 報告還沒有出來。我們先說「跟我們沒有關係」，好不好？ | Báo cáo chưa có. Mình cứ nói "không liên quan tới chúng tôi" trước nha?
 - 不好。我們還不知道，不可以這樣說。 | Không được ạ. Ta chưa biết, không thể nói vậy. | 那要怎麼說？你告訴我。 | Vậy nói thế nào? Cậu bảo tôi xem.
 - 我們應該先請商店不要賣這種牛奶。 | Ta nên nhờ cửa hàng ngừng bán loại sữa này trước. | 會賠很多錢……可是，孩子比較重要。 | Lỗ nhiều lắm… nhưng trẻ con quan trọng hơn.
-- 好，我們說牛奶很好喝，請大家多喝。 | Dạ, mình nói sữa ngon lắm, mời mọi người uống nhiều vào. | 你在開玩笑嗎？孩子在醫院！ | Cậu đùa à? Tụi trẻ đang ở bệnh viện! | Có trẻ nhập viện thì không thể mời người ta uống thêm.
+- 好，我們說牛奶很好喝，請大家多喝。 | Dạ, mình nói sữa ngon lắm, mời mọi người uống nhiều thêm. | 你在開玩笑嗎？孩子在醫院！ | Cậu đùa à? Tụi trẻ đang ở bệnh viện! | Có trẻ nhập viện thì không thể mời người ta uống thêm.
 3 我父親推著腳踏車賣牛奶，賣了一輩子，才有這棟樓。你現在要我站在二十支麥克風前面，說我們的牛奶可能有毒？ | Cha tôi đẩy xe đạp bán sữa cả đời mới có tòa nhà này. Giờ cậu bảo tôi đứng trước hai mươi cái micro nói sữa của mình có thể có độc?
 - 令尊如果知道有孩子喝了生病，他會先送牛奶，還是先送醫？ | Nếu cụ biết có đứa trẻ uống sữa rồi bệnh, cụ sẽ giao sữa trước hay đưa đi viện trước? | ……他會把腳踏車丟在路邊，背著孩子跑。 | …Ông sẽ vứt xe bên đường, cõng đứa trẻ mà chạy.
 - 我不是要您認罪，是要您在答案出來以前，先站在孩子那邊。 | Tôi không bảo ông nhận tội, mà mong ông đứng về phía tụi trẻ trước khi có đáp án. | 站在孩子那邊……好。這句話，我說得出口。 | Đứng về phía tụi trẻ… Được. Câu này tôi nói ra được.
@@ -264,7 +264,7 @@
 @sc4 jiazhang | Bệnh viện, hành lang khoa nhi | Một người mẹ nhận ra logo trên áo bạn. | ok>sc5+2 ok>sc5+1 bad
 ~ Bạn tới bệnh viện trước giờ họp báo. Hành lang có mười bốn đôi giày trẻ con xếp dọc tường.
 ^ 2 8:00
-1 你是那家公司的人。你來做什麼？拍照嗎？還是送水果，讓我們不要說話？ | Anh là người của công ty đó. Anh tới làm gì? Chụp ảnh à? Hay mang trái cây tới để chúng tôi im miệng?
+1 你是那家公司的人。你來做什麼？拍照嗎？還是送水果，讓我們不要說話？ | Anh là người của công ty đó. Anh tới làm gì? Chụp hình à? Hay mang trái cây tới để chúng tôi im miệng?
 - 都不是。我來聽。您想罵多久，我就站多久。 | Đều không phải. Tôi tới để nghe. Chị muốn mắng bao lâu tôi đứng bấy lâu. | ……我不想罵人。我只想知道，他喝下去的到底是什麼。 | …Tôi không muốn mắng ai. Tôi chỉ muốn biết rốt cuộc nó đã uống phải thứ gì.
 - 醫生需要的檢驗資料，我都帶來了，沒有刪掉任何一頁。 | Tài liệu kiểm nghiệm bác sĩ cần, tôi mang tới hết, không bỏ trang nào. | 你……把這個帶出來，公司知道嗎？ | Anh… mang cái này ra, công ty có biết không?
 - 水果在車上，您先簽這張同意書，我就去拿。 | Trái cây ở trên xe, chị ký giấy đồng ý này trước rồi tôi đi lấy. | 滾出去！現在就走！ | Cút ra! Đi ngay! | Bắt phụ huynh ký giấy lúc này là vô cùng tàn nhẫn.
@@ -278,7 +278,7 @@
 - 不喝牛奶也會長高，您以後可以買豆漿給他。 | Không uống sữa cũng cao được, sau này chị mua sữa đậu cho cháu. | 你現在是在推薦早餐嗎？ | Giờ anh đang giới thiệu bữa sáng à? | Chị ấy đang tự trách mình. Cần an ủi, không phải mẹo ăn uống.
 
 @sc5 jizhe3 | Họp báo, hàng ghế đầu | Câu hỏi khó nhất. | ok>scA+2 ok>scB+1 bad
-~ Chín giờ. Hai mươi micro. Chủ tịch vừa cúi đầu xin lỗi, máy ảnh nháy như mưa đá. Một phóng viên đứng lên và nhìn thẳng vào bạn, không phải vào ông.
+~ Chín giờ. Hai mươi micro. Chủ tịch vừa cúi đầu xin lỗi, máy chụp hình nháy như mưa đá. Một phóng viên đứng lên và nhìn thẳng vào bạn, không phải vào ông.
 ^ 2 9:20
 * 這個問題，我現在沒有答案，但是我會給您一個時間。 | Khi chưa có câu trả lời, hãy hẹn thời điểm thay vì nói quanh.
 1 請問公司是什麼時候知道機器有問題的？是昨天晚上，還是上個禮拜？請直接回答。 | Xin hỏi công ty biết máy có vấn đề từ khi nào? Tối qua hay tuần trước? Xin trả lời thẳng.
@@ -292,7 +292,7 @@
 3 三年前貴公司也說過「下不為例」。今天的道歉，跟三年前的稿子有七成相同。請問，消費者憑什麼再相信一次？ | Ba năm trước quý công ty cũng nói "không có lần sau". Lời xin lỗi hôm nay giống bản ba năm trước tới bảy phần. Xin hỏi người tiêu dùng dựa vào đâu mà tin lần nữa?
 - 請不要相信我們的話，請檢查我們：檢驗紀錄從今天起全部公開。 | Xin đừng tin lời chúng tôi, hãy kiểm tra chúng tôi: từ hôm nay hồ sơ kiểm nghiệm công khai toàn bộ. | 「不要相信我們」……這是我聽過最像真話的公關詞。 | "Đừng tin chúng tôi"… đây là lời quan hệ công chúng nghe thật nhất tôi từng nghe.
 - 沒有憑什麼。我們只能對每一位消費者負責，一天一天做給您看。 | Chẳng dựa vào đâu cả. Chúng tôi chỉ có thể chịu trách nhiệm với từng người tiêu dùng, làm cho anh thấy từng ngày. | 好，那我一個月後，再來問同樣的問題。 | Được, vậy một tháng sau tôi lại tới hỏi đúng câu này.
-- 您說只有七成相同，這表示我們三年來已經進步了三成，謝謝。 | Chỉ giống bảy phần, chứng tỏ chúng tôi đã tiến bộ ba phần, cảm ơn. | （全場譁然）您覺得這很好笑嗎？ | (Cả phòng xôn xao) Anh thấy chuyện này buồn cười à? | Đùa cợt giữa lúc trẻ em nằm viện sẽ đánh mất nốt chút lòng tin còn lại.
+- 您說只有七成相同，這表示我們三年來已經進步了三成，謝謝。 | Chỉ giống bảy phần, chứng tỏ chúng tôi đã tiến bộ ba phần, cảm ơn. | （全場譁然）您覺得這很好笑嗎？ | (Cả phòng xôn xao) Anh thấy chuyện này buồn cười à? | Đùa cợt giữa lúc trẻ em nằm viện sẽ đánh mất luôn chút lòng tin còn lại.
 
 @scA pinguan | Công ty sữa, một tháng sau | Bảng tên mới | Mười bốn em đều đã xuất viện. Phòng kiểm nghiệm có quyền dừng dây chuyền mà không cần xin phép ai. Trên cửa có một bảng tên mới.
 ^ 5 10:00
@@ -324,7 +324,7 @@
 1 你看這個用戶。上個月，她跟小安聊了四百二十個小時。一天十四個小時。這是人工智慧的成功，還是出事了？ | Anh nhìn người dùng này. Tháng trước, bà ấy trò chuyện với Tiểu An bốn trăm hai mươi tiếng. Mỗi ngày mười bốn tiếng. Đây là thành công của trí tuệ nhân tạo hay có chuyện rồi?
 - 一天十四個小時，表示她身邊沒有別人。我會擔心。 | Mười bốn tiếng một ngày nghĩa là quanh bà ấy không còn ai. Tôi thấy lo. | 終於有人跟我想的一樣。行銷部剛才還在鼓掌。 | Cuối cùng cũng có người nghĩ giống tôi. Phòng tiếp thị hồi nãy còn vỗ tay.
 - 先不要看聊天內容。我們只能看時間，不能看隱私。 | Khoan xem nội dung trò chuyện. Ta chỉ được xem thời lượng, không được xem đời tư. | 我沒看。我只看到她每天凌晨四點，說晚安。 | Tôi không xem. Tôi chỉ thấy bốn giờ sáng nào bà ấy cũng chúc ngủ ngon.
-- 太成功了！我們快把她的照片跟名字放在新的廣告上。 | Thành công quá! Mau đưa ảnh và tên bà ấy lên quảng cáo mới của mình đi. | 你沒有她的同意，也沒有搞清楚狀況。 | Anh chưa có sự đồng ý của bà ấy, cũng chưa hiểu tình hình. | Dùng ảnh người dùng mà không xin phép là xâm phạm quyền riêng tư.
+- 太成功了！我們快把她的照片跟名字放在新的廣告上。 | Thành công quá! Mau đưa hình và tên bà ấy lên quảng cáo mới của mình đi. | 你沒有她的同意，也沒有搞清楚狀況。 | Anh chưa có sự đồng ý của bà ấy, cũng chưa hiểu tình hình. | Dùng hình người dùng mà không xin phép là xâm phạm quyền riêng tư.
 2 這位用戶每天跟我們的機器人說話十四個小時。你覺得呢？ | Người dùng này mỗi ngày nói chuyện với robot của mình mười bốn tiếng. Anh thấy sao?
 - 太久了。她是不是很寂寞？ | Lâu quá. Có phải bà ấy cô đơn lắm không? | 我也這樣想。我們應該做點什麼。 | Tôi cũng nghĩ vậy. Mình nên làm gì đó.
 - 我想打電話問問她好不好。 | Tôi muốn gọi điện hỏi xem bà ấy có ổn không. | 可以，不過要先問她願不願意。 | Được, nhưng phải hỏi bà ấy có đồng ý không trước.
@@ -427,7 +427,7 @@
 1 妳想把幼兒園搬進我的養老院？小孩會跑、會叫、會感冒。我這裡照顧四十位老人家，最怕的就是這三件事。 | Cô muốn dọn trường mẫu giáo vào viện dưỡng lão của tôi? Trẻ con chạy, hét, và cảm cúm. Chỗ tôi chăm sóc bốn mươi cụ, sợ nhất đúng ba thứ đó.
 - 他們最怕的，會不會其實是整天沒有人跑、沒有人叫？ | Điều các cụ sợ nhất, biết đâu lại là cả ngày chẳng có ai chạy, chẳng có ai hét? | ……昨天有一位奶奶問我，為什麼這裡沒有聲音。 | …Hôm qua có một bà hỏi tôi vì sao ở đây không có tiếng động.
 - 感冒的孩子不進來，活動時間錯開。先試一個上午，好嗎？ | Trẻ bệnh sẽ không vào, giờ hoạt động xếp lệch nhau. Thử một buổi sáng trước được không ạ? | 一個上午。如果有人跌倒，就到此為止。 | Một buổi sáng. Nếu có ai té thì dừng ở đó.
-- 沒關係，老人家耳朵不好，叫再大聲也聽不到。 | Không sao đâu ạ, các cụ tai kém, hét to mấy cũng không nghe thấy. | 妳這是關心，還是不尊重？ | Cô đang quan tâm hay thiếu tôn trọng đó? | Đem khuyết tật của người già ra làm lý do là thiếu tôn trọng.
+- 沒關係，老人家耳朵不好，叫再大聲也聽不到。 | Không sao đâu ạ, các cụ tai yếu, hét lớn mấy cũng không nghe thấy. | 妳這是關心，還是不尊重？ | Cô đang quan tâm hay thiếu tôn trọng đó? | Đem khuyết tật của người già ra làm lý do là thiếu tôn trọng.
 2 妳要帶孩子來這裡上課？老人家需要安靜。 | Cô muốn đưa trẻ con tới đây học? Người già cần yên tĩnh.
 - 我們一個星期只來一次，先試試看，好嗎？ | Mỗi tuần chúng tôi chỉ tới một lần, thử trước được không ạ? | 一次……好，那就星期三早上。 | Một lần… được, vậy sáng thứ Tư.
 - 有些老人家可能很想看到孩子。 | Có cụ có lẽ rất muốn thấy trẻ con ạ. | 也對。有的人一年都沒有孫子來看。 | Cũng phải. Có người cả năm chẳng cháu nào tới thăm.
@@ -446,17 +446,17 @@
 - 噓！不可以問，這樣很沒禮貌，眼睛看地上。 | Suỵt! Không được hỏi, hỏi vậy là bất lịch sự, nhìn xuống đất đi. | ……喔。那我可以回家了嗎？ | …Dạ. Vậy con về nhà được chưa ạ? | Cấm hỏi sẽ dạy trẻ sợ người già. Câu hỏi thật thà là cây cầu.
 2 老師，奶奶的手為什麼一直動？她生病了嗎？ | Cô ơi, sao tay bà cứ cử động mãi? Bà bệnh ạ?
 - 對，可是她很喜歡小朋友。去跟她說你好。 | Ừ, nhưng bà rất thích các bạn nhỏ. Ra chào bà đi con. | 奶奶好！我叫豆豆，我五歲！ | Cháu chào bà! Cháu tên Đậu Đậu, năm tuổi!
-- 你牽她的手，她就不會抖了。 | Con nắm tay bà thì tay bà sẽ đỡ run. | 真的耶！奶奶的手好軟喔！ | Thật này! Tay bà mềm ghê!
+- 你牽她的手，她就不會抖了。 | Con nắm tay bà thì tay bà sẽ đỡ run. | 真的耶！奶奶的手好軟喔！ | Thật nè! Tay bà mềm ghê!
 - 因為她喝太多可樂了，你不要學她。 | Vì bà uống nhiều cola quá, con đừng bắt chước. | 奶奶，妳不可以喝可樂！ | Bà ơi, bà không được uống cola! | Bịa lý do làm trẻ hiểu sai về bệnh của người già.
 3 老師，我爺爺說，人老了就會變成小孩，然後變成星星。那這裡的爺爺奶奶，是快要變成小孩，還是快要變成星星？ | Cô ơi, ông con bảo người già đi sẽ thành trẻ con, rồi thành ngôi sao. Vậy ông bà ở đây sắp thành trẻ con hay sắp thành ngôi sao ạ?
 - 這個問題，老師也不知道。我們一起去問問看好不好？ | Câu này cô cũng không biết. Mình cùng đi hỏi thử nha? | 好！……爺爺說，他要先當小孩，因為他還沒玩夠。 | Dạ! …Ông bảo ông muốn làm trẻ con trước, vì ông chưa chơi đủ.
-- 他們以前都當過小孩，所以很懂得怎麼跟你玩。 | Ông bà đều từng là trẻ con, nên rất biết cách chơi với con. | 真的嗎？那個爺爺也包過尿布嗎？ | Thật ạ? Ông kia cũng từng đóng bỉm ạ?
+- 他們以前都當過小孩，所以很懂得怎麼跟你玩。 | Ông bà đều từng là trẻ con, nên rất biết cách chơi với con. | 真的嗎？那個爺爺也包過尿布嗎？ | Thật ạ? Ông kia cũng từng mặc tã ạ?
 - 都不會，那是你爺爺騙你的，人老了就只是老了。 | Đều không, ông con lừa con đó, người già thì chỉ là già thôi. | 我爺爺才沒有騙人！哇…… | Ông con không lừa ai hết! Oa… | Phủ nhận lạnh lùng làm trẻ tổn thương và mất cơ hội trò chuyện.
 
 @se3 linnai | Phòng nắng, cạnh cửa sổ | Bà Lâm gọi bạn bằng tên người khác. | ok>se5+2 ok>se5+1 bad
 1 美玉，妳怎麼現在才來？飯都涼了。妳弟弟呢？又跑去河邊了是不是？快去叫他回來！ | Mỹ Ngọc, sao giờ con mới tới? Cơm nguội hết rồi. Em con đâu? Lại chạy ra bờ sông phải không? Mau đi gọi nó về!
 - 弟弟快回來了。媽，您先跟我說，今天煮了什麼？ | Em sắp về rồi. Mẹ kể con nghe trước đi, hôm nay nấu món gì ạ? | 妳最愛吃的，魚啊。我把刺都挑出來了。 | Món con thích nhất, cá chứ gì. Mẹ gỡ hết xương rồi.
-- 我去叫他。您坐一下，河邊的風大不大？ | Để con đi gọi. Mẹ ngồi một lát, gió bờ sông có to không ạ? | 大啊。妳幫他帶件外套。……妳的手，怎麼那麼溫暖。 | To lắm. Con mang cho em cái áo khoác. …Tay con sao mà ấm vậy.
+- 我去叫他。您坐一下，河邊的風大不大？ | Để con đi gọi. Mẹ ngồi một lát, gió bờ sông có lớn không ạ? | 大啊。妳幫他帶件外套。……妳的手，怎麼那麼溫暖。 | Lớn lắm. Con mang cho em cái áo khoác. …Tay con sao mà ấm vậy.
 - 奶奶，您記錯了，我是老師，您沒有女兒在這裡。 | Bà ơi, bà nhớ nhầm rồi, cháu là cô giáo, ở đây không có con gái bà. | 沒有？……那我女兒呢？我的女兒在哪裡？ | Không có? …Vậy con gái tôi đâu? Con gái tôi ở đâu? | Với người sa sút trí tuệ, sửa sai thẳng làm họ hoảng sợ. Hãy đi vào thế giới của bà.
 2 美玉！妳回來了！妳吃飯了嗎？ | Mỹ Ngọc! Con về rồi! Con ăn cơm chưa?
 - 還沒。我陪您一起吃，好嗎？ | Chưa ạ. Con ăn cùng mẹ nha? | 好，好，坐這裡。妳瘦了。 | Được, được, ngồi đây. Con gầy đi rồi.
@@ -471,9 +471,9 @@
 ~ Cụ Lý ngồi một mình trước bàn cờ. Đậu Đậu leo lên ghế đối diện mà không hỏi, cầm quân tướng lên và cho nó bay.
 1 喂！那個不能飛！誰家的小鬼？帶走！我這裡不是托兒所！ | Này! Cái đó không bay được! Thằng nhóc nhà ai đây? Mang đi! Chỗ tôi không phải nhà trẻ!
 - 李爺爺，他不會下棋。您可以教他，將軍為什麼不能飛嗎？ | Cụ Lý ơi, bé không biết chơi cờ. Cụ dạy bé vì sao tướng không bay được không ạ? | 為什麼不能飛……因為他要守家啊，傻孩子。坐好，看著。 | Vì sao không bay được… vì nó phải giữ nhà, nhóc ngốc ạ. Ngồi ngay ngắn, nhìn đây.
-- 對不起，打擾您了。不過，他剛才吃掉了您的車。 | Xin lỗi cụ, làm phiền cụ rồi. Nhưng bé vừa ăn mất con xe của cụ. | 什麼？！……哼，運氣好而已。再來一盤！ | Cái gì?! …Hừ, ăn may thôi. Làm ván nữa!
+- 對不起，打擾您了。不過，他剛才吃掉了您的車。 | Xin lỗi cụ, làm phiền cụ rồi. Nhưng bé vừa ăn mất con xe của cụ. | 什麼？！……哼，運氣好而已。再來一盤！ | Cái gì?! …Hừ, hên thôi. Làm ván nữa!
 - 好，我把棋盤也一起帶走，您就不會生氣了。 | Dạ, cháu mang luôn bàn cờ đi, cụ sẽ không giận nữa. | 棋盤放下！那是我唯一的東西！ | Để bàn cờ xuống! Đó là thứ duy nhất của tôi! | Lấy mất niềm vui duy nhất của cụ thì càng tệ.
-2 小朋友，不要玩我的棋！這不是玩具！ | Cháu bé, đừng nghịch cờ của ông! Đây không phải đồ chơi!
+2 小朋友，不要玩我的棋！這不是玩具！ | Cháu bé, đừng phá cờ của ông! Đây không phải đồ chơi!
 - 對不起，爺爺。您可以教他嗎？ | Cháu xin lỗi cụ. Cụ dạy bé được không ạ? | ……好吧。只教一次。 | …Thôi được. Chỉ dạy một lần thôi.
 - 豆豆，跟爺爺說對不起。 | Đậu Đậu, xin lỗi ông đi con. | 沒關係。……這個是馬，你想學嗎？ | Không sao. …Đây là con mã, cháu muốn học không?
 - 爺爺，這個玩具多少錢？我想買。 | Cụ ơi, đồ chơi này bao nhiêu tiền? Cháu muốn mua. | 我說了，這不是玩具！ | Ông bảo rồi, đây không phải đồ chơi! | Cụ vừa nói đây không phải đồ chơi. Hãy xin lỗi hoặc nhờ cụ dạy.
@@ -587,7 +587,7 @@
 ~ Hai tuần sau. Bảy ủy viên, một chiếc đồng hồ đếm ngược. Hai cha con ngồi hàng cuối, người của chủ đầu tư ngồi hàng đầu.
 ^ 4 14:00
 * 請給我三分鐘，我想從一根柱子說起。 | Mở đầu bài trình bày bằng một chi tiết cụ thể.
-1 我看過照片，屋頂塌了三分之一，也沒有名人住過。請說明，它為什麼值得花納稅人的錢？ | Tôi xem ảnh rồi, mái sập một phần ba, cũng chẳng có danh nhân nào từng ở. Xin giải trình vì sao nó đáng tiêu tiền thuế của dân?
+1 我看過照片，屋頂塌了三分之一，也沒有名人住過。請說明，它為什麼值得花納稅人的錢？ | Tôi xem hình rồi, mái sập một phần ba, cũng chẳng có danh nhân nào từng ở. Xin giải trình vì sao nó đáng tiêu tiền thuế của dân?
 - 名人的家告訴我們歷史，普通人的家告訴我們怎麼活過歷史。 | Nhà danh nhân kể cho ta lịch sử, nhà người thường kể cho ta cách sống qua lịch sử. | ……這句話不在妳的報告裡。請妳加進去。 | …Câu này không có trong báo cáo. Cô thêm vào đi.
 - 我們有新方案：老屋修好當社區廚房，後面蓋有電梯的新樓。 | Chúng tôi có phương án mới: sửa nhà cổ làm bếp cộng đồng, phía sau xây nhà mới có thang máy. | 建商也簽名了？……這倒是我第一次看到。 | Chủ đầu tư cũng ký rồi? …Lần đầu tôi thấy chuyện này đó.
 - 如果一定要有名人住過，我可以請一位歌星進去住一個月看看。 | Nếu nhất định phải có người nổi tiếng từng ở, tôi có thể mời một ca sĩ vào ở thử một tháng. | 歷史不能補考，小姐。 | Lịch sử không thi lại được đâu cô ạ. | Không thể tạo ra lịch sử giả. Hãy nói giá trị thật của ngôi nhà.
@@ -751,7 +751,7 @@
 - 您放心，反正不管放不放假都會被罵，您隨便選哪一個，結果都一樣。 | Ông yên tâm, cho nghỉ hay không thì dù gì cũng bị mắng, ông chọn đại cái nào kết quả cũng vậy. | 妳叫什麼名字？我記下來。 | Cô tên gì? Tôi ghi lại đây. | Ông ấy cần thông tin để cân nhắc rủi ro, không cần lời mỉa mai.
 2 明天會有颱風嗎？要不要放假？ | Mai có bão không? Có cho nghỉ không?
 - 很可能會有。我建議大家待在家裡。 | Rất có thể có. Tôi đề nghị mọi người ở trong nhà. | 好，那就放假一天。 | Được, vậy nghỉ một ngày.
-- 下午的風會很大，住在河邊的人很危險。 | Buổi chiều gió to lắm, người sống ven sông nguy hiểm. | 我馬上請他們離開。 | Tôi cho họ di dời ngay.
+- 下午的風會很大，住在河邊的人很危險。 | Buổi chiều gió lớn lắm, người sống ven sông nguy hiểm. | 我馬上請他們離開。 | Tôi cho họ di dời ngay.
 - 放假吧，我也很想在家裡睡一整天的覺。 | Cho nghỉ đi, tôi cũng muốn ở nhà ngủ cả ngày. | 這不是你想不想的問題！ | Đây không phải chuyện cô muốn hay không! | Quyết định phải dựa trên nguy cơ, không phải ý thích.
 3 你們專家總是說「機率」。老百姓聽到七成，有人聽成「一定」，有人聽成「還好」。我要怎麼對兩百萬人，說一個不確定的消息？ | Chuyên gia các cô cứ nói "xác suất". Dân nghe bảy phần, người thì hiểu là "chắc chắn", người thì hiểu là "cũng ổn". Tôi phải nói một tin không chắc chắn với hai triệu người thế nào?
 - 不說機率，說動作：幾點以前、離開哪裡、帶什麼。 | Đừng nói xác suất, nói hành động: trước mấy giờ, rời khỏi đâu, mang gì. | 說動作……妳有沒有興趣來市政府上班？ | Nói hành động… cô có hứng thú về làm ở tòa thị chính không?
@@ -770,9 +770,9 @@
 - 您的家人知道您要出海嗎？ | Người nhà bác có biết bác định ra khơi không? | ……我太太還在睡。她會擔心。 | …Bà nhà tôi còn ngủ. Bà ấy sẽ lo.
 - 好，請您幫我帶兩條魚回來。 | Dạ, bác mang về cho cháu hai con cá nha. | 沒問題！兩條大的！ | Không vấn đề gì! Hai con to! | Bão sắp vào. Hãy khuyên bác ấy ở lại.
 3 妳坐在有冷氣的房間裡，看電腦上的圈圈。我兒子的學費，在海裡面。妳叫我不要出去，那學費誰給？ | Cô ngồi trong phòng máy lạnh, nhìn mấy vòng tròn trên máy tính. Học phí của con trai tôi nằm dưới biển. Cô bảo tôi đừng ra, vậy học phí ai cho?
-- 我沒有辦法給您學費。我只能告訴您，他更需要一個爸爸。 | Cháu không cho bác học phí được. Cháu chỉ nói được là em ấy cần một người cha hơn. | ……妳這句話，比颱風警報還大聲。我回去了。 | …Câu này của cô còn to hơn cả cảnh báo bão. Tôi về đây.
+- 我沒有辦法給您學費。我只能告訴您，他更需要一個爸爸。 | Cháu không cho bác học phí được. Cháu chỉ nói được là em ấy cần một người cha hơn. | ……妳這句話，比颱風警報還大聲。我回去了。 | …Câu này của cô còn lớn hơn cả cảnh báo bão. Tôi về đây.
 - 政府有停航補助，今天就可以申請。我把電話念給您。 | Chính phủ có trợ cấp ngừng ra khơi, hôm nay xin được luôn. Cháu đọc số điện thoại cho bác. | 有這種東西？四十年了，沒人告訴過我。妳念，慢一點。 | Có thứ đó à? Bốn mươi năm chẳng ai nói với tôi. Cô đọc đi, chậm thôi.
-- 您誤會了，我們的冷氣上個月就壞了，其實房間裡也很熱。 | Máy lạnh của chúng cháu cũng hư rồi, thật ra trong phòng nóng lắm. | 那妳也來海上吹風啊！不說了！ | Vậy cô ra biển hóng gió luôn đi! Không nói nữa! | Bác ấy nói về gánh nặng cơm áo, không phải cái máy lạnh.
+- 您誤會了，我們的冷氣上個月就壞了，其實房間裡也很熱。 | Máy lạnh của tụi cháu cũng hư rồi, thật ra trong phòng nóng lắm. | 那妳也來海上吹風啊！不說了！ | Vậy cô ra biển hóng gió luôn đi! Không nói nữa! | Bác ấy nói về gánh nặng cơm áo, không phải cái máy lạnh.
 
 @sh4 zhubo | Trường quay, sáu giờ sáng | Lên sóng trực tiếp. | ok>sh5+1 ok>sh5 bad
 ~ Đèn trường quay nóng ran. Biên tập viên thời sự quay sang bạn, nụ cười đã được chỉnh sẵn.
@@ -797,7 +797,7 @@
 1 風速，三級。妳說兩點開始的。……外面的人已經在笑我們了。妳現在在想什麼？ | Sức gió, cấp ba. Em nói hai giờ bắt đầu. …Người ngoài kia đang cười mình rồi. Giờ em nghĩ gì?
 - 路線沒變，只是慢了。警報不能解除，再等四十分鐘。 | Đường đi không đổi, chỉ là chậm lại. Không được gỡ cảnh báo, đợi thêm bốn mươi phút. | 四十分鐘。……這種時候還能算時間，妳可以出師了。 | Bốn mươi phút. …Lúc này còn tính được thời gian, em ra nghề được rồi.
 - 我在想河邊的那三百戶。他們都撤離了嗎？ | Em đang nghĩ tới ba trăm hộ ven sông. Họ sơ tán hết chưa ạ? | 剩兩戶。我剛叫人去敲門了。妳想的事，是對的。 | Còn hai hộ. Tôi vừa cho người đi gõ cửa rồi. Em nghĩ đúng chuyện cần nghĩ.
-- 我在想，等一下要從後門走，還是從窗戶走。 | Em đang nghĩ lát nữa nên đi cửa sau hay trèo cửa sổ. | 哪裡都不准去。數據還沒說完話。 | Không được đi đâu hết. Dữ liệu còn chưa nói xong. | Lúc này cần giữ bình tĩnh và theo dõi, không bỏ trốn.
+- 我在想，等一下要從後門走，還是從窗戶走。 | Em đang nghĩ lát nữa nên đi cửa sau hay leo cửa sổ. | 哪裡都不准去。數據還沒說完話。 | Không được đi đâu hết. Dữ liệu còn chưa nói xong. | Lúc này cần giữ bình tĩnh và theo dõi, không bỏ trốn.
 2 現在還沒有風。我們錯了嗎？ | Giờ vẫn chưa có gió. Mình sai à?
 - 還不知道。請再等一下。 | Chưa biết ạ. Xin đợi thêm chút nữa. | 好，我們一起等。 | Được, mình cùng đợi.
 - 颱風只是慢了一點，還是會來。 | Bão chỉ chậm hơn chút thôi, vẫn sẽ vào. | 好，那警報不要停。 | Được, vậy đừng ngừng cảnh báo.
@@ -865,13 +865,13 @@
 
 @si3 sunnv | Căn hộ nhỏ, cháu gái họa sĩ | Hỏi về người bà. | ok>si5+2 ok>si5+1 bad
 ^ 2 10:00
-1 我阿嬤？書上只寫「其妻，善烹飪」。五個字，一輩子。妳怎麼會想問她？ | Bà tôi á? Sách chỉ viết "vợ ông, giỏi nấu ăn". Năm chữ, cả một đời. Sao cô lại muốn hỏi về bà?
+1 我阿嬤？書上只寫「其妻，善烹飪」。五個字，一輩子。妳怎麼會想問她？ | Bà tôi hả? Sách chỉ viết "vợ ông, giỏi nấu ăn". Năm chữ, cả một đời. Sao cô lại muốn hỏi về bà?
 - 因為我在畫的下面，看到她拿著筆。 | Vì tôi nhìn thấy bà cầm cọ, ở bên dưới bức tranh. | ……她拿著筆。她跟我說過，我以為是老人家在說夢話。 | …Bà cầm cọ. Bà từng nói với tôi, tôi tưởng người già nói mơ.
 - 您記得她的手嗎？手指上有沒有顏料？ | Chị còn nhớ tay bà không? Trên ngón tay có dính màu không? | 藍色。指甲縫裡，永遠有一點藍。她說是洗衣服染的。 | Màu xanh. Trong kẽ móng tay lúc nào cũng có chút xanh. Bà bảo do giặt đồ bị nhuộm.
 - 我想請問，她最拿手的菜是什麼？ | Cho tôi hỏi, món tủ của bà là gì ạ? | ……連妳也只想問這個？ | …Đến cô cũng chỉ muốn hỏi chuyện này? | Chị ấy vừa tỏ ra buồn vì bà chỉ được nhớ tới với việc nấu ăn.
 2 你想知道我奶奶的事？很少有人問我。 | Cô muốn biết chuyện của bà tôi? Ít ai hỏi tôi lắm.
 - 她會畫畫嗎？ | Bà có biết vẽ không ạ? | 會！晚上大家睡了，她才畫。 | Có! Đêm mọi người ngủ rồi bà mới vẽ.
-- 您有她的照片或是信嗎？ | Chị có ảnh hay thư của bà không? | 有一個盒子，我沒有打開過。 | Có một cái hộp, tôi chưa mở bao giờ.
+- 您有她的照片或是信嗎？ | Chị có hình hay thư của bà không? | 有一個盒子，我沒有打開過。 | Có một cái hộp, tôi chưa mở bao giờ.
 - 您爺爺很有名，我只想知道他的事。 | Ông chị nổi tiếng lắm, tôi chỉ muốn biết chuyện của ông. | 那你去看書吧，書上都有。 | Vậy cô đi đọc sách đi, trong sách có hết. | Bạn đang tìm hiểu người bà bị quên lãng.
 3 如果妳證明了那是她畫的，爺爺就成了騙子。我們家靠他的名字，過了三代。妳要我在他們兩個人中間選一個嗎？ | Nếu cô chứng minh đó là tranh bà vẽ thì ông tôi thành kẻ lừa dối. Nhà tôi sống nhờ tên ông ba đời rồi. Cô muốn tôi chọn một trong hai người sao?
 - 不用選。也許是他眼睛看不見以後，她替他繼續看。 | Không phải chọn. Có lẽ sau khi mắt ông không còn thấy, bà nhìn tiếp thay ông. | ……替他繼續看。這樣說，兩個人我都可以愛。 | …Nhìn tiếp thay ông. Nói vậy thì cả hai người tôi đều thương được.
@@ -898,7 +898,7 @@
 ^ 3 21:00
 * 我們不是少了一幅名畫，是多了一位畫家。 | Cách nói đổi góc nhìn: 不是少了…，是多了…
 1 報告我看了三遍。現在有兩條路：安靜地把畫拿下來，說「運送延誤」；或者，掛上去，說實話。妳選哪一條？ | Báo cáo tôi đọc ba lần rồi. Giờ có hai đường: lặng lẽ gỡ tranh xuống, nói "vận chuyển chậm trễ"; hoặc treo lên và nói thật. Cô chọn đường nào?
-- 掛上去。把下面那幅畫的照片放在旁邊，讓觀眾自己看見她。 | Treo lên. Đặt ảnh chụp bức tranh bên dưới ở ngay cạnh, để người xem tự nhìn thấy bà. | 讓觀眾自己看見……海報來不及改了。不改也好，讓他們來問。 | Để người xem tự nhìn thấy… Poster không kịp sửa rồi. Không sửa cũng hay, để họ tới hỏi.
+- 掛上去。把下面那幅畫的照片放在旁邊，讓觀眾自己看見她。 | Treo lên. Đặt hình chụp bức tranh bên dưới ở ngay cạnh, để người xem tự nhìn thấy bà. | 讓觀眾自己看見……海報來不及改了。不改也好，讓他們來問。 | Để người xem tự nhìn thấy… Poster không kịp sửa rồi. Không sửa cũng hay, để họ tới hỏi.
 - 說實話，但是先讓家屬和收藏家看過說明文字。 | Nói thật, nhưng để gia đình và nhà sưu tầm xem phần thuyết minh trước. | 妳想得很周到。我現在就打電話，今晚沒有人要睡了。 | Cô nghĩ chu đáo lắm. Tôi gọi ngay đây, đêm nay khỏi ai ngủ.
 - 我選第三條：在上面再畫一層，這樣就沒有人知道了。 | Tôi chọn đường thứ ba: vẽ thêm một lớp lên trên, vậy là không ai biết. | ……我就當作妳太累了，沒聽見。 | …Tôi coi như cô mệt quá, tôi không nghe thấy gì. | Che giấu và làm hư tác phẩm là điều tối kỵ của người phục chế.
 2 明天就開始展覽了。這幅畫還要不要放？ | Mai là triển lãm rồi. Có còn trưng bức này không?
@@ -908,7 +908,7 @@
 3 我當館長以後，學會了很多種不說謊、也不說實話的句子。今天晚上，我想把它們全部忘掉。妳幫我寫牆上的第一句，好嗎？ | Từ khi làm giám đốc, tôi học được rất nhiều câu không nói dối mà cũng không nói thật. Đêm nay tôi muốn quên hết. Cô viết giúp tôi câu đầu tiên trên tường nha?
 - 「七十年來，您看的一直是她的海。」 | "Bảy mươi năm nay, vùng biển quý vị nhìn vẫn luôn là của bà." | ……就這一句。後面的，都不用寫了。 | …Chỉ một câu này. Đằng sau khỏi viết gì nữa.
 - 讓她自己寫吧。盒子裡有一封信，沒有寄出去。 | Để bà tự viết đi. Trong hộp có một lá thư chưa gửi. | 「我只是想知道，海能不能也算我的。」……算。當然算。 | "Em chỉ muốn biết, biển có thể cũng tính là của em không." …Tính. Tất nhiên là tính.
-- 「請勿拍照，請勿觸摸，廁所在左邊。」 | "Cấm chụp ảnh, cấm sờ, nhà vệ sinh bên trái." | 那一塊已經有了。我說的是第一句。 | Biển đó có rồi. Tôi nói câu đầu tiên mà. | Ông ấy muốn một câu nói lên sự thật về bức tranh.
+- 「請勿拍照，請勿觸摸，廁所在左邊。」 | "Cấm chụp hình, cấm sờ, nhà vệ sinh bên trái." | 那一塊已經有了。我說的是第一句。 | Biển đó có rồi. Tôi nói câu đầu tiên mà. | Ông ấy muốn một câu nói lên sự thật về bức tranh.
 
 @siA sunnv | Bảo tàng, ngày khai mạc | Tên trên tường | Người ta xếp hàng ra tận bậc thềm. Trước bức tranh, một phụ nữ đứng suốt buổi chiều, tay đặt lên hai chữ mới khắc trên tường.
 ^ 4 10:00
@@ -954,7 +954,7 @@
 ^ 1 18:00
 1 每天幾十個送貨的，我哪記得住？警察也問過了，我說忘了。我六十八歲，忘記是正常的吧。 | Mỗi ngày mấy chục người giao hàng, tôi nhớ sao hết? Cảnh sát cũng hỏi rồi, tôi bảo quên. Tôi sáu mươi tám tuổi, quên là bình thường chứ.
 - 沒關係，人會忘，本子不會。可以看看那天的登記嗎？ | Không sao ạ, người thì quên, sổ thì không. Cho tôi xem sổ đăng ký hôm đó được không? | 登記本？警察沒說要看。……六點二十進，六點二十三出。 | Sổ đăng ký? Cảnh sát có đòi xem đâu. …Sáu giờ hai mươi vào, sáu giờ hai ba ra.
-- 那天下大雨。有沒有人把地板弄得很濕，讓您擦了很久？ | Hôm đó mưa to. Có ai làm ướt sàn khiến bác phải lau rất lâu không? | 有！七點多，一個穿西裝的，連傘都沒收！氣死我了。 | Có! Hơn bảy giờ, một người mặc vest, đến dù cũng không gập! Tức chết đi được.
+- 那天下大雨。有沒有人把地板弄得很濕，讓您擦了很久？ | Hôm đó mưa lớn. Có ai làm ướt sàn khiến bác phải lau rất lâu không? | 有！七點多，一個穿西裝的，連傘都沒收！氣死我了。 | Có! Hơn bảy giờ, một người mặc vest, đến dù cũng không gập! Tức chết đi được.
 - 六十八歲還工作？您應該早一點退休，換年輕人來。 | Sáu mươi tám tuổi còn đi làm? Bác nên nghỉ hưu sớm, để người trẻ thay. | 你去跟我房東說。下一位！ | Cậu đi mà nói với chủ nhà của tôi. Người tiếp theo! | Chê tuổi tác thì bác ấy sẽ không giúp nữa.
 2 那天的事，我不太記得了。你要問什麼？ | Chuyện hôm đó tôi không nhớ lắm. Cậu muốn hỏi gì?
 - 您有寫下來嗎？有沒有本子？ | Bác có ghi lại không? Có sổ không ạ? | 有，你看，每個人的時間都在這裡。 | Có, cậu xem, giờ của từng người ở đây hết.

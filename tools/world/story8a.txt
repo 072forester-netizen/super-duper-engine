@@ -47,7 +47,7 @@
 1 便當，便當！熱的喔！排骨的、雞腿的，要哪一個？ | Cơm hộp, cơm hộp đây! Nóng hổi! Sườn, đùi gà, lấy hộp nào?
 - 我要一個排骨便當，謝謝。 | Cho cháu một hộp cơm sườn, cảm ơn bác. | 排骨一個！八十塊。火車要開了，快跑！ | Sườn một hộp! Tám mươi đồng. Tàu sắp chạy rồi, chạy mau!
 - 哪一個比較好吃？ | Hộp nào ngon hơn ạ? | 都好吃！可是我自己每天都吃排骨。八十塊！ | Hộp nào cũng ngon! Nhưng bác thì ngày nào cũng ăn sườn. Tám mươi đồng!
-- 我的腿不痛，不用幫我拿東西。 | Chân cháu không đau, bác không cần cầm đồ giúp đâu. | 你的腿？我說的是雞腿！吃的啦！ | Chân cháu á? Bác nói đùi gà! Để ăn mà! | 雞腿 là đùi gà. Bác đang hỏi cháu mua hộp cơm nào.
+- 我的腿不痛，不用幫我拿東西。 | Chân cháu không đau, bác không cần cầm đồ giúp đâu. | 你的腿？我說的是雞腿！吃的啦！ | Chân cháu hả? Bác nói đùi gà! Để ăn mà! | 雞腿 là đùi gà. Bác đang hỏi cháu mua hộp cơm nào.
 2 便當，便當！很好吃！你要幾個？ | Cơm hộp, cơm hộp đây! Ngon lắm! Cháu lấy mấy hộp?
 - 我要一個，謝謝。 | Cho cháu một hộp, cảm ơn bác. | 好，一個八十塊！快去坐車！ | Được, một hộp tám mươi đồng! Mau đi lên tàu!
 - 一個多少錢？ | Một hộp bao nhiêu tiền ạ? | 八十塊。好吃又不貴！ | Tám mươi đồng. Ngon mà không mắc!
@@ -68,7 +68,7 @@
 2 你好，你的位子在哪裡？ | Chào cháu, chỗ của cháu ở đâu?
 - 奶奶好，我的位子是十二號。 | Cháu chào bà, chỗ của cháu số mười hai. | 十二號？這是十二號！對不起，我是十一號。 | Số mười hai? Đây là số mười hai! Xin lỗi cháu, bà số mười một.
 - 您坐，您坐，我坐這裡。 | Bà cứ ngồi ạ, cháu ngồi đây. | 你真好！吃橘子，很甜。 | Cháu tốt quá! Ăn quýt đi, ngọt lắm.
-- 我的家在台北，很大。 | Nhà cháu ở Đài Bắc, to lắm. | 不是家，是位子。你坐哪裡？ | Không phải nhà, là chỗ ngồi. Cháu ngồi đâu? | 位子 là chỗ ngồi: 我的位子是十二號.
+- 我的家在台北，很大。 | Nhà cháu ở Đài Bắc, lớn lắm. | 不是家，是位子。你坐哪裡？ | Không phải nhà, là chỗ ngồi. Cháu ngồi đâu? | 位子 là chỗ ngồi: 我的位子是十二號.
 3 這班車怎麼這麼擠？年輕人，你也是買站票的嗎？要不要跟我擠一擠？ | Chuyến này sao đông vậy? Cháu ơi, cháu cũng mua vé đứng à? Có muốn ngồi chen với bà không?
 - 我有位子，只是您坐的好像就是我的十二號。 | Cháu có chỗ, chỉ là chỗ bà đang ngồi hình như chính là số mười hai của cháu. | 啊，我把一看成二了！老花眼，真不好意思。 | A, bà nhìn số một thành số hai! Mắt lão rồi, ngại quá.
 - 您慢慢坐，我站一下沒關係，等到了宜蘭再說。 | Bà cứ ngồi, cháu đứng một lát không sao, tới Nghi Lan rồi tính. | 等一下……我的票是十一號。你這孩子，怎麼不早說！ | Khoan… vé bà số mười một. Cái đứa này, sao không nói sớm!
@@ -123,7 +123,7 @@
 
 @qaA jia | Ga Hoa Liên | Nửa trái quýt | Hai người xa lạ chia nhau một hộp cơm, và chuyến đi một mình bỗng không còn một mình nữa.
 ^ 6 10:30
-1 花蓮到了！這個給你，最大的橘子。你慢慢玩，不要急。 | Tới Hoa Liên rồi! Cho cháu cái này, trái quýt to nhất. Cứ chơi thong thả, đừng vội.
+1 花蓮到了！這個給你，最大的橘子。你慢慢玩，不要急。 | Tới Hoa Liên rồi! Cho cháu cái này, trái quýt lớn nhất. Cứ chơi thong thả, đừng vội.
 2 到了！這個橘子給你。再見，小心喔！ | Tới rồi! Trái quýt này cho cháu. Tạm biệt, cẩn thận nha!
 3 三十年來，你是第一個跟我分便當的人。這顆橘子你留著，餓的時候就想起今天。 | Ba mươi năm nay cháu là người đầu tiên chia cơm hộp với bà. Trái quýt này cháu giữ lấy, lúc đói thì nhớ tới hôm nay.
 
@@ -148,12 +148,12 @@
 ~ Trưa thứ Bảy. Nhà trọ của bạn sơn màu xanh, trước cửa có một con chó vàng nằm chắn lối. Anh chủ vừa gảy đàn vừa nói.
 ^ 6 12:30
 1 歡迎歡迎，慢慢來，民宿就是大家的家。你有訂房間嗎？叫什麼名字？ | Chào mừng, chào mừng, cứ từ từ, nhà trọ là nhà của mọi người mà. Em có đặt phòng không? Tên gì?
-= qaA | 歡迎歡迎！哇，好大的橘子，是我媽媽喜歡的那種。你有訂房間嗎？ | Chào mừng, chào mừng! Chà, trái quýt to vậy, đúng loại mẹ anh thích. Em có đặt phòng không?
+= qaA | 歡迎歡迎！哇，好大的橘子，是我媽媽喜歡的那種。你有訂房間嗎？ | Chào mừng, chào mừng! Chà, trái quýt lớn vậy, đúng loại mẹ anh thích. Em có đặt phòng không?
 - 有，我訂了兩個晚上。我是阿明。 | Có ạ, em đặt hai đêm. Em là Minh. | 阿明，兩個晚上，二樓，看得到海。這是鑰匙。 | Minh, hai đêm, tầng hai, nhìn thấy biển. Chìa khóa đây.
 - 兩個晚上，我是阿明。這隻狗叫什麼名字？ | Hai đêm ạ, em là Minh. Con chó này tên gì vậy anh? | 牠叫「沒關係」。你叫牠，牠也不會來，沒關係。 | Nó tên là "Không Sao". Em gọi nó cũng chẳng tới đâu, không sao cả.
 - 我昨天晚上沒睡好，所以我現在很累。 | Tối qua em ngủ không ngon nên giờ em mệt lắm. | 那今天可以好好睡。不過，你訂了幾個晚上？ | Vậy hôm nay ngủ cho ngon. Nhưng em đặt mấy đêm? | 訂了幾個晚上 hỏi số đêm đã đặt.
 2 你好！你叫什麼名字？你有訂房間嗎？ | Chào em! Em tên gì? Có đặt phòng không?
-= qaA | 你好！好大的橘子！你有訂房間嗎？ | Chào em! Trái quýt to quá! Em có đặt phòng không?
+= qaA | 你好！好大的橘子！你有訂房間嗎？ | Chào em! Trái quýt lớn quá! Em có đặt phòng không?
 - 有，兩個晚上。我是阿明。 | Có ạ, hai đêm. Em là Minh. | 好，阿明，你的房間在二樓。 | Được, Minh, phòng em ở tầng hai.
 - 你好，我是阿明。這是你的狗嗎？ | Chào anh, em là Minh. Đây là chó của anh ạ? | 對，牠叫「沒關係」。你的房間在二樓。 | Ừ, nó tên là "Không Sao". Phòng em ở tầng hai.
 - 我沒有房子，我有一個朋友。 | Em không có nhà, em có một người bạn. | 不是房子，是房間！你訂了嗎？ | Không phải nhà, là phòng! Em đặt chưa? | 房間 là phòng, 房子 là nhà. 訂房間 là đặt phòng.
@@ -182,7 +182,7 @@
 ^ 6 16:30
 1 你要去海邊？你走錯了耶！海在後面，你一直往山那邊騎。 | Anh ra biển ạ? Anh đi nhầm rồi! Biển ở phía sau lận, anh cứ đạp về phía núi.
 - 糟糕，我迷路了。請問海邊怎麼走？ | Thôi chết, anh lạc đường rồi. Cho anh hỏi đường ra biển đi thế nào? | 一直走，看到紅綠燈就右轉。五分鐘就到了。 | Đi thẳng, thấy đèn giao thông thì quẹo phải. Năm phút là tới.
-- 難怪我覺得路越來越高！你可以告訴我怎麼走嗎？ | Thảo nào anh thấy đường càng lúc càng cao! Em chỉ đường cho anh được không? | 哈哈，你騎了多久啊？跟我走，我家就在海邊。 | Ha ha, anh đạp bao lâu rồi? Đi theo em, nhà em ngay cạnh biển.
+- 難怪我覺得路越來越高！你可以告訴我怎麼走嗎？ | Hèn chi anh thấy đường càng lúc càng cao! Em chỉ đường cho anh được không? | 哈哈，你騎了多久啊？跟我走，我家就在海邊。 | Ha ha, anh đạp bao lâu rồi? Đi theo em, nhà em ngay cạnh biển.
 - 對啊，我最喜歡爬山了，謝謝你。 | Ừ, anh thích leo núi nhất, cảm ơn em. | 可是你剛才說要去海邊啊。 | Nhưng hồi nãy anh bảo ra biển mà. | 走錯了 là đi nhầm đường. Hãy hỏi lại: 海邊怎麼走？
 2 你好，你要去哪裡？這裡沒有海喔。 | Chào anh, anh đi đâu vậy? Ở đây không có biển đâu.
 - 請問，海在哪裡？ | Cho anh hỏi, biển ở đâu? | 在後面。看到紅綠燈，右轉。 | Ở phía sau. Thấy đèn giao thông thì quẹo phải.
@@ -217,13 +217,13 @@
 - 好，快跑！小心，石頭很滑！ | Ừ, chạy mau! Cẩn thận, đá trơn lắm! | 啊！還好你告訴我，我差一點跌倒。 | A! May mà anh nhắc, em suýt té.
 - 沒有，我不穿別人的衣服。 | Không, anh không mặc quần áo của người khác. | 不是衣服，是雨衣！下雨穿的！ | Không phải quần áo, là áo mưa! Mặc khi mưa ấy! | 雨衣 là áo mưa.
 2 下雨了！你有雨傘嗎？ | Mưa rồi! Anh có dù không?
-- 有，我們一起用。 | Có, mình dùng chung. | 謝謝！雨好大，我們快走。 | Cảm ơn anh! Mưa to quá, mình đi mau.
+- 有，我們一起用。 | Có, mình dùng chung. | 謝謝！雨好大，我們快走。 | Cảm ơn anh! Mưa lớn quá, mình đi mau.
 - 沒有，我們快跑！ | Không có, mình chạy mau! | 好！去那個小房子！ | Dạ! Vào căn nhà nhỏ kia!
 - 有，我家有五把雨傘。 | Có, nhà anh có năm cây dù. | 可是你家在台北！現在呢？ | Nhưng nhà anh ở Đài Bắc! Còn bây giờ? | Đang mưa, em ấy hỏi bây giờ có dù không.
 3 完了，這雨一下就不會停。你看那邊的漁船都回來了，我們也該走了吧？ | Thôi xong, mưa này đã xuống là không tạnh. Anh nhìn thuyền cá về hết rồi, mình cũng nên đi thôi?
 - 走吧，安全最重要，海明天還在。 | Đi thôi, an toàn là quan trọng nhất, mai biển vẫn còn đó. | 你說話好像我爸。不過，我喜歡。 | Anh nói giống ba em ghê. Nhưng mà em thích.
-- 再等一分鐘，我想拍一張下雨的海。 | Chờ thêm một phút, anh muốn chụp một tấm biển trong mưa. | 一分鐘喔！……哇，這張真的比晴天還美。 | Một phút thôi nha! …Chà, tấm này đẹp hơn cả trời nắng thật.
-- 漁船回來了？太好了，我們上船去玩吧。 | Thuyền cá về rồi à? Hay quá, mình lên thuyền chơi đi. | 你瘋了嗎？船回來就是因為危險啊！ | Anh điên à? Thuyền về là vì nguy hiểm mà! | Thuyền về vì sắp có mưa to. 該走了 là đến lúc phải đi rồi.
+- 再等一分鐘，我想拍一張下雨的海。 | Chờ thêm một phút, anh muốn chụp một tấm bảng trong mưa. | 一分鐘喔！……哇，這張真的比晴天還美。 | Một phút thôi nha! …Chà, tấm này đẹp hơn cả trời nắng thật.
+- 漁船回來了？太好了，我們上船去玩吧。 | Thuyền cá về rồi à? Hay quá, mình lên thuyền chơi đi. | 你瘋了嗎？船回來就是因為危險啊！ | Anh điên à? Thuyền về là vì nguy hiểm mà! | Thuyền về vì sắp có mưa lớn. 該走了 là đến lúc phải đi rồi.
 
 @qb6 lan2 | Nhà trọ gần biển | Tối, mọi người ngồi quanh bếp. | ok>qbA+1 ok>qbB+1 bad
 ~ Tám giờ tối. Mưa đập vào cửa sổ. Con chó Không Sao cuối cùng cũng chịu đứng dậy, để nằm sang chỗ khác.
@@ -335,7 +335,7 @@
 - 一條，謝謝。 | Một cái ạ, cảm ơn chị. | 好，九百塊，謝謝。 | Dạ, chín trăm đồng, cảm ơn em.
 - 我不要條，我要圍巾。 | Em không lấy "cái", em lấy khăn quàng. | 一條圍巾、兩條圍巾，都是圍巾啊！ | Một cái khăn, hai cái khăn, đều là khăn mà! | 條 là lượng từ cho khăn, quần, đường: 一條圍巾.
 3 圍巾一條九百，兩條一千六，等於第二條只要七百。親愛的，你算算看，划不划算？ | Khăn một cái chín trăm, hai cái một ngàn sáu, tức là cái thứ hai chỉ bảy trăm. Em yêu, tính xem có lời không?
-- 很划算！兩條都要，我媽最喜歡跟我用一樣的。 | Lời quá! Em lấy cả hai, mẹ em thích dùng đồ giống em nhất. | 母女圍巾！等一下，我找一個大一點的盒子。 | Khăn mẹ con! Đợi chút, chị tìm cái hộp to hơn.
+- 很划算！兩條都要，我媽最喜歡跟我用一樣的。 | Lời quá! Em lấy cả hai, mẹ em thích dùng đồ giống em nhất. | 母女圍巾！等一下，我找一個大一點的盒子。 | Khăn mẹ con! Đợi chút, chị tìm cái hộp lớn hơn.
 - 划算是划算，可是我只需要一條。 | Lời thì lời thật, nhưng em chỉ cần một cái. | 你比我還會管錢！好，一條，包漂亮一點。 | Em còn biết quản tiền hơn chị! Được, một cái, gói cho đẹp.
 - 我數學不好，你幫我算一算我媽媽幾歲。 | Em dốt Toán, chị tính giúp em xem mẹ em mấy tuổi. | 這我怎麼算得出來？我是問價錢好不好！ | Cái này chị tính sao được? Chị hỏi giá có tốt không mà! | 划算 là đáng tiền, có lời.
 
@@ -497,7 +497,7 @@
 ^ 3 12:10
 1 學弟學弟！來參加社團吧！你對音樂有興趣嗎？對運動呢？ | Em ơi em ơi! Tham gia câu lạc bộ đi! Em có hứng thú với âm nhạc không? Thể thao thì sao?
 - 我喜歡音樂，可是我不會彈吉他。 | Em thích âm nhạc, nhưng em không biết chơi guitar. | 不會才要學啊！我們星期一晚上練習。 | Không biết mới phải học chứ! Tụi chị tập tối thứ Hai.
-- 我喜歡安靜一點的，有這種社團嗎？ | Em thích chỗ yên tĩnh một chút, có câu lạc bộ như vậy không ạ? | 安靜的？有一個……在最後面，沒有人去。 | Yên tĩnh á? Có một cái… ở tận cuối, chẳng ai tới.
+- 我喜歡安靜一點的，有這種社團嗎？ | Em thích chỗ yên tĩnh một chút, có câu lạc bộ như vậy không ạ? | 安靜的？有一個……在最後面，沒有人去。 | Yên tĩnh hả? Có một cái… ở tận cuối, chẳng ai tới.
 - 我對這個桌子沒有興趣，太小了。 | Em không hứng thú với cái bàn này, nhỏ quá. | 哈哈，不是桌子！你喜歡做什麼？ | Ha ha, không phải cái bàn! Em thích làm gì? | 對…有興趣 là hứng thú với việc gì: 對音樂有興趣.
 2 學弟，你好！你喜歡音樂嗎？喜歡運動嗎？ | Chào em! Em thích âm nhạc không? Thích thể thao không?
 - 我喜歡音樂。 | Em thích âm nhạc. | 太好了！你會唱歌嗎？ | Hay quá! Em biết hát không?
@@ -518,7 +518,7 @@
 2 你好。你找誰？ | Chào bạn. Bạn tìm ai?
 - 你好，這是什麼社團？ | Chào bạn, đây là câu lạc bộ gì? | 看星星的社團。晚上看。 | Câu lạc bộ ngắm sao. Ngắm buổi tối.
 - 你一個人嗎？ | Bạn một mình à? | 對，只有我一個人。 | Ừ, chỉ có mình thôi.
-- 我找一個很大的房子。 | Mình tìm một căn nhà rất to. | 這裡沒有房子，只有我。 | Ở đây không có nhà, chỉ có mình. | Hãy hỏi về câu lạc bộ: 這是什麼社團？
+- 我找一個很大的房子。 | Mình tìm một căn nhà rất lớn. | 這裡沒有房子，只有我。 | Ở đây không có nhà, chỉ có mình. | Hãy hỏi về câu lạc bộ: 這是什麼社團？
 3 你也走錯了嗎？今天已經有六個人走錯了，都是要去熱舞社的。 | Bạn cũng đi nhầm à? Hôm nay có sáu người đi nhầm rồi, đều muốn tới câu lạc bộ nhảy.
 - 我沒走錯，我就是想看看這裡。 | Mình không đi nhầm, mình muốn xem chỗ này mà. | 真的？那……請坐。我只有一張椅子，給你。 | Thật à? Vậy… mời ngồi. Mình chỉ có một cái ghế, cho bạn đó.
 - 六個人都走了？那社團現在有幾個人？ | Cả sáu người đi hết à? Vậy giờ câu lạc bộ có mấy người? | 算上我，一個。這個月不到三個人，社團就沒了。 | Tính cả mình là một. Tháng này không đủ ba người là câu lạc bộ mất luôn.
@@ -527,7 +527,7 @@
 @qe3 ling | Góc cuối sân trường | Hỏi buổi ngắm sao. | ok>qe5 ok>qe5+1 bad
 1 今天晚上天氣很好，可以看到土星。九點，在樓上。你……有空嗎？ | Tối nay trời đẹp, nhìn được sao Thổ. Chín giờ, trên sân thượng. Bạn… có rảnh không?
 - 有空！我要帶什麼？ | Có! Mình cần mang gì? | 帶外套，上面很冷。還有，帶一點吃的。 | Mang áo khoác, trên đó lạnh lắm. À, mang chút đồ ăn nữa.
-- 我可以帶朋友去嗎？ | Mình dẫn bạn theo được không? | 可以，可以！啊……我太大聲了，對不起。 | Được, được! A… mình nói to quá, xin lỗi.
+- 我可以帶朋友去嗎？ | Mình dẫn bạn theo được không? | 可以，可以！啊……我太大聲了，對不起。 | Được, được! A… mình nói lớn quá, xin lỗi.
 - 沒有，我沒有土星，我有手機。 | Không, mình không có sao Thổ, mình có điện thoại. | 土星在天上啊。你九點有空嗎？ | Sao Thổ ở trên trời mà. Chín giờ bạn rảnh không? | 有空嗎 hỏi bạn có rảnh không.
 2 今天晚上九點，我去看星星。你來嗎？ | Chín giờ tối nay mình đi ngắm sao. Bạn tới không?
 - 好，我來！在哪裡？ | Được, mình tới! Ở đâu? | 在樓上。很冷，多穿一點。 | Trên sân thượng. Lạnh lắm, mặc ấm vào.
@@ -548,7 +548,7 @@
 - 我們去找一個人吧。 | Mình đi tìm thêm một người đi. | 好……你說，我在後面。 | Ừ… bạn nói nha, mình ở phía sau.
 - 三個人？我家有四個人。 | Ba người? Nhà mình có bốn người. | 你的家人也喜歡星星嗎？ | Người nhà bạn cũng thích sao à? | Câu lạc bộ cần ba sinh viên. Hãy đề nghị giúp: 我也來.
 3 學校說，月底以前不到三個人就要關掉。我做了海報，可是大家好像都沒看到。 | Trường nói trước cuối tháng không đủ ba người thì phải đóng. Mình làm áp phích rồi mà hình như không ai thấy.
-- 海報的字太小了，我們把星星畫大一點。 | Chữ trên áp phích nhỏ quá, mình vẽ ngôi sao to lên đi. | 你會畫畫？我只會畫點，因為星星就是點…… | Bạn biết vẽ à? Mình chỉ biết vẽ chấm, vì sao là những cái chấm…
+- 海報的字太小了，我們把星星畫大一點。 | Chữ trên áp phích nhỏ quá, mình vẽ ngôi sao lớn lên đi. | 你會畫畫？我只會畫點，因為星星就是點…… | Bạn biết vẽ à? Mình chỉ biết vẽ chấm, vì sao là những cái chấm…
 - 別只等別人來看，讓大家親眼看一次土星吧。 | Đừng chỉ chờ người ta tới, hãy cho mọi người tận mắt ngắm sao Thổ một lần đi. | 對耶！看過的人，沒有一個不喜歡的。 | Đúng rồi! Người đã ngắm rồi thì không ai không thích.
 - 關掉也好，你就可以早一點回家睡覺了。 | Đóng cũng tốt, bạn được về nhà ngủ sớm hơn. | 可是……這是我最喜歡的地方。 | Nhưng… đây là nơi mình thích nhất. | Bạn ấy đang buồn. Hãy góp ý thay vì bảo bỏ đi.
 
@@ -621,7 +621,7 @@
 - 圓圓好，你吃飯了嗎？ | Chào Tròn, em ăn cơm chưa? | 還沒！我要吃很多肉。 | Chưa ạ! Em sẽ ăn nhiều thịt.
 - 月亮好，我叫圓圓。 | Chào trăng, chị tên là Tròn. | 不是，圓圓是我！你叫什麼？ | Không phải, Tròn là em! Chị tên gì? | 圓圓 là tên bé. Hãy nói tên của bạn hoặc hỏi thăm bé.
 3 姊姊，我把柚子的皮當帽子，好看嗎？媽媽說，戴了眼睛會變漂亮，是真的嗎？ | Chị ơi, em lấy vỏ bưởi làm nón, đẹp không? Mẹ bảo đội cái này mắt sẽ đẹp lên, thật không ạ?
-- 是真的，你看你的眼睛，比月亮還亮。 | Thật đó, nhìn mắt em kìa, sáng hơn cả trăng. | 那我也幫你做一個！你的頭比較大，要大柚子。 | Vậy em làm cho chị một cái! Đầu chị to hơn, phải bưởi to.
+- 是真的，你看你的眼睛，比月亮還亮。 | Thật đó, nhìn mắt em kìa, sáng hơn cả trăng. | 那我也幫你做一個！你的頭比較大，要大柚子。 | Vậy em làm cho chị một cái! Đầu chị lớn hơn, phải bưởi to.
 - 好看！不過，你可以幫我一個忙嗎？ | Đẹp lắm! Mà em giúp chị một việc được không? | 可以！我會數盤子，一、二、三、七！ | Được ạ! Em biết đếm dĩa, một, hai, ba, bảy!
 - 皮不能吃，快點拿下來，丟到垃圾桶。 | Vỏ không ăn được, bỏ xuống mau, vứt vào thùng rác. | 我沒有要吃，這是帽子…… | Em có ăn đâu, đây là cái nón… | 把…當帽子 là dùng làm nón. Bé đang hỏi đẹp không.
 
@@ -641,7 +641,7 @@
 
 @qf4 yuan | Sân thượng | Lửa mãi không cháy. | ok>qf5+1 ok>qf5 bad
 1 姊姊，火還沒好嗎？我還沒吃飯，肚子在說話了。 | Chị ơi, lửa chưa được à? Em vẫn chưa ăn cơm, bụng em đang nói chuyện đây.
-- 我不太會。誰會？我們去問高先生吧！ | Chị không giỏi việc này. Ai biết ha? Mình đi hỏi chú Cao đi! | 高叔叔？他很兇耶……不過他家的菜好香。 | Chú Cao á? Chú dữ lắm… nhưng nhà chú nấu ăn thơm lắm.
+- 我不太會。誰會？我們去問高先生吧！ | Chị không giỏi việc này. Ai biết ha? Mình đi hỏi chú Cao đi! | 高叔叔？他很兇耶……不過他家的菜好香。 | Chú Cao hả? Chú dữ lắm… nhưng nhà chú nấu ăn thơm lắm.
 - 快好了。你先吃月餅，好不好？ | Sắp được rồi. Em ăn bánh trung thu trước nha? | 好！我吃一半，一半給月亮。 | Dạ! Em ăn một nửa, một nửa cho trăng.
 - 你的肚子說什麼？我聽不懂。 | Bụng em nói gì? Chị nghe không hiểu. | 它說：我、很、餓！ | Nó nói: Em, đói, lắm! | 肚子在說話 là bụng kêu vì đói. Hãy lo cho bé ăn.
 2 姊姊，我餓了！可以吃了嗎？ | Chị ơi, em đói rồi! Ăn được chưa ạ?
@@ -667,14 +667,14 @@
 - 我也一個人吃完了三塊肉。 | Cháu cũng một mình ăn hết ba miếng thịt. | 好，很能吃。 | Ừ, ăn khỏe đó. | 我一個人 ở đây là lời nói buồn. Hãy an ủi chú.
 3 我本來想十點上來叫你們安靜。結果肉一醃就醃多了，十個人份，你說奇怪不奇怪？ | Tôi vốn định mười giờ lên bảo các cô cậu trật tự. Rốt cuộc ướp thịt lại ướp dư ra, đủ mười người, cô bảo có lạ không?
 - 不奇怪，您早就準備好要來了吧？ | Không lạ ạ, chú chuẩn bị tới từ trước rồi phải không? | ……年輕人，話不要說得那麼明白。吃肉！ | …Người trẻ, đừng nói toạc ra vậy. Ăn thịt đi!
-- 十個人份剛剛好，那我們以後每年都辦吧。 | Phần mười người vừa đẹp, vậy từ nay năm nào mình cũng làm nha. | 每年？……那得買一個大一點的烤肉架。 | Năm nào cũng làm? …Vậy phải mua cái bếp nướng to hơn.
+- 十個人份剛剛好，那我們以後每年都辦吧。 | Phần mười người vừa đẹp, vậy từ nay năm nào mình cũng làm nha. | 每年？……那得買一個大一點的烤肉架。 | Năm nào cũng làm? …Vậy phải mua cái bếp nướng lớn hơn.
 - 很奇怪，您應該去看醫生，檢查一下記憶力。 | Lạ lắm ạ, chú nên đi khám bác sĩ, kiểm tra trí nhớ. | 我記憶力好得很！你走路的聲音我都記得！ | Trí nhớ tôi tốt lắm! Tiếng bước chân cô tôi còn nhớ đó! | 你說奇怪不奇怪 là cách chú ngại ngùng thú nhận mình muốn tới.
 
-@qfA gao | Sân thượng, khuya | Tấm ảnh dưới trăng | Mười hai người hàng xóm trong một khung hình, và lần đầu tiên bạn biết tên tất cả.
+@qfA gao | Sân thượng, khuya | Tấm hình dưới trăng | Mười hai người hàng xóm trong một khung hình, và lần đầu tiên bạn biết tên tất cả.
 ^ 5 22:00
-1 照片給我一張。……要洗出來的那種，我要放在家裡。 | Cho tôi một tấm ảnh. …Loại rửa ra ấy, tôi để trong nhà.
-2 這張照片很好看。給我一張，好嗎？ | Tấm ảnh này đẹp đó. Cho tôi một tấm nha?
-3 已經十點了？……今天就算了，再吵一個小時也沒關係。月亮這麼大，睡了可惜。 | Mười giờ rồi à? …Hôm nay thôi bỏ qua, ồn thêm một tiếng cũng được. Trăng to vậy, đi ngủ thì phí.
+1 照片給我一張。……要洗出來的那種，我要放在家裡。 | Cho tôi một tấm hình. …Loại rửa ra ấy, tôi để trong nhà.
+2 這張照片很好看。給我一張，好嗎？ | Tấm hình này đẹp đó. Cho tôi một tấm nha?
+3 已經十點了？……今天就算了，再吵一個小時也沒關係。月亮這麼大，睡了可惜。 | Mười giờ rồi à? …Hôm nay thôi bỏ qua, ồn thêm một tiếng cũng được. Trăng lớn vậy, đi ngủ thì phí.
 
 @qfB gao | Cầu thang chung cư, sáng hôm sau | Hộp thịt treo ở cửa | Sáng hôm sau, trước cửa nhà bạn có một hộp thịt đã ướp sẵn và một mẩu giấy viết tay.
 ^ 6 9:00
@@ -700,12 +700,12 @@
 1 你好！我是佳佳。你就是貼紙條的人嗎？你來台灣多久了？ | Chào bạn! Mình là Giai Giai. Bạn là người dán tờ giấy phải không? Bạn tới Đài Loan bao lâu rồi?
 - 對，我是阿南，來了一年了。 | Đúng, mình là Nam, mình tới được một năm rồi. | 一年就說得這麼好！我學越南語三個月，只會說「你好」。 | Một năm mà nói giỏi vậy! Mình học tiếng Việt ba tháng, chỉ biết nói "xin chào".
 - 對。你為什麼想學越南語？ | Đúng. Sao bạn muốn học tiếng Việt? | 因為……我外婆是越南人。我想跟她說話。 | Vì… bà ngoại mình là người Việt. Mình muốn nói chuyện với bà.
-- 對，我貼了，明天就回越南。 | Đúng, mình dán, mai mình về Việt Nam. | 明天？那我們怎麼交換？ | Mai á? Vậy mình trao đổi kiểu gì? | 來台灣多久了 hỏi bạn đã ở Đài Loan bao lâu.
+- 對，我貼了，明天就回越南。 | Đúng, mình dán, mai mình về Việt Nam. | 明天？那我們怎麼交換？ | Mai hả? Vậy mình trao đổi kiểu gì? | 來台灣多久了 hỏi bạn đã ở Đài Loan bao lâu.
 2 你好，我是佳佳。你是哪國人？ | Chào bạn, mình là Giai Giai. Bạn là người nước nào?
 - 你好，我是越南人，我叫阿南。 | Chào bạn, mình là người Việt Nam, mình tên Nam. | 太好了！我想學越南語。 | Hay quá! Mình muốn học tiếng Việt.
 - 我是越南人。你會說越南語嗎？ | Mình là người Việt Nam. Bạn biết nói tiếng Việt không? | 只會一點點。我的外婆是越南人。 | Biết chút xíu thôi. Bà ngoại mình là người Việt.
 - 我是學生，我不是老師。 | Mình là học sinh, không phải giáo viên. | 沒關係。你是哪國人呢？ | Không sao. Vậy bạn là người nước nào? | 哪國人 hỏi quốc tịch: 我是越南人.
-3 你就是阿南吧？我看了三次你的紙條，「不用錢」三個字寫得最大，是真的嗎？ | Bạn là Nam phải không? Mình đọc tờ giấy của bạn ba lần, ba chữ "không lấy tiền" viết to nhất, thật không?
+3 你就是阿南吧？我看了三次你的紙條，「不用錢」三個字寫得最大，是真的嗎？ | Bạn là Nam phải không? Mình đọc tờ giấy của bạn ba lần, ba chữ "không lấy tiền" viết lớn nhất, thật không?
 - 真的，我教你越南語，你教我中文，很公平。 | Thật mà, mình dạy bạn tiếng Việt, bạn dạy mình tiếng Trung, rất công bằng. | 語言交換，我喜歡！那今天你先當老師。 | Trao đổi ngôn ngữ, mình thích đó! Vậy hôm nay bạn làm thầy trước.
 - 真的。不過你要請我喝咖啡，開玩笑的啦。 | Thật. Nhưng bạn phải mời mình cà phê, đùa thôi. | 已經買好了！你說話很像台灣人耶。 | Mình mua sẵn rồi! Bạn nói chuyện giống người Đài Loan ghê.
 - 不用錢，是因為我一點錢都沒有。 | Không lấy tiền là vì mình chẳng có đồng nào. | 呃……那你吃飯了嗎？這塊蛋糕給你。 | Ờ… vậy bạn ăn gì chưa? Miếng bánh này cho bạn. | 不用錢 là miễn phí. Bạn ấy hỏi lại cho chắc: 真的 là đủ.
@@ -728,7 +728,7 @@
 1 換你了！你有沒有聽不懂的中文？隨便問！ | Tới lượt bạn! Bạn có câu tiếng Trung nào nghe không hiểu không? Cứ hỏi!
 - 有！老闆說我「很好說話」，是什麼意思？ | Có! Ông chủ bảo mình "很好說話", nghĩa là gì? | 意思是你人很好，不會生氣。不是說你話很多！ | Nghĩa là bạn dễ tính, không hay giận. Không phải nói bạn nhiều lời đâu!
 - 同學說「改天吃飯」，是哪一天？ | Bạn học bảo "改天吃飯", là hôm nào? | 哈哈，改天就是……不知道哪一天。別等了。 | Ha ha, 改天 là… không biết hôm nào. Đừng đợi.
-- 有，我聽不懂我自己說的越南語。 | Có, mình không hiểu tiếng Việt của chính mình. | 你是越南人耶！我是問中文啦。 | Bạn là người Việt mà! Mình hỏi tiếng Trung mà. | Đến lượt bạn hỏi tiếng Trung: …是什麼意思？
+- 有，我聽不懂我自己說的越南語。 | Có, mình không hiểu tiếng Việt của chính mình. | 你是越南人耶！我是問中文啦。 | Bạn là người Việt mà! Mình hỏi tiếng Trung mà. | Tới lượt bạn hỏi tiếng Trung: …是什麼意思？
 2 現在我教你中文。你想問什麼？ | Giờ mình dạy bạn tiếng Trung. Bạn muốn hỏi gì?
 - 這個字是什麼意思？ | Chữ này nghĩa là gì? | 「緣」，就是我們會認識，不是沒有原因。 | "緣" (duyên), là việc mình quen nhau không phải tình cờ.
 - 我說得好不好？ | Mình nói có tốt không? | 你說得很好！可是有一點快。 | Bạn nói rất tốt! Nhưng hơi nhanh.
@@ -757,11 +757,11 @@
 ^ 2 17:10
 * 她每天都在問你吃飽了沒。 | 吃飽了沒 thân mật hơn 吃飯了嗎.
 1 你看得懂嗎？外婆每天看到我就說這句，我只能笑一笑。是什麼意思？ | Bạn đọc hiểu không? Ngày nào thấy mình bà cũng nói câu này, mình chỉ biết cười. Nghĩa là gì vậy?
-- 她在問你：「吃飯了嗎？」她很愛你。 | Bà hỏi bạn: "Con ăn cơm chưa?" Bà thương bạn lắm. | ……就這樣？每天？我以為她在生氣…… | …Chỉ vậy thôi á? Ngày nào cũng vậy? Mình cứ tưởng bà giận…
+- 她在問你：「吃飯了嗎？」她很愛你。 | Bà hỏi bạn: "Con ăn cơm chưa?" Bà thương bạn lắm. | ……就這樣？每天？我以為她在生氣…… | …Chỉ vậy thôi hả? Ngày nào cũng vậy? Mình cứ tưởng bà giận…
 - 是「吃飯了嗎」。我教你怎麼回答她。 | Là "ăn cơm chưa". Mình dạy bạn cách trả lời bà. | 等一下，我要錄音。再說一次！ | Khoan, mình phải ghi âm. Nói lại lần nữa đi!
 - 她說中文太難了，她不想再說了。 | Bà nói tiếng Trung khó quá, bà không muốn nói nữa. | 真的嗎？可是她是笑著說的耶。 | Thật à? Nhưng bà vừa cười vừa nói mà. | Câu trên giấy là "Ăn cơm chưa con?", tức là 吃飯了嗎？
 2 你看，這是外婆說的。是什麼意思？ | Bạn xem, đây là câu bà nói. Nghĩa là gì vậy?
-- 意思是：「你吃飯了嗎？」 | Nghĩa là: "Con ăn cơm chưa?" | 她每天都問我吃飯了嗎？ | Ngày nào bà cũng hỏi mình ăn cơm chưa á?
+- 意思是：「你吃飯了嗎？」 | Nghĩa là: "Con ăn cơm chưa?" | 她每天都問我吃飯了嗎？ | Ngày nào bà cũng hỏi mình ăn cơm chưa hả?
 - 她問你吃飯了沒有。你可以說「吃了」。 | Bà hỏi bạn ăn cơm chưa. Bạn có thể nói "ăn rồi ạ". | 吃了！越南語怎麼說？教我！ | "Ăn rồi"! Tiếng Việt nói sao? Dạy mình đi!
 - 意思是：「你叫什麼名字？」 | Nghĩa là: "Con tên gì?" | 她忘記我的名字了嗎？ | Bà quên tên mình rồi sao? | Câu trên giấy hỏi ăn cơm chưa. Đừng dịch bừa, bạn ấy sẽ buồn.
 3 這句她一天說好幾次，尤其是我回家晚的時候。我猜是在罵我。你說吧，我準備好了。 | Câu này bà nói mấy lần một ngày, nhất là lúc mình về trễ. Mình đoán là mắng mình. Nói đi, mình sẵn sàng rồi.

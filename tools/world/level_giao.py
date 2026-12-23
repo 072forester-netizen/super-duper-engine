@@ -48,10 +48,10 @@ V('g6', 'B2', ('你自己看！湯灑了半碗，飯都泡爛了，我等了四�
   ('是我轉彎太急，沒顧好，責任在我。這一份我全額賠給您。', 'Tại tôi cua gấp quá, không giữ kỹ, trách nhiệm ở tôi. Phần này tôi đền toàn bộ.', '……算了，看你也滿頭大汗的。賠湯就好，騎慢一點。', '…Thôi, thấy cậu cũng mồ hôi đầm đìa. Đền canh là được, chạy chậm thôi.'),
   ('真的很對不起，我立刻請店家重做，會議以前送到您手上。', 'Thật sự xin lỗi, tôi nhờ quán làm lại ngay, trước cuộc họp sẽ tới tay quý khách.', '重做來不及啦……好，其實還剩半碗，我湊合著吃。', 'Làm lại không kịp đâu… thôi, thật ra còn nửa chén, tôi ăn tạm.'),
   ('湯泡飯更入味，您吃吃看嘛。', 'Cơm chan canh càng đậm đà, quý khách ăn thử xem.', '……你再說一次？', '…Cậu nói lại lần nữa xem?', '入味 là thấm vị. Đùa trước khi xin lỗi làm khách thấy bị coi thường.')])
-V('g7', 'A2', ('少年仔！騎慢一點！雨很大，快進來坐一下！', 'Này cậu kia! Chạy chậm thôi! Mưa to lắm, vào ngồi một lát mau!'), [
+V('g7', 'A2', ('少年仔！騎慢一點！雨很大，快進來坐一下！', 'Này cậu kia! Chạy chậm thôi! Mưa lớn lắm, vào ngồi một lát mau!'), [
   ('謝謝阿姨，我還要送一個便當，等一下再來。', 'Cảm ơn cô, cháu còn phải giao một hộp cơm, lát cháu quay lại.', '哎唷，這件雨衣給你，快穿！', 'Ui cha, cái áo mưa này cho cháu, mặc mau!'),
   ('好，我坐五分鐘，謝謝阿姨。', 'Dạ, cháu ngồi năm phút, cảm ơn cô.', '坐坐坐！吃飽了沒？', 'Ngồi ngồi ngồi! Ăn no chưa?'),
-  ('您為什麼生氣？', 'Sao cô giận ạ?', '哎唷，阿姨沒有生氣，是怕你受傷啦！', 'Ui cha, cô đâu có giận, sợ cháu bị thương thôi!', 'Giọng to nhưng ý là lo lắng: mưa to, chạy nhanh nguy hiểm.')])
+  ('您為什麼生氣？', 'Sao cô giận ạ?', '哎唷，阿姨沒有生氣，是怕你受傷啦！', 'Ui cha, cô đâu có giận, sợ cháu bị thương thôi!', 'Giọng to nhưng ý là lo lắng: mưa lớn, chạy nhanh nguy hiểm.')])
 V('g7', 'B2', ('喂，少年仔！雨下得跟用倒的一樣，你還騎那麼快，命不要了喔？快進來躲一躲，錢再賺就有啦！', 'Này, cậu kia! Mưa như trút nước mà còn chạy nhanh vậy, không cần mạng à? Vào trú mau, tiền thì kiếm lại được!'), [
   ('謝謝阿姨關心，只差最後一單了，送完一定回來跟您報平安。', 'Cảm ơn cô quan tâm, chỉ còn đơn cuối cùng, giao xong cháu nhất định về báo bình an với cô.', '哎唷，那這件雨衣穿走！破了幾個洞，總比沒有好！', 'Ui cha, vậy mặc áo mưa này đi! Thủng mấy lỗ nhưng có còn hơn không!'),
   ('您說得對，安全第一。那我躲個五分鐘，順便擦擦手機。', 'Cô nói đúng, an toàn là trên hết. Vậy cháu trú năm phút, tiện lau điện thoại.', '這才對嘛！來，毛巾，餅乾，熱茶，都拿去！', 'Vậy mới đúng chứ! Nào, khăn, bánh, trà nóng, cầm hết đi!'),

@@ -29,11 +29,11 @@ CH['an2'] = dict(start='p1', nodes=dict(
    O('ok', '不是，是以前的房客留下來的。我想找到她。', 'Không, của người thuê trọ trước để lại. Mình muốn tìm cô ấy.', 'p6', r=('哇塞，也太像電影了吧！我幫你！', 'Trời ơi, y như phim luôn! Để mình giúp bạn!')),
    O('off', '不要問，這是祕密。', 'Đừng hỏi, đây là bí mật.', 'p6', r=('喔，OK……需要幫忙再跟我說啊。', 'Ồ, OK… cần giúp thì nói mình nha.'), why='不要問 rất gắt. Chưa muốn kể thì nói 不好意思，現在不太方便說.'),
    O('bad', '這本書很好看。', 'Cuốn sách này hay lắm.', r=('這是書喔？我覺得比較像日記耶。', 'Đây là sách hả? Mình thấy giống nhật ký hơn.'), why='書 là sách in để đọc, 筆記本 là sổ ghi chép, 日記 là nhật ký.')],
-   alt=('eA', '欸，你手機裡這張照片，是誰的筆記本啊？', 'Ê, tấm ảnh trong điện thoại bạn là cuốn sổ của ai vậy?'), nat=('不是，之前的房客留的，我想還給她。', '之前的 và 留的 ngắn hơn 以前的……留下來的.')),
+   alt=('eA', '欸，你手機裡這張照片，是誰的筆記本啊？', 'Ê, tấm hình trong điện thoại bạn là cuốn sổ của ai vậy?'), nat=('不是，之前的房客留的，我想還給她。', '之前的 và 留的 ngắn hơn 以前的……留下來的.')),
  p6=T('xiang', CONG, '欸欸，你看！這一頁寫著「台南，孔廟旁邊的書店」！', 'Ê ê, nhìn nè! Trang này ghi "Đài Nam, tiệm sách cạnh Khổng Miếu"!', 'Bàn xem nên làm gì.', [
    O('ok', '你可以幫我查一下那家書店的電話嗎？', 'Bạn tra giúp mình số điện thoại tiệm sách đó được không?', 'p7', r=('等我一下，我查查看……有了！你要自己打嗎？', 'Chờ mình chút, để mình tra… có rồi! Bạn tự gọi nha?')),
    O('ok', '你覺得我應該怎麼做？', 'Bạn thấy mình nên làm gì?', 'p7', r=('欸，等等！先打電話問問看，不要直接跑去啦。', 'Ê, khoan! Gọi điện hỏi thử trước, đừng chạy thẳng tới đó.')),
-   O('bad', '我現在就坐計程車去台南。', 'Mình bắt taxi đi Đài Nam ngay bây giờ.', r=('從台北坐計程車？太貴了吧！坐高鐵比較快啦。', 'Đi taxi từ Đài Bắc á? Mắc quá trời! Đi tàu cao tốc nhanh hơn.'), why='Câu đúng ngữ pháp, nhưng Đài Bắc cách Đài Nam khoảng 300 km. Đi xa dùng 高鐵 hoặc 火車.')],
+   O('bad', '我現在就坐計程車去台南。', 'Mình bắt taxi đi Đài Nam ngay bây giờ.', r=('從台北坐計程車？太貴了吧！坐高鐵比較快啦。', 'Đi taxi từ Đài Bắc hả? Mắc quá trời! Đi tàu cao tốc nhanh hơn.'), why='Câu đúng ngữ pháp, nhưng Đài Bắc cách Đài Nam khoảng 300 km. Đi xa dùng 高鐵 hoặc 火車.')],
    nat=('你幫我查一下電話好不好？', '……好不好 ở cuối câu là cách nhờ bạn bè thân mật.')),
  p7=T('shu', DT, '南門書店您好，很高興為您服務。', 'Tiệm sách Nam Môn xin nghe, rất hân hạnh được phục vụ quý khách.', 'Mở đầu cuộc gọi, xin gặp Tiểu Liên.', [
    O('ok', '喂，您好，請問何小蓮小姐在嗎？', 'A lô, xin chào, cho hỏi cô Hà Tiểu Liên có ở đó không ạ?', 'p8'),
@@ -89,7 +89,7 @@ CH['hai2'] = dict(start='q1', nodes=dict(
  q4=T('ke', TRUA, '都十二點多了！我等了二十分鐘！我的拿鐵呢？', 'Hơn mười hai giờ rồi đó! Tôi đợi hai mươi phút rồi! Latte của tôi đâu?', 'Khách đang giận. Xử lý.', [
    O('ok', '真的很抱歉，讓您久等了，我馬上幫您做。', 'Thật sự xin lỗi vì để chị đợi lâu, em làm ngay cho chị ạ.', 'q5'),
    O('off', '今天客人很多，沒辦法。', 'Hôm nay đông khách, chịu thôi ạ.', r=('忙？那我就要一直等嗎？', 'Bận? Vậy tôi phải đợi mãi à?'), why='沒辦法 nghe như phủi trách nhiệm. Xin lỗi trước, nói lý do sau, rồi nói bạn sẽ làm gì.', rel=-1),
-   O('bad', '沒關係，您慢慢等。', 'Không sao, chị cứ từ từ đợi.', r=('慢慢等？！我還要慢慢等？！', 'Từ từ đợi?! Tôi còn phải từ từ đợi nữa á?!'), why='慢慢 + động từ là mời ai cứ thong thả (慢慢吃). Với người đang đợi lâu thì thành chọc tức.', rel=-1)],
+   O('bad', '沒關係，您慢慢等。', 'Không sao, chị cứ từ từ đợi.', r=('慢慢等？！我還要慢慢等？！', 'Từ từ đợi?! Tôi còn phải từ từ đợi nữa hả?!'), why='慢慢 + động từ là mời ai cứ thong thả (慢慢吃). Với người đang đợi lâu thì thành chọc tức.', rel=-1)],
    nat=('不好意思讓您久等，馬上好！', '馬上好 (xong ngay) là câu cửa miệng ở quán đồ uống.')),
  q5=T('ke', TRUA, '算了算了，我開會已經遲到了！可以退錢嗎？', 'Thôi thôi, tôi trễ họp rồi! Trả lại tiền được không?', 'Giữ khách hay trả tiền?', [
    O('ok', '可以，錢退給您。這杯算我們請您的，已經好了。', 'Được ạ, em gửi lại tiền. Ly này quán mời chị, làm xong rồi ạ.', 'q6', r=('……好啦，你們態度真好。我下次再來。', '…Thôi được, thái độ của các bạn tốt thật. Lần sau tôi lại tới.'), rel=3, set='khach'),

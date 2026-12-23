@@ -58,7 +58,7 @@ CH['thue2'] = dict(start='zb1', nodes=dict(
    BAD('沒關係，我的簽名很漂亮。', 'Không sao, chữ ký của cháu đẹp lắm.', ('哎唷，不是字漂不漂亮的問題啦！', 'Ui cha, đâu phải chuyện chữ đẹp hay không!'), '簽約 là ký hợp đồng. Cô lo nội dung bạn sẽ ký, không phải chữ ký.')],
    nar='Sáng thứ Bảy. Minh An nhờ cô Lâm gọi cho bạn trước giờ ký.', nat=('阿姨好，簽約前我該注意哪些地方？', '該注意哪些地方: hỏi lời khuyên một cách cụ thể và lễ phép.')),
  zb2=T('luo', PHONG3, '我姓羅，是房東。照規矩，先看證件。', 'Tôi họ La, chủ nhà. Theo quy tắc, xem giấy tờ trước.', 'Đưa giấy tờ, hoặc kiểm tra lại chủ nhà.', [
-   OK('羅先生您好，這是我的居留證。', 'Chào ông La, đây là thẻ cư trú của tôi.', 'zb3', ('嗯，照片跟本人一樣。', 'Ừm, ảnh giống người.')),
+   OK('羅先生您好，這是我的居留證。', 'Chào ông La, đây là thẻ cư trú của tôi.', 'zb3', ('嗯，照片跟本人一樣。', 'Ừm, hình giống người.')),
    OK('您好。我也可以看一下您的證件嗎？', 'Chào ông. Tôi cũng xem giấy tờ của ông một chút được không ạ?', 'zb3', ('哦？你很懂。可以，這是房屋權狀。', 'Ồ? Cô rành đó. Được, đây là giấy chủ quyền nhà.'), rel=2),
    BAD('我沒有證件，只有畢業證書。', 'Tôi không có giấy tờ, chỉ có bằng tốt nghiệp.', ('證書？我又不是要請你上班。', 'Bằng cấp? Tôi có tuyển cô đi làm đâu.'), '證件 là giấy tờ tùy thân (居留證, 護照). 證書 là bằng cấp, chứng chỉ.')]),
  zb3=T('luo', PHONG3, '租約一年，押金兩個月，每個月五號以前付房租。有問題嗎？', 'Hợp đồng một năm, cọc hai tháng, tiền thuê trả trước mùng năm mỗi tháng. Có hỏi gì không?', 'Hỏi cho rõ.', [
@@ -87,7 +87,7 @@ CH['thue2'] = dict(start='zb1', nodes=dict(
  zb8=T('luo', PHONG3, '鑰匙兩把，收好。還有事嗎？', 'Hai chìa khóa, cất kỹ. Còn gì nữa không?', 'Giữ lại một bằng chứng cho ngày trả phòng.', [
    OK('搬進來以前，我想把房間都拍下來。', 'Trước khi dọn vào, tôi muốn chụp lại cả căn phòng.', 'zb9', ('拍。牆角那塊黑的，也拍。', 'Chụp đi. Chỗ đen ở góc tường cũng chụp luôn.'), set='anh'),
    OK('牆角的水漬，可以寫在合約後面嗎？', 'Vết nước ở góc tường, ghi vào cuối hợp đồng được không ạ?', 'zb9', ('寫吧。我不會佔你便宜。', 'Ghi đi. Tôi không lợi dụng cô đâu.'), set='ghi'),
-   OFF('沒事了，再見。', 'Không còn gì ạ, tạm biệt.', ('就這樣？搬家不留紀錄，以後說不清楚。', 'Vậy thôi à? Dọn vào mà không ghi lại gì, sau này khó nói lắm.'), 'Trước khi ở, nên chụp ảnh hoặc ghi lại chỗ đã hư sẵn. Đây là bằng chứng khi đòi cọc.')]),
+   OFF('沒事了，再見。', 'Không còn gì ạ, tạm biệt.', ('就這樣？搬家不留紀錄，以後說不清楚。', 'Vậy thôi à? Dọn vào mà không ghi lại gì, sau này khó nói lắm.'), 'Trước khi ở, nên chụp hình hoặc ghi lại chỗ đã hư sẵn. Đây là bằng chứng khi đòi cọc.')]),
  zb9=T('wu', HANH, '你搬來啦！奶奶煮了綠豆湯，要不要喝？', 'Cháu dọn tới rồi à! Bà nấu chè đậu xanh, uống không?', 'Nhận lòng tốt của bà Ngô.', [
    OK('謝謝奶奶！碗我洗好再還您。', 'Cháu cảm ơn bà! Chén cháu rửa sạch rồi trả bà ạ.', 'zbA', ('不急不急，喝完再說！', 'Không vội, không vội, uống xong đã!')),
    OK('好香喔！奶奶要不要進來坐一下？', 'Thơm quá! Bà có vào ngồi chơi một lát không ạ?', 'zbB', ('你說什麼？……喔，坐！好好好！', 'Cháu nói gì? …À, ngồi! Được được được!'), rel=2),
@@ -99,14 +99,14 @@ CH['thue2'] = dict(start='zb1', nodes=dict(
 # ---------------------------------------------------------------- 3. Hàng xóm ồn
 CH['thue3'] = dict(start='zc1', nodes=dict(
  zc1=T('an', SMS, '阿梅？這麼晚了，你怎麼還沒睡？', 'Mai à? Trễ vầy rồi, sao bạn còn chưa ngủ?', 'Kể chuyện tiếng ồn.', [
-   OK('有人一直在放音樂，我睡不著。', 'Có ai cứ mở nhạc suốt, mình không ngủ được.', 'zc2', ('現在？都十一點半了耶……', 'Bây giờ á? Mười một giờ rưỡi rồi mà…')),
+   OK('有人一直在放音樂，我睡不著。', 'Có ai cứ mở nhạc suốt, mình không ngủ được.', 'zc2', ('現在？都十一點半了耶……', 'Bây giờ hả? Mười một giờ rưỡi rồi mà…')),
    OK('我被吵醒了，好像是樓上的聲音。', 'Mình bị ồn làm tỉnh, hình như là tiếng ở trên lầu.', 'zc2', ('樓上啊……那個，你知道是誰住的嗎？', 'Trên lầu à… À, bạn có biết ai ở đó không?')),
    BAD('因為我睡著了。', 'Vì mình ngủ mất rồi.', ('咦？睡著了……還可以傳訊息嗎？', 'Ơ? Ngủ mất rồi… mà vẫn nhắn tin được à?'), '睡著 là đã ngủ được. Không ngủ được là 睡不著.')],
    nar='Đêm thứ ba ở phòng mới. Đúng mười một giờ, có tiếng nhạc cũ vọng vào phòng bạn.', nat=('不知道誰在放音樂，吵得我睡不著。', '吵得我睡不著: ồn tới mức mình không ngủ được.')),
  zc2=T('an', SMS, '那個……要不要先跟鄰居好好說？我第一次也很緊張。', 'À… hay là nói chuyện tử tế với hàng xóm trước? Lần đầu mình cũng hồi hộp lắm.', 'Quyết định sẽ làm gì.', [
    OK('好，我明天去樓上問問看。', 'Ừ, mai mình lên lầu hỏi thử xem.', 'zc3', ('嗯！加油。說的時候記得笑一下。', 'Ừ! Cố lên. Lúc nói nhớ cười một chút.')),
    OK('我怕吵架，不知道怎麼開口。', 'Mình sợ cãi nhau, không biết mở lời thế nào.', 'zc3', ('先說「不好意思」，再說你的感覺，就不像罵人了。', 'Nói "ngại quá" trước, rồi nói cảm giác của bạn, thì không giống mắng người.'), rel=2),
-   OFF('我現在就上去罵他！', 'Mình lên mắng họ ngay bây giờ!', ('現在？等、等一下……你先喝杯水好不好？', 'Bây giờ á? Khoan, khoan đã… bạn uống ly nước trước được không?'), 'Đi mắng lúc nửa đêm chỉ làm to chuyện. Để hôm sau rồi hỏi nhẹ nhàng: 不好意思，想問一下……')]),
+   OFF('我現在就上去罵他！', 'Mình lên mắng họ ngay bây giờ!', ('現在？等、等一下……你先喝杯水好不好？', 'Bây giờ hả? Khoan, khoan đã… bạn uống ly nước trước được không?'), 'Đi mắng lúc nửa đêm chỉ làm to chuyện. Để hôm sau rồi hỏi nhẹ nhàng: 不好意思，想問一下……')]),
  zc3=T('kai', LAU, '誰啊？……喔，你是樓下新搬來的？', 'Ai đó? …Ồ, bạn là người mới dọn tới lầu dưới à?', 'Chào và mở lời.', [
    OK('你好，我住三樓。不好意思，想問你一件事。', 'Chào bạn, mình ở tầng ba. Ngại quá, mình muốn hỏi bạn một chuyện.', 'zc4', ('問啊問啊，不用這麼客氣！', 'Hỏi đi hỏi đi, khỏi khách sáo vậy!')),
    OK('早安，我叫阿梅。現在方便說話嗎？', 'Chào buổi sáng, mình là Mai. Giờ bạn tiện nói chuyện không?', 'zc4', ('方便！我叫阿凱，剛起床，別嚇到。', 'Tiện! Mình là A Khải, vừa ngủ dậy, đừng hoảng nha.')),
@@ -130,7 +130,7 @@ CH['thue3'] = dict(start='zc1', nodes=dict(
    OK('是一首很老的歌，奶奶還跟著唱。', 'Là một bài hát rất xưa, bà còn hát theo nữa.', 'zc8', ('也太可愛了吧……這樣誰敢去罵她啊？', 'Đáng yêu quá đi… như vầy ai dám mắng bà chứ?'), rel=2),
    BAD('我聽說了，是奶奶。', 'Mình nghe nói rồi, là bà cụ.', ('聽說？誰跟你說的？你不是在現場嗎？', 'Nghe nói? Ai nói với bạn? Chẳng phải bạn đang ở hiện trường sao?'), '聽說 là nghe người khác kể. Tự tai mình nghe thấy là 聽到.')],
    nar='Bạn áp tai vào tường. Tiếng hát xưa vọng qua từ phòng bà Ngô.'),
- zc8=T('wu', HANH, '你說什麼？大聲一點！奶奶耳朵不好。', 'Cháu nói gì? Nói to lên! Tai bà kém lắm.', 'Mở lời với bà, nói chậm và rõ.', [
+ zc8=T('wu', HANH, '你說什麼？大聲一點！奶奶耳朵不好。', 'Cháu nói gì? Nói lớn lên! Tai bà kém lắm.', 'Mở lời với bà, nói chậm và rõ.', [
    OK('奶奶，您每天晚上都聽收音機嗎？', 'Bà ơi, tối nào bà cũng nghe đài ạ?', 'zc9', ('對啊！那是爺爺以前最愛的節目。', 'Ừ! Đó là chương trình ông nhà bà ngày xưa thích nhất.'), rel=2),
    OK('奶奶，您最近是不是聽不太清楚？', 'Bà ơi, dạo này có phải bà nghe không rõ lắm không ạ?', 'zc9', ('是啊，所以收音機要開大聲一點嘛！', 'Ừ, vậy nên đài phải mở to lên chứ!')),
    OFF('奶奶，您太吵了，不要再聽了。', 'Bà ơi, bà ồn quá, đừng nghe nữa.', ('啊……不要聽了？可是，那是爺爺的……', 'A… đừng nghe nữa? Nhưng mà, đó là của ông…'), 'Câu này làm bà buồn mà chưa giải quyết được gì. Hãy hỏi thăm trước: 奶奶，您是不是聽不太清楚？')],
@@ -159,7 +159,7 @@ CH['thue4'] = dict(start='zd1', nodes=dict(
    OK('請問當天就可以退押金嗎？', 'Cho hỏi trả cọc ngay hôm đó được không ạ?', 'zd3', ('看完房子再說。', 'Xem nhà xong rồi nói.')),
    BAD('好，那天我會退押金給您。', 'Dạ, hôm đó tôi sẽ trả tiền cọc cho ông.', ('……押金在我這裡。是我退給你。', '…Tiền cọc đang ở chỗ tôi. Là tôi trả lại cô.'), 'Người trả lại (退) tiền cọc là chủ nhà: 您退押金給我.')]),
  zd3=T('luo', PHONG3, '牆角這塊黑的，是你弄的吧？重新油漆，要扣一個月押金。', 'Chỗ đen ở góc tường này, cô làm phải không? Sơn lại phải trừ một tháng tiền cọc.', 'Dùng bằng chứng, giữ bình tĩnh.', [
-   O('ok', '您看，這是搬進來那天拍的，那時候就有了。', 'Ông xem, đây là ảnh chụp hôm dọn vào, lúc đó đã có rồi ạ.', 'zd4', r=('……這張照片，是我叫你拍的。', '…Tấm ảnh này là tôi bảo cô chụp.'), need='anh', by='Nhờ bạn đã chụp căn phòng hôm nhận chìa khóa', rel=3),
+   O('ok', '您看，這是搬進來那天拍的，那時候就有了。', 'Ông xem, đây là hình chụp hôm dọn vào, lúc đó đã có rồi ạ.', 'zd4', r=('……這張照片，是我叫你拍的。', '…Tấm hình này là tôi bảo cô chụp.'), need='anh', by='Nhờ bạn đã chụp căn phòng hôm nhận chìa khóa', rel=3),
    O('ok', '合約最後一頁有寫，這塊水漬本來就在。', 'Trang cuối hợp đồng có ghi, vết nước này vốn đã có sẵn ạ.', 'zd4', r=('……是我的字。沒錯。', '…Đúng là chữ của tôi. Không sai.'), need='ghi', by='Nhờ bạn đã ghi vết nước vào hợp đồng', rel=3),
    OK('這塊不是我弄的，您可以問小葉，她也看過。', 'Chỗ này không phải tôi làm, ông có thể hỏi Tiểu Diệp, cô ấy cũng thấy rồi.', 'zd4', ('小葉？她只會說採光很好。', 'Tiểu Diệp? Cô ấy chỉ biết nói ánh sáng tốt.')),
    OFF('對不起，都是我的錯。', 'Xin lỗi, đều là lỗi của tôi.', ('你的錯？那就扣囉。……你確定？', 'Lỗi của cô? Vậy thì trừ nha. …Cô chắc không?'), 'Đừng nhận lỗi mình không gây ra. Nói rõ sự thật: 這塊水漬本來就在.')],
