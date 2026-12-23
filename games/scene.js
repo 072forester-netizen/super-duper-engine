@@ -112,7 +112,22 @@ window.Scene = (() => {
     return range(14, 360, 130, 170, 'a') + range(52, 366, 50, 130, 'b') + town + hill + house + waves + tower + dots;
   }
 
-  const DRAW = { conv: radio, order: city, measure: market, tones: voice, parts: ink, rad: tree, fill: bridge, pairs: cranes }, memo = {};
+  /* 溫 Ôn câu sai: bến cảng có hải đăng, câu đã quên như thuyền tìm đường về; mỗi câu nhớ lại thêm một chiếc sáng đèn vào bến */
+  function harbor() {
+    const r = rng(17), X = 742; let sea = '', boats = '', town = '';
+    const beam = `<path class="g" d="M${X} 176L-40 96V214ZM${X} 176L1240 120V226Z"/>`;
+    const light = `<path class="c" d="M${X - 13} 196h26l9 150h-44ZM${X - 19} 190h38v7h-38ZM${X - 11} 164h22v26h-22ZM${X - 14} 164q14 -20 28 0Z"/><path class="c" d="M${X - 1.5} 140h3v12h-3Z"/><rect class="l on" x="${X - 7}" y="169" width="14" height="15"/>`
+      + [214, 250, 286].map((y, i) => `<rect class="l" style="--k:${i * 2}" x="${X - 3}" y="${y}" width="6" height="9"/>`).join('');
+    const rock = `<path class="c" d="M${X - 96} 376Q${X - 60} 336 ${X - 26} 342H${X + 30}Q${X + 80} 338 ${X + 150} 376Z"/>`;
+    for (let x = 900; x < 1210; x += 26 + r() * 14) { const w = 24 + r() * 14, h = 18 + r() * 26, y = 366 - h; town += `<path class="b" d="M${f(x)} 376V${f(y)}l${f(w / 2)} ${f(-8 - r() * 5)} ${f(w / 2)} ${f(8 + r() * 4)}V376Z"/>` + (r() > .35 ? `<rect class="l" style="--k:${Math.floor(r() * 6)}" x="${f(x + w * .3)}" y="${f(y + 9)}" width="6" height="7"/>` : ''); }
+    [[566, 366, .8], [470, 374, 1.1], [650, 380, 1.15], [376, 384, 1.3], [250, 376, 1.1], [120, 386, 1.4]].forEach(([x, y, z], k) => {
+      boats += `<g class="sw" style="animation-delay:-${k * 1.3}s"><g transform="translate(${x} ${y}) scale(${z})"><path class="c" d="M-26 0H26L18 11H-18ZM-1.5 0V-38H1.5V0ZM4 -35Q24 -22 22 -5H4ZM-4 -30Q-18 -18 -18 -5H-4Z"/><circle class="l" style="--k:${k}" cx="-22" cy="-6" r="4"/></g></g>`;
+    });
+    for (let i = 0; i < 4; i++) sea += `<path class="e dim" d="M${f(90 + i * 260 + r() * 90)} ${f(382 + (i % 2) * 7)}h${f(40 + r() * 90)}"/>`;
+    return range(23, 360, 90, 180, 'a') + range(61, 366, 34, 140, 'b') + beam + town + rock + light + sea + boats;
+  }
+
+  const DRAW = { again: harbor, conv: radio, order: city, measure: market, tones: voice, parts: ink, rad: tree, fill: bridge, pairs: cranes }, memo = {};
   const html = (k, sun = 0) => Lobby.dawn('play', sun).replace('class="dawn play"', `class="dawn play p-${k}"`).replace('</div>', `<svg class="sn" viewBox="0 0 1200 480"><circle class="su" cx="600" cy="336" r="30"/>${memo[k] = memo[k] || DRAW[k]()}</svg></div>`);
   const el = () => document.querySelector('.gm-arena .dawn.play');
   // đúng liên tiếp n câu: 6 câu là sáng hẳn

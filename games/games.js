@@ -57,7 +57,26 @@
     rest.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
     return shuffle(bad).concat(shuffle(neu), rest.map((r) => r[2]));
   }
-  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; saveG(); deskLog(game, k, ok); duelTick(ok); }
+  function mark(game, k, ok) { seenOf(game)[k] = [today(), ok ? 1 : 0]; note(game, k, ok); saveG(); deskLog(game, k, ok); duelTick(ok); }
+  /* Sổ lỗi chung (2.21.0, người dùng 2026-12-23 "Sổ lỗi chung cho mọi trò"): câu sai ở trò nào cũng vào G.note, kể cả lúc đấu.
+     G.note['trò:khóa'] = [bậc, ngày tới hạn, giờ đổi gần nhất (giây), dữ liệu câu nếu đề tự sinh].
+     Sai → bậc 0, ôn ngay hôm nay. Đúng khi tới hạn → nghỉ 3 ngày, rồi 7 ngày, đúng lần thứ ba thì ra khỏi sổ (bậc 3, giữ 30 ngày để máy khác biết).
+     Trò mới gọi mark() là câu sai tự vào sổ; thêm cách hỏi lại vào AGQ (trò 溫 Ôn câu sai). */
+  const NOTE_GAP = [0, 3, 7], NOTE_OUT = 3, nowS = () => Math.floor(Date.now() / 1000);
+  function note(game, k, ok, x, due) {
+    const id = game + ':' + k, r = G.note[id], d = today();
+    if (!ok) { G.note[id] = [0, due || d, nowS()].concat(x || (r && r[3]) || []); return; }
+    if (!r || r[0] >= NOTE_OUT || r[1] > d) return;
+    const st = r[0] + 1;
+    G.note[id] = st >= NOTE_OUT ? [NOTE_OUT, 0, nowS()] : [st, d + NOTE_GAP[st], nowS()].concat(r[3] || []);
+  }
+  G.note = G.note || {};
+  G.again = G.again || { n: 10, d: 0 };   // d: ngày gần nhất đã xong ván ôn
+  (function pruneNote() {   // sổ giữ tối đa 500 câu gần đây nhất
+    const all = Object.entries(G.note), old = nowS() - 30 * 86400;
+    const open = all.filter(([, r]) => r[0] < NOTE_OUT).sort((a, b) => b[1][2] - a[1][2]).slice(0, 500);
+    G.note = Object.fromEntries(open.concat(all.filter(([, r]) => r[0] >= NOTE_OUT && r[2] > old)));
+  })();
   G.pinyin = G.pinyin == null ? SET.pinyin : G.pinyin;
   G.tones = G.tones || { best: 0, lv: 2 };
   G.order = G.order || { best: 0, lv: 'all', done: 0 };
@@ -125,6 +144,7 @@
     if (G.conv.last) o.conv.last = G.conv.last;
     if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;
     if (G.seen) o.seen = G.seen;
+    o.note = G.note; o.again = { d: G.again.d };
     if (G.week) o.week = G.week;
     const C = SITE.solo ? null : readJSON('tocfl.canh', null);   // 景 Khung cảnh 3D: cả bản tiến độ, bản nào lưu sau (t) thì thắng
     if (C && C.t) o.canh = C;
@@ -151,6 +171,9 @@
       const N = sec('nums'), sn = seenOf('nums'), kq = (q) => q.k + q.lv + '|' + q.a, have = new Set((N.redo || []).map(kq));
       N.redo = (N.redo || []).concat(R.nums.redo.filter((q) => q && q.a && !have.has(kq(q)) && !(sn[kq(q)] && sn[kq(q)][1]))).slice(-60);
     }
+    // sổ lỗi chung: từng câu theo máy đổi nó sau
+    Object.entries(R.note || {}).forEach(([k, v]) => { const l = G.note[k]; if (Array.isArray(v) && (!l || v[2] > l[2])) G.note[k] = v; });
+    if (R.again) max(G.again, 'd', R.again.d);
     if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
       const b = (sec('pairs').best = sec('pairs').best || {});
       Object.entries(R.pairs.best || {}).forEach(([x, v]) => { if (v && (!b[x] || v < b[x])) b[x] = v; });
@@ -872,7 +895,7 @@
     // nhạc sảnh chơi liền qua các trang ngoài ván; vào hoặc rời ván thì đổi bản
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
     else { v(arg); window.scrollTo(0, 0); }
   }
@@ -916,11 +939,11 @@
     const vis = (el) => el && !el.disabled && el.offsetParent !== null;
     const press = (sel) => { const el = $$(sel).find(vis); if (el) { e.preventDefault(); el.click(); } return !!el; };
     if (hitKey(e, 'g.go')) { press('#gm-go, #gm-again, .or-acts .btn.primary, #rd-next'); return; }
-    if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play, #cv-say'); return; }
+    if (hitKey(e, 'g.say')) { press('#ls-play, #nm-play, #cv-say, #ag-say'); return; }
     if (hitKey(e, 'g.clear')) { press('#or-clear'); return; }
     if (hitKey(e, 'g.stop')) { press('.gm-hud [id$="-stop"]'); return; }
-    // trò không tự bắt phím: Nghe chọn chữ, Nghe số, Học bộ thủ (các trò khác tự bắt g.o1–g.o5)
-    const box = $('#ls-opts, #nm-opts, #rd-opts');
+    // trò không tự bắt phím: Nghe chọn chữ, Nghe số, Học bộ thủ, Ôn câu sai (các trò khác tự bắt g.o1–g.o5)
+    const box = $('#ls-opts, #nm-opts, #rd-opts, #ag-opts');
     const i = box ? optIdx(e, 4) : -1;
     if (i >= 0) { const b = $$('button', box)[i]; if (b && !b.disabled) { e.preventDefault(); b.click(); } }
   });
@@ -1083,6 +1106,7 @@
     chainGoal: (g) => Math.max(4, 12 - g * 2),              // tới đích lần 1 được 10 giây, rồi 8, 6, 4
     nums: (lv, k) => ({ 1: 10, 2: 12, 3: 14, 4: 14 }[lv] || 12) + ({ phone: 4, order: 6, serial: 6, item: 4, model: 4, plate: 2 }[k] || 0),   // số, mã dài hơn thì thêm giờ
     opp: (lv, kind) => ({ 1: 10, 2: 9, 3: 8, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 9) + (kind === 'mix' ? 2 : 0),
+    again: { tones: 12, pairs: 12, measure: 12, chain: 15, parts: 15, conv: 15 },   // Ôn câu sai: các loại câu không có giờ riêng cho từng câu ở trò gốc
     taipei: (lv) => ({ A1: 30, A2: 28, B1: 25, B2: 22, C1: 24, C2: 26, 'C2+': 28 }[lv] || 28)                          // mỗi lượt thoại
   };
   // màu thanh giờ (người dùng 2026-12-18): xanh → còn một nửa thì vàng → 10 giây cuối thì đỏ.
@@ -1219,6 +1243,7 @@
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊戲</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
         ${card('#/conv', '播', 'Nghe hội thoại', 'Nghe đoạn hội thoại, thông báo như đề thi, chọn đáp án trong 10 giây, hết ván tính điểm TOCFL', G.conv.last ? `TOCFL ${G.conv.last.s} · ${cvLevel(G.conv.last.s)}` : '', 1)}
+        ${SITE.solo ? card('#/again', '溫', 'Ôn câu sai', agDesc(), agBadge(), 2) : ''}
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
         ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Kỷ lục ' + G.order.best + ' câu' : '', 1)}
         ${card('#/pairs', '對', 'Lật cặp', 'Lật thẻ tìm cặp chữ Hán với nghĩa hoặc pinyin', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
@@ -1244,7 +1269,7 @@
       ${false ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
       ${false ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
-    if (SITE.solo) Lobby.sun(tierPc()), Lobby.stage($('.st'), LB, '#/' + (G.last || 'tones'), (g) => { G.last = g.href.slice(2); saveG(); });
+    if (SITE.solo) Lobby.sun(tierPc()), Lobby.stage($('.st'), LB, '#/' + agFirst(), (g) => { G.last = g.href.slice(2); saveG(); });
     homeTop();
     footNote();
     if (SITE.solo && !DUEL.pend) music('lobby');
@@ -1614,7 +1639,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const LB = [], GL = SITE.solo ? { tones: '聲', order: '句', pairs: '對', listen: '聽', parts: '部', measure: '量', fill: '填', chain: '接', nums: '數', opp: '反', conv: '播' } : {}; // các trò trên sảnh, theo thứ tự ô
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile${href === '#/conv' ? ' wide' : ''}" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
+    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile${/conv|again/.test(href) ? ' wide' : ''}" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
@@ -1862,6 +1887,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         if (!q.p) { $('#fl-vi').innerHTML = `${lvTag(q.lv)}${esc(q.vi)}`; mark('fill', fk(q), ok); } else {
           // đoạn văn: cả đoạn là một mục trong sổ; sai một chỗ thì ván sau gặp lại cả đoạn
           if (!ok) failed.add(q.p.id);
+          note('fill', pk(q.p) + ':' + q.i, ok); saveG();
           if (!ok || q.i === q.p.q.length - 1) { seenOf('fill')[pk(q.p)] = [today(), failed.has(q.p.id) ? 0 : 1]; saveG(); }
           deskPush(fillLine(q, (p) => p, true, true), '', ok); duelTick(ok);
         }
@@ -2312,8 +2338,8 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     };
     const remember = (q, ok) => {
       const key = qkey(q);
-      S[key] = [today(), ok ? 1 : 0]; duelTick(ok);
-      if (DUEL.on) return;
+      S[key] = [today(), ok ? 1 : 0]; duelTick(ok); note('nums', key, ok, { k: q.k, lv: q.lv, zh: q.zh, a: q.a, d: q.d, rate: q.rate });
+      if (DUEL.on) { saveG(); return; }
       G.nums.redo = G.nums.redo.filter((x) => qkey(x) !== key);
       if (!ok) { G.nums.redo.push({ k: q.k, lv: q.lv, zh: q.zh, a: q.a, d: q.d, rate: q.rate }); G.nums.redo = G.nums.redo.slice(-60); }
       saveG();
@@ -2415,15 +2441,25 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     });
   }
 
+  const oppMates = (h, k) => DATA.drill.fan.pairs.filter((p) => p.k === k && (p.a === h || p.b === h)).map((p) => (p.a === h ? p.b : p.a));
+  // từ đồng nghĩa nối tiếp (公車 = 巴士 = 公共汽車) và trái nghĩa của chúng cũng là đáp án đúng, nên không bao giờ làm đáp án nhiễu
+  const oppSyn = (h) => { const s = new Set([h]); for (const x of s) oppMates(x, 'g').forEach((y) => s.add(y)); return s; };
+  const oppAccept = (h, k) => {
+    const sy = oppSyn(h); if (k === 'g') { sy.delete(h); return [...sy]; }
+    const r = new Set(); sy.forEach((x) => oppMates(x, 't').forEach((y) => oppSyn(y).forEach((z) => r.add(z)))); r.delete(h); return [...r];
+  };
+  // một câu hỏi: từ w, loại k (t trái nghĩa, g đồng nghĩa) → { a đáp án, ok mọi từ đúng, other bẫy, opts bốn ô }
+  function oppAsk(w, k, lv) {
+    const Wd = DATA.drill.fan.w, direct = oppMates(w, k), ok = oppAccept(w, k), other = oppMates(w, k === 't' ? 'g' : 't').filter((h) => !ok.includes(h));
+    const a = shuffle(direct)[0], bad = new Set(ok.concat(w));
+    const all = Object.keys(Wd).filter((h) => !bad.has(h) && Wd[h].lv <= Math.max(lv, 2));  // nhiễu không khó hơn cấp đang chơi
+    const sameLen = all.filter((h) => h.length === w.length);
+    const pick = shuffle(other.filter((h) => !bad.has(h))).slice(0, 1);
+    for (const src of [shuffle(sameLen), shuffle(all)]) for (const h of src) { if (pick.length >= 3) break; if (!pick.includes(h)) pick.push(h); }
+    return { a, ok, other, opts: shuffle([a].concat(pick)) };
+  }
   function playOpp(kind, lv) {
-    const F = DATA.drill.fan, Wd = F.w, N = 12;
-    const partners = (h, k) => F.pairs.filter((p) => p.k === k && (p.a === h || p.b === h)).map((p) => (p.a === h ? p.b : p.a));
-    // từ đồng nghĩa nối tiếp (公車 = 巴士 = 公共汽車) và trái nghĩa của chúng cũng là đáp án đúng, nên không bao giờ làm đáp án nhiễu
-    const synOf = (h) => { const s = new Set([h]); for (const x of s) partners(x, 'g').forEach((y) => s.add(y)); return s; };
-    const accept = (h, k) => {
-      const sy = synOf(h); if (k === 'g') { sy.delete(h); return [...sy]; }
-      const r = new Set(); sy.forEach((x) => partners(x, 't').forEach((y) => synOf(y).forEach((z) => r.add(z)))); r.delete(h); return [...r];
-    };
+    const F = DATA.drill.fan, Wd = F.w;
     let pool = F.pairs.filter((p) => (kind === 'mix' || p.k === kind) && p.lv <= lv);
     const pk2 = (p) => p.k + p.a + '|' + p.b;
     const top = fresh('opp', pool.filter((p) => p.lv === lv), pk2), low = fresh('opp', pool.filter((p) => p.lv < lv), pk2);
@@ -2467,14 +2503,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       }));
     }
     function show() {
-      const q = qs[n], direct = partners(q.w, q.k), ok = accept(q.w, q.k), other = partners(q.w, q.k === 't' ? 'g' : 't').filter((h) => !ok.includes(h));
-      const a = shuffle(direct)[0], W0 = Wd[q.w];
-      const bad = new Set(ok.concat(q.w));
-      const all = Object.keys(Wd).filter((h) => !bad.has(h) && Wd[h].lv <= Math.max(lv, 2));  // nhiễu không khó hơn cấp đang chơi
-      const sameLen = all.filter((h) => h.length === q.w.length);
-      const pick = shuffle(other.filter((h) => !bad.has(h))).slice(0, 1);
-      for (const src of [shuffle(sameLen), shuffle(all)]) for (const h of src) { if (pick.length >= 3) break; if (!pick.includes(h)) pick.push(h); }
-      const opts = shuffle([a].concat(pick));
+      const q = qs[n], W0 = Wd[q.w], { a, ok, other, opts } = oppAsk(q.w, q.k, lv);
       let done = false;
       app.innerHTML = `<div class="gm-full ls-full v2">
         ${hudBar('op-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
@@ -3535,6 +3564,14 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
       <div class="card rt-table"><div class="rt-row rt-headr"><span>Số</span><span>Bộ</span><span>Hán Việt · nghĩa</span><span>Biến thể · tên gọi · vị trí · nghĩa · chữ ví dụ</span></div>${ns.map(row).join('')}</div></div></div>`;
     $('#rt-f').addEventListener('click', (e) => { const b = e.target.closest('.gm-pick'); if (!b) return; sfx('tap'); G.rad.tf = b.dataset.v; saveG(); viewRadTable(); });
   }
+  const radSame = (a, b) => DATA.bjRad[a].hv === DATA.bjRad[b].hv || DATA.bjRad[a].vi === DATA.bjRad[b].vi || radMain(a) === radMain(b);
+  // bốn ô cho một bộ thủ; nhiễu ưu tiên bộ có số nét gần bằng (hình dễ nhầm hơn)
+  function radOpts(q) {
+    const st = (x) => Math.abs(DATA.bjRad[x].st - DATA.bjRad[q].st), out = [];
+    shuffle(radList('all').filter((x) => x !== q && !radSame(x, q))).sort((a, b) => st(a) - st(b))
+      .forEach((x) => { if (out.length < 3 && !out.some((y) => radSame(x, y))) out.push(x); });
+    return shuffle([q].concat(out));
+  }
   function playRad(ask, set) {
     const list = radList(set), k = rk(), N = 10;
     const due = radDue(list).sort((a, b) => k[a][1] - k[b][1]);
@@ -3544,15 +3581,9 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     let n = 0, right = 0;
     const wrong = [];
     music('parts');
-    const sameMean = (a, b) => DATA.bjRad[a].hv === DATA.bjRad[b].hv || DATA.bjRad[a].vi === DATA.bjRad[b].vi || radMain(a) === radMain(b);
     function show() {
       const q = qs[n], R = DATA.bjRad[q];
-      const others = shuffle(radList('all').filter((x) => x !== q && !sameMean(x, q)));
-      // nhiễu: ưu tiên bộ có số nét gần bằng (hình dễ nhầm hơn)
-      others.sort((a, b) => Math.abs(DATA.bjRad[a].st - R.st) - Math.abs(DATA.bjRad[b].st - R.st));
-      const pickd = [];
-      others.forEach((x) => { if (pickd.length < 3 && !pickd.some((y) => sameMean(x, y))) pickd.push(x); });
-      const opts = shuffle([q].concat(pickd));
+      const opts = radOpts(q);
       const st = k[q] ? `<span class="pt-step">${k[q][1] <= dayNo() ? 'Ôn lại' : 'Củng cố'}</span>` : '<span class="pt-step">Bộ mới</span>';
       const head = ask === 'zh'
         ? `<div class="rd-q zh no-tone">${esc(radMain(q))}</div><p class="note">${st}${radPy(R)}${radAlt(q) ? 'Dạng bộ phận: <span class="zh no-tone">' + esc(radAlt(q)) + '</span> · ' : ''}${R.st} nét</p>`
@@ -3576,7 +3607,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
         sfx(ok ? 'ok' : 'bad');
         const r = k[q] || [0, 0];
         if (ok) { right++; r[1] = dayNo() + RAD_GAP[Math.min(r[0], RAD_GAP.length - 1)]; r[0]++; } else { r[0] = 0; r[1] = dayNo(); if (!wrong.includes(q)) wrong.push(q); }
-        k[q] = r; saveG();
+        k[q] = r; note('rad', q, ok); saveG();
         Scene.light(right); deskPush(radMain(q), 'Bộ ' + q + ' · ' + radMean(R), ok);
         $('#rd-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : b ? 'Chưa đúng.' : 'Hết giờ.'}</b>${radCard(q)}</div>`;
         $('#rd-acts').innerHTML = `<button class="btn primary" id="rd-next">${n + 1 < qs.length ? 'Thẻ tiếp' : 'Xem kết quả'}</button>`;
@@ -3621,28 +3652,30 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     });
   }
 
+  // bốn thẻ cho một từ: ba thẻ nhiễu đọc gần giống nhất trong cùng cấp hoặc cấp kề dưới
+  const lsPool = (lv) => DATA.tones.filter((w) => w.lv <= lv && w.lv >= Math.max(1, lv - 1));
+  function lsOpts(w, pool) {
+    const b = bare(w.py), len = w.hz.length, used = new Set([w.hz]);
+    const pyN = (x) => x.normalize('NFC').toLowerCase().replace(/[^a-zà-ǜ]/g, '');
+    pool.forEach((x) => { if (pyN(x.py) === pyN(w.py)) used.add(x.hz); }); // đồng âm hoàn toàn: nghe không phân biệt được
+    const sameB = pool.filter((x) => x.hz !== w.hz && bare(x.py) === b);
+    const vowel = (s) => s.replace(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])/, '');
+    const nearB = pool.filter((x) => x.hz !== w.hz && x.hz.length === len && bare(x.py) !== b && (vowel(bare(x.py)) === vowel(b) || x.hz[0] === w.hz[0] || x.hz[len - 1] === w.hz[len - 1]));
+    const same = pool.filter((x) => x.hz.length === len);
+    const out = [];
+    for (const src of [shuffle(sameB), shuffle(nearB), shuffle(same)]) for (const x of src) { if (out.length >= 3) break; if (!used.has(x.hz)) { used.add(x.hz); out.push(x); } }
+    return shuffle(out.concat(w));
+  }
   function playListen(lv, show) {
-    const pool = DATA.tones.filter((w) => w.lv <= lv && w.lv >= Math.max(1, lv - 1));
+    const pool = lsPool(lv);
     const words = fresh('listen', pool.filter((w) => w.lv === lv), (w) => w.hz);
     const N = words.length;
     let n = 0, score = 0, right = 0, streak = 0, t0 = 0, lives = livesOf('listen');
     const L0 = lives, wrong = [];
     music('listen');
-    function opts(w) {
-      const b = bare(w.py), len = w.hz.length, used = new Set([w.hz]);
-      const pyN = (x) => x.normalize('NFC').toLowerCase().replace(/[^a-zà-ǜ]/g, '');
-      pool.forEach((x) => { if (pyN(x.py) === pyN(w.py)) used.add(x.hz); }); // đồng âm hoàn toàn: nghe không phân biệt được
-      const sameB = pool.filter((x) => x.hz !== w.hz && bare(x.py) === b);
-      const vowel = (s) => s.replace(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])/, '');
-      const nearB = pool.filter((x) => x.hz !== w.hz && x.hz.length === len && bare(x.py) !== b && (vowel(bare(x.py)) === vowel(b) || x.hz[0] === w.hz[0] || x.hz[len - 1] === w.hz[len - 1]));
-      const same = pool.filter((x) => x.hz.length === len);
-      const out = [];
-      for (const src of [shuffle(sameB), shuffle(nearB), shuffle(same)]) for (const x of src) { if (out.length >= 3) break; if (!used.has(x.hz)) { used.add(x.hz); out.push(x); } }
-      return shuffle(out.concat(w));
-    }
     const light = () => Math.min(streak, 6) / 6; // đúng liên tiếp thì trời sáng dần
     function showQ() {
-      const w = words[n], os = opts(w);
+      const w = words[n], os = lsOpts(w, pool);
       let done = false;
       app.innerHTML = `<div class="gm-full ls-full v2">
         ${hudBar('ls-stop', [['Mạng', hearts(lives, L0)], ['Điểm', `<b>${score}</b>`], ['Chuỗi', `<b>${streak}</b>`, '', 'pt-streak' + (streak >= 3 ? ' hot' : '')]])}
@@ -3859,6 +3892,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
           const x = i >= 0 ? opts[i] : null, ok = !!(x && x.ok);
           $$('.cv-o').forEach((b, j) => b.classList.add(opts[j].ok ? 'hit' : j === i ? 'wrong' : 'off'));
           $('#cv-opts').classList.add('done'); sfx(ok ? 'ok' : 'bad');
+          note('conv', u.id + ':' + k, ok); saveG();
           res.push({ q, x, ok }); ans.push([CV_HARD[u.lv], ok ? 1 : 0]); n++;
           if (ok) { right++; streak++; } else streak = 0;
           // đúng thì bài sau luôn khó hơn, sai thì luôn dễ lại
@@ -3930,6 +3964,253 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     nextUnit();
   }
 
+  /* =====================================================================
+     溫 Ôn câu sai (2.21.0; người dùng 2026-12-23 "Sổ lỗi chung cho mọi trò": câu sai ở trò nào cũng được gom lại, mỗi ngày có một ván ôn ngắn)
+     Lấy câu tới hạn trong G.note (xem note()), xen kẽ các trò, mỗi câu hỏi lại đúng kiểu của trò gốc nhưng cùng một màn.
+     Không có mạng: sai thì cuối ván hỏi lại tới khi đúng, và mai gặp lại. Đúng ngay thì nghỉ 3 ngày, rồi 7 ngày, rồi ra khỏi sổ.
+     ===================================================================== */
+  const AG_NAME = Object.assign({}, VS_GAMES, { rad: 'Học bộ thủ', talk: 'Giao tiếp', conv: 'Nghe hội thoại' });
+  const agCut = (id) => { const i = id.indexOf(':'); return [id.slice(0, i), id.slice(i + 1)]; };
+  const agWord = (hz) => DATA.tones.find((w) => w.hz === hz);
+  const agTones = (w) => w.hz.split('').map((ch, i) => `<span class="t${w.tn[i]}">${esc(ch)}</span>`).join('');
+  const agRow = (zh, py, vi, say) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${zh}</div>${py ? `<div class="py-line">${esc(py)}</div>` : ''}<div class="note">${vi}</div></div>${say ? sayBtn(say) : ''}</div>`;
+  const agPick = (list, a, n = 3) => { const out = []; for (const x of list) { if (out.length >= n) break; if (x !== a && !out.includes(x)) out.push(x); } return out; };
+  /* Mỗi trò một cách dựng câu từ khóa trong sổ. Trả về null khi câu không còn trong dữ liệu.
+     { lv, sec, head: đề, opts: [[html, đúng?]], cls: lớp của khung ô, out: giải thích, row: dòng trong danh sách, say: đọc sau khi trả lời,
+       hist: [chữ, nghĩa] cho cột "Câu vừa làm", play(xong): đọc đề trước khi tính giờ, order: câu xếp gạch } */
+  const zhOpt = (z, py) => `<span class="zh no-tone" style="--len:${z.length}">${esc(z)}</span>${py ? `<span class="ls-py py-line">${esc(py)}</span>` : ''}`;
+  const AGQ = {
+    tones(k) {
+      const w = agWord(k); if (!w) return null;
+      const alt = new Set(); [...w.tn].forEach((t, i) => [1, 2, 3, 4].forEach((x) => { if (String(x) !== t) alt.add(w.tn.slice(0, i) + x + w.tn.slice(i + 1)); }));
+      const row = agRow(agTones(w), w.py, esc(w.vi), w.hz);
+      return { lv: w.lv, sec: TIME.again.tones, head: `<p class="fl-zh zh no-tone">${esc(w.hz)}</p><p class="note">${esc(w.vi)}</p>`, ask: 'Chọn thanh điệu',
+        opts: [[w.tn, 1]].concat(shuffle([...alt]).slice(0, 3).map((t) => [t, 0])).map(([t, ok]) => [`<span class="ag-tn" role="img" aria-label="thanh ${[...t].join(', ')}">${[...t].map((x) => tmark(+x)).join('')}</span>`, ok]), out: row, row, say: w.hz, hist: [w.hz, w.vi] };
+    },
+    listen(k) {
+      const w = agWord(k); if (!w) return null;
+      const row = agRow(agTones(w), w.py, esc(w.vi), w.hz);
+      return { lv: w.lv, sec: TIME.listen(w.lv, 'hz'), ask: 'Nghe rồi chọn chữ', play: (end) => speak(w.hz, 0, end), opts: lsOpts(w, lsPool(w.lv)).map((o) => [zhOpt(o.hz), o === w]), out: row, row, say: w.hz, hist: [w.hz, w.vi] };
+    },
+    pairs(k) {
+      const w = agWord(k); if (!w || !w.vi) return null;
+      const bad = agPick(shuffle(DATA.tones.filter((x) => x.lv === w.lv && x.vi && x.vi.length <= 32 && x.hz.length === w.hz.length)).map((x) => x.vi), w.vi), row = agRow(agTones(w), w.py, esc(w.vi), w.hz);
+      return { lv: w.lv, sec: TIME.again.pairs, head: `<p class="fl-zh zh no-tone">${esc(w.hz)}</p>`, ask: 'Chọn nghĩa', cls: 'txt', opts: [[esc(w.vi), 1]].concat(bad.map((v) => [esc(v), 0])), out: row, row, say: w.hz, hist: [w.hz, w.vi] };
+    },
+    measure(k) {
+      const L = DATA.drill.liang, n = L.nouns.find((x) => (x.k || x.hz) === k); if (!n) return null;
+      const cl = (m) => L.cls.find((c) => c.m === m) || { py: '', vi: '' }, a = shuffle(n.a)[0];
+      const bad = shuffle(L.cls.filter((c) => c.m !== '個' && !n.ok.includes(c.m) && c.lv <= n.lv + 1)).slice(0, 3).map((c) => c.m);
+      const row = agRow(`一${esc(a)}${esc(n.hz)}`, `yì ${cl(a).py} ${n.py}`, `${esc(n.vi)} · ${esc(a)}: ${esc(cl(a).vi)}`, '一' + a + n.hz);
+      return { lv: n.lv, sec: TIME.again.measure, head: `<p class="fl-zh zh no-tone">一<span class="fl-gap"></span>${esc(n.hz)}</p><p class="note">${esc(n.vi)}</p>`, ask: 'Chọn lượng từ', gap: a,
+        opts: [[a, 1]].concat(bad.map((m) => [m, 0])).map(([m, ok]) => [zhOpt(m, cl(m).py), ok]), out: row, row, say: '一' + a + n.hz, hist: ['一' + a + n.hz, n.vi] };
+    },
+    fill(k) {
+      let q;
+      if (k.startsWith('p:')) { const i = k.lastIndexOf(':'), p = (DATA.drill.fpass || []).find((x) => x.id === k.slice(2, i)); q = p && fillPass(p)[+k.slice(i + 1)]; } else q = (DATA.drill.fill || []).find((x) => x.zh + '|' + x.a === k);
+      if (!q) return null;
+      const line = fillLine(q, (p) => p, true), vi = q.p ? q.p.t : q.vi;
+      return { lv: q.lv, sec: TIME.fill('', q), pass: !!q.p, ask: q.p ? `${q.p.t} · chỗ ${q.i + 1}` : 'Điền chỗ trống', gap: fillParts(q),
+        head: `<p class="${q.p ? 'fl-ps' : 'fl-zh'} zh no-tone">${q.p ? fillPassHtml(q) : fillSent(q, (p, i) => `<span class="fl-gap" data-i="${i}"></span>`)}</p>`,
+        opts: [[zhOpt(q.a), 1]].concat(q.d.map((x) => [zhOpt(x), 0])), out: `${q.p ? '' : `<p class="note">${esc(q.vi)}</p>`}${fillUse(q, q.g && DATA.drill.gt[q.g] ? DATA.drill.gt[q.g].t : q.t || '', q.a)}`,
+        row: agRow(fillLine(q, (p) => `<b>${esc(p)}</b>`), '', esc(vi), line), say: line, hist: [line, vi] };
+    },
+    chain(k) {
+      const w = agWord(k); if (!w || w.hz.length !== 2) return null;
+      const i = Math.random() < .5 ? 0 : 1, a = w.hz[i], other = w.hz[1 - i], real = (DATA.chain || {}).real || {}, isWord = (x) => (real[x] || '').includes(other) || (real[other] || '').includes(x);
+      const chars = shuffle(DATA.tones.filter((x) => x.lv <= Math.max(2, w.lv) && x.lv >= w.lv - 1 && x.hz.length === 2)).map((x) => x.hz[i]).filter((c) => c !== other && !CH_STOP.has(c) && !isWord(c));
+      const row = agRow(agTones(w), w.py, esc(w.vi), w.hz), gap = '<span class="fl-gap"></span>';
+      return { lv: w.lv, sec: TIME.again.chain, head: `<p class="fl-zh zh no-tone">${i ? esc(other) + gap : gap + esc(other)}</p><p class="note">${esc(w.vi)}</p>`, ask: 'Ghép thành từ', gap: a, opts: [[zhOpt(a), 1]].concat(agPick(chars, a).map((c) => [zhOpt(c), 0])), out: row, row, say: w.hz, hist: [w.hz, w.vi] };
+    },
+    parts(k) {
+      const q = DATA.bj.find((c) => c.hz === k); if (!q) return null;
+      const same = (c) => c.parts.slice().sort().join('') === q.parts.slice().sort().join(''), near = (c) => (c.parts.some((p) => q.parts.includes(p)) ? 0 : 1);
+      const bad = shuffle(DATA.bj.filter((c) => c.hz !== k && !same(c) && c.lv <= Math.max(2, q.lv))).sort((a, b) => near(a) - near(b)).slice(0, 3);
+      return { lv: q.lv, sec: TIME.again.parts, head: `<p class="fl-zh zh no-tone">${esc(q.parts[0])} <small>+</small> ${esc(q.parts[1])}</p><p class="note">${esc(q.vi)}</p>`, ask: 'Ghép thành chữ nào?', opts: [q].concat(bad).map((c) => [zhOpt(c.hz), c === q]),
+        out: `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(q.hz)}</div><div class="py-line">${esc(q.py)}</div></div>${sayBtn(q.hz)}</div>${explain(q)}`, row: charRow(q), say: q.hz, hist: [q.hz, q.vi] };
+    },
+    nums(k, x) {
+      if (!x || !x.a || !NUM_ZH[x.k]) return null;
+      const row = agRow(esc(x.zh), '', '= ' + esc(x.a), accent(x.zh));
+      return { sec: TIME.nums(x.lv, x.k), ask: 'Nghe rồi chọn: ' + NUM_KIND[x.k], play: (end) => speak(accent(x.zh), x.rate, end), cls: x.d.concat(x.a).some((o) => o.length > 12) ? 'one' : '',
+        opts: [[x.a, 1]].concat(x.d.map((o) => [o, 0])).map(([o, ok]) => [`<span class="nm-v${o.length > 7 ? ' long' : ''}">${esc(o)}</span>`, ok]), out: row, row, say: accent(x.zh), hist: [x.a, NUM_KIND[x.k]] };
+    },
+    opp(k) {
+      const t = k[0], pr = k.slice(1).split('|'), Wd = DATA.drill.fan.w, w = shuffle(pr)[0];
+      if (!Wd[pr[0]] || !Wd[pr[1]] || !DATA.drill.fan.pairs.some((p) => p.k === t && p.a === pr[0] && p.b === pr[1])) return null;
+      const W0 = Wd[w], { a, opts } = oppAsk(w, t, W0.lv), sym = t === 't' ? '↔' : '≈', row = agRow(`${esc(w)} ${sym} ${esc(a)}`, `${W0.py} · ${Wd[a].py}`, `${esc(W0.vi)} · ${esc(Wd[a].vi)}`, w + '，' + a);
+      return { lv: W0.lv, sec: TIME.opp(W0.lv, 'mix'), head: `<p class="fl-zh zh no-tone">${esc(w)}</p><p class="note">${esc(W0.vi)}</p>`, ask: 'Tìm từ ' + OPP_KIND[t].toLowerCase(), opts: opts.map((o) => [zhOpt(o, Wd[o].py), o === a]), out: row, row, say: w + '，' + a, hist: [`${w} ${sym} ${a}`, W0.vi] };
+    },
+    order(k) {
+      const s = DATA.sents.find((x) => x.zh === k); if (!s) return null;
+      const row = agRow(esc(s.zh), s.tiles.map((t) => t[1]).filter(Boolean).join(' '), esc(s.t), s.zh);
+      return { lv: s.lv, sec: TIME.order(s.lv, s.tiles.length), order: s, head: `<p class="or-vi">${esc(s.vi)}</p>`, ask: 'Xếp thành câu', out: row, row, say: s.zh, hist: [s.zh, s.vi] };
+    },
+    talk(k) {
+      const [id, i] = k.split(':'), sc = DATA.talk.sits.find((x) => x.id === id), tu = sc && sc.turns[+i]; if (!tu) return null;
+      const npc = shuffle(tu.n)[0], good = shuffle(tu.o)[0], row = agRow(esc(good[0]), good[1], esc(good[2]), good[0]);
+      return { lv: sc.lv, sec: TIME.taipei(sc.lv), head: `<p class="note">${esc(sc.vi)}, <span class="zh no-tone">${esc(sc.who)}</span> nói:</p><p class="fl-ps zh no-tone">${esc(npc[0])}</p>`, ask: 'Chọn câu đáp hợp nhất', cls: 'one cv-opts',
+        opts: [[zhOpt(good[0]), 1]].concat(shuffle(tu.x).slice(0, 2).map((x) => [zhOpt(x[0]), 0, x[3]])), out: `${row}<p class="note">${esc(npc[2])}</p><p class="note">${esc(tu.tip)}</p>`, row, say: good[0], hist: [good[0], good[2]] };
+    },
+    conv(k) {
+      const i = k.lastIndexOf(':'), u = (DATA.conv || []).find((x) => x.id === k.slice(0, i)), q = u && u.q[+k.slice(i + 1)]; if (!q) return null;
+      const a = q.o[0], lines = u.s.map((l) => ({ t: l[1], man: l[0] === 'm', rate: 0.9 })).concat(q.q ? { t: q.q[0], man: false, rate: 0.95 } : []);
+      return { lv: u.lv, sec: TIME.again.conv, ask: 'Nghe rồi chọn đáp án', cls: 'one cv-opts', play: (end) => Cast.run(lines, { end, dead: () => { const el = $('.ag-ask'); if (el) el.innerHTML = `Máy chưa đọc được, hãy đọc lời thoại: <span class="zh no-tone">${u.s.map((l) => esc(l[1])).join('<br>')}</span>`; if (end) end(); } }), head: q.q ? `<p class="fl-ps zh no-tone">${esc(q.q[0])}</p>` : '',
+        opts: q.o.map((o, j) => [zhOpt(o[0]), !j]), out: `${agRow(esc(a[0]), a[1], esc(a[2]), a[0])}<p class="note">${esc(q.why)}</p><div class="cv-t">${u.s.map((l) => agRow(`${l[0] === 'm' ? '男' : '女'}：${esc(l[1])}`, l[2], esc(l[3]), l[1])).join('')}</div>`,
+        row: agRow(`${q.q ? esc(q.q[0]) + ' ' : ''}<b>${esc(a[0])}</b>`, '', esc(a[2]), a[0]), say: a[0], hist: [a[0], a[2]] };
+    },
+    rad(k) {
+      const n = +k, R = DATA.bjRad[n]; if (!R) return null;
+      const m = radMain(n);
+      return { sec: TIME.rad('zh'), head: `<p class="fl-zh zh no-tone">${esc(m)}</p>${radAlt(n) ? `<p class="note">Dạng bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></p>` : ''}`, ask: 'Chọn nghĩa của bộ thủ', cls: 'txt', opts: radOpts(n).map((x) => [esc(radMean(DATA.bjRad[x])), x === n]), out: radCard(n), row: agRow(esc(m), '', `Bộ ${n} · ${esc(radMean(R))}`), say: /[\u4e00-\u9fff]/.test(m) ? m : '', hist: [m, radMean(R)] };
+    }
+  };
+  // câu còn trong sổ; máy không có giọng đọc thì để dành các câu nghe
+  const agOpen = () => Object.keys(G.note).filter((id) => { const g = agCut(id)[0]; return G.note[id][0] < NOTE_OUT && AGQ[g] && (window.speechSynthesis || !/^(listen|nums|conv)$/.test(g)); });
+  const agDue = () => agOpen().filter((id) => G.note[id][1] <= today());
+  const agSize = () => (+G.again.n === 20 ? 20 : 10);
+  const agDone = () => G.again.d === today();
+  const agBadge = () => (agDone() ? 'Xong' : agDue().length ? `${Math.min(agSize(), agDue().length)} câu` : '');
+  const agDesc = () => { const n = agDue().length; return agDone() ? 'Hôm nay bạn đã ôn xong' : n ? `Hôm nay có ${Math.min(agSize(), n)} câu từng sai cần gặp lại` : 'Câu sai ở mọi trò tự vào đây để ôn lại'; };
+  // mở web lần đầu trong ngày mà có câu cần ôn: sảnh đưa trò này ra trước, một lần
+  let agTold = false;
+  const agFirst = () => { if (!agTold && !agDone() && agDue().length) { agTold = true; return 'again'; } agTold = true; return G.last || 'tones'; };
+  // lần đầu có sổ: đưa câu đang sai ở từng trò (đã nhớ từ các bản trước) vào sổ
+  function noteSeed() {
+    if (G.noteOn) return;
+    G.noteOn = 1;
+    const put = (id, day, x) => { if (!G.note[id]) G.note[id] = [0, today(), day * 86400].concat(x || []); };
+    Object.entries(G.seen || {}).forEach(([g, S]) => { if (AGQ[g] && g !== 'nums') Object.entries(S).forEach(([k, r]) => { if (r && !r[1]) put(`${g}:${k}${g === 'conv' || (g === 'fill' && k.startsWith('p:')) ? ':0' : ''}`, r[0]); }); });
+    (G.nums.redo || []).forEach((q) => { if (q && q.a) put('nums:' + q.k + q.lv + '|' + q.a, today(), q); });
+    Object.entries((G.rad || {}).k || {}).forEach(([n, r]) => { if (r && !r[0]) put('rad:' + n, today()); });
+    ls.set(GKEY, JSON.stringify(G));
+  }
+  // tải phần dữ liệu mà các câu này cần; phần nào lỗi mạng thì trả về tên trò để bỏ qua, câu vẫn ở trong sổ
+  function agLoad(ids) {
+    const gs = new Set(ids.map((id) => agCut(id)[0])), lost = new Set(), get = (p, ...g) => p.catch(() => g.forEach((x) => lost.add(x)));
+    const far = ids.some((id) => { const [g, k] = agCut(id); return /^(tones|listen|pairs|chain)$/.test(g) && !agWord(k); });
+    return Promise.all([gs.has('fill') && get(flLoad(), 'fill'), gs.has('conv') && get(cvLoad(), 'conv'), gs.has('chain') && get(chLoad(), 'chain'), far && get(needLv(5), 'tones', 'listen', 'pairs', 'chain')]).then(() => lost);
+  }
+  // câu tới hạn, xen kẽ các trò; bài nghe hội thoại dài nên mỗi ván nhiều nhất hai
+  function agDeal(n) {
+    const by = {}; shuffle(agDue()).sort((a, b) => G.note[a][1] - G.note[b][1]).forEach((id) => { const g = agCut(id)[0]; (by[g] = by[g] || []).push(id); });
+    if (by.conv) by.conv = by.conv.slice(0, 2);
+    const out = [], lists = shuffle(Object.values(by));
+    while (out.length < n && lists.some((l) => l.length)) lists.forEach((l) => { if (l.length && out.length < n) out.push(l.shift()); });
+    return out;
+  }
+  // kết quả lần hỏi đầu trong ván: đổi lịch trong sổ và sổ "câu đã gặp" của trò gốc
+  function agMark(id, ok) {
+    const [g, k] = agCut(id), d = today(), part = g === 'conv' || (g === 'fill' && k.startsWith('p:')), base = part ? k.slice(0, k.lastIndexOf(':')) : k;
+    note(g, k, ok, null, d + 1);
+    if (g === 'rad') { saveG(); return; }
+    if (!ok || !part || !agOpen().some((x) => x.startsWith(`${g}:${base}:`))) seenOf(g)[base] = [d, ok ? 1 : 0];
+    if (g === 'nums' && ok) G.nums.redo = (G.nums.redo || []).filter((q) => q.k + q.lv + '|' + q.a !== k);
+    if (g === 'parts') markK(k, ok);
+    saveG();
+  }
+  function viewAgain() {
+    const open = agOpen(), due = agDue(), per = {}; open.forEach((id) => { const g = agCut(id)[0]; per[g] = (per[g] || 0) + 1; });
+    const soon = open.length && !due.length ? Math.min(...open.map((id) => G.note[id][1])) - today() : 0;
+    startScreen({
+      zh: '溫', c: 2, title: 'Ôn câu sai', desc: due.length ? 'Câu sai ở mọi trò tự vào sổ này. Mỗi ngày ôn một ván ngắn.' : open.length ? `Hôm nay không còn câu nào tới hạn. Câu gần nhất gặp lại sau ${soon} ngày.` : 'Sổ đang trống. Chơi vài ván ở trò bất kỳ, câu nào sai sẽ tự vào đây.',
+      opts: due.length ? [{ id: 'n', label: 'Độ dài', items: [[10, '10 câu'], [20, '20 câu']], cur: agSize(), set: (v) => { G.again.n = +v; } }] : [],
+      best: open.length ? `Trong sổ <b>${open.length}</b> câu, tới hạn hôm nay <b>${due.length}</b>` : '',
+      time: due.length ? () => 'Mỗi câu có giờ riêng như ở trò gốc' : null,
+      note: 'Câu trả lời đúng ngay thì 3 ngày sau mới hỏi lại, rồi 7 ngày, đúng thêm lần nữa thì ra khỏi sổ. Câu trả lời sai được hỏi lại ở cuối ván cho tới khi đúng, và ngày mai gặp lại. Ván này không tính điểm xếp hạng. Riêng truyện ở phố Nguyệt Hà tự ôn câu sai ngay trong truyện.',
+      go: () => playAgain(agSize())
+    });
+    const go = $('#gm-go'); if (!due.length) go.disabled = true;
+    if (!open.length) return;
+    const names = Object.entries(per).sort((a, b) => b[1] - a[1]).map(([g, n]) => `${esc(AG_NAME[g])} ${n}`).join(' · ');
+    $('.gm-best').insertAdjacentHTML('afterend', `<details class="gm-how" id="ag-book"><summary>Xem sổ</summary><p class="note">${names}</p><div class="gm-review" id="ag-list"><p class="note">Đang tải…</p></div></details>`);
+    $('#ag-book').addEventListener('toggle', () => {
+      const ids = open.sort((a, b) => G.note[b][2] - G.note[a][2]).slice(0, 60);
+      agLoad(ids).then(() => { const el = $('#ag-list'); if (el) el.innerHTML = ids.map((id) => { const [g, k] = agCut(id), q = AGQ[g](k, G.note[id][3]); return q ? q.row : ''; }).join('') + (open.length > ids.length ? `<p class="note">Đang hiện ${ids.length} câu sai gần nhất.</p>` : ''); });
+    }, { once: true });
+  }
+  function playAgain(N) {
+    const deal = agDeal(N);
+    agLoad(deal).then((lost) => {
+      if (!/^#\/again/.test(location.hash)) return;
+      const list = deal.filter((id) => {
+        const [g, k] = agCut(id); if (lost.has(g)) return false;
+        if (AGQ[g](k, G.note[id][3])) return true;
+        G.note[id] = [NOTE_OUT, 0, nowS()]; return false;   // câu đã bị sửa hoặc bỏ khỏi trò gốc
+      });
+      saveG();
+      if (list.length) { runAgain(list); return; }
+      if (!lost.size) { viewAgain(); return; }
+      app.innerHTML = '<div class="card"><p><b>⚠ LỖI:</b> Chưa Tải Được Câu Ôn.</p><p class="note">ℹ: Kiểm tra mạng rồi mở lại trò. Các câu vẫn còn trong sổ.</p><p><a href="#/">Về trang trò chơi</a></p></div>';
+    });
+  }
+  function runAgain(list) {
+    const queue = list.slice(), first = {}, rows = {}; let n = 0, solved = 0, ck = null, ended = false;
+    const right = () => Object.values(first).filter(Boolean).length;
+    music('conv');
+    const quit = () => { if (ck) ck.stop(); Cast.stop(); clearTimeout(nxT); cleanup = null; };
+    function show() {
+      const id = queue.shift(), [g, k] = agCut(id), q = AGQ[g](k, G.note[id][3]), again = id in first, opts = q.opts ? shuffle(q.opts) : null, s = q.order;
+      rows[id] = q.row; n++; cleanup = quit;
+      let done = false, ready = !q.play, ans = [], bag = [];
+      app.innerHTML = `<div class="gm-full ls-full v2 ag-full">
+        ${hudBar('ag-stop', [['Xong', `<b>${solved}</b><small>/${list.length}</small>`], ['Đúng ngay', `<b>${right()}</b>`], ['Hỏi lại', `<b>${queue.filter((x) => x in first).length + (again ? 1 : 0)}</b>`]])}
+        ${arena('again', `${Scene.html('again', Scene.lit(solved / list.length * 6))}${timeBar('ag-clock')}
+        <div class="card or-q fl-q ag-q${q.pass ? ' fl-pq' : ''}"><p class="ag-from">${q.lv ? lvTag(q.lv) : ''}<span>${esc(AG_NAME[g])}</span>${again ? '<b>Hỏi lại</b>' : ''}</p>
+          ${q.play ? `<button class="ag-ear" id="ag-say" aria-label="Nghe lại">${ic('vol')}</button>` : ''}${q.head || ''}<p class="note ag-ask">${esc(q.ask)}</p></div>
+        ${s ? '<div class="or-well" id="ag-well"></div>' : ''}<div id="ag-out"></div>
+        ${s ? '<div class="or-bag" id="ag-bag"></div>' : `<div class="ls-opts ag-opts ${q.cls || ''}" id="ag-opts">${opts.map(([h], i) => `<button class="ls-opt ag-o" data-i="${i}">${h}</button>`).join('')}</div>`}`)}
+        <div class="or-acts" id="ag-acts">${s ? '<button class="btn" id="or-clear">Xóa hết</button><button class="btn primary" id="ag-check" disabled>Kiểm tra</button>' : ''}</div>
+      </div>`;
+      fitFull(); if (s) Scene.at($('#ag-well')); else Scene.at($('#ag-opts'), 0, -60);
+      const gap = $('.ag-q .fl-ps .fl-gap'); if (gap) showIn(gap);
+      $('#ag-stop').addEventListener('click', finish);
+      const start = () => { if (done || ck && ck.id === id) return; ready = true; ck = clock('ag-clock', q.sec, () => answer(false, null)); ck.id = id; };
+      const ear = $('#ag-say'); if (ear) ear.addEventListener('click', () => { if (ready) q.play(); });
+      ck = null;
+      sayNo(n, () => { if (!$('#ag-clock') || done) return; if (q.play) q.play(start); else start(); });
+      if (s) {
+        bag = shuffle(s.tiles.map((t, i) => ({ i, zh: t[0], py: i ? t[1] : t[1].charAt(0).toLowerCase() + t[1].slice(1) })));
+        const tile = (t) => `<button class="or-tile ${t.py ? 'c' + (t.i % 4) : 'pu'}" data-i="${t.i}"><span class="zh">${esc(t.zh)}</span>${t.py ? `<span class="py-line">${esc(t.py)}</span>` : ''}</button>`;
+        const draw = () => { $('#ag-well').innerHTML = ans.map(tile).join('') || '<span class="or-hint">Bấm mảnh bên dưới theo thứ tự câu.</span>'; $('#ag-bag').innerHTML = bag.map(tile).join(''); $('#ag-check').disabled = bag.length > 0; };
+        const move = (from, to) => (e) => { const b = e.target.closest('.or-tile'); if (!b || done) return; const a = from(), i = a.findIndex((t) => t.i === +b.dataset.i); to().push(a.splice(i, 1)[0]); sfx('tap'); draw(); };
+        draw();
+        $('#ag-bag').addEventListener('click', move(() => bag, () => ans)); $('#ag-well').addEventListener('click', move(() => ans, () => bag));
+        $('#or-clear').addEventListener('click', () => { if (!done) { bag = bag.concat(ans); ans = []; draw(); } });
+        $('#ag-check').addEventListener('click', () => { const got = ans.map((t) => t.zh).join(''); answer(got === s.tiles.map((t) => t[0]).join('') || (s.alt || []).includes(got), []); });
+      } else $('#ag-opts').addEventListener('click', (e) => { const b = e.target.closest('.ag-o'); if (b && ready) answer(!!opts[+b.dataset.i][1], b); });
+      // b: ô đã chọn, [] = câu xếp gạch, null = hết giờ
+      function answer(ok, b) {
+        if (done) return; done = true; if (ck) ck.stop(); if (q.play) Cast.stop();
+        if (!(id in first)) { first[id] = ok; agMark(id, ok); }
+        if (ok) solved++; else queue.push(id);
+        if (opts) { $$('.ag-o').forEach((x, i) => x.classList.add(opts[i][1] ? 'hit' : x === b ? 'wrong' : 'off')); $('#ag-opts').classList.add('done'); } else { $('#ag-well').classList.add(ok ? 'right' : 'wrong'); $('#ag-bag').remove(); }
+        if (q.gap) $$('.ag-q .fl-gap').forEach((x, i) => { x.textContent = [].concat(q.gap)[i] || ''; x.classList.add(ok ? 'ok' : 'bad'); });
+        sfx(ok ? 'ok' : 'bad'); Scene.light(solved / list.length * 6); deskPush(q.hist[0], q.hist[1], ok);
+        const why = b && b.dataset && opts[+b.dataset.i][2];
+        $('#ag-out').innerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}"><b>${ok ? 'Đúng rồi!' : b ? 'Chưa đúng.' : 'Hết giờ.'}</b>${!ok && why ? ' ' + esc(why) : ''}${q.out}</div>`;
+        $('.ag-full').classList.add('ag-told');
+        const more = queue.length > 0;
+        $('#ag-acts').innerHTML = endBtn('ag-next', true, more);
+        $('#ag-next').addEventListener('click', () => { if (more) show(); else finish(); });
+        showIn($('#ag-out')); sayAns(q.say); autoNext('#ag-next', ok);   // sai thì đứng lại cho đọc
+      }
+    }
+    function finish() {
+      if (ended) return; ended = true; quit(); lastSong = null; Music.stop();
+      const all = solved === list.length, ok = right(), bad = Object.keys(first).filter((id) => !first[id]), left = agDue().length;
+      if (all) G.again.d = today();
+      saveG();
+      resultScreen({
+        zh: '溫', c: 2, big: `${ok}/${list.length}`, stars: !all ? 0 : ok === list.length ? 3 : ok >= list.length * .6 ? 2 : 1, win: all,
+        sub: `${all ? 'Xong ván ôn hôm nay' : 'Ván ôn chưa xong, câu chưa hỏi vẫn chờ trong sổ'} · đúng ngay ${ok} câu${bad.length ? `, ${bad.length} câu gặp lại ngày mai` : ''}<br>Trong sổ còn ${agOpen().length} câu${left ? `, hôm nay còn ${left} câu tới hạn` : ''}`,
+        againLabel: left ? `Ôn tiếp ${Math.min(agSize(), left)} câu` : 'Xem sổ', again: () => (left ? playAgain(agSize()) : viewAgain()), home: '#/', homeLabel: 'Về sảnh',
+        listTitle: 'Câu vẫn còn quên', listNote: bad.length ? 'Ngày mai sẽ hỏi lại các câu này.' : 'Không quên câu nào.', list: bad.map((id) => rows[id]).join('') || ' '
+      });
+    }
+    show();
+  }
+
   /* ---------- khởi động ---------- */
   /* v5.16.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.
      Lần đầu mở /choi, gộp kỷ lục + câu đã gặp của trang /games cũ (cùng tên miền nên đọc được 'tocfl.games') để không mất tiến trình. */
@@ -3937,6 +4218,7 @@ const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m
     try { const old = readJSON('tocfl.games', null); if (old) { mergeGames(old); ls.set(GKEY, JSON.stringify(G)); } } catch (e) { /* bỏ qua */ }
     ls.set('choi.fromGames', '1');
   }
+  noteSeed();
   applySettings();
   if (SITE.solo) {
     Lobby.sfx = sfx;
