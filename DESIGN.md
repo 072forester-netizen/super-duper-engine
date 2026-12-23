@@ -84,7 +84,7 @@ Cùng một khung `noticeHTML(kind, title, info)`:
 5. Không có lỗi JavaScript.
 
 ## 9. Trang trò chơi — ngôn ngữ thiết kế (v4.5.0, v4.6.0)
-Năm nguyên tắc người dùng đặt cho trang 華語遊戲, mỗi nguyên tắc thành luật kiểm được:
+Năm nguyên tắc người dùng đặt cho trang 遊記, mỗi nguyên tắc thành luật kiểm được:
 
 1. **Tiên phong.** Dấu ấn riêng là **khối chữ Hán nổi** (khối vàng, có gờ dưới) trong sân chơi, trên nền đêm hội đèn lồng; xung quanh phẳng để khối nổi bật. Mỗi lần chạm có phản hồi: khối lún, âm thanh ngắn.
 2. **Hiện đại.** Một hướng chuyển màu duy nhất (170°), bo góc theo `--r-*`, chuyển động 150–250 ms bằng `transform`/`opacity`, tôn trọng "giảm chuyển động". Không họa tiết giả cổ, không bóng mờ nhòe trên chữ.
