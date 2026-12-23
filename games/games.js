@@ -1630,7 +1630,9 @@
     if (!Rank.on()) { box.innerHTML = '<p class="note">Bảng tổng thể cần máy chủ xếp hạng.</p>'; return; }
     const mineHtml = (m) => {
       const who = `<b class="lb-name">${esc(Rank.me().name)}</b>`;
-      if (!m) return `<div class="pg-me"><div class="lb-em">${Emblem.svg('r1', { id: 'mine' })}</div><div>${who}<div class="note">Chưa có điểm${p === 'week' ? ' tuần này' : ''}. Chơi bất kỳ trò nào để vào bảng.</div></div></div>`;
+      // chưa có điểm: cùng khuôn với thẻ có điểm, để thẻ không đổi chiều cao
+      if (!m) return `<div class="pg-me"><div class="lb-em">${Emblem.svg('r1', { id: 'mine' })}</div><div>${who}<div class="lb-tierrow"><span class="note">Chưa có hạng</span></div>
+          <strong class="pg-pts">0</strong><div class="lb-bar"></div><div class="note">Chưa có điểm${p === 'week' ? ' tuần này' : ''}. Chơi một ván để vào bảng.</div></div></div>`;
       const t = tierOf(m.pts, m.rank), nx = TIERS.find((x) => x[0] > m.pts);
       const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m.pts - lo) / (nx[0] - lo)) * 100) : 100;
       return `<div class="pg-me"><div class="lb-em">${Emblem.svg(t[2], { id: 'mine' })}</div><div>${who}<div class="lb-tierrow"><span class="gm-tier ${t[2]}">${t[1]}</span><span class="note">Hạng ${m.rank}</span></div>
