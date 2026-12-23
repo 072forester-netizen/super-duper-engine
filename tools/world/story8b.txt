@@ -225,7 +225,7 @@
 - 給我一包，我試試看。 | Cho mình một gói, mình thử xem. | 好，很好喝，有一點苦。 | Được, ngon lắm, hơi đắng.
 - 我要，我想變胖一點。 | Lấy chứ, mình muốn mập lên một chút. | 喝這個不會變胖，會變瘦！ | Uống cái này có mập đâu, gầy đi mà! | 變瘦 là gầy đi, 變胖 là mập lên.
 3 我表姊喝了十天，腰就小了一圈，照片騙不了人吧？你每天坐著不動，再不處理，明年的健檢會更難看喔。 | Chị họ mình uống mười ngày, eo nhỏ đi một vòng, hình thì không lừa được ha? Cậu ngày nào cũng ngồi yên, không xử lý thì sang năm khám sức khỏe còn xấu hơn.
-- 照片可以修，成分表修不了。給我看看盒子後面。 | Ảnh thì chỉnh được, bảng thành phần thì không. Cho mình xem mặt sau hộp. | 後面……咦，怎麼沒有寫是哪裡做的？ | Mặt sau… ơ, sao không ghi sản xuất ở đâu ta?
+- 照片可以修，成分表修不了。給我看看盒子後面。 | Hình thì chỉnh được, bảng thành phần thì không. Cho mình xem mặt sau hộp. | 後面……咦，怎麼沒有寫是哪裡做的？ | Mặt sau… ơ, sao không ghi sản xuất ở đâu ta?
 - 你說中我的痛處了。好吧，先給我一包。 | Cậu nói trúng chỗ đau của mình rồi. Thôi được, cho mình một gói trước. | 這才對嘛！晚上別太早睡，因為會一直跑廁所。 | Vậy mới đúng chứ! Tối đừng ngủ sớm quá, vì sẽ phải chạy vào nhà vệ sinh liên tục.
 - 腰小了一圈？那她的褲子可以給我穿嗎？ | Eo nhỏ đi một vòng? Vậy quần của chị ấy cho mình mặc được không? | 你在說什麼啊？你要不要買茶啦！ | Cậu nói gì vậy? Có mua trà không nào! | Cô ấy đang quảng cáo trà. Hãy hỏi thành phần hoặc trả lời có mua không.
 

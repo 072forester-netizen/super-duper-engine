@@ -236,7 +236,7 @@
 3 贏了未必就是結束。清理要十年，報社未必活得到那一天。我想問你一件私人的事：這十年，你願意坐我的位子嗎？ | Thắng chưa chắc đã là kết thúc. Làm sạch mất mười năm, tòa báo chưa chắc sống được tới ngày đó. Tôi muốn hỏi cô một chuyện riêng: mười năm này, cô có chịu ngồi ghế của tôi không?
 - 現在還不行。我還有很多問題沒問完，坐著問不到。 | Giờ thì chưa được. Tôi còn nhiều câu chưa hỏi xong, ngồi thì không hỏi được. | ……好。那椅子我幫你留著，不要讓它太舒服。 | …Được. Vậy tôi giữ cái ghế đó cho cô, không để nó êm quá đâu.
 - 您要去哪裡？……您是不是又想一個人停下來了？ | Anh định đi đâu? …Có phải anh lại muốn dừng lại một mình không? | 被你發現了。我累了。可是「一個人」，我不會了。 | Bị cô phát hiện rồi. Tôi mệt. Nhưng "một mình" thì không nữa đâu.
-- 願意！那我的薪水和辦公室，什麼時候可以換呢？ | Chịu chứ! Vậy lương với phòng làm việc của tôi bao giờ đổi được? | ……你剛剛讓我決定，再做五年。 | …Cô vừa làm tôi quyết định làm thêm năm năm nữa. | Anh ấy hỏi về trách nhiệm mười năm, không hỏi về đãi ngộ.
+- 願意！那我的薪水和辦公室，什麼時候可以換呢？ | Chịu chứ! Vậy lương với phòng làm việc của tôi chừng nào đổi được? | ……你剛剛讓我決定，再做五年。 | …Cô vừa làm tôi quyết định làm thêm năm năm nữa. | Anh ấy hỏi về trách nhiệm mười năm, không hỏi về đãi ngộ.
 
 @tx2 xiaozhang | Bờ sông thượng nguồn | Lớp học đo nước. | ok>tx4+1 ok>tx4 bad
 ~ Bốn mươi ba học sinh đứng dọc bờ sông, tăng hai em so với năm ngoái. Mỗi em cầm một ống nghiệm. Thầy hiệu trưởng xắn quần tới gối.

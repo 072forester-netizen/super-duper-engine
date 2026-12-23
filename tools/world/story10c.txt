@@ -18,7 +18,7 @@
 1 今晚你一個人做檢傷。記住：按照輕重緩急，而不是先來後到。會大聲罵你的，通常還有力氣。你要先找的，是安靜的那一個。懂嗎？ | Đêm nay em phân loại một mình. Nhớ nha: theo nặng nhẹ gấp hoãn, chứ không phải ai tới trước. Người còn lớn tiếng mắng em thường vẫn còn sức. Người em phải tìm trước là người im lặng. Hiểu chưa?
 - 懂。那我先走一圈，把十七張臉都看過一次。 | Em hiểu. Vậy em đi một vòng trước, nhìn đủ mười bảy khuôn mặt. | 對。機器量得到血壓，量不到「不對勁」。去吧。 | Đúng. Máy đo được huyết áp, không đo được "có gì đó không ổn". Đi đi.
 - 如果我看錯了呢？學姐，您也有看錯過嗎？ | Nếu em xem nhầm thì sao? Đàn chị cũng từng xem nhầm ạ? | 有。所以我寧願被罵，也要多問一句。電話在這裡，不確定就打。 | Có. Nên chị thà bị mắng cũng phải hỏi thêm một câu. Điện thoại đây, không chắc thì gọi.
-- 懂，先來的先看，這樣最公平，大家也比較不會吵。 | Hiểu ạ, ai tới trước khám trước, thế công bằng nhất, mọi người cũng đỡ cãi nhau. | 這裡是急診室，不是銀行。在銀行晚十分鐘，不會死人。 | Đây là phòng cấp cứu, không phải ngân hàng. Ở ngân hàng chậm mười phút không chết người. | Cấp cứu xếp theo mức nguy hiểm, không theo thứ tự tới.
+- 懂，先來的先看，這樣最公平，大家也比較不會吵。 | Hiểu ạ, ai tới trước khám trước, vậy công bằng nhất, mọi người cũng đỡ cãi nhau. | 這裡是急診室，不是銀行。在銀行晚十分鐘，不會死人。 | Đây là phòng cấp cứu, không phải ngân hàng. Ở ngân hàng chậm mười phút không chết người. | Cấp cứu xếp theo mức nguy hiểm, không theo thứ tự tới.
 2 今天晚上你一個人在前面。記得，先看最嚴重的，不是先看最早來的。可以嗎？ | Tối nay em ở phía trước một mình. Nhớ xem người nặng nhất trước, không phải người tới sớm nhất. Được không?
 - 可以。不知道的時候，我可以打給您嗎？ | Được ạ. Lúc không biết em gọi cho chị được không? | 當然可以。不問才可怕。 | Tất nhiên. Không hỏi mới đáng sợ.
 - 可以。我先去看看大家。 | Được ạ. Em đi xem mọi người trước. | 好。看臉，也看手。 | Tốt. Nhìn mặt, nhìn cả tay nữa.
@@ -38,7 +38,7 @@
 2 我的手受傷了！為什麼還沒輪到我？我很痛！ | Tay tôi bị thương! Sao vẫn chưa tới lượt tôi? Tôi đau lắm!
 - 我知道您很痛。我先幫您換一塊乾淨的紗布。 | Cháu biết chú đau lắm. Để cháu thay cho chú miếng gạc sạch trước. | ……喔。好，謝謝。 | …Ồ. Được, cảm ơn.
 - 對不起，有人比較危險，要先看。您再等一下。 | Xin lỗi chú, có người nguy hiểm hơn phải khám trước. Chú đợi thêm chút nữa. | 危險？……那好吧，你去忙。 | Nguy hiểm? …Vậy thôi, cậu đi làm đi.
-- 不要叫，大家都很痛，你最小聲。 | Đừng kêu, ai cũng đau, chú nhỏ tiếng nhất đó. | 什麼最小聲？我最大聲！ | Nhỏ tiếng cái gì? Tôi to tiếng nhất! | Hãy thừa nhận cơn đau rồi giải thích.
+- 不要叫，大家都很痛，你最小聲。 | Đừng kêu, ai cũng đau, chú nhỏ tiếng nhất đó. | 什麼最小聲？我最大聲！ | Nhỏ tiếng cái gì? Tôi lớn tiếng nhất! | Hãy thừa nhận cơn đau rồi giải thích.
 3 我不是要鬧！我老婆五年前就是在這種椅子上等，等到……我一坐下來，手就開始抖。我不是怕痛，我是怕這個椅子！你懂不懂！ | Tôi có phải muốn gây chuyện đâu! Năm năm trước vợ tôi cũng ngồi đợi trên cái ghế kiểu này, đợi tới khi… Tôi vừa ngồi xuống là tay run. Tôi không sợ đau, tôi sợ cái ghế này! Cậu có hiểu không!
 - 那我們不坐。您站在我的櫃台旁邊，我看得到您，您也看得到我。 | Vậy mình không ngồi. Chú đứng cạnh quầy cháu, cháu nhìn thấy chú, chú cũng nhìn thấy cháu. | ……（他站過來，聲音小了）謝謝。……那個阿姨，臉色不太對。 | …(Ông bước lại, giọng nhỏ đi) Cảm ơn. …Bà kia sắc mặt không ổn.
 - 我懂了。對不起，我剛剛只看了您的手，沒有問您怕什麼。 | Cháu hiểu rồi. Cháu xin lỗi, vừa rồi cháu chỉ xem tay chú mà không hỏi chú sợ gì. | ……沒關係。你是第一個問的。你去看那個阿姨吧，她在流汗。 | …Không sao. Cậu là người đầu tiên hỏi. Cậu ra xem bà kia đi, bà ấy đang toát mồ hôi.
@@ -57,7 +57,7 @@
 - 悶嗎？那我把電視打開。 | Buồn à bà? Vậy cháu mở ti vi lên. | 不是無聊的悶，是胸口悶。 | Không phải buồn, là tức ngực. | 胸口悶 là tức ngực, một dấu hiệu nguy hiểm.
 3 我女兒在台中，明天要開會，請不要打給她。我本來也想在家忍到天亮。……你們已經夠忙了，我這樣，是不是浪費你們的時間？ | Con gái bà ở Đài Trung, mai nó có họp, cháu đừng gọi cho nó. Bà vốn định ở nhà nhịn tới sáng. …Các cháu bận lắm rồi, bà như vầy có phải làm mất thời gian của các cháu không?
 - 您來，就是幫我們做對了最難的一步。剩下的，換我們來。 | Bà tới đây là đã giúp tụi cháu làm đúng bước khó nhất rồi. Phần còn lại để tụi cháu. | ……你說話，跟我女兒小時候一樣，很認真。好，交給你們。 | …Cháu nói chuyện giống con gái bà hồi nhỏ, nghiêm túc lắm. Được, giao cho các cháu.
-- 會議明天可以再開。阿姨，她只有一個媽媽，讓我打這通電話。 | Họp thì mai kia họp lại được. Bà ơi, cô ấy chỉ có một người mẹ, để cháu gọi cuộc này. | ……好。你跟她說，叫她慢慢開車，不要哭。 | …Ừ. Cháu bảo nó lái xe từ từ, đừng khóc.
+- 會議明天可以再開。阿姨，她只有一個媽媽，讓我打這通電話。 | Họp thì mai họp lại cũng được. Bà ơi, cô ấy chỉ có một người mẹ, để cháu gọi cuộc này. | ……好。你跟她說，叫她慢慢開車，不要哭。 | …Ừ. Cháu bảo nó lái xe từ từ, đừng khóc.
 - 不會浪費啦，不過如果您想回家，也可以先簽名再走。 | Không mất đâu ạ, nhưng nếu bà muốn về thì ký tên rồi về cũng được. | 可以回家嗎？那……我就不麻煩你們了。 | Về được à? Vậy… bà không làm phiền các cháu nữa. | Tuyệt đối không để bà về lúc này.
 
 @yta4 zhuyi | Phòng hồi sức | Bác sĩ trực hỏi dồn. | ok>yta5+1 ok>yta5 bad
@@ -122,16 +122,16 @@
 ^ 1 17:30
 1 掌櫃的！三斤牛肉，一壺酒！什麼？要老子放下刀才能吃飯？這把刀跟了我二十年，睡覺都沒離過手！你算老幾？ | Chưởng quầy! Ba cân thịt bò, một bình rượu! Cái gì? Bắt lão tử bỏ đao mới được ăn cơm? Thanh đao này theo ta hai mươi năm, ngủ cũng chưa rời tay! Ngươi là cái thá gì?
 - 小店規矩，天下第一來了也一樣。刀掛在您看得見的地方，如何？ | Luật của tiểu điếm, đệ nhất thiên hạ tới cũng vậy. Treo đao ở chỗ ngài nhìn thấy, được chăng? | 看得見的地方……哼，你這小掌櫃，膽子倒不小。掛！酒先上！ | Chỗ nhìn thấy… hừ, chưởng quầy nhỏ này gan cũng không nhỏ. Treo! Rượu lên trước!
-- 二十年沒離手，那它一定也累了。讓它歇一晚，牛肉我多切半斤。 | Hai mươi năm chưa rời tay, vậy hẳn nó cũng mệt rồi. Cho nó nghỉ một đêm, thịt bò ta thái thêm nửa cân. | ……累了？哈哈哈！老子頭一回聽人這麼說刀！好，讓它歇！ | …Mệt? Ha ha ha! Lần đầu lão tử nghe người ta nói đao như vậy! Được, cho nó nghỉ!
+- 二十年沒離手，那它一定也累了。讓它歇一晚，牛肉我多切半斤。 | Hai mươi năm chưa rời tay, vậy hẳn nó cũng mệt rồi. Cho nó nghỉ một đêm, thịt bò ta xắt thêm nửa cân. | ……累了？哈哈哈！老子頭一回聽人這麼說刀！好，讓它歇！ | …Mệt? Ha ha ha! Lần đầu lão tử nghe người ta nói đao như vậy! Được, cho nó nghỉ!
 - 您要是不肯放下，我現在就去報官，衙門離這裡也不過三百里而已。 | Nếu ngài không bỏ xuống thì ta đi báo quan, nha môn cách đây có ba trăm dặm thôi. | 三百里！等官差到了，老子的牛肉都長草了！ | Ba trăm dặm! Đợi quan sai tới nơi thì thịt bò của lão tử mọc cỏ rồi! | Ở nơi này chỉ có luật của quán và cái miệng khéo của bạn.
 2 老闆！我要吃肉、喝酒！為什麼不能帶刀進去？ | Chủ quán! Ta muốn ăn thịt, uống rượu! Sao không được mang đao vào?
 - 這是我們店的規矩，請您把刀放在這裡。 | Đây là luật của quán, mời ngài để đao ở đây. | 規矩？好吧，我餓了，聽你的。 | Luật à? Thôi được, ta đói rồi, nghe ngươi.
 - 放下刀，就是朋友。朋友的酒，我請客。 | Bỏ đao xuống là bạn. Rượu của bạn thì ta mời. | 請客？哈哈，好朋友！ | Mời à? Ha ha, bạn tốt!
 - 刀一點也不好吃，請您還是吃肉吧。 | Đao không ngon đâu, mời ngài ăn thịt. | 誰說我要吃刀？！ | Ai bảo ta ăn đao?! | Hãy giải thích luật của quán.
-3 你爹在的時候，這塊牌子我也看過。那年我沒放下刀，結果他請我出去，外面下著雪。我恨了他十年。今天我才想通：他是怕我在這裡，再殺一個人。 | Hồi cha ngươi còn, tấm biển này ta cũng thấy rồi. Năm đó ta không bỏ đao, ông ấy mời ta ra ngoài, trời đang tuyết. Ta hận ông mười năm. Hôm nay mới nghĩ thông: ông sợ ta giết thêm một người ở đây.
+3 你爹在的時候，這塊牌子我也看過。那年我沒放下刀，結果他請我出去，外面下著雪。我恨了他十年。今天我才想通：他是怕我在這裡，再殺一個人。 | Hồi cha ngươi còn, tấm bảng này ta cũng thấy rồi. Năm đó ta không bỏ đao, ông ấy mời ta ra ngoài, trời đang tuyết. Ta hận ông mười năm. Hôm nay mới nghĩ thông: ông sợ ta giết thêm một người ở đây.
 - 他後來在雪裡放了一壺酒。第二天，壺空了，他很高興。 | Về sau ông đặt một bình rượu ngoài tuyết. Hôm sau bình cạn, ông vui lắm. | ……那壺酒是他放的？！（他把刀放在櫃台上，手沒有抖） | …Bình rượu đó là ông đặt?! (Hắn đặt đao lên quầy, tay không run)
 - 那今天，刀放下，椅子還是您當年沒坐的那一把。 | Vậy hôm nay, bỏ đao xuống, ghế vẫn là cái năm đó ngài chưa ngồi. | ……還留著。好。老子坐。 | …Vẫn còn giữ. Được. Lão tử ngồi.
-- 我爹已經不在了，那些陳年舊事，就別再提了吧。 | Cha ta không còn nữa, mấy chuyện cũ rích ấy thôi đừng nhắc lại. | ……是啊。人都不在了。我來晚了十年。 | …Phải. Người không còn nữa. Ta tới trễ mười năm. | Hắn tới để nói một lời xin lỗi trễ.
+- 我爹已經不在了，那些陳年舊事，就別再提了吧。 | Cha ta không còn nữa, mấy chuyện cũ rích đó thôi đừng nhắc lại. | ……是啊。人都不在了。我來晚了十年。 | …Phải. Người không còn nữa. Ta tới trễ mười năm. | Hắn tới để nói một lời xin lỗi trễ.
 
 @kia2 baiyi | Đại sảnh khách điếm | Vị khách thứ hai quá lịch sự. | ok>kia3+1 ok>kia3 bad
 ~ Người thứ hai áo trắng không dính một hạt cát, trong khi ngoài kia bão cát đã ba ngày. Chàng đặt lên quầy một thanh kiếm, rồi một thanh nữa, rồi rút từ tay áo ra con dao thứ ba, mỉm cười.
@@ -149,8 +149,8 @@
 - 我是開店的那一種。在這裡，死人不能付錢，所以我不准誰死。 | Ta là loại mở quán. Ở đây người chết không trả tiền được, nên ta không cho ai chết cả. | 哈。好一個不准。在下今晚，就守掌櫃的規矩。 | Ha. Hay cho một chữ "không cho". Đêm nay tại hạ xin giữ luật của chưởng quầy.
 - 公子饒命！我什麼都說，您想知道什麼，我就一五一十地說什麼！ | Công tử tha mạng! Ta nói hết, ngài muốn biết gì ta nói nấy! | 你什麼都不知道，又能說什麼呢？……無趣。 | Ngươi chẳng biết gì thì nói được gì? …Chán thật. | Bình tĩnh là binh khí duy nhất của một chưởng quầy.
 
-@kia3 laozhang2 | Nhà bếp | Ông đầu bếp mù thái củ cải. | ok>kia4+1 ok>kia4 bad
-~ Ông đầu bếp già bị mù, thái củ cải mỏng như giấy mà không nhìn, vì không nhìn được. Dao dừng lại đúng lúc bạn định mở miệng.
+@kia3 laozhang2 | Nhà bếp | Ông đầu bếp mù xắt củ cải. | ok>kia4+1 ok>kia4 bad
+~ Ông đầu bếp già bị mù, xắt củ cải mỏng như giấy mà không nhìn, vì không nhìn được. Dao dừng lại đúng lúc bạn định mở miệng.
 ^ 1 19:00
 1 第一個腳步重，左腿有舊傷。第二個沒有腳步聲，這種最麻煩。第三個……已經在屋頂上半個時辰了。小姐，你爹交代過我一句話，要聽嗎？ | Người thứ nhất bước nặng, chân trái có thương tích cũ. Người thứ hai không có tiếng chân, loại này phiền nhất. Người thứ ba… ở trên mái nhà nửa canh giờ rồi. Tiểu thư, cha cô có dặn lão một câu, muốn nghe không?
 - 要。不過先告訴我，屋頂上那個，餓不餓？ | Muốn. Nhưng nói ta nghe trước đã, người trên mái nhà có đói không? | （他笑了，刀又動起來）你爹說：「等她先問客人餓不餓，再告訴她。」 | (Ông cười, dao lại chuyển động) Cha cô nói: "Đợi khi nào nó biết hỏi khách có đói không trước, thì hãy nói cho nó."
@@ -161,7 +161,7 @@
 - 我不怕。您知道他是誰嗎？ | Ta không sợ. Bác biết đó là ai không? | 是個女人，很輕，很傷心。 | Là một nữ nhân, rất nhẹ, rất buồn.
 - 屋頂壞了嗎？明天修。 | Mái nhà hư à? Mai sửa. | 沒有壞，是有人！ | Không hư, là có người! | Có một vị khách đang ở trên mái nhà.
 3 二十年前，我的眼睛還看得見。我最後看見的東西，就是那把劍。小姐，世上有些東西不是藏起來怕人偷，是藏起來怕人看。 | Hai mươi năm trước mắt lão còn nhìn được. Thứ cuối cùng lão nhìn thấy chính là thanh kiếm đó. Tiểu thư, trên đời có những thứ giấu đi không phải vì sợ bị trộm, mà vì sợ bị nhìn thấy.
-- 所以劍是真的，而您是為了它，才留在這裡切蘿蔔的。 | Vậy là thanh kiếm có thật, và vì nó nên bác mới ở lại đây thái củ cải. | 不。我是為了你爹留下的。他給我一把菜刀，說：「這把不會害人。」 | Không. Lão ở lại vì cha cô. Ông ấy đưa lão một con dao bếp, bảo: "Con dao này không hại người."
+- 所以劍是真的，而您是為了它，才留在這裡切蘿蔔的。 | Vậy là thanh kiếm có thật, và vì nó nên bác mới ở lại đây xắt củ cải. | 不。我是為了你爹留下的。他給我一把菜刀，說：「這把不會害人。」 | Không. Lão ở lại vì cha cô. Ông ấy đưa lão một con dao bếp, bảo: "Con dao này không hại người."
 - 您不用說是誰做的。我只想問，現在還痛嗎？ | Bác không cần nói ai đã làm. Ta chỉ muốn hỏi, giờ còn đau không? | ……下雪的時候。（他把一片蘿蔔放到你手裡）甜的，你嚐。 | …Lúc trời tuyết. (Ông đặt một lát củ cải vào tay cô) Ngọt đó, cô nếm đi.
 - 那把劍一定很值錢，賣掉的話，我們就可以離開這裡了。 | Thanh kiếm đó chắc đáng tiền lắm, bán đi là mình rời khỏi đây được. | 值錢。值三條人命，加上一雙眼睛。你開價吧。 | Đáng tiền. Đáng ba mạng người, cộng thêm một đôi mắt. Cô ra giá đi. | Ông vừa kể cái giá thật của thanh kiếm.
 
@@ -190,7 +190,7 @@
 - 風停以前，它不屬於任何人。風停以後，你們再問自己一次，還要不要。 | Trước khi gió ngừng, nó không thuộc về ai. Gió ngừng rồi, các vị tự hỏi mình một lần nữa xem còn muốn không. | ……等風停。你爹當年，也是這句話。好，老子等。 | …Đợi gió ngừng. Năm đó cha ngươi cũng nói câu này. Được, lão tử đợi.
 - 你們三個到外面去打一場，誰贏了那把劍就歸誰，這樣最公平了。 | Ba vị ra ngoài đánh một trận, ai thắng thì thanh kiếm thuộc về người đó, vậy là công bằng nhất. | 外面？出去就是個死。掌櫃的，你這是送客，還是送葬？ | Ra ngoài? Ra là chết. Chưởng quầy, ngươi tiễn khách hay tiễn đưa linh cữu đó? | Luật của quán là không để ai chết.
 2 我們三個都要那把劍。你說怎麼辦？ | Ba tụi ta đều muốn thanh kiếm đó. Ngươi bảo làm sao?
-- 先坐下來，喝一杯熱茶吧。 | Ngồi xuống đã, uống chén trà nóng đi. | 茶？……好吧，外面冷死了。 | Trà? …Thôi được, ngoài kia lạnh chết đi được.
+- 先坐下來，喝一杯熱茶吧。 | Ngồi xuống đã, uống chén trà nóng đi. | 茶？……好吧，外面冷死了。 | Trà? …Thôi được, ngoài kia lạnh muốn chết.
 - 你們為什麼要它？一個一個說。 | Vì sao các vị muốn nó? Nói từng người một. | 一個一個說？那我先說！ | Từng người một? Vậy ta nói trước!
 - 我去睡覺了，你們慢慢打。 | Ta đi ngủ đây, các vị cứ từ từ đánh. | 睡覺？你的店會被打壞喔！ | Ngủ? Quán của ngươi bị đánh sập đó! | Chủ quán phải giữ hòa khí.
 3 我跟你說實話。這把劍我不想用，我想毀了它。二十年前那一戰，拔劍的是你爹，推他出去的，是我們這些在旁邊叫好的人。 | Ta nói thật với ngươi. Thanh kiếm này ta không muốn dùng, ta muốn hủy nó. Trận chiến hai mươi năm trước, người rút kiếm là cha ngươi, còn người đẩy ông ấy ra là lũ đứng bên cạnh reo hò tụi ta.
@@ -252,7 +252,7 @@
 3 我女兒下個月結婚。如果封站調查，我可能趕不上。你看，我先告訴你這件事，是要你知道，我現在的判斷，不一定可靠。 | Tháng sau con gái tôi cưới. Nếu phong tỏa trạm để điều tra, có thể tôi không về kịp. Cô xem, tôi nói trước chuyện này là để cô biết, phán đoán của tôi lúc này chưa chắc đáng tin.
 - 您會這樣說，就表示您還可靠。決定，我們三個一起做。 | Ông nói được vậy tức là vẫn đáng tin. Quyết định thì ba người chúng ta cùng làm. | ……三個人。加上小八，四個。好，開會。 | …Ba người. Tính cả Tiểu Bát là bốn. Được, họp.
 - 謝謝您信任我。那我來當那個，一定會說「不行」的人。 | Cảm ơn ông đã tin tôi. Vậy tôi sẽ làm người chắc chắn nói "không được". | 這是整個太空站最重要的工作。我女兒會謝謝你的……也許。 | Đó là công việc quan trọng nhất cả trạm. Con gái tôi sẽ cảm ơn cô… có lẽ vậy.
-- 那我們更不應該說出去，讓您可以準時去參加婚禮。 | Vậy ta càng không nên nói ra, để ông dự đám cưới cho đúng giờ. | 語晨，如果我們錯了，她等到的就不是遲到的爸爸。 | Ngữ Thần, nếu ta sai, thứ nó đợi được sẽ không phải là ông cha tới trễ đâu. | Ông tự nói ra điểm yếu để bạn giúp ông tỉnh táo.
+- 那我們更不應該說出去，讓您可以準時去參加婚禮。 | Vậy ta càng không nên nói ra, để ông dự đám cưới cho đúng giờ. | 語晨，如果我們錯了，她等到的就不是遲到的爸爸。 | Ngữ Thần, nếu ta sai, thứ nó đợi được sẽ không phải là một người ba tới trễ đâu. | Ông tự nói ra điểm yếu để bạn giúp ông tỉnh táo.
 
 @saa3 zhiwu | Khoang vườn | Cô bạn trồng khoai lang. | ok>saa4+1 ok>saa4 bad
 ~ Khoang vườn là chỗ duy nhất trên trạm có mùi. Đồng nghiệp thứ ba, nhà thực vật học, đang trò chuyện với một dây khoai lang. Cô nhìn bạn, rồi nhìn những chiếc lá.
@@ -276,7 +276,7 @@
 1 嘉南號，這裡是地面。我們收到報告了。不過很奇怪，我們這邊昨天晚上，也收到你們的一段訊號，長度剛好十一分鐘。是你們發的嗎？ | Gia Nam, đây là mặt đất. Chúng tôi nhận được báo cáo rồi. Nhưng lạ lắm, đêm qua bên này cũng nhận được một đoạn tín hiệu từ các bạn, dài đúng mười một phút. Các bạn phát à?
 - 不是。昨天晚上我們都在睡。請把那段訊號傳回來給我們。 | Không. Đêm qua chúng tôi đều ngủ. Xin gửi đoạn tín hiệu đó lại cho chúng tôi. | 馬上傳。……語晨，我先說，我們這裡的人聽了，都安靜了很久。 | Gửi ngay. …Ngữ Thần, tôi nói trước, người ở đây nghe xong đều im lặng rất lâu.
 - 在回答以前，我想確認：那段訊號，是從我們的天線發出去的嗎？ | Trước khi trả lời tôi muốn xác nhận: tín hiệu đó phát ra từ ăng-ten của chúng tôi à? | 是你們的天線。可是方向……不是從裡面發的，像是「經過」你們。 | Là ăng-ten của các bạn. Nhưng hướng thì… không phải phát từ bên trong, giống như là "đi ngang qua" các bạn.
-- 是我們發的沒錯，應該是小八半夜太無聊，自己在玩天線吧。 | Chúng tôi phát đó, chắc là nửa đêm Tiểu Bát buồn chán tự nghịch thôi. | 小八，是這樣嗎？（小八：「我沒有無聊的功能。」） | Tiểu Bát, có phải vậy không? (Tiểu Bát: "Tôi không có chức năng buồn chán.") | Đừng khẳng định điều chưa kiểm chứng.
+- 是我們發的沒錯，應該是小八半夜太無聊，自己在玩天線吧。 | Chúng tôi phát đó, chắc là nửa đêm Tiểu Bát buồn chán quá nên tự phá ăng-ten chơi thôi. | 小八，是這樣嗎？（小八：「我沒有無聊的功能。」） | Tiểu Bát, có phải vậy không? (Tiểu Bát: "Tôi không có chức năng buồn chán.") | Đừng khẳng định điều chưa kiểm chứng.
 2 你們好！我是地面的小許。你們聽得到嗎？ | Chào các bạn! Tôi là Tiểu Hứa dưới mặt đất. Các bạn nghe được không?
 - 聽得到！外面在下雨嗎？ | Nghe được! Ngoài đó đang mưa à? | 對，下得很大。你們想聽嗎？ | Ừ, mưa lớn lắm. Các bạn muốn nghe không?
 - 聽得很清楚。我們有一個問題。 | Nghe rõ lắm. Chúng tôi có một vấn đề. | 我知道，是時間的問題，對吧？ | Tôi biết, vấn đề thời gian đúng không?
@@ -297,7 +297,7 @@
 2 有人在數數字。你聽，一、二、三……是誰？ | Có ai đang đếm số. Cậu nghe nè, một, hai, ba… ai vậy?
 - 不知道。我們回答他，好不好？ | Không biết. Mình trả lời người đó nha? | 好。我們也來數。 | Được. Mình cũng đếm.
 - 從哪裡來的？你找得到嗎？ | Từ đâu tới? Cậu tìm ra được không? | 找到了。很遠，可是不是地球。 | Tìm ra rồi. Rất xa, nhưng không phải Trái Đất.
-- 我數學不好，你來數吧。 | Tôi kém toán, cậu đếm đi. | 不是考試，語晨。 | Có phải thi đâu, Ngữ Thần. | Tiểu Bát hỏi ai đang gửi tín hiệu.
+- 我數學不好，你來數吧。 | Tôi dở toán, cậu đếm đi. | 不是考試，語晨。 | Có phải thi đâu, Ngữ Thần. | Tiểu Bát hỏi ai đang gửi tín hiệu.
 3 我有一個問題，不在我的任務裡：如果我也失聯四十年，有一天發出聲音，你希望聽到的人，做什麼？ | Tôi có một câu hỏi không nằm trong nhiệm vụ: nếu tôi cũng mất liên lạc bốn mươi năm, rồi một ngày phát ra âm thanh, cậu mong người nghe được sẽ làm gì?
 - 我希望他們先回一句：「我們聽到了，慢慢說。」 | Tôi mong họ đáp lại một câu trước đã: "Chúng tôi nghe thấy rồi, cứ từ từ nói." | 我要用這句回覆。這一次，不等命令。……語晨，謝謝你。 | Tôi sẽ dùng câu này để hồi đáp. Lần này không đợi lệnh. …Ngữ Thần, cảm ơn cậu.
 - 你不會失聯四十年，因為第一天我就會去找你。 | Cậu sẽ không mất liên lạc bốn mươi năm đâu, vì ngay ngày đầu tiên tôi đã đi tìm cậu rồi. | ……我的溫度，剛剛上升了零點三度。原因：不明。 | …Nhiệt độ của tôi vừa tăng không phẩy ba độ. Nguyên nhân: không rõ.
