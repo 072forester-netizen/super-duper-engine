@@ -350,7 +350,7 @@ window.Exam = (K) => {
     return { s, sd: Math.max(2, Math.round(sd * (y[1] - y[0]) / (x[1] - x[0]))), right, n: list.length, lv: lvOf(band, k, s) };
   }
   function submit(R) {
-    const h = { t: R.t, b: R.band }, by = {};
+    const h = { t: R.t, b: R.band, done: today() }, by = {};
     for (const k of R.sk) {
       const r = score(R.band, k, R.it[k]); h[k] = [r.s, r.right, r.n, r.lv];
       for (const it of R.it[k]) {
@@ -384,6 +384,8 @@ window.Exam = (K) => {
         : k === 'l' ? 'Xem lại lời thoại của câu sai bên dưới, nghe lại rồi đọc theo.' : id === 'fp' ? 'Xem từ đứng trước và sau chỗ trống, rồi đọc cả câu để thử.' : 'Xem lại câu sai bên dưới, tìm câu trong bài làm căn cứ cho đáp án.';
       return { name, k, t, way, tip };
     }, tips = top.map(adv);
+    // Hành trình mỗi ngày lấy phần yếu từ đây để chọn chặng: [trò, tên phần, đúng, tổng]
+    if (just && S.h[0] && S.h[0].t === R.t) { S.h[0].w = tips.map((a) => [a.way[0].slice(2), a.name, a.t.r, a.t.n]); saveG(); }
     const was = S.h.filter((x) => x.b === R.band && x.t !== R.t && x.t < R.t && [...R.sk].some((k) => x[k])).slice(0, 4);
     const scoreCard = (k) => {
       const r = res[k], c = band.cut[k], up = r.lv === band.lv[1] ? 0 : r.lv ? c[1] : c[0], old = was.find((x) => x[k]);
@@ -449,7 +451,7 @@ window.Exam = (K) => {
   return {
     view, load: exLoad, again,
     lv: (k) => { const [u] = keyCut(k); return u ? u.lv : 0; },
-    badge: () => { const R = readRun(), h = S.h[0]; return R ? 'Đang thi dở' : h ? `Band ${h.b} · ${['l', 'r'].filter((k) => h[k]).map((k) => `${NAME[k][1]} ${h[k][0]}`).join(' · ')}` : 'Nghe, Đọc · Band A, B, C'; },
+    badge: () => { const R = readRun(), h = S.h[0]; return R ? 'Đang thi dở' : h ? `Band ${h.b} · ${['l', 'r'].filter((k) => h[k]).map((k) => `${NAME[k][1]} ${h[k][0]}`).join(' · ')}` : 'Band A, B, C'; },
     out: () => ({ h: S.h, seen: S.seen }),
     merge(r) {
       const by = new Map(); S.h.concat(Array.isArray(r.h) ? r.h.filter((x) => x && x.t && BAND[x.b]) : []).forEach((x) => by.set(x.t, x)); S.h = [...by.values()].sort((a, b) => b.t - a.t).slice(0, 30);

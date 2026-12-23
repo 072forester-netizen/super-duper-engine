@@ -94,6 +94,7 @@
   G.opp = G.opp || { lv: 2, kind: 't', best: {} };
   G.conv = G.conv || { len: 20, best: {} };
   let EX = null;   // 考 Kỳ thi TOCFL (games/exam.js), dựng ở cuối tệp
+  let DY = null;   // 程 Hành trình mỗi ngày (games/day.js), dựng ở cuối tệp
   /* Bắt thanh điệu, Xếp câu (2.35.0): bl = kỷ lục từng cấp, để Chỉ số tính theo cấp đã đạt kỷ lục chứ không theo nút đang chọn.
      Kỷ lục từ bản cũ không ghi cấp: tìm cấp trong bảng tuần, không có thì lấy cấp đang chọn, ghi lại một lần. */
   function bestLv(g) {
@@ -154,6 +155,7 @@
     ['listen', 'measure', 'fill', 'chain', 'nums', 'opp', 'talk', 'conv'].forEach((k) => { if (G[k]) o[k] = { best: G[k].best || {} }; });
     if (G.conv.last) o.conv.last = G.conv.last;
     if (EX) o.exam = EX.out();
+    if (DY) o.day = DY.out();
     if (G.nums && G.nums.redo) o.nums.redo = G.nums.redo;
     if (G.seen) o.seen = G.seen;
     o.note = G.note; o.again = { d: G.again.d };
@@ -189,6 +191,7 @@
     if (R.exam && EX) EX.merge(R.exam);
     if (R.again) max(G.again, 'd', R.again.d);
     if (R.abil) abMerge(R.abil);
+    if (R.day && DY) DY.merge(R.day);
     if (R.pairs) { // Lật cặp: thời gian ít hơn là tốt hơn
       const b = (sec('pairs').best = sec('pairs').best || {});
       Object.entries(R.pairs.best || {}).forEach(([x, v]) => { if (v && (!b[x] || v < b[x])) b[x] = v; });
@@ -969,7 +972,8 @@
     // nhạc sảnh chơi liền qua các trang ngoài ván; vào hoặc rời ván thì đổi bản
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, exam: (a) => EX.view(a), level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
+    const pop = $('.dy-pop'); if (pop) pop.remove();
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, exam: (a) => EX.view(a), day: () => DY.view(), level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
     else { v(arg); window.scrollTo(0, 0); }
   }
@@ -1152,9 +1156,21 @@
       '<svg width="22" height="32" viewBox="0 0 22 32"><path d="M11 1 20 11 11 31 2 11z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><path d="M2 11h18M9 4l4 7-3 6 2 6" stroke="#4a4370" stroke-width="1" fill="none"/></svg>'],
     sword: ['<svg width="20" height="34" viewBox="0 0 20 34"><defs><linearGradient id="lf-sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e9f6ff"/><stop offset=".5" stop-color="#9fd8ff"/><stop offset="1" stop-color="#4a7fb8"/></linearGradient></defs><path d="M10 1 13 6v16H7V6z" fill="url(#lf-sw)"/><path d="M10 2v20" stroke="#fff" stroke-width=".8" opacity=".8"/><path d="M2 22h16l-1.5 2.6h-13z" fill="#f5c24c"/><rect x="8.5" y="24.6" width="3" height="6" fill="#8f1f19"/><circle cx="10" cy="31.8" r="2" fill="#f5c24c"/><circle cx="10" cy="23.3" r="1.2" fill="#e8473c"/></svg>',
       '<svg width="20" height="34" viewBox="0 0 20 34"><path d="M7 13l6-2v11H7z" fill="#2a2450" stroke="#4a4370" stroke-width="1"/><path d="M2 22h16l-1.5 2.6h-13z" fill="#4a4370"/><rect x="8.5" y="24.6" width="3" height="6" fill="#2a2450" stroke="#4a4370" stroke-width=".8"/><circle cx="10" cy="31.8" r="2" fill="#4a4370"/></svg>'],
+    /* quà của chuỗi ngày học (2.37.0, games/day.js GIFTS): trà sữa trân châu, đèn trời, Ngọc Sơn, Taipei 101, mặt trời mọc */
+    tea: ['<svg width="22" height="32" viewBox="0 0 22 32"><path d="M14 1.5 11 14" stroke="#ff8a7a" stroke-width="2.6" stroke-linecap="round"/><path d="M3 10h16l-1.8 19.4A2 2 0 0 1 15.2 31H6.800a2 2 0 0 1-2-1.600z" fill="#dca268"/><path d="M3 10h16l-.5 5q-4 2-7.5 0t-7.5 0z" fill="#ffe6c4"/><rect x="1.5" y="7.5" width="19" height="3.4" rx="1.7" fill="#fff6e6"/><g fill="#43210f"><circle cx="7.5" cy="28" r="1.7"/><circle cx="11.3" cy="28.3" r="1.7"/><circle cx="15" cy="27.8" r="1.7"/><circle cx="9.3" cy="24.9" r="1.7"/><circle cx="13.2" cy="24.7" r="1.7"/></g></svg>',
+      '<svg width="22" height="32" viewBox="0 0 22 32"><path d="M3 10h16l-1.8 19.4A2 2 0 0 1 15.2 31H6.800a2 2 0 0 1-2-1.600z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><rect x="1.5" y="7.5" width="19" height="3.4" rx="1.7" fill="#4a4370"/></svg>'],
+    sky: ['<svg width="26" height="32" viewBox="0 0 26 32"><defs><linearGradient id="lf-sk" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff0b8"/><stop offset=".4" stop-color="#ffb04a"/><stop offset="1" stop-color="#e2502f"/></linearGradient></defs><path d="M2.5 11C2.5 3.5 7 1 13 1s10.5 2.5 10.5 10c0 6-2.5 10-3.5 16H6c-1-6-3.5-10-3.5-16z" fill="url(#lf-sk)"/><path d="M9.5 1.600Q6.5 12 10 27M16.5 1.600Q19.5 12 16 27" stroke="#a8331d" stroke-width=".9" fill="none" opacity=".5"/><ellipse cx="13" cy="27" rx="7" ry="1.8" fill="#8f3a1c"/><path d="M13 23q2.6 2.6 1.6 5a1.8 1.8 0 0 1-3.2 0q-1-2.4 1.6-5z" fill="#fffbe0"/></svg>',
+      '<svg width="26" height="32" viewBox="0 0 26 32"><path d="M2.5 11C2.5 3.5 7 1 13 1s10.5 2.5 10.5 10c0 6-2.5 10-3.5 16H6c-1-6-3.5-10-3.5-16z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><ellipse cx="13" cy="27" rx="7" ry="1.8" fill="#4a4370"/></svg>'],
+    jade: ['<svg width="34" height="28" viewBox="0 0 34 28"><defs><linearGradient id="lf-jd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#58d6b0"/><stop offset="1" stop-color="#12584a"/></linearGradient></defs><path d="M22 9 33 27H12z" fill="#2c8f78"/><path d="M14 2 28 27H1z" fill="url(#lf-jd)"/><path d="M14 2 19.6 12l-2.8-1.2-2.3 2.7-2.6-2.5-3.2 1.500z" fill="#fff"/><path d="M22 9l3.6 5.9-2.6-.6-1.6 1.400z" fill="#e9fbf5"/></svg>',
+      '<svg width="34" height="28" viewBox="0 0 34 28"><path d="M22 9 33 27H12zM14 2 28 27H1z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/></svg>'],
+    t101: ['<svg width="20" height="36" viewBox="0 0 20 36"><defs><linearGradient id="lf-tw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9af0e2"/><stop offset=".5" stop-color="#46b7b0"/><stop offset="1" stop-color="#1d6a78"/></linearGradient></defs><path d="M10 0v6" stroke="#ffe9a8" stroke-width="1.6" stroke-linecap="round"/><g fill="url(#lf-tw)"><path d="M7.5 5h5l.8 3H6.700zM5.2 8h9.600l-1.3 4.200h-7zM5.2 12.600h9.600l-1.3 4.200h-7zM5.2 17.200h9.600l-1.3 4.200h-7zM5.2 21.800h9.600l-1.3 4.200h-7zM5.5 26.400h9l2.5 9H3z"/></g><path d="M5.2 8h9.600M5.2 12.600h9.600M5.2 17.200h9.600M5.2 21.800h9.6" stroke="#ffe9a8" stroke-width=".9"/></svg>',
+      '<svg width="20" height="36" viewBox="0 0 20 36"><path d="M7.5 5h5l.8 3H6.700zM5.2 8h9.600l-1.3 4.200h-7zM5.2 12.600h9.600l-1.3 4.200h-7zM5.2 17.200h9.600l-1.3 4.200h-7zM5.2 21.800h9.600l-1.3 4.200h-7zM5.5 26.400h9l2.5 9H3z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/></svg>'],
+    sun: ['<svg width="32" height="28" viewBox="0 0 32 28"><defs><radialGradient id="lf-su" cx="50%" cy="60%" r="60%"><stop offset="0" stop-color="#fffbe6"/><stop offset=".5" stop-color="#ffd05e"/><stop offset="1" stop-color="#ff8a3a"/></radialGradient></defs><path d="M16 1v4M5.5 5l2.6 3.200M26.5 5l-2.6 3.200M1 14l4 1.200M31 14l-4 1.2" stroke="#ffcf6a" stroke-width="2" stroke-linecap="round"/><path d="M7 21a9 9 0 0 1 18 0z" fill="url(#lf-su)"/><path d="M1 21h30M5 25h22" stroke="#ff9f5a" stroke-width="2" stroke-linecap="round"/></svg>',
+      '<svg width="32" height="28" viewBox="0 0 32 28"><path d="M7 21a9 9 0 0 1 18 0z" fill="#2a2450" stroke="#4a4370" stroke-width="1.2"/><path d="M1 21h30M5 25h22" stroke="#4a4370" stroke-width="2" stroke-linecap="round"/></svg>'],
   };
-  const LIFE_NAMES = [['lantern', '燈 Đèn lồng'], ['heart', '心 Trái tim'], ['knot', '結 Nút thắt'], ['peach', '桃 Đào tiên'], ['shield', '盾 Khiên'], ['flame', '炎 Ngọn lửa'], ['crystal', '晶 Pha lê'], ['sword', '劍 Kiếm']];
-  const lifeIco = () => (LIFE_ICON[G.lifeIcon] ? G.lifeIcon : 'lantern');
+  const LIFE_NAMES = [['lantern', '燈 Đèn lồng'], ['heart', '心 Trái tim'], ['knot', '結 Nút thắt'], ['peach', '桃 Đào tiên'], ['shield', '盾 Khiên'], ['flame', '炎 Ngọn lửa'], ['crystal', '晶 Pha lê'], ['sword', '劍 Kiếm'], ['tea', '茶 Trà sữa'], ['sky', '天燈 Đèn trời'], ['jade', '玉山 Ngọc Sơn'], ['t101', '101 Tháp Đài Bắc'], ['sun', '日 Mặt trời mọc']];
+  const lifeOpen = (v) => !DY || DY.unlocked(v);   // năm mẫu sau là quà của chuỗi ngày học
+  const lifeIco = () => (LIFE_ICON[G.lifeIcon] && lifeOpen(G.lifeIcon) ? G.lifeIcon : 'lantern');
   const hearts = (n, max) => { const f = lifeIco(), I = LIFE_ICON[f]; return `<span class="gm-lives lf-${f}">${Array.from({ length: max }, (_, k) => `<i class="${k < n ? 'on' : ''}">${k < n ? I[0] : I[1]}</i>`).join('')}</span>`; };
   const lifeUI = (n, max) => { if (max) Music.tense(max === 1 ? 0.9 : 1 - n / max * 0.75); const h = $('.gm-hud .gm-lives'); if (h) h.outerHTML = hearts(n, max); const t = $('.gm-hud .gm-lives'); if (t && t.children[n]) t.children[n].classList.add('lost'); };
   /* Nhãn cấp TOCFL (người dùng 2026-12-19: làm nổi bật cấp độ): mỗi cấp một màu, A1 ngọc · A2 lam · B1 vàng · B2 đỏ. */
@@ -1300,6 +1316,7 @@
     }
     if (DUEL.done) { const d = DUEL.done; DUEL.done = null; DUEL.mix = null; app.insertAdjacentHTML('afterbegin', '<div class="card gm-vsres" id="gm-vsres"><p class="note">Đang chờ kết quả trận đấu…</p></div>'); duelResult(d); }
     if (o.win) sfx('win');
+    if (DY) DY.after($('.gm-res'));
   }
 
   /* ---------- trang chủ ---------- */
@@ -1318,6 +1335,7 @@
       <div class="lb-main">`
       : '<div class="gm-hero"><h1 class="gm-logo">遊記</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
+        ${DY ? card('#/day', '程', 'Hành trình', DY.desc(), DY.badge(), 2) : ''}
         ${EX ? card('#/exam', '考', 'Kỳ thi TOCFL', 'Thi thử Nghe và Đọc như đề thật, có tính giờ, cuối bài chỉ ra phần cần luyện', EX.badge(), 1) : ''}
         ${card('#/conv', '播', 'Nghe hội thoại', 'Nghe đoạn hội thoại, thông báo như đề thi, chọn đáp án trong 10 giây, hết ván tính điểm TOCFL', G.conv.last ? `TOCFL ${G.conv.last.s} · ${cvLevel(G.conv.last.s)}` : '', 1)}
         ${SITE.solo ? card('#/again', '溫', 'Ôn câu sai', agDesc(), agBadge(), 2) : ''}
@@ -1346,7 +1364,7 @@
       ${false ? `<a class="card gm-card gm-rankcard" href="#/duel"><span class="gm-em c0">鬥</span><span class="gm-txt"><b>Đấu trực tiếp</b><span class="note">Hai người cùng chơi một bộ câu, thấy điểm của nhau</span></span><span class="go">${ic('next')}</span></a>` : ''}
       ${false ? `<a class="card gm-card gm-rankcard" href="#/rank"><span class="gm-em c2">榜</span><span class="gm-txt"><b>Bảng xếp hạng</b><span class="note">Tổng thể có bậc hạng, từng trò, từng cấp · tuần này và mọi lúc</span></span><span class="gm-badge">${esc(Rank.me().name)}</span><span class="go">${ic('next')}</span></a>` : ''}
       <p class="note gm-foot"><span id="gm-sync"></span><span class="gm-klink"> <a href="#/keys">Phím tắt máy tính</a>.</span>${window.speechSynthesis ? '' : ' Máy chưa có giọng đọc tiếng Trung nên các nút nghe sẽ im.'}</p>`;
-    if (SITE.solo) Lobby.sun(tierPc()), Lobby.stage($('.st'), LB, '#/' + agFirst(), (g) => { G.last = g.href.slice(2); saveG(); });
+    if (SITE.solo) Lobby.sun(tierPc()), Lobby.stage($('.st'), LB, '#/' + agFirst(), (g) => { if (g.href !== '#/day') { G.last = g.href.slice(2); saveG(); } });
     weakGo($('.lb-weak'), weakPick());
     homeTop();
     footNote();
@@ -1689,7 +1707,7 @@
         <p class="note" id="sy-msg"><span id="gm-sync"></span></p></div>
       <div class="card gm-sform"><h3 class="gm-side-h">Biểu tượng mạng</h3>
         <p class="note">Hình hiện ở ô Mạng khi chơi.</p>
-        <div class="lf-pick" id="lf-pick">${LIFE_NAMES.map(([v, l]) => `<button data-v="${v}" class="${lifeIco() === v ? 'on' : ''}" aria-pressed="${lifeIco() === v}"><span class="gm-lives lf-${v}"><i class="on">${LIFE_ICON[v][0]}</i><i class="on">${LIFE_ICON[v][0]}</i><i>${LIFE_ICON[v][1]}</i></span><span>${l}</span></button>`).join('')}</div></div>
+        <div class="lf-pick" id="lf-pick">${LIFE_NAMES.map(([v, l]) => `<button data-v="${v}"${lifeOpen(v) ? '' : ' disabled'} class="${lifeIco() === v ? 'on' : ''}" aria-pressed="${lifeIco() === v}"><span class="gm-lives lf-${v}"><i class="on">${LIFE_ICON[v][0]}</i><i class="on">${LIFE_ICON[v][0]}</i><i>${LIFE_ICON[v][1]}</i></span><span>${l}</span>${lifeOpen(v) ? '' : `<small>Chuỗi ${DY.giftDays(v)} ngày</small>`}</button>`).join('')}</div></div>
       ${window.Emblem ? `<div class="card gm-sform"><h3 class="gm-side-h">Hình nền huy hiệu hạng</h3>
         <p class="note">Bậc của bạn: <span class="gm-tier ${G.tier || 'r1'}">${esc(tName(G.tier || 'r1'))}</span>. Bậc càng cao, huy hiệu càng nhiều chi tiết và hiệu ứng. Chọn được các bậc đã đạt.</p>
         <div class="gm-picks" id="em-mode">${[['me', 'Theo bậc của tôi'], ['off', 'Tắt']].map(([v, l]) => `<button class="gm-pick${(G.bgEm || 'me') === v ? ' on' : ''}" data-v="${v}">${l}</button>`).join('')}</div>
@@ -1697,7 +1715,7 @@
         <button class="btn" id="em-try">Xem thử màn thăng hạng</button></div>` : ''}</div></div>`;
     footNote(); sizeWire();
     $('#lf-pick').addEventListener('click', (e) => {
-      const x = e.target.closest('[data-v]'); if (!x) return; sfx('tap'); G.lifeIcon = x.dataset.v; saveG();
+      const x = e.target.closest('[data-v]'); if (!x || x.disabled) return; sfx('tap'); G.lifeIcon = x.dataset.v; saveG();
       document.querySelectorAll('#lf-pick button').forEach((b) => { const on = b === x; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
       const l = x.querySelectorAll('.gm-lives i')[1]; if (l) { l.classList.remove('lost'); void l.offsetWidth; l.classList.add('lost'); }   // xem thử hiệu ứng mất mạng
     });
@@ -1745,7 +1763,7 @@
   const fmtT = (ms) => { const t = Math.round(ms / 1000); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
   const LB = [], GL = SITE.solo ? { tones: '聲', order: '句', pairs: '對', listen: '聽', parts: '部', measure: '量', fill: '填', chain: '接', nums: '數', opp: '反', conv: '播' } : {}; // các trò trên sảnh, theo thứ tự ô
   const card = (href, zh, name, desc, badge, c) => SITE.solo
-    ? (LB.push({ href, zh, name: esc(name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile${/exam/.test(href) ? ' wide full' : /conv|again/.test(href) ? ' wide' : ''}" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
+    ? (LB.push({ href, go: href === '#/day' ? (DY.begun() ? 'Đi tiếp' : 'Bắt đầu') : '', zh, name: esc(href === '#/day' ? 'Hành trình mỗi ngày' : name), desc: esc(desc), badge: esc(badge) }), `<a class="lb-tile${/day|exam|conv|again/.test(href) ? ' wide' : ''}" href="${href}"><span class="lb-zh zh no-tone">${zh}</span><b>${esc(name)}</b>${badge ? `<small>${esc(badge)}</small>` : ''}</a>`)
     : `<a class="card gm-card" href="${href}"><span class="gm-em c${c}">${zh}</span>
     <span class="gm-txt"><b>${esc(name)}</b><span class="note">${esc(desc)}</span></span>${badge ? `<span class="gm-badge">${esc(badge)}</span>` : ''}<span class="go">${ic('next')}</span></a>`;
 
@@ -4186,7 +4204,7 @@
   const agDesc = () => { const n = agDue().length; return agDone() ? 'Hôm nay bạn đã ôn xong' : n ? `Hôm nay có ${Math.min(agSize(), n)} câu từng sai cần gặp lại` : 'Câu sai ở mọi trò tự vào đây để ôn lại'; };
   // mở web lần đầu trong ngày mà có câu cần ôn: sảnh đưa trò này ra trước, một lần
   let agTold = false;
-  const agFirst = () => { if (!agTold && !agDone() && agDue().length) { agTold = true; return 'again'; } agTold = true; return G.last || 'tones'; };
+  const agFirst = () => { if (DY && DY.open()) return 'day'; if (!agTold && !agDone() && agDue().length) { agTold = true; return 'again'; } agTold = true; return G.last || 'tones'; };
   // lần đầu có sổ: đưa câu đang sai ở từng trò (đã nhớ từ các bản trước) vào sổ
   function noteSeed() {
     if (G.noteOn) return;
@@ -4588,6 +4606,12 @@
   if (window.Exam) EX = window.Exam({
     $, $$, app, esc, G, saveG, DATA, shuffle, today, note, lvTag, sayBtn, ic, back, Cast, clock, timeBar, startScreen, seenOf, dataUrl, cvLoad, flLoad, fitFull, hitKey, optIdx, zhOpt, abLine,
     AB_CUT, AB_HARD, CV_RATE, CV_KIND, TOC, ns: NS, gnow, quiet: () => { lastSong = null; Music.stop(); }, onLeave: (f) => { cleanup = f; }
+  });
+
+  /* 程 Hành trình mỗi ngày: chọn chặng, đếm giờ, chuỗi ngày, quà nằm ở games/day.js */
+  if (SITE.solo && window.Day && EX) DY = window.Day({
+    $, $$, app, esc, G, saveG, TOC, today, lvTag, sayBtn, back, sfx, dataUrl, keep: () => ls.set(GKEY, JSON.stringify(G)), exam: () => G.exam.h, level: abNow, weak: (E) => weakPick(E).weak,
+    due: () => agDue().length, againDone: agDone, duel: () => (DUEL.on ? DUEL.game || 'duel' : ''), icon: (v) => LIFE_ICON[v][0], iconName: (v) => LIFE_NAMES.find((x) => x[0] === v)[1]
   });
 
   /* ---------- khởi động ---------- */
