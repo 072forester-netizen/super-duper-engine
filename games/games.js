@@ -347,7 +347,7 @@
         const r = await fetch(API + '/api/me', { headers: { Authorization: 'Bearer ' + c } });
         const j = await r.json().catch(() => ({}));
         if (!r.ok) throw new Error(j.error || 'Mã không đúng');
-        setMe({ code: c, name: j.name });
+        setMe({ code: c, name: j.name }); ls.set(NS + '.bang', '{}'); // bảng đã lưu là của người chơi cũ
         return j.name;
       },
       duelScore(code, score, round, forfeit) { const t = ticket; ticket = null; return (t || Promise.resolve(null)).then((run) => call('/api/duel/' + code + '/score', { method: 'POST', body: { run, score, round, forfeit: !!forfeit } })); },
@@ -1583,43 +1583,68 @@
     if (rows.length < 3) return { top: '', from: 0 };
     return { from: 3, top: `<div class="pd">${[1, 0, 2].map((i) => { const x = rows[i]; return `<div class="pd-p p${i + 1}${x.me ? ' me' : ''}"><i>${i + 1}</i><b>${esc(x.name)}</b>${sub(x, i + 1)}<strong>${val(x)}</strong></div>`; }).join('')}</div>` };
   }
+  /* Bảng hiện liền theo trang, không chờ mạng (2.36.2): vẽ ngay bảng lưu lần trước, có số mới thì thay tại chỗ, giống hệt thì không vẽ lại.
+     Chưa có bảng lưu (lần đầu, tuần mới): vẽ khung chờ bằng chính mẫu thật với số giả nên dữ liệu về không xô trang.
+     draw(j) trả { list, mine } là HTML của #rk-list và #rk-mine. */
+  const BANG = NS + '.bang';
+  function liveBoard(k, load, draw, fake, got) {
+    const box = $('#rk-list'), mb = $('#rk-mine'), pg = box.closest('.pg-rank');
+    const was = readJSON(BANG, {})[k], old = was && (k !== 'week' || was.w === weekNo()) ? was.j : null;
+    let shown = '';
+    const put = (j, wait) => {
+      const h = draw(j), sig = h.list + h.mine; if (sig === shown && !wait) return;
+      shown = wait ? '' : sig;
+      const first = !wait && pg.classList.contains('sk');
+      pg.classList.toggle('sk', !!wait); if (first) pg.classList.add('sk-in');
+      [[box, h.list], [mb, h.mine]].forEach(([el, x]) => { el.innerHTML = x; el.hidden = false; el.setAttribute('aria-hidden', String(!!wait)); });
+    };
+    if (old) put(old); else put(fake, true);
+    load().then((j) => {
+      const all = readJSON(BANG, {}); all[k] = { w: weekNo(), j }; ls.set(BANG, JSON.stringify(all));
+      if (box.isConnected) put(j);
+      if (got) got(j);
+    }).catch((e) => {
+      if (!box.isConnected) return;
+      if (old) { pg.querySelector('.pg-foot').insertAdjacentHTML('beforeend', '<p class="note">Chưa tải được số mới, đang hiện bảng lưu lần trước.</p>'); return; }
+      pg.classList.remove('sk'); mb.hidden = true; box.removeAttribute('aria-hidden');
+      box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`;
+    });
+  }
+  const fakeRows = (o) => [1, 2, 3, 4, 5].map((i) => Object.assign({ name: 'Người chơi', me: i === 1 }, o));
   function soloList(box) {
     if (!Rank.on()) { box.innerHTML = '<p class="note">Bảng solo cần máy chủ xếp hạng.</p>'; return; }
-    Rank.ready().then(() => Rank.call('/api/elo')).then((j) => {
-      if (!$('#rk-list') || RK.g !== 'solo') return;
-      const row = (r, i) => `<div class="gm-brow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} <span class="note">${r.w}T ${r.l}B${r.d ? ' ' + r.d + 'H' : ''}</span></span><b class="gm-bs">${fmtN(r.r)}</b></div>`;
-      const rows = j.top || [], m = j.mine;
-      const pd = podium(rows, (r) => `<small>${r.w}T ${r.l}B${r.d ? ' ' + r.d + 'H' : ''}</small>`, (r) => fmtN(r.r));
+    const wl = (r) => `${r.w}T ${r.l}B${r.d ? ' ' + r.d + 'H' : ''}`, zero = { r: 1000, w: 0, l: 0, d: 0 };
+    liveBoard('solo', () => Rank.ready().then(() => Rank.call('/api/elo')), (j) => {
+      const row = (r, i) => `<div class="gm-brow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} <span class="note">${wl(r)}</span></span><b class="gm-bs">${fmtN(r.r)}</b></div>`;
+      const rows = j.top || [], m = j.mine || zero;
+      const pd = podium(rows, (r) => `<small>${wl(r)}</small>`, (r) => fmtN(r.r));
       let h = pd.top + rows.slice(pd.from).map((r, i) => row(r, i + 1 + pd.from)).join('');
-      if (m && m.rank && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row(Object.assign({ name: Rank.me().name, me: true }, m), m.rank)}`;
-      box.innerHTML = h || '<p class="note">Chưa ai đấu solo. Vào Đấu trực tiếp để mở màn!</p>';
-      const mb = $('#rk-mine');
-      if (mb) { mb.hidden = false; mb.innerHTML = `<div class="pg-me solo"><div><b class="lb-name">${esc(Rank.me().name)}</b><div class="note">${m.rank ? 'Hạng solo ' + m.rank : 'Chưa có trận solo'}</div><strong class="pg-pts">${fmtN(m.r)}</strong>
-        <div class="pg-rec"><span><b>${m.w}</b> thắng</span><span><b>${m.l}</b> thua</span><span><b>${m.d}</b> hòa</span></div><a class="btn" href="#/duel">Đấu trực tiếp</a></div></div>`; }
-    }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
+      if (m.rank && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row(Object.assign({ name: Rank.me().name, me: true }, m), m.rank)}`;
+      return { list: h || '<p class="note">Chưa ai đấu solo. Vào Đấu trực tiếp để mở màn!</p>',
+        mine: `<div class="pg-me solo"><div><b class="lb-name">${esc(Rank.me().name)}</b><div class="note">${m.rank ? 'Hạng solo ' + m.rank : 'Chưa có trận solo'}</div><strong class="pg-pts">${fmtN(m.r)}</strong>
+        <div class="pg-rec"><span><b>${m.w}</b> thắng</span><span><b>${m.l}</b> thua</span><span><b>${m.d}</b> hòa</span></div><a class="btn" href="#/duel">Đấu trực tiếp</a></div></div>` };
+    }, { top: fakeRows(zero), mine: zero });
   }
   function overallList(box) {
     const p = RK.p;
     if (!Rank.on()) { box.innerHTML = '<p class="note">Bảng tổng thể cần máy chủ xếp hạng.</p>'; return; }
-    Rank.overall(p).then((j) => {
-      if (!$('#rk-list') || RK.g !== 'overall' || RK.p !== p) return;
+    const mineHtml = (m) => {
+      const who = `<b class="lb-name">${esc(Rank.me().name)}</b>`;
+      if (!m) return `<div class="pg-me"><div class="lb-em">${Emblem.svg('r1', { id: 'mine' })}</div><div>${who}<div class="note">Chưa có điểm${p === 'week' ? ' tuần này' : ''}. Chơi bất kỳ trò nào để vào bảng.</div></div></div>`;
+      const t = tierOf(m.pts, m.rank), nx = TIERS.find((x) => x[0] > m.pts);
+      const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m.pts - lo) / (nx[0] - lo)) * 100) : 100;
+      return `<div class="pg-me"><div class="lb-em">${Emblem.svg(t[2], { id: 'mine' })}</div><div>${who}<div class="lb-tierrow"><span class="gm-tier ${t[2]}">${t[1]}</span><span class="note">Hạng ${m.rank}</span></div>
+          <strong class="pg-pts">${fmtN(m.pts)}</strong><div class="lb-bar"><i style="width:${pc}%"></i></div><div class="note">${t[2] === 'r8' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
+    };
+    // khung chờ mượn điểm đã biết của người chơi để huy hiệu, bậc và số dòng đúng ngay từ đầu
+    const known = G.tierPts ? { pts: G.tierPts, rank: G.tierRank || 99, boards: 10 } : null;
+    liveBoard(p, () => Rank.overall(p), (j) => {
       const row = (r, i) => `<div class="gm-brow gm-orow${r.me ? ' me' : ''}"><span class="gm-bn">${i}</span><span class="gm-bname">${esc(r.name)} ${tierTag(r.pts, i)}</span><b class="gm-bs">${fmtN(r.pts)}</b></div>`;
-      const rows = j.top || [];
-      const pd = podium(rows, (r, i) => tierTag(r.pts, i), (r) => fmtN(r.pts));
+      const rows = j.top || [], pd = podium(rows, (r, i) => tierTag(r.pts, i), (r) => fmtN(r.pts));
       let h = pd.top + rows.slice(pd.from).map((r, i) => row(r, i + 1 + pd.from)).join('');
       if (j.mine && !rows.some((r) => r.me)) h += `<div class="gm-bgap">…</div>${row({ name: Rank.me().name, pts: j.mine.pts, me: true }, j.mine.rank)}`;
-      box.innerHTML = h || `<p class="note">Chưa ai có điểm${p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu!</p>`;
-      const mb = $('#rk-mine'), m = j.mine;
-      if (p === 'all') tierSet(m);
-      if (mb) {
-        mb.hidden = false;
-        if (!m) { mb.innerHTML = `<div class="pg-me"><div class="lb-em">${Emblem.svg('r1', { id: 'mine' })}</div><div><b class="lb-name">${esc(Rank.me().name)}</b><div class="note">Chưa có điểm${p === 'week' ? ' tuần này' : ''}. Chơi bất kỳ trò nào để vào bảng.</div></div></div>`; return; }
-        const t = tierOf(m.pts, m.rank), nx = TIERS.find((x) => x[0] > m.pts);
-const lo = TIERS.filter((x) => x[0] <= m.pts).pop()[0], pc = nx ? Math.round(((m.pts - lo) / (nx[0] - lo)) * 100) : 100;
-        mb.innerHTML = `<div class="pg-me"><div class="lb-em">${Emblem.svg(t[2], { id: 'mine' })}</div><div><b class="lb-name">${esc(Rank.me().name)}</b><div class="lb-tierrow"><span class="gm-tier ${t[2]}">${t[1]}</span><span class="note">Hạng ${m.rank}</span></div>
-          <strong class="pg-pts">${fmtN(m.pts)}</strong><div class="lb-bar"><i style="width:${pc}%"></i></div><div class="note">${t[2] === 'r8' ? 'Bạn đang ở nhóm 3 người đầu.' : nx ? 'Còn ' + fmtN(nx[0] - m.pts) + ' điểm lên ' + nx[1] + '.' : 'Bậc cao nhất, vào top 3 để thành Thách đấu.'} Có điểm ở ${m.boards} bảng.</div></div></div>`;
-      }
-    }).catch((e) => { if ($('#rk-list')) box.innerHTML = `<p class="note">Không tải được bảng: ${esc(e.message)}.</p>`; });
+      return { list: h || `<p class="note">Chưa ai có điểm${p === 'week' ? ' trong tuần' : ''}. Chơi một ván để đứng đầu!</p>`, mine: mineHtml(j.mine) };
+    }, { top: fakeRows({ pts: 1000 }), mine: known }, (j) => { if (p === 'all') tierSet(j.mine); });
   }
   /* Thu phóng màn hình, cỡ chữ (người dùng 2026-12-22), games/view.js. Chữ đổi ngay khi kéo; cả màn hình thì đổi lúc thả tay,
      vì thanh trượt cũng to nhỏ theo và sẽ chạy khỏi ngón tay. Trong lúc kéo, câu mẫu cho thấy trước. */

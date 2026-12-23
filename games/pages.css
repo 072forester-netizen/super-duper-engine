@@ -85,6 +85,11 @@ html.solo .pg-me .lb-em { width: 96px; }
 .pd-p b { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .pd-p.me b { color: var(--tier-hi); }
 .pd-p strong { font-family: var(--disp); color: var(--text); } .pd-p small { color: var(--muted); } .pd-p .gm-tier { margin: 0; white-space: nowrap; background: var(--sf); }
 html.solo .gm-brow { padding: 12px 8px; }
+/* khung chờ: đúng mẫu thật, chữ ẩn thành vạch; số về thì hiện dần tại chỗ */
+.pg-rank.sk :is(.pd-p b, .pd-p .gm-tier, .pd-p strong, .pd-p small, .gm-bname, .gm-bs, .pg-pts, .gm-mine .note, .gm-mine .gm-tier, .pg-rec span) { color: transparent; background: var(--surface-2); border-color: transparent; border-radius: var(--r-s); }
+.pg-rank.sk :is(.gm-bname, .pg-pts, .pg-me.solo .note) { justify-self: start; } .pg-rank.sk :is(.gm-bname, .pg-rec) * { visibility: hidden; } .pg-rank.sk .lb-bar i { visibility: hidden; }
+@keyframes sk-in { from { opacity: 0; } }
+.pg-rank.sk-in :is(.pd-p, .gm-brow, .pg-me > div:last-child) { animation: sk-in .32s ease-out; }
 
 /* ---------- Trang Tôi ---------- */
 .pg-id { display: grid; grid-template-columns: 96px 1fr; gap: 16px; align-items: center; } html.solo .pg-id .lb-em { width: 96px; } html.solo .pg-id .lb-name { font-size: var(--fs-1); }
@@ -162,4 +167,4 @@ html.solo .pg :is(.gm-srow input) { min-height: 48px; border-radius: var(--r-m);
   .pg-rank .gm-board { grid-column: 2; grid-row: 1 / span 2; } html.solo body.gm main:has(> .pg) { padding-bottom: 16px; }
   .pg-room { grid-template-columns: 1fr 1fr; gap: 8px 24px; align-items: center; } .pg-room > :is(h1, .gm-desc) { grid-column: 2; } .pg-room > #lb-duo { grid-column: 1; grid-row: 1 / span 3; } .pg-room .duo { --h: calc(100dvh - 128px); } .pg-act { grid-column: 2; } .pg-room > .pg-act:has(.gm-vsres) { grid-column: 1 / -1; }
 }
-@media (prefers-reduced-motion: reduce) { .duo-s { transition: none; } .duo.end .duo-s { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .pg-rank.sk-in * { animation: none; } .duo-s { transition: none; } .duo.end .duo-s { animation: none; } }
