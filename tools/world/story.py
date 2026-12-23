@@ -66,6 +66,14 @@ def py(z):
         if c == '數' and a == '我' and b == '不': p[i] = 'shǔ'
         if c == '重' and b == '扣': p[i] = 'chóng'
         if c == '剝': p[i] = 'bō'
+        if c == '切' and b in ('半', '蘿'): p[i] = 'qiē'
+        if c == '數' and (b == '數' and a != '數' or a == '越' or a == '一' and b == '到' or a == '來' and b in ('。', '吧') or a == '會' and b == '球'): p[i] = 'shǔ'
+        if c == '背' and z[i - 1:i + 3] == '要背。背': p[i] = 'bèi'
+        if c == '當' and b in ('歌', '真'): p[i] = 'dàng'
+        if c == '重' and b == '縫': p[i] = 'chóng'
+        if c == '空' and z[i - 1:i + 2] == '先空下': p[i] = 'kòng'
+        if c == '量' and (z[i + 1:i + 3] in ('得到', '不到') or a == '去'): p[i] = 'liáng'
+        if c == '得' and z[i - 1:i] in ('打', '接', '量') and b == '到': p[i] = 'de'
         if c == '量' and a in ('己', '拜', '子') and b in ('水', '一', '的'): p[i] = 'liáng'
         if c == '得' and (z[i - 1:i] in ('坐', '摸', '活') and b == '到' or z[i - 1:i + 2] == '得得獎'): p[i] = 'de'
         if c == '得' and b == '獎': p[i] = 'dé'
@@ -332,7 +340,7 @@ VOC = {'an': [('搬', 'chuyển, dọn (nhà)'), ('房租', 'tiền thuê nhà')
 if __name__ == '__main__':
     import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     ns = dict(L=L, O=O, N=N, CH=CH, VOC=VOC, HERE=os.path.dirname(os.path.abspath(__file__)))
-    for f in ('story2.py', 'story3.py', 'story4.py', 'story5.py', 'story6.py', 'story7.py', 'story8.py', 'story9.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), ns)
+    for f in ('story2.py', 'story3.py', 'story4.py', 'story5.py', 'story6.py', 'story7.py', 'story8.py', 'story9.py', 'story10.py'): exec(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f), encoding='utf-8').read(), ns)
     BY = {i: x for c in CH.values() for i, x in c['nodes'].items()}
     def V(i, lv, l=None, o=(), alt=None, pre=None):   # câu của nút i ở cấp lv; xem level4.py
         x, d = BY[i], {}; assert lv not in x.get('lv', {}) and len(o) == len(x.get('o', [])), (i, lv, len(o))
