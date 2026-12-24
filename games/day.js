@@ -14,9 +14,9 @@ window.Day = (K) => {
     level: ['測', 'Đo nhanh trình độ'], again: ['溫', 'Ôn câu sai'], exam: ['考', 'Kỳ thi TOCFL'], taipei: ['話', 'Giao tiếp', 0, 'Đáp chuyện như đang nhắn tin thật'],
     conv: ['播', 'Nghe hội thoại', 1, 'Có trong phần thi Nghe của mọi Band'], listen: ['聽', 'Nghe chọn chữ', .6, 'Phân biệt các từ đọc gần giống nhau'], nums: ['數', 'Nghe số', .3, 'Giá tiền, giờ, ngày tháng nghe là hiểu ngay'],
     fill: ['填', 'Điền từ', 1, 'Có trong phần thi Đọc của mọi Band'], order: ['句', 'Xếp câu', .7, 'Quen trật tự từ trong câu'], opp: ['反', 'Trái nghĩa', .4, 'Thêm từ vựng theo cặp'], measure: ['量', 'Lượng từ', .35, 'Dùng đúng 本, 張, 件, 條'], chain: ['接', 'Nối chữ', .3, 'Nhớ từ ghép qua từng chữ'],
-    tones: ['聲', 'Bắt thanh điệu', .5, 'Nhớ thanh của từng chữ'], pairs: ['對', 'Lật cặp', .4, 'Nhớ mặt chữ và nghĩa'], parts: ['部', 'Ghép bộ thủ', .5, 'Nhớ chữ qua từng bộ phận'], radicals: ['首', 'Học bộ thủ', .35, 'Thấy bộ thủ là đoán được nghĩa']
+    tones: ['聲', 'Bắt thanh điệu', .5, 'Nhớ thanh của từng chữ'], pairs: ['對', 'Lật cặp', .5, 'Nghe từ rồi tìm chữ hoặc nghĩa thật nhanh'], parts: ['部', 'Ghép bộ thủ', .5, 'Nhớ chữ qua từng bộ phận'], radicals: ['首', 'Học bộ thủ', .35, 'Thấy bộ thủ là đoán được nghĩa']
   };
-  const POOL = { l: ['conv', 'listen', 'nums'], r: ['fill', 'order', 'opp', 'measure', 'chain'], w: ['tones', 'pairs', 'parts', 'radicals', 'measure', 'opp', 'chain'] };
+  const POOL = { l: ['conv', 'listen', 'pairs', 'nums'], r: ['fill', 'order', 'opp', 'measure', 'chain'], w: ['tones', 'parts', 'radicals', 'measure', 'opp', 'chain'] };
   const SIZE = {   // phút từng chặng: đầu buổi, phần yếu, phần kia, phần yếu lần hai, từ và chữ, truyện
     30: { warm: 10, a: 10, b: 10 }, 60: { warm: 10, a: 15, b: 15, w: 10, t: 10 }, 120: { warm: 15, a: 25, b: 20, a2: 20, w: 15, t: 25 }
   };

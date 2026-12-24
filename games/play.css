@@ -207,10 +207,10 @@ html.solo body.gm .v2 .or-out.bad { box-shadow: inset 0 2px 0 var(--v2-bad); }
 
 /* 對: lưng thẻ tối, ghép xong thẻ tan để lộ cảnh */
 .v2 .pr-back { background: var(--sf-2); box-shadow: inset 0 -4px 0 color-mix(in srgb, var(--lit) 46%, var(--sf-2)); } .v2 .pr-back::before { inset: 8px 8px 12px; border: 1px solid color-mix(in srgb, var(--lit) 34%, transparent); }
-.v2 .pr-back span { color: var(--lit); text-shadow: none; font-weight: 500; }
-.v2 .pr-front, .v2 .pr-front:is(.py, .vi) { background: color-mix(in srgb, var(--lit) 20%, var(--sf-2)); color: var(--text); box-shadow: inset 0 -4px 0 var(--lit); } .v2 .pr-front:is(.py, .vi) { background: color-mix(in srgb, var(--sunlit) 20%, var(--sf-2)); box-shadow: inset 0 -4px 0 var(--sunlit); }
+.v2 .pr-back :is(span, .ic) { color: var(--lit); text-shadow: none; font-weight: 500; }
+.v2 .pr-front { background: color-mix(in srgb, var(--lit) 20%, var(--sf-2)); color: var(--text); box-shadow: inset 0 -4px 0 var(--lit); } .v2 .pr-front.loa { background: color-mix(in srgb, var(--sunlit) 20%, var(--sf-2)); box-shadow: inset 0 -4px 0 var(--sunlit); }
 .v2 .pr-card.got .pr-front { background: var(--v2-ok); color: var(--g-ink-jade); box-shadow: inset 0 -4px 0 var(--g-jade-d); } .v2 .pr-card.no .pr-front { background: var(--v2-bad); box-shadow: inset 0 -4px 0 var(--g-bad-d); }
-.v2 .pr-card.got { opacity: .1; transition: opacity .9s .9s; }
+.v2 .pr-card.got { opacity: .1; transition: opacity .9s 2.4s; }   /* đủ lâu để đọc pinyin và nghĩa */
 
 /* 部 và 首 */
 .v2 .gm-arena.sc-parts .pt-stage::before, .v2 .gm-arena.sc-parts .sd-q::before { display: none; }

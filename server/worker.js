@@ -30,7 +30,7 @@ const LV7 = '[1-7]', AB = '(A1|A2|B1|B2|C1|C2|C2\\+|all)';
 const GAMES = {
   tones:   { key: new RegExp('^' + LV7 + '$'), max: (sec) => 200 + sec * 60 },               // 1 từ ≤ 160 điểm, rơi ≥ 2 giây
   order:   { key: new RegExp('^' + AB + '$'), max: (sec) => 1 + sec / 4 },                   // số câu đúng, mỗi câu ≥ 4 giây
-  pairs:   { key: /^(vi|py)[1-7]$/, low: true, min: 8000 },                                   // thời gian (ms), ≥ 8 giây và ≤ thời gian ván
+  pairs:   { key: /^(hz|nv|vi|py)[1-7]$/, low: true, min: 8000 },                             // thời gian (ms), ≥ 8 giây và ≤ thời gian ván; vi, py là luật cũ (trước /choi 2.39.0)
   listen:  { key: new RegExp('^' + LV7 + '$'), max: (sec) => 25 + sec * 13 },                // mỗi câu ≤ 25 điểm, ≥ 2 giây
   parts:   { key: /^(build|fam|sound)$/, max: (sec) => 1 + sec / 2 },                        // số chữ đúng
   measure: { key: /^[1-7]$/, max: (sec) => 100 + sec * 25 },                                  // mỗi từ ≤ 40 điểm
@@ -143,12 +143,14 @@ async function route(req, env, cors) {
   if (path === '/api/overall' && req.method === 'GET') {
     // Xếp hạng tổng thể (v5.10.0): mỗi bảng (trò + mục), người đầu bảng 1000 điểm, người khác theo tỉ lệ với người đầu
     // (Lật cặp: thời gian người đầu / thời gian của bạn), nhân hệ số cấp; cộng mọi bảng = điểm xếp hạng.
+    // Lật cặp đổi luật ở /choi 2.39.0: bảng cũ (vi, py) và bảng mới (nv, hz) cùng cấp chỉ lấy cái cao hơn, để không ai mất điểm và không ai được tính hai lần.
     const period = url.searchParams.get('period') === 'all' ? 'all' : String(WEEK(now));
     const me = await auth();
     const sql = `WITH p AS (
-        SELECT player, (CASE WHEN game = 'pairs' THEN 1000.0 * MIN(score) OVER w / score ELSE 1000.0 * score / MAX(score) OVER w END) * (${WEIGHT}) AS pts
+        SELECT player, (CASE WHEN game <> 'pairs' THEN game || key WHEN key GLOB 'vi*' THEN 'pairsnv' || substr(key, 3) WHEN key GLOB 'py*' THEN 'pairshz' || substr(key, 3) ELSE game || key END) AS slot, (CASE WHEN game = 'pairs' THEN 1000.0 * MIN(score) OVER w / score ELSE 1000.0 * score / MAX(score) OVER w END) * (${WEIGHT}) AS pts
         FROM best WHERE period = ? WINDOW w AS (PARTITION BY game, key)),
-      t AS (SELECT player, CAST(ROUND(SUM(pts)) AS INTEGER) AS pts, COUNT(*) AS boards FROM p GROUP BY player)`;
+      q AS (SELECT player, MAX(pts) AS pts FROM p GROUP BY player, slot),
+      t AS (SELECT player, CAST(ROUND(SUM(pts)) AS INTEGER) AS pts, COUNT(*) AS boards FROM q GROUP BY player)`;
     const rows = (await DB.prepare(sql + ` SELECT t.player, p2.name, t.pts, t.boards FROM t JOIN players p2 ON p2.id = t.player ORDER BY t.pts DESC, t.player ASC LIMIT 50`).bind(period).all()).results || [];
     let mine = null;
     if (me) {

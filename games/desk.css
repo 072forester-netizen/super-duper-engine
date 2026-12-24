@@ -44,6 +44,7 @@
   .v2.desk .ga-in > .ls-opts.one { grid-template-columns: repeat(2, minmax(0, 1fr)); } .v2.desk .ga-in > .ls-opts.one > .ls-opt { min-height: calc(var(--opt) / 2); }
   .v2.desk .ga-in > .tn-pad { grid-template: var(--opt) / repeat(5, minmax(0, 1fr)); gap: 16px; } .v2.desk .tn-pad > * { grid-area: auto; min-height: 0; } .v2.desk .tn-pad > .k5 { order: 5; }
   .v2.desk .ga-in > .pr-grid { grid-template-columns: repeat(8, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .v2.desk.pr-full > .gm-side { display: none; } .v2.desk :is(.pr-vi, .pr-py) { font-size: var(--fs-3); }   /* Lật cặp: lời giải nằm ngay trên thẻ */
   .v2.desk .ga-in > :is(.or-bag, .pt-bag) { justify-content: center; margin-top: auto; } .v2.desk .ga-in > .or-out { margin-top: auto; }
   .v2.desk .ga-in > .nm-board { width: fit-content; }
   /* Ghép bộ thủ: giải thích sang phải như các trò khác, khung chữ đứng yên */

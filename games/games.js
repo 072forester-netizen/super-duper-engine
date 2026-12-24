@@ -84,7 +84,8 @@
   G.order = G.order || { best: 0, lv: 'all', done: 0 };
   G.taipei = G.taipei || { stars: {} };
   G.talk = G.talk || { th: 'all', lv: 'all', best: {} };
-  G.pairs = G.pairs || { lv: 2, mode: 'vi', best: {} };
+  G.pairs = G.pairs || { lv: 2, mode: 'hz', best: {} };
+  if (!/^(hz|nv)$/.test(G.pairs.mode)) G.pairs.mode = 'hz';   // trước 2.39.0 là 'vi', 'py' (thẻ úp cả hai bên); kỷ lục cũ vẫn nằm trong best
   G.parts = G.parts || { lay: 'all', best: 0 };
   G.listen = G.listen || { lv: 2, show: 'hz', best: {} };
   G.measure = G.measure || { lv: 2, best: {} };
@@ -510,7 +511,7 @@
   }
   function optText(game, opts) {
     const L = { lv: (v) => (/^\d$/.test(v) ? (game === 'nums' ? ({ 1: 'Dễ', 2: 'Vừa', 3: 'Khó', 4: 'Rất khó' }[v]) : TOC[v]) : v === 'all' ? 'Tất cả' : v),
-      kind: (v) => (game === 'nums' ? NUM_KIND[v] : OPP_KIND[v]) || v, mode: (v) => (game === 'parts' ? PMODE[v] : { vi: 'Ghép nghĩa', py: 'Ghép pinyin' }[v]) || v,
+      kind: (v) => (game === 'nums' ? NUM_KIND[v] : OPP_KIND[v]) || v, mode: (v) => (game === 'parts' ? PMODE[v] : { hz: 'Nghe tìm chữ', nv: 'Nghe tìm nghĩa' }[v]) || v,
       life: (v) => ({ 1: '5 mạng', 2: '3 mạng', 3: '1 mạng' }[v] || ''), rounds: (v) => v + ' vòng' };
     if (game === 'mix') return L.rounds(opts.rounds || 3) + ' · 1 mạng · cấp cao nhất · không pinyin, không nghĩa';
     return Object.entries(opts || {}).map(([k, v]) => (L[k] ? L[k](String(v)) : '')).filter(Boolean).join(' · ');
@@ -963,7 +964,7 @@
      Đang đấu: lần đầu chỉ nhắc, bấm lần nữa trong 4 giây mới là đầu hàng. Trả về true thì ở lại màn này. */
   function backInRun(e) {
     const stop = $('.gm-full:not(.xm) > .gm-hud [id$="-stop"]'), from = e && e.oldURL ? new URL(e.oldURL).hash : '';
-    if (!stop || /^(pr|rd)-/.test(stop.id) || !from || from === location.hash) return false;   // trong ván không có link nào, đổi địa chỉ là Quay lại
+    if (!stop || /^rd-/.test(stop.id) || !from || from === location.hash) return false;   // trong ván không có link nào, đổi địa chỉ là Quay lại
     if (DUEL.on && !DUEL.oppFF) {
       if (performance.now() - quitAt < 4000) return false;
       quitAt = performance.now(); history.pushState(null, '', from);
@@ -1205,7 +1206,7 @@
     fill: (lv, q) => ({ A1: 12, A2: 15, B1: 18, B2: 20, C1: 22, C2: 24, 'C2+': 26 }[lv || q.lv] || 15) + (fillParts(q).length > 1 ? 4 : 0)
       + (q.p ? (q.i ? 6 : Math.ceil(q.zh.length / ({ A1: 2.5, A2: 3 }[q.lv] || 4))) : 0),   // đoạn văn: chỗ đầu có thêm giờ đọc cả đoạn
     listen: (lv, show) => ({ 1: 12, 2: 10, 3: 9, 4: 8, 5: 9, 6: 9, 7: 9 }[lv] || 10) + (show === 'py' ? 0 : 2), // hiện pinyin thì dễ hơn → ít giờ hơn
-    pairs: (lv, mode) => ({ 1: 75, 2: 90, 3: 105, 4: 120, 5: 130, 6: 140, 7: 150 }[lv] || 90) + (mode === 'py' ? 15 : 0), // cả ván
+    pairs: (lv, mode) => ({ 1: 60, 2: 60, 3: 65, 4: 70, 5: 75, 6: 80, 7: 80 }[lv] || 60) + (mode === 'nv' ? 15 : 0), // cả ván; tìm nghĩa phải đọc nhiều hơn
     parts: (mode, hard, n) => mode === 'build' ? 12 + n * 5 + (hard ? 6 : 0) : mode === 'fam' ? (hard ? 30 : 25) : (hard ? 10 : 8),
     rad: (ask) => (ask === 'zh' ? 12 : 10),
     conv: 10,                                               // như đề TOCFL trên máy tính: nghe xong câu hỏi có 10 giây
@@ -1359,7 +1360,7 @@
         ${SITE.solo ? card('#/again', '溫', 'Ôn câu sai', agDesc(), agBadge(), 2) : ''}
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}
         ${card('#/order', '句', 'Xếp câu', 'Bắn gạch chữ lên, xếp thành câu đúng ngữ pháp', G.order.best ? 'Kỷ lục ' + G.order.best + ' câu' : '', 1)}
-        ${card('#/pairs', '對', 'Lật cặp', 'Lật thẻ tìm cặp chữ Hán với nghĩa hoặc pinyin', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
+        ${card('#/pairs', '對', 'Lật cặp', 'Nghe thẻ loa, tìm thẻ chữ hoặc nghĩa khớp với nó', G.pairs.best[G.pairs.mode + G.pairs.lv] ? 'Tốt nhất ' + fmtT(G.pairs.best[G.pairs.mode + G.pairs.lv]) : '', 2)}
         ${card('#/listen', '聽', 'Nghe chọn chữ', 'Nghe từ, chạm đúng chữ Hán giữa các từ đọc gần giống', G.listen.best[G.listen.lv] ? 'Kỷ lục ' + G.listen.best[G.listen.lv] : '', 1)}
         ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ từ bộ phận, tìm họ chữ, tìm bộ gợi âm', nkAll ? 'Thuộc ' + nkAll : '', 0)}
         ${card('#/radicals', '首', 'Học bộ thủ', 'Nhớ 214 bộ thủ: hình, âm Hán Việt, nghĩa, chữ hay gặp', radKnown(radList('all')) ? 'Nhớ ' + radKnown(radList('all')) + '/214' : '', 2)}
@@ -1415,7 +1416,7 @@
     return [
       ['overall', '總', 'Tổng thể', []], ['solo', '鬥', 'Solo', []],
       ['tones', '聲', 'Bắt thanh điệu', [L7]], ['order', '句', 'Xếp câu', [[['all', 'Tất cả']].concat(AB.slice(0, 7))]],
-      ['pairs', '對', 'Lật cặp', [[['vi', 'Nghĩa'], ['py', 'Pinyin']], L7]], ['listen', '聽', 'Nghe chọn chữ', [L7]],
+      ['pairs', '對', 'Lật cặp', [[['hz', 'Chữ Hán'], ['nv', 'Nghĩa']], L7]], ['listen', '聽', 'Nghe chọn chữ', [L7]],
       ['parts', '部', 'Ghép bộ thủ', [Object.entries(PMODE)]], ['measure', '量', 'Lượng từ', [L7]],
       ['fill', '填', 'Điền từ', [AB]], ['chain', '接', 'Nối chữ', [L7]],
       ['nums', '數', 'Nghe số', [Object.entries(NUM_KIND), [['1', 'Dễ'], ['2', 'Vừa'], ['3', 'Khó'], ['4', 'Rất khó']]]],
@@ -1486,7 +1487,7 @@
      Tính từ kỷ lục trên máy: mỗi trò ra 0–100 (điểm kỷ lục so với mốc, nhân theo cấp đã chơi: cấp thấp nhất ×0,55 … cao nhất ×1),
      mỗi kỹ năng là trung bình các trò của nó; trò chưa chơi tính 0. */
   const MAXLV = { tones: 7, opp: 7, listen: 7, chain: 7, pairs: 7, measure: 7, nums: 4, parts: 7 };
-  const SKILLS = [['聽', 'Nghe', ['listen', 'nums', 'conv']], ['聲', 'Thanh điệu', ['tones']], ['詞', 'Từ vựng', ['opp', 'pairs', 'chain', 'measure']],
+  const SKILLS = [['聽', 'Nghe', ['listen', 'nums', 'conv', 'pairsL']], ['聲', 'Thanh điệu', ['tones']], ['詞', 'Từ vựng', ['opp', 'pairs', 'chain', 'measure']],
     ['法', 'Ngữ pháp', ['fill', 'order']], ['字', 'Chữ Hán', ['parts', 'rad']], ['話', 'Giao tiếp', ['talk']]];
   function lvFrac(game, key) {
     const m = /(A1|A2|B1|B2|C1|C2\+|C2|all|\d+)$/.exec(String(key == null ? '' : key)); if (!m) return 0.5;
@@ -1495,6 +1496,7 @@
     if (/^[ABC]/.test(v)) return (TOC.indexOf(v) - 1) / 6;   // A1 … C2+ = 1 … 7, cùng thang với trò cấp số
     const mx = MAXLV[game] || 7; return Math.max(0, Math.min(1, (+v - 1) / (mx - 1)));
   }
+  const prBest = (now) => Object.fromEntries(Object.entries(G.pairs.best).filter(([k]) => /^(hz|nv)/.test(k) === now));
   function gameRating(g) {
     const C = (x) => Math.max(0, Math.min(100, Math.round(x)));
     const bestOf = (obj, target, low) => Math.max(0, ...Object.entries(obj || {}).map(([k, v]) => {
@@ -1507,7 +1509,9 @@
       case 'tones': return C(bestOf(S.bl, 400));
       case 'order': return C(bestOf(S.bl, 20));
       case 'parts': return C(Math.max(((S.best || 0) / 15) * 100, bestOf(S.bm, 15)));
-      case 'pairs': return C(bestOf(S.best, 40000, true));
+      // Lật cặp: ván nghe (hz, nv) mốc 30 giây; kỷ lục kiểu cũ (vi, py) giữ mốc 40 giây, chỉ tính cho Từ vựng
+      case 'pairs': return Math.max(gameRating('pairsL'), C(bestOf(prBest(false), 40000, true)));
+      case 'pairsL': return C(bestOf(prBest(true), 30000, true));
       case 'conv': return C((((S.best || {}).all || 190) - 190) / (655 - 190) * 100);   // C2 của phần nghe là 655
       case 'rad': return C((radKnown(radList('all')) / 214) * 100);
       // truyện Phố Nguyệt Hà cũng là Giao tiếp: đọc xong 5 chương được 35, 20 chương 71, 40 chương 100
@@ -1515,8 +1519,8 @@
       default: return C(bestOf(S.best, 350));
     }
   }
-  // Nghe hội thoại chỉ góp vào kỹ năng Nghe khi đã chơi, để chỉ số đang có không tụt vì có trò mới
-  const played = (g) => g !== 'conv' || (G.conv.best || {}).all;
+  // Nghe hội thoại, Lật cặp chỉ góp vào kỹ năng Nghe khi đã chơi, để chỉ số đang có không tụt vì có trò mới
+  const played = (g) => (g === 'conv' ? (G.conv.best || {}).all : g === 'pairsL' ? Object.keys(prBest(true)).length : true);
   function skillStats() { return SKILLS.map(([zh, name, all]) => { const gs = all.filter(played); return [zh, name, Math.round(gs.reduce((a, g) => a + gameRating(g), 0) / gs.length)]; }); }
   function radarSvg(st) {
     const n = st.length, R = 86, cx = 150, cy = 128, pt = (i, r) => { const a = -Math.PI / 2 + (i / n) * Math.PI * 2; return [cx + Math.cos(a) * r, cy + Math.sin(a) * r]; };
@@ -3177,85 +3181,117 @@
   }
 
   /* =====================================================================
-     2 · 對對 Lật cặp
-     16 thẻ úp (8 cặp): chữ Hán ↔ nghĩa tiếng Việt, hoặc chữ Hán ↔ pinyin. Lật 2 thẻ, trùng cặp thì giữ lại.
-     Tính giờ và số lượt; một từ lật sai từ 2 lần trở lên sẽ gặp lại ở ván sau.
+     2 · 對對 Lật cặp (2.39.0: trò nghe; ForesterX 2026-12-24 chọn "Lật cặp thành trò nghe", trước đó là lật 16 thẻ úp nhớ vị trí)
+     8 thẻ loa + 8 thẻ chữ Hán (hoặc nghĩa) mở sẵn. Chạm loa để nghe, chạm thẻ khớp. Từ trong ván đi từng đôi đọc gần giống nhau,
+     không có hai từ đồng âm hay trùng nghĩa. Chọn nhầm: thẻ đó hiện pinyin, loa đọc lại, chờ hơn một giây mới chọn tiếp nên đoán mò không lợi.
+     Điểm là thời gian ghép đủ 8 cặp. Từ chọn nhầm sẽ gặp lại ở ván sau.
      ===================================================================== */
+  const PR_N = 8;
   function viewPairs() {
-    const key = () => (G.pairs.mode || 'vi') + (G.pairs.lv || 2);
+    const key = () => G.pairs.mode + (G.pairs.lv || 2);
     startScreen({
-      zh: '對', c: 2, title: 'Lật cặp', desc: 'Lật hai thẻ một lần. Tìm đủ 8 cặp chữ Hán với nghĩa của nó càng nhanh càng tốt.',
+      zh: '對', c: 2, title: 'Lật cặp', desc: 'Chạm thẻ loa để nghe một từ, rồi tìm thẻ khớp với từ đó. Ghép đủ 8 cặp càng nhanh càng tốt.',
       opts: [
-        { id: 'mode', label: 'Ghép với', items: [['vi', 'Nghĩa'], ['py', 'Pinyin']], cur: G.pairs.mode || 'vi', set: (v) => { G.pairs.mode = v; } },
+        { id: 'mode', label: 'Nghe rồi tìm', items: [['hz', 'Chữ Hán'], ['nv', 'Nghĩa']], cur: G.pairs.mode, set: (v) => { G.pairs.mode = v === 'nv' ? 'nv' : 'hz'; } },
         { id: 'lv', label: 'Cấp TOCFL', items: LV7, cur: G.pairs.lv || 2, set: (v) => { G.pairs.lv = +v; } }
       ],
       best: G.pairs.best[key()] ? `Tốt nhất <b>${fmtT(G.pairs.best[key()])}</b>` : '',
-      time: () => `Cả ván <b>${secTxt(TIME.pairs(G.pairs.lv || 2, G.pairs.mode || 'vi'))}</b> · hết giờ là thua`,
-      note: 'Từ lấy theo danh sách TOCFL. Kỷ lục tính riêng cho từng kiểu ghép và cấp.',
+      time: () => `Cả ván <b>${secTxt(TIME.pairs(G.pairs.lv || 2, G.pairs.mode))}</b> · mỗi cặp đúng thêm ${TIME.bonus.pairs} giây`,
+      note: window.speechSynthesis ? 'Cần bật âm lượng. Nhiều từ trong ván đọc gần giống nhau, nên nghe kỹ thanh điệu. Chạm lại thẻ loa để nghe thêm lần nữa. Từ chọn nhầm sẽ gặp lại ở ván sau. Kỷ lục tính riêng cho từng kiểu và từng cấp.' : 'Máy này chưa có giọng đọc tiếng Trung nên trò này chưa chơi được.',
       duel: 'pairs',
-      go: () => loadThen(needLv(G.pairs.lv || 2), () => playPairs(G.pairs.mode || 'vi', G.pairs.lv || 2), 'Chưa Tải Được Từ Cấp C.')
+      go: () => loadThen(needLv(G.pairs.lv || 2), () => playPairs(G.pairs.mode, G.pairs.lv || 2), 'Chưa Tải Được Từ Cấp C.')
     });
   }
 
+  // hai từ không được nằm chung một ván: cùng chữ, đồng âm hoàn toàn, hoặc có chung một nghĩa
+  const pyKey = (x) => x.normalize('NFC').toLowerCase().replace(/[^a-zà-ǜ]/g, ''), glosses = (w) => w.vi.toLowerCase().split(/[,;/()]/).map((t) => t.trim()).filter(Boolean);
+  const prSame = (a, b) => a.hz === b.hz || pyKey(a.py) === pyKey(b.py) || glosses(a).some((g) => glosses(b).includes(g));
+  // độ giống khi nghe: 3 chỉ khác thanh, 2 cùng vần, 1 chung chữ đầu hoặc chữ cuối
+  function prNear(a, b) {
+    const x = bare(a.py), y = bare(b.py), cut = (t) => t.replace(/^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])/, '');
+    if (x === y) return 3;
+    if (a.hz.length !== b.hz.length) return 0;
+    return cut(x) === cut(y) ? 2 : a.hz[0] === b.hz[0] || a.hz.slice(-1) === b.hz.slice(-1) ? 1 : 0;
+  }
+  // bốn từ theo lượt gặp lại, mỗi từ kéo theo một từ đọc gần giống nó nhất
+  function prWords(lv, mode) {
+    const list = fresh('pairs', DATA.tones.filter((w) => w.lv === lv && w.vi && w.vi.length <= 22), (w) => w.hz), out = [];
+    // tìm nghĩa thì hai từ không chung chữ nào: 正途, 正道 nghĩa quá gần nhau, chọn cái nào cũng thấy đúng
+    const free = (w) => !out.some((o) => prSame(o, w) || (mode === 'nv' && [...o.hz].some((c) => w.hz.includes(c))));
+    for (const w of list) {
+      if (out.length >= PR_N) break;
+      if (!free(w)) continue;
+      out.push(w);
+      let top = 0, mate = null;
+      for (const x of list) { if (top === 3) break; const n = prNear(w, x); if (n > top && free(x)) { top = n; mate = x; } }
+      if (mate && out.length < PR_N) out.push(mate);
+    }
+    return out;
+  }
+
   function playPairs(mode, lv) {
-    const pool = fresh('pairs', DATA.tones.filter((w) => w.lv === lv && w.vi && w.vi.length <= 22), (w) => w.hz);
-    const words = [];
-    for (const w of pool) { if (words.length >= 8) break; if (!words.find((x) => x.vi === w.vi || x.py === w.py)) words.push(w); }
-    const cards = shuffle(words.flatMap((w, i) => [{ p: i, side: 'hz', w }, { p: i, side: mode, w }]));
-    let open = [], found = 0, moves = 0, lock = false, t0 = 0, tick = 0, over = false;
-    const LIM = TIME.pairs(lv, mode) * 1000;
-    let prCk = null;
-    const wrongBy = {};
+    const words = prWords(lv, mode), loa = shuffle(words.map((w, i) => i)), face = shuffle(words.map((w, i) => i)), LIM = TIME.pairs(lv, mode) * 1000;
+    let cur = null, found = 0, wrong = 0, lock = true, t0 = 0, tick = 0, ck = null, over = '', ended = false;
+    const bad = {}, got = {};
     music('pairs');
+    const card = (side, i, k, front) => `<button class="pr-card ${side}" data-s="${side}" data-p="${i}" aria-label="${side === 'loa' ? 'Thẻ loa' : 'Thẻ'} ${k + 1}"><span class="pr-in">
+        <span class="pr-face pr-back">${side === 'loa' ? ic('vol') : '<span>對</span>'}</span><span class="pr-face pr-front ${side}">${front}</span></span></button>`;
+    const zh = (w) => `<span class="zh no-tone${w.hz.length > 2 ? ' long' : ''}${w.hz.length > 3 ? ' two' : ''}">${esc(w.hz)}</span>`, py = (w) => `<span class="pr-py py">${esc(w.py)}</span>`, vi = (w) => `<span class="pr-vi">${esc(w.vi)}</span>`;
     app.innerHTML = `<div class="gm-full pr-full v2">
-      ${hudBar('pr-stop', [['Cặp', '<b id="pr-f">0</b>/8'], ['Lượt', '<b id="pr-m">0</b>'], ['Còn', `<b id="pr-t">${fmtT(LIM)}</b>`]])}
-      ${arena('pairs', `${Scene.html('pairs')}${timeBar('pr-clock')}<div class="pr-grid" id="pr-grid">${cards.map((c, i) => `<button class="pr-card" data-i="${i}" aria-label="Thẻ ${i + 1}"><span class="pr-in">
-        <span class="pr-face pr-back"><span>對</span></span>
-        <span class="pr-face pr-front ${c.side}">${c.side === 'hz' ? `<span class="zh">${esc(c.w.hz)}</span>` : c.side === 'py' ? `<span class="pr-py">${esc(c.w.py)}</span>` : `<span class="pr-vi">${esc(c.w.vi)}</span>`}</span>
-      </span></button>`).join('')}</div>`)}
+      ${hudBar('pr-stop', [['Cặp', `<b id="pr-f">0</b>/${words.length}`], ['Nhầm', '<b id="pr-m">0</b>'], ['Còn', `<b id="pr-t">${fmtT(LIM)}</b>`]])}
+      ${arena('pairs', `${Scene.html('pairs')}${timeBar('pr-clock')}<div class="pr-grid" id="pr-grid">${loa.map((i, k) => card('loa', i, k, `<span class="pr-on">${ic('vol')}</span><span class="pr-x">${mode === 'hz' ? vi(words[i]) : zh(words[i])}</span>`)).join('')}${
+        face.map((i, k) => card(mode, i, k, mode === 'hz' ? `${zh(words[i])}<span class="pr-x">${py(words[i])}</span>` : `${vi(words[i])}<span class="pr-x">${zh(words[i])}${py(words[i])}</span>`)).join('')}</div>`)}
+      <div class="or-acts"><button class="btn" id="pr-slow">Nghe chậm</button></div>
     </div>`;
-    fitFull(); Scene.at($('#pr-grid'), .62);
-    $('#pr-stop').addEventListener('click', viewPairs);
+    fitFull(); const grid = $('#pr-grid'); Scene.at(grid, .5);
+    $('#pr-stop').addEventListener('click', () => { if (ended) return; over = 'stop'; stopRun(found || wrong, finish, viewPairs); });
     cleanup = () => clearInterval(tick);
-    $('#pr-grid').addEventListener('click', (e) => {
-      const b = e.target.closest('.pr-card'); if (!b || lock || over || b.classList.contains('up')) return;
-      if (!t0) {
-        t0 = gnow() || 1;
-        tick = setInterval(() => { const el = $('#pr-t'); if (el && prCk) el.textContent = fmtT(prCk.left() * LIM); }, 250);
-        prCk = clock('pr-clock', LIM / 1000, () => { if (found < 8) { over = true; finish(); } });
+    // thẻ chữ lật ra cùng lúc đồng hồ chạy, để không ai đọc trước được
+    setTimeout(() => {
+      if (!grid.isConnected || ended) return;
+      $$('.pr-card:not(.loa)', grid).forEach((el) => { el.classList.add('up'); const w = words[+el.dataset.p]; el.setAttribute('aria-label', mode === 'hz' ? w.hz : w.vi); });
+      sfx('go'); lock = false; t0 = gnow();
+      ck = clock('pr-clock', LIM / 1000, () => { if (found < words.length) { over = 'time'; finish(); } });
+      tick = setInterval(() => { const el = $('#pr-t'); if (el) el.textContent = fmtT(ck.left() * LIM); }, 250);
+    }, 700);
+    const play = (rate) => { const el = cur; el.classList.add('hear'); speak(words[+el.dataset.p].hz, rate, () => { if (cur !== el || !window.speechSynthesis || !speechSynthesis.speaking) el.classList.remove('hear'); }); };
+    const nudge = () => { grid.classList.remove('ask'); void grid.offsetWidth; grid.classList.add('ask'); };
+    $('#pr-slow').addEventListener('click', () => { if (lock || ended) return; if (cur) play(0.55); else nudge(); });
+    grid.addEventListener('click', (e) => {
+      const b = e.target.closest('.pr-card'); if (!b || lock || ended || b.classList.contains('got')) return;
+      if (b.dataset.s === 'loa') {
+        if (cur && cur !== b) cur.classList.remove('up', 'hear');
+        cur = b; b.classList.add('up'); grid.classList.remove('ask'); play(); return;
       }
-      b.classList.add('up'); sfx('tap');
-      const c = cards[+b.dataset.i];
-      if (c.side === 'hz') speak(c.w.hz);
-      open.push(b);
-      if (open.length < 2) return;
-      moves++; $('#pr-m').textContent = moves;
-      const [x, y] = open.map((el) => cards[+el.dataset.i]); const pair = open; open = [];
-      if (x.p === y.p) {
-        found++; $('#pr-f').textContent = found; sfx('ok'); Scene.light(found); if (prCk && found < 8) prCk.add(TIME.bonus.pairs);
-        setTimeout(() => pair.forEach((el) => el.classList.add('got')), 250);
-        if (found === 8) finishIn(700, finish);
-      } else {
-        lock = true;
-        [x, y].forEach((c2) => { wrongBy[c2.p] = (wrongBy[c2.p] || 0) + 1; });
-        setTimeout(() => { sfx('bad'); pair.forEach((el) => el.classList.add('no')); }, 350);
-        setTimeout(() => { pair.forEach((el) => el.classList.remove('up', 'no')); lock = false; }, 1000);
+      if (!cur) { nudge(); return; }   // chưa nghe gì: nhắc chạm thẻ loa
+      const p = +cur.dataset.p;
+      if (+b.dataset.p === p) {
+        const pair = [cur, b]; cur.classList.remove('hear'); cur = null;
+        found++; got[p] = 1; $('#pr-f').textContent = found; sfx('ok'); Scene.light(found);
+        pair.forEach((el) => el.classList.add('got'));
+        mark('pairs', words[p].hz, !bad[p]);
+        if (found === words.length) { ck.stop(); clearInterval(tick); lock = true; over = ''; const ms = Math.round(gnow() - t0); finishIn(1500, () => finish(ms)); }
+        else ck.add(TIME.bonus.pairs);
+        return;
       }
+      lock = true; bad[p] = 1; wrong++; $('#pr-m').textContent = wrong;
+      sfx('bad'); b.classList.add('no');
+      setTimeout(() => { if (cur && !ended && grid.isConnected) play(); }, 500);
+      setTimeout(() => { b.classList.remove('no'); lock = false; }, 1300);
     });
-    function finish() {
-      if (lock === 'end') return; lock = 'end';
-      clearInterval(tick); cleanup = null; lastSong = null; Music.stop();
-      const ms = Math.round(gnow() - t0), key = mode + lv, prev = G.pairs.best[key] || 0, rec = !over && (!prev || ms < prev);
+    function finish(ms) {
+      if (ended) return; ended = true;
+      if (ck) ck.stop(); clearInterval(tick); cleanup = null; lastSong = null; Music.stop();
+      words.forEach((w, i) => { if (bad[i] && !got[i]) mark('pairs', w.hz, false); });   // nhầm mà chưa kịp ghép; từ chưa nghe tới thì không ghi
+      const key = mode + lv, prev = G.pairs.best[key] || 0, rec = !over && (!prev || ms < prev), N = words.length;
       if (rec) G.pairs.best[key] = ms; scoreRun('pairs', key, over ? 0 : ms); saveG();
-      const missed = words.filter((w, i) => (wrongBy[i] || 0) >= 2);
-      words.forEach((w, i) => mark('pairs', w.hz, !missed.includes(w) && (!over || (wrongBy[i] || 0) === 0)));
-      const stars = over ? 0 : moves <= 12 ? 3 : moves <= 18 ? 2 : 1;
+      const miss = Object.keys(bad).length, nm = wrong ? `nhầm ${wrong} lần` : 'không nhầm lần nào';
       resultScreen({
-        zh: '對', c: 2, big: over ? `${found}/8` : fmtT(ms), stars, win: rec,
-        sub: over ? `Hết giờ · tìm được ${found}/8 cặp sau ${moves} lượt lật` : `${moves} lượt lật · ${rec ? (prev ? (fmtT(prev) === fmtT(ms) ? 'Kỷ lục mới, nhanh hơn chưa tới một giây!' : 'Nhanh hơn kỷ lục cũ ' + fmtT(prev) + '!') : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + fmtT(prev)}`,
+        zh: '對', c: 2, big: over ? `${found}/${N}` : fmtT(ms), stars: over ? 0 : wrong <= 1 ? 3 : wrong <= 4 ? 2 : 1, win: rec,
+        sub: over ? `${over === 'time' ? 'Hết giờ' : 'Đã dừng'} · ghép được ${found}/${N} cặp, ${nm}` : `${nm[0].toUpperCase() + nm.slice(1)} · ${rec ? (prev ? (fmtT(prev) === fmtT(ms) ? 'Kỷ lục mới, nhanh hơn chưa tới một giây!' : 'Nhanh hơn kỷ lục cũ ' + fmtT(prev) + '!') : 'Kỷ lục đầu tiên!') : 'Kỷ lục: ' + fmtT(prev)}`,
         again: () => playPairs(mode, lv),
-        listTitle: over ? 'Từ trong ván' : 'Từ vừa ghép', listNote: missed.length ? 'Ván sau sẽ gặp lại các từ bạn lật nhầm nhiều lần.' : 'Không có từ nào bị nhầm nhiều lần.',
-        list: words.map((w) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
+        listTitle: 'Từ trong ván', listNote: miss ? 'Ván sau sẽ gặp lại các từ bạn chọn nhầm.' : 'Không có từ nào bị nhầm.',
+        list: words.map((w, i) => [w, i]).sort((a, b) => (bad[b[1]] || 0) - (bad[a[1]] || 0)).map(([w, i]) => `<div class="exr"><div class="exr-t"><div class="zh exr-zh">${w.hz.split('').map((ch, k) => `<span class="t${w.tn[k]}">${esc(ch)}</span>`).join('')}${bad[i] ? ' <span class="note">&nbsp;nghe nhầm</span>' : ''}</div><div class="py-line">${esc(w.py)}</div><div class="note">${lvTag(w.lv)}${esc(w.vi)}</div></div>${sayBtn(w.hz)}</div>`).join('')
       });
     }
   }
@@ -4149,10 +4185,11 @@
       const row = agRow(agTones(w), w.py, esc(w.vi), w.hz);
       return { lv: w.lv, sec: TIME.listen(w.lv, 'hz'), ask: 'Nghe rồi chọn chữ', play: (end) => speak(w.hz, 0, end), opts: lsOpts(w, lsPool(w.lv)).map((o) => [zhOpt(o.hz), o === w]), out: row, row, say: w.hz, hist: [w.hz, w.vi] };
     },
-    pairs(k) {
+    pairs(k) {   // nghe rồi chọn nghĩa, ba nghĩa nhiễu là của các từ đọc gần giống
       const w = agWord(k); if (!w || !w.vi) return null;
-      const bad = agPick(shuffle(DATA.tones.filter((x) => x.lv === w.lv && x.vi && x.vi.length <= 32 && x.hz.length === w.hz.length)).map((x) => x.vi), w.vi), row = agRow(agTones(w), w.py, esc(w.vi), w.hz);
-      return { lv: w.lv, sec: TIME.again.pairs, head: `<p class="fl-zh zh no-tone">${esc(w.hz)}</p>`, ask: 'Chọn nghĩa', cls: 'txt', opts: [[esc(w.vi), 1]].concat(bad.map((v) => [esc(v), 0])), out: row, row, say: w.hz, hist: [w.hz, w.vi] };
+      const near = lsOpts(w, lsPool(w.lv).filter((x) => x === w || (x.vi && x.vi.length <= 32 && !prSame(x, w)))), row = agRow(agTones(w), w.py, esc(w.vi), w.hz);
+      const opts = near.filter((x, i) => near.findIndex((y) => y.vi === x.vi) === i).map((x) => [esc(x.vi), x === w]);
+      return { lv: w.lv, sec: TIME.again.pairs, ask: 'Nghe rồi chọn nghĩa', play: (end) => speak(w.hz, 0, end), cls: 'txt', opts, out: row, row, say: w.hz, hist: [w.hz, w.vi] };
     },
     measure(k) {
       const L = DATA.drill.liang, n = L.nouns.find((x) => (x.k || x.hz) === k); if (!n) return null;

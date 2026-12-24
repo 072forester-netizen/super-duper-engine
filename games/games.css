@@ -313,9 +313,17 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .pr-back span { font-family: var(--zh); font-size: var(--zh-m); font-weight: 700; color: var(--g-gold); text-shadow: 0 2px 0 var(--g-red-d); }
 .pr-front { transform: rotateY(180deg); background: var(--k-paper); color: var(--g-ink); box-shadow: var(--k-hi), 0 6px 0 var(--g-paper-d), var(--k-drop); }
 .pr-front .zh { font-size: var(--zh-m); font-weight: 700; line-height: 1.1; }
-.pr-front.py { background: var(--k-paper-sky); box-shadow: var(--k-hi), 0 6px 0 var(--g-psky-d), var(--k-drop); }
-.pr-front.vi { background: var(--k-paper-gold); box-shadow: var(--k-hi), 0 6px 0 var(--g-pgold-d), var(--k-drop); }
-.pr-py { font-size: var(--fs-4); font-weight: 700; line-height: 1.2; word-break: break-word; }
+.pr-front.loa { background: var(--k-paper-sky); box-shadow: var(--k-hi), 0 6px 0 var(--g-psky-d), var(--k-drop); }
+.pr-front.nv { background: var(--k-paper-gold); box-shadow: var(--k-hi), 0 6px 0 var(--g-pgold-d), var(--k-drop); }
+.pr-front { align-content: center; gap: 4px; }
+/* trò nghe (2.39.0): thẻ loa, và phần chỉ hiện khi chọn nhầm hoặc ghép xong */
+.pr-x { display: none; } .pr-card:is(.no, .got) .pr-x { display: grid; gap: 4px; } .pr-card.got .pr-on { display: none; }
+.pr-front .zh { white-space: nowrap; } .pr-front .zh.long, .pr-x .zh { font-size: var(--zh-s); } .pr-front .zh.two { white-space: normal; max-width: 3em; justify-self: center; }
+.pr-card.nv.no .pr-front > .pr-vi, .pr-card.nv.got .pr-x .zh { display: none; }   /* thẻ nhỏ: nhầm thì hiện chữ thay nghĩa, ghép xong thì chữ nằm ở thẻ loa */
+.pr-back .ic, .pr-on .ic { width: 32px; height: 32px; } .pr-on { display: grid; } .pr-card.hear .pr-on { animation: pr-say .7s ease-in-out infinite alternate; }
+@keyframes pr-say { to { transform: scale(1.25); } }
+.pr-grid.ask .pr-card.loa:not(.got) { animation: pr-no .4s ease-in-out; }
+.pr-py { font-size: var(--fs-5); font-weight: 700; line-height: 1.2; word-break: break-word; }
 .pr-vi { font-size: var(--fs-5); font-weight: 600; line-height: 1.25; word-break: break-word; }
 .pr-card.got .pr-in { animation: pr-got .6s ease-out forwards; }
 .pr-card.got .pr-front { background: var(--k-ok); box-shadow: var(--k-hi), 0 6px 0 var(--g-jade-d), var(--k-glow-ok); }
@@ -357,7 +365,7 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 .pt-piece .zh { font-size: var(--zh-m); font-weight: 700; }
 .pt-piece:active { transform: translateY(4px); box-shadow: var(--k-hi), 0 2px 0 var(--g-sky-d); }
 .pt-piece.used { opacity: .25; transform: translateY(4px); pointer-events: none; }
-@media (prefers-reduced-motion: reduce) { .pr-in, .pt-slot, .pt-res { transition: none; animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .pr-in, .pt-slot, .pt-res, .pr-card.hear .pr-on, .pr-grid.ask .pr-card { transition: none; animation: none !important; } }
 
 /* ===== v4.3.0 · Ghép bộ thủ chuyên sâu ===== */
 .gm-stats div span { line-height: 1.3; }
@@ -893,7 +901,7 @@ html.duel-mix .gm-full .pt-py, html.duel-mix .gm-full .ls-py, html.duel-mix .gm-
 /* v5.11.0: trong trận solo, nút Dừng là "Đầu hàng" (người dùng 2026-12-21); không có nút Nghe chậm */
 html.duel .gm-hud [id$="-stop"] { font-size: 0; }
 html.duel .gm-hud [id$="-stop"]::after { content: 'Đầu hàng'; font-size: var(--fs-4); }
-html.duel #nm-slow, html.duel #ls-slow { display: none !important; }
+html.duel #nm-slow, html.duel #ls-slow, html.duel #pr-slow { display: none !important; }
 
 /* v5.11.0 · Hình nền huy hiệu hạng (/choi; người dùng 2026-12-21). Bậc càng cao càng nhiều lớp hiệu ứng:
    r1 hào quang thở · r2 + vệt sáng lướt · r3 + tia sáng xoay · r4 + hạt bay lên, đá quý lấp lánh · r5 + sao nhấp nháy
