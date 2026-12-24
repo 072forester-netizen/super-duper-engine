@@ -95,6 +95,7 @@
   G.opp = G.opp || { lv: 2, kind: 't', best: {} };
   G.conv = G.conv || { len: 20, best: {} };
   let EX = null;   // 考 Kỳ thi TOCFL (games/exam.js), dựng ở cuối tệp
+  let MC = null;   // Thử nói bằng micro (games/mic.js), dựng ở cuối tệp
   let DY = null;   // 程 Hành trình mỗi ngày (games/day.js), dựng ở cuối tệp
   /* Bắt thanh điệu, Xếp câu (2.35.0): bl = kỷ lục từng cấp, để Chỉ số tính theo cấp đã đạt kỷ lục chứ không theo nút đang chọn.
      Kỷ lục từ bản cũ không ghi cấp: tìm cấp trong bảng tuần, không có thì lấy cấp đang chọn, ghi lại một lần. */
@@ -991,7 +992,7 @@
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
     const pop = $('.dy-pop'); if (pop) pop.remove();
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, exam: (a) => EX.view(a), day: () => DY.view(), level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, exam: (a) => EX.view(a), day: () => DY.view(), ...(MC && { mic: () => MC.view() }), level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
     else { v(arg); window.scrollTo(0, 0); }
   }
@@ -1714,6 +1715,7 @@
     app.innerHTML = `${back('#/', 'Trò chơi')}
       <div class="pg pg-me-page"><section class="card pg-id">${heroHtml().replace(/<a class="lb-edit"[^]*?<\/a>/, '')}</section><div class="gm-syncp">
       <div class="card gm-sform"><h3 class="gm-side-h">Trình độ TOCFL</h3><p class="ab-two">${['l', 'r'].map((k) => `<span>${AB_NAME[k][0]} ${AB_NAME[k][1]} ${abShort(k)}</span>`).join('')}</p><a class="btn" href="#/level">Xem trình độ</a></div>
+      ${MC ? '<div class="card gm-sform"><h3 class="gm-side-h">Thử nói bằng micro</h3><p class="note">Bản thử: nói vài câu tiếng Trung, coi máy của bạn nghe ra chữ gì.</p><a class="btn" href="#/mic">Mở trang thử</a></div>' : ''}
       ${sizeCard()}<div class="card gm-sform"><h3 class="gm-side-h">Khi trả lời sai</h3>
         <p class="note">Chạm lại đáp án đúng giúp nhớ lâu hơn. Áp dụng cho các trò chọn đáp án.</p>
         <div class="gm-picks" id="rt-pick">${[[1, 'Chạm lại đáp án đúng'], [0, 'Dùng nút Câu tiếp']].map(([v, l]) => `<button class="gm-pick${retapOn() === !!v ? ' on' : ''}" data-v="${v}" aria-pressed="${retapOn() === !!v}">${l}</button>`).join('')}</div></div>
@@ -4678,6 +4680,9 @@
     $, $$, app, esc, G, saveG, TOC, today, lvTag, sayBtn, back, sfx, dataUrl, keep: () => ls.set(GKEY, JSON.stringify(G)), exam: () => G.exam.h, level: abNow, weak: (E) => weakPick(E).weak,
     due: () => agDue().length, againDone: agDone, duel: () => (DUEL.on ? DUEL.game || 'duel' : ''), icon: (v) => LIFE_ICON[v][0], iconName: (v) => LIFE_NAMES.find((x) => x[0] === v)[1]
   });
+
+  /* Thử nói bằng micro: đo máy nhận giọng tiếng Trung tới đâu, nằm ở games/mic.js */
+  if (SITE.solo && window.Mic) MC = window.Mic({ $, app, esc, back, sayBtn, ns: NS, quiet: () => { lastSong = null; Music.stop(); }, onLeave: (f) => { cleanup = f; } });
 
   /* ---------- khởi động ---------- */
   /* v5.16.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.

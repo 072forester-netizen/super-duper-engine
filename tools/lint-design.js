@@ -4,7 +4,7 @@
 const fs = require('fs');
 const path = require('path');
 const root = path.join(__dirname, '..');
-const css = fs.readFileSync(path.join(root, 'css/style.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/games.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/lobby.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/play.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/motion.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/pages.css'), 'utf8') + '\n' + '\n' + fs.readFileSync(path.join(root, 'games/desk.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/talk.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/exam.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/day.css'), 'utf8');
+const css = fs.readFileSync(path.join(root, 'css/style.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/games.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/lobby.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/play.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/motion.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/pages.css'), 'utf8') + '\n' + '\n' + fs.readFileSync(path.join(root, 'games/desk.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/talk.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/exam.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/day.css'), 'utf8') + '\n' + fs.readFileSync(path.join(root, 'games/mic.css'), 'utf8');
 const errs = [];
 // cỡ chữ cố định (px) chỉ được dùng cho ký hiệu / logo, không cho chữ đọc
 const FS_OK = ['html', '.tabbar', '.top-actions', '.go', '.sheet-x', '.empty .big', '.pk-seal', '.tabbar .ic', '.brand', '.credit', '.txt-', '.secnav'];
@@ -24,7 +24,7 @@ css.replace(/([^{}]+)\{([^{}]*)\}/g, (m, sel, body) => {
   }
   return m;
 });
-for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js', 'games/audio.js', 'games/talk.js', 'games/exam.js', 'games/day.js']) {
+for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js', 'games/audio.js', 'games/talk.js', 'games/exam.js', 'games/day.js', 'games/mic.js']) {
   const src = fs.readFileSync(path.join(root, f), 'utf8');
   src.split('\n').forEach((l, i) => {
     for (const mm of l.matchAll(/style="([^"]*)"/g)) {
