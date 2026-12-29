@@ -13,7 +13,7 @@ window.Sound = (() => {
     const out = a.createDynamicsCompressor(); out.threshold.value = -14; out.ratio.value = 5; out.attack.value = .004; out.release.value = .16;
     out.connect(a.destination);
     // phòng vang dựng dần từng đoạn sau khi có tiếng đầu tiên, để lần chạm đầu không khựng
-    const room = a.createConvolver(), n = Math.floor(a.sampleRate * 2.6), ir = a.createBuffer(2, n, a.sampleRate), lp = [0, 0];
+    const room = a.createConvolver(), n = Math.floor(a.sampleRate * (TOUCH && !a.startRendering ? 1.6 : 2.6)), ir = a.createBuffer(2, n, a.sampleRate), lp = [0, 0];
     const d = [0, 1].map((c) => ir.getChannelData(c)), PART = a.startRendering ? n : 12000;
     const lay = (from) => {
       const to = Math.min(n, from + PART);
@@ -27,9 +27,11 @@ window.Sound = (() => {
     veil = a.createBiquadFilter(); veil.type = 'lowpass'; veil.frequency.value = OPEN; veil.Q.value = .5; veil.connect(mus);
     return { fx: bus(1, .24), music: veil };
   }
+  /* Máy cảm ứng (2.43.2, người dùng "nghe rè, giật"): vùng đệm rộng hơn và phòng vang ngắn hơn, để máy bận vẽ thì tiếng vẫn liền */
+  const TOUCH = matchMedia('(pointer: coarse)').matches;
   function ctx() {
-    if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); const b = build(ac); fxBus = b.fx; musicBus = b.music; }
-    if (ac.state === 'suspended') ac.resume().catch(() => {});
+    if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(TOUCH ? { latencyHint: 'balanced' } : {}); const b = build(ac); fxBus = b.fx; musicBus = b.music; }
+    if (ac.state !== 'running') ac.resume().catch(() => {});
     return ac;
   }
 
@@ -120,6 +122,8 @@ window.Sound = (() => {
   return {
     ctx, play,
     fx(kind) { ctx(); if (FX[kind]) FX[kind](ac.currentTime + .005); },
+    // rời trang thì cho bộ âm thanh nghỉ hẳn, quay lại thì đánh thức: khỏi mất tiếng hay rè sau khi khóa máy
+    rest(h) { if (ac) (h ? ac.suspend() : ac.resume()).catch(() => {}); },
     fresh() { streak = 0; },
     focus(d) { if (veil) veil.frequency.setTargetAtTime(d ? SPEECH : OPEN, ac.currentTime, d ? .05 : .4); },
     get music() { ctx(); return musicBus; }

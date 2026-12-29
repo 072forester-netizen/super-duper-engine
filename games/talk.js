@@ -267,12 +267,14 @@ window.Talk = (() => {
   }
   function speak(t, who, from) { hush(); say(t, who, from); }
   function say(t, who, from) { if (canSay()) { line.push([t, who, from]); if (!talking) next(); } }
-  function next() {
-    const [t, who, from] = line.shift(), me = ++turn, man = isMan(who), [v, real] = voiceFor(man), u = saying = new SpeechSynthesisUtterance(t.replace(/……/g, '，'));
+  function next(redo) {   // redo: gọi lại câu máy vừa bỏ im
+    const job = redo || line.shift(), [t, who, from] = job, me = ++turn, man = isMan(who), [v, real] = voiceFor(man), u = saying = new SpeechSynthesisUtterance(t.replace(/……/g, '，'));
     u.lang = 'zh-TW'; if (v) u.voice = v; u.pitch = man && !real ? .6 : 1; u.rate = .92;
     const end = () => { if (me !== turn) return; turn++; quiet(); if (line.length) next(); };
     u.onend = u.onerror = end;
+    let begun = false; u.onstart = () => { begun = true; };
     talking = true;
+    if (!redo) setTimeout(() => { if (me === turn && !begun) { turn++; SS.cancel(); next(job); } }, 2300); // máy im: gọi lại một lần
     setTimeout(() => { if (me === turn) { C.duck(true); if (from) from.classList.add('talk'); SS.speak(u); } }, 80); // Chrome Android nuốt câu nếu đọc ngay sau cancel
     setTimeout(() => { if (me === turn) { SS.cancel(); end(); } }, 2500 + t.length * 400); // có máy không báo đọc xong
   }
