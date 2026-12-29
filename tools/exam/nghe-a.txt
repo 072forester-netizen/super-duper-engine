@@ -391,3 +391,316 @@ m 你去洗碗，我去倒垃圾。=Em đi rửa chén, anh đi đổ rác.
 - ~ girl broom
 - ~ girl wastebasket
 ! 你去洗碗: em rửa chén; đổ rác là việc của anh.
+// ===== Thêm 2026-12-29 (ForesterX chọn "Thêm câu cho Kỳ thi") =====
+// Phần 1
+# la1-13 A1 p1
+~ time=9:15
+? 現在幾點？=Bây giờ mấy giờ?
+* 九點十五分=Chín giờ mười lăm
+- 九點五十分=Chín giờ năm mươi
+- 三點四十五分=Ba giờ bốn mươi lăm
+! Kim ngắn qua số 9, kim dài chỉ số 3: 九點十五分.
+# la1-14 A1 p1
+~ price=350
+? 這個多少錢？=Cái này bao nhiêu tiền?
+* 三百五十塊=Ba trăm năm mươi đồng
+- 三百零五塊=Ba trăm lẻ năm đồng
+- 五百三十塊=Năm trăm ba mươi đồng
+! 350 là 三百五十; 305 mới là 三百零五.
+# la1-15 A1 p1
+~ dog-face cat-face
+? 圖片裡有什麼動物？=Trong hình có con vật nào?
+* 一隻狗和一隻貓=Một con chó và một con mèo
+- 兩隻貓=Hai con mèo
+- 一隻貓和一條魚=Một con mèo và một con cá
+! Hình có một con chó và một con mèo.
+# la1-16 A1 p1
+~ man-singer musical-notes
+? 他在做什麼？=Anh ấy đang làm gì?
+* 他在唱歌=Anh ấy đang hát
+- 他在打電話=Anh ấy đang gọi điện thoại
+- 他在喝水=Anh ấy đang uống nước
+! Người cầm micro, có nốt nhạc: 唱歌.
+# la1-17 A1 p1
+~ date=8/15
+? 圖片上是幾月幾號？=Trên hình là ngày mấy tháng mấy?
+* 八月十五號=Ngày 15 tháng 8
+- 五月十八號=Ngày 18 tháng 5
+- 八月五號=Ngày 5 tháng 8
+! Tháng đọc trước, ngày đọc sau: 八月十五號.
+# la1-18 A2 p1
+~ boy loudly-crying-face
+? 弟弟怎麼了？=Em trai bị sao vậy?
+* 他哭了=Em khóc rồi
+- 他睡著了=Em ngủ rồi
+- 他迷路了=Em bị lạc đường
+! Khuôn mặt đầy nước mắt: 哭.
+# la1-19 A2 p1
+~ !mobile-phone
+? 在這裡不能做什麼？=Ở đây không được làm gì?
+* 不能用手機=Không được dùng điện thoại
+- 不能吃東西=Không được ăn
+- 不能大聲唱歌=Không được hát lớn tiếng
+! Hình điện thoại bị gạch chéo: 不能用手機.
+# la1-20 A2 p1
+~ airplane-arrival luggage ; taxi
+? 這是什麼地方？=Đây là nơi nào?
+* 機場=Sân bay
+- 醫院=Bệnh viện
+- 超級市場=Siêu thị
+! Có máy bay đáp xuống, va li và taxi: 機場.
+# la1-21 A2 p1
+~ man-police-officer police-car
+? 他是做什麼的？=Anh ấy làm nghề gì?
+* 他是警察=Anh ấy là cảnh sát
+- 他是司機=Anh ấy là tài xế
+- 他是廚師=Anh ấy là đầu bếp
+! Đồng phục và xe cảnh sát: 警察.
+# la1-22 A2 p1
+~ cold-face cloud-with-snow ; coat
+? 今天的天氣怎麼樣？=Thời tiết hôm nay thế nào?
+* 下雪了，非常冷=Có tuyết, lạnh lắm
+- 太熱了，要開冷氣=Nóng quá, phải mở máy lạnh
+- 風很大，可是不冷=Gió lớn nhưng không lạnh
+! Có tuyết, áo khoác và khuôn mặt lạnh run.
+// Phần 2
+# la2-19 A1 p2
+m 你喜歡吃什麼水果？=Bạn thích ăn trái cây gì?
+f 我最喜歡吃西瓜。=Tôi thích ăn dưa hấu nhất.
+* ~ watermelon
+- ~ banana
+- ~ grapes
+! 西瓜 là dưa hấu.
+# la2-20 A1 p2
+f 你的書在哪裡？=Sách của bạn ở đâu?
+m 在椅子上。=Ở trên ghế.
+* ~ blue-book / chair
+- ~ blue-book / bed
+- ~ backpack / chair
+! 書 nằm 椅子上.
+# la2-21 A1 p2
+m 你有妹妹嗎？=Bạn có em gái không?
+f 沒有，我有兩個弟弟。=Không, tôi có hai em trai.
+* ~ boy*2
+- ~ girl*2
+- ~ girl boy
+! 兩個弟弟: hai em trai.
+# la2-22 A1 p2
+f 你怎麼去學校？=Bạn tới trường bằng gì?
+m 學校很近，我走路去。=Trường gần lắm, tôi đi bộ.
+* ~ man-walking right-arrow school
+- ~ bus right-arrow school
+- ~ bicycle right-arrow school
+! 走路去: đi bộ.
+# la2-23 A1 p2
+m 你的生日是幾月幾號？=Sinh nhật bạn ngày mấy tháng mấy?
+f 十二月二號。=Ngày 2 tháng 12.
+* ~ date=12/2
+- ~ date=2/12
+- ~ date=10/2
+! 十二月 là tháng 12, 二號 là ngày 2.
+# la2-24 A1 p2
+f 你爸爸做什麼工作？=Ba bạn làm nghề gì?
+m 他是醫生，在醫院工作。=Ba tôi là bác sĩ, làm ở bệnh viện.
+* ~ man-health-worker
+- ~ man-teacher
+- ~ man-cook
+! 醫生 là bác sĩ.
+# la2-25 A1 p2
+f 先生，咖啡要熱的還是冰的？=Anh ơi, cà phê lấy nóng hay đá?
+m 熱的，謝謝。=Nóng, cảm ơn.
+* ~ hot-beverage
+- ~ cup-with-straw
+- ~ shaved-ice
+! 熱的 là nóng.
+# la2-26 A1 p2
+f 你昨天幾點睡覺？=Hôm qua mấy giờ bạn ngủ?
+m 十一點半。=Mười một giờ rưỡi.
+* ~ time=11:30
+- ~ time=10:30
+- ~ time=1:30
+! 十一點半 = 11 giờ 30.
+# la2-27 A2 p2
+m 你們週末去哪裡玩了？=Cuối tuần tụi bạn đi đâu chơi?
+f 本來要去爬山，後來去了海邊。=Ban đầu tính đi leo núi, sau đó lại ra biển.
+* ~ beach-with-umbrella
+- ~ mountain
+- ~ hot-springs
+! 後來去了海邊: cuối cùng ra biển, không leo núi.
+# la2-28 A2 p2
+f 你怎麼不吃蛋糕？=Sao anh không ăn bánh kem?
+m 我牙齒痛，不能吃甜的。=Tôi đau răng, không ăn đồ ngọt được.
+* ~ man ; tooth high-voltage
+- ~ man ; shortcake
+- ~ man ; face-with-thermometer
+! 牙齒痛: đau răng.
+# la2-29 A2 p2
+m 冰箱裡還有什麼？=Trong tủ lạnh còn gì?
+f 牛奶喝完了，只剩下雞蛋。=Sữa uống hết rồi, chỉ còn trứng.
+* ~ egg
+- ~ glass-of-milk
+- ~ glass-of-milk egg
+! 牛奶喝完了, 只剩下雞蛋.
+# la2-30 A2 p2
+f 小狗怎麼了？=Con chó bị sao vậy?
+m 牠的腳受傷了，剛看完醫生。=Chân nó bị thương, mới đi bác sĩ về.
+* ~ dog-face adhesive-bandage
+- ~ cat-face adhesive-bandage
+- ~ dog-face meat-on-bone
+! 小狗 và 受傷了.
+# la2-31 A2 p2
+m 從這裡到台中，坐什麼最快？=Từ đây tới Đài Trung đi gì nhanh nhất?
+f 坐高鐵最快，不過比客運貴。=Đi tàu cao tốc nhanh nhất, nhưng mắc hơn xe đò.
+* ~ high-speed-train
+- ~ bus
+- ~ airplane
+! 高鐵最快; 客運 chỉ để so giá.
+# la2-32 A2 p2
+f 你買了什麼送給奶奶？=Anh mua gì tặng bà nội?
+m 天氣冷了，我買了一雙手套給她。=Trời lạnh rồi, tôi mua cho bà một đôi bao tay.
+* ~ gloves
+- ~ socks
+- ~ scarf
+! 手套 là bao tay.
+// Phần 3
+# la3-19 A1 p3
+m 媽，我的書包呢？=Mẹ ơi, cặp của con đâu?
+f 在椅子旁邊，你沒看到嗎？=Ở cạnh cái ghế, con không thấy hả?
+m 那個是弟弟的。=Cái đó của em trai.
+f 那你去床上找找看。=Vậy con lên giường tìm thử coi.
+? 媽媽叫他去哪裡找？=Mẹ kêu bạn ấy tìm ở đâu?
+* ~ bed
+- ~ chair
+- ~ door
+! 去床上找找看. Cái cạnh ghế là cặp của em trai.
+# la3-20 A1 p3
+m 你好，我要買蘋果。=Xin chào, tôi muốn mua táo.
+f 蘋果一個二十塊，您要幾個？=Táo hai mươi đồng một trái, anh lấy mấy trái?
+m 我要五個。=Tôi lấy năm trái.
+f 好，一共一百塊。=Dạ, tổng cộng một trăm đồng.
+? 這位先生買了幾個蘋果？=Anh này mua mấy trái táo?
+* ~ red-apple*3 ; red-apple*2
+- ~ red-apple*2
+- ~ red-apple*2 ; red-apple*2
+! 我要五個: năm trái.
+# la3-21 A1 p3
+f 你今天吃早飯了嗎？=Hôm nay anh ăn sáng chưa?
+m 沒有，我只喝了一杯牛奶。=Chưa, tôi chỉ uống một ly sữa.
+f 要不要喝咖啡？=Uống cà phê không?
+m 不用了，謝謝，我不喝咖啡。=Thôi, cảm ơn, tôi không uống cà phê.
+? 這位先生早上喝了什麼？=Buổi sáng anh này uống gì?
+* ~ glass-of-milk
+- ~ hot-beverage
+- ~ teacup-without-handle
+! 只喝了一杯牛奶; cà phê thì anh không uống.
+# la3-22 A1 p3
+m 那位小姐是你姐姐嗎？=Cô kia là chị của bạn hả?
+f 不是，她是我的英文老師。=Không, cô ấy là cô giáo tiếng Anh của tôi.
+m 你姐姐也是老師嗎？=Chị bạn cũng là giáo viên hả?
+f 不是，她是護士。=Không, chị ấy là y tá.
+? 她姐姐做什麼工作？=Chị của cô ấy làm nghề gì?
+* ~ woman-health-worker
+- ~ woman-teacher
+- ~ woman-cook
+! 姐姐 là 護士; giáo viên là người khác.
+# la3-23 A1 p3
+f 你明天有空嗎？=Ngày mai bạn rảnh không?
+m 上午要上課，下午沒事。=Buổi sáng phải đi học, buổi chiều không có gì.
+f 那我們下午去打籃球，好嗎？=Vậy chiều mình đi đánh bóng rổ, được không?
+m 好啊，兩點在學校見。=Được, hai giờ gặp ở trường.
+? 他們明天下午要做什麼？=Chiều mai họ làm gì?
+* ~ basketball
+- ~ open-book
+- ~ soccer-ball
+! 下午去打籃球; đi học là buổi sáng.
+# la3-24 A1 p3
+m 電影幾點開始？=Phim mấy giờ bắt đầu?
+f 八點。=Tám giờ.
+m 現在才七點，我們先去喝咖啡吧。=Bây giờ mới bảy giờ, mình đi uống cà phê trước đi.
+f 好啊，走吧！=Được, đi thôi!
+? 現在幾點？=Bây giờ mấy giờ?
+* ~ time=7:00
+- ~ time=8:00
+- ~ time=7:30
+! 現在才七點; tám giờ là giờ chiếu phim.
+# la3-25 A1 p3
+f 你的狗真可愛！=Con chó của anh dễ thương quá!
+m 謝謝，牠叫小白。=Cảm ơn, nó tên Tiểu Bạch.
+f 你家還有別的動物嗎？=Nhà anh còn con vật nào khác không?
+m 還有三條魚。=Còn ba con cá nữa.
+? 這位先生家有什麼動物？=Nhà anh này có con vật nào?
+* ~ dog-face ; tropical-fish*3
+- ~ dog-face ; tropical-fish
+- ~ cat-face ; tropical-fish*3
+! Một con chó và 三條魚.
+# la3-26 A1 p3
+m 外面冷不冷？=Bên ngoài lạnh không?
+f 很冷，還下雨呢。=Lạnh lắm, còn mưa nữa.
+m 那我穿外套，也帶傘。=Vậy anh mặc áo khoác, đem dù luôn.
+f 好，慢走！=Ừ, đi cẩn thận nha!
+? 這位先生出門要帶什麼？=Anh này ra ngoài đem theo gì?
+* ~ coat closed-umbrella
+- ~ t-shirt sunglasses
+- ~ coat camera
+! 穿外套, 也帶傘.
+# la3-27 A2 p3
+f 聽說你去看房子了，怎麼樣？=Nghe nói anh đi coi nhà rồi, sao rồi?
+m 看了兩間，大的很貴，小的沒有廚房。=Coi hai căn, căn lớn mắc, căn nhỏ không có bếp.
+f 那你要租哪一間？=Vậy anh tính mướn căn nào?
+m 我每天都自己做飯，還是租大的吧。=Ngày nào tôi cũng tự nấu ăn, thôi mướn căn lớn.
+? 他為什麼要租大的房子？=Vì sao anh ấy mướn căn lớn?
+* ~ man-cook pot-of-food
+- ~ man automobile
+- ~ man dog-face
+! 每天都自己做飯 nên cần có bếp.
+# la3-28 A2 p3
+m 你要去超市嗎？=Em đi siêu thị hả?
+f 對，家裡沒有米了。=Ừ, nhà hết gạo rồi.
+m 順便幫我買衛生紙，好嗎？=Sẵn mua giùm anh giấy vệ sinh được không?
+f 好，牛奶要不要？=Được, sữa thì sao?
+m 不用，牛奶還有很多。=Khỏi, sữa còn nhiều lắm.
+? 這位先生請小姐買什麼？=Anh này nhờ cô mua gì?
+* ~ roll-of-paper
+- ~ glass-of-milk
+- ~ cooked-rice
+! 順便幫我買衛生紙. Gạo là cô tự cần, sữa còn nhiều.
+# la3-29 A2 p3
+f 你的腳踏車呢？=Xe đạp của anh đâu?
+m 壞了，昨天拿去修了。=Hư rồi, hôm qua đem đi sửa.
+f 那你今天坐公車來的嗎？=Vậy hôm nay anh đi xe buýt tới hả?
+m 沒有，我太太開車送我來的。=Không, vợ tôi lái xe chở tôi tới.
+? 這位先生今天怎麼來的？=Hôm nay anh này tới bằng gì?
+* ~ automobile
+- ~ bicycle
+- ~ bus
+! 太太開車送我來的.
+# la3-30 A2 p3
+m 小姐，我點的是魚，不是雞肉。=Cô ơi, tôi gọi cá, không phải gà.
+f 對不起，我馬上幫您換。=Xin lỗi, tôi đổi cho anh liền.
+m 沒關係，湯是對的，我先喝湯。=Không sao, canh thì đúng, tôi uống canh trước.
+f 好的，請您等一下。=Dạ, anh chờ một chút.
+? 這位先生點了什麼？=Anh này đã gọi món gì?
+* ~ fish pot-of-food
+- ~ poultry-leg pot-of-food
+- ~ fish poultry-leg
+! Anh gọi 魚 và 湯; 雞肉 là món đem lộn.
+# la3-31 A2 p3
+f 暑假你打算做什麼？=Nghỉ hè bạn tính làm gì?
+m 我想去餐廳打工，存錢買電腦。=Tôi muốn đi làm thêm ở nhà hàng, để dành tiền mua máy tính.
+f 不去旅行嗎？=Không đi du lịch hả?
+m 等有錢再說吧。=Chừng nào có tiền rồi tính.
+? 他存錢要做什麼？=Anh ấy để dành tiền làm gì?
+* ~ laptop
+- ~ airplane luggage
+- ~ automobile
+! 存錢買電腦.
+# la3-32 A2 p3
+m 你怎麼一直打噴嚏？感冒了嗎？=Sao bạn hắt hơi hoài vậy? Cảm rồi hả?
+f 沒有，我一靠近貓就會這樣。=Không, cứ lại gần mèo là tôi bị vậy.
+m 真的嗎？那我把貓帶到樓上去。=Thật hả? Vậy tôi đem mèo lên lầu.
+f 謝謝，不好意思。=Cảm ơn, ngại quá.
+? 這位小姐怎麼了？=Cô này bị sao?
+* ~ sneezing-face cat-face
+- ~ sneezing-face dog-face
+- ~ face-with-thermometer pill
+! 一靠近貓就會這樣: lại gần mèo là hắt hơi, không phải cảm.

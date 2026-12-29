@@ -280,3 +280,207 @@ m 不過農民代表指出，補償金只夠支付種子和肥料，先前投入
 - 申請的手續太複雜=Thủ tục xin quá rắc rối
 - 只給中部的農民=Chỉ cho nông dân miền Trung
 ! 先前投入的人工完全沒有計算在內.
+
+# c1-30 C1 d
+f 我們投了那麼多廣告，官網的瀏覽人數是翻倍了，訂單卻文風不動。=Mình chạy quảng cáo nhiều vậy, lượt vào trang web tăng gấp đôi rồi mà đơn hàng vẫn y nguyên.
+m 我自己試買過一次，光是填資料就要換五個頁面，換作是你，有耐心填完嗎？=Tôi thử tự đặt một lần, riêng điền thông tin đã phải qua năm trang, là chị thì chị có kiên nhẫn điền hết không?
+f 這麼說，問題根本不在廣告。=Nói vậy thì vấn đề vốn không nằm ở quảng cáo.
+m 對，客人都走到門口了，是我們自己把門關上的。=Đúng, khách tới tận cửa rồi, chính mình đóng cửa lại.
+? 訂單為什麼沒有增加？=Vì sao đơn hàng không tăng?
+* 購買的手續太麻煩=Thủ tục mua quá phiền
+- 廣告的數量不夠多=Quảng cáo chưa đủ nhiều
+- 商品的價錢太高=Giá hàng quá cao
+- 知道官網的人太少=Quá ít người biết trang web
+! 光是填資料就要換五個頁面: khách bỏ cuộc giữa chừng.
+? 他們接下來最可能做什麼？=Tiếp theo họ dễ làm gì nhất?
+* 簡化網站的訂購流程=Đơn giản hóa cách đặt hàng trên web
+- 再花錢買更多廣告=Bỏ tiền mua thêm quảng cáo
+- 重新裝修店面的大門=Sửa lại cửa tiệm
+- 降低商品的品質=Giảm chất lượng hàng
+! Hai người đồng ý lỗi ở khâu đặt hàng, không ở quảng cáo. 門 chỉ là cách ví.
+# c1-31 C1 d
+m 房東說明年房租要漲兩成，我打算搬走算了。=Chủ nhà nói sang năm tăng tiền nhà hai mươi phần trăm, tôi tính dọn đi cho rồi.
+f 先別衝動，搬家費、押金，再加上你重新添購家具，未必划得來。=Khoan nóng vội, tiền dọn nhà, tiền cọc, cộng thêm sắm lại đồ đạc, chưa chắc có lợi.
+m 那難道就任由他漲？=Chẳng lẽ để mặc ổng tăng?
+f 你一住就是六年，從不拖欠，這就是籌碼。拿簽兩年約去跟他談，他八成會讓步。=Anh ở một lèo sáu năm, chưa từng trễ tiền, đó là lợi thế. Lấy chuyện ký hợp đồng hai năm ra thương lượng, tám phần ổng sẽ nhượng bộ.
+? 這位小姐建議他怎麼做？=Cô ấy khuyên anh làm thế nào?
+* 用長期租約跟房東商量=Lấy hợp đồng dài hạn để thương lượng với chủ nhà
+- 趕快找便宜的房子搬走=Mau tìm nhà rẻ dọn đi
+- 暫時不要付房租=Tạm thời đừng trả tiền nhà
+- 請房東幫忙添購家具=Nhờ chủ nhà sắm đồ đạc
+! 拿簽兩年約去跟他談.
+? 這位小姐說的「籌碼」是指什麼？="Lợi thế" cô ấy nói là gì?
+* 他一直是可靠的房客=Anh luôn là người thuê đáng tin
+- 他有足夠的存款=Anh có đủ tiền tiết kiệm
+- 他認識別的房東=Anh quen chủ nhà khác
+- 他的家具很值錢=Đồ đạc của anh đáng giá
+! 一住就是六年，從不拖欠: ở lâu và trả tiền đúng hạn.
+# c1-32 C1 d
+f 醫生，檢查報告上有好幾個紅字，我是不是得了什麼重病？=Bác sĩ, trên phiếu xét nghiệm có mấy chỗ chữ đỏ, có phải tôi bị bệnh nặng gì không?
+m 紅字只是表示超出參考範圍，不等於生病。你檢查前一天是不是熬夜了？=Chữ đỏ chỉ cho biết vượt khoảng tham chiếu, không có nghĩa là bệnh. Hôm trước ngày xét nghiệm chị có thức khuya không?
+f 對，趕一份報告趕到凌晨三點。=Có, tôi chạy một bản báo cáo tới ba giờ sáng.
+m 那就難怪了。回去作息正常一個月，再來驗一次，到時候還是偏高，我們再追查原因。=Vậy thì phải rồi. Về sinh hoạt điều độ một tháng rồi tới xét nghiệm lại, lúc đó còn cao thì mình tìm nguyên nhân tiếp.
+? 醫生認為數字異常可能跟什麼有關？=Bác sĩ cho rằng chỉ số bất thường có thể liên quan tới gì?
+* 檢查前睡眠不足=Thiếu ngủ trước khi xét nghiệm
+- 平常缺乏運動=Bình thường ít vận động
+- 長期吃得太鹹=Ăn mặn lâu ngày
+- 機器發生故障=Máy bị trục trặc
+! 你檢查前一天是不是熬夜了？…那就難怪了.
+? 醫生要她先做什麼？=Bác sĩ bảo chị làm gì trước?
+* 調整生活習慣後再檢查=Chỉnh lại nếp sinh hoạt rồi xét nghiệm lại
+- 馬上住院接受治療=Nhập viện điều trị liền
+- 換一家醫院檢查=Đổi bệnh viện khác xét nghiệm
+- 開始按時吃藥=Bắt đầu uống thuốc đúng giờ
+! 作息正常一個月，再來驗一次.
+# c1-33 C1 d
+m 妳把社區圖書館交給年輕人經營，不怕他們亂搞？=Chị giao thư viện khu phố cho người trẻ điều hành, không sợ tụi nó làm bậy hả?
+f 說不擔心是騙人的。上個月他們竟然提議把一半的書架撤掉，改成討論區。=Nói không lo là nói dóc. Tháng trước tụi nó còn đề nghị dẹp nửa số kệ sách để làm khu thảo luận.
+m 妳答應了？圖書館沒有書，還叫圖書館嗎？=Chị chịu luôn? Thư viện không có sách thì còn gọi là thư viện sao?
+f 我原本也這麼想，可是那些書十年沒人借過，討論區開放第一天就坐滿了人。=Lúc đầu tôi cũng nghĩ vậy, nhưng đám sách đó mười năm không ai mượn, còn khu thảo luận mở ngày đầu đã kín chỗ.
+? 這位小姐現在怎麼看年輕人的提議？=Bây giờ cô ấy thấy đề nghị của người trẻ thế nào?
+* 事實證明是可行的=Thực tế cho thấy làm được
+- 完全違背圖書館的精神=Trái hẳn tinh thần thư viện
+- 應該先問過居民再說=Nên hỏi cư dân trước
+- 花費超出原來的預算=Tốn hơn ngân sách ban đầu
+! 討論區開放第一天就坐滿了人: cô đổi ý sau khi thấy kết quả.
+? 關於撤掉的書，哪一個是對的？=Về số sách bị dẹp, câu nào đúng?
+* 已經很久沒有人借閱=Đã lâu không ai mượn
+- 全部捐給了別的學校=Tặng hết cho trường khác
+- 是年輕人最喜歡的書=Là sách người trẻ thích nhất
+- 因為破損而無法使用=Vì rách nát nên không dùng được
+! 那些書十年沒人借過.
+# c1-34 C1 d
+f 你在履歷上寫「精通三種語言」，面試官要是當場考你，你應付得來嗎？=Anh ghi trong hồ sơ "thông thạo ba thứ tiếng", lỡ người phỏng vấn kiểm tra tại chỗ thì anh đỡ nổi không?
+m 日文只是看得懂菜單的程度，不過大家不都這麼寫嗎？=Tiếng Nhật thì chỉ cỡ đọc hiểu thực đơn, mà ai chẳng ghi vậy?
+f 履歷誇大一分，對方就會把其他九分也打折扣。寧可寫「日文基礎」，起碼站得住腳。=Hồ sơ phóng đại một phần thì người ta trừ luôn chín phần còn lại. Thà ghi "tiếng Nhật cơ bản", ít ra còn đứng vững được.
+m 說得也是，我今晚就改。=Nói cũng phải, tối nay tôi sửa liền.
+? 這位小姐認為誇大履歷會有什麼後果？=Cô ấy cho rằng phóng đại hồ sơ sẽ có hậu quả gì?
+* 連真實的能力也被懷疑=Năng lực thật cũng bị nghi ngờ
+- 薪水會被公司減少=Bị công ty giảm lương
+- 面試的時間會變長=Phỏng vấn lâu hơn
+- 以後不能再投履歷=Sau này không nộp hồ sơ được nữa
+! 誇大一分，對方就會把其他九分也打折扣.
+? 這位先生的日文程度怎麼樣？=Trình độ tiếng Nhật của anh ấy thế nào?
+* 只懂一點點=Chỉ biết chút xíu
+- 可以當翻譯=Làm phiên dịch được
+- 比英文還好=Giỏi hơn tiếng Anh
+- 完全沒學過=Chưa từng học
+! 只是看得懂菜單的程度.
+# c1-35 C1 d
+m 妳寫的這篇報導，標題聳動，內文倒是平衡得很。=Bài báo này của chị, tít giật gân mà nội dung lại rất cân bằng.
+f 別提了，標題是編輯下的。我為了這件事跟他吵了一架。=Đừng nhắc nữa, tít là biên tập đặt. Vì chuyện này tôi cãi với ông ấy một trận.
+m 他怎麼說？=Ông ấy nói sao?
+f 他說沒有人點進來，寫得再公正也是白搭。我無話可說，可是心裡就是不服氣。=Ông nói không ai bấm vào thì viết công bằng cỡ nào cũng công cốc. Tôi cứng họng, nhưng trong lòng vẫn không phục.
+? 這位小姐對標題有什麼看法？=Cô ấy nghĩ gì về cái tít?
+* 不認同編輯的做法=Không đồng tình cách làm của biên tập
+- 覺得標題不夠吸引人=Thấy tít chưa đủ hấp dẫn
+- 後悔自己取得不好=Hối hận mình đặt dở
+- 認為標題跟內容一致=Cho rằng tít khớp với nội dung
+! 標題是編輯下的…心裡就是不服氣.
+? 編輯最重視的是什麼？=Biên tập coi trọng điều gì nhất?
+* 有沒有人看=Có ai đọc hay không
+- 報導是否公正=Bài có công bằng không
+- 文字優不優美=Câu chữ có đẹp không
+- 記者的安全=An toàn của phóng viên
+! 沒有人點進來，寫得再公正也是白搭.
+# c1-36 C1 d
+f 爸，您都七十了，還要去考機車駕照？=Ba, ba bảy mươi rồi mà còn đi thi bằng lái xe máy hả?
+m 誰規定七十歲就只能坐在家裡看電視？我想自己騎車去釣魚。=Ai quy định bảy mươi tuổi là chỉ được ngồi nhà coi tivi? Ba muốn tự chạy xe đi câu cá.
+f 我不是瞧不起您，是您的眼睛才剛動過手術。=Con không coi thường ba, mà là mắt ba mới mổ xong.
+m 那這樣，醫生點頭我才去考；醫生說不行，我就買張公車月票，這總可以了吧？=Vậy vầy đi, bác sĩ gật đầu ba mới đi thi; bác sĩ nói không được thì ba mua vé tháng xe buýt, vậy được chưa?
+? 女兒真正擔心的是什麼？=Con gái thật sự lo điều gì?
+* 父親的視力=Thị lực của ba
+- 父親的面子=Thể diện của ba
+- 考試的費用=Lệ phí thi
+- 釣魚的地點=Chỗ câu cá
+! 您的眼睛才剛動過手術.
+? 父親最後提出什麼辦法？=Cuối cùng người ba đưa ra cách gì?
+* 由醫生的意見來決定=Để ý kiến bác sĩ quyết định
+- 請女兒開車載他去=Nhờ con gái lái xe chở đi
+- 再也不去釣魚了=Không đi câu nữa
+- 先偷偷去考試=Lén đi thi trước
+! 醫生點頭我才去考.
+# c1-37 C1 p 廣播節目
+m 很多家長問我，孩子說謊該怎麼辦。我通常會反問一句：上一次他說實話的時候，您是什麼反應？如果誠實換來的是一頓責罵，孩子自然會學到，說謊比較安全。所以，與其追問「為什麼騙我」，不如讓他知道，說出真相之後，我們會一起想辦法收拾。=Nhiều phụ huynh hỏi tôi con nói dối thì phải làm sao. Tôi thường hỏi ngược lại một câu: lần trước nó nói thật, anh chị phản ứng thế nào? Nếu thành thật mà đổi lại là một trận la mắng thì đứa nhỏ tự nhiên học được rằng nói dối an toàn hơn. Cho nên thay vì truy hỏi "sao con gạt ba mẹ", chi bằng cho con biết nói ra sự thật rồi thì mình sẽ cùng tìm cách giải quyết.
+? 根據這段話，孩子為什麼會說謊？=Theo đoạn này, vì sao trẻ nói dối?
+* 說實話曾經讓他受罰=Nói thật từng khiến nó bị phạt
+- 想要引起父母的注意=Muốn ba mẹ chú ý
+- 跟學校的同學學的=Học theo bạn ở trường
+- 分不清真的和假的=Không phân biệt được thật giả
+! 誠實換來的是一頓責罵，孩子自然會學到，說謊比較安全.
+? 說話的人建議家長怎麼做？=Người nói khuyên phụ huynh làm gì?
+* 陪孩子一起解決問題=Cùng con giải quyết vấn đề
+- 仔細追問說謊的理由=Hỏi cặn kẽ lý do nói dối
+- 假裝不知道孩子說謊=Làm như không biết con nói dối
+- 說謊一次就處罰一次=Nói dối lần nào phạt lần đó
+! 我們會一起想辦法收拾.
+# c1-38 C1 p 新聞
+f 觀光局今天公布，知名的雲霧步道自下個月起實施總量管制，每天限額八百人，必須提前三天上網預約。官員表示，這條步道原本只能負荷五百人，去年假日卻經常湧入三千多人，造成土石鬆動。當地民宿業者擔心生意受影響，不過環保團體認為限額仍然過高。=Cục Du lịch hôm nay công bố, đường mòn Vân Vụ nổi tiếng từ tháng sau sẽ giới hạn tổng số khách, mỗi ngày tối đa tám trăm người, phải đặt trước ba ngày trên mạng. Quan chức cho biết đường mòn này vốn chỉ chịu nổi năm trăm người, vậy mà ngày nghỉ năm ngoái thường có hơn ba ngàn người đổ về, làm đất đá lỏng ra. Chủ homestay địa phương lo ảnh hưởng việc làm ăn, còn nhóm môi trường cho rằng hạn mức vẫn quá cao.
+? 為什麼要限制人數？=Vì sao phải giới hạn số người?
+* 遊客太多，損害了步道=Khách quá đông, làm hư đường mòn
+- 民宿的房間不夠住=Homestay không đủ phòng
+- 上網預約的人太少=Quá ít người đặt trên mạng
+- 步道下個月要整修=Tháng sau đường mòn phải sửa
+! 經常湧入三千多人，造成土石鬆動.
+? 環保團體希望怎麼樣？=Nhóm môi trường mong điều gì?
+* 進一步減少每天的人數=Giảm thêm số người mỗi ngày
+- 取消網路預約的規定=Bỏ quy định đặt trên mạng
+- 補償當地的民宿業者=Đền bù cho homestay địa phương
+- 把步道永遠關閉=Đóng đường mòn vĩnh viễn
+! 環保團體認為限額仍然過高: muốn con số thấp hơn 800.
+# c1-39 C1 p 演講
+m 我當了二十年的急診醫師，最常被問到的是怎麼面對死亡。其實最難的不是死亡，而是走出那扇門，對家屬開口的那一分鐘。教科書教我們用正確的醫學名詞，可是家屬真正記得一輩子的，是你有沒有坐下來，有沒有看著他們的眼睛。=Tôi làm bác sĩ cấp cứu hai mươi năm, câu bị hỏi nhiều nhất là đối diện cái chết ra sao. Thật ra khó nhất không phải cái chết, mà là một phút bước ra khỏi cánh cửa đó để mở lời với người nhà. Sách giáo khoa dạy chúng tôi dùng đúng thuật ngữ y học, nhưng điều người nhà nhớ suốt đời là anh có ngồi xuống không, có nhìn vào mắt họ không.
+? 說話的人覺得最困難的是什麼？=Người nói thấy khó nhất là gì?
+* 把壞消息告訴家屬=Báo tin xấu cho người nhà
+- 在急診室值夜班=Trực đêm ở phòng cấp cứu
+- 記住所有的醫學名詞=Nhớ hết thuật ngữ y học
+- 救活受重傷的病人=Cứu sống người bị thương nặng
+! 走出那扇門，對家屬開口的那一分鐘.
+? 他認為跟家屬說話時，什麼最重要？=Theo ông, khi nói với người nhà điều gì quan trọng nhất?
+* 真誠關懷的態度=Thái độ quan tâm chân thành
+- 詳細完整的說明=Giải thích đầy đủ chi tiết
+- 準確專業的用詞=Dùng từ chuyên môn chính xác
+- 迅速結束談話=Kết thúc nhanh cuộc nói chuyện
+! 你有沒有坐下來，有沒有看著他們的眼睛.
+# c1-40 C1 p 說明會
+f 各位新進同仁，公司採彈性上班，早上八點到十點之間都可以進公司，工作滿八小時就可以離開。不過，每天十點半到十一點半是全體溝通時間，請務必留在座位上，也不要跟客戶約在這個時段。在家工作一週以兩天為限，必須前一天下班以前向主管申請。=Các bạn nhân viên mới, công ty áp dụng giờ làm linh hoạt, từ tám tới mười giờ sáng vào lúc nào cũng được, làm đủ tám tiếng thì về. Có điều mỗi ngày từ mười giờ rưỡi tới mười một giờ rưỡi là giờ trao đổi chung, nhất định phải có mặt tại chỗ ngồi, cũng đừng hẹn khách vào khung giờ này. Làm ở nhà mỗi tuần tối đa hai ngày, phải xin quản lý trước giờ tan làm của ngày hôm trước.
+? 員工十點半到十一點半應該做什麼？=Từ mười giờ rưỡi tới mười một giờ rưỡi nhân viên phải làm gì?
+* 待在自己的座位=Ở tại chỗ ngồi của mình
+- 出去拜訪客戶=Ra ngoài gặp khách
+- 參加新人訓練=Dự tập huấn người mới
+- 向主管交報告=Nộp báo cáo cho quản lý
+! 請務必留在座位上，也不要跟客戶約在這個時段.
+? 想星期三在家工作的人，最晚什麼時候申請？=Muốn làm ở nhà ngày thứ Tư thì trễ nhất khi nào phải xin?
+* 星期二下班以前=Trước giờ tan làm thứ Ba
+- 星期三早上八點=Tám giờ sáng thứ Tư
+- 前一個星期五=Thứ Sáu tuần trước
+- 星期一中午以前=Trước trưa thứ Hai
+! 必須前一天下班以前申請.
+# c1-41 C1 p 一段話
+f 我學大提琴的時候已經四十五歲了。老師的其他學生平均八歲，發表會上我排在一個還沒換牙的小男生後面。一開始我丟臉得想躲起來，後來發現，孩子拉錯了就笑，笑完繼續拉，只有我拉錯一個音會懊惱三天。那年我學到的不是大提琴，是怎麼犯錯。=Lúc tôi học đàn cello thì đã bốn mươi lăm tuổi. Học trò khác của thầy trung bình tám tuổi, trong buổi biểu diễn tôi xếp sau một cậu bé còn chưa thay răng. Lúc đầu tôi mắc cỡ muốn trốn, sau đó mới thấy tụi nhỏ kéo sai thì cười, cười xong kéo tiếp, chỉ có tôi sai một nốt là bực bội ba ngày. Năm đó thứ tôi học được không phải cello, mà là cách mắc lỗi.
+? 說話的人從孩子身上學到什麼？=Người nói học được gì từ tụi nhỏ?
+* 坦然面對自己的失誤=Thản nhiên trước lỗi của mình
+- 每天練習才會進步=Tập mỗi ngày mới tiến bộ
+- 學音樂要從小開始=Học nhạc phải bắt đầu từ nhỏ
+- 上台以前不要緊張=Đừng hồi hộp trước khi lên sân khấu
+! 孩子拉錯了就笑，笑完繼續拉…學到的是怎麼犯錯.
+? 她剛開始為什麼覺得丟臉？=Lúc đầu vì sao cô thấy mắc cỡ?
+* 同學的年紀都比她小很多=Bạn học nhỏ tuổi hơn cô nhiều
+- 老師常常當眾批評她=Thầy hay phê bình cô trước mọi người
+- 她忘了帶自己的樂器=Cô quên đem nhạc cụ
+- 她在台上摔了一跤=Cô té trên sân khấu
+! Bạn học 平均八歲, còn cô 四十五歲.
+# c1-42 C1 p 廣告
+m 您是不是也有這樣的經驗：辦了健身房的年費，卻只去了三次？「樂動」不收年費，走進來刷一下手機，按分鐘計費，流十分鐘的汗，就付十分鐘的錢。全台六十個據點通用，凌晨也不打烊。現在下載應用程式，首次使用前三十分鐘免費，優惠到月底為止。=Quý vị có từng như vầy không: đóng phí phòng tập cả năm mà chỉ tới ba lần? "Lạc Động" không thu phí năm, bước vào quẹt điện thoại, tính tiền theo phút, đổ mồ hôi mười phút thì trả tiền mười phút. Dùng được ở sáu mươi điểm khắp Đài Loan, nửa đêm cũng không đóng cửa. Tải ứng dụng bây giờ, lần đầu được miễn phí ba mươi phút đầu, ưu đãi tới cuối tháng.
+? 這家健身房最大的特色是什麼？=Điểm đặc biệt nhất của phòng tập này là gì?
+* 用多久就付多少錢=Dùng bao lâu trả bấy nhiêu
+- 年費比別家便宜=Phí năm rẻ hơn chỗ khác
+- 有專業教練指導=Có huấn luyện viên hướng dẫn
+- 運動十分鐘就有效=Tập mười phút là có hiệu quả
+! 按分鐘計費，流十分鐘的汗，就付十分鐘的錢.
+? 關於優惠，哪一個是對的？=Về ưu đãi, câu nào đúng?
+* 只有第一次使用才有=Chỉ có ở lần dùng đầu tiên
+- 每天凌晨都免費=Nửa đêm nào cũng miễn phí
+- 要先繳年費才能參加=Phải đóng phí năm mới được
+- 只限其中一個據點=Chỉ áp dụng ở một điểm
+! 首次使用前三十分鐘免費.

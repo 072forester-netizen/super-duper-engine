@@ -399,3 +399,330 @@
 - 給他做牛肉麵
 - 幫他買捷運票
 ! 你有空的話，可以陪我去嗎？ Còn sân bay thì 不用來接.
+// ===== Thêm 2026-12-29 (ForesterX chọn "Thêm câu cho Kỳ thi") =====
+// Phần 1
+# ra1-18 A1 p1
+? 姐姐在房間裡聽音樂。=Chị đang nghe nhạc trong phòng.
+* ~ woman headphone
+- ~ woman television
+- ~ woman telephone-receiver
+! 聽音樂 là nghe nhạc.
+# ra1-19 A1 p1
+? 我家有爸爸、媽媽、我和一隻狗。=Nhà tôi có ba, mẹ, tôi và một con chó.
+* ~ man woman ; boy dog-face
+- ~ man woman ; boy cat-face
+- ~ man woman ; boy girl
+! 一隻狗: một con chó.
+# ra1-20 A1 p1
+? 現在是八點十分。=Bây giờ là tám giờ mười.
+* ~ time=8:10
+- ~ time=8:50
+- ~ time=7:10
+! Kim ngắn vừa qua số 8, kim dài chỉ số 2 là mười phút.
+# ra1-21 A1 p1
+? 哥哥買了三本書。=Anh trai mua ba cuốn sách.
+* ~ man ; blue-book green-book orange-book
+- ~ man ; blue-book green-book
+- ~ woman ; blue-book green-book orange-book
+! 哥哥 là anh trai, 三本 là ba cuốn.
+# ra1-22 A1 p1
+? 他不喝咖啡，只喝茶。=Anh ấy không uống cà phê, chỉ uống trà.
+* ~ !hot-beverage teacup-without-handle
+- ~ hot-beverage !teacup-without-handle
+- ~ !hot-beverage beer-mug
+! 不喝咖啡, 喝茶.
+# ra1-23 A1 p1
+? 今天很熱，我想吃冰淇淋。=Hôm nay nóng quá, tôi muốn ăn kem.
+* ~ sun soft-ice-cream
+- ~ sun steaming-bowl
+- ~ cloud-with-snow soft-ice-cream
+! 熱 và 冰淇淋 (kem).
+# ra1-24 A1 p1
+? 妹妹很喜歡畫畫。=Em gái rất thích vẽ.
+* ~ girl artist-palette
+- ~ girl musical-notes
+- ~ boy artist-palette
+! 妹妹 là em gái, 畫畫 là vẽ.
+# ra1-25 A1 p1
+? 這雙鞋八百塊。=Đôi giày này tám trăm đồng.
+* ~ running-shoe*2 ; price=800
+- ~ running-shoe*2 ; price=180
+- ~ socks ; price=800
+! 鞋 là giày, 八百塊 = 800.
+# ra1-26 A1 p1
+? 媽媽去市場買魚。=Mẹ đi chợ mua cá.
+* ~ woman shopping-cart ; fish
+- ~ woman shopping-cart ; bread
+- ~ man fishing-pole ; fish
+! 媽媽…買魚: người mẹ đi mua cá.
+# ra1-27 A2 p1
+? 因為下大雨，所以今天不打籃球了。=Vì mưa lớn nên hôm nay không đánh bóng rổ nữa.
+* ~ cloud-with-rain !basketball
+- ~ cloud-with-rain basketball
+- ~ sun !basketball
+! 下大雨 và 不打籃球了.
+# ra1-28 A2 p1
+? 她把手機忘在計程車上了。=Cô ấy để quên điện thoại trên taxi rồi.
+* ~ woman ; taxi mobile-phone
+- ~ woman ; bus mobile-phone
+- ~ woman ; taxi handbag
+! 手機 và 計程車.
+# ra1-29 A2 p1
+? 小朋友一看到大狗就哭了。=Đứa nhỏ vừa thấy con chó lớn là khóc.
+* ~ dog-face right-arrow loudly-crying-face
+- ~ dog-face right-arrow grinning-face
+- ~ cat-face right-arrow loudly-crying-face
+! 一…就…: vừa thấy chó là khóc liền.
+# ra1-30 A2 p1
+? 坐飛機比較快，但是他覺得坐火車比較舒服，所以買了火車票。=Đi máy bay nhanh hơn, nhưng anh ấy thấy đi xe lửa thoải mái hơn nên mua vé xe lửa.
+* ~ man ticket ; train
+- ~ man ticket ; airplane
+- ~ man ticket ; ferry
+! 所以買了火車票: cuối cùng đi xe lửa.
+# ra1-31 A2 p1
+? 天黑了，街上的燈都亮了。=Trời tối rồi, đèn ngoài đường sáng hết lên.
+* ~ night-with-stars
+- ~ sunrise-over-mountains
+- ~ sun cityscape
+! 天黑了: trời đã tối.
+// Phần 2
+# ra2-18 A1 p2
+~ red-apple*2 banana
+* 這裡有兩個蘋果。=Ở đây có hai trái táo.
+- 這裡有三個蘋果。=Ở đây có ba trái táo.
+- 這裡沒有香蕉。=Ở đây không có chuối.
+! Hai trái táo và một trái chuối.
+# ra2-19 A1 p2
+~ girl pencil notebook
+* 她在寫字。=Bé đang viết chữ.
+- 她在唱歌。=Bé đang hát.
+- 她在吃飯。=Bé đang ăn cơm.
+! Có viết chì và vở: 寫字.
+# ra2-20 A1 p2
+~ sun time=12:00 ; man steaming-bowl
+* 中午他在吃麵。=Buổi trưa anh ấy ăn mì.
+- 早上他在喝茶。=Buổi sáng anh ấy uống trà.
+- 晚上他在做飯。=Buổi tối anh ấy nấu ăn.
+! Mười hai giờ, trời nắng: 中午; tô mì: 吃麵.
+# ra2-21 A1 p2
+~ dog-face / chair
+* 狗在椅子上。=Con chó ở trên ghế.
+- 狗在椅子下面。=Con chó ở dưới ghế.
+- 貓在椅子上。=Con mèo ở trên ghế.
+! Con chó nằm phía trên cái ghế.
+# ra2-22 A1 p2
+~ man television ; couch-and-lamp
+* 他在家看電視。=Anh ấy ở nhà coi tivi.
+- 他在公園跑步。=Anh ấy chạy bộ ở công viên.
+- 他在教室上課。=Anh ấy đang học trong lớp.
+! Có tivi và ghế sô pha trong nhà.
+# ra2-23 A1 p2
+~ woman baby baby-bottle
+* 媽媽給孩子喝牛奶。=Mẹ cho con uống sữa.
+- 孩子自己在吃飯。=Đứa nhỏ tự ăn cơm.
+- 媽媽在買牛奶。=Mẹ đang mua sữa.
+! Mẹ, em bé và bình sữa.
+# ra2-24 A1 p2
+[] 二樓｜洗手間
+[] 三樓｜咖啡店
+[] 四樓｜書店
+* 看書要去四樓。=Muốn coi sách thì lên tầng bốn.
+- 洗手間在三樓。=Nhà vệ sinh ở tầng ba.
+- 二樓可以喝咖啡。=Tầng hai uống cà phê được.
+! 四樓｜書店.
+# ra2-25 A1 p2
+[] 小安：
+[] 我去圖書館看書，五點回家。
+[] 晚上一起吃飯吧！
+[] 大明
+* 大明想跟小安吃晚飯。=Đại Minh muốn ăn tối với Tiểu An.
+- 小安要去圖書館。=Tiểu An phải tới thư viện.
+- 大明五點要出門。=Đại Minh năm giờ ra khỏi nhà.
+! 晚上一起吃飯吧. Người tới thư viện là Đại Minh, năm giờ là giờ về.
+# ra2-26 A1 p2
+[] 電影票
+[] 十月三日 星期五
+[] 晚上七點二十分
+[] 一張 280 元
+* 這是晚上的電影。=Đây là phim buổi tối.
+- 電影是星期六的。=Phim chiếu thứ Bảy.
+- 一張票兩百塊。=Một vé hai trăm đồng.
+! 晚上七點二十分.
+# ra2-27 A2 p2
+[] 林醫生診所
+[] 星期一到星期五｜上午九點～十二點，下午三點～八點
+[] 星期六｜上午九點～十二點
+[] 第一次來請帶身分證
+* 星期六下午不能看病。=Chiều thứ Bảy không khám bệnh được.
+- 星期三晚上七點診所沒開。=Bảy giờ tối thứ Tư phòng khám không mở.
+- 每次來都要帶身分證。=Lần nào tới cũng phải đem giấy tờ tùy thân.
+! 星期六 chỉ có buổi sáng. Giấy tờ chỉ cần cho lần đầu.
+# ra2-28 A2 p2
+[] 小美的生日會
+[] 三月九日（六）下午兩點，在小美家
+[] 不用買禮物，帶一樣你喜歡吃的東西來就好！
+* 客人要帶吃的東西去。=Khách đem đồ ăn tới.
+- 客人要準備生日禮物。=Khách phải chuẩn bị quà sinh nhật.
+- 生日會在餐廳裡舉行。=Tiệc sinh nhật tổ chức ở nhà hàng.
+! 帶一樣你喜歡吃的東西來; 不用買禮物.
+# ra2-29 A2 p2
+[] 電梯維修
+[] 十月六日 上午九點～下午四點
+[] 這段時間請走樓梯
+[] 需要幫忙的人，請打電話給管理員
+* 十月六日早上十點不能坐電梯。=Mười giờ sáng ngày 6 tháng 10 không đi thang máy được.
+- 十月六日晚上才開始修電梯。=Tối ngày 6 tháng 10 mới bắt đầu sửa thang máy.
+- 管理員會幫大家把電梯修好。=Quản lý sẽ sửa thang máy cho mọi người.
+! Mười giờ sáng nằm trong giờ sửa 上午九點～下午四點.
+# ra2-30 A2 p2
+~ crescent-moon time=10:00 ; man-office-worker laptop
+* 這麼晚了，他還在工作。=Trễ vậy rồi mà anh ấy còn làm việc.
+- 他一大早就起床運動。=Mới sáng sớm anh ấy đã dậy tập thể dục.
+- 他下班回家睡覺了。=Anh ấy tan làm về ngủ rồi.
+! Có trăng, mười giờ tối, vẫn ngồi máy tính.
+# ra2-31 A2 p2
+[] 香香麵包店 集點卡
+[] 買滿一百元得一點
+[] 十點可以換一個麵包
+[] 只能用到今年十二月三十一日
+* 今年的點數明年不能用。=Điểm của năm nay sang năm không dùng được.
+- 買一個麵包就送一個。=Mua một ổ bánh được tặng một ổ.
+- 買十塊錢可以得一點。=Mua mười đồng được một điểm.
+! 只能用到今年十二月三十一日. 點 ở đây là điểm tích lũy.
+// Phần 3
+# ra3-04 A1 p3
+~ sun ; man girl dog-face ; deciduous-tree
+? 今天是星期天，天氣＿好。=Hôm nay Chủ nhật, thời tiết rất đẹp.
+* 很
+- 的
+- 嗎
+? 小美＿爸爸一起去公園。=Tiểu Mỹ cùng ba đi công viên.
+* 和
+- 在
+- 是
+? 他們家的狗＿去了。=Con chó nhà họ cũng đi.
+* 也
+- 太
+- 個
+? 公園裡有很＿人。=Trong công viên có nhiều người.
+* 多
+- 大
+- 高
+? 他們在樹下＿了一個小時。=Họ ngồi dưới gốc cây một tiếng.
+* 坐
+- 來
+- 到
+! Câu 1: 很 đứng trước tính từ. Câu 2: A 和 B 一起. Câu 3: 也 là cũng. Câu 4: 很多人. Câu 5: 坐了一個小時, ngồi một tiếng.
+# ra3-05 A2 p3
+~ man-office-worker taxi ; cloud-with-rain ; time=9:00
+? 張先生每天＿捷運去上班。=Anh Trương mỗi ngày đi tàu điện ngầm đi làm.
+* 坐
+- 開
+- 騎
+? 今天早上他起＿太晚了。=Sáng nay anh dậy trễ quá.
+* 得
+- 的
+- 地
+? 外面＿下著大雨，路上到處都是水。=Ngoài trời đang mưa lớn, đường đầy nước.
+* 正
+- 才
+- 先
+? 他怕遲到，＿坐計程車去公司。=Sợ trễ giờ, anh đành đi taxi tới công ty.
+* 只好
+- 只有
+- 不但
+? 他九點＿公司，會議剛剛開始。=Chín giờ anh tới công ty, cuộc họp vừa mới bắt đầu.
+* 到
+- 從
+- 往
+! Câu 1: 坐捷運. Câu 2: 起得太晚, 得 nối động từ với mức độ. Câu 3: 正下著 là đang mưa. Câu 4: 只好 là đành phải. Câu 5: 到公司 là tới công ty.
+# ra3-06 A2 p3
+~ woman shopping-cart ; fish*2 watermelon ; automobile
+? 李太太每個星期六都去市場＿菜。=Bà Lý thứ Bảy nào cũng đi chợ mua đồ ăn.
+* 買
+- 還
+- 搬
+? 市場裡的東西又新鮮＿便宜。=Đồ ở chợ vừa tươi vừa rẻ.
+* 又
+- 更
+- 最
+? 今天她買了＿條魚和一個西瓜。=Hôm nay bà mua hai con cá và một trái dưa hấu.
+* 兩
+- 二
+- 第
+? 西瓜太重了，她一個人拿不＿。=Dưa hấu nặng quá, một mình bà xách không nổi.
+* 動
+- 懂
+- 見
+? 老闆＿西瓜搬到她的車上。=Ông chủ khiêng trái dưa lên xe cho bà.
+* 把
+- 被
+- 比
+! Câu 1: 買菜 là đi chợ. Câu 2: 又…又…. Câu 3: trước lượng từ dùng 兩, không dùng 二. Câu 4: 拿不動 là nặng quá xách không nổi. Câu 5: 把 + đồ vật + 搬到.
+// Phần 4
+# ra4-04 A1 p4
+| 我叫小莉，是大學生。我住得離學校很近，（1）。中午我常常跟同學（2），那裡的飯又便宜又好吃。下午沒有課的時候，我會去圖書館（3）。晚上我在家寫功課，（4）再睡覺。星期六和星期天（5），早上可以起得晚一點。
+= Tôi tên Tiểu Lợi, là sinh viên. Tôi ở rất gần trường, đi bộ chỉ mất năm phút. Buổi trưa tôi hay ăn ở nhà ăn của trường với bạn học, cơm ở đó vừa rẻ vừa ngon. Buổi chiều không có tiết thì tôi tới thư viện đọc sách. Buổi tối tôi làm bài ở nhà, làm xong rồi mới ngủ. Thứ Bảy và Chủ nhật không phải đi học, buổi sáng dậy trễ một chút được.
++ 走路只要五分鐘
++ 在學校餐廳吃飯
++ 看書
++ 寫完了
++ 不用上課
++ 坐了兩個小時的飛機
+! Chỗ 1: nhà gần trường. Chỗ 2: 那裡的飯 nên đang nói chỗ ăn. Chỗ 3: việc làm ở thư viện. Chỗ 4: làm bài xong mới ngủ. Chỗ 5: lý do được dậy trễ.
+# ra4-05 A2 p4
+| 上個月我的手機壞了，（1）要三千塊。我覺得太貴了，（2）買一支新的。店員很有耐心，（3）每一支手機有什麼不同。最後我選了一支白色的，（4），拍照也很清楚。回家以後，我試著給舊手機充電，沒想到（5）！原來它只是沒電了。
+= Tháng trước điện thoại tôi hư, người trong tiệm nói sửa hết ba ngàn đồng. Tôi thấy mắc quá, chi bằng mua cái mới. Nhân viên rất kiên nhẫn, giới thiệu cho tôi từng cái khác nhau chỗ nào. Cuối cùng tôi chọn một cái màu trắng, vừa nhẹ vừa dễ xài, chụp hình cũng rõ. Về nhà tôi thử sạc cái cũ, ai dè nó lại dùng được! Thì ra nó chỉ hết pin.
++ 店裡的人說修理
++ 還不如
++ 跟我介紹
++ 又輕又好用
++ 它又可以用了
++ 我的錢包不見了
+! Chỗ 1: ai báo giá sửa. Chỗ 2: 還不如 là chi bằng. Chỗ 3: 跟我介紹 + điều được giới thiệu. Chỗ 4: khen cái mới, nối với 也很清楚. Chỗ 5: hợp với 原來它只是沒電了.
+// Phần 5
+# ra5-08 A1 p5
+| 我每天早上六點半起床，七點吃早飯，七點半出門。公司不遠，我騎車十五分鐘就到了。我們八點開始工作，所以我還有時間喝一杯咖啡。
+= Mỗi sáng tôi dậy lúc sáu rưỡi, bảy giờ ăn sáng, bảy rưỡi ra khỏi nhà. Công ty không xa, tôi đạp xe mười lăm phút là tới. Tám giờ tụi tôi bắt đầu làm nên tôi còn thời gian uống một ly cà phê.
+? 他每天幾點到公司？=Mỗi ngày mấy giờ người này tới công ty? @sl
+* 七點四十五分
+- 六點三十分
+- 七點十五分
+- 八點十五分
+! 七點半出門 + 十五分鐘 = 七點四十五分.
+# ra5-09 A1 p5
+| 小王：我感冒了，今天不能去上課，請你告訴老師，好嗎？我的中文書在你那裡，你下課以後可以拿來給我嗎？謝謝！小方
+= Tiểu Vương: Mình bị cảm, hôm nay không đi học được, bạn nói với thầy cô giùm nha? Sách tiếng Trung của mình đang ở chỗ bạn, tan học bạn đem tới cho mình được không? Cảm ơn! Tiểu Phương
+? 下課以後，小方請小王做什麼？=Tan học rồi, Tiểu Phương nhờ Tiểu Vương làm gì? @ct
+* 把書拿來
+- 買感冒藥
+- 帶他去看醫生
+- 幫他寫中文功課
+! 我的中文書在你那裡，你下課以後可以拿來給我嗎？
+# ra5-10 A1 p5
+| 我家有四個人。爸爸是老師，媽媽在銀行工作。哥哥今年二十歲，在台北念大學，一個月回家一次。我是高中生，每天跟爸爸一起去學校。
+= Nhà tôi có bốn người. Ba là giáo viên, mẹ làm ở ngân hàng. Anh trai năm nay hai mươi tuổi, học đại học ở Đài Bắc, một tháng về nhà một lần. Tôi là học sinh cấp ba, mỗi ngày tới trường cùng ba.
+? 誰不常在家？=Ai ít khi ở nhà? @sl
+* 哥哥
+- 爸爸
+- 媽媽
+- 「我」
+! 哥哥 一個月回家一次.
+# ra5-11 A2 p5
+| 上個星期天，我們去了一家新開的火鍋店。菜很新鮮，服務生也很客氣，可是客人太多了，要很大聲說話才聽得到。價錢不便宜，不過冰淇淋可以隨便吃，孩子們都很高興。下次我想找一個不是週末的晚上再去。
+= Chủ nhật tuần trước, nhà tôi đi ăn ở một tiệm lẩu mới mở. Đồ ăn tươi, người phục vụ cũng lịch sự, nhưng khách đông quá, phải nói thật lớn mới nghe được. Giá không rẻ, có điều kem được ăn thoải mái, mấy đứa nhỏ vui lắm. Lần sau tôi muốn chọn một buổi tối không phải cuối tuần để đi lại.
+? 「我」下次為什麼不想週末去？=Vì sao lần sau "tôi" không muốn đi cuối tuần? @ld
+* 週末店裡太吵
+- 週末的菜不新鮮
+- 週末沒有冰淇淋
+- 週末服務生不客氣
+! 客人太多了，要很大聲說話才聽得到.
+# ra5-12 A2 p5
+| 很多人覺得學中文最難的是寫字，我以前也這樣想。後來老師告訴我，要先看懂字的每個部分，比如「媽」的左邊是「女」，右邊是「馬」。這樣學，一個字就好像一個小故事。現在我每天學五個字，不覺得累，還覺得很好玩。
+= Nhiều người thấy học tiếng Trung khó nhất là viết chữ, hồi trước tôi cũng nghĩ vậy. Sau đó thầy nói với tôi phải nhìn hiểu từng phần của chữ trước, ví dụ chữ 媽 bên trái là 女, bên phải là 馬. Học kiểu này, một chữ giống như một câu chuyện nhỏ. Bây giờ mỗi ngày tôi học năm chữ, không thấy mệt mà còn thấy vui.
+? 老師教「我」怎麼學寫字？=Thầy dạy "tôi" học viết chữ thế nào? @ct
+* 看懂字的每個部分
+- 每個字都寫五次
+- 多看中文小故事
+- 跟朋友玩寫字遊戲
+! 要先看懂字的每個部分. 五個字 là số chữ học mỗi ngày.

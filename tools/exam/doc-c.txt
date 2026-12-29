@@ -272,3 +272,233 @@
 - 先加快說話的速度
 - 先記住更多的單字
 ! 倒不如先學會在恰當的地方停下來.
+// ===== Thêm 2026-12-29 (ForesterX chọn "Thêm câu cho Kỳ thi") =====
+# rc-13 C1 文
+| 上班族常抱怨會議太多，解決之道多半是縮短時間，把一小時改成三十分鐘。有一家軟體公司卻反其道而行：會議開始的前十分鐘，誰都不准開口，所有人安靜地閱讀一份事先寫好的文件，讀完才討論。
+| 起初員工覺得尷尬，彷彿回到了小學的自習課。幾個月後，他們卻發現，真正浪費時間的不是開會，而是有人沒讀資料就急著發表意見。寫文件的人也因此受惠，因為一個想法若是連兩頁紙都撐不滿，往往在動筆時就會自己打消念頭。
+= Dân văn phòng hay than họp quá nhiều, cách giải quyết đa phần là rút ngắn thời gian, đổi một tiếng thành ba mươi phút. Có một công ty phần mềm lại làm ngược: mười phút đầu cuộc họp không ai được mở miệng, tất cả im lặng đọc một tài liệu viết sẵn, đọc xong mới thảo luận. Lúc đầu nhân viên thấy ngượng, tựa như quay lại giờ tự học hồi tiểu học. Vài tháng sau họ mới nhận ra thứ thật sự phí thời gian không phải là họp, mà là có người chưa đọc tài liệu đã vội phát biểu. Người viết tài liệu cũng nhờ vậy mà có lợi, vì một ý tưởng nếu không viết nổi đầy hai trang giấy thì thường ngay lúc đặt bút đã tự bỏ ý định.
+? 這家公司開會的方式有什麼特別？=Cách họp của công ty này có gì đặc biệt? @ct
+* 先讀資料再發言
+- 把時間縮短一半
+- 全程不准說話
+- 站著討論問題
+! 前十分鐘…安靜地閱讀一份事先寫好的文件，讀完才討論. Chỉ im lặng mười phút đầu.
+? 公司發現會議浪費時間的真正原因是什麼？=Công ty phát hiện nguyên nhân thật khiến họp phí thời gian là gì? @ld
+* 有人沒有準備就發言
+- 參加會議的人太多
+- 文件寫得又長又亂
+- 會議室的設備太舊
+! 真正浪費時間的…是有人沒讀資料就急著發表意見.
+? 根據文章，寫文件對提出想法的人有什麼幫助？=Theo bài, viết tài liệu giúp gì cho người đưa ra ý tưởng? @sl
+* 提早發現想法不夠成熟
+- 更容易得到主管的稱讚
+- 不必再向別人說明
+- 可以練習寫作的技巧
+! 連兩頁紙都撐不滿，往往在動筆時就會自己打消念頭.
+# rc-14 C1 文
+| 城市裡的麻雀正在改變牠們的歌。生物學家比較了三十年來的錄音，發現住在大馬路旁的麻雀，音調比從前高了許多。原因不難理解：車聲多屬低頻，牠們若還用原來的聲音唱，便會被淹沒，求偶也就無從談起。
+| 有趣的是，疫情期間街道忽然安靜下來，不過幾個星期，麻雀便唱回了較低、較豐富的曲調，而那種曲調已經有數十年沒有在市區出現過。研究人員原以為牠們早就忘了，如今看來，牠們只是一直在等一個不必大聲說話的機會。
+= Chim sẻ trong thành phố đang đổi giọng hót. Các nhà sinh học so sánh băng ghi âm ba mươi năm qua, thấy chim sẻ sống cạnh đường lớn có âm điệu cao hơn hồi trước nhiều. Nguyên do không khó hiểu: tiếng xe đa phần là tần số thấp, nếu vẫn hót giọng cũ thì chúng bị át mất, chuyện tìm bạn đời coi như khỏi bàn. Điều thú vị là trong mùa dịch, đường phố bỗng yên ắng, chỉ vài tuần là chim sẻ hót lại điệu thấp hơn, phong phú hơn, mà điệu đó đã mấy chục năm không xuất hiện trong nội thành. Nhà nghiên cứu vốn tưởng chúng quên từ lâu, giờ coi ra chúng chỉ luôn chờ một dịp không cần phải nói lớn tiếng.
+? 馬路旁的麻雀為什麼提高音調？=Vì sao chim sẻ cạnh đường lớn nâng giọng? @ld
+* 避免聲音被車聲蓋過
+- 警告同伴有車子經過
+- 模仿喇叭的聲音
+- 嚇走其他的鳥類
+! 車聲多屬低頻，牠們若還用原來的聲音唱，便會被淹沒.
+? 疫情期間發生了什麼變化？=Trong mùa dịch có thay đổi gì? @ct
+* 麻雀恢復了從前的唱法
+- 麻雀離開市區去郊外
+- 麻雀的數量快速減少
+- 麻雀完全停止了歌唱
+! 麻雀便唱回了較低、較豐富的曲調.
+? 最後一句話想表達什麼？=Câu cuối muốn nói gì? @nt
+* 麻雀的能力並沒有消失
+- 麻雀不喜歡大聲唱歌
+- 研究人員應該保持安靜
+- 麻雀能聽懂人類的語言
+! 研究人員原以為牠們早就忘了, thật ra khả năng đó vẫn còn.
+# rc-15 C1 公告
+[] 市立體育館場地租借須知
+[] 一、申請：使用日前十四天至六十天內提出，逾期不予受理。學校團體得提前至九十天。
+[] 二、費用：平日每小時八百元，假日加收五成。押金三千元，場地恢復原狀後七日內退還。
+[] 三、取消：使用日七天前通知者全額退費；三至六天前退還半數；未滿三天者恕不退費。因颱風停班者不在此限，可全額退費或擇日使用。
+[] 四、限制：館內禁止飲食，僅可攜帶白開水。不得將場地轉租他人，違者沒收押金，並於一年內不得再申請。
+= Quy định thuê sân Nhà thi đấu thành phố. 1. Đăng ký: nộp trong khoảng từ 14 tới 60 ngày trước ngày sử dụng, quá hạn không nhận. Đoàn trường học được nộp sớm tới 90 ngày. 2. Phí: ngày thường 800 đồng một tiếng, ngày nghỉ thu thêm 50%. Tiền cọc 3.000 đồng, trả lại trong vòng 7 ngày sau khi sân được trả về nguyên trạng. 3. Hủy: báo trước từ 7 ngày được hoàn toàn bộ; trước 3 tới 6 ngày hoàn một nửa; chưa đủ 3 ngày thì không hoàn. Trường hợp nghỉ làm vì bão không tính theo quy định này, được hoàn toàn bộ hoặc chọn ngày khác. 4. Hạn chế: cấm ăn uống trong nhà thi đấu, chỉ được đem nước lọc. Không được cho người khác thuê lại, vi phạm bị tịch thu tiền cọc và trong một năm không được đăng ký nữa.
+? 某公司五天前通知取消，可以拿回多少場地費？=Một công ty báo hủy trước năm ngày thì lấy lại được bao nhiêu tiền sân? @sl
+* 一半
+- 全部
+- 三千元
+- 一毛都沒有
+! 三至六天前退還半數.
+? 假日租用兩個小時，場地費是多少？=Thuê ngày nghỉ hai tiếng thì tiền sân là bao nhiêu? @sl
+* 兩千四百元
+- 一千六百元
+- 一千兩百元
+- 三千兩百元
+! 800 thêm 50% là 1.200 một tiếng, hai tiếng là 2.400.
+? 下面哪一種行為會讓人一年內不能再租場地？=Hành vi nào khiến người ta một năm không được thuê nữa? @ct
+* 把場地租給別人
+- 在館內喝白開水
+- 因為颱風而取消
+- 太晚提出申請
+! 不得將場地轉租他人，違者…一年內不得再申請.
+# rc-16 C1 信
+| 編輯先生：貴報上週刊登的〈老屋不該成為負擔〉，立論清晰，唯獨有一點我不敢苟同。文中主張屋主無力修繕時，政府應強制收購，以免老屋倒塌。我家正是文中所說的「負擔」。
+| 屋頂漏水八年，我並非不修，而是申請補助需要七種文件，其中一種必須由已經移民的堂兄簽名。倘若手續能簡化一半，許多老屋根本輪不到政府出手相救。與其花大錢把房子買走，不如先問一問，住在裡面的人究竟卡在哪一關。 讀者 許文雄
+= Thưa ông biên tập: Bài "Nhà cổ không nên thành gánh nặng" quý báo đăng tuần trước lập luận rõ ràng, chỉ có một điểm tôi không dám đồng tình. Bài chủ trương khi chủ nhà không đủ sức tu sửa thì chính phủ nên cưỡng chế mua lại để tránh nhà sập. Nhà tôi chính là "gánh nặng" trong bài. Mái dột tám năm, không phải tôi không sửa, mà xin trợ cấp cần bảy loại giấy tờ, trong đó một loại phải có chữ ký của người anh họ đã di dân. Nếu thủ tục bớt được một nửa thì nhiều ngôi nhà cổ đâu cần tới chính phủ ra tay cứu. Thay vì bỏ tiền lớn mua nhà đi, chi bằng hỏi trước coi người sống trong đó rốt cuộc kẹt ở cửa nào. Độc giả Hứa Văn Hùng
+? 許文雄寫這封信的主要目的是什麼？=Hứa Văn Hùng viết thư này chủ yếu để làm gì? @yc
+* 反駁強制收購的主張
+- 感謝報社報導他的家
+- 請政府買下他的房子
+- 向讀者募款修理屋頂
+! 唯獨有一點我不敢苟同: ông phản đối ý 強制收購.
+? 他的房子為什麼一直沒有修好？=Vì sao nhà ông mãi chưa sửa xong? @ld
+* 申請補助的手續太困難
+- 他覺得老屋沒有價值
+- 堂兄反對修理房子
+- 找不到會修老屋的師傅
+! 需要七種文件，其中一種必須由已經移民的堂兄簽名. Người anh họ ở xa, không phải phản đối.
+? 「卡在哪一關」的意思是什麼？="Kẹt ở cửa nào" nghĩa là gì? @nt
+* 在哪個步驟遇到阻礙
+- 住在哪一個城市裡
+- 把證件放在什麼地方
+- 被關在哪一間房間
+! 卡 là mắc kẹt, 關 là một chặng phải qua.
+# rc-17 C1 新聞
+| 為了減少食物浪費，三所大學今年試辦「剩食冰箱」：校園餐廳當天賣不完的餐點，晚上八點以後放進公共冰箱，任何人都可以免費拿取。半年下來，三校的廚餘減少了四成。
+| 然而推行初期並不順利。第一個月，冰箱幾乎乏人問津，問卷顯示學生並不是嫌食物不好，而是擔心被同學認為家境困難。於是校方把冰箱從走廊的角落搬到圖書館門口，並貼上「幫地球吃掉它」的標語，兩週之內，餐點天天被搶光。負責的老師說，我們什麼都沒改，只改了拿東西的理由。
+= Để giảm lãng phí thức ăn, ba trường đại học năm nay thử làm "tủ lạnh đồ ăn dư": món bán không hết trong ngày của nhà ăn, sau tám giờ tối bỏ vào tủ lạnh công cộng, ai cũng lấy miễn phí được. Sau nửa năm, rác thực phẩm của ba trường giảm bốn mươi phần trăm. Nhưng giai đoạn đầu không suôn sẻ. Tháng đầu tủ lạnh gần như không ai ngó ngàng, khảo sát cho thấy sinh viên không phải chê đồ ăn dở, mà lo bị bạn nghĩ là nhà khó khăn. Thế là nhà trường dời tủ từ góc hành lang ra trước cửa thư viện, dán thêm khẩu hiệu "Ăn giùm Trái Đất", trong vòng hai tuần, món ăn ngày nào cũng bị lấy sạch. Thầy phụ trách nói, tụi tôi chẳng đổi gì hết, chỉ đổi cái lý do để lấy đồ.
+? 一開始學生為什麼不拿冰箱裡的食物？=Lúc đầu vì sao sinh viên không lấy đồ ăn trong tủ? @ld
+* 怕別人以為自己沒有錢
+- 覺得剩下的食物不乾淨
+- 不知道食物可以免費拿
+- 晚上八點以後已經離校
+! 擔心被同學認為家境困難.
+? 學校做了什麼改變？=Nhà trường đã thay đổi gì? @ct
+* 換了位置並加上標語
+- 增加了餐點的種類
+- 規定每人只能拿一份
+- 請老師親自發送餐點
+! 搬到圖書館門口，並貼上…標語.
+? 老師的話說明了什麼？=Lời thầy giáo cho thấy điều gì? @yc
+* 換個說法就能改變行為
+- 免費的東西最受歡迎
+- 學生應該多幫助窮人
+- 食物的味道比價錢重要
+! 只改了拿東西的理由: từ "vì thiếu tiền" thành "vì Trái Đất".
+# rc-18 C2 文
+| 我家巷口有一堵牆，牆上的字換過無數回：先是「小心火燭」，而後是補習班的電話，再後來是塗鴉，最近刷得雪白，掛上「禁止張貼」四個大字。鄰居都說清爽多了，我卻悵然若失。
+| 一座城市的記憶，未必都住在紀念館裡。那些層層疊疊、互相遮蔽的字跡，記錄著人們在每個年代害怕什麼、盼望什麼、又急著向誰兜售什麼。如今牆乾淨了，也就啞了。最諷刺的是，整面牆上唯一的字，竟是禁止別人說話。
+= Đầu hẻm nhà tôi có một bức tường, chữ trên tường đổi không biết bao nhiêu lần: đầu tiên là "Cẩn thận củi lửa", rồi số điện thoại trung tâm dạy thêm, sau nữa là hình vẽ bậy, gần đây quét trắng tinh, treo bốn chữ lớn "Cấm dán giấy". Hàng xóm ai cũng nói sạch sẽ hơn nhiều, tôi thì lại hụt hẫng. Ký ức của một thành phố chưa chắc đều nằm trong nhà lưu niệm. Những nét chữ chồng lớp này lên lớp kia, che khuất nhau, ghi lại mỗi thời người ta sợ gì, mong gì và vội chào bán gì cho ai. Giờ tường sạch rồi, cũng câm luôn. Mỉa mai nhất là chữ duy nhất trên cả bức tường lại là chữ cấm người khác lên tiếng.
+? 牆刷白以後，作者有什麼感受？=Tường quét trắng rồi, tác giả cảm thấy thế nào? @td
+* 若有所失
+- 大快人心
+- 不以為意
+- 如釋重負
+! 鄰居都說清爽多了，我卻悵然若失.
+? 作者認為牆上的舊字跡有什麼價值？=Theo tác giả, chữ cũ trên tường có giá trị gì? @yc
+* 反映各個時代的生活
+- 能為附近的商家賺錢
+- 展現塗鴉藝術家的才華
+- 提醒居民注意安全
+! 記錄著人們在每個年代害怕什麼、盼望什麼….
+? 「牆乾淨了，也就啞了」是什麼意思？="Tường sạch rồi, cũng câm luôn" nghĩa là gì? @nt
+* 牆不再訴說人們的故事
+- 牆的隔音效果變好了
+- 鄰居彼此不再講話
+- 巷子裡的人都搬走了
+! Bức tường hết chữ thì hết kể chuyện.
+# rc-19 C2 評論
+| 評量學者的優劣，論文被引用的次數向來是最省事的指標。然而，凡是指標，一旦成為目標，便不再是好的指標。有人把一項研究拆成五篇發表，有人結盟互相引用，數字扶搖直上，知識卻原地踏步。
+| 近年已有大學改弦易轍，請候選人只提交五篇自認最重要的著作，並用一頁的篇幅說明它們改變了什麼。此舉當然曠日費時，審查者得真正坐下來讀。但反過來想，倘若連審查的人都不願意讀，我們又何必要求別人寫？
+= Đánh giá học giả giỏi dở, số lần luận văn được trích dẫn xưa nay là chỉ số đỡ mất công nhất. Thế nhưng chỉ số nào một khi thành mục tiêu thì không còn là chỉ số tốt. Có người xé một nghiên cứu ra đăng thành năm bài, có người kết bè trích dẫn lẫn nhau, con số lên vùn vụt mà tri thức giậm chân tại chỗ. Gần đây đã có trường đại học đổi cách, mời ứng viên chỉ nộp năm công trình mình cho là quan trọng nhất, và dùng một trang nói rõ chúng đã thay đổi điều gì. Làm vậy dĩ nhiên tốn thời gian, người xét duyệt phải thật sự ngồi xuống đọc. Nhưng nghĩ ngược lại, nếu tới người xét duyệt còn không muốn đọc thì ta cần gì bắt người khác viết?
+? 作者對「引用次數」這個指標有什麼看法？=Tác giả nghĩ gì về chỉ số "số lần trích dẫn"? @td
+* 容易被人操弄而失去意義
+- 計算的方法過於複雜
+- 是目前最公平的標準
+- 只適合年輕的學者使用
+! 一旦成為目標，便不再是好的指標; ví dụ xé bài, trích dẫn lẫn nhau.
+? 有些大學採用什麼新的方法？=Một số trường dùng cách mới nào? @ct
+* 請審查者細讀少數代表作
+- 增加每年發表論文的數量
+- 由學生投票選出好老師
+- 禁止學者引用朋友的論文
+! 只提交五篇自認最重要的著作…審查者得真正坐下來讀.
+? 文章最後的問句，作者的用意是什麼？=Câu hỏi cuối bài, tác giả có ý gì? @sl
+* 強調認真閱讀是審查者的責任
+- 建議學者不要再寫論文
+- 質疑審查者的專業能力
+- 說明新方法花費的時間太多
+! Câu hỏi tu từ: tốn thời gian cũng đáng, vì đã bắt người ta viết thì phải đọc.
+# rc-20 C2 文
+| 十七世紀的荷蘭人為鬱金香瘋狂，一株球莖可換一棟運河邊的宅邸，這段故事幾乎出現在每一本談論泡沫經濟的書裡。然而，近年史學家翻閱當時的契約與法院紀錄，發現參與買賣的多是富裕商人，因此破產者寥寥無幾，國家經濟亦未受到動搖。
+| 那麼，舉國若狂的印象從何而來？追本溯源，多半出自當年道德家印行的諷刺小冊子，後人輾轉抄錄，遂成定論。這則故事之所以歷久不衰，或許正因為它太好用了：每逢市場過熱，人們便需要一個遙遠的傻瓜，好讓自己顯得清醒。
+= Người Hà Lan thế kỷ 17 phát cuồng vì hoa tulip, một củ hoa đổi được một căn nhà lớn bên kênh đào, câu chuyện này gần như có mặt trong mọi cuốn sách nói về kinh tế bong bóng. Thế nhưng gần đây các sử gia lật lại hợp đồng và hồ sơ tòa án thời đó, thấy người tham gia mua bán đa phần là thương nhân giàu có, người phá sản vì nó chẳng bao nhiêu, kinh tế quốc gia cũng không lung lay. Vậy ấn tượng cả nước như điên từ đâu ra? Truy về gốc, phần lớn xuất phát từ những cuốn sách nhỏ châm biếm do các nhà đạo đức thời đó in, đời sau chép qua chép lại rồi thành kết luận. Câu chuyện này sống dai, có lẽ chính vì nó quá tiện dùng: mỗi khi thị trường quá nóng, người ta lại cần một kẻ khờ xa xôi để mình trông có vẻ tỉnh táo.
+? 史學家根據什麼提出新的看法？=Sử gia dựa vào đâu để đưa ra cách nhìn mới? @ct
+* 當時的契約和法院資料
+- 道德家寫的小冊子
+- 商人後代的口述回憶
+- 討論泡沫經濟的書籍
+! 翻閱當時的契約與法院紀錄.
+? 關於鬱金香買賣，新的研究發現什麼？=Về việc mua bán tulip, nghiên cứu mới phát hiện gì? @ct
+* 造成的損害沒有傳說中嚴重
+- 讓荷蘭的經濟完全崩潰
+- 主要的買家是貧窮的農民
+- 球莖的價格其實一直很低
+! 因此破產者寥寥無幾，國家經濟亦未受到動搖.
+? 作者認為這個故事為什麼一直流傳？=Theo tác giả, vì sao câu chuyện này cứ được truyền mãi? @ld
+* 讓後人覺得自己比較聰明
+- 因為鬱金香至今仍然昂貴
+- 因為有大量的歷史證據支持
+- 因為荷蘭人喜歡談論它
+! 需要一個遙遠的傻瓜，好讓自己顯得清醒.
+# rc-21 C2 文
+| 師傅收徒弟，頭一年不教手藝，只叫人掃地。阿昆掃了三個月，忍不住問：「我是來學做木工的，掃地能學到什麼？」師傅放下刨刀，抓起一把他剛掃成堆的木屑，攤在掌心，說：「這一撮捲得漂亮，刀是利的；這一撮碎成粉，刀鈍了；這一撮泛紅，料子還沒乾透就下刀。昨天是誰做的？」
+| 阿昆答不上來。第二天起，他掃地掃得很慢，慢到師兄們笑他偷懶。年底的一個傍晚，他掃到一半忽然抬頭，對師傅說：「您今天手腕疼吧？左邊的木屑比右邊厚。」師傅沒有回答，轉身從牆上取下一把刨刀，遞給了他。
+= Thầy nhận học trò, năm đầu không dạy nghề, chỉ bắt quét nhà. A Côn quét ba tháng, nhịn không được hỏi: "Con tới học làm mộc, quét nhà thì học được gì?" Thầy buông cái bào, bốc một nắm dăm gỗ cậu vừa quét thành đống, xòe trong lòng bàn tay, nói: "Nhúm này cuộn đẹp, dao bén; nhúm này vụn thành bột, dao cùn rồi; nhúm này ửng đỏ, gỗ chưa khô hẳn đã xuống dao. Hôm qua là ai làm?" A Côn trả lời không được. Từ hôm sau cậu quét rất chậm, chậm tới mức mấy sư huynh cười cậu lười. Một buổi chiều cuối năm, quét được nửa chừng cậu bỗng ngẩng đầu nói với thầy: "Hôm nay thầy đau cổ tay phải không? Dăm gỗ bên trái dày hơn bên phải." Thầy không trả lời, quay người lấy một cái bào trên tường xuống, đưa cho cậu.
+? 師傅為什麼叫徒弟掃地？=Vì sao thầy bắt học trò quét nhà? @ld
+* 訓練他觀察的能力
+- 懲罰他不夠認真
+- 想省下請人打掃的錢
+- 測試他的體力好不好
+! Từ dăm gỗ đọc ra dao, gỗ và người làm: quét nhà là tập quan sát.
+? 阿昆後來為什麼掃得很慢？=Vì sao sau đó A Côn quét rất chậm? @sl
+* 他在仔細研究木屑
+- 他對工作感到厭倦
+- 他的手腕受了傷
+- 他想引起師兄注意
+! Cuối năm cậu nhìn dăm gỗ mà đoán được thầy đau cổ tay. 手腕疼 là thầy.
+? 最後師傅把刨刀遞給阿昆，表示什麼？=Cuối cùng thầy đưa cái bào cho A Côn, ý là gì? @sl
+* 他可以開始學手藝了
+- 他應該把刨刀掛回去
+- 師傅決定不再做木工
+- 刨刀需要重新磨利
+! Cậu đã học xong bài đầu tiên, thầy bắt đầu truyền nghề.
+? 從木屑「碎成粉」可以看出什麼？=Dăm gỗ "vụn thành bột" cho thấy điều gì? @ct
+* 刀子不夠鋒利
+- 木頭還沒有乾
+- 徒弟掃得太用力
+- 師傅的手受傷了
+! 碎成粉，刀鈍了. Gỗ chưa khô thì dăm 泛紅.
+# rc-22 C2 評論
+| 「演算法不帶偏見」，這句話最危險之處，在於它聽起來無比合理。機器沒有童年，不會記仇，似乎理當比人公正。可是機器學的是過去的資料，而過去從來就不公正。某企業曾以十年的錄取紀錄訓練系統篩選履歷，結果凡出現「女子」二字的社團經歷，分數一律偏低，因為過去十年錄取的多半是男性。
+| 換言之，機器並未憑空生出偏見，它只是把我們的偏見算得更快，還替它蓋上了客觀的印章。真正該問的不是機器公不公正，而是當它出錯時，有誰能看見，又有誰必須負責。
+= "Thuật toán không có định kiến", chỗ nguy hiểm nhất của câu này là nghe vô cùng hợp lý. Máy không có tuổi thơ, không thù dai, có vẻ đương nhiên phải công bằng hơn người. Nhưng máy học từ dữ liệu quá khứ, mà quá khứ chưa bao giờ công bằng. Một doanh nghiệp từng dùng hồ sơ trúng tuyển mười năm để huấn luyện hệ thống lọc hồ sơ, kết quả là hoạt động câu lạc bộ nào có chữ "nữ" thì điểm đều thấp, vì mười năm qua người được nhận đa phần là nam. Nói cách khác, máy không tự dưng sinh ra định kiến, nó chỉ tính định kiến của ta nhanh hơn, còn đóng giùm cho nó con dấu khách quan. Điều thật sự nên hỏi không phải máy có công bằng không, mà là khi nó sai, ai thấy được, và ai phải chịu trách nhiệm.
+? 那家企業的系統為什麼給女性較低的分數？=Vì sao hệ thống của doanh nghiệp đó cho phụ nữ điểm thấp? @ld
+* 過去錄取的人以男性為主
+- 女性的履歷寫得不夠詳細
+- 設計系統的人故意這麼做
+- 女性應徵者的經驗比較少
+! 因為過去十年錄取的多半是男性.
+? 「替它蓋上了客觀的印章」是什麼意思？="Đóng giùm cho nó con dấu khách quan" nghĩa là gì? @nt
+* 讓偏見看起來像是公正的結果
+- 用法律保護企業的決定
+- 把篩選的結果印成文件
+- 證明機器比人更可靠
+! Vì là máy tính ra nên ai cũng tưởng khách quan.
+? 作者認為大家更應該關心什麼？=Theo tác giả, mọi người nên quan tâm điều gì hơn? @yc
+* 機器犯錯時的監督和責任
+- 怎麼讓機器算得更快
+- 如何讓機器完全取代人
+- 企業每年要錄取多少人
+! 當它出錯時，有誰能看見，又有誰必須負責.
