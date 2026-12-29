@@ -683,7 +683,7 @@
   }
   /* Nhạc nền: mỗi trò một giai điệu đàn tranh ngũ cung Rê (D E F# A B) và nhịp riêng, tự tạo bằng WebAudio (không tải file, không bản quyền).
      lead = giai điệu, kick = trò cần nhanh tay (có trống, mạch đập); hòa âm và lớp nhạc nằm ở Music.tick.
-     Bộ đếm 16 nốt/ô nhịp, lên lịch trước 0,15 giây. Tắt/bật bằng nút 樂; tạm dừng khi rời trang. */
+     Bộ đếm 16 nốt/ô nhịp, lên lịch trước 0,4 giây. Tắt/bật bằng nút 樂; tạm dừng khi rời trang. */
   const P = [50, 52, 54, 57, 59, 62, 64, 66, 69, 71, 74, 76, 78, 81]; // bậc ngũ cung, số MIDI
   const _ = -1;
   // tên bài và mọi bản phối đã làm: Thư viện nhạc (project-files/thu-vien-nhac)
@@ -743,6 +743,8 @@
      nốt cao nhất của dải âm cũng đi lên từng bậc rồi mở ra ở chủ âm. Chỉ dùng nốt ngũ cung nên giai điệu đàn tranh trò nào cũng hợp. */
   const CINE = [[31, 55, 59, 62], [33, 57, 59, 64], [35, 59, 62, 66], [38, 57, 66, 69], [31, 59, 66, 69], [33, 64, 69, 71], [38, 62, 69, 74], [38, 62, 66, 69]]; // nốt trầm + ba nốt dải âm (số MIDI)
   const Music = (() => {
+    /* Lên lịch trước 0,4 giây: máy bận vẽ thì nhạc vẫn đủ nốt. Trễ hơn thế thì bỏ qua đoạn đã lỡ, không dồn nốt cũ ra một lúc. */
+    const AHEAD = .4, late = () => { if (nextT < actx.currentTime) nextT = actx.currentTime + .05; };
     let song = null, timer = 0, step = 0, nextT = 0, loop = 0, bus = null, vol = .9;
     const hz = (m) => 440 * Math.pow(2, (m - 69) / 12);
     function ctx() { actx = Sound.ctx(); return actx; }
@@ -763,7 +765,7 @@
     function epicTick() {
       tension = Math.max(tension, Math.min(0.5, (actx.currentTime - t0) / 360)); // tự dâng dần theo thời gian
       const T = tension, sp = 60 / (96 + T * 40) / 4, I = Sound.play;
-      while (nextT < actx.currentTime + 0.15) {
+      while (nextT < actx.currentTime + AHEAD) {
         const i = step % 16, bar = (step / 16) | 0, ch = EPIC[bar % 8], up = ch.slice(1), rise = bar % 8 >= 4;
         if (i === 0) {
           I.drone(hz(ch[0]), nextT, sp * 17, .19, bus);
@@ -787,11 +789,12 @@
       }
     }
     function tick() {
+      late();
       if (song && song.epic) { epicTick(); return; }
       /* Nhạc phim (người dùng 2026-12-22 "tương lai, điện ảnh mà vẫn phù hợp với học tiếng Trung"), mỗi ô nhịp một hợp âm CINE. Lớp nhạc vào dần: nền trầm → dải âm rộng → mạch đập → đàn tranh.
          Trò phải nghe (quiet) không có giai điệu, để tai chỉ theo tiếng Trung. Mất mạng, sắp hết giờ (tension) thì mạch dày và sáng hơn. */
       const sp = 60 / song.bpm / 4, I = Sound.play, T = tension; // sp = một nốt móc kép
-      while (nextT < actx.currentTime + 0.15) {
+      while (nextT < actx.currentTime + AHEAD) {
         const i = step % 32, b16 = step % 16, bar = (step / 16) | 0, ch = CINE[bar % 8], drive = !!song.kick, open = !song.quiet && bar % 8 >= 4; // open: nửa sau của câu, trời sáng dần
         if (b16 === 0) {
           I.drone(hz(ch[0]), nextT, sp * 17.5, .17, bus);
@@ -838,29 +841,45 @@
   SONGS.epic = { epic: true }; // 決戰 Quyết chiến: trận solo Hỗn hợp
   let lastSong = null;
   const music = (name) => { lastSong = name; Music.play(DUEL.on && DUEL.round != null ? 'epic' : name); };
-  document.addEventListener('visibilitychange', () => { if (document.hidden) Music.stop(); else if (lastSong) music(lastSong); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) Music.stop(); else if (lastSong) music(lastSong); Sound.rest(document.hidden); });
 
   const back = (href, label) => `<a class="back" href="${href}">${ic('back')}${esc(label)}</a>`;
 
   /* ---------- đọc TTS (giọng zh-TW nếu máy có) ---------- */
   let voices = [];
-  const loadVoices = () => { voices = window.speechSynthesis ? speechSynthesis.getVoices() : []; };
+  // Android có giọng tải qua mạng, mạng chập chờn là câu im: giọng nằm sẵn trong máy được chọn trước
+  const loadVoices = () => { voices = window.speechSynthesis ? speechSynthesis.getVoices() : []; if (/Android/i.test(navigator.userAgent)) voices = [...voices].sort((a, b) => (a.localService === false) - (b.localService === false)); };
   if (window.speechSynthesis) { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; }
+  /* 2.43.2 (người dùng: "giọng đọc im hoặc lúc có lúc không", "nghe rè, giật, bị đục"):
+     mỗi câu có số lượt spk, câu cũ báo xong muộn không được đụng vào câu mới; SAY_WAIT mà máy chưa bắt đầu đọc thì gọi lại một lần;
+     nowSaying giữ câu đang đọc, không thì Chrome có thể dọn mất, không báo đọc xong và nhạc bị lọc đục mãi. */
+  const SAY_WAIT = 2200;
+  let spk = 0, nowSaying = null;
+  const hush = () => { spk++; nowSaying = null; if (window.speechSynthesis) speechSynthesis.cancel(); Music.duck(false); };
   function speak(text, rate, done) {
-    let fin = false;
+    let fin = false, begun = false;
     const end = () => { if (fin) return; fin = true; if (done) done(); };
     if (!window.speechSynthesis) { end(); return; }
     if (done) setTimeout(end, Math.max(2600, text.length * 320 + 900)); // máy không báo onend thì vẫn đi tiếp, câu dài chờ lâu hơn
-    /* Chrome Android hay nuốt mất câu nếu speak() chạy ngay sau cancel(): chỉ cancel khi đang đọc, rồi đọc sau 80 ms. */
-    const busy = speechSynthesis.speaking || speechSynthesis.pending;
-    if (busy) speechSynthesis.cancel();
-    if (speechSynthesis.paused) speechSynthesis.resume();
+    const SS = speechSynthesis, me = ++spk, mine = () => me === spk, rt = rate || SET.rate || 0.85;
+    if (!voices.length) loadVoices();
     const n = (v) => v.lang.replace('_', '-').toLowerCase();
     const v = voices.find((x) => n(x) === 'zh-tw') || voices.find((x) => n(x).startsWith('zh-hant')) || voices.find((x) => n(x).startsWith('zh')) || null;
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = rate || SET.rate || 0.85;
-    Music.duck(true); u.onend = u.onerror = () => { Music.duck(false); end(); };
-    if (busy) setTimeout(() => speechSynthesis.speak(u), 80); else speechSynthesis.speak(u);
+    /* Chrome Android hay nuốt mất câu nếu speak() chạy ngay sau cancel(): chỉ cancel khi đang đọc, rồi đọc sau 80 ms. */
+    const say = (again) => {
+      const busy = SS.speaking || SS.pending, u = new SpeechSynthesisUtterance(text);
+      if (busy || again) SS.cancel();
+      if (SS.paused) SS.resume();
+      u.lang = 'zh-TW'; if (v) u.voice = v; u.rate = rt;
+      let gone = false; const over = () => { if (gone) return; gone = true; if (nowSaying === u) { nowSaying = null; Music.duck(false); } end(); };
+      u.onstart = () => { begun = true; }; u.onend = u.onerror = over;
+      nowSaying = u; Music.duck(true);
+      const go = () => { if (mine() && nowSaying === u) SS.speak(u); };
+      if (busy || again) setTimeout(go, 80); else go();
+      setTimeout(() => { if (mine() && nowSaying === u && !begun) { if (again) over(); else { gone = true; say(true); } } }, SAY_WAIT);
+      setTimeout(over, 4500 + text.length * 420 / rt); // máy không báo đọc xong: trả nhạc về như cũ
+    };
+    say(false);
   }
   app.addEventListener('click', (e) => { const b = e.target.closest('[data-say]'); if (b) speak(b.dataset.say); });
   /* Người dùng 2026-12-21: ra câu thì đọc "第N題"; xong câu thì đọc chữ/câu đáp án rồi tự sang câu tiếp
@@ -912,7 +931,7 @@
   /* Nút Dừng giữa ván (2.35.0): đã trả lời câu nào thì chốt ván như lúc hết mạng, điểm và kỷ lục được giữ.
      Chưa trả lời câu nào thì về màn bắt đầu; đang đấu thì Dừng vẫn là Đầu hàng (startScreen gọi duelQuit). */
   function stopRun(began, finish, view) {
-    nxStop(); if (window.speechSynthesis) speechSynthesis.cancel();
+    nxStop(); hush();
     if (began && (!DUEL.on || DUEL.oppFF)) finish(); else view();
   }
 
@@ -987,7 +1006,7 @@
     keyCapture = null; deskHist = []; nxStop();
     if (DUEL.on) duelQuit(false); // rời trận giữa chừng = đầu hàng
     vsStop();
-    if (window.speechSynthesis) speechSynthesis.cancel();
+    hush();
     // nhạc sảnh chơi liền qua các trang ngoài ván; vào hoặc rời ván thì đổi bản
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
@@ -3973,14 +3992,14 @@
       }
       return out;
     }
-    const stop = () => { turn++; hold = null; if (window.speechSynthesis) speechSynthesis.cancel(); Music.duck(false); };
+    const stop = () => { turn++; hold = null; hush(); };
     function run(lines, { at, end, dead } = {}) {
       stop();
       const me = turn, SS = window.speechSynthesis, list = lines.flatMap((l, i) => chop(l.t).map((t, k) => ({ t, i, first: !k, man: !!l.man, rate: l.rate || 1 })));
       const fail = () => { if (me !== turn) return; stop(); if (dead) dead(); };
       if (!SS) { setTimeout(fail, 0); return; }
       Music.duck(true);
-      const next = (k) => {
+      const next = (k, again) => {   // again: lần gọi lại khi máy im
         if (me !== turn) return;
         if (k >= list.length) { stop(); if (end) end(); return; }
         const p = list[k], [v, real] = voiceFor(p.man), u = hold = new SpeechSynthesisUtterance(p.t.replace(/……/g, '，'));
@@ -3990,8 +4009,9 @@
         u.onstart = () => { begun = 1; };
         u.onend = () => { if (!begun && p.t.length > 3 && performance.now() - t0 < 200) { fail(); return; } done(); };   // báo xong ngay mà chưa đọc: máy không có giọng
         u.onerror = (e) => { if (over || me !== turn) return; if (e && /interrupted|canceled/.test(e.error)) return; fail(); };
+        if (!again) setTimeout(() => { if (over || begun || me !== turn) return; over = true; clearTimeout(tm); SS.cancel(); setTimeout(next, 90, k, true); }, SAY_WAIT); // máy im: gọi lại một lần
         const tm = setTimeout(() => { if (over || me !== turn) return; if (!begun) { fail(); return; } SS.cancel(); done(); }, 4500 + p.t.length * 420 / p.rate); // có máy không báo đọc xong
-        if (p.first && at) at(p.i);
+        if (p.first && at && !again) at(p.i);
         if (SS.paused) SS.resume();
         SS.speak(u);
       };
