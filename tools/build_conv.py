@@ -20,7 +20,9 @@ FIX.update({k: v for k, v in (x.split('=') for x in '''
 急著=jí zhe|看著=kàn zhe|留著=liú zhe|亮著=liàng zhe|靠著=kào zhe|睡著=shuì zháo|睡得著=shuì de zháo|好不了=hǎo bù liǎo|過不了=guò bù liǎo|開不了=kāi bù liǎo
 以為=yǐ wéi|不以為然=bù yǐ wéi rán|改為=gǎi wéi|為主=wéi zhǔ|左右為難=zuǒ yòu wéi nán|反應=fǎn yìng|回應=huí yìng|答應=dā yìng|適當=shì dàng|當作=dàng zuò|當是=dàng shì
 得獎=dé jiǎng|先得=xiān dé|得不到=dé bú dào|聽得到=tīng de dào|買得到=mǎi de dào|得重新=děi chóng xīn|得找=děi zhǎo|得先=děi xiān|得看他=děi kàn tā
-還你=huán nǐ|還回來=huán huí lái|還這份=huán zhè fèn|調解=tiáo jiě|協調=xié tiáo|身分=shēn fèn|悶得=mèn de|結帳=jié zhàng'''.strip().replace('\n', '|').split('|'))})
+還你=huán nǐ|還回來=huán huí lái|還這份=huán zhè fèn|調解=tiáo jiě|協調=xié tiáo|身分=shēn fèn|悶得=mèn de|結帳=jié zhàng
+變長=biàn cháng|趕著=gǎn zhe|擺著=bǎi zhe|抱著=bào zhe|處罰=chǔ fá|應付=yìng fù|應用=yìng yòng|取得=qǔ dé|教我們=jiāo wǒ men|干擾=gān rǎo|看似=kàn sì|種了=zhòng le|多種一些=duō zhòng yì xiē|為限=wéi xiàn|為止=wéi zhǐ
+借過=jiè guo|判錯過=pàn cuò guo|買過=mǎi guo|動過=dòng guo|學過=xué guo|問過=wèn guo'''.strip().replace('\n', '|').split('|'))})
 
 def pinyin_of(zh):
     return py(zh)

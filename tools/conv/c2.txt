@@ -171,3 +171,173 @@ f 我不是反對動刀，我是怕他切掉的正好是還能救命的那一塊
 - 他的部門不會受影響=Phòng ban anh không bị ảnh hưởng
 - 員工都要求改變=Nhân viên đều đòi thay đổi
 ! 再拖下去，公司恐怕撐不過明年.
+
+# c2-20 C2 d
+f 你推薦的那位顧問，履歷光鮮亮麗，一談到細節卻處處閃爍其詞。=Ông cố vấn anh giới thiệu, hồ sơ thì bóng bẩy, mà nói tới chi tiết thì chỗ nào cũng ấp úng né tránh.
+m 我當初也只是輾轉聽說，沒有深究，是我失察了。=Hồi đó tôi cũng chỉ nghe qua người này người kia, không tìm hiểu kỹ, là tôi sơ suất.
+f 還好合約尚未用印，否則騎虎難下的就是我們了。=May là hợp đồng chưa đóng dấu, không thì người cưỡi cọp khó xuống là mình rồi.
+m 我這就去婉拒，順便把推薦人的標準重新訂一訂。=Tôi đi từ chối khéo liền, sẵn đặt lại tiêu chuẩn người giới thiệu.
+? 這位小姐對那位顧問有什麼感覺？=Cô ấy cảm thấy sao về ông cố vấn?
+* 名不副實=Hữu danh vô thực
+- 深藏不露=Tài giấu kín không lộ
+- 平易近人=Gần gũi dễ mến
+- 斤斤計較=Tính toán chi li
+! 履歷光鮮亮麗, nhưng 處處閃爍其詞: tiếng tăm không đúng thực chất.
+? 這位先生承認自己哪裡做錯了？=Anh ấy nhận mình sai ở đâu?
+* 沒有查證就推薦別人=Chưa kiểm chứng đã giới thiệu
+- 太早在合約上蓋章=Đóng dấu hợp đồng quá sớm
+- 說話得罪了顧問=Nói năng làm mất lòng cố vấn
+- 隱瞞顧問的缺點=Giấu khuyết điểm của cố vấn
+! 只是輾轉聽說，沒有深究. Hợp đồng thì 尚未用印.
+# c2-21 C2 d
+m 妳把祖傳的醬油配方公開在網路上，就不怕同行照單全收？=Chị đăng công thức nước tương gia truyền lên mạng, không sợ đồng nghiệp chép hết hả?
+f 配方不過是一張紙，火候、氣候、那幾口老甕，哪一樣是抄得走的？=Công thức chẳng qua là một tờ giấy, lửa lò, khí hậu, mấy cái hũ cũ kia, thứ nào chép đi được?
+m 話雖如此，何必自找麻煩？=Nói vậy chứ, tội gì tự chuốc phiền?
+f 全台灣還在用古法釀造的，十根手指數得完。與其抱著秘方一起進棺材，我寧可多幾個對手。=Cả Đài Loan còn ủ theo lối xưa đếm trên mười ngón tay là hết. Thay vì ôm bí quyết xuống mồ, tôi thà có thêm vài đối thủ.
+? 她公開配方的目的是什麼？=Cô công khai công thức để làm gì?
+* 讓傳統技術延續下去=Để kỹ thuật truyền thống được nối tiếp
+- 提高自家醬油的銷量=Tăng lượng bán nước tương nhà mình
+- 證明配方沒有價值=Chứng minh công thức vô giá trị
+- 跟同行一較高下=Đọ cao thấp với đồng nghiệp
+! 與其抱著秘方一起進棺材，我寧可多幾個對手.
+? 她為什麼不怕別人模仿？=Vì sao cô không sợ người khác bắt chước?
+* 經驗和環境無法複製=Kinh nghiệm và môi trường không sao chép được
+- 配方裡有故意寫錯的地方=Trong công thức có chỗ cố ý ghi sai
+- 法律會保護她的權利=Luật bảo vệ quyền của cô
+- 已經決定不再做醬油=Đã quyết định thôi làm nước tương
+! 火候、氣候、那幾口老甕，哪一樣是抄得走的.
+# c2-22 C2 d
+f 市長這次一改強硬的作風，親自到現場聽居民訴苦，算是從善如流了吧？=Lần này thị trưởng đổi hẳn lối cứng rắn, đích thân tới tận nơi nghe dân than khổ, coi như biết lắng nghe rồi ha?
+m 妳仔細看，他聽了兩個鐘頭，連一句具體的承諾都沒給。=Chị để ý kỹ coi, ông ấy nghe hai tiếng đồng hồ mà không đưa ra nổi một lời hứa cụ thể.
+f 或許是需要回去跟局處協調，總不能信口開河。=Chắc là cần về bàn với các sở, chứ đâu thể hứa bừa.
+m 但願如此。只是選舉將近，難免讓人懷疑他醉翁之意不在酒。=Mong là vậy. Có điều sắp bầu cử rồi, khó tránh người ta nghi ông ấy có ý khác.
+? 這位先生懷疑市長什麼？=Anh ấy nghi thị trưởng điều gì?
+* 到現場是為了爭取選票=Tới tận nơi là để kiếm phiếu
+- 在現場喝了不少酒=Uống không ít rượu ở đó
+- 沒有把居民的話聽完=Không nghe hết lời dân
+- 答應了做不到的事=Hứa chuyện không làm được
+! 選舉將近…醉翁之意不在酒: mục đích thật là chuyện khác.
+? 這位小姐怎麼解釋市長沒有承諾？=Cô ấy giải thích sao về việc thị trưởng không hứa?
+* 他不想隨便答應=Ông không muốn hứa bừa
+- 他對居民很不滿=Ông bất mãn với dân
+- 他沒有聽懂問題=Ông không hiểu vấn đề
+- 他已經打算退選=Ông đã tính rút khỏi bầu cử
+! 需要回去跟局處協調，總不能信口開河.
+# c2-23 C2 d
+m 這部紀錄片拍了八年，剪出來卻只有七十分鐘，妳捨得？=Phim tài liệu này quay tám năm, dựng xong chỉ còn bảy mươi phút, chị đành lòng sao?
+f 剛開始每刪一段都像割肉，後來才想通，觀眾沒有義務陪我回憶那八年。=Lúc đầu cắt đoạn nào cũng như cắt thịt, sau mới nghĩ thông, khán giả đâu có nghĩa vụ hồi tưởng tám năm đó cùng tôi.
+m 有沒有哪一段是忍痛割愛的？=Có đoạn nào phải nén đau mà bỏ không?
+f 有一場老漁夫落淚的戲，任誰看了都動容。可是他事後打電話給我，說不希望孫子看到，我二話不說就拿掉了。=Có cảnh ông lão đánh cá rơi nước mắt, ai coi cũng xúc động. Nhưng sau đó ông gọi cho tôi, nói không muốn cháu nội thấy, tôi không nói hai lời bỏ luôn.
+? 導演為什麼刪掉老漁夫的那一段？=Vì sao đạo diễn cắt đoạn ông lão đánh cá?
+* 尊重當事人的意願=Tôn trọng ý muốn của người trong cuộc
+- 覺得表演不夠自然=Thấy diễn chưa tự nhiên
+- 影片的長度超過規定=Phim dài quá quy định
+- 觀眾看了沒有感覺=Khán giả coi không thấy gì
+! 他…說不希望孫子看到，我二話不說就拿掉了.
+? 導演「想通」了什麼？=Đạo diễn "nghĩ thông" điều gì?
+* 應該替觀眾著想=Nên nghĩ cho khán giả
+- 拍片不能花太久=Làm phim không được quá lâu
+- 每一段都很重要=Đoạn nào cũng quan trọng
+- 不必理會別人的批評=Khỏi để ý người khác chê
+! 觀眾沒有義務陪我回憶那八年: không bắt khán giả gánh cảm xúc của mình.
+# c2-24 C2 d
+f 學會這次把期刊改成免費公開，立意甚佳，錢卻要由作者來出。=Hội lần này đổi tạp chí thành đọc miễn phí, ý thì rất hay, nhưng tiền lại do tác giả trả.
+m 羊毛出在羊身上，以前是讀者付，如今是作者付，出版社穩賺不賠。=Lông cừu lấy từ mình cừu, hồi trước độc giả trả, giờ tác giả trả, nhà xuất bản đằng nào cũng lời.
+f 有經費的大教授無所謂，剛畢業的博士恐怕就被擋在門外了。=Giáo sư lớn có kinh phí thì không sao, tiến sĩ mới ra trường e là bị chặn ngoài cửa.
+m 所以我主張由圖書館把省下來的訂閱費拿來補助，否則所謂開放，只是換一批人被關在外面。=Vậy nên tôi chủ trương thư viện lấy tiền đặt báo tiết kiệm được ra trợ cấp, không thì cái gọi là mở chỉ là đổi một nhóm người khác bị nhốt ngoài cửa.
+? 他們擔心新的制度會造成什麼問題？=Họ lo chế độ mới gây ra vấn đề gì?
+* 年輕學者付不起發表的費用=Học giả trẻ không trả nổi phí đăng bài
+- 讀者看不到最新的研究=Độc giả không đọc được nghiên cứu mới
+- 出版社會因此賠錢=Nhà xuất bản vì vậy mà lỗ
+- 期刊的數量越來越少=Tạp chí ngày càng ít
+! 剛畢業的博士恐怕就被擋在門外了.
+? 這位先生提出什麼解決的辦法？=Anh ấy đưa ra cách giải quyết nào?
+* 由圖書館出錢幫助作者=Thư viện bỏ tiền giúp tác giả
+- 恢復向讀者收費=Thu tiền độc giả trở lại
+- 要求出版社降價=Yêu cầu nhà xuất bản giảm giá
+- 只讓大教授發表=Chỉ cho giáo sư lớn đăng
+! 由圖書館把省下來的訂閱費拿來補助.
+# c2-25 C2 p 評論
+m 近來流行一種說法，凡事都要「做自己」。乍聽瀟灑，細想卻不免心虛：遲到是做自己，出口傷人也是做自己，彷彿只要冠上這三個字，旁人就只能概括承受。真正的做自己，恐怕不是要全世界遷就你，而是在無人遷就的時候，你依然知道自己是誰。=Gần đây thịnh hành một lối nói, chuyện gì cũng phải "là chính mình". Mới nghe thì phóng khoáng, nghĩ kỹ lại không khỏi chột dạ: đi trễ là là chính mình, buông lời làm tổn thương người khác cũng là là chính mình, tựa như chỉ cần gắn mấy chữ này vào thì người bên cạnh phải chịu hết. Là chính mình thật sự e không phải bắt cả thế giới chiều theo bạn, mà là khi chẳng ai chiều, bạn vẫn biết mình là ai.
+? 說話的人批評的是什麼樣的人？=Người nói phê phán kiểu người nào?
+* 拿「做自己」當藉口的人=Người lấy "là chính mình" làm cái cớ
+- 太在意別人眼光的人=Người quá để ý ánh mắt người khác
+- 不知道自己要什麼的人=Người không biết mình muốn gì
+- 總是遷就朋友的人=Người luôn chiều theo bạn bè
+! 只要冠上這三個字，旁人就只能概括承受.
+? 他認為真正的「做自己」是什麼？=Theo ông, "là chính mình" thật sự là gì?
+* 沒有人配合也不迷失=Không ai chiều theo cũng không lạc mất mình
+- 想說什麼就說什麼=Muốn nói gì thì nói
+- 讓身邊的人都喜歡你=Làm ai quanh mình cũng thích mình
+- 遠離跟自己不同的人=Tránh xa người khác mình
+! 在無人遷就的時候，你依然知道自己是誰.
+# c2-26 C2 p 演講
+f 翻譯這一行，做得好是隱形的，做不好才會被看見。讀者若是拍案叫絕，功勞歸於作者；讀來味同嚼蠟，罪過便在譯者。有人替我們抱不平，我倒甘之如飴。畢竟，能讓兩個一輩子不會見面的人，在一頁紙上相視而笑，這份虛榮，已經夠我受用終身了。=Nghề dịch, làm hay thì vô hình, làm dở mới bị nhìn thấy. Độc giả vỗ bàn khen tuyệt thì công thuộc về tác giả; đọc nhạt như nhai sáp thì tội ở người dịch. Có người bất bình thay chúng tôi, tôi thì lại cam lòng như uống mật. Suy cho cùng, làm cho hai người cả đời không gặp nhau nhìn nhau cười trên một trang giấy, chút hư vinh đó đã đủ cho tôi hưởng cả đời.
+? 說話的人怎麼看待自己的工作？=Người nói nhìn công việc của mình thế nào?
+* 雖不受注意，卻很滿足=Tuy không được chú ý nhưng rất mãn nguyện
+- 吃力不討好，想要轉行=Cực mà không ai biết ơn, muốn đổi nghề
+- 應該得到更高的報酬=Nên được trả công cao hơn
+- 比寫作還要困難=Còn khó hơn viết văn
+! 甘之如飴…這份虛榮，已經夠我受用終身.
+? 「做得好是隱形的」是什麼意思？="Làm hay thì vô hình" nghĩa là gì?
+* 讀者不會注意到譯者=Độc giả không để ý tới người dịch
+- 譯者不能公開自己的名字=Người dịch không được công khai tên
+- 好的翻譯數量很少=Bản dịch hay rất ít
+- 書上的字印得太小=Chữ in trong sách quá nhỏ
+! 功勞歸於作者: dịch hay thì người ta chỉ nhớ tác giả.
+# c2-27 C2 p 新聞分析
+m 這起跨國收購案看似塵埃落定，實則暗潮洶湧。買方砸下重金，看中的並非工廠，而是對方手中三百多項專利。然而，核心工程師中已有半數遞出辭呈。專利固然白紙黑字，懂得如何運用的人一走，買到手的恐怕只是一櫃子的說明書。=Vụ thâu tóm xuyên quốc gia này coi như đã ngã ngũ, thật ra sóng ngầm cuồn cuộn. Bên mua đổ tiền lớn, thứ họ nhắm không phải nhà máy mà là hơn ba trăm bằng sáng chế trong tay đối phương. Thế nhưng một nửa kỹ sư nòng cốt đã nộp đơn nghỉ. Bằng sáng chế tuy giấy trắng mực đen, người biết dùng nó mà đi rồi thì thứ mua được e chỉ là một tủ sách hướng dẫn.
+? 買方收購這家公司主要是為了什麼？=Bên mua thâu tóm công ty này chủ yếu vì gì?
+* 取得它的專利=Lấy được bằng sáng chế
+- 擴大工廠的規模=Mở rộng quy mô nhà máy
+- 雇用當地的工人=Thuê công nhân địa phương
+- 減少市場的對手=Bớt đối thủ trên thị trường
+! 看中的並非工廠，而是…三百多項專利.
+? 「一櫃子的說明書」比喻什麼？="Một tủ sách hướng dẫn" ví với điều gì?
+* 沒有人才，專利難以發揮價值=Không có người giỏi, bằng sáng chế khó phát huy giá trị
+- 專利的內容寫得太過複雜=Nội dung bằng sáng chế viết quá rắc rối
+- 公司的文件沒有整理好=Giấy tờ công ty chưa sắp xếp
+- 工程師帶走了重要的文件=Kỹ sư đem đi giấy tờ quan trọng
+! 懂得如何運用的人一走: thiếu người biết dùng thì chỉ còn giấy.
+# c2-28 C2 p 一段話
+f 祖父種了一輩子的梨，臨終前交代我的不是土地怎麼分，而是村口那棵不結果的老樹千萬別砍。我百思不解。直到去年大旱，家家的果樹奄奄一息，唯獨我們家靠近老樹的那一排安然無恙。農業專家說，老樹的根扎得深，夜裡會把地下的水帶上來，分給旁邊的樹。=Ông nội trồng lê cả đời, trước lúc mất điều ông dặn tôi không phải đất chia ra sao, mà là cây già không ra trái ở đầu làng tuyệt đối đừng đốn. Tôi nghĩ mãi không ra. Tới năm ngoái đại hạn, cây trái nhà nào cũng thoi thóp, chỉ riêng hàng cây nhà tôi gần cây già là bình yên. Chuyên gia nông nghiệp nói rễ cây già cắm sâu, ban đêm kéo nước dưới đất lên chia cho cây bên cạnh.
+? 祖父臨終前交代了什麼？=Trước lúc mất ông nội dặn điều gì?
+* 保留那棵老樹=Giữ lại cây già đó
+- 把土地分給大家=Chia đất cho mọi người
+- 多種一些梨樹=Trồng thêm cây lê
+- 搬到有水的地方=Dọn tới chỗ có nước
+! 村口那棵不結果的老樹千萬別砍.
+? 這個故事說明了什麼？=Câu chuyện này cho thấy điều gì?
+* 看似無用的東西可能有大用=Thứ coi như vô dụng có thể rất hữu ích
+- 專家的話不一定正確=Lời chuyên gia chưa chắc đúng
+- 老人家應該早點分財產=Người già nên chia tài sản sớm
+- 天災是沒有辦法預防的=Thiên tai không có cách đề phòng
+! Cây 不結果 lại cứu cả hàng cây lúc đại hạn.
+# c2-29 C2 p 訪談
+m 記者常問我，當了三十年的法官，有沒有判錯過。我的回答是，一定有，只是我不知道是哪一件，這才是最折磨人的地方。所以我辦公桌上始終擺著一只沙漏，不是提醒自己快一點，而是提醒自己，別人的一生，不該在我趕著下班的時候決定。=Nhà báo hay hỏi tôi, làm quan tòa ba mươi năm có từng xử sai không. Tôi trả lời là chắc chắn có, chỉ là tôi không biết vụ nào, đó mới là chỗ giày vò nhất. Cho nên trên bàn làm việc tôi luôn đặt một cái đồng hồ cát, không phải nhắc mình nhanh lên, mà nhắc mình rằng cuộc đời người khác không nên được quyết định vào lúc tôi đang vội tan làm.
+? 最讓這位法官痛苦的是什麼？=Điều làm vị quan tòa này khổ tâm nhất là gì?
+* 不確定自己錯在哪個案子=Không rõ mình sai ở vụ nào
+- 記者一再批評他的判決=Nhà báo cứ chê phán quyết của ông
+- 每天都要加班到很晚=Ngày nào cũng tăng ca tới khuya
+- 被告不肯承認犯罪=Bị cáo không chịu nhận tội
+! 一定有，只是我不知道是哪一件，這才是最折磨人的地方.
+? 桌上的沙漏提醒他什麼？=Cái đồng hồ cát nhắc ông điều gì?
+* 判決不能草率=Phán quyết không được qua loa
+- 工作要有效率=Làm việc phải hiệu quả
+- 時間過得很快=Thời gian trôi rất nhanh
+- 應該準時下班=Nên tan làm đúng giờ
+! 別人的一生，不該在我趕著下班的時候決定.
+# c2-30 C2 p 評論
+f 每隔一陣子，總有人高呼紙本書已死。數字卻不這麼說：電子書的占比多年來停滯不前，倒是實體書店裡，買書的年輕人回來了。究其原因，並非懷舊作祟，而是螢幕前的一天已經太長，他們需要一樣不會跳出通知的東西。書能活下來，靠的不是油墨香，而是它的無能：除了讓你讀它，什麼也做不了。=Cứ cách một thời gian lại có người hô sách giấy đã chết. Con số lại không nói vậy: tỉ lệ sách điện tử nhiều năm nay giậm chân tại chỗ, còn trong tiệm sách, người trẻ mua sách đã quay lại. Xét nguyên do thì không phải hoài cổ, mà là một ngày trước màn hình đã quá dài, họ cần một thứ không nhảy ra thông báo. Sách sống sót được không nhờ mùi mực in, mà nhờ sự bất tài của nó: ngoài việc để bạn đọc nó, nó chẳng làm được gì.
+? 年輕人為什麼又開始買紙本書？=Vì sao người trẻ lại mua sách giấy?
+* 想暫時離開螢幕的干擾=Muốn tạm rời sự quấy rầy của màn hình
+- 懷念小時候讀書的時光=Nhớ thời đọc sách hồi nhỏ
+- 紙本書比電子書便宜=Sách giấy rẻ hơn sách điện tử
+- 喜歡油墨特有的香味=Thích mùi mực in đặc trưng
+! 需要一樣不會跳出通知的東西. 並非懷舊作祟, 不是油墨香.
+? 說話的人說書「無能」，其實是什麼意思？=Người nói bảo sách "bất tài", thật ra ý là gì?
+* 功能單純正是書的優點=Chức năng đơn giản chính là ưu điểm của sách
+- 書的內容越來越空洞=Nội dung sách ngày càng rỗng
+- 書早晚會被科技取代=Sớm muộn sách cũng bị công nghệ thay thế
+- 寫書的人缺乏才華=Người viết sách thiếu tài
+! Vì 除了讓你讀它，什麼也做不了 nên người đọc mới được yên.
