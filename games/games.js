@@ -1356,7 +1356,7 @@
       : '<div class="gm-hero"><h1 class="gm-logo">華語遊記</h1><p>Mỗi trò 2–3 phút. Câu chơi sai sẽ gặp lại ở ván sau.</p></div>'}
       <div class="${SITE.solo ? 'lb-grid' : 'gm-list'}">
         ${DY ? card('#/day', '程', 'Hành trình', DY.desc(), DY.badge(), 2) : ''}
-        ${EX ? card('#/exam', '考', 'Kỳ thi TOCFL', 'Thi thử Nghe và Đọc như đề thật, có tính giờ, cuối bài chỉ ra phần cần luyện', EX.badge(), 1) : ''}
+        ${EX ? card('#/exam', '考', 'Kỳ thi TOCFL', 'Thi thử Nghe và Đọc, độ khó tự đổi theo sức như đề thật 2027, chấm trên thang 700', EX.badge(), 1) : ''}
         ${card('#/conv', '播', 'Nghe hội thoại', 'Nghe đoạn hội thoại, thông báo như đề thi, chọn đáp án trong 10 giây, hết ván tính điểm TOCFL', G.conv.last ? `TOCFL ${G.conv.last.s} · ${cvLevel(G.conv.last.s)}` : '', 1)}
         ${SITE.solo ? card('#/again', '溫', 'Ôn câu sai', agDesc(), agBadge(), 2) : ''}
         ${card('#/tones', '聲', 'Bắt thanh điệu', 'Chữ rơi xuống, chạm đúng thanh trước khi chạm đáy', G.tones.best ? 'Kỷ lục ' + G.tones.best : '', 3)}

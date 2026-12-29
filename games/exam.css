@@ -154,6 +154,14 @@ body:has(.xm) { background: var(--g-night); }
 .xr-bar i { position: absolute; inset: 0 auto 0 0; width: var(--x); min-width: 12px; border-radius: 999px; background: linear-gradient(90deg, var(--lit), var(--sunlit)); }
 .xr-bar u { position: absolute; left: var(--x); top: -4px; height: 20px; border-left: 2px solid var(--text); text-decoration: none; }
 .xr-bar u span { position: absolute; top: 24px; left: 0; transform: translateX(-50%); white-space: nowrap; color: var(--muted); font-size: var(--fs-4); } .xr-bar u b { color: var(--text); }
+/* đề thích ứng: sáu mốc trên thang 700 và đường thi */
+.xr-way { display: block; width: 100%; height: auto; }
+.xr-way line { stroke: var(--line); } .xr-way text { fill: var(--muted); font: 600 11px/1 var(--disp); }
+.xr-way polyline { fill: none; stroke: var(--lit); stroke-width: 2; stroke-linejoin: round; }
+.xr-way .ok { fill: var(--v2-ok); } .xr-way .bad { fill: none; stroke: var(--v2-bad); stroke-width: 2; }
+.xr-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.xr-key span { display: inline-flex; align-items: center; gap: 8px; }
+.xr-key i { width: 10px; height: 10px; border-radius: 50%; } .xr-key .ok { background: var(--v2-ok); } .xr-key .bad { box-shadow: inset 0 0 0 2px var(--v2-bad); } .xr-key .ln { height: 2px; width: 16px; border-radius: 0; background: var(--lit); }
 .xr-w ol { display: grid; gap: 16px; margin: 12px 0 0; padding: 0; list-style: none; }
 .xr-w li { display: grid; grid-template-columns: 1fr auto; gap: 16px; align-items: center; }
 .xr-w li p { margin: 4px 0 0; }
