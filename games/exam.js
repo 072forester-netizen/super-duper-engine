@@ -60,6 +60,7 @@ window.Exam = (K) => {
       for (const u of shuffle(us)) {
         const c = cost(u), was = best.slice(), put = (v, x) => { for (let t = n; t >= v.n; t--) { const b = was[t - v.n]; if (b && (!best[t] || b.c + x < best[t].c)) best[t] = { c: b.c + x, us: b.us.concat(v) }; } };
         put(u, c); if (u.g === 'conv' && u.n > 1) put(Object.assign({}, u, { n: 1 }), c / u.n + .6);   // thiếu một câu cho tròn đề thì bài hai câu chỉ hỏi câu đầu
+        if (u.g === 'fill' && u.n > 5) put(Object.assign({}, u, { n: 5 }), c * 5 / u.n + .05);   // đoạn dài chỉ hỏi năm chỗ đầu, chỗ còn lại in sẵn từ đúng; không thì mỗi đề Band B chỉ rút trong vài đoạn đúng năm chỗ
       }
       return best;
     };
@@ -265,7 +266,7 @@ window.Exam = (K) => {
       const doc = (u) => {
         const x = u[0].x, q = look(x), d = q.u;
         const gap = (y) => { const c = look(y.x); return `<button class="xm-gap${y.x.a >= 0 ? ' on' : ''}" type="button" data-to="${y.i}"><small>${y.i + 1}</small>${y.x.a >= 0 ? esc(x.p === 'r4' ? LET[y.x.o.indexOf(y.x.a)] : c.opts[y.x.a][0]) : ''}</button>`; };
-        if (x.g === 'fill') return `<p class="xm-p zh no-tone">${d.zh.split('＿').map((s, k) => esc(s) + (u[k] ? gap(u[k]) : '')).join('')}</p>`;
+        if (x.g === 'fill') return `<p class="xm-p zh no-tone">${d.zh.split('＿').map((s, k) => esc(s) + (u[k] ? gap(u[k]) : d.q[k] ? esc(d.q[k].a) : '')).join('')}</p>`;
         if (x.p === 'r4') return `<p class="xm-p zh no-tone">${d.zh[0].split(/（\d）/).map((s, k) => esc(s) + (u[k] ? gap(u[k]) : '')).join('')}</p><ol class="xm-six">${x.o.map((k, j) => `<li><i>${LET[j]}</i><span class="zh no-tone">${esc(d.o[k][0])}</span></li>`).join('')}</ol>`;
         return x.p === 'r3' && d.pic ? `<div class="xm-pic">${pic(d.pic)}</div>` : paper(d);
       };

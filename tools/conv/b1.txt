@@ -418,3 +418,211 @@ f 各位同學，下週一開始圖書館要整修，一直到下個月十號。
 - 等到下個月=Đợi tới tháng sau
 - 打電話給老師=Gọi cho giáo viên
 ! 先上網預約，再到一樓櫃台拿書.
+# b1-43 B1 p 廣播
+f 各位顧客請注意，本店今天晚上八點要檢查電梯，大約需要一個小時。這段時間請您改走樓梯或手扶梯。帶著嬰兒車的客人，請到一樓服務台，我們會有人幫忙。=Quý khách chú ý, tám giờ tối nay cửa hàng kiểm tra thang máy, mất khoảng một tiếng. Trong lúc đó mời quý khách đi thang bộ hoặc thang cuốn. Khách có xe đẩy em bé xin tới quầy phục vụ ở tầng một, sẽ có người giúp.
+? 今天晚上八點以後，客人不能做什麼？=Sau tám giờ tối nay khách không thể làm gì?
+* 坐電梯=Đi thang máy
+- 走樓梯=Đi thang bộ
+- 去服務台=Tới quầy phục vụ
+- 帶嬰兒車進來=Đẩy xe em bé vào
+! 八點要檢查電梯.
+? 誰應該去一樓服務台？=Ai nên tới quầy phục vụ tầng một?
+* 帶嬰兒車的客人=Khách có xe đẩy em bé
+- 找不到孩子的客人=Khách lạc con
+- 想退錢的客人=Khách muốn trả hàng lấy lại tiền
+- 要走樓梯的客人=Khách muốn đi thang bộ
+! 帶著嬰兒車的客人，請到一樓服務台.
+# b1-44 B1 p 留言
+m 喂，小美，我是哥哥。媽媽下星期三生日，我本來訂了那家日本餐廳，可是她最近牙齒痛，不能吃太硬的東西，所以我改訂了一家賣粥的店。時間一樣是晚上六點半。妳下班以後直接過去就好，蛋糕我會買，妳帶花來吧。=Alô, Tiểu Mỹ, anh hai nè. Thứ Tư tuần sau sinh nhật mẹ, anh vốn đặt nhà hàng Nhật đó rồi, mà dạo này mẹ đau răng, không ăn đồ cứng được, nên anh đổi qua một tiệm bán cháo. Giờ vẫn là sáu rưỡi tối. Em tan làm tới thẳng đó là được, bánh kem anh mua, em đem hoa tới nha.
+? 哥哥為什麼換餐廳？=Vì sao người anh đổi nhà hàng?
+* 媽媽牙齒不舒服=Răng mẹ không khỏe
+- 媽媽不愛吃日本菜=Mẹ không thích món Nhật
+- 原來的餐廳太貴了=Nhà hàng cũ mắc quá
+- 小美下班的時間太晚=Tiểu Mỹ tan làm trễ quá
+! 她最近牙齒痛，不能吃太硬的東西.
+? 小美要準備什麼？=Tiểu Mỹ phải chuẩn bị gì?
+* 花=Hoa
+- 蛋糕=Bánh kem
+- 粥=Cháo
+- 禮物卡=Thẻ quà tặng
+! 蛋糕我會買，妳帶花來吧.
+# b1-45 B1 p 一段話
+f 剛搬到這個城市的時候，我每天都坐捷運上班，半年過去了，除了公司和家，我什麼地方都不認識。後來我改騎腳踏車，雖然多花十五分鐘，卻發現了好幾家好吃的早餐店，還有一個很漂亮的小公園。現在朋友來找我玩，都是我帶路。=Hồi mới dọn tới thành phố này, ngày nào tôi cũng đi metro đi làm, nửa năm trôi qua, ngoài công ty với nhà ra tôi không biết chỗ nào. Sau tôi đổi qua đi xe đạp, tuy tốn thêm mười lăm phút nhưng lại phát hiện mấy tiệm đồ ăn sáng ngon, với một công viên nhỏ rất đẹp. Giờ bạn bè tới chơi đều là tôi dẫn đường.
+? 改騎腳踏車以後，她有什麼改變？=Đổi qua đi xe đạp, cô ấy thay đổi thế nào?
+* 更認識這個城市了=Hiểu thành phố này hơn
+- 每天更早到公司=Mỗi ngày tới công ty sớm hơn
+- 不在外面吃早餐了=Không ăn sáng ở ngoài nữa
+- 身體變得很健康=Người khỏe hẳn ra
+! 發現了早餐店、小公園，朋友來都是她帶路.
+? 關於騎腳踏車上班，哪一個是對的？=Về việc đạp xe đi làm, câu nào đúng?
+* 比坐捷運慢=Chậm hơn đi metro
+- 比坐捷運快=Nhanh hơn đi metro
+- 跟坐捷運一樣快=Nhanh bằng đi metro
+- 比走路還慢=Còn chậm hơn đi bộ
+! 雖然多花十五分鐘.
+# b1-46 B1 p 校園廣播
+m 各位同學早安，今天下午的運動會因為下雨，改到這個星期五舉行。所以今天下午照常上課，請按照原來的課表準備課本。已經買好的便當，中午會送到各班教室。=Chào buổi sáng các em, hội thao chiều nay vì trời mưa nên dời qua thứ Sáu tuần này. Vì vậy chiều nay vẫn học bình thường, các em chuẩn bị sách theo thời khóa biểu cũ. Cơm hộp đã mua thì trưa nay sẽ đưa tới từng lớp.
+? 今天下午學生要做什麼？=Chiều nay học sinh làm gì?
+* 上課=Đi học
+- 參加運動會=Dự hội thao
+- 早一點回家=Về nhà sớm
+- 去買便當=Đi mua cơm hộp
+! 今天下午照常上課: vẫn học như thường.
+? 運動會為什麼改時間？=Vì sao hội thao đổi ngày?
+* 天氣不好=Thời tiết xấu
+- 便當還沒送到=Cơm hộp chưa đưa tới
+- 星期五是假日=Thứ Sáu là ngày nghỉ
+- 學生要考試=Học sinh phải thi
+! 因為下雨，改到這個星期五.
+# b1-47 B1 p 廣告
+f 想學游泳，又怕人太多嗎？藍海游泳教室，一班最多只收四個人，老師看得到每一個學生。第一次上課不用錢，喜歡再報名。這個月跟朋友一起報名，兩個人都打八折。=Muốn học bơi mà ngại đông người? Lớp bơi Lam Hải, mỗi lớp nhận nhiều nhất bốn người, thầy cô để ý được từng học viên. Buổi đầu không tốn tiền, thích rồi mới đăng ký. Tháng này đăng ký chung với bạn, cả hai đều được giảm hai mươi phần trăm.
+? 這個游泳教室有什麼特別的地方？=Lớp bơi này có gì đặc biệt?
+* 每班的學生很少=Mỗi lớp rất ít học viên
+- 游泳池比別人大=Hồ bơi lớn hơn chỗ khác
+- 老師都是國外來的=Giáo viên đều từ nước ngoài tới
+- 一個星期上四次課=Một tuần học bốn buổi
+! 一班最多只收四個人. Số bốn là số người, không phải số buổi.
+? 怎麼樣可以打八折？=Làm sao được giảm hai mươi phần trăm?
+* 找朋友一起報名=Rủ bạn cùng đăng ký
+- 第一次上課就付錢=Trả tiền ngay buổi đầu
+- 一次報名四個月=Đăng ký một lần bốn tháng
+- 下個月再來報名=Tháng sau tới đăng ký
+! 這個月跟朋友一起報名，兩個人都打八折.
+# b1-48 B1 p 新聞
+m 昨天晚上，市區一家麵包店送出三百多個麵包。老闆說，店裡停電，冰箱裡的麵團放不到明天，丟掉又太可惜，乾脆全部烤好，請附近的鄰居來拿。消息傳出去以後，不到一個小時就送完了。=Tối qua, một tiệm bánh mì trong nội thành tặng hơn ba trăm ổ bánh. Ông chủ nói tiệm bị cúp điện, bột trong tủ lạnh không để tới mai được, bỏ thì uổng quá, nên nướng hết luôn rồi mời bà con gần đó tới lấy. Tin truyền ra chưa đầy một tiếng là tặng hết sạch.
+? 老闆為什麼送麵包？=Vì sao ông chủ tặng bánh?
+* 不想浪費麵團=Không muốn phí bột
+- 慶祝新店開幕=Mừng khai trương tiệm mới
+- 麵包賣不出去=Bánh bán không được
+- 想謝謝幫忙的鄰居=Muốn cảm ơn hàng xóm đã giúp
+! 放不到明天，丟掉又太可惜.
+? 麵包送出去的情形怎麼樣？=Việc tặng bánh diễn ra thế nào?
+* 很快就送完了=Tặng hết rất nhanh
+- 沒有什麼人來拿=Không mấy ai tới lấy
+- 第二天才送完=Hôm sau mới tặng hết
+- 大家都多給了錢=Ai cũng trả dư tiền
+! 不到一個小時就送完了.
+# b1-49 B1 p 一段話
+m 我女兒三歲的時候，什麼事都要說「不要」。叫她穿衣服，不要；叫她吃飯，也不要。後來我換了一個問法：「妳要穿紅的，還是藍的？」她想了一下，就自己選了一件。原來她不是不想穿，她只是想自己決定。=Lúc con gái tôi ba tuổi, chuyện gì nó cũng nói "không chịu". Kêu mặc đồ, không chịu; kêu ăn cơm, cũng không chịu. Sau tôi đổi cách hỏi: "Con muốn mặc cái đỏ hay cái xanh?" Nó nghĩ một chút rồi tự chọn một cái. Thì ra không phải nó không muốn mặc, nó chỉ muốn tự quyết định.
+? 爸爸用了什麼方法？=Người ba dùng cách gì?
+* 讓女兒自己選=Để con tự chọn
+- 買新衣服給女兒=Mua đồ mới cho con
+- 大聲叫女兒聽話=Lớn tiếng bắt con nghe lời
+- 先讓女兒吃飯=Cho con ăn cơm trước
+! 妳要穿紅的，還是藍的？
+? 女兒為什麼常常說「不要」？=Vì sao cô bé hay nói "không chịu"?
+* 她想自己做決定=Bé muốn tự quyết định
+- 她不喜歡那些衣服=Bé không thích mấy bộ đồ đó
+- 她聽不懂爸爸的話=Bé không hiểu lời ba
+- 她覺得身體不舒服=Bé thấy trong người không khỏe
+! 她只是想自己決定.
+# b1-50 B1 p 導覽
+f 歡迎來到茶葉博物館。等一下我們先看十五分鐘的影片，再到二樓看以前的人做茶的工具。二樓可以拍照，但是請不要用閃光燈。最後大家可以到院子裡喝茶，每個人還能帶一小包茶葉回家。=Chào mừng tới bảo tàng trà. Lát nữa mình coi phim mười lăm phút trước, rồi lên tầng hai coi đồ nghề làm trà của người xưa. Tầng hai được chụp hình, nhưng xin đừng dùng đèn flash. Cuối cùng mọi người ra sân uống trà, mỗi người còn được đem một gói trà nhỏ về nhà.
+? 他們第一件事會做什麼？=Việc đầu tiên họ sẽ làm là gì?
+* 看影片=Coi phim
+- 喝茶=Uống trà
+- 看做茶的工具=Coi đồ nghề làm trà
+- 去院子裡拍照=Ra sân chụp hình
+! 等一下我們先看十五分鐘的影片.
+? 在二樓要注意什麼？=Ở tầng hai phải chú ý gì?
+* 不能用閃光燈=Không được dùng đèn flash
+- 不能拍照=Không được chụp hình
+- 不能大聲說話=Không được nói lớn tiếng
+- 不能帶茶葉上去=Không được đem trà lên
+! 二樓可以拍照，但是請不要用閃光燈.
+# b1-51 B1 p 留言
+f 林先生您好，我是三樓的陳太太。您家的陽台好像在漏水，水一直滴到我晒的衣服上。我按過門鈴，您不在家，所以留言給您。我不是要您賠衣服，只是怕您家裡已經淹水了，請您快點回來看看。=Chào anh Lâm, tôi là chị Trần ở tầng ba. Ban công nhà anh hình như bị rò nước, nước cứ nhỏ xuống đồ tôi phơi. Tôi có bấm chuông mà anh không có nhà nên để lại lời nhắn. Tôi không đòi anh đền quần áo, chỉ sợ nhà anh ngập nước rồi, anh mau về coi thử nha.
+? 陳太太希望林先生做什麼？=Chị Trần muốn anh Lâm làm gì?
+* 回家看看情況=Về nhà coi tình hình
+- 賠她新的衣服=Đền chị đồ mới
+- 幫她把衣服收進來=Lấy đồ vô giùm chị
+- 打電話找人修門鈴=Gọi người sửa chuông cửa
+! 請您快點回來看看. 不是要您賠衣服.
+? 林先生住在哪裡？=Anh Lâm ở đâu?
+* 陳太太的樓上=Phía trên nhà chị Trần
+- 陳太太的樓下=Phía dưới nhà chị Trần
+- 陳太太的對面=Đối diện nhà chị Trần
+- 別的大樓=Tòa nhà khác
+! Nước từ ban công nhà anh 滴到 đồ phơi của chị ở tầng ba, nên anh ở trên.
+# b1-52 B1 p 介紹
+m 大家好，我是新來的同事，我姓高，可是你們看得出來，我一點也不高。我以前在銀行工作了五年，因為太喜歡畫畫，去年去學了設計。這是我第一份設計的工作，有很多不懂的地方，請大家多多教我。=Chào mọi người, tôi là đồng nghiệp mới, tôi họ Cao, mà mọi người cũng thấy đó, tôi không cao chút nào. Trước tôi làm ở ngân hàng năm năm, vì mê vẽ quá nên năm ngoái đi học thiết kế. Đây là công việc thiết kế đầu tiên của tôi, có nhiều chỗ chưa biết, mong mọi người chỉ thêm.
+? 高先生為什麼換工作？=Vì sao anh Cao đổi việc?
+* 他很喜歡畫畫=Anh rất thích vẽ
+- 銀行的薪水太少=Lương ngân hàng quá ít
+- 他想住得近一點=Anh muốn ở gần hơn
+- 銀行工作太難了=Việc ngân hàng khó quá
+! 因為太喜歡畫畫，去年去學了設計.
+? 關於高先生，哪一個是對的？=Về anh Cao, câu nào đúng?
+* 他沒做過設計的工作=Anh chưa từng làm nghề thiết kế
+- 他當過五年的老師=Anh từng làm giáo viên năm năm
+- 他長得非常高=Anh rất cao
+- 他還在銀行上班=Anh vẫn còn làm ở ngân hàng
+! 這是我第一份設計的工作.
+# b1-53 B1 d
+f 你的腳踏車呢？你不是都騎車來的嗎？=Xe đạp của anh đâu? Anh hay đạp xe tới mà?
+m 昨天下課找不到，我還以為被偷了，結果是我自己停在另外一個門。=Hôm qua tan học kiếm không ra, tôi còn tưởng bị ăn cắp, ai dè tự tôi đậu ở cổng khác.
+f 找到了就好啊，那今天怎麼不騎？=Kiếm được là tốt rồi, vậy sao nay không chạy?
+m 找車的時候跑太急，把鑰匙弄丟了，現在鎖打不開。=Lúc kiếm xe tôi chạy vội quá, làm rớt mất chìa khóa, giờ mở khóa không được.
+? 男的今天為什麼沒騎腳踏車？=Vì sao hôm nay người nam không đi xe đạp?
+* 鑰匙不見了=Mất chìa khóa
+- 車子被偷了=Xe bị ăn cắp
+- 車子壞了=Xe bị hư
+- 忘了停在哪裡=Quên đậu ở đâu
+! 把鑰匙弄丟了，現在鎖打不開. Xe thì đã kiếm được rồi.
+? 昨天他的車在哪裡？=Hôm qua xe anh ở đâu?
+* 在另外一個門=Ở cổng khác
+- 在他家樓下=Dưới nhà anh
+- 在教室外面=Ngoài phòng học
+- 在修車的店=Ở tiệm sửa xe
+! 是我自己停在另外一個門.
+# b1-54 B1 d
+m 小姐，這雙鞋有大一號的嗎？=Cô ơi, đôi này có lớn hơn một số không?
+f 對不起，這個顏色只剩這一雙了。黑色的還有大一號的，您要試試看嗎？=Xin lỗi anh, màu này chỉ còn đúng đôi này. Màu đen thì còn số lớn hơn, anh thử không?
+m 我黑色的已經有三雙了。這個顏色什麼時候會再來？=Tôi có ba đôi đen rồi. Màu này chừng nào có lại?
+f 大概下個星期。您留個電話，鞋子到了我就通知您。=Chắc tuần sau. Anh để lại số điện thoại, giày về tôi báo anh.
+? 男的為什麼不買這雙鞋？=Vì sao người nam không mua đôi này?
+* 太小了=Nhỏ quá
+- 太貴了=Mắc quá
+- 顏色不好看=Màu không đẹp
+- 已經有一樣的了=Đã có đôi giống vậy
+! 有大一號的嗎？ Anh cần số lớn hơn.
+? 男的接下來可能會做什麼？=Người nam có thể làm gì tiếp theo?
+* 把電話留給店員=Để lại số điện thoại cho nhân viên
+- 試穿黑色的鞋子=Thử đôi màu đen
+- 去別家店買鞋=Qua tiệm khác mua
+- 請店員算便宜一點=Nhờ nhân viên bớt chút tiền
+! 您留個電話，鞋子到了我就通知您.
+# b1-55 B1 d
+f 爸，這個週末你要不要跟我們去看電影？=Ba, cuối tuần này ba đi coi phim với tụi con không?
+m 電影院太冷，聲音又大，我不去。你們去就好，孩子放我這裡。=Rạp lạnh quá, tiếng lại lớn, ba không đi. Tụi con đi đi, để mấy đứa nhỏ ở đây với ba.
+f 可是我們就是要帶孩子去看卡通啊！=Nhưng tụi con đi là để dắt mấy đứa nhỏ coi phim hoạt hình mà!
+m 那我更不用去了，回來吃飯就好，我煮魚湯。=Vậy ba càng khỏi đi, về ăn cơm là được, ba nấu canh cá.
+? 爸爸為什麼不想看電影？=Vì sao người ba không muốn coi phim?
+* 他不喜歡電影院的環境=Ông không thích không khí trong rạp
+- 他要在家照顧孩子=Ông phải ở nhà trông cháu
+- 他覺得卡通不好看=Ông thấy phim hoạt hình dở
+- 他週末跟朋友有約=Cuối tuần ông có hẹn với bạn
+! 電影院太冷，聲音又大.
+? 看完電影以後，他們可能會做什麼？=Coi phim xong họ có thể làm gì?
+* 回爸爸家吃飯=Về nhà ba ăn cơm
+- 帶孩子去餐廳=Dắt con đi nhà hàng
+- 去市場買魚=Ra chợ mua cá
+- 送孩子去學校=Đưa con tới trường
+! 回來吃飯就好，我煮魚湯.
+# b1-56 B1 d
+m 妳中文說得這麼好，在台灣住很久了吧？=Cô nói tiếng Trung giỏi vậy, chắc ở Đài Loan lâu rồi ha?
+f 才一年多。我剛來的時候，連買菜都不敢開口。=Mới hơn một năm thôi. Hồi mới qua, đi chợ tôi còn không dám mở miệng.
+m 那妳是怎麼學的？上很多課嗎？=Vậy cô học sao? Đi học nhiều lớp hả?
+f 我在早餐店打工，客人說得又快又急，聽不懂也得聽，慢慢就會了。=Tôi làm thêm ở tiệm đồ ăn sáng, khách nói vừa lẹ vừa gấp, không hiểu cũng phải nghe, từ từ là biết.
+? 女的怎麼學會說中文的？=Người nữ học nói tiếng Trung bằng cách nào?
+* 工作的時候學的=Học lúc đi làm
+- 在學校上課學的=Học ở trường
+- 看電視學的=Coi ti vi mà học
+- 跟台灣朋友學的=Học từ bạn Đài Loan
+! 我在早餐店打工…慢慢就會了.
+? 女的剛來台灣的時候怎麼樣？=Hồi mới qua Đài Loan người nữ thế nào?
+* 不敢說中文=Không dám nói tiếng Trung
+- 每天自己煮飯=Ngày nào cũng tự nấu ăn
+- 中文已經很好了=Tiếng Trung đã rất giỏi
+- 找不到工作=Không kiếm được việc
+! 連買菜都不敢開口.
