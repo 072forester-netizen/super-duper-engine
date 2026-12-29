@@ -487,3 +487,354 @@
 - 每次只能換一顆電池
 - 下雨天機器會停止服務
 ! 請在 30 秒內取出，超過時間會自動鎖上.
+# rb-27 B1 便條
+| 小芳：
+| 我今天要加班，大概九點才會到家。冰箱裡有昨天剩下的咖哩，妳熱一下就可以吃。洗衣機裡的衣服已經洗好了，麻煩妳拿出來晒，不然會有味道。對了，下午可能會有人送包裹來，錢我已經付了，妳簽名就好。
+| 姐姐
+= Tiểu Phương: Bữa nay chị tăng ca, chắc chín giờ mới về tới nhà. Trong tủ lạnh có cà ri hôm qua còn dư, em hâm lại là ăn được. Đồ trong máy giặt xong rồi, em lấy ra phơi giùm chị, không thôi có mùi. À, chiều có thể có người giao hàng tới, tiền chị trả rồi, em ký tên là được. Chị.
+? 姐姐請小芳做什麼？=Chị nhờ Tiểu Phương làm gì? @ct
+* 把衣服晒起來
+- 把衣服洗乾淨
+- 煮晚飯等她回來
+- 去郵局寄包裹
+! 衣服已經洗好了，麻煩妳拿出來晒.
+? 包裹送來的時候，小芳要做什麼？=Lúc hàng giao tới, Tiểu Phương phải làm gì? @ct
+* 簽自己的名字
+- 付錢給送貨的人
+- 打電話告訴姐姐
+- 請對方晚上再來
+! 錢我已經付了，妳簽名就好.
+# rb-28 B1 公告
+[] 游泳池使用規定
+[] 開放時間：上午六點到晚上九點（每星期一休息）
+[] 1. 下水以前請先洗澡，並且戴上泳帽。
+[] 2. 十二歲以下的孩子必須有大人陪。
+[] 3. 請勿在池邊跑步或吃東西。
+[] 4. 貴重的東西請放在有鎖的櫃子裡，押金十元，用完會退還。
+= Nội quy hồ bơi. Giờ mở cửa: sáu giờ sáng tới chín giờ tối (nghỉ thứ Hai hằng tuần). 1. Trước khi xuống nước hãy tắm và đội nón bơi. 2. Trẻ dưới mười hai tuổi phải có người lớn đi cùng. 3. Không chạy hoặc ăn uống cạnh hồ. 4. Đồ quý xin để trong tủ có khóa, tiền cọc mười đồng, dùng xong được trả lại.
+? 哪一個人可以進去游泳？=Ai được vô bơi? @sl
+* 星期二早上七點，戴著泳帽的大學生
+- 星期一下午，帶著孩子的媽媽
+- 星期六早上，自己一個人來的十歲男孩
+- 星期天晚上十點，剛下班的先生
+! Thứ Hai nghỉ, chín giờ tối đóng cửa, trẻ dưới mười hai tuổi phải có người lớn đi cùng.
+? 關於放東西的櫃子，哪一個是對的？=Về tủ để đồ, câu nào đúng? @ct
+* 用完以後拿得回十元
+- 用一次要花十元
+- 只有孩子可以用
+- 要自己帶鎖來
+! 押金十元，用完會退還: tiền cọc được trả lại.
+# rb-29 B1 文
+| 我住的地方樓下有一家很小的理髮店，老闆姓丁，今年七十歲了。他的店裡沒有音樂，也沒有雜誌，只有兩張舊椅子。奇怪的是，每天都有人排隊。
+| 我問過一個客人，為什麼不去旁邊新開的那家，又大又漂亮。他笑著說：「我從小學就給丁老闆剪頭髮，他記得我每一次考試考了幾分。」
+= Dưới chỗ tôi ở có một tiệm hớt tóc rất nhỏ, chủ tiệm họ Đinh, năm nay bảy mươi tuổi. Tiệm không có nhạc, cũng không có tạp chí, chỉ có hai cái ghế cũ. Lạ là ngày nào cũng có người xếp hàng. Tôi từng hỏi một người khách sao không qua tiệm mới mở kế bên, vừa lớn vừa đẹp. Anh cười nói: "Tôi hớt tóc chỗ ông Đinh từ hồi tiểu học, ông nhớ mỗi lần thi tôi được mấy điểm."
+? 丁老闆的店怎麼樣？=Tiệm của ông Đinh thế nào? @ct
+* 設備簡單，但是客人很多
+- 又大又漂亮，客人很多
+- 音樂好聽，但是椅子很舊
+- 剛開不久，沒有人排隊
+! 沒有音樂，也沒有雜誌…每天都有人排隊.
+? 那個客人為什麼一直去丁老闆那裡？=Vì sao người khách đó cứ tới chỗ ông Đinh? @ld
+* 丁老闆很了解他
+- 丁老闆剪得很快
+- 那裡的價錢便宜
+- 那裡可以看雜誌
+! 他記得我每一次考試考了幾分: có tình cảm lâu năm.
+# rb-30 B1 廣告
+[] 免費搬家紙箱
+[] 我們剛搬完家，有三十個紙箱想送給需要的人。
+[] 紙箱都很乾淨，大的二十個，小的十個。
+[] 可以只拿幾個，不必全部拿走。
+[] 請自己到大安路 15 號來拿，我們沒辦法送。
+[] 這個星期天以後，剩下的就會拿去回收。
+[] 請先傳簡訊給黃小姐：0900-123-456
+= Tặng thùng giấy dọn nhà. Tụi tôi mới dọn nhà xong, có ba mươi thùng giấy muốn tặng người cần. Thùng đều sạch, hai mươi cái lớn, mười cái nhỏ. Lấy vài cái cũng được, không cần lấy hết. Xin tự tới số 15 đường Đại An lấy, tụi tôi không giao được. Sau Chủ nhật này, số còn lại sẽ đem đi tái chế. Xin nhắn tin trước cho cô Hoàng.
+? 誰最需要看這個廣告？=Ai cần coi tờ quảng cáo này nhất? @sl
+* 下個月要搬家的人
+- 想賣舊紙箱的人
+- 想找房子的人
+- 在做回收工作的人
+! 搬家紙箱 tặng cho 需要的人.
+? 想要紙箱的人應該怎麼做？=Ai muốn lấy thùng phải làm sao? @ct
+* 先傳簡訊，再自己去拿
+- 先付錢，再等人送來
+- 三十個一次全部拿走
+- 下個星期一直接過去
+! 請先傳簡訊; 請自己到大安路 15 號來拿. Qua Chủ nhật là đem tái chế.
+# rb-31 B1 文
+| 很多人到了超市，看到「買一送一」就忍不住把東西放進籃子裡。我以前也是這樣，結果冰箱裡常常有過期的牛奶。去年開始，我去買菜以前會先看看冰箱，寫好一張單子，單子上沒有的就不買。這個習慣聽起來很麻煩，其實只要三分鐘，一個月卻能省下兩千多塊。
+= Nhiều người vô siêu thị thấy "mua một tặng một" là không nhịn được, bỏ đồ vô giỏ. Trước tôi cũng vậy, rốt cuộc trong tủ lạnh hay có sữa hết hạn. Từ năm ngoái, trước khi đi mua đồ tôi coi tủ lạnh trước, viết sẵn một tờ danh sách, trong đó không có thì không mua. Thói quen này nghe thì phiền, thật ra chỉ mất ba phút mà một tháng tiết kiệm được hơn hai ngàn đồng.
+? 「我」以前買東西有什麼問題？=Trước đây "tôi" mua đồ có vấn đề gì? @ct
+* 買太多，吃不完
+- 常常忘記帶錢
+- 只買最貴的東西
+- 花很多時間寫單子
+! 冰箱裡常常有過期的牛奶: mua dư, để hư.
+? 現在「我」去超市以前會做什麼？=Bây giờ trước khi đi siêu thị "tôi" làm gì? @ct
+* 看冰箱裡還有什麼
+- 找買一送一的東西
+- 把冰箱洗乾淨
+- 先算這個月花了多少錢
+! 我去買菜以前會先看看冰箱，寫好一張單子.
+# rb-32 B1 信
+| 親愛的爸爸、媽媽：
+| 我到學校已經兩個星期了，一切都很好，請你們放心。宿舍是四個人住一間，我的室友來自三個不同的國家，我們只能用中文聊天，所以我進步得很快。只有一件事我還不習慣，就是這裡的菜有一點甜。上個週末我們一起做飯，我煮了媽媽教我的酸湯，大家喝得一滴都不剩！下次請媽媽把做春捲的方法也寫給我吧。
+| 女兒　阿梅
+= Ba má thương: Con tới trường được hai tuần rồi, mọi thứ đều tốt, ba má yên tâm. Ký túc xá bốn người một phòng, bạn cùng phòng của con tới từ ba nước khác nhau, tụi con chỉ nói chuyện được bằng tiếng Trung nên con tiến bộ rất lẹ. Chỉ có một chuyện con chưa quen là đồ ăn ở đây hơi ngọt. Cuối tuần rồi tụi con nấu ăn chung, con nấu món canh chua má dạy, cả bọn uống không còn một giọt! Lần sau má viết luôn cách làm chả giò cho con nha. Con gái, A Mai.
+? 阿梅的中文為什麼進步得很快？=Vì sao tiếng Trung của A Mai tiến bộ lẹ? @ld
+* 她跟室友都說中文
+- 她每天上很多課
+- 她的室友是中文老師
+- 她常常寫信回家
+! 我們只能用中文聊天，所以我進步得很快.
+? 室友覺得阿梅煮的湯怎麼樣？=Bạn cùng phòng thấy canh A Mai nấu thế nào? @sl
+* 很好喝
+- 太酸了
+- 有一點甜
+- 跟媽媽煮的一樣
+! 大家喝得一滴都不剩: uống sạch, nghĩa là ngon.
+# rb-33 B1 表
+[] 台北到花蓮　火車時間
+[] 車次｜出發｜到達｜票價｜備註
+[] 208｜07:30｜09:40｜440 元｜可帶腳踏車
+[] 412｜08:10｜11:25｜340 元｜每天都有
+[] 218｜09:20｜11:30｜440 元｜只有週末
+[] 426｜13:15｜16:20｜340 元｜可帶腳踏車
+= Giờ tàu Đài Bắc đi Hoa Liên. Chuyến 208: đi 07:30, tới 09:40, vé 440 đồng, được đem xe đạp. Chuyến 412: đi 08:10, tới 11:25, 340 đồng, ngày nào cũng có. Chuyến 218: đi 09:20, tới 11:30, 440 đồng, chỉ cuối tuần. Chuyến 426: đi 13:15, tới 16:20, 340 đồng, được đem xe đạp.
+? 安娜要帶腳踏車，又想在中午以前到花蓮，她應該坐哪一班？=Anna đem theo xe đạp, lại muốn tới Hoa Liên trước buổi trưa, cô nên đi chuyến nào? @sl
+* 208
+- 412
+- 218
+- 426
+! 208 và 426 được đem xe đạp, nhưng 426 tới lúc 16:20.
+? 關於這些火車，哪一個是對的？=Về các chuyến tàu này, câu nào đúng? @ct
+* 便宜的車比較慢
+- 貴的車都能帶腳踏車
+- 下午的車只要兩個小時
+- 星期三可以坐 218
+! Vé 340 đồng đi hơn ba tiếng, vé 440 đồng khoảng hai tiếng mười phút.
+# rb-34 B1 文
+| 上個月我第一次在台灣坐計程車，下車的時候把錢包忘在車上了。我連車號都沒記，心想一定找不回來了。沒想到當天晚上，司機自己開車到我住的旅館。原來他看到錢包裡有旅館的名片，就照著地址送來了。我想拿五百塊謝謝他，他搖搖手說：「我只收車錢，從你下車的地方到這裡，一百二。」
+= Tháng trước tôi lần đầu đi taxi ở Đài Loan, lúc xuống xe bỏ quên bóp tiền trên xe. Tôi cũng không nhớ số xe, nghĩ bụng chắc kiếm không lại được rồi. Không ngờ ngay tối đó tài xế tự lái xe tới khách sạn tôi ở. Thì ra chú thấy trong bóp có danh thiếp khách sạn nên theo địa chỉ mà đem tới. Tôi định đưa năm trăm đồng cảm ơn, chú xua tay nói: "Tôi chỉ lấy tiền xe, từ chỗ cậu xuống tới đây, một trăm hai."
+? 司機怎麼知道「我」住在哪裡？=Sao tài xế biết "tôi" ở đâu? @ld
+* 錢包裡有旅館的名片
+- 「我」告訴過他地址
+- 「我」打電話給他了
+- 旅館請他過去的
+! 他看到錢包裡有旅館的名片.
+? 最後「我」應該給司機多少錢？=Cuối cùng "tôi" nên đưa tài xế bao nhiêu? @ct
+* 一百二十元
+- 五百元
+- 六百二十元
+- 不用給錢
+! 我只收車錢…一百二 = 120 đồng.
+# rb-35 B1 說明
+[] 感冒藥水　使用說明
+[] 大人：一天三次，每次 10 毫升，飯後喝。
+[] 六歲到十二歲：一天三次，每次 5 毫升。
+[] 六歲以下：請先問醫生。
+[] 注意：喝了以後可能會想睡覺，請不要開車。
+[] 打開以後請放進冰箱，並在一個月以內喝完。
+= Hướng dẫn dùng si rô cảm. Người lớn: ngày ba lần, mỗi lần 10 ml, uống sau khi ăn. Sáu tới mười hai tuổi: ngày ba lần, mỗi lần 5 ml. Dưới sáu tuổi: hỏi bác sĩ trước. Chú ý: uống xong có thể buồn ngủ, xin đừng lái xe. Mở ra rồi để tủ lạnh và uống hết trong một tháng.
+? 一個八歲的孩子一天一共要喝多少？=Một bé tám tuổi một ngày uống tổng cộng bao nhiêu? @sl
+* 15 毫升
+- 5 毫升
+- 10 毫升
+- 30 毫升
+! Ba lần × 5 ml = 15 ml.
+? 喝了這種藥水以後，不應該做什麼？=Uống thuốc này xong không nên làm gì? @ct
+* 開車去上班
+- 上床睡覺
+- 吃一點東西
+- 喝一杯水
+! 可能會想睡覺，請不要開車.
+# rb-36 B1 文
+| 「你吃飽了沒？」剛到台灣的時候，每次聽到鄰居這樣問，我都很認真地回答：「還沒，我等一下要吃。」有一次，鄰居奶奶聽了，馬上端來一大碗麵給我，我又高興又不好意思。
+| 後來朋友才告訴我，這句話跟「你好」差不多，不是真的在問你吃飯了沒有。現在有人這樣問我，我就笑著說：「吃飽了，你呢？」
+= "Ăn no chưa?" Hồi mới tới Đài Loan, lần nào nghe hàng xóm hỏi vậy tôi cũng trả lời rất nghiêm túc: "Dạ chưa, lát nữa con ăn." Có lần bà hàng xóm nghe xong liền bưng tới cho tôi một tô mì lớn, tôi vừa vui vừa ngại. Sau bạn mới nói cho tôi biết câu này cũng giống như "xin chào", không phải thật sự hỏi bạn ăn cơm chưa. Giờ có ai hỏi vậy, tôi cười nói: "Ăn no rồi, còn bạn?"
+? 鄰居奶奶為什麼端麵給「我」？=Vì sao bà hàng xóm bưng mì cho "tôi"? @ld
+* 她以為「我」肚子餓
+- 她每天都煮太多麵
+- 「我」說想吃她的麵
+- 她想跟「我」學做菜
+! Nghe trả lời "還沒" nên bà tưởng đang đói thật.
+? 「你吃飽了沒」在這裡是什麼意思？="Ăn no chưa" ở đây nghĩa là gì? @nt
+* 跟人打招呼的話
+- 請客人吃飯的話
+- 關心病人的話
+- 跟人說再見的話
+! 這句話跟「你好」差不多.
+# rb-37 B1 新聞
+| 【本報訊】住在南部的李先生昨天早上在公園運動時，發現樹下有一隻受傷的貓頭鷹。他用外套把牠包起來，馬上送到動物醫院。醫生檢查以後說，貓頭鷹的翅膀斷了，大概需要休息兩個月，好了以後會送回山裡。醫生也提醒大家，如果看到受傷的野生動物，不要餵牠吃東西，先打電話問專家。
+= Bản tin: Hôm qua ông Lý ở miền Nam đang tập thể dục buổi sáng trong công viên thì phát hiện dưới gốc cây có một con cú mèo bị thương. Ông lấy áo khoác bọc nó lại, đưa ngay tới bệnh viện thú y. Bác sĩ kiểm tra xong nói cánh cú bị gãy, chắc phải nghỉ hai tháng, lành rồi sẽ đưa về núi. Bác sĩ cũng nhắc mọi người, nếu thấy động vật hoang dã bị thương thì đừng cho nó ăn, hãy gọi hỏi chuyên gia trước.
+? 貓頭鷹以後會去哪裡？=Sau này con cú sẽ đi đâu? @ct
+* 回到山上
+- 住在動物園
+- 住在李先生家
+- 留在動物醫院
+! 好了以後會送回山裡.
+? 看到受傷的野生動物，應該先做什麼？=Thấy động vật hoang dã bị thương, nên làm gì trước? @ct
+* 打電話問專家
+- 給牠一點食物
+- 把牠帶回家照顧
+- 幫牠把傷口洗乾淨
+! 不要餵牠吃東西，先打電話問專家.
+# rb-38 B1 文
+| 我們公司中午休息一個半小時，很多同事吃完飯就趴在桌上睡覺。剛開始我覺得很奇怪，在我的國家，上班時間睡覺會被老闆罵。後來我也試著睡了十五分鐘，發現下午開會的時候頭腦清楚多了，也不需要再喝第三杯咖啡。不過，有一次我睡了整整一個小時，醒來以後反而更累。同事告訴我，午睡最好不要超過二十分鐘。
+= Công ty tôi buổi trưa nghỉ một tiếng rưỡi, nhiều đồng nghiệp ăn xong là gục xuống bàn ngủ. Ban đầu tôi thấy rất lạ, ở nước tôi ngủ trong giờ làm sẽ bị sếp la. Sau tôi cũng thử ngủ mười lăm phút, thấy chiều họp đầu óc tỉnh táo hơn nhiều, cũng không cần uống ly cà phê thứ ba. Nhưng có lần tôi ngủ trọn một tiếng, thức dậy lại càng mệt. Đồng nghiệp nói với tôi, ngủ trưa tốt nhất đừng quá hai mươi phút.
+? 剛開始，「我」為什麼覺得奇怪？=Ban đầu sao "tôi" thấy lạ? @ld
+* 他的國家沒有這個習慣
+- 公司休息的時間太短
+- 同事吃飯吃得太快
+- 老闆也跟大家一起睡
+! 在我的國家，上班時間睡覺會被老闆罵.
+? 這篇文章最想告訴我們什麼？=Bài này muốn nói với ta điều gì nhất? @yc
+* 午睡短一點，效果比較好
+- 午睡的時間越長越好
+- 上班的時候不應該睡覺
+- 喝咖啡比午睡更有用
+! Mười lăm phút thì tỉnh, một tiếng lại mệt hơn: 最好不要超過二十分鐘.
+? 「反而更累」的意思是什麼？=「反而更累」 nghĩa là gì? @nt
+* 比睡覺以前還要累
+- 不像以前那麼累
+- 跟以前一樣累
+- 一點也不覺得累
+! 反而: ngược với điều mình tưởng, ngủ nhiều mà lại mệt hơn.
+# rb-39 B2 文
+| 外婆的菜園裡，總有一排菜是不摘的。任憑它長老、開花，最後枯掉。小時候我覺得很浪費，外婆卻說：「這一排是留給明年的。」原來她要等種子成熟，收下來晒乾，隔年再種。
+| 現在的種子到處買得到，又便宜又漂亮，表妹勸她別這麼麻煩。外婆只是搖搖頭，因為買來的種子雖然長得快，但多半只能種一次，收下來的下一代往往長不好。而她手上這些豆子，是她母親結婚時帶過來的，算一算，已經種了八十年。
+= Trong vườn rau của bà ngoại lúc nào cũng có một hàng không hái. Mặc nó già, trổ bông, cuối cùng khô héo. Hồi nhỏ tôi thấy rất phí, bà lại nói: "Hàng này để dành cho sang năm." Thì ra bà chờ hạt chín, thu lại phơi khô, năm sau trồng tiếp. Giờ hạt giống đâu cũng mua được, vừa rẻ vừa đẹp, em họ khuyên bà khỏi mất công vậy. Bà chỉ lắc đầu, vì hạt mua về tuy lớn lẹ nhưng đa phần chỉ trồng được một lần, đời sau thu lại thường không tốt. Còn mấy hạt đậu trên tay bà là má bà đem theo lúc lấy chồng, tính ra đã trồng tám mươi năm.
+? 外婆為什麼留一排菜不摘？=Vì sao bà chừa một hàng rau không hái? @ld
+* 為了收種子
+- 因為菜太老了
+- 想讓菜園更漂亮
+- 要留給表妹吃
+! 等種子成熟，收下來晒乾，隔年再種.
+? 根據文章，買來的種子有什麼缺點？=Theo bài, hạt giống mua về có nhược điểm gì? @ct
+* 不容易一代一代種下去
+- 價錢比以前貴得多
+- 長得比外婆的慢
+- 在鄉下很難買到
+! 多半只能種一次，收下來的下一代往往長不好.
+? 那些豆子對外婆來說代表什麼？=Mấy hạt đậu đó có ý nghĩa gì với bà? @sl
+* 從母親那裡傳下來的東西
+- 她年輕時賺到的第一筆錢
+- 她跟表妹之間的約定
+- 她每年都賣得最好的菜
+! 是她母親結婚時帶過來的，已經種了八十年.
+# rb-40 B2 新聞
+| 【本報訊】不少餐廳為了減少浪費，開始在菜單上提供「小份」的選擇。連鎖餐廳「一碗飯」去年試辦半年，小份餐點價格只便宜一成，份量卻少了三分之一。原本店家擔心客人覺得不划算，結果點小份的客人將近四成，廚餘也減少了一半。
+| 業者指出，許多客人並不在乎少付幾塊錢，他們要的是「把飯吃完」的輕鬆感。不過也有消費者認為，既然份量少了三分之一，價格也應該按照比例調低，否則只是變相漲價。
+= Bản tin: Không ít nhà hàng để giảm lãng phí đã bắt đầu đưa lựa chọn "phần nhỏ" vào thực đơn. Chuỗi "Một chén cơm" năm ngoái thử nửa năm, phần nhỏ chỉ rẻ hơn mười phần trăm mà lượng lại ít hơn một phần ba. Ban đầu tiệm lo khách thấy không đáng tiền, kết quả gần bốn mươi phần trăm khách gọi phần nhỏ, thức ăn thừa cũng giảm một nửa. Phía nhà hàng cho biết nhiều khách không bận tâm chuyện bớt vài đồng, cái họ cần là cảm giác nhẹ nhõm vì "ăn hết phần". Nhưng cũng có người tiêu dùng cho rằng lượng đã ít đi một phần ba thì giá cũng nên giảm theo tỉ lệ, không thì chỉ là tăng giá trá hình.
+? 試辦的結果怎麼樣？=Kết quả thử nghiệm ra sao? @ct
+* 丟掉的食物變少了
+- 客人都覺得不划算
+- 餐廳的客人少了四成
+- 小份的餐點賣不出去
+! 廚餘也減少了一半.
+? 業者認為客人點小份的主要原因是什麼？=Theo nhà hàng, khách gọi phần nhỏ chủ yếu vì gì? @ld
+* 希望能把東西吃完
+- 想省下一大筆錢
+- 正在努力減肥
+- 覺得小份比較好吃
+! 他們要的是「把飯吃完」的輕鬆感.
+? 「變相漲價」在這裡指的是什麼？="Tăng giá trá hình" ở đây chỉ điều gì? @nt
+* 價格降得不夠多，等於變貴了
+- 餐廳偷偷把價格改高了
+- 每一份的價格都變成一樣
+- 餐廳用便宜的材料做菜
+! Lượng bớt một phần ba mà giá chỉ bớt mười phần trăm, tính ra mỗi miếng mắc hơn.
+# rb-41 B2 文
+| 開會時，沉默常被當成沒有意見。一家科技公司做了一個小實驗：討論之前，先給大家五分鐘，把想法寫在紙上，不署名，再由主持人一張一張念出來。結果，提出的點子比平常多了一倍，其中被採用的，有一半來自平時幾乎不開口的員工。
+| 主管這才發現，過去會議上聲音最大的人，不見得想得最好，只是反應最快。有些人需要多一點時間整理思緒，等他們準備好了，話題早就換了。
+= Lúc họp, im lặng hay bị coi là không có ý kiến. Một công ty công nghệ làm thử một thí nghiệm nhỏ: trước khi thảo luận cho mọi người năm phút viết ý tưởng ra giấy, không ghi tên, rồi người chủ trì đọc từng tờ. Kết quả số ý tưởng nhiều gấp đôi bình thường, trong số được dùng có một nửa tới từ những nhân viên bình thường gần như không mở miệng. Lúc này quản lý mới nhận ra người lớn tiếng nhất trong các cuộc họp trước đây chưa chắc nghĩ hay nhất, chỉ là phản ứng lẹ nhất. Có người cần thêm chút thời gian sắp xếp suy nghĩ, tới lúc họ sẵn sàng thì đề tài đã đổi từ lâu.
+? 這個實驗怎麼進行？=Thí nghiệm này làm thế nào? @ct
+* 先寫下想法，再念給大家聽
+- 每個人輪流說五分鐘
+- 請最安靜的人先發言
+- 開完會以後再寫報告
+! 先給大家五分鐘，把想法寫在紙上…再由主持人念出來.
+? 為什麼要「不署名」？=Vì sao "không ghi tên"? @sl
+* 讓大家敢寫出真正的想法
+- 讓主持人念得快一點
+- 避免有人忘記寫名字
+- 方便比較誰寫得最多
+! Không ai biết là của ai thì người ít nói cũng dám viết.
+? 主管發現了什麼？=Quản lý nhận ra điều gì? @yc
+* 說得快的人不一定想得好
+- 聲音大的人點子最多
+- 安靜的員工不夠努力
+- 會議的時間應該縮短
+! 聲音最大的人，不見得想得最好，只是反應最快.
+# rb-42 B2 信
+| 陳老師您好：
+| 我是小傑的母親。昨天小傑回家說，因為他沒帶作業，您讓他站著上了一節課。孩子忘記帶作業是他不對，這點我不會替他找藉口。只是他前天晚上發燒，作業是退燒以後趕著寫完的，早上起晚了才忘在桌上。
+| 我寫這封信，並不是要您道歉，只是希望下次遇到這種情形，您能先問問他原因。小傑很喜歡您的課，昨天他難過的不是被罰，而是覺得您不相信他。
+| 林美華　敬上
+= Kính gửi thầy Trần: Tôi là mẹ của Tiểu Kiệt. Hôm qua cháu về nói vì không đem bài tập nên thầy cho đứng học suốt một tiết. Cháu quên bài tập là cháu sai, chuyện này tôi không viện cớ giùm cháu. Chỉ là tối hôm trước cháu bị sốt, bài tập là hết sốt mới ráng viết cho xong, sáng dậy trễ nên bỏ quên trên bàn. Tôi viết thư này không phải muốn thầy xin lỗi, chỉ mong lần sau gặp chuyện như vầy thầy hỏi cháu nguyên do trước. Tiểu Kiệt rất thích giờ học của thầy, hôm qua cháu buồn không phải vì bị phạt, mà vì thấy thầy không tin cháu. Lâm Mỹ Hoa kính thư.
+? 小傑昨天為什麼被罰？=Vì sao hôm qua Tiểu Kiệt bị phạt? @ct
+* 把作業忘在家裡
+- 作業根本沒寫
+- 上課的時候遲到
+- 上課時一直說話
+! 早上起晚了才忘在桌上. Bài thì đã viết xong.
+? 媽媽寫這封信的目的是什麼？=Người mẹ viết thư này để làm gì? @td
+* 希望老師先了解原因
+- 要求老師向孩子道歉
+- 替孩子請幾天病假
+- 希望老師多出一點作業
+! 希望下次…您能先問問他原因. 並不是要您道歉.
+? 小傑為什麼難過？=Vì sao Tiểu Kiệt buồn? @ld
+* 他覺得老師不信任他
+- 他站得太久，腳很痛
+- 他被同學笑了
+- 他身體還沒有好
+! 難過的不是被罰，而是覺得您不相信他.
+# rb-43 B2 文
+| 許多人認為，一天要喝八杯水才健康。其實這個說法並沒有明確的科學根據。人體需要的水分，跟體重、天氣和活動量有關，而且食物裡也含有不少水，一碗湯、一片西瓜都算在內。
+| 營養師建議，與其數杯子，不如觀察身體的訊號：口渴了就喝，尿液的顏色太深就多喝一點。值得注意的是，老年人對口渴的感覺比較遲鈍，等到覺得渴，身體可能早就缺水了，所以家人最好主動提醒。
+= Nhiều người cho rằng một ngày phải uống tám ly nước mới khỏe. Thật ra cách nói này không có căn cứ khoa học rõ ràng. Lượng nước cơ thể cần liên quan tới cân nặng, thời tiết và mức vận động, hơn nữa trong đồ ăn cũng có không ít nước, một tô canh, một miếng dưa hấu đều tính vô. Chuyên viên dinh dưỡng khuyên, thay vì đếm ly, chi bằng quan sát tín hiệu của cơ thể: khát thì uống, nước tiểu sậm màu quá thì uống thêm. Điều đáng chú ý là người lớn tuổi cảm nhận cơn khát chậm hơn, tới lúc thấy khát thì có khi cơ thể đã thiếu nước từ lâu, nên người nhà tốt nhất chủ động nhắc.
+? 作者對「一天八杯水」有什麼看法？=Tác giả nghĩ sao về "một ngày tám ly nước"? @td
+* 不一定適合每個人
+- 是最健康的喝水方法
+- 應該再多喝兩杯
+- 只有年輕人做得到
+! 需要的水分跟體重、天氣和活動量有關.
+? 為什麼要提醒老年人喝水？=Vì sao phải nhắc người lớn tuổi uống nước? @ld
+* 他們不容易發現自己口渴
+- 他們的活動量比較大
+- 他們常常不喜歡喝湯
+- 他們會忘記喝了幾杯
+! 老年人對口渴的感覺比較遲鈍.
+? 根據文章，哪一個人應該多喝一點水？=Theo bài, ai nên uống thêm nước? @sl
+* 尿液顏色很深的阿德
+- 剛喝完兩碗湯的小玉
+- 整天在冷氣房裡看書的小王
+- 吃了半個西瓜的老張
+! 尿液的顏色太深就多喝一點.
+# rb-44 B2 說明
+[] 二手書交換活動　參加辦法
+[] 一、每人最多帶十本書，課本、雜誌和漫畫不收。
+[] 二、工作人員會依照書的狀況發給書卡：八成新以上兩張，其他一張。
+[] 三、一張書卡可換一本書，不分厚薄，也不分中文或外文。
+[] 四、當天沒用完的書卡，可以留到下次活動使用，但不能換成現金。
+[] 五、活動結束後剩下的書，將全部捐給偏遠地區的小學。
+= Hội đổi sách cũ, cách tham gia. Một, mỗi người đem nhiều nhất mười cuốn, không nhận sách giáo khoa, tạp chí và truyện tranh. Hai, nhân viên phát thẻ sách theo tình trạng sách: còn mới từ tám mươi phần trăm trở lên được hai thẻ, còn lại một thẻ. Ba, một thẻ đổi một cuốn, không phân dày mỏng, cũng không phân tiếng Trung hay tiếng nước ngoài. Bốn, thẻ chưa dùng hết trong ngày để dành cho kỳ sau được, nhưng không đổi ra tiền mặt. Năm, sách còn lại sau hoạt động sẽ tặng hết cho các trường tiểu học vùng xa.
+? 小文帶了三本很新的小說和一本很舊的字典，他可以換幾本書？=Tiểu Văn đem ba cuốn tiểu thuyết rất mới và một cuốn từ điển rất cũ, đổi được mấy cuốn? @sl
+* 七本
+- 四本
+- 八本
+- 六本
+! 3 × 2 + 1 = 7 thẻ, mỗi thẻ một cuốn.
+? 哪一種書可以拿去交換？=Loại sách nào đem đổi được? @ct
+* 英文的旅行書
+- 去年的雜誌
+- 全新的漫畫
+- 高中的課本
+! 課本、雜誌和漫畫不收; 不分中文或外文.
+? 沒用完的書卡可以怎麼處理？=Thẻ sách chưa dùng hết thì xử lý sao? @ct
+* 下次再用
+- 換成現金
+- 捐給小學
+- 當天一定要用完
+! 可以留到下次活動使用. Thứ đem tặng trường tiểu học là sách còn dư.

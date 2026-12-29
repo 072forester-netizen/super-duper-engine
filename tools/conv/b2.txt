@@ -425,3 +425,185 @@ f 聽眾朋友，最近流行「斷捨離」，很多人一口氣丟掉半個家
 - 先買新的東西=Mua đồ mới trước
 - 把家裡打掃乾淨=Dọn nhà sạch
 ! 先問問自己當初為什麼買.
+# b2-41 B2 p 新聞
+f 市政府宣布，從下個月起，公車站將全面改用太陽能照明。負責人表示，新的站牌白天儲存電力，晚上有人靠近時才會變亮，預計每年可省下四百萬元電費。不過，有些居民擔心，連續下雨的日子電力會不夠，市府則回應，站牌充滿一次電可以用五天。=Chính quyền thành phố thông báo từ tháng sau, các trạm xe buýt sẽ chuyển hết sang chiếu sáng bằng năng lượng mặt trời. Người phụ trách cho biết bảng trạm mới trữ điện ban ngày, ban đêm có người tới gần mới sáng lên, dự kiến mỗi năm tiết kiệm bốn triệu đồng tiền điện. Tuy nhiên một số cư dân lo những ngày mưa liên tục sẽ thiếu điện, thành phố trả lời rằng sạc đầy một lần dùng được năm ngày.
+? 新的站牌在什麼時候會變亮？=Bảng trạm mới sáng lên khi nào?
+* 晚上有人走近的時候=Ban đêm khi có người lại gần
+- 公車快到站的時候=Khi xe buýt sắp tới
+- 天一黑就一直亮著=Trời vừa tối là sáng suốt
+- 白天太陽很大的時候=Ban ngày lúc nắng gắt
+! 晚上有人靠近時才會變亮.
+? 居民擔心的是什麼？=Cư dân lo điều gì?
+* 雨下太久會沒有電=Mưa lâu quá sẽ hết điện
+- 站牌太亮影響睡眠=Bảng sáng quá khó ngủ
+- 換站牌花太多錢=Đổi bảng tốn quá nhiều tiền
+- 公車的班次會減少=Số chuyến xe buýt sẽ giảm
+! 連續下雨的日子電力會不夠.
+# b2-42 B2 p 一段話
+m 我在餐廳當了二十年的服務生，最怕的不是愛抱怨的客人。會抱怨，表示他還給你機會改進。真正可怕的是那種客人，菜涼了不說，等太久也不說，結帳的時候還對你笑一笑，然後就再也不來了。=Tôi làm phục vụ nhà hàng hai mươi năm, sợ nhất không phải khách hay than phiền. Biết than phiền nghĩa là họ còn cho mình cơ hội sửa. Đáng sợ thật sự là loại khách đồ ăn nguội không nói, chờ lâu quá cũng không nói, lúc tính tiền còn cười với mình một cái, rồi không bao giờ tới nữa.
+? 他怎麼看愛抱怨的客人？=Ông nghĩ sao về khách hay than phiền?
+* 他們能幫餐廳進步=Họ giúp nhà hàng tốt lên
+- 他們常常不想付錢=Họ hay không muốn trả tiền
+- 他們多半是新客人=Họ đa phần là khách mới
+- 他們讓他想換工作=Họ làm ông muốn đổi việc
+! 會抱怨，表示他還給你機會改進.
+? 他最怕哪一種客人？=Ông sợ nhất loại khách nào?
+* 不滿意卻不說出來的=Không vừa ý mà không nói ra
+- 結帳以前就離開的=Bỏ đi trước khi tính tiền
+- 一來就坐很久的=Tới là ngồi rất lâu
+- 每道菜都要換的=Món nào cũng đòi đổi
+! 菜涼了不說，等太久也不說…再也不來了.
+# b2-43 B2 p 廣播節目
+f 很多聽眾寫信問我，衣櫃明明很滿，為什麼每天早上還是覺得沒衣服穿？我的看法是，問題不在數量，而在我們買衣服的時候，想的是「這件真好看」，而不是「我有什麼可以跟它配」。下次付錢以前，先想出三種搭配的方法，想不出來就放回去。=Nhiều thính giả viết thư hỏi tôi: tủ đồ rõ ràng đầy nhóc, sao sáng nào cũng thấy không có đồ mặc? Theo tôi, vấn đề không nằm ở số lượng, mà ở chỗ lúc mua đồ ta nghĩ "cái này đẹp thiệt", chứ không nghĩ "mình có gì mặc chung với nó được". Lần sau trước khi trả tiền, nghĩ ra ba cách phối trước đã, nghĩ không ra thì trả lại chỗ cũ.
+? 她認為大家覺得沒衣服穿的原因是什麼？=Theo cô, vì sao mọi người thấy không có đồ mặc?
+* 買的衣服不好搭配=Đồ mua về khó phối
+- 衣服的數量不夠多=Số đồ chưa đủ nhiều
+- 衣櫃整理得太亂=Tủ đồ quá bừa bộn
+- 流行變化得太快=Mốt thay đổi quá nhanh
+! 想的是「這件真好看」，而不是「我有什麼可以跟它配」.
+? 她給聽眾什麼建議？=Cô khuyên thính giả điều gì?
+* 買以前先想怎麼穿=Trước khi mua nghĩ coi mặc sao
+- 每次只買三件衣服=Mỗi lần chỉ mua ba món
+- 把舊衣服送給別人=Đem đồ cũ cho người khác
+- 找朋友陪著去買=Rủ bạn đi mua chung
+! 先想出三種搭配的方法: ba cách phối, không phải ba món đồ.
+# b2-44 B2 p 導覽
+m 各位請抬頭看這座橋。它完工於一百年前，全長不到五十公尺，卻蓋了整整六年。為什麼這麼久呢？因為當時橋墩兩度被洪水沖走，直到第三次，工程師才聽從漁民的建議，把橋往上游移了兩百公尺。橋邊的石碑上沒有工程師的名字，刻的是那位漁民的。=Mời mọi người ngước lên nhìn cây cầu này. Nó hoàn thành cách nay một trăm năm, dài chưa tới năm mươi mét mà xây ròng rã sáu năm. Vì sao lâu vậy? Vì hồi đó trụ cầu hai lần bị lũ cuốn trôi, tới lần thứ ba kỹ sư mới nghe lời khuyên của một ngư dân, dời cầu lên thượng nguồn hai trăm mét. Bia đá cạnh cầu không có tên kỹ sư, mà khắc tên người ngư dân đó.
+? 這座橋為什麼蓋了那麼久？=Vì sao cây cầu xây lâu vậy?
+* 橋墩被洪水破壞了=Trụ cầu bị lũ phá
+- 橋的長度太長了=Cầu dài quá
+- 居民反對蓋這座橋=Cư dân phản đối xây cầu
+- 工程師中途換人了=Giữa chừng đổi kỹ sư
+! 橋墩兩度被洪水沖走.
+? 石碑上為什麼刻漁民的名字？=Vì sao bia khắc tên người ngư dân?
+* 他提出了有用的建議=Ông đưa ra lời khuyên hữu ích
+- 他捐了蓋橋的錢=Ông góp tiền xây cầu
+- 他在洪水中救了人=Ông cứu người trong trận lũ
+- 他親手刻了那塊石碑=Ông tự tay khắc tấm bia
+! 工程師聽從漁民的建議 thì cầu mới đứng vững.
+# b2-45 B2 p 演講
+f 我公司剛成立的時候，只要有人犯錯，我就在會議上公開檢討。我以為這樣大家會更小心，沒想到半年以後，再也沒有人向我報告問題，等我發現，損失已經大到補不回來了。現在我每個月頒一個獎，給最早說出自己錯誤的人。=Hồi công ty tôi mới thành lập, hễ có ai làm sai là tôi đem ra kiểm điểm công khai trong cuộc họp. Tôi tưởng vậy mọi người sẽ cẩn thận hơn, không ngờ nửa năm sau không còn ai báo vấn đề cho tôi nữa, tới lúc tôi phát hiện thì thiệt hại đã lớn tới mức bù không nổi. Giờ mỗi tháng tôi trao một giải thưởng cho người nói ra lỗi của mình sớm nhất.
+? 公開檢討帶來了什麼結果？=Kiểm điểm công khai đem lại kết quả gì?
+* 員工不敢說出問題=Nhân viên không dám nói ra vấn đề
+- 員工工作更小心了=Nhân viên làm việc cẩn thận hơn
+- 很多員工辭職了=Nhiều nhân viên nghỉ việc
+- 開會的時間變長了=Giờ họp dài ra
+! 再也沒有人向我報告問題.
+? 她現在為什麼頒獎？=Vì sao bây giờ bà trao giải?
+* 鼓勵員工早點承認錯誤=Khích lệ nhân viên nhận lỗi sớm
+- 感謝從來不犯錯的員工=Cảm ơn nhân viên không bao giờ sai
+- 讓員工之間互相競爭=Cho nhân viên cạnh tranh nhau
+- 補償員工以前的損失=Bù thiệt hại trước đây cho nhân viên
+! 給最早說出自己錯誤的人.
+# b2-46 B2 p 留言
+m 王經理您好，我是昨天去面試的李文德。非常感謝貴公司願意錄取我。考慮了一個晚上，我還是決定放棄這次機會，不是因為薪水，而是貴公司需要長期出差，我父親剛動完手術，身邊不能沒有人。如果將來有不必出差的職位，希望還有機會合作。=Chào quản lý Vương, tôi là Lý Văn Đức, hôm qua có tới phỏng vấn. Rất cảm ơn quý công ty chịu nhận tôi. Suy nghĩ một đêm, tôi vẫn quyết định bỏ cơ hội lần này, không phải vì lương, mà vì công ty cần đi công tác dài ngày, ba tôi vừa mổ xong, bên cạnh không thể không có người. Sau này nếu có vị trí khỏi đi công tác, mong còn dịp hợp tác.
+? 李先生打這通電話的目的是什麼？=Anh Lý gọi cuộc này để làm gì?
+* 拒絕一份工作=Từ chối một công việc
+- 詢問面試的結果=Hỏi kết quả phỏng vấn
+- 要求提高薪水=Yêu cầu tăng lương
+- 請假照顧父親=Xin nghỉ chăm ba
+! 我還是決定放棄這次機會.
+? 李先生為什麼這樣決定？=Vì sao anh Lý quyết định vậy?
+* 家人需要他照顧=Người nhà cần anh chăm sóc
+- 薪水比想像的少=Lương ít hơn tưởng
+- 他自己剛動過手術=Chính anh vừa mổ
+- 別的公司錄取他了=Công ty khác nhận anh rồi
+! 我父親剛動完手術，身邊不能沒有人.
+# b2-47 B2 p 新聞
+m 夏天一到，海邊的垃圾也跟著變多。北部一間小學想出了特別的辦法：學生把撿來的塑膠瓶蓋按照顏色分類，拼成一面長十公尺的牆，牆上畫的是當地已經很少見的海龜。校長說，與其天天提醒孩子別亂丟垃圾，不如讓他們親手算一算，拼一隻海龜要用掉幾個瓶蓋。=Hè tới là rác ngoài biển cũng nhiều theo. Một trường tiểu học miền Bắc nghĩ ra cách đặc biệt: học sinh phân nắp chai nhựa lượm được theo màu, ghép thành một bức tường dài mười mét, trên tường là hình rùa biển giờ rất hiếm thấy ở địa phương. Hiệu trưởng nói, thay vì ngày nào cũng nhắc trẻ đừng xả rác, chi bằng để tụi nhỏ tự tay đếm coi ghép một con rùa phải dùng hết bao nhiêu nắp chai.
+? 學生用瓶蓋做了什麼？=Học sinh dùng nắp chai làm gì?
+* 一面有海龜圖案的牆=Một bức tường có hình rùa biển
+- 裝垃圾的大箱子=Thùng lớn đựng rác
+- 可以賣錢的玩具=Đồ chơi bán lấy tiền
+- 提醒遊客的牌子=Bảng nhắc du khách
+! 拼成一面長十公尺的牆，牆上畫的是…海龜.
+? 校長認為什麼方法比較有效？=Hiệu trưởng cho rằng cách nào hiệu quả hơn?
+* 讓孩子自己動手體會=Cho trẻ tự tay làm để cảm nhận
+- 每天提醒孩子一次=Ngày nào cũng nhắc trẻ một lần
+- 對亂丟垃圾的人罰錢=Phạt tiền người xả rác
+- 請專家到學校演講=Mời chuyên gia tới trường nói chuyện
+! 與其天天提醒…，不如讓他們親手算一算.
+# b2-48 B2 p 一段話
+f 我奶奶不識字，買東西卻從來沒算錯過錢。她有一本小冊子，裡面沒有字，全是圖：一條魚旁邊畫三個圈，就是欠魚販三十塊。她過世以後，我們照著那本冊子一家一家去還錢，有個老闆紅著眼睛說，這筆錢他自己都忘了。=Bà nội tôi không biết chữ mà mua đồ chưa bao giờ tính lộn tiền. Bà có một cuốn sổ nhỏ, trong đó không có chữ, toàn hình: cạnh một con cá vẽ ba vòng tròn, tức là thiếu người bán cá ba mươi đồng. Bà mất rồi, tụi tôi theo cuốn sổ đó đi trả tiền từng nhà, có ông chủ đỏ mắt nói số tiền này chính ông cũng quên rồi.
+? 奶奶怎麼記錄自己欠的錢？=Bà ghi lại tiền mình thiếu bằng cách nào?
+* 用畫圖的方式=Bằng cách vẽ hình
+- 請家人幫忙寫字=Nhờ người nhà viết giùm
+- 請老闆記在牆上=Nhờ chủ tiệm ghi lên tường
+- 全部記在腦子裡=Nhớ hết trong đầu
+! 裡面沒有字，全是圖.
+? 從這段話可以知道奶奶是什麼樣的人？=Qua đoạn này biết bà là người thế nào?
+* 很有信用=Rất giữ chữ tín
+- 非常節省=Rất tiết kiệm
+- 喜歡幫助別人=Thích giúp người khác
+- 記性不太好=Trí nhớ không tốt lắm
+! Món nợ nhỏ người ta đã quên mà bà vẫn ghi lại để trả.
+# b2-49 B2 d
+m 妳上次推薦的那本書，我看了三天就看完了。=Cuốn sách bữa trước cô giới thiệu, tôi coi ba ngày là xong.
+f 這麼快？那你一定很喜歡吧。=Lẹ vậy? Vậy chắc anh thích lắm ha.
+m 故事是很吸引人，只是結局太突然了，好像作者趕著交稿似的。=Chuyện thì cuốn hút thiệt, có điều kết thúc đột ngột quá, giống như tác giả vội nộp bản thảo vậy.
+f 其實還有下集，明年才會出版。=Thật ra còn tập sau, sang năm mới xuất bản.
+m 妳怎麼不早說！害我白白生氣了一個晚上。=Sao cô không nói sớm! Hại tôi tức uổng một buổi tối.
+? 男的對這本書有什麼不滿？=Người nam không vừa ý điều gì ở cuốn sách?
+* 結尾來得太突然=Kết thúc đột ngột quá
+- 故事不夠吸引人=Chuyện không đủ cuốn hút
+- 內容實在太長了=Nội dung dài quá
+- 作者太晚交稿=Tác giả nộp bản thảo trễ
+! 只是結局太突然了.
+? 男的為什麼說自己「白白生氣」？=Vì sao người nam nói mình "tức uổng"?
+* 故事其實還沒結束=Thật ra chuyện chưa kết thúc
+- 書是女的送給他的=Sách là người nữ tặng
+- 他看錯了一本書=Anh coi lộn sách
+- 作者已經向他道歉=Tác giả đã xin lỗi anh
+! 其實還有下集.
+# b2-50 B2 d
+f 聽說你兒子不想念大學，想去學修車？=Nghe nói con trai anh không muốn học đại học mà muốn đi học sửa xe?
+m 對啊，他媽媽氣得兩天沒跟他說話。=Ừ, má nó giận tới hai ngày không nói chuyện với nó.
+f 那你呢？不反對嗎？=Còn anh? Không phản đối hả?
+m 老實說，我以前也是聽我爸的話，念了四年自己不喜歡的東西，到現在一天都沒用過。=Nói thiệt, hồi xưa tôi cũng nghe lời ba, học bốn năm cái mình không thích, tới giờ chưa xài được ngày nào.
+f 看來，你兒子至少有一個人站在他那邊。=Coi bộ con anh ít ra cũng có một người đứng về phía nó.
+? 男的對兒子的決定是什麼態度？=Người nam có thái độ gì với quyết định của con?
+* 支持=Ủng hộ
+- 生氣=Tức giận
+- 反對=Phản đối
+- 不關心=Không quan tâm
+! Anh lấy chuyện mình ra nói, và người nữ kết luận 有一個人站在他那邊.
+? 關於男的，可以知道什麼？=Về người nam có thể biết điều gì?
+* 他念的不是自己喜歡的科系=Anh học ngành mình không thích
+- 他以前學過修車=Hồi trước anh từng học sửa xe
+- 他沒有念過大學=Anh chưa từng học đại học
+- 他兩天沒跟兒子說話=Anh hai ngày không nói chuyện với con
+! 念了四年自己不喜歡的東西. Người không nói chuyện là má.
+# b2-51 B2 d
+m 這個月的水費怎麼突然多了一倍？=Tiền nước tháng này sao tự nhiên gấp đôi vậy?
+f 我也覺得奇怪，我們又沒有多用水。會不會是哪裡漏水了？=Em cũng thấy lạ, mình đâu có xài nước nhiều hơn. Hay là chỗ nào rò nước?
+m 我剛才把水龍頭全部關起來，水表還是一直在轉。=Hồi nãy anh khóa hết vòi nước mà đồng hồ nước vẫn cứ quay.
+f 那就不用懷疑了。你先把總開關關掉，我來找水電行的電話。=Vậy khỏi nghi ngờ nữa. Anh khóa van tổng trước đi, em kiếm số điện thoại tiệm điện nước.
+? 男的怎麼確定家裡漏水？=Người nam làm sao chắc nhà bị rò nước?
+* 沒用水，水表卻在動=Không xài nước mà đồng hồ vẫn chạy
+- 他看到地上有水=Anh thấy dưới đất có nước
+- 他聽到滴水的聲音=Anh nghe tiếng nước nhỏ
+- 鄰居打電話告訴他=Hàng xóm gọi điện báo
+! 水龍頭全部關起來，水表還是一直在轉.
+? 女的接下來要做什麼？=Người nữ sẽ làm gì tiếp theo?
+* 聯絡修理的人=Liên lạc người sửa
+- 關掉總開關=Khóa van tổng
+- 去繳這個月的水費=Đi đóng tiền nước tháng này
+- 換新的水龍頭=Thay vòi nước mới
+! 我來找水電行的電話. Khóa van tổng là việc của người nam.
+# b2-52 B2 d
+f 你看，網路上這家民宿的評價幾乎都是滿分，我們訂這家吧。=Anh coi, đánh giá homestay này trên mạng gần như toàn điểm tuyệt đối, mình đặt chỗ này đi.
+m 等一下，妳看留言的日期，全部集中在同一個星期，而且每一則都差不多長。=Khoan, em coi ngày bình luận nè, dồn hết trong một tuần, mà cái nào cũng dài cỡ nhau.
+f 你是說，這些是花錢請人寫的？=Ý anh là mấy cái này bỏ tiền thuê người viết?
+m 我不敢說一定是，不過旁邊這家雖然只有四分，客人連早餐有幾種果醬都寫了，我比較放心。=Anh không dám nói chắc, nhưng chỗ kế bên tuy chỉ bốn điểm mà khách viết tới cả bữa sáng có mấy loại mứt, anh yên tâm hơn.
+? 男的覺得第一家民宿有什麼問題？=Người nam thấy homestay đầu có vấn đề gì?
+* 評價可能不是真的=Đánh giá có thể không thật
+- 價格比別家貴很多=Giá mắc hơn chỗ khác nhiều
+- 早餐的種類太少=Bữa sáng ít món quá
+- 那個星期已經客滿=Tuần đó đã kín phòng
+! Bình luận 集中在同一個星期 và dài bằng nhau, đáng ngờ.
+? 男的為什麼比較喜歡第二家？=Vì sao người nam thích chỗ thứ hai hơn?
+* 客人的留言很具體=Bình luận của khách rất cụ thể
+- 分數比第一家高=Điểm cao hơn chỗ đầu
+- 他以前去住過=Trước đây anh từng ở
+- 可以吃到很多果醬=Được ăn nhiều loại mứt
+! 客人連早餐有幾種果醬都寫了.
