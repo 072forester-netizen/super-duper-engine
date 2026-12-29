@@ -87,7 +87,7 @@ window.Day = (K) => {
     if (lv) (WAY[g] || ((n) => { G[g].lv = n; }))(lv);
     if (g === 'again') G.again.n = K.due() > 10 && m >= 10 ? 20 : 10;
     if (g === 'exam') G.exam.sk = !voice ? 'r' : m >= 60 ? 'lr' : 'l';
-    if (g === 'exam') { const E = K.level(), n = Math.min(aim(E, 'l'), aim(E, 'r')); G.exam.band = n <= 2 ? 'A' : n <= 4 ? 'B' : 'C'; }
+    if (g === 'exam') G.exam.band = 'X';   // đề thích ứng, như kỳ thi thật
     K.saveG(); location.hash = g === 'level' ? '#/level/do' : '#/' + g;
   }
 

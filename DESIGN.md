@@ -136,6 +136,14 @@ Năm nguyên tắc người dùng đặt cho trang 華語遊記, mỗi nguyên t
     - Điểm thang 80: ước sức theo độ khó từng cấp, rồi đổi qua hai mốc đạt chính thức của Band (tocfl.edu.tw); sai hết 0, đúng hết 80. Không có bảng đổi điểm chính thức, nên màn kết quả luôn ghi là điểm ước.
     - Kết quả: phần yếu là phần hoặc loại câu dưới 80%, nhiều nhất ba, mỗi mục có một cách sửa và một nút sang trò luyện. Câu đã trả lời vào Trình độ và sổ Ôn câu sai (câu tự soạn mang tên `exl`, `exr`); câu bỏ trống chỉ tính sai trong bài thi.
     - Không xếp hạng, không đấu.
+  - **Bài thi thích ứng** (2.43.0; người dùng 2026-12-29 chọn từ kế hoạch 2027: "Chỉ bài thi thích ứng"), kiểu đề mặc định của Kỳ thi TOCFL, `games/cat.js` (chọn câu, tính điểm, không đụng giao diện) và band `X` trong `games/exam.js`; đề giấy Band A, B, C vẫn còn:
+    - Vì sao: mọi kỳ Nghe Đọc 2027 ở Đài Loan là bài thích ứng, khoảng 35 câu mỗi phần, không chia Band, không quay lại câu cũ (tocfl.edu.tw).
+    - Mỗi phần 25 tới 40 câu, tự dừng khi sai số đủ nhỏ. Bài kế là bài có độ khó sát điểm đang ước, đổi dạng câu luân phiên, tránh bài đã gặp trong 90 ngày. Bài nhiều câu hỏi thì chọn cả bài một lần.
+    - Nghe: đọc một lần, 10 giây mỗi câu. Đọc: tối đa 60 phút, chọn đủ câu của bài mới sang bài kế, sang rồi không quay lại; không có nút Trước, lá cờ, bảng câu.
+    - Điểm 100 tới 700, mốc cấp `AB_CUT` theo tocfl.edu.tw; làm dưới 25 câu thì nhân theo tỉ lệ. Phần chưa làm câu nào thì không chấm. Độ khó từng cấp (`AB_HARD`) là ước lượng, chưa đối chiếu điểm thi thật.
+    - Phần yếu: so số câu đúng với số câu máy đoán theo sức chung, không dùng mốc 80%, vì đề thích ứng làm ai cũng sai chừng một phần ba.
+    - Kết quả: thanh 700 có sáu mốc, sai số, số điểm còn thiếu tới mốc kế, đường thi (chấm đặc là câu đúng, vòng rỗng là câu sai, không chỉ dựa vào màu).
+    - Đổi kho câu hoặc luật chọn thì chạy `node tools/sim-cat.js`: điểm trung bình phải lệch dưới 15 so với sức thật, không hết câu.
   - **Hành trình mỗi ngày 程** (2.37.0; ForesterX 2026-12-23 chọn "Hành trình mỗi ngày": lộ trình 2 giờ mỗi ngày theo phần yếu, có chuỗi ngày học và phần thưởng), `games/day.js`, `games/day.css`, trang `#/day`, bản mô tả chung cho mọi mảng:
     - Chặng: mỗi chặng là một trò có sẵn với số phút và cấp (`SIZE`, mặc định 2 giờ, chọn được 30 phút, 1 giờ). Thứ tự: khởi động (đo trình độ nếu chưa có, không thì Ôn câu sai), phần yếu, phần kia, phần yếu lần hai, từ và chữ, truyện. Phần yếu lấy theo `weakPick()`; trong mỗi phần, `need()` chọn trò theo câu sai gần đây, phần yếu của Kỳ thi TOCFL gần nhất (`G.exam.h[].w`) và số ngày chưa luyện. Cấp luyện cao hơn cấp hiện tại một bậc. Mỗi chặng luôn ghi lý do. Chủ nhật thi thử khi học từ 1 giờ và lần thi trước cách ít nhất 4 ngày.
     - Lộ trình cố định trong ngày; đo xong trình độ, đổi số phút, bấm Đổi thì chỉ xếp lại phần chưa học. Chặng xong rồi thì giữ, xong cả hành trình rồi thì đổi gì cũng không mất.

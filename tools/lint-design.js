@@ -24,7 +24,7 @@ css.replace(/([^{}]+)\{([^{}]*)\}/g, (m, sel, body) => {
   }
   return m;
 });
-for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js', 'games/audio.js', 'games/talk.js', 'games/exam.js', 'games/day.js', 'games/mic.js']) {
+for (const f of ['js/app.js', 'js/reward.js', 'games/games.js', 'games/lobby.js', 'games/audio.js', 'games/talk.js', 'games/cat.js', 'games/exam.js', 'games/day.js', 'games/mic.js']) {
   const src = fs.readFileSync(path.join(root, f), 'utf8');
   src.split('\n').forEach((l, i) => {
     for (const mm of l.matchAll(/style="([^"]*)"/g)) {

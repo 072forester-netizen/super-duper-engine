@@ -1,6 +1,7 @@
 /* =====================================================================
    考 Kỳ thi TOCFL (2.36.0; người dùng 2026-12-23 chọn "Kỳ thi TOCFL": thi thử có tính giờ phần Nghe, Đọc cho Band A, B, C, cuối bài chỉ ra phần yếu)
    Bố cục đề, số câu, giờ và mốc điểm theo tocfl.edu.tw; câu hỏi tự soạn (tools/exam, tools/conv, tools/fill). Bản mô tả chung: DESIGN.md §9.
+   Đề thích ứng (band 'X', 2.43.0): không chọn Band, máy chọn từng câu theo games/cat.js, thang 700; luật ở DESIGN.md §9 "Bài thi thích ứng".
    Trong phòng thi: không báo đúng sai, không pinyin, không nhạc, không tiếng thao tác. Nghe: đọc một lần, mỗi câu 10 giây, không quay lại.
    Đọc: 60 phút, làm câu nào trước cũng được. games.js gọi Exam(K) và đưa sang các hàm dùng chung.
    ===================================================================== */
@@ -15,6 +16,7 @@ window.Exam = (K) => {
     B: { lv: [3, 4], cut: { l: [46, 61], r: [48, 64] }, l: [['cd', 30], ['cp', 20]], r: [['fp', 15], ['rp', 35]] },
     C: { lv: [5, 6], cut: { l: [50, 61], r: [52, 69] }, l: [['cd', 25], ['cp', 25]], r: [['fp', 18], ['rp', 32]] }
   };
+  const CAT = window.Cat({ hard: AB_HARD, cut: AB_CUT }), ADAPT = 'X', nameOf = (b) => (b === ADAPT ? 'Thích ứng' : `Band ${b}`);
   const PART = {
     l1: ['看圖回答問題', 'Nhìn hình trả lời', 'Nhìn hình, nghe câu hỏi và ba câu trả lời A, B, C. Ba câu trả lời chỉ đọc, không hiện chữ.'],
     l2: ['問答理解', 'Nghe câu, chọn hình', 'Nghe một câu hỏi và câu đáp, rồi chọn hình đúng với nội dung vừa nghe.'],
@@ -35,6 +37,7 @@ window.Exam = (K) => {
   const TAG = [['ld', /為什麼|原因|是因為/], ['td', /態度|看法|怎麼看|覺得|認為|意見|建議|反應|心情|評價|想說|想表達/], ['nt', /意思|比喻/], ['sl', /可能|接下來|哪一個是對的|會怎麼/], ['yc', /主要|告訴|提醒|說什麼|什麼廣告/]];
   const tagOf = (t) => (TAG.find(([, r]) => r.test(t)) || ['ct'])[0];
   const S = G.exam = Object.assign({ band: 'B', sk: 'lr', h: [], seen: {} }, G.exam);
+  if (!S.cat) { S.cat = 1; S.band = ADAPT; }   // đề thật năm 2027 là đề thích ứng nên mở sẵn kiểu này, một lần
   Object.keys(S.seen).forEach((k) => { if (today() - S.seen[k] > 90) delete S.seen[k]; });
 
   /* ---------- kho câu ---------- */
@@ -68,14 +71,32 @@ window.Exam = (K) => {
     for (let t = 0; t <= n; t++) if (a[t] && b[n - t]) { const c = a[t].c + b[n - t].c + Math.abs(t - n / 2) * .15; if (!top || c < top.c) top = { c, us: a[t].us.concat(b[n - t].us) }; }
     return shuffle(top.us).sort((x, y) => x.lv - y.lv);
   }
+  const three = (p) => /^(l\d|r[123])$/.test(p), odds = (n) => (n === 3 ? .33 : n === 6 ? .17 : .22);
+  /* ---------- đề thích ứng: mỗi lần thêm một bài hợp sức nhất ---------- */
+  let XP = null;
+  const xPool = (k) => (XP = XP || (() => {
+    const own = (list, g) => list.map((u) => ({ g, id: u.id, lv: u.lv, n: u.q.length, p: partOf(u) }));
+    return { l: own(D.la, 'exl').concat(DATA.conv.map((u) => ({ g: 'conv', id: u.id, lv: u.lv, n: u.q.length, p: u.k === 'p' ? 'cp' : 'cd' }))),
+      r: own([].concat(D.ra, D.rb, D.rc), 'exr').concat(DATA.drill.fpass.map((p) => ({ g: 'fill', id: p.id, lv: passLv(p), n: Math.min(5, p.q.length), p: 'fp' }))) };
+  })())[k];
+  const xRows = (k, list) => list.map((it) => { const q = look(it); return [AB_HARD[k][q.lv], it.a === q.right ? 1 : 0, odds(q.opts.length)]; });
+  function xAdd(k, L) {   // false = đủ câu rồi
+    const rows = xRows(k, L); if (CAT.enough(rows)) return false;
+    const done = units(L).map((u) => ({ g: u[0].x.g, id: u[0].x.u, p: u[0].x.p, n: u.length }));
+    const u = CAT.next(k, xPool(k), done, rows, (id) => (S.seen[id] ? Math.max(0, 1 - (today() - S.seen[id]) / 90) * .8 + .2 : 0)); if (!u) return false;
+    L.push(...cards(u, u.p)); return true;
+  }
+  function cards(u, p) {
+    const six = p === 'r4' ? shuffle([0, 1, 2, 3, 4, 5]) : null, out = [];
+    for (let k = 0; k < u.n; k++) out.push({ g: u.g, u: u.id, k, p, o: six || shuffle([0, 1, 2, 3].slice(0, three(p) ? 3 : 4)), a: -1 });
+    return out;
+  }
   function build(band, sk) {
     const it = {};
+    if (band === ADAPT) { for (const s of sk) it[s] = []; return { v: 1, t: Date.now(), band, sk, at: 0, i: 0, left: READ_S, it, f: [] }; }
     for (const s of sk) {
       it[s] = [];
-      for (const [p, n] of BAND[band][s]) for (const u of deal(pool(band, p), n, BAND[band].lv)) {
-        const six = p === 'r4' ? shuffle([0, 1, 2, 3, 4, 5]) : null, no = /^(l\d|r[123])$/.test(p) ? 3 : 4;
-        for (let k = 0; k < u.n; k++) it[s].push({ g: u.g, u: u.id, k, p, o: six || shuffle([0, 1, 2, 3].slice(0, no)), a: -1 });
-      }
+      for (const [p, n] of BAND[band][s]) for (const u of deal(pool(band, p), n, BAND[band].lv)) it[s].push(...cards(u, p));
     }
     return { v: 1, t: Date.now(), band, sk, at: 0, i: 0, left: READ_S, it, f: [] };
   }
@@ -119,17 +140,18 @@ window.Exam = (K) => {
     if (!voice && !cont) S.sk = 'r';
     K.startScreen({
       zh: '考', c: 1, title: 'Kỳ thi TOCFL',
-      desc: cont ? `Bạn đang thi dở Band ${R.band}, phần ${NAME[part][1]}, ${part === 'l' ? `tới câu ${R.i + 1}/50` : `còn ${mmss(R.left)}`}.` : 'Thi thử phần Nghe và Đọc, số câu và cách ra đề theo bài thi TOCFL. Nộp bài xong có điểm từng phần, cấp đạt được và phần cần luyện thêm.',
+      desc: cont ? `Bạn đang thi dở đề ${nameOf(R.band)}, phần ${NAME[part][1]}, ${part === 'l' || R.band === ADAPT && R.left === READ_S ? `tới câu ${R.i + 1}` : `còn ${mmss(R.left)}`}.` : S.band === ADAPT ? 'Đề thích ứng như kỳ thi TOCFL thật năm 2027: đúng thì câu sau khó hơn, sai thì dễ lại. Thi xong có điểm trên thang 700 và cấp cho từng phần.' : 'Thi thử theo đề giấy của một Band. Nộp bài xong có điểm từng phần, cấp đạt được và phần cần luyện thêm.',
       opts: (R ? [{ id: 'run', label: 'Bài thi', items: [['old', 'Làm tiếp bài dở'], ['new', 'Thi bài mới']], cur: cont ? 'old' : 'new', set: (v) => { fresh = v === 'new'; setTimeout(view); } }] : [])
         .concat(cont ? [] : [
-          { id: 'band', label: 'Band', items: [['A', 'A: A1, A2'], ['B', 'B: B1, B2'], ['C', 'C: C1, C2']], cur: S.band, set: (v) => { S.band = v; } },
+          { id: 'band', label: 'Kiểu đề', items: [[ADAPT, 'Thích ứng, như thi thật'], ['A', 'Band A'], ['B', 'Band B'], ['C', 'Band C']], cur: S.band, set: (v) => { const was = S.band; S.band = v; if ((v === ADAPT) !== (was === ADAPT)) setTimeout(view); } },
           { id: 'sk', label: 'Phần thi', items: (voice ? [['lr', 'Nghe và Đọc'], ['l', 'Chỉ Nghe']] : []).concat([['r', 'Chỉ Đọc']]), cur: S.sk, set: (v) => { S.sk = v; } }]),
       time: cont ? () => (part === 'l' ? 'Bài nghe đang dở sẽ đọc lại từ đầu bài đó' : 'Đồng hồ chạy tiếp từ chỗ đã dừng') : () => {
+        if (S.band === ADAPT) return (S.sk.includes('l') ? `Nghe <b>khoảng ${CAT.ABOUT} câu</b>, chừng 20 phút` : '') + (S.sk === 'lr' ? ' · ' : '') + (S.sk.includes('r') ? `Đọc <b>khoảng ${CAT.ABOUT} câu, tối đa 60 phút</b>` : '');
         const m = { A: 20, B: 22, C: 25 }[S.band];
         return (S.sk.includes('l') ? `Nghe <b>50 câu</b>, khoảng ${m} phút` : '') + (S.sk === 'lr' ? ' · ' : '') + (S.sk.includes('r') ? 'Đọc <b>50 câu, 60 phút</b>' : '');
       },
-      best: h ? `Lần gần nhất: Band ${h.b}${['l', 'r'].filter((k) => h[k]).map((k) => `, ${NAME[k][1]} <b>${h[k][0]}</b>/80`).join('')}${readLast() ? '. <a href="#/exam/last">Xem lại bài đó</a>' : ''}` : '',
-      note: `${voice ? 'Phần Nghe: mỗi bài chỉ đọc một lần, đọc xong có 10 giây cho mỗi câu, không quay lại câu trước. Đề giấy chừa nhiều khoảng lặng hơn nên kéo dài khoảng 60 phút. ' : 'Máy này chưa có giọng đọc tiếng Trung nên chỉ thi được phần Đọc. '}Phần Đọc: 60 phút cho 50 câu, làm câu nào trước cũng được, đánh dấu để quay lại. Trong phòng thi không có pinyin và không báo đúng sai. Bấm Nghỉ hoặc đóng trang thì bài được lưu, lần sau làm tiếp. Không biết thì cứ chọn đại, đề thật không trừ điểm câu sai. Câu sai tự vào sổ Ôn câu sai.`,
+      best: h ? `Lần gần nhất: ${nameOf(h.b)}${['l', 'r'].filter((k) => h[k]).map((k) => `, ${NAME[k][1]} <b>${h[k][0]}</b>/${h.b === ADAPT ? 700 : 80}`).join('')}${readLast() ? '. <a href="#/exam/last">Xem lại bài đó</a>' : ''}` : '',
+      note: (cont ? R.band : S.band) === ADAPT ? `${voice ? 'Phần Nghe: mỗi bài chỉ đọc một lần, đọc xong có 10 giây cho mỗi câu. ' : 'Máy này chưa có giọng đọc tiếng Trung nên chỉ thi được phần Đọc. '}Mỗi phần từ ${CAT.MIN} tới ${CAT.MAX} câu, máy đủ chắc thì tự dừng. Đã sang câu sau thì không quay lại sửa, vì câu sau được chọn theo câu trước. Phần Đọc làm dưới ${CAT.MIN} câu thì điểm bị tính theo tỉ lệ, nên đừng dừng quá lâu ở một câu. Thấy câu khó dần là đang làm tốt. Trong phòng thi không có pinyin và không báo đúng sai. Bấm Nghỉ hoặc đóng trang thì bài được lưu. Câu sai tự vào sổ Ôn câu sai.` : `${voice ? 'Phần Nghe: mỗi bài chỉ đọc một lần, đọc xong có 10 giây cho mỗi câu, không quay lại câu trước. Đề giấy chừa nhiều khoảng lặng hơn nên kéo dài khoảng 60 phút. ' : 'Máy này chưa có giọng đọc tiếng Trung nên chỉ thi được phần Đọc. '}Phần Đọc: 60 phút cho 50 câu, làm câu nào trước cũng được, đánh dấu để quay lại. Trong phòng thi không có pinyin và không báo đúng sai. Bấm Nghỉ hoặc đóng trang thì bài được lưu, lần sau làm tiếp. Không biết thì cứ chọn đại, đề thật không trừ điểm câu sai. Câu sai tự vào sổ Ôn câu sai.`,
       go: () => load().then(() => {
         if (!/^#\/exam/.test(location.hash)) return;
         fresh = false; K.quiet(); start(cont ? R : build(S.band, S.sk));
@@ -153,10 +175,10 @@ window.Exam = (K) => {
     const leave = () => { clear(); keep(); document.removeEventListener('keydown', onKey); removeEventListener('pagehide', keep); };
     document.addEventListener('keydown', onKey); addEventListener('pagehide', keep); K.onLeave(leave);
     keep();
-    const lv = `Band ${R.band}`, cur = () => R.sk[R.at], list = () => R.it[cur()];
+    const X = R.band === ADAPT, lv = X ? 'Thích ứng' : `Band ${R.band}`, cur = () => R.sk[R.at], list = () => R.it[cur()];
     const frame = (left, mid, body, acts, cls = '') => {
       app.innerHTML = `<div class="gm-full xm ${cls}"><header class="xm-top"><p><small>${lv} · ${NAME[cur()][1]}</small><b id="xm-no">${left}</b></p>${mid}<button class="btn small" id="xm-stop" type="button">Nghỉ</button></header>
-        <div class="xm-prog" aria-hidden="true"><i id="xm-pg"></i></div><div class="xm-body" id="xm-body">${body}</div><div class="or-acts xm-acts">${acts}</div></div>`;
+        <div class="xm-prog" aria-hidden="true"><i id="xm-pg"></i></div><div class="xm-body" id="xm-body" tabindex="-1">${body}</div><div class="or-acts xm-acts">${acts}</div></div>`;
       K.fitFull();
     };
     const prog = (n) => { const el = $('#xm-pg'); if (el) el.style.transform = `scaleX(${n})`; };
@@ -171,7 +193,7 @@ window.Exam = (K) => {
     function pause(again, finish) {
       clear(); keep();
       const { el, shut } = pop(`<h2>Đang nghỉ</h2><p>Bài đã lưu trên máy này. Rời trang rồi quay lại vẫn làm tiếp được.</p>
-        <button class="btn primary" data-x type="button">Làm tiếp</button><button class="btn" data-end type="button">${R.at + 1 < R.sk.length ? 'Kết thúc phần Nghe' : 'Nộp bài'}</button><button class="btn" data-out type="button">Rời phòng thi</button>`);
+        <button class="btn primary" data-x type="button">Làm tiếp</button><button class="btn" data-end type="button">${R.at + 1 < R.sk.length ? 'Kết thúc phần Nghe' : 'Nộp bài'}</button><button class="btn" data-out type="button">Rời phòng thi</button>${X && R.i < CAT.MIN ? `<p class="note">Kết thúc trước ${CAT.MIN} câu thì điểm bị tính theo tỉ lệ số câu đã làm.</p>` : ''}`);
       $('[data-x]', el).addEventListener('click', () => { shut(); again(); });
       $('[data-out]', el).addEventListener('click', () => { location.hash = '#/'; });
       $('[data-end]', el).addEventListener('click', () => { shut(); finish(); });
@@ -181,28 +203,34 @@ window.Exam = (K) => {
     const pickIn = (box, x, j, then) => { const k = x.o[j]; x.a = x.a === k ? -1 : k; $$('.xm-o', box).forEach((b, i) => b.setAttribute('aria-pressed', String(x.o[i] === x.a))); keep(); if (then) then(); };
     function nextPart() {
       clear();
+      if (X) R.it[cur()] = list().filter((x, i) => i < R.i || x.a >= 0);   // dừng giữa chừng: câu đang mở mà chưa chọn thì không tính
       if (R.at + 1 < R.sk.length) {
         R.at++; R.i = 0; keep();
-        frame('Nghỉ giữa giờ', '', `<div class="xm-mid"><h1>Xong phần Nghe</h1><p>Nghỉ một chút rồi vào phần Đọc: 50 câu, 60 phút. Đồng hồ chỉ chạy khi bạn bấm bắt đầu.</p></div>`, '<button class="btn primary" id="xm-go" type="button">Bắt đầu phần Đọc</button>');
+        frame('Nghỉ giữa giờ', '', `<div class="xm-mid"><h1>Xong phần Nghe</h1><p>Nghỉ một chút rồi vào phần Đọc: ${X ? `khoảng ${CAT.ABOUT} câu, tối đa 60 phút` : '50 câu, 60 phút'}. Đồng hồ chỉ chạy khi bạn bấm bắt đầu.</p></div>`, '<button class="btn primary" id="xm-go" type="button">Bắt đầu phần Đọc</button>');
         $('#xm-go').addEventListener('click', () => read()); $('#xm-stop').hidden = true;
-      } else { over = true; document.removeEventListener('keydown', onKey); removeEventListener('pagehide', keep); K.onLeave(null); submit(R); }
+      } else { over = true; document.removeEventListener('keydown', onKey); removeEventListener('pagehide', keep); K.onLeave(null);
+        if (X) R.sk = [...R.sk].filter((k) => R.it[k].length).join('');   // phần chưa làm câu nào thì không chấm
+        if (!R.sk) { localStorage.removeItem(RUN); location.hash = '#/'; return; }
+        submit(R); }
     }
 
     /* ----- phần Nghe ----- */
     function listen() {
-      const L = list(), us = units(L), seenPart = new Set();
-      const from = Math.max(0, us.findIndex((u) => u[0].i >= R.i));
+      const L = list(), seenPart = new Set(); if (X && !L.length) xAdd('l', L);
+      let us = units(L); const from = Math.max(0, us.findIndex((u) => u[0].i >= R.i)), of = X ? CAT.ABOUT : L.length;
       const play = (n) => {
-        clear(); if (n >= us.length) { nextPart(); return; }
-        const u = us[n], p = u[0].x.p; R.i = u[0].i; keep();
+        clear(); if (n >= us.length && X && xAdd('l', L)) us = units(L);
+        if (n >= us.length) { R.i = L.length; nextPart(); return; }
+        const u = us[n], p = X ? ADAPT : u[0].x.p; R.i = u[0].i; keep();
         if (!seenPart.has(p)) { seenPart.add(p); intro(n, p); return; }
         unit(n);
       };
       function intro(n, p) {
-        const P = BAND[R.band].l, k = P.findIndex((x) => x[0] === p), first = L.findIndex((x) => x.p === p) + 1;
-        frame(`Phần ${k + 1}/${P.length}`, '', `<div class="xm-mid"><p class="zh no-tone xm-zh">${PART[p][0]}</p><h1>${PART[p][1]}</h1><p>${PART[p][2]}</p><p class="note">Câu ${first} tới ${first + P[k][1] - 1}. Đọc xong có ${WAIT_S} giây cho mỗi câu.</p>${spoke ? '' : `<button class="btn" id="xm-try" type="button">${ic('vol')} Nghe thử giọng đọc</button><p class="note" id="xm-tryt" aria-live="polite"></p>`}</div>`,
+        const P = X ? [] : BAND[R.band].l, k = P.findIndex((x) => x[0] === p), first = L.findIndex((x) => x.p === p) + 1;
+        const T = X ? [NAME.l[0], 'Phần Nghe', 'Có câu nhìn hình, có hội thoại, có đoạn nói. Dạng câu đổi liên tục, đáp án hiện sẵn để bạn đọc trước.', `Khoảng ${CAT.ABOUT} câu.`] : PART[p].concat(`Câu ${first} tới ${first + P[k][1] - 1}.`);
+        frame(X ? 'Chuẩn bị' : `Phần ${k + 1}/${P.length}`, '', `<div class="xm-mid"><p class="zh no-tone xm-zh">${T[0]}</p><h1>${T[1]}</h1><p>${T[2]}</p><p class="note">${T[3]} Đọc xong có ${WAIT_S} giây cho mỗi câu.</p>${spoke ? '' : `<button class="btn" id="xm-try" type="button">${ic('vol')} Nghe thử giọng đọc</button><p class="note" id="xm-tryt" aria-live="polite"></p>`}</div>`,
           '<button class="btn primary" id="xm-go" type="button">Bắt đầu phần này</button>');
-        prog(R.i / L.length);
+        prog(Math.min(1, R.i / of));
         const t = $('#xm-try'); if (t) t.addEventListener('click', () => { $('#xm-tryt').textContent = 'Đang đọc…'; Cast.run([{ t: '你好，這是聽力測驗。', man: false }, { t: '請準備好，考試快要開始了。', man: true }], { end: () => { const el = $('#xm-tryt'); if (el) el.textContent = 'Nghe rõ thì bắt đầu, chưa rõ thì tăng âm lượng.'; }, dead: mute(n) }); });
         $('#xm-go').addEventListener('click', () => { clear(); unit(n); });
         $('#xm-stop').addEventListener('click', () => pause(() => intro(n, p), nextPart));
@@ -222,9 +250,9 @@ window.Exam = (K) => {
         const ask = (x, q) => (q.stem ? [{ t: q.stem[0], man: false, rate: .95 }] : []).concat(x.p === 'l1' ? x.o.flatMap((o, j) => [{ t: LET[j], man: true }, { t: q.opts[o][0], man: true, rate: .9 }]) : []);
         const show = () => {
           const { x, i } = u[k], q = look(x), kind = x.p === 'cp' ? CV_KIND[Q0.u.t] || 'Đoạn nói' : PART[x.p][1];
-          frame(`Câu ${i + 1}<small>/${L.length}</small>`, '', `<div class="xm-l"><div class="xm-say"><p class="xm-kind">${esc(kind)}${many ? `, ${u.length} câu hỏi` : ''}</p><p class="xm-st" id="xm-st" aria-live="polite"></p>${K.timeBar('xm-ck')}</div>
+          frame(`Câu ${i + 1}<small>${X ? ` · khoảng ${of}` : `/${of}`}</small>`, '', `<div class="xm-l"><div class="xm-say"><p class="xm-kind">${esc(kind)}${many ? `, ${u.length} câu hỏi` : ''}</p><p class="xm-st" id="xm-st" aria-live="polite"></p>${K.timeBar('xm-ck')}</div>
             ${Q0.u.pic ? `<div class="xm-pic">${pic(Q0.u.pic)}</div>` : ''}<section class="xm-q now">${optBox(x, q, x.p === 'l1' ? 'three let' : '')}</section></div>`, '<button class="btn primary" id="xm-next" type="button" disabled>Câu tiếp</button>', 'xm-hear');
-          prog(i / L.length);
+          prog(Math.min(1, i / of));
           $('.xm-os').addEventListener('click', (e) => { const b = e.target.closest('.xm-o'); if (b) pickIn($('.xm-os'), x, +b.dataset.j); });
           $('#xm-stop').addEventListener('click', () => pause(() => unit(n), nextPart));
           $('#xm-next').addEventListener('click', on);
@@ -249,7 +277,8 @@ window.Exam = (K) => {
     /* ----- phần Đọc ----- */
     function read() {
       clear();
-      const L = list(), us = units(L); let n = Math.max(0, us.findIndex((u) => u.some((y) => y.i === R.i))), end = 0, tick = 0, told = R.left < 300;
+      const L = list(); if (X && !L.length) xAdd('r', L);
+      let us = units(L), n = X ? us.length - 1 : Math.max(0, us.findIndex((u) => u.some((y) => y.i === R.i))), end = 0, tick = 0, told = R.left < 300;
       const left = () => Math.max(0, (end - K.gnow()) / 1000);
       const draw = () => { const el = $('#xm-time'); if (el) { el.textContent = mmss(R.left); el.classList.toggle('low', R.left < 300); } };
       const run = () => {
@@ -271,16 +300,16 @@ window.Exam = (K) => {
         return x.p === 'r3' && d.pic ? `<div class="xm-pic">${pic(d.pic)}</div>` : paper(d);
       };
       function draws() {
-        const u = us[n], p = u[0].x.p, text = doc(u), P = BAND[R.band].r, first = L.findIndex((x) => x.p === p) === u[0].i; R.i = u[0].i; keep();
-        const head = $('#xm-no'); head.innerHTML = `Câu ${u[0].i + 1}${u.length > 1 ? `–${u[u.length - 1].i + 1}` : ''}<small>/${L.length}</small>`;
+        const u = us[n], p = u[0].x.p, text = doc(u), P = X ? [] : BAND[R.band].r, first = L.findIndex((x) => x.p === p) === u[0].i; R.i = u[0].i; keep();
+        const head = $('#xm-no'); head.innerHTML = `Câu ${u[0].i + 1}${u.length > 1 ? `–${u[u.length - 1].i + 1}` : ''}<small>${X ? ` · khoảng ${CAT.ABOUT}` : `/${L.length}`}</small>`;
         $('#xm-body').className = `xm-body${text ? ' two' : ''}`;
-        $('#xm-body').innerHTML = `<p class="xm-part"><b>Phần ${P.findIndex((x) => x[0] === p) + 1}: ${PART[p][1]}</b>${first ? ` ${PART[p][2]}` : ''}</p>${text ? `<article class="xm-doc">${text}</article>` : ''}<div class="xm-qs">${u.map(({ x, i }) => {
+        $('#xm-body').innerHTML = `<p class="xm-part"><b>${X ? '' : `Phần ${P.findIndex((x) => x[0] === p) + 1}: `}${PART[p][1]}</b>${first ? ` ${PART[p][2]}` : ''}</p>${text ? `<article class="xm-doc">${text}</article>` : ''}<div class="xm-qs">${u.map(({ x, i }) => {
           const q = look(x), stem = q.stem ? (x.p === 'r3' ? esc(q.stem[0]).replace('＿', `<span class="xm-gap s${x.a >= 0 ? ' on' : ''}">${x.a >= 0 ? esc(q.opts[x.a][0]) : ''}</span>`) : esc(q.stem[0])) : '';
-          return `<section class="xm-q" id="xq${i}" data-i="${i}"><header><b>${i + 1}</b>${stem ? `<p class="zh no-tone">${stem}</p>` : '<p></p>'}<button class="xm-flag" type="button" aria-pressed="${flagOn(i)}" aria-label="Đánh dấu câu ${i + 1} để quay lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h11l-2.5 4L17 12H6"/></svg></button></header>
+          return `<section class="xm-q" id="xq${i}" data-i="${i}"><header><b>${i + 1}</b>${stem ? `<p class="zh no-tone">${stem}</p>` : '<p></p>'}${X ? '<i></i>' : `<button class="xm-flag" type="button" aria-pressed="${flagOn(i)}" aria-label="Đánh dấu câu ${i + 1} để quay lại"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h11l-2.5 4L17 12H6"/></svg></button>`}</header>
             ${q.u.pic && x.p !== 'r3' ? `<div class="xm-pic">${pic(q.u.pic)}</div>` : ''}${x.p === 'r4' ? `<div class="xm-os let">${x.o.map((k, j) => `<button class="xm-o" type="button" data-j="${j}" aria-pressed="${x.a === k}" aria-label="${LET[j]}, ${esc(q.opts[k][0])}"><i>${LET[j]}</i></button>`).join('')}</div>` : optBox(x, q, x.g === 'fill' ? 'short' : x.p === 'r3' ? 'three' : '')}</section>`;
         }).join('')}</div>`;
         $('#xm-body').scrollTop = 0; $$('.xm-doc, .xm-qs').forEach((el) => { el.scrollTop = 0; });
-        $('#xm-prev').disabled = !n; $('#xm-next').textContent = n + 1 < us.length ? 'Tiếp' : 'Xem lại, nộp bài';
+        if (!X) { $('#xm-prev').disabled = !n; $('#xm-next').textContent = n + 1 < us.length ? 'Tiếp' : 'Xem lại, nộp bài'; }
         now(u[0].i); bar();
       }
       const now = (i) => {
@@ -289,7 +318,13 @@ window.Exam = (K) => {
         $$('.xm-gap', D0).forEach((b) => b.classList.toggle('now', b === g));
         const a = g.getBoundingClientRect(), b = D0.getBoundingClientRect(); if (a.top < b.top + 8 || a.bottom > b.bottom - 8) D0.scrollTop += a.top - b.top - b.height / 3;   // đoạn văn tự cuộn tới chỗ trống đang làm
       };
-      const bar = () => { const c = done(); $('#xm-map').innerHTML = `Đã chọn <b>${c}</b>/${L.length}`; prog(c / L.length); };
+      const left1 = () => us[n].filter((y) => y.x.a < 0).length;
+      const bar = () => {
+        if (X) { const b = $('#xm-next'), m = left1(); b.disabled = !!m; b.textContent = m && us[n].length > 1 ? `Còn ${m} câu chưa chọn` : 'Câu tiếp'; prog(Math.min(1, us[n][0].i / CAT.ABOUT)); return; }
+        const c = done(); $('#xm-map').innerHTML = `Đã chọn <b>${c}</b>/${L.length}`; prog(c / L.length);
+      };
+      // đề thích ứng: chốt bài này rồi máy mới chọn bài kế; đủ câu thì tự nộp
+      const step = () => { if (left1()) return; R.i = L.length; if (xAdd('r', L)) { us = units(L); n = us.length - 1; draws(); $('#xm-body').focus({ preventScroll: true }); } else nextPart(); };
       const go = (k) => { n = Math.max(0, Math.min(us.length - 1, k)); draws(); };
       function map(last) {
         const c = done(), blank = L.length - c, P = BAND[R.band].r;
@@ -303,12 +338,11 @@ window.Exam = (K) => {
       }
       const to = (i) => { const s = $('#xq' + i); if (s) { now(i); s.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } };
       function room() {
-        frame('', `<b class="xm-clock" id="xm-time" role="timer">${mmss(R.left)}</b><span class="sr-only" id="xm-say" aria-live="assertive"></span>`, '', '<button class="btn xm-ar" id="xm-prev" type="button" aria-label="Câu trước">Trước</button><button class="btn" id="xm-map" type="button"></button><button class="btn primary" id="xm-next" type="button">Tiếp</button>', 'xm-read');
+        frame('', `<b class="xm-clock" id="xm-time" role="timer">${mmss(R.left)}</b><span class="sr-only" id="xm-say" aria-live="assertive"></span>`, '', X ? '<button class="btn primary" id="xm-next" type="button">Câu tiếp</button>' : '<button class="btn xm-ar" id="xm-prev" type="button" aria-label="Câu trước">Trước</button><button class="btn" id="xm-map" type="button"></button><button class="btn primary" id="xm-next" type="button">Tiếp</button>', 'xm-read');
         draws(); draw(); run();
-        $('#xm-stop').addEventListener('click', () => pause(() => room(), () => { room(); map(true); }));
-        $('#xm-prev').addEventListener('click', () => go(n - 1));
-        $('#xm-next').addEventListener('click', () => (n + 1 < us.length ? go(n + 1) : map(true)));
-        $('#xm-map').addEventListener('click', () => map(false));
+        $('#xm-stop').addEventListener('click', () => pause(() => room(), X ? nextPart : () => { room(); map(true); }));
+        if (X) $('#xm-next').addEventListener('click', step); else $('#xm-prev').addEventListener('click', () => go(n - 1));
+        if (!X) { $('#xm-next').addEventListener('click', () => (n + 1 < us.length ? go(n + 1) : map(true))); $('#xm-map').addEventListener('click', () => map(false)); }
         $('#xm-body').addEventListener('click', (e) => {
           const g = e.target.closest('[data-to]'); if (g) { to(+g.dataset.to); return; }
           const sec = e.target.closest('.xm-q'); if (!sec) return;
@@ -343,8 +377,9 @@ window.Exam = (K) => {
     return [m, Math.sqrt(v / w)];
   }
   function score(band, k, list) {
+    if (band === ADAPT) return CAT.score(k, xRows(k, list));
     const B = BAND[band], x = B.lv.map((l) => AB_CUT[k][l - 1][0]), y = B.cut[k], mid = (x[0] + x[1]) / 2;
-    const rows = list.map((it) => { const q = look(it), n = q.opts.length; return [AB_HARD[k][q.lv], it.a === q.right ? 1 : 0, n === 3 ? .33 : n === 6 ? .17 : .22]; });
+    const rows = list.map((it) => { const q = look(it), n = q.opts.length; return [AB_HARD[k][q.lv], it.a === q.right ? 1 : 0, odds(n)]; });
     const all = (v) => theta(rows.map(([b, , c]) => [b, v, c]), mid)[0], [t, sd] = theta(rows, mid);
     const pts = [[all(0), 0], [x[0], y[0]], [x[1], y[1]], [all(1), 80]], i = t < x[0] ? 0 : t < x[1] ? 1 : 2, [a, b] = [pts[i], pts[i + 1]];
     const right = rows.filter((r) => r[1]).length, s = right === 0 ? 0 : right === list.length ? 80 : Math.max(0, Math.min(79, Math.floor(a[1] + (t - a[0]) / (b[0] - a[0]) * (b[1] - a[1]))));
@@ -367,15 +402,17 @@ window.Exam = (K) => {
   }
 
   /* ---------- kết quả ---------- */
-  const pctBar = (name, r, n, sub = '') => `<div class="xr-b"><span>${name}${sub ? ` <small>${sub}</small>` : ''}</span><b>${r}<small>/${n}</small></b><i class="${r / n >= .8 ? 'hi' : r / n >= .55 ? 'md' : 'lo'}" style="--v:${(r / n).toFixed(3)}"></i></div>`;
   function result(R, just) {
-    const band = BAND[R.band], res = {}, rows = [];
-    for (const k of R.sk) { res[k] = score(R.band, k, R.it[k]); R.it[k].forEach((x, i) => { const q = look(x); rows.push({ k, x, i, q, ok: x.a === q.right }); }); }
+    const X = R.band === ADAPT, band = BAND[R.band], res = {}, rows = [];
+    const xr = {};
+    for (const k of R.sk) { if (X) xr[k] = xRows(k, R.it[k]); res[k] = score(R.band, k, R.it[k]); R.it[k].forEach((x, i) => { const q = look(x); rows.push({ k, x, i, q, ok: x.a === q.right, e: X ? CAT.prob(AB_HARD[k][q.lv], odds(q.opts.length), CAT.est(xr[k])[0]) : 0 }); }); }
     const two = R.sk.length > 1, low = Math.min(...[...R.sk].map((k) => res[k].lv)), T = K.TOC, blank = rows.filter((r) => r.x.a < 0).length;
-    const tally = (f) => { const m = new Map(); rows.forEach((r) => { const id = f(r); if (!id) return; const o = m.get(id) || { id, r: 0, n: 0, rows: [] }; o.n++; if (r.ok) o.r++; o.rows.push(r); m.set(id, o); }); return [...m.values()]; };
+    const tally = (f) => { const m = new Map(); rows.forEach((r) => { const id = f(r); if (!id) return; const o = m.get(id) || { id, r: 0, n: 0, e: 0, rows: [] }; o.n++; o.e += r.e; if (r.ok) o.r++; o.rows.push(r); m.set(id, o); }); return [...m.values()]; };
     const parts = tally((r) => r.k + r.x.p), tags = tally((r) => r.q.tag && r.k + r.q.tag).filter((t) => t.n >= 3), lvs = tally((r) => r.k + r.q.lv);
     // phần yếu: tỉ lệ đúng thấp nhất trong các phần và loại câu đủ câu để tin, dưới 80%
-    const weak = parts.filter((p) => p.n >= 5).map((p) => [p, 0]).concat(tags.filter((t) => t.n >= 4 && t.id.slice(1) !== 'tv').map((t) => [t, 1])).filter(([t]) => t.r / t.n < .8).sort((a, b) => a[0].r / a[0].n - b[0].r / b[0].n);
+    // đề thích ứng luôn chọn câu vừa sức nên ai cũng sai chừng một phần ba: yếu = đúng ít hơn hẳn mức máy đoán theo sức chung
+    const lag = (t) => (X ? (t.r - t.e) / t.n + .72 : t.r / t.n), pctBar = (t, name) => `<div class="xr-b"><span>${name}</span><b>${t.r}<small>/${t.n}</small></b><i class="${lag(t) >= .8 ? 'hi' : lag(t) >= (X ? .64 : .55) ? 'md' : 'lo'}" style="--v:${(t.r / t.n).toFixed(3)}"></i></div>`;
+    const weak = parts.filter((p) => p.n >= 5).map((p) => [p, 0]).concat(tags.filter((t) => t.n >= 4 && t.id.slice(1) !== 'tv').map((t) => [t, 1])).filter(([t]) => lag(t) < (X ? .64 : .8)).sort((a, b) => lag(a[0]) - lag(b[0]));
     const top = weak.filter((w) => !w[1]).slice(0, 2).concat(weak.filter((w) => w[1]).slice(0, 1));
     const adv = ([t, tag]) => {
       const k = t.id[0], id = t.id.slice(1), L = Math.min(...t.rows.filter((r) => !r.ok).map((r) => r.q.lv)), name = tag ? SKILL[id] : PART[id][1];
@@ -388,21 +425,35 @@ window.Exam = (K) => {
     // Hành trình mỗi ngày lấy phần yếu từ đây để chọn chặng: [trò, tên phần, đúng, tổng]
     if (just && S.h[0] && S.h[0].t === R.t) { S.h[0].w = tips.map((a) => [a.way[0].slice(2), a.name, a.t.r, a.t.n]); saveG(); }
     const was = S.h.filter((x) => x.b === R.band && x.t !== R.t && x.t < R.t && [...R.sk].some((k) => x[k])).slice(0, 4);
+    const wayOf = (k) => {   // đường thi: mỗi chấm là một câu ở đúng độ khó của nó, đường liền là điểm máy ước sau từng câu
+      const p = CAT.path(xr[k]), C = AB_CUT[k], n = p.length; if (n < 2) return '';
+      const all = p.concat(xr[k].map((r) => r[0])), lo = Math.min(...all) - 25, hi = Math.max(...all) + 25, x = (i) => 40 + i / (n - 1) * 310, y = (v) => 12 + (hi - v) / (hi - lo) * 126;
+      return `<svg class="xr-way" viewBox="0 0 360 164" role="img" aria-label="Điểm ước đi từ ${p[0]} tới ${p[n - 1]} qua ${n} câu">${C.filter((c) => c[0] > lo && c[0] < hi).map((c) => `<line x1="40" x2="350" y1="${y(c[0]).toFixed(1)}" y2="${y(c[0]).toFixed(1)}"/><text x="32" y="${(y(c[0]) + 4).toFixed(1)}" text-anchor="end">${c[1]}</text>`).join('')}
+        <polyline points="${p.map((v, i) => `${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ')}"/>${xr[k].map((r, i) => `<circle class="${r[1] ? 'ok' : 'bad'}" cx="${x(i).toFixed(1)}" cy="${y(r[0]).toFixed(1)}" r="3.5"/>`).join('')}<text x="40" y="160">Câu 1</text><text x="350" y="160" text-anchor="end">Câu ${n}</text></svg>`;
+    };
+    const catCard = (k) => {
+      const r = res[k], C = AB_CUT[k], up = C[r.lv], old = was.find((x) => x[k]), at = (v) => Math.max(0, Math.min(100, (v - 300) / 4)).toFixed(1);
+      return `<section class="card xr-s ${k}"><h2><span class="zh no-tone">${NAME[k][0]}</span> ${NAME[k][1]}</h2><p class="xr-n"><b>${r.s}</b><small>/700</small>${r.lv ? lvTag(r.lv) : '<span class="xr-no">Chưa đạt A1</span>'}</p>
+        <div class="xr-bar six" role="img" aria-label="${r.s} trên 700${up ? `, mốc kế ${up[1]} là ${up[0]}` : ''}"><i style="--x:${at(r.s)}%"></i>${C.map((c) => `<u style="--x:${at(c[0])}%"><span><b>${c[1]}</b></span></u>`).join('')}</div>
+        <p class="note">Sai số khoảng ±${r.sd} điểm. ${up ? `Còn ${up[0] - r.s} điểm tới mốc ${up[1]} (${up[0]}).` : 'Đã qua mốc cao nhất.'}${old ? ` Lần trước ${old[k][0]}.` : ''}${r.short ? ` Mới làm ${r.n} câu, dưới ${CAT.MIN} câu nên điểm tính theo tỉ lệ.` : ''}</p>
+        ${wayOf(k)}<p class="note xr-key"><span><i class="ok"></i>Câu đúng</span><span><i class="bad"></i>Câu sai</span><span><i class="ln"></i>Điểm ước sau từng câu</span></p></section>`;
+    };
     const scoreCard = (k) => {
+      if (X) return catCard(k);
       const r = res[k], c = band.cut[k], up = r.lv === band.lv[1] ? 0 : r.lv ? c[1] : c[0], old = was.find((x) => x[k]);
       return `<section class="card xr-s ${k}"><h2><span class="zh no-tone">${NAME[k][0]}</span> ${NAME[k][1]}</h2><p class="xr-n"><b>${r.s}</b><small>/80</small>${r.lv ? lvTag(r.lv) : `<span class="xr-no">Chưa đạt ${T[band.lv[0]]}</span>`}</p>
         <div class="xr-bar" role="img" aria-label="${r.s} trên 80, mốc ${T[band.lv[0]]} là ${c[0]}, mốc ${T[band.lv[1]]} là ${c[1]}"><i style="--x:${(r.s / .8).toFixed(1)}%"></i>${c.map((v, j) => `<u style="--x:${v / .8}%"><span><b>${T[band.lv[j]]}</b> ${v}</span></u>`).join('')}</div>
         <p class="note">Đúng ${r.right}/${r.n} câu, sai số khoảng ±${r.sd} điểm. ${up ? `Còn ${up - r.s} điểm tới ${T[r.lv ? band.lv[1] : band.lv[0]]}.` : 'Đã qua mốc cao nhất của Band này.'}${old ? ` Lần trước ${old[k][0]}.` : ''}</p></section>`;
     };
-    const head = two ? (low ? `Đạt ${T[low]}` : `Chưa đạt Band ${R.band}`) : res[R.sk].lv ? `${NAME[R.sk][1]} đạt ${T[res[R.sk].lv]}` : `Chưa đạt Band ${R.band}`;
-    app.innerHTML = `${K.back('#/', 'Trò chơi')}<div class="pg xr"><header class="xr-h"><p class="note">Thi thử TOCFL Band ${R.band} · ${skName(R.sk)} · ${new Date(R.t).toLocaleDateString('vi-VN')}</p><h1>${head}</h1>
-        <p>${two && res.l.lv !== res.r.lv ? 'Chứng chỉ lấy theo phần thấp hơn, vì phải qua mốc ở cả Nghe và Đọc.' : two && low ? 'Cả Nghe và Đọc đều qua mốc này.' : two ? `Cần ${band.cut.l[0]} điểm Nghe và ${band.cut.r[0]} điểm Đọc để đạt ${T[band.lv[0]]}.` : 'Chứng chỉ cần qua mốc ở cả Nghe và Đọc.'}${blank ? ` Có ${blank} câu bỏ trống, tính là sai.` : ''}</p></header>
+    const head = two ? (low ? `Đạt ${T[low]}` : X ? 'Chưa đạt A1' : `Chưa đạt Band ${R.band}`) : res[R.sk].lv ? `${NAME[R.sk][1]} đạt ${T[res[R.sk].lv]}` : X ? 'Chưa đạt A1' : `Chưa đạt Band ${R.band}`;
+    app.innerHTML = `${K.back('#/', 'Trò chơi')}<div class="pg xr"><header class="xr-h"><p class="note">Thi thử TOCFL ${X ? 'thích ứng' : `Band ${R.band}`} · ${skName(R.sk)} · ${new Date(R.t).toLocaleDateString('vi-VN')}</p><h1>${head}</h1>
+        <p>${two && res.l.lv !== res.r.lv ? 'Chứng chỉ lấy theo phần thấp hơn, vì phải qua mốc ở cả Nghe và Đọc.' : two && low ? 'Cả Nghe và Đọc đều qua mốc này.' : two && X ? `Mốc A1 là ${AB_CUT.l[0][0]} điểm ở cả Nghe và Đọc.` : two ? `Cần ${band.cut.l[0]} điểm Nghe và ${band.cut.r[0]} điểm Đọc để đạt ${T[band.lv[0]]}.` : 'Chứng chỉ cần qua mốc ở cả Nghe và Đọc.'}${blank ? ` Có ${blank} câu bỏ trống, tính là sai.` : ''}</p></header>
       <div class="xr-two">${[...R.sk].map(scoreCard).join('')}</div>
-      <section class="card xr-w"><h2>${tips.length ? 'Nên luyện trước' : 'Không có phần nào yếu hẳn'}</h2>${tips.length ? `<ol>${tips.map((a, i) => `<li><div><b>${NAME[a.k][1]}: ${a.name}</b> <span class="note">đúng ${a.t.r}/${a.t.n}</span><p>${a.tip}</p></div><a class="btn small" href="${a.way[0]}" data-w="${i}">${a.way[1]}</a></li>`).join('')}</ol>` : '<p class="note">Phần nào cũng đúng từ 80% trở lên. Thử Band cao hơn, hoặc xem lại các câu sai bên dưới.</p>'}</section>
-      <div class="xr-two">${[...R.sk].map((k) => `<section class="card xr-c"><h2>${NAME[k][1]} theo từng phần</h2>${parts.filter((p) => p.id[0] === k).map((p) => pctBar(PART[p.id.slice(1)][1], p.r, p.n)).join('')}
-        ${tags.some((t) => t.id[0] === k && t.id.slice(1) !== 'tv') ? `<h3>Theo loại câu hỏi</h3>${tags.filter((t) => t.id[0] === k && t.id.slice(1) !== 'tv').sort((a, b) => a.r / a.n - b.r / b.n).map((t) => pctBar(SKILL[t.id.slice(1)], t.r, t.n)).join('')}` : ''}
-        <h3>Theo độ khó</h3>${lvs.filter((t) => t.id[0] === k).sort((a, b) => (a.id < b.id ? -1 : 1)).map((t) => pctBar('Câu cấp ' + T[+t.id[1]], t.r, t.n)).join('')}</section>`).join('')}</div>
-      ${was.length ? `<section class="card xr-o"><h2>Các lần trước, Band ${R.band}</h2>${was.map((x) => `<p><span>${new Date(x.t).toLocaleDateString('vi-VN')}</span>${['l', 'r'].filter((k) => x[k]).map((k) => `<span>${NAME[k][1]} <b>${x[k][0]}</b> ${x[k][3] ? T[x[k][3]] : ''}</span>`).join('')}</p>`).join('')}</section>` : ''}
+      <section class="card xr-w"><h2>${tips.length ? 'Nên luyện trước' : 'Không có phần nào yếu hẳn'}</h2>${tips.length ? `<ol>${tips.map((a, i) => `<li><div><b>${NAME[a.k][1]}: ${a.name}</b> <span class="note">đúng ${a.t.r}/${a.t.n}</span><p>${a.tip}</p></div><a class="btn small" href="${a.way[0]}" data-w="${i}">${a.way[1]}</a></li>`).join('')}</ol>` : X ? '<p class="note">Các phần đều ngang sức nhau. Xem lại các câu sai bên dưới, rồi luyện câu cao hơn một cấp.</p>' : '<p class="note">Phần nào cũng đúng từ 80% trở lên. Thử Band cao hơn, hoặc xem lại các câu sai bên dưới.</p>'}</section>
+      <div class="xr-two">${[...R.sk].map((k) => `<section class="card xr-c"><h2>${NAME[k][1]} theo từng phần</h2>${X ? '<p class="note">Máy luôn chọn câu vừa sức nên ai cũng sai chừng một phần ba. Hãy so các phần với nhau, thanh đỏ là phần yếu hơn sức chung.</p>' : ''}${parts.filter((p) => p.id[0] === k).map((p) => pctBar(p, PART[p.id.slice(1)][1])).join('')}
+        ${tags.some((t) => t.id[0] === k && t.id.slice(1) !== 'tv') ? `<h3>Theo loại câu hỏi</h3>${tags.filter((t) => t.id[0] === k && t.id.slice(1) !== 'tv').sort((a, b) => a.r / a.n - b.r / b.n).map((t) => pctBar(t, SKILL[t.id.slice(1)])).join('')}` : ''}
+        <h3>Theo độ khó</h3>${lvs.filter((t) => t.id[0] === k).sort((a, b) => (a.id < b.id ? -1 : 1)).map((t) => pctBar(t, 'Câu cấp ' + T[+t.id[1]])).join('')}</section>`).join('')}</div>
+      ${was.length ? `<section class="card xr-o"><h2>Các lần trước, ${X ? 'đề thích ứng' : `Band ${R.band}`}</h2>${was.map((x) => `<p><span>${new Date(x.t).toLocaleDateString('vi-VN')}</span>${['l', 'r'].filter((k) => x[k]).map((k) => `<span>${NAME[k][1]} <b>${x[k][0]}</b> ${x[k][3] ? T[x[k][3]] : ''}</span>`).join('')}</p>`).join('')}</section>` : ''}
       ${just ? K.abLine() : ''}
       <section class="xr-r"><div class="xr-f"><h2>Xem lại bài</h2><div class="gm-picks">${[['no', 'Câu sai', rows.filter((r) => !r.ok).length], ['all', 'Tất cả', rows.length]].map(([v, t, n], i) => `<button class="gm-pick${i ? '' : ' on'}" type="button" data-v="${v}" aria-pressed="${!i}">${t} ${n}</button>`).join('')}</div></div><div class="card" id="xr-list"></div></section>
       <div class="xr-a"><a class="btn primary" href="#/exam">Thi bài khác</a><a class="btn" href="#/">Về sảnh</a></div>
@@ -452,10 +503,10 @@ window.Exam = (K) => {
   return {
     view, load: exLoad, again,
     lv: (k) => { const [u] = keyCut(k); return u ? u.lv : 0; },
-    badge: () => { const R = readRun(), h = S.h[0]; return R ? 'Đang thi dở' : h ? `Band ${h.b} · ${['l', 'r'].filter((k) => h[k]).map((k) => `${NAME[k][1]} ${h[k][0]}`).join(' · ')}` : 'Band A, B, C'; },
+    badge: () => { const R = readRun(), h = S.h[0]; return R ? 'Đang thi dở' : h ? `${h.b === ADAPT ? '' : `Band ${h.b} · `}${['l', 'r'].filter((k) => h[k]).map((k) => `${NAME[k][1]} ${h[k][0]}`).join(' · ')}` : 'Như thi thật 2027'; },
     out: () => ({ h: S.h, seen: S.seen }),
     merge(r) {
-      const by = new Map(); S.h.concat(Array.isArray(r.h) ? r.h.filter((x) => x && x.t && BAND[x.b]) : []).forEach((x) => by.set(x.t, x)); S.h = [...by.values()].sort((a, b) => b.t - a.t).slice(0, 30);
+      const by = new Map(); S.h.concat(Array.isArray(r.h) ? r.h.filter((x) => x && x.t && (BAND[x.b] || x.b === ADAPT)) : []).forEach((x) => by.set(x.t, x)); S.h = [...by.values()].sort((a, b) => b.t - a.t).slice(0, 30);
       Object.entries(r.seen || {}).forEach(([k, v]) => { if (v > (S.seen[k] || 0)) S.seen[k] = v; });
     }
   };
