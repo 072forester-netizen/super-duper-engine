@@ -46,6 +46,8 @@
 /* điện thoại: lời giải dài thì cuộn sau hàng ô, ô đúng luôn trong tầm tay */
 .v2:not(.desk) .rt-box { position: sticky; bottom: 0; z-index: 2; padding: 8px 0; background: var(--g-night); border-radius: var(--r-l); box-shadow: 0 0 0 4px var(--g-night); }
 @keyframes rt-breathe { 50% { outline-color: transparent; outline-offset: 8px; } }
+/* viền thở nở ra 10px quanh ô: nới khung cuộn ra hai bên cho đủ chỗ, chữ và ô không xê dịch (máy tính bảng, máy tính: desk.css) */
+.v2:not(.desk) .ga-in:has(.rt-hit) { margin-inline: -8px; padding-inline: 12px; }
 @media (prefers-reduced-motion: reduce) { .v2 .rt-hit { animation: none; } }
 html.solo body.gm { --v2-ok: #7fe5bf; --v2-bad: #ff8574; }
 @keyframes v2-in { from { opacity: 0; transform: translateY(16px); } }

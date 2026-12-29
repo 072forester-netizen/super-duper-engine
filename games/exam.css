@@ -130,6 +130,7 @@ body:has(.xm) { background: var(--g-night); }
 @media (max-height: 500px) and (min-width: 560px) {
   .xm-body.two { display: grid; grid-template: auto minmax(0, 1fr) / 1fr 1fr; column-gap: 16px; overflow: hidden; }
   .two .xm-part { grid-column: 1 / -1; margin-bottom: 4px; } .two .xm-doc, .two .xm-qs { overflow-y: auto; margin: 0; max-height: 100%; }
+  .xm-qs > .xm-q:has(> .xm-pic) { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0 24px; align-items: start; } .xm-qs > .xm-q:has(> .xm-pic) > .xm-os { grid-column: 2; grid-row: 1 / span 2; } .xm-qs > .xm-q > .xm-pic { margin: 0; } .xm-qs > .xm-q > .xm-pic .xpic { width: 32dvh; } .xm-qs > .xm-q:has(> .xm-pic) .xm-o { min-height: 44px; }   /* câu nhìn hình: hình bên trái, đáp án bên phải, khỏi cuộn */
   .xm-l { gap: 8px; } 
   .xm-l:not(:has(.xm-o.p)) { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; align-content: center; max-width: none; } .xm-l:not(:has(.xm-o.p)) > .xm-q { grid-column: 2; grid-row: 1 / span 2; align-self: center; margin: 0; }
   .xm-l .xm-pic .xpic { width: min(100%, 36dvh); } .xm-l .xm-o.p { flex-direction: row; gap: 8px; padding: 4px 4px 4px 8px; } .xm-l .xm-o.p .xpic { flex: 1; min-width: 0; aspect-ratio: auto; height: 28dvh; }
