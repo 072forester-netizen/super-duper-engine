@@ -95,7 +95,7 @@ def build_tones():
             skip += 1
             continue
         tones = []
-        for part in py.split():
+        for part in re.split(r"[\s'’]+", py):  # dấu ' ngăn âm: nǚ'ér → nǚ, ér
             t = split_word(part)
             if t is None:
                 tones = None

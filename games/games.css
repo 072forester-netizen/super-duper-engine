@@ -385,6 +385,8 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
   background: var(--k-paper); box-shadow: 0 4px 0 var(--g-paper-d); }
 .pt-exp-r.snd .pt-exp-p { color: var(--g-ink-gold); background: var(--k-gold); box-shadow: 0 4px 0 var(--g-gold-d); }
 .pt-exp .note { margin: 4px 0 0; }
+/* chữ bốn bộ phận khác nhau trở lên (聽, 德): hai cột cho vừa màn hình */
+.pt-exp.many { grid-template-columns: 1fr 1fr; gap: 8px 12px; } .pt-exp.many .pt-exp-r { grid-template-columns: 32px 1fr; gap: 8px; } .pt-exp.many .pt-exp-p { width: 32px; height: 32px; font-size: 1.125rem; } .pt-exp.many > .note { grid-column: 1 / -1; }
 
 /* Họ chữ */
 .fm-head { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; margin: 8px 0 16px; }
