@@ -848,6 +848,12 @@ body.gm .say { background: var(--surface-2); color: var(--text); border-color: v
 /* ===== v5.8.0 · Viên bộ phận ghi pinyin + nghĩa (người dùng 2026-12-20) ===== */
 .pt-piece { display: grid; justify-items: center; align-content: center; gap: 2px; padding: 8px 4px; font: inherit; }
 .pt-piece .zh { line-height: 1.1; }
+/* Ghép chữ (ForesterX 2026-12-30): đề là từ vựng, chữ cần ghép hiện pinyin, chữ còn lại hiện chữ Hán; viên bộ phận chỉ có chữ Hán */
+.pt-qw { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0 8px; margin: 0 0 4px; line-height: 1.2; }
+.pt-qw .zh { font-size: var(--zh-l); font-weight: 500; }
+.pt-qpy { font-size: var(--fs-1); font-weight: 700; }
+.pt-qpy, .pt-qw .pt-qhz { color: var(--g-gold); }
+.pt-piece.solo .zh, .gm-full.desk .pt-piece.solo .zh { font-size: var(--zh-l); }
 .pt-ppy { font-size: var(--fs-4); font-weight: 700; line-height: 1.1; }
 .pt-ppy.hide { visibility: hidden; }
 .pt-pvi { max-width: 100%; font-size: var(--fs-5); line-height: 1.2; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
