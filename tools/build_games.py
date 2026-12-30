@@ -149,6 +149,20 @@ ALT = {
     "關於這個問題，我們明天再討論。": ["關於這個問題，明天我們再討論。"],
     "他天天都去運動。": ["天天他都去運動。"],
     "我今天早上七點在學校上課。": ["今天早上七點我在學校上課。", "今天早上我七點在學校上課。"],
+    "這家餐廳雖然不大，可是菜很好吃。": ["雖然這家餐廳不大，可是菜很好吃。"],
+    "在朋友的幫助下，我找到了房子。": ["我在朋友的幫助下，找到了房子。"],
+    "跟去年相比，今年的遊客多了很多。": ["今年的遊客跟去年相比，多了很多。"],
+    "與城市相比，鄉下的生活比較安靜。": ["鄉下的生活與城市相比，比較安靜。"],
+    "這件衣服再便宜我也不買。": ["這件衣服我再便宜也不買。"],
+    "基於安全考量，這條路暫時封閉。": ["這條路基於安全考量，暫時封閉。"],
+    "對於這個決定，大家都很滿意。": ["大家對於這個決定，都很滿意。"],
+    "縱使大家都反對，他也不會改變主意。": ["他縱使大家都反對，也不會改變主意。"],
+    "即便困難再多，我們也要完成。": ["我們即便困難再多，也要完成。"],
+    "對我來說，聽力比閱讀難。": ["聽力對我來說，比閱讀難。"],
+    "對學生來說，這個價錢有點貴。": ["這個價錢對學生來說，有點貴。"],
+    "對學生而言，興趣最重要。": ["興趣對學生而言，最重要。"],
+    "畢業以後，我們再也沒見過面。": ["我們畢業以後，再也沒見過面。"],
+    "隨著年齡增長，他的想法也改變了。": ["他的想法隨著年齡增長，也改變了。"],
     "除了星期天以外，我每天都要上課。": ["我除了星期天以外，每天都要上課。"],
 }
 
@@ -214,6 +228,33 @@ def build_sentences():
                         "tiles": tiles, "end": end, "vi": ex.get("vi", "")}
             if alt:
                 item["alt"] = alt
+            out.append(item)
+    # kho thêm (2.44.0): tools/xep_cau/*.txt, mảnh và pinyin viết sẵn
+    pts = {g["id"]: (g.get("level", ""), g.get("pattern", ""), g["title_vi"]) for g in gr["points"]}
+    pts.update({k: (lv, t.split(": ", 1)[1], t) for k, (lv, t) in GT_C.items()})
+    had = {x["zh"] for x in out}
+    for f in ("a1-b2.txt", "c.txt"):
+        for ln in (ROOT / "tools/xep_cau" / f).read_text(encoding="utf-8").splitlines():
+            if not ln.strip() or ln.startswith("//"):
+                continue
+            if ln[0] == "#":
+                gid, *new = ln[2:].split("|")
+                if new:
+                    assert gid not in pts, gid
+                    pts[gid] = (new[0], new[1].split(": ", 1)[1], new[1])
+                continue
+            seg, py, vi, *alt = ln.split("|")
+            seg, py = seg.split(), iter(py.split())
+            tiles = [[w, "" if w in PUNCT else next(py)] for w in seg]
+            zh = "".join(seg)
+            assert next(py, None) is None and zh not in had and 3 <= sum(1 for t in tiles if t[1]) <= 10, zh
+            assert all(t[0] in PUNCT or len(split_word(t[1]) or []) == len(t[0]) for t in tiles), (zh, tiles)
+            had.add(zh)
+            lv, pat, t = pts[gid]
+            item = {"g": gid, "lv": lv, "pat": pat, "t": t, "zh": zh, "tiles": tiles, "end": "", "vi": vi}
+            if alt:
+                item["alt"] = alt[0].split(";")
+                assert all(sorted(a) == sorted(zh) and a != zh for a in item["alt"]), zh
             out.append(item)
     used = {x["zh"] for x in out}
     assert not set(ALT) - used, set(ALT) - used

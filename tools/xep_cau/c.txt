@@ -1,0 +1,239 @@
+// Cách viết như a1-b2.txt. Dòng # mã = mẫu trong GT_C (grammar_c.py), hoặc # mã|cấp|tên mẫu nếu là mẫu mới.
+# c1a
+這麼 簡單 的 題目 ， 他 居然 答錯 了 。|Zhème jiǎndān de tímù tā jūrán dácuò le|Câu dễ vậy mà anh ấy lại trả lời sai.|他這麼簡單的題目，居然答錯了。
+他 不但 沒 生氣 ， 反而 笑 了 。|Tā búdàn méi shēngqì fǎn'ér xiào le|Anh ấy không những không giận mà ngược lại còn cười.
+大家 都 同意 ， 偏偏 他 反對 。|Dàjiā dōu tóngyì piānpiān tā fǎnduì|Mọi người đều đồng ý, riêng anh ấy lại phản đối.
+這 家 店 果然 像 網友 說 的 那麼 好吃 。|Zhè jiā diàn guǒrán xiàng wǎngyǒu shuō de nàme hǎochī|Quán này quả nhiên ngon như dân mạng nói.
+我 勸 他 休息 ， 他 偏偏 不 聽 。|Wǒ quàn tā xiūxí tā piānpiān bù tīng|Tôi khuyên anh ấy nghỉ ngơi, vậy mà anh ấy nhất quyết không nghe.
+走 小路 反而 比較 快 。|Zǒu xiǎolù fǎn'ér bǐjiào kuài|Đi đường nhỏ ngược lại còn nhanh hơn.
+她 居然 第一次 參加 就 得 了 冠軍 。|Tā jūrán dìyīcì cānjiā jiù dé le guànjūn|Không ngờ cô ấy mới tham gia lần đầu đã giành giải nhất.|她第一次參加居然就得了冠軍。
+才 三 天 ， 他 竟然 把 書 寫 完 了 。|Cái sān tiān tā jìngrán bǎ shū xiě wán le|Mới ba ngày mà anh ấy đã viết xong quyển sách.|他才三天，竟然把書寫完了。
+有時候 吃 得 太 少 反而 會 變 胖 。|Yǒushíhòu chī de tài shǎo fǎn'ér huì biàn pàng|Có khi ăn quá ít ngược lại còn mập lên.|吃得太少有時候反而會變胖。;吃得太少反而有時候會變胖。
+# c1b
+年紀 大 不見得 經驗 就 多 。|Niánjì dà bújiànde jīngyàn jiù duō|Lớn tuổi chưa chắc đã nhiều kinh nghiệm.|年紀大經驗不見得就多。;年紀大經驗就不見得多。
+剛 開始 工作 ， 難免 會 犯錯 。|Gāng kāishǐ gōngzuò nánmiǎn huì fàncuò|Mới bắt đầu đi làm, khó tránh khỏi mắc lỗi.
+這 個 價錢 未免 太 高 了 吧 ？|Zhè ge jiàqián wèimiǎn tài gāo le ba|Giá này chẳng phải cao quá sao?
+他 再 忙 也 不至於 忘 了 回 電話 。|Tā zài máng yě búzhìyú wàng le huí diànhuà|Anh ấy có bận cỡ nào cũng không đến nỗi quên gọi lại.
+說 得 好聽 未必 做 得到 。|Shuō de hǎotīng wèibì zuò dedào|Nói hay chưa chắc đã làm được.
+一 個 人 在 國外 ， 難免 會 想 家 。|Yí ge rén zài guówài nánmiǎn huì xiǎng jiā|Một mình ở nước ngoài, khó tránh khỏi nhớ nhà.
+你 這樣 批評 他 ， 未免 太 嚴格 了 。|Nǐ zhèyàng pīpíng tā wèimiǎn tài yángé le|Bạn chê anh ấy như vậy thì khắt khe quá.
+為了 這 點 小事 ， 不至於 吵架 吧 ？|Wèile zhè diǎn xiǎoshì búzhìyú chǎojià ba|Vì chút chuyện nhỏ này, đâu đến nỗi phải cãi nhau?
+名牌 的 品質 不見得 比較 好 。|Míngpái de pǐnzhí bújiànde bǐjiào hǎo|Chất lượng hàng hiệu chưa chắc đã tốt hơn.
+兩 個 人 住 在 一起 ， 難免 有 摩擦 。|Liǎng ge rén zhù zài yìqǐ nánmiǎn yǒu mócā|Hai người sống chung khó tránh khỏi va chạm.
+# c1c
+她 感動 得 甚至 流 下 了 眼淚 。|Tā gǎndòng de shènzhì liú xià le yǎnlèi|Cô ấy cảm động đến mức thậm chí rơi nước mắt.|她甚至感動得流下了眼淚。
+路 很 遠 ， 況且 又 下 著 雨 。|Lù hěn yuǎn kuàngqiě yòu xià zhe yǔ|Đường xa, hơn nữa trời lại đang mưa.
+這裡 夏天 都 很 涼 ， 何況 是 冬天 ？|Zhèlǐ xiàtiān dōu hěn liáng hékuàng shì dōngtiān|Ở đây mùa hè còn mát, huống hồ là mùa đông?|夏天這裡都很涼，何況是冬天？
+先 了解 問題 ， 進而 找出 解決 的 方法 。|Xiān liǎojiě wèntí jìn'ér zhǎochū jiějué de fāngfǎ|Trước hết tìm hiểu vấn đề, từ đó tìm ra cách giải quyết.
+新 技術 降低 了 成本 ， 從而 提高 了 利潤 。|Xīn jìshù jiàngdī le chéngběn cóng'ér tígāo le lìrùn|Kỹ thuật mới giảm giá thành, nhờ đó tăng lợi nhuận.
+有些 人 甚至 連 一 句 話 都 不 說 。|Yǒuxiē rén shènzhì lián yí jù huà dōu bù shuō|Có người thậm chí không nói lấy một câu.|甚至有些人連一句話都不說。
+我 不 餓 ， 況且 晚餐 時間 也 快 到 了 。|Wǒ bú è kuàngqiě wǎncān shíjiān yě kuài dào le|Tôi không đói, vả lại cũng sắp tới giờ cơm tối rồi.
+他們 從 朋友 變成 同事 ， 進而 成為 夫妻 。|Tāmen cóng péngyǒu biànchéng tóngshì jìn'ér chéngwéi fūqī|Họ từ bạn bè thành đồng nghiệp, rồi tiến tới thành vợ chồng.
+走路 都 有 困難 ， 何況 跑步 ？|Zǒulù dōu yǒu kùnnán hékuàng pǎobù|Đi bộ còn khó, huống hồ là chạy?
+# c1d
+請 提前 報名 ， 以便 安排 座位 。|Qǐng tíqián bàomíng yǐbiàn ānpái zuòwèi|Xin đăng ký trước để tiện sắp xếp chỗ ngồi.
+把 窗戶 關 好 ， 以免 雨 打 進來 。|Bǎ chuānghu guān hǎo yǐmiǎn yǔ dǎ jìnlái|Đóng kỹ cửa sổ kẻo mưa tạt vào.
+他 工作 過度 ， 以至於 住進 了 醫院 。|Tā gōngzuò guòdù yǐzhìyú zhùjìn le yīyuàn|Anh ấy làm việc quá sức, đến mức phải nhập viện.
+機會 一旦 錯過 ， 就 不 會 再 來 。|Jīhuì yídàn cuòguò jiù bú huì zài lái|Cơ hội một khi đã bỏ lỡ thì sẽ không quay lại.|一旦機會錯過，就不會再來。;一旦錯過機會，就不會再來。
+請 小聲 一點 ， 以免 吵醒 孩子 。|Qǐng xiǎoshēng yìdiǎn yǐmiǎn chǎoxǐng háizi|Xin nói nhỏ một chút kẻo đánh thức em bé.
+她 把 重點 記 下來 ， 以便 考試 前 複習 。|Tā bǎ zhòngdiǎn jì xiàlái yǐbiàn kǎoshì qián fùxí|Cô ấy ghi lại các ý chính để tiện ôn trước khi thi.
+一旦 發生 地震 ， 千萬 別 搭 電梯 。|Yídàn fāshēng dìzhèn qiānwàn bié dā diàntī|Một khi có động đất, tuyệt đối đừng đi thang máy.
+我 看 得 太 入迷 ， 以至於 坐 過 了 站 。|Wǒ kàn de tài rùmí yǐzhìyú zuò guò le zhàn|Tôi xem say mê quá, đến mức ngồi lố trạm.
+簽 了 約 以後 ， 一旦 反悔 就 要 賠錢 。|Qiān le yuē yǐhòu yídàn fǎnhuǐ jiù yào péiqián|Sau khi ký hợp đồng, một khi đổi ý thì phải bồi thường.|一旦簽了約以後，反悔就要賠錢。
+# c1e
+對 老年人 而言 ， 健康 比 金錢 重要 。|Duì lǎoniánrén éryán jiànkāng bǐ jīnqián zhòngyào|Đối với người lớn tuổi, sức khỏe quan trọng hơn tiền bạc.|健康對老年人而言，比金錢重要。
+就 價格 來說 ， 這 家 比較 划算 。|Jiù jiàgé láishuō zhè jiā bǐjiào huásuàn|Xét về giá cả thì chỗ này lời hơn.|這家就價格來說，比較划算。
+基於 個人 因素 ， 他 決定 辭職 。|Jīyú gèrén yīnsù tā juédìng cízhí|Vì lý do cá nhân, anh ấy quyết định nghỉ việc.|他基於個人因素，決定辭職。
+時間 定 了 ， 至於 地點 ， 還 在 討論 。|Shíjiān dìng le zhìyú dìdiǎn hái zài tǎolùn|Thời gian đã chốt, còn về địa điểm thì vẫn đang bàn.
+就 目前 的 情況 來說 ， 我們 沒有 選擇 。|Jiù mùqián de qíngkuàng láishuō wǒmen méiyǒu xuǎnzé|Xét theo tình hình hiện tại, chúng ta không có lựa chọn.|我們就目前的情況來說，沒有選擇。
+這 對 我 而言 是 一 大 挑戰 。|Zhè duì wǒ éryán shì yí dà tiǎozhàn|Đối với tôi, đây là một thử thách lớn.|對我而言這是一大挑戰。
+基於 同樣 的 理由 ， 我 也 不 贊成 。|Jīyú tóngyàng de lǐyóu wǒ yě bú zànchéng|Cũng vì lý do đó, tôi cũng không tán thành.|我基於同樣的理由，也不贊成。;我也基於同樣的理由，不贊成。
+就 聽力 來說 ， 這 次 考試 不 難 。|Jiù tīnglì láishuō zhè cì kǎoshì bù nán|Xét riêng phần nghe thì kỳ thi lần này không khó.|這次考試就聽力來說，不難。
+結果 如何 ， 對 他 而言 並 不 重要 。|Jiéguǒ rúhé duì tā éryán bìng bú zhòngyào|Kết quả ra sao, đối với anh ấy không hề quan trọng.|對他而言，結果如何並不重要。
+# c1f|C1|Điều kiện, bất kể: 除非…否則 · 無論…都 · 哪怕…也 · 既然…就
+除非 下 大雨 ， 否則 比賽 照常 舉行 。|Chúfēi xià dàyǔ fǒuzé bǐsài zhàocháng jǔxíng|Trừ khi mưa lớn, nếu không trận đấu vẫn diễn ra như thường.
+無論 多 忙 ， 他 都 會 陪 家人 吃 飯 。|Wúlùn duō máng tā dōu huì péi jiārén chī fàn|Dù bận cỡ nào, anh ấy cũng ăn cơm cùng gia đình.|他無論多忙，都會陪家人吃飯。
+哪怕 只 有 一點 希望 ， 也 要 試試看 。|Nǎpà zhǐ yǒu yìdiǎn xīwàng yě yào shìshikàn|Dù chỉ có một chút hy vọng cũng phải thử xem.
+既然 你 決定 了 ， 我 就 支持 你 。|Jìrán nǐ juédìng le wǒ jiù zhīchí nǐ|Bạn đã quyết định rồi thì tôi ủng hộ bạn.|你既然決定了，我就支持你。
+無論 誰 來 勸 ， 她 都 不 聽 。|Wúlùn shéi lái quàn tā dōu bù tīng|Dù ai tới khuyên, cô ấy cũng không nghe.|她無論誰來勸，都不聽。
+除非 他 道歉 ， 否則 我 不 會 原諒 他 。|Chúfēi tā dàoqiàn fǒuzé wǒ bú huì yuánliàng tā|Trừ khi anh ta xin lỗi, nếu không tôi sẽ không tha thứ cho anh ta.|他除非道歉，否則我不會原諒他。
+既然 來 了 ， 就 多 坐 一下 吧 。|Jìrán lái le jiù duō zuò yíxià ba|Đã tới rồi thì ngồi chơi thêm chút đi.
+哪怕 熬夜 ， 我 也 要 把 報告 寫 完 。|Nǎpà áoyè wǒ yě yào bǎ bàogào xiě wán|Dù phải thức khuya, tôi cũng phải viết xong báo cáo.|我哪怕熬夜，也要把報告寫完。
+無論 結果 怎樣 ， 我們 都 盡力 了 。|Wúlùn jiéguǒ zěnyàng wǒmen dōu jìnlì le|Dù kết quả thế nào, chúng ta đều đã cố hết sức.|我們無論結果怎樣，都盡力了。
+既然 沒 興趣 ， 你 何必 勉強 自己 ？|Jìrán méi xìngqù nǐ hébì miǎnqiǎng zìjǐ|Đã không hứng thú thì bạn cần gì phải ép mình?|你既然沒興趣，何必勉強自己？;既然你沒興趣，何必勉強自己？
+# c1g|C1|Thái độ người nói: 難怪 · 幸虧 · 反正 · 乾脆 · 何必
+原來 他 生 病 了 ， 難怪 沒 來 。|Yuánlái tā shēng bìng le nánguài méi lái|Hóa ra anh ấy bị bệnh, hèn chi không đến.|難怪他沒來，原來生病了。;難怪沒來，原來他生病了。;原來生病了，難怪他沒來。;他原來生病了，難怪沒來。
+幸虧 有 你 幫忙 ， 不然 我 就 慘 了 。|Xìngkuī yǒu nǐ bāngmáng bùrán wǒ jiù cǎn le|May mà có bạn giúp, không thì tôi tiêu rồi.
+反正 還 有 時間 ， 我們 慢慢 走 吧 。|Fǎnzhèng hái yǒu shíjiān wǒmen mànmàn zǒu ba|Dù sao cũng còn thời gian, tụi mình cứ đi từ từ.|我們慢慢走吧，反正還有時間。
+雨 這麼 大 ， 乾脆 別 出 門 了 。|Yǔ zhème dà gāncuì bié chū mén le|Mưa lớn vậy, thôi khỏi ra ngoài luôn đi.
+都 是 老 朋友 ， 何必 這麼 客氣 ？|Dōu shì lǎo péngyǒu hébì zhème kèqì|Đều là bạn cũ, cần gì phải khách sáo vậy?
+幸虧 司機 反應 快 ， 才 沒 出 車禍 。|Xìngkuī sījī fǎnyìng kuài cái méi chū chēhuò|May mà tài xế phản ứng nhanh nên mới không xảy ra tai nạn.|司機幸虧反應快，才沒出車禍。
+電視 壞 了 ， 乾脆 買 一 台 新 的 。|Diànshì huài le gāncuì mǎi yì tái xīn de|Tivi hư rồi, thôi mua luôn cái mới.
+反正 不 遠 ， 何必 坐 計程車 ？|Fǎnzhèng bù yuǎn hébì zuò jìchéngchē|Dù sao cũng không xa, cần gì phải đi taxi?
+難怪 房間 這麼 冷 ， 原來 窗戶 沒 關 。|Nánguài fángjiān zhème lěng yuánlái chuānghu méi guān|Hèn chi phòng lạnh vậy, hóa ra cửa sổ chưa đóng.|原來窗戶沒關，難怪房間這麼冷。
+# c1h|C1|Mốc thời gian, thói quen: 自從…以來 · 直到…才 · 到…為止 · 向來
+自從 搬家 以來 ， 我 還 沒 見 過 鄰居 。|Zìcóng bānjiā yǐlái wǒ hái méi jiàn guò línjū|Từ khi dọn nhà đến giờ, tôi vẫn chưa gặp hàng xóm.|我自從搬家以來，還沒見過鄰居。
+直到 天 亮 ， 他 才 睡 著 。|Zhídào tiān liàng tā cái shuì zháo|Mãi đến khi trời sáng anh ấy mới ngủ được.|他直到天亮，才睡著。
+到 目前 為止 ， 一切 都 很 順利 。|Dào mùqián wéizhǐ yíqiè dōu hěn shùnlì|Cho đến hiện tại, mọi thứ đều rất suôn sẻ.
+她 向來 說 到 做 到 。|Tā xiànglái shuō dào zuò dào|Cô ấy xưa nay luôn nói được làm được.
+我 向來 不 喜歡 跟 別人 比較 。|Wǒ xiànglái bù xǐhuān gēn biérén bǐjiào|Tôi xưa nay không thích so sánh với người khác.
+直到 失去 ， 我們 才 懂得 珍惜 。|Zhídào shīqù wǒmen cái dǒngde zhēnxí|Mãi đến khi mất đi, chúng ta mới biết quý trọng.|我們直到失去，才懂得珍惜。
+自從 開店 以來 ， 生意 一直 很 好 。|Zìcóng kāidiàn yǐlái shēngyi yìzhí hěn hǎo|Từ khi mở tiệm đến nay, việc buôn bán luôn rất tốt.|生意自從開店以來，一直很好。
+報名 到 這 個 星期五 為止 。|Bàomíng dào zhè ge xīngqīwǔ wéizhǐ|Việc đăng ký kéo dài đến hết thứ sáu tuần này.
+# c2a
+工作 固然 重要 ， 但 健康 更 重要 。|Gōngzuò gùrán zhòngyào dàn jiànkāng gèng zhòngyào|Công việc đúng là quan trọng, nhưng sức khỏe còn quan trọng hơn.
+即便 沒有 人 支持 ， 她 也 不 放棄 。|Jíbiàn méiyǒu rén zhīchí tā yě bú fàngqì|Cho dù không ai ủng hộ, cô ấy cũng không bỏ cuộc.|她即便沒有人支持，也不放棄。
+縱使 相隔 千里 ， 他們 仍 保持 聯絡 。|Zòngshǐ xiānggé qiānlǐ tāmen réng bǎochí liánluò|Dẫu cách nhau ngàn dặm, họ vẫn giữ liên lạc.|他們縱使相隔千里，仍保持聯絡。
+這 座 城市 之所以 迷人 ， 是 因為 它 的 歷史 。|Zhè zuò chéngshì zhīsuǒyǐ mírén shì yīnwèi tā de lìshǐ|Sở dĩ thành phố này cuốn hút là nhờ lịch sử của nó.
+學歷 固然 有用 ， 但 經驗 更 不可 缺少 。|Xuélì gùrán yǒuyòng dàn jīngyàn gèng bùkě quēshǎo|Bằng cấp đúng là có ích, nhưng kinh nghiệm càng không thể thiếu.
+即便 是 專家 ， 也 有 判斷 錯誤 的 時候 。|Jíbiàn shì zhuānjiā yě yǒu pànduàn cuòwù de shíhòu|Cho dù là chuyên gia thì cũng có lúc phán đoán sai.
+縱使 前途 未知 ， 我 也 要 走 下去 。|Zòngshǐ qiántú wèizhī wǒ yě yào zǒu xiàqù|Dẫu tương lai chưa biết ra sao, tôi cũng phải đi tiếp.|我縱使前途未知，也要走下去。
+員工 之所以 離職 ， 是 因為 待遇 太 差 。|Yuángōng zhīsuǒyǐ lízhí shì yīnwèi dàiyù tài chà|Sở dĩ nhân viên nghỉ việc là vì đãi ngộ quá tệ.
+批評 固然 刺耳 ， 但 對 成長 有 幫助 。|Pīpíng gùrán cì'ěr dàn duì chéngzhǎng yǒu bāngzhù|Lời phê bình đúng là chói tai, nhưng có ích cho sự trưởng thành.
+即便 再 有錢 ， 也 買 不到 時間 。|Jíbiàn zài yǒuqián yě mǎi búdào shíjiān|Cho dù giàu cỡ nào cũng không mua được thời gian.
+# c2b
+主管 對 他 的 表現 予以 肯定 。|Zhǔguǎn duì tā de biǎoxiàn yǔyǐ kěndìng|Cấp trên ghi nhận thể hiện của anh ấy.
+這 種 說法 沒有 證據 ， 令 人 無從 判斷 。|Zhè zhǒng shuōfǎ méiyǒu zhèngjù lìng rén wúcóng pànduàn|Cách nói này không có bằng chứng, khiến người ta không biết đâu mà phán đoán.
+兩 國 的 關係 近來 有所 改善 。|Liǎng guó de guānxì jìnlái yǒusuǒ gǎishàn|Quan hệ hai nước gần đây có phần cải thiện.|近來兩國的關係有所改善。;兩國近來的關係有所改善。
+專家 對 這 個 現象 加以 分析 。|Zhuānjiā duì zhè ge xiànxiàng jiāyǐ fēnxī|Chuyên gia tiến hành phân tích hiện tượng này.|對這個現象專家加以分析。
+歷史 上 不乏 這樣 的 例子 。|Lìshǐ shàng bùfá zhèyàng de lìzi|Trong lịch sử không thiếu những ví dụ như vậy.
+由於 資料 不足 ， 我們 無從 得知 真相 。|Yóuyú zīliào bùzú wǒmen wúcóng dézhī zhēnxiàng|Do thiếu tài liệu, chúng tôi không có cách nào biết được sự thật.|我們由於資料不足，無從得知真相。
+消費 習慣 隨 年齡 而 有所 不同 。|Xiāofèi xíguàn suí niánlíng ér yǒusuǒ bùtóng|Thói quen tiêu dùng có phần khác nhau tùy theo độ tuổi.
+老師 把 錯誤 一一 加以 說明 。|Lǎoshī bǎ cuòwù yīyī jiāyǐ shuōmíng|Thầy giải thích từng lỗi một.|老師一一把錯誤加以說明。
+政府 應 對 受災 家庭 予以 協助 。|Zhèngfǔ yīng duì shòuzāi jiātíng yǔyǐ xiézhù|Chính phủ nên hỗ trợ các gia đình bị thiên tai.|政府對受災家庭應予以協助。;對受災家庭政府應予以協助。
+他 的 粉絲 中 不乏 知名 演員 。|Tā de fěnsī zhōng bùfá zhīmíng yǎnyuán|Trong số người hâm mộ anh ấy có không ít diễn viên nổi tiếng.
+# c2c
+最 令 人 遺憾 的 莫過於 錯過 彼此 。|Zuì lìng rén yíhàn de mòguòyú cuòguò bǐcǐ|Điều đáng tiếc nhất không gì hơn việc lỡ mất nhau.
+這 部 續集 的 票房 不亞於 第一 集 。|Zhè bù xùjí de piàofáng búyàyú dìyī jí|Doanh thu phòng vé của phần tiếp theo này không thua phần một.
+沉默 無異於 承認 錯誤 。|Chénmò wúyìyú chéngrèn cuòwù|Im lặng chẳng khác gì thừa nhận sai lầm.
+合作 初期 ， 意見 不合 在所難免 。|Hézuò chūqí yìjiàn bùhé zàisuǒnánmiǎn|Giai đoạn đầu hợp tác, bất đồng ý kiến là khó tránh khỏi.
+對 父母 來說 ， 最 開心 的 莫過於 孩子 平安 。|Duì fùmǔ láishuō zuì kāixīn de mòguòyú háizi píng'ān|Đối với cha mẹ, vui nhất không gì hơn con cái được bình an.
+他 的 中文 程度 不亞於 母語 人士 。|Tā de zhōngwén chéngdù búyàyú mǔyǔ rénshì|Trình độ tiếng Trung của anh ấy không thua người bản xứ.
+不 備份 資料 無異於 冒險 。|Bú bèifèn zīliào wúyìyú màoxiǎn|Không sao lưu dữ liệu thì chẳng khác gì mạo hiểm.
+人 在 旅途 ， 出 點 意外 在所難免 。|Rén zài lǚtú chū diǎn yìwài zàisuǒnánmiǎn|Đang đi du lịch thì gặp chút trục trặc là khó tránh khỏi.
+這 次 損失 不亞於 一 場 天災 。|Zhè cì sǔnshī búyàyú yì chǎng tiānzāi|Thiệt hại lần này không thua gì một trận thiên tai.
+這 種 做法 無異於 飲鴆止渴 。|Zhè zhǒng zuòfǎ wúyìyú yǐnzhènzhǐkě|Cách làm này chẳng khác gì uống thuốc độc để giải khát.
+# c2d
+他 的 付出 終於 為 眾人 所 肯定 。|Tā de fùchū zhōngyú wéi zhòngrén suǒ kěndìng|Sự cống hiến của anh ấy cuối cùng cũng được mọi người ghi nhận.|終於他的付出為眾人所肯定。
+這 項 習俗 逐漸 為 年輕人 所 遺忘 。|Zhè xiàng xísú zhújiàn wéi niánqīngrén suǒ yíwàng|Phong tục này dần bị giới trẻ lãng quên.
+我們 都 被 她 的 熱情 所 感動 。|Wǒmen dōu bèi tā de rèqíng suǒ gǎndòng|Chúng tôi đều cảm động trước sự nhiệt tình của cô ấy.
+航班 受 颱風 影響 全部 取消 。|Hángbān shòu táifēng yǐngxiǎng quánbù qǔxiāo|Do ảnh hưởng của bão, các chuyến bay đều bị hủy.|受颱風影響航班全部取消。;航班全部受颱風影響取消。
+很多 人 被 表面 現象 所 迷惑 。|Hěnduō rén bèi biǎomiàn xiànxiàng suǒ míhuò|Rất nhiều người bị hiện tượng bề ngoài đánh lừa.
+受 疫情 影響 ， 許多 商店 關 了 門 。|Shòu yìqíng yǐngxiǎng xǔduō shāngdiàn guān le mén|Do ảnh hưởng của dịch bệnh, nhiều cửa hàng đã đóng cửa.|許多商店受疫情影響，關了門。
+這 位 作家 深 受 歐洲 文學 影響 。|Zhè wèi zuòjiā shēn shòu Ōuzhōu wénxué yǐngxiǎng|Nhà văn này chịu ảnh hưởng sâu sắc của văn học châu Âu.
+他 的 才華 不 為 人 所 知 。|Tā de cáihuá bú wéi rén suǒ zhī|Tài năng của anh ấy không được ai biết đến.
+股市 明顯 受到 國際 局勢 影響 。|Gǔshì míngxiǎn shòudào guójì júshì yǐngxiǎng|Thị trường chứng khoán rõ ràng chịu ảnh hưởng của tình hình quốc tế.|股市受到國際局勢明顯影響。;股市受到國際局勢影響明顯。
+老 房子 被 一 場 大火 所 吞沒 。|Lǎo fángzi bèi yì chǎng dàhuǒ suǒ tūnmò|Ngôi nhà cũ bị một trận hỏa hoạn nuốt chửng.
+# c2e|C2|Cân nhắc, lựa chọn: 與其…不如 · 寧可…也不/也要 · 寧願…也不
+與其 抱怨 環境 ， 不如 改變 自己 。|Yǔqí bàoyuàn huánjìng bùrú gǎibiàn zìjǐ|Thay vì than phiền hoàn cảnh, chi bằng thay đổi bản thân.
+他 寧可 餓 肚子 也 不 吃 速食 。|Tā níngkě è dùzi yě bù chī sùshí|Anh ấy thà nhịn đói chứ không ăn thức ăn nhanh.
+我 寧願 聽 實話 也 不 要 被 騙 。|Wǒ níngyuàn tīng shíhuà yě bú yào bèi piàn|Tôi thà nghe lời thật chứ không muốn bị gạt.
+與其 在 家 發呆 ， 不如 出去 走走 。|Yǔqí zài jiā fādāi bùrú chūqù zǒuzǒu|Thay vì ngồi thẫn thờ ở nhà, chi bằng ra ngoài đi dạo.
+她 寧可 多 花 錢 ， 也 要 買 好 的 。|Tā níngkě duō huā qián yě yào mǎi hǎo de|Cô ấy thà tốn thêm tiền cũng phải mua đồ tốt.
+與其 相信 運氣 ， 不如 相信 實力 。|Yǔqí xiāngxìn yùnqi bùrú xiāngxìn shílì|Thay vì tin vào vận may, chi bằng tin vào thực lực.
+我 寧願 走 遠路 ， 也 不 想 塞 在 路上 。|Wǒ níngyuàn zǒu yuǎnlù yě bù xiǎng sāi zài lùshàng|Tôi thà đi đường xa chứ không muốn kẹt giữa đường.
+與其 說 他 聰明 ， 不如 說 他 努力 。|Yǔqí shuō tā cōngmíng bùrú shuō tā nǔlì|Nói anh ấy thông minh thì chi bằng nói anh ấy chăm chỉ.
+與其 臨時 抱佛腳 ， 不如 平時 多 準備 。|Yǔqí línshí bàofújiǎo bùrú píngshí duō zhǔnbèi|Thay vì nước tới chân mới nhảy, chi bằng ngày thường chuẩn bị nhiều hơn.
+# c2f|C2|Căn cứ, lý do văn viết: 根據 · 憑 · 鑑於 · 依照 · 就…而論
+根據 統計 ， 全球 人口 仍 在 增加 。|Gēnjù tǒngjì quánqiú rénkǒu réng zài zēngjiā|Theo thống kê, dân số toàn cầu vẫn đang tăng.
+鑑於 天候 不佳 ， 活動 延期 舉行 。|Jiànyú tiānhòu bùjiā huódòng yánqí jǔxíng|Xét thấy thời tiết không tốt, hoạt động được dời ngày tổ chức.|活動鑑於天候不佳，延期舉行。
+憑 他 的 能力 ， 一定 能 勝任 。|Píng tā de nénglì yídìng néng shēngrèn|Với năng lực của anh ấy, chắc chắn đảm đương được.
+就 事 論 事 ， 這 不 全是 他 的 錯 。|Jiù shì lùn shì zhè bù quánshì tā de cuò|Xét đúng vào sự việc thì đây không hoàn toàn là lỗi của anh ấy.
+依照 規定 ， 遲到 三 次 視為 曠課 。|Yīzhào guīdìng chídào sān cì shìwéi kuàngkè|Theo quy định, đi trễ ba lần coi như trốn học.
+你 憑 什麼 說 我 不 行 ？|Nǐ píng shénme shuō wǒ bù xíng|Bạn lấy quyền gì mà nói tôi không làm được?|憑什麼你說我不行？
+鑑於 過去 的 教訓 ， 公司 加強 了 管理 。|Jiànyú guòqù de jiàoxùn gōngsī jiāqiáng le guǎnlǐ|Rút từ bài học trước đây, công ty đã siết chặt quản lý.|公司鑑於過去的教訓，加強了管理。
+根據 調查 結果 ， 多數 人 支持 改革 。|Gēnjù diàochá jiéguǒ duōshù rén zhīchí gǎigé|Theo kết quả khảo sát, đa số người ủng hộ cải cách.
+就 品質 而論 ， 這 一 款 最 理想 。|Jiù pǐnzhí érlùn zhè yì kuǎn zuì lǐxiǎng|Xét về chất lượng, mẫu này lý tưởng nhất.|這一款就品質而論，最理想。
+# c2g|C2|Phủ định nhấn mạnh, nói giảm: 無不 · 並非 · 未嘗不 · 不無 · 無非
+聽 了 他 的 故事 ， 在場 的 人 無不 落淚 。|Tīng le tā de gùshì zàichǎng de rén wúbù luòlèi|Nghe câu chuyện của anh ấy, những người có mặt không ai không rơi lệ.|在場的人聽了他的故事，無不落淚。
+他 的 成功 並非 偶然 。|Tā de chénggōng bìngfēi ǒurán|Thành công của anh ấy không phải ngẫu nhiên.
+換 個 角度 想 ， 這 未嘗 不 是 好事 。|Huàn ge jiǎodù xiǎng zhè wèicháng bú shì hǎoshì|Nghĩ theo góc khác thì đây chưa hẳn không phải chuyện tốt.
+你 的 擔心 不無 道理 。|Nǐ de dānxīn bùwú dàolǐ|Nỗi lo của bạn không phải không có lý.
+他 這麼 做 無非 是 想 引起 注意 。|Tā zhème zuò wúfēi shì xiǎng yǐnqǐ zhùyì|Anh ấy làm vậy chẳng qua là muốn gây chú ý.
+問題 並非 出 在 制度 ， 而是 執行 。|Wèntí bìngfēi chū zài zhìdù érshì zhíxíng|Vấn đề không nằm ở chế độ mà ở khâu thực hiện.
+週末 出國 走走 也 未嘗 不可 。|Zhōumò chūguó zǒuzǒu yě wèicháng bùkě|Cuối tuần ra nước ngoài dạo chơi cũng chẳng phải không được.
+這 項 改革 對 經濟 不無 影響 。|Zhè xiàng gǎigé duì jīngjì bùwú yǐngxiǎng|Cuộc cải cách này không phải không ảnh hưởng đến kinh tế.|對經濟這項改革不無影響。
+人們 追求 的 無非 是 平安 幸福 。|Rénmen zhuīqiú de wúfēi shì píng'ān xìngfú|Điều người ta theo đuổi chẳng qua là bình an hạnh phúc.|人們追求的無非是幸福平安。;平安幸福無非是人們追求的。
+看過 的 觀眾 無不 拍手 叫好 。|Kànguò de guānzhòng wúbù pāishǒu jiàohǎo|Khán giả đã xem không ai không vỗ tay khen hay.
+# c3a
+健康 乃 人生 最 大 的 財富 。|Jiànkāng nǎi rénshēng zuì dà de cáifù|Sức khỏe là tài sản lớn nhất của đời người.|人生最大的財富乃健康。
+人 無 信 則 不 立 。|Rén wú xìn zé bú lì|Người không có chữ tín thì không đứng vững được.
+三 人 行 ， 必 有 我 師 焉 。|Sān rén xíng bì yǒu wǒ shī yān|Ba người cùng đi, ắt có người là thầy ta.
+知己 知彼 ， 百戰 不殆 。|Zhījǐ zhībǐ bǎizhàn búdài|Biết mình biết người, trăm trận không nguy.|知彼知己，百戰不殆。
+有 其 父 必 有 其 子 。|Yǒu qí fù bì yǒu qí zǐ|Cha nào con nấy.
+凡事 皆 有 因果 。|Fánshì jiē yǒu yīnguǒ|Mọi việc đều có nhân quả.
+天下 無 不 散 之 筵席 。|Tiānxià wú bú sàn zhī yánxí|Trên đời không có bữa tiệc nào không tàn.
+勝敗 乃 兵家 常 事 。|Shèngbài nǎi bīngjiā cháng shì|Thắng bại là chuyện thường của nhà binh.
+水 滿 則 溢 ， 月 滿 則 虧 。|Shuǐ mǎn zé yì yuè mǎn zé kuī|Nước đầy thì tràn, trăng tròn thì khuyết.|月滿則虧，水滿則溢。
+學 而 不 思 則 罔 。|Xué ér bù sī zé wǎng|Học mà không suy nghĩ thì mờ mịt.
+四海 之內 皆 兄弟 。|Sìhǎi zhīnèi jiē xiōngdì|Bốn biển đều là anh em.
+己所不欲 ， 勿 施 於 人 。|Jǐsuǒbúyù wù shī yú rén|Điều mình không muốn thì đừng làm cho người khác.
+# c3b
+倘若 當初 聽 他 的 ， 就 不 會 後悔 。|Tǎngruò dāngchū tīng tā de jiù bú huì hòuhuǐ|Nếu lúc đầu nghe lời anh ấy thì đã không hối hận.|當初倘若聽他的，就不會後悔。
+眾人 意見 不一 ， 故 延後 表決 。|Zhòngrén yìjiàn bùyī gù yánhòu biǎojué|Ý kiến mọi người không thống nhất, vì vậy hoãn biểu quyết.
+他 年少 成名 ， 然而 晚年 十分 孤獨 。|Tā niánshào chéngmíng rán'ér wǎnnián shífēn gūdú|Ông nổi tiếng từ khi còn trẻ, nhưng cuối đời rất cô độc.
+見 無 人 應門 ， 他 遂 轉身 離去 。|Jiàn wú rén yìngmén tā suì zhuǎnshēn líqù|Thấy không có ai ra mở cửa, anh ấy bèn quay lưng bỏ đi.|他見無人應門，遂轉身離去。
+這 是 巧合 ， 抑或 是 命運 的 安排 ？|Zhè shì qiǎohé yìhuò shì mìngyùn de ānpái|Đây là trùng hợp, hay là sự sắp đặt của số phận?|這是命運的安排，抑或是巧合？
+兩 人 性格 相近 ， 遂 成為 知己 。|Liǎng rén xìnggé xiāngjìn suì chéngwéi zhījǐ|Hai người tính cách gần nhau, bèn trở thành tri kỷ.
+倘若 時光 能 倒流 ， 我 會 更 珍惜 。|Tǎngruò shíguāng néng dàoliú wǒ huì gèng zhēnxí|Nếu thời gian có thể quay lại, tôi sẽ trân trọng hơn.|時光倘若能倒流，我會更珍惜。
+此 路 年久失修 ， 故 禁止 通行 。|Cǐ lù niánjiǔshīxiū gù jìnzhǐ tōngxíng|Đường này lâu năm không tu sửa, vì vậy cấm lưu thông.
+理想 很 美好 ， 然而 現實 很 殘酷 。|Lǐxiǎng hěn měihǎo rán'ér xiànshí hěn cánkù|Lý tưởng thì đẹp, nhưng hiện thực rất tàn khốc.
+該 繼續 堅持 ， 抑或 就此 放棄 ？|Gāi jìxù jiānchí yìhuò jiùcǐ fàngqì|Nên tiếp tục kiên trì hay là bỏ cuộc tại đây?
+# c3c
+兇手 的 動機 依然 不得而知 。|Xiōngshǒu de dòngjī yīrán bùdé'érzhī|Động cơ của hung thủ vẫn chưa ai biết.
+他 只顧 賺錢 ， 殊不知 健康 已 亮 紅燈 。|Tā zhǐgù zhuànqián shūbùzhī jiànkāng yǐ liàng hóngdēng|Anh ấy chỉ lo kiếm tiền, nào ngờ sức khỏe đã báo động đỏ.
+由此可見 ， 溝通 有 多麼 重要 。|Yóucǐkějiàn gōutōng yǒu duōme zhòngyào|Qua đó có thể thấy giao tiếp quan trọng biết chừng nào.
+這 是 事實 ， 毋庸 多 言 。|Zhè shì shìshí wúyōng duō yán|Đây là sự thật, không cần nhiều lời.
+兩 人 為何 決裂 ， 外界 不得而知 。|Liǎng rén wèihé juéliè wàijiè bùdé'érzhī|Hai người vì sao tuyệt giao, bên ngoài không ai biết.
+由此可見 ， 計畫 趕 不上 變化 。|Yóucǐkějiàn jìhuà gǎn búshàng biànhuà|Qua đó có thể thấy kế hoạch không theo kịp thay đổi.
+她 以為 省 了 錢 ， 殊不知 上 了 當 。|Tā yǐwéi shěng le qián shūbùzhī shàng le dàng|Cô ấy tưởng tiết kiệm được tiền, nào ngờ bị gạt.
+由此可見 ， 傳言 並 不 可信 。|Yóucǐkějiàn chuányán bìng bù kěxìn|Qua đó có thể thấy lời đồn không hề đáng tin.
+# c3d|C2+|Thành ngữ trong câu: 半途而廢 · 一舉兩得 · 迫不及待 · 理所當然…
+做 事 不 能 半途而廢 。|Zuò shì bù néng bàntúérfèi|Làm việc không được bỏ dở giữa chừng.
+騎 車 上 班 既 環保 又 健康 ， 一舉兩得 。|Qí chē shàng bān jì huánbǎo yòu jiànkāng yìjǔliǎngdé|Đạp xe đi làm vừa bảo vệ môi trường vừa khỏe người, một công đôi việc.|騎車上班既健康又環保，一舉兩得。;騎車上班一舉兩得，既環保又健康。;騎車上班一舉兩得，既健康又環保。
+孩子們 迫不及待 地 打開 禮物 。|Háizimen pòbùjídài de dǎkāi lǐwù|Bọn trẻ nôn nóng mở quà.
+別 把 他 的 付出 當作 理所當然 。|Bié bǎ tā de fùchū dàngzuò lǐsuǒdāngrán|Đừng coi sự hy sinh của anh ấy là chuyện đương nhiên.
+新 產品 一 推出 便 供不應求 。|Xīn chǎnpǐn yì tuīchū biàn gōngbúyìngqiú|Sản phẩm mới vừa tung ra đã cung không đủ cầu.|一推出新產品便供不應求。
+他 說 話 總是 拐彎抹角 。|Tā shuō huà zǒngshì guǎiwānmòjiǎo|Anh ấy nói chuyện lúc nào cũng vòng vo.|他總是說話拐彎抹角。
+這 個 結果 完全 出乎意料 。|Zhè ge jiéguǒ wánquán chūhūyìliào|Kết quả này hoàn toàn ngoài dự đoán.
+面對 困難 ， 她 從不 怨天尤人 。|Miànduì kùnnán tā cóngbú yuàntiānyóurén|Đối mặt với khó khăn, cô ấy không bao giờ oán trời trách người.|她面對困難，從不怨天尤人。
+經 他 一 解釋 ， 我 才 恍然大悟 。|Jīng tā yì jiěshì wǒ cái huǎngrándàwù|Nghe anh ấy giải thích, tôi mới vỡ lẽ.|我經他一解釋，才恍然大悟。
+這 種 機會 可遇不可求 。|Zhè zhǒng jīhuì kěyùbùkěqiú|Cơ hội như vậy có duyên mới gặp, không thể cưỡng cầu.
+兩 家 公司 的 產品 大同小異 。|Liǎng jiā gōngsī de chǎnpǐn dàtóngxiǎoyì|Sản phẩm của hai công ty na ná như nhau.
+# c3e|C2+|Tục ngữ, danh ngôn: câu cố định, giữ đúng trật tự từng chữ
+百聞 不如 一見 。|Bǎiwén bùrú yíjiàn|Trăm nghe không bằng một thấy.
+路 遙 知 馬力 ， 日 久 見 人心 。|Lù yáo zhī mǎlì rì jiǔ jiàn rénxīn|Đường dài mới hay sức ngựa, ở lâu mới biết lòng người.
+塞翁 失 馬 ， 焉 知 非 福 。|Sāiwēng shī mǎ yān zhī fēi fú|Tái ông mất ngựa, biết đâu là phúc.
+一寸 光陰 一寸 金 。|Yícùn guāngyīn yícùn jīn|Một tấc thời gian một tấc vàng.
+千里 之 行 ， 始 於 足下 。|Qiānlǐ zhī xíng shǐ yú zúxià|Hành trình ngàn dặm bắt đầu từ bước chân đầu tiên.
+良藥 苦口 利 於 病 。|Liángyào kǔkǒu lì yú bìng|Thuốc đắng dã tật.
+滿 招 損 ， 謙 受 益 。|Mǎn zhāo sǔn qiān shòu yì|Tự mãn chuốc thiệt hại, khiêm tốn được lợi ích.
+活 到 老 ， 學 到 老 。|Huó dào lǎo xué dào lǎo|Sống đến già, học đến già.
+機 不可 失 ， 時 不 再 來 。|Jī bùkě shī shí bú zài lái|Cơ hội không thể bỏ lỡ, thời gian không quay lại.
+天下 無 難 事 ， 只 怕 有心人 。|Tiānxià wú nán shì zhǐ pà yǒuxīnrén|Trên đời không có việc gì khó, chỉ sợ lòng không bền.
+知足 者 常 樂 。|Zhīzú zhě cháng lè|Biết đủ thì thường vui.
+前人 種 樹 ， 後人 乘 涼 。|Qiánrén zhòng shù hòurén chéng liáng|Người trước trồng cây, người sau hóng mát.
+# c3f|C2+|Văn bản, thông báo: 敬請 · 特此 · 茲 · 凡…者 · 請勿 · 切勿
+凡 年 滿 十八 歲 者 皆 可 報名 。|Fán nián mǎn shíbā suì zhě jiē kě bàomíng|Những ai đủ mười tám tuổi đều có thể đăng ký.
+會場 內 請勿 飲食 。|Huìchǎng nèi qǐngwù yǐnshí|Trong hội trường xin đừng ăn uống.
+招待 不周 之 處 ， 敬請 見諒 。|Zhāodài bùzhōu zhī chù jìngqǐng jiànliàng|Có chỗ nào tiếp đãi chưa chu đáo, kính mong lượng thứ.
+茲 證明 該 生 在 本校 就讀 。|Zī zhèngmíng gāi shēng zài běnxiào jiùdú|Nay chứng nhận học sinh này đang theo học tại trường chúng tôi.
+會議 因故 取消 ， 特此 通知 。|Huìyì yīngù qǔxiāo tècǐ tōngzhī|Cuộc họp bị hủy vì có lý do, xin thông báo.|因故取消會議，特此通知。;因故會議取消，特此通知。
+貴重 物品 請 自行 保管 。|Guìzhòng wùpǐn qǐng zìxíng bǎoguǎn|Đồ quý giá xin tự bảo quản.|請自行保管貴重物品。
+凡 消費 滿 千元 者 ， 贈送 一 份 小禮 。|Fán xiāofèi mǎn qiānyuán zhě zèngsòng yí fèn xiǎolǐ|Ai mua đủ một ngàn đồng sẽ được tặng một phần quà nhỏ.
+夜間 行車 ， 切勿 超速 。|Yèjiān xíngchē qièwù chāosù|Lái xe ban đêm, tuyệt đối đừng chạy quá tốc độ.
+逾期 未 繳 者 ， 取消 資格 。|Yúqí wèi jiǎo zhě qǔxiāo zīgé|Ai quá hạn chưa đóng sẽ bị hủy tư cách.
+如 有 疑問 ， 請 洽 服務台 。|Rú yǒu yíwèn qǐng qià fúwùtái|Nếu có thắc mắc, xin liên hệ quầy phục vụ.
+本 活動 由 市政府 主辦 。|Běn huódòng yóu shìzhèngfǔ zhǔbàn|Hoạt động này do chính quyền thành phố tổ chức.
+非 工作 人員 請勿 入內 。|Fēi gōngzuò rényuán qǐngwù rùnèi|Không phải nhân viên xin đừng vào.
+# c3g|C2+|Câu hỏi tu từ, nhấn mạnh văn viết: 豈 · 何嘗 · 莫非 · 何…之有 · 莫不
+這 豈 是 一朝一夕 能 做到 的 ？|Zhè qǐ shì yìzhāoyíxì néng zuòdào de|Đây đâu phải chuyện một sớm một chiều mà làm được?|這豈能是一朝一夕做到的？
+我 何嘗 不 想 早 點 回 家 ？|Wǒ hécháng bù xiǎng zǎo diǎn huí jiā|Tôi đâu phải không muốn về nhà sớm?
+莫非 你 早 就 知道 結果 了 ？|Mòfēi nǐ zǎo jiù zhīdào jiéguǒ le|Chẳng lẽ bạn đã biết kết quả từ lâu?|你莫非早就知道結果了？
+盡 自己 的 本分 ， 何 罪 之 有 ？|Jìn zìjǐ de běnfèn hé zuì zhī yǒu|Làm tròn bổn phận của mình thì có tội gì?
+全國 人民 莫不 為 此 感到 驕傲 。|Quánguó rénmín mòbù wèi cǐ gǎndào jiāo'ào|Nhân dân cả nước không ai không tự hào về điều này.|為此全國人民莫不感到驕傲。;全國人民為此莫不感到驕傲。
+真理 豈 容 歪曲 ？|Zhēnlǐ qǐ róng wāiqū|Chân lý há để bị bóp méo?
+人生 何嘗 不 是 一 場 旅行 ？|Rénshēng hécháng bú shì yì chǎng lǚxíng|Đời người chẳng phải cũng là một chuyến đi sao?
+莫非 他 真的 忘 了 我們 的 約定 ？|Mòfēi tā zhēnde wàng le wǒmen de yuēdìng|Chẳng lẽ anh ấy thật sự quên lời hẹn của chúng tôi?|他莫非真的忘了我們的約定？
+你 不 說 ， 我 豈 會 知道 ？|Nǐ bù shuō wǒ qǐ huì zhīdào|Bạn không nói thì làm sao tôi biết được?
+區區 小事 ， 何足掛齒 。|Qūqū xiǎoshì hézúguàchǐ|Chuyện nhỏ thôi, có đáng gì mà nhắc.

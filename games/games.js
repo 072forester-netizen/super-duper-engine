@@ -1856,7 +1856,7 @@
     const speed = () => 0.011 + Math.min(done, 40) * 0.00028 + (lv - 1) * 0.0008;
     let opts = [];
     function next() {
-      if (i >= pool.length) { i = 0; pool = fresh('measure', pool, (x) => x.hz); }
+      if (i >= pool.length) { i = 0; pool = fresh('measure', pool, (x) => x.k || x.hz); }
       const n = pool[i++];
       const ans = n.a[Math.floor(Math.random() * n.a.length)];
       const bad = shuffle(L.cls.filter((c) => c.m !== '個' && !n.ok.includes(c.m) && c.lv <= lv + 1)).slice(0, 3).map((c) => c.m);
@@ -2887,11 +2887,14 @@
 
   function playOrder(lv) {
     let pool = DATA.sents.filter((s) => lv === 'all' || s.lv === lv);
-    // mỗi điểm ngữ pháp tối đa 1 câu mỗi lượt cho đa dạng
-    const seen = new Set();
-    // mỗi điểm ngữ pháp một câu trước, hết thì mới tới câu thứ hai của cùng điểm
-    const ord = fresh('order', pool, (s) => s.zh), qs = ord.filter((s) => (seen.has(s.g) ? false : seen.add(s.g)));
-    qs.push(...ord.filter((s) => !qs.includes(s)));
+    // mỗi điểm ngữ pháp một câu trước, hết thì mới tới câu thứ hai của cùng điểm; câu vừa làm đúng trong 7 ngày luôn đứng sau câu chưa gặp (2.44.0)
+    const deal = () => {
+      const S = seenOf('order'), d = today(), old = (s) => { const r = S[s.zh]; return !!(r && r[1] && d - r[0] < REST); };
+      const ord = fresh('order', pool, (s) => s.zh), seen = new Set(), neu = ord.filter((s) => !old(s));
+      const one = neu.filter((s) => (seen.has(s.g) ? false : seen.add(s.g)));
+      return one.concat(neu.filter((s) => !one.includes(s)), ord.filter(old));
+    };
+    const qs = deal();
     let n = 0, right = 0, lives = livesOf('order');
     const L0 = lives, wrong = [];
     music('order');
@@ -3010,7 +3013,8 @@
         Scene.light(right); const bh = $('#or-bag').offsetHeight;
         $('#or-bag').outerHTML = `<div class="card or-out ${ok ? 'ok' : 'bad'}" style="min-height:${bh}px"><b>${ok ? 'Đúng rồi!' : late ? 'Hết giờ. Câu đúng là:' : 'Chưa đúng. Câu đúng là:'}</b>
           <div class="exr"><div class="exr-t"><div class="zh exr-zh">${esc(s.zh)}</div><div class="py-line">${esc(s.tiles.map((t) => t[1]).filter(Boolean).join(' '))}</div><div class="note">${esc(s.t)}</div></div>${sayBtn(s.zh)}</div></div>`;
-        const go = lives > 0 && n + 1 < qs.length;
+        const go = lives > 0;
+        if (go && n + 1 >= qs.length) qs.push(...deal()); // hết kho thì chia lại, ván chỉ dừng khi hết mạng
         $('#or-acts').innerHTML = endBtn('or-next', go, true);
         const box = $('.or-full .ga-in'); if (box.scrollHeight > box.clientHeight + 2) box.scrollTo({ top: box.scrollHeight, behavior: 'smooth' }); // máy nhỏ, câu dài: cuộn tới đáp án
         sayAns(s.zh);
