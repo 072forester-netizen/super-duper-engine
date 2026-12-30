@@ -1,6 +1,6 @@
 /* =====================================================================
    象 Bộ thủ bằng hình (2.48.0; ForesterX 2026-12-30: "lập một trang về tạo hình ảnh, sinh động của từng bộ thủ")
-   Mỗi bộ trong 214 bộ có một hình cử động; mở một bộ thì hình mờ đi, chữ viết theo đúng thứ tự nét đè lên chính hình đó.
+   Mỗi bộ trong 214 bộ có một hình cử động; mở một bộ thì hình mờ đi, rồi đường nét của hình uốn thành nét chữ (các bộ hay gặp), hoặc chữ viết theo thứ tự nét đè lên hình.
    Hình tự vẽ ở tools/hinh/*.txt, sinh ra data/hinh.json bằng tools/build_hinh.py. Không điểm, không lưu gì.
    games.js gọi Hinh(K) và đưa sang các hàm dùng chung.
    ===================================================================== */
@@ -76,6 +76,35 @@ window.Hinh = (K) => {
     return `<g transform="translate(14 158) scale(.168 -.168)"><defs>${d.net.map(([o], i) => `<clipPath id="hx-c${i}"><path d="${o}"/></clipPath>`).join('')}</defs>
       ${d.net.map(([o]) => `<path class="hx-halo" d="${o}"/>`).join('')}${d.net.map(([, m], i) => `<g clip-path="url(#hx-c${i})"><path class="hx-ink" pathLength="1" d="${m}" style="animation-delay:${Math.round(i * step)}ms;animation-duration:${Math.round(step * 1.5)}ms"/></g>`).join('')}</g>`;
   };
+  /* Hình uốn thành chữ (2.49.0): bộ có d.bien thì mỗi nét chữ là một đường có sẵn trong hình, uốn dần thành nét đó. */
+  const N = 24, UON = 950, WHITE = [255, 255, 255];
+  const morph = (d) => `<g class="hx-mo">${d.bien.map(([c, w, p]) => `<path fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" d="${p}"/>`).join('')}</g>
+    <g transform="translate(14 158) scale(.168 -.168)" fill="#fff">${d.net.map(([o]) => `<path class="hx-fin" opacity="0" d="${o}"/>`).join('')}</g>`;
+  function bend(d, sv) {
+    const fin = $$('.hx-fin', sv), step = Math.min(170, 900 / d.net.length);
+    const pts = (el) => { const L = el.getTotalLength(); return Array.from({ length: N }, (_, i) => { const p = el.getPointAtLength(L * i / (N - 1)); return [p.x, p.y]; }); };
+    const probe = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    const ln = $$('.hx-mo path', sv).map((el, i) => {
+      const [c, w, p] = d.bien[i]; el.setAttribute('d', p); const from = pts(el);
+      probe.setAttribute('d', d.net[i][1]);
+      return { el, p, w, from, to: pts(probe).map(([x, y]) => [x * .168 + 14, 158 - y * .168]), rgb: [1, 3, 5].map((k) => parseInt(c.slice(k, k + 2), 16)) };
+    });
+    const mix = (a, b, k) => a + (b - a) * k;
+    const at = (ms) => ln.forEach((o, i) => {
+      const u = Math.max(0, Math.min(1, (ms - i * step) / UON)), k = u < .5 ? 4 * u ** 3 : 1 - (-2 * u + 2) ** 3 / 2, f = Math.max(0, Math.min(1, (u - .8) / .2));
+      o.el.setAttribute('d', u ? 'M' + o.from.map(([x, y], j) => `${mix(x, o.to[j][0], k).toFixed(1)} ${mix(y, o.to[j][1], k).toFixed(1)}`).join('L') : o.p);
+      o.el.setAttribute('stroke-width', mix(o.w, 11, k).toFixed(1));
+      o.el.setAttribute('stroke', `rgb(${o.rgb.map((v, j) => Math.round(mix(v, WHITE[j], k * k))).join()})`);
+      o.el.setAttribute('opacity', u === 1 ? 0 : 1); fin[i].setAttribute('opacity', f.toFixed(2));
+    });
+    let raf = 0;
+    const stop = () => cancelAnimationFrame(raf);
+    return { stop, end: () => { stop(); at(1e6); }, play: () => {
+      stop(); at(0); let t0 = 0; const total = 500 + UON + step * ln.length; // nửa giây đầu: hình mờ đi, chỉ còn các đường sắp uốn
+      const f = (t) => { t0 = t0 || t; at(Math.max(0, t - t0 - 500)); if (t - t0 < total && sv.isConnected) raf = requestAnimationFrame(f); };
+      raf = requestAnimationFrame(f);
+    } };
+  }
   function one(n) {
     const d = D[n], r = R(n), PH = [['pic', 'Hình'], ['now', 'Chữ']];
     const seq = found().includes(n) ? found() : order(), i = seq.indexOf(n), go = (k) => seq[(i + k + seq.length) % seq.length];
@@ -83,7 +112,7 @@ window.Hinh = (K) => {
     defs();
     app.innerHTML = `${back('#/hinh', 'Bộ thủ bằng hình')}
       <div class="pg pg-hx1"><section class="hx-left"><div class="hx-stage run" id="hx-stage" data-ph="pic" role="img" aria-label="Hình bộ ${esc(r.hv)}: ${esc(r.vi)}"><svg class="hx" viewBox="0 0 200 200" aria-hidden="true">${scene(d)}
-          <rect class="hx-dim" width="200" height="200"/><g class="hx-now">${ink(d)}</g></svg></div>
+          <rect class="hx-dim" width="200" height="200"/><g class="hx-now">${d.bien ? morph(d) : ink(d)}</g></svg></div>
         <div class="hx-ph" id="hx-ph">${PH.map(([k, t]) => `<button class="gm-pick" type="button" data-k="${k}">${t}</button>`).join('')}</div>
         <div class="hx-nav">${step(-1, 'Trước')}${step(1, 'Tiếp')}</div></section>
       <section class="card hx-info"><div class="hx-h"><span class="zh no-tone">${esc(main(n))}</span><div><h1>${esc(r.hv[0].toUpperCase() + r.hv.slice(1))}</h1><p>${r.py ? `<span class="pt-py">${esc(r.py)}</span> · ` : ''}${esc(r.vi)}</p></div>${sayBtn(main(n))}</div>
@@ -91,10 +120,12 @@ window.Hinh = (K) => {
         ${K.vars(n)}${K.alt(n) ? `<div${r.var ? ' class="pc-hide"' : ''}><p class="hx-y"><b>Khi làm bộ phận</b><span class="zh no-tone">${esc(K.alt(n))}</span></p></div>` : ''}
         ${K.ex(n)}<p class="note">Bộ số ${n} · ${r.st} nét</p></section></div>`;
     const st = $('#hx-stage'), sv = $('.hx', st);
+    const uon = d.bien && bend(d, sv);
     let t = 0;
     const show = (k, auto) => {
       clearTimeout(t);
       st.dataset.ph = k; sv.classList.remove('wr'); void sv.getBoundingClientRect(); sv.classList.add('wr'); // viết lại từ nét đầu
+      if (uon) { if (k !== 'now') uon.stop(); else if (still()) uon.end(); else uon.play(); }
       $$('.gm-pick', $('#hx-ph')).forEach((b) => { b.classList.toggle('on', b.dataset.k === k); b.setAttribute('aria-pressed', b.dataset.k === k); });
       if (auto && k === 'pic') t = setTimeout(() => { if (st.isConnected) show('now'); }, 2600);
     };
@@ -111,7 +142,7 @@ window.Hinh = (K) => {
       if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') { e.preventDefault(); $(e.key === 'ArrowLeft' ? '#hx-prev' : '#hx-next').click(); }
     };
     document.addEventListener('keydown', key);
-    K.onLeave(() => { clearTimeout(t); document.removeEventListener('keydown', key); });
+    K.onLeave(() => { clearTimeout(t); if (uon) uon.stop(); document.removeEventListener('keydown', key); });
   }
 
   function view(arg) {
