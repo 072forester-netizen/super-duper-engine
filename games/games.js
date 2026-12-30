@@ -96,6 +96,7 @@
   G.conv = G.conv || { len: 20, best: {} };
   let EX = null;   // 考 Kỳ thi TOCFL (games/exam.js), dựng ở cuối tệp
   let MC = null;   // Thử nói bằng micro (games/mic.js), dựng ở cuối tệp
+  let HX = null, hxFrom = '#/', wasPage = '';   // 象 Bộ thủ bằng hình (games/hinh.js), dựng ở cuối tệp
   let DY = null;   // 程 Hành trình mỗi ngày (games/day.js), dựng ở cuối tệp
   /* Bắt thanh điệu, Xếp câu (2.35.0): bl = kỷ lục từng cấp, để Chỉ số tính theo cấp đã đạt kỷ lục chứ không theo nút đang chọn.
      Kỷ lục từ bản cũ không ghi cấp: tìm cấp trong bảng tuần, không có thì lấy cấp đang chọn, ghi lại một lần. */
@@ -1022,7 +1023,9 @@
     if (lastSong !== 'lobby') { lastSong = null; Music.stop(); }
     const [name, arg] = location.hash.replace(/^#\/?/, '').split('/');
     const pop = $('.dy-pop'); if (pop) pop.remove();
-    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, exam: (a) => EX.view(a), day: () => DY.view(), ...(MC && { mic: () => MC.view() }), level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
+    if (name === 'hinh' && wasPage !== 'hinh') hxFrom = wasPage === 'radicals' ? '#/radicals' : '#/'; // nút quay lại về đúng nơi đã vào
+    wasPage = name;
+    const v = { tones: viewTones, order: viewOrder, taipei: viewTaipei, pairs: viewPairs, parts: viewParts, radicals: viewRad, listen: viewListen, measure: viewMeasure, fill: viewFill, chain: viewChain, conv: viewConv, nums: viewNums, opp: viewOpp, again: viewAgain, exam: (a) => EX.view(a), day: () => DY.view(), ...(MC && { mic: () => MC.view() }), ...(HX && { hinh: (a) => HX.view(a) }), level: viewLevel, keys: viewKeys, rank: viewRank, sync: viewSync, duel: viewDuel }[name] || viewHome;
     if (SITE.solo) Lobby.go(v === viewHome ? '' : name, arg, () => v(arg));
     else { v(arg); window.scrollTo(0, 0); }
   }
@@ -1395,6 +1398,7 @@
         ${card('#/listen', '聽', 'Nghe chọn chữ', 'Nghe từ, chạm đúng chữ Hán giữa các từ đọc gần giống', G.listen.best[G.listen.lv] ? 'Kỷ lục ' + G.listen.best[G.listen.lv] : '', 1)}
         ${card('#/parts', '部', 'Ghép bộ thủ', 'Ghép chữ từ bộ phận, tìm họ chữ, tìm bộ gợi âm', nkAll ? 'Thuộc ' + nkAll : '', 0)}
         ${card('#/radicals', '首', 'Học bộ thủ', 'Nhớ 214 bộ thủ: hình, âm Hán Việt, nghĩa, chữ hay gặp', radKnown(radList('all')) ? 'Nhớ ' + radKnown(radList('all')) + '/214' : '', 2)}
+        ${HX ? card('#/hinh', '象', 'Bộ thủ bằng hình', 'Mỗi bộ thủ một hình cử động, coi hình biến thành chữ', '214 hình', 3) : ''}
         ${card('#/measure', '量', 'Lượng từ', 'Danh từ rơi xuống, chạm đúng lượng từ: 本, 張, 件, 條…', G.measure.best[G.measure.lv] ? 'Kỷ lục ' + G.measure.best[G.measure.lv] : '', 1)}
         ${card('#/fill', '填', 'Điền từ', 'Chọn từ đúng cho chỗ trống: từ vựng, ngữ pháp, đoạn văn kiểu đề TOCFL', G.fill.best[G.fill.lv] ? 'Kỷ lục ' + G.fill.best[G.fill.lv] : '', 2)}
         ${card('#/chain', '接', 'Nối chữ', 'Ghép chữ thành từ, tìm đường tới chữ Đích', G.chain.best[G.chain.lv] ? 'Kỷ lục ' + G.chain.best[G.chain.lv] : '', 0)}
@@ -3769,12 +3773,16 @@
     return V ? `<div class="rd-var pc-only"><p class="note">Biến thể (dạng khi làm bộ phận):</p>${V.map((v) => `<div class="rd-vr"><span class="zh no-tone rd-vf">${esc(v.f)}</span>
       <span><b>${esc(v.ten)}</b> · <span class="note">${esc(v.vt)}</span><br>${esc(v.y)}<span class="rd-vxs">${varEx(v)}</span></span></div>`).join('')}</div>` : '';
   };
-  function radCard(n) {
+  const radEx = (n) => {
     const R = DATA.bjRad[n];
     const ex = (R.ex || []).map((e) => `<button class="rd-ex" data-say="${esc(e.hz)}"><span class="zh">${esc(e.hz)}</span><span class="py-line">${esc(e.py)}</span>${e.vi ? `<span class="note">${e.w ? `<span class="zh no-tone">${esc(e.w)}</span>: ` : ''}${esc(e.vi)}</span>` : ''}</button>`).join('');
-    return `<div class="rd-card"><div class="rd-head"><span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${radPy(R)}${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note${DATA.bjRad[n].var ? ' pc-hide' : ''}">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
+    return ex ? `<p class="note">Chữ hay gặp (chạm để nghe):</p><div class="rd-exs">${ex}</div>` : '<p class="note">Không có chữ TOCFL nào tra bộ này; vẫn nên biết để tra từ điển.</p>';
+  };
+  function radCard(n) {
+    const R = DATA.bjRad[n], pic = HX ? HX.pic(n) : '';
+    return `<div class="rd-card"><div class="rd-head">${pic ? `<span class="rd-pic run">${pic}</span>` : ''}<span class="zh no-tone rd-big">${esc(radMain(n))}</span><span><b>Bộ ${n} · ${radPy(R)}${esc(R.hv)}</b><br>${esc(R.vi)}${radAlt(n) ? `<br><span class="note${DATA.bjRad[n].var ? ' pc-hide' : ''}">Dạng khi làm bộ phận: <span class="zh no-tone">${esc(radAlt(n))}</span></span>` : ''}<br><span class="note">${R.st} nét · ${R.n} chữ TOCFL thuộc bộ này</span></span></div>
       ${radVar(n)}
-      ${ex ? `<p class="note">Chữ hay gặp (chạm để nghe):</p><div class="rd-exs">${ex}</div>` : '<p class="note">Không có chữ TOCFL nào tra bộ này; vẫn nên biết để tra từ điển.</p>'}</div>`;
+      ${radEx(n)}</div>`;
   }
   function viewRad(arg) {
     G.rad = G.rad || { ask: 'zh', set: 'common', k: {} };
@@ -3794,7 +3802,8 @@
     });
     const bar = $('.pt-bar i'); if (bar) bar.style.width = bar.dataset.p + '%';
     const nv = Object.values(DATA.bjRad).filter((R) => R.var).length;
-    $('#gm-go').insertAdjacentHTML('afterend', `<a class="btn gm-go2 pc-only" href="#/radicals/bang">Bảng 214 bộ thủ · ${nv} bộ có biến thể</a>`);
+    if (HX) HX.load().catch(() => {}); // hình nhỏ trong thẻ giải thích; chưa tải kịp thì thẻ vẫn như cũ
+    $('#gm-go').insertAdjacentHTML('afterend', `${HX ? '<a class="btn gm-go2" href="#/hinh">Coi 214 bộ thủ bằng hình</a>' : ''}<a class="btn gm-go2 pc-only" href="#/radicals/bang">Bảng 214 bộ thủ · ${nv} bộ có biến thể</a>`);
   }
   // Bảng tra 214 bộ thủ và biến thể: chỉ bản máy tính (màn hình ≥ 960px)
   function viewRadTable() {
@@ -4740,6 +4749,12 @@
 
   /* Thử nói bằng micro: đo máy nhận giọng tiếng Trung tới đâu, nằm ở games/mic.js */
   if (SITE.solo && window.Mic) MC = window.Mic({ $, app, esc, back, sayBtn, ns: NS, quiet: () => { lastSong = null; Music.stop(); }, onLeave: (f) => { cleanup = f; } });
+
+  /* 象 Bộ thủ bằng hình: 214 hình cử động, hình biến thành chữ, nằm ở games/hinh.js */
+  if (SITE.solo && window.Hinh) HX = window.Hinh({
+    $, $$, app, esc, back, sayBtn, sfx, rad: () => DATA.bjRad, main: radMain, alt: radAlt, vars: radVar, ex: radEx, from: () => hxFrom, onLeave: (f) => { cleanup = f; },
+    get: (u) => fetch(dataUrl(u)).then((r) => { if (!r.ok) throw new Error(u); return r.json(); })
+  });
 
   /* ---------- khởi động ---------- */
   /* v5.16.0 (người dùng 2026-12-21 "xóa web trò chơi trong web học"): /games không còn trong web học, chuyển sang /choi.

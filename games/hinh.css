@@ -1,0 +1,65 @@
+/* 象 Bộ thủ bằng hình (games/hinh.js). Hình là tranh sáng màu trên nền tối của web; mọi cử động chỉ dùng transform và opacity (trừ nét nước chảy, nét chữ). */
+#hinh-defs { position: absolute; width: 0; height: 0; }
+.hx { display: block; width: 100%; aspect-ratio: 1; stroke-linecap: round; stroke-linejoin: round; }
+.ha, .hf { animation: var(--d, 3s) ease-in-out var(--w, 0s) infinite; animation-play-state: paused; transform-box: view-box; }
+.run .ha, .run .hf { animation-play-state: running; }
+.h-sway { animation-name: h-sway; } .h-bob { animation-name: h-bob; } .h-slide { animation-name: h-slide; }
+.h-go { animation-name: h-go; animation-timing-function: linear; } .h-fall { animation-name: h-fall; animation-timing-function: ease-in; } .h-rise { animation-name: h-rise; animation-timing-function: ease-out; }
+.h-pulse { animation-name: h-pulse; } .h-blink { animation-name: h-blink; animation-duration: var(--d, 4s); } .h-spin { animation-name: h-spin; animation-timing-function: linear; }
+.h-grow { animation-name: h-grow; } .h-pop { animation-name: h-pop; } .h-hit { animation-name: h-hit; } .h-fade { animation-name: h-fade; } .h-shake { animation-name: h-shake; animation-duration: var(--d, .5s); } .h-open { animation-name: h-open; }
+.hf { stroke-dasharray: 16 10; animation: h-flow 1.1s linear infinite; }
+@keyframes h-sway { 0%, 100% { transform: rotate(calc(var(--a) * -1deg)); } 50% { transform: rotate(calc(var(--a) * 1deg)); } }
+@keyframes h-bob { 0%, 100% { transform: none; } 50% { transform: translateY(calc(var(--a) * -1px)); } }
+@keyframes h-slide { 0%, 100% { transform: translateX(calc(var(--a) * -1px)); } 50% { transform: translateX(calc(var(--a) * 1px)); } }
+@keyframes h-go { 0% { transform: translateX(calc(var(--a) * -1px)); opacity: 0; } 12%, 88% { opacity: 1; } 100% { transform: translateX(calc(var(--a) * 1px)); opacity: 0; } }
+@keyframes h-fall { 0% { transform: none; opacity: 0; } 15%, 80% { opacity: 1; } 100% { transform: translateY(calc(var(--a) * 1px)); opacity: 0; } }
+@keyframes h-rise { 0% { transform: none; opacity: 0; } 25%, 60% { opacity: 1; } 100% { transform: translateY(calc(var(--a) * -1px)); opacity: 0; } }
+@keyframes h-pulse { 0%, 100% { transform: none; } 50% { transform: scale(calc(1 + var(--a) / 100)); } }
+@keyframes h-blink { 0%, 92%, 100% { transform: none; } 96% { transform: scaleY(.1); } }
+@keyframes h-spin { to { transform: rotate(360deg); } }
+@keyframes h-grow { 0% { transform: scale(.2); opacity: 0; } 45%, 85% { transform: none; opacity: 1; } 100% { transform: none; opacity: 0; } }
+@keyframes h-pop { 0%, 15% { transform: scale(0); } 35% { transform: scale(1.12); } 45%, 90% { transform: none; } 100% { transform: scale(0); } }
+@keyframes h-hit { 0%, 55%, 100% { transform: none; } 30% { transform: rotate(calc(var(--a) * 1deg)); } }
+@keyframes h-fade { 0%, 100% { opacity: 1; } 50% { opacity: .15; } }
+@keyframes h-shake { 0%, 100% { transform: translateX(calc(var(--a) * -1px)); } 50% { transform: translateX(calc(var(--a) * 1px)); } }
+@keyframes h-open { 0%, 15%, 100% { transform: none; } 50%, 75% { transform: scaleX(.35); } }
+@keyframes h-flow { to { stroke-dashoffset: -52; } }
+
+.pg-hinh { gap: 16px; }
+.hx-q { width: 100%; max-width: 480px; min-height: 48px; padding: 8px 16px; border: 1px solid var(--line); border-radius: var(--r-m); background: var(--sf); color: var(--text); font: inherit; }
+.hx-q:focus-visible { outline: 2px solid var(--lit); outline-offset: 2px; }
+html.solo .pg .hx-f { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 4px 16px; }
+.hx-f::-webkit-scrollbar { display: none; } .hx-f .gm-pick { flex: none; white-space: nowrap; }
+#hx-list { display: grid; gap: 32px; } #hx-list h2 { margin: 0 0 12px; } #hx-list h2 small { color: var(--muted); font: 600 var(--fs-4)/1 var(--disp); }
+.hx-g { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 12px; }
+.hx-t { display: block; overflow: hidden; border-radius: var(--r-l); background: var(--sf); color: var(--text); text-decoration: none; transition: transform .18s var(--ease); content-visibility: auto; contain-intrinsic-size: 148px 224px; }
+.hx-t:active { transform: scale(.98); } .hx-t:focus-visible { outline: 2px solid var(--lit); outline-offset: 2px; }
+@media (hover: hover) { .hx-t:hover { background: var(--sf-2); } }
+.hx-c { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 12px; padding: 12px; }
+.hx-c .zh { font-size: var(--zh-m); line-height: 1.1; } .hx-c b { display: block; font: 600 var(--fs-3)/1.3 var(--disp); }
+.hx-c small { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; min-height: 2.6em; color: var(--muted); font-size: var(--fs-5); line-height: 1.3; }
+
+.hx-left { display: grid; gap: 12px; justify-items: center; align-content: start; }
+.hx-stage { width: min(100%, 440px, 56vh); min-width: 240px; overflow: hidden; border-radius: var(--r-l); cursor: pointer; touch-action: pan-y; }
+.hx-ph { display: flex; justify-content: center; gap: 8px; }
+.hx-dim { fill: #081020; opacity: 0; transition: opacity .7s; } .hx-now { opacity: 0; transition: opacity .45s; }
+[data-ph="now"] .hx-dim { opacity: .56; }
+[data-ph="now"] .hx-now { opacity: 1; }
+.hx-halo { fill: #fff; opacity: .16; } .hx-ink { fill: none; stroke: #fff; stroke-width: 190; stroke-linecap: round; stroke-dasharray: 1 2; stroke-dashoffset: 0; }
+[data-ph="now"] .wr .hx-ink { animation: hx-ink .3s ease-in-out both; }
+@keyframes hx-ink { from { stroke-dashoffset: 1.02; } to { stroke-dashoffset: 0; } }
+.hx-info { display: grid; gap: 16px; align-content: start; } .hx-info > * { margin: 0; }
+.hx-h { display: grid; grid-template-columns: auto minmax(0, 1fr) 36px; align-items: center; gap: 16px; } .hx-h > .zh { font-size: 4rem; line-height: 1.1; color: var(--sunlit); } .hx-h h1, .hx-h p { margin: 0; }
+.hx-y { display: grid; gap: 4px; line-height: 1.55; } .hx-y b { color: var(--muted); font: 600 var(--fs-4)/1.3 var(--disp); } .hx-y .zh { font-size: var(--zh-m); }
+.hx-info .rd-ex { background: var(--sf-2); color: var(--text); box-shadow: none; } .hx-info .rd-ex :is(.zh, .py-line, .note) { color: inherit; } .hx-info .rd-ex:active { transform: scale(.98); } /* ngoài sân chơi: phẳng */
+.hx-nav { width: 100%; max-width: 480px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; } html.solo .hx-nav .btn { margin: 0; min-height: 48px; }
+@media (min-width: 960px) {
+  html.solo .pg .hx-f { flex-wrap: wrap; margin: 0; padding: 0; }
+  .hx-g { grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); gap: 16px; }
+  .pg-hx1 { grid-template-columns: minmax(0, 480px) minmax(0, 1fr); gap: 24px; } .hx-stage { width: min(100%, 480px, 60vh); } .hx-left { position: sticky; top: 80px; align-self: start; }
+}
+@media (orientation: landscape) and (max-height: 500px) { .pg-hx1 { grid-template-columns: 240px minmax(0, 1fr); } }
+/* Hình nhỏ trong thẻ giải thích của trò Học bộ thủ */
+.rd-head:has(.rd-pic) { grid-template-columns: 72px minmax(0, 1fr); } .rd-head:has(.rd-pic) > span:last-child { grid-column: 2; grid-row: 1 / 3; }
+.rd-pic { display: block; width: 72px; grid-column: 1; grid-row: 2; align-self: start; overflow: hidden; border-radius: var(--r-m); }
+@media (prefers-reduced-motion: reduce) { .ha, .hf, .hx-ink { animation: none !important; } .hx-dim, .hx-now, .hx-t { transition: none; } }

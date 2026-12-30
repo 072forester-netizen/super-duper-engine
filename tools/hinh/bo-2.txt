@@ -1,0 +1,60 @@
+@21 an | Hình cái muỗng cán dài, cũng giống một người ngồi quay lưng lại.
+room
+u bowl 112 128 1.200 ; e o 112 128 36 9 ; ( bob 80 90 2 8 ; ( sway 76 100 2 5 ; l x 10 M128 40L82 108 ; e x 72 122 20 14 ; e w/.5 68 118 9 5 ; ) ; ) ; u steam 134 108 .8
+@22 do | Hình cái hộp nhìn từ cạnh, mở một bên để bỏ đồ vô.
+room
+p n M34 40H166V60H56V146H166V166H34Z ; p N M56 60H166V68H64V146H56Z ; ( slide 120 100 2.600 14 ; q r 92 92 50 50 6 ; q y 113 92 8 50 0 ; q y 92 113 50 8 0 ; c y 108 86 8 ; c y 126 86 8 ; )
+@23 dong | ~ Cái hộp có nắp, giấu món đồ bên trong không cho ai thấy.
+cave
+p n M34 36H166V54H54V146H166V164H34Z ; ( slide 130 100 3.200 8 ; u baby 108 108 1.050 ; ) ; ( slide 150 100 3.200 -6 ; p p M134 54H168V146H134Q144 100 134 54Z ; )
+@24 so | Chữ xưa là một nét sổ có thắt nút ở giữa, như sợi dây thắt nút để đếm.
+paper
+( sway 100 24 3 3 ; l n 8 M100 24V176 ; l n 8 M28 100H172 ; c r 100 100 17 ; l N 3 M88 92L112 108M112 92L88 108 ; c o 52 100 8 ; c o 148 100 8 ; c o 100 52 8 ; c o 100 150 8 ; )
+@25 y | Hình vết nứt trên mai rùa khi hơ lửa, người xưa coi vết nứt để bói.
+cave
+e G 100 98 66 58 ; e g 100 94 56 48 ; l G 4 M100 46L74 72L80 108L100 124L120 108L126 72ZM74 72L48 78M126 72L152 78M80 108L58 128M120 108L142 128 ; ( fade 100 90 1.800 ; l K 7 M94 44V146M94 84L124 102 ; ) ; u flame 72 178 .5 ; u flame 100 182 .6 ; u flame 128 178 .5
+@26 nguoi | Hình người quỳ gối; chữ có bộ này hay nói về cúi, quỳ, con dấu.
+peach
+e K/.12 100 166 54 7 ; ( sway 96 158 2.600 5 ; l r 24 M94 82Q88 112 98 136 ; l B 17 M98 140H138M98 140Q74 152 66 162H116 ; l s 9 M98 88Q124 100 136 128 ; u boy 100 52 1.150 ; )
+@27 nuoc | Hình vách núi dựng đứng, bên dưới có chỗ trú.
+sky
+u cloud 130 44 .6 ; p X M26 176V34L60 26H172L160 58H84L70 176Z ; p x M26 34L60 26H172L166 42H60L44 90Z ; p g M56 28Q112 12 174 26L168 36H58Z ; ( bob 120 130 1.400 4 ; u man 124 122 .72 ; )
+@28 y | ~ Cánh tay cong lại ôm phần của mình: ý riêng tư.
+lilac
+( sway 100 150 2.800 3 ; u boy 66 60 1.150 ; q p 44 82 44 66 18 ; l s 14 M84 92Q130 96 132 134Q118 156 76 146 ; ) ; ( pulse 104 116 2.200 7 ; p r M86 110C86 98 100 98 104 108C108 98 122 98 122 110C122 124 104 134 104 134C104 134 86 124 86 110Z ; )
+@29 tay | Hình bàn tay phải có ba ngón. Nay chữ này nghĩa là "lại, thêm lần nữa".
+mint
+( sway 100 170 2 6 ; l s 28 M132 172L108 122 ; c s 100 106 28 ; l s 16 M92 98L52 62 ; l s 16 M104 90L100 38 ; l s 16 M114 98L148 58 ; l S 4 M84 112Q100 126 118 112 ; ) ; ( rise 160 90 1.600 20 ; u star 164 96 1 ; ) ; ( rise 40 110 1.600 20 .8 ; u star 38 110 .9 ; )
+@30 mat | Hình cái miệng há ra.
+peach
+( pulse 100 100 1.300 6 ; q r 32 46 136 108 44 ; q K 48 62 104 76 30 ; p w M58 68Q100 58 142 68V82Q100 74 58 82Z ; e k 100 124 32 16 ; )
+@31 nha | Bức tường bao kín bốn phía.
+field
+q n 26 26 148 148 6 ; q g 44 44 112 112 2 ; l N 3 M26 62H44M26 98H44M26 134H44M156 62H174M156 98H174M156 134H174M62 26V44M98 26V44M134 26V44M62 156V174M98 156V174M134 156V174 ; u tree 74 82 .8 ; ( slide 116 124 2.600 14 ; u baby 116 122 .85 ; )
+@32 cay | Hình mô đất nhô lên trên mặt đất, như có mầm cây vừa trồi ra.
+sky
+p N M0 160Q100 124 200 160V200H0Z ; p n M44 154Q100 88 156 154Z ; l N 4 M76 134H88M108 126H122M94 146H106 ; ( grow 100 116 3.600 ; l G 7 M100 118V60 ; u leaf 100 80 1.300 ; u leaf 100 80 -1.300,1.300 ; )
+@33 nguoi | Hình cây rìu lớn của quan võ, dấu hiệu của người có địa vị.
+gold
+( sway 100 172 2.600 4 ; u man 74 88 1 ; q b 56 88 36 6 0 ; p y M50 58L56 42L66 54L74 38L82 54L92 42L98 58Z ; l N 8 M130 40V174 ; p x M130 50C150 42 168 50 172 62V96C166 106 150 112 130 104Z ; p w M172 62V96C166 106 160 108 156 110C162 90 162 66 158 48C166 52 170 56 172 62Z ; )
+@34 tay | Hình bàn chân đi ngược lại, từ phía sau tới.
+field
+( bob 72 110 1.400 7 ; p s M52 60C70 48 88 62 84 88C80 112 90 124 78 140C62 148 50 134 54 112C58 92 44 76 52 60Z ; c s 50 50 7 ; c s 62 42 6 ; c s 74 42 5.500 ; c s 84 48 5 ; ) ; ( bob 130 120 1.400 7 .7 ; p s M112 80C130 68 148 82 144 108C140 132 150 144 138 160C122 168 110 154 114 132C118 112 104 96 112 80Z ; c s 110 70 7 ; c s 122 62 6 ; c s 134 62 5.500 ; c s 144 68 5 ; )
+@35 tay | Hình bàn chân kéo lê, bước đi thong thả.
+dusk
+( slide 100 100 4 10 ; u old 96 50 1.050 ; p p M80 74H112L122 150H68Z ; l N 8 M82 150L70 168M108 150L122 168 ; l s 9 M108 86L136 104 ; l n 6 M138 92V170 ; )
+@36 troi | Hình trăng lưỡi liềm lúc trời vừa sập tối.
+dusk
+( sway 100 90 3.400 5 ; p y M124 30A58 58 0 1 0 150 128A48 48 0 0 1 124 30Z ; ) ; ( fade 150 60 2 ; u star 150 64 1 ; ) ; ( fade 40 50 2.400 1 .7 ; u star 42 52 .8 ; ) ; u house 150 160 .6 ; u pine 40 156 .7
+@37 nguoi | Hình người đứng dang rộng tay chân: to lớn.
+sky
+( pulse 100 170 2 6 ; l B 20 M94 118Q86 152 48 172 ; l B 20 M106 118Q116 150 154 170 ; l s 13 M88 86L30 80 ; l s 13 M112 86L170 80 ; q r 76 72 48 56 14 ; q r 60 74 80 20 10 ; u boy 100 44 1.250 ; )
+@38 nguoi | Hình người phụ nữ ngồi quỳ, hai tay đặt trước người.
+rose
+( sway 100 164 3 3 ; p r M82 84H120C126 118 150 134 160 160C120 172 78 170 44 160C68 144 80 118 82 84Z ; q y 80 112 44 9 3 ; l s 10 M84 92C62 110 80 130 104 126 ; l s 10 M118 92C138 110 124 126 100 128 ; u girl 100 52 1.250 ; ) ; ( rise 160 80 2.400 24 ; u flower 164 84 .7 ; )
+@39 nguoi | Hình em bé quấn tã: đầu to, hai tay giơ ra.
+rose
+( sway 100 160 1.600 6 ; p b M74 88H126C132 124 124 156 100 172C76 156 68 124 74 88Z ; l w 4 M78 116L122 134M124 112L82 142 ; l s 12 M76 98L34 90 ; l s 12 M124 98L166 90 ; u baby 100 58 1.700 ; )
+@40 nha | Hình mái nhà che bên trên.
+sky
+q m 48 92 104 74 0 ; p r M100 30L176 96L166 106L100 54L34 106L24 96Z ; p r/.5 M100 54L152 94H48Z ; q n 84 118 32 48 3 ; ( fade 60 120 3 ; q y 58 114 18 18 2 ; q y 124 114 18 18 2 ; ) ; q X 138 40 14 32 2 ; ( rise 146 36 2.600 22 ; c w/.8 146 34 7 ; )
