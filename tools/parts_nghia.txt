@@ -1,0 +1,382 @@
+# bộ phận|âm Hán Việt|nghĩa (Claude soạn 2026-12-30, giọng miền Nam). Bộ phận cổ, không chắc nghĩa thì không ghi: trò chỉ hiện pinyin.
+丈|trượng|trượng (đơn vị đo dài)
+丑|sửu|chi Sửu (con trâu)
+世|thế|đời, thế giới
+丘|khâu|gò, đồi
+丞|thừa|giúp đỡ
+丰|phong|tươi tốt
+丱|quán|hai búi tóc trẻ con
+丸|hoàn|viên tròn
+丽|lệ|đẹp (dạng cổ của 麗)
+乏|phạp|thiếu, mệt
+习|tập|tập (dạng giản thể của 習)
+乡|hương|quê (dạng giản thể của 鄉)
+了|liễu|xong, rồi
+亏|khuy|thiếu, lỗ (dạng giản thể của 虧)
+亘|tuyên|xoay vòng; kéo dài
+亙|cắng|kéo dài suốt
+亞|á|thứ hai, Á châu
+亢|kháng|cao, quá mức
+亨|hanh|hanh thông, trôi chảy
+享|hưởng|hưởng thụ
+亶|đản|thật, tin được
+从|tòng|theo (dạng cổ của 從)
+伏|phục|nằm phục
+众|chúng|đông người (dạng giản thể của 眾)
+何|hà|gì, nào
+侯|hầu|tước hầu
+備|bị|chuẩn bị
+允|duẫn|cho phép
+克|khắc|khắc phục
+兒|nhi|trẻ con
+兔|thố|con thỏ
+典|điển|sách chuẩn, từ điển
+冋|quynh|vùng xa ngoài thành
+冎|quả|lóc thịt chừa xương
+冗|nhũng|thừa, rườm rà
+冝|nghi|nên (dạng khác của 宜)
+冡|mông|che phủ
+凡|phàm|bình thường, mọi
+処|xử|nơi chốn (dạng khác của 處)
+函|hàm|cái hộp; thư
+刃|nhận|lưỡi dao
+刅|sang|vết thương
+刍|sô|cỏ cho súc vật (dạng giản thể của 芻)
+制|chế|làm ra, quy định
+剌|lạt|trái ngược
+劉|lưu|họ Lưu
+劦|hiệp|chung sức
+助|trợ|giúp
+勇|dũng|gan dạ
+務|vụ|việc phải làm
+勞|lao|khó nhọc
+匀|quân|đều nhau
+匈|hung|ngực (dạng cổ của 胸)
+匊|cúc|bụm hai tay
+匝|táp|một vòng
+匡|khuông|sửa cho ngay
+匿|nặc|trốn, giấu
+卉|hủy|cây cỏ, hoa
+厃|nguy|cao chênh vênh
+厄|ách|tai ách
+厓|nhai|sườn núi, bờ
+厤|lịch|sắp đều; lịch
+厥|quyết|của họ; ngất
+厲|lệ|dữ, gắt
+叀|chuyên|con quay kéo sợi
+參|tham|dự vào
+叒|nhược|cây dâu trong thần thoại
+叕|chuyết|nối kết
+史|sử|lịch sử
+后|hậu|hoàng hậu
+启|khải|mở (dạng khác của 啟)
+咠|tập|nói nhỏ bên tai
+咢|ngạc|kinh ngạc
+咨|tư|hỏi ý kiến
+哉|tai|thay (từ cảm thán cổ)
+喜|hỉ|vui mừng
+嗇|sắc|keo kiệt
+嘼|súc|súc vật
+嚴|nghiêm|nghiêm khắc
+囚|tù|nhốt; người tù
+因|nhân|nguyên do
+囟|tín|thóp trên đầu trẻ
+囷|khuân|kho thóc tròn
+固|cố|chắc, bền
+执|chấp|cầm giữ
+執|chấp|cầm giữ
+堅|kiên|cứng, bền
+堇|cẩn|đất sét
+壳|xác|vỏ (dạng giản thể của 殼)
+处|xử|nơi chốn (dạng giản thể của 處)
+夅|giáng|đi xuống
+夌|lăng|vượt lên
+夏|hạ|mùa hè
+央|ương|ở giữa
+夸|khoa|khoe, nói quá
+奄|yểm|bỗng chốc, che
+奈|nại|biết làm sao
+奏|tấu|tấu nhạc, tâu
+契|khế|giấy giao kèo
+奠|điện|cúng; đặt nền
+奧|áo|sâu kín
+如|như|giống như
+妟|yến|yên ổn
+妥|thỏa|ổn thỏa
+妻|thê|vợ
+孚|phu|làm cho tin
+孛|bột|sao chổi
+孟|mạnh|đầu, lớn nhất
+季|quý|mùa
+孫|tôn|cháu
+孱|sàn|yếu ớt
+孽|nghiệt|tội nghiệt
+宁|trữ|chứa (dạng cổ của 貯)
+宅|trạch|nhà ở
+守|thủ|giữ
+宗|tông|tổ tiên, dòng họ
+定|định|cố định
+宜|nghi|nên, hợp
+宣|tuyên|công bố
+宿|túc|ngủ trọ
+寧|ninh|yên ổn
+尞|liệu|đốt lửa tế
+尤|vưu|đặc biệt, càng
+尾|vĩ|cái đuôi
+居|cư|ở
+屈|khuất|cong, chịu lép
+屏|bình|bình phong
+展|triển|mở ra
+屚|lậu|dột, rỉ nước
+屰|nghịch|ngược
+嵒|nham|vách đá
+巢|sào|cái tổ
+巤|liệp|bờm, lông cứng
+巫|vu|thầy cúng
+巿|phất|tấm che trước áo
+帀|táp|vòng quanh
+希|hi|hiếm; mong
+帝|đế|vua
+師|sư|thầy
+幸|hạnh|may mắn
+幼|ấu|nhỏ tuổi
+庶|thứ|đông, thường dân
+康|khang|khỏe, yên
+庸|dung|tầm thường
+廉|liêm|trong sạch; rẻ
+廌|trãi|con giải trãi (thú thần)
+廚|trù|nhà bếp
+廛|triền|chỗ ở, cửa tiệm
+廿|chấp|hai mươi
+弁|biện|cái mũ
+彌|di|đầy, khắp
+彖|thoán|con heo chạy
+彗|tuệ|cây chổi
+彭|bành|tiếng trống; họ Bành
+御|ngự|đánh xe; thuộc về vua
+復|phục|trở lại
+徵|trưng|dấu hiệu, gọi tới
+必|tất|ắt phải
+忝|thiểm|hổ thẹn
+忽|hốt|bỗng nhiên
+思|tư|suy nghĩ
+恩|ân|ơn
+息|tức|hơi thở, nghỉ
+惟|duy|chỉ có
+惡|ác|xấu ác
+意|ý|ý nghĩ
+感|cảm|cảm thấy
+慮|lự|lo nghĩ
+憂|ưu|lo buồn
+戊|mậu|can Mậu (thứ năm)
+戌|tuất|chi Tuất (con chó)
+戍|thú|đóng quân giữ
+戎|nhung|binh khí, quân đội
+戾|lệ|hung bạo
+折|chiết|bẻ gãy
+攸|du|nơi, cái mà
+敏|mẫn|nhanh nhạy
+敕|sắc|lệnh vua
+敖|ngao|rong chơi
+敦|đôn|đôn hậu
+敬|kính|kính trọng
+斦|ngân|hai cây rìu
+斯|tư|cái này
+旋|toàn|xoay
+族|tộc|dòng họ
+明|minh|sáng
+春|xuân|mùa xuân
+普|phổ|khắp nơi
+曳|duệ|kéo lê
+曹|tào|bọn, họ Tào
+朁|tảm|từng, đã
+朔|sóc|ngày đầu tháng âm
+朕|trẫm|ta (vua tự xưng)
+札|trát|thẻ gỗ, thư
+朱|chu|đỏ son
+朿|thứ|gai nhọn
+杀|sát|giết (dạng giản thể của 殺)
+柔|nhu|mềm
+柰|nại|cây nại (họ táo)
+栗|lật|hạt dẻ
+桀|kiệt|hung ác; vua Kiệt
+桑|tang|cây dâu
+桼|tất|cây sơn, sơn
+梁|lương|cầu; rường nhà
+樊|phàn|hàng rào
+欣|hân|vui
+欶|sấu|hút vào
+武|vũ|võ
+歷|lịch|trải qua
+殿|điện|cung điện
+毄|kích|đánh, chạm
+毌|quán|xâu vào
+民|dân|người dân
+汒|mang|mênh mông
+洛|lạc|sông Lạc
+涂|đồ|bôi; sông Đồ
+涖|lị|tới nơi
+溥|phổ|rộng khắp
+滕|đằng|nước Đằng; họ Đằng
+潘|phan|họ Phan
+炏|khải|hai ngọn lửa
+烏|ô|con quạ, đen
+烕|diệt|dập tắt
+烝|chưng|hơi nóng bốc lên
+然|nhiên|như vậy
+熏|huân|xông khói
+燕|yến|chim én
+爵|tước|tước vị
+爾|nhĩ|ngươi
+犀|tê|con tê giác
+猋|tiêu|chó chạy nhanh
+猒|yếm|no chán (dạng cổ của 厭)
+猗|y|ôi (từ khen cổ)
+珀|phách|hổ phách
+產|sản|sinh ra
+畟|trắc|cày bừa
+畢|tất|xong, hết
+異|dị|khác lạ
+畺|cương|ranh giới
+畾|lôi|ruộng chồng nhau
+疏|sơ|thưa, xa
+疾|tật|bệnh; nhanh
+癸|quý|can Quý (thứ mười)
+皀|cấp|chén cơm thơm (dạng cổ)
+皇|hoàng|vua
+皋|cao|bờ nước
+益|ích|có lợi
+盾|thuẫn|cái khiên
+眇|miễu|nhỏ; chột mắt
+眉|mi|lông mày
+瞿|cù|kinh ngạc nhìn quanh
+矍|quắc|nhìn hoảng hốt
+矣|hĩ|rồi (văn cổ)
+知|tri|biết
+祘|toán|tính (dạng cổ của 算)
+禁|cấm|cấm đoán
+禼|tiết|con sâu bọ
+稟|bẩm|thưa; trời cho
+穵|oát|móc, đào
+竞|cạnh|đua (dạng giản thể của 競)
+筮|thệ|bói cỏ thi
+粲|xán|gạo trắng; tươi sáng
+絜|khiết|sạch (dạng cổ của 潔)
+維|duy|giữ gìn; dây buộc
+縕|uẩn|bông rối
+署|thự|cơ quan, sở
+羅|la|lưới; dàn ra
+羍|đạt|con dê con
+羲|hi|vua Phục Hi
+習|tập|luyện tập
+翟|địch|chim trĩ đuôi dài
+翰|hàn|bút lông, văn chương
+耆|kì|người già
+耑|đoan|đầu mút (dạng cổ của 端)
+耤|tịch|ruộng vua cày
+耴|triếp|vành tai rủ
+聶|nhiếp|kề tai nói nhỏ; họ Nhiếp
+肀|duật|cầm bút
+肅|túc|nghiêm trang
+肋|lặc|xương sườn
+肙|quyên|con lăng quăng
+育|dục|nuôi dạy
+肴|hào|món ăn mặn
+胥|tư|đều, cùng
+脊|tích|xương sống
+臧|tang|tốt lành
+臽|hãm|hố sụp
+臾|du|chốc lát
+舁|dư|khiêng
+舂|thung|giã gạo
+興|hưng|dấy lên, hứng thú
+舜|thuấn|vua Thuấn
+艾|ngải|cây ngải cứu
+芻|sô|cỏ cho súc vật
+苟|cẩu|qua loa; nếu
+若|nhược|giống như, nếu
+荒|hoang|bỏ hoang
+華|hoa|đẹp rực rỡ; Trung Hoa
+蔑|miệt|coi thường
+蕭|tiêu|vắng vẻ; họ Tiêu
+薛|tiết|họ Tiết
+藺|lận|cỏ lác; họ Lận
+虐|ngược|tàn ác
+虒|tư|con thú giống cọp
+虛|hư|trống rỗng
+虜|lỗ|bắt sống
+虽|tuy|tuy (dạng giản thể của 雖)
+蚤|tảo|con bọ chét
+蚩|xi|ngu dại
+蟲|trùng|sâu bọ
+覃|đàm|sâu rộng
+規|quy|phép tắc
+覺|giác|cảm thấy
+覽|lãm|xem
+解|giải|cởi ra, giải thích
+諸|chư|các, mọi
+謁|yết|yết kiến
+豐|phong|dồi dào
+豖|xúc|heo bị buộc chân
+豙|nghị|heo giận dựng lông
+豪|hào|người tài; hào phóng
+貇|khẩn|cắn, gặm (dạng cổ)
+貍|li|con mèo rừng
+貞|trinh|ngay thẳng
+貢|cống|cống nạp
+賏|anh|chuỗi vỏ sò
+賓|tân|khách
+贊|tán|khen, giúp
+躬|cung|thân mình
+辟|tích|phép tắc; mở ra
+農|nông|làm ruộng
+造|tạo|làm ra
+遂|toại|thỏa lòng
+達|đạt|tới, thông suốt
+遣|khiển|sai đi
+郎|lang|chàng trai
+郭|quách|tường thành ngoài
+鄭|trịnh|họ Trịnh
+酋|tù|tù trưởng; rượu lâu năm
+閏|nhuận|nhuận (năm, tháng)
+閑|nhàn|rảnh rỗi
+閔|mẫn|thương xót
+閣|các|gác, lầu
+隋|tùy|nhà Tùy
+隱|ẩn|giấu, ẩn
+雈|hoàn|con cú tai
+雍|ung|hòa thuận
+雐|hô|chim họ hổ
+需|nhu|cần
+霸|bá|bá chủ
+韱|tiêm|cây hẹ rừng
+頃|khoảnh|chốc lát; khoảnh đất
+須|tu|cần phải; râu
+顛|điên|đỉnh; lật đổ
+馮|phùng|họ Phùng
+鬳|quyện|cái chõ (đồ nấu)
+魏|ngụy|nước Ngụy; họ Ngụy
+麃|bào|con nai
+麗|lệ|đẹp
+麼|ma|nhỏ; gì
+𠂇|tả|bàn tay trái
+𠂤|đôi|gò đất (dạng cổ của 堆)
+𠂢|phái|nhánh sông (dạng cổ của 派)
+𤔔|loạn|gỡ mớ tơ rối
+㐬|lưu|nước chảy; tua cờ
+㒼|mãn|đầy đều hai bên
+㡭|kế|tơ nối lại (dạng cổ của 繼)
+㐱|chẩn|tóc dày
+䜌|loan|rối; nối liền
+䍃|dao|cái bình đất
+㬎|hiển|tơ phơi nắng, rõ
+㠯|dĩ|dùng, lấy (dạng cổ của 以)
+㳄|tiên|chảy nước miếng
+㥯|ẩn|cẩn thận
+䒑|-|phần đầu của 前, 善
+龶|-|phần trên của 青, 責
+龷|-|phần trên của 昔, 散
+龺|-|phần trái của 朝, 乾
+龹|-|phần trên của 卷, 拳
+𠂉|-|phần trên của 每, 旅
+龵|thủ|tay (dạng của 手)

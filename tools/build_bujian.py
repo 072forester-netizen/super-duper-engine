@@ -2,7 +2,7 @@
 Mỗi dòng: chữ | pinyin | bộ phận A+B | kiểu (lr trái-phải, tb trên-dưới, out bao ngoài; bộ phận 1 là phần bao) | s | nghĩa
 s = vị trí bộ phận gợi âm (0 hoặc 1) với chữ hình thanh; '-' = hội ý hoặc không rõ âm.
 Claude soạn, tách theo cách phổ biến trong sách dạy chữ phồn thể; không phải bảng chính thức.
-Chạy: python3 -I tools/build_bujian.py  (cần pypinyin để ghi âm đọc của bộ phận), rồi chạy tools/build_parts_words.py để ghi lại từ vựng làm đề (trường w)."""
+Chạy: python3 -I tools/build_bujian.py  (cần pypinyin để ghi âm đọc của bộ phận), rồi chạy tools/build_parts_all.py để thêm lại chữ, từ vựng, nét."""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mien_nam import doi  # noqa: E402  (nghĩa hiện ra theo giọng miền Nam)
