@@ -1,0 +1,165 @@
+# Cặp lượng từ + danh từ cấp C: lượng từ|danh từ|lượng từ khác cũng nói được|cấp|pinyin|nghĩa. Có trong TBCL thì lấy pinyin, nghĩa của TBCL.
+艘|渡輪|條隻台班批|5|dùlún|phà
+艘|帆船|條隻|5|fānchuán|thuyền buồm
+艘|郵輪|條隻|5|yóulún|du thuyền chở khách
+艘|潛水艇|條隻|6|qiánshuǐtǐng|tàu ngầm
+匹|白馬|隻群頭|5|báimǎ|ngựa trắng
+匹|狼|隻群頭條|5|láng|con sói
+匹|布|塊張條片幅批堆|5|bù|vải
+頭|水牛|隻群|5|shuǐniú|con trâu
+頭|山羊|隻群|5|shānyáng|con dê
+頭|犀牛|隻群|6|xīniú|con tê giác
+頭|駱駝|隻群匹|6|luòtuó|con lạc đà
+棵|松樹|株片|5|sōngshù|cây thông
+棵|榕樹|株片|5|róngshù|cây đa
+棵|櫻花樹|株片|5|yīnghuāshù|cây hoa anh đào
+棵|竹子|支株片堆批|5||
+盞|吊燈|台座套組|5|diàodēng|đèn treo
+盞|油燈|台座|6|yóudēng|đèn dầu
+幅|國畫|張套批件|5|guóhuà|tranh thủy mặc
+幅|水彩畫|張套批件|5|shuǐcǎihuà|tranh màu nước
+幅|插畫|張套批件|6|chāhuà|tranh minh họa
+篇|散文|本則|5|sǎnwén|tản văn
+篇|課文|本則|5||
+篇|小說|本部套則|5||
+篇|社論|則|6|shèlùn|bài xã luận
+項|工程|件批|5||
+項|服務|套份|5||
+項|條件|個套條|5||
+項|運動|種場門套|5||
+項|權利|種份|5||
+項|發明|件個批|5||
+項|調查|份件|5||
+項|紀錄|份條筆則|5||
+則|公告|份條張篇封|5||
+則|留言|條份串篇|5||
+則|簡訊|封條份批堆串|5||
+則|謎語|條道個|5|míyǔ|câu đố
+則|寓言|篇個|6|yùyán|truyện ngụ ngôn
+枚|徽章|個塊套批盒|5|huīzhāng|huy hiệu
+枚|胸針|個支隻套盒批|6|xiōngzhēn|trâm cài áo
+枚|火箭|支架批|6|huǒjiàn|tên lửa
+枚|飛彈|顆支批|6|fēidàn|tên lửa đạn đạo
+枚|指紋|個套組份|6|zhǐwén|dấu vân tay
+粒|花生|顆盒份批堆口|5||
+粒|豆子|顆盒份批堆口|5||
+粒|芝麻|顆批堆口|5|zhīmá|mè
+粒|鹽|撮匙盒批堆口|5||
+扇|木門|道片|5|mùmén|cửa gỗ
+扇|鐵門|道片|5|tiěmén|cửa sắt
+扇|玻璃窗|道片塊|5|bōlíchuāng|cửa kính
+片|樹葉|張堆批|5|shùyè|lá cây
+片|雪花|朵堆|5|xuěhuā|bông tuyết
+片|沙灘|塊處座|5||
+片|餅乾|塊盒份口批堆|5||
+片|沙漠|座塊|5|shāmò|sa mạc
+片|面膜|張盒份批套|5|miànmó|mặt nạ dưỡng da
+串|項鍊|條副套批|5|xiàngliàn|dây chuyền
+串|鞭炮|個盒批堆|5||
+串|數字|個組堆批筆|5||
+串|腳步聲|陣個|6|jiǎobùshēng|tiếng bước chân
+串|佛珠|條顆粒套副|6|fózhū|chuỗi hạt niệm Phật
+束|百合|朵支株盒批|5|bǎihé|hoa ly
+束|陽光|道片|5||
+束|氣球|個顆串堆批|5|qìqiú|bong bóng bay
+束|康乃馨|朵支株盒批|6|kāngnǎixīn|hoa cẩm chướng
+堆|石頭|塊顆粒批|5||
+堆|雪|場陣片|5||
+堆|沙子|粒片批顆|5||
+堆|雜物|件批|5|záwù|đồ lặt vặt
+堆|木頭|塊片批支條|5||
+陣|歡呼聲|片個|5|huānhūshēng|tiếng hoan hô
+陣|雷聲|個道|5|léishēng|tiếng sấm
+陣|香味|個|5||
+陣|雷雨|場|5|léiyǔ|mưa dông
+陣|寒意|番|6|hányì|cơn lạnh
+所|中學|間座家|5||
+所|高中|間座家|5||
+所|幼兒園|間座家|5||
+副|春聯|張幅盒套批條|5||
+副|象棋|套盒顆|5|xiàngqí|cờ tướng
+副|麻將|套盒場張顆|5|májiàng|mạt chược
+副|隱形眼鏡|片盒批隻|5|yǐnxíng yǎnjìng|kính áp tròng
+副|面具|張個批套|6|miànjù|mặt nạ
+副|手銬|個批|6|shǒukào|còng tay
+群|孩子|個位批|5||
+群|蜜蜂|隻窩批|5|mìfēng|con ong
+群|猴子|隻頭批|5||
+群|鳥|隻|5||
+群|觀光客|位個批|5||
+群|記者|位個批|5||
+筆|獎學金|份項|5||
+筆|獎金|份項|5|jiǎngjīn|tiền thưởng
+筆|貸款|項宗|5|dàikuǎn|khoản vay
+筆|訂單|張份批項|5|dìngdān|đơn đặt hàng
+筆|退休金|份項|5|tuìxiūjīn|tiền hưu trí
+筆|資金|項批份|6|zījīn|nguồn vốn
+筆|罰款|項張|6|fákuǎn|tiền phạt
+筆|遺產|份項批|6|yíchǎn|di sản, của thừa kế
+屆|校友|位個群批|6|xiàoyǒu|cựu học sinh
+屆|立委|位個群批|6|lìwěi|ủy viên lập pháp
+屆|運動會|場個項|6|yùndònghuì|đại hội thể thao
+屆|影展|場個項|6|yǐngzhǎn|liên hoan phim
+屆|學生會|個|6|xuéshēnghuì|hội học sinh
+樁|喜事|件場|6||
+樁|醜聞|件起則場宗條|6|chǒuwén|vụ bê bối
+樁|往事|件段番堆則|6|wǎngshì|chuyện xưa
+樁|生意|筆宗門件|6||
+起|命案|件樁宗|6|mìng'àn|án mạng
+起|竊案|件樁宗|6|qiè'àn|vụ trộm
+起|搶案|件樁宗|6|qiǎng'àn|vụ cướp
+起|糾紛|件場樁宗|6|jiūfēn|vụ tranh chấp
+起|意外|場件樁宗個|6||
+起|詐騙案|件樁宗|6|zhàpiàn'àn|vụ lừa đảo
+批|物資|件份堆項|6|wùzī|vật tư
+批|志工|位個群|6|zhìgōng|tình nguyện viên
+批|難民|位個群|6|nànmín|người tị nạn
+批|文物|件個套堆|6|wénwù|hiện vật văn hóa
+批|旅客|位個群|6|lǚkè|hành khách
+株|幼苗|棵批支個|6|yòumiáo|cây non
+株|水稻|棵片批束|6|shuǐdào|cây lúa nước
+株|仙人掌|棵盆顆片批|6|xiānrénzhǎng|cây xương rồng
+株|牡丹|朵棵盆束支片批|6|mǔdān|hoa mẫu đơn
+尾|鮭魚|條隻片份群盒塊批|6|guīyú|cá hồi
+尾|鰻魚|條隻片份群盒塊批|6|mányú|lươn, cá chình
+尾|虱目魚|條隻片份群盒塊批|6|shīmùyú|cá măng sữa
+尾|小魚|條隻群批份盒|6|xiǎoyú|cá nhỏ
+口|古井|座個處|6|gǔjǐng|giếng cổ
+口|木箱|個隻批堆|6|mùxiāng|rương gỗ
+口|大鐘|座個台|6|dàzhōng|chuông lớn
+口|棺材|副個具|6|guāncái|quan tài
+番|心意|份片|6|xīnyì|tấm lòng
+番|苦心|片份|6|kǔxīn|sự dày công, khổ tâm
+番|滋味|種個陣份|6|zīwèi|mùi vị, cảm giác
+番|事業|項份片|6||
+番|景象|片個幅種|6|jǐngxiàng|cảnh tượng
+番|好意|片份|6|hǎoyì|ý tốt
+宗|命案|件起樁|7|mìng'àn|án mạng
+宗|併購案|件起樁項筆|7|bìnggòu'àn|vụ mua lại, sáp nhập
+宗|懸案|件起樁|7|xuán'àn|vụ án chưa có lời giải
+宗|慘案|件起樁場|7|cǎn'àn|thảm án
+宗|綁架案|件起樁|7|bǎngjià'àn|vụ bắt cóc
+尊|銅像|座個件|7|tóngxiàng|tượng đồng
+尊|石像|座個件|7|shíxiàng|tượng đá
+尊|媽祖像|座個件張幅|7|māzǔxiàng|tượng Má Tổ
+尊|觀音像|座個件張幅|7|guānyīnxiàng|tượng Quan Âm
+尊|大砲|門座台架|7|dàpào|đại bác
+柄|長劍|把支口|7|chángjiàn|trường kiếm
+柄|摺扇|把支|7|zhéshàn|quạt xếp
+柄|斧頭|把支|7|fǔtou|cái rìu
+柄|匕首|把支|7|bǐshǒu|dao găm
+柄|長刀|把支口|7|chángdāo|đao dài
+柄|雨傘|把支頂|7||
+方|玉印|枚個塊顆|7|yùyìn|con dấu ngọc
+方|古硯|塊個座|7|gǔyàn|nghiên mực cổ
+方|絲巾|條塊張|7|sījīn|khăn lụa
+方|池塘|個座片口|7|chítáng|ao, hồ nhỏ
+帖|補藥|份種碗瓶顆粒批|7|bǔyào|thuốc bổ
+帖|感冒藥|份顆粒盒瓶批堆片|7|gǎnmàoyào|thuốc cảm
+帖|草藥|份種株把束批堆棵|7|cǎoyào|thảo dược
+帖|秘方|個份張套|7|mìfāng|bí phương
+襲|晚禮服|件套|7|wǎnlǐfú|lễ phục dạ hội
+襲|旗袍|件套條|7|qípáo|sườn xám
+襲|長裙|條件|7|chángqún|váy dài
+襲|和服|件套|7|héfú|kimono
+襲|白衣|件套|7|báiyī|áo trắng

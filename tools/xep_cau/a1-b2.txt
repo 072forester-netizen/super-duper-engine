@@ -1,0 +1,376 @@
+// Câu thêm cho trò Xếp câu (2.44.0): các mảnh cách nhau bằng dấu cách|pinyin từng mảnh (không ghi cho dấu câu)|nghĩa|các cách xếp khác cũng đúng, cách nhau bằng ;
+// Dòng # mã = điểm ngữ pháp trong data/grammar.json
+# g01
+弟弟 買 的 手機 很 貴 。|Dìdi mǎi de shǒujī hěn guì|Cái điện thoại em trai mua rất mắc.
+她 是 我 最 好 的 朋友 。|Tā shì wǒ zuì hǎo de péngyǒu|Cô ấy là bạn thân nhất của tôi.|我最好的朋友是她。
+# g02
+教室 裡 有 桌子 、 椅子 和 電腦 。|Jiàoshì lǐ yǒu zhuōzi yǐzi hé diànnǎo|Trong lớp học có bàn, ghế và máy vi tính.|教室裡有桌子、電腦和椅子。;教室裡有椅子、桌子和電腦。;教室裡有椅子、電腦和桌子。;教室裡有電腦、桌子和椅子。;教室裡有電腦、椅子和桌子。
+我們 要 買 牛奶 、 麵包 和 雞蛋 。|Wǒmen yào mǎi niúnǎi miànbāo hé jīdàn|Chúng tôi cần mua sữa, bánh mì và trứng gà.|我們要買牛奶、雞蛋和麵包。;我們要買麵包、牛奶和雞蛋。;我們要買麵包、雞蛋和牛奶。;我們要買雞蛋、牛奶和麵包。;我們要買雞蛋、麵包和牛奶。
+# g04
+我們 點 了 兩 碗 牛肉麵 。|Wǒmen diǎn le liǎng wǎn niúròumiàn|Chúng tôi gọi hai tô mì bò.
+她 住 在 二 樓 。|Tā zhù zài èr lóu|Cô ấy ở tầng hai.
+# g08
+我 週末 在 家 看 書 。|Wǒ zhōumò zài jiā kàn shū|Cuối tuần tôi ở nhà đọc sách.|週末我在家看書。
+姐姐 下午 在 公園 跑步 。|Jiějie xiàwǔ zài gōngyuán pǎobù|Buổi chiều chị gái chạy bộ ở công viên.|下午姐姐在公園跑步。
+# g13
+桌子 下 有 一 隻 貓 。|Zhuōzi xià yǒu yì zhī māo|Dưới bàn có một con mèo.
+他 買 了 三 張 車票 。|Tā mǎi le sān zhāng chēpiào|Anh ấy mua ba tấm vé xe.
+# g26
+這 不 是 我 的 書包 。|Zhè bú shì wǒ de shūbāo|Đây không phải cặp của tôi.
+她 妹妹 是 護士 。|Tā mèimei shì hùshì|Em gái cô ấy là y tá.
+# g27
+你 會 開 車 嗎 ？|Nǐ huì kāi chē ma|Bạn biết lái xe không?
+這 是 你 的 鑰匙 嗎 ？|Zhè shì nǐ de yàoshi ma|Đây là chìa khóa của bạn hả?
+# g28
+這 個 菜 辣 不 辣 ？|Zhè ge cài là bú là|Món này có cay không?
+你 要 不 要 喝 水 ？|Nǐ yào bú yào hē shuǐ|Bạn có muốn uống nước không?
+# g29
+你 想 吃 什麼 ？|Nǐ xiǎng chī shénme|Bạn muốn ăn gì?
+他 的 生日 是 幾 月 幾 號 ？|Tā de shēngrì shì jǐ yuè jǐ hào|Sinh nhật anh ấy là ngày mấy tháng mấy?|幾月幾號是他的生日？
+# g30
+我 很 好 ， 你 爸爸 呢 ？|Wǒ hěn hǎo nǐ bàba ne|Tôi khỏe, còn ba bạn thì sao?
+弟弟 在 家 ， 妹妹 呢 ？|Dìdi zài jiā mèimei ne|Em trai ở nhà, còn em gái đâu?
+# g31
+教室 裡 沒有 人 。|Jiàoshì lǐ méiyǒu rén|Trong lớp học không có ai.
+他 家 有 三 隻 狗 。|Tā jiā yǒu sān zhī gǒu|Nhà anh ấy có ba con chó.
+# g32
+他們 在 餐廳 吃 飯 。|Tāmen zài cāntīng chī fàn|Họ đang ăn cơm ở nhà hàng.
+洗手間 在 二 樓 。|Xǐshǒujiān zài èr lóu|Nhà vệ sinh ở tầng hai.
+# g33
+我 爸爸 也 會 說 中文 。|Wǒ bàba yě huì shuō zhōngwén|Ba tôi cũng biết nói tiếng Trung.
+這 兩 本 書 都 很 有意思 。|Zhè liǎng běn shū dōu hěn yǒuyìsi|Hai quyển sách này đều rất thú vị.
+# g34
+她 的 房間 非常 乾淨 。|Tā de fángjiān fēicháng gānjìng|Phòng của cô ấy cực kỳ sạch sẽ.
+這 杯 咖啡 不 甜 。|Zhè bēi kāfēi bù tián|Ly cà phê này không ngọt.
+# g35
+我 不 想 吃 早餐 。|Wǒ bù xiǎng chī zǎocān|Tôi không muốn ăn sáng.
+她 想 買 一 雙 新 鞋子 。|Tā xiǎng mǎi yì shuāng xīn xiézi|Cô ấy muốn mua một đôi giày mới.
+# g36
+你 能 幫 我 嗎 ？|Nǐ néng bāng wǒ ma|Bạn giúp tôi được không?
+他 不 會 游泳 。|Tā bú huì yóuyǒng|Anh ấy không biết bơi.
+# g37
+我們 明天 再 說 吧 。|Wǒmen míngtiān zài shuō ba|Mai mình nói tiếp nha.|明天我們再說吧。
+今天 是 星期五 吧 ？|Jīntiān shì xīngqīwǔ ba|Hôm nay là thứ sáu phải không?
+# g38
+今天 的 功課 太 多 了 ！|Jīntiān de gōngkè tài duō le|Bài tập hôm nay nhiều quá!
+他 不 太 會 做 菜 。|Tā bú tài huì zuò cài|Anh ấy không rành nấu ăn lắm.
+# g39
+媽媽 正在 廚房 做 飯 。|Māma zhèngzài chúfáng zuò fàn|Mẹ đang nấu cơm trong bếp.
+他們 在 聽 音樂 呢 。|Tāmen zài tīng yīnyuè ne|Họ đang nghe nhạc.
+# g40
+今天 是 十 月 五 號 星期一 。|Jīntiān shì shí yuè wǔ hào xīngqíyī|Hôm nay là thứ hai, ngày 5 tháng 10.
+電影 晚上 七 點 開始 。|Diànyǐng wǎnshang qī diǎn kāishǐ|Phim bắt đầu lúc 7 giờ tối.|晚上七點電影開始。
+# g41
+哪 一 本 書 比較 好看 ？|Nǎ yì běn shū bǐjiào hǎokàn|Quyển sách nào hay hơn?
+那 家 餐廳 很 有名 。|Nà jiā cāntīng hěn yǒumíng|Nhà hàng đó rất nổi tiếng.
+# g42
+你 看 一下 這 張 照片 。|Nǐ kàn yíxià zhè zhāng zhàopiàn|Bạn coi thử tấm hình này đi.|你看這張照片一下。
+我 想 試試 那 雙 鞋 。|Wǒ xiǎng shìshi nà shuāng xié|Tôi muốn thử đôi giày đó.
+# g43
+媽媽 給 我 買 了 一 件 毛衣 。|Māma gěi wǒ mǎi le yí jiàn máoyī|Mẹ mua cho tôi một cái áo len.
+請 給 我 一 杯 水 。|Qǐng gěi wǒ yì bēi shuǐ|Cho tôi xin một ly nước.
+# g44
+弟弟 跟 朋友 一起 打 球 。|Dìdi gēn péngyǒu yìqǐ dǎ qiú|Em trai chơi banh với bạn.
+你 想 跟 誰 一起 去 ？|Nǐ xiǎng gēn shéi yìqǐ qù|Bạn muốn đi cùng với ai?
+# g45
+她 去 超市 買 水果 。|Tā qù chāoshì mǎi shuǐguǒ|Cô ấy đi siêu thị mua trái cây.
+我 坐 火車 去 台南 玩 。|Wǒ zuò huǒchē qù táinán wán|Tôi đi xe lửa xuống Đài Nam chơi.
+# g46
+他 今天 沒 來 上 課 。|Tā jīntiān méi lái shàng kè|Hôm nay anh ấy không đến lớp.|今天他沒來上課。
+爸爸 不 喜歡 喝 咖啡 。|Bàba bù xǐhuān hē kāfēi|Ba không thích uống cà phê.
+# g03
+她 買 了 三 本 雜誌 。|Tā mǎi le sān běn zázhì|Cô ấy mua ba quyển tạp chí.
+外面 下 雨 了 。|Wàimiàn xià yǔ le|Bên ngoài mưa rồi.
+# g05
+為了 身體 健康 ， 爸爸 每天 運動 。|Wèile shēntǐ jiànkāng bàba měitiān yùndòng|Để giữ sức khỏe, ngày nào ba cũng tập thể dục.|為了身體健康，每天爸爸運動。;爸爸為了身體健康，每天運動。
+為了 買 房子 ， 他們 很 努力 工作 。|Wèile mǎi fángzi tāmen hěn nǔlì gōngzuò|Để mua nhà, họ làm việc rất chăm chỉ.|他們為了買房子，很努力工作。;為了買房子，他們工作很努力。;他們為了買房子，工作很努力。
+# g07
+哥哥 比 弟弟 高 一點 。|Gēge bǐ dìdi gāo yìdiǎn|Anh trai cao hơn em trai một chút.
+這 家 店 比 那 家 更 便宜 。|Zhè jiā diàn bǐ nà jiā gèng piányí|Tiệm này còn rẻ hơn tiệm kia.|這家比那家店更便宜。
+# g09
+你 的 字 寫 得 真 漂亮 。|Nǐ de zì xiě de zhēn piàoliàng|Chữ bạn viết đẹp thật.
+妹妹 唱 歌 唱 得 很 好聽 。|Mèimei chàng gē chàng de hěn hǎotīng|Em gái hát rất hay.
+# g11
+這 個 問題 我 還 不 懂 。|Zhè ge wèntí wǒ hái bù dǒng|Vấn đề này tôi vẫn chưa hiểu.|我還不懂這個問題。
+你 怎麼 又 忘 了 ？|Nǐ zěnme yòu wàng le|Sao bạn lại quên nữa rồi?|怎麼你又忘了？
+# g12
+這 本 書 是 在 哪裡 買 的 ？|Zhè běn shū shì zài nǎlǐ mǎi de|Quyển sách này mua ở đâu vậy?
+他 是 坐 飛機 去 的 。|Tā shì zuò fēijī qù de|Anh ấy đi bằng máy bay.
+# g14
+雖然 很 累 ， 可是 我 很 開心 。|Suīrán hěn lèi kěshì wǒ hěn kāixīn|Tuy mệt nhưng tôi rất vui.|我雖然很累，可是很開心。;雖然我很累，可是很開心。
+這 件 大衣 雖然 貴 ， 但是 很 暖和 。|Zhè jiàn dàyī suīrán guì dànshì hěn nuǎnhuo|Áo khoác này tuy mắc nhưng rất ấm.|雖然這件大衣貴，但是很暖和。;雖然這件大衣很貴，但是暖和。;這件大衣雖然很貴，但是暖和。
+# g21
+作業 我 已經 做 完 了 。|Zuòyè wǒ yǐjīng zuò wán le|Bài tập tôi đã làm xong rồi.|我作業已經做完了。;我已經做完作業了。;我已經做完了作業。
+老師 說 的 話 你 聽 懂 了 嗎 ？|Lǎoshī shuō de huà nǐ tīng dǒng le ma|Lời thầy nói bạn nghe hiểu chưa?|你聽懂老師說的話了嗎？;你聽懂了老師說的話嗎？;你老師說的話聽懂了嗎？
+# g25
+我 沒 看 過 這 部 電影 。|Wǒ méi kàn guò zhè bù diànyǐng|Tôi chưa từng xem bộ phim này.|這部電影我沒看過。
+她 坐 過 高鐵 嗎 ？|Tā zuò guò gāotiě ma|Cô ấy từng đi tàu cao tốc chưa?
+# g47
+電影 快要 開始 了 。|Diànyǐng kuàiyào kāishǐ le|Phim sắp bắt đầu rồi.
+姐姐 明年 就要 結婚 了 。|Jiějie míngnián jiùyào jiéhūn le|Sang năm chị gái sẽ lấy chồng rồi.|明年姐姐就要結婚了。
+# g48
+我 還 沒 吃 早餐 。|Wǒ hái méi chī zǎocān|Tôi chưa ăn sáng.|早餐我還沒吃。;我早餐還沒吃。
+商店 已經 關 門 了 。|Shāngdiàn yǐjīng guān mén le|Cửa hàng đã đóng cửa rồi.
+# g49
+這 兩 件 衣服 的 顏色 不 一樣 。|Zhè liǎng jiàn yīfú de yánsè bù yíyàng|Màu của hai cái áo này không giống nhau.
+她 跟 姐姐 一樣 漂亮 。|Tā gēn jiějie yíyàng piàoliàng|Cô ấy đẹp như chị gái.
+# g50
+今天 沒有 昨天 那麼 熱 。|Jīntiān méiyǒu zuótiān nàme rè|Hôm nay không nóng như hôm qua.
+我 的 房間 沒有 你 的 大 。|Wǒ de fángjiān méiyǒu nǐ de dà|Phòng tôi không lớn bằng phòng bạn.|我的沒有你的房間大。
+# g51
+我 在 樓上 ， 你 上來 吧 。|Wǒ zài lóushàng nǐ shànglái ba|Tôi ở trên lầu, bạn lên đây đi.|你上來吧，我在樓上。
+媽媽 買 了 很多 水果 回來 。|Māma mǎi le hěnduō shuǐguǒ huílái|Mẹ mua rất nhiều trái cây về.|媽媽買回來了很多水果。
+# g52
+我們 坐 了 三 個 小時 的 火車 。|Wǒmen zuò le sān ge xiǎoshí de huǒchē|Chúng tôi ngồi xe lửa ba tiếng đồng hồ.
+弟弟 看 電視 看 了 一 個 晚上 。|Dìdi kàn diànshì kàn le yí ge wǎnshang|Em trai coi tivi suốt cả buổi tối.
+# g53
+這 家 餐廳 我 來 過 好幾 次 。|Zhè jiā cāntīng wǒ lái guò hǎojǐ cì|Nhà hàng này tôi đã tới mấy lần rồi.|我來過這家餐廳好幾次。;我來過好幾次這家餐廳。
+請 你 再 說 一 遍 。|Qǐng nǐ zài shuō yí biàn|Bạn làm ơn nói lại một lần nữa.
+# g54
+我們 從 星期一 到 星期五 上 課 。|Wǒmen cóng xīngqíyī dào xīngqīwǔ shàng kè|Chúng tôi đi học từ thứ hai đến thứ sáu.|從星期一到星期五我們上課。
+超市 從 早上 開 到 晚上 。|Chāoshì cóng zǎoshang kāi dào wǎnshang|Siêu thị mở cửa từ sáng đến tối.
+# g55
+公司 離 捷運站 不 遠 。|Gōngsī lí jiéyùnzhàn bù yuǎn|Công ty cách trạm tàu điện không xa.
+離 新年 還 有 兩 個 星期 。|Lí xīnnián hái yǒu liǎng ge xīngqí|Còn hai tuần nữa là đến năm mới.
+# g56
+抽菸 對 身體 不 好 。|Chōuyān duì shēntǐ bù hǎo|Hút thuốc không tốt cho sức khỏe.
+他 對 電腦 沒有 興趣 。|Tā duì diànnǎo méiyǒu xìngqù|Anh ấy không có hứng thú với máy vi tính.
+# g57
+我 生 病 的 時候 ， 媽媽 很 擔心 。|Wǒ shēng bìng de shíhòu māma hěn dānxīn|Lúc tôi bệnh, mẹ rất lo.
+你 不 在 的 時候 ， 有 人 來 找 你 。|Nǐ bú zài de shíhòu yǒu rén lái zhǎo nǐ|Lúc bạn đi vắng, có người đến tìm bạn.
+# g58
+吃 飯 以前 要 先 洗 手 。|Chī fàn yǐqián yào xiān xǐ shǒu|Trước khi ăn cơm phải rửa tay trước.
+下 班 以後 ， 我們 去 喝 咖啡 。|Xià bān yǐhòu wǒmen qù hē kāfēi|Tan làm xong, chúng ta đi uống cà phê.|我們下班以後，去喝咖啡。
+# g59
+我 的 頭 有一點 痛 。|Wǒ de tóu yǒuyìdiǎn tòng|Đầu tôi hơi đau.
+請 你 說 慢 一點 。|Qǐng nǐ shuō màn yìdiǎn|Bạn làm ơn nói chậm một chút.|請你慢一點說。
+# g60
+我們 應該 早 一點 出發 。|Wǒmen yīnggāi zǎo yìdiǎn chūfā|Chúng ta nên xuất phát sớm một chút.
+你 不 應該 說 這 種 話 。|Nǐ bù yīnggāi shuō zhè zhǒng huà|Bạn không nên nói những lời như vậy.
+# g61
+我 得 去 醫院 看 朋友 。|Wǒ děi qù yīyuàn kàn péngyǒu|Tôi phải đến bệnh viện thăm bạn.
+你 明天 不用 來 上 班 。|Nǐ míngtiān búyòng lái shàng bān|Ngày mai bạn không cần đến làm.|明天你不用來上班。
+# g62
+他們 好像 不 認識 。|Tāmen hǎoxiàng bú rènshì|Hình như họ không quen nhau.|好像他們不認識。
+外面 好像 有 人 。|Wàimiàn hǎoxiàng yǒu rén|Bên ngoài hình như có người.|好像外面有人。
+# g63
+這 個 問題 一點 都 不 難 。|Zhè ge wèntí yìdiǎn dōu bù nán|Câu hỏi này không khó chút nào.
+他 一點 也 不 緊張 。|Tā yìdiǎn yě bù jǐnzhāng|Anh ấy không hồi hộp chút nào.
+# g64
+天氣 太 冷 ， 我們 還是 別 去 吧 。|Tiānqì tài lěng wǒmen háishì bié qù ba|Trời lạnh quá, tụi mình đừng đi thì hơn.|天氣太冷，還是我們別去吧。
+我們 還是 明天 再 去 吧 。|Wǒmen háishì míngtiān zài qù ba|Tụi mình để mai hãy đi thì hơn.|還是我們明天再去吧。;還是明天我們再去吧。
+# g65
+老師 讓 我們 先 休息 十 分鐘 。|Lǎoshī ràng wǒmen xiān xiūxí shí fēnzhōng|Thầy cho chúng tôi nghỉ mười phút trước đã.|老師先讓我們休息十分鐘。
+爸爸 不 讓 弟弟 玩 手機 。|Bàba bú ràng dìdi wán shǒujī|Ba không cho em trai chơi điện thoại.
+# g66
+這 個 字 怎麼 念 ？|Zhè ge zì zěnme niàn|Chữ này đọc làm sao?|怎麼念這個字？
+你 昨天 怎麼 沒 來 ？|Nǐ zuótiān zěnme méi lái|Hôm qua sao bạn không đến?|昨天你怎麼沒來？;怎麼你昨天沒來？;你怎麼昨天沒來？;怎麼昨天你沒來？
+# g67
+這 條 河 有 多 長 ？|Zhè tiáo hé yǒu duō cháng|Con sông này dài bao nhiêu?
+你 弟弟 多 大 了 ？|Nǐ dìdi duō dà le|Em trai bạn bao nhiêu tuổi rồi?
+# g68
+他 是 我們 班 最 高 的 學生 。|Tā shì wǒmen bān zuì gāo de xuéshēng|Cậu ấy là học sinh cao nhất lớp tôi.|我們班最高的學生是他。
+哪 個 季節 最 舒服 ？|Nǎ ge jìjié zuì shūfú|Mùa nào dễ chịu nhất?
+# g69
+下午 可能 會 下 雨 。|Xiàwǔ kěnéng huì xià yǔ|Buổi chiều có thể sẽ mưa.|可能下午會下雨。
+他 不 會 忘記 你 的 。|Tā bú huì wàngjì nǐ de|Anh ấy sẽ không quên bạn đâu.
+# g06
+別 把 手機 放 在 床 上 。|Bié bǎ shǒujī fàng zài chuáng shàng|Đừng để điện thoại trên giường.
+他 把 房間 打掃 乾淨 了 。|Tā bǎ fángjiān dǎsǎo gānjìng le|Anh ấy đã dọn phòng sạch sẽ rồi.
+# g10
+我 等 了 半天 他 才 來 。|Wǒ děng le bàntiān tā cái lái|Tôi đợi cả buổi anh ấy mới tới.
+她 五 歲 就 會 騎 腳踏車 了 。|Tā wǔ suì jiù huì qí jiǎotàchē le|Cô ấy mới năm tuổi đã biết đi xe đạp rồi.|五歲她就會騎腳踏車了。
+# g15
+他 不但 聰明 ， 而且 很 用功 。|Tā búdàn cōngmíng érqiě hěn yònggōng|Cậu ấy không những thông minh mà còn rất chăm học.|他不但很聰明，而且用功。
+這裡 不但 風景 美 ， 東西 還 很 便宜 。|Zhèlǐ búdàn fēngjǐng měi dōngxi hái hěn piányí|Ở đây không những phong cảnh đẹp mà đồ còn rất rẻ.
+# g16
+妹妹 一 看到 狗 就 跑 。|Mèimei yí kàndào gǒu jiù pǎo|Em gái hễ thấy chó là chạy.
+天氣 一 冷 ， 我 就 感冒 。|Tiānqì yì lěng wǒ jiù gǎnmào|Trời hễ lạnh là tôi bị cảm.
+# g17
+我 越 想 越 生氣 。|Wǒ yuè xiǎng yuè shēngqì|Tôi càng nghĩ càng giận.
+來 台灣 的 遊客 越來越 多 。|Lái táiwān de yóukè yuèláiyuè duō|Du khách đến Đài Loan ngày càng đông.
+# g18
+除了 爸爸 以外 ， 我們 都 會 游泳 。|Chúle bàba yǐwài wǒmen dōu huì yóuyǒng|Trừ ba ra, chúng tôi đều biết bơi.|我們除了爸爸以外，都會游泳。
+除了 水果 以外 ， 他 還 買 了 牛奶 。|Chúle shuǐguǒ yǐwài tā hái mǎi le niúnǎi|Ngoài trái cây ra, anh ấy còn mua sữa.|他除了水果以外，還買了牛奶。
+# g19
+他 連 自己 的 生日 都 忘 了 。|Tā lián zìjǐ de shēngrì dōu wàng le|Anh ấy quên cả sinh nhật của chính mình.|連自己的生日他都忘了。;連他自己的生日都忘了。
+今天 忙 得 連 水 都 沒 喝 。|Jīntiān máng de lián shuǐ dōu méi hē|Hôm nay bận tới mức nước cũng chưa uống.
+# g20
+窗戶 被 風 吹 開 了 。|Chuānghu bèi fēng chuī kāi le|Cửa sổ bị gió thổi bung ra.
+我 的 傘 被 同學 拿 走 了 。|Wǒ de sǎn bèi tóngxué ná zǒu le|Cây dù của tôi bị bạn học cầm đi rồi.
+# g22
+這麼 重 的 箱子 ， 我 搬 不 動 。|Zhème zhòng de xiāngzi wǒ bān bú dòng|Cái thùng nặng vậy, tôi khiêng không nổi.
+老師 說 得 太 快 ， 我 聽 不 懂 。|Lǎoshī shuō de tài kuài wǒ tīng bù dǒng|Thầy nói nhanh quá, tôi nghe không hiểu.|我聽不懂，老師說得太快。
+# g23
+只要 你 願意 ， 我 就 教 你 。|Zhǐyào nǐ yuànyì wǒ jiù jiāo nǐ|Chỉ cần bạn muốn, tôi sẽ dạy bạn.|你只要願意，我就教你。
+只有 這 個 辦法 才 有用 。|Zhǐyǒu zhè ge bànfǎ cái yǒuyòng|Chỉ có cách này mới có tác dụng.
+# g24
+他 喜歡 站 著 看 書 。|Tā xǐhuān zhàn zhe kàn shū|Anh ấy thích đứng đọc sách.
+她 笑 著 說 沒關係 。|Tā xiào zhe shuō méiguānxì|Cô ấy cười nói không sao.
+# g70
+這 個 主意 聽 起來 不錯 。|Zhè ge zhǔyì tīng qǐlái búcuò|Ý này nghe có vẻ hay đó.
+大家 都 笑 了 起來 。|Dàjiā dōu xiào le qǐlái|Mọi người đều bật cười.|大家都笑起來了。
+# g71
+她 跑 上 樓 去 了 。|Tā pǎo shàng lóu qù le|Cô ấy chạy lên lầu rồi.
+小狗 從 屋子 裡 跑 出來 了 。|Xiǎogǒu cóng wūzi lǐ pǎo chūlái le|Con chó nhỏ từ trong nhà chạy ra.
+# g72
+桌子 上 放 著 兩 杯 茶 。|Zhuōzi shàng fàng zhe liǎng bēi chá|Trên bàn đặt hai ly trà.
+門口 站 著 很多 人 。|Ménkǒu zhàn zhe hěnduō rén|Trước cửa có nhiều người đang đứng.
+# g73
+你 不 是 最 怕 冷 嗎 ？|Nǐ bú shì zuì pà lěng ma|Chẳng phải bạn sợ lạnh nhất sao?|你最怕冷不是嗎？
+他們 是 不 是 已經 走 了 ？|Tāmen shì bú shì yǐjīng zǒu le|Có phải họ đi rồi không?|是不是他們已經走了？;他們已經走了是不是？
+# g74
+這 件 事 誰 都 不 知道 。|Zhè jiàn shì shéi dōu bù zhīdào|Chuyện này ai cũng không biết.|誰都不知道這件事。
+她 什麼 都 沒 說 就 走 了 。|Tā shénme dōu méi shuō jiù zǒu le|Cô ấy chẳng nói gì đã bỏ đi.
+# g75
+別 停 ， 請 繼續 說 下去 。|Bié tíng qǐng jìxù shuō xiàqù|Đừng ngừng, xin cứ nói tiếp.|請別停，繼續說下去。;請繼續說下去，別停。
+這 份 工作 我 想 一直 做 下去 。|Zhè fèn gōngzuò wǒ xiǎng yìzhí zuò xiàqù|Công việc này tôi muốn làm mãi.|這份工作我一直想做下去。;我想這份工作一直做下去。
+# g76
+你 看 得 出來 這 是 誰 畫 的 嗎 ？|Nǐ kàn de chūlái zhè shì shéi huà de ma|Bạn nhìn ra được cái này là ai vẽ không?
+他 想 出來 一 個 好 辦法 。|Tā xiǎng chūlái yí ge hǎo bànfǎ|Anh ấy nghĩ ra được một cách hay.
+# g77
+對 老人 來說 ， 這 條 路 不 好 走 。|Duì lǎorén láishuō zhè tiáo lù bù hǎo zǒu|Đối với người già, con đường này khó đi.|這條路對老人來說，不好走。
+這 份 工作 對 我 來說 很 輕鬆 。|Zhè fèn gōngzuò duì wǒ láishuō hěn qīngsōng|Công việc này đối với tôi rất nhẹ nhàng.|對我來說這份工作很輕鬆。
+# g78
+原來 你 是 他 的 哥哥 ！|Yuánlái nǐ shì tā de gēge|Hóa ra bạn là anh của cậu ấy!|你原來是他的哥哥！
+這裡 本來 是 一 家 書店 。|Zhèlǐ běnlái shì yì jiā shūdiàn|Chỗ này lúc trước vốn là một tiệm sách.|本來這裡是一家書店。
+# g79
+我 差一點 就 忘 了 帶 錢包 。|Wǒ chāyìdiǎn jiù wàng le dài qiánbāo|Suýt nữa tôi quên mang bóp tiền.
+她 差一點 從 樓梯 上 掉 下來 。|Tā chāyìdiǎn cóng lóutī shàng diào xiàlái|Cô ấy suýt té từ cầu thang xuống.
+# g81
+雨 下 了 三 天 了 。|Yǔ xià le sān tiān le|Mưa đã ba ngày rồi.
+我們 等 了 一 個 多 小時 了 。|Wǒmen děng le yí ge duō xiǎoshí le|Chúng tôi đợi hơn một tiếng rồi.
+# g82
+我 把 鑰匙 交 給 房東 了 。|Wǒ bǎ yàoshi jiāo gěi fángdōng le|Tôi giao chìa khóa cho chủ nhà rồi.
+他 把 車 停 在 公司 門口 。|Tā bǎ chē tíng zài gōngsī ménkǒu|Anh ấy đậu xe trước cửa công ty.
+# g83
+他 看起來 三十 歲 左右 。|Tā kànqǐlái sānshí suì zuǒyòu|Anh ấy trông khoảng ba mươi tuổi.
+這 件 外套 一千 多 塊 錢 。|Zhè jiàn wàitào yìqiān duō kuài qián|Cái áo khoác này hơn một ngàn đồng.
+# g84
+她 做 事 又 快 又 好 。|Tā zuò shì yòu kuài yòu hǎo|Cô ấy làm việc vừa nhanh vừa giỏi.|她做事又好又快。
+這 個 房間 又 小 又 暗 。|Zhè ge fángjiān yòu xiǎo yòu àn|Căn phòng này vừa nhỏ vừa tối.|這個房間又暗又小。
+# g85
+小朋友 在 公園 裡 跑 來 跑 去 。|Xiǎopéngyǒu zài gōngyuán lǐ pǎo lái pǎo qù|Các bé chạy tới chạy lui trong công viên.|在公園裡小朋友跑來跑去。
+他們 討論 來 討論 去 ， 還是 沒有 結果 。|Tāmen tǎolùn lái tǎolùn qù háishì méiyǒu jiéguǒ|Họ bàn tới bàn lui mà vẫn không có kết quả.
+# g86
+我 好不容易 才 找到 你 家 。|Wǒ hǎobùróngyì cái zhǎodào nǐ jiā|Tôi vất vả lắm mới tìm được nhà bạn.|好不容易我才找到你家。
+孩子 好不容易 睡 著 了 。|Háizi hǎobùróngyì shuì zháo le|Mãi con mới ngủ được.|好不容易孩子睡著了。
+# g87
+我 的 中文 一 年 比 一 年 好 。|Wǒ de zhōngwén yì nián bǐ yì nián hǎo|Tiếng Trung của tôi mỗi năm một khá hơn.
+他 寫 的 書 一 本 比 一 本 有趣 。|Tā xiě de shū yì běn bǐ yì běn yǒuqù|Sách anh ấy viết, quyển sau thú vị hơn quyển trước.
+# g88
+他 買 了 鉛筆 、 本子 什麼的 。|Tā mǎi le qiānbǐ běnzi shénmede|Anh ấy mua bút chì, tập vở này nọ.|他買了本子、鉛筆什麼的。
+# g89
+電影 剛 開始 十 分鐘 。|Diànyǐng gāng kāishǐ shí fēnzhōng|Phim mới bắt đầu được mười phút.
+你 剛才 去 哪裡 了 ？|Nǐ gāngcái qù nǎlǐ le|Hồi nãy bạn đi đâu vậy?|剛才你去哪裡了？
+# g90
+再 貴 的 藥 他 也 買 。|Zài guì de yào tā yě mǎi|Thuốc mắc cỡ nào anh ấy cũng mua.|他再貴的藥也買。
+你 再 生氣 也 不 能 打 人 。|Nǐ zài shēngqì yě bù néng dǎ rén|Bạn có giận cỡ nào cũng không được đánh người.|再生氣你也不能打人。
+# g91
+客人 有的 喝 茶 ， 有的 喝 咖啡 。|Kèrén yǒude hē chá yǒude hē kāfēi|Khách thì có người uống trà, có người uống cà phê.|客人有的喝咖啡，有的喝茶。;有的客人喝茶，有的喝咖啡。;有的客人喝咖啡，有的喝茶。
+# g92
+冰箱 裡 沒 菜 ， 我 只好 吃 泡麵 。|Bīngxiāng lǐ méi cài wǒ zhǐhǎo chī pàomiàn|Tủ lạnh hết đồ ăn, tôi đành ăn mì gói.
+他 沒 帶 錢 ， 只好 向 我 借 。|Tā méi dài qián zhǐhǎo xiàng wǒ jiè|Anh ấy không mang tiền, đành phải mượn tôi.
+# g118
+她 一 個 字 都 沒 寫 。|Tā yí ge zì dōu méi xiě|Cô ấy không viết một chữ nào.
+冰箱 裡 一 瓶 水 也 沒有 。|Bīngxiāng lǐ yì píng shuǐ yě méiyǒu|Trong tủ lạnh không có một chai nước nào.
+# g93
+這 難道 不 是 你 說 的 嗎 ？|Zhè nándào bú shì nǐ shuō de ma|Lẽ nào đây không phải lời bạn nói?|難道這不是你說的嗎？
+難道 就 沒有 別 的 辦法 嗎 ？|Nándào jiù méiyǒu bié de bànfǎ ma|Lẽ nào không còn cách nào khác sao?
+你 難道 看 不 出來 嗎 ？|Nǐ nándào kàn bù chūlái ma|Lẽ nào bạn nhìn không ra sao?|難道你看不出來嗎？
+# g94
+隨著 時間 過去 ， 傷口 慢慢 好 了 。|Suízhe shíjiān guòqù shāngkǒu mànmàn hǎo le|Theo thời gian trôi qua, vết thương dần lành.
+隨著 經濟 成長 ， 薪水 也 提高 了 。|Suízhe jīngjì chéngzhǎng xīnshuǐ yě tígāo le|Cùng với đà tăng trưởng kinh tế, lương cũng tăng lên.
+隨著 遊客 增加 ， 垃圾 越來越 多 。|Suízhe yóukè zēngjiā lèsè yuèláiyuè duō|Du khách tăng lên thì rác cũng ngày càng nhiều.
+# g95
+趁 天氣 好 ， 我們 去 海邊 吧 。|Chèn tiānqì hǎo wǒmen qù hǎibiān ba|Nhân lúc trời đẹp, tụi mình đi biển đi.|我們趁天氣好，去海邊吧。
+湯 要 趁 熱 喝 。|Tāng yào chèn rè hē|Canh phải uống lúc còn nóng.
+趁 年輕 多 學 一點 東西 。|Chèn niánqīng duō xué yìdiǎn dōngxi|Hãy tranh thủ lúc còn trẻ học thêm một chút.|趁年輕學多一點東西。
+# g96
+連 專家 都 不 懂 ， 何況 我 呢 ？|Lián zhuānjiā dōu bù dǒng hékuàng wǒ ne|Đến chuyên gia còn không hiểu, huống hồ là tôi?
+平時 都 塞車 ， 何況 過年 ？|Píngshí dōu sāichē hékuàng guònián|Ngày thường còn kẹt xe, huống hồ là Tết?
+他 連 飯 都 不 會 煮 ， 何況 做 蛋糕 ？|Tā lián fàn dōu bú huì zhǔ hékuàng zuò dàngāo|Cơm anh ấy còn không biết nấu, huống hồ là làm bánh kem?|連飯他都不會煮，何況做蛋糕？
+# g97
+孩子 哭 著 哭 著 睡 著 了 。|Háizi kū zhe kū zhe shuì zháo le|Đứa bé khóc một hồi rồi ngủ luôn.
+我們 走 著 走 著 迷路 了 。|Wǒmen zǒu zhe zǒu zhe mílù le|Chúng tôi đi một hồi thì lạc đường.
+他 想 著 想 著 笑 了 起來 。|Tā xiǎng zhe xiǎng zhe xiào le qǐlái|Anh ấy nghĩ một hồi rồi bật cười.|他想著想著笑起來了。
+# g98
+這 件 事 非 你 不可 。|Zhè jiàn shì fēi nǐ bùkě|Việc này nhất định phải là bạn mới được.
+她 非 買 那 個 包包 不可 。|Tā fēi mǎi nà ge bāobāo bùkě|Cô ấy nhất định phải mua cái túi đó.|那個包包她非買不可。
+要 成功 ， 非 努力 不可 。|Yào chénggōng fēi nǔlì bùkě|Muốn thành công thì nhất định phải nỗ lực.
+# g99
+為了 健康 ， 他 不得不 戒菸 。|Wèile jiànkāng tā bùdébù jièyān|Vì sức khỏe, anh ấy buộc phải bỏ thuốc.|他為了健康，不得不戒菸。
+飛機 取消 了 ， 我們 不得不 改 搭 高鐵 。|Fēijī qǔxiāo le wǒmen bùdébù gǎi dā gāotiě|Chuyến bay bị hủy, chúng tôi buộc phải đổi sang đi tàu cao tốc.
+我 不得不 承認 他 是 對 的 。|Wǒ bùdébù chéngrèn tā shì duì de|Tôi buộc phải thừa nhận anh ấy đúng.
+# g100
+這 門 課 以 討論 為 主 。|Zhè mén kè yǐ tǎolùn wéi zhǔ|Môn học này lấy thảo luận làm chính.
+孩子們 以 花園 為 教室 。|Háizimen yǐ huāyuán wéi jiàoshì|Bọn trẻ lấy khu vườn làm lớp học.
+台灣人 多半 以 米飯 為 主食 。|Táiwānrén duōbàn yǐ mǐfàn wéi zhǔshí|Người Đài Loan phần lớn lấy cơm làm món chính.|多半台灣人以米飯為主食。
+# g101
+我 對於 這 種 音樂 沒有 研究 。|Wǒ duìyú zhè zhǒng yīnyuè méiyǒu yánjiù|Tôi không rành về loại nhạc này.|對於這種音樂我沒有研究。
+關於 考試 的 時間 ， 請 看 公告 。|Guānyú kǎoshì de shíjiān qǐng kàn gōnggào|Về thời gian thi, xin xem thông báo.
+對於 別人 的 批評 ， 她 一點 也 不 在乎 。|Duìyú biérén de pīpíng tā yìdiǎn yě bú zàihū|Đối với lời chê bai của người khác, cô ấy không để tâm chút nào.|她對於別人的批評，一點也不在乎。
+# g102
+這 部 電影 使 我 想起 了 童年 。|Zhè bù diànyǐng shǐ wǒ xiǎngqǐ le tóngnián|Bộ phim này khiến tôi nhớ lại tuổi thơ.|這部電影使我想起童年了。
+他 的 態度 令 大家 很 失望 。|Tā de tàidù lìng dàjiā hěn shīwàng|Thái độ của anh ấy khiến mọi người rất thất vọng.
+壓力 太 大 會 使 人 生病 。|Yālì tài dà huì shǐ rén shēngbìng|Áp lực quá lớn sẽ khiến người ta sinh bệnh.
+# g103
+我 只 負責 設計 ， 至於 價錢 ， 請 問 經理 。|Wǒ zhǐ fùzé shèjì zhìyú jiàqián qǐng wèn jīnglǐ|Tôi chỉ lo thiết kế, còn về giá cả, xin hỏi quản lý.
+菜 已經 點 了 ， 至於 飲料 ， 你們 自己 選 。|Cài yǐjīng diǎn le zhìyú yǐnliào nǐmen zìjǐ xuǎn|Món ăn đã gọi rồi, còn về đồ uống, các bạn tự chọn.
+我 會 去 ， 至於 他 ， 我 就 不 知道 了 。|Wǒ huì qù zhìyú tā wǒ jiù bù zhīdào le|Tôi sẽ đi, còn anh ấy thì tôi không biết.
+# g104
+晚餐 由 爸爸 準備 。|Wǎncān yóu bàba zhǔnbèi|Bữa tối do ba chuẩn bị.
+這 本 書 由 三 個 部分 組成 。|Zhè běn shū yóu sān ge bùfèn zǔchéng|Quyển sách này gồm ba phần.
+所有 費用 由 公司 負擔 。|Suǒyǒu fèiyòng yóu gōngsī fùdān|Mọi chi phí do công ty chịu.
+# g105
+在 老師 的 鼓勵 下 ， 她 參加 了 比賽 。|Zài lǎoshī de gǔlì xià tā cānjiā le bǐsài|Được thầy khích lệ, cô ấy đã tham gia cuộc thi.|她在老師的鼓勵下，參加了比賽。
+這 種 藥 還 在 研究 中 。|Zhè zhǒng yào hái zài yánjiù zhōng|Loại thuốc này vẫn đang được nghiên cứu.
+這 個 辦法 在 理論 上 沒有 問題 。|Zhè ge bànfǎ zài lǐlùn shàng méiyǒu wèntí|Cách này về mặt lý thuyết thì không có vấn đề gì.|在理論上這個辦法沒有問題。
+# g106
+她 從來 沒 生 過 這麼 大 的 氣 。|Tā cónglái méi shēng guò zhème dà de qì|Cô ấy chưa bao giờ giận dữ như vậy.
+這 種 事 我 從來 不 放 在 心 上 。|Zhè zhǒng shì wǒ cónglái bú fàng zài xīn shàng|Những chuyện như vậy tôi chưa bao giờ để bụng.
+他 上 班 從來 不 遲到 。|Tā shàng bān cónglái bù chídào|Anh ấy đi làm không bao giờ trễ.
+# g107
+大家 都 在 笑 ， 他 卻 哭 了 。|Dàjiā dōu zài xiào tā què kū le|Mọi người đều đang cười, còn anh ấy lại khóc.
+房間 很 小 ， 租金 倒是 不 便宜 。|Fángjiān hěn xiǎo zūjīn dàoshì bù piányí|Phòng thì nhỏ mà tiền thuê lại không rẻ.
+他 知道 答案 ， 卻 不 肯 說 。|Tā zhīdào dá'àn què bù kěn shuō|Anh ấy biết đáp án mà lại không chịu nói.
+# g108
+這麼 多 工作 ， 一 個 人 做 不 了 。|Zhème duō gōngzuò yí ge rén zuò bù liǎo|Nhiều việc như vậy, một người làm không xuể.
+他 受傷 了 ， 走 不 了 路 。|Tā shòushāng le zǒu bù liǎo lù|Anh ấy bị thương rồi, không đi được.|他走不了路，受傷了。
+這麼多 酒 你 喝 得 了 嗎 ？|Zhèmeduō jiǔ nǐ hē de liǎo ma|Nhiều rượu vậy bạn uống nổi không?|你喝得了這麼多酒嗎？;你這麼多酒喝得了嗎？
+# g109
+我 之所以 遲到 ， 是 因為 塞車 。|Wǒ zhīsuǒyǐ chídào shì yīnwèi sāichē|Sở dĩ tôi tới trễ là vì kẹt xe.
+這 家 店 之所以 有名 ， 是 因為 服務 好 。|Zhè jiā diàn zhīsuǒyǐ yǒumíng shì yīnwèi fúwù hǎo|Sở dĩ tiệm này nổi tiếng là vì phục vụ tốt.
+她 之所以 生氣 ， 是 因為 你 沒 道歉 。|Tā zhīsuǒyǐ shēngqì shì yīnwèi nǐ méi dàoqiàn|Sở dĩ cô ấy giận là vì bạn không xin lỗi.
+# g110
+他 竟然 一 個 人 走 完 了 全程 。|Tā jìngrán yí ge rén zǒu wán le quánchéng|Không ngờ anh ấy một mình đi hết cả chặng đường.|他一個人竟然走完了全程。;竟然他一個人走完了全程。
+這 家 餐廳 果然 名不虛傳 。|Zhè jiā cāntīng guǒrán míngbùxūchuán|Nhà hàng này quả nhiên danh bất hư truyền.
+我 竟然 忘 了 把 門 鎖 上 。|Wǒ jìngrán wàng le bǎ mén suǒ shàng|Vậy mà tôi lại quên khóa cửa.
+# g111
+我 再也 不 敢 熬夜 了 。|Wǒ zàiyě bù gǎn áoyè le|Tôi không bao giờ dám thức khuya nữa.
+那 家 店 我 再也 沒 去 過 。|Nà jiā diàn wǒ zàiyě méi qù guò|Tiệm đó tôi không bao giờ quay lại nữa.|我再也沒去過那家店。
+從 那 天 起 ， 他 再也 沒 抽 過 菸 。|Cóng nà tiān qǐ tā zàiyě méi chōu guò yān|Từ hôm đó, anh ấy không hút thuốc lần nào nữa.|他從那天起，再也沒抽過菸。
+# g112
+今天 的 考試 難 得 要命 。|Jīntiān de kǎoshì nán de yàomìng|Bài thi hôm nay khó muốn chết.
+走 了 一 天 ， 我 累 死 了 。|Zǒu le yì tiān wǒ lèi sǐ le|Đi bộ cả ngày, tôi mệt muốn chết.|我走了一天，累死了。
+孩子們 看到 雪 ， 開心 極了 。|Háizimen kàndào xuě kāixīn jíle|Bọn trẻ thấy tuyết, vui hết sức.|看到雪，孩子們開心極了。
+# g113
+這裡 的 房子 棟棟 都 很 漂亮 。|Zhèlǐ de fángzi dòngdòng dōu hěn piàoliàng|Nhà ở đây căn nào cũng rất đẹp.
+每 張 照片 都 有 一 個 故事 。|Měi zhāng zhàopiàn dōu yǒu yí ge gùshì|Tấm hình nào cũng có một câu chuyện.
+她 的 衣服 件件 都 是 名牌 。|Tā de yīfú jiànjiàn dōu shì míngpái|Quần áo của cô ấy cái nào cũng là hàng hiệu.
+# g114
+我 所 認識 的 人 都 很 友善 。|Wǒ suǒ rènshì de rén dōu hěn yǒushàn|Những người tôi quen đều rất thân thiện.
+這 不 是 我 所 想像 的 生活 。|Zhè bú shì wǒ suǒ xiǎngxiàng de shēnghuó|Đây không phải cuộc sống mà tôi hình dung.
+他 所 擔心 的 事 沒有 發生 。|Tā suǒ dānxīn de shì méiyǒu fāshēng|Chuyện mà anh ấy lo đã không xảy ra.
+# g115
+有錢 未必 就 會 快樂 。|Yǒuqián wèibì jiù huì kuàilè|Có tiền chưa chắc đã vui.
+他 不見得 會 答應 你 的 要求 。|Tā bújiànde huì dāyìng nǐ de yāoqiú|Anh ấy chưa chắc sẽ đồng ý yêu cầu của bạn.
+網路 上 的 消息 未必 可靠 。|Wǎnglù shàng de xiāoxí wèibì kěkào|Tin trên mạng chưa chắc đáng tin.
+# g116
+現在 的 年輕人 動不動 就 換 工作 。|Xiànzài de niánqīngrén dòngbúdòng jiù huàn gōngzuò|Người trẻ bây giờ hơi một chút là đổi việc.
+這 台 電腦 動不動 就 當機 。|Zhè tái diànnǎo dòngbúdòng jiù dāngjī|Cái máy vi tính này hở ra là bị treo.
+別 動不動 就 跟 人 吵架 。|Bié dòngbúdòng jiù gēn rén chǎojià|Đừng có hở ra là cãi nhau với người ta.
+# g117
+跟 飛機 相比 ， 火車 便宜 多 了 。|Gēn fēijī xiāngbǐ huǒchē piányí duō le|So với máy bay, xe lửa rẻ hơn nhiều.|火車跟飛機相比，便宜多了。
+與 往年 相比 ， 今年 冬天 比較 暖和 。|Yǔ wǎngnián xiāngbǐ jīnnián dōngtiān bǐjiào nuǎnhuo|So với mọi năm, mùa đông năm nay ấm hơn.|今年冬天與往年相比，比較暖和。
+跟 他 的 經驗 相比 ， 我 還 差 得 遠 。|Gēn tā de jīngyàn xiāngbǐ wǒ hái chà de yuǎn|So với kinh nghiệm của anh ấy, tôi còn thua xa.|我跟他的經驗相比，還差得遠。

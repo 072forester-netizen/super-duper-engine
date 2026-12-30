@@ -417,6 +417,24 @@ for m, ns in ALSO.items():
     for n in ns.split():
         if n in valid and m not in valid[n]:
             valid[n].append(m)  # chỉ để loại khỏi nhiễu; câu hỏi vẫn hỏi theo bảng LIANG
+# kho thêm (2.44.0): tools/liang/*.txt
+def liang_rows(f): return [ln.split('|') for ln in (ROOT / 'tools/liang' / f).read_text(encoding='utf-8').splitlines() if ln.strip() and ln[0] != '#']
+CLS_ALL = {x[0] for x in LIANG} | {x[0] for x in LIANG_C}
+def also(n, ms):
+    for m in ms:
+        if m in CLS_ALL and m not in valid.setdefault(n, []): valid[n].append(m)
+LIANG_C2, THEM = [], set()
+for r in liang_rows('a-b.txt'):
+    n, a, ok = r[:3]
+    assert n not in main and set(a) <= {x[0] for x in LIANG}, r
+    if n not in W: W[n] = {'py': r[4], 'vi': r[5], 'lv': int(r[3])}
+    main[n] = list(a); also(n, a + ok); THEM.add(n)
+for m, n, ok, cl, py, v in liang_rows('c.txt'):
+    assert m in CLS_ALL and (n in W7 or n in W or py), n
+    LIANG_C2.append((m, n, int(cl), py, v)); also(n, m + ok)
+for r in liang_rows('cung-dung.txt'):
+    n, ok = r[0].split(':'); assert n in valid, n
+    also(n, ok)
 nouns, miss = [], []
 for n, ms in valid.items():
     if n not in main: continue
@@ -427,6 +445,10 @@ for m, _py, _v, cl, ns in LIANG_C:
     for n in ns.split():
         w = W7.get(n) or dict(zip(('py', 'vi', 'lv'), EXTRA_C[n]))
         nouns.append({'hz': n, 'k': n + '|' + m, 'py': bien(w['py']), 'vi': w['vi'] or EXTRA_C.get(n, ('', '', 0))[1], 'lv': max(min(w['lv'], 7), cl), 'a': [m], 'ok': valid[n]})
+for m, n, cl, py, v in LIANG_C2:
+    w = W7.get(n) or W.get(n) or {'py': py, 'vi': v, 'lv': cl}
+    nouns.append({'hz': n, 'k': n + '|' + m, 'py': bien(w['py']), 'vi': w['vi'], 'lv': max(min(w['lv'], 7), cl), 'a': [m], 'ok': valid[n]})
+assert all(x['vi'] and x['py'] for x in nouns) and len({x.get('k', x['hz']) for x in nouns}) == len(nouns)
 cls = [{'m': m, 'py': py, 'vi': v} for m, py, v, _ in LIANG]
 cls_lv = {}
 for x in nouns:

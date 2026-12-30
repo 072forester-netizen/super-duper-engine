@@ -34,7 +34,6 @@ C_SENTS = [
     ('C1', 'c1d', '一旦養成習慣，就很難改了。', 'Yídàn yǎngchéng xíguàn, jiù hěn nán gǎi le.', 'Một khi đã thành thói quen thì rất khó sửa.'),
     ('C1', 'c1e', '對學生而言，興趣最重要。', 'Duì xuéshēng éryán, xìngqù zuì zhòngyào.', 'Đối với học sinh, hứng thú là quan trọng nhất.'),
     ('C1', 'c1e', '基於安全考量，這條路暫時封閉。', 'Jīyú ānquán kǎoliáng, zhè tiáo lù zànshí fēngbì.', 'Vì lý do an toàn, con đường này tạm đóng.'),
-    ('C2', 'c2a', '他之所以成功，是因為從來不放棄。', 'Tā zhīsuǒyǐ chénggōng, shìyīnwèi cónglái bú fàngqì.', 'Anh ấy thành công là vì chưa bao giờ bỏ cuộc.'),
     ('C2', 'c2a', '這個方法固然有效，但成本太高。', 'Zhège fāngfǎ gùrán yǒuxiào, dàn chéngběn tài gāo.', 'Phương pháp này đúng là hiệu quả, nhưng chi phí quá cao.'),
     ('C2', 'c2a', '即便困難再多，我們也要完成。', 'Jíbiàn kùnnán zài duō, wǒmen yě yào wánchéng.', 'Cho dù khó khăn nhiều đến đâu, chúng ta cũng phải hoàn thành.'),
     ('C2', 'c2a', '縱使大家都反對，他也不會改變主意。', 'Zòngshǐ dàjiā dōu fǎnduì, tā yě búhuì gǎibiàn zhǔyì.', 'Dẫu mọi người đều phản đối, anh ấy cũng không đổi ý.'),
@@ -60,7 +59,7 @@ C_SENTS = [
     ('C2+', 'c3b', '計畫很完美，然而執行困難重重。', "Jìhuà hěn wánměi, rán'ér zhíxíng kùnnán chóngchóng.", 'Kế hoạch rất hoàn hảo, tuy nhiên thực hiện đầy khó khăn.'),
     ('C2+', 'c3b', '您要搭高鐵，抑或坐飛機？', 'Nín yào dā gāotiě, yìhuò zuò fēijī?', 'Ông muốn đi tàu cao tốc hay là đi máy bay?'),
     ('C2+', 'c3c', '此事的重要性毋庸置疑。', 'Cǐshì de zhòngyàoxìng wúyōng zhìyí.', 'Tầm quan trọng của việc này không cần nghi ngờ.'),
-    ('C2+', 'c3c', '他以為沒人發現，殊不知大家早就知道了。', 'Tā yǐwèi méirén fāxiàn, shūbùzhī dàjiā zǎo jiù zhīdào le.', 'Anh ta tưởng không ai phát hiện, nào ngờ mọi người biết từ lâu.'),
+    ('C2+', 'c3c', '他以為沒人發現，殊不知大家早就知道了。', 'Tā yǐwéi méirén fāxiàn, shūbùzhī dàjiā zǎo jiù zhīdào le.', 'Anh ta tưởng không ai phát hiện, nào ngờ mọi người biết từ lâu.'),
     ('C2+', 'c3c', '事故原因至今仍不得而知。', "Shìgù yuányīn zhìjīn réng bùdé'érzhī.", 'Nguyên nhân sự cố đến nay vẫn chưa ai biết.'),
-    ('C2+', 'c3c', '由此可見，他非常熱愛音樂。', "Yóucǐkějiàn, tā fēicháng rè'ài yīnlè.", 'Qua đó có thể thấy anh ấy rất yêu âm nhạc.'),
+    ('C2+', 'c3c', '由此可見，他非常熱愛音樂。', "Yóucǐkějiàn, tā fēicháng rè'ài yīnyuè.", 'Qua đó có thể thấy anh ấy rất yêu âm nhạc.'),
 ]
