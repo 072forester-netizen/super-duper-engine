@@ -22,7 +22,9 @@ FIX.update({k: v for k, v in (x.split('=') for x in '''
 得獎=dé jiǎng|先得=xiān dé|得不到=dé bú dào|聽得到=tīng de dào|買得到=mǎi de dào|得重新=děi chóng xīn|得找=děi zhǎo|得先=děi xiān|得看他=děi kàn tā
 還你=huán nǐ|還回來=huán huí lái|還這份=huán zhè fèn|調解=tiáo jiě|協調=xié tiáo|身分=shēn fèn|悶得=mèn de|結帳=jié zhàng
 變長=biàn cháng|趕著=gǎn zhe|擺著=bǎi zhe|抱著=bào zhe|處罰=chǔ fá|應付=yìng fù|應用=yìng yòng|取得=qǔ dé|教我們=jiāo wǒ men|干擾=gān rǎo|看似=kàn sì|種了=zhòng le|多種一些=duō zhòng yì xiē|為限=wéi xiàn|為止=wéi zhǐ
-借過=jiè guo|判錯過=pàn cuò guo|買過=mǎi guo|動過=dòng guo|學過=xué guo|問過=wèn guo|帶著=dài zhe|陪著=péi zhe|照著=zhào zhe|紅著=hóng zhe|看得到=kàn de dào|多多教我=duō duō jiāo wǒ|也得聽=yě děi tīng|做過=zuò guo|當過=dāng guo|按過=àn guo|錯過錢=cuò guo qián|用過=yòng guo|念過=niàn guo|住過=zhù guo|全長=quán cháng|長十公尺=cháng shí gōng chǐ|差不多長=chà bu duō cháng|垃圾=lè sè|在轉=zài zhuàn|水電行=shuǐ diàn háng'''.strip().replace('\n', '|').split('|'))})
+借過=jiè guo|判錯過=pàn cuò guo|買過=mǎi guo|動過=dòng guo|學過=xué guo|問過=wèn guo|帶著=dài zhe|陪著=péi zhe|照著=zhào zhe|紅著=hóng zhe|看得到=kàn de dào|多多教我=duō duō jiāo wǒ|也得聽=yě děi tīng|做過=zuò guo|當過=dāng guo|按過=àn guo|錯過錢=cuò guo qián|用過=yòng guo|念過=niàn guo|住過=zhù guo|全長=quán cháng|長十公尺=cháng shí gōng chǐ|差不多長=chà bu duō cháng|垃圾=lè sè|在轉=zài zhuàn|水電行=shuǐ diàn háng
+漫長=màn cháng|長遠=cháng yuǎn|一趟得跑=yí tàng děi pǎo|付款卻得=fù kuǎn què děi|乾乾淨淨=gān gān jìng jìng|旦旦地=dàn dàn de|星期六=xīng qī liù|星期天=xīng qī tiān|挨罵=ái mà|拿著=ná zhe|貼著=tiē zhe|寫著=xiě zhe|衝著=chòng zhe|教妳=jiāo nǐ|便宜一點=pián yi yì diǎn
+'''.strip().replace('\n', '|').split('|'))})
 
 def pinyin_of(zh):
     return py(zh)
