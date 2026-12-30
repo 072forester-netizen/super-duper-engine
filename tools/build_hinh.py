@@ -10,6 +10,8 @@ Hình:    p màu d…              mảng        l màu dày d…  nét ('6~' = 
          c màu x y r           tròn        e màu x y rx ry
          q màu x y w h bo      chữ nhật    u tên x y cỡ [xoay]
          ( kiểu ox oy [giây] [biên độ] [trễ]  … )   nhóm cử động quanh điểm ox oy
+         = màu dày d ; màu dày d …     hình uốn thành chữ: mỗi nét chữ một đường có sẵn trong hình,
+                                        đúng thứ tự và chiều viết (bộ không có dòng này thì chữ viết đè lên)
 Màu: chữ trong MAU, thêm /.5 để mờ."""
 import glob, json, os, re
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
@@ -72,14 +74,17 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'tools/hinh/bo-*.txt'))):
         head, bg, *rest = blk.split('\n')
         m = re.match(r'(\d+) (\w+) \| (~?)\s*(.+)', head)
         if not m or m[1] in out: raise SystemExit(f'{f}: đầu bộ sai hoặc trùng: {head}')
-        svg = draw('\n'.join(x for x in rest if not x.startswith('#')), f'bộ {m[1]}')
-        out[m[1]] = {'t': m[2], 'y': m[4].strip(), **({'meo': 1} if m[3] else {}), 'bg': bg.strip(), 'svg': svg}
+        svg = draw('\n'.join(x for x in rest if not x.startswith(('#', '='))), f'bộ {m[1]}')
+        bien = [[MAU[a[0]], float(a[1]), ' '.join(a[2:])] for x in rest if x.startswith('=') for a in (y.split() for y in x[1:].split(';'))]
+        out[m[1]] = {'t': m[2], 'y': m[4].strip(), **({'meo': 1} if m[3] else {}), 'bg': bg.strip(), 'svg': svg, **({'bien': bien} if bien else {})}
 
 want = {v['zh'].split(' ')[0]: k for k, v in rad.items()}
 for line in open(os.path.join(MMH, 'graphics.txt'), encoding='utf-8'):
     d = json.loads(line)
     k = want.get(d['character'])
     if k in out: out[k]['net'] = [[s, 'M' + 'L'.join(f'{x} {y}' for x, y in md)] for s, md in zip(d['strokes'], d['medians'])]
+for k, d in out.items():
+    if 'bien' in d and len(d['bien']) != len(d['net']): raise SystemExit(f'bộ {k}: {len(d["bien"])} đường uốn, chữ có {len(d["net"])} nét')
 miss = [f'{k} {rad[k]["zh"]}' for k in sorted(rad, key=int) if k not in out]
 if miss: print('Chưa vẽ:', ', '.join(miss))
 json.dump(out, open(os.path.join(ROOT, 'games/data/hinh.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
