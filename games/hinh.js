@@ -19,13 +19,23 @@ window.Hinh = (K) => {
     dusk: ['#5d5aa6', '#ffb68a', 156, '#6b5a7d'], ice: ['#dff4ff', '#a7d5f2', 200, ''], sand: ['#cdeefd', '#fff3d3', 140, '#ecd095'],
     cave: ['#3b3a55', '#55516f', 162, '#2c2b42'], rain: ['#8ba3c4', '#c4d3e4', 162, '#7e9c86'], gold: ['#fff3c4', '#ffd470', 200, ''], rose: ['#ffe3ea', '#ffb8c9', 200, '']
   };
+  /* Sáng tối (2.50.0): hình có d.s thì mảng tô chuyển từ màu sáng hơn sang màu đậm hơn; tranh có vệt sáng ở góc trên và tối nhẹ ở dưới.
+     Bảng màu trùng MAU trong tools/build_hinh.py. Dùng chuyển sắc chứ không dùng filter để máy yếu vẫn mượt. */
+  const MAU = { r: '#ef5b57', o: '#ff9b42', y: '#ffd35c', g: '#62c987', G: '#2f8f63', b: '#5db2f7', B: '#2c69c4', t: '#4fd0c2', p: '#a58bf5', k: '#ff9dbb', w: '#fbf8ef', s: '#ffd0a8', S: '#e39f70', n: '#b57a49', N: '#74492b', x: '#a3b2c7', X: '#5c6c86', K: '#1d2740', m: '#ffe7b8' };
+  const pha = (c, to, k) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - k) + parseInt(to.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('');
+  const sang = () => Object.entries(MAU).map(([k, c]) => {
+    const a = pha(c, '#fff6d8', k === 'K' ? .16 : .34), z = pha(c, '#3a2352', k === 'w' || k === 'm' || k === 's' ? .16 : .28);
+    const st = `<stop offset="0" stop-color="${a}"/><stop offset=".45" stop-color="${c}"/><stop offset="1" stop-color="${z}"/>`;
+    return `<linearGradient id="hm-${k}" x1=".2" y1="0" x2=".6" y2="1">${st}</linearGradient><radialGradient id="hr-${k}" cx=".34" cy=".28" r=".8">${st}</radialGradient>`;
+  }).join('') + '<radialGradient id="hl" cx=".3" cy=".12" r=".9"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient><linearGradient id="hv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset="1" stop-color="#1d2740" stop-opacity=".22"/></linearGradient>';
   function defs() {
     if ($('#hinh-defs')) return;
-    document.body.insertAdjacentHTML('beforeend', `<svg id="hinh-defs" aria-hidden="true"><defs>${Object.entries(BG).map(([k, [a, b]]) => `<linearGradient id="hb-${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`).join('')}</defs></svg>`);
+    document.body.insertAdjacentHTML('beforeend', `<svg id="hinh-defs" aria-hidden="true"><defs>${Object.entries(BG).map(([k, [a, b]]) => `<linearGradient id="hb-${k}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`).join('')}${sang()}</defs></svg>`);
   }
   const scene = (d) => {
     const [, , y, g] = BG[d.bg] || BG.paper;
-    return `<rect width="200" height="200" fill="url(#hb-${d.bg})"/>${y < 200 ? `<path fill="${g}" d="M0 ${y + 4}Q60 ${y - 8} 110 ${y}T200 ${y}V200H0Z"/>` : ''}${d.svg}`;
+    const G = `d="M0 ${y + 4}Q60 ${y - 8} 110 ${y}T200 ${y}V200H0Z"`;
+    return `<rect width="200" height="200" fill="url(#hb-${d.bg})"/>${d.s ? '<rect width="200" height="200" fill="url(#hl)"/>' : ''}${y < 200 ? `<path fill="${g}" ${G}/>${d.s ? `<path fill="url(#hv)" ${G}/>` : ''}` : ''}${d.svg}`;
   };
   const pic = (n) => (D && D[n] ? (defs(), `<svg class="hx" viewBox="0 0 200 200" aria-hidden="true">${scene(D[n])}</svg>`) : '');
 
