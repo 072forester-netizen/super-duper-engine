@@ -1,0 +1,64 @@
+@1 so | Một nét ngang chỉ số một, như một chiếc đũa đặt nằm ngang.
+paper
+( bob 100 100 3 4 ; q N 28 94 144 12 6 ; q r 28 94 34 12 6 ; q y 60 94 5 12 0 ; ) ; e K/.12 100 128 66 6
+@2 net | ~ Một nét sổ thẳng đứng, như cây gậy cắm xuyên từ trên xuống.
+field
+q n 95 26 10 144 5 ; q N 95 26 4 144 2 ; e N/.4 100 170 26 6 ; ( sway 105 34 2.4 5 ; p r M105 32H152L140 48L152 64H105Z ; )
+@3 net | Một dấu chấm nhỏ; chữ xưa vẽ ngọn lửa trên cây đèn.
+night
+( pulse 100 84 2 14 ; c o/.25 100 84 46 ; ) ; ( sway 100 112 1.2 5 ; u flame 100 88 1.05 ; ) ; q n 96 112 8 38 2 ; p N M74 150H126L118 164H82Z ; e y 100 114 20 5
+@4 net | Nét phẩy hất từ phải trên xuống trái dưới, như chiếc lông rơi nghiêng.
+sky
+( bob 100 100 3 8 ; ( sway 100 60 3 7 ; p w M150 30C160 76 112 130 50 168C58 118 96 54 150 30Z ; l x 3 M144 42Q108 108 40 178 ; l x 2 M126 72L98 78M112 96L82 104M94 120L68 132M126 72L128 96M112 96L108 116 ; ) ; )
+@5 net | ~ Nét cong như con chim non đang bơi; trong thiên can là Ất, đứng thứ hai.
+sea
+( bob 100 110 2.4 5 ; p y M44 76C54 48 96 48 96 78C96 100 74 106 76 122C78 138 146 142 160 112C172 160 134 172 100 170C58 168 40 148 56 120C64 104 52 96 44 76Z ; c y 74 70 26 ; c K 66 64 4 ; p o M50 70L30 78L52 84Z ; p o M96 130C112 120 136 122 144 134C130 148 108 148 96 130Z ; )
+l w/.8 5~ M20 166Q40 156 60 166T100 166T140 166T180 166
+@6 net | ~ Nét sổ có móc ở cuối, đúng hình lưỡi câu treo trên sợi dây.
+sea
+( bob 100 60 2.6 6 ; l w 3 M108 0V44 ; l X 9 M108 44V138Q108 158 88 156Q74 154 74 138 ; p X M64 142L76 122L84 144Z ; c X 108 44 8 ; ) ; ( slide 60 130 4 10 ; u fish 40 104 .7 ; )
+@7 so | Hai nét ngang chỉ số hai, như một đôi đũa.
+paper
+( bob 100 74 3 4 ; q N 44 68 112 12 6 ; q r 44 68 28 12 6 ; ) ; ( bob 100 130 3 4 1.500 ; q N 26 126 148 12 6 ; q r 26 126 34 12 6 ; ) ; e K/.12 100 158 70 6
+@8 nha | ~ Một chấm trên một nét ngang, như cái nắp có núm đậy trên nồi.
+room
+( bob 100 80 1.200 5 ; ( sway 100 84 .8 2 ; c r 100 48 10 ; q N 95 54 10 12 2 ; p X M36 90C40 60 160 60 164 90Z ; q x 26 86 148 9 4 ; ) ; ) ; q X 40 100 120 54 14 ; q x 50 108 12 34 6 ; u steam 48 82 .8 ; u steam 156 82 .8
+@9 nguoi | Hình một người đứng nhìn nghiêng; hai nét của chữ là thân và chân.
+sky
+u cloud 48 46 .7 ; e K/.15 100 178 46 6
+( sway 100 176 3 2 ; l B 17 M98 92Q92 134 60 170 ; l B 17 M100 112Q118 146 142 170 ; q b 80 70 38 58 16 ; l K 10 M52 173H66M136 173H152 ; ( sway 100 80 1.500 14 ; l s 10 M96 82Q74 100 66 122 ; ) ; u boy 102 48 1.15 ; )
+@10 nguoi | Vẽ người với đôi chân dài đang bước, nên thường nằm ở phần dưới của chữ.
+field
+( bob 100 100 .9 3 ; q r 78 58 44 50 14 ; u boy 100 38 1.1 ; ) ; ( sway 90 106 .9 8 ; l B 15 M88 106Q84 142 50 166 ; l K 10 M42 170H58 ; ) ; ( sway 112 106 .9 8 .45 ; l B 15 M112 106V146Q114 166 150 164V150 ; )
+@11 dong | Mũi nhọn chui vào bên trong: ý là đi vào.
+room
+p N M54 176V90A46 46 0 0 1 146 90V176Z ; p K M64 176V92A36 36 0 0 1 136 92V176Z ; ( bob 100 120 1.200 5 ; u man 100 112 .75 ; ) ; ( bob 100 40 1.200 8 ; l r 9 M100 10V34M86 24L100 40L114 24 ; )
+@12 so | Hai nét tách ra hai bên: nghĩa xưa là chia đôi, sau mượn làm số tám.
+mint
+( slide 70 100 2.400 7 ; p o M88 40A62 62 0 0 0 88 164Z ; p y M82 54A48 48 0 0 0 82 150Z ; l o 3 M82 100L42 84M82 100L46 128M82 100L66 58M82 100L68 148 ; ) ; ( slide 130 100 2.400 -7 ; p o M112 40A62 62 0 0 1 112 164Z ; p y M118 54A48 48 0 0 1 118 150Z ; l o 3 M118 100L158 84M118 100L154 128M118 100L134 58M118 100L132 148 ; )
+@13 nha | ~ Khung mở ở dưới, như cổng thành đứng ở vùng đất xa.
+dusk
+p N M34 176V50H166V176H136V86H64V176Z ; p n M34 50V36H52V50H70V36H88V50H112V36H130V50H148V36H166V50Z ; q n 34 50 132 12 0 ; ( go 100 150 5 26 ; u tree 100 142 .5 ; ) ; l y 6~ M100 178V150 ; c y 84 70 5 ; c y 116 70 5
+@14 nha | Tấm khăn trùm lên trên, che kín đồ bên dưới.
+room
+u bowl 100 126 1.250 ; e n 100 126 38 9 ; ( bob 100 60 2.600 8 ; p r M34 116Q34 58 100 52Q166 58 166 116L152 104L138 116L120 104L100 116L80 104L62 116L48 104Z ; l y 4 M46 92Q100 66 154 92 ; c y 100 52 7 ; )
+@15 troi | Hai vết nứt trên mặt băng; chữ có bộ này thường nói về lạnh.
+ice
+p w M36 60L96 30L166 56L172 128L110 170L38 140Z ; p b/.35 M96 30L104 96L36 60Z ; p b/.2 M104 96L172 128L110 170Z ; ( pulse 100 100 2.600 5 ; l B 7 M66 62L86 82L74 92 ; l B 7 M60 142L88 116L84 104 ; ) ; ( fade 140 70 1.500 ; u star 146 60 1.100 ; ) ; ( fade 60 110 1.500 1 .7 ; u star 126 134 .8 ; )
+@16 do | Hình cái bàn nhỏ thấp nhìn từ trước, có hai chân cong.
+room
+q n 34 78 132 14 6 ; l N 12 M52 92Q54 140 34 164 ; l N 12 M148 92Q146 140 166 164 ; q w 78 56 26 22 5 ; l w 5 M104 62Q114 64 104 72 ; u steam 92 48 .7 ; e K/.15 100 170 74 6
+@17 do | ~ Hình cái hố hay miệng há ra, mở ở phía trên.
+field
+p N M32 74H60V138H140V74H168V176H32Z ; q g 28 66 34 12 4 ; q g 138 66 34 12 4 ; ( fall 100 40 1.800 80 ; c r 100 34 16 ; l w 4 M88 28Q100 38 112 28 ; )
+@18 do | Hình con dao: sống dao thẳng ở trên, lưỡi cong bén ở dưới.
+room
+q n 24 152 152 14 6 ; c r 46 138 14 ; c m 46 138 9 ; c r 66 140 12 ; c m 66 140 7
+( hit 164 70 1.200 -16 ; p x M44 52H140V120Q112 124 84 108Q52 90 44 52Z ; p w M44 52Q52 90 84 108Q112 124 140 120V110Q112 112 90 98Q64 82 58 52Z ; q N 138 54 44 20 8 ; c y 152 64 3 ; c y 168 64 3 ; )
+@19 tay | Hình cánh tay gồng lên; có thuyết cho là cái cày. Ý là sức mạnh.
+peach
+( pulse 100 130 1.400 5 ; l s 34 M52 148H128 ; ( pulse 86 132 1.400 16 ; e s 84 128 36 24 ; ) ; l s 28 M130 146L122 78 ; l S 3 M62 112Q84 98 106 114 ; u fist 118 56 1.250 ; l r 14 M36 128V168 ; )
+( fade 100 60 1.400 ; l r 6 M160 60L176 50M164 82H182M76 56L60 44M70 80L52 76 ; )
+@20 tay | Hình người cúi, tay ôm vòng lấy một vật.
+mint
+( sway 100 170 2.800 3 ; l B 18 M70 60C140 50 156 80 146 130Q142 160 116 154 ; l s 13 M76 68Q46 92 60 128Q76 142 104 134 ; u boy 66 48 1.100 ; ) ; ( pulse 96 112 2.800 8 ; c r 98 110 22 ; l y 5 M98 88V132M76 110H120 ; )
