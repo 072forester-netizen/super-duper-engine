@@ -704,3 +704,243 @@ f 謝謝，不好意思。=Cảm ơn, ngại quá.
 - ~ sneezing-face dog-face
 - ~ face-with-thermometer pill
 ! 一靠近貓就會這樣: lại gần mèo là hắt hơi, không phải cảm.
+# la1-23 A1 p1
+~ tropical-fish*4
+? 圖片裡有幾條魚？=Trong hình có mấy con cá?
+* 四條=Bốn con
+- 三條=Ba con
+- 兩條=Hai con
+! Hình có bốn con cá.
+# la1-24 A1 p1
+~ woman-swimming
+? 她在做什麼？=Cô ấy đang làm gì?
+* 她在游泳=Cô ấy đang bơi
+- 她在跑步=Cô ấy đang chạy bộ
+- 她在開車=Cô ấy đang lái xe
+! Cô ấy ở dưới nước: 游泳.
+# la1-25 A1 p1
+~ hot-beverage bread
+? 圖片裡有什麼？=Trong hình có gì?
+* 咖啡和麵包=Cà phê và bánh mì
+- 牛奶和蛋糕=Sữa và bánh kem
+- 茶和水果=Trà và trái cây
+! Một ly cà phê nóng và một ổ bánh mì.
+# la1-26 A1 p1
+~ cloud-with-snow snowman scarf
+? 今天天氣怎麼樣？=Thời tiết hôm nay thế nào?
+* 很冷，下雪了=Rất lạnh, có tuyết rồi
+- 很熱，太陽很大=Rất nóng, nắng gắt
+- 不冷也不熱=Không lạnh cũng không nóng
+! Có tuyết, người tuyết và khăn choàng.
+# la1-27 A1 p1
+~ taxi
+? 這是什麼車？=Đây là xe gì?
+* 計程車=Xe taxi
+- 公車=Xe buýt
+- 腳踏車=Xe đạp
+! Xe màu vàng, thân có sọc ca rô: 計程車.
+# la1-28 A1 p1
+~ man-teacher school
+? 他做什麼工作？=Anh ấy làm nghề gì?
+* 他是老師=Anh ấy là giáo viên
+- 他是醫生=Anh ấy là bác sĩ
+- 他是司機=Anh ấy là tài xế
+! Đứng trước bảng, bên cạnh là trường học: 老師.
+# la1-29 A1 p1
+~ banana
+? 香蕉是什麼顏色的？=Trái chuối màu gì?
+* 黃色的=Màu vàng
+- 紅色的=Màu đỏ
+- 黑色的=Màu đen
+! Trái chuối trong hình màu vàng: 黃色.
+# la1-30 A1 p1
+~ person-in-bed crescent-moon
+? 這個人在做什麼？=Người này đang làm gì?
+* 在睡覺=Đang ngủ
+- 在吃飯=Đang ăn cơm
+- 在寫字=Đang viết chữ
+! Nằm trên giường, trời có trăng: 睡覺.
+# la1-31 A1 p1
+~ man woman boy girl
+? 圖片裡有幾個人？=Trong hình có mấy người?
+* 四個人=Bốn người
+- 三個人=Ba người
+- 五個人=Năm người
+! Một người nam, một người nữ và hai đứa nhỏ: bốn người.
+# la1-32 A1 p1
+~ man-walking dog-face
+? 他和誰一起走路？=Anh ấy đi bộ với ai?
+* 他的狗=Con chó của anh ấy
+- 他的貓=Con mèo của anh ấy
+- 他的孩子=Con của anh ấy
+! Bên cạnh anh ấy là con chó.
+# la2-33 A1 p2
+f 你在找什麼？=Anh đang kiếm gì?
+m 我在找我的手機。=Tôi đang kiếm điện thoại của tôi.
+* ~ mobile-phone
+- ~ key
+- ~ camera
+! 手機 là điện thoại di động.
+# la2-34 A1 p2
+m 小姐，請問您要去哪裡？=Cô ơi, cho hỏi cô muốn đi đâu?
+f 我要去醫院。=Tôi muốn tới bệnh viện.
+* ~ hospital
+- ~ school
+- ~ bank
+! 醫院 là bệnh viện.
+# la2-35 A1 p2
+f 你要買什麼？=Anh muốn mua gì?
+m 我要買一雙鞋子。=Tôi muốn mua một đôi giày.
+* ~ running-shoe
+- ~ socks
+- ~ t-shirt
+! 鞋子 là giày.
+# la2-36 A1 p2
+m 妳喜歡什麼運動？=Bạn thích môn thể thao nào?
+f 我喜歡打網球。=Tôi thích đánh quần vợt.
+* ~ tennis
+- ~ basketball
+- ~ soccer-ball
+! 網球 là quần vợt.
+# la2-37 A1 p2
+f 你早上幾點起床？=Buổi sáng anh mấy giờ thức dậy?
+m 六點四十分。=Sáu giờ bốn mươi.
+* ~ time=6:40
+- ~ time=6:14
+- ~ time=4:40
+! 六點四十分: 6 giờ 40. Để ý 四十 (bốn mươi) khác 十四 (mười bốn).
+# la2-38 A1 p2
+m 這個杯子多少錢？=Cái ly này bao nhiêu tiền?
+f 九十塊。=Chín mươi đồng.
+* ~ price=90
+- ~ price=19
+- ~ price=900
+! 九十 là 90, còn 十九 là 19.
+# la2-39 A1 p2
+f 你媽媽在做什麼？=Mẹ bạn đang làm gì?
+m 她在煮飯。=Mẹ tôi đang nấu cơm.
+* ~ woman-cook
+- ~ woman-biking
+- ~ woman-getting-haircut
+! 煮飯 là nấu cơm.
+# la2-40 A1 p2
+m 妳怎麼回家？=Chị về nhà bằng gì?
+f 我坐公車回家。=Tôi đi xe buýt về nhà.
+* ~ bus
+- ~ taxi
+- ~ bicycle
+! 公車 là xe buýt.
+# la2-41 A1 p2
+f 桌子上有什麼？=Trên bàn có gì?
+m 有一本書和一枝筆。=Có một cuốn sách và một cây bút.
+* ~ blue-book pen
+- ~ blue-book key
+- ~ mobile-phone pen
+! Phải có đủ hai thứ: 書 và 筆.
+# la2-42 A1 p2
+m 妳弟弟的生日禮物是什麼？=Quà sinh nhật của em trai bạn là gì?
+f 是一個新書包。=Là một cái cặp mới.
+* ~ backpack
+- ~ soccer-ball
+- ~ bicycle
+! 書包 là cặp đi học.
+# la3-33 A1 p3
+f 我忘了帶筆，可以借我嗎？=Tôi quên đem bút, cho tôi mượn được không?
+m 可以，妳要原子筆還是鉛筆？=Được, bạn muốn bút bi hay bút chì?
+f 鉛筆，謝謝。=Bút chì, cảm ơn.
+m 不客氣，給妳。=Không có gì, đây nè.
+? 這位小姐借了什麼？=Cô này mượn gì?
+* ~ pencil
+- ~ pen
+- ~ notebook
+! 鉛筆 là bút chì, 原子筆 là bút bi.
+# la3-34 A1 p3
+m 我們坐公車去，好不好？=Mình đi xe buýt nha?
+f 公車太慢了，坐計程車吧。=Xe buýt chậm quá, đi taxi đi.
+m 計程車很貴，坐捷運好嗎？=Taxi mắc lắm, đi tàu điện được không?
+f 好，捷運也很快。=Được, tàu điện cũng nhanh.
+? 他們要怎麼去？=Họ sẽ đi bằng gì?
+* ~ metro
+- ~ bus
+- ~ taxi
+! Cuối cùng cả hai đồng ý 坐捷運.
+# la3-35 A1 p3
+f 你想吃什麼？=Anh muốn ăn gì?
+m 我想吃麵。=Tôi muốn ăn mì.
+f 這裡的水餃很好吃，要不要吃水餃？=Sủi cảo ở đây ngon lắm, ăn sủi cảo không?
+m 好啊，那就吃水餃。=Được, vậy ăn sủi cảo.
+? 這位先生要吃什麼？=Anh này sẽ ăn gì?
+* ~ dumpling*3
+- ~ steaming-bowl
+- ~ cooked-rice
+! Lúc đầu anh muốn ăn mì, sau đổi: 那就吃水餃.
+# la3-36 A1 p3
+m 妳要去哪裡？=Chị đi đâu vậy?
+f 我要去郵局。=Tôi đi bưu điện.
+m 今天是星期天，郵局沒開。=Hôm nay Chủ nhật, bưu điện không mở cửa.
+f 啊，我忘了！那我去看電影好了。=Ui, tôi quên mất! Vậy tôi đi coi phim.
+? 這位小姐現在要去哪裡？=Bây giờ cô này sẽ đi đâu?
+* ~ cinema
+- ~ post-office
+- ~ bank
+! 郵局沒開 nên cô đổi: 去看電影.
+# la3-37 A1 p3
+f 這是你小時候的照片嗎？=Đây là hình hồi nhỏ của anh hả?
+m 對，這是我、我姐姐，還有我媽媽。=Đúng rồi, đây là tôi, chị tôi, và mẹ tôi.
+f 你爸爸呢？=Còn ba anh?
+m 照片是我爸爸拍的。=Hình là ba tôi chụp.
+? 照片裡有誰？=Trong hình có ai?
+* ~ boy girl woman
+- ~ boy girl man
+- ~ boy girl man woman
+! Ba là người chụp nên không có trong hình.
+# la3-38 A1 p3
+f 你明天要去爬山嗎？=Mai anh đi leo núi hả?
+m 我想去，可是明天會下雨。=Tôi muốn đi, nhưng mai trời mưa.
+f 那你要做什麼？=Vậy anh làm gì?
+m 在家看電視。=Ở nhà coi tivi.
+? 這位先生明天要做什麼？=Ngày mai anh này sẽ làm gì?
+* ~ television
+- ~ mountain
+- ~ open-book
+! Trời mưa nên anh 在家看電視.
+# la3-39 A1 p3
+m 圖書館幾點關門？=Thư viện mấy giờ đóng cửa?
+f 今天是星期六，五點關門。=Hôm nay thứ Bảy, năm giờ đóng cửa.
+m 現在已經四點半了！=Bây giờ bốn giờ rưỡi rồi!
+f 那你快去吧。=Vậy bạn đi lẹ đi.
+? 圖書館今天幾點關門？=Hôm nay thư viện mấy giờ đóng cửa?
+* ~ time=5:00
+- ~ time=4:30
+- ~ time=6:00
+! 五點關門. 四點半 là giờ bây giờ.
+# la3-40 A1 p3
+f 這件衣服多少錢？=Cái áo này bao nhiêu tiền?
+m 五百塊。=Năm trăm đồng.
+f 太貴了，便宜一點，好不好？=Mắc quá, bớt chút được không?
+m 好，四百塊給妳。=Được, bốn trăm đồng bán cho cô.
+? 這件衣服最後賣多少錢？=Cuối cùng cái áo bán bao nhiêu?
+* ~ price=400
+- ~ price=500
+- ~ price=100
+! Giá đầu là 500, sau khi trả giá còn 四百塊.
+# la3-41 A1 p3
+f 你在找手機嗎？=Anh đang kiếm điện thoại hả?
+m 不是，手機在這裡。我的鑰匙不見了。=Không phải, điện thoại ở đây. Chìa khóa của tôi mất rồi.
+f 是不是在外套裡？=Có phải ở trong áo khoác không?
+m 有了！真的在這裡。=Có rồi! Đúng là ở đây.
+? 這位先生找到了什麼？=Anh này kiếm được cái gì?
+* ~ key
+- ~ mobile-phone
+- ~ coat
+! 我的鑰匙不見了: anh kiếm chìa khóa.
+# la3-42 A1 p3
+m 我想買一隻狗。=Con muốn mua một con chó.
+f 我們家很小，狗太大了。=Nhà mình nhỏ lắm, chó lớn quá.
+m 那貓呢？=Vậy còn mèo?
+f 爸爸不喜歡貓。買魚吧！=Ba không thích mèo. Mua cá đi!
+? 媽媽說可以買什麼？=Mẹ nói mua con gì được?
+* ~ tropical-fish
+- ~ dog-face
+- ~ cat-face
+! Chó thì lớn quá, mèo thì ba không thích, nên 買魚吧.

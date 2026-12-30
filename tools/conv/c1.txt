@@ -484,3 +484,97 @@ m 您是不是也有這樣的經驗：辦了健身房的年費，卻只去了三
 - 要先繳年費才能參加=Phải đóng phí năm mới được
 - 只限其中一個據點=Chỉ áp dụng ở một điểm
 ! 首次使用前三十分鐘免費.
+# c1-43 C1 d
+f 聽說你婉拒了公司的加薪？這年頭還有人嫌錢多？=Nghe nói anh từ chối khéo chuyện công ty tăng lương? Thời này còn có người chê tiền nhiều hả?
+m 他們開的條件是派駐海外三年。我兒子正要上國中，這三年一旦錯過，多少薪水都補不回來。=Điều kiện họ đưa ra là đi công tác nước ngoài ba năm. Con trai tôi sắp lên cấp hai, lỡ mất ba năm này thì bao nhiêu lương cũng bù không lại.
+f 你不怕以後升遷輪不到你？=Anh không sợ sau này thăng chức không tới lượt mình hả?
+m 怕當然怕，所以我主動爭取培訓新人的工作，讓公司知道我不是不肯承擔。=Sợ thì đương nhiên sợ, nên tôi chủ động xin nhận việc đào tạo người mới, để công ty biết không phải tôi không chịu gánh vác.
+? 男的為什麼拒絕加薪？=Vì sao người nam từ chối tăng lương?
+* 想陪伴孩子成長=Muốn ở bên con khi con lớn lên
+- 加薪的幅度太小=Mức tăng lương ít quá
+- 不適應國外的生活=Không quen sống ở nước ngoài
+- 打算換到別家公司=Tính qua công ty khác
+! 兒子正要上國中，這三年一旦錯過…補不回來.
+? 他用什麼方法減少對升遷的影響？=Anh làm cách nào để đỡ ảnh hưởng tới chuyện thăng chức?
+* 主動接下培訓的任務=Chủ động nhận việc đào tạo
+- 答應三年後再出國=Hứa ba năm sau sẽ ra nước ngoài
+- 請主管替他說好話=Nhờ cấp trên nói giùm
+- 自願減少自己的薪水=Tự nguyện giảm lương
+! 主動爭取培訓新人的工作.
+# c1-44 C1 d
+m 妳們洗衣店怎麼不做外送了？=Tiệm giặt của chị sao không giao tận nhà nữa?
+f 仔細一算，外送只占營業額的三成，卻吃掉一半的人力。客人常常不在家，一趟得跑兩三次。=Tính kỹ thì giao tận nhà chỉ chiếm ba phần mười doanh thu mà ngốn hết nửa nhân lực. Khách hay vắng nhà, một chuyến phải chạy hai ba lần.
+m 客人不會因此流失嗎？=Khách không vì vậy mà bỏ đi hả?
+f 起初是走了一些。後來我們在捷運站設了自取櫃，二十四小時都能拿，反倒多了一批加班族。=Lúc đầu cũng mất một ít. Sau tụi tôi đặt tủ tự lấy đồ ở ga tàu điện, 24 giờ lúc nào cũng lấy được, ngược lại có thêm một nhóm khách hay tăng ca.
+? 洗衣店為什麼停止外送？=Vì sao tiệm giặt ngưng giao tận nhà?
+* 投入的人力不划算=Nhân lực bỏ ra không đáng
+- 客人抱怨送得太慢=Khách than giao chậm
+- 找不到願意外送的人=Không kiếm được người chịu đi giao
+- 送洗的衣服常常弄丟=Đồ giặt hay bị mất
+! 只占三成，卻吃掉一半的人力.
+? 關於自取櫃，哪一個是對的？=Về tủ tự lấy đồ, câu nào đúng?
+* 帶來了新的客群=Đem lại nhóm khách mới
+- 只有白天可以使用=Chỉ xài được ban ngày
+- 就設在洗衣店門口=Đặt ngay trước cửa tiệm
+- 使用的人比預期少=Người xài ít hơn dự tính
+! 反倒多了一批加班族.
+# c1-45 C1 d
+f 這份合約，你逐條看過了嗎？=Hợp đồng này anh coi từng điều chưa?
+m 大致看過，價格跟交期都沒問題。=Coi sơ rồi, giá với ngày giao đều ổn.
+f 問題出在第九條：對方延遲交貨只賠百分之一，我們延遲付款卻得賠百分之十。=Vấn đề ở điều chín: bên kia giao trễ chỉ đền 1%, còn mình trả tiền trễ phải đền 10%.
+m 的確不對等。可是他們是獨家供應商，硬碰硬恐怕沒有勝算。=Đúng là không cân xứng. Nhưng họ là nhà cung cấp độc quyền, đối đầu thẳng e là không có cửa thắng.
+f 不必翻臉。就說我們願意一次簽兩年，換他們把兩邊的賠償改成一致。=Khỏi cần trở mặt. Cứ nói mình chịu ký luôn hai năm, đổi lại họ sửa mức đền của hai bên cho bằng nhau.
+? 第九條有什麼問題？=Điều chín có vấn đề gì?
+* 雙方的責任不公平=Trách nhiệm hai bên không công bằng
+- 交貨的日期不明確=Ngày giao hàng không rõ
+- 價格比去年高出許多=Giá cao hơn năm ngoái nhiều
+- 付款的方式太複雜=Cách trả tiền rắc rối quá
+! Bên kia đền 百分之一, bên mình đền 百分之十.
+? 女的打算怎麼談？=Người nữ tính thương lượng thế nào?
+* 以較長的合約換取修改=Lấy hợp đồng dài hơn đổi lấy việc sửa
+- 威脅要更換供應商=Dọa đổi nhà cung cấp
+- 先簽約，以後再修改=Ký trước, sau này sửa
+- 要求對方降低價格=Đòi bên kia giảm giá
+! 願意一次簽兩年，換他們把…改成一致.
+# c1-46 C1 p 廣播節目
+m 你有沒有發現，出門旅行，去程總是特別漫長，回程卻一轉眼就到了？心理學家做過實驗，發現跟路線熟不熟關係不大。真正的原因是，出發時我們往往過於樂觀，低估了路程，才會覺得怎麼還沒到；回程有了心理準備，自然就覺得快了。=Bạn có để ý không, đi chơi xa thì lượt đi lúc nào cũng dài lê thê, còn lượt về thì thoáng cái đã tới? Các nhà tâm lý học đã làm thí nghiệm, thấy chuyện này ít liên quan tới việc quen đường hay không. Nguyên nhân thật sự là lúc khởi hành ta thường quá lạc quan, tính quãng đường ngắn hơn thực tế, nên mới thấy sao hoài chưa tới; lượt về đã chuẩn bị tâm lý thì tự nhiên thấy nhanh.
+? 去程為什麼感覺比較久？=Vì sao lượt đi có cảm giác lâu hơn?
+* 事先把路程想得太短=Trước đó nghĩ quãng đường ngắn quá
+- 對沿路的風景很陌生=Lạ cảnh dọc đường
+- 出門前沒有睡飽=Trước khi đi ngủ không đủ
+- 路上停留的地方太多=Ghé dọc đường nhiều chỗ quá
+! 過於樂觀，低估了路程.
+? 根據這段話，什麼跟感覺的快慢關係不大？=Theo đoạn này, điều gì ít liên quan tới cảm giác nhanh chậm?
+* 熟不熟悉路線=Quen đường hay không
+- 出發前的預期=Dự tính trước khi đi
+- 有沒有心理準備=Có chuẩn bị tâm lý hay không
+- 是否過於樂觀=Có quá lạc quan hay không
+! 跟路線熟不熟關係不大.
+# c1-47 C1 p 新聞
+f 衛生單位今天澄清，近日網路盛傳「隔夜菜致癌」，並沒有足夠的科學根據。專家指出，真正的風險在於保存不當：煮好的菜在室溫下放超過兩小時，細菌便會大量繁殖，就算重新加熱也未必安全。建議分裝後儘快冷藏，並在兩天內吃完。=Cơ quan y tế hôm nay đính chính, tin đồn trên mạng gần đây rằng "đồ ăn để qua đêm gây ung thư" không có đủ căn cứ khoa học. Chuyên gia chỉ ra rủi ro thật sự là bảo quản không đúng: đồ ăn nấu xong để ở nhiệt độ phòng quá hai tiếng thì vi khuẩn sinh sôi rất nhiều, hâm lại cũng chưa chắc an toàn. Nên chia ra từng phần rồi bỏ tủ lạnh càng sớm càng tốt, và ăn hết trong hai ngày.
+? 關於「隔夜菜致癌」，衛生單位怎麼說？=Về chuyện "đồ ăn qua đêm gây ung thư", cơ quan y tế nói sao?
+* 證據並不充分=Bằng chứng không đủ
+- 已經得到證實=Đã được chứng thực
+- 只有少數蔬菜會=Chỉ một số ít rau mới vậy
+- 還在進行調查=Còn đang điều tra
+! 並沒有足夠的科學根據.
+? 專家建議怎麼處理剩菜？=Chuyên gia khuyên xử lý đồ ăn dư thế nào?
+* 分成小份，馬上冷藏=Chia phần nhỏ, bỏ tủ lạnh liền
+- 在室溫下放涼一晚=Để nguội một đêm ở nhiệt độ phòng
+- 多加熱幾次再吃=Hâm vài lần rồi mới ăn
+- 當天沒吃完就丟掉=Trong ngày ăn không hết thì bỏ
+! 分裝後儘快冷藏. Ăn trong hai ngày được, không cần bỏ liền.
+# c1-48 C1 p 一段話
+f 父親過世後，我整理他的工具箱，發現每件工具上都貼著小紙條，寫著「書房的燈」、「妹妹的腳踏車」。我原以為是他記性變差，後來才明白，那是留給我們的說明書。他早就料到，總有一天家裡的東西壞了，而他沒辦法在旁邊教我們。=Sau khi ba mất, tôi dọn thùng đồ nghề của ba, thấy món nào cũng dán miếng giấy nhỏ, ghi "đèn phòng sách", "xe đạp của em gái". Tôi cứ tưởng trí nhớ ba kém đi, sau này mới hiểu đó là tờ hướng dẫn để lại cho tụi tôi. Ba đã đoán trước, thế nào cũng có ngày đồ trong nhà hư mà ba không thể ở bên chỉ cho tụi tôi.
+? 小紙條上寫的是什麼？=Trên miếng giấy ghi gì?
+* 工具可以用來修什麼=Đồ nghề dùng để sửa món gì
+- 工具是哪一年買的=Đồ nghề mua năm nào
+- 誰把工具借走了=Ai mượn đồ nghề
+- 工具應該放在哪裡=Đồ nghề nên cất ở đâu
+! 「書房的燈」、「妹妹的腳踏車」 là những món cần sửa.
+? 父親為什麼要貼紙條？=Vì sao người ba dán giấy?
+* 替家人的將來設想=Lo trước cho gia đình sau này
+- 擔心自己會忘記=Sợ mình quên
+- 準備把工具送人=Tính đem đồ nghề cho người ta
+- 怕孩子把工具弄壞=Sợ con làm hư đồ nghề
+! 他早就料到…沒辦法在旁邊教我們. Trí nhớ kém chỉ là điều cô tưởng lúc đầu.

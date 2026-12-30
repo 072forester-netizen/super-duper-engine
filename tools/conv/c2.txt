@@ -341,3 +341,175 @@ f 每隔一陣子，總有人高呼紙本書已死。數字卻不這麼說：電
 - 書早晚會被科技取代=Sớm muộn sách cũng bị công nghệ thay thế
 - 寫書的人缺乏才華=Người viết sách thiếu tài
 ! Vì 除了讓你讀它，什麼也做不了 nên người đọc mới được yên.
+# c2-31 C2 d
+m 新書發表會辦得有聲有色，妳這個主編怎麼反倒悶悶不樂？=Buổi ra mắt sách rôm rả vậy, chị là chủ biên sao lại buồn hiu?
+f 全場都在談作者的身世，談他怎麼從街頭走進文壇，就是沒有一個人提到書裡寫了什麼。=Cả hội trường chỉ nói về thân thế tác giả, nói anh ta từ đầu đường xó chợ bước vô văn đàn ra sao, chẳng ai nhắc tới trong sách viết gì.
+m 有話題，總比乏人問津好吧？=Có chuyện để bàn vẫn hơn là không ai ngó tới chứ?
+f 話題是一時的。讀者若是衝著故事背後的故事而來，熱潮一退，書也就跟著被束之高閣了。=Đề tài nóng chỉ nhất thời. Độc giả mà tới vì câu chuyện đằng sau câu chuyện, cơn sốt qua đi thì cuốn sách cũng bị xếp xó theo.
+? 女的為什麼悶悶不樂？=Vì sao người nữ buồn?
+* 沒有人關注書的內容=Không ai để ý nội dung sách
+- 出席的人比預期少=Người tới ít hơn dự tính
+- 作者臨時沒有露面=Tác giả đột ngột không xuất hiện
+- 記者挖出了作者的醜聞=Nhà báo moi ra chuyện xấu của tác giả
+! 沒有一個人提到書裡寫了什麼.
+? 她擔心什麼？=Cô lo điều gì?
+* 書的熱度不會持久=Sức nóng của sách không kéo dài
+- 作者不願意再寫=Tác giả không chịu viết nữa
+- 讀者批評書的水準=Độc giả chê chất lượng sách
+- 出版社因此虧損=Nhà xuất bản vì vậy mà lỗ
+! 熱潮一退，書也就跟著被束之高閣. 束之高閣: xếp xó, không ai đọc.
+# c2-32 C2 d
+f 這座吊橋明明通過了安全檢查，你為什麼還堅持封閉？=Cây cầu treo này rõ ràng đã qua kiểm tra an toàn, sao anh vẫn nhất định đóng?
+m 報告上寫的是「目前無立即危險」。這句話，耐人尋味。=Trên báo cáo ghi là "hiện chưa có nguy hiểm tức thời". Câu này đáng suy ngẫm lắm.
+f 會不會太小題大作？旺季關橋，商家可要跳腳了。=Có làm quá lên không? Mùa cao điểm mà đóng cầu, mấy chủ tiệm giãy nảy lên cho coi.
+m 商家的損失算得出來，萬一出事，那筆帳誰也算不清。我寧可現在挨罵。=Thiệt hại của chủ tiệm tính ra được, lỡ có chuyện thì món nợ đó không ai tính nổi. Tôi thà bị chửi bây giờ.
+? 男的怎麼看那份報告？=Người nam nhìn bản báo cáo thế nào?
+* 認為措辭有所保留=Cho rằng lời lẽ còn chừa đường lui
+- 認為數據是假造的=Cho rằng số liệu là giả
+- 認為結論令人放心=Cho rằng kết luận khiến người ta yên tâm
+- 認為內容太過專業=Cho rằng nội dung quá chuyên môn
+! 「目前」、「立即」 không loại trừ nguy hiểm về sau, nên ông nói 耐人尋味.
+? 他為什麼寧可挨罵？=Vì sao ông thà bị chửi?
+* 人命的代價無法估計=Cái giá của mạng người không đo được
+- 商家的抗議沒有道理=Chủ tiệm phản đối vô lý
+- 旺季的遊客其實不多=Mùa cao điểm thật ra ít khách
+- 封橋可以節省維修費=Đóng cầu tiết kiệm tiền sửa
+! 萬一出事，那筆帳誰也算不清.
+# c2-33 C2 d
+m 妳替他翻案的那起竊案，關鍵證人居然改口了。=Vụ trộm mà chị lật lại án cho anh ta, nhân chứng mấu chốt vậy mà đổi lời khai.
+f 與其說改口，不如說他當年根本沒有把握。警方拿著一張照片問他「是不是這個人」，他就順水推舟點了頭。=Nói đổi lời thì không bằng nói năm đó ông ấy vốn không chắc. Cảnh sát cầm một tấm hình hỏi "có phải người này không", ông ấy cũng thuận nước đẩy thuyền mà gật đầu.
+m 這麼說，錯不全在證人身上？=Nói vậy, lỗi không hẳn ở nhân chứng?
+f 問題本身就帶著答案。當初要是擺出六張照片讓他挑，結局說不定截然不同。=Bản thân câu hỏi đã kèm đáp án. Hồi đó mà bày sáu tấm hình cho ông ấy lựa, biết đâu kết cục khác hẳn.
+? 證人當年為什麼點頭？=Vì sao năm đó nhân chứng gật đầu?
+* 受到問話方式的影響=Bị ảnh hưởng bởi cách hỏi
+- 親眼看見那個人偷東西=Tận mắt thấy người đó ăn trộm
+- 跟那個人有私人恩怨=Có thù riêng với người đó
+- 收了別人給的好處=Nhận lợi lộc của người khác
+! 一張照片 kèm câu 「是不是這個人」, ông 順水推舟點了頭.
+? 女的認為警方應該怎麼做？=Người nữ cho rằng cảnh sát nên làm sao?
+* 提供多張照片供人辨認=Đưa nhiều tấm hình để nhận mặt
+- 多找幾位證人來作證=Kiếm thêm vài nhân chứng
+- 讓證人和嫌犯當面談=Cho nhân chứng gặp mặt nghi phạm
+- 把問話的過程錄下來=Ghi âm quá trình hỏi
+! 要是擺出六張照片讓他挑.
+# c2-34 C2 d
+f 師傅，您做的刀一把要等兩年，怎麼不多收幾個徒弟？=Sư phụ, dao của ông một con phải chờ hai năm, sao không nhận thêm đệ tử?
+m 收過，十之八九半年就走了。他們想學做刀，我卻叫他們先磨半年的石頭。=Có nhận rồi, mười người hết tám chín người nửa năm là đi. Họ muốn học làm dao, tôi lại kêu họ mài đá nửa năm trước đã.
+f 旁人看來，這不是存心刁難嗎？=Người ngoài nhìn vô, đó không phải cố ý làm khó sao?
+m 石頭磨不平，是因為心浮氣躁。手上的功夫三年補得回來，性子不改，做出來的刀只能看，不能用。=Đá mài không phẳng là vì nóng nảy bộp chộp. Tay nghề thì ba năm bù lại được, tánh không sửa thì dao làm ra chỉ để ngó chứ không xài được.
+? 徒弟為什麼大多待不久？=Vì sao đệ tử phần lớn ở không lâu?
+* 耐不住枯燥的磨練=Không chịu nổi việc rèn luyện khô khan
+- 學會以後自己開店=Học xong tự mở tiệm
+- 嫌師傅給的工錢少=Chê sư phụ trả công ít
+- 怕被刀子割傷=Sợ bị dao cắt
+! Muốn học làm dao mà phải 先磨半年的石頭.
+? 師傅最看重徒弟的什麼？=Sư phụ coi trọng điều gì nhất ở đệ tử?
+* 沉穩的性情=Tính tình điềm tĩnh
+- 靈巧的雙手=Đôi tay khéo léo
+- 過人的力氣=Sức lực hơn người
+- 獨特的創意=Óc sáng tạo riêng
+! 功夫三年補得回來，性子不改…不能用.
+# c2-35 C2 d
+m 貴公司號稱「零裁員」，怎麼一年之內少了兩百人？=Quý công ty tự xưng "không sa thải ai", sao trong một năm lại bớt hai trăm người?
+f 我們確實沒有裁掉任何人，是同仁基於個人的生涯規劃，陸續提出了離職。=Chúng tôi đúng là không sa thải ai hết, là các đồng nghiệp vì kế hoạch nghề nghiệp cá nhân mà lần lượt xin nghỉ.
+m 把人調到三百公里外，再說是個人規劃，恐怕難以服眾吧？=Điều người ta đi xa ba trăm cây số rồi nói là kế hoạch cá nhân, e là khó khiến mọi người phục đó?
+f 職務調動是為了配合業務需要，一切依法辦理。=Điều chuyển công việc là để phù hợp nhu cầu nghiệp vụ, mọi thứ đều làm theo luật.
+? 男的在暗示什麼？=Người nam ám chỉ điều gì?
+* 公司用調動逼人離職=Công ty dùng điều chuyển để ép người ta nghỉ
+- 公司隱瞞了虧損的事實=Công ty giấu chuyện thua lỗ
+- 員工集體跳槽到對手公司=Nhân viên kéo nhau qua công ty đối thủ
+- 離職的人數其實更多=Số người nghỉ thật ra còn nhiều hơn
+! 把人調到三百公里外，再說是個人規劃.
+? 女的回應的方式怎麼樣？=Cách trả lời của người nữ thế nào?
+* 避重就輕=Lảng tránh điểm chính
+- 開門見山=Nói thẳng vô vấn đề
+- 惱羞成怒=Thẹn quá hóa giận
+- 語無倫次=Nói năng lộn xộn
+! Không trả lời chuyện 三百公里外, chỉ nói chung chung 依法辦理.
+# c2-36 C2 d
+f 你訪問那位登山家，問他為什麼甘願冒險，他怎麼答？=Anh phỏng vấn nhà leo núi đó, hỏi vì sao ông cam lòng mạo hiểm, ông trả lời sao?
+m 他沒正面回答，倒是說起有一回，離山頂只剩一百公尺，他掉頭下山了。=Ông không trả lời thẳng, mà kể có một lần chỉ còn cách đỉnh một trăm mét, ông quay đầu xuống núi.
+f 功虧一簣，多可惜啊！=Công cốc phút chót, uổng quá!
+m 我也這麼說。他笑了笑：「山一直都在，我得先在，才能再來。」=Tôi cũng nói vậy. Ông cười: "Núi thì vẫn ở đó hoài, tôi phải còn đây trước đã, mới quay lại được."
+? 那一次，登山家怎麼了？=Lần đó nhà leo núi ra sao?
+* 主動放棄登頂=Chủ động bỏ việc lên đỉnh
+- 爬到山頂才下山=Lên tới đỉnh rồi mới xuống
+- 在半路上受了傷=Bị thương giữa đường
+- 遇到大雪而迷路=Gặp tuyết lớn nên lạc đường
+! 離山頂只剩一百公尺，他掉頭下山了.
+? 登山家的話是什麼意思？=Lời nhà leo núi có nghĩa gì?
+* 保住性命才有下一次=Giữ được mạng mới có lần sau
+- 堅持到底才會成功=Kiên trì tới cùng mới thành công
+- 山上的景色永遠不變=Cảnh trên núi mãi không đổi
+- 爬山應該趁年輕=Leo núi nên tranh thủ lúc còn trẻ
+! 我得先在 (tôi phải còn sống trước đã).
+# c2-37 C2 p 評論
+m 每逢選舉，候選人爭相承諾發放各種津貼，選民也樂得照單全收。然而羊毛出在羊身上，今日領到的錢，無非是明日的稅。更值得憂慮的是，當政見淪為比價，真正需要長遠規劃的教育與能源問題，便無人聞問。=Cứ tới mùa bầu cử, các ứng cử viên thi nhau hứa phát đủ loại trợ cấp, cử tri cũng vui vẻ nhận hết. Nhưng lông cừu thì cũng mọc trên mình cừu, tiền lãnh hôm nay chẳng qua là thuế của ngày mai. Đáng lo hơn, khi chính sách tranh cử biến thành chuyện so giá, những vấn đề thật sự cần tính đường dài như giáo dục và năng lượng lại không ai ngó tới.
+? 「羊毛出在羊身上」在這裡是什麼意思？="Lông cừu mọc trên mình cừu" ở đây nghĩa là gì?
+* 津貼終究由人民負擔=Trợ cấp rốt cuộc do người dân gánh
+- 候選人自己掏腰包=Ứng cử viên tự móc tiền túi
+- 津貼應該發給農民=Trợ cấp nên phát cho nông dân
+- 選民可以領到更多錢=Cử tri lãnh được nhiều tiền hơn
+! 今日領到的錢，無非是明日的稅.
+? 說話的人最擔心什麼？=Người nói lo điều gì nhất?
+* 重大的長期議題被忽略=Các vấn đề lớn dài hạn bị bỏ qua
+- 候選人當選後不守承諾=Ứng cử viên đắc cử rồi nuốt lời
+- 選民對投票失去興趣=Cử tri mất hứng đi bầu
+- 津貼發放得不夠公平=Trợ cấp phát không đủ công bằng
+! 更值得憂慮的是…教育與能源問題，便無人聞問.
+# c2-38 C2 p 演講
+f 我修復老唱片二十年，工作就是把雜音一點一點去掉。有一回，我把一張六十年前的錄音處理得乾乾淨淨，歌者的孫女聽了卻說：「這不是奶奶。」原來我連她換氣的聲音也一併刪了。從此我明白，瑕疵和痕跡，只有一線之隔。=Tôi phục chế đĩa hát cũ hai mươi năm, công việc là bỏ tạp âm đi từng chút một. Có một lần, tôi xử lý một bản thu sáu mươi năm trước sạch bong, cháu gái của người hát nghe xong lại nói: "Đây không phải bà nội." Thì ra tôi xóa luôn cả tiếng bà lấy hơi. Từ đó tôi hiểu, tì vết và dấu ấn chỉ cách nhau một lằn ranh.
+? 孫女為什麼說「這不是奶奶」？=Vì sao cháu gái nói "đây không phải bà nội"?
+* 歌聲失去了原有的特色=Giọng hát mất nét riêng vốn có
+- 唱片裡其實是別人在唱=Trong đĩa thật ra là người khác hát
+- 錄音的雜音還是太多=Bản thu vẫn còn nhiều tạp âm
+- 她從來沒聽過奶奶唱歌=Cô chưa từng nghe bà hát
+! 連她換氣的聲音也一併刪了.
+? 說話的人得到什麼體會？=Người nói rút ra điều gì?
+* 有些不完美值得留下=Có những chỗ không hoàn hảo đáng giữ lại
+- 老唱片根本不該修復=Đĩa cũ vốn không nên phục chế
+- 技術愈新，效果愈好=Kỹ thuật càng mới, hiệu quả càng tốt
+- 家屬的意見不夠專業=Ý kiến người nhà không đủ chuyên môn
+! 瑕疵和痕跡，只有一線之隔: có thứ tưởng là lỗi lại là dấu ấn của người hát.
+# c2-39 C2 p 新聞分析
+m 日前上路的限塑新制，首月成效看似亮眼，超市的塑膠袋用量銳減七成。但細究數據便會發現，同一時期，垃圾袋的銷量卻上升了四成。換言之，民眾過去拿購物袋裝垃圾，如今只是改為花錢買。學者直言，政策若只盯著單一指標，難免顧此失彼。=Quy định hạn chế nhựa mới áp dụng gần đây, tháng đầu coi bộ kết quả rực rỡ, lượng túi nhựa ở siêu thị giảm mạnh bảy phần mười. Nhưng xét kỹ số liệu sẽ thấy, cùng thời gian đó, lượng bán túi rác lại tăng bốn phần mười. Nói cách khác, trước đây người dân lấy túi mua hàng đựng rác, giờ chỉ đổi thành bỏ tiền mua. Học giả nói thẳng, chính sách mà chỉ chăm chăm một chỉ số thì khó tránh được cái này mất cái kia.
+? 垃圾袋的銷量為什麼上升？=Vì sao lượng bán túi rác tăng?
+* 少了可以替代的購物袋=Thiếu túi mua hàng để dùng thay
+- 家庭的垃圾變多了=Rác trong nhà nhiều lên
+- 超市推出了優惠活動=Siêu thị có khuyến mãi
+- 垃圾袋的價格下降了=Giá túi rác giảm
+! 過去拿購物袋裝垃圾，如今只是改為花錢買.
+? 學者對新制有什麼看法？=Học giả nghĩ gì về quy định mới?
+* 評估成效不夠全面=Đánh giá kết quả chưa toàn diện
+- 處罰的力道不夠重=Mức phạt chưa đủ nặng
+- 成效遠遠超出預期=Kết quả vượt xa dự tính
+- 應該立刻全面廢除=Nên bỏ hết ngay lập tức
+! 只盯著單一指標，難免顧此失彼.
+# c2-40 C2 p 一段話
+f 搬家那天，我在衣櫃後面找到一封二十年前寫給自己的信。信裡信誓旦旦地說，三十歲要當上畫家，住在看得見海的房子。如今我在稅務局上班，窗外是停車場。奇怪的是，讀完我並不難過，反倒想回信告訴她：謝謝妳替我做過那麼大的夢，我過得還不錯。=Bữa dọn nhà, tôi kiếm được sau tủ quần áo một lá thư viết cho chính mình hai mươi năm trước. Trong thư thề thốt chắc nịch rằng ba mươi tuổi sẽ thành họa sĩ, ở căn nhà nhìn ra biển. Giờ tôi làm ở cục thuế, ngoài cửa sổ là bãi đậu xe. Lạ là đọc xong tôi không buồn, ngược lại muốn viết thư trả lời cô ấy: cảm ơn em đã mơ giùm chị một giấc mơ lớn như vậy, chị sống cũng ổn lắm.
+? 說話的人現在的情況怎麼樣？=Tình hình hiện giờ của người nói thế nào?
+* 工作與當年的夢想無關=Công việc không dính gì tới ước mơ năm xưa
+- 成了小有名氣的畫家=Thành họa sĩ có chút tiếng tăm
+- 終於搬進海邊的房子=Cuối cùng dọn vô nhà sát biển
+- 剛辭掉工作準備學畫=Vừa nghỉ việc, chuẩn bị học vẽ
+! 如今我在稅務局上班，窗外是停車場.
+? 讀完信，她的心情怎麼樣？=Đọc thư xong, tâm trạng cô thế nào?
+* 釋然=Nhẹ lòng
+- 懊悔=Hối tiếc
+- 惶恐=Hoảng sợ
+- 憤慨=Phẫn nộ
+! 並不難過…謝謝妳…我過得還不錯.
+# c2-41 C2 p 訪談
+m 有人說我的餐廳不近人情，既沒有招牌，也不讓人點菜。其實沒招牌，是因為當初付不起；不讓人點菜，是因為廚房太小，一天只能準備一種。沒想到客人自行解讀，說這叫「神祕」、叫「堅持」。我解釋過幾回，他們反而更佩服我謙虛，我也就不再多說了。=Có người nói nhà hàng của tôi lạnh lùng, đã không có bảng hiệu lại còn không cho chọn món. Thật ra không có bảng hiệu là vì hồi đó trả không nổi; không cho chọn món là vì bếp nhỏ quá, một ngày chỉ chuẩn bị được một món. Ai dè khách tự suy diễn, nói vậy là "bí ẩn", là "kiên định". Tôi giải thích mấy lần, họ lại càng phục tôi khiêm tốn, nên tôi cũng không nói thêm nữa.
+? 餐廳為什麼不讓人點菜？=Vì sao nhà hàng không cho chọn món?
+* 受限於廚房的條件=Bị giới hạn bởi điều kiện của bếp
+- 想營造神祕的氣氛=Muốn tạo không khí bí ẩn
+- 對自己的手藝很堅持=Rất kiên định với tay nghề của mình
+- 客人總是猶豫不決=Khách lúc nào cũng chần chừ
+! 廚房太小，一天只能準備一種. 「神祕」、「堅持」 là khách tự nghĩ.
+? 老闆對客人的誤會有什麼反應？=Ông chủ phản ứng ra sao trước sự hiểu lầm của khách?
+* 哭笑不得，由他們去=Dở khóc dở cười, để kệ họ
+- 將錯就錯，漲了價錢=Đã lỡ thì cho lỡ luôn, tăng giá
+- 據理力爭，不肯罷休=Cãi lý tới cùng, không chịu thôi
+- 深感愧疚，公開道歉=Thấy áy náy, xin lỗi công khai
+! Giải thích mà khách càng phục, nên 我也就不再多說了.

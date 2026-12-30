@@ -131,3 +131,289 @@ f 媽媽，我是小美。今天學校有活動，我八點才會到家。你們
 - 她想在家吃晚飯=Muốn ăn tối ở nhà
 - 她八點要去學校=8 giờ phải đến trường
 ! 八點才會到家: 才 cho biết như vậy là trễ, nên bảo cả nhà 不用等我.
+# a1-17 A1 r
+m 妳是哪國人？=Bạn là người nước nào?
+* 我是日本人。=Tôi là người Nhật.
+- 我會說日文。=Tôi biết nói tiếng Nhật.
+- 日本很漂亮。=Nhật Bản rất đẹp.
+- 我去過日本。=Tôi từng đi Nhật.
+! 哪國人 hỏi quốc tịch, đáp bằng 我是…人.
+# a1-18 A1 r
+f 今天星期幾？=Hôm nay thứ mấy?
+* 星期三。=Thứ Tư.
+- 三點。=Ba giờ.
+- 三月三號。=Ngày 3 tháng 3.
+- 三個星期。=Ba tuần.
+! 星期幾 hỏi thứ trong tuần. 三個星期 là khoảng thời gian ba tuần.
+# a1-19 A1 r
+m 要不要再吃一點？=Ăn thêm chút nữa không?
+* 不用了，我很飽。=Thôi, tôi no lắm rồi.
+- 餐廳在那邊。=Nhà hàng ở bên kia.
+- 我會做菜。=Tôi biết nấu ăn.
+- 是我媽媽做的。=Là mẹ tôi làm.
+! 要不要 là lời mời, từ chối lịch sự bằng 不用了.
+# a1-20 A1 r
+f 你覺得這本書怎麼樣？=Bạn thấy cuốn sách này thế nào?
+* 很有意思。=Rất hay.
+- 在桌子上。=Ở trên bàn.
+- 我有兩本。=Tôi có hai cuốn.
+- 是我朋友的。=Là của bạn tôi.
+! 怎麼樣 hỏi cảm nhận, đáp bằng lời khen chê.
+# a1-21 A1 r
+m 誰教妳中文？=Ai dạy bạn tiếng Trung?
+* 一位台灣老師。=Một giáo viên Đài Loan.
+- 每天兩個小時。=Mỗi ngày hai tiếng.
+- 在學校的教室。=Ở phòng học trong trường.
+- 中文很難。=Tiếng Trung rất khó.
+! 誰 hỏi người, đáp án phải là một người.
+# a1-22 A1 r
+f 對不起，我來晚了。=Xin lỗi, tôi tới trễ.
+* 沒關係，我也剛到。=Không sao, tôi cũng mới tới.
+- 不客氣，慢走。=Không có gì, đi cẩn thận nha.
+- 謝謝你的禮物。=Cảm ơn món quà của bạn.
+- 好的，明天見。=Được, mai gặp nha.
+! Người ta nói 對不起 thì đáp 沒關係. 不客氣 dùng để đáp 謝謝.
+# a1-23 A1 r
+m 我可以坐這裡嗎？=Tôi ngồi đây được không?
+* 可以，請坐。=Được, mời ngồi.
+- 我坐公車。=Tôi đi xe buýt.
+- 椅子很大。=Cái ghế rất lớn.
+- 他不在這裡。=Anh ấy không có ở đây.
+! 可以…嗎 xin phép, đáp 可以 hoặc 不可以.
+# a1-24 A1 r
+f 你學中文學了多久？=Bạn học tiếng Trung bao lâu rồi?
+* 一年多了。=Hơn một năm rồi.
+- 早上九點。=Chín giờ sáng.
+- 明年開始。=Sang năm bắt đầu.
+- 每個星期二。=Mỗi thứ Ba.
+! 多久 hỏi khoảng thời gian bao lâu, không hỏi lúc nào.
+# a1-25 A1 d
+m 王小姐，妳要回家了嗎？=Cô Vương, cô về nhà hả?
+f 還沒，我先去超市買一點東西。=Chưa, tôi đi siêu thị mua ít đồ trước.
+? 王小姐現在要去哪裡？=Bây giờ cô Vương đi đâu?
+* 超市=Siêu thị
+- 公司=Công ty
+- 家裡=Về nhà
+- 學校=Trường học
+! 先去超市: đi siêu thị trước rồi mới về nhà.
+# a1-26 A1 d
+f 你弟弟今年幾歲？=Em trai anh năm nay mấy tuổi?
+m 十五歲，我比他大三歲。=Mười lăm tuổi, tôi lớn hơn nó ba tuổi.
+? 這位先生今年幾歲？=Anh này năm nay mấy tuổi?
+* 十八歲=Mười tám tuổi
+- 十五歲=Mười lăm tuổi
+- 十三歲=Mười ba tuổi
+- 十二歲=Mười hai tuổi
+! Em 15 tuổi, anh lớn hơn 3 tuổi: 18.
+# a1-27 A1 d
+m 這是妳做的菜嗎？真好吃！=Món này chị nấu hả? Ngon quá!
+f 不是，是我先生做的，我不會做菜。=Không phải, chồng tôi nấu, tôi không biết nấu ăn.
+? 菜是誰做的？=Món ăn ai nấu?
+* 她先生=Chồng cô ấy
+- 她自己=Chính cô ấy
+- 她媽媽=Mẹ cô ấy
+- 她朋友=Bạn cô ấy
+! 是我先生做的. 先生 ở đây là chồng.
+# a1-28 A1 d
+f 我們坐公車去，好嗎？=Mình đi xe buýt nha?
+m 不用，很近，走路五分鐘就到了。=Khỏi, gần lắm, đi bộ năm phút là tới.
+? 這位先生想怎麼去？=Anh này muốn đi bằng cách nào?
+* 走路去=Đi bộ
+- 坐公車去=Đi xe buýt
+- 開車去=Lái xe hơi
+- 騎腳踏車去=Đạp xe
+! 走路五分鐘就到了.
+# a1-29 A1 d
+m 妳怎麼了？不舒服嗎？=Chị sao vậy? Không khỏe hả?
+f 沒有，我昨天太晚睡了，今天很累。=Không, hôm qua tôi ngủ trễ quá, hôm nay mệt lắm.
+? 這位小姐為什麼很累？=Vì sao cô này mệt?
+* 她睡得太少=Cô ngủ ít quá
+- 她生病了=Cô bị bệnh
+- 她工作很忙=Cô bận việc
+- 她走了很多路=Cô đi bộ nhiều
+! 昨天太晚睡了. Hỏi 不舒服嗎 thì cô đáp 沒有, nên không phải bệnh.
+# a1-30 A1 d
+f 這個書包有紅色的嗎？=Cái cặp này có màu đỏ không?
+m 對不起，只有黑色和白色的。=Xin lỗi, chỉ có màu đen và màu trắng.
+f 好，那我要白色的。=Được, vậy tôi lấy màu trắng.
+? 這位小姐要買什麼顏色的？=Cô này mua màu gì?
+* 白色=Trắng
+- 黑色=Đen
+- 紅色=Đỏ
+- 藍色=Xanh dương
+! Không có màu đỏ, cô chọn 白色的.
+# a1-31 A1 d
+m 妳每天都去運動嗎？=Ngày nào chị cũng đi tập thể dục hả?
+f 沒有，我只有星期二和星期四去。=Không, tôi chỉ đi thứ Ba và thứ Năm.
+? 這位小姐一個星期運動幾次？=Cô này một tuần tập mấy lần?
+* 兩次=Hai lần
+- 一次=Một lần
+- 四次=Bốn lần
+- 七次=Bảy lần
+! 星期二 và 星期四: hai ngày. 四 là thứ Năm, không phải bốn lần.
+# a1-32 A1 d
+f 你好，我找李老師。=Xin chào, tôi tìm thầy Lý.
+m 他在上課，十點下課。請妳坐一下。=Thầy đang dạy, mười giờ hết tiết. Mời cô ngồi chờ chút.
+? 李老師現在在做什麼？=Thầy Lý bây giờ đang làm gì?
+* 上課=Dạy học
+- 休息=Nghỉ ngơi
+- 吃飯=Ăn cơm
+- 打電話=Gọi điện thoại
+! 他在上課. Với thầy cô, 上課 là lên lớp dạy.
+# a1-33 A1 d
+m 小姐，我點的是炒飯，這是炒麵。=Cô ơi, tôi kêu cơm chiên, đây là mì xào.
+f 對不起，我馬上給您換。=Xin lỗi, tôi đổi cho anh liền.
+? 這位先生怎麼了？=Anh này gặp chuyện gì?
+* 他的菜送錯了=Món của anh bị đem nhầm
+- 他覺得菜太貴=Anh thấy món ăn mắc quá
+- 他不喜歡炒飯=Anh không thích cơm chiên
+- 他找不到位子=Anh không kiếm được chỗ ngồi
+! Kêu 炒飯 mà đem ra 炒麵.
+# a1-34 A1 d
+f 你家離學校遠不遠？=Nhà bạn cách trường xa không?
+m 以前很遠，可是我上個月搬家了，現在很近。=Trước xa lắm, nhưng tháng trước tôi dọn nhà rồi, giờ gần lắm.
+? 哪一個是對的？=Câu nào đúng?
+* 他現在住得離學校很近=Bây giờ anh ở gần trường
+- 他下個月要搬家=Tháng sau anh dọn nhà
+- 他家離學校很遠=Nhà anh cách trường rất xa
+- 他以前住在學校裡=Trước đây anh ở trong trường
+! 上個月搬家了，現在很近.
+# a1-35 A1 d
+m 妳的中文說得真好！=Tiếng Trung của bạn nói giỏi quá!
+f 謝謝，可是我不太會寫漢字，漢字太難了。=Cảm ơn, nhưng tôi không rành viết chữ Hán, chữ Hán khó quá.
+? 這位小姐覺得什麼很難？=Cô này thấy cái gì khó?
+* 寫漢字=Viết chữ Hán
+- 說中文=Nói tiếng Trung
+- 聽中文=Nghe tiếng Trung
+- 教中文=Dạy tiếng Trung
+! 漢字太難了.
+# a1-36 A1 d
+f 喂，你到了嗎？我在餐廳門口。=A lô, anh tới chưa? Em ở trước cửa nhà hàng.
+m 我還在車上，再十分鐘就到。=Anh còn trên xe, mười phút nữa tới.
+? 這位先生現在在哪裡？=Anh này bây giờ ở đâu?
+* 車上=Trên xe
+- 家裡=Ở nhà
+- 餐廳裡=Trong nhà hàng
+- 餐廳門口=Trước cửa nhà hàng
+! 我還在車上. Người ở 餐廳門口 là cô gái.
+# a1-37 A1 d
+m 照片裡，哪一個是妳？=Trong hình, người nào là chị?
+f 我在左邊，右邊是我姐姐。中間是我奶奶。=Tôi ở bên trái, bên phải là chị tôi. Ở giữa là bà nội tôi.
+? 誰在照片的右邊？=Ai ở bên phải tấm hình?
+* 她姐姐=Chị cô ấy
+- 她奶奶=Bà nội cô ấy
+- 她自己=Chính cô ấy
+- 她妹妹=Em gái cô ấy
+! 右邊是我姐姐. 左邊 là cô, 中間 là bà.
+# a1-38 A1 d
+f 這種麵包怎麼賣？=Bánh mì này bán sao?
+m 一個六十塊，兩個一百塊。=Một cái sáu mươi đồng, hai cái một trăm đồng.
+f 那我買兩個。=Vậy tôi mua hai cái.
+? 這位小姐要給多少錢？=Cô này phải trả bao nhiêu?
+* 一百塊=100 đồng
+- 六十塊=60 đồng
+- 一百二十塊=120 đồng
+- 兩百塊=200 đồng
+! 兩個一百塊: mua hai cái được bớt.
+# a1-39 A1 d
+m 妳喜歡夏天還是冬天？=Bạn thích mùa hè hay mùa đông?
+f 冬天。夏天太熱了，我不想出門。=Mùa đông. Mùa hè nóng quá, tôi không muốn ra đường.
+? 這位小姐為什麼不喜歡夏天？=Vì sao cô này không thích mùa hè?
+* 天氣太熱=Trời nóng quá
+- 常常下雨=Hay mưa
+- 沒有放假=Không được nghỉ
+- 東西很貴=Đồ mắc
+! 夏天太熱了.
+# a1-40 A1 d
+f 先生，這裡不能拍照。=Anh ơi, ở đây không được chụp hình.
+m 啊，對不起，我不知道。=Ui, xin lỗi, tôi không biết.
+? 這位先生剛剛在做什麼？=Hồi nãy anh này làm gì?
+* 拍照=Chụp hình
+- 抽菸=Hút thuốc
+- 吃東西=Ăn đồ ăn
+- 打電話=Gọi điện thoại
+! 這裡不能拍照, rồi anh xin lỗi: anh vừa chụp hình.
+# a1-41 A1 p 留言
+f 小林你好，我是張老師。明天的課不在三樓，在五樓的大教室，還是九點上課。請你告訴別的同學，謝謝。=Chào Tiểu Lâm, cô là cô Trương. Tiết học ngày mai không ở tầng ba mà ở phòng lớn tầng năm, vẫn chín giờ vô học. Em báo giùm các bạn khác nha, cảm ơn em.
+? 明天的課在幾樓？=Tiết học ngày mai ở tầng mấy?
+* 五樓=Tầng năm
+- 三樓=Tầng ba
+- 九樓=Tầng chín
+- 一樓=Tầng một
+! 不在三樓，在五樓. 九 là giờ học.
+? 張老師請小林做什麼？=Cô Trương nhờ Tiểu Lâm làm gì?
+* 告訴同學=Báo cho các bạn
+- 早一點來=Tới sớm chút
+- 打電話給她=Gọi điện cho cô
+- 買一本書=Mua một cuốn sách
+! 請你告訴別的同學.
+# a1-42 A1 p 自我介紹
+m 大家好，我叫阿明，是越南人。我來台灣兩年了，在餐廳工作。我晚上學中文，星期天休息，我喜歡去公園跑步。=Chào mọi người, tôi tên A Minh, người Việt Nam. Tôi qua Đài Loan hai năm rồi, làm ở nhà hàng. Buổi tối tôi học tiếng Trung, Chủ nhật nghỉ, tôi thích ra công viên chạy bộ.
+? 阿明在哪裡工作？=A Minh làm việc ở đâu?
+* 餐廳=Nhà hàng
+- 學校=Trường học
+- 公園=Công viên
+- 醫院=Bệnh viện
+! 在餐廳工作. 公園 là chỗ anh chạy bộ.
+? 阿明星期天喜歡做什麼？=Chủ nhật A Minh thích làm gì?
+* 跑步=Chạy bộ
+- 睡覺=Ngủ
+- 做菜=Nấu ăn
+- 學中文=Học tiếng Trung
+! 星期天…喜歡去公園跑步. Học tiếng Trung là buổi tối.
+# a1-43 A1 p 廣播
+f 各位客人，現在是八點五十分，我們九點關門。還沒付錢的客人，請快一點。明天早上十點開門，謝謝您。=Kính thưa quý khách, bây giờ là tám giờ năm mươi, chúng tôi chín giờ đóng cửa. Khách chưa trả tiền xin nhanh lên giùm. Sáng mai mười giờ mở cửa, cảm ơn quý khách.
+? 這裡今天幾點關門？=Hôm nay chỗ này mấy giờ đóng cửa?
+* 九點=Chín giờ
+- 十點=Mười giờ
+- 八點五十分=Tám giờ năm mươi
+- 十一點=Mười một giờ
+! 我們九點關門. 十點 là giờ mở cửa ngày mai.
+? 在哪裡會聽到這些話？=Nghe những lời này ở đâu?
+* 商店=Cửa hàng
+- 學校=Trường học
+- 火車上=Trên xe lửa
+- 醫院=Bệnh viện
+! Có 客人, 付錢 và giờ đóng cửa: cửa hàng.
+# a1-44 A1 p 一段話
+f 我家有四個人。爸爸在銀行工作，媽媽是老師。我哥哥在日本念書，一年只回家一次。我很想他。=Nhà tôi có bốn người. Ba làm ở ngân hàng, mẹ là giáo viên. Anh tôi học ở Nhật, một năm chỉ về nhà một lần. Tôi nhớ anh lắm.
+? 哥哥現在在哪裡？=Anh trai bây giờ ở đâu?
+* 日本=Nhật Bản
+- 銀行=Ngân hàng
+- 家裡=Ở nhà
+- 台灣=Đài Loan
+! 我哥哥在日本念書.
+? 媽媽做什麼工作？=Mẹ làm nghề gì?
+* 老師=Giáo viên
+- 醫生=Bác sĩ
+- 護士=Y tá
+- 服務生=Phục vụ
+! 媽媽是老師.
+# a1-45 A1 p 留言
+m 喂，是我。我下午要開會，不能去買東西。家裡沒有雞蛋了，妳下班的時候買，好嗎？水果也買一點，謝謝。=A lô, anh nè. Chiều anh phải họp, không đi mua đồ được. Nhà hết trứng gà rồi, lúc tan làm em mua nha? Mua thêm ít trái cây nữa, cảm ơn em.
+? 他請太太做什麼？=Anh nhờ vợ làm gì?
+* 買雞蛋和水果=Mua trứng gà và trái cây
+- 早一點回家做飯=Về sớm nấu cơm
+- 去公司找他=Tới công ty tìm anh
+- 去學校接孩子=Tới trường rước con
+! 雞蛋…妳買，水果也買一點.
+? 他為什麼不能去買東西？=Vì sao anh không đi mua đồ được?
+* 他要開會=Anh phải họp
+- 他沒有錢=Anh không có tiền
+- 他不舒服=Anh không khỏe
+- 他的車壞了=Xe anh bị hư
+! 我下午要開會.
+# a1-46 A1 p 介紹
+f 這是我們的學校。前面是圖書館，後面有游泳池。學生餐廳在圖書館旁邊，東西很便宜，中午人很多。=Đây là trường của chúng tôi. Phía trước là thư viện, phía sau có hồ bơi. Nhà ăn sinh viên ở cạnh thư viện, đồ ăn rất rẻ, buổi trưa đông người lắm.
+? 學生餐廳在哪裡？=Nhà ăn sinh viên ở đâu?
+* 圖書館旁邊=Cạnh thư viện
+- 圖書館後面=Sau thư viện
+- 游泳池旁邊=Cạnh hồ bơi
+- 學校外面=Ngoài trường
+! 學生餐廳在圖書館旁邊.
+? 學生餐廳怎麼樣？=Nhà ăn sinh viên thế nào?
+* 東西不貴=Đồ ăn không mắc
+- 人很少=Ít người
+- 東西不好吃=Đồ ăn dở
+- 中午不開門=Buổi trưa không mở cửa
+! 東西很便宜 tức là không mắc. 中午人很多.
