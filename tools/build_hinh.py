@@ -41,6 +41,8 @@ def draw(src, where, sang=False):
             elif t == 'l':
                 fl = a[2].endswith('~')
                 out.append(f'<path {"class=hf " if fl else ""}fill="none" {fill(a[1], "stroke")} stroke-width="{a[2].rstrip("~")}" d="{" ".join(a[3:])}"/>')
+                if sang and not fl and '/' not in a[1] and float(a[2]) >= 9:  # nét dày thành ống tròn: thêm một vệt sáng lệch lên trên
+                    w = float(a[2]); out.append(f'<path fill="none" stroke="#fff" stroke-opacity="{.12 if a[1] == "K" else .26}" stroke-width="{w * .28:.1f}" transform="translate({-w * .15:.1f} {-w * .17:.1f})" d="{" ".join(a[3:])}"/>')
             elif t == 'c': out.append(f'<circle {fill(a[1], sang=r)} cx="{float(a[2]):g}" cy="{float(a[3]):g}" r="{float(a[4]):g}"/>'); assert len(a) == 5
             elif t == 'e': out.append(f'<ellipse {fill(a[1], sang=r)} cx="{float(a[2]):g}" cy="{float(a[3]):g}" rx="{float(a[4]):g}" ry="{float(a[5]):g}"/>'); assert len(a) == 6
             elif t == 'q': out.append(f'<rect {fill(a[1], sang=m)} x="{float(a[2]):g}" y="{float(a[3]):g}" width="{float(a[4]):g}" height="{float(a[5]):g}" rx="{float(a[6]):g}"/>'); assert len(a) == 7
